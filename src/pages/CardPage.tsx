@@ -83,7 +83,7 @@ export default function CardPage() {
       <details className="more-info">
         <summary>All the details</summary>
         <div className="more-body stack">
-          <div className="tablewrap"><table>
+          <div className="tablewrap" tabIndex={0} role="region" aria-label="How much this card pays back (scroll sideways)"><table>
             <caption className="sr-only">How much this card pays back</caption>
             <thead><tr><th>Where you shop</th><th>What you get for each $1</th><th>Small print</th></tr></thead>
             <tbody>

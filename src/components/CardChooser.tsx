@@ -71,10 +71,10 @@ export function CardChooser() {
         </div>
         <div className="card-grid" style={{ marginTop: 14 }}>
           {grid.map(c => (
-            <button key={c.id} type="button" className="pick" aria-pressed={owned(c)} onClick={() => toggle(c)} aria-label={`${c.name}${owned(c) ? ' — added. Tap to remove' : ' — tap to add'}`}>
+            <button key={c.id} type="button" className="pick" aria-pressed={owned(c)} onClick={() => toggle(c)}>
               {owned(c) && <span className="pick-tick" aria-hidden="true">✓ Added</span>}
               <CardArt card={c} />
-              <span className="pick-name">{shortName(c)}</span>
+              <span className="pick-name">{shortName(c)}</span>{shortName(c) !== c.name && <span className="sr-only"> ({c.name})</span>}
             </button>
           ))}
         </div>

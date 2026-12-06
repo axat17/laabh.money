@@ -1,0 +1,48 @@
+// Accessibility: runs axe-core on every route at 390px and 1280px, light and dark. Fails on serious/critical violations.
+const fs = require('fs');
+const { launch, baseUrl, reporter, seed, RAVI } = require('./lib.cjs');
+const TOOL_PATHS = ['/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers'];
+const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
+const BASE = baseUrl();
+const { ok, finish } = reporter();
+const ROUTES = ['/', '/which-card', '/which-card/groceries', '/which-card/store/costco', '/free-money', '/more', ...TOOL_PATHS,
+  '/card/amex-gold', '/backup', '/about', '/faq', '/privacy', '/methodology', '/disclaimer', '/calendar', '/no-such-page'];
+
+async function scan(page, label) {
+  await page.evaluate(() => document.querySelectorAll('details').forEach(d => { d.open = true; })); // check hidden details too
+  await page.addScriptTag({ content: AXE });
+  const r = await page.evaluate(() => window.axe.run(document, { resultTypes: ['violations'] }));
+  const bad = r.violations.filter(v => v.impact === 'serious' || v.impact === 'critical');
+  ok(bad.length === 0, `axe ${label}${bad.length ? ': ' + bad.map(v => `${v.id} (${v.nodes.slice(0, 3).map(n => n.target.join(' ')).join(', ')})`).join('; ') : ''}`);
+}
+
+(async () => {
+  const browser = await launch();
+  for (const colorScheme of ['light', 'dark']) for (const width of [390, 1280]) {
+    console.log(`\n== ${width}px ${colorScheme}`);
+    // Empty first visit
+    let ctx = await browser.newContext({ viewport: { width, height: 844 }, colorScheme });
+    let page = await ctx.newPage();
+    await page.goto(`${BASE}#/`); await page.getByLabel('Which cards do you have?').waitFor();
+    await scan(page, `${width} ${colorScheme} / (no cards)`);
+    await page.getByLabel('Which cards do you have?').fill('gold');
+    await page.getByRole('list', { name: 'Matching cards' }).waitFor();
+    await page.getByRole('list', { name: 'Matching cards' }).getByRole('button').first().click();
+    await page.locator('.toast').first().waitFor(); await page.waitForTimeout(400);
+    await scan(page, `${width} ${colorScheme} / (search results + toast)`);
+    await ctx.close();
+    // With cards
+    ctx = await browser.newContext({ viewport: { width, height: 844 }, colorScheme });
+    await seed(ctx, { cardIds: RAVI });
+    page = await ctx.newPage();
+    for (const r of ROUTES) {
+      await page.goto(`${BASE}#${r}`);
+      await page.locator('main h1').first().waitFor();
+      await page.waitForTimeout(100);
+      await scan(page, `${width} ${colorScheme} ${r}`);
+    }
+    await ctx.close();
+  }
+  await browser.close();
+  finish();
+})().catch(e => { console.error(e); process.exit(1); });
