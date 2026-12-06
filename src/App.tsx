@@ -1,20 +1,20 @@
-import { lazy, Suspense, useEffect, useState } from 'react';
-import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom';
+import { lazy, Suspense, useEffect } from 'react';
+import { Link, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { useData } from './lib/data';
 import { prettyDate } from './lib/dates';
-import { PersistenceBanner } from './components/PersistenceBanner';
 import { IncomingShare } from './components/IncomingShare';
+import { SaveNotices } from './components/SaveNotices';
+import { ToastProvider } from './components/Toast';
 import { TOOLS } from './features/tools/registry';
-import { REPO_URL } from './config';
 
 const HomePage = lazy(() => import('./pages/HomePage'));
-const CardsPage = lazy(() => import('./pages/CardsPage'));
-const WalletPage = lazy(() => import('./pages/WalletPage'));
-const BenefitsPage = lazy(() => import('./pages/BenefitsPage'));
+const AddCardsPage = lazy(() => import('./pages/AddCardsPage'));
+const WhichCardPage = lazy(() => import('./pages/WhichCardPage'));
+const FreeMoneyPage = lazy(() => import('./pages/FreeMoneyPage'));
+const CardPage = lazy(() => import('./pages/CardPage'));
+const BackupPage = lazy(() => import('./pages/BackupPage'));
+const MorePage = lazy(() => import('./pages/MorePage'));
 const CalendarPage = lazy(() => import('./pages/CalendarPage'));
-const BestCardPage = lazy(() => import('./pages/BestCardPage'));
-const MerchantsPage = lazy(() => import('./pages/MerchantsPage'));
-const CardDetailPage = lazy(() => import('./pages/CardDetailPage'));
 const Content = {
   about: lazy(() => import('./pages/ContentPages').then(m => ({ default: m.AboutPage }))),
   privacy: lazy(() => import('./pages/ContentPages').then(m => ({ default: m.PrivacyPage }))),
@@ -26,34 +26,32 @@ const Content = {
 const toolModules = import.meta.glob('./features/tools/*Page.tsx') as Record<string, () => Promise<{ default: React.ComponentType }>>;
 const toolRoutes = TOOLS.map(t => ({ ...t, Component: lazy(toolModules[`./features/tools/${t.file}.tsx`]) }));
 
-const PRIMARY = [['/', 'Home'], ['/wallet', 'My wallet'], ['/cards', 'Cards'], ['/benefits', 'Benefits'], ['/calendar', 'Calendar'], ['/best', 'Best card'], ['/merchants', 'Merchants']] as const;
+/** Old links keep working. */
+export const REDIRECTS: Record<string, string> = {
+  '/wallet': '/', '/cards': '/add', '/benefits': '/free-money', '/best': '/which-card', '/merchants': '/which-card',
+  '/tools': '/more', '/settings': '/backup', '/export': '/backup', '/home': '/',
+};
+
+const TABS = [
+  { to: '/', emoji: '🃏', label: 'My cards', match: (p: string) => p === '/' || p === '/add' || p.startsWith('/card/') },
+  { to: '/which-card', emoji: '🛒', label: 'Which card?', match: (p: string) => p.startsWith('/which-card') },
+  { to: '/free-money', emoji: '🎁', label: 'Free money', match: (p: string) => p.startsWith('/free-money') },
+  { to: '/more', emoji: '☰', label: 'More', match: () => true },
+];
+export const activeTab = (path: string) => TABS.find(t => t.match(path))!.to;
 
 function Header() {
-  const [open, setOpen] = useState(false);
-  const [tools, setTools] = useState(false);
-  const loc = useLocation();
-  useEffect(() => { setOpen(false); setTools(false); }, [loc.pathname]);
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') { setTools(false); setOpen(false); } };
-    window.addEventListener('keydown', onKey); return () => window.removeEventListener('keydown', onKey);
-  }, []);
+  const { pathname } = useLocation();
+  const active = activeTab(pathname);
   return (
-    <header className="site-header">
+    <header className="topbar">
       <div className="wrap">
-        <Link to="/" className="brand"><span className="brand-dot" aria-hidden="true" />Laabh</Link>
-        <button type="button" className="btn secondary sm nav-toggle" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen(o => !o)}>{open ? 'Close' : 'Menu'}</button>
-        <nav id="site-nav" className={`nav${open ? ' open' : ''}`} aria-label="Main">
+        <Link to="/" className="brand" aria-label="Laabh home"><span className="brand-dot" aria-hidden="true" />Laabh</Link>
+        <nav className="tabbar" aria-label="Main">
           <ul>
-            {PRIMARY.map(([to, label]) => <li key={to}><NavLink to={to} end={to === '/'}>{label}</NavLink></li>)}
-            <li className="menu">
-              <button type="button" className="menu-btn" aria-expanded={tools} aria-controls="tools-menu" onClick={() => setTools(t => !t)}>Tools ▾</button>
-              {tools && (
-                <ul id="tools-menu" className="submenu">
-                  {toolRoutes.map(t => <li key={t.path}><NavLink to={t.path}>{t.label}</NavLink></li>)}
-                </ul>
-              )}
-            </li>
-            <li><NavLink to="/about">About</NavLink></li>
+            {TABS.map(t => (
+              <li key={t.to}><Link to={t.to} aria-current={active === t.to ? 'page' : undefined}><span className="ti" aria-hidden="true">{t.emoji}</span><span>{t.label}</span></Link></li>
+            ))}
           </ul>
         </nav>
       </div>
@@ -65,71 +63,71 @@ function Footer() {
   const { meta } = useData();
   return (
     <footer className="site-footer">
-      <div className="wrap stack">
-        <div className="row">
-          <Link to="/about">About</Link><Link to="/methodology">Methodology</Link><Link to="/faq">FAQ</Link><Link to="/privacy">Privacy</Link><Link to="/disclaimer">Disclaimer</Link>
-          <a href={REPO_URL} rel="noopener noreferrer">Source on GitHub</a>
-        </div>
-        <p>Laabh is free, has no accounts, no ads and no tracking, and is not affiliated with any card issuer. Card terms change often; always confirm with the issuer. Not financial advice.
-          {meta && <> Data updated <time dateTime={meta.generatedAt}>{prettyDate(meta.generatedAt.slice(0, 10))}</time>.</>}</p>
+      <div className="wrap stack-sm">
+        <div className="row"><Link to="/about">How Laabh works</Link><Link to="/faq">Questions</Link><Link to="/privacy">Privacy</Link><Link to="/disclaimer">Small print</Link></div>
+        <p style={{ margin: 0 }}>Free. No ads. Not part of any bank. Not money advice — always check with your bank.
+          {meta && <> Card facts updated <time dateTime={meta.generatedAt}>{prettyDate(meta.generatedAt.slice(0, 10))}</time>.</>}</p>
       </div>
     </footer>
   );
 }
 
 function DataGate({ children }: { children: React.ReactNode }) {
-  const { loading, error, reload, warnings } = useData();
-  if (loading) return <p role="status" className="muted">Loading card data…</p>;
+  const { loading, error, reload } = useData();
+  if (loading) return <p role="status" className="muted">Loading…</p>;
   if (error) return (
-    <div className="notice error stack" role="alert">
-      <strong>We couldn’t load the card data.</strong>
-      <span>Check your connection and try again. ({error})</span>
+    <div className="note stack-sm" role="alert">
+      <strong>We couldn’t load the card facts.</strong>
+      <span>Check your internet and try again.</span>
       <div><button className="btn" type="button" onClick={reload}>Try again</button></div>
     </div>
   );
-  return <>{warnings.length > 0 && <p className="small muted">Some entries were skipped because they failed validation.</p>}{children}</>;
+  return <>{children}</>;
 }
 
 function ScrollTop() {
   const { pathname } = useLocation();
-  useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
+  useEffect(() => { if (!pathname.startsWith('/which-card/')) window.scrollTo(0, 0); }, [pathname]);
   return null;
 }
 
 export default function App() {
   return (
-    <>
+    <ToastProvider>
       <a className="skip" href="#main">Skip to content</a>
       <Header />
-      <IncomingShare />
-      <PersistenceBanner />
+      <SaveNotices />
       <main id="main" tabIndex={-1}>
         <div className="wrap">
           <ScrollTop />
           <Suspense fallback={<p role="status" className="muted">Loading…</p>}>
             <DataGate>
+              <IncomingShare />
               <Routes>
                 <Route path="/" element={<HomePage />} />
-                <Route path="/cards" element={<CardsPage />} />
-                <Route path="/wallet" element={<WalletPage />} />
-                <Route path="/benefits" element={<BenefitsPage />} />
+                <Route path="/add" element={<AddCardsPage />} />
+                <Route path="/which-card" element={<WhichCardPage />} />
+                <Route path="/which-card/store/:store" element={<WhichCardPage />} />
+                <Route path="/which-card/:category" element={<WhichCardPage />} />
+                <Route path="/free-money" element={<FreeMoneyPage />} />
+                <Route path="/card/:id" element={<CardPage />} />
+                <Route path="/backup" element={<BackupPage />} />
+                <Route path="/more" element={<MorePage />} />
                 <Route path="/calendar" element={<CalendarPage />} />
-                <Route path="/best" element={<BestCardPage />} />
-                <Route path="/merchants" element={<MerchantsPage />} />
-                <Route path="/card/:id" element={<CardDetailPage />} />
                 <Route path="/about" element={<Content.about />} />
                 <Route path="/privacy" element={<Content.privacy />} />
                 <Route path="/methodology" element={<Content.methodology />} />
                 <Route path="/faq" element={<Content.faq />} />
                 <Route path="/disclaimer" element={<Content.disclaimer />} />
                 {toolRoutes.map(t => <Route key={t.path} path={t.path} element={<t.Component />} />)}
-                <Route path="*" element={<div className="stack"><h1>Page not found</h1><p><Link to="/">Back to home</Link></p></div>} />
+                {Object.entries(REDIRECTS).map(([from, to]) => <Route key={from} path={from} element={<Navigate to={to} replace />} />)}
+                <Route path="*" element={<div className="stack"><h1>We can’t find that page</h1><p><Link className="btn" to="/">Go to my cards</Link></p></div>} />
               </Routes>
             </DataGate>
           </Suspense>
         </div>
       </main>
       <Footer />
-    </>
+    </ToastProvider>
   );
 }

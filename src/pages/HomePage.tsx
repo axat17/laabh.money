@@ -1,73 +1,88 @@
-import { Link } from 'react-router-dom';
-import { CardPicker } from '../components/CardPicker';
-import { CardTile } from '../components/CardTile';
-import { WalletSummary } from '../components/WalletSummary';
+import { useMemo, useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import { CardArt } from '../components/CardArt';
+import { CardChooser } from '../components/CardChooser';
+import { useToast } from '../components/Toast';
+import { useOwnedCards } from '../components/ui';
+import { buildInstances } from '../lib/benefits';
 import { useData } from '../lib/data';
-import { useWallet } from '../lib/useWallet';
-import { useToday } from '../lib/useToday';
-import { buildInstances, moneyLeft } from '../lib/benefits';
-import { usd } from '../lib/format';
 import { prettyDate } from '../lib/dates';
+import { plural, usd } from '../lib/format';
+import { freeMoneyNow, shortName, tipOfDay } from '../lib/plain';
 import { usePageTitle } from '../lib/usePageTitle';
-import { TAGLINE } from '../config';
+import { useToday } from '../lib/useToday';
+import { useWallet } from '../lib/useWallet';
 
-const POPULAR = ['chase-sapphire-preferred', 'chase-freedom-unlimited', 'chase-freedom-flex', 'amex-gold', 'amex-platinum', 'citi-double-cash', 'capital-one-venture-x', 'capital-one-savor', 'discover-it-cash-back', 'wells-fargo-active-cash'];
+const STEPS = [['🃏', 'Pick your cards'], ['🛒', 'See which card to use'], ['🎁', 'Get free-money reminders']] as const;
 
-export default function HomePage() {
-  usePageTitle();
-  const { cards } = useData();
+function FirstVisit() {
   const { wallet } = useWallet();
-  const today = useToday();
-  const has = wallet.cardIds.length > 0;
-  const popular = (POPULAR.map(id => cards.find(c => c.id === id)).filter(Boolean) as typeof cards).concat(cards.filter(c => c.status === 'open')).filter((c, i, a) => a.indexOf(c) === i && c.status === 'open').slice(0, 6);
-  const left = moneyLeft(cards, wallet, today);
-  const soon = buildInstances(cards, wallet, today).filter(i => i.expiringSoon && !i.used && !i.expired).sort((a, b) => (a.daysLeft ?? 0) - (b.daysLeft ?? 0)).slice(0, 5);
-
   return (
     <div className="stack">
-      <section className="hero">
-        <h1>{TAGLINE.replace('already have.', '')}<span>already have.</span></h1>
-        <p>Laabh (लाभ, “gain”) tracks the credits you forget to use, tells you which card to swipe at the grocery store, and reminds you before benefits expire. Free, no login, nothing leaves your browser.</p>
+      <section aria-labelledby="pitch">
+        <h1 id="pitch" className="pitch">Tell us which credit cards you have. We’ll tell you which card to use, and remind you about free money your cards give you.</h1>
+        <p className="pitch-sub">Free. No sign-up. Your info stays on your phone.</p>
       </section>
-      <div className="panel"><CardPicker label={has ? 'Add another card' : 'Start by adding the cards you own'} /></div>
-
-      {has ? (
-        <>
-          <div className="stats">
-            <div className="stat hl"><div className="n">{usd(left.remaining)}</div><div className="l">still on the table this year</div></div>
-            <div className="stat"><div className="n">{usd(left.missed)}</div><div className="l">already missed this year</div></div>
-            <div className="stat"><div className="n">{usd(left.used)}</div><div className="l">claimed so far</div></div>
-          </div>
-          {soon.length > 0 && (
-            <section className="panel" aria-labelledby="soon-h">
-              <h2 id="soon-h">Expiring soon</h2>
-              <ul className="list">
-                {soon.map(i => <li key={i.usedKey}><strong>{i.benefit.name}</strong> <span className="muted">({i.card.name}) · {usd(i.benefit.valueUsd)}</span> <span className="badge warn">{i.daysLeft === 0 ? 'last day today' : `${i.daysLeft} days left`} · {prettyDate(i.endDate!, false)}</span></li>)}
-              </ul>
-              <Link to="/benefits">See all benefits</Link>
-            </section>
-          )}
-          <WalletSummary showCards={false} />
-          <div className="row"><Link className="btn" to="/best">Which card for…?</Link><Link className="btn secondary" to="/calendar">Reminders &amp; calendar</Link><Link className="btn secondary" to="/wallet">Manage wallet</Link></div>
-        </>
-      ) : (
-        <>
-          <section aria-labelledby="pop-h" className="stack">
-            <h2 id="pop-h">Popular cards, one tap to add</h2>
-            <div className="grid">{popular.map(c => <CardTile key={c.id} card={c} />)}</div>
-            <Link to="/cards">Browse every card →</Link>
-          </section>
-          <section className="prose" aria-labelledby="why-h">
-            <h2 id="why-h">What Laabh does</h2>
-            <ul>
-              <li><strong>Benefits tracker:</strong> every statement credit, grouped by when it resets, with a checkbox so nothing slips.</li>
-              <li><strong>Best card by category:</strong> ranks only the cards you hold, using caps, rotating categories and your own point valuations.</li>
-              <li><strong>Calendar &amp; reminders:</strong> download an .ics file with alarms 7 and 1 days before each deadline.</li>
-              <li><strong>Private by design:</strong> no account, no tracking, no affiliate links. Your wallet lives in your browser.</li>
-            </ul>
-          </section>
-        </>
+      <ol className="steps" aria-label="How it works">
+        {STEPS.map(([e, t], i) => <li key={t}><span className="st-emoji" aria-hidden="true">{e}</span><span><span className="st-n">Step {i + 1}</span>{t}</span></li>)}
+      </ol>
+      <CardChooser />
+      {wallet.cardIds.length > 0 && (
+        <div className="sticky-done"><Link className="btn big" to="/which-card">Done — show me my results →</Link></div>
       )}
     </div>
   );
+}
+
+function Returning() {
+  const { cards } = useData();
+  const { wallet, actions } = useWallet();
+  const owned = useOwnedCards();
+  const today = useToday();
+  const toast = useToast();
+  const inst = useMemo(() => buildInstances(cards, wallet, today), [cards, wallet, today]);
+  const now = freeMoneyNow(inst, today);
+  const tip = tipOfDay(inst, today);
+  const hasFree = inst.some(i => i.benefit.valueUsd > 0);
+  const remove = (id: string, name: string) => {
+    const before = wallet;
+    actions.removeCard(id);
+    toast({ text: `Removed ${name}`, action: { label: 'Undo', onClick: () => actions.replace(before) } });
+  };
+  return (
+    <div className="stack">
+      <header className="page-intro">
+        <h1>You have {plural(owned.length, 'card')}.</h1>
+        <p className="what">Here are your cards. Tap one to see what it gives you.</p>
+      </header>
+      <ul className="my-cards" aria-label="My cards">
+        {owned.map(c => (
+          <li key={c.id}>
+            <Link to={`/card/${c.id}`}><CardArt card={c} /><span className="mc-name">{shortName(c)}</span></Link>
+            <button type="button" className="rm" aria-label={`Remove ${c.name}`} onClick={() => remove(c.id, shortName(c))}>✕</button>
+          </li>
+        ))}
+      </ul>
+      <div className="tiles">
+        <Link className="tile" to="/which-card"><span className="tile-emoji" aria-hidden="true">🛒</span><span>Which card should I use?<span className="tile-sub">Tap what you’re buying</span></span></Link>
+        <Link className="tile warm" to="/free-money"><span className="tile-emoji" aria-hidden="true">🎁</span>
+          {now.amount > 0
+            ? <span>You have {usd(now.amount)} free money to use {now.thisMonth ? 'this month' : `before ${prettyDate(now.by!, false)}`}<span className="tile-sub">Tick it off when you use it</span></span>
+            : hasFree ? <span>Free money: all done for now 🎉<span className="tile-sub">See what’s coming next</span></span>
+              : <span>Free money<span className="tile-sub">Your cards don’t give any — that’s OK</span></span>}
+        </Link>
+      </div>
+      {tip && <div className="panel tip"><span className="tip-emoji" aria-hidden="true">💡</span><p style={{ margin: 0 }}><strong>Tip of the day: </strong>{tip}</p></div>}
+      <div><Link className="btn secondary" to="/add">+ Add another card</Link></div>
+    </div>
+  );
+}
+
+export default function HomePage() {
+  usePageTitle();
+  const { wallet } = useWallet();
+  // Someone who arrives with no cards stays on the picker until they tap "Done".
+  const [onboarding] = useState(() => wallet.cardIds.length === 0);
+  const loaded = !!(useLocation().state as { loaded?: number } | null)?.loaded; // cards just came from a secret link
+  return wallet.cardIds.length && (!onboarding || loaded) ? <Returning /> : <FirstVisit />;
 }
