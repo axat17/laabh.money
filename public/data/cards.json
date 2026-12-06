@@ -87,9 +87,19 @@
     "valueUsd": 15,
     "period": "monthly",
     "resetBasis": "calendar",
-    "description": "Uber Cash for rides and Uber Eats in the US; $35 in December ($200 per year).",
-    "enrollmentRequired": true,
+    "description": "$15 Uber Cash every month for US rides and Uber Eats.",
+    "enrollmentRequired": false,
     "howToUse": "Add the card to your Uber account."
+   },
+   {
+    "id": "uber-cash-december",
+    "name": "Extra Uber Cash in December",
+    "valueUsd": 20,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "An extra $20 Uber Cash in December only, on top of the monthly $15 ($200 a year in total).",
+    "enrollmentRequired": false,
+    "howToUse": "Add the card to your Uber account; it appears in December."
    },
    {
     "id": "resy",
@@ -1339,8 +1349,7 @@
     "quarter": 4,
     "categories": [
      "groceries",
-     "dining",
-     "other"
+     "dining"
     ],
     "multiplier": 5,
     "label": "Grocery stores (excl. Walmart and Target), dining, American Red Cross donations",
