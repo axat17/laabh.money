@@ -19,3 +19,5 @@ jobs:
       - run: npx tsc --noEmit
       - run: npx vitest run
       - run: npm run validate:data
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
