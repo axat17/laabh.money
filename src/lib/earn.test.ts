@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { fx } from '../test/fixtures';
 import { bestUnowned, rankCards, rateFor, type ValuationCtx } from './earn';
@@ -57,5 +59,21 @@ describe('rankCards', () => {
     const gold = rankCards([card('amex-gold')], 'dining', today, ctx)[0];
     expect(bestUnowned(fx.cards, ['amex-gold'], 'dining', today, ctx, gold)).toBeNull();
     expect(bestUnowned(fx.cards, [], 'other', today, ctx)!.card.id).not.toBe('old-closed');
+  });
+});
+
+describe('cash back cards that earn bank points', () => {
+  const read = (f: string) => JSON.parse(readFileSync(resolve(process.cwd(), 'public/data', f), 'utf8'));
+  const cards = read('cards.json'), currencies = read('currencies.json');
+  const cfu = cards.find((c: { id: string }) => c.id === 'chase-freedom-unlimited');
+  it('Freedom Unlimited alone pays plain cash back (1¢ a point)', () => {
+    expect(rateFor(cfu, 'other', '2026-12-06', { currencies, pairedCurrencies: [] }).cpp).toBe(1);
+  });
+  it('Freedom Unlimited with a Sapphire counts points at the points value', () => {
+    expect(rateFor(cfu, 'other', '2026-12-06', { currencies, pairedCurrencies: ['chase-ur'] }).cpp).toBeGreaterThan(1);
+  });
+  it('a rotating bonus never applies to "everything else"', () => {
+    const cff = cards.find((c: { id: string }) => c.id === 'chase-freedom-flex');
+    expect(rateFor(cff, 'other', '2026-12-06', { currencies }).multiplier).toBe(cff.baseEarn);
   });
 });

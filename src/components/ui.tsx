@@ -44,6 +44,8 @@ export function useOwnedCards(): Card[] {
 export function useValuationCtx(): ValuationCtx {
   const { currencies } = useData();
   const { wallet } = useWallet();
+  const owned = useOwnedCards();
   const s = wallet.settings;
-  return useMemo(() => ({ currencies, valuation: s.valuation, cppOverrides: s.cppOverrides, mode: 'value' }), [currencies, s.valuation, s.cppOverrides]);
+  const paired = useMemo(() => [...new Set(owned.filter(c => c.rewardType !== 'cashback').map(c => c.currencyId))], [owned]);
+  return useMemo(() => ({ currencies, valuation: s.valuation, cppOverrides: s.cppOverrides, mode: 'value', pairedCurrencies: paired }), [currencies, s.valuation, s.cppOverrides, paired]);
 }

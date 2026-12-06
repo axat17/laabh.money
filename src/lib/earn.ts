@@ -6,6 +6,10 @@ export interface ValuationCtx {
   valuation?: 'low' | 'default' | 'high';
   cppOverrides?: Record<string, number>;
   mode?: 'value' | 'multiplier';
+  /** Points currencies of the points/miles cards the person owns. A "cash back" card that earns such points
+   * (e.g. Freedom Unlimited earning Chase points) is only worth the points value when paired with one of them;
+   * on its own it pays plain cash back. Leave undefined to always use the points value. */
+  pairedCurrencies?: string[];
 }
 export interface RateInfo {
   card: Card; category: CategoryId;
@@ -25,6 +29,7 @@ export function cppFor(card: Card, ctx: ValuationCtx): number {
   const o = ctx.cppOverrides?.[card.currencyId];
   if (o && o > 0) return o;
   const cur = ctx.currencies.find(c => c.id === card.currencyId);
+  if (cur && card.rewardType === 'cashback' && ctx.pairedCurrencies && !ctx.pairedCurrencies.includes(card.currencyId)) return card.pointValueCents;
   if (cur) return ctx.valuation === 'low' ? cur.cppLow : ctx.valuation === 'high' ? cur.cppHigh : cur.cppDefault;
   return card.pointValueCents;
 }
@@ -46,7 +51,8 @@ export function rateFor(card: Card, category: CategoryId, today: YMD, ctx: Valua
   const cpp = cppFor(card, ctx);
   type Cand = { mult: number; earn?: Earn; rot?: RotatingQuarter; source: RateInfo['source']; viaParent?: boolean };
   const cands: Cand[] = [];
-  const active = activeRotating(card, today);
+  // A rotating bonus tagged "other" means a few specific odd stores (e.g. donations) — never "everything else".
+  const active = category === 'other' ? undefined : activeRotating(card, today);
   const consider = (cat: CategoryId, viaParent: boolean) => {
     for (const e of card.earn) {
       if (e.category !== cat) continue;

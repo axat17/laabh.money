@@ -106,18 +106,22 @@ export function tileFor(id: CategoryId | string): CategoryTile | undefined {
   return e ? { id: id as CategoryId, ...e } : undefined;
 }
 
+/** True when the card's "% back" really is cents per dollar (not points counted at a higher value). */
+const isPlainCash = (r: RateInfo) => r.card.rewardType === 'cashback' && r.cpp === 1;
+
 /** One plain sentence on why this card wins. */
 export function plainReason(r: RateInfo, words: string): string {
   if (r.source === 'base') return `It pays the same on everything, and that is the most of your cards for ${words}.`;
   const m = r.multiplier;
-  const what = r.card.rewardType === 'cashback' ? `${m}% back` : `${m} ${r.card.rewardType === 'miles' ? 'miles' : 'points'} for every $1`;
-  return `It gives ${what} on ${words}${r.card.rewardType === 'cashback' ? '' : ' — more than your other cards'}.`;
+  const cash = isPlainCash(r);
+  const what = cash ? `${m}% back` : `${m} ${r.card.rewardType === 'miles' ? 'miles' : 'points'} for every $1`;
+  return `It gives ${what} on ${words}${cash ? '' : ' — the most of your cards'}.`;
 }
 
 /** Plain "Why?" text: the math in kid words. */
 export function whyText(r: RateInfo): string {
   const pts = r.card.rewardType === 'miles' ? 'miles' : 'points';
-  if (r.card.rewardType === 'cashback') {
+  if (isPlainCash(r)) {
     return `This card pays ${r.multiplier}% back. So $100 spent gives you ${money100(per100(r))} back.`;
   }
   return `This card gives ${r.multiplier} ${pts} for every $1. We count each of its ${pts} as worth about ${r.cpp}¢. ${r.multiplier} × ${r.cpp}¢ = ${(Math.round(r.centsPerDollar * 100) / 100)}¢ for every $1, which is about ${money100(per100(r))} for every $100.`;
