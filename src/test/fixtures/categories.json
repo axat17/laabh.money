@@ -1,0 +1,47 @@
+[
+ {
+  "id": "groceries",
+  "label": "Groceries",
+  "icon": "\ud83d\uded2"
+ },
+ {
+  "id": "dining",
+  "label": "Dining",
+  "icon": "\ud83c\udf7d\ufe0f"
+ },
+ {
+  "id": "gas",
+  "label": "Gas",
+  "icon": "\u26fd"
+ },
+ {
+  "id": "travel",
+  "label": "Travel",
+  "icon": "\ud83e\uddf3"
+ },
+ {
+  "id": "flights",
+  "label": "Flights",
+  "icon": "\u2708\ufe0f"
+ },
+ {
+  "id": "hotels",
+  "label": "Hotels",
+  "icon": "\ud83c\udfe8"
+ },
+ {
+  "id": "streaming",
+  "label": "Streaming",
+  "icon": "\ud83d\udcfa"
+ },
+ {
+  "id": "online-shopping",
+  "label": "Online shopping",
+  "icon": "\ud83d\udce6"
+ },
+ {
+  "id": "other",
+  "label": "Everything else",
+  "icon": "\ud83d\udcb3"
+ }
+]

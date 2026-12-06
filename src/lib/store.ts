@@ -1,0 +1,216 @@
+// Wallet state: persistence (localStorage 'laabh.v1'), migration, share links, export/import.
+// The full state shape (incl. balances, bonusProgress, spendProfile) is defined here; tools features only read/write it via actions.
+import { z } from 'zod';
+import { isValidYMD } from './dates';
+
+export const STORAGE_KEY = 'laabh.v1';
+export const STATE_VERSION = 1;
+
+const Ymd = z.string().refine(isValidYMD, 'bad date');
+const Settings = z.object({
+  valuation: z.enum(['low', 'default', 'high']).default('default'),   // which cpp column of currencies.json to use
+  cppOverrides: z.record(z.string(), z.number().positive()).default({}), // currencyId -> cents per point (user override)
+  rankMode: z.enum(['value', 'multiplier']).default('value'),
+  leadDays: z.array(z.number().int().min(0).max(60)).default([7, 1]),     // .ics alarm lead times
+  creditUsagePct: z.number().min(0).max(100).default(70),                 // for planner: % of credits realistically used
+  bannerDismissed: z.boolean().default(false),
+});
+const BonusProgress = z.object({ startDate: Ymd, spentUsd: z.number().nonnegative().default(0) });
+
+export const WalletSchema = z.object({
+  v: z.literal(STATE_VERSION).default(STATE_VERSION),
+  cardIds: z.array(z.string()).default([]),
+  openDates: z.record(z.string(), Ymd).default({}),            // cardId -> card open date (anniversary)
+  used: z.record(z.string(), z.literal(true)).default({}),     // `${cardId}|${benefitId}|${periodKey}` -> true
+  balances: z.record(z.string(), z.number().nonnegative()).default({}), // currencyId -> points/miles
+  bonusProgress: z.record(z.string(), BonusProgress).default({}),       // cardId -> sign-up bonus tracking
+  spendProfile: z.record(z.string(), z.number().nonnegative()).default({}), // categoryId -> monthly USD
+  settings: Settings.default(Settings.parse({})),
+});
+export type WalletState = z.infer<typeof WalletSchema>;
+export type WalletSettings = z.infer<typeof Settings>;
+export const emptyWallet = (): WalletState => WalletSchema.parse({});
+
+const FIELD_DEFAULTS = emptyWallet();
+const nn = z.number().nonnegative();
+const RECORD_VALUES: Record<string, z.ZodType> = { openDates: Ymd, used: z.literal(true), balances: nn, bonusProgress: BonusProgress, spendProfile: nn };
+/** Lenient parse: keeps every valid field, resets invalid ones. Never throws. Handles legacy/unknown versions. */
+export function migrate(raw: unknown): WalletState {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return emptyWallet();
+  const o = raw as Record<string, unknown>;
+  const out: Record<string, unknown> = {};
+  for (const key of Object.keys(WalletSchema.shape) as (keyof WalletState)[]) {
+    if (key === 'v') continue;
+    const field = WalletSchema.shape[key] as z.ZodType;
+    let r = field.safeParse(o[key]);
+    if (!r.success && key === 'settings' && o.settings && typeof o.settings === 'object') {
+      const s: Record<string, unknown> = {};
+      for (const k of Object.keys(Settings.shape) as (keyof WalletSettings)[]) {
+        const rr = (Settings.shape[k] as z.ZodType).safeParse((o.settings as Record<string, unknown>)[k]);
+        if (rr.success) s[k] = rr.data;
+      }
+      r = Settings.safeParse(s);
+    }
+    const vs = RECORD_VALUES[key as string];
+    if (!r.success && vs && o[key] && typeof o[key] === 'object' && !Array.isArray(o[key])) {
+      const rec: Record<string, unknown> = {};
+      for (const [k, v] of Object.entries(o[key] as object)) { const rr = vs.safeParse(v); if (rr.success) rec[k] = rr.data; }
+      r = field.safeParse(rec);
+    }
+    out[key] = r.success ? r.data : FIELD_DEFAULTS[key];
+  }
+  const cardIds = [...new Set((out.cardIds as string[]))];
+  return WalletSchema.parse({ ...out, cardIds, v: STATE_VERSION });
+}
+
+export interface KV { getItem(k: string): string | null; setItem(k: string, v: string): void; removeItem(k: string): void }
+
+export function loadWallet(storage: KV | null): { wallet: WalletState; corrupt: boolean } {
+  if (!storage) return { wallet: emptyWallet(), corrupt: false };
+  let text: string | null = null;
+  try { text = storage.getItem(STORAGE_KEY); } catch { return { wallet: emptyWallet(), corrupt: false }; }
+  if (text == null) return { wallet: emptyWallet(), corrupt: false };
+  try { return { wallet: migrate(JSON.parse(text)), corrupt: false }; }
+  catch {
+    try { storage.setItem(STORAGE_KEY + '.corrupt', text); } catch { /* ignore */ }
+    return { wallet: emptyWallet(), corrupt: true };
+  }
+}
+export function saveWallet(storage: KV | null, w: WalletState): boolean {
+  if (!storage) return false;
+  try { storage.setItem(STORAGE_KEY, JSON.stringify(w)); return true; } catch { return false; }
+}
+
+// ---------- share link ?w= ----------
+const toB64Url = (s: string) => {
+  const bytes = new TextEncoder().encode(s);
+  let bin = ''; bytes.forEach(b => (bin += String.fromCharCode(b)));
+  return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+};
+const fromB64Url = (s: string) => {
+  const b = s.replace(/-/g, '+').replace(/_/g, '/');
+  const bin = atob(b + '='.repeat((4 - (b.length % 4)) % 4));
+  return new TextDecoder('utf-8', { fatal: true }).decode(Uint8Array.from(bin, c => c.charCodeAt(0)));
+};
+const MAX_SHARE_LEN = 20000;
+
+/** Compact payload: drops empty/default fields. Format: "1." + base64url(JSON). */
+export function encodeWallet(w: WalletState): string {
+  const d = emptyWallet();
+  const o: Record<string, unknown> = { v: 1 };
+  for (const k of ['cardIds', 'openDates', 'used', 'balances', 'bonusProgress', 'spendProfile'] as const) {
+    if (JSON.stringify(w[k]) !== JSON.stringify(d[k])) o[k] = w[k];
+  }
+  const s: Record<string, unknown> = {};
+  for (const k of Object.keys(w.settings) as (keyof WalletSettings)[]) {
+    if (k === 'bannerDismissed') continue;
+    if (JSON.stringify(w.settings[k]) !== JSON.stringify(d.settings[k])) s[k] = w.settings[k];
+  }
+  if (Object.keys(s).length) o.settings = s;
+  return '1.' + toB64Url(JSON.stringify(o));
+}
+/** Returns null for malformed input. Never throws. */
+export function decodeWallet(code: string): WalletState | null {
+  try {
+    if (!code || code.length > MAX_SHARE_LEN || !code.startsWith('1.')) return null;
+    const parsed = JSON.parse(fromB64Url(code.slice(2)));
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return null;
+    return migrate(parsed);
+  } catch { return null; }
+}
+export function shareUrl(w: WalletState, loc: { origin: string; pathname: string }, hash = '#/wallet'): string {
+  return `${loc.origin}${loc.pathname}?w=${encodeWallet(w)}${hash}`;
+}
+export function readShareParam(search: string): string | null {
+  const v = new URLSearchParams(search).get('w');
+  return v || null;
+}
+
+// ---------- export / import ----------
+export const exportJson = (w: WalletState) => JSON.stringify({ app: 'laabh', ...w }, null, 2);
+/** Strict import: must be valid JSON and a valid wallet; unknown fields ignored. */
+export function importJson(text: string): { ok: true; wallet: WalletState } | { ok: false; error: string } {
+  let raw: unknown;
+  try { raw = JSON.parse(text); } catch { return { ok: false, error: 'That file is not valid JSON.' }; }
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return { ok: false, error: 'That file is not a Laabh wallet export.' };
+  const { app: _app, ...rest } = raw as Record<string, unknown>;
+  const r = WalletSchema.safeParse(rest);
+  if (!r.success) return { ok: false, error: 'Wallet file is invalid: ' + r.error.issues.slice(0, 2).map(i => `${i.path.join('.')} ${i.message}`).join('; ') };
+  return { ok: true, wallet: r.data };
+}
+
+/** Merge `incoming` into `base`: union of cards/marks; base wins on conflicting values. */
+export function mergeWallets(base: WalletState, incoming: WalletState): WalletState {
+  return WalletSchema.parse({
+    v: 1,
+    cardIds: [...new Set([...base.cardIds, ...incoming.cardIds])],
+    openDates: { ...incoming.openDates, ...base.openDates },
+    used: { ...incoming.used, ...base.used },
+    balances: { ...incoming.balances, ...base.balances },
+    bonusProgress: { ...incoming.bonusProgress, ...base.bonusProgress },
+    spendProfile: { ...incoming.spendProfile, ...base.spendProfile },
+    settings: { ...incoming.settings, ...base.settings, cppOverrides: { ...incoming.settings.cppOverrides, ...base.settings.cppOverrides } },
+  });
+}
+
+// ---------- reducer-style pure updates (used by the store) ----------
+export const actions = {
+  addCard: (w: WalletState, id: string): WalletState => w.cardIds.includes(id) ? w : { ...w, cardIds: [...w.cardIds, id] },
+  removeCard: (w: WalletState, id: string): WalletState => {
+    const rm = <T,>(r: Record<string, T>) => Object.fromEntries(Object.entries(r).filter(([k]) => k !== id));
+    return {
+      ...w, cardIds: w.cardIds.filter(c => c !== id), openDates: rm(w.openDates), bonusProgress: rm(w.bonusProgress),
+      used: Object.fromEntries(Object.entries(w.used).filter(([k]) => !k.startsWith(id + '|'))) as WalletState['used'],
+    };
+  },
+  setOpenDate: (w: WalletState, id: string, date: string | null): WalletState => {
+    const openDates = { ...w.openDates };
+    if (date && isValidYMD(date)) openDates[id] = date; else delete openDates[id];
+    return { ...w, openDates };
+  },
+  toggleUsed: (w: WalletState, key: string): WalletState => {
+    const used = { ...w.used };
+    if (used[key]) delete used[key]; else used[key] = true;
+    return { ...w, used };
+  },
+  setBalance: (w: WalletState, currencyId: string, amount: number | null): WalletState => {
+    const balances = { ...w.balances };
+    if (amount == null || !(amount >= 0)) delete balances[currencyId]; else balances[currencyId] = amount;
+    return { ...w, balances };
+  },
+  setBonus: (w: WalletState, cardId: string, p: { startDate: string; spentUsd?: number } | null): WalletState => {
+    const bonusProgress = { ...w.bonusProgress };
+    if (!p || !isValidYMD(p.startDate)) delete bonusProgress[cardId]; else bonusProgress[cardId] = { startDate: p.startDate, spentUsd: p.spentUsd ?? 0 };
+    return { ...w, bonusProgress };
+  },
+  setSpend: (w: WalletState, profile: Record<string, number>): WalletState => ({ ...w, spendProfile: profile }),
+  setSettings: (w: WalletState, patch: Partial<WalletSettings>): WalletState => ({ ...w, settings: Settings.parse({ ...w.settings, ...patch }) }),
+};
+
+// ---------- observable store ----------
+export interface StoreMeta { persisted: boolean | null; corrupt: boolean; saveFailed: boolean }
+export function createWalletStore(storage: KV | null) {
+  const loaded = loadWallet(storage);
+  let state = loaded.wallet;
+  let meta: StoreMeta = { persisted: null, corrupt: loaded.corrupt, saveFailed: false };
+  const listeners = new Set<() => void>();
+  const emit = () => listeners.forEach(l => l());
+  const commit = (next: WalletState) => {
+    if (next === state) return;
+    state = next;
+    const ok = saveWallet(storage, state);
+    if (!ok && storage) meta = { ...meta, saveFailed: true };
+    emit();
+  };
+  return {
+    getState: () => state,
+    getMeta: () => meta,
+    subscribe: (l: () => void) => { listeners.add(l); return () => { listeners.delete(l); }; },
+    update: (fn: (w: WalletState) => WalletState) => commit(fn(state)),
+    replace: (w: WalletState) => commit(WalletSchema.parse(w)),
+    merge: (w: WalletState) => commit(mergeWallets(state, w)),
+    clear: () => { try { storage?.removeItem(STORAGE_KEY); storage?.removeItem(STORAGE_KEY + '.corrupt'); } catch { /* ignore */ } state = emptyWallet(); meta = { ...meta, corrupt: false }; emit(); },
+    setPersisted: (p: boolean) => { meta = { ...meta, persisted: p }; emit(); },
+  };
+}
+export type WalletStore = ReturnType<typeof createWalletStore>;

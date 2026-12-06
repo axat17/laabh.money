@@ -1,0 +1,30 @@
+[
+ {
+  "name": "Whole Foods",
+  "aliases": [
+   "Whole Foods Market"
+  ],
+  "category": "groceries",
+  "note": "Amazon-owned; some cards code it as groceries."
+ },
+ {
+  "name": "Target",
+  "category": "other",
+  "note": "Codes as general retail, not grocery.",
+  "overrides": [
+   {
+    "cardId": "amex-gold",
+    "category": "groceries",
+    "note": "Does not code as grocery"
+   }
+  ]
+ },
+ {
+  "name": "Costco",
+  "aliases": [
+   "Costco Wholesale"
+  ],
+  "category": "other",
+  "note": "Often accepts Visa only."
+ }
+]

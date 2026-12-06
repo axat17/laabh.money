@@ -1,0 +1,68 @@
+[
+ {
+  "id": "amex-mr",
+  "name": "Membership Rewards",
+  "issuer": "American Express",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 2,
+  "cppDefault": 1.5,
+  "partners": [
+   {
+    "name": "Delta",
+    "type": "airline",
+    "ratio": "1:1"
+   }
+  ],
+  "redemptionTips": [
+   "Transfer to partners."
+  ],
+  "sources": [
+   {
+    "url": "https://example.com/card"
+   }
+  ]
+ },
+ {
+  "id": "chase-ur",
+  "name": "Ultimate Rewards",
+  "issuer": "Chase",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 2,
+  "cppDefault": 1.25,
+  "sources": [
+   {
+    "url": "https://example.com/card"
+   }
+  ]
+ },
+ {
+  "id": "cash",
+  "name": "Cash Back",
+  "issuer": "Various",
+  "type": "cashback",
+  "cppLow": 1,
+  "cppHigh": 1,
+  "cppDefault": 1,
+  "sources": [
+   {
+    "url": "https://example.com/card"
+   }
+  ]
+ },
+ {
+  "id": "barclays",
+  "name": "Barclays Points",
+  "issuer": "Barclays",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 1,
+  "cppDefault": 1,
+  "sources": [
+   {
+    "url": "https://example.com/card"
+   }
+  ]
+ }
+]

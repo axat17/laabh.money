@@ -1,0 +1,353 @@
+[
+ {
+  "id": "amex-gold",
+  "name": "Gold Card",
+  "issuer": "American Express",
+  "network": "amex",
+  "annualFeeUsd": 325,
+  "currency": "Membership Rewards",
+  "currencyId": "amex-mr",
+  "rewardType": "points",
+  "tags": [
+   "travel",
+   "premium"
+  ],
+  "pointValueCents": 1.5,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "dining",
+    "multiplier": 4
+   },
+   {
+    "category": "groceries",
+    "multiplier": 4,
+    "cap": {
+     "amountUsd": 25000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1
+   },
+   {
+    "category": "flights",
+    "multiplier": 3,
+    "note": "Booked directly with airlines or on amextravel.com"
+   }
+  ],
+  "benefits": [
+   {
+    "id": "dining-credit",
+    "name": "Dining credit",
+    "valueUsd": 10,
+    "period": "monthly",
+    "description": "Grubhub, Cheesecake Factory and others.",
+    "enrollmentRequired": true,
+    "howToUse": "Enroll, then pay with the card."
+   },
+   {
+    "id": "uber-cash",
+    "name": "Uber Cash",
+    "valueUsd": 10,
+    "period": "monthly",
+    "description": "Uber Cash for rides or Eats."
+   },
+   {
+    "id": "dunkin",
+    "name": "Dunkin credit",
+    "valueUsd": 7,
+    "period": "monthly",
+    "description": "Dunkin purchases.",
+    "enrollmentRequired": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://example.com/card"
+   }
+  ],
+  "lastVerified": "2026-11-01",
+  "confidence": "verified",
+  "imageHue": 45,
+  "signupBonus": {
+   "amount": 60000,
+   "unit": "points",
+   "spendUsd": 6000,
+   "months": 6,
+   "estValueUsd": 900
+  },
+  "applicationRules": [
+   "Amex once-per-lifetime bonus language applies"
+  ],
+  "foreignTxFeePct": 0
+ },
+ {
+  "id": "chase-sapphire-preferred",
+  "name": "Sapphire Preferred",
+  "issuer": "Chase",
+  "network": "visa",
+  "annualFeeUsd": 95,
+  "currency": "Ultimate Rewards",
+  "currencyId": "chase-ur",
+  "rewardType": "points",
+  "tags": [
+   "travel"
+  ],
+  "pointValueCents": 1.25,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "dining",
+    "multiplier": 3
+   },
+   {
+    "category": "streaming",
+    "multiplier": 3
+   },
+   {
+    "category": "groceries",
+    "multiplier": 3,
+    "note": "Online grocery only"
+   },
+   {
+    "category": "travel",
+    "multiplier": 2
+   },
+   {
+    "category": "hotels",
+    "multiplier": 5,
+    "note": "Booked through Chase Travel portal"
+   }
+  ],
+  "benefits": [
+   {
+    "id": "hotel-credit",
+    "name": "Hotel credit",
+    "valueUsd": 50,
+    "period": "annual",
+    "resetBasis": "anniversary",
+    "description": "Hotel stays booked via Chase Travel.",
+    "howToUse": "Book through the portal."
+   },
+   {
+    "id": "doordash",
+    "name": "DoorDash promo",
+    "valueUsd": 10,
+    "period": "monthly",
+    "description": "DoorDash promotions."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://example.com/card"
+   }
+  ],
+  "lastVerified": "2026-11-01",
+  "confidence": "verified",
+  "imageHue": 225,
+  "signupBonus": {
+   "amount": 60000,
+   "unit": "points",
+   "spendUsd": 4000,
+   "months": 3
+  },
+  "applicationRules": [
+   "Chase 5/24 rule applies"
+  ],
+  "foreignTxFeePct": 0
+ },
+ {
+  "id": "citi-double-cash",
+  "name": "Double Cash",
+  "issuer": "Citi",
+  "network": "mastercard",
+  "annualFeeUsd": 0,
+  "currency": "Cash Back",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "tags": [
+   "flat-rate",
+   "no-annual-fee"
+  ],
+  "pointValueCents": 1,
+  "baseEarn": 2,
+  "earn": [],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://example.com/card"
+   }
+  ],
+  "lastVerified": "2026-11-01",
+  "confidence": "verified",
+  "imageHue": 200,
+  "foreignTxFeePct": 3
+ },
+ {
+  "id": "discover-it",
+  "name": "Discover it Cash Back",
+  "issuer": "Discover",
+  "network": "discover",
+  "annualFeeUsd": 0,
+  "currency": "Cash Back",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "tags": [
+   "rotating",
+   "no-annual-fee"
+  ],
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "gas",
+    "multiplier": 5,
+    "rotating": true,
+    "cap": {
+     "amountUsd": 1500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://example.com/card"
+   }
+  ],
+  "lastVerified": "2026-11-01",
+  "confidence": "verified",
+  "imageHue": 25,
+  "rotatingSchedule": [
+   {
+    "year": 2026,
+    "quarter": 4,
+    "categories": [
+     "groceries",
+     "online-shopping"
+    ],
+    "multiplier": 5,
+    "capUsd": 1500,
+    "label": "Grocery stores, Amazon"
+   },
+   {
+    "year": 2027,
+    "quarter": 1,
+    "categories": [
+     "gas"
+    ],
+    "multiplier": 5,
+    "capUsd": 1500,
+    "label": "Gas stations"
+   }
+  ],
+  "foreignTxFeePct": 0
+ },
+ {
+  "id": "amex-platinum",
+  "name": "Platinum Card",
+  "issuer": "American Express",
+  "network": "amex",
+  "annualFeeUsd": 695,
+  "currency": "Membership Rewards",
+  "currencyId": "amex-mr",
+  "rewardType": "points",
+  "tags": [
+   "travel",
+   "premium"
+  ],
+  "pointValueCents": 1.5,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "flights",
+    "multiplier": 5,
+    "cap": {
+     "amountUsd": 500000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "note": "Booked directly with airlines or Amex Travel"
+   },
+   {
+    "category": "hotels",
+    "multiplier": 5,
+    "note": "Prepaid via Amex Travel portal only"
+   }
+  ],
+  "benefits": [
+   {
+    "id": "airline-fee",
+    "name": "Airline fee credit",
+    "valueUsd": 200,
+    "period": "annual",
+    "description": "Incidental fees on one chosen airline.",
+    "enrollmentRequired": true
+   },
+   {
+    "id": "saks",
+    "name": "Saks credit",
+    "valueUsd": 50,
+    "period": "semiannual",
+    "description": "Saks Fifth Avenue.",
+    "howToUse": "Pay at Saks."
+   },
+   {
+    "id": "digital",
+    "name": "Digital entertainment",
+    "valueUsd": 20,
+    "period": "monthly",
+    "description": "Streaming services.",
+    "enrollmentRequired": true
+   },
+   {
+    "id": "clear",
+    "name": "CLEAR Plus",
+    "valueUsd": 209,
+    "period": "annual",
+    "resetBasis": "anniversary",
+    "description": "CLEAR membership."
+   },
+   {
+    "id": "global-entry",
+    "name": "Global Entry / TSA PreCheck",
+    "valueUsd": 120,
+    "period": "multiyear",
+    "description": "Application fee credit.",
+    "expiresOn": "2027-06-30"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://example.com/card"
+   }
+  ],
+  "lastVerified": "2026-11-01",
+  "confidence": "verified",
+  "imageHue": 270,
+  "foreignTxFeePct": 0
+ },
+ {
+  "id": "old-closed",
+  "name": "Legacy Card",
+  "issuer": "Barclays",
+  "network": "visa",
+  "annualFeeUsd": 0,
+  "currency": "Points",
+  "currencyId": "barclays",
+  "rewardType": "points",
+  "tags": [],
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://example.com/card"
+   }
+  ],
+  "lastVerified": "2025-01-01",
+  "confidence": "from-training-needs-check",
+  "status": "closed-to-new"
+ }
+]

@@ -35,13 +35,38 @@ export const Earn = z.object({
   rotating: z.boolean().default(false), // true = only active in some quarters
 });
 
+export const SignupBonus = z.object({
+  amount: z.number().positive(),        // points/miles or USD if cash back
+  unit: z.enum(['points','miles','usd']),
+  spendUsd: z.number().nonnegative(),
+  months: z.number().positive(),
+  estValueUsd: z.number().nonnegative().optional(),
+  note: z.string().optional(),          // e.g. "Offer varies; check issuer page"
+});
+
+export const RotatingQuarter = z.object({
+  year: z.number().int(), quarter: z.number().int().min(1).max(4),
+  categories: z.array(CategoryId), label: z.string().optional(), // e.g. "Gas stations, EV charging"
+  multiplier: z.number().positive(), capUsd: z.number().positive().optional(),
+  activationRequired: z.boolean().default(true),
+});
+
 export const Card = z.object({
   id: z.string(),                       // kebab-case e.g. "amex-platinum"
   name: z.string(),
   issuer: z.string(),
   network: z.enum(['visa','mastercard','amex','discover']),
   annualFeeUsd: z.number().nonnegative(),
-  currency: z.string(),                 // "Membership Rewards", "Cash Back", ...
+  currency: z.string(),                 // display name: "Membership Rewards", "Cash Back", ...
+  currencyId: z.string(),               // key into currencies.json, e.g. "amex-mr", "chase-ur", "cash"
+  rewardType: z.enum(['cashback','points','miles']),
+  status: z.enum(['open','closed-to-new']).default('open'),
+  tags: z.array(z.string()).default([]), // e.g. 'travel','hotel','airline','flat-rate','no-annual-fee','premium'
+  foreignTxFeePct: z.number().nonnegative().default(0),
+  signupBonus: SignupBonus.optional(),
+  rotatingSchedule: z.array(RotatingQuarter).default([]), // only for rotating cards (Discover it, Freedom Flex)
+  applicationRules: z.array(z.string()).default([]),       // e.g. "Chase 5/24 rule applies"
+  firstYearAnnualFeeWaived: z.boolean().default(false),
   pointValueCents: z.number().positive(), // conservative cents-per-point used for ranking; 1 for cash back
   baseEarn: z.number().nonnegative(),   // multiplier on everything else
   earn: z.array(Earn),
@@ -63,16 +88,34 @@ export const Merchant = z.object({
   overrides: z.array(z.object({ cardId: z.string(), category: CategoryId, note: z.string().optional() })).default([]),
 });
 
+export const TransferPartner = z.object({
+  name: z.string(), type: z.enum(['airline','hotel']),
+  ratio: z.string(),                    // "1:1", "1:2", "2:1.5"
+  note: z.string().optional(),          // e.g. "Great for Business class to Europe"
+});
+export const Currency = z.object({
+  id: z.string(), name: z.string(), issuer: z.string(),
+  type: z.enum(['cashback','points','miles']),
+  cppLow: z.number().positive(), cppHigh: z.number().positive(), cppDefault: z.number().positive(), // cents per point
+  partners: z.array(TransferPartner).default([]),
+  redemptionTips: z.array(z.string()).default([]),
+  sources: z.array(Source).min(1),
+});
+
 export const Meta = z.object({ generatedAt: z.string(), schemaVersion: z.literal(1), cardCount: z.number() });
 
 export const CardsFile = z.array(Card);
 export const CategoriesFile = z.array(Category);
+export const CurrenciesFile = z.array(Currency);
 export const MerchantsFile = z.array(Merchant);
 
 export type Card = z.infer<typeof Card>;
 export type Benefit = z.infer<typeof Benefit>;
 export type Earn = z.infer<typeof Earn>;
 export type Category = z.infer<typeof Category>;
+export type Currency = z.infer<typeof Currency>;
+export type RotatingQuarter = z.infer<typeof RotatingQuarter>;
+export type SignupBonus = z.infer<typeof SignupBonus>;
 export type Merchant = z.infer<typeof Merchant>;
 export type CategoryId = z.infer<typeof CategoryId>;
-// Files: public/data/{cards,categories,merchants}.json and meta.json
+// Files: public/data/{cards,categories,merchants,currencies}.json and meta.json
