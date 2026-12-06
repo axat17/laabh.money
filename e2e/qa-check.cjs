@@ -65,6 +65,16 @@ async function toastsAndUndo(browser) {
     ok(await page.evaluate(() => JSON.parse(localStorage.getItem('laabh.v1')).cardIds.length) === 0, `${width}px: Undo removes the card again`);
     await ctx.close();
   }
+  {
+    const { ctx, page } = await ctxFor(browser, { width: 320, height: 640 });
+    await page.goto(url('/'));
+    await page.getByLabel('Which cards do you have?').fill('discover');
+    await page.getByRole('list', { name: 'Matching cards' }).getByRole('button').first().click();
+    await page.locator('.toast').nth(1).waitFor(); await page.waitForTimeout(300);
+    const free = await page.locator('.sticky-done .btn').evaluate(b => { const r = b.getBoundingClientRect(); const e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return b.contains(e); });
+    ok(free, '320×640: messages after the first card do not cover the "Done" button');
+    await ctx.close();
+  }
   const { ctx, page } = await ctxFor(browser, { cards: RAVI });
   await page.goto(url('/'));
   await page.getByRole('button', { name: /Remove .*Gold/ }).click();
@@ -218,6 +228,36 @@ async function navigation(browser) {
   await f.ctx.close();
 }
 
+// Banned words (docs/UX-SPEC.md) on EVERY page, outside opened-on-demand details. "credit card" is fine.
+const BANNED = /\b(benefits?|credits?(?! cards?)|perks?|multipliers?|\d+(\.\d+)?x|earn rate|cpp|cents per point|valuation|currency|currencies|membership rewards|ultimate rewards|period|monthly|quarterly|semi-?annual|anniversary|open date|annual fee|net value|wallet|merchants?|export|import|share link|rotating|sign-up bonus|transfer partners?|missed)\b|\.ics/ig;
+const ALL_ROUTES = ['/', '/add', '/which-card', '/which-card/groceries', '/which-card/store/costco', '/free-money', '/more', '/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers', '/card/amex-gold', '/card/citi-double-cash', '/backup', '/about', '/faq', '/privacy', '/methodology', '/disclaimer', '/calendar', '/nope'];
+async function kidWords(browser) {
+  console.log('\n== Kid test: plain words on every page');
+  for (const cards of [[], RAVI]) {
+    const { ctx, page } = await ctxFor(browser, { cards });
+    for (const r of ALL_ROUTES) {
+      await page.goto(url(r)); await page.reload(); await h1(page).waitFor(); await page.waitForTimeout(100);
+      const text = await page.evaluate(() => {
+        const main = document.querySelector('main'), out = [];
+        const tw = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
+        for (let n; (n = tw.nextNode());) {
+          const e = n.parentElement;
+          if (e.closest('.sr-only, [aria-hidden=true]') || (e.closest('details') && !e.closest('summary'))) continue;
+          if (e.getBoundingClientRect().width) out.push(n.textContent);
+        }
+        return out.join(' ');
+      });
+      const bad = [...new Set((text.match(BANNED) || []).map(w => w.toLowerCase()))];
+      ok(bad.length === 0, `${cards.length} cards ${r}: no jargon${bad.length ? ' — found: ' + bad.join(', ') : ''}`);
+      const intro = await page.locator('main .page-intro .what, main .pitch-sub').first().innerText().catch(() => '');
+      ok(intro.length > 10, `${cards.length} cards ${r}: first line explains the page`);
+      const filled = await page.locator('main .btn:not(.secondary):not(.ghost):not(.danger):not(.done):not([aria-pressed=true])').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
+      ok(filled <= 1, `${cards.length} cards ${r}: at most one filled main button (${filled})`);
+    }
+    await ctx.close();
+  }
+}
+
 async function secretLink(browser) {
   console.log('\n== Secret link on a new phone');
   const { ctx, page } = await ctxFor(browser, { cards: RAVI });
@@ -243,7 +283,7 @@ async function secretLink(browser) {
 (async () => {
   const browser = await launch();
   try {
-    for (const fn of [homeFold, typos, toastsAndUndo, numbersMatch, dates, noFreeMoney, clearAll, keyboard, secretLink, navigation]) await fn(browser);
+    for (const fn of [homeFold, kidWords, typos, toastsAndUndo, numbersMatch, dates, noFreeMoney, clearAll, keyboard, secretLink, navigation]) await fn(browser);
   } catch (e) { ok(false, String(e && e.stack || e)); }
   ok(errors.length === 0, `no console errors / external requests${errors.length ? ': ' + [...new Set(errors)].slice(0, 5).join(' || ') : ''}`);
   await browser.close();

@@ -23,9 +23,11 @@ export function ToastProvider({ children }: { children: ReactNode }) {
       <div className="toasts" role="status" aria-live="polite">
         {items.map(t => (
           <div className="toast" key={t.id}>
-            <span>{t.text}</span>
+            <span className="toast-text">{t.text}</span>
+            <span className="toast-actions">
             {t.action && <button type="button" className="btn sm" onClick={() => { t.action!.onClick?.(); if (t.action!.to) nav(t.action!.to); close(t.id); }}>{t.action.label}</button>}
             <button type="button" className="x" aria-label="Close message" onClick={() => close(t.id)}>✕</button>
+            </span>
           </div>
         ))}
       </div>
