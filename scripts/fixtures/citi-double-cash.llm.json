@@ -1,0 +1,21 @@
+{
+  "card": {
+    "name": "Citi Double Cash",
+    "issuer": "Citi",
+    "network": "mastercard",
+    "annualFeeUsd": 0,
+    "currency": "Cash Back",
+    "currencyId": "cash",
+    "rewardType": "cashback",
+    "tags": ["flat-rate", "no-annual-fee"],
+    "foreignTxFeePct": 3,
+    "pointValueCents": 1,
+    "baseEarn": 2,
+    "earn": [],
+    "benefits": []
+  },
+  "fieldSources": {
+    "annualFeeUsd": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+    "baseEarn": "https://www.citi.com/credit-cards/citi-double-cash-credit-card"
+  }
+}

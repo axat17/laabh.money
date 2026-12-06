@@ -1,0 +1,39 @@
+name: Update data
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      card:
+        description: 'Only this card id (blank = all)'
+        required: false
+permissions:
+  contents: write       # push the update branch (never main)
+  pull-requests: write  # open the PR
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Run pipeline
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CARD: ${{ inputs.card }}
+        run: |
+          if [ -n "$CARD" ]; then npm run update:data -- --write --card "$CARD"; else npm run update:data -- --write; fi
+      - run: npm run validate:data
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: bot/data-update
+          base: main
+          add-paths: public/data
+          commit-message: 'data: weekly update from official sources'
+          title: 'data: weekly card data update (needs human review)'
+          body-path: .staging/data/report.md
+          labels: data, needs-review
+          delete-branch: true

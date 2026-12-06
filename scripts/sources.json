@@ -1,0 +1,28 @@
+{
+  "global": {
+    "userAgent": "LaabhBot (+https://laabh.money)",
+    "respectRobotsTxt": true,
+    "minDelayMsPerHost": 5000,
+    "timeoutMs": 20000,
+    "retries": 2,
+    "maxBytesPerPage": 600000,
+    "maxCharsPerSourceForLlm": 30000,
+    "staleAfterDays": 90
+  },
+  "cards": {
+    "amex-platinum": [
+      { "url": "https://www.americanexpress.com/us/credit-cards/card/platinum/", "kind": "issuer" },
+      { "url": "https://www.americanexpress.com/us/credit-cards/card/platinum/terms/", "kind": "issuer" }
+    ],
+    "chase-sapphire-preferred": [
+      { "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred", "kind": "issuer" }
+    ],
+    "citi-double-cash": [
+      { "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card", "kind": "issuer" }
+    ],
+    "discover-it-cash-back": [
+      { "url": "https://www.discover.com/credit-cards/cash-back/it-card.html", "kind": "issuer" },
+      { "url": "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html", "kind": "issuer" }
+    ]
+  }
+}
