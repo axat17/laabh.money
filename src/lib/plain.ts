@@ -75,6 +75,7 @@ export function shortName(card: Pick<Card, 'name' | 'issuer'>): string {
   let n = card.name.replace(/^The /, '').replace(/ from American Express$/, '').replace(/ American Express Card$/, '')
     .replace(/ American Express /, ' ').replace(/ (Credit )?Card$/, '').replace(/^American Express /, 'Amex ').trim();
   if (card.issuer === 'American Express' && !/^(Amex|Delta|Hilton|Marriott|Blue Cash)/.test(n)) n = `Amex ${n}`;
+  if (!n.includes(' ')) n = card.name.replace(/^The /, ''); // "Apple Card", not "Apple"
   return n;
 }
 

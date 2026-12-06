@@ -47,7 +47,7 @@ export default function BackupPage() {
         {!sure
           ? <button type="button" className="btn danger" onClick={() => setSure(true)} disabled={!has}>🗑️ Remove everything</button>
           : <div className="note stack-sm" role="alert"><p style={{ margin: 0 }}><strong>Are you sure?</strong> This removes all your cards and ticks from this device.</p>
-              <div className="row"><button type="button" className="btn danger" onClick={() => { actions.clear(); setSure(false); toast({ text: 'Everything removed.' }); }}>Yes, remove everything</button>
+              <div className="row"><button type="button" className="btn danger" onClick={() => { const before = wallet; actions.clear(); setSure(false); toast({ text: 'Everything removed.', ms: 10000, action: { label: 'Undo', onClick: () => actions.replace(before) } }); }}>Yes, remove everything</button>
                 <button type="button" className="btn secondary" onClick={() => setSure(false)}>No, keep my cards</button></div></div>}
       </section>
     </div>

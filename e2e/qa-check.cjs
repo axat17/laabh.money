@@ -1,0 +1,229 @@
+// QA regression checks found in the exploratory pass (docs/QA-REPORT.md): layout at 320–1280px, numbers that must
+// match between pages, dates on tricky days, undo, clear-all, keyboard use, back button, deep links, 404, data failure.
+const { launch, baseUrl, reporter, watch, seed, RAVI } = require('./lib.cjs');
+const BASE = baseUrl();
+const { ok, finish } = reporter();
+const url = p => `${BASE}#${p}`;
+const money = s => Number(String(s).replace(/[$,]/g, ''));
+const errors = [];
+
+async function ctxFor(browser, { width = 390, height = 844, cards, clock, colorScheme } = {}) {
+  const ctx = await browser.newContext({ viewport: { width, height }, colorScheme, isMobile: width < 500, hasTouch: width < 500, permissions: ['clipboard-read', 'clipboard-write'] });
+  if (cards) await seed(ctx, { cardIds: cards });
+  const page = await ctx.newPage();
+  if (clock) await page.clock.setFixedTime(new Date(clock));
+  watch(page, errors, BASE);
+  return { ctx, page };
+}
+const h1 = page => page.locator('main h1').first();
+const seen = loc => loc.first().waitFor({ timeout: 8000 }).then(() => true, () => false);
+
+async function homeFold(browser) {
+  console.log('\n== Home: search above the fold, placeholder fits');
+  for (const width of [320, 390]) {
+    const { ctx, page } = await ctxFor(browser, { width, height: width === 320 ? 640 : 844 });
+    await page.goto(url('/'));
+    const box = page.getByLabel('Which cards do you have?');
+    await box.waitFor();
+    const r = await box.boundingBox();
+    const tabTop = await page.locator('.tabbar').evaluate(e => e.getBoundingClientRect().top);
+    if (width === 390) ok(r.y + r.height <= tabTop, `${width}px: search box visible without scrolling (bottom ${Math.round(r.y + r.height)} ≤ tab bar ${Math.round(tabTop)})`);
+    const fits = await box.evaluate(el => {
+      const cs = getComputedStyle(el), c = document.createElement('canvas').getContext('2d');
+      c.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+      return c.measureText(el.placeholder).width <= el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    });
+    ok(fits, `${width}px: search placeholder not cut off`);
+    await ctx.close();
+  }
+}
+
+async function typos(browser) {
+  console.log('\n== Misspelled card names');
+  const { ctx, page } = await ctxFor(browser);
+  await page.goto(url('/'));
+  const box = page.getByLabel('Which cards do you have?');
+  for (const [q, want] of [['saphire', /Sapphire/], ['amx gold', /American Express.*Gold/], ['capitol one', /Capital One/], ['amex plat', /^The Platinum Card/]]) {
+    await box.fill(q);
+    const first = await page.getByRole('list', { name: 'Matching cards' }).getByRole('button').first().locator('strong').innerText().catch(() => '');
+    ok(want.test(first), `"${q}" → ${first}`);
+  }
+  await ctx.close();
+}
+
+async function toastsAndUndo(browser) {
+  console.log('\n== Toasts stay above the tab bar; Undo works');
+  for (const width of [320, 390, 1280]) {
+    const { ctx, page } = await ctxFor(browser, { width });
+    await page.goto(url('/'));
+    await page.getByRole('button', { name: /^Amex Gold/ }).first().click();
+    const t = await page.locator('.toast').first().boundingBox();
+    const tab = await page.locator('.tabbar').boundingBox();
+    const overlap = width < 820 && t.y + t.height > tab.y;
+    ok(!overlap, `${width}px: toast does not cover the tab bar`);
+    await page.locator('.toast').getByRole('button', { name: 'Undo' }).click();
+    ok(await page.evaluate(() => JSON.parse(localStorage.getItem('laabh.v1')).cardIds.length) === 0, `${width}px: Undo removes the card again`);
+    await ctx.close();
+  }
+  const { ctx, page } = await ctxFor(browser, { cards: RAVI });
+  await page.goto(url('/'));
+  await page.getByRole('button', { name: /Remove .*Gold/ }).click();
+  ok(await seen(page.getByText('You have 3 cards.')), 'remove card from home');
+  await page.locator('.toast').getByRole('button', { name: 'Undo' }).click();
+  ok(await seen(page.getByText('You have 4 cards.')), 'Undo brings the card back');
+  await ctx.close();
+}
+
+async function numbersMatch(browser) {
+  console.log('\n== Numbers match between pages (Busy Ravi)');
+  const { ctx, page } = await ctxFor(browser, { cards: RAVI, clock: '2026-12-06T12:00:00' });
+  await page.goto(url('/'));
+  const tile = await page.locator('a.tile.warm').innerText();
+  const tileAmt = money(tile.match(/\$[\d,.]+/)[0]);
+  await page.goto(url('/free-money')); await page.reload(); await h1(page).waitFor();
+  const firstGroup = page.locator('section.fm-group').first();
+  ok(/this month/.test(await firstGroup.locator('h2').innerText()), 'first free-money group is "this month"');
+  const amts = await firstGroup.locator('.fm-title').allInnerTexts();
+  const groupSum = Math.round(amts.reduce((s, t) => s + money(t.match(/\$[\d,.]+/)[0]), 0));
+  ok(groupSum === tileAmt, `home tile $${tileAmt} = this-month items on Free money $${groupSum}`);
+  const progress = await page.getByRole('region', { name: 'Your progress' }).innerText();
+  const yearly = money(progress.match(/up to (\$[\d,]+)/)[1]);
+  let cardSum = 0;
+  for (const id of RAVI) {
+    await page.goto(url(`/card/${id}`)); await page.reload(); await h1(page).waitFor();
+    const m = (await page.locator('main').innerText()).match(/Free money — up to (\$[\d,]+) a year/);
+    cardSum += m ? money(m[1]) : 0;
+  }
+  ok(yearly === cardSum, `Free money yearly total $${yearly} = sum of card pages $${cardSum}`);
+  // $ per $100 for groceries: Which card = card page = compare
+  await page.goto(url('/which-card/groceries')); await page.reload();
+  await page.getByRole('heading', { name: /Use your Amex Gold/ }).waitFor();
+  const wc = (await page.locator('main').innerText()).match(/about (\$[\d.]+) back for every \$100/)[1];
+  await page.goto(url('/card/amex-gold')); await page.reload(); await h1(page).waitFor();
+  const cp = (await page.locator('main').innerText()).match(/About (\$[\d.]+) back for every \$100 on groceries/)[1];
+  await page.goto(url('/compare')); await page.reload(); await h1(page).waitFor();
+  const cmpRow = await page.locator('main').innerText();
+  ok(wc === cp && cmpRow.includes(wc), `groceries with Amex Gold: Which card ${wc} = card page ${cp} = compare`);
+  await ctx.close();
+  // A lone Freedom Unlimited is plain cash back: 1.5% = $1.50 per $100, and the reason must not contradict the number.
+  const solo = await ctxFor(browser, { cards: ['chase-freedom-unlimited'] });
+  await solo.page.goto(url('/which-card/other'));
+  await solo.page.getByText(/back for every \$100/).first().waitFor();
+  const t = await solo.page.locator('main').innerText();
+  ok(/about \$1\.50 back for every \$100/.test(t), 'lone Freedom Unlimited: $1.50 per $100 on everything else');
+  ok(!/Freedom Flex, would give about \$5/.test(t), 'rotating donation bonus is not shown as "everything else"');
+  await solo.ctx.close();
+}
+
+async function dates(browser) {
+  console.log('\n== Deadlines on tricky days');
+  const cases = [
+    ['2026-12-31T23:00:00', 'Use before Dec 31 (this month)', null],
+    ['2027-01-01T00:30:00', 'Use before Jan 31 (this month)', 'Use before Mar 31'],
+    ['2027-03-31T20:00:00', 'Use before Mar 31 (this month)', 'Use before Jun 30'],
+    ['2028-02-29T10:00:00', 'Use before Feb 29 (this month)', 'Use before Mar 31'],
+  ];
+  for (const [when, first, second] of cases) {
+    const { ctx, page } = await ctxFor(browser, { cards: RAVI, clock: when });
+    await page.goto(url('/free-money')); await h1(page).waitFor();
+    const heads = await page.locator('section.fm-group h2').allInnerTexts();
+    ok(heads[0] === first && (!second || heads[1] === second), `${when.slice(0, 10)}: groups ${heads.slice(0, 2).join(' / ')}`);
+    await page.goto(url('/')); await page.reload();
+    ok(/this month/.test(await page.locator('a.tile.warm').innerText()), `${when.slice(0, 10)}: home tile talks about this month`);
+    await ctx.close();
+  }
+}
+
+async function noFreeMoney(browser) {
+  console.log('\n== A card with no free money');
+  const { ctx, page } = await ctxFor(browser, { cards: ['citi-double-cash'] });
+  await page.goto(url('/'));
+  ok(/don’t give any/.test(await page.locator('a.tile.warm').innerText()), 'home tile says the cards give none, kindly');
+  await page.goto(url('/free-money')); await page.reload();
+  ok(await seen(page.getByText(/Your cards don’t give free money like this/)), 'Free money page explains');
+  await page.goto(url('/card/citi-double-cash')); await page.reload();
+  ok(await seen(page.getByText(/doesn’t give extra free money/)), 'card page explains');
+  await page.goto(url('/card/amex-gold')); await page.reload();
+  ok(await seen(page.getByText('Here is what the Amex Gold gives you, in plain words.')), 'card you don’t have says "the", not "your"');
+  await ctx.close();
+}
+
+async function clearAll(browser) {
+  console.log('\n== Remove everything');
+  const { ctx, page } = await ctxFor(browser, { cards: RAVI });
+  await page.goto(url('/backup'));
+  await page.getByRole('button', { name: /Remove everything/ }).click();
+  await page.getByRole('button', { name: 'Yes, remove everything' }).click();
+  ok(await page.evaluate(() => JSON.parse(localStorage.getItem('laabh.v1') || '{"cardIds":[]}').cardIds.length) === 0, 'all cards removed');
+  await page.locator('.toast').getByRole('button', { name: 'Undo' }).click();
+  ok(await page.evaluate(() => JSON.parse(localStorage.getItem('laabh.v1')).cardIds.length) === 4, 'Undo brings everything back');
+  await page.getByRole('button', { name: /Remove everything/ }).click();
+  await page.getByRole('button', { name: 'Yes, remove everything' }).click();
+  await page.getByRole('link', { name: /My cards/ }).first().click();
+  ok(await seen(page.getByLabel('Which cards do you have?')), 'home shows the first-visit picker after removing everything');
+  await ctx.close();
+}
+
+async function keyboard(browser) {
+  console.log('\n== Keyboard only');
+  const { ctx, page } = await ctxFor(browser, { width: 1280 });
+  await page.goto(url('/'));
+  await page.getByLabel('Which cards do you have?').waitFor();
+  await page.keyboard.press('Tab');
+  ok(await page.evaluate(() => document.activeElement.classList.contains('skip') && document.activeElement.getBoundingClientRect().left >= 0), 'first Tab shows "Skip to content"');
+  let noRing = [];
+  for (let i = 0; i < 14; i++) {
+    await page.keyboard.press('Tab');
+    const r = await page.evaluate(() => { const e = document.activeElement, cs = getComputedStyle(e); return { ok: cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) >= 2, name: (e.innerText || e.getAttribute('aria-label') || e.tagName).slice(0, 25) }; });
+    if (!r.ok) noRing.push(r.name);
+  }
+  ok(noRing.length === 0, `focus ring visible on every stop${noRing.length ? ': missing on ' + noRing.join(', ') : ''}`);
+  await page.getByLabel('Which cards do you have?').focus();
+  await page.keyboard.type('discover');
+  await page.keyboard.press('Enter');
+  ok(await page.evaluate(() => JSON.parse(localStorage.getItem('laabh.v1')).cardIds.includes('discover-it-cash-back')), 'Enter in search adds the first match');
+  await ctx.close();
+}
+
+async function navigation(browser) {
+  console.log('\n== Back button, deep links, 404, data failure');
+  const { ctx, page } = await ctxFor(browser, { cards: RAVI });
+  await page.goto(url('/'));
+  await page.getByRole('link', { name: /Which card should I use/ }).click();
+  await page.getByRole('link', { name: /Groceries/ }).click();
+  await page.getByRole('heading', { name: /Use your/ }).waitFor();
+  await page.goBack();
+  ok(new URL(page.url()).hash === '#/which-card', `back → ${new URL(page.url()).hash}`);
+  await page.goBack();
+  ok(await seen(page.getByText('You have 4 cards.')), 'back again → My cards');
+  for (const [p, want] of [['/card/amex-gold', 'American Express Gold Card'], ['/which-card/groceries', /Use your Amex Gold/], ['/calendar', /Reminders calendar/], ['/compare', /Compare two cards/]]) {
+    await page.goto(url(p)); await page.reload();
+    const t = await (p === '/which-card/groceries' ? page.getByRole('heading', { name: want }) : h1(page)).innerText();
+    ok(typeof want === 'string' ? t.includes(want) : want.test(t), `deep link ${p} works after reload`);
+  }
+  await page.goto(url('/this/does/not/exist')); await page.reload();
+  ok(/can’t find that page/.test(await h1(page).innerText()) && await seen(page.getByText(/link may be old/)), '404 is friendly and explains');
+  ok(await seen(page.getByRole('link', { name: 'Go to my cards' })), '404 offers a way home');
+  await ctx.close();
+  const errs = errors.length;
+  const f = await ctxFor(browser);
+  await f.page.route('**/data/*.json', r => r.abort());
+  await f.page.goto(url('/free-money'));
+  ok(await seen(f.page.getByText('We couldn’t load the card facts.')), 'data load failure shows a friendly message');
+  await f.page.unroute('**/data/*.json');
+  await f.page.getByRole('button', { name: 'Try again' }).click();
+  await h1(f.page).waitFor();
+  ok(/Free money/.test(await h1(f.page).innerText()), '"Try again" recovers');
+  errors.splice(errs); // failed requests above are expected
+  await f.ctx.close();
+}
+
+(async () => {
+  const browser = await launch();
+  try {
+    for (const fn of [homeFold, typos, toastsAndUndo, numbersMatch, dates, noFreeMoney, clearAll, keyboard, navigation]) await fn(browser);
+  } catch (e) { ok(false, String(e && e.stack || e)); }
+  ok(errors.length === 0, `no console errors / external requests${errors.length ? ': ' + [...new Set(errors)].slice(0, 5).join(' || ') : ''}`);
+  await browser.close();
+  finish();
+})();
