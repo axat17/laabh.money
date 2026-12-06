@@ -63,7 +63,7 @@ Free, no login, no database, private by design. Static React site on GitHub Page
 
 ## 5. Data & pipeline (REQ-D)
 - D1 Static JSON in `public/data`: cards, categories, merchants, currencies, meta (contract: `src/lib/schema.ts`).
-- D2 Pipeline (GitHub Actions, weekly + manual): collects from a curated source list (issuer pages first, reputable public aggregators as cross-checks), LLM-extracts to schema JSON (Claude API, key in repo secret), validates (zod + semantic rules), diffs against current data, and opens a **pull request** for human review — never auto-publishes unreviewed changes. Facts only; no copying of prose; respect robots.txt/ToS; polite rate limits; every value carries its source URL.
+- D2 Card watch (GitHub Actions, daily + manual; rule-based, no AI, no secrets): watches official issuer pages for text changes, checks key numbers with fail-closed regex extractors, matches public news feeds, validates (zod + semantic rules), and opens a **pull request** for human review — never auto-publishes unreviewed changes. Facts only; no copying of prose; respect robots.txt/ToS; polite rate limits; every value carries its source URL.
 - D3 Confidence flag per card; stale (>90 days unverified) cards show a warning in the UI.
 - D4 Deploy workflow builds and publishes to GitHub Pages on merge to main; `CNAME` = laabh.money.
 - D5 User-submitted error reports via prefilled GitHub issues (no backend).

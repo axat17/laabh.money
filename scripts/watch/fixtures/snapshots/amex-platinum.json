@@ -1,0 +1,15 @@
+{
+ "cardId": "amex-platinum",
+ "pages": {
+  "https://www.americanexpress.com/us/credit-cards/card/platinum/": {
+   "pageHash": "0000000000000001",
+   "changedOn": "2026-11-01",
+   "windows": [
+    {
+     "hash": "0000000000000002",
+     "text": "Sample Platinum Card $895 annual fee. See rates and fees. Welcome offer: earn 80,000 Membership Rewards points after you spend $8,000 on eligible purchases in your first 6 months. $10 in Uber Cash each month. Up to $200 in hotel statement credits each half-year on prepaid bookings. Lounge access at participating airports."
+    }
+   ]
+  }
+ }
+}

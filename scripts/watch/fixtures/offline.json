@@ -1,0 +1,14 @@
+{
+  "_comment": "Offline mode (npm run watch -- --offline): URL -> fixture file. 'status:NNN' returns that HTTP status. Fixtures are synthetic samples, not copies of issuer pages.",
+  "urls": {
+    "https://www.americanexpress.com/us/credit-cards/card/platinum/": "amex-platinum.html",
+    "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred": "chase-sapphire-preferred.html",
+    "https://www.capitalone.com/credit-cards/venture-x/": "capital-one-venture-x.html",
+    "https://www.wellsfargo.com/credit-cards/active-cash/": "wells-fargo-active-cash.html",
+    "https://www.citi.com/robots.txt": "citi-robots.txt",
+    "https://www.citi.com/credit-cards/citi-strata-premier-credit-card": "amex-platinum.html",
+    "https://www.discover.com/credit-cards/cash-back/it-card.html": "status:403",
+    "https://www.doctorofcredit.com/feed/": "doctorofcredit-feed.xml",
+    "https://onemileatatime.com/feed/": "atom-feed.xml"
+  }
+}

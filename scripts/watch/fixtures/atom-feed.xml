@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Sample Atom feed (synthetic)</title>
+  <entry>
+    <title type="html">Amex Platinum adds a new credit</title>
+    <link rel="alternate" href="https://www.example.com/amex-plat-credit"/>
+    <id>tag:example.com,2026:1</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+  </entry>
+</feed>

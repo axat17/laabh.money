@@ -10,31 +10,49 @@ Free, static credit-card rewards optimizer for US cardholders: track benefits, p
 ## Local development
 ```
 npm ci
-npm run dev            # vite dev server
-npm test               # vitest
-npm run validate:data  # schema + semantic checks on public/data
+npm run dev                  # vite dev server
+npm test                     # vitest (offline)
+npm run validate:data        # schema + semantic checks on public/data
+npm run watch -- --offline   # card watch on saved fixtures, no network
 npm run build
+npm run e2e                  # build + browser checks (needs: npx playwright install chromium)
 ```
 
-## Data update flow
-`npm run update:data` fetches the pages listed in `scripts/sources.json` (robots.txt respected, 5 s per-host delay, UA `LaabhBot (+https://laabh.money)`), asks Claude to extract facts as JSON, validates against `src/lib/schema.ts`, and writes candidates plus `report.md` (field-level diff, stale cards) to `.staging/data`. It is a dry run by default; `--write` updates `public/data`. Without `ANTHROPIC_API_KEY` it runs offline on fixtures. Options: `--card <id>` (repeatable), `--offline`, `--data`, `--staging`.
-
-The weekly `update-data` workflow runs with `--write` and opens a PR (branch `bot/data-update`) containing the report. Humans review every value against its source; nothing is auto-published. A card is `verified` only when an issuer source was fetched and cited.
-
-## Deploy: GitHub Pages + laabh.money
-1. Repo Settings > Pages > Source: **GitHub Actions**. Merging to `main` runs `deploy.yml`.
-2. Pages > Custom domain: `laabh.money` (the committed `public/CNAME` does this too); enable "Enforce HTTPS" once the certificate is issued.
-3. DNS at your registrar:
+## Setup (no secrets needed)
+Laabh uses no AI service, no API keys and no paid services. Everything runs on GitHub's free tier.
+1. **Actions**: Settings > Actions > General: allow actions, "Workflow permissions" **Read and write**, and tick **Allow GitHub Actions to create and approve pull requests** (needed for the card-watch PR).
+2. **Pages**: Settings > Pages > Source: **GitHub Actions**. Merging to `main` runs `deploy.yml`.
+3. **Custom domain**: Pages > Custom domain `laabh.money` (the committed `public/CNAME` does this too); enable "Enforce HTTPS" once the certificate is issued.
+4. **DNS** at your registrar:
    - apex `laabh.money`: `A` records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - `www`: `CNAME` to `<github-user>.github.io`
 
-## API key secret
-Settings > Secrets and variables > Actions > New repository secret: `ANTHROPIC_API_KEY`. Also enable Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
+## Cost: zero, regardless of traffic
+The site is static files on GitHub Pages. Visitors' browsers only download those files: **a visit never triggers a fetch of an issuer page, a feed or any API**. The only automated fetching is the card-watch job below. It runs once a day on a GitHub-hosted runner (free for public repos; a few minutes a day otherwise) and makes about 50 polite requests in total, whether the site has 0 or 1 million visitors.
+
+## Card watch (how data stays fresh)
+`.github/workflows/card-watch.yml` runs daily at 11:17 UTC and on demand (Actions > Card watch > Run workflow, optional card id). It runs `npm run watch -- --write`:
+1. **Fetch** each card's official issuer pages listed in `scripts/watch/sources.json`, politely: robots.txt respected, at most 1 request per 3 s per host, timeouts and retries, honest user agent `LaabhBot/1.0 (+https://laabh.money)`. Pages that block bots are reported, never worked around.
+2. **Watch text**: HTML to text, cut short windows around `watchKeywords` (annual fee, credit, points, bonus, ...), normalize away noise (dates, times, tracking parameters, session tokens), hash each window and compare with the previous snapshot in `data-watch/snapshots/<card>.json` (small text files committed to the repo). Changes are shown as a word diff.
+3. **Extractors**: simple regexes for a few numbers per card (`annualFeeUsd`, `signupBonus.amount`, `signupBonus.spendUsd`, `benefits.<id>`). They fail closed: zero matches or two different numbers means "unknown", never a guess.
+4. **News**: public RSS/Atom feeds in `scripts/watch/feeds.json` (Doctor of Credit, One Mile at a Time). Item titles are matched to card names/aliases; reported items go to `data-watch/seen-news.json` so they are not repeated.
+5. **Report**: `.staging/watch-report.md` lists page changes, extractor disagreements (current vs found value + URL), undecided extractors, fetch failures/blocks, stale cards (`lastVerified` > 90 days) and news matches.
+
+**Auto-update policy.** The bot changes `public/data/cards.json` only when an extractor found exactly one unambiguous value on an issuer page and it differs from the stored value, and only for fields/benefits that already exist (it never adds or deletes benefits, never changes `confidence`). `lastVerified` is set to today only for `verified` cards whose extractors all matched (when something was written, otherwise at most every 30 days). Everything else is for a human. Even these updates land via a **pull request** (branch `bot/card-watch`, label `data-review`); nothing is pushed to `main`.
+
+**Reviewing a card-watch PR.** The PR body is the report.
+- "Extractor disagreements": open the linked issuer page and confirm each number. For a bonus change also update `estValueUsd`/`note` by hand.
+- "Page changes": no action unless the diff shows a fee, credit or bonus change worth recording; then edit `public/data/cards.json` in the PR branch.
+- Merging stores the new snapshots, so the same change is not reported again. Close the PR to skip a run (it will be re-reported next day).
+- PRs opened with `GITHUB_TOKEN` do not start CI by themselves; close and reopen the PR (or push a commit to it) to run CI before merging.
+- When there are news matches, blocks or undecided extractors, the job also updates a single pinned issue, **"Card watch: needs a human look"**, with the same report.
+
+**Adding or fixing an extractor.** In `scripts/watch/sources.json`, under the card id, add `"extractors": { "<field>": { "pattern": "<regex>" } }`. The regex is case-insensitive, runs on the page text with whitespace collapsed and ®/™ removed, and must have exactly one capture group holding the number, e.g. `"\\$(\\d{2,3}) annual fee"`. Optional: `urls` (only these pages), `valueMap` (e.g. `{"no": 0}` for "No annual fee"), `min`/`max`. Make it specific enough that other cards advertised on the same page cannot match (if they do, the extractor just reports "ambiguous"). Run `npm test` (it checks every pattern has one capture group).
 
 ## Adding a card
-1. Add `"<card-id>": [{ "url": "<official issuer page>", "kind": "issuer" }, ...]` under `cards` in `scripts/sources.json` (aggregators as `"kind": "aggregator"` are cross-checks only).
-2. Run the update workflow (Actions > Update data > Run workflow, card id optional) or `npm run update:data -- --card <id>`.
-3. Review the PR: every field must match the cited source. New cards need all required schema fields; incomplete LLM output is rejected and listed in the report.
+1. Add the card to `public/data/cards.json` (all schema fields, sources, `confidence`); run `npm run validate:data`.
+2. Add `"<card-id>": { "urls": ["<official issuer page>"], "aliases": ["<short name>"] }` to `scripts/watch/sources.json`, plus extractors if you want automatic number checks.
+3. The next card-watch run stores a baseline snapshot (reported as "new baseline").
 
 ## Contributing and error reports
 Use the "Report an error" link on any card (prefilled GitHub issue with card id and field) or open an issue. Fixes to data: PR editing `public/data/*.json` with a source URL; CI runs tsc, tests and `validate:data`. Do not copy marketing prose; facts only.

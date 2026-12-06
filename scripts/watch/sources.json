@@ -1,0 +1,157 @@
+{
+  "global": {
+    "userAgent": "LaabhBot/1.0 (+https://laabh.money)",
+    "respectRobotsTxt": true,
+    "minDelayMsPerHost": 3000,
+    "timeoutMs": 20000,
+    "retries": 2,
+    "maxBytesPerPage": 2000000,
+    "staleAfterDays": 90,
+    "refreshVerifiedAfterDays": 30
+  },
+  "watchKeywords": [
+    "annual fee", "statement credit", "credit", "points", "miles", "bonus", "cash back", "earn",
+    "welcome offer", "intro offer", "uber cash", "membership", "per year", "each month", "every year"
+  ],
+  "cards": {
+    "amex-platinum": {
+      "urls": ["https://www.americanexpress.com/us/credit-cards/card/platinum/"],
+      "aliases": ["Amex Platinum", "Platinum Card from American Express", "American Express Platinum"],
+      "extractors": {
+        "annualFeeUsd": { "pattern": "\\$(\\d{3,4}) annual fee" },
+        "signupBonus.amount": { "pattern": "earn (\\d{2,3},\\d{3}) membership rewards points after" },
+        "signupBonus.spendUsd": { "pattern": "membership rewards points after (?:you )?spend(?:ing)? \\$(\\d{1,2},\\d{3}) (?:on|in) (?:eligible )?purchases" },
+        "benefits.uber-cash": { "pattern": "\\$(\\d{1,2}) in uber cash (?:each|every|per) month" }
+      }
+    },
+    "amex-gold": {
+      "urls": ["https://www.americanexpress.com/us/credit-cards/gold-card/"],
+      "aliases": ["Amex Gold", "American Express Gold"],
+      "extractors": {
+        "annualFeeUsd": { "pattern": "\\$(\\d{3}) annual fee" },
+        "signupBonus.amount": { "pattern": "earn (\\d{2,3},\\d{3}) membership rewards points after" },
+        "benefits.uber-cash": { "pattern": "\\$(\\d{1,2}) in uber cash (?:each|every|per) month" }
+      }
+    },
+    "amex-blue-cash-preferred": {
+      "urls": ["https://www.americanexpress.com/us/credit-cards/blue-cash-preferred"],
+      "aliases": ["Blue Cash Preferred", "Amex BCP"],
+      "extractors": {
+        "annualFeeUsd": { "pattern": "\\$(\\d{1,3}) annual fee" },
+        "signupBonus.amount": { "pattern": "earn (?:a )?\\$(\\d{3}) statement credit after" }
+      }
+    },
+    "amex-green": { "urls": ["https://www.americanexpress.com/us/credit-cards/card/green/"], "aliases": ["Amex Green", "American Express Green"] },
+    "amex-blue-cash-everyday": { "urls": ["https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/"], "aliases": ["Blue Cash Everyday"] },
+    "amex-delta-gold": { "urls": ["https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/"], "aliases": ["Delta SkyMiles Gold", "Delta Gold"] },
+    "amex-delta-platinum": { "urls": ["https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/"], "aliases": ["Delta SkyMiles Platinum", "Delta Platinum"] },
+    "amex-delta-reserve": { "urls": ["https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/"], "aliases": ["Delta SkyMiles Reserve", "Delta Reserve"] },
+    "amex-hilton-surpass": { "urls": ["https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/"], "aliases": ["Hilton Surpass", "Hilton Honors Surpass"] },
+    "amex-hilton-aspire": { "urls": ["https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/"], "aliases": ["Hilton Aspire", "Hilton Honors Aspire"] },
+    "amex-marriott-brilliant": { "urls": ["https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/"], "aliases": ["Bonvoy Brilliant", "Marriott Brilliant"] },
+    "chase-sapphire-preferred": {
+      "urls": ["https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred"],
+      "aliases": ["Sapphire Preferred", "CSP"],
+      "extractors": {
+        "annualFeeUsd": { "pattern": "\\$(\\d{2,3}) annual fee" },
+        "signupBonus.amount": { "pattern": "earn (\\d{2,3},\\d{3}) bonus points after" },
+        "signupBonus.spendUsd": { "pattern": "bonus points after (?:you )?spend(?:ing)? \\$(\\d{1,2},\\d{3}) (?:on|in) purchases" }
+      }
+    },
+    "chase-sapphire-reserve": {
+      "urls": ["https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve"],
+      "aliases": ["Sapphire Reserve", "CSR"],
+      "extractors": {
+        "annualFeeUsd": { "pattern": "\\$(\\d{3}) annual fee" },
+        "signupBonus.amount": { "pattern": "earn (\\d{2,3},\\d{3}) bonus points after" },
+        "benefits.travel-credit": { "pattern": "\\$(\\d{3}) annual travel credit" }
+      }
+    },
+    "chase-freedom-unlimited": {
+      "urls": ["https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited"],
+      "aliases": ["Freedom Unlimited"],
+      "extractors": {
+        "annualFeeUsd": { "pattern": "\\$(\\d{1,3}) annual fee", "max": 0 },
+        "signupBonus.amount": { "pattern": "earn (?:an additional |a )?\\$(\\d{3}) bonus after" }
+      }
+    },
+    "chase-freedom-flex": {
+      "urls": ["https://creditcards.chase.com/cash-back-credit-cards/freedom/flex", "https://media.chase.com/news/chase-freedom-2026-q4-categories"],
+      "aliases": ["Freedom Flex"],
+      "extractors": {
+        "annualFeeUsd": { "pattern": "\\$(\\d{1,3}) annual fee", "urls": ["https://creditcards.chase.com/cash-back-credit-cards/freedom/flex"], "max": 0 },
+        "signupBonus.amount": { "pattern": "earn (?:an additional |a )?\\$(\\d{3}) bonus after", "urls": ["https://creditcards.chase.com/cash-back-credit-cards/freedom/flex"] }
+      }
+    },
+    "chase-united-explorer": { "urls": ["https://creditcards.chase.com/travel-credit-cards/united/explorer"], "aliases": ["United Explorer"] },
+    "chase-southwest-plus": { "urls": ["https://creditcards.chase.com/travel-credit-cards/southwest-airlines/plus"], "aliases": ["Southwest Rapid Rewards Plus", "Southwest Plus"] },
+    "chase-southwest-priority": { "urls": ["https://creditcards.chase.com/travel-credit-cards/southwest-airlines/priority"], "aliases": ["Southwest Rapid Rewards Priority", "Southwest Priority"] },
+    "chase-ihg-premier": { "urls": ["https://creditcards.chase.com/travel-credit-cards/ihg-rewards/premier"], "aliases": ["IHG Premier", "IHG One Rewards Premier"] },
+    "chase-marriott-boundless": { "urls": ["https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless"], "aliases": ["Bonvoy Boundless", "Marriott Boundless"] },
+    "chase-world-of-hyatt": { "urls": ["https://creditcards.chase.com/travel-credit-cards/world-of-hyatt"], "aliases": ["World of Hyatt Credit Card", "Hyatt credit card"] },
+    "capital-one-venture-x": {
+      "urls": ["https://www.capitalone.com/credit-cards/venture-x/"],
+      "aliases": ["Venture X"],
+      "extractors": {
+        "annualFeeUsd": { "pattern": "\\$(\\d{3}) annual fee" },
+        "signupBonus.amount": { "pattern": "earn (\\d{2,3},\\d{3}) bonus miles" },
+        "signupBonus.spendUsd": { "pattern": "bonus miles (?:once|when|after) you spend \\$(\\d{1,2},\\d{3}) on purchases" },
+        "benefits.travel-credit": { "pattern": "\\$(\\d{3}) annual credit for bookings through capital one travel" }
+      }
+    },
+    "capital-one-venture": {
+      "urls": ["https://www.capitalone.com/credit-cards/venture/"],
+      "aliases": ["Capital One Venture", "Venture Rewards"],
+      "extractors": {
+        "annualFeeUsd": { "pattern": "\\$(\\d{2,3}) annual fee" },
+        "signupBonus.amount": { "pattern": "earn (\\d{2,3},\\d{3}) bonus miles" }
+      }
+    },
+    "capital-one-savorone": { "urls": ["https://www.capitalone.com/credit-cards/savorone-dining-rewards/"], "aliases": ["SavorOne", "Savor One"] },
+    "capital-one-quicksilver": { "urls": ["https://www.capitalone.com/credit-cards/quicksilver/"], "aliases": ["Quicksilver"] },
+    "citi-strata-premier": {
+      "urls": ["https://www.citi.com/credit-cards/citi-strata-premier-credit-card"],
+      "aliases": ["Strata Premier"],
+      "extractors": {
+        "annualFeeUsd": { "pattern": "\\$(\\d{2,3}) annual fee" },
+        "signupBonus.amount": { "pattern": "earn (\\d{2,3},\\d{3}) bonus thankyou points" },
+        "benefits.hotel-credit": { "pattern": "\\$(\\d{3}) off a single hotel stay" }
+      }
+    },
+    "citi-double-cash": { "urls": ["https://www.citi.com/credit-cards/citi-double-cash-credit-card"], "aliases": ["Double Cash"] },
+    "citi-custom-cash": { "urls": ["https://www.citi.com/credit-cards/citi-custom-cash-credit-card"], "aliases": ["Custom Cash"] },
+    "citi-costco-anywhere": { "urls": ["https://www.citi.com/credit-cards/costco-anywhere-visa-credit-card"], "aliases": ["Costco Anywhere", "Costco Visa"] },
+    "citi-aadvantage-platinum-select": { "urls": ["https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard"], "aliases": ["AAdvantage Platinum Select"] },
+    "citi-aadvantage-executive": { "urls": ["https://www.citi.com/credit-cards/citi-aadvantage-executive-world-elite-mastercard"], "aliases": ["AAdvantage Executive"] },
+    "discover-it-cash-back": {
+      "urls": ["https://www.discover.com/credit-cards/cash-back/it-card.html", "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"],
+      "aliases": ["Discover it Cash Back", "Discover 5%", "Discover it"],
+      "extractors": {
+        "annualFeeUsd": { "pattern": "\\b(no) annual fee", "valueMap": { "no": 0 }, "urls": ["https://www.discover.com/credit-cards/cash-back/it-card.html"] }
+      }
+    },
+    "discover-it-miles": { "urls": ["https://www.discover.com/credit-cards/travel/it-miles.html"], "aliases": ["Discover it Miles"] },
+    "wells-fargo-active-cash": {
+      "urls": ["https://www.wellsfargo.com/credit-cards/active-cash/"],
+      "aliases": ["Active Cash"],
+      "extractors": {
+        "annualFeeUsd": { "pattern": "\\$(\\d{1,3}) annual fee", "max": 0 },
+        "signupBonus.amount": { "pattern": "\\$(\\d{3}) cash rewards bonus" },
+        "signupBonus.spendUsd": { "pattern": "cash rewards bonus after spending \\$(\\d{1,2},\\d{3}|\\d{3}) in purchases" }
+      }
+    },
+    "wells-fargo-autograph": { "urls": ["https://www.wellsfargo.com/credit-cards/autograph/"], "aliases": ["Wells Fargo Autograph"] },
+    "boa-customized-cash": { "urls": ["https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/"], "aliases": ["Customized Cash Rewards"] },
+    "boa-unlimited-cash": { "urls": ["https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/"], "aliases": ["Unlimited Cash Rewards"] },
+    "boa-premium-rewards": { "urls": ["https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/"], "aliases": ["BofA Premium Rewards", "Bank of America Premium Rewards"] },
+    "usbank-altitude-go": { "urls": ["https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html"], "aliases": ["Altitude Go"] },
+    "usbank-altitude-connect": { "urls": ["https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html"], "aliases": ["Altitude Connect"] },
+    "usbank-altitude-reserve": { "urls": ["https://www.usbank.com/credit-cards/altitude-reserve-visa-infinite-credit-card.html"], "aliases": ["Altitude Reserve"] },
+    "usbank-cash-plus": { "urls": ["https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html"], "aliases": ["U.S. Bank Cash+", "US Bank Cash Plus"] },
+    "apple-card": { "urls": ["https://www.apple.com/apple-card/"], "aliases": ["Apple Card"] },
+    "bilt-blue": { "urls": [], "aliases": ["Bilt Blue"] },
+    "bilt-palladium": { "urls": [], "aliases": ["Bilt Palladium"] },
+    "amazon-prime-visa": { "urls": ["https://www.amazon.com/prime-visa"], "aliases": ["Prime Visa"] },
+    "robinhood-gold-card": { "urls": ["https://robinhood.com/us/en/gold/card/"], "aliases": ["Robinhood Gold Card"] }
+  }
+}

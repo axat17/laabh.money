@@ -1,0 +1,7 @@
+{
+  "maxItemsPerFeed": 60,
+  "feeds": [
+    { "name": "Doctor of Credit", "url": "https://www.doctorofcredit.com/feed/" },
+    { "name": "One Mile at a Time", "url": "https://onemileatatime.com/feed/" }
+  ]
+}

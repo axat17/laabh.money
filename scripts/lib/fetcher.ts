@@ -6,7 +6,12 @@ export interface FetchOpts {
   timeoutMs: number; retries: number; maxBytesPerPage: number;
   fetchImpl?: typeof fetch; sleep?: (ms: number) => Promise<void>;
 }
-export type FetchResult = { ok: true; url: string; text: string } | { ok: false; url: string; reason: string };
+/** `blocked` = the site said no (robots.txt, 401/403/429/451). We report it and move on; we never try to get around it. */
+export type FetchResult =
+  | { ok: true; url: string; text: string; raw: string }
+  | { ok: false; url: string; reason: string; blocked: boolean };
+
+const BLOCK_STATUS = new Set([401, 403, 429, 451]);
 
 export function createFetcher(o: FetchOpts) {
   const f = o.fetchImpl ?? fetch;
@@ -20,14 +25,14 @@ export function createFetcher(o: FetchOpts) {
     lastHit.set(host, Date.now());
   }
 
-  async function get(url: string): Promise<Response> {
+  async function get(url: string, accept: string): Promise<Response> {
     const u = new URL(url);
     let err: unknown;
     for (let a = 0; a <= o.retries; a++) {
       try {
         await throttle(u.host, (robots.get(u.origin)?.crawlDelaySec ?? 0) * 1000);
         const res = await f(url, {
-          headers: { 'user-agent': o.userAgent, accept: 'text/html,text/plain' },
+          headers: { 'user-agent': o.userAgent, accept },
           signal: AbortSignal.timeout(o.timeoutMs), redirect: 'follow',
         });
         if (res.status >= 500 || res.status === 429) throw new Error(`HTTP ${res.status}`);
@@ -37,29 +42,31 @@ export function createFetcher(o: FetchOpts) {
     throw err instanceof Error ? err : new Error(String(err));
   }
 
-  return async function fetchPage(url: string): Promise<FetchResult> {
+  return async function fetchPage(url: string, accept = 'text/html,text/plain'): Promise<FetchResult> {
     try {
       const u = new URL(url);
-      if (u.protocol !== 'https:' && u.protocol !== 'http:') return { ok: false, url, reason: 'unsupported protocol' };
+      if (u.protocol !== 'https:' && u.protocol !== 'http:') return { ok: false, url, reason: 'unsupported protocol', blocked: false };
       if (o.respectRobotsTxt) {
         if (!robots.has(u.origin)) {
           let rules: RobotsRules = { allow: [], disallow: [] };
           try {
-            const r = await get(`${u.origin}/robots.txt`);
+            const r = await get(`${u.origin}/robots.txt`, 'text/plain');
             if (r.ok) rules = parseRobots(await r.text(), o.userAgent);
             else if (r.status === 401 || r.status === 403) rules = { allow: [], disallow: ['/'] };
           } catch { /* unreachable robots.txt: the page fetch below will fail too */ }
           robots.set(u.origin, rules);
         }
-        if (!isAllowed(robots.get(u.origin)!, u.pathname + u.search)) return { ok: false, url, reason: 'disallowed by robots.txt' };
+        if (!isAllowed(robots.get(u.origin)!, u.pathname + u.search)) return { ok: false, url, reason: 'disallowed by robots.txt', blocked: true };
       }
-      const res = await get(url);
-      if (!res.ok) return { ok: false, url, reason: `HTTP ${res.status}` };
-      const body = (await res.text()).slice(0, o.maxBytesPerPage);
+      const res = await get(url, accept);
+      if (!res.ok) return { ok: false, url, reason: `HTTP ${res.status}`, blocked: BLOCK_STATUS.has(res.status) };
+      const raw = (await res.text()).slice(0, o.maxBytesPerPage);
       const ct = res.headers.get('content-type') ?? '';
-      return { ok: true, url, text: /html/i.test(ct) || /<html|<body/i.test(body.slice(0, 2000)) ? htmlToText(body) : body.trim() };
+      const isHtml = /html/i.test(ct) || (!/xml/i.test(ct) && /<html|<body/i.test(raw.slice(0, 2000)));
+      return { ok: true, url, raw, text: isHtml ? htmlToText(raw) : raw.trim() };
     } catch (e) {
-      return { ok: false, url, reason: e instanceof Error ? e.message : String(e) };
+      const reason = e instanceof Error ? e.message : String(e);
+      return { ok: false, url, reason, blocked: /HTTP 429/.test(reason) };
     }
   };
 }

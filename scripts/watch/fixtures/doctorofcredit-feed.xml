@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Sample feed (synthetic test fixture)</title>
+<item>
+  <title><![CDATA[[Expired] Chase Sapphire Preferred: 100,000 Point Offer]]></title>
+  <link>https://www.example.com/csp-100k/</link>
+  <guid isPermaLink="false">https://www.example.com/?p=1001</guid>
+  <pubDate>Fri, 04 Dec 2026 14:00:00 +0000</pubDate>
+  <content:encoded><![CDATA[<body><p>Body text</p></body>]]></content:encoded>
+</item>
+<item>
+  <title>Capital One Venture X &amp; Venture: New Lounge Rules</title>
+  <link>https://www.example.com/venture-x-lounges/</link>
+  <guid isPermaLink="false">https://www.example.com/?p=1002</guid>
+  <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+</item>
+<item>
+  <title>Bank Account Bonus Roundup</title>
+  <link>https://www.example.com/bank-bonuses/</link>
+  <guid isPermaLink="false">https://www.example.com/?p=1003</guid>
+</item>
+</channel>
+</rss>
