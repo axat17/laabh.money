@@ -65,7 +65,8 @@ export default function FreeMoneyPage() {
   const seen = new Set<string>();
   const openShown = open.filter(i => i.usedKey || (!seen.has(i.card.id) && seen.add(i.card.id)));
   const groups = deadlineGroups(openShown, today);
-  const total = left.used + left.remaining + left.missed;
+  // Same yearly total as the card pages ("Free money — up to $X a year"), incl. card-year money still waiting for a month.
+  const total = left.used + left.remaining + left.missed + left.pendingOpenDate;
   const pct = total ? Math.round((left.used / total) * 100) : 0;
   const download = () => downloadText('laabh-reminders.ics', buildIcs(benefitEvents(cards, wallet, today), { leadDays: wallet.settings.leadDays, now: new Date(), calName: 'Laabh free money reminders' }), 'text/calendar');
   const intro = <PageIntro emoji="🎁" title="Free money" what="Your cards give you free money for certain things. If you don’t use it in time, it disappears. Tick it off when you use it." />;
@@ -77,7 +78,7 @@ export default function FreeMoneyPage() {
       {total > 0 && (
         <section className="panel stack-sm" aria-label="Your progress">
           <p style={{ margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>
-            {left.used > 0 ? <>You’ve used {usd(left.used)} of {usd(total)} this year 🎉</> : <>You can get up to {usd(total)} this year. Let’s start! 💪</>}
+            {left.used > 0 ? <>You’ve used {usd(left.used)} of {usd(total)} this year 🎉</> : <>Your cards give you up to {usd(total)} of free money a year. Let’s start! 💪</>}
           </p>
           <div className="progress" role="progressbar" aria-label="Free money used this year" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct}><i style={{ width: `${pct}%` }} /></div>
         </section>

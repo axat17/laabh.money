@@ -1,4 +1,5 @@
 import type { Card, Merchant } from './schema';
+import { issuerShort, shortName } from './plain';
 
 export const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
 
@@ -34,6 +35,7 @@ export function fuzzyScore(query: string, text: string): number {
       else if (tok.length >= 3 && w.includes(tok)) best = Math.max(best, 5);
       else if (tok.length >= 4 && lev(tok, w.slice(0, tok.length), 1) <= 1) best = Math.max(best, 3);
       else if (tok.length >= 4 && lev(tok, w, 1) <= 1) best = Math.max(best, 3);
+      else if (tok.length === 3 && w.length === 4 && lev(tok, w, 1) <= 1) best = Math.max(best, 2); // "amx" -> "amex"
     }
     if (!best && tok.length >= 3 && t.replace(/ /g, '').includes(tok)) best = 4; // "sapphirepref"
     if (!best) return 0;
@@ -47,7 +49,7 @@ export function fuzzyScore(query: string, text: string): number {
 export function searchCards(cards: Card[], query: string): Card[] {
   if (!norm(query)) return cards;
   return cards
-    .map(c => ({ c, s: Math.max(fuzzyScore(query, c.name) * 1.5, fuzzyScore(query, `${c.issuer} ${c.name}`), fuzzyScore(query, `${c.currency} ${c.issuer}`) * 0.6, fuzzyScore(query, c.tags.join(' ')) * 0.4) }))
+    .map(c => ({ c, s: Math.max(fuzzyScore(query, c.name) * 1.5, fuzzyScore(query, shortName(c)) * 1.6, fuzzyScore(query, `${issuerShort(c.issuer)} ${c.name}`), fuzzyScore(query, `${c.issuer} ${c.name}`), fuzzyScore(query, `${c.currency} ${c.issuer}`) * 0.6, fuzzyScore(query, c.tags.join(' ')) * 0.4) }))
     .filter(x => x.s > 0).sort((a, b) => b.s - a.s || a.c.name.localeCompare(b.c.name)).map(x => x.c);
 }
 export function searchMerchants(merchants: Merchant[], query: string): Merchant[] {

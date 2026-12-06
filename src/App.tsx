@@ -5,6 +5,7 @@ import { prettyDate } from './lib/dates';
 import { IncomingShare } from './components/IncomingShare';
 import { SaveNotices } from './components/SaveNotices';
 import { ToastProvider } from './components/Toast';
+import { PageIntro } from './components/ui';
 import { TOOLS } from './features/tools/registry';
 
 const HomePage = lazy(() => import('./pages/HomePage'));
@@ -85,6 +86,15 @@ function DataGate({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }
 
+function NotFound() {
+  return (
+    <div className="stack">
+      <PageIntro emoji="🤔" title="We can’t find that page" what="The link may be old or have a typo. Your cards are still safe." />
+      <p><Link className="btn big" to="/">Go to my cards</Link></p>
+    </div>
+  );
+}
+
 function ScrollTop() {
   const { pathname } = useLocation();
   useEffect(() => { if (!pathname.startsWith('/which-card/')) window.scrollTo(0, 0); }, [pathname]);
@@ -121,7 +131,7 @@ export default function App() {
                 <Route path="/disclaimer" element={<Content.disclaimer />} />
                 {toolRoutes.map(t => <Route key={t.path} path={t.path} element={<t.Component />} />)}
                 {Object.entries(REDIRECTS).map(([from, to]) => <Route key={from} path={from} element={<Navigate to={to} replace />} />)}
-                <Route path="*" element={<div className="stack"><h1>We can’t find that page</h1><p><Link className="btn" to="/">Go to my cards</Link></p></div>} />
+                <Route path="*" element={<NotFound />} />
               </Routes>
             </DataGate>
           </Suspense>

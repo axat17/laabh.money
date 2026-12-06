@@ -48,7 +48,7 @@ export default function CardPage() {
       <div className="answer">
         <CardArt card={card} size="lg" />
         <div className="stack-sm">
-          <PageIntro title={card.name} what={`Here is what your ${name} gives you, in plain words.`} />
+          <PageIntro title={card.name} what={`Here is what ${owned ? 'your' : 'the'} ${name} gives you, in plain words.`} />
           <p style={{ fontSize: '1.2rem', fontWeight: 700, margin: 0 }}>{card.annualFeeUsd ? `Yearly fee: ${usd(card.annualFeeUsd)}` : 'No yearly fee'}{card.firstYearAnnualFeeWaived ? ' (free the first year)' : ''}</p>
           <div><button type="button" className={owned ? 'btn secondary' : 'btn big'} onClick={toggle}>{owned ? '✕ Remove from my cards' : '+ Add to my cards'}</button></div>
         </div>
@@ -65,6 +65,12 @@ export default function CardPage() {
         <ul className="bullets">{gives.map(g => <li key={g.key}>{g.text}</li>)}</ul>
       </section>
 
+      {card.benefits.length === 0 && (
+        <section className="panel" aria-labelledby="f-h">
+          <h2 id="f-h">🎁 Free money</h2>
+          <p style={{ margin: 0 }}>This card doesn’t give extra free money for things like Uber or travel. That’s OK — it still pays you back every time you shop.</p>
+        </section>
+      )}
       {card.benefits.length > 0 && (
         <section className="panel" aria-labelledby="f-h">
           <h2 id="f-h">🎁 Free money{freeTotal > 0 ? ` — up to ${usd(freeTotal)} a year` : ''}</h2>
