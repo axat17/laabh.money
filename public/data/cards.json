@@ -1,0 +1,3533 @@
+[
+ {
+  "id": "amex-platinum",
+  "name": "The Platinum Card from American Express",
+  "issuer": "American Express",
+  "network": "amex",
+  "annualFeeUsd": 895,
+  "currency": "Membership Rewards",
+  "currencyId": "amex-mr",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "premium",
+   "travel",
+   "lounge",
+   "credits"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 80000,
+   "unit": "points",
+   "spendUsd": 8000,
+   "months": 6,
+   "estValueUsd": 1200,
+   "note": "Standard public offer; targeted offers have been as high as 175,000 points. Check Amex for your offer."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.5,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "flights",
+    "multiplier": 5,
+    "note": "Booked directly with airlines or via Amex Travel",
+    "cap": {
+     "amountUsd": 500000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "hotels",
+    "multiplier": 5,
+    "note": "Prepaid hotels booked via Amex Travel",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "airline-fee",
+    "name": "Airline fee credit",
+    "valueUsd": 200,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Incidental fees at one selected airline.",
+    "enrollmentRequired": true,
+    "howToUse": "Select an airline in your Amex account; fees like bags and seat selection qualify, not tickets."
+   },
+   {
+    "id": "hotel-credit",
+    "name": "Hotel credit",
+    "valueUsd": 300,
+    "period": "semiannual",
+    "resetBasis": "calendar",
+    "description": "Prepaid Fine Hotels + Resorts or The Hotel Collection stays booked via Amex Travel ($600 per year).",
+    "enrollmentRequired": false,
+    "howToUse": "Book through Amex Travel; The Hotel Collection requires a 2-night stay."
+   },
+   {
+    "id": "digital-entertainment",
+    "name": "Digital entertainment credit",
+    "valueUsd": 25,
+    "period": "monthly",
+    "resetBasis": "calendar",
+    "description": "Select streaming and digital subscriptions.",
+    "enrollmentRequired": true,
+    "howToUse": "Pay with the card at eligible services after enrolling."
+   },
+   {
+    "id": "uber-cash",
+    "name": "Uber Cash",
+    "valueUsd": 15,
+    "period": "monthly",
+    "resetBasis": "calendar",
+    "description": "Uber Cash for rides and Uber Eats in the US; $35 in December ($200 per year).",
+    "enrollmentRequired": true,
+    "howToUse": "Add the card to your Uber account."
+   },
+   {
+    "id": "resy",
+    "name": "Resy dining credit",
+    "valueUsd": 100,
+    "period": "quarterly",
+    "resetBasis": "calendar",
+    "description": "Dining at US Resy restaurants and select Resy purchases ($400 per year).",
+    "enrollmentRequired": true
+   },
+   {
+    "id": "lululemon",
+    "name": "lululemon credit",
+    "valueUsd": 75,
+    "period": "quarterly",
+    "resetBasis": "calendar",
+    "description": "Purchases at US lululemon stores and online ($300 per year).",
+    "enrollmentRequired": true
+   },
+   {
+    "id": "clear-plus",
+    "name": "CLEAR+ credit",
+    "valueUsd": 219,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Covers a CLEAR+ membership.",
+    "enrollmentRequired": true,
+    "howToUse": "Enroll with the Platinum card in CLEAR."
+   },
+   {
+    "id": "walmart-plus",
+    "name": "Walmart+ credit",
+    "valueUsd": 12.95,
+    "period": "monthly",
+    "resetBasis": "calendar",
+    "description": "Monthly Walmart+ membership fee.",
+    "enrollmentRequired": true,
+    "howToUse": "Pay the membership with the card."
+   },
+   {
+    "id": "equinox",
+    "name": "Equinox credit",
+    "valueUsd": 300,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Equinox club or digital membership.",
+    "enrollmentRequired": true
+   },
+   {
+    "id": "oura",
+    "name": "Oura credit",
+    "valueUsd": 200,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Oura purchases.",
+    "enrollmentRequired": true
+   },
+   {
+    "id": "global-entry",
+    "name": "Global Entry / TSA PreCheck credit",
+    "valueUsd": 120,
+    "period": "multiyear",
+    "resetBasis": "calendar",
+    "description": "Application fee reimbursement, about every 4 years.",
+    "enrollmentRequired": false,
+    "howToUse": "Pay the application fee with the card."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+    "title": "Amex Platinum"
+   },
+   {
+    "url": "https://www.nerdwallet.com/article/credit-cards/amex-platinum-hikes-fee-adds-hundreds-in-credits",
+    "title": "NerdWallet: Platinum refresh"
+   },
+   {
+    "url": "https://www.cnbc.com/select/amex-platinum-card-2025-changes/",
+    "title": "CNBC Select"
+   }
+  ],
+  "lastVerified": "2026-12-06",
+  "confidence": "verified",
+  "imageHue": 220
+ },
+ {
+  "id": "amex-gold",
+  "name": "American Express Gold Card",
+  "issuer": "American Express",
+  "network": "amex",
+  "annualFeeUsd": 325,
+  "currency": "Membership Rewards",
+  "currencyId": "amex-mr",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "dining",
+   "groceries",
+   "credits"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 60000,
+   "unit": "points",
+   "spendUsd": 6000,
+   "months": 6,
+   "estValueUsd": 900,
+   "note": "Offers vary; check Amex for your offer."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.5,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "dining",
+    "multiplier": 4,
+    "note": "Worldwide restaurants",
+    "cap": {
+     "amountUsd": 50000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 4,
+    "note": "US supermarkets",
+    "cap": {
+     "amountUsd": 25000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "flights",
+    "multiplier": 3,
+    "note": "Booked direct with airlines or via Amex Travel",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "uber-cash",
+    "name": "Uber Cash",
+    "valueUsd": 10,
+    "period": "monthly",
+    "resetBasis": "calendar",
+    "description": "Uber Cash for rides and Uber Eats in the US.",
+    "enrollmentRequired": true,
+    "howToUse": "Add the card to your Uber account."
+   },
+   {
+    "id": "dining-credit",
+    "name": "Dining credit",
+    "valueUsd": 10,
+    "period": "monthly",
+    "resetBasis": "calendar",
+    "description": "Select dining partners (list updated in 2026).",
+    "enrollmentRequired": true,
+    "howToUse": "Pay with the card at eligible partners; check the current partner list."
+   },
+   {
+    "id": "resy",
+    "name": "Resy credit",
+    "valueUsd": 50,
+    "period": "semiannual",
+    "resetBasis": "calendar",
+    "description": "Resy dining and select Resy purchases ($100 per year).",
+    "enrollmentRequired": true
+   },
+   {
+    "id": "dunkin",
+    "name": "Dunkin credit",
+    "valueUsd": 7,
+    "period": "monthly",
+    "resetBasis": "calendar",
+    "description": "US Dunkin locations.",
+    "enrollmentRequired": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.americanexpress.com/us/credit-cards/gold-card/",
+    "title": "Amex Gold"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/news/american-express-gold-card-unveils-new-and-updated-benefits",
+    "title": "NerdWallet: Gold update"
+   }
+  ],
+  "lastVerified": "2026-12-06",
+  "confidence": "verified",
+  "imageHue": 45
+ },
+ {
+  "id": "amex-green",
+  "name": "American Express Green Card",
+  "issuer": "American Express",
+  "network": "amex",
+  "annualFeeUsd": 150,
+  "currency": "Membership Rewards",
+  "currencyId": "amex-mr",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "travel",
+   "dining"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 40000,
+   "unit": "points",
+   "spendUsd": 3000,
+   "months": 6,
+   "estValueUsd": 600,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.5,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "travel",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "transit",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 3,
+    "note": "Worldwide restaurants",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "clear-plus",
+    "name": "CLEAR+ credit",
+    "valueUsd": 209,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Covers a CLEAR+ membership.",
+    "enrollmentRequired": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/green/",
+    "title": "Amex Green"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 150
+ },
+ {
+  "id": "amex-blue-cash-preferred",
+  "name": "Blue Cash Preferred Card from American Express",
+  "issuer": "American Express",
+  "network": "amex",
+  "annualFeeUsd": 95,
+  "currency": "Reward Dollars",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "groceries",
+   "streaming",
+   "cash-back"
+  ],
+  "foreignTxFeePct": 2.7,
+  "signupBonus": {
+   "amount": 250,
+   "unit": "usd",
+   "spendUsd": 3000,
+   "months": 6,
+   "estValueUsd": 250,
+   "note": "Paid as Reward Dollars; offers vary and have been as high as $300."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer."
+  ],
+  "firstYearAnnualFeeWaived": true,
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "groceries",
+    "multiplier": 6,
+    "note": "US supermarkets (not superstores or warehouse clubs)",
+    "cap": {
+     "amountUsd": 6000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "streaming",
+    "multiplier": 6,
+    "note": "Select US streaming subscriptions",
+    "rotating": false
+   },
+   {
+    "category": "transit",
+    "multiplier": 3,
+    "note": "Rideshare, parking, tolls, trains, buses",
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 3,
+    "note": "US gas stations",
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.americanexpress.com/us/credit-cards/blue-cash-preferred",
+    "title": "Amex Blue Cash Preferred"
+   },
+   {
+    "url": "https://upgradedpoints.com/credit-cards/reviews/american-express-blue-cash-preferred/",
+    "title": "Upgraded Points review"
+   }
+  ],
+  "lastVerified": "2026-12-06",
+  "confidence": "verified",
+  "imageHue": 205
+ },
+ {
+  "id": "amex-blue-cash-everyday",
+  "name": "Blue Cash Everyday Card from American Express",
+  "issuer": "American Express",
+  "network": "amex",
+  "annualFeeUsd": 0,
+  "currency": "Reward Dollars",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "groceries"
+  ],
+  "foreignTxFeePct": 2.7,
+  "signupBonus": {
+   "amount": 200,
+   "unit": "usd",
+   "spendUsd": 2000,
+   "months": 6,
+   "estValueUsd": 200,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "groceries",
+    "multiplier": 3,
+    "note": "US supermarkets",
+    "cap": {
+     "amountUsd": 6000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "online-shopping",
+    "multiplier": 3,
+    "note": "US online retail",
+    "cap": {
+     "amountUsd": 6000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 3,
+    "note": "US gas stations",
+    "cap": {
+     "amountUsd": 6000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+    "title": "Amex Blue Cash Everyday"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 195
+ },
+ {
+  "id": "amex-delta-gold",
+  "name": "Delta SkyMiles Gold American Express Card",
+  "issuer": "American Express",
+  "network": "amex",
+  "annualFeeUsd": 150,
+  "currency": "Delta SkyMiles",
+  "currencyId": "delta-skymiles",
+  "rewardType": "miles",
+  "status": "open",
+  "tags": [
+   "airline",
+   "delta"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 40000,
+   "unit": "miles",
+   "spendUsd": 2000,
+   "months": 6,
+   "estValueUsd": 440,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer."
+  ],
+  "firstYearAnnualFeeWaived": true,
+  "pointValueCents": 1.1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "flights",
+    "multiplier": 2,
+    "note": "Delta purchases",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 2,
+    "note": "US supermarkets",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "delta-stays",
+    "name": "Delta Stays credit",
+    "valueUsd": 100,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Prepaid hotel or vacation-rental stays booked via Delta Stays.",
+    "enrollmentRequired": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+    "title": "Delta SkyMiles Gold"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 355
+ },
+ {
+  "id": "amex-delta-platinum",
+  "name": "Delta SkyMiles Platinum American Express Card",
+  "issuer": "American Express",
+  "network": "amex",
+  "annualFeeUsd": 350,
+  "currency": "Delta SkyMiles",
+  "currencyId": "delta-skymiles",
+  "rewardType": "miles",
+  "status": "open",
+  "tags": [
+   "airline",
+   "delta",
+   "premium"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 50000,
+   "unit": "miles",
+   "spendUsd": 3000,
+   "months": 6,
+   "estValueUsd": 550,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "flights",
+    "multiplier": 3,
+    "note": "Delta purchases",
+    "rotating": false
+   },
+   {
+    "category": "hotels",
+    "multiplier": 3,
+    "note": "Booked directly with hotels",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 2,
+    "note": "US supermarkets",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "delta-stays",
+    "name": "Delta Stays credit",
+    "valueUsd": 200,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Prepaid hotel or vacation-rental stays booked via Delta Stays.",
+    "enrollmentRequired": true
+   },
+   {
+    "id": "resy",
+    "name": "Resy credit",
+    "valueUsd": 20,
+    "period": "monthly",
+    "resetBasis": "calendar",
+    "description": "Resy dining and select Resy purchases.",
+    "enrollmentRequired": true
+   },
+   {
+    "id": "rideshare",
+    "name": "Rideshare credit",
+    "valueUsd": 10,
+    "period": "monthly",
+    "resetBasis": "calendar",
+    "description": "US rideshare purchases.",
+    "enrollmentRequired": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
+    "title": "Delta SkyMiles Platinum"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 345
+ },
+ {
+  "id": "amex-delta-reserve",
+  "name": "Delta SkyMiles Reserve American Express Card",
+  "issuer": "American Express",
+  "network": "amex",
+  "annualFeeUsd": 650,
+  "currency": "Delta SkyMiles",
+  "currencyId": "delta-skymiles",
+  "rewardType": "miles",
+  "status": "open",
+  "tags": [
+   "airline",
+   "delta",
+   "premium",
+   "lounge"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 50000,
+   "unit": "miles",
+   "spendUsd": 4000,
+   "months": 6,
+   "estValueUsd": 550,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "flights",
+    "multiplier": 3,
+    "note": "Delta purchases",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "delta-stays",
+    "name": "Delta Stays credit",
+    "valueUsd": 200,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Prepaid hotel or vacation-rental stays booked via Delta Stays.",
+    "enrollmentRequired": true
+   },
+   {
+    "id": "resy",
+    "name": "Resy credit",
+    "valueUsd": 20,
+    "period": "monthly",
+    "resetBasis": "calendar",
+    "description": "Resy dining and select Resy purchases.",
+    "enrollmentRequired": true
+   },
+   {
+    "id": "rideshare",
+    "name": "Rideshare credit",
+    "valueUsd": 10,
+    "period": "monthly",
+    "resetBasis": "calendar",
+    "description": "US rideshare purchases.",
+    "enrollmentRequired": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/",
+    "title": "Delta SkyMiles Reserve"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 335
+ },
+ {
+  "id": "amex-hilton-surpass",
+  "name": "Hilton Honors American Express Surpass Card",
+  "issuer": "American Express",
+  "network": "amex",
+  "annualFeeUsd": 150,
+  "currency": "Hilton Honors",
+  "currencyId": "hilton-honors",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "hotel",
+   "hilton"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 130000,
+   "unit": "points",
+   "spendUsd": 2000,
+   "months": 6,
+   "estValueUsd": 650,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 0.5,
+  "baseEarn": 3,
+  "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 12,
+    "note": "Hilton hotels and resorts",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 6,
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 6,
+    "note": "US supermarkets",
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 6,
+    "note": "US gas stations",
+    "rotating": false
+   },
+   {
+    "category": "online-shopping",
+    "multiplier": 4,
+    "note": "US online retail",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "hilton-credit",
+    "name": "Hilton credit",
+    "valueUsd": 50,
+    "period": "quarterly",
+    "resetBasis": "calendar",
+    "description": "Purchases directly with Hilton properties.",
+    "enrollmentRequired": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+    "title": "Hilton Surpass"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 215
+ },
+ {
+  "id": "amex-hilton-aspire",
+  "name": "Hilton Honors American Express Aspire Card",
+  "issuer": "American Express",
+  "network": "amex",
+  "annualFeeUsd": 550,
+  "currency": "Hilton Honors",
+  "currencyId": "hilton-honors",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "hotel",
+   "hilton",
+   "premium"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 150000,
+   "unit": "points",
+   "spendUsd": 4000,
+   "months": 6,
+   "estValueUsd": 750,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 0.5,
+  "baseEarn": 3,
+  "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 14,
+    "note": "Hilton hotels and resorts",
+    "rotating": false
+   },
+   {
+    "category": "flights",
+    "multiplier": 7,
+    "note": "Direct with airlines or via Amex Travel",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 7,
+    "rotating": false
+   },
+   {
+    "category": "travel",
+    "multiplier": 7,
+    "note": "US car rentals",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "hilton-resort",
+    "name": "Hilton resort credit",
+    "valueUsd": 200,
+    "period": "semiannual",
+    "resetBasis": "calendar",
+    "description": "Purchases at participating Hilton resorts ($400 per year).",
+    "enrollmentRequired": true
+   },
+   {
+    "id": "airline-credit",
+    "name": "Airline credit",
+    "valueUsd": 50,
+    "period": "quarterly",
+    "resetBasis": "calendar",
+    "description": "Flights booked directly with airlines ($200 per year).",
+    "enrollmentRequired": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
+    "title": "Hilton Aspire"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 225
+ },
+ {
+  "id": "amex-marriott-brilliant",
+  "name": "Marriott Bonvoy Brilliant American Express Card",
+  "issuer": "American Express",
+  "network": "amex",
+  "annualFeeUsd": 650,
+  "currency": "Marriott Bonvoy",
+  "currencyId": "marriott-bonvoy",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "hotel",
+   "marriott",
+   "premium"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 95000,
+   "unit": "points",
+   "spendUsd": 6000,
+   "months": 6,
+   "estValueUsd": 760,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 0.8,
+  "baseEarn": 2,
+  "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 6,
+    "note": "Marriott Bonvoy hotels",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "flights",
+    "multiplier": 3,
+    "note": "Booked directly with airlines",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "dining-credit",
+    "name": "Dining credit",
+    "valueUsd": 25,
+    "period": "monthly",
+    "resetBasis": "calendar",
+    "description": "Restaurants worldwide ($300 per year).",
+    "enrollmentRequired": true
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
+    "title": "Marriott Bonvoy Brilliant"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 15
+ },
+ {
+  "id": "chase-sapphire-preferred",
+  "name": "Chase Sapphire Preferred",
+  "issuer": "Chase",
+  "network": "visa",
+  "annualFeeUsd": 95,
+  "currency": "Ultimate Rewards",
+  "currencyId": "chase-ur",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "travel",
+   "dining",
+   "transferable"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 75000,
+   "unit": "points",
+   "spendUsd": 5000,
+   "months": 3,
+   "estValueUsd": 938,
+   "note": "A limited-time 100,000-point offer began June 2026; confirm the current offer on chase.com."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Chase 5/24 rule: applications are generally declined if you opened 5 or more personal credit cards (any issuer) in the past 24 months.",
+   "Generally not eligible for the sign-up bonus if you hold or recently earned a bonus on a Sapphire card."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.25,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "travel",
+    "multiplier": 5,
+    "note": "Booked via Chase Travel; 2x on other travel",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "streaming",
+    "multiplier": 3,
+    "note": "Select streaming services",
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 3,
+    "note": "Online grocery only; excludes Walmart, Target and wholesale clubs",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "hotel-credit",
+    "name": "Chase Travel hotel credit",
+    "valueUsd": 100,
+    "period": "annual",
+    "resetBasis": "anniversary",
+    "description": "Hotel stays booked through Chase Travel.",
+    "enrollmentRequired": false,
+    "howToUse": "Book a hotel in the Chase Travel portal."
+   },
+   {
+    "id": "global-entry",
+    "name": "Global Entry / TSA PreCheck credit",
+    "valueUsd": 120,
+    "period": "multiyear",
+    "resetBasis": "calendar",
+    "description": "Application fee credit every 4 years.",
+    "enrollmentRequired": false,
+    "howToUse": "Pay the application fee with the card."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+    "title": "Chase Sapphire Preferred"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/news/chase-sapphire-preferred-june-2026-update-new-benefits",
+    "title": "NerdWallet: June 2026 update"
+   }
+  ],
+  "lastVerified": "2026-12-06",
+  "confidence": "verified",
+  "imageHue": 220
+ },
+ {
+  "id": "chase-sapphire-reserve",
+  "name": "Chase Sapphire Reserve",
+  "issuer": "Chase",
+  "network": "visa",
+  "annualFeeUsd": 795,
+  "currency": "Ultimate Rewards",
+  "currencyId": "chase-ur",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "premium",
+   "travel",
+   "lounge",
+   "transferable",
+   "credits"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 125000,
+   "unit": "points",
+   "spendUsd": 6000,
+   "months": 3,
+   "estValueUsd": 1875,
+   "note": "Offers vary; confirm on chase.com."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Chase 5/24 rule: applications are generally declined if you opened 5 or more personal credit cards (any issuer) in the past 24 months.",
+   "Generally not eligible for the sign-up bonus if you hold or recently earned a bonus on a Sapphire card."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.5,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "travel",
+    "multiplier": 8,
+    "note": "All purchases via Chase Travel incl. The Edit",
+    "rotating": false
+   },
+   {
+    "category": "flights",
+    "multiplier": 4,
+    "note": "Booked directly with airlines",
+    "rotating": false
+   },
+   {
+    "category": "hotels",
+    "multiplier": 4,
+    "note": "Booked directly with hotels",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 3,
+    "note": "Worldwide",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "travel-credit",
+    "name": "Travel credit",
+    "valueUsd": 300,
+    "period": "annual",
+    "resetBasis": "anniversary",
+    "description": "Statement credit toward travel purchases each cardmember year.",
+    "enrollmentRequired": false
+   },
+   {
+    "id": "the-edit",
+    "name": "The Edit hotel credit",
+    "valueUsd": 250,
+    "period": "semiannual",
+    "resetBasis": "calendar",
+    "description": "Select Chase Travel The Edit hotels, 2-night minimum ($500 per year).",
+    "enrollmentRequired": false,
+    "howToUse": "Book The Edit properties in Chase Travel."
+   },
+   {
+    "id": "dining-credit",
+    "name": "Exclusive Tables dining credit",
+    "valueUsd": 150,
+    "period": "semiannual",
+    "resetBasis": "calendar",
+    "description": "Sapphire Reserve Exclusive Tables restaurants ($300 per year).",
+    "enrollmentRequired": false,
+    "howToUse": "Reserve via the Sapphire Exclusive Tables program."
+   },
+   {
+    "id": "stubhub",
+    "name": "StubHub / viagogo credit",
+    "valueUsd": 150,
+    "period": "semiannual",
+    "resetBasis": "calendar",
+    "description": "Ticket purchases ($300 per year).",
+    "enrollmentRequired": true,
+    "expiresOn": "2027-12-31"
+   },
+   {
+    "id": "apple",
+    "name": "Apple TV and Apple Music",
+    "valueUsd": 288,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Complimentary subscriptions.",
+    "enrollmentRequired": true,
+    "expiresOn": "2027-06-22"
+   },
+   {
+    "id": "peloton",
+    "name": "Peloton credit",
+    "valueUsd": 10,
+    "period": "monthly",
+    "resetBasis": "calendar",
+    "description": "Eligible Peloton memberships.",
+    "enrollmentRequired": true,
+    "expiresOn": "2027-12-31"
+   },
+   {
+    "id": "lyft",
+    "name": "Lyft credit",
+    "valueUsd": 10,
+    "period": "monthly",
+    "resetBasis": "calendar",
+    "description": "In-app Lyft credits.",
+    "enrollmentRequired": true,
+    "expiresOn": "2027-09-30"
+   },
+   {
+    "id": "global-entry",
+    "name": "Global Entry / TSA PreCheck credit",
+    "valueUsd": 120,
+    "period": "multiyear",
+    "resetBasis": "calendar",
+    "description": "Application fee credit every 4 years.",
+    "enrollmentRequired": false
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+    "title": "Chase Sapphire Reserve"
+   },
+   {
+    "url": "https://thepointsguy.com/credit-cards/chase-sapphire-reserve-credits/",
+    "title": "TPG: CSR credits"
+   }
+  ],
+  "lastVerified": "2026-12-06",
+  "confidence": "verified",
+  "imageHue": 235
+ },
+ {
+  "id": "chase-freedom-unlimited",
+  "name": "Chase Freedom Unlimited",
+  "issuer": "Chase",
+  "network": "visa",
+  "annualFeeUsd": 0,
+  "currency": "Ultimate Rewards (cash back)",
+  "currencyId": "chase-ur",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "flat-rate"
+  ],
+  "foreignTxFeePct": 3,
+  "signupBonus": {
+   "amount": 200,
+   "unit": "usd",
+   "spendUsd": 500,
+   "months": 3,
+   "estValueUsd": 200,
+   "note": "A higher limited-time offer ($300) was seen in January 2026; offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Chase 5/24 rule: applications are generally declined if you opened 5 or more personal credit cards (any issuer) in the past 24 months."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1.5,
+  "earn": [
+   {
+    "category": "travel",
+    "multiplier": 5,
+    "note": "Booked via Chase Travel",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 3,
+    "note": "Incl. takeout and eligible delivery",
+    "rotating": false
+   },
+   {
+    "category": "drugstore",
+    "multiplier": 3,
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+    "title": "Chase Freedom Unlimited"
+   },
+   {
+    "url": "https://www.creditcards.com/reviews/chase-freedom-unlimited-card/",
+    "title": "creditcards.com review"
+   }
+  ],
+  "lastVerified": "2026-12-06",
+  "confidence": "verified",
+  "imageHue": 210
+ },
+ {
+  "id": "chase-freedom-flex",
+  "name": "Chase Freedom Flex",
+  "issuer": "Chase",
+  "network": "mastercard",
+  "annualFeeUsd": 0,
+  "currency": "Ultimate Rewards (cash back)",
+  "currencyId": "chase-ur",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "rotating"
+  ],
+  "foreignTxFeePct": 3,
+  "signupBonus": {
+   "amount": 200,
+   "unit": "usd",
+   "spendUsd": 500,
+   "months": 3,
+   "estValueUsd": 200,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [
+   {
+    "year": 2026,
+    "quarter": 4,
+    "categories": [
+     "groceries",
+     "dining",
+     "other"
+    ],
+    "multiplier": 5,
+    "label": "Grocery stores (excl. Walmart and Target), dining, American Red Cross donations",
+    "capUsd": 1500,
+    "activationRequired": true
+   },
+   {
+    "year": 2027,
+    "quarter": 1,
+    "categories": [
+     "groceries",
+     "streaming"
+    ],
+    "multiplier": 5,
+    "label": "Grocery stores (excl. Walmart and Target) and select streaming; reported pre-announcement, confirm on Chase (activation opens Dec 15, 2026)",
+    "capUsd": 1500,
+    "activationRequired": true
+   }
+  ],
+  "applicationRules": [
+   "Chase 5/24 rule: applications are generally declined if you opened 5 or more personal credit cards (any issuer) in the past 24 months."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "travel",
+    "multiplier": 5,
+    "note": "Booked via Chase Travel",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "drugstore",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 5,
+    "note": "Rotating quarterly category; activate each quarter",
+    "cap": {
+     "amountUsd": 1500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": true
+   },
+   {
+    "category": "streaming",
+    "multiplier": 5,
+    "note": "Rotating quarterly category; activate each quarter",
+    "cap": {
+     "amountUsd": 1500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": true
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://media.chase.com/news/chase-freedom-2026-q4-categories",
+    "title": "Chase Q4 2026 categories"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/learn/chase-freedom-calendar",
+    "title": "NerdWallet calendar"
+   }
+  ],
+  "lastVerified": "2026-12-06",
+  "confidence": "verified",
+  "imageHue": 200
+ },
+ {
+  "id": "chase-united-explorer",
+  "name": "United Explorer Card",
+  "issuer": "Chase",
+  "network": "visa",
+  "annualFeeUsd": 150,
+  "currency": "United MileagePlus",
+  "currencyId": "united-mileageplus",
+  "rewardType": "miles",
+  "status": "open",
+  "tags": [
+   "airline",
+   "united"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 60000,
+   "unit": "miles",
+   "spendUsd": 3000,
+   "months": 3,
+   "estValueUsd": 720,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Chase 5/24 rule: applications are generally declined if you opened 5 or more personal credit cards (any issuer) in the past 24 months."
+  ],
+  "firstYearAnnualFeeWaived": true,
+  "pointValueCents": 1.2,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "flights",
+    "multiplier": 2,
+    "note": "United purchases",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "hotels",
+    "multiplier": 2,
+    "note": "Booked directly with hotels",
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://creditcards.chase.com/travel-credit-cards/united/explorer",
+    "title": "United Explorer Card"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 225
+ },
+ {
+  "id": "chase-southwest-plus",
+  "name": "Southwest Rapid Rewards Plus Card",
+  "issuer": "Chase",
+  "network": "visa",
+  "annualFeeUsd": 99,
+  "currency": "Southwest Rapid Rewards",
+  "currencyId": "southwest-rapid-rewards",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "airline",
+   "southwest"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 50000,
+   "unit": "points",
+   "spendUsd": 1000,
+   "months": 3,
+   "estValueUsd": 650,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Chase 5/24 rule: applications are generally declined if you opened 5 or more personal credit cards (any issuer) in the past 24 months."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.3,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "flights",
+    "multiplier": 3,
+    "note": "Southwest purchases",
+    "rotating": false
+   },
+   {
+    "category": "transit",
+    "multiplier": 2,
+    "note": "Local transit and commuting",
+    "rotating": false
+   },
+   {
+    "category": "streaming",
+    "multiplier": 2,
+    "note": "Internet, cable, phone services and select streaming",
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://creditcards.chase.com/travel-credit-cards/southwest-airlines/plus",
+    "title": "Southwest Plus"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 235
+ },
+ {
+  "id": "chase-southwest-priority",
+  "name": "Southwest Rapid Rewards Priority Card",
+  "issuer": "Chase",
+  "network": "visa",
+  "annualFeeUsd": 229,
+  "currency": "Southwest Rapid Rewards",
+  "currencyId": "southwest-rapid-rewards",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "airline",
+   "southwest"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 50000,
+   "unit": "points",
+   "spendUsd": 1000,
+   "months": 3,
+   "estValueUsd": 650,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Chase 5/24 rule: applications are generally declined if you opened 5 or more personal credit cards (any issuer) in the past 24 months."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.3,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "flights",
+    "multiplier": 3,
+    "note": "Southwest purchases",
+    "rotating": false
+   },
+   {
+    "category": "transit",
+    "multiplier": 2,
+    "note": "Local transit and commuting",
+    "rotating": false
+   },
+   {
+    "category": "streaming",
+    "multiplier": 2,
+    "note": "Internet, cable, phone services and select streaming",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "southwest-credit",
+    "name": "Southwest travel credit",
+    "valueUsd": 75,
+    "period": "annual",
+    "resetBasis": "anniversary",
+    "description": "Southwest purchases each cardmember year.",
+    "enrollmentRequired": false
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://creditcards.chase.com/travel-credit-cards/southwest-airlines/priority",
+    "title": "Southwest Priority"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 240
+ },
+ {
+  "id": "chase-ihg-premier",
+  "name": "IHG One Rewards Premier Credit Card",
+  "issuer": "Chase",
+  "network": "mastercard",
+  "annualFeeUsd": 99,
+  "currency": "IHG One Rewards",
+  "currencyId": "ihg-one",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "hotel",
+   "ihg"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 100000,
+   "unit": "points",
+   "spendUsd": 3000,
+   "months": 3,
+   "estValueUsd": 500,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Chase 5/24 rule: applications are generally declined if you opened 5 or more personal credit cards (any issuer) in the past 24 months."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 0.5,
+  "baseEarn": 3,
+  "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 10,
+    "note": "IHG hotels",
+    "rotating": false
+   },
+   {
+    "category": "travel",
+    "multiplier": 5,
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 5,
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 5,
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards/premier",
+    "title": "IHG Premier"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 150
+ },
+ {
+  "id": "chase-marriott-boundless",
+  "name": "Marriott Bonvoy Boundless Credit Card",
+  "issuer": "Chase",
+  "network": "visa",
+  "annualFeeUsd": 95,
+  "currency": "Marriott Bonvoy",
+  "currencyId": "marriott-bonvoy",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "hotel",
+   "marriott"
+  ],
+  "foreignTxFeePct": 0,
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Chase 5/24 rule: applications are generally declined if you opened 5 or more personal credit cards (any issuer) in the past 24 months."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 0.8,
+  "baseEarn": 2,
+  "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 6,
+    "note": "Marriott Bonvoy hotels",
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 3,
+    "cap": {
+     "amountUsd": 6000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 2,
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 3,
+    "cap": {
+     "amountUsd": 6000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 2,
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 3,
+    "cap": {
+     "amountUsd": 6000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 2,
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+    "title": "Marriott Boundless"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 20
+ },
+ {
+  "id": "chase-world-of-hyatt",
+  "name": "World of Hyatt Credit Card",
+  "issuer": "Chase",
+  "network": "visa",
+  "annualFeeUsd": 95,
+  "currency": "World of Hyatt",
+  "currencyId": "hyatt",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "hotel",
+   "hyatt"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 30000,
+   "unit": "points",
+   "spendUsd": 3000,
+   "months": 3,
+   "estValueUsd": 510,
+   "note": "Plus 30,000 more after $6,000 spend in the first 6 months; offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Chase 5/24 rule: applications are generally declined if you opened 5 or more personal credit cards (any issuer) in the past 24 months."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.7,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 4,
+    "note": "Hyatt hotels",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "flights",
+    "multiplier": 2,
+    "note": "Booked directly with airlines",
+    "rotating": false
+   },
+   {
+    "category": "transit",
+    "multiplier": 2,
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt",
+    "title": "World of Hyatt Card"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 300
+ },
+ {
+  "id": "capital-one-venture-x",
+  "name": "Capital One Venture X Rewards",
+  "issuer": "Capital One",
+  "network": "visa",
+  "annualFeeUsd": 395,
+  "currency": "Capital One Miles",
+  "currencyId": "capital-one",
+  "rewardType": "miles",
+  "status": "open",
+  "tags": [
+   "premium",
+   "travel",
+   "lounge",
+   "transferable"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 75000,
+   "unit": "miles",
+   "spendUsd": 4000,
+   "months": 3,
+   "estValueUsd": 1050,
+   "note": "Higher limited-time offers (e.g. 100,000 miles) have appeared in 2026; confirm on capitalone.com."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Capital One reportedly limits approvals to about one new card per 6 months; check eligibility before applying."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.4,
+  "baseEarn": 2,
+  "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 10,
+    "note": "Hotels and rental cars via Capital One Travel",
+    "rotating": false
+   },
+   {
+    "category": "flights",
+    "multiplier": 5,
+    "note": "Flights and vacation rentals via Capital One Travel",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "travel-credit",
+    "name": "Capital One Travel credit",
+    "valueUsd": 300,
+    "period": "annual",
+    "resetBasis": "anniversary",
+    "description": "Bookings through Capital One Travel.",
+    "enrollmentRequired": false,
+    "howToUse": "Book in the Capital One Travel portal."
+   },
+   {
+    "id": "anniversary-miles",
+    "name": "Anniversary bonus miles",
+    "valueUsd": 100,
+    "period": "annual",
+    "resetBasis": "anniversary",
+    "description": "10,000 bonus miles each anniversary, valued at about $100 toward travel.",
+    "enrollmentRequired": false
+   },
+   {
+    "id": "global-entry",
+    "name": "Global Entry / TSA PreCheck credit",
+    "valueUsd": 120,
+    "period": "multiyear",
+    "resetBasis": "calendar",
+    "description": "Application fee credit every 4 years.",
+    "enrollmentRequired": false
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.capitalone.com/credit-cards/venture-x/",
+    "title": "Capital One Venture X"
+   },
+   {
+    "url": "https://www.nerdwallet.com/reviews/credit-cards/capital-one-venture-x",
+    "title": "NerdWallet review"
+   }
+  ],
+  "lastVerified": "2026-12-06",
+  "confidence": "verified",
+  "imageHue": 5
+ },
+ {
+  "id": "capital-one-venture",
+  "name": "Capital One Venture Rewards",
+  "issuer": "Capital One",
+  "network": "visa",
+  "annualFeeUsd": 95,
+  "currency": "Capital One Miles",
+  "currencyId": "capital-one",
+  "rewardType": "miles",
+  "status": "open",
+  "tags": [
+   "travel",
+   "flat-rate",
+   "transferable"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 75000,
+   "unit": "miles",
+   "spendUsd": 4000,
+   "months": 3,
+   "estValueUsd": 1050,
+   "note": "A $250 Capital One Travel credit has been bundled in limited-time offers; offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Capital One reportedly limits approvals to about one new card per 6 months; check eligibility before applying."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.4,
+  "baseEarn": 2,
+  "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 5,
+    "note": "Hotels, rental cars and vacation rentals via Capital One Travel",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "global-entry",
+    "name": "Global Entry / TSA PreCheck credit",
+    "valueUsd": 120,
+    "period": "multiyear",
+    "resetBasis": "calendar",
+    "description": "Application fee credit every 4 years.",
+    "enrollmentRequired": false
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.capitalone.com/credit-cards/venture/",
+    "title": "Capital One Venture"
+   },
+   {
+    "url": "https://www.nerdwallet.com/reviews/credit-cards/capital-one-venture",
+    "title": "NerdWallet review"
+   }
+  ],
+  "lastVerified": "2026-12-06",
+  "confidence": "verified",
+  "imageHue": 10
+ },
+ {
+  "id": "capital-one-savorone",
+  "name": "Capital One SavorOne Cash Rewards",
+  "issuer": "Capital One",
+  "network": "mastercard",
+  "annualFeeUsd": 0,
+  "currency": "Cash Back",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "dining"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 200,
+   "unit": "usd",
+   "spendUsd": 500,
+   "months": 3,
+   "estValueUsd": 200,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Capital One reportedly limits approvals to about one new card per 6 months; check eligibility before applying."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "dining",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "entertainment",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "streaming",
+    "multiplier": 3,
+    "note": "Select streaming services",
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 3,
+    "note": "Excludes superstores like Walmart and Target",
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.capitalone.com/credit-cards/savorone-dining-rewards/",
+    "title": "SavorOne"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 20
+ },
+ {
+  "id": "capital-one-quicksilver",
+  "name": "Capital One Quicksilver Cash Rewards",
+  "issuer": "Capital One",
+  "network": "mastercard",
+  "annualFeeUsd": 0,
+  "currency": "Cash Back",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "flat-rate"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 200,
+   "unit": "usd",
+   "spendUsd": 500,
+   "months": 3,
+   "estValueUsd": 200,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Capital One reportedly limits approvals to about one new card per 6 months; check eligibility before applying."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1.5,
+  "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 5,
+    "note": "Hotels and rental cars via Capital One Travel",
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.capitalone.com/credit-cards/quicksilver/",
+    "title": "Quicksilver"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 0
+ },
+ {
+  "id": "citi-strata-premier",
+  "name": "Citi Strata Premier",
+  "issuer": "Citi",
+  "network": "mastercard",
+  "annualFeeUsd": 95,
+  "currency": "ThankYou Points",
+  "currencyId": "citi-thankyou",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "travel",
+   "transferable",
+   "dining",
+   "groceries"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 60000,
+   "unit": "points",
+   "spendUsd": 4000,
+   "months": 3,
+   "estValueUsd": 780,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Citi generally restricts new-cardmember bonuses if you received a bonus on the same card family in the past 48 months."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.3,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 10,
+    "note": "Hotels, car rentals and attractions via CitiTravel.com",
+    "rotating": false
+   },
+   {
+    "category": "flights",
+    "multiplier": 3,
+    "note": "Air travel and other hotel purchases",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 3,
+    "note": "Supermarkets",
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 3,
+    "note": "Gas and EV charging",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "hotel-credit",
+    "name": "Citi Travel hotel credit",
+    "valueUsd": 100,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "One hotel stay of $500 or more (before taxes and fees) booked through Citi Travel.",
+    "enrollmentRequired": false,
+    "howToUse": "Book via cititravel.com."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+    "title": "Citi Strata Premier"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/citi-strata-premier",
+    "title": "NerdWallet review"
+   }
+  ],
+  "lastVerified": "2026-12-06",
+  "confidence": "verified",
+  "imageHue": 210
+ },
+ {
+  "id": "citi-double-cash",
+  "name": "Citi Double Cash",
+  "issuer": "Citi",
+  "network": "mastercard",
+  "annualFeeUsd": 0,
+  "currency": "Cash Back",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "flat-rate"
+  ],
+  "foreignTxFeePct": 3,
+  "signupBonus": {
+   "amount": 200,
+   "unit": "usd",
+   "spendUsd": 1500,
+   "months": 6,
+   "estValueUsd": 200,
+   "note": "Not offered consistently; reports conflict."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 2,
+  "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 5,
+    "note": "Hotels, car rentals and attractions via CitiTravel.com",
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+    "title": "Citi Double Cash"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 215
+ },
+ {
+  "id": "citi-custom-cash",
+  "name": "Citi Custom Cash",
+  "issuer": "Citi",
+  "network": "mastercard",
+  "annualFeeUsd": 0,
+  "currency": "ThankYou Points (cash back)",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "flexible"
+  ],
+  "foreignTxFeePct": 3,
+  "signupBonus": {
+   "amount": 200,
+   "unit": "usd",
+   "spendUsd": 1500,
+   "months": 6,
+   "estValueUsd": 200,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "5% applies to your top eligible spend category each billing cycle automatically."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "dining",
+    "multiplier": 5,
+    "note": "Only your top eligible category each billing cycle",
+    "cap": {
+     "amountUsd": 500,
+     "period": "monthly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 5,
+    "note": "Only your top eligible category each billing cycle",
+    "cap": {
+     "amountUsd": 500,
+     "period": "monthly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 5,
+    "note": "Only your top eligible category each billing cycle",
+    "cap": {
+     "amountUsd": 500,
+     "period": "monthly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "drugstore",
+    "multiplier": 5,
+    "note": "Only your top eligible category each billing cycle",
+    "cap": {
+     "amountUsd": 500,
+     "period": "monthly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "travel",
+    "multiplier": 5,
+    "note": "Only your top eligible category each billing cycle",
+    "cap": {
+     "amountUsd": 500,
+     "period": "monthly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "transit",
+    "multiplier": 5,
+    "note": "Only your top eligible category each billing cycle",
+    "cap": {
+     "amountUsd": 500,
+     "period": "monthly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "streaming",
+    "multiplier": 5,
+    "note": "Only your top eligible category each billing cycle",
+    "cap": {
+     "amountUsd": 500,
+     "period": "monthly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "entertainment",
+    "multiplier": 5,
+    "note": "Only your top eligible category each billing cycle",
+    "cap": {
+     "amountUsd": 500,
+     "period": "monthly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.citi.com/credit-cards/citi-custom-cash-credit-card",
+    "title": "Citi Custom Cash"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 200
+ },
+ {
+  "id": "citi-costco-anywhere",
+  "name": "Costco Anywhere Visa Card by Citi",
+  "issuer": "Citi",
+  "network": "visa",
+  "annualFeeUsd": 0,
+  "currency": "Annual Rewards Certificate",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "costco"
+  ],
+  "foreignTxFeePct": 0,
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Requires a paid Costco membership."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "gas",
+    "multiplier": 4,
+    "note": "Eligible gas worldwide incl. Costco; Costco gas earns 5% on the first $7,000 combined",
+    "cap": {
+     "amountUsd": 7000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "travel",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "wholesale-clubs",
+    "multiplier": 2,
+    "note": "Costco and Costco.com purchases",
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.citi.com/credit-cards/costco-anywhere-visa-credit-card",
+    "title": "Costco Anywhere Visa"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 355
+ },
+ {
+  "id": "citi-aadvantage-platinum-select",
+  "name": "Citi / AAdvantage Platinum Select",
+  "issuer": "Citi",
+  "network": "mastercard",
+  "annualFeeUsd": 99,
+  "currency": "American AAdvantage",
+  "currencyId": "american-aadvantage",
+  "rewardType": "miles",
+  "status": "open",
+  "tags": [
+   "airline",
+   "american"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 50000,
+   "unit": "miles",
+   "spendUsd": 2500,
+   "months": 3,
+   "estValueUsd": 700,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [],
+  "firstYearAnnualFeeWaived": true,
+  "pointValueCents": 1.4,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "flights",
+    "multiplier": 2,
+    "note": "American Airlines purchases",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 2,
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
+    "title": "AAdvantage Platinum Select"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 215
+ },
+ {
+  "id": "citi-aadvantage-executive",
+  "name": "Citi / AAdvantage Executive",
+  "issuer": "Citi",
+  "network": "mastercard",
+  "annualFeeUsd": 595,
+  "currency": "American AAdvantage",
+  "currencyId": "american-aadvantage",
+  "rewardType": "miles",
+  "status": "open",
+  "tags": [
+   "airline",
+   "american",
+   "premium",
+   "lounge"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 70000,
+   "unit": "miles",
+   "spendUsd": 7000,
+   "months": 3,
+   "estValueUsd": 980,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.4,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "flights",
+    "multiplier": 4,
+    "note": "American Airlines purchases",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "global-entry",
+    "name": "Global Entry / TSA PreCheck credit",
+    "valueUsd": 120,
+    "period": "multiyear",
+    "resetBasis": "calendar",
+    "description": "Application fee credit every 4 years.",
+    "enrollmentRequired": false
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-elite-mastercard",
+    "title": "AAdvantage Executive"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 205
+ },
+ {
+  "id": "discover-it-cash-back",
+  "name": "Discover it Cash Back",
+  "issuer": "Discover",
+  "network": "discover",
+  "annualFeeUsd": 0,
+  "currency": "Cash Back",
+  "currencyId": "discover-cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "rotating"
+  ],
+  "foreignTxFeePct": 0,
+  "rotatingSchedule": [
+   {
+    "year": 2026,
+    "quarter": 4,
+    "categories": [
+     "entertainment",
+     "dining",
+     "utilities"
+    ],
+    "multiplier": 5,
+    "label": "Entertainment, restaurants, utilities",
+    "capUsd": 1500,
+    "activationRequired": true
+   },
+   {
+    "year": 2027,
+    "quarter": 1,
+    "categories": [
+     "groceries",
+     "other"
+    ],
+    "multiplier": 5,
+    "label": "Grocery stores (excl. Walmart and Target), home improvement stores, department stores",
+    "capUsd": 1500,
+    "activationRequired": true
+   }
+  ],
+  "applicationRules": [
+   "Cashback Match doubles all cash back earned in your first year (new cardmembers).",
+   "Rotating categories require activation each quarter and are not retroactive."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "dining",
+    "multiplier": 5,
+    "note": "Rotating quarterly category; activate each quarter",
+    "cap": {
+     "amountUsd": 1500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": true
+   },
+   {
+    "category": "entertainment",
+    "multiplier": 5,
+    "note": "Rotating quarterly category; activate each quarter",
+    "cap": {
+     "amountUsd": 1500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": true
+   },
+   {
+    "category": "utilities",
+    "multiplier": 5,
+    "note": "Rotating quarterly category; activate each quarter",
+    "cap": {
+     "amountUsd": 1500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": true
+   },
+   {
+    "category": "groceries",
+    "multiplier": 5,
+    "note": "Rotating quarterly category; activate each quarter",
+    "cap": {
+     "amountUsd": 1500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": true
+   },
+   {
+    "category": "other",
+    "multiplier": 5,
+    "note": "Rotating quarterly category; activate each quarter",
+    "cap": {
+     "amountUsd": 1500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": true
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/news/discover-bonus-categories-q4-2026",
+    "title": "NerdWallet: Q4 2026"
+   },
+   {
+    "url": "https://www.capitalone.com/about/newsroom/discover-reveals-5-percent-cash-back-categories-for-q1-2027/",
+    "title": "Capital One: Q1 2027 categories"
+   }
+  ],
+  "lastVerified": "2026-12-06",
+  "confidence": "verified",
+  "imageHue": 30
+ },
+ {
+  "id": "discover-it-miles",
+  "name": "Discover it Miles",
+  "issuer": "Discover",
+  "network": "discover",
+  "annualFeeUsd": 0,
+  "currency": "Miles (1 cent each)",
+  "currencyId": "discover-cash",
+  "rewardType": "miles",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "travel",
+   "flat-rate"
+  ],
+  "foreignTxFeePct": 0,
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Mile Match doubles all miles earned in your first year (new cardmembers)."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1.5,
+  "earn": [],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.discover.com/credit-cards/travel/it-miles.html",
+    "title": "Discover it Miles"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 40
+ },
+ {
+  "id": "wells-fargo-active-cash",
+  "name": "Wells Fargo Active Cash",
+  "issuer": "Wells Fargo",
+  "network": "visa",
+  "annualFeeUsd": 0,
+  "currency": "Cash Back",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "flat-rate"
+  ],
+  "foreignTxFeePct": 3,
+  "signupBonus": {
+   "amount": 200,
+   "unit": "usd",
+   "spendUsd": 500,
+   "months": 3,
+   "estValueUsd": 200,
+   "note": "Offers vary; older listings show other thresholds."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 2,
+  "earn": [],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.wellsfargo.com/credit-cards/active-cash/",
+    "title": "Wells Fargo Active Cash"
+   },
+   {
+    "url": "https://www.nerdwallet.com/article/credit-cards/wells-fargo-active-cash-vs-citi-double-cash",
+    "title": "NerdWallet comparison"
+   }
+  ],
+  "lastVerified": "2026-12-06",
+  "confidence": "verified",
+  "imageHue": 0
+ },
+ {
+  "id": "wells-fargo-autograph",
+  "name": "Wells Fargo Autograph",
+  "issuer": "Wells Fargo",
+  "network": "visa",
+  "annualFeeUsd": 0,
+  "currency": "Wells Fargo Rewards",
+  "currencyId": "wells-fargo-rewards",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "travel",
+   "dining"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 20000,
+   "unit": "points",
+   "spendUsd": 1000,
+   "months": 3,
+   "estValueUsd": 200,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "dining",
+    "multiplier": 3,
+    "note": "Restaurants",
+    "rotating": false
+   },
+   {
+    "category": "travel",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "transit",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "streaming",
+    "multiplier": 3,
+    "rotating": false
+   },
+   {
+    "category": "utilities",
+    "multiplier": 3,
+    "note": "Phone plans",
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.wellsfargo.com/credit-cards/autograph/",
+    "title": "Wells Fargo Autograph"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 5
+ },
+ {
+  "id": "boa-customized-cash",
+  "name": "Bank of America Customized Cash Rewards",
+  "issuer": "Bank of America",
+  "network": "visa",
+  "annualFeeUsd": 0,
+  "currency": "Cash Back",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "flexible",
+   "preferred-rewards"
+  ],
+  "foreignTxFeePct": 3,
+  "signupBonus": {
+   "amount": 200,
+   "unit": "usd",
+   "spendUsd": 1000,
+   "months": 3,
+   "estValueUsd": 200,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Bank of America reportedly applies the 2/3/4 rule (2 cards in 2 months, 3 in 12, 4 in 24).",
+   "Preferred Rewards members earn a 25-75% rewards bonus.",
+   "You choose one 3% category each month."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "gas",
+    "multiplier": 3,
+    "note": "Choose one 3% category; 3% and 2% share a $2,500 quarterly cap",
+    "cap": {
+     "amountUsd": 2500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "online-shopping",
+    "multiplier": 3,
+    "note": "Choose one 3% category; 3% and 2% share a $2,500 quarterly cap",
+    "cap": {
+     "amountUsd": 2500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 3,
+    "note": "Choose one 3% category; 3% and 2% share a $2,500 quarterly cap",
+    "cap": {
+     "amountUsd": 2500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "travel",
+    "multiplier": 3,
+    "note": "Choose one 3% category; 3% and 2% share a $2,500 quarterly cap",
+    "cap": {
+     "amountUsd": 2500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "drugstore",
+    "multiplier": 3,
+    "note": "Choose one 3% category; 3% and 2% share a $2,500 quarterly cap",
+    "cap": {
+     "amountUsd": 2500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 2,
+    "cap": {
+     "amountUsd": 2500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   },
+   {
+    "category": "wholesale-clubs",
+    "multiplier": 2,
+    "cap": {
+     "amountUsd": 2500,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
+    "title": "BoA Customized Cash"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 355
+ },
+ {
+  "id": "boa-unlimited-cash",
+  "name": "Bank of America Unlimited Cash Rewards",
+  "issuer": "Bank of America",
+  "network": "visa",
+  "annualFeeUsd": 0,
+  "currency": "Cash Back",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "flat-rate",
+   "preferred-rewards"
+  ],
+  "foreignTxFeePct": 3,
+  "signupBonus": {
+   "amount": 200,
+   "unit": "usd",
+   "spendUsd": 1000,
+   "months": 3,
+   "estValueUsd": 200,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Bank of America reportedly applies the 2/3/4 rule (2 cards in 2 months, 3 in 12, 4 in 24).",
+   "Preferred Rewards members earn a 25-75% rewards bonus."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1.5,
+  "earn": [],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
+    "title": "BoA Unlimited Cash"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 350
+ },
+ {
+  "id": "boa-premium-rewards",
+  "name": "Bank of America Premium Rewards",
+  "issuer": "Bank of America",
+  "network": "visa",
+  "annualFeeUsd": 95,
+  "currency": "Bank of America Points",
+  "currencyId": "boa-points",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "travel",
+   "dining",
+   "preferred-rewards"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 60000,
+   "unit": "points",
+   "spendUsd": 4000,
+   "months": 3,
+   "estValueUsd": 600,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Bank of America reportedly applies the 2/3/4 rule (2 cards in 2 months, 3 in 12, 4 in 24).",
+   "Preferred Rewards members earn a 25-75% rewards bonus."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1.5,
+  "earn": [
+   {
+    "category": "travel",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 2,
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "airline-credit",
+    "name": "Airline incidental credit",
+    "valueUsd": 100,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Airline fees such as bags and seat selection.",
+    "enrollmentRequired": false
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
+    "title": "BoA Premium Rewards"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 345
+ },
+ {
+  "id": "usbank-altitude-go",
+  "name": "U.S. Bank Altitude Go Visa Signature",
+  "issuer": "U.S. Bank",
+  "network": "visa",
+  "annualFeeUsd": 0,
+  "currency": "US Bank Altitude Points",
+  "currencyId": "us-bank-altitude",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "dining",
+   "streaming"
+  ],
+  "foreignTxFeePct": 3,
+  "signupBonus": {
+   "amount": 20000,
+   "unit": "points",
+   "spendUsd": 1000,
+   "months": 3,
+   "estValueUsd": 200,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "dining",
+    "multiplier": 4,
+    "note": "Incl. takeout and delivery",
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 2,
+    "note": "Grocery stores and delivery",
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 2,
+    "note": "Gas and EV charging",
+    "rotating": false
+   },
+   {
+    "category": "streaming",
+    "multiplier": 2,
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "streaming-credit",
+    "name": "Streaming credit",
+    "valueUsd": 15,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "After 11 consecutive months of eligible streaming purchases.",
+    "enrollmentRequired": false
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
+    "title": "Altitude Go"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 235
+ },
+ {
+  "id": "usbank-altitude-connect",
+  "name": "U.S. Bank Altitude Connect Visa Signature",
+  "issuer": "U.S. Bank",
+  "network": "visa",
+  "annualFeeUsd": 95,
+  "currency": "US Bank Altitude Points",
+  "currencyId": "us-bank-altitude",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "travel",
+   "gas"
+  ],
+  "foreignTxFeePct": 0,
+  "rotatingSchedule": [],
+  "applicationRules": [],
+  "firstYearAnnualFeeWaived": true,
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "travel",
+    "multiplier": 4,
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 4,
+    "note": "Gas stations and EV charging",
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "streaming",
+    "multiplier": 2,
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+    "title": "Altitude Connect"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 240
+ },
+ {
+  "id": "usbank-altitude-reserve",
+  "name": "U.S. Bank Altitude Reserve Visa Infinite",
+  "issuer": "U.S. Bank",
+  "network": "visa",
+  "annualFeeUsd": 400,
+  "currency": "US Bank Altitude Points",
+  "currencyId": "us-bank-altitude",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "premium",
+   "travel"
+  ],
+  "foreignTxFeePct": 0,
+  "rotatingSchedule": [],
+  "applicationRules": [],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.5,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 5,
+    "note": "Prepaid hotels and car rentals via the US Bank travel center",
+    "rotating": false
+   },
+   {
+    "category": "travel",
+    "multiplier": 3,
+    "note": "Travel and mobile wallet purchases",
+    "rotating": false
+   }
+  ],
+  "benefits": [
+   {
+    "id": "travel-dining-credit",
+    "name": "Travel and dining credit",
+    "valueUsd": 325,
+    "period": "annual",
+    "resetBasis": "anniversary",
+    "description": "Eligible travel and dining purchases each year.",
+    "enrollmentRequired": false
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.usbank.com/credit-cards/altitude-reserve-visa-infinite-credit-card.html",
+    "title": "Altitude Reserve"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 250
+ },
+ {
+  "id": "usbank-cash-plus",
+  "name": "U.S. Bank Cash+ Visa Signature",
+  "issuer": "U.S. Bank",
+  "network": "visa",
+  "annualFeeUsd": 0,
+  "currency": "Cash Back",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "flexible"
+  ],
+  "foreignTxFeePct": 3,
+  "signupBonus": {
+   "amount": 200,
+   "unit": "usd",
+   "spendUsd": 1000,
+   "months": 4,
+   "estValueUsd": 200,
+   "note": "Offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "You choose two 5% categories each quarter (up to $2,000 per quarter) and one 2% everyday category."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "gas",
+    "multiplier": 2,
+    "note": "Choose one 2% everyday category",
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 2,
+    "note": "Choose one 2% everyday category",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 2,
+    "note": "Choose one 2% everyday category",
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+    "title": "US Bank Cash+"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 230
+ },
+ {
+  "id": "apple-card",
+  "name": "Apple Card",
+  "issuer": "Apple",
+  "network": "mastercard",
+  "annualFeeUsd": 0,
+  "currency": "Daily Cash",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "apple"
+  ],
+  "foreignTxFeePct": 0,
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "2% requires paying with Apple Pay; the physical card earns 1%. Issuer arrangements have been changing; check Apple for the current bank."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 2,
+  "earn": [
+   {
+    "category": "other",
+    "multiplier": 3,
+    "note": "Apple and select partners (e.g. Uber, Uber Eats, Nike, Walgreens, Exxon) when paid via Apple Pay",
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.apple.com/apple-card/",
+    "title": "Apple Card"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 0
+ },
+ {
+  "id": "bilt-blue",
+  "name": "Bilt Blue Card",
+  "issuer": "Bilt",
+  "network": "mastercard",
+  "annualFeeUsd": 0,
+  "currency": "Bilt Points",
+  "currencyId": "bilt",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "rent"
+  ],
+  "foreignTxFeePct": 0,
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Part of the Bilt 2.0 lineup launched 2026; rent and mortgage payments earn up to 1.25x with no transaction fee."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.4,
+  "baseEarn": 1,
+  "earn": [],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/news/bilt-launches-blue-obsidian-palladium",
+    "title": "NerdWallet: Bilt 2.0 cards"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 270
+ },
+ {
+  "id": "bilt-palladium",
+  "name": "Bilt Palladium Card",
+  "issuer": "Bilt",
+  "network": "mastercard",
+  "annualFeeUsd": 495,
+  "currency": "Bilt Points",
+  "currencyId": "bilt",
+  "rewardType": "points",
+  "status": "open",
+  "tags": [
+   "premium",
+   "rent"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 50000,
+   "unit": "points",
+   "spendUsd": 4000,
+   "months": 3,
+   "estValueUsd": 700,
+   "note": "Includes Gold elite status per reports."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Part of the Bilt 2.0 lineup launched 2026."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1.4,
+  "baseEarn": 2,
+  "earn": [],
+  "benefits": [
+   {
+    "id": "bilt-hotel",
+    "name": "Bilt Travel hotel credit",
+    "valueUsd": 400,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Hotels via Bilt Travel.",
+    "enrollmentRequired": false
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/bilt-palladium",
+    "title": "NerdWallet: Bilt Palladium"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 280
+ },
+ {
+  "id": "amazon-prime-visa",
+  "name": "Amazon Prime Visa",
+  "issuer": "Chase",
+  "network": "visa",
+  "annualFeeUsd": 0,
+  "currency": "Cash Back",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "no-annual-fee",
+   "cash-back",
+   "amazon"
+  ],
+  "foreignTxFeePct": 0,
+  "signupBonus": {
+   "amount": 150,
+   "unit": "usd",
+   "spendUsd": 0,
+   "months": 1,
+   "estValueUsd": 150,
+   "note": "Amazon gift card on approval; offers vary."
+  },
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Requires an Amazon Prime membership."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 1,
+  "earn": [
+   {
+    "category": "online-shopping",
+    "multiplier": 5,
+    "note": "Amazon.com",
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 5,
+    "note": "Whole Foods Market",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "transit",
+    "multiplier": 2,
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://www.amazon.com/prime-visa",
+    "title": "Amazon Prime Visa"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 35
+ },
+ {
+  "id": "robinhood-gold-card",
+  "name": "Robinhood Gold Card",
+  "issuer": "Robinhood",
+  "network": "visa",
+  "annualFeeUsd": 50,
+  "currency": "Cash Back",
+  "currencyId": "cash",
+  "rewardType": "cashback",
+  "status": "open",
+  "tags": [
+   "cash-back",
+   "flat-rate"
+  ],
+  "foreignTxFeePct": 0,
+  "rotatingSchedule": [],
+  "applicationRules": [
+   "Requires a Robinhood Gold membership (counted here as the annual fee)."
+  ],
+  "firstYearAnnualFeeWaived": false,
+  "pointValueCents": 1,
+  "baseEarn": 3,
+  "earn": [
+   {
+    "category": "travel",
+    "multiplier": 5,
+    "note": "Booked via the Robinhood travel portal",
+    "rotating": false
+   }
+  ],
+  "benefits": [],
+  "sources": [
+   {
+    "url": "https://robinhood.com/us/en/gold/card/",
+    "title": "Robinhood Gold Card"
+   }
+  ],
+  "lastVerified": "2025-10-01",
+  "confidence": "from-training-needs-check",
+  "imageHue": 140
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "groceries",
+  "label": "Groceries",
+  "icon": "🛒",
+  "hint": "US supermarkets. Superstores like Walmart and Target usually do not count."
+ },
+ {
+  "id": "dining",
+  "label": "Dining",
+  "icon": "🍽️",
+  "hint": "Restaurants, takeout and often delivery apps."
+ },
+ {
+  "id": "gas",
+  "label": "Gas & EV charging",
+  "icon": "⛽",
+  "hint": "Gas stations; EV charging on some cards."
+ },
+ {
+  "id": "travel",
+  "label": "Travel (general)",
+  "icon": "🧳",
+  "hint": "Portals, car rentals, cruises, other travel."
+ },
+ {
+  "id": "flights",
+  "label": "Flights",
+  "icon": "✈️",
+  "hint": "Airline tickets, direct or via issuer portal."
+ },
+ {
+  "id": "hotels",
+  "label": "Hotels",
+  "icon": "🏨",
+  "hint": "Hotel stays, direct or via issuer portal."
+ },
+ {
+  "id": "transit",
+  "label": "Transit & rideshare",
+  "icon": "🚇",
+  "hint": "Rideshare, trains, buses, parking, tolls."
+ },
+ {
+  "id": "streaming",
+  "label": "Streaming",
+  "icon": "📺",
+  "hint": "Select video and music subscriptions."
+ },
+ {
+  "id": "online-shopping",
+  "label": "Online shopping",
+  "icon": "🛍️",
+  "hint": "Online retail; definitions differ by issuer."
+ },
+ {
+  "id": "drugstore",
+  "label": "Drugstores",
+  "icon": "💊",
+  "hint": "Pharmacies such as CVS and Walgreens."
+ },
+ {
+  "id": "entertainment",
+  "label": "Entertainment",
+  "icon": "🎟️",
+  "hint": "Concerts, movies, live events."
+ },
+ {
+  "id": "utilities",
+  "label": "Utilities & phone",
+  "icon": "💡",
+  "hint": "Phone, internet, cable and utility bills."
+ },
+ {
+  "id": "wholesale-clubs",
+  "label": "Wholesale clubs",
+  "icon": "📦",
+  "hint": "Costco, Sam's Club, BJ's."
+ },
+ {
+  "id": "other",
+  "label": "Everything else",
+  "icon": "💳",
+  "hint": "All other purchases."
+ }
+]

@@ -1,0 +1,766 @@
+[
+ {
+  "id": "amex-mr",
+  "name": "Membership Rewards",
+  "issuer": "American Express",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 2,
+  "cppDefault": 1.5,
+  "partners": [
+   {
+    "name": "Delta SkyMiles",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Air France-KLM Flying Blue",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Air Canada Aeroplan",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "ANA Mileage Club",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Avianca LifeMiles",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "British Airways Executive Club",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Cathay Pacific Asia Miles",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Emirates Skywards",
+    "type": "airline",
+    "ratio": "5:4"
+   },
+   {
+    "name": "Etihad Guest",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Iberia Plus",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "JetBlue TrueBlue",
+    "type": "airline",
+    "ratio": "250:200"
+   },
+   {
+    "name": "Qantas Frequent Flyer",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Singapore KrisFlyer",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Virgin Atlantic Flying Club",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Hilton Honors",
+    "type": "hotel",
+    "ratio": "1:2"
+   },
+   {
+    "name": "Marriott Bonvoy",
+    "type": "hotel",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Choice Privileges",
+    "type": "hotel",
+    "ratio": "1:1"
+   }
+  ],
+  "redemptionTips": [
+   "Transferring to airline partners usually beats the roughly 1 cent cash-style redemptions; compare award prices before transferring.",
+   "Points transfers are one-way and irreversible, so confirm award space is available first.",
+   "Pay with Points and statement-credit redemptions are generally worth about 0.6 to 1 cent, so avoid them when possible.",
+   "Platinum and some other cards earn extra points on flights and prepaid hotels booked through Amex Travel."
+  ],
+  "sources": [
+   {
+    "url": "https://www.americanexpress.com/us/rewards/membership-rewards/",
+    "title": "Amex Membership Rewards"
+   }
+  ]
+ },
+ {
+  "id": "chase-ur",
+  "name": "Ultimate Rewards",
+  "issuer": "Chase",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 2,
+  "cppDefault": 1.5,
+  "partners": [
+   {
+    "name": "United MileagePlus",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Southwest Rapid Rewards",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "JetBlue TrueBlue",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Air Canada Aeroplan",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Air France-KLM Flying Blue",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "British Airways Executive Club",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Emirates Skywards",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Iberia Plus",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Singapore KrisFlyer",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Virgin Atlantic Flying Club",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Aer Lingus AerClub",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "World of Hyatt",
+    "type": "hotel",
+    "ratio": "1:1"
+   },
+   {
+    "name": "IHG One Rewards",
+    "type": "hotel",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Marriott Bonvoy",
+    "type": "hotel",
+    "ratio": "1:1"
+   }
+  ],
+  "redemptionTips": [
+   "World of Hyatt is a standout transfer partner; Hyatt award rates often exceed 2 cents per point.",
+   "Chase Travel redemptions on Sapphire cards have a fixed or boosted value; check the current rate before booking.",
+   "Cash-back Freedom points can be combined into a Sapphire or Ink account to unlock transfers.",
+   "Gift-card and statement-credit redemptions are worth about 1 cent each; prefer travel."
+  ],
+  "sources": [
+   {
+    "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+    "title": "Chase Sapphire Reserve"
+   }
+  ]
+ },
+ {
+  "id": "capital-one",
+  "name": "Capital One Miles",
+  "issuer": "Capital One",
+  "type": "miles",
+  "cppLow": 1,
+  "cppHigh": 2,
+  "cppDefault": 1.4,
+  "partners": [
+   {
+    "name": "Air Canada Aeroplan",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Air France-KLM Flying Blue",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Avianca LifeMiles",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "British Airways Executive Club",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Cathay Pacific Asia Miles",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Emirates Skywards",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Etihad Guest",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Finnair Plus",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Qantas Frequent Flyer",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Singapore KrisFlyer",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "TAP Air Portugal Miles&Go",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Turkish Miles&Smiles",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Virgin Atlantic Flying Club",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Wyndham Rewards",
+    "type": "hotel",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Choice Privileges",
+    "type": "hotel",
+    "ratio": "1:1"
+   }
+  ],
+  "redemptionTips": [
+   "Miles can erase travel purchases at 1 cent each, which is a simple floor.",
+   "Transferring to airline partners can be worth 1.5 cents or more for premium-cabin awards.",
+   "Venture X anniversary miles and the Capital One Travel credit are easy value; use them before the anniversary year ends."
+  ],
+  "sources": [
+   {
+    "url": "https://www.capitalone.com/credit-cards/venture-x/",
+    "title": "Capital One Venture X"
+   }
+  ]
+ },
+ {
+  "id": "citi-thankyou",
+  "name": "ThankYou Points",
+  "issuer": "Citi",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 1.8,
+  "cppDefault": 1.3,
+  "partners": [
+   {
+    "name": "Air France-KLM Flying Blue",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Avianca LifeMiles",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Cathay Pacific Asia Miles",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Emirates Skywards",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Etihad Guest",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "JetBlue TrueBlue",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Qantas Frequent Flyer",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Qatar Privilege Club",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Singapore KrisFlyer",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Turkish Miles&Smiles",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Virgin Atlantic Flying Club",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Wyndham Rewards",
+    "type": "hotel",
+    "ratio": "1:1"
+   }
+  ],
+  "redemptionTips": [
+   "Strata Premier points are worth a flat 1 cent toward most redemptions; transfers are where the upside is.",
+   "Citi Travel hotel bookings earn the highest rate on Strata Premier.",
+   "Double Cash and Custom Cash points become transferable only when paired with a Strata Premier or similar card."
+  ],
+  "sources": [
+   {
+    "url": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+    "title": "Citi Strata Premier"
+   }
+  ]
+ },
+ {
+  "id": "bilt",
+  "name": "Bilt Points",
+  "issuer": "Bilt",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 2,
+  "cppDefault": 1.4,
+  "partners": [
+   {
+    "name": "United MileagePlus",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "American AAdvantage",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Air Canada Aeroplan",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Alaska Atmos Rewards",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Air France-KLM Flying Blue",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "British Airways Executive Club",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Turkish Miles&Smiles",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Virgin Atlantic Flying Club",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Avianca LifeMiles",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Cathay Pacific Asia Miles",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Emirates Skywards",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Iberia Plus",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "World of Hyatt",
+    "type": "hotel",
+    "ratio": "1:1"
+   },
+   {
+    "name": "IHG One Rewards",
+    "type": "hotel",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Marriott Bonvoy",
+    "type": "hotel",
+    "ratio": "1:1"
+   }
+  ],
+  "redemptionTips": [
+   "Hyatt transfers are a frequent high-value use; check award rates first.",
+   "Bilt runs periodic transfer bonuses on rent days; transfer then if you plan to move points anyway.",
+   "Bilt Cash and point-redemption rules differ by card; read the current rules before relying on a rate."
+  ],
+  "sources": [
+   {
+    "url": "https://www.biltrewards.com/",
+    "title": "Bilt Rewards"
+   }
+  ]
+ },
+ {
+  "id": "wells-fargo-rewards",
+  "name": "Wells Fargo Rewards",
+  "issuer": "Wells Fargo",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 1.5,
+  "cppDefault": 1,
+  "partners": [
+   {
+    "name": "Air France-KLM Flying Blue",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Avianca LifeMiles",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "British Airways Executive Club",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Iberia Plus",
+    "type": "airline",
+    "ratio": "1:1"
+   },
+   {
+    "name": "Virgin Atlantic Flying Club",
+    "type": "airline",
+    "ratio": "1:1"
+   }
+  ],
+  "redemptionTips": [
+   "Points are worth 1 cent each as cash or statement credit.",
+   "Airline transfers exist but the partner list is short; check it before counting on higher value."
+  ],
+  "sources": [
+   {
+    "url": "https://www.wellsfargo.com/credit-cards/autograph/",
+    "title": "Wells Fargo Autograph"
+   }
+  ]
+ },
+ {
+  "id": "boa-points",
+  "name": "Bank of America Points",
+  "issuer": "Bank of America",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 1,
+  "cppDefault": 1,
+  "partners": [],
+  "redemptionTips": [
+   "Premium Rewards points redeem at 1 cent for travel and dining purchase statement credits.",
+   "Preferred Rewards members earn a 25 to 75 percent bonus on points, which raises effective value."
+  ],
+  "sources": [
+   {
+    "url": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
+    "title": "BoA Premium Rewards"
+   }
+  ]
+ },
+ {
+  "id": "discover-cash",
+  "name": "Discover Cash Back",
+  "issuer": "Discover",
+  "type": "cashback",
+  "cppLow": 1,
+  "cppHigh": 1,
+  "cppDefault": 1,
+  "partners": [],
+  "redemptionTips": [
+   "Redeems at 1 cent per dollar as a statement credit or deposit, so there is no premium to chase.",
+   "Check the issuer page for any gift-card or merchant redemptions; those are often worth less than 1 cent."
+  ],
+  "sources": [
+   {
+    "url": "https://www.discover.com/credit-cards/cash-back/it-card.html",
+    "title": "Discover it Cash Back"
+   }
+  ]
+ },
+ {
+  "id": "us-bank-altitude",
+  "name": "US Bank Altitude Points",
+  "issuer": "U.S. Bank",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 1.5,
+  "cppDefault": 1,
+  "partners": [],
+  "redemptionTips": [
+   "Points are worth 1 cent each toward statement credits and many redemptions.",
+   "Altitude Reserve points redeem at 1.5 cents toward travel; other Altitude cards do not."
+  ],
+  "sources": [
+   {
+    "url": "https://www.usbank.com/credit-cards/altitude-reserve-visa-infinite-credit-card.html",
+    "title": "US Bank Altitude Reserve"
+   }
+  ]
+ },
+ {
+  "id": "cash",
+  "name": "Cash Back",
+  "issuer": "Various",
+  "type": "cashback",
+  "cppLow": 1,
+  "cppHigh": 1,
+  "cppDefault": 1,
+  "partners": [],
+  "redemptionTips": [
+   "Redeems at 1 cent per dollar as a statement credit or deposit, so there is no premium to chase.",
+   "Check the issuer page for any gift-card or merchant redemptions; those are often worth less than 1 cent."
+  ],
+  "sources": [
+   {
+    "url": "https://www.consumerfinance.gov/consumer-tools/credit-cards/",
+    "title": "CFPB credit card basics"
+   }
+  ]
+ },
+ {
+  "id": "delta-skymiles",
+  "name": "Delta SkyMiles",
+  "issuer": "Delta Air Lines",
+  "type": "miles",
+  "cppLow": 0.8,
+  "cppHigh": 1.5,
+  "cppDefault": 1.1,
+  "partners": [],
+  "redemptionTips": [
+   "SkyMiles prices are dynamic; compare the miles price to the cash fare before redeeming.",
+   "Partner awards on Air France-KLM or Virgin Atlantic can sometimes beat Delta pricing.",
+   "Miles do not expire, but low-fare seats are the best value."
+  ],
+  "sources": [
+   {
+    "url": "https://www.delta.com/us/en/skymiles/overview",
+    "title": "Delta SkyMiles"
+   }
+  ]
+ },
+ {
+  "id": "united-mileageplus",
+  "name": "United MileagePlus",
+  "issuer": "United Airlines",
+  "type": "miles",
+  "cppLow": 1,
+  "cppHigh": 1.8,
+  "cppDefault": 1.2,
+  "partners": [],
+  "redemptionTips": [
+   "Saver award space on partner airlines is the best value; search star alliance partners.",
+   "Dynamic pricing means some flights cost far more miles than others; always compare."
+  ],
+  "sources": [
+   {
+    "url": "https://www.united.com/en/us/fly/mileageplus.html",
+    "title": "United MileagePlus"
+   }
+  ]
+ },
+ {
+  "id": "american-aadvantage",
+  "name": "American AAdvantage",
+  "issuer": "American Airlines",
+  "type": "miles",
+  "cppLow": 1,
+  "cppHigh": 2,
+  "cppDefault": 1.4,
+  "partners": [],
+  "redemptionTips": [
+   "Partner awards (Oneworld) and Web Special awards are the best-value redemptions.",
+   "Avoid redeeming for low-priced economy fares; the cash price is often cheaper than the miles value."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa.com/i18n/aadvantage-program/aadvantage.jsp",
+    "title": "AAdvantage"
+   }
+  ]
+ },
+ {
+  "id": "southwest-rapid-rewards",
+  "name": "Southwest Rapid Rewards",
+  "issuer": "Southwest Airlines",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 1.7,
+  "cppDefault": 1.3,
+  "partners": [],
+  "redemptionTips": [
+   "Points track the fare price, so value is steady; Wanna Get Away fares give the best rate.",
+   "Companion Pass can double the value of points for a second traveler."
+  ],
+  "sources": [
+   {
+    "url": "https://www.southwest.com/rapidrewards/",
+    "title": "Rapid Rewards"
+   }
+  ]
+ },
+ {
+  "id": "marriott-bonvoy",
+  "name": "Marriott Bonvoy",
+  "issuer": "Marriott",
+  "type": "points",
+  "cppLow": 0.5,
+  "cppHigh": 1,
+  "cppDefault": 0.8,
+  "partners": [],
+  "redemptionTips": [
+   "Off-peak and Category 1-4 properties give the best points value; avoid peak-priced nights.",
+   "Fifth-night-free on award stays lowers the average cost per night."
+  ],
+  "sources": [
+   {
+    "url": "https://www.marriott.com/loyalty.mi",
+    "title": "Marriott Bonvoy"
+   }
+  ]
+ },
+ {
+  "id": "hilton-honors",
+  "name": "Hilton Honors",
+  "issuer": "Hilton",
+  "type": "points",
+  "cppLow": 0.3,
+  "cppHigh": 0.6,
+  "cppDefault": 0.5,
+  "partners": [],
+  "redemptionTips": [
+   "Standard room awards are priced dynamically; use fifth-night-free with Hilton elite status or the co-brand card.",
+   "Points & Money redemptions are usually poor value; prefer full-points stays at higher-priced hotels."
+  ],
+  "sources": [
+   {
+    "url": "https://www.hilton.com/en/hilton-honors/",
+    "title": "Hilton Honors"
+   }
+  ]
+ },
+ {
+  "id": "hyatt",
+  "name": "World of Hyatt",
+  "issuer": "Hyatt",
+  "type": "points",
+  "cppLow": 1.5,
+  "cppHigh": 2.5,
+  "cppDefault": 1.7,
+  "partners": [],
+  "redemptionTips": [
+   "Fixed award chart categories make Hyatt points valuable at expensive hotels; target high-cash-price properties.",
+   "Hyatt points transfer in from Chase and Bilt, which lifts their value above most other hotel points."
+  ],
+  "sources": [
+   {
+    "url": "https://world.hyatt.com/",
+    "title": "World of Hyatt"
+   }
+  ]
+ },
+ {
+  "id": "ihg-one",
+  "name": "IHG One Rewards",
+  "issuer": "IHG",
+  "type": "points",
+  "cppLow": 0.4,
+  "cppHigh": 0.8,
+  "cppDefault": 0.5,
+  "partners": [],
+  "redemptionTips": [
+   "Use PointBreaks and the fourth-night-free benefit on points stays to stretch value.",
+   "Cash-and-points mixes are rarely the best deal; compare to the cash rate first."
+  ],
+  "sources": [
+   {
+    "url": "https://www.ihg.com/onerewards/",
+    "title": "IHG One Rewards"
+   }
+  ]
+ }
+]
