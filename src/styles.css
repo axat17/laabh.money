@@ -104,7 +104,7 @@ label { font-weight: 600; }
 .chip { min-height: 44px; padding: 6px 16px; border-radius: 999px; border: 2px solid var(--border); background: var(--surface); color: var(--text); font: inherit; font-size: .95rem; font-weight: 600; cursor: pointer; }
 .chip[aria-pressed='true'] { background: var(--indigo); color: #fff; border-color: var(--indigo); }
 @media (prefers-color-scheme: dark) { .chip[aria-pressed='true'] { color: #15142b; } }
-.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: .8rem; font-weight: 700; background: var(--indigo-l); color: var(--text); white-space: nowrap; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: .9rem; font-weight: 700; background: var(--indigo-l); color: var(--text); white-space: nowrap; }
 .badge.good { background: var(--good-bg); color: var(--good); } .badge.warn { background: var(--warn-bg); color: var(--warn); } .badge.bad { background: var(--bad-bg); color: var(--bad); }
 
 /* ---------- surfaces ---------- */

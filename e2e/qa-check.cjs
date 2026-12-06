@@ -218,10 +218,32 @@ async function navigation(browser) {
   await f.ctx.close();
 }
 
+async function secretLink(browser) {
+  console.log('\n== Secret link on a new phone');
+  const { ctx, page } = await ctxFor(browser, { cards: RAVI });
+  await page.goto(url('/backup'));
+  await page.getByRole('button', { name: /Copy my secret link/ }).click();
+  const link = await page.getByLabel('Your link').inputValue();
+  const other = await ctxFor(browser);
+  await other.page.goto(link);
+  const dlg = other.page.getByRole('dialog', { name: 'Load these cards?' });
+  await dlg.waitFor();
+  let inside = true;
+  for (let i = 0; i < 5; i++) { await other.page.keyboard.press('Tab'); inside = inside && await other.page.evaluate(() => !!document.activeElement.closest('[role=dialog]')); }
+  ok(inside, 'Tab stays inside the "Load these cards?" dialog');
+  await other.page.keyboard.press('Escape');
+  ok(await dlg.count() === 0 && !other.page.url().includes('?w='), 'Escape closes it and nothing is loaded');
+  ok(await other.page.evaluate(() => !localStorage.getItem('laabh.v1') || JSON.parse(localStorage.getItem('laabh.v1')).cardIds.length === 0), 'no cards loaded after Escape');
+  await other.page.goto(link); await other.page.reload();
+  await dlg.getByRole('button', { name: 'Yes, load these cards' }).click();
+  ok(await seen(other.page.getByText('You have 4 cards.')), 'Yes → the 4 cards appear');
+  await other.ctx.close(); await ctx.close();
+}
+
 (async () => {
   const browser = await launch();
   try {
-    for (const fn of [homeFold, typos, toastsAndUndo, numbersMatch, dates, noFreeMoney, clearAll, keyboard, navigation]) await fn(browser);
+    for (const fn of [homeFold, typos, toastsAndUndo, numbersMatch, dates, noFreeMoney, clearAll, keyboard, secretLink, navigation]) await fn(browser);
   } catch (e) { ok(false, String(e && e.stack || e)); }
   ok(errors.length === 0, `no console errors / external requests${errors.length ? ': ' + [...new Set(errors)].slice(0, 5).join(' || ') : ''}`);
   await browser.close();

@@ -32,7 +32,7 @@ async function scan(page, label) {
     await scan(page, `${width} ${colorScheme} / (search results + toast)`);
     await ctx.close();
     // With cards
-    ctx = await browser.newContext({ viewport: { width, height: 844 }, colorScheme });
+    ctx = await browser.newContext({ viewport: { width, height: 844 }, colorScheme, permissions: ['clipboard-read', 'clipboard-write'] });
     await seed(ctx, { cardIds: RAVI });
     page = await ctx.newPage();
     for (const r of ROUTES) {
@@ -41,6 +41,16 @@ async function scan(page, label) {
       await page.waitForTimeout(100);
       await scan(page, `${width} ${colorScheme} ${r}`);
     }
+    // Secret link opened on a new phone: the "Load these cards?" dialog
+    await page.goto(`${BASE}#/backup`);
+    await page.getByRole('button', { name: /Copy my secret link/ }).click();
+    const link = await page.getByLabel('Your link').inputValue();
+    const other = await browser.newContext({ viewport: { width, height: 844 }, colorScheme });
+    const p2 = await other.newPage();
+    await p2.goto(link);
+    await p2.getByRole('dialog', { name: 'Load these cards?' }).waitFor();
+    await scan(p2, `${width} ${colorScheme} secret-link dialog`);
+    await other.close();
     await ctx.close();
   }
   await browser.close();
