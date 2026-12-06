@@ -96,6 +96,10 @@ async function numbersMatch(browser) {
   const amts = await firstGroup.locator('.fm-title').allInnerTexts();
   const groupSum = Math.round(amts.reduce((s, t) => s + money(t.match(/\$[\d,.]+/)[0]), 0));
   ok(groupSum === tileAmt, `home tile $${tileAmt} = this-month items on Free money $${groupSum}`);
+  await page.goto(url('/calendar')); await page.reload(); await h1(page).waitFor();
+  const cal = await page.locator('section.panel', { has: page.getByRole('heading', { name: 'Dec 2026' }) }).locator('.badge.warn').innerText();
+  ok(money(cal.match(/\$[\d,]+/)[0]) === tileAmt, `calendar "Dec 2026 ${cal}" = home tile $${tileAmt}`);
+  await page.goto(url('/free-money')); await page.reload(); await h1(page).waitFor();
   const progress = await page.getByRole('region', { name: 'Your progress' }).innerText();
   const yearly = money(progress.match(/up to (\$[\d,]+)/)[1]);
   let cardSum = 0;

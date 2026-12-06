@@ -59,7 +59,7 @@ Old routes (`/wallet`, `/benefits`, `/best`, `/merchants`, etc.) must redirect t
 ### First visit (no cards) — `/`
 - Big pitch sentence + sub-line.
 - **3 picture steps** in a row/stack: ① "Pick your cards" ② "See which card to use" ③ "Get free-money reminders".
-- Big search box: label "Which cards do you have?", placeholder "Type a name, like Amex Gold or Chase". Results show card picture + name; tap = added (instant, with a little "✓ Added" toast and an Undo).
+- Big search box: label "Which cards do you have?", placeholder "Type a card, like Amex Gold" (short enough to show in full on a 320px phone). Results show card picture + name; tap = added (instant, with a little "✓ Added" toast and an Undo).
 - Below search: "Popular cards" grid of tappable card pictures (≈12). Optional filter by bank as big chips ("Amex", "Chase", "Capital One", "Citi", "Discover", "Wells Fargo", "Bank of America", "Other").
 - "Can't find your card? Tell us" link (prefilled GitHub issue).
 - Primary button appears once ≥1 card: **"Done — show me my results →"** (goes to Which card?).
