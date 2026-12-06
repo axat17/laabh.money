@@ -1,5 +1,5 @@
 // Change REPO once the project is published on GitHub.
-export const REPO = 'OWNER/laabh';
+export const REPO = 'axat17/laabh.money';
 export const REPO_URL = `https://github.com/${REPO}`;
 export const SITE_NAME = 'Laabh';
 export const TAGLINE = 'Get the most from the cards you already have.';
