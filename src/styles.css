@@ -121,3 +121,14 @@ table { border-collapse: collapse; width: 100%; } th, td { text-align: left; pad
 dl.facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; } dl.facts dt { color: var(--muted); } dl.facts dd { margin: 0; }
 @media (max-width: 480px) { dl.facts { grid-template-columns: 1fr; } dl.facts dd { margin-bottom: 6px; } }
 @media (prefers-reduced-motion: no-preference) { .btn, .chip, .cat-tile { transition: background .15s, box-shadow .15s; } }
+
+/* ===== Tools (rotating, bonuses, points, transfers, planner, add-next, compare, trip) ===== */
+.tool-inputs { display: grid; gap: 10px 16px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); margin: 14px 0; }
+.tool-field { display: flex; flex-direction: column; gap: 4px; font-size: .95rem; } .tool-field input[type=number] { width: 100%; } .tool-field input[type=range] { width: 100%; min-height: 32px; accent-color: var(--primary); }
+.tool-field .row { flex-wrap: nowrap; gap: 6px; }
+.n-big { font-size: 1.4rem; font-weight: 800; letter-spacing: -.02em; }
+.addnext-item h3, .h3like { margin: 0; font-size: 1.05rem; }
+.tablewrap th[scope=row] { white-space: nowrap; font-weight: 600; color: var(--text); }
+.tablewrap ul { margin: 4px 0 0; padding-left: 16px; }
+.addnext-item .badge { white-space: normal; } .addnext-item .row { flex-wrap: wrap; } .addnext-item .grow { min-width: 160px; }
+.addnext-item .card-art.sm { display: none; } @media (min-width: 560px) { .addnext-item .card-art.sm { display: flex; } }
