@@ -76,7 +76,7 @@ export function CardPicker({ label, onPick, exclude = [] }: { label: string; onP
   return (
     <div className="stack-sm">
       <label className="field-label" htmlFor={id}>{label}</label>
-      <input id={id} type="search" className="big-search" placeholder="Type a name, like Amex Gold or Chase" value={q} onChange={e => setQ(e.target.value)} autoComplete="off" />
+      <input id={id} type="search" className="big-search" placeholder="Type a card, like Amex Gold" value={q} onChange={e => setQ(e.target.value)} autoComplete="off" />
       <ul className="tool-pick-grid" aria-label={q.trim() ? 'Matching cards' : 'Cards to pick from'}>
         {list.map(c => (
           <li key={c.id}><button type="button" className="pick" onClick={() => { onPick(c); setQ(''); }}>

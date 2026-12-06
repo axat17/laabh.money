@@ -44,7 +44,7 @@ export function CardChooser() {
     <div className="stack">
       <div>
         <label className="field-label" htmlFor={id}>Which cards do you have?</label>
-        <input id={id} className="big-search" type="search" autoComplete="off" spellCheck={false} placeholder="Type a name, like Amex Gold or Chase" value={q}
+        <input id={id} className="big-search" type="search" autoComplete="off" spellCheck={false} placeholder="Type a card, like Amex Gold" value={q}
           onChange={e => setQ(e.target.value)} onKeyDown={e => { if (e.key === 'Enter' && results[0]) { e.preventDefault(); if (!owned(results[0])) toggle(results[0]); setQ(''); } }}
           aria-describedby={id + '-hint'} />
         <p id={id + '-hint'} className="sr-only">Results appear below as you type. Tap a card to add it.</p>
