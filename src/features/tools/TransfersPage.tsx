@@ -1,48 +1,61 @@
-import { useState } from 'react';
+import { useId, useState } from 'react';
+import { NoCardsYet, PageIntro } from '../../components/ui';
 import { useData } from '../../lib/data';
-import { usePageTitle } from '../../lib/usePageTitle';
-import { EmptyState, ToolHeader, useToolCtx } from './shared';
+import { plainify, shortName } from '../../lib/plain';
+import { norm } from '../../lib/search';
+import { pointsName, ratioWords } from '../../lib/tools/words';
+import { useLocal, useToolCtx } from './shared';
 
 export default function TransfersPage() {
-  usePageTitle('Transfer partners');
   const { currencies } = useData();
   const { owned, wallet } = useToolCtx();
   const [type, setType] = useState<'all' | 'airline' | 'hotel'>('all');
-  const [scope, setScope] = useState<'wallet' | 'all'>('wallet');
+  const [all, setAll] = useLocal('laabh.transfers.all', false);
+  const [q, setQ] = useState('');
+  const id = useId();
   const mine = new Set([...owned.map(c => c.currencyId), ...Object.keys(wallet.balances)]);
-  const list = currencies.filter(c => c.partners.length && (scope === 'all' || mine.has(c.id)));
-  // where can my points go: partner -> currencies
-  const byPartner = new Map<string, { type: string; via: string[] }>();
-  for (const c of list) for (const p of c.partners) {
-    if (type !== 'all' && p.type !== type) continue;
-    const e = byPartner.get(p.name) ?? { type: p.type, via: [] }; e.via.push(`${c.name} (${p.ratio})`); byPartner.set(p.name, e);
-  }
+  const myList = currencies.filter(c => c.partners.length && mine.has(c.id));
+  const list = all || !myList.length ? currencies.filter(c => c.partners.length) : myList;
+  const showingAll = list !== myList;
+  const match = (name: string, t: string) => (type === 'all' || t === type) && (!q.trim() || norm(name).includes(norm(q)));
+  if (!owned.length && !mine.size) return <div className="stack"><PageIntro emoji="🗺️" title="Turn points into flights & hotels" what="Some bank points can be moved to airlines and hotels." /><NoCardsYet why="Add your cards first. Then we’ll show where your points can go." /></div>;
   return (
     <div className="stack">
-      <ToolHeader title="Transfer partners" intro="Which airline and hotel programs your points can move to, at what ratio, and tips for getting more value." />
-      <div className="panel row" role="group" aria-label="Filters">
-        <div className="chips">{(['all', 'airline', 'hotel'] as const).map(t => <button key={t} className="chip" aria-pressed={type === t} onClick={() => setType(t)}>{t === 'all' ? 'All partners' : t === 'airline' ? 'Airlines' : 'Hotels'}</button>)}</div>
-        <div className="tabs" role="group" aria-label="Scope"><button aria-pressed={scope === 'wallet'} onClick={() => setScope('wallet')}>My wallet</button><button aria-pressed={scope === 'all'} onClick={() => setScope('all')}>All currencies</button></div>
+      <PageIntro emoji="🗺️" title="Turn points into flights & hotels" what="Some bank points can be moved to airlines and hotels. Sometimes that makes them worth a lot more." />
+      {!myList.length && <p className="note" role="status" style={{ margin: 0 }}>Your cards’ points can’t be moved to airlines or hotels. That’s fine — they’re simple to use as they are! Below is what other banks’ points can do.</p>}
+      {myList.length > 0 && <button type="button" className="chip" aria-pressed={all} onClick={() => setAll(!all)}>{all ? '✓ ' : ''}Show other banks too</button>}
+      <div className="stack-sm">
+        <label className="field-label" htmlFor={id}>Which airline or hotel do you like?</label>
+        <input id={id} type="search" className="big-search" placeholder="Like Delta, United or Hyatt" value={q} onChange={e => setQ(e.target.value)} autoComplete="off" />
       </div>
-      {!list.length ? (scope === 'wallet' ? <EmptyState to="/cards" cta="Add your cards">None of your wallet&apos;s currencies have transfer partners (or your wallet is empty). Add points cards, or switch to All currencies.</EmptyState> : <p>No data.</p>) : (
-        <>
-          <section className="panel" aria-labelledby="where-h"><h2 id="where-h">Where can my points go?</h2>
-            <ul className="list">{[...byPartner.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([n, e]) => <li key={n}><strong>{n}</strong> <span className="badge">{e.type}</span> <span className="small muted">from {e.via.join(', ')}</span></li>)}</ul>
+      <div className="chips" role="group" aria-label="Show">
+        {([['all', 'Everything'], ['airline', '✈️ Airlines'], ['hotel', '🏨 Hotels']] as const).map(([t, l]) => <button key={t} type="button" className="chip" aria-pressed={type === t} onClick={() => setType(t)}>{l}</button>)}
+      </div>
+      <p className="note" style={{ margin: 0 }}>⚠️ Moving points can’t be undone. Only move them when you’re ready to book.</p>
+      {list.map(c => {
+        const ps = c.partners.filter(p => match(p.name, p.type));
+        const cardsHere = owned.filter(o => o.currencyId === c.id);
+        return (
+          <section key={c.id} className="panel stack-sm" aria-labelledby={`t-${c.id}`}>
+            <h2 id={`t-${c.id}`} style={{ margin: 0 }}>{showingAll && !mine.has(c.id) ? '' : 'Your '}{pointsName(c)} can go to:</h2>
+            {cardsHere.length > 0 && <p className="small muted" style={{ margin: 0 }}>From your {cardsHere.map(shortName).join(', ')}</p>}
+            {!ps.length ? <p className="muted" style={{ margin: 0 }}>None that match.</p> : (
+              <ul className="row-list" aria-label={`${pointsName(c)} partners`}>
+                {ps.map(p => (
+                  <li key={p.name}>
+                    <span className="tool-emoji" aria-hidden="true">{p.type === 'airline' ? '✈️' : '🏨'}</span>
+                    <span className="grow"><strong>{p.name}</strong>
+                      <span className="small muted" style={{ display: 'block' }}>{ratioWords(p.ratio, pointsName(c), p.type)}{p.note ? `. ${plainify(p.note)}` : ''}</span></span>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {c.redemptionTips.length > 0 && <details className="more-info"><summary>Tips for {pointsName(c)}</summary><div className="more-body">
+              <p className="small muted">The bank calls these “{c.name}”.</p>
+              <ul className="bullets">{c.redemptionTips.map(t => <li key={t}>{t}</li>)}</ul></div></details>}
           </section>
-          {list.map(c => {
-            const ps = c.partners.filter(p => type === 'all' || p.type === type);
-            return (
-              <section key={c.id} className="panel stack" aria-labelledby={`t-${c.id}`}>
-                <h2 id={`t-${c.id}`}>{c.name} <span className="muted small">{c.issuer}</span></h2>
-                <div className="tablewrap"><table><thead><tr><th>Partner</th><th>Type</th><th>Ratio</th><th>Notes</th></tr></thead>
-                  <tbody>{ps.map(p => <tr key={p.name}><td>{p.name}</td><td>{p.type}</td><td className="nowrap">{p.ratio}</td><td className="small muted">{p.note}</td></tr>)}</tbody></table></div>
-                {c.redemptionTips.length > 0 && <div><h3>Redemption tips</h3><ul>{c.redemptionTips.map(t => <li key={t}>{t}</li>)}</ul></div>}
-              </section>
-            );
-          })}
-          <p className="small muted">Transfers are usually irreversible and partner lists and ratios change. Verify with the program before transferring.</p>
-        </>
-      )}
+        );
+      })}
     </div>
   );
 }

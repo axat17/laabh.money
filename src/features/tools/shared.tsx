@@ -1,47 +1,100 @@
-import { useMemo, useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { useEffect, useId, useMemo, useState } from 'react';
+import { CardArt } from '../../components/CardArt';
+import { POPULAR_IDS } from '../../components/CardChooser';
+import { useOwnedCards, useValuationCtx } from '../../components/ui';
 import { useData } from '../../lib/data';
-import { useWallet } from '../../lib/useWallet';
-import { cppFor, type ValuationCtx } from '../../lib/earn';
-import type { Card } from '../../lib/schema';
-import { buildIcs, type IcsEvent } from '../../lib/ics';
+import { cppFor } from '../../lib/earn';
 import { downloadText } from '../../lib/format';
+import { buildIcs, type IcsEvent } from '../../lib/ics';
+import { shortName } from '../../lib/plain';
+import type { Card } from '../../lib/schema';
+import { searchCards } from '../../lib/search';
+import { stepValue, parseAmount } from '../../lib/tools/words';
+import { useWallet } from '../../lib/useWallet';
 
+/** Everything a tools page usually needs. Ranking is always by dollar value. */
 export function useToolCtx() {
-  const { cards, currencies } = useData();
+  const { cards } = useData();
   const { wallet, actions } = useWallet();
-  const s = wallet.settings;
-  const ctx = useMemo<ValuationCtx>(() => ({ currencies, valuation: s.valuation, cppOverrides: s.cppOverrides, mode: s.rankMode }), [currencies, s.valuation, s.cppOverrides, s.rankMode]);
-  const owned = useMemo(() => wallet.cardIds.map(id => cards.find(c => c.id === id)).filter((c): c is Card => !!c), [cards, wallet.cardIds]);
+  const ctx = useValuationCtx();
+  const owned = useOwnedCards();
   const cpp = (c: Card) => cppFor(c, ctx);
-  return { cards, wallet, actions, ctx, owned, cpp, pct: s.creditUsagePct };
+  return { cards, wallet, actions, ctx, owned, cpp, pct: wallet.settings.creditUsagePct };
 }
 
-export const hasSpend = (p: Record<string, number>) => Object.values(p).some(v => v > 0);
-
-export function EmptyState({ children, to, cta }: { children: React.ReactNode; to: string; cta: string }) {
-  return <div className="notice" role="status"><p>{children}</p><Link className="btn" to={to}>{cta}</Link></div>;
+/** Big − [ $ 300 ] + control. Typing works too. */
+export function Stepper({ label, name: nameProp, value, onChange, step = 25, prefix = '$', suffix, big = false }: {
+  label: React.ReactNode; name?: string; value: number; onChange: (v: number) => void; step?: number; prefix?: string; suffix?: string; big?: boolean;
+}) {
+  const id = useId();
+  const [text, setText] = useState(String(value || 0));
+  useEffect(() => { setText(t => (parseAmount(t) === value ? t : String(value || 0))); }, [value]);
+  const name = nameProp ?? (typeof label === 'string' ? label : 'this');
+  return (
+    <div className={`stepper${big ? ' big' : ''}`}>
+      <label htmlFor={id} className="stepper-label">{label}</label>
+      <div className="stepper-ctl">
+        <button type="button" className="step-btn" aria-label={`Less for ${name}`} onClick={() => onChange(stepValue(value, -step))}>−</button>
+        <span className="step-input">
+          {prefix && <span aria-hidden="true">{prefix}</span>}
+          <input id={id} type="text" inputMode="numeric" value={text} aria-describedby={suffix ? `${id}-s` : undefined}
+            onChange={e => { setText(e.target.value); onChange(parseAmount(e.target.value)); }}
+            onFocus={e => e.target.select()} onBlur={() => setText(String(value || 0))} />
+        </span>
+        <button type="button" className="step-btn" aria-label={`More for ${name}`} onClick={() => onChange(stepValue(value, step))}>+</button>
+        {suffix && <span id={`${id}-s`} className="step-suffix">{suffix}</span>}
+      </div>
+    </div>
+  );
 }
-export const NoCards = () => <EmptyState to="/cards" cta="Add your cards">Add the cards you own to your wallet first. This tool works from your wallet.</EmptyState>;
-export const NoSpend = () => <EmptyState to="/planner" cta="Set up your spending">Enter your monthly spending in the Spend planner first (presets available) so we can value cards for you.</EmptyState>;
 
-export function ToolHeader({ title, intro }: { title: string; intro: string }) {
-  return <header><h1>{title}</h1><p className="muted">{intro}</p></header>;
-}
-
-export function IcsButton({ events, name, file, label = 'Download reminders (.ics)' }: { events: IcsEvent[]; name: string; file: string; label?: string }) {
+/** "📅 Add reminders to my calendar" (downloads a calendar file). */
+export function CalendarButton({ events, name, file, primary = true }: { events: IcsEvent[]; name: string; file: string; primary?: boolean }) {
   const { wallet } = useWallet();
-  return <button className="btn secondary" disabled={!events.length} onClick={() => downloadText(file, buildIcs(events, { leadDays: wallet.settings.leadDays, now: new Date(), calName: name }), 'text/calendar')}>{label}</button>;
+  if (!events.length) return null;
+  return (
+    <div className="stack-sm">
+      <button type="button" className={`btn big${primary ? '' : ' secondary'}`}
+        onClick={() => downloadText(file, buildIcs(events, { leadDays: wallet.settings.leadDays, now: new Date(), calName: name }), 'text/calendar')}>
+        📅 Add reminders to my calendar
+      </button>
+      <p className="small muted" style={{ margin: 0 }}>Your phone or computer will remind you before it’s too late.</p>
+    </div>
+  );
 }
 
-/** Tiny persisted UI state (non-wallet) for inputs the wallet schema has no slot for. */
+/** Pick a card by its picture: search box + your cards + popular cards. */
+export function CardPicker({ label, onPick, exclude = [] }: { label: string; onPick: (c: Card) => void; exclude?: string[] }) {
+  const { cards } = useData();
+  const owned = useOwnedCards();
+  const [q, setQ] = useState('');
+  const id = useId();
+  const list = useMemo(() => {
+    const base = q.trim() ? searchCards(cards, q) : [...owned, ...POPULAR_IDS.map(i => cards.find(c => c.id === i)).filter((c): c is Card => !!c)];
+    return [...new Map(base.filter(c => !exclude.includes(c.id)).map(c => [c.id, c])).values()].slice(0, q.trim() ? 6 : 8);
+  }, [cards, owned, q, exclude]);
+  return (
+    <div className="stack-sm">
+      <label className="field-label" htmlFor={id}>{label}</label>
+      <input id={id} type="search" className="big-search" placeholder="Type a name, like Amex Gold or Chase" value={q} onChange={e => setQ(e.target.value)} autoComplete="off" />
+      <ul className="tool-pick-grid" aria-label={q.trim() ? 'Matching cards' : 'Cards to pick from'}>
+        {list.map(c => (
+          <li key={c.id}><button type="button" className="pick" onClick={() => { onPick(c); setQ(''); }}>
+            <CardArt card={c} /><span className="pick-name">{shortName(c)}</span>
+          </button></li>
+        ))}
+        {!list.length && <li className="muted">No card with that name. Try a shorter word, like “Gold”.</li>}
+      </ul>
+    </div>
+  );
+}
+
+/** Tiny persisted UI state (not part of My cards) for inputs the saved data has no slot for. */
 export function useLocal<T>(key: string, init: T): [T, (v: T) => void] {
   const [v, setV] = useState<T>(() => { try { const t = localStorage.getItem(key); return t ? (JSON.parse(t) as T) : init; } catch { return init; } });
   useEffect(() => { try { localStorage.setItem(key, JSON.stringify(v)); } catch { /* ignore */ } }, [key, v]);
   return [v, setV];
 }
-export const num = (s: string) => { const n = parseFloat(s); return Number.isFinite(n) && n >= 0 ? n : 0; };
-export const catLabel = (cats: { id: string; label: string }[], id: string) => cats.find(c => c.id === id)?.label ?? id;
-export const lastDay = (y: number, m: number) => new Date(Date.UTC(y, m, 0)).getUTCDate();
-export const qStart = (year: number, q: number) => `${year}-${String((q - 1) * 3 + 1).padStart(2, '0')}-01`;
-export const qEnd = (year: number, q: number) => { const m = q * 3; return `${year}-${String(m).padStart(2, '0')}-${lastDay(year, m)}`; };
+
+/** Round dollars for big sentences: "$1,234". */
+export const dollars = (n: number) => `$${Math.round(Math.max(0, n)).toLocaleString('en-US')}`;

@@ -1,68 +1,76 @@
 import { Link } from 'react-router-dom';
-import { useData } from '../../lib/data';
-import { addDays, nextQuarter, prettyDate, quarterOf } from '../../lib/dates';
-import { usd } from '../../lib/format';
-import { useToday } from '../../lib/useToday';
-import { usePageTitle } from '../../lib/usePageTitle';
+import { CardArt } from '../../components/CardArt';
+import { PageIntro } from '../../components/ui';
+import { addDays, nextQuarter, quarterOf } from '../../lib/dates';
 import type { IcsEvent } from '../../lib/ics';
-import type { RotatingQuarter } from '../../lib/schema';
-import { EmptyState, IcsButton, ToolHeader, num, qEnd, qStart, useLocal, useToolCtx } from './shared';
+import { issuerShort, plainify, shortName, tileFor } from '../../lib/plain';
+import type { Card, RotatingQuarter } from '../../lib/schema';
+import { blockEnd, blockStart, blockWords } from '../../lib/tools/words';
+import { useToday } from '../../lib/useToday';
+import { CalendarButton, dollars, Stepper, useLocal, useToolCtx } from './shared';
+
+/** "Grocery stores, dining" — the bank's own label, cleaned of notes in brackets. */
+const whereWords = (r: RotatingQuarter) => r.label ? plainify(r.label.replace(/;.*$/, '').replace(/\s*\(excl\.?\s*/i, ' (not ')) : r.categories.map(c => tileFor(c)?.label ?? c).join(', ');
 
 export default function RotatingPage() {
-  usePageTitle('Rotating categories');
-  const { categories } = useData();
-  const { owned } = useToolCtx();
+  const { owned, cards, ctx } = useToolCtx();
   const today = useToday();
   const [spent, setSpent] = useLocal<Record<string, number>>('laabh.rotating.spent', {});
   const cq = quarterOf(today), nq = nextQuarter(cq);
   const rot = owned.filter(c => c.rotatingSchedule.length > 0);
-  const find = (c: typeof rot[0], q: { year: number; quarter: number }) => c.rotatingSchedule.find(r => r.year === q.year && r.quarter === q.quarter);
+  const find = (c: Card, q: { year: number; quarter: number }) => c.rotatingSchedule.find(r => r.year === q.year && r.quarter === q.quarter);
+  const per100 = (c: Card, r: RotatingQuarter) => Math.round(r.multiplier * (ctx.currencies.find(x => x.id === c.currencyId)?.cppDefault ?? 1) * 100) / 100;
   const events: IcsEvent[] = [];
   for (const c of rot) for (const q of [cq, nq]) {
     const r = find(c, q); if (!r) continue;
-    const start = qStart(q.year, q.quarter);
+    const start = blockStart(q.year, q.quarter), name = shortName(c);
     if (r.activationRequired) {
-      const d = start > today ? addDays(start, -14) > today ? addDays(start, -14) : today : today;
-      events.push({ uid: `${c.id}-${q.year}Q${q.quarter}-activate`, date: d, summary: `Activate ${c.name} Q${q.quarter} bonus categories`, description: `${r.label ?? r.categories.join(', ')} at ${r.multiplier}x. Activate on the issuer site or app before the quarter's spending.` });
+      const early = addDays(start, -14);
+      events.push({ uid: `${c.id}-${q.year}-${q.quarter}-activate`, date: start > today ? (early > today ? early : today) : today, summary: `Turn on your ${name} bonus (${blockWords(q.quarter)})`, description: `Extra money back at: ${whereWords(r)}. Turn it on in your ${issuerShort(c.issuer)} app or website.` });
     }
-    events.push({ uid: `${c.id}-${q.year}Q${q.quarter}-end`, date: qEnd(q.year, q.quarter), summary: `Last day of ${c.name} Q${q.quarter} bonus quarter`, description: r.capUsd ? `Bonus applies to the first ${usd(r.capUsd)} in the quarter.` : undefined });
+    events.push({ uid: `${c.id}-${q.year}-${q.quarter}-end`, date: blockEnd(q.year, q.quarter), summary: `Last day of your ${name} bonus (${blockWords(q.quarter)})`, description: r.capUsd ? `The bonus counts on the first ${dollars(r.capUsd)} you spend.` : undefined });
   }
-  const block = (cardId: string, r: RotatingQuarter | undefined, label: string, current: boolean) => {
-    if (!r) return <div className="panel"><h3>{label}</h3><p className="muted small">Not announced in our data yet. Check the issuer.</p></div>;
-    const key = `${cardId}|${r.year}Q${r.quarter}`; const s = spent[key] ?? 0;
-    const pct = r.capUsd ? Math.min(100, (s / r.capUsd) * 100) : 0;
+  const block = (c: Card, q: { year: number; quarter: number }, now: boolean) => {
+    const r = find(c, q);
+    const when = `${now ? 'Right now' : 'Next'} (${blockWords(q.quarter)})`;
+    if (!r) return <div className="rot-block"><h3>{when}</h3><p className="muted" style={{ margin: 0 }}>The bank hasn’t said yet. We’ll show it here when they do.</p></div>;
+    const key = `${c.id}|${r.year}Q${r.quarter}`; const s = spent[key] ?? 0;
     return (
-      <div className="panel stack">
-        <h3>{label}: Q{r.quarter} {r.year} <span className="badge">{r.multiplier}x</span> {r.activationRequired && <span className="badge warn">Activation required</span>}</h3>
-        <p>{r.label ?? r.categories.map(id => categories.find(c => c.id === id)?.label ?? id).join(', ')}</p>
-        <p className="small muted">{prettyDate(qStart(r.year, r.quarter))} to {prettyDate(qEnd(r.year, r.quarter))}{r.capUsd ? ` · bonus on first ${usd(r.capUsd)} per quarter` : ''}</p>
-        {current && r.capUsd && (
-          <div>
-            <label>Spent in these categories this quarter ($) <input type="number" min={0} value={s || ''} placeholder="0" onChange={e => setSpent({ ...spent, [key]: num(e.target.value) })} /></label>
-            <div className="meter" role="progressbar" aria-valuemin={0} aria-valuemax={r.capUsd} aria-valuenow={Math.min(s, r.capUsd)} aria-label="Cap progress"><i style={{ width: `${pct}%` }} /></div>
-            <p className="small muted">{s >= r.capUsd ? 'Cap reached: further spend earns the base rate.' : `${usd(r.capUsd - s)} left at the bonus rate.`}</p>
-          </div>
-        )}
+      <div className="rot-block stack-sm">
+        <h3>{when}</h3>
+        <p className="tool-where" style={{ margin: 0 }}><strong>{whereWords(r)}</strong></p>
+        <p style={{ margin: 0 }}>About <span className="money">{dollars(per100(c, r))}</span> back for every $100{r.capUsd ? `, on up to ${dollars(r.capUsd)}` : ''}.</p>
+        {r.activationRequired && <p className="signup-badge" style={{ margin: 0 }}>👆 Turn it on first in your {issuerShort(c.issuer)} app</p>}
+        {now && r.capUsd && <>
+          <Stepper label="How much have you spent there so far?" value={s} onChange={v => setSpent({ ...spent, [key]: v })} step={50} />
+          <div className="progress" role="progressbar" aria-label="Bonus used" aria-valuemin={0} aria-valuemax={r.capUsd} aria-valuenow={Math.min(s, r.capUsd)}><i style={{ width: `${Math.min(100, (s / r.capUsd) * 100)}%` }} /></div>
+          <p className="small" style={{ margin: 0 }}>{s >= r.capUsd ? 'You used the whole bonus. 🎉 Now use another card here.' : `${dollars(r.capUsd - s)} left at the bonus.`}</p>
+        </>}
       </div>
     );
   };
+  const examples = cards.filter(c => c.rotatingSchedule.length > 0 && c.status === 'open');
   return (
     <div className="stack">
-      <ToolHeader title="Rotating categories" intro="Cards like Discover it and Freedom Flex change their 5% categories every quarter. Track this quarter and next, and get activation reminders." />
+      <PageIntro emoji="🔄" title="Bonus stores that change every 3 months" what="Some cards give extra money back at different stores every 3 months. You have to turn it on each time." />
       {!rot.length ? (
-        <EmptyState to="/cards" cta="Browse cards">None of the cards in your wallet have rotating categories. Add one (for example Discover it or Chase Freedom Flex) to track it here.</EmptyState>
-      ) : (
-        <>
-          <div className="row"><IcsButton events={events} name="Laabh rotating categories" file="laabh-rotating.ics" /></div>
-          {rot.map(c => (
-            <section key={c.id} className="stack" aria-labelledby={`r-${c.id}`}>
-              <h2 id={`r-${c.id}`}><Link to={`/card/${c.id}`}>{c.name}</Link></h2>
-              <div className="month-grid">{block(c.id, find(c, cq), 'This quarter', true)}{block(c.id, find(c, nq), 'Next quarter', false)}</div>
-            </section>
-          ))}
-          <p className="small muted">Quarterly categories are announced by issuers; entries marked in our data as pre-announcement may change. Always confirm on the issuer site.</p>
-        </>
-      )}
+        <div className="panel stack" role="status">
+          <p style={{ margin: 0, fontSize: '1.1rem' }}>None of your cards do this. That’s okay! Cards like these do:</p>
+          <ul className="row-list">
+            {examples.map(c => { const r = find(c, cq); return <li key={c.id}><CardArt card={c} small /><span className="grow"><Link to={`/card/${c.id}`}>{shortName(c)}</Link>{r && <span className="small muted" style={{ display: 'block' }}>Right now: {whereWords(r)}</span>}</span></li>; })}
+          </ul>
+          <div><Link className="btn big" to="/">🃏 Add a card</Link></div>
+        </div>
+      ) : <>
+        {rot.map(c => (
+          <section key={c.id} className="panel stack" aria-labelledby={`r-${c.id}`}>
+            <div className="row"><CardArt card={c} small /><h2 id={`r-${c.id}`} style={{ margin: 0 }}><Link to={`/card/${c.id}`}>{shortName(c)}</Link></h2></div>
+            <div className="month-grid">{block(c, cq, true)}{block(c, nq, false)}</div>
+          </section>
+        ))}
+        <CalendarButton events={events} name="Laabh bonus stores" file="laabh-bonus-stores.ics" />
+        <details className="more-info"><summary>Good to know</summary><div className="more-body"><p style={{ margin: 0 }}>Banks pick the stores. Sometimes we show them before the bank has said for sure — always check your bank’s app.</p></div></details>
+      </>}
     </div>
   );
 }

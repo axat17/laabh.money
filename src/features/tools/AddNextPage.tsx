@@ -1,58 +1,72 @@
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { CardArt } from '../../components/CardArt';
-import { usd } from '../../lib/format';
+import { PageIntro } from '../../components/ui';
+import { shortName, tileFor } from '../../lib/plain';
+import { PRESETS, rankAddNext } from '../../lib/tools/planner';
+import { bonusWords, matchingPreset, spendOrDefault } from '../../lib/tools/words';
 import { useToday } from '../../lib/useToday';
-import { usePageTitle } from '../../lib/usePageTitle';
-import { rankAddNext } from '../../lib/tools/planner';
-import { NoSpend, ToolHeader, hasSpend, useToolCtx } from './shared';
+import { dollars, useLocal, useToolCtx } from './shared';
 
 export default function AddNextPage() {
-  usePageTitle('Which card to add next');
   const { cards, wallet, ctx, owned, pct, cpp } = useToolCtx();
   const today = useToday();
-  const [maxFee, setMaxFee] = useState<number>(Infinity);
-  const [type, setType] = useState<'all' | 'cashback' | 'points' | 'miles'>('all');
-  const [yearOne, setYearOne] = useState(false);
-  const ranked = useMemo(() => rankAddNext(cards, owned, wallet.spendProfile, today, ctx, pct, cpp)
-    .filter(r => r.card.annualFeeUsd <= maxFee && (type === 'all' || r.card.rewardType === type))
-    .sort((a, b) => (yearOne ? b.yearOne - a.yearOne : b.marginal - a.marginal)), [cards, owned, wallet.spendProfile, today, ctx, pct, maxFee, type, yearOne]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [noFee, setNoFee] = useLocal('laabh.addnext.nofee', false);
+  const [withBonus, setWithBonus] = useLocal('laabh.addnext.bonus', false);
+  const { spend } = spendOrDefault(wallet.spendProfile);
+  const presetName = PRESETS.find(p => p.id === matchingPreset(spend))?.label;
+  const ranked = useMemo(() => rankAddNext(cards, owned, spend, today, ctx, pct, cpp)
+    .filter(r => !noFee || r.card.annualFeeUsd === 0)
+    .sort((a, b) => (withBonus ? b.yearOne - a.yearOne : b.marginal - a.marginal)), [cards, owned, spend, today, ctx, pct, noFee, withBonus]); // eslint-disable-line react-hooks/exhaustive-deps
+  const top = ranked.slice(0, 6);
+  const best = top[0];
+  const amount = (r: typeof best) => (withBonus ? r.yearOne : r.marginal);
   return (
     <div className="stack">
-      <ToolHeader title="Which card should I add next?" intro="Ranks cards you do not own by estimated yearly gain over your current wallet, using your spend profile. Informational only: no affiliate links, no recommendation to apply." />
-      {!hasSpend(wallet.spendProfile) ? <NoSpend /> : (
-        <>
-          <div className="panel row" role="group" aria-label="Filters">
-            <label>Max annual fee <select value={String(maxFee)} onChange={e => setMaxFee(e.target.value === 'Infinity' ? Infinity : Number(e.target.value))}>
-              <option value="Infinity">Any</option><option value="0">$0 only</option><option value="100">Up to $100</option><option value="300">Up to $300</option></select></label>
-            <label>Type <select value={type} onChange={e => setType(e.target.value as typeof type)}>
-              <option value="all">All</option><option value="cashback">Cash back</option><option value="points">Points</option><option value="miles">Miles</option></select></label>
-            <div className="tabs" role="group" aria-label="View"><button aria-pressed={!yearOne} onClick={() => setYearOne(false)}>Ongoing</button><button aria-pressed={yearOne} onClick={() => setYearOne(true)}>Year one (with bonus)</button></div>
+      <PageIntro emoji="➕" title="Which card should I get next?" what="We look at the cards you have and what you spend. Then we show which new card would add the most money for you each year." />
+      <p className="muted" style={{ margin: 0 }}>
+        Using {presetName ? <><strong>{presetName}</strong> spending</> : 'your spending'}. <Link to="/planner">Change what you spend</Link>.
+        {!owned.length && ' You haven’t added any cards yet, so each card is shown on its own.'}
+      </p>
+      <div className="chips" role="group" aria-label="Show">
+        <button type="button" className="chip" aria-pressed={noFee} onClick={() => setNoFee(!noFee)}>{noFee ? '✓ ' : ''}Only cards with no yearly fee</button>
+        <button type="button" className="chip" aria-pressed={withBonus} onClick={() => setWithBonus(!withBonus)}>{withBonus ? '✓ ' : ''}Count the welcome bonus (first year)</button>
+      </div>
+      {!best ? <div className="note" role="status">No cards match. Try turning off “Only cards with no yearly fee”.</div> : <>
+        <section className="panel stack tool-result" aria-labelledby="an-best">
+          <div className="answer">
+            <CardArt card={best.card} size="lg" />
+            <div>
+              <p className="muted" style={{ margin: 0, fontWeight: 700 }}>Best next card for you:</p>
+              <h2 id="an-best" className="use">{shortName(best.card)}</h2>
+              <p className="back">{amount(best) > 0
+                ? <>About <span className="money" data-testid="marginal">{dollars(amount(best))}</span> more for you each year{withBonus ? ' (first year)' : ''}.</>
+                : <>None of these would add much for you. Your cards already do a great job! 🎉</>}</p>
+              {best.categoriesWon.length > 0 && <p style={{ margin: 0 }}>Best for: {best.categoriesWon.map(c => tileFor(c)?.words ?? c).join(', ')}.</p>}
+            </div>
           </div>
-          {!owned.length && <p className="small muted">Your wallet is empty, so values below are each card on its own. <Link to="/cards">Add cards you own</Link> for a better comparison.</p>}
-          <ol className="list panel" aria-label="Ranked cards">
-            {ranked.slice(0, 12).map((r, i) => (
-              <li key={r.card.id} className="addnext-item">
-                <div className="row">
-                  <CardArt card={r.card} small />
-                  <div className="grow">
-                    <h3><span className="muted">{i + 1}.</span> <Link to={`/card/${r.card.id}`}>{r.card.name.startsWith(r.card.issuer) ? r.card.name : `${r.card.issuer} ${r.card.name}`}</Link></h3>
-                    <p className="small muted">{r.reason}</p>
-                  </div>
-                  <div className="right"><div className="n-big" data-testid="marginal">{usd(yearOne ? r.yearOne : r.marginal)}</div><div className="small muted">{yearOne ? 'year one' : 'per year'}</div></div>
-                </div>
-                <p className="small">
-                  {r.card.signupBonus && <>Sign-up bonus: {r.card.signupBonus.amount.toLocaleString()} {r.card.signupBonus.unit === 'usd' ? 'USD' : r.card.signupBonus.unit} for {usd(r.card.signupBonus.spendUsd)} in {r.card.signupBonus.months} months (≈ {usd(r.bonusValue)}). </>}
-                  {r.card.firstYearAnnualFeeWaived && <span className="badge good">First-year fee waived</span>}{' '}
-                  {r.card.applicationRules.map(x => <span key={x} className="badge warn">{x}</span>)}
-                </p>
+          <div><Link className="btn big" to={`/card/${best.card.id}`}>See the {shortName(best.card)} →</Link></div>
+        </section>
+        <section aria-labelledby="an-more" className="stack-sm">
+          <h2 id="an-more">Other good choices</h2>
+          <ol className="row-list" aria-label="Other cards">
+            {top.slice(1).map(r => (
+              <li key={r.card.id}>
+                <CardArt card={r.card} small />
+                <span className="grow"><Link to={`/card/${r.card.id}`}>{shortName(r.card)}</Link>
+                  <span className="small muted" style={{ display: 'block' }}>{r.card.annualFeeUsd ? `Yearly fee ${dollars(r.card.annualFeeUsd)}` : 'No yearly fee'}{r.card.signupBonus ? ` · Welcome bonus ${bonusWords(r.card.signupBonus)}` : ''}</span></span>
+                <span className="right"><span className="money">{amount(r) > 0 ? `+${dollars(amount(r))}` : '$0'}</span><span className="small muted" style={{ display: 'block' }}>a year</span></span>
               </li>
             ))}
-            {!ranked.length && <li>No cards match these filters.</li>}
           </ol>
-          <p className="small muted">Estimates assume your spend stays as entered and you use {pct}% of credits. Sign-up bonus values are rough and offers change; check the issuer. Issuer application rules (such as velocity limits) may make you ineligible.</p>
-        </>
-      )}
+        </section>
+        <details className="more-info"><summary>How we figured this out</summary><div className="more-body stack-sm">
+          <p>{best.reason}</p>
+          {best.card.signupBonus && <p>Welcome bonus: {bonusWords(best.card.signupBonus)} after you spend {dollars(best.card.signupBonus.spendUsd)} in {best.card.signupBonus.months} months (worth about {dollars(best.bonusValue)}). Offers change — check the bank’s website.</p>}
+          {best.card.applicationRules.length > 0 && <p>Bank rules: {best.card.applicationRules.join('; ')}.</p>}
+          <p style={{ margin: 0 }}>This is just information. We don’t get paid by any bank, and this isn’t advice to apply.</p>
+        </div></details>
+      </>}
     </div>
   );
 }

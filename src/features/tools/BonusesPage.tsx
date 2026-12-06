@@ -1,15 +1,44 @@
+import { useId } from 'react';
 import { Link } from 'react-router-dom';
+import { CardArt } from '../../components/CardArt';
+import { PageIntro } from '../../components/ui';
 import { addDays, addMonths, diffDays, prettyDate } from '../../lib/dates';
-import { usd } from '../../lib/format';
-import { useToday } from '../../lib/useToday';
-import { usePageTitle } from '../../lib/usePageTitle';
 import type { IcsEvent } from '../../lib/ics';
+import { shortName } from '../../lib/plain';
+import type { Card } from '../../lib/schema';
 import { bonusStatus } from '../../lib/tools/planner';
-import { EmptyState, IcsButton, ToolHeader, num, useToolCtx } from './shared';
+import { bonusWords, paceWords } from '../../lib/tools/words';
+import { useToday } from '../../lib/useToday';
+import { CalendarButton, dollars, Stepper, useToolCtx } from './shared';
+
+function BonusCard({ c }: { c: Card }) {
+  const { wallet, actions } = useToolCtx();
+  const today = useToday();
+  const id = useId();
+  const b = c.signupBonus!; const p = wallet.bonusProgress[c.id];
+  const st = p ? bonusStatus(p.startDate, b.months, b.spendUsd, p.spentUsd, today, addMonths, diffDays) : null;
+  const pace = st ? paceWords(st.remaining, st.daysLeft) : null;
+  return (
+    <section className="panel stack" aria-labelledby={`b-${c.id}`}>
+      <div className="row"><CardArt card={c} small /><h2 id={`b-${c.id}`} style={{ margin: 0 }}><Link to={`/card/${c.id}`}>{shortName(c)}</Link></h2></div>
+      <p className="tool-big" style={{ margin: 0 }}>Spend {dollars(b.spendUsd)} in {b.months} months → get <strong>{bonusWords(b)}</strong>{b.estValueUsd != null && b.unit !== 'usd' ? <> (about <span className="money">{dollars(b.estValueUsd)}</span>)</> : null}.</p>
+      <div className="stack-sm">
+        <label className="stepper-label" htmlFor={id}>When did you get this card?</label>
+        <input id={id} type="date" value={p?.startDate ?? ''} max={today} onChange={e => actions.setBonus(c.id, e.target.value ? { startDate: e.target.value, spentUsd: p?.spentUsd ?? 0 } : null)} />
+      </div>
+      {!p || !st ? <p className="muted" style={{ margin: 0 }}>Tell us the day you got it, and we’ll show how much to spend each week.</p> : <>
+        <Stepper label="How much have you spent on it so far?" value={p.spentUsd} onChange={v => actions.setBonus(c.id, { startDate: p.startDate, spentUsd: v })} step={100} />
+        <div className="progress" role="progressbar" aria-label="Welcome bonus progress" aria-valuemin={0} aria-valuemax={b.spendUsd} aria-valuenow={Math.min(p.spentUsd, b.spendUsd)}><i style={{ width: `${st.pct}%` }} /></div>
+        {st.done ? <p className="note good" style={{ margin: 0 }}>You did it! 🎉 The bonus should show up in a few weeks.</p>
+          : st.expired ? <p className="note" style={{ margin: 0 }}>The time for this bonus ended on {prettyDate(st.deadline)}. Your bank can tell you more.</p>
+          : <p style={{ margin: 0 }} data-testid="bonus-left">You’ve spent {dollars(p.spentUsd)} of {dollars(b.spendUsd)}. <strong>{dollars(st.remaining)} to go by {prettyDate(st.deadline)}</strong>{pace ? ` — ${pace}.` : '.'}</p>}
+      </>}
+    </section>
+  );
+}
 
 export default function BonusesPage() {
-  usePageTitle('Sign-up bonus tracker');
-  const { owned, wallet, actions } = useToolCtx();
+  const { owned, wallet } = useToolCtx();
   const today = useToday();
   const list = owned.filter(c => c.signupBonus);
   const events: IcsEvent[] = [];
@@ -17,44 +46,26 @@ export default function BonusesPage() {
     const p = wallet.bonusProgress[c.id]; const b = c.signupBonus!;
     if (!p) continue;
     const st = bonusStatus(p.startDate, b.months, b.spendUsd, p.spentUsd, today, addMonths, diffDays);
-    if (st.deadline < today) continue;
-    events.push({ uid: `${c.id}-bonus-deadline`, date: st.deadline, summary: `Sign-up bonus deadline: ${c.name}`, description: `Spend ${usd(b.spendUsd)} by this date to earn ${b.amount.toLocaleString()} ${b.unit === 'usd' ? 'USD' : b.unit}.` });
-    const early = addDays(st.deadline, -14); if (early >= today) events.push({ uid: `${c.id}-bonus-2wk`, date: early, summary: `Two weeks left: ${c.name} sign-up bonus`, description: `Remaining spend: ${usd(st.remaining)}.` });
+    if (st.deadline < today || st.done) continue;
+    events.push({ uid: `${c.id}-bonus-deadline`, date: st.deadline, summary: `Last day for your ${shortName(c)} welcome bonus`, description: `Spend ${dollars(b.spendUsd)} in total by today to get ${bonusWords(b)}.` });
+    const early = addDays(st.deadline, -14); if (early >= today) events.push({ uid: `${c.id}-bonus-2wk`, date: early, summary: `2 weeks left: ${shortName(c)} welcome bonus`, description: `Check how much you still need to spend.` });
   }
   return (
     <div className="stack">
-      <ToolHeader title="Sign-up bonus tracker" intro="Enter the date you opened each card to see how much to spend, by when, and at what daily pace." />
+      <PageIntro emoji="🎉" title="Welcome bonus tracker" what="New cards give a big welcome bonus if you spend enough in the first few months. See how close you are." />
       {!list.length ? (
-        <EmptyState to="/cards" cta="Add a card">None of the cards in your wallet list a sign-up bonus in our data. Add a newly opened card to track its bonus.</EmptyState>
-      ) : (
-        <>
-          <div className="row"><IcsButton events={events} name="Laabh sign-up bonuses" file="laabh-bonuses.ics" /></div>
-          <div className="month-grid">
-            {list.map(c => {
-              const b = c.signupBonus!; const p = wallet.bonusProgress[c.id];
-              const st = p ? bonusStatus(p.startDate, b.months, b.spendUsd, p.spentUsd, today, addMonths, diffDays) : null;
-              return (
-                <section key={c.id} className="panel stack" aria-labelledby={`b-${c.id}`}>
-                  <h2 id={`b-${c.id}`}><Link to={`/card/${c.id}`}>{c.name}</Link></h2>
-                  <p>{b.amount.toLocaleString()} {b.unit === 'usd' ? 'USD' : b.unit} after {usd(b.spendUsd)} in {b.months} months{b.estValueUsd != null && <> (≈ {usd(b.estValueUsd)})</>}.</p>
-                  {b.note && <p className="small muted">{b.note}</p>}
-                  <label>Date you opened the card <input type="date" value={p?.startDate ?? ''} max={today} onChange={e => actions.setBonus(c.id, e.target.value ? { startDate: e.target.value, spentUsd: p?.spentUsd ?? 0 } : null)} /></label>
-                  {p && st && (
-                    <>
-                      <label>Spent so far ($) <input type="number" min={0} value={p.spentUsd || ''} placeholder="0" onChange={e => actions.setBonus(c.id, { startDate: p.startDate, spentUsd: num(e.target.value) })} /></label>
-                      <div className="meter good" role="progressbar" aria-valuemin={0} aria-valuemax={b.spendUsd} aria-valuenow={Math.min(p.spentUsd, b.spendUsd)} aria-label="Spend progress"><i style={{ width: `${st.pct}%` }} /></div>
-                      {st.done ? <p><span className="badge good">Spend requirement met</span></p>
-                        : st.expired ? <p><span className="badge bad">Window ended {prettyDate(st.deadline)}</span> Check with the issuer.</p>
-                        : <dl className="facts"><dt>Still to spend</dt><dd>{usd(st.remaining)}</dd><dt>Deadline</dt><dd>{prettyDate(st.deadline)}</dd><dt>Days left</dt><dd>{st.daysLeft}</dd><dt>Daily pace</dt><dd>{usd(st.perDay, 2)} per day ({usd(st.perWeek)} per week)</dd></dl>}
-                    </>
-                  )}
-                </section>
-              );
-            })}
-          </div>
-          <p className="small muted">The deadline is estimated as the open date plus the bonus window; issuers usually count from account opening or approval, so confirm in your offer terms.</p>
-        </>
-      )}
+        <div className="panel stack center" role="status">
+          <p style={{ margin: 0, fontSize: '1.1rem' }}>None of your cards have a welcome bonus we know about. Just got a new card? Add it, and it will show up here.</p>
+          <div><Link className="btn big" to="/">🃏 Add a card</Link></div>
+        </div>
+      ) : <>
+        {list.map(c => <BonusCard key={c.id} c={c} />)}
+        <CalendarButton events={events} name="Laabh welcome bonuses" file="laabh-welcome-bonus.ics" />
+        <details className="more-info"><summary>Good to know</summary><div className="more-body stack-sm">
+          {list.filter(c => c.signupBonus?.note).map(c => <p key={c.id}>{shortName(c)}: {c.signupBonus!.note}</p>)}
+          <p style={{ margin: 0 }}>We guess the last day by adding the months to the day you got the card. Your bank’s offer letter has the exact date.</p>
+        </div></details>
+      </>}
     </div>
   );
 }

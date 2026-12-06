@@ -1,47 +1,51 @@
+import { Link } from 'react-router-dom';
+import { PageIntro, NoCardsYet } from '../../components/ui';
 import { useData } from '../../lib/data';
-import { usd } from '../../lib/format';
-import { usePageTitle } from '../../lib/usePageTitle';
+import { shortName } from '../../lib/plain';
 import { portfolioRows } from '../../lib/tools/planner';
-import { EmptyState, ToolHeader, num, useToolCtx } from './shared';
+import { pointsName, pointsToDollars } from '../../lib/tools/words';
+import { dollars, Stepper, useToolCtx } from './shared';
 
 export default function PointsPage() {
-  usePageTitle('Points portfolio');
-  const { currencies, currencyById } = useData();
+  const { currencies } = useData();
   const { owned, wallet, actions } = useToolCtx();
-  const ids = [...new Set([...owned.map(c => c.currencyId), ...Object.keys(wallet.balances)])].filter(id => currencyById(id));
-  const shown = currencies.filter(c => ids.includes(c.id));
-  const rows = portfolioRows(currencies, wallet.balances, wallet.settings.cppOverrides);
+  const ids = new Set([...owned.map(c => c.currencyId), ...Object.keys(wallet.balances)]);
+  const shown = currencies.filter(c => ids.has(c.id) && c.type !== 'cashback');
+  const rows = portfolioRows(shown, wallet.balances, wallet.settings.cppOverrides);
   const tot = rows.reduce((a, r) => ({ low: a.low + r.low, mid: a.mid + r.mid, high: a.high + r.high }), { low: 0, mid: 0, high: 0 });
+  const value = (id: string) => wallet.settings.cppOverrides[id] ?? currencies.find(c => c.id === id)!.cppDefault;
   return (
     <div className="stack">
-      <ToolHeader title="Points portfolio" intro="Enter your point and mile balances to see an estimated dollar range. Values are estimates; what points are worth depends on how you redeem them." />
-      {!shown.length ? <EmptyState to="/cards" cta="Add your cards">Add cards to your wallet and their reward currencies will appear here.</EmptyState> : (
-        <>
-          <div className="stats" aria-live="polite">
-            <div className="stat"><div className="n">{usd(tot.low)}</div><div className="l">conservative</div></div>
-            <div className="stat hl"><div className="n" data-testid="pts-mid">{usd(tot.mid)}</div><div className="l">default estimate</div></div>
-            <div className="stat"><div className="n">{usd(tot.high)}</div><div className="l">optimistic (best transfers)</div></div>
+      <PageIntro emoji="💰" title="What are my points worth?" what="Type how many points or miles you have. We’ll show about how much money that is." />
+      {!owned.length && !shown.length ? <NoCardsYet why="Add your cards first. Then type your points here." />
+        : !shown.length ? (
+          <div className="note good stack-sm" role="status">
+            <p style={{ margin: 0 }}>Your cards give cash back, so your rewards are already in dollars. 🎉 Nothing to work out here.</p>
+            <div><Link className="btn secondary" to="/which-card">🛒 Which card should I use?</Link></div>
           </div>
-          <div className="panel tablewrap">
-            <table>
-              <caption className="sr-only">Balances by currency</caption>
-              <thead><tr><th>Currency</th><th>Balance</th><th className="right">Low</th><th className="right">Default</th><th className="right">High</th></tr></thead>
-              <tbody>{shown.map(c => {
-                const r = rows.find(x => x.currencyId === c.id); const o = wallet.settings.cppOverrides[c.id];
-                return (
-                  <tr key={c.id}>
-                    <td><strong>{c.name}</strong><div className="small muted">{c.cppLow}¢ / {o ? `${o}¢ (yours)` : `${c.cppDefault}¢`} / {c.cppHigh}¢ per point</div></td>
-                    <td><input type="number" min={0} step={100} value={wallet.balances[c.id] || ''} placeholder="0" aria-label={`${c.name} balance`} onChange={e => actions.setBalance(c.id, num(e.target.value) || null)} /></td>
-                    <td className="right">{usd(r?.low ?? 0)}</td><td className="right">{usd(r?.mid ?? 0)}</td><td className="right">{usd(r?.high ?? 0)}</td>
-                  </tr>
-                );
-              })}</tbody>
-            </table>
-          </div>
-          <div className="panel"><h2>Expiry notes</h2>
-            <p className="small muted">Programs differ: many bank points do not expire while the account is open and in good standing, but closing a card can forfeit them (transfer or redeem first). Airline and hotel miles can expire after inactivity. Check each program&apos;s current terms; we do not track expiry dates.</p></div>
-        </>
-      )}
+        ) : <>
+          <section className="panel stack-sm tool-result" aria-live="polite">
+            <p className="tool-big" style={{ margin: 0 }}>Your points are worth about <span className="money" data-testid="pts-mid">{dollars(tot.mid)}</span>.</p>
+            <p className="muted" style={{ margin: 0 }}>{tot.mid > 0 ? `It could be ${dollars(tot.low)} to ${dollars(tot.high)}, depending on how you use them.` : 'Type how many you have below — you can find it in your bank’s app.'}</p>
+          </section>
+          {shown.map(c => {
+            const from = owned.filter(o => o.currencyId === c.id);
+            const bal = wallet.balances[c.id] ?? 0;
+            return (
+              <section key={c.id} className="panel stack-sm" aria-labelledby={`p-${c.id}`}>
+                <h2 id={`p-${c.id}`} style={{ margin: 0 }}>{pointsName(c)}</h2>
+                {from.length > 0 && <p className="small muted" style={{ margin: 0 }}>From your {from.map(shortName).join(', ')}</p>}
+                <Stepper label={`How many ${pointsName(c)} do you have?`} value={bal} prefix="" step={1000} onChange={v => actions.setBalance(c.id, v || null)} />
+                <p style={{ margin: 0 }}>That’s about <span className="money">{dollars(pointsToDollars(bal, value(c.id)))}</span>.</p>
+              </section>
+            );
+          })}
+          {shown.some(c => c.partners.length) && <div><Link className="btn big" to="/transfers">🗺️ Turn points into flights & hotels →</Link></div>}
+          <details className="more-info"><summary>How we count</summary><div className="more-body stack-sm">
+            {shown.map(c => <p key={c.id}>{pointsName(c)} (the bank calls them “{c.name}”): we count 1,000 as about {dollars(pointsToDollars(1000, value(c.id)))}. Used well for travel, 1,000 can be worth up to {dollars(pointsToDollars(1000, c.cppHigh))}.</p>)}
+            <p style={{ margin: 0 }}>Points can disappear if you close the card, so use them first. Airline and hotel points can run out if you don’t use them for a long time.</p>
+          </div></details>
+        </>}
     </div>
   );
 }
