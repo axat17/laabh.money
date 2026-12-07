@@ -1,36 +1,16 @@
-import { useMemo, type ReactNode } from 'react';
+import { useMemo } from 'react';
 import { Plus } from 'lucide-react';
 import { ButtonLink } from '../ui/Button';
 import { EmptyState } from '../ui/EmptyState';
 import { useData } from '../lib/data';
 import type { ValuationCtx } from '../lib/earn';
-import { money100 } from '../lib/plain';
 import type { Card } from '../lib/schema';
-import { usePageTitle } from '../lib/usePageTitle';
 import { useWallet } from '../lib/useWallet';
-
-/** Every page starts with this: big title + one line "What is this?" in plain words. Also sets the tab title.
- *  (`emoji` is ignored since v3 — the shell carries icons; kept so older pages compile.) */
-export function PageIntro({ title, what, children }: { emoji?: string; title: string; what: ReactNode; children?: ReactNode }) {
-  usePageTitle(title);
-  return (
-    <header className="page-intro">
-      <h1>{title}</h1>
-      <p className="what">{what}</p>
-      {children}
-    </header>
-  );
-}
-
-/** "$6 back for every $100" with the dollar amount emphasised. */
-export function MoneyPer100({ value, short = false }: { value: number; short?: boolean }) {
-  return <span><span className="money">{money100(value)}</span>{short ? ' per $100' : ' back for every $100'}</span>;
-}
 
 /** Empty state used when a page needs cards first. */
 export function NoCardsYet({ why = 'Add your cards first so we can help.' }: { why?: string }) {
   return (
-    <EmptyState art="cards" title="No cards yet" role="status" className="ui-surface pad-md"
+    <EmptyState art="cards" title="No cards yet" role="status" className="ui-surface pad-lg"
       action={<ButtonLink to="/" size="lg" icon={<Plus />}>Add my cards</ButtonLink>}>
       <p>{why}</p>
     </EmptyState>

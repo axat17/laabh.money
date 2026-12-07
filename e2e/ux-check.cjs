@@ -1,6 +1,6 @@
 // UX acceptance check (docs/UX-SPEC.md). Run against a preview server:
 //   npm run build && npx vite preview --port 4173 &  node e2e/ux-check.cjs [baseUrl] [--shots]
-// Uses a globally available `playwright`. Writes screenshots to docs/screenshots/v2-*.png with --shots.
+// Uses a globally available `playwright`. Writes screenshots to docs/screenshots/v3-*.png with --shots.
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -22,7 +22,7 @@ function watch(page, errors) {
   page.on('pageerror', e => errors.push(`pageerror: ${e.message}`));
   page.on('request', r => { const u = r.url(); if (!u.startsWith(BASE.replace(/#.*/, '').replace(/\/$/, '')) && !u.startsWith('data:') && !u.startsWith('blob:')) errors.push(`external request: ${u}`); });
 }
-const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v2-${name}.png`), fullPage: false }); };
+const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v3-${name}.png`), fullPage: false }); };
 async function addBySearch(page, q, name) {
   await page.getByLabel('Which cards do you have?').fill(q);
   await page.getByRole('listbox', { name: 'Matching cards' }).getByRole('option', { name: new RegExp(name) }).first().click();
@@ -62,17 +62,27 @@ async function run(browser, vp, tag) {
   await page.goto(url('/'));
   await page.reload();
   await page.getByRole('heading', { name: 'You have 4 cards.' }).waitFor();
-  ok(await page.getByText(/free money to use/).isVisible(), 'home shows free money tile');
+  ok(/ends this month/.test(await page.getByTestId('month-money').innerText()), 'home shows the free money that ends this month');
   await shot(page, `home-cards-${tag}`);
   await page.goto(url('/which-card/dining'));
   await page.getByRole('heading', { name: /Use your/ }).waitFor();
+  await page.waitForTimeout(600);
   await shot(page, `which-card-answer-${tag}`);
+  // travel-website-only rates never win: flights → Amex Platinum (5x booked directly), Uber/taxi is not Freedom Unlimited's Chase Travel rate
+  await page.goto(url('/which-card/flights'));
+  ok(/Use your Amex Platinum/.test(await page.getByRole('heading', { name: /Use your/ }).innerText()), 'flights answer is Amex Platinum');
+  await page.goto(url('/which-card/transit'));
+  const transit = await page.getByRole('heading', { name: /Use your/ }).innerText();
+  ok(!/Freedom Unlimited/.test(transit) && !/^\$7\.50$/.test(await page.getByTestId('answer-per100').locator('.wc-amt').innerText()), `Uber/taxi answer is not the Chase Travel rate (${transit})`);
   await page.goto(url('/free-money'));
   const uber = page.getByRole('button', { name: /^I used it: \$10 Uber money/ });
   await uber.first().click();
   await page.reload();
+  await page.locator('.fm-done > summary').click(); // the "Done" list starts folded
   ok(await page.getByRole('button', { name: /^Used: \$10 Uber money/ }).first().getAttribute('aria-pressed') === 'true', 'Uber tick survives reload');
+  await page.locator('.fm-done > summary').click();
   ok(!/missed/i.test(await page.locator('body').innerText()), 'no "missed" on free money');
+  await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(300);
   await shot(page, `free-money-${tag}`);
   const [dl] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: /Add reminders to my calendar/ }).click()]);
   const ics = fs.readFileSync(await dl.path(), 'utf8');
@@ -86,11 +96,12 @@ async function run(browser, vp, tag) {
   // card page
   await page.goto(url('/card/amex-gold'));
   await page.getByText('Is this card worth it?').waitFor();
+  await page.waitForTimeout(300);
   await shot(page, `card-page-${tag}`);
   // store search
   await page.goto(url('/which-card'));
   await page.getByLabel(/type the store name/).fill('costco');
-  await page.getByRole('list', { name: 'Matching stores' }).getByRole('link', { name: /^Costco/ }).first().click();
+  await page.getByRole('listbox', { name: 'Matching stores' }).getByRole('option', { name: /^Costco/ }).first().click();
   await page.getByRole('heading', { name: /Use your/ }).waitFor();
   ok(/only take Visa/.test(await page.locator('main').innerText()), 'Costco Visa caveat shown');
   // mover

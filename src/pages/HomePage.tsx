@@ -9,7 +9,7 @@ import { diffDays, parseYMD, prettyDate } from '../lib/dates';
 import { compareRates, rateFor } from '../lib/earn';
 import { plural, usd } from '../lib/format';
 import {
-  CATEGORY_TILES, deadlineSentence, endsIn, greeting, money100, moneyTitle, nextDeadline, per100, shortName, thisMonthMoney, tipOfDay, upcomingDeadlines,
+  CATEGORY_TILES, deadlineSentence, endsIn, endsThisMonth, greeting, money100, moneyTitle, nextDeadline, per100, shortName, tipOfDay, upcomingDeadlines,
 } from '../lib/plain';
 import type { CategoryId } from '../lib/schema';
 import { usePageTitle } from '../lib/usePageTitle';
@@ -24,6 +24,7 @@ import { Menu } from '../ui/Menu';
 import { ProgressBar, ProgressRing } from '../ui/Progress';
 import { Stat, Surface } from '../ui/Surface';
 import { Timeline } from '../ui/Timeline';
+import { PageHeader } from '../ui/PageHeader';
 import { useToast } from '../ui/Toast';
 
 const longDate = (ymd: string) => { const [y, m, d] = parseYMD(ymd); return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }); };
@@ -82,30 +83,30 @@ function FirstVisit() {
 const QUICK: CategoryId[] = ['groceries', 'dining', 'gas', 'online-shopping', 'flights', 'transit'];
 
 function MonthHero({ inst, today }: { inst: ReturnType<typeof buildInstances>; today: string }) {
-  const m = thisMonthMoney(inst, today);
+  // Same definition and number as the first group on Free money ("Use before Dec 31 · ends this month").
+  const m = endsThisMonth(inst, today);
   const next = nextDeadline(inst, today);
   const hasFree = inst.some(i => i.benefit.valueUsd > 0);
   let headline: React.ReactNode, sub: React.ReactNode;
   if (!hasFree) { headline = 'Your cards don’t give any free money — that’s OK'; sub = 'Use “Which card?” to get the most back when you shop.'; }
-  else if (m.available === 0) { headline = 'None of your free money comes back every month'; sub = next ? 'Your free money comes once a year or a few times a year.' : 'All your free money is used for now. Nice!'; }
-  else if (m.left === 0) { headline = `You used all ${money100(m.available)} this month. Nice!`; sub = 'More free money comes back next month.'; }
-  else { headline = <>You have <span className="hero-amt num">{money100(m.left)}</span> free money to use this month</>; sub = m.used > 0 ? `You’ve used ${money100(m.used)} of ${money100(m.available)} so far.` : `It comes back every month — tick it off when you use it.`; }
-  const nextMonth = (() => { const [y, mo] = parseYMD(today); return mo === 12 ? `${y + 1}-01-01` : `${y}-${String(mo + 1).padStart(2, '0')}-01`; })();
+  else if (m.total === 0) { headline = 'No free money ends this month'; sub = next ? 'Your next free money runs out later — see below.' : 'All your free money is used for now. Nice!'; }
+  else if (m.left === 0) { headline = `You used all ${money100(m.total)} that ends this month. Nice!`; sub = 'More free money comes back soon.'; }
+  else { headline = <>You have <span className="hero-amt num">{money100(m.left)}</span> of free money that ends this month</>; sub = m.used > 0 ? `You’ve used ${money100(m.used)} of ${money100(m.total)} so far.` : `Use it before ${prettyDate(m.end, false)} — tick it off when you do.`; }
   return (
     <Surface className="hero-month" tone="hero" padding="lg" title={<span className="eyebrow-title">This month</span>} titleAs="h2">
       <div data-testid="month-money">
         <p className="hm-headline">{headline}</p>
         <p className="hm-sub">{sub}</p>
       </div>
-      {m.available > 0 && (
+      {m.total > 0 && (
         <div className="hm-meter">
-          <ProgressRing value={m.used} max={m.available} label="Free money used this month" size={76} stroke={8} tone="success" valueText={`${money100(m.used)} of ${money100(m.available)} used`}>
-            <span className="ring-big num">{Math.round((m.used / m.available) * 100)}%</span>
+          <ProgressRing value={m.used} max={m.total} label="Free money that ends this month, used" size={76} stroke={8} tone="success" valueText={`${money100(m.used)} of ${money100(m.total)} used`}>
+            <span className="ring-big num">{Math.round((m.used / m.total) * 100)}%</span>
           </ProgressRing>
           <dl className="hm-legend">
             <div><dt>Used</dt><dd className="num">{money100(m.used)}</dd></div>
-            <div><dt>Left</dt><dd className="num">{money100(m.left)}</dd></div>
-            <div><dt>Comes back</dt><dd>{prettyDate(nextMonth, false)}</dd></div>
+            <div><dt>Ends this month</dt><dd className="num" data-testid="home-ends-this-month">{money100(m.left)}</dd></div>
+            <div><dt>Last day</dt><dd>{prettyDate(m.end, false)}</dd></div>
           </dl>
         </div>
       )}
@@ -226,11 +227,8 @@ function Dashboard() {
   const tip = tipOfDay(inst, today);
   return (
     <div className="dash">
-      <header className="page-intro dash-head">
-        <p className="eyebrow">{greeting(new Date().getHours())} · {longDate(today)}</p>
-        <h1>You have {plural(owned.length, 'card')}.</h1>
-        <p className="what">Here’s your free money, and the best card for what you buy.</p>
-      </header>
+      <PageHeader className="dash-head" docTitle={false} eyebrow={<>{greeting(new Date().getHours())} · {longDate(today)}</>}
+        title={`You have ${plural(owned.length, 'card')}.`} what="Here’s your free money, and the best card for what you buy." />
       <div className="dash-grid">
         <MonthHero inst={inst} today={today} />
         <QuickAnswers today={today} />

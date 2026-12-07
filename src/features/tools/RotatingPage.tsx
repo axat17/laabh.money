@@ -1,12 +1,19 @@
 import { Link } from 'react-router-dom';
-import { CardArt } from '../../components/CardArt';
-import { PageIntro } from '../../components/ui';
+import { Plus, Power } from 'lucide-react';
 import { addDays, nextQuarter, quarterOf } from '../../lib/dates';
 import type { IcsEvent } from '../../lib/ics';
 import { issuerShort, plainify, shortName, tileFor } from '../../lib/plain';
 import type { Card, RotatingQuarter } from '../../lib/schema';
 import { blockEnd, blockStart, blockWords } from '../../lib/tools/words';
 import { useToday } from '../../lib/useToday';
+import { ButtonLink } from '../../ui/Button';
+import { CardArt } from '../../ui/CardArt';
+import { Badge } from '../../ui/Chip';
+import { Disclosure } from '../../ui/Disclosure';
+import { PageHeader } from '../../ui/PageHeader';
+import { ProgressBar } from '../../ui/Progress';
+import { Surface } from '../../ui/Surface';
+import { cx } from '../../ui/cx';
 import { CalendarButton, dollars, Stepper, useLocal, useToolCtx } from './shared';
 
 /** "Grocery stores, dining" — the bank's own label, cleaned of notes in brackets. */
@@ -33,43 +40,41 @@ export default function RotatingPage() {
   const block = (c: Card, q: { year: number; quarter: number }, now: boolean) => {
     const r = find(c, q);
     const when = `${now ? 'Right now' : 'Next'} (${blockWords(q.quarter)})`;
-    if (!r) return <div className="rot-block"><h3>{when}</h3><p className="muted" style={{ margin: 0 }}>The bank hasn’t said yet. We’ll show it here when they do.</p></div>;
+    if (!r) return <div className="rot-block"><h3 className="rot-when">{when}</h3><p className="muted">The bank hasn’t said yet. We’ll show it here when they do.</p></div>;
     const key = `${c.id}|${r.year}Q${r.quarter}`; const s = spent[key] ?? 0;
     return (
-      <div className="rot-block stack-sm">
-        <h3>{when}</h3>
-        <p className="tool-where" style={{ margin: 0 }}><strong>{whereWords(r)}</strong></p>
-        <p style={{ margin: 0 }}>About <span className="money">{dollars(per100(c, r))}</span> back for every $100{r.capUsd ? `, on up to ${dollars(r.capUsd)}` : ''}.</p>
-        {r.activationRequired && <p className="signup-badge" style={{ margin: 0 }}>👆 Turn it on first in your {issuerShort(c.issuer)} app</p>}
-        {now && r.capUsd && <>
+      <div className={cx('rot-block', now && 'is-now')}>
+        <h3 className="rot-when">{when}</h3>
+        <p className="rot-where">{whereWords(r)}</p>
+        <p>About <span className="money-text">{dollars(per100(c, r))}</span> back for every $100{r.capUsd ? `, on up to ${dollars(r.capUsd)}` : ''}.</p>
+        {r.activationRequired && <Badge tone="info" icon={<Power />}>Turn it on first in your {issuerShort(c.issuer)} app</Badge>}
+        {now && r.capUsd && <div className="rot-track">
           <Stepper label="How much have you spent there so far?" value={s} onChange={v => setSpent({ ...spent, [key]: v })} step={50} />
-          <div className="progress" role="progressbar" aria-label="Bonus used" aria-valuemin={0} aria-valuemax={r.capUsd} aria-valuenow={Math.min(s, r.capUsd)}><i style={{ width: `${Math.min(100, (s / r.capUsd) * 100)}%` }} /></div>
-          <p className="small" style={{ margin: 0 }}>{s >= r.capUsd ? 'You used the whole bonus. 🎉 Now use another card here.' : `${dollars(r.capUsd - s)} left at the bonus.`}</p>
-        </>}
+          <ProgressBar value={Math.min(s, r.capUsd)} max={r.capUsd} label="Bonus used" tone="brand" />
+          <p className="small">{s >= r.capUsd ? 'You used the whole bonus. Now use another card here.' : `${dollars(r.capUsd - s)} left at the bonus.`}</p>
+        </div>}
       </div>
     );
   };
   const examples = cards.filter(c => c.rotatingSchedule.length > 0 && c.status === 'open');
   return (
-    <div className="stack">
-      <PageIntro emoji="🔄" title="Bonus stores that change every 3 months" what="Some cards give extra money back at different stores every 3 months. You have to turn it on each time." />
+    <div className="page">
+      <PageHeader title="Bonus stores that change every 3 months" what="Some cards give extra money back at different stores every 3 months. You have to turn it on each time." />
       {!rot.length ? (
-        <div className="panel stack" role="status">
-          <p style={{ margin: 0, fontSize: '1.1rem' }}>None of your cards do this. That’s okay! Cards like these do:</p>
-          <ul className="row-list">
-            {examples.map(c => { const r = find(c, cq); return <li key={c.id}><CardArt card={c} small /><span className="grow"><Link to={`/card/${c.id}`}>{shortName(c)}</Link>{r && <span className="small muted" style={{ display: 'block' }}>Right now: {whereWords(r)}</span>}</span></li>; })}
+        <Surface title="None of your cards do this. That’s okay!" description="Cards like these do:" role="status" footer={<ButtonLink to="/" size="lg" icon={<Plus />}>Add a card</ButtonLink>}>
+          <ul className="ui-list">
+            {examples.map(c => { const r = find(c, cq); return <li key={c.id} className="ui-row"><span className="ui-row-lead"><CardArt card={c} size="sm" /></span><span className="ui-row-main"><Link className="ui-row-title" to={`/card/${c.id}`}>{shortName(c)}</Link>{r && <span className="ui-row-sub">Right now: {whereWords(r)}</span>}</span></li>; })}
           </ul>
-          <div><Link className="btn big" to="/">🃏 Add a card</Link></div>
-        </div>
+        </Surface>
       ) : <>
         {rot.map(c => (
-          <section key={c.id} className="panel stack" aria-labelledby={`r-${c.id}`}>
-            <div className="row"><CardArt card={c} small /><h2 id={`r-${c.id}`} style={{ margin: 0 }}><Link to={`/card/${c.id}`}>{shortName(c)}</Link></h2></div>
-            <div className="month-grid">{block(c, cq, true)}{block(c, nq, false)}</div>
-          </section>
+          <Surface key={c.id} aria-labelledby={`r-${c.id}`}>
+            <div className="bn-head"><CardArt card={c} size="sm" /><h2 id={`r-${c.id}`} className="bn-title grow"><Link to={`/card/${c.id}`}>{shortName(c)}</Link></h2></div>
+            <div className="rot-grid">{block(c, cq, true)}{block(c, nq, false)}</div>
+          </Surface>
         ))}
         <CalendarButton events={events} name="Laabh bonus stores" file="laabh-bonus-stores.ics" />
-        <details className="more-info"><summary>Good to know</summary><div className="more-body"><p style={{ margin: 0 }}>Banks pick the stores. Sometimes we show them before the bank has said for sure — always check your bank’s app.</p></div></details>
+        <Disclosure summary="Good to know"><p>Banks pick the stores. Sometimes we show them before the bank has said for sure — always check your bank’s app.</p></Disclosure>
       </>}
     </div>
   );

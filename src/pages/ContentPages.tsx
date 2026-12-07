@@ -1,17 +1,49 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import { ChevronRight, FileText, HelpCircle, Info, Lock, Sigma, type LucideIcon } from 'lucide-react';
 import { REPO_URL, STALE_DAYS } from '../config';
-import { PageIntro } from '../components/ui';
+import { Accordion } from '../ui/Disclosure';
+import { Callout } from '../ui/Callout';
+import { IconTile, type Tint } from '../ui/icons';
+import { PageHeader } from '../ui/PageHeader';
+import { Surface } from '../ui/Surface';
 
-function Page({ emoji, title, what, children }: { emoji: string; title: string; what: string; children: React.ReactNode }) {
-  return <article className="prose stack"><PageIntro emoji={emoji} title={title} what={what} />{children}</article>;
+const PAGES: { to: string; label: string; icon: LucideIcon; tint: Tint }[] = [
+  { to: '/about', label: 'How Laabh works', icon: Info, tint: 'indigo' },
+  { to: '/faq', label: 'Questions people ask', icon: HelpCircle, tint: 'sky' },
+  { to: '/privacy', label: 'Your privacy', icon: Lock, tint: 'green' },
+  { to: '/methodology', label: 'How we pick the best card', icon: Sigma, tint: 'violet' },
+  { to: '/disclaimer', label: 'The small print', icon: FileText, tint: 'slate' },
+];
+
+function Page({ title, what, children }: { title: string; what: string; children: React.ReactNode }) {
+  const here = PAGES.find(p => p.to === useLocation().pathname);
+  return (
+    <div className="page content-page">
+      <PageHeader title={title} what={what} lead={here && <IconTile icon={here.icon} tint={here.tint} size={56} />} />
+      <div className="split content-split">
+        <Surface as="article" padding="lg" className="prose">{children}</Surface>
+        <MoreLinks />
+        </div>
+    </div>
+  );
 }
-const MoreLinks = () => (
-  <p className="row"><Link to="/faq">Questions people ask</Link><Link to="/privacy">Your privacy</Link><Link to="/methodology">How we pick the best card</Link><Link to="/disclaimer">The small print</Link></p>
-);
+function MoreLinks() {
+  const { pathname } = useLocation();
+  return (
+    <Surface as="nav" padding="none" aria-label="More about Laabh" className="content-nav">
+      <ul className="ui-list is-nav">
+        {PAGES.filter(p => p.to !== pathname).map(p => (
+          <li key={p.to}><Link to={p.to} className="ui-row"><span className="ui-row-lead"><IconTile icon={p.icon} tint={p.tint} size={32} /></span>
+            <span className="ui-row-main ui-row-title">{p.label}</span><ChevronRight size={18} aria-hidden="true" className="ui-row-chev" /></Link></li>
+        ))}
+      </ul>
+    </Surface>
+  );
+}
 
 export function AboutPage() {
   return (
-    <Page emoji="ℹ️" title="How Laabh works" what="Laabh helps you get more from the credit cards you already have. It’s free.">
+    <Page title="How Laabh works" what="Laabh helps you get more from the credit cards you already have. It’s free.">
       <ol>
         <li><strong>Pick your cards.</strong> Tap the cards you have. They’re saved on your phone.</li>
         <li><strong>See which card to use.</strong> Tap what you’re buying, like groceries or gas. We show which of your cards pays you back the most.</li>
@@ -26,14 +58,13 @@ export function AboutPage() {
         <li>We show where every number came from and when we last checked it.</li>
       </ul>
       <p>“Laabh” means “gain” in Hindi. We only cover US credit cards for now. The code is open for anyone to see: <a href={REPO_URL} rel="noopener noreferrer">{REPO_URL.replace('https://', '')}</a>.</p>
-      <MoreLinks />
     </Page>
   );
 }
 
 export function PrivacyPage() {
   return (
-    <Page emoji="🔒" title="Your privacy" what="Short answer: your cards never leave your phone.">
+    <Page title="Your privacy" what="Short answer: your cards never leave your phone.">
       <ul>
         <li><strong>No account.</strong> There’s nothing to sign up for. We have no place to keep your info.</li>
         <li><strong>Saved on this device.</strong> The cards you pick and the things you tick off are saved in this browser only.</li>
@@ -42,15 +73,14 @@ export function PrivacyPage() {
         <li><strong>If you clear your browser, your cards are gone.</strong> <Link to="/backup">Save a backup</Link> to be safe.</li>
         <li><strong>Calendar reminders</strong> are made right on your phone. Nothing is sent to us.</li>
       </ul>
-      <p className="note">We will <strong>never</strong> ask for your card number, bank login or password. Never type them here.</p>
-      <MoreLinks />
+      <Callout tone="warning">We will <strong>never</strong> ask for your card number, bank login or password. Never type them here.</Callout>
     </Page>
   );
 }
 
 export function MethodologyPage() {
   return (
-    <Page emoji="🧮" title="How we pick the best card" what="Here is how we do the math, in plain words.">
+    <Page title="How we pick the best card" what="Here is how we do the math, in plain words.">
       <h2>Where the facts come from</h2>
       <p>We read each bank’s own website first, then check other trusted sites. A person reviews every change. Each card shows the date we last checked it. If it’s been more than {STALE_DAYS} days, we tell you. If we haven’t double-checked a card yet, we say so.</p>
       <h2>Which card gives the most back</h2>
@@ -65,7 +95,6 @@ export function MethodologyPage() {
       <p>Points can be worth more or less depending on how you use them. We use a careful, middle value. Cash back is always worth what it says.</p>
       <h2>Free money</h2>
       <p>We add up free money at full value: $10 every month counts as $120 a year. You only really get it if you use it.</p>
-      <MoreLinks />
     </Page>
   );
 }
@@ -83,16 +112,15 @@ const FAQ: [string, React.ReactNode][] = [
 ];
 export function FaqPage() {
   return (
-    <Page emoji="❓" title="Questions people ask" what="Quick answers. Tap a question to open it.">
-      <div className="faq">{FAQ.map(([q, a]) => <details key={q} className="more-info"><summary>{q}</summary><div className="more-body"><p style={{ margin: 0 }}>{a}</p></div></details>)}</div>
-      <MoreLinks />
+    <Page title="Questions people ask" what="Quick answers. Tap a question to open it.">
+      <Accordion items={FAQ.map(([q, a]) => ({ id: q, summary: q, content: <p>{a}</p> }))} />
     </Page>
   );
 }
 
 export function DisclaimerPage() {
   return (
-    <Page emoji="📜" title="The small print" what="Please read this before you rely on Laabh.">
+    <Page title="The small print" what="Please read this before you rely on Laabh.">
       <ul>
         <li>Laabh gives information, <strong>not money advice</strong>.</li>
         <li>We are not part of any bank or card company. Card names belong to their owners. Our card pictures are just drawings.</li>
@@ -100,7 +128,6 @@ export function DisclaimerPage() {
         <li>When we mention a card you don’t have, it’s just for your information. We are not telling you to apply.</li>
         <li>What points are worth is our best guess. Yours may be different.</li>
       </ul>
-      <MoreLinks />
     </Page>
   );
 }

@@ -35,7 +35,7 @@ const PAGES = {
     ok(await page.getByRole('button', { name: /Typical family/ }).getAttribute('aria-pressed') === 'true', 'planner: Typical family preset is the default');
     const g0 = await money(page, 'plan-gross');
     ok(g0 > 0, `planner: answer with zero input ($${g0})`);
-    if (tag === 'mobile') await shot(page, 'planner');
+    await shot(page, 'planner', tag);
     for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'More for Restaurants & food delivery' }).click();
     const g1 = await money(page, 'plan-gross');
     ok(g1 > g0, `planner: + stepper raises the yearly amount ($${g0} -> $${g1})`);
@@ -49,7 +49,6 @@ const PAGES = {
   },
   '/add-next': async (page, tag) => {
     await page.getByText('Best next card for you:').waitFor();
-    if (tag === 'mobile') await shot(page, 'add-next');
     await page.getByRole('button', { name: /Only cards with no yearly fee/ }).click();
     const t = await mainText(page);
     ok(/Best next card for you/.test(t) || /No cards match/.test(t), 'add-next: no-fee filter keeps an answer');
@@ -62,7 +61,6 @@ const PAGES = {
     await page.getByLabel('Pick card 2').fill('Discover');
     await page.getByRole('list', { name: 'Matching cards' }).getByRole('button').first().click();
     ok(/discover/i.test(page.url()), 'compare: picking a card by picture updates the comparison');
-    if (tag === 'mobile') await shot(page, 'compare');
   },
   '/trip': async page => {
     await page.getByRole('button', { name: /Trip to another country/ }).click();
@@ -105,7 +103,7 @@ async function run(browser, vp, tag) {
   await ctx.addInitScript(s => { if (!localStorage.getItem('laabh.v1')) localStorage.setItem('laabh.v1', s); }, JSON.stringify(SAMPLE));
   const page = await ctx.newPage();
   watch(page, errors);
-  shot = async (p, name) => { if (SHOTS) { await p.evaluate(() => window.scrollTo(0, 0)); await p.screenshot({ path: path.join(OUT, `v2-tools-${name}-mobile.png`) }); } };
+  shot = async (p, name, t) => { if (SHOTS) { await p.evaluate(() => window.scrollTo(0, 0)); await p.waitForTimeout(300); await p.screenshot({ path: path.join(OUT, `v3-${name}-${t}.png`) }); } };
   for (const [p, act] of Object.entries(PAGES)) {
     await page.goto(url(p));
     await page.locator('main h1').waitFor();
@@ -121,7 +119,7 @@ async function run(browser, vp, tag) {
   const p2 = await ctx2.newPage(); watch(p2, errors);
   for (const p of Object.keys(PAGES)) {
     await p2.goto(url(p)); await p2.locator('main h1').waitFor();
-    ok(await p2.locator('main a.btn, main button.btn, main .big-search, main .step-btn').count() > 0, `empty wallet: ${p} shows a next step`);
+    ok(await p2.locator('main a.btn, main button.btn, main input[type=search], main .step-btn').count() > 0, `empty wallet: ${p} shows a next step`);
   }
   await ctx2.close();
   for (const w of [320, 390]) {

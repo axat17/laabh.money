@@ -1,10 +1,12 @@
-import type { ElementType, HTMLAttributes, ReactNode } from 'react';
+import type { ElementType, HTMLAttributes, ReactNode, Ref } from 'react';
 import { useId } from 'react';
 import { cx } from './cx';
 
 export interface SurfaceProps extends Omit<HTMLAttributes<HTMLElement>, 'title'> {
   as?: ElementType; title?: ReactNode; titleAs?: 'h2' | 'h3'; description?: ReactNode; action?: ReactNode; footer?: ReactNode;
   tone?: 'default' | 'brand' | 'accent' | 'sunken' | 'hero'; padding?: 'sm' | 'md' | 'lg' | 'none'; interactive?: boolean;
+  /** React 19: refs are plain props. */
+  ref?: Ref<HTMLElement>;
 }
 /** The basic card. Header (title + description + action) and footer slots are optional.
  *  <Surface title="Coming up" action={<Link…>See all</Link>} footer={…}>…</Surface>  — a titled Surface is a labelled region. */

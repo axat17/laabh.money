@@ -4,6 +4,7 @@ import { Shell } from './app/Shell';
 import { PageSkeleton } from './app/PageSkeleton';
 import { EmptyState } from './ui/EmptyState';
 import { Button, ButtonLink } from './ui/Button';
+import { Surface } from './ui/Surface';
 import { useData } from './lib/data';
 import { prettyDate } from './lib/dates';
 import { IncomingShare } from './components/IncomingShare';
@@ -57,10 +58,12 @@ function DataGate({ children }: { children: React.ReactNode }) {
   const { loading, error, reload } = useData();
   if (loading) return <PageSkeleton />;
   if (error) return (
-    <EmptyState art={navigator.onLine === false ? 'offline' : 'error'} title="We couldn’t load the card facts." role="alert"
-      action={<Button onClick={reload}>Try again</Button>}>
-      <p>Check your internet and try again. Your cards are still saved on this device.</p>
-    </EmptyState>
+    <div className="page"><Surface padding="lg">
+      <EmptyState art={navigator.onLine === false ? "offline" : "error"} title="We couldn’t load the card facts." role="alert"
+        action={<Button size="lg" onClick={reload}>Try again</Button>}>
+        <p>Check your internet and try again. Your cards are still saved on this device.</p>
+      </EmptyState>
+    </Surface></div>
   );
   return <>{children}</>;
 }
@@ -68,9 +71,11 @@ function DataGate({ children }: { children: React.ReactNode }) {
 function NotFound() {
   usePageTitle('Page not found');
   return (
-    <EmptyState art="search" titleAs="h1" className="page-intro" title="We can’t find that page" action={<ButtonLink to="/" size="lg">Go to my cards</ButtonLink>}>
-      <p className="what">The link may be old or have a typo. Your cards are still safe.</p>
-    </EmptyState>
+    <div className="page"><Surface padding="lg">
+      <EmptyState art="search" titleAs="h1" title="We can’t find that page" action={<ButtonLink to="/" size="lg">Go to my cards</ButtonLink>}>
+        <p>The link may be old or have a typo. Your cards are still safe.</p>
+      </EmptyState>
+    </Surface></div>
   );
 }
 

@@ -90,36 +90,36 @@ async function numbersMatch(browser) {
   console.log('\n== Numbers match between pages (Busy Ravi)');
   const { ctx, page } = await ctxFor(browser, { cards: RAVI, clock: '2026-12-06T12:00:00' });
   await page.goto(url('/'));
-  // Home "this month" = only money that comes back EVERY month (not the yearly remainder that also ends Dec 31).
+  // ONE definition of "ends this month" (plain.ts endsThisMonth): Home = Free money header = first Free money group = calendar.
   const tile = await page.getByTestId('month-money').innerText();
+  ok(/ends this month/.test(tile), 'home says "ends this month"');
   const tileAmt = money(tile.match(/\$[\d,.]+/)[0]);
   await page.goto(url('/free-money')); await page.reload(); await h1(page).waitFor();
   const firstGroup = page.locator('section.fm-group').first();
-  ok(/this month/.test(await firstGroup.locator('h2').innerText()), 'first free-money group is "this month"');
+  ok(/ends this month$/.test(await firstGroup.locator('h2').innerText()), 'first free-money group is "ends this month"');
   const sum = async loc => Math.round(100 * (await loc.allInnerTexts()).reduce((t, x) => t + money(x.match(/\$[\d,.]+/)[0]), 0)) / 100;
-  const monthly = await sum(firstGroup.locator('.fm-item').filter({ hasText: 'every month' }).locator('.fm-title'));
-  ok(monthly === tileAmt, `home this-month $${tileAmt} = every-month items on Free money $${monthly}`);
-  const groupSum = Math.round(await sum(firstGroup.locator('.fm-title')));
-  ok(groupSum > tileAmt, `December: yearly money ending this month ($${groupSum}) is not counted as "this month" on home ($${tileAmt})`);
+  const groupSum = await sum(firstGroup.locator('.fm-title'));
+  const header = money(await page.getByTestId('ends-this-month').innerText());
+  ok(tileAmt === groupSum && header === groupSum, `home "ends this month" $${tileAmt} = Free money header $${header} = first group $${groupSum}`);
+  ok(groupSum > 200, `December: yearly money ending Dec 31 is included ($${groupSum})`);
   await page.goto(url('/calendar')); await page.reload(); await h1(page).waitFor();
-  const cal = await page.locator('section.panel', { has: page.getByRole('heading', { name: 'Dec 2026' }) }).locator('.badge.warn').innerText();
-  ok(money(cal.match(/\$[\d,]+/)[0]) === groupSum, `calendar "Dec 2026 ${cal}" = everything ending this month on Free money $${groupSum}`);
+  const cal = money(await page.getByTestId('month-open-2026-12').innerText());
+  ok(cal === groupSum, `calendar Dec 2026 $${cal} = everything ending this month on Free money $${groupSum}`);
   await page.goto(url('/free-money')); await page.reload(); await h1(page).waitFor();
-  const progress = await page.getByRole('region', { name: 'Your progress' }).innerText();
-  const yearly = money(progress.match(/up to (\$[\d,]+)/)[1]);
+  const yearly = money(await page.getByTestId('year-total').innerText());
   let cardSum = 0;
   for (const id of RAVI) {
     await page.goto(url(`/card/${id}`)); await page.reload(); await h1(page).waitFor();
-    const m = (await page.locator('main').innerText()).match(/Free money — up to (\$[\d,]+) a year/);
-    cardSum += m ? money(m[1]) : 0;
+    const el = page.getByTestId('card-free-year');
+    cardSum += (await el.count()) ? money((await el.innerText()).match(/\$[\d,]+/)[0]) : 0;
   }
   ok(yearly === cardSum, `Free money yearly total $${yearly} = sum of card pages $${cardSum}`);
   // $ per $100 for groceries: Which card = card page = compare
   await page.goto(url('/which-card/groceries')); await page.reload();
   await page.getByRole('heading', { name: /Use your Amex Gold/ }).waitFor();
-  const wc = (await page.locator('main').innerText()).match(/about (\$[\d.]+) back for every \$100/)[1];
+  const wc = (await page.getByTestId('answer-per100').innerText()).match(/\$[\d.]+/)[0];
   await page.goto(url('/card/amex-gold')); await page.reload(); await h1(page).waitFor();
-  const cp = (await page.locator('main').innerText()).match(/About (\$[\d.]+) back for every \$100 on groceries/)[1];
+  const cp = (await page.getByTestId('earn-groceries').locator('.amt-pill').innerText()).trim();
   await page.goto(url('/compare')); await page.reload(); await h1(page).waitFor();
   const cmpRow = await page.locator('main').innerText();
   ok(wc === cp && cmpRow.includes(wc), `groceries with Amex Gold: Which card ${wc} = card page ${cp} = compare`);
@@ -127,9 +127,9 @@ async function numbersMatch(browser) {
   // A lone Freedom Unlimited is plain cash back: 1.5% = $1.50 per $100, and the reason must not contradict the number.
   const solo = await ctxFor(browser, { cards: ['chase-freedom-unlimited'] });
   await solo.page.goto(url('/which-card/other'));
-  await solo.page.getByText(/back for every \$100/).first().waitFor();
+  await solo.page.getByTestId('answer-per100').waitFor();
   const t = await solo.page.locator('main').innerText();
-  ok(/about \$1\.50 back for every \$100/.test(t), 'lone Freedom Unlimited: $1.50 per $100 on everything else');
+  ok(/^\$1\.50\s+back for every \$100/.test(await solo.page.getByTestId('answer-per100').innerText()), 'lone Freedom Unlimited: $1.50 per $100 on everything else');
   ok(!/Freedom Flex, would give about \$5/.test(t), 'rotating donation bonus is not shown as "everything else"');
   await solo.ctx.close();
 }
@@ -137,10 +137,10 @@ async function numbersMatch(browser) {
 async function dates(browser) {
   console.log('\n== Deadlines on tricky days');
   const cases = [
-    ['2026-12-31T23:00:00', 'Use before Dec 31 (this month)', null],
-    ['2027-01-01T00:30:00', 'Use before Jan 31 (this month)', 'Use before Mar 31'],
-    ['2027-03-31T20:00:00', 'Use before Mar 31 (this month)', 'Use before Jun 30'],
-    ['2028-02-29T10:00:00', 'Use before Feb 29 (this month)', 'Use before Mar 31'],
+    ['2026-12-31T23:00:00', 'Use before Dec 31 · ends this month', null],
+    ['2027-01-01T00:30:00', 'Use before Jan 31 · ends this month', 'Use before Mar 31'],
+    ['2027-03-31T20:00:00', 'Use before Mar 31 · ends this month', 'Use before Jun 30'],
+    ['2028-02-29T10:00:00', 'Use before Feb 29 · ends this month', 'Use before Mar 31'],
   ];
   for (const [when, first, second] of cases) {
     const { ctx, page } = await ctxFor(browser, { cards: RAVI, clock: when });
@@ -148,7 +148,11 @@ async function dates(browser) {
     const heads = await page.locator('section.fm-group h2').allInnerTexts();
     ok(heads[0] === first && (!second || heads[1] === second), `${when.slice(0, 10)}: groups ${heads.slice(0, 2).join(' / ')}`);
     await page.goto(url('/')); await page.reload();
-    ok(/this month/.test(await page.getByTestId('month-money').innerText()), `${when.slice(0, 10)}: home talks about this month`);
+    const home = await page.getByTestId('month-money').innerText();
+    ok(/this month/.test(home), `${when.slice(0, 10)}: home talks about this month`);
+    const homeAmt = (home.match(/\$[\d,.]+/) || ['$0'])[0];
+    await page.goto(url('/free-money')); await page.reload(); await h1(page).waitFor();
+    ok(await page.getByTestId('ends-this-month').innerText() === homeAmt || !/\$/.test(home), `${when.slice(0, 10)}: home ${homeAmt} = Free money "ends this month"`);
     await ctx.close();
   }
 }
@@ -258,7 +262,7 @@ async function kidWords(browser) {
       });
       const bad = [...new Set((text.match(BANNED) || []).map(w => w.toLowerCase()))];
       ok(bad.length === 0, `${cards.length} cards ${r}: no jargon${bad.length ? ' — found: ' + bad.join(', ') : ''}`);
-      const intro = await page.locator('main .page-intro .what, main .pitch-sub').first().innerText().catch(() => '');
+      const intro = await page.locator('main .ui-pagehead-what, main .pitch-sub, main .ui-empty-text').first().innerText().catch(() => '');
       ok(intro.length > 10, `${cards.length} cards ${r}: first line explains the page`);
       const filled = await page.locator('main .btn:not(.secondary):not(.ghost):not(.danger):not(.done):not([aria-pressed=true])').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
       ok(filled <= 1, `${cards.length} cards ${r}: at most one filled main button (${filled})`);

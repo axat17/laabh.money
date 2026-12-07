@@ -7,7 +7,8 @@ import { CARD_STYLES } from '../lib/cardStyles';
 import { shortName } from '../lib/plain';
 import type { Card } from '../lib/schema';
 import { searchCards } from '../lib/search';
-import { usePageTitle } from '../lib/usePageTitle';
+import { PageHeader } from '../ui/PageHeader';
+import { Callout } from '../ui/Callout';
 import { BarCompare } from '../ui/BarCompare';
 import { Button, IconButton } from '../ui/Button';
 import { CardArt } from '../ui/CardArt';
@@ -33,7 +34,6 @@ function Sec({ title, children }: { title: string; children: ReactNode }) {
 const TOKENS = ['--bg', '--surface', '--surface-2', '--border', '--text', '--text-2', '--brand', '--brand-soft', '--accent', '--success', '--warning', '--danger', '--info'];
 
 export default function StyleguidePage() {
-  usePageTitle('Styleguide');
   const { cards } = useData();
   const toast = useToast();
   const [theme, toggleTheme] = useTheme();
@@ -49,12 +49,8 @@ export default function StyleguidePage() {
   const items: PaletteItem[] = [{ id: '1', group: 'Pages', label: 'Free money', to: '/free-money' }, ...cards.slice(0, 8).map(c => ({ id: c.id, group: 'All cards', label: shortName(c), to: `/card/${c.id}`, icon: <CardArt card={c} size="sm" /> }))];
   return (
     <div className="styleguide stack-lg">
-      <header className="page-intro">
-        <p className="eyebrow">Laabh design system v3</p>
-        <h1>Styleguide</h1>
-        <p className="what">Every building block in one place, in every state. Not linked from the app.</p>
-        <div className="row" style={{ marginTop: 16 }}><Button variant="secondary" onClick={toggleTheme}>Switch to {theme === 'dark' ? 'light' : 'dark'} colors</Button></div>
-      </header>
+      <PageHeader eyebrow="Laabh design system v3" title="Styleguide" what="Every building block in one place, in every state. Not linked from the app."
+        action={<Button variant="secondary" onClick={toggleTheme}>Switch to {theme === 'dark' ? 'light' : 'dark'} colors</Button>} />
 
       <Sec title="Color tokens">
         <div className="sg-swatches">{TOKENS.map(t => <div key={t} className="sg-swatch"><span style={{ background: `var(${t})` }} /><code>{t}</code></div>)}</div>
@@ -72,6 +68,17 @@ export default function StyleguidePage() {
         <div><Button iconRight={<ArrowRight />}>See my free money</Button></div>
       </Sec>
 
+      <Sec title="Callouts & list rows">
+        <div className="sg-grid">
+          <Callout tone="info" title="Good to know"><ul><li>Only at US grocery stores.</li><li>Up to $25,000 a year.</li></ul></Callout>
+          <Callout tone="warning">Moving points can’t be undone.</Callout>
+          <Callout tone="success">You did it! The bonus should show up in a few weeks.</Callout>
+        </div>
+        <ul className="ui-list">
+          <li className="ui-row"><span className="ui-row-main"><span className="ui-row-title">Row title</span><span className="ui-row-sub">A plain helper line</span></span><span className="ui-row-trail"><span className="amt-pill">$6</span></span></li>
+          <li className="ui-row"><span className="ui-row-main"><span className="ui-row-title">Muted amount</span></span><span className="ui-row-trail"><span className="amt-pill is-muted">$1</span></span></li>
+        </ul>
+      </Sec>
       <Sec title="Chips & badges">
         <div className="chips">{['all', 'amex', 'chase'].map(c => <FilterChip key={c} selected={chip === c} onClick={() => setChip(c)}>{c === 'all' ? 'All cards' : c[0].toUpperCase() + c.slice(1)}</FilterChip>)}</div>
         <div className="row"><Chip icon={<Lock />}>Stays on your device</Chip><Chip tone="brand">Brand</Chip><Chip tone="success" icon={<Check />}>Done</Chip></div>
