@@ -239,3 +239,46 @@ export function verdict(card: Pick<Card, 'annualFeeUsd' | 'benefits'>): Verdict 
       : `It costs ${usd(fee)} a year. You need to earn more than that back when you shop for it to be worth it.`,
   };
 }
+
+// ---------- this month (home dashboard) ----------
+export interface MonthMoney { available: number; used: number; left: number; items: BenefitInstance[] }
+/**
+ * Free money that comes back EVERY MONTH: what this month gives you, how much you've ticked off, and what's left.
+ * Money that resets once a year / every 3 months is NOT counted, even when its deadline happens to fall this month —
+ * otherwise in December "this month" would show the whole yearly remainder.
+ */
+export function thisMonthMoney(items: BenefitInstance[], today: YMD): MonthMoney {
+  const mine = items.filter(i => i.benefit.period === 'monthly' && !i.expired && i.usedKey && i.window
+    && i.benefit.valueUsd > 0 && i.window.start <= today && (i.endDate ?? '') >= today);
+  const round = (n: number) => Math.round(n * 100) / 100;
+  const available = round(mine.reduce((s, i) => s + i.benefit.valueUsd, 0));
+  const used = round(mine.filter(i => i.used).reduce((s, i) => s + i.benefit.valueUsd, 0));
+  return { available, used, left: round(available - used), items: mine };
+}
+
+export interface Deadline { date: YMD; days: number; amount: number; items: BenefitInstance[] }
+/** Unused free money with a real end date, soonest first (one entry per item). */
+export function upcomingDeadlines(items: BenefitInstance[], today: YMD, limit = 5): BenefitInstance[] {
+  return items.filter(i => !i.used && !i.expired && i.usedKey && i.benefit.valueUsd > 0 && i.endDate && i.endDate < '9999' && i.endDate >= today)
+    .sort((a, b) => a.endDate!.localeCompare(b.endDate!) || b.benefit.valueUsd - a.benefit.valueUsd)
+    .slice(0, limit);
+}
+/** The next date some unused free money runs out, with everything that runs out that day. */
+export function nextDeadline(items: BenefitInstance[], today: YMD): Deadline | null {
+  const all = upcomingDeadlines(items, today, Infinity);
+  if (!all.length) return null;
+  const date = all[0].endDate!;
+  const same = all.filter(i => i.endDate === date);
+  return { date, days: diffDays(today, date), amount: same.reduce((s, i) => s + i.benefit.valueUsd, 0), items: same };
+}
+/** "ends today" / "ends tomorrow" / "ends in 24 days" */
+export function endsIn(days: number): string {
+  return days <= 0 ? 'ends today' : days === 1 ? 'ends tomorrow' : `ends in ${days} days`;
+}
+/** "Uber money ends in 24 days" (one item) or "$45 of free money ends in 24 days" (several). */
+export function deadlineSentence(d: Deadline): string {
+  const what = d.items.length === 1 ? moneyName(d.items[0].benefit) : `${usd(d.amount)} of free money`;
+  return `${what[0].toUpperCase()}${what.slice(1)} ${endsIn(d.days)}`;
+}
+/** "Good morning" / "Good afternoon" / "Good evening" for an hour 0–23. */
+export const greeting = (hour: number) => hour < 5 ? 'Good evening' : hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';

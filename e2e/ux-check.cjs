@@ -25,7 +25,7 @@ function watch(page, errors) {
 const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v2-${name}.png`), fullPage: false }); };
 async function addBySearch(page, q, name) {
   await page.getByLabel('Which cards do you have?').fill(q);
-  await page.getByRole('list', { name: 'Matching cards' }).getByRole('button', { name: new RegExp(name) }).first().click();
+  await page.getByRole('listbox', { name: 'Matching cards' }).getByRole('option', { name: new RegExp(name) }).first().click();
   await page.getByLabel('Which cards do you have?').fill('');
 }
 
@@ -41,8 +41,8 @@ async function run(browser, vp, tag) {
   await shot(page, `home-empty-${tag}`);
   await page.getByLabel('Which cards do you have?').fill('Discover');
   let taps = 0;
-  await page.getByRole('list', { name: 'Matching cards' }).getByRole('button', { name: /Discover it Cash Back/ }).click(); taps++;
-  ok(await page.getByText('✓ Added Discover it Cash Back').first().isVisible(), 'added toast with Undo shown');
+  await page.getByRole('listbox', { name: 'Matching cards' }).getByRole('option', { name: /Discover it Cash Back/ }).click(); taps++;
+  ok(await page.getByText('Added Discover it Cash Back').first().isVisible(), 'added toast with Undo shown');
   ok(await page.getByRole('button', { name: 'Undo' }).first().isVisible(), 'undo visible');
   await page.getByRole('link', { name: /Done — show me my results/ }).click(); taps++;
   await page.getByRole('link', { name: /Groceries/ }).click(); taps++;

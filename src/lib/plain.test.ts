@@ -5,6 +5,7 @@ import { rateFor, type ValuationCtx } from './earn';
 import {
   CATEGORY_TILES, benefitEmoji, deadlineGroups, dollarsPer100, freeMoneyNow, howOften, money100, moneyTitle, plainCaveats, plainify,
   rankForStore, shortName, storeWarnings, tileFor, tipOfDay, verdict, whyText,
+  thisMonthMoney, nextDeadline, deadlineSentence, endsIn, upcomingDeadlines, greeting,
 } from './plain';
 import { emptyWallet } from './store';
 
@@ -123,4 +124,55 @@ describe('verdict', () => {
     expect(v.detail).toMatch(/more than you pay/);
   });
   it('fee not covered', () => expect(verdict({ annualFeeUsd: 95, benefits: [] }).tone).toBe('think'));
+});
+
+describe('home: this month', () => {
+  it('counts only money that comes back every month (not the yearly remainder in December)', () => {
+    const inst = buildInstances(fx.cards, w(['amex-gold']), today);
+    const m = thisMonthMoney(inst, today);
+    const monthly = fx.cards.find(c => c.id === 'amex-gold')!.benefits.filter(b => b.period === 'monthly').reduce((s, b) => s + b.valueUsd, 0);
+    expect(m.available).toBe(monthly);
+    expect(m.items.every(i => i.benefit.period === 'monthly')).toBe(true);
+    // the old helper counted everything ending Dec 31 — including money that resets once a year
+    const plat = buildInstances(fx.cards, w(['amex-platinum']), today);
+    expect(thisMonthMoney(plat, today).available).toBeLessThan(freeMoneyNow(plat, today).amount);
+  });
+  it('subtracts what you ticked off', () => {
+    const key = usedKey('amex-gold', 'uber-cash', '2026-12');
+    const inst = buildInstances(fx.cards, w(['amex-gold'], { used: { [key]: true } }), today);
+    const m = thisMonthMoney(inst, today);
+    expect(m.used).toBe(10);
+    expect(m.left).toBe(m.available - 10);
+    expect(thisMonthMoney([], today)).toEqual({ available: 0, used: 0, left: 0, items: [] });
+  });
+});
+
+describe('home: countdown', () => {
+  it('finds the next deadline and says it plainly', () => {
+    const inst = buildInstances(fx.cards, w(['amex-gold']), '2026-12-07');
+    const d = nextDeadline(inst, '2026-12-07')!;
+    expect(d.date).toBe('2026-12-31');
+    expect(d.days).toBe(24);
+    expect(deadlineSentence(d)).toMatch(/ ends in 24 days$/);
+    expect(deadlineSentence({ ...d, items: d.items.slice(0, 1) })).toMatch(/^[A-Z].* money ends in 24 days$/);
+    expect(nextDeadline([], '2026-12-07')).toBeNull();
+  });
+  it('endsIn handles today and tomorrow', () => {
+    expect(endsIn(0)).toBe('ends today');
+    expect(endsIn(1)).toBe('ends tomorrow');
+    expect(endsIn(9)).toBe('ends in 9 days');
+  });
+  it('upcomingDeadlines skips used money and keeps the limit', () => {
+    const key = usedKey('amex-gold', 'uber-cash', '2026-12');
+    const inst = buildInstances(fx.cards, w(['amex-gold', 'amex-platinum'], { used: { [key]: true } }), today);
+    const up = upcomingDeadlines(inst, today, 5);
+    expect(up).toHaveLength(5);
+    expect(up.some(i => i.usedKey === key)).toBe(false);
+    expect(up.map(i => i.endDate)).toEqual([...up.map(i => i.endDate)].sort());
+  });
+  it('greeting by hour', () => {
+    expect(greeting(8)).toBe('Good morning');
+    expect(greeting(14)).toBe('Good afternoon');
+    expect(greeting(20)).toBe('Good evening');
+  });
 });

@@ -8,7 +8,7 @@ const money = s => Number(String(s).replace(/[$,]/g, ''));
 const errors = [];
 
 async function ctxFor(browser, { width = 390, height = 844, cards, clock, colorScheme } = {}) {
-  const ctx = await browser.newContext({ viewport: { width, height }, colorScheme, isMobile: width < 500, hasTouch: width < 500, permissions: ['clipboard-read', 'clipboard-write'] });
+  const ctx = await browser.newContext({ viewport: { width, height }, colorScheme, serviceWorkers: 'block', isMobile: width < 500, hasTouch: width < 500, permissions: ['clipboard-read', 'clipboard-write'] });
   if (cards) await seed(ctx, { cardIds: cards });
   const page = await ctx.newPage();
   if (clock) await page.clock.setFixedTime(new Date(clock));
@@ -31,7 +31,8 @@ async function homeFold(browser) {
     const fits = await box.evaluate(el => {
       const cs = getComputedStyle(el), c = document.createElement('canvas').getContext('2d');
       c.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
-      return c.measureText(el.placeholder).width <= el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      const box = el.getBoundingClientRect().width - parseFloat(cs.borderLeftWidth) - parseFloat(cs.borderRightWidth) - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      return c.measureText(el.placeholder).width <= box; // text area inside border + padding (search inputs report clientWidth oddly)
     });
     ok(fits, `${width}px: search placeholder not cut off`);
     await ctx.close();
@@ -45,7 +46,7 @@ async function typos(browser) {
   const box = page.getByLabel('Which cards do you have?');
   for (const [q, want] of [['saphire', /Sapphire/], ['amx gold', /American Express.*Gold/], ['capitol one', /Capital One/], ['amex plat', /^The Platinum Card/]]) {
     await box.fill(q);
-    const first = await page.getByRole('list', { name: 'Matching cards' }).getByRole('button').first().locator('strong').innerText().catch(() => '');
+    const first = await page.getByRole('listbox', { name: 'Matching cards' }).getByRole('option').first().locator('strong').innerText().catch(() => '');
     ok(want.test(first), `"${q}" → ${first}`);
   }
   await ctx.close();
@@ -69,7 +70,7 @@ async function toastsAndUndo(browser) {
     const { ctx, page } = await ctxFor(browser, { width: 320, height: 640 });
     await page.goto(url('/'));
     await page.getByLabel('Which cards do you have?').fill('discover');
-    await page.getByRole('list', { name: 'Matching cards' }).getByRole('button').first().click();
+    await page.getByRole('listbox', { name: 'Matching cards' }).getByRole('option').first().click();
     await page.locator('.toast').nth(1).waitFor(); await page.waitForTimeout(300);
     const free = await page.locator('.sticky-done .btn').evaluate(b => { const r = b.getBoundingClientRect(); const e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return b.contains(e); });
     ok(free, '320×640: messages after the first card do not cover the "Done" button');
@@ -77,7 +78,8 @@ async function toastsAndUndo(browser) {
   }
   const { ctx, page } = await ctxFor(browser, { cards: RAVI });
   await page.goto(url('/'));
-  await page.getByRole('button', { name: /Remove .*Gold/ }).click();
+  await page.getByRole('button', { name: /More options for .*Gold/ }).click(); // the card's overflow menu
+  await page.getByRole('menuitem', { name: 'Remove' }).click();
   ok(await seen(page.getByText('You have 3 cards.')), 'remove card from home');
   await page.locator('.toast').getByRole('button', { name: 'Undo' }).click();
   ok(await seen(page.getByText('You have 4 cards.')), 'Undo brings the card back');
@@ -88,17 +90,20 @@ async function numbersMatch(browser) {
   console.log('\n== Numbers match between pages (Busy Ravi)');
   const { ctx, page } = await ctxFor(browser, { cards: RAVI, clock: '2026-12-06T12:00:00' });
   await page.goto(url('/'));
-  const tile = await page.locator('a.tile.warm').innerText();
+  // Home "this month" = only money that comes back EVERY month (not the yearly remainder that also ends Dec 31).
+  const tile = await page.getByTestId('month-money').innerText();
   const tileAmt = money(tile.match(/\$[\d,.]+/)[0]);
   await page.goto(url('/free-money')); await page.reload(); await h1(page).waitFor();
   const firstGroup = page.locator('section.fm-group').first();
   ok(/this month/.test(await firstGroup.locator('h2').innerText()), 'first free-money group is "this month"');
-  const amts = await firstGroup.locator('.fm-title').allInnerTexts();
-  const groupSum = Math.round(amts.reduce((s, t) => s + money(t.match(/\$[\d,.]+/)[0]), 0));
-  ok(groupSum === tileAmt, `home tile $${tileAmt} = this-month items on Free money $${groupSum}`);
+  const sum = async loc => Math.round(100 * (await loc.allInnerTexts()).reduce((t, x) => t + money(x.match(/\$[\d,.]+/)[0]), 0)) / 100;
+  const monthly = await sum(firstGroup.locator('.fm-item').filter({ hasText: 'every month' }).locator('.fm-title'));
+  ok(monthly === tileAmt, `home this-month $${tileAmt} = every-month items on Free money $${monthly}`);
+  const groupSum = Math.round(await sum(firstGroup.locator('.fm-title')));
+  ok(groupSum > tileAmt, `December: yearly money ending this month ($${groupSum}) is not counted as "this month" on home ($${tileAmt})`);
   await page.goto(url('/calendar')); await page.reload(); await h1(page).waitFor();
   const cal = await page.locator('section.panel', { has: page.getByRole('heading', { name: 'Dec 2026' }) }).locator('.badge.warn').innerText();
-  ok(money(cal.match(/\$[\d,]+/)[0]) === tileAmt, `calendar "Dec 2026 ${cal}" = home tile $${tileAmt}`);
+  ok(money(cal.match(/\$[\d,]+/)[0]) === groupSum, `calendar "Dec 2026 ${cal}" = everything ending this month on Free money $${groupSum}`);
   await page.goto(url('/free-money')); await page.reload(); await h1(page).waitFor();
   const progress = await page.getByRole('region', { name: 'Your progress' }).innerText();
   const yearly = money(progress.match(/up to (\$[\d,]+)/)[1]);
@@ -143,7 +148,7 @@ async function dates(browser) {
     const heads = await page.locator('section.fm-group h2').allInnerTexts();
     ok(heads[0] === first && (!second || heads[1] === second), `${when.slice(0, 10)}: groups ${heads.slice(0, 2).join(' / ')}`);
     await page.goto(url('/')); await page.reload();
-    ok(/this month/.test(await page.locator('a.tile.warm').innerText()), `${when.slice(0, 10)}: home tile talks about this month`);
+    ok(/this month/.test(await page.getByTestId('month-money').innerText()), `${when.slice(0, 10)}: home talks about this month`);
     await ctx.close();
   }
 }
@@ -152,7 +157,7 @@ async function noFreeMoney(browser) {
   console.log('\n== A card with no free money');
   const { ctx, page } = await ctxFor(browser, { cards: ['citi-double-cash'] });
   await page.goto(url('/'));
-  ok(/don’t give any/.test(await page.locator('a.tile.warm').innerText()), 'home tile says the cards give none, kindly');
+  ok(/don’t give any/.test(await page.getByTestId('month-money').innerText()), 'home says the cards give none, kindly');
   await page.goto(url('/free-money')); await page.reload();
   ok(await seen(page.getByText(/Your cards don’t give free money like this/)), 'Free money page explains');
   await page.goto(url('/card/citi-double-cash')); await page.reload();
@@ -203,7 +208,7 @@ async function navigation(browser) {
   console.log('\n== Back button, deep links, 404, data failure');
   const { ctx, page } = await ctxFor(browser, { cards: RAVI });
   await page.goto(url('/'));
-  await page.getByRole('link', { name: /Which card should I use/ }).click();
+  await page.getByRole('link', { name: 'Which card?', exact: true }).first().click();
   await page.getByRole('link', { name: /Groceries/ }).click();
   await page.getByRole('heading', { name: /Use your/ }).waitFor();
   await page.goBack();

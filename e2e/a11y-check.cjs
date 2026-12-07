@@ -26,8 +26,8 @@ async function scan(page, label) {
     await page.goto(`${BASE}#/`); await page.getByLabel('Which cards do you have?').waitFor();
     await scan(page, `${width} ${colorScheme} / (no cards)`);
     await page.getByLabel('Which cards do you have?').fill('gold');
-    await page.getByRole('list', { name: 'Matching cards' }).waitFor();
-    await page.getByRole('list', { name: 'Matching cards' }).getByRole('button').first().click();
+    await page.getByRole('listbox', { name: 'Matching cards' }).waitFor();
+    await page.getByRole('listbox', { name: 'Matching cards' }).getByRole('option').first().click();
     await page.locator('.toast').first().waitFor(); await page.waitForTimeout(400);
     await scan(page, `${width} ${colorScheme} / (search results + toast)`);
     await ctx.close();
