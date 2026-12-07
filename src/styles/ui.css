@@ -279,3 +279,4 @@ body:has(.sticky-done) .toasts { bottom: calc(var(--tabbar-h) + var(--safe-b) + 
 .ui-palette-empty { padding: var(--s-6) var(--s-4); color: var(--text-2); margin: 0; text-align: center; }
 .page-skeleton { display: grid; gap: var(--s-5); }
 .page-skeleton .ps-grid { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: var(--s-3); }
+.ui-palette-field input:focus-visible { outline: none; }

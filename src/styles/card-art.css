@@ -52,7 +52,7 @@
 .card-art .ca-mc .mc-a { fill: var(--art-mc-a); } .card-art .ca-mc .mc-b { fill: var(--art-mc-b); fill-opacity: .88; }
 .card-art .ca-amex { font-weight: 800; font-size: 5cqi; letter-spacing: .06em; padding: 1.6cqi 1.8cqi; border: .5cqi solid currentColor; border-radius: 1.2cqi; }
 .card-art .ca-disc { font-weight: 800; font-size: 5.2cqi; letter-spacing: .04em; display: inline-flex; align-items: center; }
-.card-art .ca-disc i { width: 4.6cqi; height: 4.6cqi; border-radius: 50%; background: var(--art-disc); margin: 0 .3cqi; display: inline-block; }
+.card-art .ca-disc i { width: 4.6cqi; height: 4.6cqi; border-radius: 50%; background: radial-gradient(circle at 35% 35%, var(--art-chip-gold-1), var(--art-disc) 70%); box-shadow: 0 0 0 .5cqi currentColor; margin: 0 .3cqi; display: inline-block; }
 
 .card-art.sm { width: 64px; flex: none; border-radius: 5px; box-shadow: 0 1px 2px rgb(15 23 42 / .25), inset 0 0 0 1px rgb(255 255 255 / .14); }
 .card-art.sm .ca-top, .card-art.sm .ca-name { visibility: hidden; }

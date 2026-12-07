@@ -87,14 +87,15 @@
 .hm-meter { display: flex; align-items: center; gap: var(--s-5); margin-top: var(--s-5); padding-top: var(--s-5); border-top: 1px solid var(--border); }
 .ring-big { display: block; font-size: var(--fs-16); font-weight: var(--fw-bold); letter-spacing: -.01em; }
 .hm-legend { flex: 1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-3); margin: 0; }
-.hm-legend dt { font-size: var(--fs-14); font-weight: var(--fw-medium); color: var(--text-2); white-space: nowrap; }
+.hm-legend dt { font-size: var(--fs-14); font-weight: var(--fw-medium); color: var(--text-2); line-height: 1.25; }
+.hm-legend > div { min-width: 0; }
 .hm-legend dd { margin: 2px 0 0; font-size: var(--fs-18); font-weight: var(--fw-bold); letter-spacing: -.01em; }
 .hm-deadline { display: flex; align-items: center; gap: var(--s-2); margin: var(--s-5) 0 0; padding: var(--s-3) var(--s-4); background: var(--surface-2); border-radius: var(--r-md); font-size: var(--fs-14); }
 .hm-deadline svg { flex: none; color: var(--text-3); }
 .hm-deadline.is-soon { background: var(--warning-soft); }
 .hm-deadline.is-soon svg { color: var(--warning-text); }
 .hm-actions { margin-top: var(--s-5); }
-@media (max-width: 400px) { .hm-meter { gap: var(--s-3); } .hm-legend dd { font-size: var(--fs-16); } }
+@media (max-width: 480px) { .hm-meter { gap: var(--s-4); } .hm-legend { gap: var(--s-2); } .hm-legend dd { font-size: var(--fs-16); } }
 
 /* wallet */
 .wallet .section-title { margin-bottom: var(--s-2); }
