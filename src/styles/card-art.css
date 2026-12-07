@@ -1,0 +1,65 @@
+/* Card art v3 (src/ui/CardArt.tsx). Sizes: .sm 64px · .md 180px · .lg 320px · default fills its box. */
+.card-art {
+  position: relative; isolation: isolate; aspect-ratio: 1.586; width: 100%; border-radius: 5% / 7.93%; overflow: hidden;
+  container-type: inline-size; display: block;
+  background: var(--art-bg); color: var(--art-ink-light); font-family: var(--font); user-select: none;
+  box-shadow: 0 1px 1px rgb(0 0 0 / .08), 0 6px 16px -6px rgb(15 23 42 / .35), inset 0 0 0 1px rgb(255 255 255 / .14);
+  transform: translateZ(0);
+}
+.card-art.ink-dark { color: var(--art-ink-dark); box-shadow: 0 1px 1px rgb(0 0 0 / .06), 0 6px 16px -6px rgb(15 23 42 / .3), inset 0 0 0 1px rgb(0 0 0 / .08); }
+/* sheen + subtle noise */
+.card-art::before, .card-art::after { content: ''; position: absolute; inset: 0; pointer-events: none; z-index: -1; }
+.card-art::after {
+  background:
+    linear-gradient(115deg, rgb(255 255 255 / 0) 30%, rgb(255 255 255 / .22) 45%, rgb(255 255 255 / 0) 60%),
+    radial-gradient(120% 90% at 0% 0%, rgb(255 255 255 / .18), rgb(255 255 255 / 0) 55%);
+  mix-blend-mode: soft-light;
+}
+.card-art::before {
+  opacity: .22; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/></filter><rect width='120' height='120' filter='url(%23n)'/></svg>");
+}
+.card-art.finish-metal::before {
+  opacity: .5;
+  background-image:
+    repeating-linear-gradient(90deg, rgb(255 255 255 / .07) 0 1px, rgb(0 0 0 / .04) 1px 2px, rgb(255 255 255 / 0) 2px 3px),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.02 .9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .5 0'/></filter><rect width='120' height='120' filter='url(%23n)'/></svg>");
+}
+.card-art.finish-matte::after { background: radial-gradient(120% 90% at 0% 0%, rgb(255 255 255 / .1), rgb(255 255 255 / 0) 55%); }
+/* patterns */
+.card-art.pat-lines { background: repeating-linear-gradient(135deg, rgb(255 255 255 / 0) 0 9px, rgb(255 255 255 / .05) 9px 10px), var(--art-bg); }
+.card-art.pat-waves { background: radial-gradient(140% 80% at 110% 120%, rgb(255 255 255 / .16) 0 30%, rgb(255 255 255 / 0) 30.5%), radial-gradient(120% 70% at 120% 130%, rgb(255 255 255 / .1) 0 42%, rgb(255 255 255 / 0) 42.5%), var(--art-bg); }
+.card-art.pat-rings { background: radial-gradient(circle at 92% 8%, rgb(255 255 255 / 0) 0 18%, rgb(255 255 255 / .08) 18.5% 19.5%, rgb(255 255 255 / 0) 20% 30%, rgb(255 255 255 / .06) 30.5% 31.5%, rgb(255 255 255 / 0) 32%), var(--art-bg); }
+.card-art.pat-grid { background: linear-gradient(rgb(255 255 255 / .035) 1px, transparent 1px) 0 0 / 12px 12px, linear-gradient(90deg, rgb(255 255 255 / .035) 1px, transparent 1px) 0 0 / 12px 12px, var(--art-bg); }
+
+.card-art .ca-face { position: absolute; inset: 0; display: grid; grid-template-rows: auto 1fr auto; padding: 7cqi 7.5cqi 6.5cqi; }
+.card-art .ca-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 4cqi; }
+.card-art .ca-bank { font-weight: 700; font-size: 7.2cqi; letter-spacing: .02em; line-height: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card-art.ink-light .ca-bank, .card-art.ink-light .ca-name { text-shadow: 0 1px 1px rgb(0 0 0 / .25); }
+.card-art .ca-nfc { width: 8cqi; height: 8cqi; stroke: currentColor; opacity: .85; flex: none; }
+.card-art .ca-chip { align-self: center; width: 15cqi; height: auto; }
+.card-art .chip-body { stroke: rgb(0 0 0 / .3); stroke-width: 1; }
+.card-art .ca-chip { filter: drop-shadow(0 .5px .5px rgb(0 0 0 / .25)); }
+.card-art .chip-gold { background: linear-gradient(135deg, var(--art-chip-gold-1), var(--art-chip-gold-2)); border-radius: 2.2cqi; }
+.card-art .chip-silver { background: linear-gradient(135deg, var(--art-chip-silver-1), var(--art-chip-silver-2)); border-radius: 2.2cqi; }
+.card-art .chip-body { fill: transparent; }
+.card-art .chip-lines { stroke: rgb(0 0 0 / .38); stroke-width: 1.1; }
+.card-art .ca-bottom { display: flex; align-items: flex-end; justify-content: space-between; gap: 4cqi; min-width: 0; }
+.card-art .ca-name { font-weight: 600; font-size: 6.6cqi; line-height: 1.12; letter-spacing: .01em; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.card-art .ca-net { flex: none; line-height: 1; }
+.card-art .ca-visa { font-weight: 800; font-style: italic; font-size: 9cqi; letter-spacing: -.02em; }
+.card-art .ca-mc { width: 15cqi; height: auto; }
+.card-art .ca-mc .mc-a { fill: var(--art-mc-a); } .card-art .ca-mc .mc-b { fill: var(--art-mc-b); fill-opacity: .88; }
+.card-art .ca-amex { font-weight: 800; font-size: 5cqi; letter-spacing: .06em; padding: 1.6cqi 1.8cqi; border: .5cqi solid currentColor; border-radius: 1.2cqi; }
+.card-art .ca-disc { font-weight: 800; font-size: 5.2cqi; letter-spacing: .04em; display: inline-flex; align-items: center; }
+.card-art .ca-disc i { width: 4.6cqi; height: 4.6cqi; border-radius: 50%; background: var(--art-disc); margin: 0 .3cqi; display: inline-block; }
+
+.card-art.sm { width: 64px; flex: none; border-radius: 5px; box-shadow: 0 1px 2px rgb(15 23 42 / .25), inset 0 0 0 1px rgb(255 255 255 / .14); }
+.card-art.sm .ca-top, .card-art.sm .ca-name { visibility: hidden; }
+.card-art.sm .ca-chip { width: 13px; }
+.card-art.md { width: 180px; flex: none; }
+.card-art.lg { width: 100%; max-width: 320px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card-art { transition: transform var(--dur-3) var(--ease), box-shadow var(--dur-3) var(--ease); }
+  .art-hover:hover .card-art:not(.sm), a:hover > .card-art:not(.sm) { transform: perspective(800px) translateY(-4px) rotateX(3deg) rotateY(-4deg); box-shadow: 0 2px 4px rgb(0 0 0 / .08), 0 18px 32px -12px rgb(15 23 42 / .45), inset 0 0 0 1px rgb(255 255 255 / .16); }
+}
