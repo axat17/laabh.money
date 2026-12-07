@@ -1,4 +1,5 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
+import { categoryIcon, IconTile } from '../ui/icons';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { CardArt } from '../components/CardArt';
 import { MoneyPer100, NoCardsYet, PageIntro, useOwnedCards, useValuationCtx } from '../components/ui';
@@ -72,7 +73,7 @@ export default function WhichCardPage() {
         <ul className="cat-grid" aria-label="What are you buying?" style={{ listStyle: 'none', margin: 0, padding: 0 }}>
           {CATEGORY_TILES.map(t => (
             <li key={t.id} style={{ display: 'grid' }}><Link className="cat-tile" to={`/which-card/${t.id}`} aria-current={tile?.id === t.id ? 'page' : undefined}>
-              <span className="ct-emoji" aria-hidden="true">{t.emoji}</span>{t.label}
+              <IconTile icon={categoryIcon(t.id).icon} tint={categoryIcon(t.id).tint} size={48} />{t.label}
             </Link></li>
           ))}
         </ul>
@@ -85,7 +86,7 @@ export default function WhichCardPage() {
               {found.length === 0 && <li className="muted">We don’t know that store yet. Pick the closest picture above instead.</li>}
               {found.map(m => (
                 <li key={m.name}><Link to={`/which-card/store/${encodeURIComponent(m.name)}`} onClick={() => setQ('')}>
-                  <span className="ct-emoji" aria-hidden="true" style={{ fontSize: '1.6rem' }}>{tileFor(m.category)?.emoji ?? '🏪'}</span>
+                  <IconTile icon={categoryIcon(m.category).icon} tint={categoryIcon(m.category).tint} size={40} />
                   <span className="grow"><strong>{m.name}</strong><span className="small muted" style={{ display: 'block' }}>{tileFor(m.category)?.label ?? categoryById(m.category)?.label}</span></span>
                 </Link></li>
               ))}

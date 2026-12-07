@@ -1,5 +1,7 @@
 import { useMemo, type ReactNode } from 'react';
-import { Link } from 'react-router-dom';
+import { Plus } from 'lucide-react';
+import { ButtonLink } from '../ui/Button';
+import { EmptyState } from '../ui/EmptyState';
 import { useData } from '../lib/data';
 import type { ValuationCtx } from '../lib/earn';
 import { money100 } from '../lib/plain';
@@ -7,12 +9,13 @@ import type { Card } from '../lib/schema';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useWallet } from '../lib/useWallet';
 
-/** Every page starts with this: big title + one line "What is this?" in plain words. Also sets the tab title. */
-export function PageIntro({ emoji, title, what, children }: { emoji?: string; title: string; what: ReactNode; children?: ReactNode }) {
+/** Every page starts with this: big title + one line "What is this?" in plain words. Also sets the tab title.
+ *  (`emoji` is ignored since v3 — the shell carries icons; kept so older pages compile.) */
+export function PageIntro({ title, what, children }: { emoji?: string; title: string; what: ReactNode; children?: ReactNode }) {
   usePageTitle(title);
   return (
     <header className="page-intro">
-      <h1>{emoji && <span aria-hidden="true">{emoji} </span>}{title}</h1>
+      <h1>{title}</h1>
       <p className="what">{what}</p>
       {children}
     </header>
@@ -27,10 +30,10 @@ export function MoneyPer100({ value, short = false }: { value: number; short?: b
 /** Empty state used when a page needs cards first. */
 export function NoCardsYet({ why = 'Add your cards first so we can help.' }: { why?: string }) {
   return (
-    <div className="panel stack center" role="status">
-      <p style={{ fontSize: '1.15rem', margin: 0 }}>{why}</p>
-      <div><Link className="btn big" to="/">🃏 Add my cards</Link></div>
-    </div>
+    <EmptyState art="cards" title="No cards yet" role="status" className="ui-surface pad-md"
+      action={<ButtonLink to="/" size="lg" icon={<Plus />}>Add my cards</ButtonLink>}>
+      <p>{why}</p>
+    </EmptyState>
   );
 }
 

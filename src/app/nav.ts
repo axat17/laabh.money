@@ -1,0 +1,49 @@
+// Navigation + route titles for the app shell (sidebar, rail, tab bar, top bar, command palette, document titles).
+import {
+  Calculator, CalendarDays, CirclePlus, Coins, CreditCard, Gift, Info, LayoutGrid, Map, PartyPopper, Plane, RefreshCw, Save, Scale, Sparkles, type LucideIcon,
+} from 'lucide-react';
+import { TOOLS } from '../features/tools/registry';
+
+export interface NavItem { to: string; label: string; short?: string; icon: LucideIcon; desc?: string; match?: (p: string) => boolean }
+/** The 3 main tabs + a quiet "More" (docs/UX-SPEC.md). */
+export const TABS: NavItem[] = [
+  { to: '/', label: 'My cards', icon: CreditCard, match: p => p === '/' || p === '/add' || p.startsWith('/card/') },
+  { to: '/which-card', label: 'Which card?', icon: Sparkles, match: p => p.startsWith('/which-card') },
+  { to: '/free-money', label: 'Free money', icon: Gift, match: p => p.startsWith('/free-money') },
+  { to: '/more', label: 'More', icon: LayoutGrid, match: () => true },
+];
+export const activeTab = (path: string) => TABS.find(t => t.match!(path))!.to;
+
+/** Everything under "More" (also the sidebar's second group on desktop). */
+export const MORE_NAV: NavItem[] = [
+  { to: '/calendar', label: 'Reminders calendar', short: 'Calendar', icon: CalendarDays, desc: 'See when your free money runs out, month by month.' },
+  { to: '/planner', label: 'Find my best card combo', short: 'Best combo', icon: Calculator, desc: 'Tell us roughly what you spend. See what your cards earn you.' },
+  { to: '/add-next', label: 'Which card should I get next?', short: 'Get next', icon: CirclePlus, desc: 'See which new card would add the most for you.' },
+  { to: '/compare', label: 'Compare two cards', short: 'Compare', icon: Scale, desc: 'Put cards side by side.' },
+  { to: '/trip', label: 'Planning a trip or big purchase?', short: 'Trip', icon: Plane, desc: 'Pick the best card for it.' },
+  { to: '/rotating', label: 'Bonus stores that change every 3 months', short: 'Bonus stores', icon: RefreshCw, desc: 'For cards like Discover it and Chase Freedom Flex.' },
+  { to: '/bonuses', label: 'Welcome bonus tracker', short: 'Welcome bonus', icon: PartyPopper, desc: 'Keep track of spending for a new card’s welcome bonus.' },
+  { to: '/points', label: 'What are my points worth?', short: 'Points', icon: Coins, desc: 'Turn your points into dollars.' },
+  { to: '/transfers', label: 'Turn points into flights & hotels', short: 'Flights & hotels', icon: Map, desc: 'See where your points can go.' },
+  { to: '/backup', label: 'Save or move my cards', short: 'Backup', icon: Save, desc: 'Make a backup or send your cards to another phone.' },
+  { to: '/about', label: 'How Laabh works', short: 'About', icon: Info, desc: 'What we do, privacy, and questions people ask.' },
+];
+
+export const DEFAULT_TITLE = 'Laabh — which credit card to use, and free money reminders';
+/** Titles for routes whose title doesn't depend on data. Card / answer pages set their own. */
+export const ROUTE_TITLES: Record<string, string> = {
+  '/': 'My cards', '/add': 'Add cards', '/which-card': 'Which card?', '/free-money': 'Free money', '/more': 'More',
+  '/calendar': 'Reminders calendar', '/backup': 'Save or move my cards', '/about': 'How Laabh works', '/privacy': 'Privacy',
+  '/methodology': 'How we count', '/faq': 'Questions', '/disclaimer': 'Small print', '/styleguide': 'Styleguide',
+  ...Object.fromEntries(TOOLS.map(t => [t.path, t.label])),
+};
+/** Section name for the top bar ("My cards", "Which card?", or a More page's name). */
+export function sectionTitle(path: string): string {
+  return ROUTE_TITLES[path] ?? TABS.find(t => t.to !== '/more' && t.match!(path))?.label ?? 'Laabh';
+}
+/** document.title for a path, or null when the page sets its own (cards, answers). */
+export function docTitle(path: string): string | null {
+  if (path === '/') return DEFAULT_TITLE;
+  const t = ROUTE_TITLES[path];
+  return t ? `${t} · Laabh` : null;
+}
