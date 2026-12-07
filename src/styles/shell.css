@@ -17,7 +17,7 @@ main { flex: 1; padding: var(--s-4) 0 var(--s-12); }
 .brand-mark .bm-dot { fill: var(--accent-500); }
 
 /* ---------- top bar ---------- */
-.topbar { position: sticky; top: 0; z-index: 30; padding-top: var(--safe-t); background: var(--glass); backdrop-filter: saturate(1.6) blur(14px); -webkit-backdrop-filter: saturate(1.6) blur(14px); border-bottom: 1px solid transparent; transition: border-color var(--dur-2) var(--ease), box-shadow var(--dur-2) var(--ease); }
+.topbar { position: sticky; top: 0; z-index: 30; padding-top: var(--safe-t); background: var(--bg); border-bottom: 1px solid transparent; transition: border-color var(--dur-2) var(--ease), box-shadow var(--dur-2) var(--ease); }
 .topbar.is-scrolled { border-bottom-color: var(--border); }
 .tb-inner { display: flex; align-items: center; gap: var(--s-2); height: 56px; max-width: var(--content-max); margin: 0 auto; padding: 0 var(--s-2) 0 var(--gutter); }
 .tb-title { position: absolute; left: 50%; transform: translate(-50%, 4px); font-weight: var(--fw-semibold); font-size: var(--fs-16); opacity: 0; pointer-events: none; white-space: nowrap; transition: opacity var(--dur-2) var(--ease), transform var(--dur-2) var(--ease); max-width: 50vw; overflow: hidden; text-overflow: ellipsis; }
@@ -37,7 +37,7 @@ main { flex: 1; padding: var(--s-4) 0 var(--s-12); }
 }
 
 /* ---------- bottom tab bar (phones) ---------- */
-.tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: var(--glass); backdrop-filter: saturate(1.6) blur(16px); -webkit-backdrop-filter: saturate(1.6) blur(16px); border-top: 1px solid var(--border); padding-bottom: var(--safe-b); }
+.tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: var(--surface); box-shadow: 0 -1px 12px rgb(15 23 42 / .06); border-top: 1px solid var(--border); padding-bottom: var(--safe-b); }
 .tabbar ul { list-style: none; margin: 0 auto; padding: 0 var(--s-1); display: grid; grid-template-columns: repeat(4, 1fr); max-width: 560px; }
 .tabbar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: var(--tabbar-h); padding: 6px 2px; text-decoration: none; color: var(--text-2); font-size: var(--fs-12); font-weight: var(--fw-semibold); letter-spacing: .01em; text-align: center; line-height: 1.15; }
 .tabbar .tab-pill { display: grid; place-items: center; width: 56px; height: 30px; border-radius: var(--r-pill); transition: background var(--dur-2) var(--ease), color var(--dur-2) var(--ease); }
@@ -99,3 +99,4 @@ body { padding-bottom: calc(var(--tabbar-h) + var(--safe-b)); }
 .site-footer p { margin: 0; }
 .banner { background: var(--warning-soft); color: var(--text); border-bottom: 1px solid var(--warning-border); }
 .banner .wrap { padding-top: 10px; padding-bottom: 10px; }
+
