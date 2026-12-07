@@ -17,13 +17,32 @@ export interface RateInfo {
   source: 'earn' | 'rotating' | 'base' | 'parent';
   cap?: { amountUsd: number; period: 'monthly' | 'quarterly' | 'annual' };
   afterCapMultiplier?: number; afterCapCents?: number;
-  notes: string[]; portalOnly: boolean;
+  notes: string[];
+  /** The note of the earn entry used (e.g. "US supermarkets"), if any. */
+  note?: string;
+  /** A higher rate you only get when booking through the bank's travel website ("Booked via Chase Travel").
+   *  Never used for ranking — shown as an extra line ("Or $X back per $100 if you book through Chase Travel"). */
+  portal?: { multiplier: number; centsPerDollar: number; where: string };
   rotatingNext?: RotatingQuarter;
   reason: string;
 }
 
 const PARENT: Partial<Record<CategoryId, CategoryId>> = { flights: 'travel', hotels: 'travel', transit: 'travel' };
-const PORTAL_RE = /portal|booked (via|through|with|directly)|book(ed)? (via|through)|amex travel|chase travel|capital one travel|only at|only when/i;
+
+/** True when an earn entry only applies when you book through the bank's own travel website
+ *  ("Booked via Chase Travel", "Hotels via Capital One Travel", "via CitiTravel.com"). Entries that ALSO count when booked
+ *  directly ("Booked directly with airlines or via Amex Travel") are normal purchases. */
+export function isPortalNote(note: string | undefined | null): boolean {
+  if (!note || /\bdirect(ly)?\b/i.test(note)) return false;
+  return /\bportal\b/i.test(note) || /\b(via|through)\b[^;]*\btravel\b/i.test(note) || /citi ?travel|travel cent(er|re)/i.test(note);
+}
+/** "Booked via Chase Travel; 2x on other travel" -> "Chase Travel". */
+export function portalWhere(note: string): string {
+  const m = note.match(/\b(?:via|through)\s+([^;,]+?)(?:\s+(?:incl\.?|including|only)\b[^;]*)?\s*(?:;|,|$)/i);
+  return m ? m[1].trim() : 'the bank’s travel website';
+}
+/** "…; 2x on other travel" -> 2 (the normal rate the same entry gives when NOT booked through the portal). */
+const otherTravelRate = (note: string) => { const m = note.match(/(\d+(?:\.\d+)?)x on other travel/i); return m ? Number(m[1]) : undefined; };
 
 export function cppFor(card: Card, ctx: ValuationCtx): number {
   const o = ctx.cppOverrides?.[card.currencyId];
@@ -51,13 +70,18 @@ export function rateFor(card: Card, category: CategoryId, today: YMD, ctx: Valua
   const cpp = cppFor(card, ctx);
   type Cand = { mult: number; earn?: Earn; rot?: RotatingQuarter; source: RateInfo['source']; viaParent?: boolean };
   const cands: Cand[] = [];
+  const portals: Cand[] = [];
   // A rotating bonus tagged "other" means a few specific odd stores (e.g. donations) — never "everything else".
   const active = category === 'other' ? undefined : activeRotating(card, today);
   const consider = (cat: CategoryId, viaParent: boolean) => {
     for (const e of card.earn) {
       if (e.category !== cat) continue;
       if (e.rotating) { if (active && active.categories.includes(cat)) cands.push({ mult: active.multiplier, earn: e, rot: active, source: 'rotating', viaParent }); }
-      else cands.push({ mult: e.multiplier, earn: e, source: viaParent ? 'parent' : 'earn', viaParent });
+      else if (isPortalNote(e.note)) {
+        portals.push({ mult: e.multiplier, earn: e, source: viaParent ? 'parent' : 'earn', viaParent });
+        const other = otherTravelRate(e.note!);
+        if (other != null) cands.push({ mult: other, source: viaParent ? 'parent' : 'earn', viaParent });
+      } else cands.push({ mult: e.multiplier, earn: e, source: viaParent ? 'parent' : 'earn', viaParent });
     }
     if (active && active.categories.includes(cat) && !card.earn.some(e => e.category === cat && e.rotating))
       cands.push({ mult: active.multiplier, rot: active, source: 'rotating', viaParent });
@@ -65,6 +89,7 @@ export function rateFor(card: Card, category: CategoryId, today: YMD, ctx: Valua
   consider(category, false);
   const parent = PARENT[category];
   if (!cands.length && parent) consider(parent, true);
+  else if (parent) for (const e of card.earn) if (e.category === parent && !e.rotating && isPortalNote(e.note)) portals.push({ mult: e.multiplier, earn: e, source: 'parent', viaParent: true });
   const best = cands.sort((a, b) => b.mult - a.mult)[0];
   const notes: string[] = [];
   let r: Omit<RateInfo, 'reason'>;
@@ -77,11 +102,16 @@ export function rateFor(card: Card, category: CategoryId, today: YMD, ctx: Valua
     r = {
       card, category, multiplier: best.mult, cpp, centsPerDollar: best.mult * cpp, source: best.source,
       cap, afterCapMultiplier: after, afterCapCents: after != null ? after * cpp : undefined,
-      notes, portalOnly: !!best.earn?.note && PORTAL_RE.test(best.earn.note), rotatingNext: undefined,
+      notes, note: best.earn?.note ?? undefined, rotatingNext: undefined,
     };
   } else {
     // base earn; a lower earn entry for this category (e.g. 1x) is still base
-    r = { card, category, multiplier: card.baseEarn, cpp, centsPerDollar: card.baseEarn * cpp, source: 'base', notes, portalOnly: false };
+    r = { card, category, multiplier: card.baseEarn, cpp, centsPerDollar: card.baseEarn * cpp, source: 'base', notes };
+  }
+  const portal = portals.sort((a, b) => b.mult - a.mult)[0];
+  if (portal && portal.mult > r.multiplier) {
+    r.portal = { multiplier: portal.mult, centsPerDollar: portal.mult * cpp, where: portalWhere(portal.earn!.note!) };
+    notes.push(`${fmtX(portal.mult)} when ${portal.earn!.note![0].toLowerCase()}${portal.earn!.note!.slice(1)}.`);
   }
   const nextRot = upcomingRotating(card, today);
   if (nextRot && nextRot.categories.includes(category) && !(best?.rot)) {
@@ -100,7 +130,6 @@ export const score = (r: RateInfo, mode: 'value' | 'multiplier' = 'value') => mo
 export function compareRates(a: RateInfo, b: RateInfo, mode: 'value' | 'multiplier' = 'value'): number {
   return score(b, mode) - score(a, mode)
     || (a.cap ? 1 : 0) - (b.cap ? 1 : 0)
-    || (a.portalOnly ? 1 : 0) - (b.portalOnly ? 1 : 0)
     || a.card.annualFeeUsd - b.card.annualFeeUsd
     || a.card.name.localeCompare(b.card.name);
 }

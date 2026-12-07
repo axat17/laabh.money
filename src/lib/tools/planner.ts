@@ -113,7 +113,7 @@ export function rankForTrip(cards: Card[], mode: TripMode, today: YMD, ctx: Valu
     const rate = rateFor(card, cat, today, ctx);
     const caveats: string[] = [];
     if (rate.cap) caveats.push(`The extra money back stops after the first $${rate.cap.amountUsd.toLocaleString('en-US')} you spend ${rate.cap.period === 'monthly' ? 'each month' : rate.cap.period === 'annual' ? 'each year' : 'every 3 months'}.`);
-    if (rate.portalOnly) caveats.push(`To get this much back, book through the ${card.issuer} travel website or straight with the airline or hotel.`);
+    if (rate.portal) caveats.push(`Or about $${(Math.round(rate.portal.centsPerDollar * 100) / 100).toLocaleString('en-US')} back for every $100 if you book through ${rate.portal.where}.`);
     if (rate.source === 'rotating') caveats.push('This bonus changes every 3 months. Turn it on first in your bank’s app.');
     if (mode.foreign && card.foreignTxFeePct === 0) caveats.push('No extra fee when you pay in another country.');
     if (!mode.foreign && card.foreignTxFeePct > 0 && (mode.id === 'flights' || mode.id === 'hotels')) caveats.push(`Adds a ${card.foreignTxFeePct}% fee if you pay in another country.`);

@@ -119,6 +119,12 @@ export function plainReason(r: RateInfo, words: string): string {
   return `It gives ${what} on ${words}${cash ? '' : ' — the most of your cards'}.`;
 }
 
+/** "Or $6.25 back per $100 if you book through Chase Travel." — the portal-only rate, never the headline. */
+export function portalLine(r: Pick<RateInfo, 'portal'>): string | null {
+  if (!r.portal) return null;
+  return `Or ${money100(Math.round(r.portal.centsPerDollar * 100) / 100)} back per $100 if you book through ${r.portal.where}.`;
+}
+
 /** Plain "Why?" text: the math in kid words. */
 export function whyText(r: RateInfo): string {
   const pts = r.card.rewardType === 'miles' ? 'miles' : 'points';
@@ -132,7 +138,7 @@ const CAP_WORD = { monthly: 'a month', quarterly: 'every 3 months', annual: 'a y
 /** Small print in plain words (caps, booking rules, bonus that must be turned on, store notes). */
 export function plainCaveats(r: RateInfo, opts: { categoryHint?: string; store?: Merchant; today?: YMD } = {}): string[] {
   const out: string[] = [];
-  const earnNote = r.card.earn.find(e => e.category === r.category && e.note && !e.rotating)?.note;
+  const earnNote = r.note;
   if (r.source !== 'base' && earnNote) {
     out.push(/^(booked|book|prepaid|purchased)/i.test(earnNote) ? `Only when ${earnNote[0].toLowerCase() + earnNote.slice(1)}.` : `Counts at: ${plainify(earnNote)}.`);
   }
