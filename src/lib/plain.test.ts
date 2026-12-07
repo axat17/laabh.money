@@ -5,7 +5,7 @@ import { rateFor, type ValuationCtx } from './earn';
 import {
   CATEGORY_TILES, benefitEmoji, deadlineGroups, dollarsPer100, freeMoneyNow, howOften, money100, moneyTitle, plainCaveats, plainify,
   rankForStore, shortName, storeWarnings, tileFor, tipOfDay, verdict, whyText,
-  thisMonthMoney, nextDeadline, deadlineSentence, endsIn, upcomingDeadlines, greeting,
+  thisMonthMoney, endsThisMonth, endOfMonth, nextDeadline, deadlineSentence, endsIn, upcomingDeadlines, greeting,
 } from './plain';
 import { emptyWallet } from './store';
 
@@ -92,14 +92,14 @@ describe('free money', () => {
   it('groups by deadline with this month first and card-year last', () => {
     const inst = buildInstances(fx.cards, w(['amex-gold', 'chase-sapphire-preferred']), today);
     const g = deadlineGroups(inst, today);
-    expect(g[0].label).toBe('Use before Dec 31 (this month)');
+    expect(g[0].label).toBe('Use before Dec 31 · ends this month');
     expect(g[g.length - 1].key).toBe('card-year');
     expect(g.map(x => x.label).join(' ')).not.toMatch(BANNED);
   });
   it('labels later dates and this-year', () => {
     const inst = buildInstances(fx.cards, w(['amex-platinum']), '2026-03-10');
     const labels = deadlineGroups(inst, '2026-03-10').map(x => x.label);
-    expect(labels).toContain('Use before Mar 31 (this month)');
+    expect(labels).toContain('Use before Mar 31 · ends this month');
     expect(labels).toContain('Use before Jun 30');
     expect(labels).toContain('Use this year (before Dec 31)');
   });
@@ -144,6 +144,35 @@ describe('home: this month', () => {
     expect(m.used).toBe(10);
     expect(m.left).toBe(m.available - 10);
     expect(thisMonthMoney([], today)).toEqual({ available: 0, used: 0, left: 0, items: [] });
+  });
+});
+
+describe('ends this month (Home = first Free money group)', () => {
+  const used = (ids: string[], keys: string[] = []) => w(ids, { used: Object.fromEntries(keys.map(k => [k, true])) });
+  for (const day of ['2026-12-06', '2026-12-31', '2027-01-01', '2027-03-31', '2028-02-29', '2026-07-15']) {
+    it(`same items and same number on ${day}`, () => {
+      const wallet = used(['amex-platinum', 'amex-gold', 'chase-sapphire-preferred'], [usedKey('amex-gold', 'uber-cash', day.slice(0, 7))]);
+      const inst = buildInstances(fx.cards, wallet, day).filter(i => i.benefit.valueUsd > 0 && !i.expired);
+      const e = endsThisMonth(inst, day);
+      const first = deadlineGroups(inst.filter(i => !i.used), day)[0];
+      const groupSum = Math.round(100 * (first?.key === endOfMonth(day) ? first.items.reduce((s, i) => s + i.benefit.valueUsd, 0) : 0)) / 100;
+      expect(e.left).toBe(groupSum);
+      if (e.left > 0) expect(first.label).toMatch(/ends this month$/);
+      expect(e.items.every(i => i.endDate!.slice(0, 7) === day.slice(0, 7))).toBe(true);
+    });
+  }
+  it('December includes yearly money that runs out Dec 31', () => {
+    const inst = buildInstances(fx.cards, w(['amex-platinum']), today);
+    const e = endsThisMonth(inst, today);
+    expect(e.items.some(i => i.benefit.period === 'annual')).toBe(true);
+    expect(e.total).toBeGreaterThan(thisMonthMoney(inst, today).available);
+    expect(e.end).toBe('2026-12-31');
+  });
+  it('subtracts what you ticked off', () => {
+    const key = usedKey('amex-gold', 'uber-cash', '2026-12');
+    const e = endsThisMonth(buildInstances(fx.cards, w(['amex-gold'], { used: { [key]: true } }), today), today);
+    expect(e.used).toBe(10); expect(e.left).toBe(e.total - 10);
+    expect(endsThisMonth([], today)).toEqual({ total: 0, used: 0, left: 0, end: '2026-12-31', items: [] });
   });
 });
 

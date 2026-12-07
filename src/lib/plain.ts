@@ -1,6 +1,6 @@
 // Plain-language helpers: turn card data into words a 10-year-old understands (see docs/UX-SPEC.md).
 import type { Benefit, Card, CategoryId, Merchant } from './schema';
-import { diffDays, parseYMD, prettyDate, type YMD } from './dates';
+import { daysInMonth, diffDays, fmt, parseYMD, prettyDate, type YMD } from './dates';
 import { compareRates, rateFor, type RateInfo, type ValuationCtx } from './earn';
 import type { BenefitInstance } from './benefits';
 import { annualValue, type PeriodName } from './periods';
@@ -183,14 +183,37 @@ export function rankForStore(cards: Card[], store: Merchant, today: YMD, ctx: Va
 export interface DeadlineGroup { key: string; label: string; date: YMD | null; items: BenefitInstance[] }
 const sameMonth = (a: YMD, b: YMD) => a.slice(0, 7) === b.slice(0, 7);
 
-/** Group free money by when it runs out ("Use before Dec 31 (this month)"), soonest first. Card-year items go last. */
+/** Last day of today's month ("2026-12-31"). */
+export const endOfMonth = (today: YMD): YMD => { const [y, m] = parseYMD(today); return fmt(y, m, daysInMonth(y, m)); };
+
+export interface EndsThisMonth { total: number; used: number; left: number; end: YMD; items: BenefitInstance[] }
+/**
+ * THE one definition of "free money that ends this month", shared by Home and the first group on Free money:
+ * money (of any kind — every month, every 3 months, once a year, card-year) whose deadline falls in today's calendar
+ * month and hasn't passed. In December that includes the yearly money that runs out Dec 31.
+ * `left` is the unused part — the number both pages show, labelled "ends this month".
+ */
+export function endsThisMonth(items: BenefitInstance[], today: YMD): EndsThisMonth {
+  const mine = items.filter(i => !i.expired && i.usedKey && i.benefit.valueUsd > 0 && i.endDate && i.endDate < '9999' && i.endDate >= today && sameMonth(i.endDate, today));
+  const round = (n: number) => Math.round(n * 100) / 100;
+  const total = round(mine.reduce((s, i) => s + i.benefit.valueUsd, 0));
+  const used = round(mine.filter(i => i.used).reduce((s, i) => s + i.benefit.valueUsd, 0));
+  return { total, used, left: round(total - used), end: endOfMonth(today), items: mine };
+}
+/** True for an item that belongs in "ends this month" (see endsThisMonth). */
+const inThisMonth = (i: BenefitInstance, today: YMD) => !!(i.usedKey && i.endDate && i.endDate < '9999' && i.endDate >= today && sameMonth(i.endDate, today));
+
+/** Group free money by when it runs out, soonest first. The first group is everything that ends this month
+ *  ("Use before Dec 31 · ends this month" — same items as endsThisMonth); card-year items without a date go last. */
 export function deadlineGroups(items: BenefitInstance[], today: YMD): DeadlineGroup[] {
   const map = new Map<string, DeadlineGroup>();
   const [ty] = parseYMD(today);
   for (const i of items) {
     if (i.expired) continue;
     let key: string, label: string, date: YMD | null = i.endDate;
-    if (i.benefit.resetBasis === 'anniversary' && i.benefit.period !== 'onetime') {
+    if (inThisMonth(i, today)) {
+      date = endOfMonth(today); key = date; label = `Use before ${prettyDate(date, false)} · ends this month`;
+    } else if (i.benefit.resetBasis === 'anniversary' && i.benefit.period !== 'onetime') {
       key = 'card-year'; label = 'Once per card year (from the month you got the card)'; date = null;
     } else if (!i.endDate || i.endDate >= '9999') {
       key = 'any'; label = 'Use any time'; date = null;
@@ -198,8 +221,7 @@ export function deadlineGroups(items: BenefitInstance[], today: YMD): DeadlineGr
       key = i.endDate;
       const [y, m, d] = parseYMD(i.endDate);
       const nice = prettyDate(i.endDate, y !== ty);
-      if (sameMonth(i.endDate, today)) label = `Use before ${nice} (this month)`;
-      else if (m === 12 && d === 31 && y === ty) label = 'Use this year (before Dec 31)';
+      if (m === 12 && d === 31 && y === ty) label = 'Use this year (before Dec 31)';
       else label = `Use before ${nice}`;
     }
     if (!map.has(key)) map.set(key, { key, label, date, items: [] });
