@@ -1,0 +1,23 @@
+{
+ "cardId": "citi-custom-cash",
+ "pages": {
+  "https://www.citi.com/credit-cards/citi-custom-cash-credit-card": {
+   "pageHash": "7e9c57b632a1ca9b",
+   "changedOn": "2026-12-08",
+   "windows": [
+    {
+     "hash": "c2538d0e42f1810b",
+     "text": "Not Available Citi is no longer accepting applications for the Citi Custom Cash Card product as of . If you are interested in a cash back card, you are welcome to apply for the Citi Double Cash Card. Existing Citi Custom Cash cardmembers are not impacted and can continue to use their card and enjoy its benefits. Explore other Citi Credit Cards Citi Double Cash Card"
+    },
+    {
+     "hash": "ca4c3b4b35892b12",
+     "text": "Card details Citi Diamond Preferred Credit Card Card details"
+    },
+    {
+     "hash": "0d5780665b79c119",
+     "text": "Rewards Cards (12) No Annual Fee Cards (17) Cash Back Cards (3) Retail Cards (9)"
+    }
+   ]
+  }
+ }
+}
