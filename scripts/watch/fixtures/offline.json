@@ -4,11 +4,13 @@
     "https://www.americanexpress.com/us/credit-cards/card/platinum/": "amex-platinum.html",
     "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred": "chase-sapphire-preferred.html",
     "https://www.capitalone.com/credit-cards/venture-x/": "capital-one-venture-x.html",
-    "https://www.wellsfargo.com/credit-cards/active-cash/": "wells-fargo-active-cash.html",
+    "https://creditcards.wellsfargo.com/cards/active-cash-credit-card": "wells-fargo-active-cash.html",
     "https://www.citi.com/robots.txt": "citi-robots.txt",
     "https://www.citi.com/credit-cards/citi-strata-premier-credit-card": "amex-platinum.html",
     "https://www.discover.com/credit-cards/cash-back/it-card.html": "status:403",
     "https://www.doctorofcredit.com/feed/": "doctorofcredit-feed.xml",
-    "https://onemileatatime.com/feed/": "atom-feed.xml"
+    "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve": "chase-sapphire-reserve.html",
+    "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited": "chase-freedom-unlimited.html",
+    "https://www.americanexpress.com/us/credit-cards/gold-card/": "amex-gold.html"
   }
 }

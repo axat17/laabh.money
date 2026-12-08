@@ -16,7 +16,7 @@
   "cards": {
     "amex-platinum": {
       "urls": ["https://www.americanexpress.com/us/credit-cards/card/platinum/"],
-      "aliases": ["Amex Platinum", "Platinum Card from American Express", "American Express Platinum"],
+      "aliases": ["Amex Platinum", "Platinum Card from American Express", "American Express Platinum", "The Platinum Card"],
       "extractors": {
         "annualFeeUsd": { "pattern": "\\$(\\d{3,4}) annual fee" },
         "signupBonus.amount": { "pattern": "earn (\\d{2,3},\\d{3}) membership rewards points after" },
@@ -83,10 +83,10 @@
         "signupBonus.amount": { "pattern": "earn (?:an additional |a )?\\$(\\d{3}) bonus after", "urls": ["https://creditcards.chase.com/cash-back-credit-cards/freedom/flex"] }
       }
     },
-    "chase-united-explorer": { "urls": ["https://creditcards.chase.com/travel-credit-cards/united/explorer"], "aliases": ["United Explorer"] },
-    "chase-southwest-plus": { "urls": ["https://creditcards.chase.com/travel-credit-cards/southwest-airlines/plus"], "aliases": ["Southwest Rapid Rewards Plus", "Southwest Plus"] },
-    "chase-southwest-priority": { "urls": ["https://creditcards.chase.com/travel-credit-cards/southwest-airlines/priority"], "aliases": ["Southwest Rapid Rewards Priority", "Southwest Priority"] },
-    "chase-ihg-premier": { "urls": ["https://creditcards.chase.com/travel-credit-cards/ihg-rewards/premier"], "aliases": ["IHG Premier", "IHG One Rewards Premier"] },
+    "chase-united-explorer": { "urls": ["https://creditcards.chase.com/travel-credit-cards/united/united-explorer"], "aliases": ["United Explorer"] },
+    "chase-southwest-plus": { "urls": ["https://creditcards.chase.com/travel-credit-cards/southwest/plus"], "aliases": ["Southwest Rapid Rewards Plus", "Southwest Plus"] },
+    "chase-southwest-priority": { "urls": ["https://creditcards.chase.com/travel-credit-cards/southwest/priority"], "aliases": ["Southwest Rapid Rewards Priority", "Southwest Priority"] },
+    "chase-ihg-premier": { "urls": ["https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"], "aliases": ["IHG Premier", "IHG One Rewards Premier"] },
     "chase-marriott-boundless": { "urls": ["https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless"], "aliases": ["Bonvoy Boundless", "Marriott Boundless"] },
     "chase-world-of-hyatt": { "urls": ["https://creditcards.chase.com/travel-credit-cards/world-of-hyatt"], "aliases": ["World of Hyatt Credit Card", "Hyatt credit card"] },
     "capital-one-venture-x": {
@@ -132,7 +132,7 @@
     },
     "discover-it-miles": { "urls": ["https://www.discover.com/credit-cards/travel/it-miles.html"], "aliases": ["Discover it Miles"] },
     "wells-fargo-active-cash": {
-      "urls": ["https://www.wellsfargo.com/credit-cards/active-cash/"],
+      "urls": ["https://creditcards.wellsfargo.com/cards/active-cash-credit-card"],
       "aliases": ["Active Cash"],
       "extractors": {
         "annualFeeUsd": { "pattern": "\\$(\\d{1,3}) annual fee", "max": 0 },
@@ -140,7 +140,7 @@
         "signupBonus.spendUsd": { "pattern": "cash rewards bonus after spending \\$(\\d{1,2},\\d{3}|\\d{3}) in purchases" }
       }
     },
-    "wells-fargo-autograph": { "urls": ["https://www.wellsfargo.com/credit-cards/autograph/"], "aliases": ["Wells Fargo Autograph"] },
+    "wells-fargo-autograph": { "urls": ["https://creditcards.wellsfargo.com/cards/autograph-visa-credit-card/"], "aliases": ["Wells Fargo Autograph"] },
     "boa-customized-cash": { "urls": ["https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/"], "aliases": ["Customized Cash Rewards"] },
     "boa-unlimited-cash": { "urls": ["https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/"], "aliases": ["Unlimited Cash Rewards"] },
     "boa-premium-rewards": { "urls": ["https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/"], "aliases": ["BofA Premium Rewards", "Bank of America Premium Rewards"] },
@@ -151,7 +151,7 @@
     "apple-card": { "urls": ["https://www.apple.com/apple-card/"], "aliases": ["Apple Card"] },
     "bilt-blue": { "urls": [], "aliases": ["Bilt Blue"] },
     "bilt-palladium": { "urls": [], "aliases": ["Bilt Palladium"] },
-    "amazon-prime-visa": { "urls": ["https://www.amazon.com/prime-visa"], "aliases": ["Prime Visa"] },
-    "robinhood-gold-card": { "urls": ["https://robinhood.com/us/en/gold/card/"], "aliases": ["Robinhood Gold Card"] }
+    "amazon-prime-visa": { "urls": ["https://www.amazon.com/Prime-Visa/dp/BT00LN946S"], "aliases": ["Prime Visa"] },
+    "robinhood-gold-card": { "urls": ["https://robinhood.com/creditcard/"], "aliases": ["Robinhood Gold Card"] }
   }
 }
