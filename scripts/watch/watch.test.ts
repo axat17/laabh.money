@@ -7,12 +7,13 @@ import type { Card } from '../../src/lib/schema';
 import { htmlToText } from '../lib/html';
 import { isAllowed, parseRobots } from '../lib/robots';
 import { createFetcher } from '../lib/fetcher';
-import { getField, runExtractor } from './extract';
-import { applyPolicy, staleCards } from './policy';
+import { buildNameIndex, cardNames, getField, runExtractor, type ExtractorSpec } from './extract';
+import { AUTO_APPLY_FIELDS, applyPolicy, staleCards } from './policy';
 import { matchNews, parseFeed } from './rss';
 import { comparePage, mergeSnapshot, snapshotPage } from './snapshot';
 import { keywordWindows, normalizeText, wordDiff } from './text';
 import { checkConfig, parseArgs, run, type WatchConfig } from './run';
+import { formatReport, type WatchFindings } from './report';
 
 const fx = (f: string) => readFileSync(join(__dirname, 'fixtures', f), 'utf8');
 const KW = ['annual fee', 'credit', 'points', 'bonus', 'miles'];
@@ -121,9 +122,79 @@ describe('extractors fail closed', () => {
   });
 });
 
+describe('report', () => {
+  it('lists each new-baseline card once, even with several pages', () => {
+    const snap = snapshotPage('annual fee $95', KW, 'd');
+    const ch = (u: string) => comparePage(u, undefined, snap)!;
+    const f: WatchFindings = { today: 'd', mode: 'online', write: false, cardsChecked: 2, pagesFetched: 3, pagesTotal: 3,
+      pageChanges: [{ cardId: 'a', change: ch('1') }, { cardId: 'a', change: ch('2') }, { cardId: 'b', change: ch('3') }],
+      extractions: new Map(), changes: [], verifiedBumped: [], failures: [], stale: [], news: [], feedFailures: [], errors: [], notes: [] };
+    expect(formatReport(f)).toContain('New baseline snapshots (first time seen, nothing to compare): a, b\n');
+  });
+});
+
+describe('extractor attribution (sibling-card comparison blocks)', () => {
+  const cfg: WatchConfig = JSON.parse(fx('../sources.json'));
+  const cards: Card[] = JSON.parse(readFileSync(join(__dirname, '../../public/data/cards.json'), 'utf8'));
+  const names = buildNameIndex(cards.map((c) => ({ id: c.id, names: cardNames(c.name, cfg.cards[c.id]?.aliases) })));
+  const page = (file: string, url = 'u') => [{ url, text: htmlToText(fx(file)) }];
+  const ex = (id: string, field: string, file: string) => runExtractor(field, cfg.cards[id].extractors![field] as ExtractorSpec, page(file), { cardId: id, names });
+
+  it('fixtures really contain the sibling numbers (without attribution they leak or go ambiguous)', () => {
+    const spec = cfg.cards['chase-sapphire-preferred'].extractors!['signupBonus.amount'];
+    expect(runExtractor('signupBonus.amount', spec, page('chase-sapphire-preferred.html'))).toMatchObject({ status: 'unknown', values: [75000, 100000] });
+    const fee = cfg.cards['chase-freedom-unlimited'].extractors!.annualFeeUsd;
+    expect(runExtractor('annualFeeUsd', fee, page('chase-freedom-unlimited.html'))).toMatchObject({ status: 'unknown', reason: expect.stringContaining('795') });
+  });
+  it('Sapphire Preferred page: ignores the Reserve block (100,000 / $6,000 / $795)', () => {
+    expect(ex('chase-sapphire-preferred', 'signupBonus.amount', 'chase-sapphire-preferred.html')).toMatchObject({ status: 'found', value: 75000 });
+    expect(ex('chase-sapphire-preferred', 'signupBonus.spendUsd', 'chase-sapphire-preferred.html')).toMatchObject({ status: 'found', value: 5000 });
+    expect(ex('chase-sapphire-preferred', 'annualFeeUsd', 'chase-sapphire-preferred.html')).toMatchObject({ status: 'found', value: 95 });
+  });
+  it('Sapphire Reserve page: ignores the Preferred block (75,000)', () => {
+    const r = ex('chase-sapphire-reserve', 'signupBonus.amount', 'chase-sapphire-reserve.html');
+    expect(r).toMatchObject({ status: 'found', value: 125000 });
+    expect(r.status === 'found' && r.snippet).not.toContain('75,000');
+    expect(ex('chase-sapphire-reserve', 'annualFeeUsd', 'chase-sapphire-reserve.html')).toMatchObject({ status: 'found', value: 795 });
+  });
+  it('Freedom Unlimited page: the Reserve $795 fee is not attributed to it', () => {
+    expect(ex('chase-freedom-unlimited', 'annualFeeUsd', 'chase-freedom-unlimited.html')).toMatchObject({ status: 'found', value: 0 });
+  });
+  it('Amex Uber Cash: Gold $10 vs Platinum $15 each resolve to the page\'s own card', () => {
+    expect(ex('amex-gold', 'benefits.uber-cash', 'amex-gold.html')).toMatchObject({ status: 'found', value: 10 });
+    expect(ex('amex-platinum', 'benefits.uber-cash', 'amex-platinum.html')).toMatchObject({ status: 'found', value: 15 });
+    expect(ex('amex-gold', 'annualFeeUsd', 'amex-gold.html')).toMatchObject({ status: 'found', value: 325 });
+    expect(ex('amex-platinum', 'annualFeeUsd', 'amex-platinum.html')).toMatchObject({ status: 'found', value: 895 });
+  });
+  it('a page that only shows another card\'s number is unknown, not a guess', () => {
+    const r = runExtractor('annualFeeUsd', { pattern: '\\$(\\d{2,3}) annual fee' }, [{ url: 'u', text: 'Chase Sapphire Reserve Credit Card. $795 annual fee' }], { cardId: 'chase-sapphire-preferred', names });
+    expect(r).toMatchObject({ status: 'unknown', reason: expect.stringContaining('another card') });
+  });
+  it('longest name wins and own-name matches are preferred over unattributed ones', () => {
+    const idx = buildNameIndex([{ id: 'v', names: ['Venture'] }, { id: 'vx', names: ['Venture X'] }]);
+    const spec = { pattern: '\\$(\\d{2,3}) annual fee' };
+    expect(runExtractor('annualFeeUsd', spec, [{ url: 'u', text: 'Venture X: $395 annual fee' }], { cardId: 'v', names: idx }).status).toBe('unknown');
+    expect(runExtractor('annualFeeUsd', spec, [{ url: 'u', text: 'Venture X: $395 annual fee' }], { cardId: 'vx', names: idx })).toMatchObject({ value: 395 });
+    const t = 'Intro: $95 annual fee. ' + 'filler '.repeat(40) + 'Venture X: $395 annual fee';
+    expect(runExtractor('annualFeeUsd', spec, [{ url: 'u', text: t }], { cardId: 'vx', names: idx })).toMatchObject({ status: 'found', value: 395 });
+    expect(runExtractor('annualFeeUsd', spec, [{ url: 'u', text: 'a $95 annual fee or a $10 annual fee' }], { cardId: 'vx', names: idx }).status).toBe('unknown');
+  });
+});
+
 describe('auto-update policy', () => {
   const found = (field: string, value: number) => ({ field, status: 'found' as const, value, urls: ['https://i.com/x'], snippet: 's' });
   const unknown = (field: string) => ({ field, status: 'unknown' as const, reason: 'no match', values: [], urls: [] });
+  it('auto-applies only the annual fee', () => {
+    expect([...AUTO_APPLY_FIELDS]).toEqual(['annualFeeUsd']);
+  });
+  it('signup bonus and benefit values are proposed (report-only), never written, and block the lastVerified bump', () => {
+    const input = [card()];
+    const r = applyPolicy(input, new Map([['x', [found('signupBonus.amount', 100000), found('signupBonus.spendUsd', 6000), found('benefits.hotel', 50)]]]), '2026-12-06');
+    expect(r.cards[0]).toEqual(input[0]);
+    expect(r.changes).toHaveLength(3);
+    for (const c of r.changes) expect(c).toMatchObject({ applied: false, proposed: true });
+    expect(r.verifiedBumped).toEqual([]);
+  });
   it('writes only unambiguous differing values and bumps lastVerified when all extractors matched', () => {
     const r = applyPolicy([card()], new Map([['x', [found('annualFeeUsd', 125), found('benefits.hotel', 100)]]]), '2026-12-06');
     expect(r.cards[0].annualFeeUsd).toBe(125);
@@ -131,7 +202,7 @@ describe('auto-update policy', () => {
     expect(r.cards[0].lastVerified).toBe('2026-12-06');
     expect(r.cards[0].confidence).toBe('verified');
   });
-  it('does not bump lastVerified if any extractor is unknown, but still applies the clear value', () => {
+  it('does not bump lastVerified if any extractor is unknown, but still applies the clear annual fee', () => {
     const r = applyPolicy([card()], new Map([['x', [found('annualFeeUsd', 125), unknown('signupBonus.amount')]]]), '2026-12-06');
     expect(r.cards[0].annualFeeUsd).toBe(125);
     expect(r.cards[0].lastVerified).toBe('2026-01-01');
@@ -253,10 +324,18 @@ describe('config + end-to-end offline run', () => {
     expect(report).toContain('Chase Sapphire Preferred: 100,000 Point Offer');
     const staged: Card[] = JSON.parse(readFileSync(join(out, 'offline/data/cards.json'), 'utf8'));
     const vx = staged.find((c) => c.id === 'capital-one-venture-x')!;
-    expect(vx.signupBonus?.amount).toBe(100000);
+    expect(vx.annualFeeUsd).toBe(425);              // annual fee: auto-applied
+    expect(vx.signupBonus?.amount).toBe(75000);     // bonus: proposed only, never written
+    expect(report).toMatch(/capital-one-venture-x \| `signupBonus.amount` \| 75000 \| \*\*100000\*\* \| proposed \(not written\)/);
+    // Sibling-card comparison blocks never leak into another card's data.
+    const byId = (id: string) => staged.find((c) => c.id === id)!;
+    const realById = (id: string) => (JSON.parse(realCards) as Card[]).find((c) => c.id === id)!;
+    for (const id of ['chase-sapphire-preferred', 'chase-sapphire-reserve', 'chase-freedom-unlimited', 'amex-gold', 'amex-platinum']) expect(byId(id), id).toEqual(realById(id));
+    expect(report).not.toMatch(/chase-sapphire-(preferred|reserve) \| `signupBonus/);
+    expect(report.match(/^New baseline snapshots.*$/m)![0].split(', ').length).toBe(new Set(report.match(/^New baseline snapshots.*$/m)![0].split(', ')).size);
     expect(staged.find((c) => c.id === 'wells-fargo-active-cash')!.annualFeeUsd).toBe(0);
     expect(existsSync(join(out, 'offline/snapshots/chase-sapphire-preferred.json'))).toBe(true);
     const summary = JSON.parse(readFileSync(join(out, 'watch-summary.json'), 'utf8'));
-    expect(summary).toMatchObject({ autoUpdates: 1, pageChanges: 1, attention: true });
+    expect(summary).toMatchObject({ autoUpdates: 1, proposed: 1, pageChanges: 1, attention: true });
   });
 });

@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { CardsFile, type Card } from '../../src/lib/schema';
 import { createFetcher, type FetchResult } from '../lib/fetcher';
 import { validateAll } from '../validate-data';
-import { isSupportedField, runExtractor, type ExtractorSpec, type ExtractResult, type PageText } from './extract';
+import { buildNameIndex, cardNames, isSupportedField, runExtractor, type ExtractorSpec, type ExtractResult, type PageText } from './extract';
 import { applyPolicy, staleCards } from './policy';
 import { formatReport, summarize, type WatchFindings } from './report';
 import { matchNews, parseFeed, type NewsMatch } from './rss';
@@ -97,6 +97,8 @@ export async function run(argv: string[], env: NodeJS.ProcessEnv = process.env, 
   const cfgErrors = checkConfig(cfg, cards);
   if (cfgErrors.length) { cfgErrors.forEach((e) => console.error(e)); return 1; }
   const byId = new Map(cards.map((c) => [c.id, c]));
+  // Every catalog card's names, so a number on a page can be attributed to the right card (pages carry sibling-card comparison blocks).
+  const names = buildNameIndex(cards.map((c) => ({ id: c.id, names: cardNames(c.name, cfg.cards[c.id]?.aliases) })));
   const fetchPage = createFetcher({ ...cfg.global, ...(args.offline ? { minDelayMsPerHost: 0, retries: 0 } : {}), fetchImpl, sleep });
 
   let ids = args.cards.length ? args.cards : Object.keys(cfg.cards);
@@ -133,7 +135,7 @@ export async function run(argv: string[], env: NodeJS.ProcessEnv = process.env, 
     }
     snapshots.set(id, mergeSnapshot(id, prev, fresh, w.urls));
     const ex = Object.entries(w.extractors ?? {});
-    if (ex.length && pages.length) f.extractions.set(id, ex.map(([field, spec]) => runExtractor(field, spec, pages)));
+    if (ex.length && pages.length) f.extractions.set(id, ex.map(([field, spec]) => runExtractor(field, spec, pages, { cardId: id, names })));
   }
 
   // Auto-update policy (see policy.ts). Results only for checked cards.

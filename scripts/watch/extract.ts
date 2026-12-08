@@ -35,11 +35,66 @@ function parseNumber(raw: string, map?: Record<string, number>): number | undefi
 }
 
 /**
+ * Card-name index for attribution. Issuer pages often carry comparison blocks for sibling cards
+ * ("Chase Sapphire Reserve: Earn 100,000 bonus points...") on the page of another card, so every match must be
+ * attributable to the page's own card. The index maps every catalog name/alias (lower-cased) to the card ids it names.
+ */
+export interface NameIndex { re: RegExp | null; owners: Map<string, string[]> }
+
+const ISSUER_PREFIX = /^(?:the |chase |capital one |citi |american express |amex |wells fargo |bank of america |u\.s\. bank |\/ )+/i;
+const CARD_SUFFIX = / (?:visa signature |visa infinite |visa )?(?:credit )?card(?: from american express| by citi)?$| from american express$| by citi$/i;
+const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/** Names a card goes by: its full name, configured aliases, and short forms (issuer prefix / "Card" suffix removed, >= 2 words). */
+export function cardNames(name: string, aliases: string[] = []): string[] {
+  const out = new Set<string>();
+  const add = (n: string, derived = false) => {
+    const t = cleanText(n).replace(/\s+/g, ' ').trim();
+    if (!t || (derived && (!t.includes(' ') || /^the /i.test(t)))) return;
+    out.add(t);
+  };
+  add(name); aliases.forEach((a) => add(a));
+  const noPrefix = name.replace(ISSUER_PREFIX, '');
+  for (const n of [noPrefix, name.replace(CARD_SUFFIX, ''), noPrefix.replace(CARD_SUFFIX, '')]) add(n, true);
+  return [...out];
+}
+
+export function buildNameIndex(cards: { id: string; names: string[] }[]): NameIndex {
+  const owners = new Map<string, string[]>();
+  for (const c of cards) for (const n of c.names) {
+    const k = n.toLowerCase();
+    const ids = owners.get(k) ?? [];
+    if (!ids.includes(c.id)) ids.push(c.id);
+    owners.set(k, ids);
+  }
+  // Longest first, so at any position the longest name wins ("Sapphire Reserve" never matches as "Reserve").
+  const names = [...owners.keys()].sort((a, b) => b.length - a.length).map(escapeRe);
+  const re = names.length ? new RegExp(`(?<![a-z0-9])(?:${names.join('|')})(?![a-z0-9])`, 'gi') : null;
+  return { re, owners };
+}
+
+interface NameHit { start: number; end: number; ids: string[]; name: string }
+function findNames(text: string, idx: NameIndex): NameHit[] {
+  if (!idx.re) return [];
+  const hits: NameHit[] = [];
+  for (const m of text.matchAll(idx.re)) hits.push({ start: m.index!, end: m.index! + m[0].length, ids: idx.owners.get(m[0].toLowerCase()) ?? [], name: m[0] });
+  return hits;
+}
+
+/** Who a match belongs to: the card named closest before it (within `windowChars`), or inside the matched text. */
+export interface Attribution { cardId: string; names: NameIndex; windowChars?: number }
+
+/**
  * Run one extractor over the pages it applies to. Fails closed: the result is `found` only when at least one
  * match exists and ALL matches (across all pages) agree on one value inside the sanity bounds. Anything else
  * (no match, two different numbers, unparsable capture, out-of-range) is `unknown` - never a guess.
+ *
+ * With `attr`, each match is first attributed: if the nearest catalog card name in the text before it
+ * (default 200 chars) or inside it names a DIFFERENT card, the match is dropped (it belongs to a comparison block).
+ * If the remaining matches disagree, matches whose nearest name is the card's own name are preferred; if that
+ * still is not exactly one value, the result is `unknown`.
  */
-export function runExtractor(field: FieldPath, spec: ExtractorSpec, pages: PageText[]): ExtractResult {
+export function runExtractor(field: FieldPath, spec: ExtractorSpec, pages: PageText[], attr?: Attribution): ExtractResult {
   let re: RegExp;
   try { re = new RegExp(spec.pattern, 'gi'); } catch (e) { return { field, status: 'unknown', reason: `bad pattern: ${(e as Error).message}`, values: [], urls: [] }; }
   const groups = new RegExp(`${spec.pattern}|`).exec('')!.length - 1;
@@ -47,22 +102,41 @@ export function runExtractor(field: FieldPath, spec: ExtractorSpec, pages: PageT
   const use = spec.urls?.length ? pages.filter((p) => spec.urls!.includes(p.url)) : pages;
   if (!use.length) return { field, status: 'unknown', reason: 'no fetched page to check', values: [], urls: [] };
   const [lo, hi] = [spec.min ?? bounds(field)[0], spec.max ?? bounds(field)[1]];
-  const values = new Set<number>(); const urls = new Set<string>(); let snippet = ''; let bad = '';
+  const win = attr?.windowChars ?? 200;
+  interface Hit { value: number; url: string; snippet: string; own: boolean }
+  const hits: Hit[] = []; const rejected: string[] = []; let bad = '';
   for (const p of use) {
     const text = cleanText(p.text).replace(/\s+/g, ' ');
+    const names = attr ? findNames(text, attr.names) : [];
     for (const m of text.matchAll(re)) {
+      const start = m.index!, end = start + m[0].length;
+      let own = false;
+      if (attr) {
+        const near = names.filter((n) => n.start >= start - win && n.start < end).pop();
+        if (near && !near.ids.includes(attr.cardId)) { rejected.push(near.name); continue; }
+        own = !!near;
+      }
       const v = m[1] === undefined ? undefined : parseNumber(m[1], spec.valueMap);
       if (v === undefined) { bad = `unparsable capture "${m[1]}"`; continue; }
       if (v < lo || v > hi) { bad = `value ${v} outside ${lo}..${hi}`; continue; }
-      values.add(v); urls.add(p.url);
-      if (!snippet) snippet = text.slice(Math.max(0, m.index! - 60), m.index! + m[0].length + 60).trim();
+      hits.push({ value: v, url: p.url, own, snippet: text.slice(Math.max(0, start - 60), end + 60).trim() });
     }
   }
-  const vs = [...values].sort((a, b) => a - b);
-  if (bad) return { field, status: 'unknown', reason: bad, values: vs, urls: [...urls] };
-  if (vs.length === 0) return { field, status: 'unknown', reason: 'no match', values: [], urls: [] };
-  if (vs.length > 1) return { field, status: 'unknown', reason: `ambiguous: ${vs.length} different values`, values: vs, urls: [...urls] };
-  return { field, status: 'found', value: vs[0], urls: [...urls], snippet };
+  const distinct = (hs: Hit[]) => [...new Set(hs.map((h) => h.value))].sort((a, b) => a - b);
+  const urlsOf = (hs: Hit[]) => [...new Set(hs.map((h) => h.url))];
+  const vs = distinct(hits);
+  const skipped = rejected.length ? `; ${rejected.length} match(es) skipped as belonging to another card (${[...new Set(rejected)].join(', ')})` : '';
+  if (bad) return { field, status: 'unknown', reason: bad + skipped, values: vs, urls: urlsOf(hits) };
+  if (vs.length === 0) return { field, status: 'unknown', reason: rejected.length ? `no match attributable to this card${skipped}` : 'no match', values: [], urls: [] };
+  let chosen = hits;
+  if (vs.length > 1) {
+    const own = hits.filter((h) => h.own);
+    if (distinct(own).length !== 1) return { field, status: 'unknown', reason: `ambiguous: ${vs.length} different values${skipped}`, values: vs, urls: urlsOf(hits) };
+    chosen = own;
+  }
+  const value = chosen[0].value;
+  const same = chosen.filter((h) => h.value === value);
+  return { field, status: 'found', value, urls: urlsOf(same), snippet: same[0].snippet };
 }
 
 /** Current value of a field in cards.json (undefined if the card has no such field/benefit). */
