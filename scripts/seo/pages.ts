@@ -70,21 +70,21 @@ function rowNotes(r: RateInfo): string[] {
 }
 
 // ---------- layout ----------
-const CSS = `:root{--ink:#1e1b4b;--brand:#4338CA;--brand-d:#3730A3;--accent:#F59E0B;--bg:#F8FAFC;--line:#E2E8F0;--muted:#475569;--soft:#EEF2FF;--warn:#FFFBEB}
+const CSS = `:root{--ink:#1D1D1F;--brand:#0066CC;--brand-d:#0071E3;--burg:#7B1E3A;--accent:#FFC83D;--bg:#FFFFFF;--line:#D2D2D7;--muted:#6E6E73;--soft:#F5F5F7;--warn:#FFF3CC}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:var(--brand)}a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+a{color:var(--brand)}a:focus-visible{outline:3px solid #0071E3;outline-offset:2px}
 header,main,footer{max-width:52rem;margin:0 auto;padding:0 1rem}header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1rem;padding-bottom:.5rem}
-.logo{font-weight:800;font-size:1.4rem;text-decoration:none;color:var(--brand)}.logo span{color:#B45309}
+.logo{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:1.4rem;text-decoration:none;color:var(--ink)}.logo span{color:var(--burg)}
 nav.crumbs ol{list-style:none;padding:0;margin:.5rem 0;display:flex;flex-wrap:wrap;gap:.25rem;font-size:.95rem;color:var(--muted)}nav.crumbs li+li:before{content:"›";margin-right:.25rem}
 h1{font-size:1.75rem;line-height:1.2;margin:.5rem 0}h2{font-size:1.3rem;margin:2rem 0 .5rem}.lead{font-size:1.1rem;color:var(--muted)}
-.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;margin:1rem 0}.note{background:var(--warn);border-color:#FDE68A}
-.cta{display:inline-block;background:var(--accent);color:#1f1300;font-weight:700;font-size:1.15rem;padding:.9rem 1.4rem;border-radius:12px;text-decoration:none;min-height:48px;margin:1rem 0}.cta:hover{background:#D97706}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;margin:1rem 0}.note{background:var(--warn);border-color:#F3D77A}
+.cta{display:inline-block;background:#0071E3;color:#fff;font-weight:700;font-size:1.15rem;padding:.9rem 1.4rem;border-radius:12px;text-decoration:none;min-height:48px;margin:1rem 0}.cta:hover{background:#0077ED}
 table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}th,td{text-align:left;padding:.6rem;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--soft);font-size:.95rem}
 td.num{white-space:nowrap;font-weight:700}.small{font-size:.9rem;color:var(--muted)}ul.plain{padding-left:1.2rem}ul.cols{columns:16rem;padding-left:1.2rem}li{margin:.25rem 0}
 details summary{cursor:pointer;color:var(--brand);font-weight:600;min-height:44px;display:flex;align-items:center}
 footer{margin-top:3rem;padding-bottom:2rem;border-top:1px solid var(--line);font-size:.95rem;color:var(--muted)}footer a{margin-right:1rem;display:inline-block;padding:.4rem 0}
 @media (max-width:40rem){th.opt,td.opt{display:none}h1{font-size:1.5rem}}
-@media (prefers-color-scheme:dark){:root{--ink:#E0E7FF;--brand:#A5B4FC;--bg:#0B1020;--line:#243055;--muted:#A3B0C8;--soft:#1B2347;--warn:#2A2410}.box,table{background:#121833}.logo span{color:var(--accent)}.note{border-color:#5C4A12}}`;
+@media (prefers-color-scheme:dark){:root{--ink:#F5F5F7;--brand:#2997FF;--bg:#000;--line:#38383A;--muted:#98989D;--soft:#2C2C2E;--warn:#2A2410}.box,table{background:#1C1C1E}.logo span{color:#E0607F}.note{border-color:#5C4A12}}`;
 
 export interface Crumb { name: string; path: string /* site-relative dir, "" = app home */ }
 interface LayoutIn { dir: string; title: string; description: string; h1: string; lead: string; crumbs: Crumb[]; body: Raw; ld?: object[] }
