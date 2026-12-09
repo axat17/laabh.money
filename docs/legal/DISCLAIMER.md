@@ -1,0 +1,29 @@
+# Disclaimer
+
+**Effective date:** December 9, 2026
+
+This Disclaimer is part of the [Terms of Service](TERMS.md) for Laabh (https://laabh.money and the Laabh mobile apps, the "Service").
+
+## 1. Not financial advice
+
+The Service provides general information for educational and informational purposes only. It is **not financial, investment, credit, legal or tax advice**, and it is not a recommendation to apply for, open, keep, use or close any credit card or other financial product. When the Service mentions a card you do not hold, it does so only for information.
+
+Rankings such as "best card for groceries" are produced by a simple, published method using estimated point values and assumptions that may not match your situation. Your actual rewards depend on your card's terms, how a merchant's purchase is coded by the card network, caps, enrollment requirements, how you redeem, and other factors. Consider consulting a qualified professional about your own circumstances.
+
+## 2. Accuracy of information
+
+Card information in the Service is compiled from publicly available sources, including issuer websites. Card issuers change fees, rewards, credits and offers often and without notice to us. Although the Service shows a source and "last checked" date for card data and runs daily automated checks of public issuer pages, **information may be incomplete, inaccurate or out of date**, and some information is labeled as not yet verified. Store categories and nearby-place results come from open data (such as OpenStreetMap and the name-suggestion-index) and may also be wrong.
+
+**Always confirm the current terms with your card issuer before relying on them.** You can report a mistake from any card page or at https://github.com/axat17/laabh.money/issues.
+
+## 3. No affiliation
+
+Laabh is an independent, non-commercial, open-source project run by an individual. It is **not affiliated with, endorsed by, sponsored by or connected to** any bank, card issuer, card network (such as Visa, Mastercard, American Express or Discover), loyalty program, or merchant. Laabh receives no compensation from any of them and uses no affiliate or referral links.
+
+## 4. Trademarks
+
+All product names, card names, company names, logos and other marks mentioned in the Service are trademarks or registered trademarks of their respective owners. They are used only to identify the products being described, which is a nominative use, and their use does not imply any affiliation or endorsement. Card images in the Service are generic illustrations, not actual card artwork.
+
+## 5. Limitation
+
+The Service is provided "as is", as described in the Disclaimer of Warranties and Limitation of Liability sections of the [Terms of Service](TERMS.md). Laabh is not responsible for lost rewards, missed credits, fees, interest or any other loss resulting from reliance on information in the Service.

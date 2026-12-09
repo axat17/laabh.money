@@ -1,0 +1,70 @@
+# Open-Source and Third-Party Notices
+
+Laabh's own source code is licensed under the **MIT License** (see [`LICENSE`](../../LICENSE)), Copyright (c) 2026 Laabh contributors.
+
+Laabh is built with the open-source software and open data listed below. Each component is the property of its respective authors and is used under its own license. Full license texts are included in each package's directory under `node_modules/` after installation, and at each project's homepage.
+
+This list covers the direct dependencies declared in `package.json` as of December 9, 2026. Those packages have their own (transitive) dependencies, which are also under open-source licenses; a complete list can be produced with a tool such as `npx license-checker --production`. **Keep this file updated when dependencies change** (for example, when Ant Design is added).
+
+## 1. Runtime dependencies (shipped in the website and apps)
+
+| Package | Version | License | Project |
+|---|---|---|---|
+| @capacitor/android | 9.1.1 | MIT | https://capacitorjs.com |
+| @capacitor/core | 9.1.1 | MIT | https://capacitorjs.com |
+| @capacitor/geolocation | 9.0.0 | MIT | https://github.com/ionic-team/capacitor-plugins |
+| @capacitor/ios | 9.1.1 | MIT | https://capacitorjs.com |
+| @capacitor/local-notifications | 9.0.0 | MIT | https://github.com/ionic-team/capacitor-plugins |
+| @supabase/supabase-js | 2.120.0 | MIT | https://github.com/supabase/supabase-js |
+| lucide-react | 1.88.0 | ISC | https://lucide.dev |
+| react | 19.3.1 | MIT | https://react.dev |
+| react-dom | 19.3.1 | MIT | https://react.dev |
+| react-router-dom | 7.18.7 | MIT | https://reactrouter.com |
+| zod | 4.6.7 | MIT | https://zod.dev |
+
+## 2. Development dependencies (used to build and test; not shipped)
+
+| Package | Version | License |
+|---|---|---|
+| @capacitor/cli | 9.1.1 | MIT |
+| @testing-library/react | 16.3.3 | MIT |
+| @types/node | 26.6.11 | MIT |
+| @types/react | 19.3.3 | MIT |
+| @types/react-dom | 19.3.0 | MIT |
+| @vitejs/plugin-react | 6.3.1 | MIT |
+| axe-core | 4.14.1 | MPL-2.0 |
+| jsdom | 31.0.1 | MIT |
+| playwright | 1.63.0 | Apache-2.0 |
+| tsx | 4.23.15 | MIT |
+| typescript | 7.0.2 | Apache-2.0 |
+| vite | 8.4.1 | MIT |
+| vitest | 5.1.2 | MIT |
+
+## 3. Data sources
+
+### OpenStreetMap
+Nearby-place results in "Stores near me" use data from **OpenStreetMap**, retrieved through the Overpass API.
+
+> Map data © OpenStreetMap contributors. Available under the Open Database License (ODbL) 1.0. https://www.openstreetmap.org/copyright
+
+The ODbL requires this attribution wherever OpenStreetMap data is displayed. If a derived database of OpenStreetMap data is publicly distributed, it must be offered under the ODbL. Use of the public Overpass API instances is subject to their usage policies.
+
+### name-suggestion-index
+The store catalog (`public/data/merchants.json`) is generated in part from the **name-suggestion-index** (https://github.com/osmlab/name-suggestion-index), licensed under the **BSD-3-Clause License**:
+
+> Copyright (c) 2017, Bryan Housel. All rights reserved.
+>
+> Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+> 1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+> 2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+> 3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+>
+> THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+(Verify the exact copyright line against the `LICENSE` file of the name-suggestion-index version used.)
+
+### Credit card information
+Card facts (fees, earn rates, credits) are compiled and paraphrased from public sources, mainly card issuers' official web pages; each card in `public/data/cards.json` lists its source URLs. Facts are not copyrightable, and no marketing text is copied. Card names and other marks belong to their owners (see [DISCLAIMER.md](DISCLAIMER.md)).
+
+### Icons
+Icons are from **Lucide** (ISC License), https://lucide.dev.
