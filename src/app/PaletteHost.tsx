@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Flex, Input, Modal, Typography, theme, type InputRef } from 'antd';
-import { Search, Store } from 'lucide-react';
+import { GraduationCap, Search, Store } from 'lucide-react';
 import { CardArt } from '../components/CardArt';
 import { TileIcon } from '../components/blocks';
 import { categoryIcon } from '../components/icons';
@@ -12,12 +12,14 @@ import { useData } from '../lib/data';
 import { CATEGORY_TILES, shortName } from '../lib/plain';
 import { fuzzyScore, norm } from '../lib/search';
 import { MORE_NAV, TABS } from './nav';
+import { DEBT_NAV } from './debtNav';
+import learn from '../data/learn.json';
 
 export interface PaletteItem { id: string; group: string; label: string; hint?: string; to: string; icon?: ReactNode; keywords?: string }
 
 /** Per-group caps: the best few of each kind (stores are many, so they get more room). */
-export const GROUP_LIMITS: Record<string, number> = { Pages: 5, 'Your cards': 6, 'What are you buying?': 5, Stores: 25, 'All cards': 12 };
-const ORDER = ['Pages', 'Your cards', 'What are you buying?', 'Stores', 'All cards'];
+export const GROUP_LIMITS: Record<string, number> = { Pages: 5, Learn: 6, 'Your cards': 6, 'What are you buying?': 5, Stores: 25, 'All cards': 12 };
+const ORDER = ['Pages', 'Learn', 'Your cards', 'What are you buying?', 'Stores', 'All cards'];
 
 /** Ranks items for a query and keeps the top N of each group, in a fixed group order. Pure (tested). */
 export function rankPalette(items: PaletteItem[], query: string, limits = GROUP_LIMITS): PaletteItem[] {
@@ -56,7 +58,8 @@ export default function PaletteHost({ open, onClose }: { open: boolean; onClose:
   const items = useMemo<PaletteItem[]>(() => {
     const ownedIds = new Set(owned.map(c => c.id));
     return [
-      ...[...TABS.filter(t => t.to !== '/more'), ...MORE_NAV].map(t => ({ id: 'p' + t.to, group: 'Pages', label: t.label, to: t.to, icon: <TileIcon icon={t.icon} />, keywords: t.desc })),
+      ...[...TABS.filter(t => t.to !== '/more'), ...MORE_NAV, ...DEBT_NAV].map(t => ({ id: 'p' + t.to, group: 'Pages', label: t.label, to: t.to, icon: <TileIcon icon={t.icon} />, keywords: t.desc })),
+      ...learn.map(t => ({ id: 'l' + t.slug, group: 'Learn', label: t.title, hint: 'Learn', to: `/learn/${t.slug}`, icon: <TileIcon icon={GraduationCap} />, keywords: `${t.summary} ${t.gist}` })),
       ...owned.map(c => ({ id: 'o' + c.id, group: 'Your cards', label: shortName(c), hint: c.issuer, to: `/card/${c.id}`, icon: <CardArt card={c} size="sm" />, keywords: c.name })),
       ...CATEGORY_TILES.map(t => ({ id: 'c' + t.id, group: 'What are you buying?', label: t.label, to: `/which-card/${t.id}`, icon: <TileIcon icon={categoryIcon(t.id)} />, keywords: t.words })),
       ...merchants.map(m => ({ id: 'm' + m.name, group: 'Stores', label: m.name, to: `/which-card/store/${encodeURIComponent(m.name)}`, icon: <TileIcon icon={Store} />, keywords: m.aliases.join(' ') })),

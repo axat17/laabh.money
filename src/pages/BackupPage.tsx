@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Alert, Button, Card, Flex, Input, Modal, Typography } from 'antd';
+import { Alert, Button, Card, Checkbox, Flex, Input, Modal, Typography } from 'antd';
 import { Copy, Download, FolderOpen, Link2, Trash2 } from 'lucide-react';
 import { Page, useToast } from '../components/common';
 import { PageHeader, TileIcon } from '../components/blocks';
@@ -28,6 +28,7 @@ export default function BackupPage() {
   const file = useRef<HTMLInputElement>(null);
   const [link, setLink] = useState('');
   const [sure, setSure] = useState(false);
+  const [withDebts, setWithDebts] = useState(false); // "Include my debts": off unless the person ticks it
   const has = wallet.cardIds.length > 0;
   const copy = async () => {
     const url = shareUrl(wallet, window.location);
@@ -53,7 +54,9 @@ export default function BackupPage() {
         {link && <Flex vertical gap={4} style={{ width: '100%' }}><label htmlFor="link">Your link</label><Input.TextArea id="link" readOnly rows={3} value={link} onFocus={e => e.target.select()} /></Flex>}
       </Action>
       <Action icon={Download} title="Save a backup" text="Saves a small file with your cards. Keep it in your email or cloud drive.">
-        <Button icon={<Download size={16} aria-hidden="true" />} disabled={!has} onClick={() => downloadText('perkpilot-my-cards.json', actions.exportJson(), 'application/json')}>Download a backup file</Button>
+        <Button icon={<Download size={16} aria-hidden="true" />} disabled={!has && !wallet.debts?.length} onClick={() => downloadText('perkpilot-my-cards.json', actions.exportJson({ includeDebts: withDebts }), 'application/json')}>Download a backup file</Button>
+        {!!wallet.debts?.length && <Checkbox checked={withDebts} onChange={e => setWithDebts(e.target.checked)}>Include my debts</Checkbox>}
+        {!!wallet.debts?.length && <Typography.Text type="secondary">Your debts are never sent anywhere. They only go in the file if you tick this box.</Typography.Text>}
       </Action>
       <Action icon={FolderOpen} title="Open my backup" text="Pick a backup file you saved before. Your cards come back.">
         <Button icon={<FolderOpen size={16} aria-hidden="true" />} onClick={() => file.current?.click()}>Open a backup file</Button>

@@ -157,6 +157,10 @@ PerkPilot is operated from the United States and is focused on U.S. credit cards
 - **Email (private requests, including privacy and security):** **[CONTACT EMAIL — to be filled in by the owner]**
 - **Feedback:** the in-app “Tell us” form (anonymous; do not include personal information)
 
+## 15A. Debt & loans tools
+
+The "Debt & loans" section (My debts, Payoff plan, Loan calculator, Learn) works only with numbers you type in yourself: what you owe, interest rates, smallest payments, credit limits and due days. We do not connect to any bank, lender or credit bureau, and we never ask for account numbers, logins or your name on an account. These figures are stored only on your device. They are never synced to your PerkPilot account, never included in secret links, and never sent to us or any third party. They leave your device only if you choose to save a backup file and tick "Include my debts" (off by default). Payment reminders use your device's calendar file or local notifications; nothing is sent over the network. We show no lender offers, ads or referrals, and earn nothing from any loan or card you may choose.
+
 ## 16. Changes to this Privacy Policy
 
 We may update this Privacy Policy from time to time, for example when we add or change a feature or a provider. We will update the "Last updated" date and, for material changes, give notice in the Service before the change takes effect where practicable. Earlier versions are available on request.

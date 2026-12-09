@@ -78,11 +78,13 @@ export function merge(local: Stamped, remote: Stamped): Stamped {
 
 /** Serialise for the `wallets.data` jsonb column: the normal wallet JSON plus `_ts`. */
 export function toRemoteData(s: Stamped): Record<string, unknown> {
-  return { ...s.wallet, _ts: s.ts };
+  const { debts: _debts, ...wallet } = s.wallet; // debts never leave the device
+  return { ...wallet, _ts: s.ts };
 }
 /** Parse whatever is in the column (lenient: bad fields reset, unknown fields ignored). */
 export function fromRemoteData(raw: unknown): Stamped {
-  const wallet = migrate(raw);
+  const { debts: _d, ...clean } = (raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {}) as Record<string, unknown>;
+  const wallet = migrate(clean);
   return { wallet, ts: parseTimes(raw && typeof raw === 'object' ? (raw as { _ts?: unknown })._ts : undefined) };
 }
 export function parseTimes(raw: unknown): FieldTimes {

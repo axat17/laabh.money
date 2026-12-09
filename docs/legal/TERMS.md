@@ -158,3 +158,7 @@ These Terms are governed by the laws of the United States and the State of **[ST
 - **Email (for private matters, including account or privacy requests):** **[CONTACT EMAIL — to be filled in by the owner]**
 
 Please do not include personal information in messages sent through the in-app form.
+
+## Debt & loans tools
+
+The debt payoff plans, loan calculators and Learn articles are estimates for general information. They use simple assumptions (interest added monthly at the yearly rate divided by 12), so your lender's real numbers can differ. They are not financial, credit, tax or legal advice, and we do not recommend any lender, loan or product. PerkPilot shows no lender offers, ads or referrals. You are responsible for checking figures with your lender and for making your payments on time.

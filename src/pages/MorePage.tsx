@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Card, List, Segmented, Typography } from 'antd';
 import { ChevronRight, Monitor, Moon, Sun } from 'lucide-react';
 import { MORE_NAV, type NavItem } from '../app/nav';
+import { DEBT_NAV } from '../app/debtNav';
 import { Page } from '../components/common';
 import { Block, PageHeader, TileIcon } from '../components/blocks';
 import { TellUs } from '../components/Feedback';
@@ -33,6 +34,7 @@ export default function MorePage() {
     <Page narrow>
       <PageHeader title="More" what="Extra tools. You don’t need these to get started." />
       <section aria-labelledby="more-tools"><Typography.Title level={2} id="more-tools">Tools</Typography.Title><NavList items={tools} label="Tools" /></section>
+      <section aria-labelledby="more-debt"><Typography.Title level={2} id="more-debt">Debt &amp; loans</Typography.Title><NavList items={DEBT_NAV} label="Debt and loans" /></section>
       <section aria-labelledby="more-help"><Typography.Title level={2} id="more-help">Your cards &amp; help</Typography.Title><NavList items={help} label="Your cards and help" /></section>
       <section aria-labelledby="more-look">
         <Typography.Title level={2} id="more-look">Colors</Typography.Title>

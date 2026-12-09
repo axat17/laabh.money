@@ -120,7 +120,7 @@ export function createSyncEngine(deps: SyncDeps) {
   }
   function applyLocal(s: Stamped) {
     applying = true;
-    try { if (!sameWallet(store.getState(), s.wallet)) store.replace(s.wallet); }
+    try { if (!sameWallet(store.getState(), s.wallet)) { const debts = store.getState().debts; store.replace(debts ? { ...s.wallet, debts } : s.wallet); } } // debts are device-only: keep them
     finally { applying = false; prev = store.getState(); }
     meta = { ...meta, ts: s.ts };
   }

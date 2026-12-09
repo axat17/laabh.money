@@ -4,14 +4,15 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import type { ReactNode } from 'react';
 import { Logo } from '../components/Logo';
 import { MORE_NAV, TABS, activeTab } from './nav';
+import { DEBT_NAV } from './debtNav';
 
 function useMenu(): { items: MenuProps['items']; selected: string } {
   const { pathname } = useLocation();
   const item = (t: { to: string; label: string; short?: string; icon: typeof TABS[number]['icon'] }, short = false) =>
     ({ key: t.to, icon: <t.icon size={16} strokeWidth={1.75} aria-hidden="true" />, label: <Link to={t.to}>{short ? t.short ?? t.label : t.label}</Link> });
   return {
-    items: [...TABS.map(t => item(t)), { type: 'divider' as const }, { type: 'group' as const, label: 'More', children: MORE_NAV.map(t => item(t, true)) }],
-    selected: MORE_NAV.some(t => t.to === pathname) ? pathname : activeTab(pathname),
+    items: [...TABS.map(t => item(t)), { type: 'divider' as const }, { type: 'group' as const, label: 'More', children: MORE_NAV.map(t => item(t, true)) }, { type: 'group' as const, label: 'Debt & loans', children: DEBT_NAV.map(t => item(t, true)) }],
+    selected: MORE_NAV.some(t => t.to === pathname) ? pathname : DEBT_NAV.find(t => t.match!(pathname))?.to ?? activeTab(pathname),
   };
 }
 

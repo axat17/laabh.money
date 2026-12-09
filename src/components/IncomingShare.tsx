@@ -33,6 +33,7 @@ export function IncomingShare({ initial }: { initial?: { code: string; legacy: b
   const done = (msg?: string) => { setIncoming(null); stripCode(); if (msg) { toast({ text: msg, tone: 'success' }); nav('/', { state: { loaded: Date.now() } }); } };
   const cards = incoming.cardIds.map(cardById).filter((c): c is NonNullable<typeof c> => !!c);
   const keepSettings = { ...incoming.settings, bannerDismissed: true };
+  const keepDebts = wallet.debts ? { debts: wallet.debts } : {}; // debts are never in a secret link: keep mine
   const hasMine = wallet.cardIds.length > 0;
   return (
     <Sheet open onClose={() => done()} title="Load these cards?"
@@ -40,9 +41,9 @@ export function IncomingShare({ initial }: { initial?: { code: string; legacy: b
       footer={<>
         {hasMine ? <>
           <Button type="primary" block autoFocus onClick={() => { actions.merge(incoming); done('Cards added'); }}>Yes, add them to my cards</Button>
-          <Button block onClick={() => { actions.replace({ ...incoming, settings: keepSettings }); done('Cards loaded'); }}>Replace my cards with these</Button>
+          <Button block onClick={() => { actions.replace({ ...incoming, ...keepDebts, settings: keepSettings }); done('Cards loaded'); }}>Replace my cards with these</Button>
         </> : (
-          <Button type="primary" block autoFocus onClick={() => { actions.replace({ ...incoming, settings: keepSettings }); done('Cards loaded'); }}>Yes, load these cards</Button>
+          <Button type="primary" block autoFocus onClick={() => { actions.replace({ ...incoming, ...keepDebts, settings: keepSettings }); done('Cards loaded'); }}>Yes, load these cards</Button>
         )}
         <Button type="text" block onClick={() => done()}>No thanks</Button>
       </>}>

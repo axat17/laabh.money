@@ -11,6 +11,7 @@ import { useData } from '../lib/data';
 import { addDays, addMonths, fmt, monthName, parseYMD } from '../lib/dates';
 import { downloadText } from '../lib/format';
 import { benefitEvents, buildIcs } from '../lib/ics';
+import { debtEvents } from '../lib/debt/reminders';
 import { money100, moneyTitle, shortName } from '../lib/plain';
 import { useToday } from '../lib/useToday';
 import { useWallet } from '../lib/useWallet';
@@ -49,7 +50,7 @@ export default function CalendarPage() {
   const needDate = wallet.cardIds.some(id => cards.find(c => c.id === id)?.benefits.some(b => b.resetBasis === 'anniversary' && !wallet.openDates[id]));
   const leads = wallet.settings.leadDays;
   const toggleLead = (n: number) => actions.setSettings({ leadDays: leads.includes(n) ? leads.filter(x => x !== n) : [...leads, n] });
-  const download = () => downloadText('perkpilot-reminders.ics', buildIcs(benefitEvents(cards, wallet, today), { leadDays: leads, now: new Date(), calName: 'PerkPilot free money reminders' }), 'text/calendar');
+  const download = () => downloadText('perkpilot-reminders.ics', buildIcs([...benefitEvents(cards, wallet, today), ...debtEvents(wallet.debts ?? [], new Date())], { leadDays: leads, now: new Date(), calName: 'PerkPilot free money reminders' }), 'text/calendar');
   const header = <PageHeader title="Reminders calendar" what="See when your free money runs out, month by month. Then add reminders to your own calendar." />;
   if (!wallet.cardIds.length) return <Page>{header}<NoCardsYet /></Page>;
   const [sy, sm] = parseYMD(start);

@@ -1,0 +1,29 @@
+/* Debt & loans: every size, space and radius here is a multiple of 8 (4 only for hairlines and tight icon gaps). Colours come from antd tokens in the components. */
+.debt-page { max-width: 720px; }
+.debt-num { font-variant-numeric: tabular-nums; }
+.debt-hero { margin: 0; font-size: 48px; line-height: 56px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.debt-big { margin: 0; font-size: 32px; line-height: 40px; font-weight: 600; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.debt-mid { margin: 0; white-space: nowrap; flex: none; font-size: 24px; line-height: 32px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.debt-label { font-size: 16px; line-height: 24px; }
+.debt-small { font-size: 16px; line-height: 24px; }
+.debt-card { border-radius: 16px; }
+.debt-section { padding: 24px; }
+.debt-gauge { height: 8px; border-radius: 8px; overflow: hidden; }
+.debt-gauge > span { display: block; height: 8px; border-radius: 8px; }
+.debt-row { padding: 16px 0; }
+.debt-tap { min-height: 48px; min-width: 48px; }
+.debt-chart { width: 100%; height: 160px; display: block; }
+.debt-donut { width: 160px; height: 160px; flex: none; }
+.debt-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.debt-grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.debt-pick { border-radius: 16px; padding: 16px; border: 1px solid transparent; }
+.debt-dot { width: 8px; height: 8px; border-radius: 8px; display: inline-block; margin-right: 8px; }
+@media (max-width: 480px) {
+  .debt-grid3 { grid-template-columns: 1fr; }
+  .debt-grid2 { gap: 24px 16px; }
+  .debt-hero { font-size: 40px; line-height: 48px; }
+  .debt-section { padding: 16px; }
+  .debt-donut { width: 128px; height: 128px; }
+}
+
+.debt-card .ant-card-head-title { white-space: normal; }

@@ -1,0 +1,582 @@
+[
+ {
+  "slug": "apr-vs-interest-rate",
+  "title": "APR vs interest rate",
+  "summary": "Two numbers that look alike. APR also counts fees.",
+  "gist": "The interest rate is the price of borrowing. APR adds the loan's fees, so it shows the full yearly cost.",
+  "body": [
+   "The interest rate is the price of borrowing the money, as a percent each year.",
+   "APR means annual percentage rate. It starts with the interest rate and adds the fees you pay to get the loan. That makes it a fairer way to compare two loans.",
+   "APY is for savings. It is the yearly rate after interest earns interest. A higher APY is good for savers. A higher APR costs borrowers more.",
+   "This is general information, not financial advice."
+  ],
+  "widget": {
+   "id": "apr",
+   "inputs": [
+    {
+     "id": "amount",
+     "label": "Loan amount",
+     "min": 1000,
+     "max": 50000,
+     "step": 500,
+     "value": 10000,
+     "unit": "$"
+    },
+    {
+     "id": "rate",
+     "label": "Interest rate",
+     "min": 0,
+     "max": 20,
+     "step": 0.25,
+     "value": 6,
+     "unit": "%"
+    },
+    {
+     "id": "fees",
+     "label": "Fees",
+     "min": 0,
+     "max": 2000,
+     "step": 50,
+     "value": 300,
+     "unit": "$"
+    }
+   ]
+  },
+  "related": [
+   "how-credit-card-interest-works",
+   "points-and-closing-costs"
+  ]
+ },
+ {
+  "slug": "how-credit-card-interest-works",
+  "title": "How credit card interest works",
+  "summary": "Pay in full and it costs nothing. Carry a balance and it adds up.",
+  "gist": "Cards charge interest on what you carry past the due date. Paying the full statement balance avoids it.",
+  "body": [
+   "Your card has a yearly rate. The bank turns it into a small daily rate and charges it on your balance each day.",
+   "The statement balance is what you owed on the closing day. Pay all of it by the due date and you usually pay no interest on new buys. That free time is the grace period.",
+   "Pay less than the full statement balance and interest starts on what is left. Many cards then charge interest on new buys right away.",
+   "This is general information, not financial advice."
+  ],
+  "widget": {
+   "id": "cardinterest",
+   "inputs": [
+    {
+     "id": "balance",
+     "label": "Balance you carry",
+     "min": 100,
+     "max": 20000,
+     "step": 100,
+     "value": 2000,
+     "unit": "$"
+    },
+    {
+     "id": "apr",
+     "label": "Card rate (APR)",
+     "min": 0,
+     "max": 36,
+     "step": 0.5,
+     "value": 24,
+     "unit": "%"
+    }
+   ]
+  },
+  "related": [
+   "minimum-payment-trap",
+   "balance-transfers"
+  ]
+ },
+ {
+  "slug": "minimum-payment-trap",
+  "title": "The minimum payment trap",
+  "summary": "Paying only the minimum can take years and cost a lot.",
+  "gist": "The minimum payment is the smallest amount you may pay. Most of it can be interest, so the balance falls very slowly.",
+  "body": [
+   "The minimum payment keeps your account in good standing. It is not meant to clear your debt fast.",
+   "Most of a small payment goes to interest. Only a little lowers what you owe. As the balance drops, the minimum drops too, so it takes even longer.",
+   "Try the example. Then add a little extra each month and see how much sooner you finish.",
+   "This is general information, not financial advice."
+  ],
+  "widget": {
+   "id": "mintrap",
+   "inputs": [
+    {
+     "id": "balance",
+     "label": "Balance",
+     "min": 500,
+     "max": 20000,
+     "step": 100,
+     "value": 3000,
+     "unit": "$"
+    },
+    {
+     "id": "apr",
+     "label": "Card rate (APR)",
+     "min": 0,
+     "max": 36,
+     "step": 0.5,
+     "value": 22,
+     "unit": "%"
+    },
+    {
+     "id": "extra",
+     "label": "Extra each month",
+     "min": 0,
+     "max": 500,
+     "step": 10,
+     "value": 0,
+     "unit": "$"
+    }
+   ]
+  },
+  "related": [
+   "avalanche-vs-snowball",
+   "how-credit-card-interest-works"
+  ]
+ },
+ {
+  "slug": "simple-vs-compound-interest",
+  "title": "Simple vs compound interest",
+  "summary": "Compound interest earns interest on interest.",
+  "gist": "Simple interest is paid only on the starting amount. Compound interest is paid on the amount plus past interest.",
+  "body": [
+   "Simple interest is figured on the starting amount only. $1,000 at 5% pays $50 every year.",
+   "Compound interest is figured on the starting amount plus interest already added. Each year the pile is bigger, so the interest is bigger too.",
+   "Compounding helps savings grow. It works the other way on debt: unpaid interest can grow too.",
+   "This is general information, not financial advice."
+  ],
+  "widget": {
+   "id": "simplecompound",
+   "inputs": [
+    {
+     "id": "amount",
+     "label": "Starting amount",
+     "min": 100,
+     "max": 20000,
+     "step": 100,
+     "value": 1000,
+     "unit": "$"
+    },
+    {
+     "id": "rate",
+     "label": "Yearly rate",
+     "min": 0,
+     "max": 30,
+     "step": 0.5,
+     "value": 5,
+     "unit": "%"
+    },
+    {
+     "id": "years",
+     "label": "Years",
+     "min": 1,
+     "max": 40,
+     "step": 1,
+     "value": 10,
+     "unit": "yrs"
+    }
+   ]
+  },
+  "related": [
+   "apr-vs-interest-rate",
+   "good-debt-vs-bad-debt"
+  ]
+ },
+ {
+  "slug": "fixed-vs-variable-rates",
+  "title": "Fixed vs variable rates",
+  "summary": "A fixed rate stays put. A variable rate can move.",
+  "gist": "A fixed rate never changes. A variable rate can go up or down, so your payment can change.",
+  "body": [
+   "A fixed rate stays the same for the whole loan. Your payment stays the same too, so it is easy to plan for.",
+   "A variable rate can change over time. It may start lower. If rates go up, your payment goes up.",
+   "Move the slider to see how a rise in the rate changes a monthly payment.",
+   "This is general information, not financial advice."
+  ],
+  "widget": {
+   "id": "fixedvar",
+   "inputs": [
+    {
+     "id": "amount",
+     "label": "Loan amount",
+     "min": 1000,
+     "max": 500000,
+     "step": 1000,
+     "value": 20000,
+     "unit": "$"
+    },
+    {
+     "id": "years",
+     "label": "Years",
+     "min": 1,
+     "max": 30,
+     "step": 1,
+     "value": 5,
+     "unit": "yrs"
+    },
+    {
+     "id": "rate",
+     "label": "Starting rate",
+     "min": 0,
+     "max": 15,
+     "step": 0.25,
+     "value": 6,
+     "unit": "%"
+    },
+    {
+     "id": "rise",
+     "label": "If the rate rises by",
+     "min": 0,
+     "max": 5,
+     "step": 0.25,
+     "value": 2,
+     "unit": "%"
+    }
+   ]
+  },
+  "related": [
+   "apr-vs-interest-rate",
+   "what-is-amortization"
+  ]
+ },
+ {
+  "slug": "what-is-amortization",
+  "title": "What amortization means",
+  "summary": "Why early payments are mostly interest.",
+  "gist": "Amortization is paying a loan off in equal payments. Early payments are mostly interest, later ones mostly principal.",
+  "body": [
+   "With most loans you pay the same amount each month. The split changes.",
+   "Interest is charged on what you still owe. At the start you owe a lot, so most of each payment is interest. Each payment lowers the balance a little, so interest shrinks and more goes to the loan itself.",
+   "That is why extra payments early on save the most.",
+   "This is general information, not financial advice."
+  ],
+  "widget": {
+   "id": "amort",
+   "inputs": [
+    {
+     "id": "amount",
+     "label": "Loan amount",
+     "min": 10000,
+     "max": 800000,
+     "step": 5000,
+     "value": 200000,
+     "unit": "$"
+    },
+    {
+     "id": "rate",
+     "label": "Rate",
+     "min": 0,
+     "max": 15,
+     "step": 0.25,
+     "value": 6,
+     "unit": "%"
+    },
+    {
+     "id": "years",
+     "label": "Years",
+     "min": 1,
+     "max": 40,
+     "step": 1,
+     "value": 30,
+     "unit": "yrs"
+    }
+   ]
+  },
+  "related": [
+   "pmi-explained",
+   "points-and-closing-costs"
+  ]
+ },
+ {
+  "slug": "avalanche-vs-snowball",
+  "title": "Avalanche vs snowball",
+  "summary": "Two ways to pay off many debts.",
+  "gist": "Avalanche pays the highest rate first, which costs the least. Snowball pays the smallest balance first, for quick wins.",
+  "body": [
+   "Both ways start the same: pay at least the minimum on every debt. Then put all extra money on one debt.",
+   "Avalanche picks the debt with the highest rate. You pay the least interest overall.",
+   "Snowball picks the smallest balance. You clear debts sooner, and that can keep you going. It may cost a little more.",
+   "The best plan is the one you stick with.",
+   "This is general information, not financial advice."
+  ],
+  "widget": {
+   "id": "avalsnow",
+   "inputs": [
+    {
+     "id": "extra",
+     "label": "Extra each month",
+     "min": 0,
+     "max": 500,
+     "step": 10,
+     "value": 100,
+     "unit": "$"
+    }
+   ]
+  },
+  "related": [
+   "minimum-payment-trap",
+   "credit-utilization"
+  ]
+ },
+ {
+  "slug": "credit-utilization",
+  "title": "Credit utilization",
+  "summary": "How full your cards are compared with their limits.",
+  "gist": "Utilization is how much of your card limits you are using. Lower is usually better for a credit score.",
+  "body": [
+   "Utilization is your card balances divided by your card limits. A $1,000 balance on a $5,000 limit is 20%.",
+   "Lenders often like to see it low. Under 30% is a common guide, and under 10% is better.",
+   "You can lower it by paying down balances. Asking for a higher limit also lowers it, if you do not spend more.",
+   "This is general information, not financial advice."
+  ],
+  "widget": {
+   "id": "util",
+   "inputs": [
+    {
+     "id": "balance",
+     "label": "Balance",
+     "min": 0,
+     "max": 20000,
+     "step": 50,
+     "value": 1000,
+     "unit": "$"
+    },
+    {
+     "id": "limit",
+     "label": "Limit",
+     "min": 500,
+     "max": 50000,
+     "step": 500,
+     "value": 5000,
+     "unit": "$"
+    }
+   ]
+  },
+  "related": [
+   "what-a-credit-score-is-made-of",
+   "avalanche-vs-snowball"
+  ]
+ },
+ {
+  "slug": "pmi-explained",
+  "title": "What PMI is",
+  "summary": "Insurance for the lender when you put less than 20% down.",
+  "gist": "PMI is private mortgage insurance. Lenders often ask for it when your down payment is under 20%.",
+  "body": [
+   "PMI protects the lender, not you. It is added to your monthly payment.",
+   "It is often asked for when you put down less than 20%. A common guess is about half a percent of the loan each year.",
+   "It can usually be removed once you owe 80% or less of the home's price. Ask your lender how.",
+   "This is general information, not financial advice."
+  ],
+  "widget": {
+   "id": "pmi",
+   "inputs": [
+    {
+     "id": "price",
+     "label": "Home price",
+     "min": 50000,
+     "max": 1000000,
+     "step": 5000,
+     "value": 300000,
+     "unit": "$"
+    },
+    {
+     "id": "down",
+     "label": "Down payment",
+     "min": 0,
+     "max": 50,
+     "step": 1,
+     "value": 10,
+     "unit": "%"
+    }
+   ]
+  },
+  "related": [
+   "what-is-amortization",
+   "points-and-closing-costs"
+  ]
+ },
+ {
+  "slug": "points-and-closing-costs",
+  "title": "Points and closing costs",
+  "summary": "Fees you pay to get a home loan.",
+  "gist": "Closing costs are fees paid when you get a home loan. Points are fees paid up front to lower the rate.",
+  "body": [
+   "Closing costs are the fees to finish a home loan, often 2% to 5% of the price.",
+   "One point costs 1% of the loan. It can lower your rate a little. It only pays off if you keep the loan long enough.",
+   "Divide the cost of the point by the monthly savings. That is how many months it takes to break even.",
+   "This is general information, not financial advice."
+  ],
+  "widget": {
+   "id": "points",
+   "inputs": [
+    {
+     "id": "loan",
+     "label": "Loan amount",
+     "min": 50000,
+     "max": 1000000,
+     "step": 5000,
+     "value": 300000,
+     "unit": "$"
+    },
+    {
+     "id": "save",
+     "label": "Rate drop from 1 point",
+     "min": 0.125,
+     "max": 0.5,
+     "step": 0.125,
+     "value": 0.25,
+     "unit": "%"
+    }
+   ]
+  },
+  "related": [
+   "pmi-explained",
+   "apr-vs-interest-rate"
+  ]
+ },
+ {
+  "slug": "balance-transfers",
+  "title": "Balance transfers",
+  "summary": "Moving a card balance to a card with a low starting rate.",
+  "gist": "A balance transfer moves debt to a new card, often with a low rate for a while and a fee up front.",
+  "body": [
+   "Some cards offer a low or 0% rate for a set number of months if you move a balance to them. Most charge a fee, often 3% to 5% of the amount moved.",
+   "It can save money if you pay the balance down while the low rate lasts. After that, the normal rate starts on what is left.",
+   "Compare the fee with the interest you would save.",
+   "This is general information, not financial advice."
+  ],
+  "widget": {
+   "id": "transfer",
+   "inputs": [
+    {
+     "id": "balance",
+     "label": "Balance",
+     "min": 500,
+     "max": 20000,
+     "step": 100,
+     "value": 5000,
+     "unit": "$"
+    },
+    {
+     "id": "pay",
+     "label": "You pay each month",
+     "min": 50,
+     "max": 2000,
+     "step": 10,
+     "value": 250,
+     "unit": "$"
+    },
+    {
+     "id": "fee",
+     "label": "Transfer fee",
+     "min": 0,
+     "max": 6,
+     "step": 0.5,
+     "value": 3,
+     "unit": "%"
+    },
+    {
+     "id": "intro",
+     "label": "Low-rate months",
+     "min": 0,
+     "max": 24,
+     "step": 1,
+     "value": 12,
+     "unit": "mos"
+    }
+   ]
+  },
+  "related": [
+   "how-credit-card-interest-works",
+   "minimum-payment-trap"
+  ]
+ },
+ {
+  "slug": "good-debt-vs-bad-debt",
+  "title": "Good debt vs bad debt",
+  "summary": "The cost of a loan matters more than its label.",
+  "gist": "Some debt helps you buy something that lasts, like a home. People weigh the rate, the need and the cost.",
+  "body": [
+   "People often call debt \"good\" when it helps you buy something that can grow in value or earn money, like school or a home. They call it \"bad\" when it costs a lot for something that loses value.",
+   "Real life is not that tidy. What matters is the rate, what you get, and whether you can afford the payments.",
+   "Try the slider to see what a rate does to the cost.",
+   "This is general information, not financial advice."
+  ],
+  "widget": {
+   "id": "gooddebt",
+   "inputs": [
+    {
+     "id": "amount",
+     "label": "Amount",
+     "min": 1000,
+     "max": 50000,
+     "step": 500,
+     "value": 5000,
+     "unit": "$"
+    },
+    {
+     "id": "rate",
+     "label": "Rate",
+     "min": 0,
+     "max": 36,
+     "step": 0.5,
+     "value": 6,
+     "unit": "%"
+    },
+    {
+     "id": "years",
+     "label": "Years",
+     "min": 1,
+     "max": 10,
+     "step": 1,
+     "value": 3,
+     "unit": "yrs"
+    }
+   ]
+  },
+  "related": [
+   "apr-vs-interest-rate",
+   "simple-vs-compound-interest"
+  ]
+ },
+ {
+  "slug": "what-a-credit-score-is-made-of",
+  "title": "What a credit score is made of",
+  "summary": "The usual parts of a credit score.",
+  "gist": "A credit score is a number built from your credit history. Common parts are payment history, amounts owed, history length, new credit and mix.",
+  "body": [
+   "A credit score is a number lenders use to guess how you handle borrowing. Different companies use different recipes.",
+   "Common parts are paying on time, how much you owe compared with limits, how long you have had credit, new applications, and the mix of credit you use.",
+   "Paying on time and keeping balances low are the parts you can usually change most.",
+   "This is general information, not financial advice."
+  ],
+  "widget": {
+   "id": "score",
+   "inputs": [
+    {
+     "id": "balance",
+     "label": "Card balances",
+     "min": 0,
+     "max": 20000,
+     "step": 50,
+     "value": 1000,
+     "unit": "$"
+    },
+    {
+     "id": "limit",
+     "label": "Card limits",
+     "min": 500,
+     "max": 50000,
+     "step": 500,
+     "value": 5000,
+     "unit": "$"
+    }
+   ]
+  },
+  "related": [
+   "credit-utilization",
+   "avalanche-vs-snowball"
+  ]
+ }
+]

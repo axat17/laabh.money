@@ -15,15 +15,15 @@ export function NativeBridge() {
     void import('./notifications').then(m => m.wireNotificationTaps()).catch(() => undefined);
     void import('./alerts').then(m => m.wireStoreAlertTaps()).catch(() => undefined);
   }, [native]);
-  const { cardIds, openDates, used, settings } = wallet;
+  const { cardIds, openDates, used, settings, debts } = wallet;
   useEffect(() => {
     if (!native || loading || !cards.length) return;
     const t = setTimeout(() => {
       void import('./notifications')
-        .then(m => m.scheduleDeadlineNotifications(m.planDeadlineNotifications(cards, { cardIds, openDates, used, settings }, new Date())))
+        .then(async m => { const now = new Date(); const { planDebtNotifications } = await import('../debt/reminders'); return m.scheduleDeadlineNotifications([...m.planDeadlineNotifications(cards, { cardIds, openDates, used, settings }, now), ...planDebtNotifications(debts ?? [], now)].slice(0, m.MAX_PENDING)); }) // debt due-day reminders ride along
         .catch(() => undefined);
     }, 1000);
     return () => clearTimeout(t);
-  }, [native, loading, cards, cardIds, openDates, used, settings]);
+  }, [native, loading, cards, cardIds, openDates, used, settings, debts]);
   return native ? <Suspense fallback={null}><StoreAlertsSync /></Suspense> : null;
 }

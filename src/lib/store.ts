@@ -2,6 +2,7 @@
 // The full state shape (incl. balances, bonusProgress, spendProfile) is defined here; tools features only read/write it via actions.
 import { z } from 'zod';
 import { isValidYMD } from './dates';
+import { DebtSchema, MAX_DEBTS, type Debt } from './debt/types';
 
 export const STORAGE_KEY = 'perkpilot.v1';
 /** Key used before the Laabh → PerkPilot rename. Read once, copied to STORAGE_KEY, then removed. */
@@ -78,6 +79,8 @@ export const WalletSchema = z.object({
   subscriptions: z.record(z.string(), SubscriptionEntry).default({}),     // subscriptionId -> what they pay a month
   // Added in v7 (additive again): favourite stores for geofence alerts. Never put in secret links.
   favourites: z.array(FavouriteSchema).max(MAX_FAVOURITES).default([]),
+  // Added in v9 (additive, optional, no STATE_VERSION bump): debts typed by the person. Stay on this device: never synced, never in secret links, backup file only if they tick "Include my debts".
+  debts: z.array(DebtSchema).max(MAX_DEBTS).optional(),
   settings: Settings.default(Settings.parse({})),
 });
 export type WalletState = z.infer<typeof WalletSchema>;
@@ -108,6 +111,10 @@ export function migrate(raw: unknown): WalletState {
       const ok = o.favourites.map(f => FavouriteSchema.safeParse(f)).flatMap(x => (x.success ? [x.data] : []));
       r = field.safeParse(ok.filter((f, i) => ok.findIndex(g => g.id === f.id) === i).slice(0, MAX_FAVOURITES));
     }
+    if (!r.success && key === 'debts' && Array.isArray(o.debts)) {
+      const ok = o.debts.map(d => DebtSchema.safeParse(d)).flatMap(x => (x.success ? [x.data] : []));
+      r = field.safeParse(ok.filter((d, i) => ok.findIndex(e => e.id === d.id) === i).slice(0, MAX_DEBTS));
+    }
     const vs = RECORD_VALUES[key as string];
     if (!r.success && vs && o[key] && typeof o[key] === 'object' && !Array.isArray(o[key])) {
       const rec: Record<string, unknown> = {};
@@ -116,6 +123,7 @@ export function migrate(raw: unknown): WalletState {
     }
     out[key] = r.success ? r.data : FIELD_DEFAULTS[key];
   }
+  if (out.debts === undefined) delete out.debts;
   const cardIds = [...new Set((out.cardIds as string[]))];
   return WalletSchema.parse({ ...out, cardIds, v: STATE_VERSION });
 }
@@ -178,7 +186,8 @@ export function decodeWallet(code: string): WalletState | null {
     if (!code || code.length > MAX_SHARE_LEN || !code.startsWith('1.')) return null;
     const parsed = JSON.parse(fromB64Url(code.slice(2)));
     if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return null;
-    return migrate(parsed);
+    const { debts: _d, ...rest } = parsed as Record<string, unknown>; // a secret link never carries debts
+    return migrate(rest);
   } catch { return null; }
 }
 /**
@@ -215,7 +224,11 @@ export function withoutShareCode(href: string): string {
 }
 
 // ---------- export / import ----------
-export const exportJson = (w: WalletState) => JSON.stringify({ app: 'perkpilot', ...w }, null, 2);
+/** Backup file. Debts are left out unless `includeDebts` is true (the "Include my debts" box on the backup page). */
+export const exportJson = (w: WalletState, opts: { includeDebts?: boolean } = {}) => {
+  const { debts, ...rest } = w;
+  return JSON.stringify({ app: 'perkpilot', ...rest, ...(opts.includeDebts && debts?.length ? { debts } : {}) }, null, 2);
+};
 /** Strict import: must be valid JSON and a valid wallet; unknown fields ignored. */
 export function importJson(text: string): { ok: true; wallet: WalletState } | { ok: false; error: string } {
   let raw: unknown;
@@ -225,6 +238,12 @@ export function importJson(text: string): { ok: true; wallet: WalletState } | { 
   const r = WalletSchema.safeParse(rest);
   if (!r.success) return { ok: false, error: 'Wallet file is invalid: ' + r.error.issues.slice(0, 2).map(i => `${i.path.join('.')} ${i.message}`).join('; ') };
   return { ok: true, wallet: r.data };
+}
+
+/** Debts: union by id, base wins. Returns {} when neither side has any. */
+function mergeDebts(a?: Debt[], b?: Debt[]): { debts?: Debt[] } {
+  const all = [...(a ?? []), ...(b ?? []).filter(d => !(a ?? []).some(x => x.id === d.id))].slice(0, MAX_DEBTS);
+  return all.length ? { debts: all } : {};
 }
 
 /** Merge `incoming` into `base`: union of cards/marks; base wins on conflicting values. */
@@ -239,6 +258,7 @@ export function mergeWallets(base: WalletState, incoming: WalletState): WalletSt
     spendProfile: { ...incoming.spendProfile, ...base.spendProfile },
     usage: { ...incoming.usage, ...base.usage },
     subscriptions: { ...incoming.subscriptions, ...base.subscriptions },
+    ...mergeDebts(base.debts, incoming.debts),
     favourites: [...base.favourites, ...incoming.favourites.filter(f => !base.favourites.some(b => b.id === f.id))].slice(0, MAX_FAVOURITES),
     settings: { ...incoming.settings, ...base.settings, cppOverrides: { ...incoming.settings.cppOverrides, ...base.settings.cppOverrides } },
   });
@@ -295,6 +315,20 @@ export const actions = {
     return { ...w, favourites: [...rest, FavouriteSchema.parse(f)] };
   },
   removeFavourite: (w: WalletState, id: string): WalletState => ({ ...w, favourites: w.favourites.filter(f => f.id !== id) }),
+  /** Adds a debt, or replaces the one with the same id. Refuses past MAX_DEBTS. */
+  upsertDebt: (w: WalletState, d: Debt): WalletState => {
+    const cur = w.debts ?? [];
+    const i = cur.findIndex(x => x.id === d.id);
+    const debt = DebtSchema.parse(d);
+    if (i < 0 && cur.length >= MAX_DEBTS) return w;
+    return { ...w, debts: i < 0 ? [...cur, debt] : cur.map((x, j) => (j === i ? debt : x)) };
+  },
+  removeDebt: (w: WalletState, id: string): WalletState => {
+    const debts = (w.debts ?? []).filter(d => d.id !== id);
+    if (debts.length === (w.debts ?? []).length) return w;
+    const { debts: _old, ...rest } = w;
+    return debts.length ? { ...rest, debts } : (rest as WalletState);
+  },
   setSpend: (w: WalletState, profile: Record<string, number>): WalletState => ({ ...w, spendProfile: profile }),
   setSettings: (w: WalletState, patch: Partial<WalletSettings>): WalletState => ({ ...w, settings: Settings.parse({ ...w.settings, ...patch }) }),
 };

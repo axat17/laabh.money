@@ -23,6 +23,7 @@ import { useToday } from '../lib/useToday';
 import { useWallet } from '../lib/useWallet';
 import { palette } from '../theme/palette';
 import { TodayPanel } from '../features/v5/TodayPanel';
+import DebtHomeCard from '../features/debt/HomeCard';
 import { ScorePanel, UsageBar } from '../features/v5/shared';
 
 const longDate = (ymd: string) => { const [y, m, d] = parseYMD(ymd); return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }); };
@@ -221,6 +222,7 @@ function Dashboard() {
             <ComingUp inst={inst} today={today} />
             <YearStats today={today} />
             <ScorePanel compact />
+            <DebtHomeCard />
             {tip
               ? <Alert type="info" showIcon icon={<Lightbulb size={16} aria-hidden="true" />} title="Tip of the day" description={tip} />
               : <Tag color="success" icon={<BadgeCheck size={14} aria-hidden="true" />} style={{ alignSelf: 'flex-start' }}>Nothing to tick off right now</Tag>}

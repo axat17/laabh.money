@@ -24,6 +24,11 @@ const IncomingShare = lazy(() => import('./components/IncomingShare').then(m => 
 const initialShare = typeof window !== 'undefined' ? readShareCode(window.location) : null;
 const NearbyPage = lazy(() => import('./pages/NearbyPage'));
 const AlertsPage = lazy(() => import('./pages/AlertsPage'));
+// Debt & loans (lazy: kept out of the first download)
+const MyDebtsPage = lazy(() => import('./features/debt/MyDebtsPage'));
+const PayoffPage = lazy(() => import('./features/debt/PayoffPage'));
+const LoansPage = lazy(() => import('./features/debt/LoansPage'));
+const LearnPage = lazy(() => import('./features/debt/LearnPage'));
 const LegalPage = lazy(() => import('./pages/LegalPage'));
 const HomePage = lazy(() => import('./pages/HomePage'));
 const AddCardsPage = lazy(() => import('./pages/AddCardsPage'));
@@ -127,6 +132,11 @@ export default function App() {
               <Route path="/about" element={<Content.about />} />
               <Route path="/privacy" element={<LegalPage doc="privacy" />} />
               <Route path="/cookies" element={<LegalPage doc="cookies" />} />
+              <Route path="/debts" element={<MyDebtsPage />} />
+              <Route path="/payoff" element={<PayoffPage />} />
+              <Route path="/loans" element={<LoansPage />} />
+              <Route path="/learn" element={<LearnPage />} />
+              <Route path="/learn/:slug" element={<LearnPage />} />
               <Route path="/near-me" element={<NearbyPage />} />
               <Route path="/alerts" element={<AlertsPage />} />
               <Route path="/terms" element={<LegalPage doc="terms" />} />

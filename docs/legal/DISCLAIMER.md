@@ -29,3 +29,7 @@ All product names, card names, company names, logos and other marks mentioned in
 ## 5. Limitation
 
 The Service is provided "as is", as described in the Disclaimer of Warranties and Limitation of Liability sections of the [Terms of Service](TERMS.md). PerkPilot is not responsible for lost rewards, missed credits, fees, interest or any other loss resulting from reliance on information in the Service.
+
+## 6. Debt & loans tools
+
+Payoff plans and loan calculators give estimates, not advice. Real cards add interest daily and lenders round and fee differently, so results are close but not exact. We do not connect to banks or lenders, never ask for account numbers, and show no lender offers, ads or referrals. Debt figures you type stay on your device. This is general information, not financial advice.

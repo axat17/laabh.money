@@ -11,6 +11,7 @@ import { useData } from '../lib/data';
 import { monthName, prettyDate } from '../lib/dates';
 import { downloadText, usd } from '../lib/format';
 import { benefitEvents, buildIcs } from '../lib/ics';
+import { debtEvents } from '../lib/debt/reminders';
 import { useNotifications } from '../lib/native/useNotifications';
 import { deadlineGroups, endsThisMonth, howOften, issuerShort, money100, moneyTitle, plainify, shortName } from '../lib/plain';
 import type { Card } from '../lib/schema';
@@ -101,7 +102,7 @@ export default function FreeMoneyPage() {
   // Same yearly total as the card pages ("Free money — up to $X a year"), incl. card-year money still waiting for a month.
   const total = left.used + left.remaining + left.missed + left.pendingOpenDate;
   const pct = total > 0 ? Math.round((left.used / total) * 100) : 0;
-  const download = () => downloadText('perkpilot-reminders.ics', buildIcs(benefitEvents(cards, wallet, today), { leadDays: wallet.settings.leadDays, now: new Date(), calName: 'PerkPilot free money reminders' }), 'text/calendar');
+  const download = () => downloadText('perkpilot-reminders.ics', buildIcs([...benefitEvents(cards, wallet, today), ...debtEvents(wallet.debts ?? [], new Date())], { leadDays: wallet.settings.leadDays, now: new Date(), calName: 'PerkPilot free money reminders' }), 'text/calendar');
   const toggle = (i: BenefitInstance) => {
     if (!i.usedKey) return;
     const k = keyOf(i), key = i.usedKey, was = i.used;

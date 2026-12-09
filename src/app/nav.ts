@@ -43,6 +43,7 @@ export const ROUTE_TITLES: Record<string, string> = {
   '/worth-it': 'Is my card worth it?', '/more-to-get': 'More you can get', '/subscriptions': 'Subscriptions', '/report': 'Month & year report',
   '/calendar': 'Reminders calendar', '/backup': 'Save or move my cards', '/about': 'How PerkPilot works', '/privacy': 'Privacy',
   '/methodology': 'How we count', '/faq': 'Questions', '/disclaimer': 'Small print', '/terms': 'Terms of use', '/cookies': 'Cookies and storage', '/near-me': 'Stores near me', '/alerts': 'Store alerts', '/admin': 'Admin',
+  '/debts': 'My debts', '/payoff': 'Payoff plan', '/loans': 'Loan calculator', '/learn': 'Learn',
   '/account': 'My account', '/account/verified': 'Email confirmed', '/account/reset': 'Choose a new password',
   ...Object.fromEntries(TOOLS.map(t => [t.path, t.label])),
 };
