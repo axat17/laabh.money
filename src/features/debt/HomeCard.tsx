@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { Card, Flex, Typography } from 'antd';
+import { Card, Flex, Typography } from '../../components/kit';
 import { ChevronRight } from 'lucide-react';
 import { monthsPlain } from '../../lib/debt/money';
 import { simulate } from '../../lib/debt/payoff';

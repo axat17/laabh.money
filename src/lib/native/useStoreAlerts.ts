@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 import { useData } from '../data';
-import { useOwnedCards, useValuationCtx } from '../../components/ui';
+import { useOwnedCards, useValuationCtx } from '../../components/walletUi';
 import { buildAlertText, type QuietHours } from '../nearby/favourites';
 import { useWallet } from '../useWallet';
 import { useToday } from '../useToday';

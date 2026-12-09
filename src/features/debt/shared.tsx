@@ -1,11 +1,12 @@
-// Small building blocks for the Debt & loans pages: plain antd + tokens, no colours of our own.
+// Small building blocks for the Debt & loans pages: shadcn/Tailwind kit + theme tokens, no colours of our own.
 import { useMemo, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { Button, Flex, Grid, InputNumber, Popover, Slider, Typography, theme } from 'antd';
+import { Button, Flex, Grid, InputNumber, Popover, Slider, Typography } from '../../components/kit';
 import { CircleHelp } from 'lucide-react';
 import learn from '../../data/learn.json';
 import type { UtilBand } from '../../lib/debt/utilization';
 import './debt.css';
+import { token } from '../../styles/tokens';
 
 export const topicBySlug = (slug: string) => learn.find(t => t.slug === slug);
 
@@ -23,11 +24,10 @@ export function WhatsThis({ slug, label = 'What’s this?' }: { slug: string; la
 
 /** A big number with a small label above it. */
 export function Big({ label, value, size = 'big', tone, extra }: { label: ReactNode; value: ReactNode; size?: 'hero' | 'big' | 'mid'; tone?: 'success'; extra?: ReactNode }) {
-  const { token } = theme.useToken();
   return (
     <Flex vertical gap={4}>
       <Typography.Text type="secondary" className="debt-label">{label}</Typography.Text>
-      <p className={`debt-${size}`} style={{ color: tone === 'success' ? token.colorSuccess : undefined }}>{value}</p>
+      <p className={`debt-${size}`} style={{ color: tone === 'success' ? token.success : undefined }}>{value}</p>
       {extra}
     </Flex>
   );
@@ -35,15 +35,13 @@ export function Big({ label, value, size = 'big', tone, extra }: { label: ReactN
 
 /** Colour for a utilization band (token colours, so the palette applies on its own). */
 export function useBandColor() {
-  const { token } = theme.useToken();
-  return (b: UtilBand) => ({ great: token.colorSuccess, good: token.colorPrimary, fair: token.colorWarning, high: token.colorError }[b]);
+  return (b: UtilBand) => ({ great: token.success, good: token.primary, fair: token.warning, high: token.error }[b]);
 }
 export function Gauge({ pct, band, label }: { pct: number; band: UtilBand; label: string }) {
-  const { token } = theme.useToken();
   const color = useBandColor()(band);
   const w = Math.max(2, Math.min(100, pct));
   return (
-    <div role="meter" aria-label={label} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(Math.min(pct, 100))} aria-valuetext={`${Math.round(pct)} percent`} className="debt-gauge" style={{ background: token.colorFillSecondary }}>
+    <div role="meter" aria-label={label} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(Math.min(pct, 100))} aria-valuetext={`${Math.round(pct)} percent`} className="debt-gauge" style={{ background: token.fill }}>
       <span style={{ width: `${w}%`, background: color }} />
     </div>
   );
@@ -71,7 +69,7 @@ export function ExtraSlider({ id, value, onChange, max = 1000, step = 10, label 
     <Flex vertical gap={8}>
       <label htmlFor={id} className="debt-label"><Typography.Text strong>{label}</Typography.Text></label>
       <Flex gap={16} align="center">
-        <Slider style={{ flex: 1, margin: '0 8px' }} min={0} max={max} step={step} value={Math.min(value, max)} onChange={onChange} aria-label="Extra each month" tooltip={{ formatter: v => `$${v}` }} />
+        <Slider style={{ flex: 1, margin: '0 8px' }} min={0} max={max} step={step} value={Math.min(value, max)} onChange={onChange} aria-label="Extra each month" />
         <InputNumber id={id} size="large" inputMode="numeric" value={value} min={0} max={100000} step={step} prefix="$" controls={false} style={{ width: 120 }} onChange={v => onChange(v ?? 0)} />
       </Flex>
     </Flex>
@@ -103,14 +101,13 @@ export function Donut({ parts, label }: { parts: { label: string; value: number;
 
 /** Balance over time, drawn by hand (no chart library). Each series is the total balance per month, first point = today. */
 export function BalanceChart({ series, label }: { series: { name: string; values: number[]; color: string; dashed?: boolean }[]; label: string }) {
-  const { token } = theme.useToken();
   const W = 640, H = 160, P = 8;
   const n = Math.max(...series.map(s => s.values.length), 2);
   const max = Math.max(1, ...series.flatMap(s => s.values));
   const pts = useMemo(() => series.map(s => s.values.map((v, i) => `${(P + (i / (n - 1)) * (W - 2 * P)).toFixed(1)},${(H - P - (v / max) * (H - 2 * P)).toFixed(1)}`).join(' ')), [series, n, max]);
   return (
     <svg className="debt-chart" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" role="img" aria-label={label}>
-      <line x1={P} x2={W - P} y1={H - P} y2={H - P} stroke={token.colorBorderSecondary} strokeWidth="1" />
+      <line x1={P} x2={W - P} y1={H - P} y2={H - P} stroke={token.border} strokeWidth="1" />
       {series.map((s, i) => <polyline key={s.name} points={pts[i]} fill="none" stroke={s.color} strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" strokeDasharray={s.dashed ? '6 6' : undefined} vectorEffect="non-scaling-stroke" />)}
     </svg>
   );

@@ -1,7 +1,7 @@
 import { useId, useState } from 'react';
-import { Alert, Col, Collapse, Flex, Input, List, Row, Typography } from 'antd';
+import { Alert, Col, Collapse, Flex, Input, List, Row, Typography } from '../../components/kit';
 import { BedDouble, Plane, Search } from 'lucide-react';
-import { NoCardsYet } from '../../components/ui';
+import { NoCardsYet } from '../../components/walletUi';
 import { Chip, Page } from '../../components/common';
 import { Block, PageHeader, TileIcon } from '../../components/blocks';
 import { useData } from '../../lib/data';

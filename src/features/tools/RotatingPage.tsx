@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Col, Collapse, Flex, List, Progress, Row, Tag, Typography } from 'antd';
+import { Col, Collapse, Flex, List, Progress, Row, Tag, Typography } from '../../components/kit';
 import { Plus, Power } from 'lucide-react';
 import { addDays, nextQuarter, quarterOf } from '../../lib/dates';
 import type { IcsEvent } from '../../lib/ics';

@@ -1,18 +1,17 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Alert, Button, Card, Flex, InputNumber, Typography } from 'antd';
+import { Alert, Button, Card, Flex, InputNumber, Typography } from '../components/kit';
 import { Check, Plus, X } from 'lucide-react';
 import { Chip, Page } from '../components/common';
 import { AnswerPanel, Block, EmptyBlock, PageHeader } from '../components/blocks';
 import { CardArt } from '../components/CardArt';
-import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/ui';
+import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
 import { usd } from '../lib/format';
 import { howOften, moneyTitle, money100, shortName } from '../lib/plain';
 import { useToday } from '../lib/useToday';
 import { useWallet } from '../lib/useWallet';
 import { matchSubscriptions } from '../lib/v5/subscriptions';
 import { SubscriptionsFile, type Subscription } from '../lib/v5/subscriptionsSchema';
-import { palette } from '../theme/palette';
 
 const GROUPS: Subscription['group'][] = ['Streaming', 'Music & audio', 'Delivery & rides', 'News', 'Shopping', 'Fitness & travel'];
 const d2 = (n: number) => usd(n, n % 1 ? 2 : 0);
@@ -29,7 +28,7 @@ export default function SubscriptionsPage() {
   const header = <PageHeader title="Subscriptions" what="Pick the things you pay for every month. We’ll show which card pays for them, or which card to use." />;
   if (!owned.length) return <Page>{header}<NoCardsYet why="Add a card to see this. Then we’ll match it to your subscriptions." /></Page>;
   const t = res.totals;
-  const spark = palette.dark.yellow;
+  const spark = 'var(--panel-accent)';
   return (
     <Page narrow>
       {header}

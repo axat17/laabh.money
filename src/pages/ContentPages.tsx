@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import { Card, Col, Collapse, List, Row, Typography } from 'antd';
+import { Card, Col, Collapse, List, Row, Typography } from '../components/kit';
 import { FileText, HelpCircle, Info, Lock, Sigma, type LucideIcon } from 'lucide-react';
 import { Page } from '../components/common';
 import { PageHeader, TileIcon } from '../components/blocks';

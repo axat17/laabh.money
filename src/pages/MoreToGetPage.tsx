@@ -1,10 +1,10 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { List, Typography } from 'antd';
+import { List, Typography } from '../components/kit';
 import { Gift, Layers, Moon, TrendingUp, type LucideIcon } from 'lucide-react';
 import { Page } from '../components/common';
 import { Block, EmptyBlock, PageHeader, TileIcon } from '../components/blocks';
-import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/ui';
+import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
 import { useSpend } from '../features/v5/shared';
 import { usd } from '../lib/format';
 import { useToday } from '../lib/useToday';

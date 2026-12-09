@@ -1,7 +1,7 @@
 // #/admin — the owner's back office (docs/ADMIN.md). Shown only when admin_status() answers; everyone else sees
 // "Page not found" and there is no link to it anywhere. Postgres checks every read and write again (RLS + RPCs).
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { Alert, Button, Card, Col, Flex, Input, Popconfirm, Row, Select, Space, Statistic, Table, Tabs, Tag, Timeline, Typography } from 'antd';
+import { Alert, Button, Card, Col, Flex, Input, Popconfirm, Row, Select, Space, Statistic, Table, Tabs, Tag, Timeline, Typography } from '../../components/kit';
 import { Page, useToast } from '../../components/common';
 import { Block, PageHeader, Sheet } from '../../components/blocks';
 import { useAuth } from '../../lib/auth';
@@ -131,7 +131,7 @@ function Catalog({ api, kind, onChange }: { api: AdminApi; kind: Kind; onChange:
       <Flex gap={8} wrap>
         <Input.Search allowClear placeholder="Search by name or id" aria-label="Search" value={q} onChange={e => setQ(e.target.value)} />
         {kind === 'card' && <Select aria-label="Bank" value={issuer} onChange={setIssuer} options={[{ value: 'all', label: 'All banks' }, ...issuers.map(i => ({ value: i, label: i }))]} />}
-        <Select aria-label="Status" value={st} onChange={setSt}
+        <Select aria-label="Status" value={st} onChange={v => setSt(v as typeof st)}
           options={[{ value: 'all', label: 'Any status' }, { value: 'published', label: 'Published' }, { value: 'draft', label: 'Draft' }, { value: 'archived', label: 'Archived' }, ...(kind === 'card' ? [{ value: 'stale', label: 'Not checked in 90 days' }] : [])]} />
         <Button onClick={() => setEdit('new')}>Add</Button>
       </Flex>
@@ -168,9 +168,9 @@ function PictureField({ text, setText, today }: { text: string; setText: (t: str
       {!ok && <Typography.Text type="danger">Use an https link on the card issuer’s own website.</Typography.Text>}
       {url && ok && (
         <Flex gap={12} align="center">
-          <span style={{ width: 96, aspectRatio: '1.586', background: '#fff', border: '1px solid #D2D2D7', borderRadius: 8, overflow: 'hidden', display: 'block', position: 'relative', flex: 'none' }}>
+          <span style={{ width: 96, aspectRatio: '1.586', background: '#fff', border: '1px solid var(--border)', borderRadius: 8, overflow: 'hidden', display: 'block', position: 'relative', flex: 'none' }}>
             {broken
-              ? <span style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 11, color: '#6E6E73', textAlign: 'center' }}>Can’t load it</span>
+              ? <span style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 11, color: 'var(--muted-foreground)', textAlign: 'center' }}>Can’t load it</span>
               : <img src={url} alt="Preview of the card picture" referrerPolicy="no-referrer" loading="lazy" decoding="async" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'contain' }}
                   onLoad={e => { const { naturalWidth: w, naturalHeight: h } = e.currentTarget; if (w && h && url === current) apply(url, { w, h }); }} onError={() => setBroken(true)} />}
           </span>
@@ -227,7 +227,7 @@ function ItemEditor({ api, kind, item, onClose }: { api: AdminApi; kind: Kind; i
         <label htmlFor="admin-id">Id</label>
         <Input id="admin-id" value={id} disabled={!!item} onChange={e => setId(e.target.value)} placeholder="like amex-gold" />
         <label htmlFor="admin-status">Status</label>
-        <Select id="admin-status" value={status} onChange={setStatus} options={['draft', 'published', 'archived'].map(s => ({ value: s, label: s }))} />
+        <Select id="admin-status" value={status} onChange={v => setStatus(v as ItemStatus)} options={['draft', 'published', 'archived'].map(s => ({ value: s, label: s }))} />
         {kind === 'card' && <PictureField text={text} setText={setText} today={today} />}
         <label htmlFor="admin-json">Data (JSON)</label>
         <Input.TextArea id="admin-json" style={{ fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: 12 }} value={text} onChange={e => setText(e.target.value)} autoSize={{ minRows: 10, maxRows: 28 }} spellCheck={false} />

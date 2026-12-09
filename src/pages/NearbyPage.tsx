@@ -2,19 +2,18 @@
 // Nothing is requested (no location, no network) until the button is tapped. Results are not stored.
 import { lazy, Suspense, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Alert, Button, Flex, List, Segmented, Skeleton, Tag, Typography } from 'antd';
+import { Alert, Button, Flex, List, Segmented, Skeleton, Tag, Typography } from '../components/kit';
 import { BellPlus, LocateFixed, Map as MapIcon } from 'lucide-react';
 import { Page } from '../components/common';
 import { AnswerPanel, Block, EmptyBlock, PageHeader, Sheet, TileIcon } from '../components/blocks';
 import { CardArt } from '../components/CardArt';
 import { categoryIcon } from '../components/icons';
-import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/ui';
+import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
 import { canAddFavourite, favouriteFromStore, isFavourite } from '../lib/nearby/favourites';
 import { useWallet } from '../lib/useWallet';
 import { OSM_ATTRIBUTION, OSM_COPYRIGHT_URL, useNearbyStores, type NearbyStore } from '../lib/nearby';
 import { money100, per100, rankForStore, shortName } from '../lib/plain';
 import { useToday } from '../lib/useToday';
-import { palette } from '../theme/palette';
 
 const NearbyMap = lazy(() => import('../components/NearbyMap')); // MapLibre + its CSS: a separate chunk, fetched only after "Show map"
 
@@ -41,7 +40,7 @@ function StoreRow({ s }: { s: NearbyStore }) {
   return (
     <List.Item actions={[<RemindButton key="r" s={s} size="small" />]} extra={best && (
       <Link to={`/which-card/store/${encodeURIComponent(s.merchant?.name ?? s.name)}`}>
-        <Flex align="center" gap={8}><CardArt card={best.card} size="sm" /><span>{shortName(best.card)}</span><Tag color="success" style={{ margin: 0 }}>{money100(per100(best))}</Tag><span className="sr-only"> back for every $100 at {s.name}</span></Flex>
+        <Flex align="center" gap={8} wrap><CardArt card={best.card} size="sm" /><span>{shortName(best.card)}</span><Tag color="success" style={{ margin: 0 }}>{money100(per100(best))}</Tag><span className="sr-only"> back for every $100 at {s.name}</span></Flex>
       </Link>
     )}>
       <List.Item.Meta avatar={<TileIcon icon={categoryIcon(s.category)} />} title={s.name}

@@ -1,11 +1,11 @@
 import { Link, useParams } from 'react-router-dom';
-import { Alert, Button, Col, Collapse, Descriptions, Flex, List, Row, Statistic, Table, Tag, Typography } from 'antd';
+import { Alert, Button, Col, Collapse, Descriptions, Flex, List, Row, Statistic, Table, Tag, Typography } from '../components/kit';
 import { BadgeCheck, Flag, Minus, Plus, RefreshCw, Shapes, TriangleAlert } from 'lucide-react';
 import { LinkButton, Page, useToast } from '../components/common';
 import { AnswerPanel, Block, EmptyBlock, PageHeader, TileIcon } from '../components/blocks';
 import { CardArt, PictureNote } from '../components/CardArt';
 import { benefitIcon, categoryIcon } from '../components/icons';
-import { useValuationCtx } from '../components/ui';
+import { useValuationCtx } from '../components/walletUi';
 import { STALE_DAYS, cardContext } from '../config';
 import { TellUs } from '../components/Feedback';
 import { useData } from '../lib/data';

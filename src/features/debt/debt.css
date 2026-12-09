@@ -1,4 +1,4 @@
-/* Debt & loans: every size, space and radius here is a multiple of 8 (4 only for hairlines and tight icon gaps). Colours come from antd tokens in the components. */
+/* Debt & loans: every size, space and radius here is a multiple of 8 (4 only for hairlines and tight icon gaps). Colours come from the theme tokens (src/styles/theme.css). */
 .debt-page { max-width: 720px; }
 .debt-num { font-variant-numeric: tabular-nums; }
 .debt-hero { margin: 0; font-size: 48px; line-height: 56px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
@@ -26,4 +26,3 @@
   .debt-donut { width: 128px; height: 128px; }
 }
 
-.debt-card .ant-card-head-title { white-space: normal; }

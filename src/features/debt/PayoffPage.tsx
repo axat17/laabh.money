@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Alert, Card, Collapse, Flex, Segmented, Select, Table, Typography, theme } from 'antd';
+import { Alert, Card, Collapse, Flex, Segmented, Select, Table, Typography } from '../../components/kit';
 import { LinkButton, Page } from '../../components/common';
 import { EmptyBlock, PageHeader } from '../../components/blocks';
 import { balanceTransfer, compare, underwaterDebts, type Method, type PlanResult } from '../../lib/debt/payoff';
@@ -8,6 +8,7 @@ import { money, monthYear, monthsPlain } from '../../lib/debt/money';
 import { toInputs } from '../../lib/debt/summary';
 import { useWallet } from '../../lib/useWallet';
 import { BalanceChart, Big, ExtraSlider, NumField, WhatsThis } from './shared';
+import { token } from '../../styles/tokens';
 
 const NAME: Record<Method, string> = { avalanche: 'Avalanche', snowball: 'Snowball', minimums: 'Minimums' };
 const HOW: Record<Method, string> = { avalanche: 'Highest rate first. Costs the least.', snowball: 'Smallest balance first. Quick wins.', minimums: 'Just the smallest payments. For comparison.' };
@@ -16,7 +17,6 @@ function doneIn(p: PlanResult) { return p.capped ? 'Not within 50 years' : month
 
 export default function PayoffPage() {
   const { wallet } = useWallet();
-  const { token } = theme.useToken();
   const debts = wallet.debts ?? [];
   const inputs = useMemo(() => toInputs(debts), [debts]);
   const [extra, setExtra] = useState(0);
@@ -41,8 +41,8 @@ export default function PayoffPage() {
   const mini = plus100[method === 'minimums' ? 'avalanche' : method];
   const miniBase = method === 'minimums' ? cmp.avalanche : plan;
   const series = [
-    { name: NAME[method === 'minimums' ? 'avalanche' : method], values: [open.reduce((s, d) => s + d.balance, 0), ...(method === 'minimums' ? cmp.avalanche : plan).rows.map(r => r.balance)], color: token.colorPrimary },
-    ...(method === 'minimums' ? [] : [{ name: 'Minimums only', values: [open.reduce((s, d) => s + d.balance, 0), ...cmp.minimums.rows.map(r => r.balance)], color: token.colorTextTertiary, dashed: true }]),
+    { name: NAME[method === 'minimums' ? 'avalanche' : method], values: [open.reduce((s, d) => s + d.balance, 0), ...(method === 'minimums' ? cmp.avalanche : plan).rows.map(r => r.balance)], color: token.primary },
+    ...(method === 'minimums' ? [] : [{ name: 'Minimums only', values: [open.reduce((s, d) => s + d.balance, 0), ...cmp.minimums.rows.map(r => r.balance)], color: token.muted, dashed: true }]),
   ];
 
   return (
@@ -79,7 +79,7 @@ export default function PayoffPage() {
           {(['avalanche', 'snowball', 'minimums'] as Method[]).map(m => {
             const p = cmp[m];
             return (
-              <div key={m} role="row" className="debt-pick" style={{ background: m === method ? token.colorPrimaryBg : token.colorFillQuaternary, borderColor: m === method ? token.colorPrimary : 'transparent' }}>
+              <div key={m} role="row" className="debt-pick" style={{ background: m === method ? token.primaryBg : token.fill, borderColor: m === method ? token.primary : 'transparent' }}>
                 <Flex vertical gap={8}>
                   <Typography.Text strong role="columnheader">{NAME[m]}</Typography.Text>
                   <Typography.Text className="debt-num" role="cell">{p.capped ? '50+ yrs' : monthsPlain(p.months)}</Typography.Text>
@@ -104,8 +104,8 @@ export default function PayoffPage() {
         <Flex vertical gap={8}>
           <BalanceChart series={series} label={`Total owed over time. ${NAME[method === 'minimums' ? 'avalanche' : method]} reaches zero in ${monthsPlain(miniBase.months)}.`} />
           <Flex gap={16} wrap>
-            <Typography.Text className="debt-small"><span className="debt-dot" style={{ background: token.colorPrimary }} aria-hidden="true" />{NAME[method === 'minimums' ? 'avalanche' : method]}</Typography.Text>
-            {method !== 'minimums' && <Typography.Text className="debt-small"><span className="debt-dot" style={{ background: token.colorTextTertiary }} aria-hidden="true" />Minimums only</Typography.Text>}
+            <Typography.Text className="debt-small"><span className="debt-dot" style={{ background: token.primary }} aria-hidden="true" />{NAME[method === 'minimums' ? 'avalanche' : method]}</Typography.Text>
+            {method !== 'minimums' && <Typography.Text className="debt-small"><span className="debt-dot" style={{ background: token.muted }} aria-hidden="true" />Minimums only</Typography.Text>}
           </Flex>
         </Flex>
       </Card>

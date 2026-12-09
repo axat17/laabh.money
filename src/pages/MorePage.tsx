@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Card, Flex, List, Segmented, Switch, Typography } from 'antd';
+import { Card, Flex, List, Segmented, Switch, Typography } from '../components/kit';
 import { ChevronRight, Monitor, Moon, Sun } from 'lucide-react';
 import { MORE_NAV, type NavItem } from '../app/nav';
 import { DEBT_NAV } from '../app/debtNav';

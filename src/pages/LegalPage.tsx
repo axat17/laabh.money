@@ -1,7 +1,7 @@
 // Terms, Privacy, Disclaimer and Cookies, rendered from docs/legal/*.md (one source of truth; bundled at build time).
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { Alert, Card, Flex, Typography } from 'antd';
+import { Alert, Card, Flex, Typography } from '../components/kit';
 import terms from '../../docs/legal/TERMS.md?raw';
 import privacy from '../../docs/legal/PRIVACY.md?raw';
 import disclaimer from '../../docs/legal/DISCLAIMER.md?raw';

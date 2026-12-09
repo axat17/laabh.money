@@ -1,6 +1,8 @@
 // Add / edit one debt in a bottom sheet (phone) or side sheet (desktop). Only the 4 things that matter first; the rest is behind "More details".
 import { useEffect, useMemo, useState } from 'react';
-import { AutoComplete, Alert, Button, Collapse, Drawer, Flex, Select, Switch, Typography } from 'antd';
+import { Alert, Button, Collapse, Flex, Select, Switch, Typography } from '../../components/kit';
+import { Combobox } from '../../components/Combobox';
+import { Sheet, SheetContent, SheetFooter, SheetHeader, SheetTitle } from '@/components/ui/sheet';
 import { useData } from '../../lib/data';
 import { shortName } from '../../lib/plain';
 import { monthlyRate, money, round2 } from '../../lib/debt/money';
@@ -53,9 +55,10 @@ export function DebtSheet({ open, debt, onClose, onSave, onRemindOn }: { open: b
   const submit = () => { setTried(true); if (res.ok) { onSave({ ...res.debt, id: debt?.id ?? newDebtId() }); if (res.debt.remind) onRemindOn?.(); } };
 
   return (
-    <Drawer open={open} onClose={onClose} placement={phone ? 'bottom' : 'right'} size={phone ? '90%' : 480} destroyOnHidden
-      title={debt ? 'Edit this debt' : 'Add what you owe'} closable={{ 'aria-label': 'Close' }}
-      footer={<Flex vertical gap={8}><Button type="primary" size="large" block onClick={submit}>{debt ? 'Save' : 'Add'}</Button><Button size="large" block onClick={onClose}>Cancel</Button></Flex>}>
+    <Sheet open={open} onOpenChange={o => { if (!o) onClose(); }}>
+     <SheetContent side={phone ? 'bottom' : 'right'} className="gap-0 p-0 md:[--sheet-w:480px]" aria-describedby={undefined}>
+      <SheetHeader className="border-b p-5 pe-14"><SheetTitle className="text-lg font-semibold">{debt ? 'Edit this debt' : 'Add what you owe'}</SheetTitle></SheetHeader>
+      <div className="flex-1 overflow-y-auto p-5">
       <form onSubmit={e => { e.preventDefault(); submit(); }} noValidate aria-label={debt ? 'Edit debt' : 'Add a debt'}>
         <Flex vertical gap={24}>
           <Flex vertical gap={8}>
@@ -64,8 +67,10 @@ export function DebtSheet({ open, debt, onClose, onSave, onRemindOn }: { open: b
           </Flex>
           <Flex vertical gap={8}>
             <label htmlFor="debt-name" className="debt-label"><Typography.Text strong>Name</Typography.Text></label>
-            <AutoComplete id="debt-name" size="large" value={d.name} options={options} onChange={v => set({ name: v, walletCardId: undefined })} status={errs.name ? 'error' : undefined}
-              onSelect={(v, o) => set({ name: v, walletCardId: (o as { id?: string }).id || undefined })} placeholder={d.type === 'card' ? 'Pick one of your cards or type a name' : 'Type a name'} filterOption={(i, o) => !i || String(o?.value).toLowerCase().includes(i.toLowerCase())} />
+            <Combobox id="debt-name" value={d.name} openOnFocus invalid={!!errs.name}
+              options={options.filter(o => !d.name || o.value.toLowerCase().includes(d.name.toLowerCase())).map(o => ({ id: o.value, label: o.label }))}
+              onValueChange={v => set({ name: v, walletCardId: undefined })}
+              onPick={v => set({ name: v, walletCardId: options.find(o => o.value === v)?.id || undefined })} placeholder={d.type === 'card' ? 'Pick one of your cards or type a name' : 'Type a name'} />
             {errs.name && <Typography.Text type="danger" role="alert">{errs.name}</Typography.Text>}
           </Flex>
           <NumField id="debt-balance" label="How much you owe" prefix="$" value={d.balance} onChange={v => set({ balance: v })} />
@@ -95,6 +100,9 @@ export function DebtSheet({ open, debt, onClose, onSave, onRemindOn }: { open: b
           }]} />
         </Flex>
       </form>
-    </Drawer>
+      </div>
+      <SheetFooter className="border-t p-5"><Button type="primary" size="large" block onClick={submit}>{debt ? 'Save' : 'Add'}</Button><Button size="large" block onClick={onClose}>Cancel</Button></SheetFooter>
+     </SheetContent>
+    </Sheet>
   );
 }

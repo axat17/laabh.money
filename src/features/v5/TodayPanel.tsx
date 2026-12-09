@@ -1,9 +1,9 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { Button, List } from 'antd';
+import { Button, List } from '../../components/kit';
 import { CalendarClock, Lightbulb, Sparkles } from 'lucide-react';
 import { Block, TileIcon } from '../../components/blocks';
-import { useOwnedCards, useValuationCtx } from '../../components/ui';
+import { useOwnedCards, useValuationCtx } from '../../components/walletUi';
 import { buildInstances } from '../../lib/benefits';
 import { useData } from '../../lib/data';
 import { useToday } from '../../lib/useToday';

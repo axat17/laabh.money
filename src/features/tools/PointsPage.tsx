@@ -1,13 +1,12 @@
-import { Alert, Col, Collapse, Flex, Row, Typography } from 'antd';
+import { Alert, Col, Collapse, Flex, Row, Typography } from '../../components/kit';
 import { ArrowRight, Coins } from 'lucide-react';
 import { LinkButton, Page } from '../../components/common';
 import { Block, PageHeader, TileIcon } from '../../components/blocks';
-import { NoCardsYet } from '../../components/ui';
+import { NoCardsYet } from '../../components/walletUi';
 import { useData } from '../../lib/data';
 import { shortName } from '../../lib/plain';
 import { portfolioRows } from '../../lib/tools/planner';
 import { pointsName, pointsToDollars } from '../../lib/tools/words';
-import { palette } from '../../theme/palette';
 import { dollars, Stepper, ToolResult, useToolCtx } from './shared';
 
 export default function PointsPage() {
@@ -27,7 +26,7 @@ export default function PointsPage() {
             action={<LinkButton to="/which-card" size="small">Which card should I use?</LinkButton>} />
         ) : <>
           <ToolResult aria-live="polite">
-            <Typography.Title level={2} className="serif" style={{ fontSize: 24, margin: 0 }}>Your points are worth about <span style={{ color: palette.dark.yellow }} data-testid="pts-mid">{dollars(tot.mid)}</span>.</Typography.Title>
+            <Typography.Title level={2} className="serif" style={{ fontSize: 24, margin: 0 }}>Your points are worth about <span style={{ color: 'var(--panel-accent)' }} data-testid="pts-mid">{dollars(tot.mid)}</span>.</Typography.Title>
             <Typography.Text type="secondary">{tot.mid > 0 ? `It could be ${dollars(tot.low)} to ${dollars(tot.high)}, depending on how you use them.` : 'Type how many you have below — you can find it in your bank’s app.'}</Typography.Text>
           </ToolResult>
           <Row gutter={[16, 16]}>

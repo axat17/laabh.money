@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
-import { Button, Col, Collapse, Flex, List, Row, Typography } from 'antd';
+import { Col, Collapse, Flex, List, Row, OptionButton, Typography } from '../../components/kit';
 import { ArrowRight, Banknote, Gift, Receipt } from 'lucide-react';
-import { NoCardsYet } from '../../components/ui';
+import { NoCardsYet } from '../../components/walletUi';
 import { Chip, LinkButton, Page } from '../../components/common';
 import { Block, PageHeader, TileIcon } from '../../components/blocks';
 import { CardArt } from '../../components/CardArt';
@@ -10,7 +10,6 @@ import { CATEGORY_TILES, shortName, tileFor } from '../../lib/plain';
 import { PRESETS, planSpend } from '../../lib/tools/planner';
 import { matchingPreset, spendOrDefault } from '../../lib/tools/words';
 import { useToday } from '../../lib/useToday';
-import { palette } from '../../theme/palette';
 import { dollars, PRESET_ICON, Stepper, ToolResult, useToolCtx } from './shared';
 
 const ROWS = [...CATEGORY_TILES.filter(t => t.id !== 'other'), tileFor('entertainment')!, CATEGORY_TILES.find(t => t.id === 'other')!];
@@ -25,7 +24,7 @@ export default function PlannerPage() {
   const set = (id: string, v: number) => actions.setSpend({ ...spend, [id]: v });
   const total = Object.values(spend).reduce((s, v) => s + (v > 0 ? v : 0), 0);
   const presetName = PRESETS.find(p => p.id === preset)?.label;
-  const spark = palette.dark.yellow;
+  const spark = 'var(--panel-accent)';
   const header = <PageHeader title="Find my best card combo" what="Tell us roughly what you spend each month. We’ll show which of your cards to use for each thing, and how much you get back." />;
   if (!owned.length) return <Page>{header}<NoCardsYet why="Add your cards first. Then we’ll show what they can earn you." /></Page>;
   return (
@@ -79,7 +78,7 @@ export default function PlannerPage() {
             <Row gutter={[8, 8]} role="group" aria-label="Pick a starting point">
               {PRESETS.map(p => {
                 const Icon = PRESET_ICON[p.id];
-                return <Col key={p.id} xs={12} md={6}><Button block aria-pressed={preset === p.id} color={preset === p.id ? 'primary' : 'default'} variant="outlined" onClick={() => actions.setSpend(p.spend)} icon={Icon && <Icon size={16} aria-hidden="true" />}>{p.label}</Button></Col>;
+                return <Col key={p.id} xs={12} md={6}><OptionButton pressed={preset === p.id} onClick={() => actions.setSpend(p.spend)} icon={Icon && <Icon size={16} />}>{p.label}</OptionButton></Col>;
               })}
             </Row>
             <Flex vertical gap={8}>

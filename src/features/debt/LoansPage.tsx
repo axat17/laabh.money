@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Button, Card, Collapse, Flex, Segmented, Switch, Table, Typography, theme } from 'antd';
+import { Button, Card, Collapse, Flex, Segmented, Switch, Table, Typography } from '../../components/kit';
 import { Plus } from 'lucide-react';
 import { LinkButton, Page, useToast } from '../../components/common';
 import { PageHeader } from '../../components/blocks';
@@ -8,6 +8,7 @@ import { money, monthYear, monthsPlain, round2 } from '../../lib/debt/money';
 import { newDebtId, type DebtType } from '../../lib/debt/types';
 import { useWallet } from '../../lib/useWallet';
 import { Big, Donut, ExtraSlider, NumField, WhatsThis } from './shared';
+import { token } from '../../styles/tokens';
 
 type Kind = 'home' | 'car' | 'personal' | 'student' | 'card';
 interface Result { title: string; payment: number; paymentLabel: string; breakdown?: string; financed: number; apr: number; totalInterest: number; totalCost: number; months: number; schedule: Amortization; parts: { label: string; value: number; kind: 'principal' | 'interest' | 'extras' }[]; debtType: DebtType; name: string }
@@ -94,11 +95,10 @@ export default function LoansPage() {
 }
 
 function Results({ a, b, labelA, labelB, extra, setExtra, apr }: { a: Result; b: Result | null; labelA: string; labelB: string; extra: number; setExtra: (n: number) => void; apr: number }) {
-  const { token } = theme.useToken();
   const { actions } = useWallet();
   const toast = useToast();
   const now = useMemo(() => new Date(), []);
-  const colors = { principal: token.colorPrimary, interest: token.colorWarning, extras: token.colorTextQuaternary };
+  const colors = { principal: token.primary, interest: token.warning, extras: token.muted };
   const fast = useMemo(() => (extra > 0 ? withExtra(a.financed, apr, a.months, extra) : null), [a.financed, apr, a.months, extra]);
   const addToDebts = () => {
     actions.upsertDebt({ id: newDebtId(), name: a.name, type: a.debtType, balance: a.financed, aprPct: apr, minPayment: a.schedule.payment, originalAmount: a.financed, termMonths: a.months });
@@ -130,7 +130,7 @@ function Results({ a, b, labelA, labelB, extra, setExtra, apr }: { a: Result; b:
         <Flex vertical gap={16}>
           <ExtraSlider id="loan-extra" label="Pay extra each month" value={extra} onChange={setExtra} max={1000} step={25} />
           <Typography.Text className="debt-label debt-num" aria-live="polite">
-            {fast && fast.monthsSaved > 0 ? <>Pay {money(extra)} more a month and you save <strong>{money(fast.interestSaved)}</strong> and finish <strong>{monthsPlain(fast.monthsSaved)}</strong> sooner.</> : <span style={{ color: token.colorTextSecondary }}>Try an amount to see how much you could save.</span>}
+            {fast && fast.monthsSaved > 0 ? <>Pay {money(extra)} more a month and you save <strong>{money(fast.interestSaved)}</strong> and finish <strong>{monthsPlain(fast.monthsSaved)}</strong> sooner.</> : <span style={{ color: token.muted }}>Try an amount to see how much you could save.</span>}
           </Typography.Text>
         </Flex>
       </Card>
@@ -209,7 +209,6 @@ function StuInputs({ s, set }: { s: StuS; set: (s: StuS) => void }) {
 }
 
 function CardPayoff({ s, set }: { s: CardS; set: (s: CardS) => void }) {
-  const { token } = theme.useToken();
   const { actions } = useWallet();
   const toast = useToast();
   const now = useMemo(() => new Date(), []);
@@ -236,7 +235,7 @@ function CardPayoff({ s, set }: { s: CardS; set: (s: CardS) => void }) {
             </Flex>
           ) : (
             <Flex vertical gap={8}>
-              <Typography.Text strong className="debt-label" style={{ color: token.colorWarning }} role="alert">That payment is not enough.</Typography.Text>
+              <Typography.Text strong className="debt-label" style={{ color: token.warning }} role="alert">That payment is not enough.</Typography.Text>
               <Typography.Text className="debt-label">Interest alone is {money(interest, true)} a month. You need to pay more than that, for example {money(Math.ceil(interest + 1))}, for the balance to go down.</Typography.Text>
             </Flex>
           )}

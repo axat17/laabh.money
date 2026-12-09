@@ -1,14 +1,13 @@
 import { Link } from 'react-router-dom';
-import { Alert, Button, Col, Flex, Row, Typography } from 'antd';
+import { Alert, Col, Flex, OptionButton, Row, Typography } from '../../components/kit';
 import { CirclePlus } from 'lucide-react';
 import { LinkButton, Page } from '../../components/common';
 import { BarList, Block, PageHeader } from '../../components/blocks';
 import { CardArt } from '../../components/CardArt';
-import { NoCardsYet } from '../../components/ui';
+import { NoCardsYet } from '../../components/walletUi';
 import { money100, per100, plainify, shortName } from '../../lib/plain';
 import { TRIP_MODES, rankForTrip } from '../../lib/tools/planner';
 import { useToday } from '../../lib/useToday';
-import { palette } from '../../theme/palette';
 import { dollars, Stepper, ToolResult, TRIP_ICON, useLocal, useToolCtx } from './shared';
 
 export default function TripPage() {
@@ -23,7 +22,7 @@ export default function TripPage() {
   const better = rankForTrip(cards.filter(c => c.status === 'open' && !owned.some(o => o.id === c.id)), mode, today, ctx)[0];
   const header = <PageHeader title="Planning a trip or big purchase?" what="Tap what it’s for. We’ll pick the best card you have, and tell you what to watch out for." />;
   if (!owned.length) return <Page>{header}<NoCardsYet why="Add your cards first so we can pick the best one." /></Page>;
-  const spark = palette.dark.yellow;
+  const spark = 'var(--panel-accent)';
   return (
     <Page>
       {header}
@@ -34,7 +33,7 @@ export default function TripPage() {
               {TRIP_MODES.map(m => {
                 const Icon = TRIP_ICON[m.id];
                 const on = m.id === mode.id;
-                return <Col key={m.id} xs={12} role="listitem"><Button block aria-pressed={on} onClick={() => setId(m.id)} color={on ? 'primary' : 'default'} variant="outlined" icon={Icon && <Icon size={16} aria-hidden="true" />}>{m.label}</Button></Col>;
+                return <Col key={m.id} xs={12} role="listitem"><OptionButton pressed={on} onClick={() => setId(m.id)} icon={Icon && <Icon size={16} />}>{m.label}</OptionButton></Col>;
               })}
             </Row>
             <Block>

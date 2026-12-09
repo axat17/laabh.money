@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Button, Card, Divider, Flex, List, Tag, Typography } from 'antd';
+import { Button, Card, Divider, Flex, List, Tag, Typography } from '../../components/kit';
 import { CalendarPlus, Pencil, Plus, Trash2 } from 'lucide-react';
 import { LinkButton, Page, useToast } from '../../components/common';
 import { EmptyBlock, PageHeader } from '../../components/blocks';

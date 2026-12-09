@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Button, Col, Collapse, Flex, List, Progress, Row, Select, Statistic, Tag, Typography } from 'antd';
+import { Button, Col, Collapse, Flex, List, Progress, Row, Select, Statistic, Tag, Typography } from '../components/kit';
 import { BellRing, CalendarPlus, Check, PenLine } from 'lucide-react';
 import { LinkButton, Page, useToast } from '../components/common';
 import { AnswerPanel, Block, EmptyBlock, PageHeader } from '../components/blocks';
 import { CardArt } from '../components/CardArt';
-import { NoCardsYet } from '../components/ui';
+import { NoCardsYet } from '../components/walletUi';
 import { buildInstances, moneyLeft, type BenefitInstance } from '../lib/benefits';
 import { useData } from '../lib/data';
 import { monthName, prettyDate } from '../lib/dates';
@@ -17,7 +17,6 @@ import { deadlineGroups, endsThisMonth, howOften, issuerShort, money100, moneyTi
 import type { Card } from '../lib/schema';
 import { useToday } from '../lib/useToday';
 import { useWallet } from '../lib/useWallet';
-import { palette } from '../theme/palette';
 import { UsageBar } from '../features/v5/shared';
 
 function MonthPicker({ card }: { card: Card }) {
@@ -121,7 +120,7 @@ export default function FreeMoneyPage() {
       <EmptyBlock title="Your cards don’t give free money like this" action={<Link to="/which-card">See which card to use</Link>}>Your cards don’t give free money like this. That’s OK — they still pay you back when you shop.</EmptyBlock>
     </Page>
   );
-  const spark = palette.dark.yellow;
+  const spark = 'var(--panel-accent)';
   return (
     <Page>
       {header}

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Button, Collapse, Flex, Typography, theme } from 'antd';
+import { Button, Collapse, Flex, Typography } from '../../components/kit';
 import { Check, Gift, Globe, PartyPopper, Receipt } from 'lucide-react';
 import { rateFor } from '../../lib/earn';
 import { CATEGORY_TILES, money100, per100, shortName } from '../../lib/plain';
@@ -13,18 +13,17 @@ import { Page } from '../../components/common';
 import { Block, PageHeader, TileIcon } from '../../components/blocks';
 import { CardArt, PictureNote } from '../../components/CardArt';
 import { categoryIcon } from '../../components/icons';
-import { palette } from '../../theme/palette';
 import { CardPicker, dollars, ToolResult, useToolCtx } from './shared';
+import { token } from '../../styles/tokens';
 
 const FALLBACK = ['amex-gold', 'chase-sapphire-preferred'];
 
 function Row({ label, icon, va, vb, win }: { label: React.ReactNode; icon: React.ReactNode; va: React.ReactNode; vb: React.ReactNode; win?: 0 | 1 | null }) {
-  const { token } = theme.useToken();
   return (
-    <li className="cmp-row" style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr)', gap: 8, alignItems: 'center', padding: '8px 0', borderBottom: `1px solid ${token.colorSplit}` }}>
+    <li className="cmp-row" style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr)', gap: 8, alignItems: 'center', padding: '8px 0', borderBottom: `1px solid ${token.border}` }}>
       <Flex align="center" gap={8}>{icon}<span>{label}</span></Flex>
       {[va, vb].map((v, i) => (
-        <Typography.Text key={i} strong={win === i} style={win === i ? { color: token.colorSuccessText } : undefined}>
+        <Typography.Text key={i} strong={win === i} style={win === i ? { color: token.success } : undefined}>
           {v}{win === i && <><Check size={14} strokeWidth={3} aria-hidden="true" style={{ marginInlineStart: 4, verticalAlign: '-2px' }} /><span className="sr-only"> (more)</span></>}
         </Typography.Text>
       ))}
@@ -50,14 +49,14 @@ export default function ComparePage() {
   const ya = yearly(a), yb = yearly(b);
   const free = (c: Card) => Math.round(c.benefits.reduce((s, x) => s + annualValue(x), 0));
   const winner = (x: number, y: number, more = true) => (x === y ? null : (x > y) === more ? 0 : 1);
-  const spark = palette.dark.yellow;
+  const spark = 'var(--panel-accent)';
   return (
     <Page>
       {header}
       <Flex vertical gap={16}>
         <Flex gap={12}>
           {sel.map((c, i) => (
-            <Block key={c.id} size="small" className="cmp-card">
+            <Block key={c.id} size="small" className="cmp-card min-w-0 flex-1">
               <Flex vertical gap={8} align="flex-start">
                 <div style={{ width: '100%', maxWidth: 200 }}><CardArt card={c} size="fluid" /></div>
                 <Typography.Text strong>{shortName(c)}</Typography.Text>

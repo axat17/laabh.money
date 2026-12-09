@@ -2,14 +2,18 @@
 // Only routed when `authEnabled` (Supabase env present). Copy follows docs/UX-SPEC.md (plain words, one primary per screen).
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Alert, Button, Card, Checkbox, Flex, Form, Input, Modal, Progress, Result, Tabs, Typography } from 'antd';
+import { Controller, useForm } from 'react-hook-form';
+import { zodResolver } from '@hookform/resolvers/zod';
+import { z } from 'zod';
+import { Alert, Button, Card, Checkbox, Flex, Input, Modal, Result, Tabs, Typography } from '../../components/kit';
+import { Field } from '../../components/ui/field';
+import { cn } from '@/lib/utils';
 import { CloudCheck, KeyRound, LogOut, MailCheck, RefreshCw, ShieldCheck, Trash2 } from 'lucide-react';
 import { useAuth, type MfaEnrollment, type UseAuth } from '../../lib/auth';
 import { checkPassword, PASSWORD_MIN_LENGTH } from '../../lib/auth/password';
 import { useSync, type UseSync } from '../../lib/sync';
 import { LinkButton, Page } from '../../components/common';
 import { AnswerPanel, Block, PageHeader } from '../../components/blocks';
-import { palette } from '../../theme/palette';
 
 const ICON = { 'aria-hidden': true, strokeWidth: 1.75 } as const;
 export const DELETE_WORD = 'delete';
@@ -23,58 +27,63 @@ function Messages({ auth }: { auth: UseAuth }) {
   );
 }
 
-/** Live password strength (4-step meter + the first things to fix). */
+const emailField = z.string().trim().min(1, 'Type your email.').refine(v => z.email().safeParse(v).success, 'That email address does not look right.');
+const passwordIssue = (v: string, email: string, ctx: z.RefinementCtx) => {
+  if (!v) { ctx.addIssue({ code: 'custom', path: ['password'], message: 'Choose a password.' }); return; }
+  const c = checkPassword(v, email);
+  if (!c.ok) ctx.addIssue({ code: 'custom', path: ['password'], message: c.problems[0] });
+};
+
+/** Live password strength (5-step meter + the first things to fix). */
 export function PasswordMeter({ password, email }: { password: string; email?: string }) {
   if (!password) return <Typography.Text type="secondary">At least {PASSWORD_MIN_LENGTH} characters, with a capital, a number and a symbol.</Typography.Text>;
   const c = checkPassword(password, email);
-  const color = c.score <= 1 ? palette.light.error : c.score === 2 ? palette.light.warning : palette.light.green;
+  const on = Math.min(5, c.score + 1);
+  const color = c.score <= 1 ? 'bg-destructive' : c.score === 2 ? 'bg-warning' : 'bg-success';
   return (
-    <div aria-live="polite">
-      <Progress percent={(c.score + 1) * 20} steps={5} showInfo={false} strokeColor={color} aria-hidden="true" />
+    <div aria-live="polite" className="flex flex-col gap-1">
+      <div className="flex gap-1" aria-hidden="true">{[0, 1, 2, 3, 4].map(i => <span key={i} className={cn('h-1.5 flex-1 rounded-full', i < on ? color : 'bg-muted')} />)}</div>
       <Typography.Text strong>Password strength: {c.label}</Typography.Text>
       {c.problems.length > 0 && <ul style={{ margin: 0, paddingInlineStart: 18 }}>{c.problems.slice(0, 3).map(p => <li key={p}>{p}</li>)}</ul>}
     </div>
   );
 }
 
+const signInSchema = z.object({ email: emailField, password: z.string().min(1, 'Type your password.') });
 function SignInForm({ auth, onForgot }: { auth: UseAuth; onForgot: (email: string) => void }) {
-  const [form] = Form.useForm<{ email: string; password: string }>();
+  const { register, handleSubmit, getValues, formState: { errors } } = useForm<z.infer<typeof signInSchema>>({ resolver: zodResolver(signInSchema), defaultValues: { email: '', password: '' } });
   return (
-    <Form form={form} layout="vertical" onFinish={v => auth.signIn(v.email, v.password)} name="signin" aria-label="Sign in">
-      <Form.Item label="Email" name="email" rules={[{ required: true, message: 'Type your email.' }, { type: 'email', message: 'That email address does not look right.' }]}>
-        <Input autoComplete="email" inputMode="email" />
-      </Form.Item>
-      <Form.Item label="Password" name="password" rules={[{ required: true, message: 'Type your password.' }]}>
-        <Input.Password autoComplete="current-password" />
-      </Form.Item>
+    <form noValidate onSubmit={handleSubmit(v => auth.signIn(v.email, v.password))} name="signin" aria-label="Sign in" className="flex flex-col gap-4">
+      <Field id="si-email" label="Email" error={errors.email?.message}><Input id="si-email" autoComplete="email" inputMode="email" aria-invalid={!!errors.email} {...register('email')} /></Field>
+      <Field id="si-password" label="Password" error={errors.password?.message}><Input.Password id="si-password" autoComplete="current-password" aria-invalid={!!errors.password} {...register('password')} /></Field>
       <Button type="primary" htmlType="submit" block loading={auth.busy}>Sign in</Button>
-      <Button type="link" onClick={() => onForgot(form.getFieldValue('email') ?? '')}>I forgot my password</Button>
-    </Form>
+      <Button type="link" onClick={() => onForgot(getValues('email') ?? '')}>I forgot my password</Button>
+    </form>
   );
 }
 
+const signUpSchema = z.object({ email: emailField, password: z.string(), agree: z.boolean() }).superRefine((v, ctx) => {
+  passwordIssue(v.password, v.email, ctx);
+  if (!v.agree) ctx.addIssue({ code: 'custom', path: ['agree'], message: 'Please agree to continue.' });
+});
 function SignUpForm({ auth, onSent }: { auth: UseAuth; onSent: (email: string) => void }) {
-  const [form] = Form.useForm<{ email: string; password: string; agree: boolean }>();
-  const password = Form.useWatch('password', form) ?? '';
-  const email = Form.useWatch('email', form) ?? '';
+  const { register, handleSubmit, watch, control, formState: { errors } } = useForm<z.infer<typeof signUpSchema>>({ resolver: zodResolver(signUpSchema), defaultValues: { email: '', password: '', agree: false } });
+  const password = watch('password'), email = watch('email');
   const submit = async (v: { email: string; password: string }) => {
     const r = await auth.signUp(v.email, v.password);
     if (r.ok && r.needsVerification) onSent(v.email.trim());
   };
   return (
-    <Form form={form} layout="vertical" onFinish={submit} name="signup" aria-label="Create an account">
-      <Form.Item label="Email" name="email" rules={[{ required: true, message: 'Type your email.' }, { type: 'email', message: 'That email address does not look right.' }]}>
-        <Input autoComplete="email" inputMode="email" />
-      </Form.Item>
-      <Form.Item label="Choose a password" name="password" extra={<PasswordMeter password={password} email={email} />}
-        rules={[{ required: true, message: 'Choose a password.' }, { validator: (_, v: string) => (!v || checkPassword(v, email).ok ? Promise.resolve() : Promise.reject(new Error(checkPassword(v, email).problems[0]))) }]}>
-        <Input.Password autoComplete="new-password" />
-      </Form.Item>
-      <Form.Item name="agree" valuePropName="checked" rules={[{ validator: (_, v) => (v ? Promise.resolve() : Promise.reject(new Error('Please agree to continue.'))) }]}>
-        <Checkbox>I agree to the <Link to="/terms">Terms</Link> and <Link to="/privacy">Privacy Policy</Link></Checkbox>
-      </Form.Item>
+    <form noValidate onSubmit={handleSubmit(submit)} name="signup" aria-label="Create an account" className="flex flex-col gap-4">
+      <Field id="su-email" label="Email" error={errors.email?.message}><Input id="su-email" autoComplete="email" inputMode="email" aria-invalid={!!errors.email} {...register('email')} /></Field>
+      <Field id="su-password" label="Choose a password" error={errors.password?.message} hint={<PasswordMeter password={password} email={email} />}>
+        <Input.Password id="su-password" autoComplete="new-password" aria-invalid={!!errors.password} {...register('password')} />
+      </Field>
+      <Field id="su-agree" error={errors.agree?.message}>
+        <Controller control={control} name="agree" render={({ field }) => <Checkbox id="su-agree" checked={field.value} onChange={e => field.onChange(e.target.checked)}>I agree to the <Link to="/terms">Terms</Link> and <Link to="/privacy">Privacy Policy</Link></Checkbox>} />
+      </Field>
       <Button type="primary" htmlType="submit" block loading={auth.busy}>Create my account</Button>
-    </Form>
+    </form>
   );
 }
 
@@ -93,8 +102,10 @@ function CheckEmail({ auth, email, onBack }: { auth: UseAuth; email: string; onB
   );
 }
 
+const forgotSchema = z.object({ email: emailField });
 function Forgot({ auth, initial, onBack }: { auth: UseAuth; initial: string; onBack: () => void }) {
   const [sent, setSent] = useState('');
+  const { register, handleSubmit, formState: { errors } } = useForm<z.infer<typeof forgotSchema>>({ resolver: zodResolver(forgotSchema), defaultValues: { email: initial } });
   if (sent) {
     return (
       <Card>
@@ -109,27 +120,25 @@ function Forgot({ auth, initial, onBack }: { auth: UseAuth; initial: string; onB
   }
   return (
     <Block title="Forgot your password?" description="Type your email. We’ll send you a link to choose a new one.">
-      <Form layout="vertical" initialValues={{ email: initial }} onFinish={async (v: { email: string }) => { const r = await auth.sendPasswordReset(v.email); if (r.ok) setSent(v.email.trim()); }} name="forgot" aria-label="Reset my password">
-        <Form.Item label="Email" name="email" rules={[{ required: true, message: 'Type your email.' }, { type: 'email', message: 'That email address does not look right.' }]}>
-          <Input autoComplete="email" inputMode="email" />
-        </Form.Item>
+      <form noValidate onSubmit={handleSubmit(async v => { const r = await auth.sendPasswordReset(v.email); if (r.ok) setSent(v.email.trim()); })} name="forgot" aria-label="Reset my password" className="flex flex-col gap-4">
+        <Field id="fg-email" label="Email" error={errors.email?.message}><Input id="fg-email" autoComplete="email" inputMode="email" aria-invalid={!!errors.email} {...register('email')} /></Field>
         <Button type="primary" htmlType="submit" block loading={auth.busy}>Send me a link</Button>
         <Button type="link" onClick={onBack}>Back to sign in</Button>
-      </Form>
+      </form>
     </Block>
   );
 }
 
+const mfaSchema = z.object({ code: z.string().trim().min(1, 'Type the 6 numbers.') });
 function MfaChallenge({ auth }: { auth: UseAuth }) {
+  const { register, handleSubmit, formState: { errors } } = useForm<z.infer<typeof mfaSchema>>({ resolver: zodResolver(mfaSchema), defaultValues: { code: '' } });
   return (
     <Block title="Type your 6-digit code" description="Open your authenticator app and type the code it shows for PerkPilot.">
-      <Form layout="vertical" onFinish={(v: { code: string }) => auth.mfa.challengeAndVerify(v.code)} name="mfa" aria-label="Two-step sign-in">
-        <Form.Item label="Code" name="code" rules={[{ required: true, message: 'Type the 6 numbers.' }]}>
-          <Input autoComplete="one-time-code" inputMode="numeric" maxLength={7} />
-        </Form.Item>
+      <form noValidate onSubmit={handleSubmit(v => auth.mfa.challengeAndVerify(v.code))} name="mfa" aria-label="Two-step sign-in" className="flex flex-col gap-4">
+        <Field id="mfa-challenge" label="Code" error={errors.code?.message}><Input id="mfa-challenge" autoComplete="one-time-code" inputMode="numeric" maxLength={7} aria-invalid={!!errors.code} {...register('code')} /></Field>
         <Button type="primary" htmlType="submit" block loading={auth.busy}>Continue</Button>
         <Button type="link" onClick={() => auth.signOut()}>Cancel and sign out</Button>
-      </Form>
+      </form>
     </Block>
   );
 }
@@ -164,7 +173,7 @@ function TwoStep({ auth }: { auth: UseAuth }) {
           <img src={enr.qrSvg} alt="QR code to add PerkPilot to your authenticator app" width={176} height={176} />
           <Typography.Text type="secondary">Can’t scan? Type this key: <code>{enr.secret}</code></Typography.Text>
           <label htmlFor="mfa-code">6-digit code</label>
-          <Input id="mfa-code" value={code} onChange={e => setCode(e.target.value)} autoComplete="one-time-code" inputMode="numeric" maxLength={7} onPressEnter={finish} />
+          <Input id="mfa-code" value={code} onChange={e => setCode(e.target.value)} autoComplete="one-time-code" inputMode="numeric" maxLength={7} onKeyDown={e => { if (e.key === 'Enter') void finish(); }} />
           <Flex gap={8}><Button loading={auth.busy} onClick={finish} disabled={code.replace(/\D/g, '').length !== 6}>Turn on</Button><Button type="link" onClick={() => setEnr(null)}>Cancel</Button></Flex>
         </Flex>
       ) : (
@@ -182,7 +191,7 @@ function DeleteAccount({ auth }: { auth: UseAuth }) {
   return (
     <Block title="Delete my account and data" description="Deletes your account and the cards saved in it. Cards on this device stay until you remove them.">
       <Button danger icon={<Trash2 size={18} {...ICON} />} onClick={() => setOpen(true)}>Delete my account and data</Button>
-      <Modal open={open} onCancel={close} title="Delete your account?" centered width={440} destroyOnHidden closable={{ 'aria-label': 'Close' }}
+      <Modal open={open} onCancel={close} title="Delete your account?" width={440}
         footer={<Flex vertical gap={8}>
           <Button danger type="primary" block disabled={!ok} loading={auth.busy} onClick={async () => { const r = await auth.deleteAccount(); if (r.ok) close(); }}>Delete forever</Button>
           <Button block onClick={close}>Keep my account</Button>
@@ -201,7 +210,7 @@ function SignedIn({ auth }: { auth: UseAuth }) {
   return (
     <Flex vertical gap={16}>
       <AnswerPanel>
-        <Typography.Text strong style={{ color: palette.dark.yellow }}>Signed in as</Typography.Text>
+        <Typography.Text strong style={{ color: 'var(--panel-accent)' }}>Signed in as</Typography.Text>
         <Typography.Title level={2} className="serif" style={{ fontSize: 22, margin: 0, overflowWrap: 'anywhere' }}>{auth.user?.email}</Typography.Title>
         <Typography.Paragraph type="secondary" role="status" style={{ marginTop: 4 }}><CloudCheck size={16} {...ICON} /> {syncLine(sync)}</Typography.Paragraph>
         <Flex gap={8} wrap>
@@ -261,9 +270,10 @@ export function VerifiedPage() {
 export function ResetPage() {
   const auth = useAuth();
   const [done, setDone] = useState(false);
-  const [form] = Form.useForm<{ password: string }>();
-  const password = Form.useWatch('password', form) ?? '';
   const email = auth.user?.email ?? '';
+  const resetSchema = z.object({ password: z.string() }).superRefine((v, ctx) => passwordIssue(v.password, email, ctx));
+  const { register, handleSubmit, watch, formState: { errors } } = useForm<z.infer<typeof resetSchema>>({ resolver: zodResolver(resetSchema), defaultValues: { password: '' } });
+  const password = watch('password');
   if (done) {
     return (
       <Page narrow><Card>
@@ -282,13 +292,12 @@ export function ResetPage() {
         </Card>
       ) : (
         <Card>
-          <Form form={form} layout="vertical" name="reset" aria-label="New password" onFinish={async v => { const r = await auth.updatePassword(v.password); if (r.ok) setDone(true); }}>
-            <Form.Item label="New password" name="password" extra={<PasswordMeter password={password} email={email} />}
-              rules={[{ required: true, message: 'Choose a password.' }, { validator: (_, v: string) => (!v || checkPassword(v, email).ok ? Promise.resolve() : Promise.reject(new Error(checkPassword(v, email).problems[0]))) }]}>
-              <Input.Password autoComplete="new-password" />
-            </Form.Item>
+          <form noValidate name="reset" aria-label="New password" className="flex flex-col gap-4" onSubmit={handleSubmit(async v => { const r = await auth.updatePassword(v.password); if (r.ok) setDone(true); })}>
+            <Field id="rs-password" label="New password" error={errors.password?.message} hint={<PasswordMeter password={password} email={email} />}>
+              <Input.Password id="rs-password" autoComplete="new-password" aria-invalid={!!errors.password} {...register('password')} />
+            </Field>
             <Button type="primary" htmlType="submit" block loading={auth.busy}>Save my new password</Button>
-          </Form>
+          </form>
         </Card>
       )}
     </Page>

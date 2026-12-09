@@ -1,6 +1,6 @@
 import { useId, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Alert, Button, Collapse, Flex, Input, Progress, Space, Typography } from 'antd';
+import { Alert, Button, Collapse, Flex, Input, Progress, Space, Typography } from '../../components/kit';
 import { Plus } from 'lucide-react';
 import { addDays, addMonths, diffDays, prettyDate } from '../../lib/dates';
 import type { IcsEvent } from '../../lib/ics';

@@ -1,11 +1,11 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Alert, Button, Checkbox, Col, Flex, List, Row, Segmented, Tag, Typography } from 'antd';
+import { Alert, Button, Checkbox, Col, Flex, List, Row, Segmented, Tag, Typography } from '../components/kit';
 import { CalendarPlus, Check, ChevronLeft, ChevronRight } from 'lucide-react';
 import { Page } from '../components/common';
 import { AnswerPanel, Block, PageHeader, TileIcon } from '../components/blocks';
 import { benefitIcon } from '../components/icons';
-import { NoCardsYet } from '../components/ui';
+import { NoCardsYet } from '../components/walletUi';
 import { eventsInRange, type CalEvent } from '../lib/calendar';
 import { useData } from '../lib/data';
 import { addDays, addMonths, fmt, monthName, parseYMD } from '../lib/dates';

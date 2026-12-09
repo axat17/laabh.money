@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { Alert, Col, Collapse, Flex, List, Row, Tag, Typography } from 'antd';
+import { Alert, Col, Collapse, Flex, List, Row, Tag, Typography } from '../../components/kit';
 import { ArrowRight } from 'lucide-react';
 import { shortName, tileFor } from '../../lib/plain';
 import { PRESETS, rankAddNext } from '../../lib/tools/planner';
@@ -9,7 +9,6 @@ import { useToday } from '../../lib/useToday';
 import { Chip, LinkButton, Page } from '../../components/common';
 import { Block, PageHeader } from '../../components/blocks';
 import { CardArt } from '../../components/CardArt';
-import { palette } from '../../theme/palette';
 import { dollars, ToolResult, useLocal, useToolCtx } from './shared';
 
 export default function AddNextPage() {
@@ -25,7 +24,7 @@ export default function AddNextPage() {
   const top = ranked.slice(0, 6);
   const best = top[0];
   const amount = (r: typeof best) => (withBonus ? r.yearOne : r.marginal);
-  const spark = palette.dark.yellow;
+  const spark = 'var(--panel-accent)';
   return (
     <Page>
       <PageHeader title="Which card should I get next?" what="We look at the cards you have and what you spend. Then we show which new card would add the most money for you each year." />

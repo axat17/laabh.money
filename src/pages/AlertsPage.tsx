@@ -2,7 +2,7 @@
 // on the website this page explains that and still lets you save places (they can follow you to the app if you sync).
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Alert, Button, Flex, List, Select, Switch, Typography } from 'antd';
+import { Alert, Button, Flex, List, Select, Switch, Typography } from '../components/kit';
 import { BellRing, MapPin, Smartphone, Trash2 } from 'lucide-react';
 import { Page, useToast } from '../components/common';
 import { Block, PageHeader, Sheet } from '../components/blocks';

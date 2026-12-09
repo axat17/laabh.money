@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Alert, Button, Card, Checkbox, Flex, Input, Modal, Typography } from 'antd';
+import { Alert, Button, Card, Checkbox, Flex, Input, Modal, Typography } from '../components/kit';
 import { Copy, Download, FolderOpen, Link2, Trash2 } from 'lucide-react';
 import { Page, useToast } from '../components/common';
 import { PageHeader, TileIcon } from '../components/blocks';

@@ -1,5 +1,5 @@
 import { ArrowRight } from 'lucide-react';
-import { Affix, Grid } from 'antd';
+import { Grid, StickyBar } from '../components/kit';
 import { CardChooser } from '../components/CardChooser';
 import { LinkButton, Page } from '../components/common';
 import { PageHeader } from '../components/blocks';
@@ -13,7 +13,7 @@ export default function AddCardsPage() {
     <Page>
       <PageHeader title="Add your cards" what="Find each credit card you have and tap it. It’s saved right away." />
       <CardChooser />
-      <Affix offsetBottom={phone ? 72 : 16}><LinkButton to="/" type="primary" block={phone} icon={n ? <ArrowRight size={16} aria-hidden="true" /> : undefined} iconPlacement="end">{n ? 'Done — back to my cards' : 'Back'}</LinkButton></Affix>
+      <StickyBar offset={phone ? 72 : 16}><LinkButton to="/" type="primary" block={phone} icon={n ? <ArrowRight size={16} aria-hidden="true" /> : undefined} iconPlacement="end">{n ? 'Done — back to my cards' : 'Back'}</LinkButton></StickyBar>
     </Page>
   );
 }

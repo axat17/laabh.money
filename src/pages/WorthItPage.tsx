@@ -1,10 +1,10 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Collapse, Descriptions, Flex, Segmented, Slider, Tag, Typography } from 'antd';
+import { Collapse, Descriptions, Flex, Segmented, Slider, Tag, Typography } from '../components/kit';
 import { Page } from '../components/common';
 import { Block, EmptyBlock, PageHeader } from '../components/blocks';
 import { CardArt } from '../components/CardArt';
-import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/ui';
+import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
 import { useSpend } from '../features/v5/shared';
 import { usd } from '../lib/format';
 import { shortName } from '../lib/plain';
@@ -91,7 +91,7 @@ export default function WorthItPage() {
           {simple ? SLIDERS.map(s => (
             <div key={s.id}>
               <Flex justify="space-between"><Typography.Text id={`sl-${s.id}`}>{s.label}</Typography.Text><Typography.Text strong>{usd(vals[s.id])} a month</Typography.Text></Flex>
-              <Slider min={0} max={s.max} step={s.step} value={vals[s.id]} onChange={v => set(s.id, v)} ariaLabelForHandle={`${s.label}, dollars a month`} tooltip={{ formatter: v => usd(v ?? 0) }} />
+              <Slider min={0} max={s.max} step={s.step} value={vals[s.id]} onChange={v => set(s.id, v)} ariaLabelForHandle={`${s.label}, dollars a month`} />
             </div>
           )) : <p>We’re using the spending you entered in <Link to="/planner">Find my best card combo</Link>: about {usd(monthly)} a month.</p>}
           <Flex vertical gap={4}>

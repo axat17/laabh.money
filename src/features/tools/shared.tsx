@@ -1,10 +1,10 @@
 import { useEffect, useId, useMemo, useState, type ReactNode } from 'react';
-import { Button, Card, Col, Flex, Input, Row, Space, Typography } from 'antd';
+import { Button, Card, Col, Flex, Input, Row, Space, Typography } from '../../components/kit';
 import { BedDouble, CalendarPlus, GraduationCap, Globe, House, Minus, Plane, Plus, Search, ShoppingBag, ShoppingCart, Users, UtensilsCrossed, type LucideIcon } from 'lucide-react';
 import { AnswerPanel } from '../../components/blocks';
 import { CardArt } from '../../components/CardArt';
 import { POPULAR_IDS } from '../../components/CardChooser';
-import { useOwnedCards, useValuationCtx } from '../../components/ui';
+import { useOwnedCards, useValuationCtx } from '../../components/walletUi';
 import { useData } from '../../lib/data';
 import { cppFor } from '../../lib/earn';
 import { downloadText } from '../../lib/format';
@@ -34,7 +34,7 @@ export function ToolResult({ children, label, ...rest }: { children: ReactNode; 
   return <AnswerPanel label={label} {...rest}>{children}</AnswerPanel>;
 }
 
-/** − [ $ 300 ] + : buttons step the number, typing works too (antd Space.Compact of Button, Input, Button). */
+/** − [ $ 300 ] + : buttons step the number, typing works too (a joined Button, Input, Button). */
 export function Stepper({ label, name: nameProp, value, onChange, step = 25, prefix = '$', suffix, icon }: {
   label: ReactNode; name?: string; value: number; onChange: (v: number) => void; step?: number; prefix?: string; suffix?: string; icon?: ReactNode;
 }) {

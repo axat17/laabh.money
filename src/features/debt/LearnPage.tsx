@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { Card, Flex, List, Slider, Typography, theme } from 'antd';
+import { Card, Flex, List, Slider, Typography } from '../../components/kit';
 import { ChevronRight } from 'lucide-react';
 import learn from '../../data/learn.json';
 import { LinkButton, Page } from '../../components/common';
@@ -9,13 +9,13 @@ import { widgetOut } from '../../lib/debt/learnMath';
 import type { WidgetId } from '../../lib/debt/learnTypes';
 import { DISCLAIMER } from '../../lib/debt/learnSchema';
 import './debt.css';
+import { token } from '../../styles/tokens';
 
 type Topic = typeof learn[number];
 const fmtVal = (v: number, unit: string) => (unit === '$' ? `$${v.toLocaleString('en-US')}` : unit === '%' ? `${v}%` : unit ? `${v} ${unit}` : String(v));
 
 /** One tiny example the reader can change. */
 function Live({ topic }: { topic: Topic }) {
-  const { token } = theme.useToken();
   const [vals, setVals] = useState<Record<string, number>>(() => Object.fromEntries(topic.widget.inputs.map(i => [i.id, i.value])));
   const out = useMemo(() => widgetOut(topic.widget.id as WidgetId, vals), [topic, vals]);
   return (
@@ -25,10 +25,10 @@ function Live({ topic }: { topic: Topic }) {
         {topic.widget.inputs.map(i => (
           <Flex vertical gap={4} key={i.id}>
             <Flex justify="space-between"><label id={`l-${i.id}`} className="debt-label">{i.label}</label><Typography.Text strong className="debt-num">{fmtVal(vals[i.id], i.unit)}</Typography.Text></Flex>
-            <Slider min={i.min} max={i.max} step={i.step} value={vals[i.id]} onChange={v => setVals(s => ({ ...s, [i.id]: v }))} aria-labelledby={`l-${i.id}`} tooltip={{ open: false }} />
+            <Slider min={i.min} max={i.max} step={i.step} value={vals[i.id]} onChange={v => setVals(s => ({ ...s, [i.id]: v }))} aria-labelledby={`l-${i.id}`} />
           </Flex>
         ))}
-        <div aria-live="polite" aria-atomic="true" style={{ background: token.colorPrimaryBg, borderRadius: 16, padding: 24 }}>
+        <div aria-live="polite" aria-atomic="true" style={{ background: token.primaryBg, borderRadius: 16, padding: 24 }}>
           <p className="debt-mid">{out.headline}</p>
           {out.lines.map(l => <Typography.Paragraph key={l} className="debt-label" style={{ margin: '8px 0 0' }}>{l}</Typography.Paragraph>)}
         </div>

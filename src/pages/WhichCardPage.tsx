@@ -1,12 +1,14 @@
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
-import { Alert, AutoComplete, Button, Col, Collapse, Flex, Input, Row, Typography } from 'antd';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { cn } from '@/lib/utils';
+import { Alert, Button, Col, Collapse, Flex, Input, Row, Typography } from '../components/kit';
+import { Combobox } from '../components/Combobox';
 import { Search } from 'lucide-react';
 import { Page } from '../components/common';
 import { AnswerPanel, BarList, Block, EmptyBlock, PageHeader, TileIcon } from '../components/blocks';
 import { CardArt, PictureNote } from '../components/CardArt';
 import { categoryIcon } from '../components/icons';
-import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/ui';
+import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
 import { useData } from '../lib/data';
 import { bestUnowned, rankCards, type RateInfo } from '../lib/earn';
 import { usd } from '../lib/format';
@@ -15,7 +17,6 @@ import type { CategoryId, Merchant } from '../lib/schema';
 import { norm, searchMerchants } from '../lib/search';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useToday } from '../lib/useToday';
-import { palette } from '../theme/palette';
 import { moneyExact, parseMoney, rankPurchase } from '../lib/v5/purchase';
 
 function Answer({ rows: baseRows, words, hint, store, amount = 0 }: { rows: RateInfo[]; words: string; hint?: string; store?: Merchant; amount?: number }) {
@@ -37,7 +38,7 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0 }: { rows: Rate
   const caveats = plainCaveats(best, { categoryHint: hint, store, today });
   const teaser = store ? null : bestUnowned(cards, rows.map(r => r.card.id), best.category, today, ctx, best);
   const portal = portalLine(best);
-  const spark = palette.dark.yellow;
+  const spark = 'var(--panel-accent)';
   return (
     <section ref={ref} tabIndex={-1} aria-labelledby="ans-h">
       <Flex vertical gap={16}>
@@ -72,24 +73,22 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0 }: { rows: Rate
   );
 }
 
-/** "Or type the store name": an antd AutoComplete over every store we know (3,000+; the dropdown is virtual). */
-export function StoreSearch({ onPick, label = 'Or type the store name (like Costco, Uber, Amazon)', id = 'store-search' }: { onPick: (m: Merchant) => void; label?: string; id?: string }) {
+/** "Or type the store name": a search box with a pick-list over every store we know (3,000+; the list shows the best 50). */
+export function StoreSearch({ onPick, label = 'Or type the store name (like Costco, Uber, Amazon)', id = 'store-search', initial = '' }: { onPick: (m: Merchant) => void; label?: string; id?: string; initial?: string }) {
   const { merchants, categoryById } = useData();
-  const [text, setText] = useState('');
+  const [text, setText] = useState(initial);
   const q = useDeferredValue(text);
-  const found = useMemo(() => (q.trim() ? searchMerchants(merchants, q).slice(0, 200) : []), [merchants, q]);
+  const found = useMemo(() => (q.trim() ? searchMerchants(merchants, q).slice(0, 50) : []), [merchants, q]);
   const options = useMemo(() => found.map(m => ({
-    value: m.name,
-    label: <Flex align="center" gap={12}><TileIcon icon={categoryIcon(m.category)} /><Flex vertical style={{ minWidth: 0 }}><Typography.Text strong ellipsis>{m.name}</Typography.Text><Typography.Text type="secondary" ellipsis>{tileFor(m.category)?.label ?? categoryById(m.category)?.label}</Typography.Text></Flex></Flex>,
+    id: m.name,
+    label: <Flex align="center" gap={12}><TileIcon icon={categoryIcon(m.category)} /><Flex vertical style={{ minWidth: 0 }}><Typography.Text strong ellipsis>{m.name}</Typography.Text><Typography.Text type="secondary" ellipsis className="text-sm">{tileFor(m.category)?.label ?? categoryById(m.category)?.label}</Typography.Text></Flex></Flex>,
   })), [found, categoryById]);
   const pick = useCallback((name: string) => { const m = found.find(x => x.name === name); setText(''); if (m) onPick(m); }, [found, onPick]);
   return (
     <Flex vertical gap={4}>
       <label htmlFor={id}><Typography.Text strong>{label}</Typography.Text></label>
-      <AutoComplete id={id} value={text} options={options} onSearch={setText} onChange={v => { if (!v) setText(''); }} onSelect={pick} listHeight={320} style={{ width: '100%' }}
-        notFoundContent={q.trim() ? 'We don’t know that store yet. Pick the closest picture instead.' : null}>
-        <Input prefix={<Search size={16} aria-hidden="true" />} placeholder="Store name" allowClear autoComplete="off" spellCheck={false} />
-      </AutoComplete>
+      <Combobox id={id} value={text} onValueChange={setText} options={options} onPick={pick} prefix={<Search size={16} aria-hidden="true" />} placeholder="Store name"
+        notFound={q.trim() ? 'We don’t know that store yet. Pick the closest picture instead.' : null} />
       <span className="sr-only" role="status" aria-live="polite">{q.trim() && q === text ? (found.length === 1 ? '1 store found' : `${found.length} stores found`) : ''}</span>
     </Flex>
   );
@@ -103,6 +102,10 @@ export default function WhichCardPage() {
   const today = useToday();
   const nav = useNavigate();
   const [amountText, setAmountText] = useState('');
+  // "Find my best card" on Home sends what was typed as ?q=…: a known store opens its answer, otherwise it fills the store box.
+  const q = useSearchParams()[0].get('q')?.trim() ?? '';
+  const typed = useMemo(() => (q && !category && !storeParam ? searchMerchants(merchants, q)[0] : undefined), [q, category, storeParam, merchants]);
+  useEffect(() => { if (typed) nav(`/which-card/store/${encodeURIComponent(typed.name)}`, { replace: true }); }, [typed, nav]);
   const amount = parseMoney(amountText);
   const store = storeParam ? merchants.find(m => norm(m.name) === norm(storeParam)) : undefined;
   const tile = category ? tileFor(category) : undefined;
@@ -123,7 +126,7 @@ export default function WhichCardPage() {
       <Row gutter={[16, 16]}>
         <Col xs={24} lg={10}>
           <Flex vertical gap={16}>
-            <Block><StoreSearch onPick={m => nav(`/which-card/store/${encodeURIComponent(m.name)}`)} /></Block>
+            <Block><StoreSearch initial={q} onPick={m => nav(`/which-card/store/${encodeURIComponent(m.name)}`)} />{q && !typed && !category && !storeParam && <Typography.Text type="secondary" role="status" className="mt-2 block text-sm">We don’t know “{q}” yet. Tap a picture below instead.</Typography.Text>}</Block>
             <Block>
               <Flex vertical gap={4}>
                 <label htmlFor="wc-amount"><Typography.Text strong>How much are you spending? (you can skip this)</Typography.Text></label>
@@ -137,7 +140,7 @@ export default function WhichCardPage() {
                 {CATEGORY_TILES.map(t => {
                   const Icon = categoryIcon(t.id);
                   const on = tile?.id === t.id;
-                  return <Col key={t.id} xs={12} sm={8} lg={12} xl={8} role="listitem"><Button block href={`#/which-card/${t.id}`} aria-current={on ? 'page' : undefined} color={on ? 'primary' : 'default'} variant="outlined" icon={<Icon size={16} aria-hidden="true" />} style={{ height: 'auto', minHeight: 32, paddingBlock: 4, whiteSpace: 'normal', textAlign: 'start' }}>{t.label}</Button></Col>;
+                  return <Col key={t.id} xs={12} sm={8} lg={12} role="listitem"><a href={`#/which-card/${t.id}`} aria-current={on ? 'page' : undefined} className={cn('flex min-h-12 w-full items-center gap-2 rounded-xl border px-3 py-2 text-sm font-medium no-underline transition-colors hover:bg-accent', on ? 'border-gold bg-accent ring-1 ring-gold' : 'bg-card')}><Icon size={18} aria-hidden="true" className="shrink-0 text-gold-text" />{t.label}</a></Col>;
                 })}
               </Row>
             </nav>

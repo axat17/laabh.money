@@ -1,9 +1,9 @@
 // Small pieces shared by the v5 pages (worth it, more to get, report, subscriptions) and Home / Card page.
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { Flex, Progress, Typography } from 'antd';
+import { Flex, Progress, Typography } from '../../components/kit';
 import { Block } from '../../components/blocks';
-import { useOwnedCards, useValuationCtx } from '../../components/ui';
+import { useOwnedCards, useValuationCtx } from '../../components/walletUi';
 import { useData } from '../../lib/data';
 import { usd } from '../../lib/format';
 import { spendOrDefault } from '../../lib/tools/words';
