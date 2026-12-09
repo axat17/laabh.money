@@ -30,7 +30,7 @@ const og = `<html><head><style>
   .c3{left:170px;top:350px;transform:rotate(6deg);background:#16595A;color:#FAF6EE;box-shadow:0 0 0 2px #3FA9A0 inset}
 </style></head><body>
   <div class="l"><div class="logo"><img src="${uri}">PerkPilot</div>
-    <h1>Your cards, <em>used right.</em></h1><p>Know which card to use. Never waste a perk.</p></div>
+    <h1>Right card. <em>Every time.</em></h1><p>Know which card to use. Never waste a perk.</p></div>
   <div class="cards"><div class="c c1">Amex<span>Gold</span></div><div class="c c2">Chase<span>Sapphire Preferred</span></div><div class="c c3">Capital One<span>Venture X</span></div></div>
 </body></html>`;
 
