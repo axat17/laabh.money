@@ -1,15 +1,14 @@
-import { useCallback, useId, useMemo, useState } from 'react';
-import { Button } from 'antd';
-import { Check, Plus } from 'lucide-react';
+import { useCallback, useMemo, useState } from 'react';
+import { AutoComplete, Button, Col, Flex, Input, Row, Tag, Typography } from 'antd';
+import { Check, Plus, Search } from 'lucide-react';
+import { Chip, useToast } from './common';
+import { CardArt } from './CardArt';
 import { TellUs } from './Feedback';
 import { useData } from '../lib/data';
 import { shortName } from '../lib/plain';
 import type { Card } from '../lib/schema';
 import { searchCards } from '../lib/search';
 import { useWallet } from '../lib/useWallet';
-import { CardArt } from '../ui/CardArt';
-import { SearchCombobox } from '../kit/SearchCombobox';
-import { useToast } from '../kit/toast';
 
 export const POPULAR_IDS = [
   'amex-gold', 'amex-platinum', 'chase-sapphire-preferred', 'chase-freedom-unlimited', 'chase-sapphire-reserve', 'chase-freedom-flex',
@@ -34,36 +33,38 @@ export function useToggleCard() {
   }, [wallet, actions, toast]);
 }
 
-/** "Which cards do you have?" search with card pictures (all 140+ cards, virtual list). Enter adds the first match; tapping toggles. */
+/** "Which cards do you have?": an antd AutoComplete over all cards (virtual list). Enter adds the first match; picking toggles. */
 export function CardSearch({ label = 'Which cards do you have?', hideLabel = false }: { label?: string; hideLabel?: boolean }) {
   const { cards } = useData();
   const { wallet } = useWallet();
   const toggle = useToggleCard();
-  const owned = useCallback((c: Card) => wallet.cardIds.includes(c.id), [wallet.cardIds]);
-  const search = useCallback((q: string) => searchCards(cards, q), [cards]);
+  const [text, setText] = useState('');
+  const found = useMemo(() => (text.trim() ? searchCards(cards, text).slice(0, 80) : []), [cards, text]);
+  const options = useMemo(() => found.map(c => {
+    const on = wallet.cardIds.includes(c.id);
+    return {
+      value: c.id, card: c,
+      label: (
+        <Flex align="center" gap={12}>
+          <CardArt card={c} size="sm" />
+          <Flex vertical style={{ flex: 1, minWidth: 0 }}><Typography.Text strong ellipsis>{c.name}</Typography.Text><Typography.Text type="secondary" ellipsis>{c.issuer}</Typography.Text></Flex>
+          {on ? <Tag color="success" icon={<Check size={12} aria-hidden="true" />} style={{ margin: 0 }}>Added</Tag> : <Tag icon={<Plus size={12} aria-hidden="true" />} style={{ margin: 0 }}>Add</Tag>}
+        </Flex>
+      ),
+    };
+  }), [found, wallet.cardIds]);
   return (
-    <SearchCombobox<Card>
-      label={label} hideLabel={hideLabel} labelClassName="pp-field-label is-big" placeholder="Like Amex Gold"
-      hint="Pick from the list as you type. Press Enter to add the first one."
-      search={search} getKey={c => c.id} getText={c => `${c.name}, ${c.issuer}`} listLabel="Matching cards" isSelected={owned} stayOpen
-      emptyText="No card with that name. Try the bank name, like “Chase”." countText={n => (n === 1 ? '1 card found' : `${n} cards found`)}
-      onSelect={(c, how) => { if (how === 'keyboard' && owned(c)) return; toggle(c); }}
-      renderOption={(c, { selected }) => <>
-        <CardArt card={c} size="sm" />
-        <span className="grow"><strong className="opt-name">{c.name}</strong><span className="opt-sub">{c.issuer}</span></span>
-        <span className={selected ? 'opt-state is-on' : 'opt-state'}>{selected ? <><Check size={16} aria-hidden="true" />Added</> : <><Plus size={16} aria-hidden="true" />Add</>}</span>
-      </>}
-    />
-  );
-}
-
-/** Bank filter chips (aria-pressed buttons in a row that scrolls sideways on phones). */
-export function BankChips({ value, onChange, allLabel = 'Popular' }: { value: string | null; onChange: (v: string | null) => void; allLabel?: string }) {
-  return (
-    <div className="pp-chips" role="group" aria-label="Show cards from a bank">
-      <Button className="pp-chipbtn" aria-pressed={value === null} onClick={() => onChange(null)}>{allLabel}</Button>
-      {BANKS.map(([label, issuer]) => <Button key={label} className="pp-chipbtn" aria-pressed={value === issuer} onClick={() => onChange(issuer)}>{label}</Button>)}
-    </div>
+    <Flex vertical gap={4}>
+      <label htmlFor="card-search" className={hideLabel ? 'sr-only' : undefined}><Typography.Text strong>{label}</Typography.Text></label>
+      <AutoComplete id="card-search" value={text} options={options} size="large" popupMatchSelectWidth listHeight={320} style={{ width: '100%' }}
+        onSearch={setText} onChange={v => { if (!v) setText(''); }}
+        onSelect={id => { const c = found.find(x => x.id === id); setText(''); if (c) toggle(c); }}
+        notFoundContent={text.trim() ? 'No card with that name. Try the bank name, like “Chase”.' : null}>
+        <Input prefix={<Search size={16} aria-hidden="true" />} placeholder="Like Amex Gold" allowClear autoComplete="off" spellCheck={false} aria-describedby="card-search-help" />
+      </AutoComplete>
+      <Typography.Text type="secondary" id="card-search-help">Pick from the list as you type. Press Enter to add the first one.</Typography.Text>
+      <span className="sr-only" role="status" aria-live="polite">{text.trim() ? (found.length === 1 ? '1 card found' : `${found.length} cards found`) : ''}</span>
+    </Flex>
   );
 }
 
@@ -73,38 +74,49 @@ export function PopularCards() {
   const { wallet } = useWallet();
   const toggle = useToggleCard();
   const [bank, setBank] = useState<string | null>(null);
-  const id = useId();
   const grid = useMemo(() => {
     if (bank === null) return POPULAR_IDS.map(i => cards.find(c => c.id === i)).filter((c): c is Card => !!c);
     return cards.filter(c => bank === '' ? !KNOWN.includes(c.issuer) : c.issuer === bank);
   }, [cards, bank]);
-  const owned = (c: Card) => wallet.cardIds.includes(c.id);
   return (
-    <section aria-labelledby={id} className="pp-popular">
-      <div className="pp-section-head">
-        <h2 id={id} className="pp-h2">{bank === null ? 'Popular cards' : `${BANKS.find(b => b[1] === bank)?.[0]} cards`}</h2>
-        <p className="pp-section-sub">Tap the ones you have.</p>
+    <Flex vertical gap={12} component="section" aria-label="Popular cards">
+      <div>
+        <Typography.Title level={2} style={{ margin: 0 }}>{bank === null ? 'Popular cards' : `${BANKS.find(b => b[1] === bank)?.[0]} cards`}</Typography.Title>
+        <Typography.Text type="secondary">Tap the ones you have.</Typography.Text>
       </div>
-      <BankChips value={bank} onChange={setBank} />
-      <div className="pp-art-grid">
-        {grid.map(c => (
-          <button key={c.id} type="button" className="pp-art-pick" aria-pressed={owned(c)} onClick={() => toggle(c)}>
-            <span className="pp-art-pick-art"><CardArt card={c} />{owned(c) && <span className="pick-tick" aria-hidden="true"><Check size={14} strokeWidth={3} /></span>}</span>
-            <span className="pick-name">{shortName(c)}</span>{shortName(c) !== c.name && <span className="sr-only"> ({c.name})</span>}
-          </button>
-        ))}
-      </div>
-    </section>
+      <Flex wrap gap={8} role="group" aria-label="Show cards from a bank">
+        <Chip on={bank === null} onClick={() => setBank(null)}>Popular</Chip>
+        {BANKS.map(([l, issuer]) => <Chip key={l} on={bank === issuer} onClick={() => setBank(issuer)}>{l}</Chip>)}
+      </Flex>
+      <Row gutter={[12, 12]}>
+        {grid.map(c => {
+          const on = wallet.cardIds.includes(c.id);
+          return (
+            <Col key={c.id} xs={12} sm={8} md={6} xl={4}>
+              <Button block aria-pressed={on} onClick={() => toggle(c)} color={on ? 'primary' : 'default'} variant={on ? 'outlined' : 'text'}
+                style={{ height: 'auto', padding: 6, display: 'block', whiteSpace: 'normal', textAlign: 'left' }}>
+                <CardArt card={c} />
+                <Flex justify="space-between" align="center" gap={4} style={{ marginTop: 6 }}>
+                  <Typography.Text strong style={{ fontSize: 13 }}>{shortName(c)}</Typography.Text>
+                  {on && <Check size={16} aria-hidden="true" />}
+                </Flex>
+                {shortName(c) !== c.name && <span className="sr-only"> ({c.name})</span>}
+              </Button>
+            </Col>
+          );
+        })}
+      </Row>
+    </Flex>
   );
 }
 
 /** Search + popular pictures + bank chips (used on the first visit and on "Add cards"). */
 export function CardChooser() {
   return (
-    <div className="pp-stack-lg">
-      <div className="pp-panel pad-md"><CardSearch /></div>
+    <Flex vertical gap={16}>
+      <CardSearch />
       <PopularCards />
-      <p className="pp-small"><TellUs kind="missing-card" context="add cards">Can’t find your card? Tell us</TellUs></p>
-    </div>
+      <Typography.Text type="secondary"><TellUs kind="missing-card" context="add cards">Can’t find your card? Tell us</TellUs></Typography.Text>
+    </Flex>
   );
 }

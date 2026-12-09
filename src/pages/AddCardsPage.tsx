@@ -1,17 +1,19 @@
 import { ArrowRight } from 'lucide-react';
+import { Affix, Grid } from 'antd';
 import { CardChooser } from '../components/CardChooser';
+import { LinkButton, Page } from '../components/common';
+import { PageHeader } from '../components/blocks';
 import { useWallet } from '../lib/useWallet';
-import { LinkButton } from '../kit/LinkButton';
-import { PageHeader } from '../kit/PageHeader';
 
 export default function AddCardsPage() {
   const { wallet } = useWallet();
   const n = wallet.cardIds.length;
+  const phone = !Grid.useBreakpoint().md;
   return (
-    <div className="page">
+    <Page>
       <PageHeader title="Add your cards" what="Find each credit card you have and tap it. It’s saved right away." />
       <CardChooser />
-      <div className="sticky-done"><LinkButton to="/" type="primary" size="large" className="done-btn" icon={n ? <ArrowRight size={18} aria-hidden="true" /> : undefined} iconPlacement="end">{n ? 'Done — back to my cards' : 'Back'}</LinkButton></div>
-    </div>
+      <Affix offsetBottom={phone ? 72 : 16}><LinkButton to="/" type="primary" block={phone} icon={n ? <ArrowRight size={16} aria-hidden="true" /> : undefined} iconPlacement="end">{n ? 'Done — back to my cards' : 'Back'}</LinkButton></Affix>
+    </Page>
   );
 }

@@ -1,11 +1,9 @@
 import { lazy, Suspense, useEffect } from 'react';
 import { Link, Navigate, Route, Routes, useLocation } from 'react-router-dom';
-import { Button } from 'antd';
+import { Button, Flex, Layout } from 'antd';
 import { Shell } from './app/Shell';
 import { PageSkeleton } from './app/PageSkeleton';
-import { EmptyState } from './kit/EmptyState';
-import { LinkButton } from './kit/LinkButton';
-import { ToastProvider } from './kit/toast';
+import { LinkButton, ToastProvider } from './components/common';
 import { useData } from './lib/data';
 import { prettyDate } from './lib/dates';
 import { authEnabled } from './lib/auth/config';
@@ -14,6 +12,11 @@ import { SaveNotices } from './components/SaveNotices';
 import { FeedbackProvider } from './components/Feedback';
 import { usePageTitle } from './lib/usePageTitle';
 import { TOOLS } from './features/tools/registry';
+
+/** First-load fallback screens: plain antd text, so Card and Empty stay out of the first download. */
+function Notice({ title, children, action, role }: { title: string; children?: React.ReactNode; action?: React.ReactNode; role?: 'alert' }) {
+  return <Flex vertical align="center" gap={8} role={role} style={{ padding: '48px 16px', textAlign: 'center' }}><h2 style={{ margin: 0 }}>{title}</h2>{children && <span style={{ color: 'var(--pp-color-text-secondary)' }}>{children}</span>}{action}</Flex>;
+}
 
 // Only loaded when the page was opened from a secret link (keeps Modal/Drawer out of the first download).
 const IncomingShare = lazy(() => import('./components/IncomingShare').then(m => ({ default: m.IncomingShare })));
@@ -59,13 +62,13 @@ export { activeTab } from './app/nav';
 function Footer() {
   const { meta } = useData();
   return (
-    <footer className="site-footer">
-      <div className="wrap">
-        <nav className="sf-links" aria-label="About PerkPilot"><Link to="/about">How PerkPilot works</Link><Link to="/faq">Questions</Link><Link to="/privacy">Privacy</Link><Link to="/terms">Terms</Link><Link to="/disclaimer">Small print</Link><Link to="/cookies">Cookies</Link></nav>
-        <p>Free. No ads. Not part of any bank. Not money advice — always check with your bank.
-          {meta && <> Card facts updated <time dateTime={meta.generatedAt}>{prettyDate(meta.generatedAt.slice(0, 10))}</time>.</>}</p>
-      </div>
-    </footer>
+    <Layout.Footer style={{ textAlign: 'center' }}>
+      <p>
+        <Link to="/about">How PerkPilot works</Link> · <Link to="/faq">Questions</Link> · <Link to="/privacy">Privacy</Link> · <Link to="/terms">Terms</Link> · <Link to="/disclaimer">Small print</Link> · <Link to="/cookies">Cookies</Link>
+      </p>
+      <p style={{ color: 'var(--pp-color-text-secondary)' }}>Free. No ads. Not part of any bank. Not money advice — always check with your bank.
+        {meta && <> Card facts updated <time dateTime={meta.generatedAt}>{prettyDate(meta.generatedAt.slice(0, 10))}</time>.</>}</p>
+    </Layout.Footer>
   );
 }
 
@@ -73,12 +76,9 @@ function DataGate({ children }: { children: React.ReactNode }) {
   const { loading, error, reload } = useData();
   if (loading) return <PageSkeleton />;
   if (error) return (
-    <div className="page"><div className="pp-panel pad-lg">
-      <EmptyState art={navigator.onLine === false ? 'offline' : 'error'} title="We couldn’t load the card facts." role="alert"
-        action={<Button type="primary" size="large" onClick={reload}>Try again</Button>}>
-        <p>Check your internet and try again. Your cards are still saved on this device.</p>
-      </EmptyState>
-    </div></div>
+    <Notice title="We couldn’t load the card facts." role="alert" action={<Button type="primary" onClick={reload}>Try again</Button>}>
+      Check your internet and try again. Your cards are still saved on this device.
+    </Notice>
   );
   return <>{children}</>;
 }
@@ -86,11 +86,10 @@ function DataGate({ children }: { children: React.ReactNode }) {
 export function NotFound() {
   usePageTitle('Page not found');
   return (
-    <div className="page"><div className="pp-panel pad-lg">
-      <EmptyState art="search" titleAs="h1" title="We can’t find that page" action={<LinkButton to="/" type="primary" size="large">Go to my cards</LinkButton>}>
-        <p>The link may be old or have a typo. Your cards are still safe.</p>
-      </EmptyState>
-    </div></div>
+    <>
+      <h1 className="sr-only">We can’t find that page</h1>
+      <Notice title="We can’t find that page" action={<LinkButton to="/" type="primary">Go to my cards</LinkButton>}>The link may be old or have a typo. Your cards are still safe.</Notice>
+    </>
   );
 }
 

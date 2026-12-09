@@ -1,51 +1,40 @@
 import { Link, useLocation } from 'react-router-dom';
-import { ChevronRight, FileText, HelpCircle, Info, Lock, Sigma, type LucideIcon } from 'lucide-react';
+import { Card, Col, Collapse, List, Row, Typography } from 'antd';
+import { FileText, HelpCircle, Info, Lock, Sigma, type LucideIcon } from 'lucide-react';
+import { Page } from '../components/common';
+import { PageHeader, TileIcon } from '../components/blocks';
 import { STALE_DAYS } from '../config';
-import { Accordion } from '../ui/Disclosure';
-import { Callout } from '../ui/Callout';
-import { IconTile, type Tint } from '../ui/icons';
-import { PageHeader } from '../kit/PageHeader';
-import { Panel as Surface } from '../kit/Panel';
 
-const PAGES: { to: string; label: string; icon: LucideIcon; tint: Tint }[] = [
-  { to: '/about', label: 'How PerkPilot works', icon: Info, tint: 'indigo' },
-  { to: '/faq', label: 'Questions people ask', icon: HelpCircle, tint: 'sky' },
-  { to: '/privacy', label: 'Your privacy', icon: Lock, tint: 'green' },
-  { to: '/methodology', label: 'How we pick the best card', icon: Sigma, tint: 'violet' },
-  { to: '/terms', label: 'Terms of use', icon: FileText, tint: 'slate' },
-  { to: '/disclaimer', label: 'The small print', icon: FileText, tint: 'slate' },
-  { to: '/cookies', label: 'Cookies and storage', icon: FileText, tint: 'slate' },
+const PAGES: { to: string; label: string; icon: LucideIcon }[] = [
+  { to: '/about', label: 'How PerkPilot works', icon: Info },
+  { to: '/faq', label: 'Questions people ask', icon: HelpCircle },
+  { to: '/privacy', label: 'Your privacy', icon: Lock },
+  { to: '/methodology', label: 'How we pick the best card', icon: Sigma },
+  { to: '/terms', label: 'Terms of use', icon: FileText },
+  { to: '/disclaimer', label: 'The small print', icon: FileText },
+  { to: '/cookies', label: 'Cookies and storage', icon: FileText },
 ];
 
-function Page({ title, what, children }: { title: string; what: string; children: React.ReactNode }) {
-  const here = PAGES.find(p => p.to === useLocation().pathname);
-  return (
-    <div className="page content-page">
-      <PageHeader title={title} what={what} lead={here && <IconTile icon={here.icon} tint={here.tint} size={56} />} />
-      <div className="split content-split">
-        <Surface as="article" padding="lg" className="prose">{children}</Surface>
-        <MoreLinks />
-        </div>
-    </div>
-  );
-}
-function MoreLinks() {
+function Content({ title, what, children }: { title: string; what: string; children: React.ReactNode }) {
   const { pathname } = useLocation();
   return (
-    <Surface as="nav" padding="none" aria-label="More about PerkPilot" className="content-nav">
-      <ul className="ui-list is-nav">
-        {PAGES.filter(p => p.to !== pathname).map(p => (
-          <li key={p.to}><Link to={p.to} className="ui-row"><span className="ui-row-lead"><IconTile icon={p.icon} tint={p.tint} size={32} /></span>
-            <span className="ui-row-main ui-row-title">{p.label}</span><ChevronRight size={18} aria-hidden="true" className="ui-row-chev" /></Link></li>
-        ))}
-      </ul>
-    </Surface>
+    <Page>
+      <PageHeader title={title} what={what} />
+      <Row gutter={[16, 16]}>
+        <Col xs={24} lg={16}><Card><Typography>{children}</Typography></Card></Col>
+        <Col xs={24} lg={8}>
+          <Card styles={{ body: { padding: '0 16px' } }}><nav aria-label="More about PerkPilot">
+            <List dataSource={PAGES.filter(p => p.to !== pathname)} renderItem={p => <List.Item><List.Item.Meta avatar={<TileIcon icon={p.icon} />} title={<Link to={p.to}>{p.label}</Link>} /></List.Item>} />
+          </nav></Card>
+        </Col>
+      </Row>
+    </Page>
   );
 }
 
 export function AboutPage() {
   return (
-    <Page title="How PerkPilot works" what="PerkPilot helps you get more from the credit cards you already have. It’s free.">
+    <Content title="How PerkPilot works" what="PerkPilot helps you get more from the credit cards you already have. It’s free.">
       <ol>
         <li><strong>Pick your cards.</strong> Tap the cards you have. They’re saved on your phone.</li>
         <li><strong>See which card to use.</strong> Tap what you’re buying, like groceries or gas. We show which of your cards pays you back the most.</li>
@@ -60,13 +49,13 @@ export function AboutPage() {
         <li>We show where every number came from and when we last checked it.</li>
       </ul>
       <p>We only cover US credit cards for now.</p>
-    </Page>
+    </Content>
   );
 }
 
 export function MethodologyPage() {
   return (
-    <Page title="How we pick the best card" what="Here is how we do the math, in plain words.">
+    <Content title="How we pick the best card" what="Here is how we do the math, in plain words.">
       <h2>Where the facts come from</h2>
       <p>We read each bank’s own website first, then check other trusted sites. A person reviews every change. Each card shows the date we last checked it. If it’s been more than {STALE_DAYS} days, we tell you. If we haven’t double-checked a card yet, we say so.</p>
       <h2>Which card gives the most back</h2>
@@ -81,7 +70,7 @@ export function MethodologyPage() {
       <p>Points can be worth more or less depending on how you use them. We use a careful, middle value. Cash back is always worth what it says.</p>
       <h2>Free money</h2>
       <p>We add up free money at full value: $10 every month counts as $120 a year. You only really get it if you use it.</p>
-    </Page>
+    </Content>
   );
 }
 
@@ -98,9 +87,9 @@ const FAQ: [string, React.ReactNode][] = [
 ];
 export function FaqPage() {
   return (
-    <Page title="Questions people ask" what="Quick answers. Tap a question to open it.">
-      <Accordion items={FAQ.map(([q, a]) => ({ id: q, summary: q, content: <p>{a}</p> }))} />
-    </Page>
+    <Content title="Questions people ask" what="Quick answers. Tap a question to open it.">
+      <Collapse items={FAQ.map(([q, a]) => ({ key: q, label: q, children: <p style={{ margin: 0 }}>{a}</p> }))} />
+    </Content>
   );
 }
 

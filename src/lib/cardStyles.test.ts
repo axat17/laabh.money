@@ -1,29 +1,19 @@
 import { describe, expect, it } from 'vitest';
-import cards from '../../public/data/cards.json';
-import { CARD_STYLES, cardStyle, hueFor, hueStyle } from './cardStyles';
+import { CARD_TILES, cardTile, hueFor } from './cardStyles';
 
-describe('cardStyles', () => {
-  it('uses hand-tuned looks for popular cards', () => {
-    expect(cardStyle({ id: 'amex-platinum', issuer: 'American Express', imageHue: 220 })).toBe(CARD_STYLES['amex-platinum']);
-    expect(cardStyle({ id: 'amex-gold', issuer: 'American Express', imageHue: 45 }).finish).toBe('metal');
+describe('cardStyles (flat tiles)', () => {
+  it('picks one of the three flat tiles from the hue', () => {
+    expect(cardTile({ issuer: 'X', imageHue: 10 })).toBe(CARD_TILES[0]);
+    expect(cardTile({ issuer: 'X', imageHue: 150 })).toBe(CARD_TILES[1]);
+    expect(cardTile({ issuer: 'X', imageHue: 300 })).toBe(CARD_TILES[2]);
   });
-  it('covers at least 25 real cards, and every hand-tuned id exists in the data', () => {
-    const ids = new Set((cards as { id: string }[]).map(c => c.id));
-    const tuned = Object.keys(CARD_STYLES);
-    expect(tuned.length).toBeGreaterThanOrEqual(25);
-    for (const id of tuned) expect(ids.has(id), id).toBe(true);
-  });
-  it('falls back to a gradient from imageHue', () => {
-    const s = cardStyle({ id: 'made-up-card', issuer: 'Some Bank', imageHue: 120 });
-    expect(s).toEqual(hueStyle(120));
-    expect(s.bg).toContain('hsl(120 ');
-    expect(s.ink).toBe('light');
+  it('is flat: no gradients anywhere', () => {
+    for (const t of CARD_TILES) expect(JSON.stringify(t)).not.toContain('gradient');
   });
   it('derives a stable hue from the bank when imageHue is missing', () => {
     const a = hueFor({ issuer: 'Some Bank', imageHue: undefined as unknown as number });
     expect(a).toBe(hueFor({ issuer: 'Some Bank', imageHue: undefined as unknown as number }));
     expect(a).toBeGreaterThanOrEqual(0);
     expect(a).toBeLessThan(360);
-    expect(cardStyle({ id: 'x', issuer: 'Some Bank', imageHue: undefined as unknown as number }).bg).toContain(`hsl(${a} `);
   });
 });

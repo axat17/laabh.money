@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import { Plus } from 'lucide-react';
-import { EmptyState } from '../kit/EmptyState';
-import { LinkButton } from '../kit/LinkButton';
+import { LinkButton } from './common';
+import { EmptyBlock } from './blocks';
 import { useData } from '../lib/data';
 import type { ValuationCtx } from '../lib/earn';
 import type { Card } from '../lib/schema';
@@ -10,12 +10,7 @@ import { useWallet } from '../lib/useWallet';
 /** Empty state used when a page needs cards first. */
 export function NoCardsYet({ why = 'Add your cards first so we can help.' }: { why?: string }) {
   return (
-    <div className="pp-panel pad-lg">
-      <EmptyState art="cards" title="No cards yet" role="status"
-        action={<LinkButton to="/" type="primary" size="large" icon={<Plus size={18} aria-hidden="true" />}>Add my cards</LinkButton>}>
-        <p>{why}</p>
-      </EmptyState>
-    </div>
+    <EmptyBlock title="No cards yet" role="status" action={<LinkButton to="/" type="primary" icon={<Plus size={16} aria-hidden="true" />}>Add my cards</LinkButton>}>{why}</EmptyBlock>
   );
 }
 
@@ -25,6 +20,7 @@ export function useOwnedCards(): Card[] {
   const { wallet } = useWallet();
   return useMemo(() => wallet.cardIds.map(id => cards.find(c => c.id === id)).filter((c): c is Card => !!c), [cards, wallet.cardIds]);
 }
+
 /** Valuation settings for earn.ts ranking (always ranks by dollar value). */
 export function useValuationCtx(): ValuationCtx {
   const { currencies } = useData();

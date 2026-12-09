@@ -1,5 +1,10 @@
 import { Link, useParams } from 'react-router-dom';
-import { BadgeCheck, ChevronRight, CircleHelp, Flag, Minus, Plus, RefreshCw, Scale, Shapes, ThumbsUp, TriangleAlert } from 'lucide-react';
+import { Alert, Button, Col, Collapse, Descriptions, Flex, List, Row, Statistic, Table, Tag, Typography } from 'antd';
+import { BadgeCheck, Flag, Minus, Plus, RefreshCw, Shapes, TriangleAlert } from 'lucide-react';
+import { LinkButton, Page, useToast } from '../components/common';
+import { AnswerPanel, Block, EmptyBlock, PageHeader, TileIcon } from '../components/blocks';
+import { CardArt } from '../components/CardArt';
+import { benefitIcon, categoryIcon } from '../components/icons';
 import { useValuationCtx } from '../components/ui';
 import { STALE_DAYS, cardContext } from '../config';
 import { TellUs } from '../components/Feedback';
@@ -12,28 +17,19 @@ import { howOften, money100, moneyTitle, per100, plainify, portalLine, shortName
 import type { CategoryId } from '../lib/schema';
 import { useToday } from '../lib/useToday';
 import { useWallet } from '../lib/useWallet';
-import { Button, Collapse, Tag } from 'antd';
-import { CardArt } from '../ui/CardArt';
-import { benefitIcon, categoryIcon, IconTile } from '../ui/icons';
-import { EmptyState } from '../kit/EmptyState';
-import { LinkButton } from '../kit/LinkButton';
-import { OnVelvet } from '../kit/OnVelvet';
-import { PageHeader } from '../kit/PageHeader';
-import { Panel } from '../kit/Panel';
-import { useToast } from '../kit/toast';
 import { UsageBar } from '../features/v5/shared';
 import { usePageTitle } from '../lib/usePageTitle';
 
 const CAP_WORDS = { annual: 'a year', monthly: 'a month', quarterly: 'every 3 months' } as const;
+const ICON = { size: 14, 'aria-hidden': true } as const;
 
 function NotFound() {
   usePageTitle('Card not found');
   return (
-    <div className="page">
-      <Panel padding="lg"><EmptyState art="search" titleAs="h1" title="We can’t find that card" action={<LinkButton to="/add" type="primary" size="large">Find a card</LinkButton>}>
-        <p>The link may be old.</p>
-      </EmptyState></Panel>
-    </div>
+    <Page>
+      <Typography.Title level={1} className="sr-only">We can’t find that card</Typography.Title>
+      <EmptyBlock title="We can’t find that card" action={<LinkButton to="/add" type="primary">Find a card</LinkButton>}>The link may be old.</EmptyBlock>
+    </Page>
   );
 }
 
@@ -65,139 +61,106 @@ export default function CardPage() {
     if (owned) { actions.removeCard(card.id); toast({ text: `Removed ${name}`, action: { label: 'Undo', onClick: () => actions.addCard(card.id) } }); }
     else { actions.addCard(card.id); toast({ text: `Added ${name}`, tone: 'success', action: { label: 'Undo', onClick: () => actions.removeCard(card.id) } }); }
   };
-  const VIcon = v.tone === 'yes' ? ThumbsUp : v.tone === 'maybe' ? Scale : CircleHelp;
   const fresh = card.confidence === 'verified'
-    ? <Tag className={stale ? 'is-warn' : 'is-ok'} icon={stale ? <TriangleAlert size={14} aria-hidden="true" /> : <BadgeCheck size={14} aria-hidden="true" />}>Checked {prettyDate(card.lastVerified)}</Tag>
-    : <Tag className="is-warn" icon={<TriangleAlert size={14} aria-hidden="true" />}>Not double-checked yet</Tag>;
+    ? <Tag color={stale ? 'warning' : 'success'} icon={stale ? <TriangleAlert {...ICON} /> : <BadgeCheck {...ICON} />}>Checked {prettyDate(card.lastVerified)}</Tag>
+    : <Tag color="warning" icon={<TriangleAlert {...ICON} />}>Not double-checked yet</Tag>;
   const unit = card.rewardType === 'cashback' ? '¢ back' : card.rewardType;
+  const earnItems = [
+    ...earnRows.map(({ c, r }) => ({
+      key: c, testid: `earn-${c}`, icon: categoryIcon(c), title: c === 'other' ? 'Some stores' : label(c), amt: money100(per100(r)),
+      small: [r.note && r.source !== 'base' ? plainify(r.note) : null, r.cap ? `On the first ${usd(r.cap.amountUsd)} ${CAP_WORDS[r.cap.period]}` : null, portalLine(r)].filter(Boolean).join(' · '),
+    })),
+    ...(rot ? [{ key: 'rot', testid: 'earn-rotating', icon: RefreshCw, title: `Right now: ${plainify(rot.label ?? rot.categories.map(label).join(', '))}`, amt: money100(Math.round(rot.multiplier * base.cpp * 100) / 100), small: 'A bonus that changes every 3 months (turn it on first)' }] : []),
+    { key: 'other', testid: 'earn-other', icon: Shapes, title: 'Everything else', amt: money100(baseCents), small: '' },
+  ];
   return (
-    <div className="page cp-page">
-      <Panel tone="velvet" padding="lg" className="cp-hero">
-        <OnVelvet>
-          <div className="cp-hero-grid">
-            <div className="cp-art"><CardArt card={card} size="fluid" /></div>
-            <div className="cp-hero-text">
-              <PageHeader eyebrow={card.network === 'amex' ? card.issuer : `${card.issuer} · ${card.network === 'mastercard' ? 'Mastercard' : card.network === 'visa' ? 'Visa' : card.network[0].toUpperCase() + card.network.slice(1)}`} title={card.name}
-                what={`Here is what ${owned ? 'your' : 'the'} ${name} gives you, in plain words.`} />
-              <div className="cp-badges">
-                <Tag>{card.annualFeeUsd ? `Yearly fee: ${usd(card.annualFeeUsd)}` : 'No yearly fee'}{card.firstYearAnnualFeeWaived ? ' (free the first year)' : ''}</Tag>
-                {fresh}
-                {owned && <Tag className="is-gold" icon={<BadgeCheck size={14} aria-hidden="true" />}>In my cards</Tag>}
-              </div>
-              <div className="cp-actions">
-                <Button type={owned ? 'default' : 'primary'} size="large" icon={owned ? <Minus size={18} aria-hidden="true" /> : <Plus size={18} aria-hidden="true" />} onClick={toggle}>{owned ? 'Remove from my cards' : 'Add to my cards'}</Button>
-              </div>
-            </div>
-          </div>
-        </OnVelvet>
-      </Panel>
+    <Page>
+      <AnswerPanel>
+        <Row gutter={[24, 16]} align="middle">
+          <Col xs={12} md={7}><CardArt card={card} /></Col>
+          <Col xs={24} md={17}>
+            <PageHeader eyebrow={card.network === 'amex' ? card.issuer : `${card.issuer} · ${card.network === 'mastercard' ? 'Mastercard' : card.network === 'visa' ? 'Visa' : card.network[0].toUpperCase() + card.network.slice(1)}`} title={card.name}
+              what={`Here is what ${owned ? 'your' : 'the'} ${name} gives you, in plain words.`} />
+            <Flex wrap gap={8} style={{ margin: '12px 0' }}>
+              <Tag style={{ margin: 0 }}>{card.annualFeeUsd ? `Yearly fee: ${usd(card.annualFeeUsd)}` : 'No yearly fee'}{card.firstYearAnnualFeeWaived ? ' (free the first year)' : ''}</Tag>
+              {fresh}
+              {owned && <Tag color="gold" icon={<BadgeCheck {...ICON} />}>In my cards</Tag>}
+            </Flex>
+            <Button type={owned ? 'default' : 'primary'} ghost={owned} icon={owned ? <Minus size={16} aria-hidden="true" /> : <Plus size={16} aria-hidden="true" />} onClick={toggle}>{owned ? 'Remove from my cards' : 'Add to my cards'}</Button>
+          </Col>
+        </Row>
+      </AnswerPanel>
       {(card.confidence !== 'verified' || stale) && (
-        <p className="cp-fresh-note pp-small pp-muted">{card.confidence === 'verified' ? 'That was a while ago — please check with your bank too.' : 'We haven’t double-checked this card yet — check with your bank.'}</p>
+        <Typography.Text type="secondary">{card.confidence === 'verified' ? 'That was a while ago — please check with your bank too.' : 'We haven’t double-checked this card yet — check with your bank.'}</Typography.Text>
       )}
 
-      <div className="cp-split">
-        <div className="page cp-main">
-          <Panel className={`cp-verdict tone-v-${v.tone}`} aria-labelledby="v-h">
-            <div className="cp-verdict-row">
-              <IconTile icon={VIcon} tint={v.tone === 'yes' ? 'green' : v.tone === 'maybe' ? 'amber' : 'slate'} size={48} />
-              <div className="grow">
-                <h2 id="v-h" className="pp-eyebrow">Is this card worth it?</h2>
-                <p className="cp-verdict-head">{v.headline}</p>
-                <p className="cp-verdict-detail">{v.detail}</p>
-                {owned && card.annualFeeUsd > 0 && <Link className="pp-more-link" to="/worth-it">Check it against your spending<ChevronRight size={16} aria-hidden="true" /></Link>}
-              </div>
-            </div>
-          </Panel>
+      <Row gutter={[16, 16]}>
+        <Col xs={24} lg={14}>
+          <Flex vertical gap={16}>
+            <Block title="Is this card worth it?">
+              <Alert type={v.tone === 'yes' ? 'success' : v.tone === 'maybe' ? 'warning' : 'info'} showIcon title={v.headline} description={<>{v.detail}{owned && card.annualFeeUsd > 0 && <> <Link to="/worth-it">Check it against your spending</Link></>}</>} />
+            </Block>
+            <Block title="What it gives you" description="Dollars back for every $100 you spend.">
+              <List dataSource={earnItems} renderItem={e => (
+                <List.Item data-testid={e.testid} extra={<Typography.Text strong>{e.amt}<span className="sr-only"> back for every $100</span></Typography.Text>}>
+                  <List.Item.Meta avatar={<TileIcon icon={e.icon} />} title={e.title} description={e.small || undefined} />
+                </List.Item>
+              )} />
+            </Block>
+          </Flex>
+        </Col>
+        <Col xs={24} lg={10}>
+          <Flex vertical gap={16}>
+            <Block title="Free money" description={freeTotal > 0 ? <span data-testid="card-free-year">Up to {usd(freeTotal)} a year</span> : undefined}>
+              {card.benefits.length === 0
+                ? <Typography.Text type="secondary">This card doesn’t give extra free money for things like Uber or travel. That’s OK — it still pays you back every time you shop.</Typography.Text>
+                : <List dataSource={card.benefits} renderItem={b => (
+                    <List.Item><List.Item.Meta avatar={<TileIcon icon={benefitIcon(b.name)} />} title={moneyTitle(b)}
+                      description={`${howOften(b.period, b.resetBasis)}${b.enrollmentRequired ? ' · turn it on once first' : ''}${b.expiresOn ? ` · ends ${prettyDate(b.expiresOn)}` : ''}`} /></List.Item>
+                  )} />}
+              {owned && card.benefits.length > 0 && <Flex vertical gap={8} style={{ marginTop: 12 }}><UsageBar cardId={card.id} /><Link to="/free-money">Tick off what you’ve used</Link></Flex>}
+            </Block>
+            {card.signupBonus && (
+              <Block title="Welcome bonus">
+                <Statistic value={card.signupBonus.unit === 'usd' ? usd(card.signupBonus.amount) : `${card.signupBonus.amount.toLocaleString('en-US')} ${card.signupBonus.unit}`} />
+                <Typography.Text type="secondary">{`After you spend ${usd(card.signupBonus.spendUsd)} in ${card.signupBonus.months} months${card.signupBonus.estValueUsd ? ` (worth about ${usd(card.signupBonus.estValueUsd)})` : ''}. Offers change.`}</Typography.Text>
+              </Block>
+            )}
+          </Flex>
+        </Col>
+      </Row>
 
-          <Panel title="What it gives you" description="Dollars back for every $100 you spend.">
-            <ul className="ui-list cp-earn">
-              {earnRows.map(({ c, r }) => {
-                const ci = categoryIcon(c);
-                const small = [r.note && r.source !== 'base' ? plainify(r.note) : null, r.cap ? `On the first ${usd(r.cap.amountUsd)} ${CAP_WORDS[r.cap.period]}` : null, portalLine(r)].filter(Boolean).join(' · ');
-                return (
-                  <li key={c} className="ui-row" data-testid={`earn-${c}`}>
-                    <span className="ui-row-lead"><IconTile icon={ci.icon} tint={ci.tint} size={40} /></span>
-                    <span className="ui-row-main"><span className="ui-row-title">{c === 'other' ? 'Some stores' : label(c)}</span>{small && <span className="ui-row-sub">{small}</span>}</span>
-                    <span className="ui-row-trail"><span className="amt-pill">{money100(per100(r))}</span><span className="sr-only"> back for every $100</span></span>
-                  </li>
-                );
-              })}
-              {rot && (
-                <li className="ui-row" data-testid="earn-rotating">
-                  <span className="ui-row-lead"><IconTile icon={RefreshCw} tint="violet" size={40} /></span>
-                  <span className="ui-row-main"><span className="ui-row-title">Right now: {plainify(rot.label ?? rot.categories.map(label).join(', '))}</span><span className="ui-row-sub">A bonus that changes every 3 months (turn it on first)</span></span>
-                  <span className="ui-row-trail"><span className="amt-pill">{money100(Math.round(rot.multiplier * base.cpp * 100) / 100)}</span><span className="sr-only"> back for every $100</span></span>
-                </li>
-              )}
-              <li className="ui-row" data-testid="earn-other">
-                <span className="ui-row-lead"><IconTile icon={Shapes} tint="slate" size={40} /></span>
-                <span className="ui-row-main"><span className="ui-row-title">Everything else</span></span>
-                <span className="ui-row-trail"><span className="amt-pill is-muted">{money100(baseCents)}</span><span className="sr-only"> back for every $100</span></span>
-              </li>
-            </ul>
-          </Panel>
-        </div>
-
-        <div className="page cp-side">
-          <Panel title="Free money" description={freeTotal > 0 ? <span data-testid="card-free-year">Up to {usd(freeTotal)} a year</span> : undefined}
-            footer={owned && card.benefits.length > 0 ? <><UsageBar cardId={card.id} /><Link className="pp-more-link" to="/free-money">Tick off what you’ve used<ChevronRight size={16} aria-hidden="true" /></Link></> : undefined}>
-            {card.benefits.length === 0
-              ? <p className="pp-muted cp-nofree">This card doesn’t give extra free money for things like Uber or travel. That’s OK — it still pays you back every time you shop.</p>
-              : <ul className="ui-list">{card.benefits.map(b => {
-                  const bi = benefitIcon(b.name);
-                  return (
-                    <li key={b.id} className="ui-row cp-free-row">
-                      <span className="ui-row-lead"><IconTile icon={bi.icon} tint={bi.tint} size={40} /></span>
-                      <span className="ui-row-main"><span className="ui-row-title">{moneyTitle(b)}</span>
-                        <span className="ui-row-sub">{howOften(b.period, b.resetBasis)}{b.enrollmentRequired ? ' · turn it on once first' : ''}{b.expiresOn ? ` · ends ${prettyDate(b.expiresOn)}` : ''}</span></span>
-                    </li>
-                  );
-                })}</ul>}
-          </Panel>
-          {card.signupBonus && (
-            <Panel tone="gold" className="cp-bonus" title="Welcome bonus" titleAs="h3">
-              <p className="cp-bonus-amt num">{card.signupBonus.unit === 'usd' ? usd(card.signupBonus.amount) : `${card.signupBonus.amount.toLocaleString('en-US')} ${card.signupBonus.unit}`}</p>
-              <p className="pp-small">{`After you spend ${usd(card.signupBonus.spendUsd)} in ${card.signupBonus.months} months${card.signupBonus.estValueUsd ? ` (worth about ${usd(card.signupBonus.estValueUsd)})` : ''}. Offers change.`}</p>
-            </Panel>
-          )}
-        </div>
-      </div>
-
-      <section aria-labelledby="details-h" className="cp-details">
-        <h2 id="details-h" className="pp-h2">All the details</h2>
-        <Collapse className="cp-collapse" expandIconPlacement="end" items={[
+      <section aria-labelledby="details-h">
+        <Typography.Title level={2} id="details-h">All the details</Typography.Title>
+        <Collapse items={[
           { key: 'earn', label: 'How much it pays back, exactly', children: (
-            <div className="tablewrap" tabIndex={0} role="region" aria-label="How much this card pays back (scroll sideways)"><table className="ui-table">
-              <caption className="sr-only">How much this card pays back</caption>
-              <thead><tr><th>Where you shop</th><th>For each $1</th><th>Small print</th></tr></thead>
-              <tbody>
-                {card.earn.map((e, i) => (
-                  <tr key={i}><td>{categoryById(e.category)?.label ?? e.category}</td>
-                    <td>{e.multiplier} {unit}{e.cap ? `, on the first ${usd(e.cap.amountUsd)} ${CAP_WORDS[e.cap.period]}` : ''}</td>
-                    <td>{plainify([e.rotating ? 'Bonus stores that change every 3 months' : '', e.note].filter(Boolean).join(' · '))}</td></tr>
-                ))}
-                <tr><td>Everything else</td><td>{card.baseEarn} {unit}</td><td /></tr>
-              </tbody></table></div>
+            <Table size="small" pagination={false} scroll={{ x: true }} rowKey={(_, i) => String(i)} aria-label="How much this card pays back"
+              columns={[{ title: 'Where you shop', dataIndex: 'where' }, { title: 'For each $1', dataIndex: 'each' }, { title: 'Small print', dataIndex: 'print' }]}
+              dataSource={[...card.earn.map(e => ({
+                where: categoryById(e.category)?.label ?? e.category,
+                each: `${e.multiplier} ${unit}${e.cap ? `, on the first ${usd(e.cap.amountUsd)} ${CAP_WORDS[e.cap.period]}` : ''}`,
+                print: plainify([e.rotating ? 'Bonus stores that change every 3 months' : '', e.note].filter(Boolean).join(' · ')),
+              })), { where: 'Everything else', each: `${card.baseEarn} ${unit}`, print: '' }]} />
           ) },
           { key: 'free', label: 'Free money, in detail', children: card.benefits.length ? (
-            <ul className="cp-free-detail">{card.benefits.map(b => <li key={b.id}><strong>{moneyTitle(b)}.</strong> {plainify(b.description)}{b.enrollmentRequired ? ' You need to turn it on once first.' : ''}</li>)}</ul>
+            <ul style={{ margin: 0, paddingInlineStart: 18 }}>{card.benefits.map(b => <li key={b.id}><strong>{moneyTitle(b)}.</strong> {plainify(b.description)}{b.enrollmentRequired ? ' You need to turn it on once first.' : ''}</li>)}</ul>
           ) : <p>None.</p> },
           { key: 'facts', label: 'Card facts', children: (
-            <dl className="facts">
-              <dt>Points</dt><dd>{card.rewardType === 'cashback' ? 'Cash back' : `${card.currency} — we count each as about ${cur?.cppDefault ?? card.pointValueCents}¢`}</dd>
-              <dt>Bank</dt><dd>{card.issuer} ({card.network.toUpperCase()})</dd>
-              <dt>Fee for buying abroad</dt><dd>{card.foreignTxFeePct ? `${card.foreignTxFeePct}%` : 'None'}</dd>
-              {card.applicationRules.length > 0 && <><dt>Before you apply</dt><dd>{card.applicationRules.map(plainify).join(' ')}</dd></>}
-              {card.status === 'closed-to-new' && <><dt>Can I get it?</dt><dd>The bank no longer gives this card to new people.</dd></>}
-              <dt>Last checked</dt><dd>{prettyDate(card.lastVerified)}</dd>
-            </dl>
+            <Descriptions column={1} size="small" items={[
+              { key: 'p', label: 'Points', children: card.rewardType === 'cashback' ? 'Cash back' : `${card.currency} — we count each as about ${cur?.cppDefault ?? card.pointValueCents}¢` },
+              { key: 'b', label: 'Bank', children: `${card.issuer} (${card.network.toUpperCase()})` },
+              { key: 'f', label: 'Fee for buying abroad', children: card.foreignTxFeePct ? `${card.foreignTxFeePct}%` : 'None' },
+              ...(card.applicationRules.length > 0 ? [{ key: 'a', label: 'Before you apply', children: card.applicationRules.map(plainify).join(' ') }] : []),
+              ...(card.status === 'closed-to-new' ? [{ key: 'c', label: 'Can I get it?', children: 'The bank no longer gives this card to new people.' }] : []),
+              { key: 'l', label: 'Last checked', children: prettyDate(card.lastVerified) },
+            ]} />
           ) },
           { key: 'src', label: 'Where we got this', children: (
-            <ul className="cp-sources">{card.sources.map(s => <li key={s.url}><a href={s.url} rel="noopener noreferrer nofollow" target="_blank">{s.title ?? new URL(s.url).hostname}</a></li>)}</ul>
+            <ul style={{ margin: 0, paddingInlineStart: 18 }}>{card.sources.map(s => <li key={s.url}><a href={s.url} rel="noopener noreferrer nofollow" target="_blank">{s.title ?? new URL(s.url).hostname}</a></li>)}</ul>
           ) },
         ]} />
-        <p className="cp-report"><TellUs kind="data-error" context={cardContext(card)} className="pp-more-link"><Flag size={16} aria-hidden="true" />&nbsp;Report a mistake</TellUs></p>
+        <Typography.Paragraph style={{ marginTop: 12 }}><TellUs kind="data-error" context={cardContext(card)}><Flag size={14} aria-hidden="true" /> Report a mistake</TellUs></Typography.Paragraph>
       </section>
-    </div>
+    </Page>
   );
 }

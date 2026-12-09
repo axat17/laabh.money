@@ -1,8 +1,9 @@
 // #/admin — the owner's back office (docs/ADMIN.md). Shown only when admin_status() answers; everyone else sees
 // "Page not found" and there is no link to it anywhere. Postgres checks every read and write again (RLS + RPCs).
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { Alert, Button, Input, Popconfirm, Select, Space, Statistic, Table, Tabs, Tag, Timeline } from 'antd';
-import { PageHeader, Panel, Sheet, useToast } from '../../kit';
+import { Alert, Button, Card, Col, Flex, Input, Popconfirm, Row, Select, Space, Statistic, Table, Tabs, Tag, Timeline, Typography } from 'antd';
+import { Page, useToast } from '../../components/common';
+import { Block, PageHeader, Sheet } from '../../components/blocks';
 import { useAuth } from '../../lib/auth';
 import { useData } from '../../lib/data';
 import { useToday } from '../../lib/useToday';
@@ -34,10 +35,10 @@ export default function AdminPage() {
     return () => { live = false; };
   }, [auth.loading, auth.user, refresh]);
 
-  if (state === 'checking') return <div className="page"><PageHeader title="Admin" docTitle="Admin" /><Panel aria-busy="true"><p className="muted">Checking your access…</p></Panel></div>;
+  if (state === 'checking') return <Page><PageHeader title="Admin" docTitle="Admin" /><Block><Typography.Text type="secondary" role="status">Checking your access…</Typography.Text></Block></Page>;
   if (state === 'no' || !api || !status) return <NotFound />;
   return (
-    <div className="page admin-page">
+    <Page>
       <PageHeader title="Admin" what="Keep the card facts right, answer suggestions and publish." />
       <Tabs
         defaultActiveKey="overview"
@@ -49,7 +50,7 @@ export default function AdminPage() {
           { key: 'settings', label: 'Settings', children: <Settings api={api} status={status} onChange={() => refresh(api)} /> },
         ]}
       />
-    </div>
+    </Page>
   );
 }
 
@@ -65,17 +66,17 @@ function Overview({ api, status, onChange }: { api: AdminApi; status: AdminStatu
     onChange();
   };
   return (
-    <div className="stack">
-      <div className="admin-stats">
-        <Panel><Statistic title="Open suggestions" value={status.openProposals} /></Panel>
-        <Panel><Statistic title="New feedback" value={status.newFeedback} /></Panel>
-        <Panel><Statistic title="Drafts" value={status.drafts} /></Panel>
-      </div>
-      <Panel title="Publish" description={`Last published: ${when(status.lastPublishAt)}. Last checker run: ${when(status.lastRunAt)}.`}>
+    <Flex vertical gap={16}>
+      <Row gutter={[16, 16]}>
+        <Col xs={24} sm={8}><Card><Statistic title="Open suggestions" value={status.openProposals} /></Card></Col>
+        <Col xs={24} sm={8}><Card><Statistic title="New feedback" value={status.newFeedback} /></Card></Col>
+        <Col xs={24} sm={8}><Card><Statistic title="Drafts" value={status.drafts} /></Card></Col>
+      </Row>
+      <Block title="Publish" description={`Last published: ${when(status.lastPublishAt)}. Last checker run: ${when(status.lastRunAt)}.`}>
         {!canPublish && <Alert type="info" showIcon title="Add a GitHub publish token or a deploy hook in Settings first." />}
-        <Button type="primary" size="large" loading={busy} disabled={!canPublish} onClick={publish}>Publish now</Button>
-      </Panel>
-    </div>
+        <Button type="primary" loading={busy} disabled={!canPublish} onClick={publish}>Publish now</Button>
+      </Block>
+    </Flex>
   );
 }
 
@@ -95,10 +96,10 @@ function Suggestions({ api, onChange }: { api: AdminApi; onChange: () => void })
     <Table<Proposal> rowKey="id" loading={!rows} dataSource={rows ?? []} pagination={{ pageSize: 20 }} scroll={{ x: true }}
       locale={{ emptyText: 'Nothing waiting. Nice.' }}
       columns={[
-        { title: 'Item', render: (_, p) => <><b>{p.item_id}</b><div className="muted small">{p.kind} · {p.path.join('.')}</div></> },
-        { title: 'Now', render: (_, p) => <code className="admin-val">{json(p.current_value)}</code> },
-        { title: 'Suggested', render: (_, p) => <code className="admin-val">{json(p.proposed_value)}</code> },
-        { title: 'Why', render: (_, p) => <>{p.evidence && <div className="small">{p.evidence}</div>}{p.source_url && <a href={p.source_url} target="_blank" rel="noreferrer noopener">Source</a>} <Tag>{p.confidence}</Tag></> },
+        { title: 'Item', render: (_, p) => <><b>{p.item_id}</b><div><Typography.Text type="secondary">{p.kind} · {p.path.join('.')}</Typography.Text></div></> },
+        { title: 'Now', render: (_, p) => <code style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', fontSize: 12 }}>{json(p.current_value)}</code> },
+        { title: 'Suggested', render: (_, p) => <code style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', fontSize: 12 }}>{json(p.proposed_value)}</code> },
+        { title: 'Why', render: (_, p) => <>{p.evidence && <div>{p.evidence}</div>}{p.source_url && <a href={p.source_url} target="_blank" rel="noreferrer noopener">Source</a>} <Tag>{p.confidence}</Tag></> },
         { title: '', render: (_, p) => <Space wrap><Button onClick={() => decide(p, true)}>Accept</Button><Button type="text" onClick={() => decide(p, false)}>Dismiss</Button></Space> },
       ]}
     />
@@ -125,26 +126,26 @@ function Catalog({ api, kind, onChange }: { api: AdminApi; kind: Kind; onChange:
   }), [rows, q, st, issuer, today]);
   if (err) return <Alert type="error" showIcon title={err} />;
   return (
-    <div className="stack">
-      <div className="admin-filters">
+    <Flex vertical gap={16}>
+      <Flex gap={8} wrap>
         <Input.Search allowClear placeholder="Search by name or id" aria-label="Search" value={q} onChange={e => setQ(e.target.value)} />
         {kind === 'card' && <Select aria-label="Bank" value={issuer} onChange={setIssuer} options={[{ value: 'all', label: 'All banks' }, ...issuers.map(i => ({ value: i, label: i }))]} />}
         <Select aria-label="Status" value={st} onChange={setSt}
           options={[{ value: 'all', label: 'Any status' }, { value: 'published', label: 'Published' }, { value: 'draft', label: 'Draft' }, { value: 'archived', label: 'Archived' }, ...(kind === 'card' ? [{ value: 'stale', label: 'Not checked in 90 days' }] : [])]} />
         <Button onClick={() => setEdit('new')}>Add</Button>
-      </div>
+      </Flex>
       <Table<CatalogItem> rowKey="id" loading={!rows} dataSource={shown} pagination={{ pageSize: 25 }} scroll={{ x: true }}
         locale={{ emptyText: rows?.length ? 'Nothing matches.' : 'Nothing here yet. Use “Import starting data” in Settings.' }}
         onRow={r => ({ onClick: () => setEdit(r), style: { cursor: 'pointer' } })}
         columns={[
-          { title: 'Name', render: (_, r) => <><b>{String(r.data.name ?? r.id)}</b><div className="muted small">{r.id}</div></> },
+          { title: 'Name', render: (_, r) => <><b>{String(r.data.name ?? r.id)}</b><div><Typography.Text type="secondary">{r.id}</Typography.Text></div></> },
           { title: 'Status', render: (_, r) => <Tag color={STATUS_TAG[r.status]}>{r.status}</Tag> },
-          { title: 'Updated', render: (_, r) => <span className="small">{when(r.updated_at)}</span> },
+          { title: 'Updated', render: (_, r) => <span>{when(r.updated_at)}</span> },
           { title: '', render: (_, r) => <Button type="link" onClick={e => { e.stopPropagation(); setEdit(r); }}>Edit</Button> },
         ]}
       />
       {edit && <ItemEditor api={api} kind={kind} item={edit === 'new' ? null : edit} onClose={(changed) => { setEdit(null); if (changed) { void load(); onChange(); } }} />}
-    </div>
+    </Flex>
   );
 }
 
@@ -188,25 +189,25 @@ function ItemEditor({ api, kind, item, onClose }: { api: AdminApi; kind: Kind; i
         <Button onClick={check}>Check</Button>
         {item && <Popconfirm title="Delete this item?" okText="Delete" okButtonProps={{ danger: true }} onConfirm={remove}><Button danger>Delete</Button></Popconfirm>}
       </Space>}>
-      <div className="stack">
-        <label className="pp-field-label" htmlFor="admin-id">Id</label>
+      <Flex vertical gap={16}>
+        <label htmlFor="admin-id">Id</label>
         <Input id="admin-id" value={id} disabled={!!item} onChange={e => setId(e.target.value)} placeholder="like amex-gold" />
-        <label className="pp-field-label" htmlFor="admin-status">Status</label>
+        <label htmlFor="admin-status">Status</label>
         <Select id="admin-status" value={status} onChange={setStatus} options={['draft', 'published', 'archived'].map(s => ({ value: s, label: s }))} />
-        <label className="pp-field-label" htmlFor="admin-json">Data (JSON)</label>
-        <Input.TextArea id="admin-json" className="admin-json" value={text} onChange={e => setText(e.target.value)} autoSize={{ minRows: 10, maxRows: 28 }} spellCheck={false} />
+        <label htmlFor="admin-json">Data (JSON)</label>
+        <Input.TextArea id="admin-json" style={{ fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: 12 }} value={text} onChange={e => setText(e.target.value)} autoSize={{ minRows: 10, maxRows: 28 }} spellCheck={false} />
         {problem && <Alert type="error" showIcon title={problem} />}
-        {item && <Panel title="History" titleAs="h3" tone="soft">
-          {!hist ? <p className="muted">Loading…</p> : !hist.length ? <p className="muted">No changes yet.</p> :
+        {item && <Card size="small" title="History">
+          {!hist ? <Typography.Text type="secondary">Loading…</Typography.Text> : !hist.length ? <Typography.Text type="secondary">No changes yet.</Typography.Text> :
             <Timeline items={hist.map(h => ({
               children: <div>
-                <b>{h.action}</b> <span className="muted small">{when(h.changed_at)}</span>
-                <div className="small">{h.status_before !== h.status_after ? `${h.status_before ?? '—'} → ${h.status_after ?? '—'} · ` : ''}{diffKeys(h.before, h.after).join(', ') || 'no field changes'}</div>
+                <b>{h.action}</b> <Typography.Text type="secondary">{when(h.changed_at)}</Typography.Text>
+                <div>{h.status_before !== h.status_after ? `${h.status_before ?? '—'} → ${h.status_after ?? '—'} · ` : ''}{diffKeys(h.before, h.after).join(', ') || 'no field changes'}</div>
                 {(h.before ?? h.after) && <Button size="small" type="link" onClick={() => restore(h)}>Load {h.before ? 'version before this' : 'this version'}</Button>}
               </div>,
             }))} />}
-        </Panel>}
-      </div>
+        </Card>}
+      </Flex>
     </Sheet>
   );
 }
@@ -220,12 +221,12 @@ function Feedback({ api, onChange }: { api: AdminApi; onChange: () => void }) {
   const act = async (p: Promise<{ ok: boolean }>) => { await p; void load(); onChange(); };
   if (err) return <Alert type="error" showIcon title={err} />;
   return (
-    <div className="stack">
+    <Flex vertical gap={16}>
       <Select aria-label="Show" value={show} onChange={setShow} style={{ maxWidth: 220 }} options={[{ value: 'new', label: 'New only' }, { value: 'all', label: 'Everything' }]} />
       <Table<FeedbackRow> rowKey="id" loading={!rows} dataSource={(rows ?? []).filter(r => show === 'all' || r.status === 'new')} pagination={{ pageSize: 20 }} scroll={{ x: true }}
         locale={{ emptyText: 'No new messages.' }}
         columns={[
-          { title: 'Message', render: (_, r) => <><div className="admin-msg">{r.message}</div><div className="muted small">{r.kind}{r.context ? ` · ${r.context}` : ''} · {when(r.created_at)}</div></> },
+          { title: 'Message', render: (_, r) => <><div style={{ whiteSpace: 'pre-wrap' }}>{r.message}</div><div><Typography.Text type="secondary">{r.kind}{r.context ? ` · ${r.context}` : ''} · {when(r.created_at)}</Typography.Text></div></> },
           { title: 'Status', render: (_, r) => <Tag color={STATUS_TAG[r.status]}>{r.status}</Tag> },
           { title: '', render: (_, r) => <Space wrap>
             {r.status !== 'done' && <Button onClick={() => act(api.setFeedbackStatus(r.id, 'done'))}>Done</Button>}
@@ -234,7 +235,7 @@ function Feedback({ api, onChange }: { api: AdminApi; onChange: () => void }) {
           </Space> },
         ]}
       />
-    </div>
+    </Flex>
   );
 }
 
@@ -266,25 +267,25 @@ function Settings({ api, status, onChange }: { api: AdminApi; status: AdminStatu
   };
 
   return (
-    <div className="stack">
-      <Panel title="Publish to GitHub" description={status.githubPublishSet ? `On, for ${status.githubRepo ?? 'your repo'}. Paste a new token to replace it; leave it empty and save to turn it off.` : 'Publishing commits the data files to your repo, which redeploys the site.'}>
-        <div className="stack">
-          <label className="pp-field-label" htmlFor="gh-repo">Repo (owner/name)</label>
+    <Flex vertical gap={16}>
+      <Block title="Publish to GitHub" description={status.githubPublishSet ? `On, for ${status.githubRepo ?? 'your repo'}. Paste a new token to replace it; leave it empty and save to turn it off.` : 'Publishing commits the data files to your repo, which redeploys the site.'}>
+        <Flex vertical gap={16}>
+          <label htmlFor="gh-repo">Repo (owner/name)</label>
           <Input id="gh-repo" value={repo} onChange={e => setRepo(e.target.value)} placeholder="owner/repo" autoComplete="off" />
-          <label className="pp-field-label" htmlFor="gh-token">Fine-grained token (contents: read and write)</label>
+          <label htmlFor="gh-token">Fine-grained token (contents: read and write)</label>
           <Input.Password id="gh-token" value={token} onChange={e => setToken(e.target.value)} autoComplete="off" />
           <div><Button onClick={saveGithub}>Save</Button></div>
-        </div>
-      </Panel>
-      <Panel title="Deploy hook" description={status.deployHookSet ? 'A deploy hook is saved.' : 'Optional: a Cloudflare Pages deploy hook URL.'}>
+        </Flex>
+      </Block>
+      <Block title="Deploy hook" description={status.deployHookSet ? 'A deploy hook is saved.' : 'Optional: a Cloudflare Pages deploy hook URL.'}>
         <Space.Compact style={{ width: '100%' }}>
           <Input aria-label="Deploy hook URL" value={hook} onChange={e => setHook(e.target.value)} placeholder="https://api.cloudflare.com/…" autoComplete="off" />
           <Button onClick={saveHook}>Save</Button>
         </Space.Compact>
-      </Panel>
-      <Panel title="Bot tokens" description="For the price checker. A token is shown once; keep it in the bot’s secrets.">
-        <div className="stack">
-          {newBot && <Alert type="success" showIcon title="New token (copy it now)" description={<code className="admin-val">{newBot}</code>} closable={{ onClose: () => setNewBot(null) }} />}
+      </Block>
+      <Block title="Bot tokens" description="For the price checker. A token is shown once; keep it in the bot’s secrets.">
+        <Flex vertical gap={16}>
+          {newBot && <Alert type="success" showIcon title="New token (copy it now)" description={<code style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', fontSize: 12 }}>{newBot}</code>} closable={{ onClose: () => setNewBot(null) }} />}
           <Space.Compact style={{ width: '100%' }}>
             <Input aria-label="Token name" value={label} onChange={e => setLabel(e.target.value)} placeholder="Name, like weekly-checker" />
             <Button onClick={createBot}>Create</Button>
@@ -295,11 +296,11 @@ function Settings({ api, status, onChange }: { api: AdminApi; status: AdminStatu
               { title: 'Made', render: (_, b) => when(b.created_at) },
               { title: '', render: (_, b) => <Popconfirm title="Revoke this token?" okText="Revoke" okButtonProps={{ danger: true }} onConfirm={async () => { say(await api.revokeBotToken(b.id), 'Revoked.'); void loadBots(); }}><Button type="text" danger>Revoke</Button></Popconfirm> },
             ]} />
-        </div>
-      </Panel>
-      <Panel title="Import starting data" description="Copies the cards, currencies, stores and sources the site ships with into the database as published. Items already there are not touched.">
+        </Flex>
+      </Block>
+      <Block title="Import starting data" description="Copies the cards, currencies, stores and sources the site ships with into the database as published. Items already there are not touched.">
         <Popconfirm title="Import the starting data?" okText="Import" onConfirm={importAll}><Button loading={importing}>Import starting data</Button></Popconfirm>
-      </Panel>
-    </div>
+      </Block>
+    </Flex>
   );
 }

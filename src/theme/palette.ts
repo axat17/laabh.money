@@ -1,25 +1,22 @@
-// PerkPilot brand palette (docs/BRAND.md). Mirrors the CSS variables in src/styles/tokens.css — keep both in step.
-// Every text pair here meets WCAG AA (4.5:1) on its surface; gold is never used for small text on light surfaces.
+// PerkPilot brand v2 "Harbor Teal & Copper" (docs/BRAND-V2.md). The only place brand hex values live (plus public/ assets).
+export type Mode = 'light' | 'dark';
 export const palette = {
   light: {
-    bg: '#FAF8F3', surface: '#FFFFFF', surface2: '#F4F0E8', border: '#E3DCCD', borderSoft: '#EEE8DC',
-    text: '#0B1426', text2: '#475569', text3: '#5B6577', placeholder: '#6B7280',
-    primary: '#0B1426', link: '#7A5A1E', linkHover: '#5E4413',
-    gold: '#C9A45C', goldHover: '#B8913F', goldActive: '#A9853D', goldSoft: '#F5EBD7', onGold: '#0B1426',
-    success: '#0F7B5F', warning: '#B7791F', warningText: '#8A5A12', danger: '#B42318', info: '#1D4ED8',
-    focus: '#8A6A2B',
+    primary: '#0F3D3E', primaryHover: '#16595A', primaryActive: '#0B2F30', onPrimary: '#FFFFFF',
+    copper: '#C27A2C', copperText: '#9A5C17', copperSoft: '#F6E7CF',
+    bg: '#FAF6EE', sand: '#F2EBDD', surface: '#FFFFFF', border: '#E6DDCB', borderSoft: '#EFE8D8',
+    green: '#1F8A5B', greenText: '#176B47', greenSoft: '#E3F1E9', text: '#14201F', muted: '#5E6B68',
+    warning: '#B7791F', warningText: '#8A5A12', warningSoft: '#FBF1DC', error: '#B42318',
+    panel: '#0F3D3E', onPanel: '#FAF6EE', onPanelMuted: '#CFE0DC', panelCopper: '#E09A4A',
   },
   dark: {
-    bg: '#070D1A', surface: '#0F1830', surface2: '#142042', border: '#2A3858', borderSoft: '#1E2A48',
-    text: '#F1ECE2', text2: '#BDB6A8', text3: '#A39D90', placeholder: '#9A958A',
-    primary: '#D8B66E', link: '#D8B66E', linkHover: '#E3C688',
-    gold: '#D8B66E', goldHover: '#E3C688', goldActive: '#C9A45C', goldSoft: '#2A2416', onGold: '#0B1426',
-    success: '#45C29B', warning: '#E0A84A', warningText: '#EEC27A', danger: '#F0766B', info: '#7AA2F7',
-    focus: '#E3C688',
+    primary: '#3FA9A0', primaryHover: '#5BBDB4', primaryActive: '#2F8F87', onPrimary: '#08201F',
+    copper: '#E09A4A', copperText: '#E09A4A', copperSoft: '#3A2A14',
+    bg: '#0A1B1C', sand: '#17302F', surface: '#112728', border: '#234241', borderSoft: '#1B3534',
+    green: '#3DBE88', greenText: '#3DBE88', greenSoft: '#12332A', text: '#F4EFE4', muted: '#A9B8B3',
+    warning: '#E0A84A', warningText: '#EEC27A', warningSoft: '#33290F', error: '#F0766B',
+    panel: '#12383A', onPanel: '#FAF6EE', onPanelMuted: '#C3D6D2', panelCopper: '#E09A4A',
   },
-  navy: '#0B1426', midnight: '#111C33', ivory: '#FAF8F3',
 } as const;
-
-export type Mode = 'light' | 'dark';
 export const FONT_SANS = "'Inter Variable', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif";
-export const FONT_SERIF = "'Fraunces Variable', 'Iowan Old Style', Georgia, 'Times New Roman', serif";
+export const FONT_SERIF = "'Source Serif 4', Georgia, 'Times New Roman', serif";

@@ -1,14 +1,14 @@
 // Terms, Privacy, Disclaimer and Cookies, rendered from docs/legal/*.md (one source of truth; bundled at build time).
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { Alert } from 'antd';
+import { Alert, Card, Flex, Typography } from 'antd';
 import terms from '../../docs/legal/TERMS.md?raw';
 import privacy from '../../docs/legal/PRIVACY.md?raw';
 import disclaimer from '../../docs/legal/DISCLAIMER.md?raw';
 import cookies from '../../docs/legal/COOKIES.md?raw';
 import { renderMarkdown } from '../lib/markdown';
-import { PageHeader } from '../kit/PageHeader';
-import { Panel } from '../kit/Panel';
+import { Page } from '../components/common';
+import { PageHeader } from '../components/blocks';
 
 export type LegalDoc = 'terms' | 'privacy' | 'disclaimer' | 'cookies';
 const DOCS: Record<LegalDoc, { md: string; title: string; what: string }> = {
@@ -25,12 +25,10 @@ export default function LegalPage({ doc }: { doc: LegalDoc }) {
     try { return renderMarkdown(d.md, { skipTitle: true }); } catch { return null; }
   }, [d.md]);
   return (
-    <div className="page content-page legal-page">
+    <Page narrow>
       <PageHeader title={d.title} what={d.what} />
-      <nav aria-label="Legal pages" className="legal-nav">{NAV.map(([k, l]) => <Link key={k} to={`/${k}`} aria-current={k === doc ? 'page' : undefined}>{l}</Link>)}</nav>
-      <Panel as="article" padding="lg" className="prose legal">
-        {body ?? <Alert type="warning" showIcon title="This page couldn’t be shown right now. Please try again later." />}
-      </Panel>
-    </div>
+      <Flex component="nav" aria-label="Legal pages" gap={16} wrap>{NAV.map(([k, l]) => <Link key={k} to={`/${k}`} aria-current={k === doc ? 'page' : undefined} style={k === doc ? { fontWeight: 600 } : undefined}>{l}</Link>)}</Flex>
+      <Card><Typography>{body ?? <Alert type="warning" showIcon title="This page couldn’t be shown right now. Please try again later." />}</Typography></Card>
+    </Page>
   );
 }

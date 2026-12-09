@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { Button, Form, Input, Result, Select } from 'antd';
+import { Button, Form, Input, Result, Select, Typography } from 'antd';
 import { useLocation } from 'react-router-dom';
 import { CONTEXT_MAX, FEEDBACK_KINDS, KIND_LABELS, MESSAGE_MAX, sendFeedback, type FeedbackKind } from '../lib/feedback';
-import { Sheet } from '../kit/Sheet';
+import { Sheet } from './blocks';
 
 interface Values { kind: FeedbackKind; message: string; context?: string; website?: string }
 
@@ -18,11 +18,11 @@ export default function FeedbackDialog({ open, onClose, kind = 'other', context 
     if (r.ok) setState('sent'); else { setState('idle'); setError(r.error); }
   };
   return (
-    <Sheet open={open} onClose={onClose} title={state === 'sent' ? 'Thank you' : 'Tell us'} className="pp-feedback"
+    <Sheet open={open} onClose={onClose} title={state === 'sent' ? 'Thank you' : 'Tell us'}
       description={state === 'sent' ? undefined : 'Missing a card or store, or something looks wrong? We read every message.'}
       footer={state === 'sent'
-        ? <Button type="primary" size="large" block onClick={onClose}>Close</Button>
-        : <><Button type="primary" size="large" block loading={state === 'sending'} onClick={() => form.submit()}>Send</Button><Button type="text" size="large" block onClick={onClose}>Cancel</Button></>}>
+        ? <Button type="primary" block onClick={onClose}>Close</Button>
+        : <><Button type="primary" block loading={state === 'sending'} onClick={() => form.submit()}>Send</Button><Button type="text" block onClick={onClose}>Cancel</Button></>}>
       {state === 'sent' ? (
         <Result status="success" title="Message sent" subTitle="Thanks for helping us get it right." />
       ) : (
@@ -37,10 +37,10 @@ export default function FeedbackDialog({ open, onClose, kind = 'other', context 
           <Form.Item name="context" label="Where (filled in for you)">
             <Input maxLength={CONTEXT_MAX} />
           </Form.Item>
-          <div className="pp-hp" aria-hidden="true">
+          <div aria-hidden="true" style={{ position: 'absolute', left: -9999, width: 1, height: 1, overflow: 'hidden' }}>
             <Form.Item name="website" label="Leave this empty"><Input tabIndex={-1} autoComplete="off" /></Form.Item>
           </div>
-          {error && <p className="pp-form-error" role="alert">{error}</p>}
+          {error && <Typography.Text type="danger" role="alert">{error}</Typography.Text>}
         </Form>
       )}
     </Sheet>

@@ -1,10 +1,36 @@
-@import './tokens.css';
-@import './base.css';
-@import './ui.css';
-@import './card-art.css';
-@import './app.css';
-@import './home.css';
-@import './pages.css';
-@import './screens.css';
-@import './tools.css';
-@import './v5.css';
+/* The only custom CSS: global resets and a few layout rules. Everything else is stock Ant Design, themed in src/theme. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 72px; }
+body { margin: 0; font-family: 'Inter Variable', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; line-height: 1.5715; -webkit-font-smoothing: antialiased; overflow-x: hidden; font-variant-numeric: tabular-nums; }
+img, svg { max-width: 100%; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+[tabindex='-1']:focus { outline: none; }
+
+/* accessibility helpers */
+.sr-only { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; margin: -1px; padding: 0; border: 0; }
+.skip { position: absolute; left: 8px; top: -48px; z-index: 1100; padding: 8px 12px; border-radius: 6px; background: #0F3D3E; color: #fff; }
+.skip:focus { top: 8px; }
+
+/* links inside running text stay underlined (teal and ink are too close to tell apart by colour alone) */
+main :is(p, li, dd, td, .ant-alert-description, .ant-alert-title) a:not(.ant-btn) { text-decoration: underline; text-underline-offset: 3px; }
+main a:not(.ant-btn) { text-underline-offset: 3px; }
+
+/* layout: keep long words and wide content inside the screen (320px) */
+main { overflow-wrap: anywhere; }
+main > * { min-width: 0; }
+.ant-card, .ant-flex > * { min-width: 0; }
+.ant-table-wrapper, .tablewrap { max-width: 100%; }
+.tablewrap { overflow-x: auto; }
+.ant-statistic-content-value { font-variant-numeric: tabular-nums; }
+
+/* the one serif headline per screen, and money numbers */
+.serif { font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif; font-weight: 600; letter-spacing: -.01em; }
+
+/* printing (report page) */
+@media print { .ant-layout-sider, .ant-layout-header, .ant-layout-footer, nav, .no-print { display: none !important; } body { background: #fff !important; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0ms !important; transition-duration: 0ms !important; scroll-behavior: auto !important; } }
+.tablewrap table{border-collapse:collapse;width:100%}
+.tablewrap th,.tablewrap td{border:1px solid var(--pp-color-border-secondary);padding:6px 10px;text-align:start}
+mark{background:#F6E7CF;color:#14201F;padding:0 2px;border-radius:2px}
+.skel{background:var(--pp-color-fill-secondary);border-radius:6px;animation:pp-pulse 1.4s ease-in-out infinite}
+@keyframes pp-pulse{50%{opacity:.5}}

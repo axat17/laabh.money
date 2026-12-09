@@ -6,7 +6,7 @@ import { fx } from '../../test/fixtures';
 import { DataProvider } from '../../lib/data';
 import { createWalletStore, emptyWallet, type KV } from '../../lib/store';
 import { setWalletStore } from '../../lib/useWallet';
-import { ToastProvider } from '../../kit/toast';
+import { ToastProvider } from '../../components/common';
 import WorthItPage from '../../pages/WorthItPage';
 import MoreToGetPage from '../../pages/MoreToGetPage';
 import ReportPage from '../../pages/ReportPage';
@@ -82,7 +82,7 @@ describe('Subscriptions', () => {
   it('picking one shows the card that pays, or the best card to use', async () => {
     mount(<SubscriptionsPage />, ['amex-gold', 'citi-double-cash']);
     fireEvent.click(await screen.findByRole('button', { name: /DashPass/ }));
-    expect((await screen.findByRole('heading', { name: 'DashPass' })).closest('article')!.textContent).toMatch(/Pay with your .* back for every \$100/);
+    expect((await screen.findByRole('heading', { name: 'DashPass' })).closest('[data-testid^="sub-"]')!.textContent).toMatch(/Pay with your .* back for every \$100/);
   });
 });
 

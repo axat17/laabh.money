@@ -1,9 +1,13 @@
 import { useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Button, Dropdown, Statistic, Steps, Timeline } from 'antd';
-import { ArrowRight, BadgeCheck, CalendarClock, ChevronRight, CreditCard, Ellipsis, Gift, Info, Lightbulb, Lock, Plus, Sparkles, Trash2, UserRoundX } from 'lucide-react';
+import { Affix, Alert, Button, Card, Col, Dropdown, Flex, Grid, List, Progress, Row, Statistic, Steps, Tag, Timeline, Typography } from 'antd';
+import { ArrowRight, BadgeCheck, CalendarClock, CreditCard, Ellipsis, Gift, Info, Lightbulb, Lock, Plus, Sparkles, Trash2, UserRoundX } from 'lucide-react';
+import { LinkButton, useToast } from '../components/common';
+import { AnswerPanel, Block, EmptyBlock, PageHeader, TileIcon } from '../components/blocks';
+import { CardArt } from '../components/CardArt';
 import { CardSearch, PopularCards } from '../components/CardChooser';
 import { TellUs } from '../components/Feedback';
+import { benefitIcon, categoryIcon } from '../components/icons';
 import { useOwnedCards, useValuationCtx } from '../components/ui';
 import { buildInstances, moneyLeft, walletSummary } from '../lib/benefits';
 import { useData } from '../lib/data';
@@ -17,58 +21,47 @@ import type { CategoryId } from '../lib/schema';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useToday } from '../lib/useToday';
 import { useWallet } from '../lib/useWallet';
-import { CardArt } from '../ui/CardArt';
-import { benefitIcon, categoryIcon, IconTile } from '../ui/icons';
-import { EmptyState } from '../kit/EmptyState';
-import { LinkButton } from '../kit/LinkButton';
-import { MoneyRing } from '../kit/MoneyRing';
-import { OnVelvet } from '../kit/OnVelvet';
-import { PageHeader } from '../kit/PageHeader';
-import { Panel } from '../kit/Panel';
-import { useToast } from '../kit/toast';
+import { palette } from '../theme/palette';
 import { TodayPanel } from '../features/v5/TodayPanel';
 import { ScorePanel, UsageBar } from '../features/v5/shared';
 
 const longDate = (ymd: string) => { const [y, m, d] = parseYMD(ymd); return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }); };
+const ICON = { size: 16, 'aria-hidden': true } as const;
+const copper = { color: palette.dark.copper } as const;
 
 // ---------------------------------------------------------------- first visit
-const HERO_CARDS = ['amex-platinum', 'chase-sapphire-reserve', 'amex-gold'];
-
 function FirstVisit() {
   const { wallet } = useWallet();
-  const { cardById } = useData();
   const has = wallet.cardIds.length > 0;
-  const fan = HERO_CARDS.map(cardById).filter((c): c is NonNullable<typeof c> => !!c);
+  const phone = !Grid.useBreakpoint().md;
   return (
-    <div className="onboard">
-      <Panel tone="velvet" padding="lg" className="ob-hero" aria-labelledby="pitch">
-        <OnVelvet>
-          <div className="ob-copy">
-            <p className="pp-eyebrow is-gold">Your cards, flown right</p>
-            <h1 id="pitch" className="pitch">Tell us which credit cards you have. We’ll tell you which card to use, and remind you about free money your cards give you.</h1>
-            <p className="pitch-sub pp-what">Free. No sign-up. Your info stays on your phone.</p>
-            <div className="ob-search"><CardSearch /></div>
-            <Steps className="ob-steps" size="small" current={has ? 1 : 0} aria-label="How it works" responsive={false}
-              items={[{ title: 'Pick your cards', icon: <CreditCard size={18} strokeWidth={1.6} aria-hidden="true" /> },
-                { title: 'See which card to use', icon: <Sparkles size={18} strokeWidth={1.6} aria-hidden="true" /> },
-                { title: 'Get free-money reminders', icon: <Gift size={18} strokeWidth={1.6} aria-hidden="true" /> }]} />
+    <Flex vertical gap={16}>
+      <AnswerPanel aria-labelledby="pitch">
+        <Flex vertical gap={16}>
+          <div>
+            <Typography.Text strong style={copper}>Your cards, flown right</Typography.Text>
+            <Typography.Title level={1} id="pitch" className="serif" style={{ fontSize: 26, margin: '4px 0 8px' }}>Tell us which credit cards you have. We’ll tell you which card to use, and remind you about free money your cards give you.</Typography.Title>
+            <Typography.Text type="secondary">Free. No sign-up. Your info stays on your phone.</Typography.Text>
           </div>
-        </OnVelvet>
-        <div className="ob-fan" aria-hidden="true">
-          {fan.map((c, i) => <div key={c.id} className={`fan-card f${i}`}><CardArt card={c} /></div>)}
-        </div>
-      </Panel>
-      <Panel padding="lg" className="ob-popular"><PopularCards /></Panel>
-      <ul className="trust-row" aria-label="Good to know">
-        <li><span className="trust-icon" aria-hidden="true"><BadgeCheck size={22} strokeWidth={1.5} /></span><span><strong>Free</strong><span>No ads. Not part of any bank.</span></span></li>
-        <li><span className="trust-icon" aria-hidden="true"><UserRoundX size={22} strokeWidth={1.5} /></span><span><strong>No sign-up</strong><span>No account, no email needed.</span></span></li>
-        <li><span className="trust-icon" aria-hidden="true"><Lock size={22} strokeWidth={1.5} /></span><span><strong>Stays on your device</strong><span>We never see your cards.</span></span></li>
-      </ul>
-      <TellUs kind="missing-card" context="first visit" className="ob-tellus">Can’t find your card? Tell us</TellUs>
+          <CardSearch />
+          <Steps size="small" current={has ? 1 : 0} aria-label="How it works" responsive={false}
+            items={[{ title: 'Pick your cards', icon: <CreditCard {...ICON} /> }, { title: 'See which card to use', icon: <Sparkles {...ICON} /> }, { title: 'Get free-money reminders', icon: <Gift {...ICON} /> }]} />
+        </Flex>
+      </AnswerPanel>
+      <Card><PopularCards /></Card>
+      <Row gutter={[12, 12]} role="list" aria-label="Good to know" style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+        {[[BadgeCheck, 'Free', 'No ads. Not part of any bank.'], [UserRoundX, 'No sign-up', 'No account, no email needed.'], [Lock, 'Stays on your device', 'We never see your cards.']].map(([I, t, d]) => {
+          const Icon = I as typeof Lock;
+          return <Col role="listitem" key={t as string} xs={24} md={8}><Card size="small"><Flex gap={12} align="center"><TileIcon icon={Icon} /><Flex vertical><Typography.Text strong>{t as string}</Typography.Text><Typography.Text type="secondary">{d as string}</Typography.Text></Flex></Flex></Card></Col>;
+        })}
+      </Row>
+      <TellUs kind="missing-card" context="first visit">Can’t find your card? Tell us</TellUs>
       {has && (
-        <div className="sticky-done"><LinkButton to="/which-card" type="primary" size="large" className="done-btn" icon={<ArrowRight size={18} aria-hidden="true" />} iconPlacement="end">Done — show me my results</LinkButton></div>
+        <Affix offsetBottom={phone ? 72 : 16}>
+          <LinkButton to="/which-card" type="primary" size={phone ? 'large' : 'middle'} block={phone} icon={<ArrowRight {...ICON} />} iconPlacement="end">Done — show me my results</LinkButton>
+        </Affix>
       )}
-    </div>
+    </Flex>
   );
 }
 
@@ -85,38 +78,30 @@ function MonthHero({ inst, today }: { inst: Inst; today: string }) {
   if (!hasFree) { headline = 'Your cards don’t give any free money — that’s OK'; sub = 'Use “Which card?” to get the most back when you shop.'; }
   else if (m.total === 0) { headline = 'No free money ends this month'; sub = next ? 'Your next free money runs out later — see below.' : 'All your free money is used for now. Nice!'; }
   else if (m.left === 0) { headline = `You used all ${money100(m.total)} that ends this month. Nice!`; sub = 'More free money comes back soon.'; }
-  else { headline = <>You have <span className="hero-amt num">{money100(m.left)}</span> of free money that ends this month</>; sub = m.used > 0 ? `You’ve used ${money100(m.used)} of ${money100(m.total)} so far.` : `Use it before ${prettyDate(m.end, false)} — tick it off when you do.`; }
+  else { headline = <>You have <span style={copper}>{money100(m.left)}</span> of free money that ends this month</>; sub = m.used > 0 ? `You’ve used ${money100(m.used)} of ${money100(m.total)} so far.` : `Use it before ${prettyDate(m.end, false)} — tick it off when you do.`; }
+  const pct = m.total > 0 ? Math.round((m.used / m.total) * 100) : 0;
   return (
-    <Panel tone="velvet" padding="lg" className="hero-month" title={<span className="pp-eyebrow is-gold">This month</span>} aria-label="This month">
-      <OnVelvet>
-        <div className="hm-grid">
-          <div data-testid="month-money" className="hm-text">
-            <p className="hm-headline">{headline}</p>
-            <p className="hm-sub">{sub}</p>
-          </div>
-          {m.total > 0 && (
-            <MoneyRing value={m.used} max={m.total} onDark size={120} label="Free money that ends this month, used" valueText={`${money100(m.used)} of ${money100(m.total)} used`}>
-              <span className="ring-big num">{Math.round((m.used / m.total) * 100)}%</span><span className="ring-small">used</span>
-            </MoneyRing>
-          )}
+    <AnswerPanel label="This month">
+      <Flex vertical gap={12}>
+        <Typography.Text strong style={copper}>This month</Typography.Text>
+        <div data-testid="month-money">
+          <Typography.Title level={2} className="serif" style={{ fontSize: 24, margin: 0 }}>{headline}</Typography.Title>
+          <Typography.Text type="secondary">{sub}</Typography.Text>
         </div>
-        {m.total > 0 && (
-          <dl className="hm-legend">
-            <div><dt>Used</dt><dd className="num">{money100(m.used)}</dd></div>
-            <div><dt>Ends this month</dt><dd className="num" data-testid="home-ends-this-month">{money100(m.left)}</dd></div>
-            <div><dt>Last day</dt><dd>{prettyDate(m.end, false)}</dd></div>
-          </dl>
-        )}
+        {m.total > 0 && <>
+          <Progress percent={pct} showInfo={false} aria-label="Free money that ends this month, used" aria-valuetext={`${money100(m.used)} of ${money100(m.total)} used`} />
+          <Flex gap={32} wrap>
+            <Statistic title="Used" value={money100(m.used)} />
+            <Statistic title="Ends this month" value={money100(m.left)} data-testid="home-ends-this-month" />
+            <Statistic title="Last day" value={prettyDate(m.end, false)} />
+          </Flex>
+        </>}
         {next && (
-          <p className={`hm-deadline${next.days <= 14 ? ' is-soon' : ''}`}>
-            <CalendarClock size={18} strokeWidth={1.6} aria-hidden="true" />
-            <span><strong>{deadlineSentence(next)}</strong><span className="hm-date"> · {prettyDate(next.date, false)}</span></span>
-            <span className="hm-count" aria-hidden="true"><span className="num">{Math.max(0, next.days)}</span>{next.days === 1 ? 'day' : 'days'}</span>
-          </p>
+          <Typography.Text><CalendarClock size={16} aria-hidden="true" style={{ verticalAlign: -3, marginRight: 6 }} /><strong>{deadlineSentence(next)}</strong> · {prettyDate(next.date, false)} <Tag style={{ marginInlineStart: 6 }}>{Math.max(0, next.days)} {next.days === 1 ? 'day' : 'days'}</Tag></Typography.Text>
         )}
-        <div className="hm-actions"><LinkButton to="/free-money" type="primary" size="large" icon={<ArrowRight size={18} aria-hidden="true" />} iconPlacement="end">See my free money</LinkButton></div>
-      </OnVelvet>
-    </Panel>
+        <div><LinkButton to="/free-money" type="primary" icon={<ArrowRight {...ICON} />} iconPlacement="end">See my free money</LinkButton></div>
+      </Flex>
+    </AnswerPanel>
   );
 }
 
@@ -130,26 +115,30 @@ function WalletRow() {
     toast({ text: `Removed ${name}`, action: { label: 'Undo', onClick: () => actions.replace(before) } });
   };
   return (
-    <Panel title="My cards" description="Tap a card to see what it gives you." className="wallet" extra={<Link to="/add" className="pp-more-link">Add a card<ChevronRight size={16} aria-hidden="true" /></Link>}>
-      <ul className="wallet-list" aria-label="My cards">
+    <Block title="My cards" description="Tap a card to see what it gives you." extra={<Link to="/add">Add a card</Link>}>
+      <Row gutter={[12, 12]} role="list" aria-label="My cards" style={{ listStyle: 'none', padding: 0, margin: 0 }}>
         {owned.map(c => (
-          <li key={c.id} className="wallet-item">
-            <Link to={`/card/${c.id}`} className="wi-link"><CardArt card={c} /><span className="wi-name">{shortName(c)}</span></Link>
-            <span className="wi-row"><span className="wi-sub">{c.annualFeeUsd ? `${usd(c.annualFeeUsd)} a year` : 'No yearly fee'}</span>
+          <Col role="listitem" key={c.id} xs={12} md={8}>
+            <Link to={`/card/${c.id}`} style={{ display: 'block' }}><CardArt card={c} /></Link>
+            <Flex justify="space-between" align="center" gap={4} style={{ marginTop: 6 }}>
+              <Flex vertical style={{ minWidth: 0 }}>
+                <Link to={`/card/${c.id}`}><Typography.Text strong ellipsis>{shortName(c)}</Typography.Text></Link>
+                <Typography.Text type="secondary" style={{ fontSize: 12 }}>{c.annualFeeUsd ? `${usd(c.annualFeeUsd)} a year` : 'No yearly fee'}</Typography.Text>
+              </Flex>
               <Dropdown trigger={['click']} placement="bottomRight" menu={{ items: [
-                { key: 'see', label: <Link to={`/card/${c.id}`}>See details</Link>, icon: <Info size={16} aria-hidden="true" /> },
-                { key: 'remove', label: 'Remove', danger: true, icon: <Trash2 size={16} aria-hidden="true" />, onClick: () => remove(c.id, shortName(c)) },
+                { key: 'see', label: <Link to={`/card/${c.id}`}>See details</Link>, icon: <Info {...ICON} /> },
+                { key: 'remove', label: 'Remove', danger: true, icon: <Trash2 {...ICON} />, onClick: () => remove(c.id, shortName(c)) },
               ] }}>
-                <Button type="text" shape="circle" className="pp-iconbtn" aria-label={`More options for ${shortName(c)}`} icon={<Ellipsis size={20} aria-hidden="true" />} />
+                <Button type="text" size="small" aria-label={`More options for ${shortName(c)}`} icon={<Ellipsis size={18} aria-hidden="true" />} />
               </Dropdown>
-            </span>
-          </li>
+            </Flex>
+          </Col>
         ))}
-        <li className="wallet-item wallet-add">
-          <Link to="/add" className="wi-add"><span className="wi-add-icon" aria-hidden="true"><Plus size={22} strokeWidth={1.5} /></span><span>Add another card</span></Link>
-        </li>
-      </ul>
-    </Panel>
+        <Col role="listitem" xs={12} md={8}>
+          <Link to="/add" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6, aspectRatio: '1.586', border: '1px dashed currentColor', borderRadius: 8 }}><Plus {...ICON} />Add another card</Link>
+        </Col>
+      </Row>
+    </Block>
   );
 }
 
@@ -161,46 +150,31 @@ function QuickAnswers({ today }: { today: string }) {
     return { id, tile: CATEGORY_TILES.find(t => t.id === id)!, best };
   }), [owned, today, ctx]);
   return (
-    <Panel className="quick" title="Which card should I use?" description="Dollars back for every $100 you spend." extra={<Link to="/which-card" className="pp-more-link">All<ChevronRight size={16} aria-hidden="true" /></Link>}>
-      <ul className="quick-grid">
-        {rows.map(({ id, tile, best }) => {
-          const ci = categoryIcon(id);
-          return (
-            <li key={id}><Link to={`/which-card/${id}`} className="quick-tile">
-              <IconTile icon={ci.icon} tint={ci.tint} size={40} />
-              <span className="qt-text"><span className="qt-label">{tile.label}</span>
-                {best && <span className="qt-answer">{shortName(best.card)}</span>}</span>
-              {best && <span className="qt-amt num">{money100(per100(best))}</span>}
-            </Link></li>
-          );
-        })}
-      </ul>
-    </Panel>
+    <Block title="Which card should I use?" description="Dollars back for every $100 you spend." extra={<Link to="/which-card">All</Link>}>
+      <List dataSource={rows} renderItem={({ id, tile, best }) => (
+        <List.Item extra={best && <Typography.Text strong>{money100(per100(best))}</Typography.Text>}>
+          <List.Item.Meta avatar={<TileIcon icon={categoryIcon(id)} />} title={<Link to={`/which-card/${id}`}>{tile.label}</Link>} description={best ? shortName(best.card) : undefined} />
+        </List.Item>
+      )} />
+    </Block>
   );
 }
 
 function ComingUp({ inst, today }: { inst: Inst; today: string }) {
   const items = upcomingDeadlines(inst, today, 5);
   return (
-    <Panel className="coming" title="Coming up" description="Free money that runs out soon." extra={<Link to="/calendar" className="pp-more-link">Calendar<ChevronRight size={16} aria-hidden="true" /></Link>}>
+    <Block title="Coming up" description="Free money that runs out soon." extra={<Link to="/calendar">Calendar</Link>}>
       {items.length ? (
-        <Timeline className="pp-timeline" items={items.map(i => {
+        <Timeline items={items.map(i => {
           const days = diffDays(today, i.endDate!);
-          const bi = benefitIcon(i.benefit.name);
+          const Icon = benefitIcon(i.benefit.name);
           return {
-            key: i.usedKey!,
-            icon: <IconTile icon={bi.icon} tint={bi.tint} size={32} />,
-            content: (
-              <div className={`tl-item${days <= 14 ? ' is-soon' : ''}`}>
-                <p className="tl-when">{prettyDate(i.endDate!, false)} · {endsIn(days).replace(/^ends /, '')}</p>
-                <p className="tl-title">{moneyTitle(i.benefit)}</p>
-                <p className="tl-meta">from your {shortName(i.card)}</p>
-              </div>
-            ),
+            key: i.usedKey!, color: days <= 14 ? 'orange' : undefined, icon: undefined,
+            content: <div><Typography.Text type="secondary"><Icon {...ICON} style={{ verticalAlign: -3, marginRight: 4 }} />{prettyDate(i.endDate!, false)} · {endsIn(days).replace(/^ends /, '')}</Typography.Text><br /><Typography.Text strong>{moneyTitle(i.benefit)}</Typography.Text><br /><Typography.Text type="secondary">from your {shortName(i.card)}</Typography.Text></div>,
           };
         })} />
-      ) : <EmptyState art="done" compact title="Nothing runs out soon">You’re all set for now.</EmptyState>}
-    </Panel>
+      ) : <EmptyBlock title="Nothing runs out soon">You’re all set for now.</EmptyBlock>}
+    </Block>
   );
 }
 
@@ -209,16 +183,17 @@ function YearStats({ today }: { today: string }) {
   const { wallet } = useWallet();
   const ml = useMemo(() => moneyLeft(cards, wallet, today), [cards, wallet, today]);
   const fees = useMemo(() => walletSummary(cards, wallet.cardIds).totalFees, [cards, wallet.cardIds]);
-  const total = ml.used + ml.remaining;
   return (
-    <Panel className="year" title={`${today.slice(0, 4)} so far`}>
-      <div className="year-stats">
-        <Statistic title="Used this year" value={usd(ml.used)} />
-        <Statistic title="Still to use this year" value={usd(ml.remaining)} />
-        <Statistic title="Yearly fees" value={usd(fees)} />
-      </div>
-      {total > 0 && <UsageBar className="year-usage" />}
-    </Panel>
+    <Block title={`${today.slice(0, 4)} so far`}>
+      <Flex vertical gap={12}>
+        <Flex gap={24} wrap>
+          <Statistic title="Used this year" value={usd(ml.used)} />
+          <Statistic title="Still to use this year" value={usd(ml.remaining)} />
+          <Statistic title="Yearly fees" value={usd(fees)} />
+        </Flex>
+        {ml.used + ml.remaining > 0 && <UsageBar />}
+      </Flex>
+    </Block>
   );
 }
 
@@ -230,24 +205,29 @@ function Dashboard() {
   const inst = useMemo(() => buildInstances(cards, wallet, today), [cards, wallet, today]);
   const tip = tipOfDay(inst, today);
   return (
-    <div className="dash">
-      <PageHeader className="dash-head" docTitle={false} eyebrow={<>{greeting(new Date().getHours())} · {longDate(today)}</>}
-        title={`You have ${plural(owned.length, 'card')}.`} what="Here’s your free money, and the best card for what you buy." />
-      <div className="dash-grid">
-        <MonthHero inst={inst} today={today} />
-        <QuickAnswers today={today} />
-        <TodayPanel />
-        <WalletRow />
-        <ComingUp inst={inst} today={today} />
-        <div className="dash-side">
-          <YearStats today={today} />
-          <ScorePanel compact />
-          {tip
-            ? <Panel tone="gold" as="aside" className="tip-card" aria-label="Tip of the day"><Lightbulb size={22} strokeWidth={1.5} aria-hidden="true" /><p><strong>Tip of the day</strong><span>{tip}</span></p></Panel>
-            : <p className="pp-badge is-ok"><BadgeCheck size={16} aria-hidden="true" />Nothing to tick off right now</p>}
-        </div>
-      </div>
-    </div>
+    <Flex vertical gap={16}>
+      <PageHeader docTitle={false} eyebrow={<>{greeting(new Date().getHours())} · {longDate(today)}</>} title={`You have ${plural(owned.length, 'card')}.`} what="Here’s your free money, and the best card for what you buy." />
+      <Row gutter={[16, 16]}>
+        <Col xs={24} lg={15}>
+          <Flex vertical gap={16}>
+            <MonthHero inst={inst} today={today} />
+            <QuickAnswers today={today} />
+            <TodayPanel />
+            <WalletRow />
+          </Flex>
+        </Col>
+        <Col xs={24} lg={9}>
+          <Flex vertical gap={16}>
+            <ComingUp inst={inst} today={today} />
+            <YearStats today={today} />
+            <ScorePanel compact />
+            {tip
+              ? <Alert type="info" showIcon icon={<Lightbulb size={16} aria-hidden="true" />} title="Tip of the day" description={tip} />
+              : <Tag color="success" icon={<BadgeCheck size={14} aria-hidden="true" />} style={{ alignSelf: 'flex-start' }}>Nothing to tick off right now</Tag>}
+          </Flex>
+        </Col>
+      </Row>
+    </Flex>
   );
 }
 
