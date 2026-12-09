@@ -9,12 +9,18 @@ import { ToastProvider } from './kit/toast';
 import { useData } from './lib/data';
 import { prettyDate } from './lib/dates';
 import { authEnabled } from './lib/auth/config';
-import { IncomingShare } from './components/IncomingShare';
+import { readShareCode } from './lib/store';
 import { SaveNotices } from './components/SaveNotices';
 import { FeedbackProvider } from './components/Feedback';
 import { usePageTitle } from './lib/usePageTitle';
 import { TOOLS } from './features/tools/registry';
 
+// Only loaded when the page was opened from a secret link (keeps Modal/Drawer out of the first download).
+const IncomingShare = lazy(() => import('./components/IncomingShare').then(m => ({ default: m.IncomingShare })));
+// Read once at start-up: the /load route redirects (and the code is stripped) before the lazy chunk arrives.
+const initialShare = typeof window !== 'undefined' ? readShareCode(window.location) : null;
+const NearbyPage = lazy(() => import('./pages/NearbyPage'));
+const LegalPage = lazy(() => import('./pages/LegalPage'));
 const HomePage = lazy(() => import('./pages/HomePage'));
 const AddCardsPage = lazy(() => import('./pages/AddCardsPage'));
 const WhichCardPage = lazy(() => import('./pages/WhichCardPage'));
@@ -23,17 +29,14 @@ const CardPage = lazy(() => import('./pages/CardPage'));
 const BackupPage = lazy(() => import('./pages/BackupPage'));
 const MorePage = lazy(() => import('./pages/MorePage'));
 const CalendarPage = lazy(() => import('./pages/CalendarPage'));
-const StyleguidePage = lazy(() => import('./pages/StyleguidePage'));
 const AccountPage = lazy(() => import('./pages/account/AccountPage'));
 const VerifiedPage = lazy(() => import('./pages/account/AccountPage').then(m => ({ default: m.VerifiedPage })));
+const AdminPage = lazy(() => import('./pages/admin/AdminPage'));
 const ResetPage = lazy(() => import('./pages/account/AccountPage').then(m => ({ default: m.ResetPage })));
 const Content = {
   about: lazy(() => import('./pages/ContentPages').then(m => ({ default: m.AboutPage }))),
-  privacy: lazy(() => import('./pages/ContentPages').then(m => ({ default: m.PrivacyPage }))),
   methodology: lazy(() => import('./pages/ContentPages').then(m => ({ default: m.MethodologyPage }))),
   faq: lazy(() => import('./pages/ContentPages').then(m => ({ default: m.FaqPage }))),
-  disclaimer: lazy(() => import('./pages/ContentPages').then(m => ({ default: m.DisclaimerPage }))),
-  terms: lazy(() => import('./pages/ContentPages').then(m => ({ default: m.TermsPage }))),
 };
 // Tools pages are discovered from src/features/tools/<file>.tsx (see registry.ts) and lazy-loaded.
 const toolModules = import.meta.glob('./features/tools/*Page.tsx') as Record<string, () => Promise<{ default: React.ComponentType }>>;
@@ -54,7 +57,7 @@ function Footer() {
   return (
     <footer className="site-footer">
       <div className="wrap">
-        <nav className="sf-links" aria-label="About PerkPilot"><Link to="/about">How PerkPilot works</Link><Link to="/faq">Questions</Link><Link to="/privacy">Privacy</Link><Link to="/terms">Terms</Link><Link to="/disclaimer">Small print</Link></nav>
+        <nav className="sf-links" aria-label="About PerkPilot"><Link to="/about">How PerkPilot works</Link><Link to="/faq">Questions</Link><Link to="/privacy">Privacy</Link><Link to="/terms">Terms</Link><Link to="/disclaimer">Small print</Link><Link to="/cookies">Cookies</Link></nav>
         <p>Free. No ads. Not part of any bank. Not money advice — always check with your bank.
           {meta && <> Card facts updated <time dateTime={meta.generatedAt}>{prettyDate(meta.generatedAt.slice(0, 10))}</time>.</>}</p>
       </div>
@@ -101,7 +104,7 @@ export default function App() {
         <ScrollTop />
         <Suspense fallback={<PageSkeleton />}>
           <DataGate>
-            <IncomingShare />
+            {initialShare && <Suspense fallback={null}><IncomingShare initial={initialShare} /></Suspense>}
             <Routes>
               <Route path="/" element={<HomePage />} />
               <Route path="/add" element={<AddCardsPage />} />
@@ -114,16 +117,18 @@ export default function App() {
               <Route path="/more" element={<MorePage />} />
               <Route path="/calendar" element={<CalendarPage />} />
               <Route path="/about" element={<Content.about />} />
-              <Route path="/privacy" element={<Content.privacy />} />
-              <Route path="/terms" element={<Content.terms />} />
+              <Route path="/privacy" element={<LegalPage doc="privacy" />} />
+              <Route path="/cookies" element={<LegalPage doc="cookies" />} />
+              <Route path="/near-me" element={<NearbyPage />} />
+              <Route path="/terms" element={<LegalPage doc="terms" />} />
               <Route path="/methodology" element={<Content.methodology />} />
               <Route path="/faq" element={<Content.faq />} />
-              <Route path="/disclaimer" element={<Content.disclaimer />} />
-              <Route path="/styleguide" element={<StyleguidePage />} />
+              <Route path="/disclaimer" element={<LegalPage doc="disclaimer" />} />
               {authEnabled && <>
                 <Route path="/account" element={<AccountPage />} />
                 <Route path="/account/verified" element={<VerifiedPage />} />
                 <Route path="/account/reset" element={<ResetPage />} />
+                <Route path="/admin" element={<AdminPage />} />
               </>}
               {toolRoutes.map(t => <Route key={t.path} path={t.path} element={<t.Component />} />)}
               {Object.entries(REDIRECTS).map(([from, to]) => <Route key={from} path={from} element={<Navigate to={to} replace />} />)}

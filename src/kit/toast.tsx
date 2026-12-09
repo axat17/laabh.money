@@ -7,7 +7,7 @@ import { Button, notification } from 'antd';
 import { Check, Info } from 'lucide-react';
 
 export interface ToastAction { label: string; onClick?: () => void; to?: string }
-export interface ToastInput { text: ReactNode; action?: ToastAction; ms?: number; tone?: 'default' | 'success' }
+export interface ToastInput { text: ReactNode; action?: ToastAction; ms?: number; tone?: 'default' | 'success' | 'error' | 'info' }
 type Show = (t: ToastInput) => void;
 const Ctx = createContext<Show>(() => {});
 export const MAX_TOASTS = 3;
