@@ -1,4 +1,28 @@
-# PerkPilot brand — v3 "White, Blue & Burgundy": trust + efficiency, on stock Ant Design
+# PerkPilot brand: v4 "Midnight, Ivory & Champagne" (BINDING), on shadcn/ui + Tailwind CSS v4
+
+**v4 is the binding brand. Everything below the "Superseded v3" line is historical (v3 White, Blue & Burgundy on Ant Design) and no longer applies.** Reference: docs/brand/logo-v4-reference.png. Tokens live in ONE place: `src/styles/theme.css` (`:root` light, `.dark` dark; `.pp-panel` re-scopes them for the navy answer panel). Components: shadcn/ui (Radix) in `src/components/ui`, Tailwind v4, lucide-react icons, self-hosted Inter + Source Serif 4.
+
+## v4 promise
+- Tagline: **The right card. Right where you are.** (replaces "Right card. Every time." everywhere)
+- Homepage eyebrow "YOUR PERSONAL REWARDS COMPANION", serif headline "Make every swipe count."
+
+## v4 colour
+- Midnight Navy #0B1B3B, Warm Ivory #F9F5E8, Champagne Gold #D7B57E, Muted Emerald #2E6B5A (good values), Slate #667085 (muted; UI uses #5B677A for AA), white cards.
+- Light: ivory page, white cards, navy text, navy primary buttons, gold accents.
+- Dark: deeper midnight page (#070F20), lifted navy surfaces (#0F1B35), champagne primary (#D7B57E on navy text), ivory text, emerald lifted to #6FC2A5.
+- Gold text on ivory fails contrast: gold is for fills, borders, icons and large marks; small gold text on light uses the darker #7D5F25 (>= 4.5:1). Contrast of the main text/background pairs is enforced by `src/styles/tokens.test.ts`.
+- Light/dark/system switching is unchanged (`data-theme` + `dark` class, set before first paint in index.html).
+
+## v4 logo
+Flat vector, no gradients, crisp at 16px: a P whose bowl is a card carrying a gold EMV chip and a 4-point star, a gold swoosh ending in an arrow, and a pencil tip under the stem. Geometry is in `src/components/logoMark.ts` (single source for `Logo.tsx` and `scripts/brand/gen.ts`). `npm run gen:icons` regenerates the lockups, app icon, favicon, PWA (192/512/maskable), apple-touch, OG image and Capacitor/native icon sources. Wordmark: light = "Perk" navy + "Pilot" dark gold; dark = one-colour ivory/champagne.
+
+## v4 layout
+Desktop: sidebar grouped Home / Tools / Money. Mobile: bottom tab bar. 8px spacing rule, touch targets >= 44px, radius 12 (cards) / 8 (controls).
+
+---
+## Superseded v3 (historical, do not follow)
+
+### (v3) PerkPilot brand — v3 "White, Blue & Burgundy": trust + efficiency, on stock Ant Design
 Replaces docs/BRAND.md (navy/gold, oversized, heavily skinned). Visual reference: docs/brand/brand-board-v3.png (v3 board).
 We are building a BRAND, not a product: the brand should attract on its own and signal TRUST and EFFICIENCY.
 

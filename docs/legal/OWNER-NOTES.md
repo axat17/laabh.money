@@ -14,7 +14,7 @@ Search for `[` in this folder to find them all.
 
 ## 2. Keep the documents accurate
 
-Update PRIVACY.md and COOKIES.md (and the "Last updated" date) **before** shipping any change that affects data, for example: adding Google/Apple sign-in (described as planned in docs/V4-PLAN.md but not covered here: the policy currently describes email + password only), adding a new provider, analytics, crash reporting, push notifications, or storing new fields. Update OPEN-SOURCE.md when dependencies change (e.g. Ant Design).
+Update PRIVACY.md and COOKIES.md (and the "Last updated" date) **before** shipping any change that affects data, for example: adding Google/Apple sign-in (described as planned in docs/V4-PLAN.md but not covered here: the policy currently describes email + password only), adding a new provider, analytics, crash reporting, push notifications, or storing new fields. Update OPEN-SOURCE.md when dependencies change (e.g. shadcn/ui, Radix or Tailwind).
 
 Note: backup links put the encoded wallet in the `?w=` query parameter, so it reaches GitHub Pages' server logs. The Privacy Policy says so. Moving it into the URL fragment (`#`) would keep it off the server; if you change that, update PRIVACY.md section 3 and the GitHub row in section 7.
 

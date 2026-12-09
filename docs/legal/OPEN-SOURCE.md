@@ -4,7 +4,7 @@ PerkPilot's own source code is licensed under the **MIT License** (see [`LICENSE
 
 PerkPilot is built with the open-source software and open data listed below. Each component is the property of its respective authors and is used under its own license. Full license texts are included in each package's directory under `node_modules/` after installation, and at each project's homepage.
 
-This list covers the direct dependencies declared in `package.json` as of December 9, 2026. Those packages have their own (transitive) dependencies, which are also under open-source licenses; a complete list can be produced with a tool such as `npx license-checker --production`. **Keep this file updated when dependencies change** (for example, when Ant Design is added).
+This list covers the direct dependencies declared in `package.json` as of December 9, 2026. Those packages have their own (transitive) dependencies, which are also under open-source licenses; a complete list can be produced with a tool such as `npx license-checker --production`. **Keep this file updated when dependencies change** (for example, when a UI library is added or swapped).
 
 ## 1. Runtime dependencies (shipped in the website and apps)
 
@@ -16,6 +16,18 @@ This list covers the direct dependencies declared in `package.json` as of Decemb
 | @capacitor/ios | 9.1.1 | MIT | https://capacitorjs.com |
 | @capacitor/local-notifications | 9.0.0 | MIT | https://github.com/ionic-team/capacitor-plugins |
 | @supabase/supabase-js | 2.120.0 | MIT | https://github.com/supabase/supabase-js |
+| @fontsource-variable/inter | 5.3.1 | OFL-1.1 (font) | https://fontsource.org |
+| @fontsource/source-serif-4 | 5.3.2 | OFL-1.1 (font) | https://fontsource.org |
+| @hookform/resolvers | 7.0.12 | MIT | https://react-hook-form.com |
+| @radix-ui/* (alert-dialog, checkbox, collapsible, dialog, dropdown-menu, label, popover, progress, select, slider, slot, switch, tabs, toggle-group, tooltip) | 1.x / 2.x | MIT | https://www.radix-ui.com |
+| class-variance-authority | 0.7.1 | Apache-2.0 | https://cva.style |
+| clsx | 2.1.1 | MIT | https://github.com/lukeed/clsx |
+| maplibre-gl | 6.21.0 | BSD-3-Clause | https://maplibre.org |
+| react-hook-form | 7.93.0 | MIT | https://react-hook-form.com |
+| shadcn/ui (component source copied into src/components/ui, not a package) | n/a | MIT | https://ui.shadcn.com |
+| tailwind-merge | 3.7.3 | MIT | https://github.com/dcastil/tailwind-merge |
+| tailwindcss and @tailwindcss/vite | 4.3.5 | MIT | https://tailwindcss.com |
+| tw-animate-css | 1.4.0 | MIT | https://github.com/Wombosvideo/tw-animate-css |
 | lucide-react | 1.88.0 | ISC | https://lucide.dev |
 | react | 19.3.1 | MIT | https://react.dev |
 | react-dom | 19.3.1 | MIT | https://react.dev |

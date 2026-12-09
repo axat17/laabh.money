@@ -1,11 +1,12 @@
 # Design system
 
-We use **stock Ant Design** with the brand in [BRAND-V2.md](BRAND-V2.md). Nothing else.
+shadcn/ui + Tailwind CSS v4 with the v4 brand in [BRAND-V2.md](BRAND-V2.md). No Ant Design.
 
-- Theme only through `ConfigProvider` tokens: `src/theme/palette.ts` (colours, fonts) and `src/theme/antdTheme.ts` (light and dark algorithms). Default antd density (14px text, 32px controls).
-- Fonts: Inter (body) and Source Serif 4 600 (wordmark and the one answer headline per screen).
-- Answer screens use one burgundy `AnswerPanel` (`src/components/blocks.tsx`, a nested dark-algorithm `ConfigProvider`). Yellow is the logo plus one small highlight per screen (the panel eyebrow). One primary (blue) button per screen.
-- App-specific pieces only: `CardArt` (flat card tile), `Logo`, and small wrappers in `src/components/common.tsx` and `blocks.tsx` (Page, PageHeader, Block, Chip, BarList, toasts, Sheet).
-- Custom CSS lives in `src/styles/index.css` (resets, sr-only, link underline, overflow and print rules) and `src/theme/fonts.css`. Keep the total under 250 lines.
-- Keep the first download small: import antd per component, keep Menu, Drawer, Modal, Card, List and Typography out of the entry chunk (lazy routes, `app/NavMenu.tsx`).
+- Tokens: `src/styles/theme.css` only (CSS variables for light `:root` and `.dark`, mapped into Tailwind with `@theme inline`). Never hard-code colours in components.
+- Primitives: shadcn components (Radix) in `src/components/ui`; `cn()` in `src/lib/utils.ts`. `src/components/kit.tsx` is a thin prop-compatible layer used by pages.
+- Fonts: Inter (body) and Source Serif 4 600 (wordmark and the one answer headline per screen), self-hosted via @fontsource.
+- Answer screens use one navy `AnswerPanel` (`src/components/blocks.tsx`, `.pp-panel`). Gold is for fills, borders, icons; small gold text uses `--gold-text`. One filled primary button per screen.
+- App-specific pieces: `CardArt`, `Logo`, and wrappers in `src/components/common.tsx` and `blocks.tsx`.
+- Icons: lucide-react, tree-shaken through `src/components/icons.ts`.
+- Keep the first download small: lazy routes, no heavy libs in the entry chunk (budget 230 KB gzip).
 - Plain-language rules: [UX-SPEC.md](UX-SPEC.md).
