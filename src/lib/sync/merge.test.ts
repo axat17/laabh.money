@@ -83,3 +83,21 @@ describe('stamps', () => {
     expect(parseTimes(null)).toEqual({});
   });
 });
+
+describe('merge: v5 fields', () => {
+  it('usage is a union with the newer side winning per tick; subscriptions come from the newer side', () => {
+    const local = st({ usage: { a: { date: '2026-01-01', valueUsd: 1 } }, subscriptions: { netflix: { monthlyUsd: 10 } } }, { usage: 5, subscriptions: 5 });
+    const remote = st({ usage: { a: { date: '2026-01-02', valueUsd: 2 }, b: { date: '2026-02-01', valueUsd: 3 } }, subscriptions: { hulu: { monthlyUsd: 8 } } }, { usage: 9, subscriptions: 9 });
+    const m = merge(local, remote);
+    expect(m.wallet.usage.a.valueUsd).toBe(2); expect(Object.keys(m.wallet.usage).sort()).toEqual(['a', 'b']);
+    expect(m.wallet.subscriptions).toEqual({ hulu: { monthlyUsd: 8 } });
+    expect(m.ts.usage).toBe(9); expect(m.ts.subscriptions).toBe(9);
+  });
+  it('changed fields and stamps cover the new fields; old remote rows without them still load', () => {
+    const a = w(), b = w({ subscriptions: { x: { monthlyUsd: 3 } } });
+    expect(changedFields(a, b)).toEqual(['subscriptions']);
+    expect(touch({}, a, b, 100)).toEqual({ subscriptions: 100 });
+    const r = fromRemoteData({ v: 1, cardIds: ['a'], _ts: { cardIds: 3 } });
+    expect(r.wallet.usage).toEqual({}); expect(r.ts).toEqual({ cardIds: 3 });
+  });
+});

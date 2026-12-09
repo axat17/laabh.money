@@ -147,3 +147,32 @@ describe('actions & merge', () => {
     expect(actions.setOpenDate(emptyWallet(), 'a', '2026-02-30').openDates).toEqual({});
   });
 });
+
+describe('v5 fields: migration, share links, sync merge', () => {
+  it('a pre-v5 wallet (no usage/subscriptions) still loads with empty defaults', () => {
+    const m = migrate({ v: 1, cardIds: ['amex-gold'], used: { 'amex-gold|uber-cash|2026-12': true }, settings: { valuation: 'high' } });
+    expect(m.usage).toEqual({}); expect(m.subscriptions).toEqual({}); expect(m.used['amex-gold|uber-cash|2026-12']).toBe(true); expect(m.settings.baselinePct).toBe(2);
+  });
+  it('bad usage entries are dropped, good ones kept', () => {
+    const m = migrate({ usage: { a: { date: '2026-01-02', valueUsd: 5 }, b: { date: 'nope', valueUsd: 5 }, c: 4 }, subscriptions: { n: { monthlyUsd: 9.99 }, z: { monthlyUsd: -1 } } });
+    expect(Object.keys(m.usage)).toEqual(['a']); expect(Object.keys(m.subscriptions)).toEqual(['n']);
+  });
+  it('an old backup file imports and a new one round-trips', () => {
+    const old = JSON.stringify({ app: 'perkpilot', v: 1, cardIds: ['a'], openDates: {}, used: {}, balances: {}, bonusProgress: {}, spendProfile: {}, settings: {} });
+    expect(importJson(old).ok).toBe(true);
+    const w = actions.setSubscription(actions.toggleUsedWith(actions.addCard(emptyWallet(), 'a'), 'a|b|2026-01', { date: '2026-01-05', valueUsd: 12 }), 'netflix', 17.99);
+    const back = importJson(exportJson(w));
+    expect(back.ok && back.wallet.usage['a|b|2026-01'].valueUsd).toBe(12);
+    expect(decodeWallet(encodeWallet(w))!.subscriptions.netflix.monthlyUsd).toBe(17.99);
+  });
+  it('the daily "Today" dismissal is not put in secret links', () => {
+    const w = actions.setSettings(emptyWallet(), { todayDismissed: '2026-12-09' });
+    expect(decodeWallet(encodeWallet(w))!.settings.todayDismissed).toBeUndefined();
+  });
+  it('mergeWallets unions usage and subscriptions (base wins)', () => {
+    const a = actions.toggleUsedWith(emptyWallet(), 'k1', { date: '2026-01-01', valueUsd: 1 });
+    const b = actions.setSubscription(actions.toggleUsedWith(emptyWallet(), 'k2', { date: '2026-02-01', valueUsd: 2 }), 'x', 5);
+    const m = mergeWallets(a, b);
+    expect(Object.keys(m.usage).sort()).toEqual(['k1', 'k2']); expect(m.subscriptions.x.monthlyUsd).toBe(5);
+  });
+});

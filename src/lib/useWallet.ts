@@ -31,6 +31,9 @@ export function useWallet() {
     removeCard: (id: string) => s.update(w => actions.removeCard(w, id)),
     setOpenDate: (id: string, date: string | null) => s.update(w => actions.setOpenDate(w, id, date)),
     toggleUsed: (key: string) => s.update(w => actions.toggleUsed(w, key)),
+    /** Tick/untick with the day and dollar value remembered (powers "You used $410 of $1,200"). */
+    toggleUsedWith: (key: string, entry: { date: string; valueUsd: number }) => s.update(w => actions.toggleUsedWith(w, key, entry)),
+    setSubscription: (id: string, monthlyUsd: number | null) => s.update(w => actions.setSubscription(w, id, monthlyUsd)),
     setBalance: (currencyId: string, amount: number | null) => s.update(w => actions.setBalance(w, currencyId, amount)),
     setBonus: (cardId: string, p: { startDate: string; spentUsd?: number } | null) => s.update(w => actions.setBonus(w, cardId, p)),
     setSpend: (profile: Record<string, number>) => s.update(w => actions.setSpend(w, profile)),

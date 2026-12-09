@@ -37,8 +37,17 @@ const Settings = z.object({
   leadDays: z.array(z.number().int().min(0).max(60)).default([7, 1]),     // .ics alarm lead times
   creditUsagePct: z.number().min(0).max(100).default(70),                 // for planner: % of credits realistically used
   bannerDismissed: z.boolean().default(false),
+  /** Day (YYYY-MM-DD) the Home "Today" panel was dismissed; it comes back the next day. Not sent in secret links. */
+  todayDismissed: Ymd.optional(),
+  /** Which flat card the "Is my card worth it?" page compares with: 2% or 1.5% back on everything. */
+  baselinePct: z.union([z.literal(2), z.literal(1.5)]).default(2),
 });
 const BonusProgress = z.object({ startDate: Ymd, spentUsd: z.number().nonnegative().default(0) });
+/** One tick of "I used it": the day it happened and how much it was worth. Key = the same `${cardId}|${benefitId}|${periodKey}` as `used`. */
+export const UsageEntry = z.object({ date: Ymd, valueUsd: z.number().nonnegative() });
+export type UsageEntry = z.infer<typeof UsageEntry>;
+/** A subscription the person pays for (id from src/data/subscriptions.json) and what they pay per month. */
+export const SubscriptionEntry = z.object({ monthlyUsd: z.number().nonnegative() });
 
 export const WalletSchema = z.object({
   v: z.literal(STATE_VERSION).default(STATE_VERSION),
@@ -48,6 +57,9 @@ export const WalletSchema = z.object({
   balances: z.record(z.string(), z.number().nonnegative()).default({}), // currencyId -> points/miles
   bonusProgress: z.record(z.string(), BonusProgress).default({}),       // cardId -> sign-up bonus tracking
   spendProfile: z.record(z.string(), z.number().nonnegative()).default({}), // categoryId -> monthly USD
+  // Added in v5 (additive: old wallets and backups load with these empty; STATE_VERSION stays 1 so older apps can still read new backups).
+  usage: z.record(z.string(), UsageEntry).default({}),                    // used key -> { date, valueUsd }
+  subscriptions: z.record(z.string(), SubscriptionEntry).default({}),     // subscriptionId -> what they pay a month
   settings: Settings.default(Settings.parse({})),
 });
 export type WalletState = z.infer<typeof WalletSchema>;
@@ -56,7 +68,7 @@ export const emptyWallet = (): WalletState => WalletSchema.parse({});
 
 const FIELD_DEFAULTS = emptyWallet();
 const nn = z.number().nonnegative();
-const RECORD_VALUES: Record<string, z.ZodType> = { openDates: Ymd, used: z.literal(true), balances: nn, bonusProgress: BonusProgress, spendProfile: nn };
+const RECORD_VALUES: Record<string, z.ZodType> = { openDates: Ymd, used: z.literal(true), balances: nn, bonusProgress: BonusProgress, spendProfile: nn, usage: UsageEntry, subscriptions: SubscriptionEntry };
 /** Lenient parse: keeps every valid field, resets invalid ones. Never throws. Handles legacy/unknown versions. */
 export function migrate(raw: unknown): WalletState {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return emptyWallet();
@@ -127,12 +139,12 @@ const MAX_SHARE_LEN = 20000;
 export function encodeWallet(w: WalletState): string {
   const d = emptyWallet();
   const o: Record<string, unknown> = { v: 1 };
-  for (const k of ['cardIds', 'openDates', 'used', 'balances', 'bonusProgress', 'spendProfile'] as const) {
+  for (const k of ['cardIds', 'openDates', 'used', 'balances', 'bonusProgress', 'spendProfile', 'usage', 'subscriptions'] as const) {
     if (JSON.stringify(w[k]) !== JSON.stringify(d[k])) o[k] = w[k];
   }
   const s: Record<string, unknown> = {};
   for (const k of Object.keys(w.settings) as (keyof WalletSettings)[]) {
-    if (k === 'bannerDismissed') continue;
+    if (k === 'bannerDismissed' || k === 'todayDismissed') continue;
     if (JSON.stringify(w.settings[k]) !== JSON.stringify(d.settings[k])) s[k] = w.settings[k];
   }
   if (Object.keys(s).length) o.settings = s;
@@ -203,6 +215,8 @@ export function mergeWallets(base: WalletState, incoming: WalletState): WalletSt
     balances: { ...incoming.balances, ...base.balances },
     bonusProgress: { ...incoming.bonusProgress, ...base.bonusProgress },
     spendProfile: { ...incoming.spendProfile, ...base.spendProfile },
+    usage: { ...incoming.usage, ...base.usage },
+    subscriptions: { ...incoming.subscriptions, ...base.subscriptions },
     settings: { ...incoming.settings, ...base.settings, cppOverrides: { ...incoming.settings.cppOverrides, ...base.settings.cppOverrides } },
   });
 }
@@ -215,6 +229,7 @@ export const actions = {
     return {
       ...w, cardIds: w.cardIds.filter(c => c !== id), openDates: rm(w.openDates), bonusProgress: rm(w.bonusProgress),
       used: Object.fromEntries(Object.entries(w.used).filter(([k]) => !k.startsWith(id + '|'))) as WalletState['used'],
+      usage: Object.fromEntries(Object.entries(w.usage).filter(([k]) => !k.startsWith(id + '|'))),
     };
   },
   setOpenDate: (w: WalletState, id: string, date: string | null): WalletState => {
@@ -224,8 +239,21 @@ export const actions = {
   },
   toggleUsed: (w: WalletState, key: string): WalletState => {
     const used = { ...w.used };
-    if (used[key]) delete used[key]; else used[key] = true;
-    return { ...w, used };
+    const usage = { ...w.usage };
+    if (used[key]) { delete used[key]; delete usage[key]; } else used[key] = true;
+    return { ...w, used, usage };
+  },
+  /** "I used it": ticks the credit AND remembers the day and the dollar value. Ticking again (undo) removes both. */
+  toggleUsedWith: (w: WalletState, key: string, entry: { date: string; valueUsd: number }): WalletState => {
+    const used = { ...w.used }, usage = { ...w.usage };
+    if (used[key]) { delete used[key]; delete usage[key]; }
+    else { used[key] = true; if (isValidYMD(entry.date) && entry.valueUsd >= 0) usage[key] = { date: entry.date, valueUsd: entry.valueUsd }; }
+    return { ...w, used, usage };
+  },
+  setSubscription: (w: WalletState, id: string, monthlyUsd: number | null): WalletState => {
+    const subscriptions = { ...w.subscriptions };
+    if (monthlyUsd == null || !(monthlyUsd >= 0)) delete subscriptions[id]; else subscriptions[id] = { monthlyUsd };
+    return { ...w, subscriptions };
   },
   setBalance: (w: WalletState, currencyId: string, amount: number | null): WalletState => {
     const balances = { ...w.balances };

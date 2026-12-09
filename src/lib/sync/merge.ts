@@ -4,7 +4,7 @@
 // Times are tracked on this device only when the field really changes; a missing time counts as 0 (never edited).
 import { emptyWallet, migrate, WalletSchema, type WalletState } from '../store';
 
-export const SYNC_FIELDS = ['cardIds', 'openDates', 'used', 'balances', 'bonusProgress', 'spendProfile', 'settings'] as const;
+export const SYNC_FIELDS = ['cardIds', 'openDates', 'used', 'balances', 'bonusProgress', 'spendProfile', 'usage', 'subscriptions', 'settings'] as const;
 export type SyncField = typeof SYNC_FIELDS[number];
 export type FieldTimes = Partial<Record<SyncField, number>>;
 /** A wallet plus the per-field change times. This is what we store in the `wallets.data` column. */
@@ -44,8 +44,8 @@ function pick(f: SyncField, local: Stamped, remote: Stamped): 'local' | 'remote'
  * merge(local, remote):
  *  - cardIds: union (newer side's order first)
  *  - openDates: union of keys; same card on both sides -> the newer side's date
- *  - used (ticked free money): union
- *  - balances / bonusProgress / spendProfile / settings: whole field from the newer side
+ *  - used (ticked free money) and usage (the day + value of each tick): union
+ *  - balances / bonusProgress / spendProfile / subscriptions / settings: whole field from the newer side
  * Union fields get max(time); newer-wins fields keep the winner's time. Pure; never throws.
  */
 export function merge(local: Stamped, remote: Stamped): Stamped {
@@ -62,9 +62,12 @@ export function merge(local: Stamped, remote: Stamped): Stamped {
   setTs('openDates', maxTs('openDates'));
   const used = { ...L.used, ...R.used };
   setTs('used', maxTs('used'));
+  // A tick present on both sides keeps one dated entry (the newer side's); ticks only on one side are kept.
+  const usage = { ...lose('usage').wallet.usage, ...win('usage').wallet.usage };
+  setTs('usage', maxTs('usage'));
 
-  const out: Record<string, unknown> = { v: 1, cardIds, openDates, used };
-  for (const f of ['balances', 'bonusProgress', 'spendProfile', 'settings'] as const) {
+  const out: Record<string, unknown> = { v: 1, cardIds, openDates, used, usage };
+  for (const f of ['balances', 'bonusProgress', 'spendProfile', 'subscriptions', 'settings'] as const) {
     const w = win(f);
     out[f] = w.wallet[f];
     setTs(f, w.ts[f] ?? 0);
