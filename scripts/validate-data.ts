@@ -1,12 +1,13 @@
 // Validates public/data/*.json against the zod contract plus semantic rules.
 // Usage: npm run validate:data   |   import { validateAll } from './validate-data'
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { z } from 'zod';
 import {
   CardsFile, CategoriesFile, CurrenciesFile, MerchantsFile, Meta, CATEGORY_IDS,
 } from '../src/lib/schema';
+import { SubscriptionsFile } from '../src/lib/v5/subscriptionsSchema';
 
 const KEBAB = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
@@ -96,6 +97,19 @@ export function validateAll(dir: string, now: Date = new Date()): { errors: stri
       for (const o of m.overrides) {
         if (cards && !cardIds.has(o.cardId)) errors.push(`merchant ${m.name}: override cardId "${o.cardId}" not in cards.json`);
         if (catIds.size && !catIds.has(o.category)) errors.push(`merchant ${m.name}: override category "${o.category}" unknown`);
+      }
+    }
+  }
+  // src/data/subscriptions.json (next to public/, found from the data dir): zod + every credit it names must exist on that card.
+  const subsPath = join(dir, '..', '..', 'src', 'data');
+  if (existsSync(join(subsPath, 'subscriptions.json'))) {
+    const subs = load(subsPath, 'subscriptions.json', SubscriptionsFile, errors);
+    if (subs) {
+      for (const d of dupes(subs.map(s => s.id))) errors.push(`subscriptions.json: duplicate id "${d}"`);
+      for (const s of subs) for (const c of s.credits) {
+        const card = cards?.find(x => x.id === c.cardId);
+        if (cards && !card) errors.push(`subscriptions.json: ${s.id}: cardId "${c.cardId}" not in cards.json`);
+        else if (card && !card.benefits.some(b => b.id === c.benefitId)) errors.push(`subscriptions.json: ${s.id}: ${c.cardId} has no benefit "${c.benefitId}"`);
       }
     }
   }

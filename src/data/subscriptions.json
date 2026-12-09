@@ -1,0 +1,377 @@
+[
+ {
+  "id": "netflix",
+  "name": "Netflix",
+  "group": "Streaming",
+  "monthlyUsd": 17.99,
+  "category": "streaming",
+  "credits": [
+   {
+    "cardId": "usbank-altitude-go",
+    "benefitId": "streaming-credit",
+    "kind": "maybe",
+    "note": "Counts as an eligible streaming purchase, if you pay with the card every month."
+   }
+  ]
+ },
+ {
+  "id": "spotify",
+  "name": "Spotify",
+  "group": "Music & audio",
+  "monthlyUsd": 11.99,
+  "category": "streaming",
+  "credits": [
+   {
+    "cardId": "usbank-altitude-go",
+    "benefitId": "streaming-credit",
+    "kind": "maybe",
+    "note": "Counts as an eligible streaming purchase, if you pay with the card every month."
+   }
+  ]
+ },
+ {
+  "id": "disney-plus",
+  "name": "Disney+",
+  "group": "Streaming",
+  "monthlyUsd": 13.99,
+  "category": "streaming",
+  "credits": [
+   {
+    "cardId": "amex-platinum",
+    "benefitId": "digital-entertainment",
+    "kind": "covers",
+    "note": "One of the select services on your Amex list. Check it when you turn the free money on."
+   },
+   {
+    "cardId": "usbank-altitude-go",
+    "benefitId": "streaming-credit",
+    "kind": "maybe"
+   }
+  ]
+ },
+ {
+  "id": "hulu",
+  "name": "Hulu",
+  "group": "Streaming",
+  "monthlyUsd": 11.99,
+  "category": "streaming",
+  "credits": [
+   {
+    "cardId": "amex-platinum",
+    "benefitId": "digital-entertainment",
+    "kind": "covers",
+    "note": "One of the select services on your Amex list. Check it when you turn the free money on."
+   },
+   {
+    "cardId": "usbank-altitude-go",
+    "benefitId": "streaming-credit",
+    "kind": "maybe"
+   }
+  ]
+ },
+ {
+  "id": "max",
+  "name": "Max",
+  "group": "Streaming",
+  "monthlyUsd": 16.99,
+  "category": "streaming",
+  "credits": [
+   {
+    "cardId": "amex-platinum",
+    "benefitId": "digital-entertainment",
+    "kind": "covers",
+    "note": "One of the select services on your Amex list. Check it when you turn the free money on."
+   }
+  ]
+ },
+ {
+  "id": "peacock",
+  "name": "Peacock",
+  "group": "Streaming",
+  "monthlyUsd": 10.99,
+  "category": "streaming",
+  "credits": [
+   {
+    "cardId": "amex-platinum",
+    "benefitId": "digital-entertainment",
+    "kind": "covers",
+    "note": "One of the select services on your Amex list. Check it when you turn the free money on."
+   }
+  ]
+ },
+ {
+  "id": "paramount-plus",
+  "name": "Paramount+",
+  "group": "Streaming",
+  "monthlyUsd": 12.99,
+  "category": "streaming",
+  "credits": [
+   {
+    "cardId": "usbank-altitude-go",
+    "benefitId": "streaming-credit",
+    "kind": "maybe"
+   }
+  ]
+ },
+ {
+  "id": "apple-tv",
+  "name": "Apple TV+",
+  "group": "Streaming",
+  "monthlyUsd": 12.99,
+  "category": "streaming",
+  "credits": [
+   {
+    "cardId": "chase-sapphire-reserve",
+    "benefitId": "apple",
+    "kind": "covers",
+    "note": "Your Apple TV and Apple Music free money."
+   }
+  ]
+ },
+ {
+  "id": "youtube-premium",
+  "name": "YouTube Premium",
+  "group": "Streaming",
+  "monthlyUsd": 13.99,
+  "category": "streaming",
+  "credits": []
+ },
+ {
+  "id": "youtube-tv",
+  "name": "YouTube TV",
+  "group": "Streaming",
+  "monthlyUsd": 82.99,
+  "category": "streaming",
+  "credits": []
+ },
+ {
+  "id": "espn-plus",
+  "name": "ESPN+",
+  "group": "Streaming",
+  "monthlyUsd": 11.99,
+  "category": "streaming",
+  "credits": []
+ },
+ {
+  "id": "apple-music",
+  "name": "Apple Music",
+  "group": "Music & audio",
+  "monthlyUsd": 10.99,
+  "category": "streaming",
+  "credits": [
+   {
+    "cardId": "chase-sapphire-reserve",
+    "benefitId": "apple",
+    "kind": "covers",
+    "note": "Your Apple TV and Apple Music free money."
+   }
+  ]
+ },
+ {
+  "id": "apple-one",
+  "name": "Apple One",
+  "group": "Streaming",
+  "monthlyUsd": 19.95,
+  "category": "streaming",
+  "credits": [
+   {
+    "cardId": "chase-sapphire-reserve",
+    "benefitId": "apple",
+    "kind": "maybe",
+    "note": "The free money is for Apple TV and Apple Music. It may cover part of Apple One."
+   }
+  ]
+ },
+ {
+  "id": "audible",
+  "name": "Audible",
+  "group": "Music & audio",
+  "monthlyUsd": 14.95,
+  "category": "streaming",
+  "credits": [
+   {
+    "cardId": "amex-platinum",
+    "benefitId": "digital-entertainment",
+    "kind": "covers",
+    "note": "One of the select services on your Amex list. Check it when you turn the free money on."
+   }
+  ]
+ },
+ {
+  "id": "siriusxm",
+  "name": "SiriusXM",
+  "group": "Music & audio",
+  "monthlyUsd": 15.99,
+  "category": "streaming",
+  "credits": [
+   {
+    "cardId": "amex-platinum",
+    "benefitId": "digital-entertainment",
+    "kind": "covers",
+    "note": "One of the select services on your Amex list. Check it when you turn the free money on."
+   }
+  ]
+ },
+ {
+  "id": "amazon-prime",
+  "name": "Amazon Prime",
+  "group": "Shopping",
+  "monthlyUsd": 14.99,
+  "category": "online-shopping",
+  "credits": []
+ },
+ {
+  "id": "walmart-plus",
+  "name": "Walmart+",
+  "group": "Shopping",
+  "monthlyUsd": 12.95,
+  "category": "other",
+  "credits": [
+   {
+    "cardId": "amex-platinum",
+    "benefitId": "walmart-plus",
+    "kind": "covers",
+    "note": "Your Walmart+ free money."
+   }
+  ]
+ },
+ {
+  "id": "uber-one",
+  "name": "Uber One",
+  "group": "Delivery & rides",
+  "monthlyUsd": 9.99,
+  "category": "transit",
+  "credits": [
+   {
+    "cardId": "amex-platinum",
+    "benefitId": "uber-cash",
+    "kind": "maybe",
+    "note": "Uber Cash is meant for rides and Uber Eats. It may not pay the Uber One fee itself."
+   },
+   {
+    "cardId": "amex-gold",
+    "benefitId": "uber-cash",
+    "kind": "maybe",
+    "note": "Uber Cash is meant for rides and Uber Eats. It may not pay the Uber One fee itself."
+   }
+  ]
+ },
+ {
+  "id": "dashpass",
+  "name": "DashPass",
+  "group": "Delivery & rides",
+  "monthlyUsd": 9.99,
+  "category": "dining",
+  "credits": []
+ },
+ {
+  "id": "instacart-plus",
+  "name": "Instacart+",
+  "group": "Delivery & rides",
+  "monthlyUsd": 9.99,
+  "category": "groceries",
+  "credits": []
+ },
+ {
+  "id": "grubhub-plus",
+  "name": "Grubhub+",
+  "group": "Delivery & rides",
+  "monthlyUsd": 9.99,
+  "category": "dining",
+  "credits": [
+   {
+    "cardId": "amex-business-gold",
+    "benefitId": "flexible-business-credit",
+    "kind": "maybe",
+    "note": "This business free money works at Grubhub. It may not pay the Grubhub+ fee itself."
+   }
+  ]
+ },
+ {
+  "id": "lyft-pink",
+  "name": "Lyft Pink",
+  "group": "Delivery & rides",
+  "monthlyUsd": 9.99,
+  "category": "transit",
+  "credits": [
+   {
+    "cardId": "chase-sapphire-reserve",
+    "benefitId": "lyft",
+    "kind": "maybe",
+    "note": "Your Lyft free money is for rides. It may not pay for Lyft Pink itself."
+   }
+  ]
+ },
+ {
+  "id": "nyt",
+  "name": "The New York Times",
+  "group": "News",
+  "monthlyUsd": 17,
+  "category": "other",
+  "credits": [
+   {
+    "cardId": "amex-platinum",
+    "benefitId": "digital-entertainment",
+    "kind": "covers",
+    "note": "One of the select services on your Amex list. Check it when you turn the free money on."
+   }
+  ]
+ },
+ {
+  "id": "wsj",
+  "name": "The Wall Street Journal",
+  "group": "News",
+  "monthlyUsd": 20,
+  "category": "other",
+  "credits": [
+   {
+    "cardId": "amex-platinum",
+    "benefitId": "digital-entertainment",
+    "kind": "covers",
+    "note": "One of the select services on your Amex list. Check it when you turn the free money on."
+   }
+  ]
+ },
+ {
+  "id": "peloton",
+  "name": "Peloton",
+  "group": "Fitness & travel",
+  "monthlyUsd": 44,
+  "category": "entertainment",
+  "credits": [
+   {
+    "cardId": "chase-sapphire-reserve",
+    "benefitId": "peloton",
+    "kind": "covers",
+    "note": "Your Peloton free money."
+   }
+  ]
+ },
+ {
+  "id": "clear",
+  "name": "CLEAR+",
+  "group": "Fitness & travel",
+  "monthlyUsd": 17.42,
+  "category": "other",
+  "credits": [
+   {
+    "cardId": "amex-platinum",
+    "benefitId": "clear-plus",
+    "kind": "covers",
+    "note": "Your CLEAR+ free money."
+   },
+   {
+    "cardId": "amex-green",
+    "benefitId": "clear-plus",
+    "kind": "covers",
+    "note": "Your CLEAR+ free money."
+   },
+   {
+    "cardId": "amex-business-platinum",
+    "benefitId": "clear-plus",
+    "kind": "covers",
+    "note": "Your CLEAR+ free money."
+   }
+  ]
+ }
+]
