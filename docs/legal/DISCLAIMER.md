@@ -24,7 +24,7 @@ PerkPilot is an independent, non-commercial project run by an individual. It is 
 
 ## 4. Trademarks
 
-All product names, card names, company names, logos and other marks mentioned in the Service are trademarks or registered trademarks of their respective owners. They are used only to identify the products being described, which is a nominative use, and their use does not imply any affiliation or endorsement. Card images in the Service are generic illustrations, not actual card artwork.
+All product names, card names, company names, logos and other marks mentioned in the Service are trademarks or registered trademarks of their respective owners. They are used only to identify the products being described, which is a nominative use, and their use does not imply any affiliation or endorsement. Pictures of cards in the Service are loaded directly from the card issuers' own websites, for identification only; the pictures and the marks in them belong to their issuers, and showing them does not imply any affiliation with or endorsement by the issuer. We do not copy or host them. Where no picture is available (or you switch pictures off in More), the Service shows a generated illustration instead.
 
 ## 5. Limitation
 

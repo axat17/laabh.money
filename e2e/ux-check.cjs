@@ -1,3 +1,4 @@
+const { stubImages, isIssuerImage } = require('./lib.cjs');
 // UX acceptance check (docs/UX-SPEC.md). Run against a preview server:
 //   npm run build && npx vite preview --port 4173 &  node e2e/ux-check.cjs [baseUrl] [--shots]
 // Uses a globally available `playwright`. Writes screenshots to docs/screenshots/v8-*.png with --shots.
@@ -19,9 +20,10 @@ async function newCtx(browser, vp, errors) {
   return ctx;
 }
 function watch(page, errors) {
+  stubImages(page.context());
   page.on('console', m => { if (m.type() === 'error') errors.push(`console: ${m.text()}`); });
   page.on('pageerror', e => errors.push(`pageerror: ${e.message}`));
-  page.on('request', r => { const u = r.url(); if (!u.startsWith(BASE.replace(/#.*/, '').replace(/\/$/, '')) && !u.startsWith('data:') && !u.startsWith('blob:')) errors.push(`external request: ${u}`); });
+  page.on('request', r => { const u = r.url(); if (!u.startsWith(BASE.replace(/#.*/, '').replace(/\/$/, '')) && !u.startsWith('data:') && !u.startsWith('blob:') && !isIssuerImage(r)) errors.push(`external request: ${u}`); });
 }
 const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v8-${name}.png`), fullPage: false }); };
 async function addBySearch(page, q, name) {

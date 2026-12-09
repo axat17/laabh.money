@@ -2,7 +2,7 @@
 // favourites add/remove, "Get the app" on the web, a11y, 320px. Run: npm run e2e  (writes docs/screenshots/v8-*.png with --shots)
 const fs = require('fs');
 const path = require('path');
-const { launch, baseUrl, reporter, seed, RAVI } = require('./lib.cjs');
+const { launch, baseUrl, reporter, seed, stubImages, isIssuerImage, RAVI } = require('./lib.cjs');
 const BASE = baseUrl();
 const SHOTS = process.argv.includes('--shots');
 const OUT = path.join(__dirname, '..', 'docs', 'screenshots');
@@ -34,13 +34,14 @@ async function axe(page, label) {
     const ctx = await browser.newContext({ viewport: { width, height }, colorScheme, reducedMotion: 'reduce', deviceScaleFactor: SHOTS ? 2 : 1, geolocation: { latitude: 40.7128, longitude: -74.006 }, permissions: ['geolocation'] });
     await seed(ctx, { cardIds: RAVI });
     const errors = []; const external = []; let tapped = false; let tilesBeforeTap = 0;
+    stubImages(ctx);
     await ctx.route(u => OVERPASS.test(u.hostname), r => r.fulfill({ json: OSM }));
     await ctx.route(u => u.hostname === TILE_HOST, r => { if (!tapped) tilesBeforeTap++; const u = r.request().url(); return u.includes('/styles/') ? r.fulfill({ json: STYLE }) : r.fulfill({ status: 204, body: '' }); });
     const page = await ctx.newPage();
     const origin = new URL(BASE).origin;
     page.on('console', m => { if (m.type() === 'error' && !/WebGL|webgl|Failed to load resource/.test(m.text())) errors.push(m.text()); });
     page.on('pageerror', e => { if (!/WebGL|webgl/i.test(e.message)) errors.push(e.message); });
-    page.on('request', r => { const u = new URL(r.url()); if (u.origin !== origin && !/^(data|blob):/.test(r.url())) external.push({ host: u.hostname, tapped }); });
+    page.on('request', r => { const u = new URL(r.url()); if (u.origin !== origin && !/^(data|blob):/.test(r.url())) if (!isIssuerImage(r)) external.push({ host: u.hostname, tapped }); });
 
     await page.goto(`${BASE}#/near-me`);
     await page.getByRole('button', { name: 'Find stores near me' }).first().waitFor();

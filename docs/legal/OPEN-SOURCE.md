@@ -66,6 +66,9 @@ The store catalog (`public/data/merchants.json`) is generated in part from the *
 ### Credit card information
 Card facts (fees, earn rates, credits) are compiled and paraphrased from public sources, mainly card issuers' official web pages; each card in `public/data/cards.json` lists its source URLs. Facts are not copyrightable, and no marketing text is copied. Card names and other marks belong to their owners (see [DISCLAIMER.md](DISCLAIMER.md)).
 
+### Card pictures
+Card pictures are not part of PerkPilot and are not stored in this repository. Each is the issuer's own public image, loaded by your browser straight from the issuer's website (the address list is `public/data/card-images.json`, limited to issuer and card-network domains) and used only to identify the card. The pictures and marks in them belong to their issuers; there is no affiliation or endorsement. Delete a card's entry to stop showing its picture.
+
 ### Icons
 Icons are from **Lucide** (ISC License), https://lucide.dev.
 

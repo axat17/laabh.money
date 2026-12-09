@@ -88,7 +88,7 @@ The Service relies on third-party services, including a static web host (GitHub 
 
 ## 10. Intellectual property and trademarks
 
-10.1 Card names, bank names, card network names, merchant names, logos and other marks referenced in the Service are the property of their respective owners. Their use in the Service is for identification and informational purposes only and does not imply any affiliation, sponsorship or endorsement. Card images in the Service are generic illustrations, not reproductions of actual card designs.
+10.1 Card names, bank names, card network names, merchant names, logos and other marks referenced in the Service are the property of their respective owners. Their use in the Service is for identification and informational purposes only and does not imply any affiliation, sponsorship or endorsement. Pictures of cards are loaded directly from the card issuers' own websites, for identification only; we do not copy or host them. The pictures, card designs and marks in them belong to the issuers, and showing them does not imply any affiliation, sponsorship or endorsement. Where no picture is available, or you switch pictures off in More, the Service shows a generated illustration instead.
 
 10.2 The name "PerkPilot" and the PerkPilot visual identity may not be used in a way that suggests that a modified or separate version of the Service is the official Service or is endorsed by us.
 

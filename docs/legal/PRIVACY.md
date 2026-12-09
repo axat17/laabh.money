@@ -85,6 +85,10 @@ You can deny or revoke location permission at any time in your browser or phone 
 
 The credit card information in the Service is compiled from public sources. Once a day, an automated job run on GitHub's infrastructure checks a limited number of public card-issuer web pages and public news feeds for changes. It respects robots.txt rules, identifies itself with an honest user-agent, and limits its request rate. This process does not involve any visitor or user information.
 
+## 6A. Card pictures (optional, on by default)
+
+To help you recognise your cards, the Service shows each card's picture. The picture is loaded directly by your browser from the card issuer's own website or image server (for example an American Express, Chase or Capital One image address). That server therefore sees your IP address and browser details (such as your browser type and the page that asked, which we ask your browser not to send), as with any image on the web, and the issuer's own privacy policy applies to what it logs. **Nothing about your wallet, your cards or you is sent**: the request is only for the picture of a card the Service is showing. The pictures and the marks in them belong to their issuers; we do not copy or host them. You can switch this off at any time under **More, Show real card pictures**: when it is off, your browser makes no picture requests at all and generated illustrations are shown instead.
+
 ## 7. Service providers
 
 We use the following providers to operate the Service. They process information on our behalf or as independent operators of their own services, under their own terms and privacy policies.

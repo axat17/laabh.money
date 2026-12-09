@@ -1,3 +1,4 @@
+const { stubImages, isIssuerImage } = require('./lib.cjs');
 // Tools pages UX check (docs/UX-SPEC.md "More tools pages"). Run against a preview server:
 //   npm run build && npx vite preview --port 4173 &  node e2e/tools-check.cjs [baseUrl] [--shots]
 // Or just: npm run e2e  (builds, starts a preview server and runs every e2e/*-check.cjs).
@@ -17,9 +18,10 @@ const url = p => `${BASE}#${p}`;
 const origin = BASE.replace(/#.*/, '').replace(/\/$/, '');
 
 function watch(page, errors) {
+  stubImages(page.context());
   page.on('console', m => { if (m.type() === 'error') errors.push(`console: ${m.text()}`); });
   page.on('pageerror', e => errors.push(`pageerror: ${e.message}`));
-  page.on('request', r => { const u = r.url(); if (!u.startsWith(origin) && !u.startsWith('data:') && !u.startsWith('blob:')) errors.push(`external request: ${u}`); });
+  page.on('request', r => { const u = r.url(); if (!u.startsWith(origin) && !u.startsWith('data:') && !u.startsWith('blob:') && !isIssuerImage(r)) errors.push(`external request: ${u}`); });
 }
 async function readIcs(page, click) {
   const [dl] = await Promise.all([page.waitForEvent('download'), click()]);
