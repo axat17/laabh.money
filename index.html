@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>PerkPilot — which credit card to use, and free money reminders</title>
     <meta name="description" content="Tell us which credit cards you have. We’ll tell you which card to use, and remind you about free money your cards give you. Free, no sign-up." />
-    <meta name="theme-color" content="#FAF8F3" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#070D1A" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#FAF6EE" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0A1B1C" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="./icons/favicon-32.png" sizes="32x32" type="image/png" />
@@ -23,8 +23,8 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://perkpilot.app/og-image.png" />
     <script>
-      // Apply a saved light/dark choice before first paint (no flash). See src/app/theme.ts.
-      try { var t = localStorage.getItem('perkpilot.theme') || localStorage.getItem('laabh.theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+      // Apply a saved light/dark choice before first paint (no flash). See src/theme/mode.ts.
+      try { var t = localStorage.getItem('perkpilot.theme') || localStorage.getItem('laabh.theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; var d = t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; document.documentElement.style.background = d ? '#0A1B1C' : '#FAF6EE'; } catch (e) {}
     </script>
   </head>
   <body>
