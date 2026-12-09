@@ -23,7 +23,14 @@ jobs:
       - run: npx vitest run
       - run: npm run validate:data
       - run: npx playwright install --with-deps chromium
-      - run: npm run e2e   # builds dist/ too
+      - run: npm run e2e   # builds dist/ too (without sign-in config, so e2e checks the local-only app)
+      # Final build for the site. Sign-in + sync turn on only when both Actions variables are set
+      # (Settings -> Secrets and variables -> Actions -> Variables). Both values are public by design.
+      - name: Build site
+        run: npm run build
+        env:
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
