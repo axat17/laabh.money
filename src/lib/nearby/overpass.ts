@@ -3,7 +3,13 @@ import type { Merchant } from '../schema';
 import { isNative } from '../native/platform';
 import { buildQuery, DEFAULT_RADIUS_M, MAX_RESULTS, parseOverpass, roundCoord, type NearbyStore } from './osm';
 
-export const OVERPASS_ENDPOINTS = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
+export const OVERPASS_ENDPOINTS = [
+  'https://overpass-api.de/api/interpreter',
+  'https://overpass.private.coffee/api/interpreter',
+  'https://overpass.kumi.systems/api/interpreter',
+];
+/** Free public servers are often busy (429/504); one quick second pass over the list rescues most taps. */
+const PASSES = 2;
 /** Rounding to 0.01° moves the centre up to ~0.8 km, so we search a bit wider and filter by true distance locally. */
 const ROUNDING_SLACK_M = 800;
 
@@ -54,7 +60,8 @@ export async function fetchNearby(pos: Position, merchants: Merchant[], opts: Fe
   if (!json) {
     const doFetch = opts.fetcher ?? fetch;
     let lastErr: unknown = null;
-    for (const url of opts.endpoints ?? OVERPASS_ENDPOINTS) {
+    const list = opts.endpoints ?? OVERPASS_ENDPOINTS;
+    outer: for (let pass = 0; pass < PASSES; pass++) for (const url of list) {
       if (opts.signal?.aborted) throw new NearbyError('aborted', 'Cancelled.');
       const ctl = new AbortController();
       const onAbort = () => ctl.abort();
@@ -64,7 +71,7 @@ export async function fetchNearby(pos: Position, merchants: Merchant[], opts: Fe
         const res = await doFetch(url, { method: 'POST', body: new URLSearchParams({ data: query }), signal: ctl.signal, headers: { Accept: 'application/json' } });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         json = await res.json();
-        break;
+        break outer;
       } catch (e) {
         if (opts.signal?.aborted) throw new NearbyError('aborted', 'Cancelled.');
         lastErr = e;

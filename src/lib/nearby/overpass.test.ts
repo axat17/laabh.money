@@ -20,6 +20,13 @@ describe('fetchNearby', () => {
     expect(r).toHaveLength(1);
     expect(r[0].category).toBe('gas');
   });
+  it('makes a second pass when every server is busy the first time', async () => {
+    let n = 0;
+    const fetcher = vi.fn(async () => (++n <= 2 ? ({ ok: false, status: 429 } as Response) : ok([el])));
+    const r = await fetchNearby({ lat: 40.75, lon: -73.99 }, [], { fetcher: fetcher as unknown as typeof fetch, endpoints: ['https://a', 'https://b'] });
+    expect(fetcher).toHaveBeenCalledTimes(3);
+    expect(r).toHaveLength(1);
+  });
   it('caches in memory and filters by the real radius', async () => {
     const fetcher = vi.fn(async () => ok([el, { ...el, id: 2, lat: 40.80, name: 'far' }]));
     const opts = { fetcher: fetcher as unknown as typeof fetch, endpoints: ['https://a'], radiusM: 1500 };
