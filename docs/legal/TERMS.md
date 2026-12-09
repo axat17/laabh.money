@@ -45,7 +45,7 @@ By accessing or using the Service, you agree to be bound by these Terms and by o
 
 The card information in the Service consists of facts compiled from publicly available sources and is provided for informational purposes only, subject to the Disclaimer.
 
-4.4 **Your contributions.** If you submit code, data corrections or other contributions to the public repository, you agree that they are licensed under the MIT License (for code) and may be published and modified in the repository, and you represent that you have the right to submit them.
+4.4 **Your contributions.** If you submit code, data corrections or other contributions to the project, you agree that they are licensed under the MIT License (for code) and may be published and modified as part of the project, and you represent that you have the right to submit them.
 
 ## 5. No financial, legal or tax advice
 
@@ -84,7 +84,7 @@ Using the published source code under the MIT License (for example, running your
 
 ## 9. Third-party services and links
 
-The Service relies on third-party services, including Cloudflare (website hosting and optional cookieless visit counts), Supabase (authentication and database for optional accounts), an email delivery provider (account emails), and the OpenStreetMap Overpass API (optional "stores near me" lookups), and may link to third-party websites such as card issuers' pages. These third parties are not under our control, and your use of them is subject to their own terms and privacy policies. We are not responsible for third-party services, websites, content or practices, and a link does not imply endorsement.
+The Service relies on third-party services, including a static web host (GitHub Pages or Cloudflare Pages) and Cloudflare Web Analytics (optional, cookieless visit counts), Supabase (authentication and database for optional accounts), an email delivery provider (account emails), and the OpenStreetMap Overpass API (optional "stores near me" lookups), and may link to third-party websites such as card issuers' pages. These third parties are not under our control, and your use of them is subject to their own terms and privacy policies. We are not responsible for third-party services, websites, content or practices, and a link does not imply endorsement.
 
 ## 10. Intellectual property and trademarks
 
@@ -122,7 +122,7 @@ You may stop using the Service at any time and may delete your account from with
 
 ## 16. Changes to these Terms
 
-We may update these Terms from time to time. When we do, we will change the "Last updated" date above and, for material changes, provide notice in the Service. The current version, and its change history, is available in the public repository. Your continued use of the Service after the updated Terms take effect means you accept them. If you do not agree to the updated Terms, stop using the Service and, if you have an account, delete it.
+We may update these Terms from time to time. When we do, we will change the "Last updated" date above and, for material changes, provide notice in the Service. The current version is always available in the Service, and earlier versions are available on request. Your continued use of the Service after the updated Terms take effect means you accept them. If you do not agree to the updated Terms, stop using the Service and, if you have an account, delete it.
 
 ## 17. Governing law
 

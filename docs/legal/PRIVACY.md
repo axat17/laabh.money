@@ -50,7 +50,7 @@ If you choose to create an account, we use **Supabase** (a database and authenti
 | Password hash (bcrypt) | To check your password when you sign in. We never see or store your actual password. | Supabase (authentication service) | Until you delete your account | "Delete my account" in the app |
 | Two-factor authentication settings (only if you turn it on) | To protect your account with an authenticator-app code | Supabase (authentication service) | Until you turn it off or delete your account | Turn off in the app, or delete your account |
 | Account timestamps (for example, when the account was created, last signed in, email confirmed) | Normal operation and security of the account | Supabase (authentication service) | Until you delete your account | "Delete my account" in the app |
-| Wallet data (which cards you have, card-opening month, benefits you ticked, settings) | To sync your wallet across your devices | Supabase (database), in a row only your account can access | Until you change it or delete your account | Edit in the app, or "Delete my account" |
+| Wallet data (which cards you have, card-opening month, benefits you ticked, settings) | To sync your wallet across your devices | Supabase (database), in a row that other users cannot access. The operator, as administrator of the database, can technically access stored data, but only does so to run, secure or fix the Service or to comply with law, and does not use it for any other purpose | Until you change it or delete your account | Edit in the app, or "Delete my account" |
 | Sign-in session token | To keep you signed in on your device | Your device's local storage | Until you sign out or it expires | Sign out, or clear browser/app data |
 | Technical request data (such as IP address, request time and browser user agent) | Processed by Supabase as part of operating and securing its service (for example, rate limiting and abuse prevention) | Supabase systems | According to Supabase's policies | Not controlled by us; see Supabase's privacy policy |
 
@@ -79,7 +79,7 @@ We use the following providers to operate the Service. They process information 
 
 | Provider | What it does for PerkPilot | Information involved | Privacy policy |
 |---|---|---|---|
-| Cloudflare (Cloudflare Pages, Web Analytics) | Hosts the website; if enabled, counts visits without cookies | Like any web host, Cloudflare may log technical data such as your IP address and the requested web address when you load the website. Cloudflare Web Analytics, if enabled, uses no cookies, does not track you across sites and is not loaded when your browser sends Do Not Track or Global Privacy Control | https://www.cloudflare.com/privacypolicy/ |
+| Website host (GitHub Pages or Cloudflare Pages) and Cloudflare Web Analytics | Hosts the website; if enabled, counts visits without cookies | Like any web host, GitHub or Cloudflare may log technical data such as your IP address and the requested web address when you load the website. Cloudflare Web Analytics, if enabled, uses no cookies, does not track you across sites and is not loaded when your browser sends Do Not Track or Global Privacy Control | https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement and https://www.cloudflare.com/privacypolicy/ |
 | Supabase | Authentication and database for optional accounts | Email, password hash, account timestamps, 2FA settings, wallet data; technical request data | https://supabase.com/privacy |
 | Email delivery provider (for example, Resend) | Sends verification and password-reset emails | Your email address and the email content | https://resend.com/legal/privacy-policy (if Resend is used) |
 | OpenStreetMap Overpass API | Finds nearby places, only when you tap "Stores near me" | Rounded location (about 1 km) and your IP address | https://osmfoundation.org/wiki/Privacy_Policy and the policy of the Overpass server operator |
@@ -146,4 +146,4 @@ PerkPilot is operated from the United States and is focused on U.S. credit cards
 
 ## 16. Changes to this Privacy Policy
 
-We may update this Privacy Policy from time to time, for example when we add or change a feature or a provider. We will update the "Last updated" date and, for material changes, give notice in the Service before the change takes effect where practicable. Past versions are available in the history of the public repository.
+We may update this Privacy Policy from time to time, for example when we add or change a feature or a provider. We will update the "Last updated" date and, for material changes, give notice in the Service before the change takes effect where practicable. Earlier versions are available on request.

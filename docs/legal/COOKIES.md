@@ -24,7 +24,7 @@ The exact key names may change as the Service is updated, but any new item will 
 
 ## 3. Third parties
 
-- **Cloudflare**, which hosts the website, does not set tracking cookies through PerkPilot (its optional Web Analytics is cookieless), but it may log technical data such as IP addresses when it serves pages (see the [Privacy Policy](PRIVACY.md)).
+- **The website host (GitHub Pages or Cloudflare Pages)**, does not set tracking cookies through PerkPilot (its optional Web Analytics is cookieless), but it may log technical data such as IP addresses when it serves pages (see the [Privacy Policy](PRIVACY.md)).
 - **Supabase** (only if you sign in) stores your session in your device's local storage as described above.
 - **OpenStreetMap Overpass API** (only if you tap "Stores near me") receives a direct request from your device; PerkPilot does not set any cookies for it.
 
