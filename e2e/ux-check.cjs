@@ -3,7 +3,7 @@ const { stubImages, isIssuerImage } = require('./lib.cjs');
 //   npm run build && npx vite preview --port 4173 &  node e2e/ux-check.cjs [baseUrl] [--shots]
 // Uses a globally available `playwright`. Writes screenshots to docs/screenshots/v8-*.png with --shots.
 const { chromium } = require('playwright');
-const OPT = '.ant-select-dropdown:not(.ant-select-dropdown-hidden) .ant-select-item-option'; // antd AutoComplete options
+const OPT = '[data-combobox] [role=option]'; // store/card combobox options
 const fs = require('fs');
 const path = require('path');
 const BASE = (process.argv.find(a => a.startsWith('http')) || 'http://localhost:4173/').replace(/\/?$/, '/');
@@ -64,7 +64,7 @@ async function run(browser, vp, tag) {
   await addBySearch(page, 'Freedom Unlimited', 'Chase Freedom Unlimited');
   await page.goto(url('/'));
   await page.reload();
-  await page.getByRole('heading', { name: 'You have 4 cards.' }).waitFor();
+  await page.getByText('You have 4 cards.').waitFor();
   ok(/ends this month/.test(await page.getByTestId('month-money').innerText()), 'home shows the free money that ends this month');
   await shot(page, `home-cards-${tag}`);
   await page.goto(url('/which-card/dining'));
@@ -116,7 +116,7 @@ async function run(browser, vp, tag) {
   await p2.goto(link);
   await p2.getByRole('dialog', { name: 'Load these cards?' }).waitFor();
   await p2.getByRole('button', { name: 'Yes, load these cards' }).click();
-  ok(await p2.getByRole('heading', { name: 'You have 4 cards.' }).waitFor().then(() => true, () => false), 'mover: cards appear on new device');
+  ok(await p2.getByText('You have 4 cards.').waitFor().then(() => true, () => false), 'mover: cards appear on new device');
   await ctx2.close();
   // redirects
   for (const [from, to] of [['/benefits', '/free-money'], ['/wallet', '/'], ['/best', '/which-card'], ['/merchants', '/which-card'], ['/cards', '/add']]) {
@@ -126,7 +126,7 @@ async function run(browser, vp, tag) {
   // tap targets
   for (const p of ['/', '/which-card/groceries', '/free-money', '/more', '/backup']) {
     await page.goto(url(p)); await page.waitForTimeout(150);
-    const small = await page.$$eval('button, input, select, nav a, .cat-tile, .tile, .more-list a, .pick', els => els.filter(e => !e.closest('.ant-input-clear-icon')).filter(e => { const t = e.closest('.ant-input-affix-wrapper, .ant-input-number, .ant-select, .ant-list-item') || e; const r = t.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.height < 24 || r.width < 24); }).map(e => (e.getAttribute('aria-label') || e.textContent || e.tagName).trim().slice(0, 30)));
+    const small = await page.$$eval('button, input, select, nav a, .cat-tile, .tile, .more-list a, .pick', els => els.filter(e => { const t = e; const r = t.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.height < 24 || r.width < 24); }).map(e => (e.getAttribute('aria-label') || e.textContent || e.tagName).trim().slice(0, 30)));
     ok(small.length === 0, `tap targets >= 24px (WCAG 2.2 AA) on ${p}${small.length ? ': ' + small.join(' | ') : ''}`);
   }
   // tools render inside shell

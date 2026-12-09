@@ -113,7 +113,7 @@ async function run(browser, vp, tag) {
     await page.waitForTimeout(100);
     const m = (await page.locator('body').innerText()).match(BANNED);
     ok(!m, `no banned words on ${p}${m ? ` (found "${m[0]}")` : ''}`);
-    const small = await page.$$eval('main button, main input, main select, main .pick, main .cat-tile', els => els.filter(e => !e.closest('.ant-input-clear-icon')).filter(e => { const t = e.closest('.ant-input-affix-wrapper, .ant-input-number, .ant-select, .ant-list-item') || e; const r = t.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.height < 24 || r.width < 24); }).map(e => (e.getAttribute('aria-label') || e.textContent || e.tagName).trim().slice(0, 30)));
+    const small = await page.$$eval('main button, main input, main select, main .pick, main .cat-tile', els => els.filter(e => { const t = e; const r = t.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.height < 24 || r.width < 24); }).map(e => (e.getAttribute('aria-label') || e.textContent || e.tagName).trim().slice(0, 30)));
     ok(small.length === 0, `tap targets >= 24px (WCAG 2.2 AA) on ${p}${small.length ? ': ' + small.join(' | ') : ''}`);
   }
   // empty wallet: friendly empty states with a next step
@@ -121,7 +121,7 @@ async function run(browser, vp, tag) {
   const p2 = await ctx2.newPage(); watch(p2, errors);
   for (const p of Object.keys(PAGES)) {
     await p2.goto(url(p)); await p2.locator('main h1').waitFor();
-    ok(await p2.locator('main a.btn, main button.btn, main .ant-btn, main input[type=search], main .step-btn').count() > 0, `empty wallet: ${p} shows a next step`);
+    ok(await p2.locator('main a.btn, main button.btn, main [data-btn], main input[type=search], main .step-btn').count() > 0, `empty wallet: ${p} shows a next step`);
   }
   await ctx2.close();
   for (const w of [320, 390]) {

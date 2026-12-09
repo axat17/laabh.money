@@ -4,7 +4,6 @@
 const fs = require('fs');
 const path = require('path');
 const { launch, baseUrl, reporter, watch, seed, RAVI } = require('./lib.cjs');
-const OPT = '.ant-select-dropdown:not(.ant-select-dropdown-hidden) .ant-select-item-option'; // antd Select options
 const BASE = baseUrl();
 const SHOTS = process.argv.includes('--shots');
 const OUT = path.join(__dirname, '..', 'docs', 'screenshots');
@@ -26,8 +25,8 @@ async function visibleText(page) {
     return out.join(' ');
   });
 }
-const pickLane = async (page, name) => { await page.locator('#fm-lane').click(); await page.locator(OPT).filter({ hasText: name }).first().click(); };
-const primaryCount = page => page.locator('main .ant-btn-primary:not(.ant-btn-dangerous)').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
+const pickLane = async (page, name) => { await page.locator('#fm-lane').selectOption({ label: name }); };
+const primaryCount = page => page.locator('main [data-btn][data-variant=default]').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
 async function axe(page, label) {
   await page.addScriptTag({ content: AXE });
   // Freeze colour transitions so axe never samples a half-faded colour (CI is slower than local).
@@ -161,7 +160,7 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     await page.getByRole('button', { name: /Print or save as PDF/ }).click();
     ok(await page.evaluate(() => window.__printed) === 1, 'report: Print / save as PDF calls window.print()');
     await page.emulateMedia({ media: 'print' });
-    ok(await page.locator('.ant-layout-sider, nav[aria-label=Main]').first().evaluate(e => getComputedStyle(e).display) === 'none' && await page.locator('.no-print').first().evaluate(e => getComputedStyle(e).display) === 'none', 'report: print view hides the app bars and buttons');
+    ok(await page.locator('nav[aria-label=Main]').first().evaluate(e => getComputedStyle(e).display) === 'none' && await page.locator('.no-print').first().evaluate(e => getComputedStyle(e).display) === 'none', 'report: print view hides the app bars and buttons');
     await page.emulateMedia({ media: 'screen' });
     ok(await primaryCount(page) === 1, 'report: exactly one filled button');
     await shot(page, `report-${tag}`);

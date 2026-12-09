@@ -55,7 +55,7 @@ const settled = page => page.waitForFunction(() => [...document.images].every(i 
   {
     const { ctx, page } = await open(browser, { width: 390, colorScheme: 'dark' });
     await page.goto(url('/add')); await pics(page).first().waitFor(); await settled(page);
-    ok(await page.locator('[data-card-frame]').first().evaluate(f => getComputedStyle(f).backgroundColor) === 'rgb(44, 44, 46)', 'dark: plate is #2C2C2E');
+    ok(await page.locator('[data-card-frame]').first().evaluate(f => getComputedStyle(f).backgroundColor) === 'rgb(28, 47, 87)', 'dark: plate is lifted navy #1C2F57');
     await shot(page, 'add-cards-dark-mobile');
     await ctx.close();
   }
@@ -86,7 +86,7 @@ const settled = page => page.waitForFunction(() => [...document.images].every(i 
   {
     const { ctx, page, log } = await open(browser, { fail: true, watched: false });
     await page.goto(url('/'));
-    await page.getByText('Add a card').first().waitFor();
+    await page.locator('main h1').first().waitFor();
     await page.waitForFunction(() => document.querySelectorAll('img[data-card-picture]').length === 0 && document.querySelectorAll('[data-card-frame]').length >= 5);
     ok(true, 'failed pictures are replaced by generated art');
     const first = log.length;

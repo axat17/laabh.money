@@ -1,7 +1,7 @@
 // QA regression checks found in the exploratory pass (docs/QA-REPORT.md): layout at 320–1280px, numbers that must
 // match between pages, dates on tricky days, undo, clear-all, keyboard use, back button, deep links, 404, data failure.
 const { launch, baseUrl, reporter, watch, seed, RAVI } = require('./lib.cjs');
-const OPT = '.ant-select-dropdown:not(.ant-select-dropdown-hidden) .ant-select-item-option'; // antd AutoComplete options
+const OPT = '[data-combobox] [role=option]'; // store/card combobox options
 const BASE = baseUrl();
 const { ok, finish } = reporter();
 const url = p => `${BASE}#${p}`;
@@ -183,7 +183,7 @@ async function clearAll(browser) {
   ok(await page.evaluate(() => JSON.parse(localStorage.getItem('perkpilot.v1')).cardIds.length) === 4, 'Undo brings everything back');
   await page.getByRole('button', { name: /Remove everything/ }).click();
   await page.getByRole('button', { name: 'Yes, remove everything' }).click();
-  await page.getByRole('link', { name: /My cards/ }).first().click();
+  await page.getByRole('link', { name: /^Home$/ }).first().click();
   ok(await seen(page.getByLabel('Which cards do you have?')), 'home shows the first-visit picker after removing everything');
   await ctx.close();
 }
@@ -264,9 +264,9 @@ async function kidWords(browser) {
       });
       const bad = [...new Set((text.match(BANNED) || []).map(w => w.toLowerCase()))];
       ok(bad.length === 0, `${cards.length} cards ${r}: no jargon${bad.length ? ' — found: ' + bad.join(', ') : ''}`);
-      const intro = await page.locator('main [data-testid=page-what], main .ant-empty-description').first().innerText().catch(() => '');
+      const intro = await page.locator('main [data-testid=page-what]').first().innerText().catch(() => '');
       ok(intro.length > 10, `${cards.length} cards ${r}: first line explains the page`);
-      const filled = await page.locator('main .ant-btn-primary:not(.ant-btn-dangerous), main .btn:not(.secondary):not(.ghost):not(.danger):not(.done):not([aria-pressed=true])').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
+      const filled = await page.locator('main [data-btn][data-variant=default], main .btn:not(.secondary):not(.ghost):not(.danger):not(.done):not([aria-pressed=true])').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
       ok(filled <= 1, `${cards.length} cards ${r}: at most one filled main button (${filled})`);
     }
     await ctx.close();
@@ -283,7 +283,7 @@ async function secretLink(browser) {
   await other.page.goto(link);
   const dlg = other.page.getByRole('dialog', { name: 'Load these cards?' });
   await dlg.waitFor();
-  // antd Modal: aria-modal dialog, focus moves into it on the first Tab (stock rc-dialog focus handling)
+  // Radix Dialog: aria-modal dialog, focus is trapped inside it
   await other.page.keyboard.press('Tab');
   ok(await dlg.getAttribute('aria-modal') === 'true' && await other.page.evaluate(() => !!document.activeElement.closest('[role=dialog]')), 'the "Load these cards?" dialog is modal and takes focus on Tab');
   await other.page.keyboard.press('Escape');
