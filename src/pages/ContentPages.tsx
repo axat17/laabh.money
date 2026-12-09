@@ -14,6 +14,7 @@ const PAGES: { to: string; label: string; icon: LucideIcon; tint: Tint }[] = [
   { to: '/methodology', label: 'How we pick the best card', icon: Sigma, tint: 'violet' },
   { to: '/terms', label: 'Terms of use', icon: FileText, tint: 'slate' },
   { to: '/disclaimer', label: 'The small print', icon: FileText, tint: 'slate' },
+  { to: '/cookies', label: 'Cookies and storage', icon: FileText, tint: 'slate' },
 ];
 
 function Page({ title, what, children }: { title: string; what: string; children: React.ReactNode }) {
@@ -63,22 +64,6 @@ export function AboutPage() {
   );
 }
 
-export function PrivacyPage() {
-  return (
-    <Page title="Your privacy" what="Short answer: your cards never leave your phone.">
-      <ul>
-        <li><strong>No account.</strong> There’s nothing to sign up for. We have no place to keep your info.</li>
-        <li><strong>Saved on this device.</strong> The cards you pick and the things you tick off are saved in this browser only.</li>
-        <li><strong>No tracking.</strong> No ads, no cookies, no spying.</li>
-        <li><strong>Your secret link</strong> has your cards inside it. Anyone with the link can see which cards you have, so only send it to yourself or people you trust.</li>
-        <li><strong>If you clear your browser, your cards are gone.</strong> <Link to="/backup">Save a backup</Link> to be safe.</li>
-        <li><strong>Calendar reminders</strong> are made right on your phone. Nothing is sent to us.</li>
-      </ul>
-      <Callout tone="warning">We will <strong>never</strong> ask for your card number, bank login or password. Never type them here.</Callout>
-    </Page>
-  );
-}
-
 export function MethodologyPage() {
   return (
     <Page title="How we pick the best card" what="Here is how we do the math, in plain words.">
@@ -119,31 +104,3 @@ export function FaqPage() {
   );
 }
 
-export function DisclaimerPage() {
-  return (
-    <Page title="The small print" what="Please read this before you rely on PerkPilot.">
-      <ul>
-        <li>PerkPilot gives information, <strong>not money advice</strong>.</li>
-        <li>We are not part of any bank or card company. Card names belong to their owners. Our card pictures are just drawings.</li>
-        <li>Banks change their rules and fees often. Always check with your bank before you count on something.</li>
-        <li>When we mention a card you don’t have, it’s just for your information. We are not telling you to apply.</li>
-        <li>What points are worth is our best guess. Yours may be different.</li>
-      </ul>
-    </Page>
-  );
-}
-
-/** Placeholder until the full Terms page lands (wave B renders docs/legal/TERMS.md). */
-export function TermsPage() {
-  return (
-    <Page title="Terms of use" what="The short version of the rules for using PerkPilot.">
-      <ul>
-        <li><strong>Free to use.</strong> PerkPilot is free. There are no ads and no bank pays us.</li>
-        <li><strong>Not money advice.</strong> Card facts change often and can be wrong. Always check with your bank before you decide.</li>
-        <li><strong>Your account is yours.</strong> If you make an account, keep your password safe. You can delete your account and data at any time.</li>
-        <li><strong>Be kind.</strong> Don’t misuse the app or try to break it.</li>
-      </ul>
-      <p>See also <Link to="/privacy">Your privacy</Link> and <Link to="/disclaimer">The small print</Link>.</p>
-    </Page>
-  );
-}

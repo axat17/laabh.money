@@ -3,7 +3,7 @@
 **Effective date:** December 9, 2026
 **Last updated:** December 9, 2026
 
-These Terms of Service ("Terms") govern your access to and use of the PerkPilot website at https://perkpilot.app, the PerkPilot mobile applications for iOS and Android, and any related features (together, the "Service"). The Service is operated by an individual as a personal, non-commercial, open-source project ("PerkPilot", "we", "us" or "our").
+These Terms of Service ("Terms") govern your access to and use of the PerkPilot website at https://perkpilot.app, the PerkPilot mobile applications for iOS and Android, and any related features (together, the "Service"). The Service is operated by an individual as a personal, non-commercial project ("PerkPilot", "we", "us" or "our").
 
 Please read these Terms carefully. They include a disclaimer of warranties (Section 12) and a limitation of liability (Section 13).
 
@@ -33,11 +33,11 @@ By accessing or using the Service, you agree to be bound by these Terms and by o
 
 3.5 **Availability.** The Service is provided on a best-effort basis. We may change, suspend or discontinue any part of the Service at any time, with or without notice, and we are not obligated to provide support, updates or any particular feature.
 
-## 4. Non-commercial and open-source nature
+## 4. Non-commercial nature
 
-4.1 **Free and non-commercial.** The Service is free. It has no advertising, no analytics or tracking, no affiliate or referral links, no sponsored rankings, no paid features, and it does not accept donations or sponsorships. We do not receive compensation from any bank, card issuer or card network.
+4.1 **Free and non-commercial.** The Service is free. It has no advertising, no tracking (only optional, cookieless, aggregate visit counts — see the Privacy Policy), no affiliate or referral links, no sponsored rankings, no paid features, and it does not accept donations or sponsorships. We do not receive compensation from any bank, card issuer or card network.
 
-4.2 **Source code.** The source code of the Service is published at https://github.com/axat17/laabh.money under the MIT License (see the `LICENSE` file in the repository). Your rights to use, copy, modify and distribute the **source code** are governed by that license, not by these Terms.
+4.2 **Source code.** The source code of the Service is licensed under the MIT License (see the `LICENSE` file distributed with the source code). Your rights to use, copy, modify and distribute the **source code** are governed by that license, not by these Terms.
 
 4.3 **Content and data.** The MIT License applies to the source code. It does not grant any rights in:
 - names, logos, trademarks or service marks of banks, card issuers, card networks, merchants or other third parties;
@@ -53,7 +53,7 @@ The Service provides general information only. **Nothing in the Service is finan
 
 ## 6. Accuracy of information
 
-Card terms, fees, rewards, benefits and offers are set by card issuers and change frequently. Although we attempt to keep information current (including through automated daily checks of public issuer web pages), information in the Service may be incomplete, inaccurate or out of date, and some information is labeled as not yet verified. **Always confirm terms directly with your card issuer before relying on them.** You can report errors through the "Report a mistake" links in the Service or at https://github.com/axat17/laabh.money/issues.
+Card terms, fees, rewards, benefits and offers are set by card issuers and change frequently. Although we attempt to keep information current (including through automated daily checks of public issuer web pages), information in the Service may be incomplete, inaccurate or out of date, and some information is labeled as not yet verified. **Always confirm terms directly with your card issuer before relying on them.** You can report errors through the "Report a mistake" and "Tell us" links in the Service.
 
 ## 7. Accounts and security
 
@@ -84,7 +84,7 @@ Using the published source code under the MIT License (for example, running your
 
 ## 9. Third-party services and links
 
-The Service relies on third-party services, including GitHub (website hosting), Supabase (authentication and database for optional accounts), an email delivery provider (account emails), and the OpenStreetMap Overpass API (optional "stores near me" lookups), and may link to third-party websites such as card issuers' pages. These third parties are not under our control, and your use of them is subject to their own terms and privacy policies. We are not responsible for third-party services, websites, content or practices, and a link does not imply endorsement.
+The Service relies on third-party services, including Cloudflare (website hosting and optional cookieless visit counts), Supabase (authentication and database for optional accounts), an email delivery provider (account emails), and the OpenStreetMap Overpass API (optional "stores near me" lookups), and may link to third-party websites such as card issuers' pages. These third parties are not under our control, and your use of them is subject to their own terms and privacy policies. We are not responsible for third-party services, websites, content or practices, and a link does not imply endorsement.
 
 ## 10. Intellectual property and trademarks
 
@@ -96,7 +96,7 @@ The Service relies on third-party services, including GitHub (website hosting), 
 
 ## 11. Feedback
 
-If you send us suggestions, error reports or other feedback, you agree that we may use it without restriction or compensation to you. Feedback submitted through GitHub issues is public.
+If you send us suggestions, error reports or other feedback, you agree that we may use it without restriction or compensation to you. Feedback sent through the in-app “Tell us” form is anonymous; please do not include personal information in it.
 
 ## 12. Disclaimer of warranties
 
@@ -152,7 +152,7 @@ These Terms are governed by the laws of the United States and the State of **[ST
 
 ## 20. Contact
 
-- **GitHub issues (public):** https://github.com/axat17/laabh.money/issues
+- **Feedback:** the in-app “Tell us” form (anonymous; no reply possible)
 - **Email (for private matters, including account or privacy requests):** **[CONTACT EMAIL — to be filled in by the owner]**
 
-Please do not post personal information, such as your email address, in public GitHub issues.
+Please do not include personal information in messages sent through the in-app form.

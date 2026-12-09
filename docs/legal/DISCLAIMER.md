@@ -14,11 +14,11 @@ Rankings such as "best card for groceries" are produced by a simple, published m
 
 Card information in the Service is compiled from publicly available sources, including issuer websites. Card issuers change fees, rewards, credits and offers often and without notice to us. Although the Service shows a source and "last checked" date for card data and runs daily automated checks of public issuer pages, **information may be incomplete, inaccurate or out of date**, and some information is labeled as not yet verified. Store categories and nearby-place results come from open data (such as OpenStreetMap and the name-suggestion-index) and may also be wrong.
 
-**Always confirm the current terms with your card issuer before relying on them.** You can report a mistake from any card page or at https://github.com/axat17/laabh.money/issues.
+**Always confirm the current terms with your card issuer before relying on them.** You can report a mistake from any card page (“Report a mistake”).
 
 ## 3. No affiliation
 
-PerkPilot is an independent, non-commercial, open-source project run by an individual. It is **not affiliated with, endorsed by, sponsored by or connected to** any bank, card issuer, card network (such as Visa, Mastercard, American Express or Discover), loyalty program, or merchant. PerkPilot receives no compensation from any of them and uses no affiliate or referral links.
+PerkPilot is an independent, non-commercial project run by an individual. It is **not affiliated with, endorsed by, sponsored by or connected to** any bank, card issuer, card network (such as Visa, Mastercard, American Express or Discover), loyalty program, or merchant. PerkPilot receives no compensation from any of them and uses no affiliate or referral links.
 
 ## 4. Trademarks
 

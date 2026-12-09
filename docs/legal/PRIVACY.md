@@ -5,7 +5,7 @@
 
 > ## The short version
 >
-> - **No ads. No tracking. No selling.** We do not use ads, analytics, trackers or tracking cookies. We never sell or share your info.
+> - **No ads. No tracking. No selling.** We do not use ads, trackers or tracking cookies. If we count visits at all, we use cookieless, aggregate Cloudflare Web Analytics, and never when your browser asks not to be tracked. We never sell or share your info.
 > - **No account? Your cards stay on your device.** What you pick is saved in your browser or app. We can't see it.
 > - **Account is optional.** If you make one, we keep your email, a scrambled form of your password (we never see the real one), and your card list so it can sync.
 > - **You can delete it.** Tap "Delete my account" in the app. Your account and saved cards are erased.
@@ -18,13 +18,13 @@
 
 ## 1. Who we are
 
-PerkPilot ("we", "us", "our") is a free, open-source, non-commercial website at https://perkpilot.app and related iOS and Android apps (the "Service"). It helps people in the United States get more out of the credit cards they already have. PerkPilot is run by one individual as a personal learning project. It has never been monetized: there are no ads, paid features, affiliate links, donations or sponsorships.
+PerkPilot ("we", "us", "our") is a free, non-commercial website at https://perkpilot.app and related iOS and Android apps (the "Service"). It helps people in the United States get more out of the credit cards they already have. PerkPilot is run by one individual as a personal learning project. It has never been monetized: there are no ads, paid features, affiliate links, donations or sponsorships.
 
 This Privacy Policy explains what information the Service handles, why, where it is kept, for how long, and the choices and rights you have. It should be read together with our [Terms of Service](TERMS.md) and [Cookie and Storage Notice](COOKIES.md).
 
 ## 2. What we do not do
 
-- We do **not** use advertising, analytics, tracking pixels, fingerprinting or session-recording tools.
+- We do **not** use advertising, tracking pixels, fingerprinting or session-recording tools. The only visit counting we may use is Cloudflare Web Analytics: no cookies, no cross-site tracking, aggregate numbers only, and it is not loaded at all when your browser sends Do Not Track or Global Privacy Control.
 - We do **not** use cookies for tracking or advertising.
 - We do **not** sell, rent or "share" (as that term is used in California law for cross-context behavioral advertising) personal information, and we have not done so.
 - We do **not** use affiliate or referral links or receive payment from banks or card issuers.
@@ -36,7 +36,7 @@ This Privacy Policy explains what information the Service handles, why, where it
 You can use all core features without an account.
 
 - **Wallet data on your device.** The cards you select, the month you opened them, the benefits you tick off, and your settings (for example, theme) are stored in your browser's local storage, or in the app's storage on your phone. This data stays on your device. It is not sent to us.
-- **Backup links and files.** You can create a backup link or download a backup file. These contain your wallet data and are created and kept by you. A backup link holds your wallet data in encoded (not encrypted) form inside the web address. When you open the link, your browser reads the data and saves it on your device; we do not store it. Because the data is part of the web address, it is also sent to our website host (GitHub Pages) when the page loads, and may appear in the host's technical logs and in your browser history. Anyone who has your link or file can see which cards you have, so share them only with people you trust.
+- **Backup links and files.** You can create a backup link or download a backup file. These contain your wallet data and are created and kept by you. A backup link holds your wallet data in encoded (not encrypted) form inside the web address. When you open the link, your browser reads the data and saves it on your device; we do not store it. New backup links keep the data after the “#” in the web address, which browsers do not send to our website host; it may still appear in your browser history. (Older links that put the data before the “#” are still accepted, and in that case the data may appear in the host's technical logs.) Anyone who has your link or file can see which cards you have, so share them only with people you trust.
 - **Reminders.** Calendar reminders (calendar files) are created on your device. In the mobile apps, reminders use your phone's local notifications. Nothing about them is sent to us.
 - **Clearing data.** If you clear your browser or app data, your wallet is erased from that device. We cannot recover it.
 
@@ -79,13 +79,13 @@ We use the following providers to operate the Service. They process information 
 
 | Provider | What it does for PerkPilot | Information involved | Privacy policy |
 |---|---|---|---|
-| GitHub (GitHub Pages) | Hosts the website and the open-source code | Like any web host, GitHub may log technical data such as your IP address and the requested web address (which includes wallet data if you open a backup link) when you load the website | https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement |
+| Cloudflare (Cloudflare Pages, Web Analytics) | Hosts the website; if enabled, counts visits without cookies | Like any web host, Cloudflare may log technical data such as your IP address and the requested web address when you load the website. Cloudflare Web Analytics, if enabled, uses no cookies, does not track you across sites and is not loaded when your browser sends Do Not Track or Global Privacy Control | https://www.cloudflare.com/privacypolicy/ |
 | Supabase | Authentication and database for optional accounts | Email, password hash, account timestamps, 2FA settings, wallet data; technical request data | https://supabase.com/privacy |
 | Email delivery provider (for example, Resend) | Sends verification and password-reset emails | Your email address and the email content | https://resend.com/legal/privacy-policy (if Resend is used) |
 | OpenStreetMap Overpass API | Finds nearby places, only when you tap "Stores near me" | Rounded location (about 1 km) and your IP address | https://osmfoundation.org/wiki/Privacy_Policy and the policy of the Overpass server operator |
 | Apple App Store / Google Play (mobile apps only) | Distributes the mobile apps | Handled by Apple or Google under their own policies when you download the app | https://www.apple.com/legal/privacy/ and https://policies.google.com/privacy |
 
-If you open a link from PerkPilot to a card issuer's or other third-party website, or report an error through GitHub issues, that website's or GitHub's own privacy policy applies. GitHub issues are public.
+If you open a link from PerkPilot to a card issuer's or other third-party website, that website's own privacy policy applies. Messages sent through the in-app “Tell us” form are stored without your name, email or IP address.
 
 ## 8. Legal bases (for visitors outside the United States)
 
@@ -142,7 +142,7 @@ PerkPilot is operated from the United States and is focused on U.S. credit cards
 ## 15. Contact
 
 - **Email (private requests, including privacy and security):** **[CONTACT EMAIL — to be filled in by the owner]**
-- **GitHub issues (public; do not include personal information):** https://github.com/axat17/laabh.money/issues
+- **Feedback:** the in-app “Tell us” form (anonymous; do not include personal information)
 
 ## 16. Changes to this Privacy Policy
 

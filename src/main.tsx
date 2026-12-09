@@ -5,6 +5,7 @@ import { DataProvider } from './lib/data';
 import App from './App';
 import { initAuth } from './lib/auth/auth';
 import { initSync } from './lib/sync';
+import { initAnalytics } from './lib/analytics';
 import { migrateLegacyKeys } from './lib/store';
 import { NativeBridge } from './lib/native/NativeBridge';
 import { isNative } from './lib/native/platform';
@@ -16,6 +17,7 @@ import './styles/index.css';
 try { migrateLegacyKeys(window.localStorage); } catch { /* storage blocked */ }
 // Account sync (no-op unless VITE_SUPABASE_URL/ANON_KEY were set at build time). Sync starts tracking edits before render.
 initSync();
+initAnalytics();
 void initAuth();
 
 createRoot(document.getElementById('root')!).render(

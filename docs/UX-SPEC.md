@@ -1,6 +1,6 @@
-# Laabh UX Spec — "explain it like I'm 5"
+# PerkPilot UX Spec — "explain it like I'm 5"
 
-**Goal:** a person who barely uses computers (or a 10-year-old) understands in 5 seconds what Laabh does and gets an answer in 3 taps. UX decides whether people come back. This spec overrides any earlier UI decisions.
+**Goal:** a person who barely uses computers (or a 10-year-old) understands in 5 seconds what PerkPilot does and gets an answer in 3 taps. UX decides whether people come back. This spec overrides any earlier UI decisions.
 
 ## The one-sentence pitch (shown on the home screen, huge)
 > **Tell us which credit cards you have. We'll tell you which card to use, and remind you about free money your cards give you.**
@@ -52,7 +52,7 @@ Plus a quiet 4th tab **☰ More** (`/more`) — a simple list of big rows, each 
 - 💰 What are my points worth? (`/points`)
 - 🗺️ Turn points into flights & hotels (`/transfers`)
 - 💾 Save or move my cards (`/backup`)
-- ℹ️ How Laabh works / Privacy / FAQ (`/about`)
+- ℹ️ How PerkPilot works / Privacy / FAQ (`/about`)
 Old routes (`/wallet`, `/benefits`, `/best`, `/merchants`, etc.) must redirect to the new ones so links never break.
 
 ## Screen-by-screen

@@ -24,7 +24,7 @@ The exact key names may change as the Service is updated, but any new item will 
 
 ## 3. Third parties
 
-- **GitHub Pages**, which hosts the website, does not set tracking cookies through PerkPilot, but it may log technical data such as IP addresses when it serves pages (see the [Privacy Policy](PRIVACY.md)).
+- **Cloudflare**, which hosts the website, does not set tracking cookies through PerkPilot (its optional Web Analytics is cookieless), but it may log technical data such as IP addresses when it serves pages (see the [Privacy Policy](PRIVACY.md)).
 - **Supabase** (only if you sign in) stores your session in your device's local storage as described above.
 - **OpenStreetMap Overpass API** (only if you tap "Stores near me") receives a direct request from your device; PerkPilot does not set any cookies for it.
 
@@ -40,4 +40,4 @@ Because PerkPilot does not track you, there is nothing for Do Not Track or Globa
 
 ## 6. Contact
 
-Questions: **[CONTACT EMAIL — to be filled in by the owner]**, or https://github.com/axat17/laabh.money/issues (public).
+Questions: **[CONTACT EMAIL — to be filled in by the owner]**, or the in-app “Tell us” form.

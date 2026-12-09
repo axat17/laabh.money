@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build && npm run build:seo",
+    "build": "tsc --noEmit && npm run catalog:pull && vite build && npm run build:seo",
+    "catalog:pull": "tsx scripts/catalog/pull.ts",
     "build:seo": "tsx scripts/seo/generate.ts",
     "preview": "vite preview",
     "test": "vitest run",
