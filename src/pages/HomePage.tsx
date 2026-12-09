@@ -39,13 +39,13 @@ function FirstVisit() {
       <AnswerPanel aria-labelledby="pitch">
         <Flex vertical gap={16}>
           <div>
-            <Typography.Text strong style={copper}>Your cards, flown right</Typography.Text>
-            <Typography.Title level={1} id="pitch" className="serif" style={{ fontSize: 26, margin: '4px 0 8px' }}>Tell us which credit cards you have. We’ll tell you which card to use, and remind you about free money your cards give you.</Typography.Title>
-            <Typography.Text type="secondary">Free. No sign-up. Your info stays on your phone.</Typography.Text>
+            <Typography.Text strong style={copper}>Right card. Every time.</Typography.Text>
+            <Typography.Title level={1} id="pitch" className="serif" style={{ fontSize: phone ? 21 : 26, margin: '4px 0 8px' }}>Tell us which credit cards you have. We’ll tell you which card to use, and remind you about free money your cards give you.</Typography.Title>
+            <Typography.Text type="secondary" data-testid="page-what">Free. No sign-up. Your info stays on your phone.</Typography.Text>
           </div>
           <CardSearch />
-          <Steps size="small" current={has ? 1 : 0} aria-label="How it works" responsive={false}
-            items={[{ title: 'Pick your cards', icon: <CreditCard {...ICON} /> }, { title: 'See which card to use', icon: <Sparkles {...ICON} /> }, { title: 'Get free-money reminders', icon: <Gift {...ICON} /> }]} />
+          {!phone && <Steps size="small" current={has ? 1 : 0} aria-label="How it works" responsive={false}
+            items={[{ title: 'Pick your cards', icon: <CreditCard {...ICON} /> }, { title: 'See which card to use', icon: <Sparkles {...ICON} /> }, { title: 'Get free-money reminders', icon: <Gift {...ICON} /> }]} />}
         </Flex>
       </AnswerPanel>
       <Card><PopularCards /></Card>
@@ -119,7 +119,7 @@ function WalletRow() {
       <Row gutter={[12, 12]} role="list" aria-label="My cards" style={{ listStyle: 'none', padding: 0, margin: 0 }}>
         {owned.map(c => (
           <Col role="listitem" key={c.id} xs={12} md={8}>
-            <Link to={`/card/${c.id}`} style={{ display: 'block' }}><CardArt card={c} /></Link>
+            <Link to={`/card/${c.id}`} style={{ display: 'block' }}><CardArt card={c} /><span className="sr-only">{shortName(c)}</span></Link>
             <Flex justify="space-between" align="center" gap={4} style={{ marginTop: 6 }}>
               <Flex vertical style={{ minWidth: 0 }}>
                 <Link to={`/card/${c.id}`}><Typography.Text strong ellipsis>{shortName(c)}</Typography.Text></Link>
@@ -129,7 +129,7 @@ function WalletRow() {
                 { key: 'see', label: <Link to={`/card/${c.id}`}>See details</Link>, icon: <Info {...ICON} /> },
                 { key: 'remove', label: 'Remove', danger: true, icon: <Trash2 {...ICON} />, onClick: () => remove(c.id, shortName(c)) },
               ] }}>
-                <Button type="text" size="small" aria-label={`More options for ${shortName(c)}`} icon={<Ellipsis size={18} aria-hidden="true" />} />
+                <Button type="text" style={{ flex: "none" }} aria-label={`More options for ${shortName(c)}`} icon={<Ellipsis size={18} aria-hidden="true" />} />
               </Dropdown>
             </Flex>
           </Col>

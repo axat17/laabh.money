@@ -12,7 +12,7 @@ img, svg { max-width: 100%; }
 .skip:focus { top: 8px; }
 
 /* links inside running text stay underlined (teal and ink are too close to tell apart by colour alone) */
-main :is(p, li, dd, td, .ant-alert-description, .ant-alert-title) a:not(.ant-btn) { text-decoration: underline; text-underline-offset: 3px; }
+main :is(p, li, dd, td, .ant-typography, .ant-alert-description, .ant-alert-title, .ant-list-item-meta-description, .ant-statistic) a:not(.ant-btn) { text-decoration: underline; text-underline-offset: 3px; }
 main a:not(.ant-btn) { text-underline-offset: 3px; }
 
 /* layout: keep long words and wide content inside the screen (320px) */
@@ -34,3 +34,7 @@ main > * { min-width: 0; }
 mark{background:#F6E7CF;color:#14201F;padding:0 2px;border-radius:2px}
 .skel{background:var(--pp-color-fill-secondary);border-radius:6px;animation:pp-pulse 1.4s ease-in-out infinite}
 @keyframes pp-pulse{50%{opacity:.5}}
+/* whole list row is the tap target for its title link */
+.ant-list-item{position:relative}
+.ant-list-item-meta-title a::after{content:'';position:absolute;inset:0}
+.ant-list-item-extra,.ant-list-item-action{position:relative;z-index:1}

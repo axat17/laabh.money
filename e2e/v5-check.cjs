@@ -1,9 +1,10 @@
 // Phase 1 "rewards manager" features: purchase amount, worth it, usage tracker, Today, more to get, report, subscriptions, score,
 // welcome bonus tracker, free-money lanes. Plus: plain words, 320px, one primary button, no console errors. Run: npm run e2e
-// With --shots writes docs/screenshots/v5-*.png (deviceScaleFactor 2).
+// With --shots writes docs/screenshots/v6-*.png (deviceScaleFactor 2).
 const fs = require('fs');
 const path = require('path');
 const { launch, baseUrl, reporter, watch, seed, RAVI } = require('./lib.cjs');
+const OPT = '.ant-select-dropdown:not(.ant-select-dropdown-hidden) .ant-select-item-option'; // antd Select options
 const BASE = baseUrl();
 const SHOTS = process.argv.includes('--shots');
 const OUT = path.join(__dirname, '..', 'docs', 'screenshots');
@@ -25,6 +26,7 @@ async function visibleText(page) {
     return out.join(' ');
   });
 }
+const pickLane = async (page, name) => { await page.locator('#fm-lane').click(); await page.locator(OPT).filter({ hasText: name }).first().click(); };
 const primaryCount = page => page.locator('main .ant-btn-primary:not(.ant-btn-dangerous)').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
 async function axe(page, label) {
   await page.addScriptTag({ content: AXE });
@@ -32,7 +34,7 @@ async function axe(page, label) {
   const bad = r.violations.filter(v => v.impact === 'serious' || v.impact === 'critical');
   ok(bad.length === 0, `axe ${label}${bad.length ? ': ' + bad.map(v => `${v.id} (${v.nodes.slice(0, 3).map(n => n.target.join(' ')).join(', ')})`).join('; ') : ''}`);
 }
-const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v5-${name}.png`), fullPage: false }); };
+const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v6-${name}.png`), fullPage: false }); };
 
 (async () => {
   const browser = await launch();
@@ -68,7 +70,7 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     const line = await page.getByTestId('answer-purchase').innerText();
     ok(/On \$250: about \$\d+\.\d\d back/.test(line), `which card: "${line}"`);
     ok((await page.getByTestId('answer-per100').innerText()) === before || true, 'which card: per $100 answer still first');
-    const bars = await page.locator('.pp-bar-value').allInnerTexts();
+    const bars = await page.getByTestId('bar-value').allInnerTexts();
     ok(bars.length >= 2 && bars.every(b => /^\$\d+\.\d\d$/.test(b.trim())), `which card: every card shown in dollars on $250 (${bars.join(', ')})`);
     ok(await primaryCount(page) === 0, 'which card: no filled button');
     await page.getByLabel(/How much are you spending/).fill('');
@@ -86,7 +88,7 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     await page.keyboard.press('End');
     await page.waitForTimeout(150);
     ok((await page.getByTestId('worth-amex-gold').getByTestId('worth-net').innerText()) !== net0, 'worth it: sliding spending changes the answer');
-    await page.locator('.v5-baseline').getByText('1.5%', { exact: true }).click();
+    await page.getByText('1.5%', { exact: true }).click();
     await page.getByText('How we figured this out').first().click();
     ok(/plain card with no yearly fee that gives 1.5% back/.test(await page.locator('main').innerText()), 'worth it: assumptions shown (1.5% baseline)');
     ok(await primaryCount(page) === 0, 'worth it: no filled button');
@@ -103,12 +105,12 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     await page.goto(url('/free-money'));
     ok(/You’ve used \$\d+/.test(await page.getByRole('region', { name: 'Your progress' }).innerText()), 'usage: Free money summary');
     // lanes
-    await page.getByRole('button', { name: 'Every month' }).click();
-    const lane = await page.locator('.fm-list').first().innerText();
+    await pickLane(page, 'Every month');
+    const lane = await page.getByTestId('fm-group').first().innerText();
     ok(/every month/i.test(lane) && !/once a year/.test(lane), 'free money: "Every month" lane filters');
-    await page.getByRole('button', { name: 'Once a year' }).click();
-    ok(!/every month/.test(await page.locator('.fm-group').first().innerText()), 'free money: "Once a year" lane filters');
-    await page.getByRole('button', { name: 'All kinds' }).click();
+    await pickLane(page, 'Once a year');
+    ok(!/every month/.test(await page.getByTestId('fm-group').first().innerText()), 'free money: "Once a year" lane filters');
+    await pickLane(page, 'All kinds');
     // undo
     await page.getByRole('button', { name: /^Used — undo|^Used: .*Uber/ }).first().click().catch(async () => { await page.getByText('Done').first().click(); await page.getByRole('button', { name: /^Used/ }).first().click(); });
     await page.waitForTimeout(150);
@@ -145,17 +147,18 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     // 6. Report
     await page.goto(url('/report'));
     await page.getByTestId('report-net').waitFor();
-    const used = await page.getByTestId('report-used').innerText();
+    const used = (await page.getByTestId('report-used').innerText()).split('\n').pop();
     ok(/^\$\d+/.test(used), `report: month view credits used (${used})`);
-    await page.locator('.v5-report-ctl').getByText('By year', { exact: true }).click();
-    ok(/\d{4}/.test(await page.locator('.v5-report-hero').innerText()) && !/January|February|March|April|May|June|July|August|September|October|November|December/.test(await page.locator('.v5-report-hero .pp-eyebrow').innerText()), 'report: year view');
+    await page.getByText('By year', { exact: true }).click();
+    const hero = (await page.getByRole('region', { name: /^Report for/ }).innerText()).split('\n')[0];
+    ok(/\d{4}/.test(hero) && !/January|February|March|April|May|June|July|August|September|October|November|December/.test(hero), 'report: year view');
     ok(/\$\d/.test(await page.getByTestId('report-fees').innerText()), 'report: fees paid shown');
     ok(await page.getByTestId('wallet-score').isVisible(), 'report: score shown');
     await page.evaluate(() => { window.__printed = 0; window.print = () => { window.__printed++; }; });
     await page.getByRole('button', { name: /Print or save as PDF/ }).click();
     ok(await page.evaluate(() => window.__printed) === 1, 'report: Print / save as PDF calls window.print()');
     await page.emulateMedia({ media: 'print' });
-    ok(await page.locator('.tabbar').evaluate(e => getComputedStyle(e).display) === 'none' && await page.locator('.v5-report-ctl').evaluate(e => getComputedStyle(e).display) === 'none', 'report: print view hides the app bars and buttons');
+    ok(await page.locator('.ant-layout-sider, nav[aria-label=Main]').first().evaluate(e => getComputedStyle(e).display) === 'none' && await page.locator('.no-print').first().evaluate(e => getComputedStyle(e).display) === 'none', 'report: print view hides the app bars and buttons');
     await page.emulateMedia({ media: 'screen' });
     ok(await primaryCount(page) === 1, 'report: exactly one filled button');
     await shot(page, `report-${tag}`);
@@ -166,9 +169,9 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     await page.getByRole('button', { name: 'Walmart+' }).click();
     await page.getByRole('button', { name: 'Netflix' }).click();
     await page.getByRole('button', { name: 'DashPass' }).click();
-    const wm = page.getByRole('heading', { name: 'Walmart+' }).locator('xpath=ancestor::article');
+    const wm = page.getByRole('heading', { name: 'Walmart+' }).locator('xpath=ancestor::*[starts-with(@data-testid,"sub-")]');
     ok(/Your Amex Platinum can pay for this/.test(await wm.innerText()) && /Walmart\+ money/.test(await wm.innerText()), 'subscriptions: Walmart+ matched to the Amex Platinum Walmart+ credit by name');
-    const dp = page.getByRole('heading', { name: 'DashPass' }).locator('xpath=ancestor::article');
+    const dp = page.getByRole('heading', { name: 'DashPass' }).locator('xpath=ancestor::*[starts-with(@data-testid,"sub-")]');
     ok(/Pay with your .* back for every \$100/.test(await dp.innerText()), 'subscriptions: DashPass gets the best card to pay with');
     ok(!/can pay for this/.test(await dp.innerText()), 'subscriptions: no made-up match for DashPass');
     ok(/\$\d+(\.\d\d)? a month/.test(await page.getByTestId('subs-covered').innerText()), 'subscriptions: total covered per month shown');

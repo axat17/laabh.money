@@ -136,7 +136,7 @@ export default function WhichCardPage() {
                 {CATEGORY_TILES.map(t => {
                   const Icon = categoryIcon(t.id);
                   const on = tile?.id === t.id;
-                  return <Col key={t.id} xs={12} sm={8} lg={12} xl={8} role="listitem"><Button block href={`#/which-card/${t.id}`} aria-current={on ? 'page' : undefined} color={on ? 'primary' : 'default'} variant="outlined" icon={<Icon size={16} aria-hidden="true" />}>{t.label}</Button></Col>;
+                  return <Col key={t.id} xs={12} sm={8} lg={12} xl={8} role="listitem"><Button block href={`#/which-card/${t.id}`} aria-current={on ? 'page' : undefined} color={on ? 'primary' : 'default'} variant="outlined" icon={<Icon size={16} aria-hidden="true" />} style={{ height: 'auto', minHeight: 32, paddingBlock: 4, whiteSpace: 'normal', textAlign: 'start' }}>{t.label}</Button></Col>;
                 })}
               </Row>
             </nav>

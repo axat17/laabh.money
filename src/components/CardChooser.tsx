@@ -56,7 +56,7 @@ export function CardSearch({ label = 'Which cards do you have?', hideLabel = fal
   return (
     <Flex vertical gap={4}>
       <label htmlFor="card-search" className={hideLabel ? 'sr-only' : undefined}><Typography.Text strong>{label}</Typography.Text></label>
-      <AutoComplete id="card-search" value={text} options={options} size="large" popupMatchSelectWidth listHeight={320} style={{ width: '100%' }}
+      <AutoComplete id="card-search" value={text} options={options} popupMatchSelectWidth listHeight={320} style={{ width: '100%' }}
         onSearch={setText} onChange={v => { if (!v) setText(''); }}
         onSelect={id => { const c = found.find(x => x.id === id); setText(''); if (c) toggle(c); }}
         notFoundContent={text.trim() ? 'No card with that name. Try the bank name, like “Chase”.' : null}>

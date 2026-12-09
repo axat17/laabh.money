@@ -1,4 +1,4 @@
-# PerkPilot — your cards, flown right
+# PerkPilot — right card, every time
 
 Know which card to use. Never waste a perk. Free credit-card helper for US cardholders: pick the best card for every
 purchase, and get reminded about the free money your cards give you. Live at https://perkpilot.app
@@ -67,3 +67,7 @@ The site is static files on GitHub Pages. Visitors' browsers only download those
 
 ## Contributing and error reports
 Use the "Report an error" link on any card (prefilled GitHub issue with card id and field) or open an issue. Fixes to data: PR editing `public/data/*.json` with a source URL; CI runs tsc, tests and `validate:data`. Do not copy marketing prose; facts only.
+
+## Screenshots
+
+<p><img src="docs/screenshots/v6-home-cards-mobile.png" width="240" alt="Home with cards"> <img src="docs/screenshots/v6-which-card-answer-mobile.png" width="240" alt="Which card answer"> <img src="docs/screenshots/v6-free-money-mobile.png" width="240" alt="Free money"></p>

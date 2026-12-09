@@ -119,8 +119,8 @@ export function Shell({ children, footer, banner }: { children: ReactNode; foote
           </Flex>
         </Layout.Header>
         {banner}
-        <Layout.Content style={{ padding: phone ? '16px 16px 24px' : 24 }}>
-          <main id="main" tabIndex={-1} style={{ maxWidth: 1120, margin: '0 auto' }}>{children}</main>
+        <Layout.Content id="main" tabIndex={-1} style={{ padding: phone ? '16px 16px 24px' : 24 }}>
+          <div style={{ maxWidth: 1120, margin: '0 auto' }}>{children}</div>
         </Layout.Content>
         {footer}
         {phone && <div style={{ height: 64 }} aria-hidden="true" />}

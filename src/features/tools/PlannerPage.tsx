@@ -28,10 +28,6 @@ export default function PlannerPage() {
   const copper = palette.dark.copper;
   const header = <PageHeader title="Find my best card combo" what="Tell us roughly what you spend each month. We’ll show which of your cards to use for each thing, and how much you get back." />;
   if (!owned.length) return <Page>{header}<NoCardsYet why="Add your cards first. Then we’ll show what they can earn you." /></Page>;
-  const sum = (icon: typeof Banknote, label: string, value: string) => {
-    const Icon = icon;
-    return <List.Item key={label} extra={<strong>{value}</strong>}><Flex gap={8} align="center"><TileIcon icon={Icon} size={28} />{label}</Flex></List.Item>;
-  };
   return (
     <Page>
       {header}
@@ -63,12 +59,16 @@ export default function PlannerPage() {
                 <Flex gap={8} wrap role="group" aria-label="How much free money you use">
                   {USE_CHOICES.map(([v, l]) => <Chip key={v} on={pct === v} onClick={() => actions.setSettings({ creditUsagePct: v })}>{l}</Chip>)}
                 </Flex>
-                <List>
-                  {sum(Banknote, 'Money back from shopping', dollars(plan.gross))}
-                  {sum(Gift, 'Free money you’d use', `+ ${dollars(plan.credits)}`)}
-                  {sum(Receipt, 'Yearly fees', `− ${dollars(plan.fees)}`)}
-                  <List.Item extra={<strong data-testid="plan-net">{plan.net >= 0 ? `about ${dollars(plan.net)} for you` : `fees cost about ${dollars(-plan.net)} more`}</strong>}><strong>All together, each year</strong></List.Item>
-                </List>
+                <List dataSource={[
+                  { k: 'g', icon: Banknote, label: 'Money back from shopping', value: dollars(plan.gross) },
+                  { k: 'c', icon: Gift, label: 'Free money you’d use', value: `+ ${dollars(plan.credits)}` },
+                  { k: 'f', icon: Receipt, label: 'Yearly fees', value: `− ${dollars(plan.fees)}` },
+                  { k: 't', label: 'All together, each year', value: plan.net >= 0 ? `about ${dollars(plan.net)} for you` : `fees cost about ${dollars(-plan.net)} more` },
+                ]} renderItem={r => (
+                  <List.Item key={r.k} extra={<strong data-testid={r.k === 't' ? 'plan-net' : undefined}>{r.value}</strong>}>
+                    {r.icon ? <Flex gap={8} align="center"><TileIcon icon={r.icon} size={28} />{r.label}</Flex> : <strong>{r.label}</strong>}
+                  </List.Item>
+                )} />
               </Flex>
             </Block>
           </Col>

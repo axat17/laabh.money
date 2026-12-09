@@ -15,7 +15,7 @@ import { TOOLS } from './features/tools/registry';
 
 /** First-load fallback screens: plain antd text, so Card and Empty stay out of the first download. */
 function Notice({ title, children, action, role }: { title: string; children?: React.ReactNode; action?: React.ReactNode; role?: 'alert' }) {
-  return <Flex vertical align="center" gap={8} role={role} style={{ padding: '48px 16px', textAlign: 'center' }}><h2 style={{ margin: 0 }}>{title}</h2>{children && <span style={{ color: 'var(--pp-color-text-secondary)' }}>{children}</span>}{action}</Flex>;
+  return <Flex vertical align="center" gap={8} role={role} style={{ padding: '48px 16px', textAlign: 'center' }}><h2 style={{ margin: 0 }}>{title}</h2>{children && <span data-testid="page-what" style={{ color: 'var(--pp-color-text-secondary)' }}>{children}</span>}{action}</Flex>;
 }
 
 // Only loaded when the page was opened from a secret link (keeps Modal/Drawer out of the first download).

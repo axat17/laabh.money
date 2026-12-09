@@ -1,6 +1,6 @@
 // Heavier stock-antd wrappers (Card, Modal/Drawer, List, Progress). Kept apart from common.tsx so the first download stays small.
 import { useMemo, type ReactNode } from 'react';
-import { Avatar, Card, ConfigProvider, Drawer, Empty, Flex, Grid, List, Modal, Progress, Tag, Typography, theme } from 'antd';
+import { Avatar, Card, ConfigProvider, Empty, Flex, List, Modal, Progress, Tag, Typography, theme } from 'antd';
 import type { LucideIcon } from 'lucide-react';
 import { usePageTitle } from '../lib/usePageTitle';
 import { palette } from '../theme/palette';
@@ -41,14 +41,14 @@ export function AnswerPanel({ children, label, className, ...rest }: { children:
   const th = useMemo(() => ({
     algorithm: theme.darkAlgorithm, cssVar: { key: 'pp-panel' }, hashed: false,
     token: {
-      colorPrimary: p.panelCopper, colorLink: p.panelCopper, colorText: p.onPanel, colorTextHeading: p.onPanel, colorTextSecondary: p.onPanelMuted, colorTextTertiary: p.onPanelMuted,
+      colorPrimary: p.panelCopper, colorLink: '#EBAF6F', colorLinkHover: '#F5C48C', colorText: p.onPanel, colorTextHeading: p.onPanel, colorTextSecondary: p.onPanelMuted, colorTextTertiary: p.onPanelMuted, colorTextDescription: p.onPanelMuted,
       colorBgContainer: 'rgba(255,255,255,.08)', colorBgElevated: '#17302F', colorBorder: 'rgba(250,246,238,.28)', colorSplit: 'rgba(250,246,238,.16)', colorTextLightSolid: '#14201F',
     },
     components: { Button: { primaryColor: '#14201F', colorPrimaryHover: '#EBAF6F', colorPrimaryActive: '#C98B3C', defaultGhostColor: p.onPanel, defaultGhostBorderColor: 'rgba(250,246,238,.5)' }, Progress: { remainingColor: 'rgba(250,246,238,.2)' } },
   }), [p]);
   return (
     <ConfigProvider theme={th}>
-      <Card className={className} aria-label={label} style={{ background: p.panel, borderColor: p.panel, color: p.onPanel }} {...rest}>{children}</Card>
+      <Card className={className} role={label ? 'region' : undefined} aria-label={label} style={{ background: p.panel, borderColor: p.panel, color: p.onPanel }} {...rest}>{children}</Card>
     </ConfigProvider>
   );
 }
@@ -56,11 +56,13 @@ export function AnswerPanel({ children, label, className, ...rest }: { children:
 export function Sheet({ open, onClose, title, description, children, footer, width = 480 }: {
   open: boolean; onClose: () => void; title: ReactNode; description?: ReactNode; children?: ReactNode; footer?: ReactNode; width?: number;
 }) {
-  const phone = !Grid.useBreakpoint().md;
-  const body = <>{description && <Typography.Paragraph type="secondary">{description}</Typography.Paragraph>}{children}</>;
   const foot = footer ? <Flex vertical gap={8}>{footer}</Flex> : null;
-  if (phone) return <Drawer open={open} onClose={onClose} placement="bottom" title={title} footer={foot} size="auto" closable={{ 'aria-label': 'Close' }} destroyOnHidden>{body}</Drawer>;
-  return <Modal open={open} onCancel={onClose} title={title} footer={foot} width={width} centered closable={{ 'aria-label': 'Close' }} destroyOnHidden>{body}</Modal>;
+  return (
+    <Modal open={open} onCancel={onClose} title={title} footer={foot} width={width} centered closable={{ 'aria-label': 'Close' }} focusable={{ trap: true }} destroyOnHidden>
+      {description && <Typography.Paragraph type="secondary">{description}</Typography.Paragraph>}
+      {children}
+    </Modal>
+  );
 }
 
 export interface BarRow { id: string; label: ReactNode; value: number; lead?: ReactNode; highlight?: boolean; note?: ReactNode }
@@ -73,7 +75,7 @@ export function BarList({ rows, format, label }: { rows: BarRow[]; format: (v: n
         <Flex vertical gap={4} style={{ width: '100%' }}>
           <Flex justify="space-between" align="center" gap={8}>
             <Flex align="center" gap={8} style={{ minWidth: 0 }}>{r.lead}<Typography.Text strong={r.highlight} ellipsis>{r.label}</Typography.Text>{r.highlight && <Tag color="success" style={{ margin: 0 }}>Best</Tag>}</Flex>
-            <Typography.Text strong>{format(r.value)}</Typography.Text>
+            <Typography.Text strong data-testid="bar-value">{format(r.value)}</Typography.Text>
           </Flex>
           <Progress percent={Math.max(2, (r.value / top) * 100)} showInfo={false} size="small" status={r.highlight ? 'success' : 'normal'} aria-hidden="true" />
           {r.note && <Typography.Text type="secondary" style={{ fontSize: 12 }}>{r.note}</Typography.Text>}
@@ -93,7 +95,7 @@ export function PageHeader({ title, what, eyebrow, extra, docTitle }: {
       <div style={{ minWidth: 0, flex: 1 }}>
         {eyebrow && <Typography.Text type="secondary">{eyebrow}</Typography.Text>}
         <Typography.Title level={1} style={{ margin: 0 }}>{title}</Typography.Title>
-        {what && <Typography.Paragraph type="secondary" style={{ margin: '4px 0 0' }}>{what}</Typography.Paragraph>}
+        {what && <Typography.Paragraph type="secondary" data-testid="page-what" style={{ margin: '4px 0 0' }}>{what}</Typography.Paragraph>}
       </div>
       {extra}
     </Flex>

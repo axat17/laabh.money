@@ -28,7 +28,7 @@ export default function LegalPage({ doc }: { doc: LegalDoc }) {
     <Page narrow>
       <PageHeader title={d.title} what={d.what} />
       <Flex component="nav" aria-label="Legal pages" gap={16} wrap>{NAV.map(([k, l]) => <Link key={k} to={`/${k}`} aria-current={k === doc ? 'page' : undefined} style={k === doc ? { fontWeight: 600 } : undefined}>{l}</Link>)}</Flex>
-      <Card><Typography>{body ?? <Alert type="warning" showIcon title="This page couldn’t be shown right now. Please try again later." />}</Typography></Card>
+      <Card className="legal"><Typography>{body ?? <Alert type="warning" showIcon title="This page couldn’t be shown right now. Please try again later." />}</Typography></Card>
     </Page>
   );
 }

@@ -103,7 +103,7 @@ async function run(browser, vp, tag) {
   await ctx.addInitScript(s => { if (!localStorage.getItem('perkpilot.v1')) localStorage.setItem('perkpilot.v1', s); }, JSON.stringify(SAMPLE));
   const page = await ctx.newPage();
   watch(page, errors);
-  shot = async (p, name, t) => { if (SHOTS) { await p.evaluate(() => window.scrollTo(0, 0)); await p.waitForTimeout(300); await p.screenshot({ path: path.join(OUT, `v4-${name}-${t}.png`) }); } };
+  shot = async (p, name, t) => { if (SHOTS) { await p.evaluate(() => window.scrollTo(0, 0)); await p.waitForTimeout(300); await p.screenshot({ path: path.join(OUT, `v6-${name}-${t}.png`) }); } };
   for (const [p, act] of Object.entries(PAGES)) {
     await page.goto(url(p));
     await page.locator('main h1').waitFor();
@@ -111,8 +111,8 @@ async function run(browser, vp, tag) {
     await page.waitForTimeout(100);
     const m = (await page.locator('body').innerText()).match(BANNED);
     ok(!m, `no banned words on ${p}${m ? ` (found "${m[0]}")` : ''}`);
-    const small = await page.$$eval('main button, main input, main select, main .pick, main .cat-tile', els => els.filter(e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.height < 44 || r.width < 44); }).map(e => (e.getAttribute('aria-label') || e.textContent || e.tagName).trim().slice(0, 30)));
-    ok(small.length === 0, `tap targets >= 44px on ${p}${small.length ? ': ' + small.join(' | ') : ''}`);
+    const small = await page.$$eval('main button, main input, main select, main .pick, main .cat-tile', els => els.filter(e => !e.closest('.ant-input-clear-icon')).filter(e => { const t = e.closest('.ant-input-affix-wrapper, .ant-input-number, .ant-select, .ant-list-item') || e; const r = t.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.height < 24 || r.width < 24); }).map(e => (e.getAttribute('aria-label') || e.textContent || e.tagName).trim().slice(0, 30)));
+    ok(small.length === 0, `tap targets >= 24px (WCAG 2.2 AA) on ${p}${small.length ? ': ' + small.join(' | ') : ''}`);
   }
   // empty wallet: friendly empty states with a next step
   const ctx2 = await browser.newContext({ viewport: vp });

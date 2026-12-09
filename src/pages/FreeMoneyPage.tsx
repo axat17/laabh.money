@@ -54,7 +54,7 @@ function Item({ i, groupDate, onToggle }: { i: BenefitInstance; groupDate?: stri
       ? <Button key="t" aria-pressed={i.used} onClick={onToggle} icon={i.used ? <Check size={16} aria-hidden="true" /> : undefined} aria-label={`${i.used ? 'Used' : 'I used it'}: ${title} from ${shortName(card)}`}>{i.used ? 'Used — undo' : 'I used it'}</Button>
       : <MonthPicker key="m" card={card} />]}>
       <List.Item.Meta avatar={<CardArt card={card} size="sm" />}
-        title={<span style={i.used ? { textDecoration: 'line-through' } : undefined}>{title}</span>}
+        title={<span data-testid="fm-item-title" style={i.used ? { textDecoration: 'line-through' } : undefined}>{title}</span>}
         description={<Flex vertical gap={2}>
           <span>from your {shortName(card)} · {howOften(b.period, b.resetBasis).replace(/ \(.*\)$/, '')}{ends ? ` · ${ends}` : ''}</span>
           {!i.used && <span>How: {plainify(b.howToUse ?? b.description)}</span>}
@@ -159,7 +159,7 @@ export default function FreeMoneyPage() {
         const sum = g.items.filter(i => !i.used).reduce((s, i) => s + i.benefit.valueUsd, 0);
         const soon = g.date === month.end;
         return (
-          <Block key={g.key} title={g.label} extra={sum > 0 ? <Tag color={soon ? 'warning' : undefined}>{money100(sum)} to use</Tag> : undefined}>
+          <Block key={g.key} data-testid="fm-group" title={g.label} extra={sum > 0 ? <Tag color={soon ? 'warning' : undefined}>{money100(sum)} to use</Tag> : undefined}>
             <List aria-label={g.label} dataSource={g.items} renderItem={i => <Item key={keyOf(i)} i={i} groupDate={g.date} onToggle={() => toggle(i)} />} />
           </Block>
         );

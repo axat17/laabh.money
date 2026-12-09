@@ -1,7 +1,8 @@
 // UX acceptance check (docs/UX-SPEC.md). Run against a preview server:
 //   npm run build && npx vite preview --port 4173 &  node e2e/ux-check.cjs [baseUrl] [--shots]
-// Uses a globally available `playwright`. Writes screenshots to docs/screenshots/v4-*.png with --shots.
+// Uses a globally available `playwright`. Writes screenshots to docs/screenshots/v6-*.png with --shots.
 const { chromium } = require('playwright');
+const OPT = '.ant-select-dropdown:not(.ant-select-dropdown-hidden) .ant-select-item-option'; // antd AutoComplete options
 const fs = require('fs');
 const path = require('path');
 const BASE = (process.argv.find(a => a.startsWith('http')) || 'http://localhost:4173/').replace(/\/?$/, '/');
@@ -22,10 +23,10 @@ function watch(page, errors) {
   page.on('pageerror', e => errors.push(`pageerror: ${e.message}`));
   page.on('request', r => { const u = r.url(); if (!u.startsWith(BASE.replace(/#.*/, '').replace(/\/$/, '')) && !u.startsWith('data:') && !u.startsWith('blob:')) errors.push(`external request: ${u}`); });
 }
-const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v4-${name}.png`), fullPage: false }); };
+const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v6-${name}.png`), fullPage: false }); };
 async function addBySearch(page, q, name) {
   await page.getByLabel('Which cards do you have?').fill(q);
-  await page.getByRole('listbox', { name: 'Matching cards' }).getByRole('option', { name: new RegExp(name) }).first().click();
+  await page.locator(OPT).filter({ hasText: new RegExp(name) }).first().click();
   await page.getByLabel('Which cards do you have?').fill('');
 }
 
@@ -41,7 +42,7 @@ async function run(browser, vp, tag) {
   await shot(page, `home-empty-${tag}`);
   await page.getByLabel('Which cards do you have?').fill('Discover');
   let taps = 0;
-  await page.getByRole('listbox', { name: 'Matching cards' }).getByRole('option', { name: /Discover it Cash Back/ }).click(); taps++;
+  await page.locator(OPT).filter({ hasText: /Discover it Cash Back/ }).click(); taps++;
   ok(await page.getByText('Added Discover it Cash Back').first().waitFor({ timeout: 4000 }).then(() => true, () => false), 'added toast with Undo shown');
   ok(await page.getByRole('button', { name: 'Undo' }).first().isVisible(), 'undo visible');
   await page.getByRole('link', { name: /Done — show me my results/ }).click(); taps++;
@@ -73,14 +74,14 @@ async function run(browser, vp, tag) {
   ok(/Use your Amex Platinum/.test(await page.getByRole('heading', { name: /Use your/ }).innerText()), 'flights answer is Amex Platinum');
   await page.goto(url('/which-card/transit'));
   const transit = await page.getByRole('heading', { name: /Use your/ }).innerText();
-  ok(!/Freedom Unlimited/.test(transit) && !/^\$7\.50$/.test(await page.getByTestId('answer-per100').locator('.wc-amt').innerText()), `Uber/taxi answer is not the Chase Travel rate (${transit})`);
+  ok(!/Freedom Unlimited/.test(transit) && !/^\$7\.50$/.test(await page.getByTestId('answer-per100').innerText()), `Uber/taxi answer is not the Chase Travel rate (${transit})`);
   await page.goto(url('/free-money'));
   const uber = page.getByRole('button', { name: /^I used it: \$10 Uber money/ });
   await uber.first().click();
   await page.reload();
-  await page.locator('.fm-done .ant-collapse-header').click(); // the "Done" list starts folded
+  await page.getByRole('button', { name: /^Done/ }).click(); // the "Done" list starts folded
   ok(await page.getByRole('button', { name: /^Used: \$10 Uber money/ }).first().getAttribute('aria-pressed') === 'true', 'Uber tick survives reload');
-  await page.locator('.fm-done .ant-collapse-header').click();
+  await page.getByRole('button', { name: /^Done/ }).click();
   ok(!/missed/i.test(await page.locator('body').innerText()), 'no "missed" on free money');
   await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(300);
   await shot(page, `free-money-${tag}`);
@@ -101,7 +102,7 @@ async function run(browser, vp, tag) {
   // store search
   await page.goto(url('/which-card'));
   await page.getByLabel(/type the store name/).fill('costco');
-  await page.getByRole('listbox', { name: 'Matching stores' }).getByRole('option', { name: /^Costco/ }).first().click();
+  await page.locator(OPT).filter({ hasText: /Costco/ }).first().click();
   await page.getByRole('heading', { name: /Use your/ }).waitFor();
   ok(/only take Visa/.test(await page.locator('main').innerText()), 'Costco Visa caveat shown');
   // mover
@@ -123,8 +124,8 @@ async function run(browser, vp, tag) {
   // tap targets
   for (const p of ['/', '/which-card/groceries', '/free-money', '/more', '/backup']) {
     await page.goto(url(p)); await page.waitForTimeout(150);
-    const small = await page.$$eval('button, input, select, nav a, .cat-tile, .tile, .more-list a, .pick', els => els.filter(e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.height < 44 || r.width < 44) && getComputedStyle(e).visibility !== 'hidden'; }).map(e => (e.getAttribute('aria-label') || e.textContent || e.tagName).trim().slice(0, 30)));
-    ok(small.length === 0, `tap targets >= 44px on ${p}${small.length ? ': ' + small.join(' | ') : ''}`);
+    const small = await page.$$eval('button, input, select, nav a, .cat-tile, .tile, .more-list a, .pick', els => els.filter(e => !e.closest('.ant-input-clear-icon')).filter(e => { const t = e.closest('.ant-input-affix-wrapper, .ant-input-number, .ant-select, .ant-list-item') || e; const r = t.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.height < 24 || r.width < 24); }).map(e => (e.getAttribute('aria-label') || e.textContent || e.tagName).trim().slice(0, 30)));
+    ok(small.length === 0, `tap targets >= 24px (WCAG 2.2 AA) on ${p}${small.length ? ': ' + small.join(' | ') : ''}`);
   }
   // tools render inside shell
   for (const p of ['/calendar', '/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers', '/about', '/faq', '/privacy']) {

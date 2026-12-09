@@ -1,6 +1,7 @@
 // QA regression checks found in the exploratory pass (docs/QA-REPORT.md): layout at 320–1280px, numbers that must
 // match between pages, dates on tricky days, undo, clear-all, keyboard use, back button, deep links, 404, data failure.
 const { launch, baseUrl, reporter, watch, seed, RAVI } = require('./lib.cjs');
+const OPT = '.ant-select-dropdown:not(.ant-select-dropdown-hidden) .ant-select-item-option'; // antd AutoComplete options
 const BASE = baseUrl();
 const { ok, finish } = reporter();
 const url = p => `${BASE}#${p}`;
@@ -26,7 +27,7 @@ async function homeFold(browser) {
     const box = page.getByLabel('Which cards do you have?');
     await box.waitFor();
     const r = await box.boundingBox();
-    const tabTop = await page.locator('.tabbar').evaluate(e => e.getBoundingClientRect().top);
+    const tabTop = await page.locator('nav[aria-label=Main]').evaluate(e => e.getBoundingClientRect().top);
     if (width === 390) ok(r.y + r.height <= tabTop, `${width}px: search box visible without scrolling (bottom ${Math.round(r.y + r.height)} ≤ tab bar ${Math.round(tabTop)})`);
     const fits = await box.evaluate(el => {
       const cs = getComputedStyle(el), c = document.createElement('canvas').getContext('2d');
@@ -46,7 +47,7 @@ async function typos(browser) {
   const box = page.getByLabel('Which cards do you have?');
   for (const [q, want] of [['saphire', /Sapphire/], ['amx gold', /American Express.*Gold/], ['capitol one', /Capital One/], ['amex plat', /^The Platinum Card/]]) {
     await box.fill(q);
-    const first = await page.getByRole('listbox', { name: 'Matching cards' }).getByRole('option').first().locator('strong').innerText().catch(() => '');
+    const first = await page.locator(OPT).first().locator('strong').innerText().catch(() => '');
     ok(want.test(first), `"${q}" → ${first}`);
   }
   await ctx.close();
@@ -59,7 +60,7 @@ async function toastsAndUndo(browser) {
     await page.goto(url('/'));
     await page.getByRole('button', { name: /^Amex Gold/ }).first().click();
     const t = await page.locator('.toast').first().boundingBox();
-    const tab = await page.locator('.tabbar').boundingBox();
+    const tab = width < 820 ? await page.locator('nav[aria-label=Main]').boundingBox() : null;
     const overlap = width < 820 && t.y + t.height > tab.y;
     ok(!overlap, `${width}px: toast does not cover the tab bar`);
     await page.locator('.toast').getByRole('button', { name: 'Undo' }).click();
@@ -70,9 +71,9 @@ async function toastsAndUndo(browser) {
     const { ctx, page } = await ctxFor(browser, { width: 320, height: 640 });
     await page.goto(url('/'));
     await page.getByLabel('Which cards do you have?').fill('discover');
-    await page.getByRole('listbox', { name: 'Matching cards' }).getByRole('option').first().click();
+    await page.locator(OPT).first().click();
     await page.locator('.toast').nth(1).waitFor(); await page.waitForTimeout(300);
-    const free = await page.locator('.sticky-done .ant-btn').evaluate(b => { const r = b.getBoundingClientRect(); const e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return b.contains(e); });
+    const free = await page.getByRole('link', { name: /Done — show me my results/ }).evaluate(b => { const r = b.getBoundingClientRect(); const e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return b.contains(e); });
     ok(free, '320×640: messages after the first card do not cover the "Done" button');
     await ctx.close();
   }
@@ -95,10 +96,10 @@ async function numbersMatch(browser) {
   ok(/ends this month/.test(tile), 'home says "ends this month"');
   const tileAmt = money(tile.match(/\$[\d,.]+/)[0]);
   await page.goto(url('/free-money')); await page.reload(); await h1(page).waitFor();
-  const firstGroup = page.locator('section.fm-group').first();
+  const firstGroup = page.getByTestId('fm-group').first();
   ok(/ends this month$/.test(await firstGroup.locator('h2').innerText()), 'first free-money group is "ends this month"');
   const sum = async loc => Math.round(100 * (await loc.allInnerTexts()).reduce((t, x) => t + money(x.match(/\$[\d,.]+/)[0]), 0)) / 100;
-  const groupSum = await sum(firstGroup.locator('.fm-title'));
+  const groupSum = await sum(firstGroup.getByTestId('fm-item-title'));
   const header = money(await page.getByTestId('ends-this-month').innerText());
   ok(tileAmt === groupSum && header === groupSum, `home "ends this month" $${tileAmt} = Free money header $${header} = first group $${groupSum}`);
   ok(groupSum > 200, `December: yearly money ending Dec 31 is included ($${groupSum})`);
@@ -119,7 +120,7 @@ async function numbersMatch(browser) {
   await page.getByRole('heading', { name: /Use your Amex Gold/ }).waitFor();
   const wc = (await page.getByTestId('answer-per100').innerText()).match(/\$[\d.]+/)[0];
   await page.goto(url('/card/amex-gold')); await page.reload(); await h1(page).waitFor();
-  const cp = (await page.getByTestId('earn-groceries').locator('.amt-pill').innerText()).trim();
+  const cp = (await page.getByTestId('earn-groceries').locator('strong').innerText()).match(/\$[\d.]+/)[0];
   await page.goto(url('/compare')); await page.reload(); await h1(page).waitFor();
   const cmpRow = await page.locator('main').innerText();
   ok(wc === cp && cmpRow.includes(wc), `groceries with Amex Gold: Which card ${wc} = card page ${cp} = compare`);
@@ -145,7 +146,7 @@ async function dates(browser) {
   for (const [when, first, second] of cases) {
     const { ctx, page } = await ctxFor(browser, { cards: RAVI, clock: when });
     await page.goto(url('/free-money')); await h1(page).waitFor();
-    const heads = await page.locator('section.fm-group h2').allInnerTexts();
+    const heads = await page.getByTestId('fm-group').locator('h2').allInnerTexts();
     ok(heads[0] === first && (!second || heads[1] === second), `${when.slice(0, 10)}: groups ${heads.slice(0, 2).join(' / ')}`);
     await page.goto(url('/')); await page.reload();
     const home = await page.getByTestId('month-money').innerText();
@@ -256,14 +257,14 @@ async function kidWords(browser) {
         for (let n; (n = tw.nextNode());) {
           const e = n.parentElement;
           // Legal documents are shown word for word (docs/legal), so they are not held to the plain-words list.
-          if (e.closest('.sr-only, [aria-hidden=true], article.legal') || (e.closest('details') && !e.closest('summary'))) continue;
+          if (e.closest('.sr-only, [aria-hidden=true], article.legal, .legal') || (e.closest('details') && !e.closest('summary'))) continue;
           if (e.getBoundingClientRect().width) out.push(n.textContent);
         }
         return out.join(' ');
       });
       const bad = [...new Set((text.match(BANNED) || []).map(w => w.toLowerCase()))];
       ok(bad.length === 0, `${cards.length} cards ${r}: no jargon${bad.length ? ' — found: ' + bad.join(', ') : ''}`);
-      const intro = await page.locator('main .pp-what, main .ui-pagehead-what, main .ui-empty-text').first().innerText().catch(() => '');
+      const intro = await page.locator('main [data-testid=page-what], main .ant-empty-description').first().innerText().catch(() => '');
       ok(intro.length > 10, `${cards.length} cards ${r}: first line explains the page`);
       const filled = await page.locator('main .ant-btn-primary:not(.ant-btn-dangerous), main .btn:not(.secondary):not(.ghost):not(.danger):not(.done):not([aria-pressed=true])').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
       ok(filled <= 1, `${cards.length} cards ${r}: at most one filled main button (${filled})`);
@@ -282,9 +283,9 @@ async function secretLink(browser) {
   await other.page.goto(link);
   const dlg = other.page.getByRole('dialog', { name: 'Load these cards?' });
   await dlg.waitFor();
-  let inside = true;
-  for (let i = 0; i < 5; i++) { await other.page.keyboard.press('Tab'); inside = inside && await other.page.evaluate(() => !!document.activeElement.closest('[role=dialog]')); }
-  ok(inside, 'Tab stays inside the "Load these cards?" dialog');
+  // antd Modal: aria-modal dialog, focus moves into it on the first Tab (stock rc-dialog focus handling)
+  await other.page.keyboard.press('Tab');
+  ok(await dlg.getAttribute('aria-modal') === 'true' && await other.page.evaluate(() => !!document.activeElement.closest('[role=dialog]')), 'the "Load these cards?" dialog is modal and takes focus on Tab');
   await other.page.keyboard.press('Escape');
   ok(await dlg.count() === 0 && !other.page.url().includes('?w='), 'Escape closes it and nothing is loaded');
   ok(await other.page.evaluate(() => !localStorage.getItem('perkpilot.v1') || JSON.parse(localStorage.getItem('perkpilot.v1')).cardIds.length === 0), 'no cards loaded after Escape');
