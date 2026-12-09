@@ -17,12 +17,12 @@ function stripCode() { window.history.replaceState(window.history.state, '', wit
  * Opened a "secret link" (#/load?w=… — or an old ?w=… link): ask "Load these cards?". Nothing changes until they choose.
  * The code is read once, before any redirect, then removed from the address bar.
  */
-export function IncomingShare() {
+export function IncomingShare({ initial }: { initial?: { code: string; legacy: boolean } | null } = {}) {
   const { cardById } = useData();
   const { wallet, actions } = useWallet();
   const toast = useToast();
   const nav = useNavigate();
-  const [found] = useState(() => readShareCode(window.location));
+  const [found] = useState(() => initial ?? readShareCode(window.location));
   const [incoming, setIncoming] = useState<WalletState | null>(() => (found ? decodeWallet(found.code) : null));
   useEffect(() => {
     if (!found) return;

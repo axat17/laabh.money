@@ -77,7 +77,7 @@
 .hm-grid { display: flex; align-items: center; gap: var(--s-5); justify-content: space-between; }
 .hm-text { min-width: 0; flex: 1; }
 .hm-headline { font-family: var(--serif); font-size: clamp(1.45rem, 2.8vw, 2rem); font-weight: 500; line-height: 1.18; margin: 0 0 var(--s-2); color: var(--velvet-text); text-wrap: balance; }
-.hero-amt { color: var(--velvet-gold); font-weight: 600; }
+.hero-month .hero-amt { color: var(--velvet-gold); font-weight: 600; }
 .hm-sub { color: var(--velvet-text-2); margin: 0; }
 .hero-month .pp-ring-center { color: var(--velvet-text); }
 .hm-legend { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-3); margin: var(--s-5) 0 0; padding-top: var(--s-5); border-top: 1px solid var(--velvet-line); }
@@ -93,7 +93,7 @@
 .hm-deadline.is-soon .hm-count { background: var(--velvet-gold); color: var(--navy); }
 .hm-actions { margin-top: var(--s-5); }
 @media (max-width: 480px) {
-  .hm-grid { flex-direction: column-reverse; align-items: flex-start; }
+  .hm-grid .pp-ring { display: none; }
   .hm-legend { gap: var(--s-2); } .hm-legend dd { font-size: var(--fs-18); }
   .hm-actions .ant-btn { width: 100%; }
 }

@@ -1,25 +1,15 @@
+// Compatibility layer: a soft note = antd Alert.
 import type { ReactNode } from 'react';
-import { CircleAlert, CircleCheck, Info, TriangleAlert } from 'lucide-react';
-import { cx } from './cx';
+import { Alert } from 'antd';
 
-const ICONS = { info: Info, warning: TriangleAlert, success: CircleCheck, danger: CircleAlert };
-/**
- * A soft note with an icon: caveats ("Good to know"), warnings, good news.
- * <Callout tone="info" title="Good to know"><ul>…</ul></Callout>
- */
+const TYPE = { info: 'info', warning: 'warning', success: 'success', danger: 'error' } as const;
 export function Callout({ tone = 'info', title, children, icon, role, className, action }: {
   tone?: 'info' | 'warning' | 'success' | 'danger'; title?: ReactNode; children?: ReactNode; icon?: ReactNode;
   role?: 'status' | 'alert' | 'note'; className?: string; action?: ReactNode;
 }) {
-  const Icon = ICONS[tone];
+  const body = <>{children}{action && <div className="ui-callout-action">{action}</div>}</>;
   return (
-    <div className={cx('ui-callout', `tone-${tone}`, className)} role={role}>
-      <span className="ui-callout-icon" aria-hidden="true">{icon ?? <Icon size={20} />}</span>
-      <div className="ui-callout-body">
-        {title && <p className="ui-callout-title">{title}</p>}
-        {children}
-        {action && <div className="ui-callout-action">{action}</div>}
-      </div>
-    </div>
+    <Alert type={TYPE[tone]} showIcon icon={icon} role={role} className={['ui-callout', className].filter(Boolean).join(' ')}
+      title={title ?? body} description={title ? body : undefined} />
   );
 }

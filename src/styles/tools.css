@@ -1,31 +1,29 @@
 /* Tools pages (src/features/tools). Tokens only. */
 .tool-result { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-2); }
 .tool-result > .eyebrow { margin: 0; }
-.tool-big { font-size: clamp(var(--fs-20), 3vw, var(--fs-30)); font-weight: var(--fw-bold); letter-spacing: -.02em; line-height: 1.2; margin: 0; text-wrap: balance; }
+.tool-big { font-family: var(--serif); font-size: clamp(var(--fs-20), 3vw, var(--fs-30)); font-weight: 520; letter-spacing: -.01em; line-height: 1.2; margin: 0; text-wrap: balance; }
 .tool-sub { margin: 0; }
 .tool-answer { gap: var(--s-5); }
 .answer-text > p { margin: 0 0 var(--s-3); }
 .answer-line { font-size: var(--fs-18); }
-.answer-text .btn { margin-top: var(--s-2); }
+.answer-text .ant-btn { margin-top: var(--s-2); }
 .tool-bar { display: grid; gap: var(--s-3); }
 .tool-cal-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3) var(--s-5); }
 .tool-cal-title { font-weight: var(--fw-semibold); margin: 0; }
 .tool-cal-row p { margin: 0; }
-@media (max-width: 560px) { .tool-cal-row .btn { width: 100%; } }
+@media (max-width: 560px) { .tool-cal-row .ant-btn { width: 100%; } }
 
 /* stepper */
 .stepper-list { display: grid; gap: var(--s-5) var(--s-6); grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); margin-top: var(--s-6); }
 .stepper { display: grid; gap: var(--s-2); }
 .stepper-label { display: flex; align-items: center; gap: var(--s-2); font-weight: var(--fw-semibold); }
 .stepper-ctl { display: flex; align-items: center; gap: var(--s-2); flex-wrap: wrap; }
-.step-btn { display: grid; place-items: center; width: 48px; height: 48px; flex: none; border-radius: var(--r-sm); border: 1px solid var(--border-strong); background: var(--surface); color: var(--text); cursor: pointer; box-shadow: var(--e-1); transition: background var(--dur-1) var(--ease); }
-.step-btn:hover { background: var(--surface-2); }
-.step-btn:active { transform: translateY(1px); }
+.step-btn.ant-btn { width: 48px; height: 48px; min-width: 48px; flex: none; }
 .step-input { position: relative; display: inline-flex; align-items: center; }
 .step-prefix { position: absolute; left: 12px; color: var(--text-3); font-weight: var(--fw-semibold); pointer-events: none; }
-.step-input input { width: 7.5em; text-align: right; font-weight: var(--fw-semibold); font-variant-numeric: tabular-nums; padding-left: 26px; }
+.step-input input.ant-input { width: 7.5em; text-align: right; font-weight: var(--fw-semibold); font-variant-numeric: tabular-nums; padding-left: 26px; }
 .step-suffix { color: var(--text-2); font-size: var(--fs-14); }
-@media (max-width: 400px) { .step-input input { width: 6em; } }
+@media (max-width: 400px) { .step-input input.ant-input { width: 6em; } }
 
 /* planner */
 .preset-grid { display: grid; gap: var(--s-2); grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -87,3 +85,21 @@
 .card-picker { display: grid; gap: var(--s-2); }
 .card-picker .art-grid { margin-top: var(--s-3); list-style: none; padding: 0; }
 .tool-pick-grid > li { display: grid; }
+
+/* velvet answer panels (ToolResult) */
+.tool-result.tone-velvet .hero-amt, .tone-velvet .money-text { color: var(--velvet-gold); }
+.tool-result.tone-velvet .muted, .tool-result.tone-velvet .small, .tool-result.tone-velvet .eyebrow { color: var(--velvet-text-2); }
+.tool-result.tone-velvet .tool-big { color: var(--velvet-text); }
+.card-picker { display: grid; gap: var(--s-3); }
+.card-picker-input.ant-input-affix-wrapper { min-height: 52px; }
+.ui-disclosure.ant-collapse, .ui-accordion.ant-collapse { background: var(--surface); border-radius: var(--r-lg); }
+.ui-disclosure-label { display: inline-flex; align-items: center; gap: var(--s-2); }
+.ui-callout-action { margin-top: var(--s-3); }
+.ant-tag.is-danger { background: var(--danger-soft); color: var(--danger-text); border-color: transparent; }
+.ant-tag.is-info { background: var(--info-soft); color: var(--info-text); border-color: transparent; }
+
+/* Long button labels wrap instead of pushing the page sideways on small phones. */
+.ant-btn.pp { max-width: 100%; white-space: normal; height: auto; min-height: 44px; text-align: center; }
+.ant-btn.pp > span:not(.ant-btn-icon) { min-width: 0; overflow-wrap: anywhere; }
+.tool-sub { overflow-wrap: anywhere; }
+.chips { flex-wrap: wrap; max-width: 100%; }

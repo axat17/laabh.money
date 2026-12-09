@@ -1,39 +1,30 @@
+// Compatibility layer: the older tools pages import these names. They now render antd Buttons (src/theme) so every screen matches.
 import { forwardRef, type ButtonHTMLAttributes, type ReactNode } from 'react';
-import { Link, type LinkProps } from 'react-router-dom';
-import { cx } from './cx';
+import { Button as AntButton } from 'antd';
+import type { LinkProps } from 'react-router-dom';
 
 export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'danger';
 export type ButtonSize = 'sm' | 'md' | 'lg';
 interface Common { variant?: ButtonVariant; size?: ButtonSize; icon?: ReactNode; iconRight?: ReactNode; wide?: boolean }
-/** Class string shared by <Button> and <ButtonLink>. Primary = plain `.btn` (only ONE per screen — docs/UX-SPEC.md). */
-export const btnClass = ({ variant = 'primary', size = 'md', wide }: Common, extra?: string) =>
-  cx('btn', variant !== 'primary' && variant, size === 'sm' && 'sm', size === 'lg' && 'big', wide && 'wide', extra);
-
-export type ButtonProps = Common & ButtonHTMLAttributes<HTMLButtonElement> & { loading?: boolean };
-/** <Button variant="secondary" size="lg" icon={<Plus />} loading>Save</Button> */
-export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button({ variant, size, icon, iconRight, wide, loading, className, children, disabled, type = 'button', ...rest }, ref) {
-  return (
-    <button ref={ref} type={type} className={btnClass({ variant, size, wide }, className)} disabled={disabled || loading} aria-busy={loading || undefined} {...rest}>
-      {loading ? <span className="btn-spinner" aria-hidden="true" /> : icon && <span className="btn-icon" aria-hidden="true">{icon}</span>}
-      {children}
-      {iconRight && <span className="btn-icon" aria-hidden="true">{iconRight}</span>}
-    </button>
-  );
+const antProps = ({ variant = 'primary', size = 'md', icon, iconRight, wide }: Common) => ({
+  type: variant === 'primary' ? 'primary' as const : variant === 'ghost' ? 'text' as const : 'default' as const,
+  danger: variant === 'danger', size: size === 'lg' ? 'large' as const : 'middle' as const, block: wide,
+  icon: icon ?? iconRight, iconPlacement: !icon && iconRight ? 'end' as const : 'start' as const,
 });
 
-/** Router link that looks like a button: <ButtonLink to="/free-money">See my free money</ButtonLink> */
-export function ButtonLink({ variant, size, icon, iconRight, wide, className, children, ...rest }: Common & LinkProps) {
-  return (
-    <Link className={btnClass({ variant, size, wide }, className)} {...rest}>
-      {icon && <span className="btn-icon" aria-hidden="true">{icon}</span>}
-      {children}
-      {iconRight && <span className="btn-icon" aria-hidden="true">{iconRight}</span>}
-    </Link>
-  );
+export type ButtonProps = Common & Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'type'> & { loading?: boolean; type?: 'button' | 'submit' | 'reset' };
+/** <Button variant="secondary" size="lg" icon={<Plus />} loading>Save</Button> — only ONE primary per screen (docs/UX-SPEC.md). */
+export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button({ variant, size, icon, iconRight, wide, loading, type = 'button', color: _c, ...rest }, ref) {
+  return <AntButton ref={ref} htmlType={type} loading={loading} {...antProps({ variant, size, icon, iconRight, wide })} {...(rest as object)} />;
+});
+
+/** Router link that looks like a button (HashRouter: href="#/route"). */
+export function ButtonLink({ variant, size, icon, iconRight, wide, to, className, children, onClick, 'aria-label': al }: Common & Pick<LinkProps, 'to' | 'className' | 'children' | 'onClick' | 'aria-label'>) {
+  return <AntButton href={`#${typeof to === 'string' ? to : to.pathname ?? '/'}`} className={className} onClick={onClick as never} aria-label={al} {...antProps({ variant, size, icon, iconRight, wide })}>{children as ReactNode}</AntButton>;
 }
 
-export type IconButtonProps = Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'children'> & { label: string; icon: ReactNode; size?: 'sm' | 'md'; variant?: 'ghost' | 'outline' | 'solid' };
-/** Square icon-only button; `label` becomes the accessible name. Always ≥44px tap area. */
-export const IconButton = forwardRef<HTMLButtonElement, IconButtonProps>(function IconButton({ label, icon, size = 'md', variant = 'ghost', className, type = 'button', ...rest }, ref) {
-  return <button ref={ref} type={type} aria-label={label} className={cx('ui-iconbtn', `is-${variant}`, size === 'sm' && 'is-sm', className)} {...rest}><span aria-hidden="true">{icon}</span></button>;
+export type IconButtonProps = Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'children' | 'type' | 'color'> & { label: string; icon: ReactNode; size?: 'sm' | 'md'; variant?: 'ghost' | 'outline' | 'solid' };
+/** Round icon-only button; `label` is the accessible name. 44px. */
+export const IconButton = forwardRef<HTMLButtonElement, IconButtonProps>(function IconButton({ label, icon, variant = 'ghost', size: _s, ...rest }, ref) {
+  return <AntButton ref={ref} shape="circle" className="pp-iconbtn" aria-label={label} type={variant === 'solid' ? 'primary' : variant === 'outline' ? 'default' : 'text'} icon={<span aria-hidden="true">{icon}</span>} {...(rest as object)} />;
 });

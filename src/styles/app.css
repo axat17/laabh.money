@@ -22,7 +22,7 @@ kbd { font-family: var(--font); font-size: var(--fs-12); font-weight: var(--fw-s
 .app { min-height: 100vh; min-height: 100dvh; }
 .pp-layout, .pp-layout > .ant-layout { min-height: 100vh; min-height: 100dvh; background: var(--bg); }
 .app-col { min-width: 0; display: flex; flex-direction: column; }
-.app-col > .ant-layout-content { flex: 1; display: flex; flex-direction: column; }
+.app-content { flex: 1; display: flex; flex-direction: column; }
 main { flex: 1; padding: var(--s-4) 0 var(--s-12); outline: none; }
 .wrap { width: 100%; max-width: var(--content-max); margin: 0 auto; padding: 0 var(--gutter); }
 @media (min-width: 768px) { :root { --gutter: var(--s-8); } main { padding-top: var(--s-6); } }
@@ -210,6 +210,9 @@ button.pp-more-link { background: none; border: 0; padding: 0; cursor: pointer; 
 .pp-chips.is-wrap { flex-wrap: wrap; overflow: visible; }
 .pp-chipbtn.ant-btn { flex: none; height: var(--tap); padding: 0 var(--s-4); border-radius: var(--r-pill); font-weight: var(--fw-medium); background: var(--surface); }
 .pp-chipbtn.ant-btn[aria-pressed='true'] { background: var(--navy); border-color: var(--navy); color: var(--velvet-text); }
+.tone-velvet .pp-chipbtn.ant-btn { background: rgb(241 236 226 / .06); color: var(--velvet-text); border-color: var(--velvet-line); }
+.tone-velvet .ant-btn-default:not(.ant-btn-dangerous):not(.pp-chipbtn) { background: rgb(241 236 226 / .06); color: var(--velvet-text); border-color: var(--velvet-line); }
+.tone-velvet .ant-btn-default:not(.ant-btn-dangerous):hover { background: rgb(241 236 226 / .12) !important; color: var(--velvet-text) !important; border-color: var(--velvet-gold) !important; }
 .tone-velvet .pp-chipbtn.ant-btn[aria-pressed='true'] { background: var(--velvet-gold); border-color: var(--velvet-gold); color: var(--navy); }
 
 /* ---------- search combobox ---------- */
@@ -327,3 +330,20 @@ button.pp-more-link { background: none; border: 0; padding: 0; cursor: pointer; 
 @media (prefers-reduced-motion: reduce) {
   .ant-notification, .ant-modal, .ant-drawer-content-wrapper, .ant-collapse-content { transition: none !important; animation: none !important; }
 }
+.tone-velvet .pp-field-hint { color: var(--velvet-text-2); }
+:root[data-theme='dark'] .pp-chipbtn.ant-btn[aria-pressed='true'] { background: var(--gold); border-color: var(--gold); color: var(--navy); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .pp-chipbtn.ant-btn[aria-pressed='true'] { background: var(--gold); border-color: var(--gold); color: var(--navy); } }
+:root[data-theme='dark'] .tabbar a[aria-current='page'] .tab-pill { background: rgb(216 182 110 / .16); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .tabbar a[aria-current='page'] .tab-pill { background: rgb(216 182 110 / .16); } }
+/* keep messages clear of the sticky "Done" button */
+body:has(.sticky-done) .ant-notification-bottom { bottom: calc(var(--tabbar-h) + var(--safe-b) + 88px) !important; }
+@media (min-width: 768px) { body:has(.sticky-done) .ant-notification-bottom { bottom: 104px !important; } }
+/* 44px tap targets everywhere */
+.sf-links a { min-width: var(--tap); justify-content: center; }
+@media (min-width: 1024px) { .pp-nav-link.is-secondary { min-height: var(--tap); } }
+.ant-notification-notice-close, .ant-modal-close, .ant-drawer-close { min-width: var(--tap); min-height: var(--tap); display: inline-grid !important; place-items: center; }
+.pp-combo .ant-input-affix-wrapper { padding-block: 0; }
+.pp-combo .ant-input-affix-wrapper > input.ant-input { min-height: 54px; }
+.ant-select .ant-select-selection-search-input, .ant-select input { min-height: 44px; }
+.ant-select input.ant-select-input { min-width: var(--tap); }
+.fm-picker .ant-select { min-width: 96px; }

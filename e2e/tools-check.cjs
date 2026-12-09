@@ -103,7 +103,7 @@ async function run(browser, vp, tag) {
   await ctx.addInitScript(s => { if (!localStorage.getItem('perkpilot.v1')) localStorage.setItem('perkpilot.v1', s); }, JSON.stringify(SAMPLE));
   const page = await ctx.newPage();
   watch(page, errors);
-  shot = async (p, name, t) => { if (SHOTS) { await p.evaluate(() => window.scrollTo(0, 0)); await p.waitForTimeout(300); await p.screenshot({ path: path.join(OUT, `v3-${name}-${t}.png`) }); } };
+  shot = async (p, name, t) => { if (SHOTS) { await p.evaluate(() => window.scrollTo(0, 0)); await p.waitForTimeout(300); await p.screenshot({ path: path.join(OUT, `v4-${name}-${t}.png`) }); } };
   for (const [p, act] of Object.entries(PAGES)) {
     await page.goto(url(p));
     await page.locator('main h1').waitFor();
@@ -119,7 +119,7 @@ async function run(browser, vp, tag) {
   const p2 = await ctx2.newPage(); watch(p2, errors);
   for (const p of Object.keys(PAGES)) {
     await p2.goto(url(p)); await p2.locator('main h1').waitFor();
-    ok(await p2.locator('main a.btn, main button.btn, main input[type=search], main .step-btn').count() > 0, `empty wallet: ${p} shows a next step`);
+    ok(await p2.locator('main a.btn, main button.btn, main .ant-btn, main input[type=search], main .step-btn').count() > 0, `empty wallet: ${p} shows a next step`);
   }
   await ctx2.close();
   for (const w of [320, 390]) {

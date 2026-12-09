@@ -50,8 +50,10 @@ export function searchCards(cards: Card[], query: string): Card[] {
   if (!norm(query)) return cards;
   return cards
     .map(c => ({ c, s: Math.max(fuzzyScore(query, c.name) * 1.5, fuzzyScore(query, shortName(c)) * 1.6, fuzzyScore(query, `${issuerShort(c.issuer)} ${c.name}`), fuzzyScore(query, `${c.issuer} ${c.name}`), fuzzyScore(query, `${c.currency} ${c.issuer}`) * 0.6, fuzzyScore(query, c.tags.join(' ')) * 0.4) }))
-    .filter(x => x.s > 0).sort((a, b) => b.s - a.s || a.c.name.localeCompare(b.c.name)).map(x => x.c);
+    .filter(x => x.s > 0).sort((a, b) => b.s - a.s || isBiz(a.c) - isBiz(b.c) || a.c.name.localeCompare(b.c.name)).map(x => x.c);
 }
+/** On a tie, personal cards come before business cards (most people look for their own card). */
+const isBiz = (c: Card) => (/\bbusiness\b/i.test(c.name) || c.tags.includes('business') ? 1 : 0);
 export function searchMerchants(merchants: Merchant[], query: string): Merchant[] {
   if (!norm(query)) return [];
   return merchants

@@ -1,6 +1,6 @@
 // UX acceptance check (docs/UX-SPEC.md). Run against a preview server:
 //   npm run build && npx vite preview --port 4173 &  node e2e/ux-check.cjs [baseUrl] [--shots]
-// Uses a globally available `playwright`. Writes screenshots to docs/screenshots/v3-*.png with --shots.
+// Uses a globally available `playwright`. Writes screenshots to docs/screenshots/v4-*.png with --shots.
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -22,7 +22,7 @@ function watch(page, errors) {
   page.on('pageerror', e => errors.push(`pageerror: ${e.message}`));
   page.on('request', r => { const u = r.url(); if (!u.startsWith(BASE.replace(/#.*/, '').replace(/\/$/, '')) && !u.startsWith('data:') && !u.startsWith('blob:')) errors.push(`external request: ${u}`); });
 }
-const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v3-${name}.png`), fullPage: false }); };
+const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v4-${name}.png`), fullPage: false }); };
 async function addBySearch(page, q, name) {
   await page.getByLabel('Which cards do you have?').fill(q);
   await page.getByRole('listbox', { name: 'Matching cards' }).getByRole('option', { name: new RegExp(name) }).first().click();
@@ -42,7 +42,7 @@ async function run(browser, vp, tag) {
   await page.getByLabel('Which cards do you have?').fill('Discover');
   let taps = 0;
   await page.getByRole('listbox', { name: 'Matching cards' }).getByRole('option', { name: /Discover it Cash Back/ }).click(); taps++;
-  ok(await page.getByText('Added Discover it Cash Back').first().isVisible(), 'added toast with Undo shown');
+  ok(await page.getByText('Added Discover it Cash Back').first().waitFor({ timeout: 4000 }).then(() => true, () => false), 'added toast with Undo shown');
   ok(await page.getByRole('button', { name: 'Undo' }).first().isVisible(), 'undo visible');
   await page.getByRole('link', { name: /Done — show me my results/ }).click(); taps++;
   await page.getByRole('link', { name: /Groceries/ }).click(); taps++;
@@ -78,9 +78,9 @@ async function run(browser, vp, tag) {
   const uber = page.getByRole('button', { name: /^I used it: \$10 Uber money/ });
   await uber.first().click();
   await page.reload();
-  await page.locator('.fm-done > summary').click(); // the "Done" list starts folded
+  await page.locator('.fm-done .ant-collapse-header').click(); // the "Done" list starts folded
   ok(await page.getByRole('button', { name: /^Used: \$10 Uber money/ }).first().getAttribute('aria-pressed') === 'true', 'Uber tick survives reload');
-  await page.locator('.fm-done > summary').click();
+  await page.locator('.fm-done .ant-collapse-header').click();
   ok(!/missed/i.test(await page.locator('body').innerText()), 'no "missed" on free money');
   await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(300);
   await shot(page, `free-money-${tag}`);

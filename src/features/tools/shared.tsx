@@ -12,6 +12,7 @@ import { searchCards } from '../../lib/search';
 import { stepValue, parseAmount } from '../../lib/tools/words';
 import { useWallet } from '../../lib/useWallet';
 import { Button } from '../../ui/Button';
+import { Button as AntButton, Input } from 'antd';
 import { CardArt } from '../../ui/CardArt';
 import type { Tint } from '../../ui/icons';
 import { Surface } from '../../ui/Surface';
@@ -53,14 +54,14 @@ export function Stepper({ label, name: nameProp, value, onChange, step = 25, pre
     <div className={cx('stepper', big && 'big')}>
       <label htmlFor={id} className="stepper-label">{icon}{label}</label>
       <div className="stepper-ctl">
-        <button type="button" className="step-btn" aria-label={`Less for ${name}`} onClick={() => onChange(stepValue(value, -step))}><Minus size={20} aria-hidden="true" /></button>
+        <AntButton shape="circle" size="large" className="step-btn" aria-label={`Less for ${name}`} onClick={() => onChange(stepValue(value, -step))} icon={<Minus size={20} aria-hidden="true" />} />
         <span className="step-input">
           {prefix && <span aria-hidden="true" className="step-prefix">{prefix}</span>}
-          <input id={id} type="text" inputMode="numeric" value={text} aria-describedby={suffix ? `${id}-s` : undefined}
+          <Input id={id} size="large" inputMode="numeric" value={text} aria-describedby={suffix ? `${id}-s` : undefined}
             onChange={e => { setText(e.target.value); onChange(parseAmount(e.target.value)); }}
             onFocus={e => e.target.select()} onBlur={() => setText(String(value || 0))} />
         </span>
-        <button type="button" className="step-btn" aria-label={`More for ${name}`} onClick={() => onChange(stepValue(value, step))}><Plus size={20} aria-hidden="true" /></button>
+        <AntButton shape="circle" size="large" className="step-btn" aria-label={`More for ${name}`} onClick={() => onChange(stepValue(value, step))} icon={<Plus size={20} aria-hidden="true" />} />
         {suffix && <span id={`${id}-s`} className="step-suffix">{suffix}</span>}
       </div>
     </div>
@@ -96,15 +97,12 @@ export function CardPicker({ label, onPick, exclude = [] }: { label: string; onP
   }, [cards, owned, q, exclude]);
   return (
     <div className="card-picker">
-      <label className="field-label" htmlFor={id}>{label}</label>
-      <div className="ui-combo is-md"><div className="ui-combo-field">
-        <Search className="ui-combo-icon" size={18} aria-hidden="true" />
-        <input id={id} type="search" placeholder="Type a card, like Amex Gold" value={q} onChange={e => setQ(e.target.value)} autoComplete="off" />
-      </div></div>
-      <ul className="art-grid tool-pick-grid" aria-label={q.trim() ? 'Matching cards' : 'Cards to pick from'}>
+      <label className="pp-field-label" htmlFor={id}>{label}</label>
+      <Input id={id} size="large" allowClear prefix={<Search size={18} aria-hidden="true" className="pp-combo-icon" />} placeholder="Like Amex Gold" value={q} onChange={e => setQ(e.target.value)} autoComplete="off" className="card-picker-input" />
+      <ul className="pp-art-grid tool-pick-grid" aria-label={q.trim() ? 'Matching cards' : 'Cards to pick from'}>
         {list.map(c => (
-          <li key={c.id}><button type="button" className="art-pick art-hover" onClick={() => { onPick(c); setQ(''); }}>
-            <span className="art-pick-art"><CardArt card={c} /></span><span className="pick-name">{shortName(c)}</span>
+          <li key={c.id}><button type="button" className="pp-art-pick" onClick={() => { onPick(c); setQ(''); }}>
+            <span className="pp-art-pick-art"><CardArt card={c} /></span><span className="pick-name">{shortName(c)}</span>
           </button></li>
         ))}
         {!list.length && <li className="muted">No card with that name. Try a shorter word, like “Gold”.</li>}

@@ -72,7 +72,7 @@ async function toastsAndUndo(browser) {
     await page.getByLabel('Which cards do you have?').fill('discover');
     await page.getByRole('listbox', { name: 'Matching cards' }).getByRole('option').first().click();
     await page.locator('.toast').nth(1).waitFor(); await page.waitForTimeout(300);
-    const free = await page.locator('.sticky-done .btn').evaluate(b => { const r = b.getBoundingClientRect(); const e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return b.contains(e); });
+    const free = await page.locator('.sticky-done .ant-btn').evaluate(b => { const r = b.getBoundingClientRect(); const e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return b.contains(e); });
     ok(free, '320×640: messages after the first card do not cover the "Done" button');
     await ctx.close();
   }
@@ -255,16 +255,17 @@ async function kidWords(browser) {
         const tw = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
         for (let n; (n = tw.nextNode());) {
           const e = n.parentElement;
-          if (e.closest('.sr-only, [aria-hidden=true]') || (e.closest('details') && !e.closest('summary'))) continue;
+          // Legal documents are shown word for word (docs/legal), so they are not held to the plain-words list.
+          if (e.closest('.sr-only, [aria-hidden=true], article.legal') || (e.closest('details') && !e.closest('summary'))) continue;
           if (e.getBoundingClientRect().width) out.push(n.textContent);
         }
         return out.join(' ');
       });
       const bad = [...new Set((text.match(BANNED) || []).map(w => w.toLowerCase()))];
       ok(bad.length === 0, `${cards.length} cards ${r}: no jargon${bad.length ? ' — found: ' + bad.join(', ') : ''}`);
-      const intro = await page.locator('main .ui-pagehead-what, main .pitch-sub, main .ui-empty-text').first().innerText().catch(() => '');
+      const intro = await page.locator('main .pp-what, main .ui-pagehead-what, main .ui-empty-text').first().innerText().catch(() => '');
       ok(intro.length > 10, `${cards.length} cards ${r}: first line explains the page`);
-      const filled = await page.locator('main .btn:not(.secondary):not(.ghost):not(.danger):not(.done):not([aria-pressed=true])').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
+      const filled = await page.locator('main .ant-btn-primary:not(.ant-btn-dangerous), main .btn:not(.secondary):not(.ghost):not(.danger):not(.done):not([aria-pressed=true])').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
       ok(filled <= 1, `${cards.length} cards ${r}: at most one filled main button (${filled})`);
     }
     await ctx.close();

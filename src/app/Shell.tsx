@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
+import { lazy, Suspense, useEffect, useId, useState, type ReactNode } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { Button, Layout, Tooltip } from 'antd';
 import { CloudCheck, CloudOff, Moon, Search, ShieldCheck, Sun, UserRound } from 'lucide-react';
@@ -15,19 +15,22 @@ const ICON = { strokeWidth: 1.6, 'aria-hidden': true } as const;
 
 /** Monogram "P" with a wing and compass needle, gold on navy (same art as public/icons/icon.svg). */
 export function LogoMark({ size = 36 }: { size?: number }) {
+  // Unique gradient ids: a hidden copy (display:none sidebar) would otherwise blank out the visible one.
+  const u = useId().replace(/:/g, '');
+  const bg = `pp-lg-bg${u}`, gold = `pp-lg-gold${u}`;
   return (
     <svg className="pp-logo-mark" width={size} height={size} viewBox="0 0 512 512" aria-hidden="true">
       <defs>
-        <linearGradient id="pp-lg-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#18284F" /><stop offset="1" stopColor="#0B1426" /></linearGradient>
-        <linearGradient id="pp-lg-gold" gradientUnits="userSpaceOnUse" x1="120" y1="96" x2="400" y2="420"><stop offset="0" stopColor="#F3E0AE" /><stop offset=".5" stopColor="#C9A45C" /><stop offset="1" stopColor="#9E7B35" /></linearGradient>
+        <linearGradient id={bg} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#18284F" /><stop offset="1" stopColor="#0B1426" /></linearGradient>
+        <linearGradient id={gold} gradientUnits="userSpaceOnUse" x1="120" y1="96" x2="400" y2="420"><stop offset="0" stopColor="#F3E0AE" /><stop offset=".5" stopColor="#C9A45C" /><stop offset="1" stopColor="#9E7B35" /></linearGradient>
       </defs>
-      <rect width="512" height="512" rx="112" fill="url(#pp-lg-bg)" />
-      <circle cx="256" cy="256" r="190" fill="none" stroke="url(#pp-lg-gold)" strokeOpacity=".5" strokeWidth="8" />
-      <path d="M398 114 L372 150 L364 142Z" fill="url(#pp-lg-gold)" />
-      <path d="M236 150h58a72 72 0 0 1 0 144h-58" fill="none" stroke="url(#pp-lg-gold)" strokeWidth="40" />
-      <rect x="212" y="130" width="44" height="248" fill="url(#pp-lg-gold)" />
-      <rect x="180" y="366" width="108" height="14" rx="3" fill="url(#pp-lg-gold)" />
-      <path d="M206 232 L108 250 L206 258Z M206 268 L130 288 L206 292Z M206 304 L152 324 L206 326Z" fill="url(#pp-lg-gold)" />
+      <rect width="512" height="512" rx="112" fill={`url(#${bg})`} />
+      <circle cx="256" cy="256" r="190" fill="none" stroke={`url(#${gold})`} strokeOpacity=".5" strokeWidth="8" />
+      <path d="M398 114 L372 150 L364 142Z" fill={`url(#${gold})`} />
+      <path d="M236 150h58a72 72 0 0 1 0 144h-58" fill="none" stroke={`url(#${gold})`} strokeWidth="40" />
+      <rect x="212" y="130" width="44" height="248" fill={`url(#${gold})`} />
+      <rect x="180" y="366" width="108" height="14" rx="3" fill={`url(#${gold})`} />
+      <path d="M206 232 L108 250 L206 258Z M206 268 L130 288 L206 292Z M206 304 L152 324 L206 326Z" fill={`url(#${gold})`} />
     </svg>
   );
 }
@@ -130,7 +133,7 @@ function TopBar({ onSearch, scrolled }: { onSearch: () => void; scrolled: boolea
       <div className="tb-actions">
         <SearchTrigger onOpen={onSearch} />
         <ThemeButton />
-        {authEnabled && <Link to="/account" className="pp-iconbtn ant-btn ant-btn-circle ant-btn-text tb-account" aria-label="My account"><UserRound size={20} {...ICON} /></Link>}
+        {authEnabled && <Link to="/account" className="pp-iconbtn tb-account" aria-label="My account"><UserRound size={20} {...ICON} /></Link>}
       </div>
     </Layout.Header>
   );
@@ -183,9 +186,9 @@ export function Shell({ children, footer, banner }: { children: ReactNode; foote
         <Layout className="app-col">
           <TopBar onSearch={openPalette} scrolled={scrolled} />
           {banner}
-          <Layout.Content>
+          <div className="app-content">
             <main id="main" tabIndex={-1}><div className="wrap">{children}</div></main>
-          </Layout.Content>
+          </div>
           {footer}
         </Layout>
       </Layout>

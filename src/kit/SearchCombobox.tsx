@@ -111,7 +111,6 @@ export function SearchCombobox<T>({
                 const sel = !!isSelected?.(item);
                 return (
                   <div key={getKey(item)} id={`${listId}-o${i}`} role="option" aria-selected={i === active} aria-setsize={results.length} aria-posinset={i + 1}
-                    aria-label={`${getText(item)}${isSelected ? (sel ? ', added' : '') : ''}`}
                     className={`pp-combo-opt${i === active ? ' is-active' : ''}${sel ? ' is-selected' : ''}`} style={style}
                     onMouseDown={e => e.preventDefault()} onMouseMove={() => i !== active && setActive(i)} onClick={() => pick(item, 'click')}>
                     {renderOption(item, { active: i === active, selected: sel })}

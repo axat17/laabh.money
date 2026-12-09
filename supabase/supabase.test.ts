@@ -8,10 +8,10 @@ const dir = join(process.cwd(), 'supabase');
 const spec = JSON.parse(readFileSync(join(dir, 'auth-config-fields.json'), 'utf8'));
 
 describe('supabase set-up', () => {
-  it('the migration is an exact copy of schema.sql', () => {
+  it('schema.sql starts with the first migration (later migrations add to it)', () => {
     const migs = readdirSync(join(dir, 'migrations')).filter(f => f.endsWith('.sql'));
     expect(migs[0]).toBe('20261209000000_wallets.sql');
-    expect(readFileSync(join(dir, 'migrations', migs[0]), 'utf8')).toBe(readFileSync(join(dir, 'schema.sql'), 'utf8'));
+    expect(readFileSync(join(dir, 'schema.sql'), 'utf8').startsWith(readFileSync(join(dir, 'migrations', migs[0]), 'utf8'))).toBe(true);
   });
   it('auth payload uses only real Management API fields and the strict password rules', () => {
     const providers = spec.fields.filter((f: string) => /^external_.+_enabled$/.test(f));

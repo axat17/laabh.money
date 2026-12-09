@@ -1,17 +1,14 @@
+// Compatibility layer: "Why?" / "See details" toggles = antd Collapse.
 import type { ReactNode } from 'react';
-import { ChevronDown } from 'lucide-react';
-import { cx } from './cx';
+import { Collapse } from 'antd';
 
-/** "Why?" / "See details" toggle (native <details>, keyboard + screen-reader friendly). */
+const label = (summary: ReactNode, icon?: ReactNode) => <span className="ui-disclosure-label">{icon && <span aria-hidden="true" className="ui-disclosure-icon">{icon}</span>}{summary}</span>;
 export function Disclosure({ summary, children, defaultOpen, className, icon }: { summary: ReactNode; children: ReactNode; defaultOpen?: boolean; className?: string; icon?: ReactNode }) {
-  return (
-    <details className={cx('ui-disclosure', className)} open={defaultOpen}>
-      <summary>{icon && <span aria-hidden="true" className="ui-disclosure-icon">{icon}</span>}<span className="grow">{summary}</span><ChevronDown className="ui-disclosure-chev" size={18} aria-hidden="true" /></summary>
-      <div className="ui-disclosure-body">{children}</div>
-    </details>
-  );
+  return <Collapse className={['ui-disclosure', className].filter(Boolean).join(' ')} expandIconPlacement="end" defaultActiveKey={defaultOpen ? ['x'] : []}
+    items={[{ key: 'x', label: label(summary, icon), children: <div className="ui-disclosure-body">{children}</div> }]} />;
 }
 /** A stack of disclosures sharing one border. */
 export function Accordion({ items }: { items: { id: string; summary: ReactNode; content: ReactNode; defaultOpen?: boolean }[] }) {
-  return <div className="ui-accordion">{items.map(i => <Disclosure key={i.id} summary={i.summary} defaultOpen={i.defaultOpen}>{i.content}</Disclosure>)}</div>;
+  return <Collapse className="ui-accordion" expandIconPlacement="end" defaultActiveKey={items.filter(i => i.defaultOpen).map(i => i.id)}
+    items={items.map(i => ({ key: i.id, label: label(i.summary), children: <div className="ui-disclosure-body">{i.content}</div> }))} />;
 }

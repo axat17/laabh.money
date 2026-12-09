@@ -24,5 +24,5 @@ function serviceWorker(): Plugin {
 export default defineConfig({
   base: './', // works on any GitHub Pages repo path
   plugins: [react(), serviceWorker()],
-  test: { globals: true, environment: 'jsdom' },
+  test: { globals: true, environment: 'jsdom', setupFiles: ['./src/test/setup.ts'] },
 });

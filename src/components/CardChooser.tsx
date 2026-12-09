@@ -43,7 +43,7 @@ export function CardSearch({ label = 'Which cards do you have?', hideLabel = fal
   const search = useCallback((q: string) => searchCards(cards, q), [cards]);
   return (
     <SearchCombobox<Card>
-      label={label} hideLabel={hideLabel} labelClassName="pp-field-label is-big" placeholder="Type a card, like Amex Gold"
+      label={label} hideLabel={hideLabel} labelClassName="pp-field-label is-big" placeholder="Like Amex Gold"
       hint="Pick from the list as you type. Press Enter to add the first one."
       search={search} getKey={c => c.id} getText={c => `${c.name}, ${c.issuer}`} listLabel="Matching cards" isSelected={owned} stayOpen
       emptyText="No card with that name. Try the bank name, like “Chase”." countText={n => (n === 1 ? '1 card found' : `${n} cards found`)}

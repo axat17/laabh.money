@@ -40,7 +40,7 @@ export function PasswordMeter({ password, email }: { password: string; email?: s
 function SignInForm({ auth, onForgot }: { auth: UseAuth; onForgot: (email: string) => void }) {
   const [form] = Form.useForm<{ email: string; password: string }>();
   return (
-    <Form form={form} layout="vertical" onFinish={v => auth.signIn(v.email, v.password)} className="acc-form" aria-label="Sign in">
+    <Form form={form} layout="vertical" onFinish={v => auth.signIn(v.email, v.password)} name="signin" className="acc-form" aria-label="Sign in">
       <Form.Item label="Email" name="email" rules={[{ required: true, message: 'Type your email.' }, { type: 'email', message: 'That email address does not look right.' }]}>
         <Input autoComplete="email" inputMode="email" size="large" />
       </Form.Item>
@@ -62,7 +62,7 @@ function SignUpForm({ auth, onSent }: { auth: UseAuth; onSent: (email: string) =
     if (r.ok && r.needsVerification) onSent(v.email.trim());
   };
   return (
-    <Form form={form} layout="vertical" onFinish={submit} className="acc-form" aria-label="Create an account">
+    <Form form={form} layout="vertical" onFinish={submit} name="signup" className="acc-form" aria-label="Create an account">
       <Form.Item label="Email" name="email" rules={[{ required: true, message: 'Type your email.' }, { type: 'email', message: 'That email address does not look right.' }]}>
         <Input autoComplete="email" inputMode="email" size="large" />
       </Form.Item>
@@ -110,7 +110,7 @@ function Forgot({ auth, initial, onBack }: { auth: UseAuth; initial: string; onB
   return (
     <Panel className="acc-card" title="Forgot your password?" titleAs="h2">
       <p className="pp-muted">Type your email. We’ll send you a link to choose a new one.</p>
-      <Form layout="vertical" initialValues={{ email: initial }} onFinish={async (v: { email: string }) => { const r = await auth.sendPasswordReset(v.email); if (r.ok) setSent(v.email.trim()); }} aria-label="Reset my password">
+      <Form layout="vertical" initialValues={{ email: initial }} onFinish={async (v: { email: string }) => { const r = await auth.sendPasswordReset(v.email); if (r.ok) setSent(v.email.trim()); }} name="forgot" aria-label="Reset my password">
         <Form.Item label="Email" name="email" rules={[{ required: true, message: 'Type your email.' }, { type: 'email', message: 'That email address does not look right.' }]}>
           <Input autoComplete="email" inputMode="email" size="large" />
         </Form.Item>
@@ -125,7 +125,7 @@ function MfaChallenge({ auth }: { auth: UseAuth }) {
   return (
     <Panel className="acc-card" title="Type your 6-digit code" titleAs="h2">
       <p className="pp-muted">Open your authenticator app and type the code it shows for PerkPilot.</p>
-      <Form layout="vertical" onFinish={(v: { code: string }) => auth.mfa.challengeAndVerify(v.code)} aria-label="Two-step sign-in">
+      <Form layout="vertical" onFinish={(v: { code: string }) => auth.mfa.challengeAndVerify(v.code)} name="mfa" aria-label="Two-step sign-in">
         <Form.Item label="Code" name="code" rules={[{ required: true, message: 'Type the 6 numbers.' }]}>
           <Input autoComplete="one-time-code" inputMode="numeric" maxLength={7} size="large" className="acc-code" />
         </Form.Item>
@@ -284,7 +284,7 @@ export function ResetPage() {
         </Panel>
       ) : (
         <Panel className="acc-card">
-          <Form form={form} layout="vertical" aria-label="New password" onFinish={async v => { const r = await auth.updatePassword(v.password); if (r.ok) setDone(true); }}>
+          <Form form={form} layout="vertical" name="reset" aria-label="New password" onFinish={async v => { const r = await auth.updatePassword(v.password); if (r.ok) setDone(true); }}>
             <Form.Item label="New password" name="password" extra={<PasswordMeter password={password} email={email} />}
               rules={[{ required: true, message: 'Choose a password.' }, { validator: (_, v: string) => (!v || checkPassword(v, email).ok ? Promise.resolve() : Promise.reject(new Error(checkPassword(v, email).problems[0]))) }]}>
               <Input.Password autoComplete="new-password" size="large" />
