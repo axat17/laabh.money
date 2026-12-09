@@ -1,7 +1,7 @@
 // Accessibility: runs axe-core on every route at 390px and 1280px, light and dark. Fails on serious/critical violations.
 const fs = require('fs');
 const { launch, baseUrl, reporter, seed, RAVI } = require('./lib.cjs');
-const TOOL_PATHS = ['/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers'];
+const TOOL_PATHS = ['/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers', '/worth-it', '/more-to-get', '/report', '/subscriptions'];
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const BASE = baseUrl();
 const { ok, finish } = reporter();

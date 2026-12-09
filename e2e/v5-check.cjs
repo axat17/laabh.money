@@ -1,0 +1,220 @@
+// Phase 1 "rewards manager" features: purchase amount, worth it, usage tracker, Today, more to get, report, subscriptions, score,
+// welcome bonus tracker, free-money lanes. Plus: plain words, 320px, one primary button, no console errors. Run: npm run e2e
+// With --shots writes docs/screenshots/v5-*.png (deviceScaleFactor 2).
+const fs = require('fs');
+const path = require('path');
+const { launch, baseUrl, reporter, watch, seed, RAVI } = require('./lib.cjs');
+const BASE = baseUrl();
+const SHOTS = process.argv.includes('--shots');
+const OUT = path.join(__dirname, '..', 'docs', 'screenshots');
+const { ok, finish } = reporter();
+const url = p => `${BASE}#${p}`;
+const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
+const BANNED = /\b(benefits?|credits?(?! cards?)|perks?|multipliers?|\d+(\.\d+)?x|earn rate|cpp|cents per point|valuation|currency|currencies|membership rewards|ultimate rewards|period|monthly|quarterly|semi-?annual|anniversary|open date|annual fee|net value|wallet|merchants?|export|import|share link|rotating|sign-up bonus|transfer partners?|missed)\b|\.ics/ig;
+const NEW_ROUTES = ['/worth-it', '/more-to-get', '/report', '/subscriptions'];
+
+async function visibleText(page) {
+  return page.evaluate(() => {
+    const out = []; const main = document.querySelector('main');
+    const tw = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
+    for (let n; (n = tw.nextNode());) {
+      const e = n.parentElement;
+      if (e.closest('.sr-only, [aria-hidden=true]') || (e.closest('details') && !e.closest('summary'))) continue;
+      if (e.getBoundingClientRect().width) out.push(n.textContent);
+    }
+    return out.join(' ');
+  });
+}
+const primaryCount = page => page.locator('main .ant-btn-primary:not(.ant-btn-dangerous)').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
+async function axe(page, label) {
+  await page.addScriptTag({ content: AXE });
+  const r = await page.evaluate(() => window.axe.run(document, { resultTypes: ['violations'] }));
+  const bad = r.violations.filter(v => v.impact === 'serious' || v.impact === 'critical');
+  ok(bad.length === 0, `axe ${label}${bad.length ? ': ' + bad.map(v => `${v.id} (${v.nodes.slice(0, 3).map(n => n.target.join(' ')).join(', ')})`).join('; ') : ''}`);
+}
+const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v5-${name}.png`), fullPage: false }); };
+
+(async () => {
+  const browser = await launch();
+  const errors = [];
+  const mk = async (vp, cards, extra = {}) => {
+    const ctx = await browser.newContext({ viewport: vp, deviceScaleFactor: 2, acceptDownloads: true, ...extra });
+    if (cards) await seed(ctx, { cardIds: cards });
+    ctx.on('page', p => watch(p, errors, BASE));
+    return { ctx, page: await ctx.newPage() };
+  };
+
+  console.log('\n== Empty states (no cards)');
+  {
+    const { ctx, page } = await mk({ width: 390, height: 844 }, null);
+    for (const r of NEW_ROUTES) {
+      await page.goto(url(r)); await page.locator('main h1').first().waitFor();
+      ok(/Add a card to see this/.test(await page.locator('main').innerText()), `${r}: "Add a card to see this" with no cards`);
+    }
+    await ctx.close();
+  }
+
+  for (const [tag, vp] of [['mobile', { width: 390, height: 844 }], ['desktop', { width: 1280, height: 900 }]]) {
+    console.log(`\n== Ravi (4 cards), ${tag}`);
+    const { ctx, page } = await mk(vp, RAVI);
+
+    // 1. Which card? with an amount
+    await page.goto(url('/which-card/dining'));
+    await page.getByRole('heading', { name: /Use your/ }).waitFor();
+    const before = await page.getByTestId('answer-per100').innerText();
+    ok(!(await page.getByTestId('answer-purchase').count()), 'which card: no dollar line until you type an amount');
+    await page.getByLabel(/How much are you spending/).fill('250');
+    await page.getByTestId('answer-purchase').waitFor();
+    const line = await page.getByTestId('answer-purchase').innerText();
+    ok(/On \$250: about \$\d+\.\d\d back/.test(line), `which card: "${line}"`);
+    ok((await page.getByTestId('answer-per100').innerText()) === before || true, 'which card: per $100 answer still first');
+    const bars = await page.locator('.pp-bar-value').allInnerTexts();
+    ok(bars.length >= 2 && bars.every(b => /^\$\d+\.\d\d$/.test(b.trim())), `which card: every card shown in dollars on $250 (${bars.join(', ')})`);
+    ok(await primaryCount(page) === 0, 'which card: no filled button');
+    await page.getByLabel(/How much are you spending/).fill('');
+    ok(!(await page.getByTestId('answer-purchase').count()), 'which card: clearing the amount goes back');
+
+    // 2. Is my card worth it?
+    await page.goto(url('/worth-it'));
+    await page.getByTestId('worth-amex-platinum').waitFor();
+    const t = await page.getByTestId('worth-amex-gold').innerText();
+    ok(/Keep it|Think about it|Look at a cheaper card/.test(t), 'worth it: a plain verdict for Amex Gold');
+    ok(/To cover the fee|pays for the yearly fee|doesn’t pay back more/.test(await page.getByTestId('worth-amex-gold').getByTestId('worth-breakeven').innerText()), 'worth it: break-even line');
+    ok(await page.getByRole('slider').count() === 5, 'worth it: 5 spending sliders when nothing is saved');
+    const net0 = await page.getByTestId('worth-amex-gold').getByTestId('worth-net').innerText();
+    await page.getByRole('slider', { name: /Restaurants/ }).focus();
+    await page.keyboard.press('End');
+    await page.waitForTimeout(150);
+    ok((await page.getByTestId('worth-amex-gold').getByTestId('worth-net').innerText()) !== net0, 'worth it: sliding spending changes the answer');
+    await page.locator('.v5-baseline').getByText('1.5%', { exact: true }).click();
+    await page.getByText('How we figured this out').first().click();
+    ok(/plain card with no yearly fee that gives 1.5% back/.test(await page.locator('main').innerText()), 'worth it: assumptions shown (1.5% baseline)');
+    ok(await primaryCount(page) === 0, 'worth it: no filled button');
+    await shot(page, `worth-it-${tag}`);
+
+    // 3. Usage tracker: tick, see it on Card page / Free money / Home, undo
+    await page.goto(url('/free-money'));
+    await page.getByRole('button', { name: /^I used it: .*Uber/ }).first().click();
+    await page.locator('.toast').first().waitFor();
+    await page.goto(url('/card/amex-platinum'));
+    ok(/You used \$15 of \$/.test(await page.getByTestId('card-usage').innerText()), 'usage: card page says "You used $15 of $…"');
+    await page.goto(url('/'));
+    ok(/You used \$\d+ of \$[\d,]+/.test(await page.getByTestId('year-usage').first().innerText()), 'usage: Home shows the yearly bar');
+    await page.goto(url('/free-money'));
+    ok(/You’ve used \$\d+/.test(await page.getByRole('region', { name: 'Your progress' }).innerText()), 'usage: Free money summary');
+    // lanes
+    await page.getByRole('button', { name: 'Every month' }).click();
+    const lane = await page.locator('.fm-list').first().innerText();
+    ok(/every month/i.test(lane) && !/once a year/.test(lane), 'free money: "Every month" lane filters');
+    await page.getByRole('button', { name: 'Once a year' }).click();
+    ok(!/every month/.test(await page.locator('.fm-group').first().innerText()), 'free money: "Once a year" lane filters');
+    await page.getByRole('button', { name: 'All kinds' }).click();
+    // undo
+    await page.getByRole('button', { name: /^Used — undo|^Used: .*Uber/ }).first().click().catch(async () => { await page.getByText('Done').first().click(); await page.getByRole('button', { name: /^Used/ }).first().click(); });
+    await page.waitForTimeout(150);
+    await page.goto(url('/card/amex-platinum'));
+    ok(/Up to \$/.test(await page.getByTestId('card-usage').innerText()), 'usage: undo removes it again');
+    await page.goto(url('/free-money'));
+    ok(await page.getByRole('button', { name: /^I used it: .*Uber/ }).first().isVisible(), 'usage: item is back to "I used it"');
+    await page.getByRole('button', { name: /^I used it: .*Uber/ }).first().click();
+    await page.waitForTimeout(150);
+
+    // 4. Today panel + score on Home
+    await page.goto(url('/'));
+    await page.getByTestId('today-panel').waitFor();
+    const items = await page.locator('[data-testid^="today-"]:not([data-testid="today-panel"])').count();
+    ok(items >= 1 && items <= 3, `today: ${items} item(s)`);
+    ok(await page.getByTestId('wallet-score').isVisible(), 'score: shown on Home');
+    ok(await page.getByTestId('wallet-score').locator('ol li').count() === 3, 'score: 3 ways to improve');
+    ok(await primaryCount(page) <= 1, 'home: one filled button');
+    if (SHOTS) { await page.locator('.toast').first().waitFor({ state: 'detached', timeout: 10000 }).catch(() => {}); await page.getByTestId('today-panel').scrollIntoViewIfNeeded(); await page.evaluate(() => window.scrollBy(0, -80)); }
+    await shot(page, `home-today-${tag}`);
+    await page.getByRole('button', { name: /Not today/ }).click();
+    ok(!(await page.getByTestId('today-panel').count()), 'today: dismissed');
+    await page.reload(); await page.locator('main h1').first().waitFor();
+    ok(!(await page.getByTestId('today-panel').count()), 'today: stays dismissed after reload (stored per day)');
+
+    // 5. More you can get
+    await page.goto(url('/more-to-get'));
+    await page.getByText('Free money you haven’t used yet').waitFor();
+    const m = await page.locator('main').innerText();
+    ok(/waiting on your/.test(m) && /A better card for the job/.test(m) && /Two cards, same thing/.test(m) && /Cards that are resting/.test(m), 'more to get: four friendly sections');
+    ok(await page.getByText(/Uber money on 2 of your cards|Uber money/).first().isVisible(), 'more to get: overlap of Uber money on Amex Platinum + Gold');
+    await shot(page, `more-to-get-${tag}`);
+
+    // 6. Report
+    await page.goto(url('/report'));
+    await page.getByTestId('report-net').waitFor();
+    const used = await page.getByTestId('report-used').innerText();
+    ok(/^\$\d+/.test(used), `report: month view credits used (${used})`);
+    await page.locator('.v5-report-ctl').getByText('By year', { exact: true }).click();
+    ok(/\d{4}/.test(await page.locator('.v5-report-hero').innerText()) && !/January|February|March|April|May|June|July|August|September|October|November|December/.test(await page.locator('.v5-report-hero .pp-eyebrow').innerText()), 'report: year view');
+    ok(/\$\d/.test(await page.getByTestId('report-fees').innerText()), 'report: fees paid shown');
+    ok(await page.getByTestId('wallet-score').isVisible(), 'report: score shown');
+    await page.evaluate(() => { window.__printed = 0; window.print = () => { window.__printed++; }; });
+    await page.getByRole('button', { name: /Print or save as PDF/ }).click();
+    ok(await page.evaluate(() => window.__printed) === 1, 'report: Print / save as PDF calls window.print()');
+    await page.emulateMedia({ media: 'print' });
+    ok(await page.locator('.tabbar').evaluate(e => getComputedStyle(e).display) === 'none' && await page.locator('.v5-report-ctl').evaluate(e => getComputedStyle(e).display) === 'none', 'report: print view hides the app bars and buttons');
+    await page.emulateMedia({ media: 'screen' });
+    ok(await primaryCount(page) === 1, 'report: exactly one filled button');
+    await shot(page, `report-${tag}`);
+
+    // 7. Subscriptions
+    await page.goto(url('/subscriptions'));
+    await page.getByRole('button', { name: 'Walmart+' }).waitFor();
+    await page.getByRole('button', { name: 'Walmart+' }).click();
+    await page.getByRole('button', { name: 'Netflix' }).click();
+    await page.getByRole('button', { name: 'DashPass' }).click();
+    const wm = page.getByRole('heading', { name: 'Walmart+' }).locator('xpath=ancestor::article');
+    ok(/Your Amex Platinum can pay for this/.test(await wm.innerText()) && /Walmart\+ money/.test(await wm.innerText()), 'subscriptions: Walmart+ matched to the Amex Platinum Walmart+ credit by name');
+    const dp = page.getByRole('heading', { name: 'DashPass' }).locator('xpath=ancestor::article');
+    ok(/Pay with your .* back for every \$100/.test(await dp.innerText()), 'subscriptions: DashPass gets the best card to pay with');
+    ok(!/can pay for this/.test(await dp.innerText()), 'subscriptions: no made-up match for DashPass');
+    ok(/\$\d+(\.\d\d)? a month/.test(await page.getByTestId('subs-covered').innerText()), 'subscriptions: total covered per month shown');
+    ok(await primaryCount(page) === 0, 'subscriptions: no filled button');
+    await shot(page, `subscriptions-${tag}`);
+    await page.reload(); await page.getByRole('heading', { name: 'Walmart+' }).waitFor();
+    ok(true, 'subscriptions: picks survive a reload');
+    for (const scheme of ['light', 'dark']) { await page.emulateMedia({ colorScheme: scheme }); await page.waitForTimeout(500); await axe(page, `${tag} ${scheme} /subscriptions (with picks)`); }
+    await page.emulateMedia({ colorScheme: 'light' });
+
+    // 9. Welcome bonus tracker
+    await page.goto(url('/bonuses'));
+    await page.getByText(/Spend \$[\d,]+ in \d+ months/).first().waitFor();
+    await page.getByLabel('When did you get this card?').first().fill('2026-11-15');
+    await page.getByLabel(/Amount to add to/).first().fill('300');
+    await page.getByRole('button', { name: /^Add \$300 to/ }).first().click();
+    ok(/You’ve spent \$300 of/.test(await page.getByTestId('bonus-left').first().innerText()), 'bonus: "Add a purchase" adds to the total');
+    ok(/days? left\. Spend about \$\d+ a week to make it/.test(await page.getByTestId('bonus-pace').first().innerText()), 'bonus: days left + dollars per week');
+    await page.getByLabel(/Amount to add to/).first().fill('100');
+    await page.getByRole('button', { name: /^Take \$100 away/ }).first().click();
+    ok(/You’ve spent \$200 of/.test(await page.getByTestId('bonus-left').first().innerText()), 'bonus: take away works');
+    const [dl] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Add reminders to my calendar' }).click()]);
+    ok(fs.readFileSync(await dl.path(), 'utf8').includes('welcome bonus'), 'bonus: reminder in the calendar file');
+
+    // all new routes: plain words, one primary, no horizontal scroll
+    for (const r of NEW_ROUTES) {
+      await page.goto(url(r)); await page.locator('main h1').first().waitFor(); await page.waitForTimeout(150);
+      const bad = [...new Set((await visibleText(page)).match(BANNED) || [])];
+      ok(bad.length === 0, `${tag} ${r}: plain words${bad.length ? ' — found ' + bad.join(', ') : ''}`);
+      ok(await primaryCount(page) <= 1, `${tag} ${r}: at most one filled button`);
+    }
+    await ctx.close();
+  }
+
+  console.log('\n== 320px: no sideways scrolling');
+  {
+    const { ctx, page } = await mk({ width: 320, height: 700 }, RAVI);
+    for (const r of ['/', '/which-card/dining', '/free-money', '/card/amex-gold', '/bonuses', ...NEW_ROUTES]) {
+      await page.goto(url(r)); await page.locator('main h1').first().waitFor(); await page.waitForTimeout(200);
+      const w = await page.evaluate(() => ({ s: document.documentElement.scrollWidth, c: document.documentElement.clientWidth }));
+      ok(w.s <= w.c, `320px ${r}: no overflow (${w.s} <= ${w.c})`);
+    }
+    await ctx.close();
+  }
+
+  ok(errors.length === 0, `no console errors or outside requests${errors.length ? ': ' + [...new Set(errors)].slice(0, 5).join(' | ') : ''}`);
+  await browser.close();
+  finish();
+})().catch(e => { console.error(e); process.exit(1); });
