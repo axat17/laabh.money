@@ -30,6 +30,9 @@ const pickLane = async (page, name) => { await page.locator('#fm-lane').click();
 const primaryCount = page => page.locator('main .ant-btn-primary:not(.ant-btn-dangerous)').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
 async function axe(page, label) {
   await page.addScriptTag({ content: AXE });
+  // Freeze colour transitions so axe never samples a half-faded colour (CI is slower than local).
+  await page.addStyleTag({ content: '*,*::before,*::after{transition:none!important;animation:none!important}' });
+  await page.waitForTimeout(150);
   const r = await page.evaluate(() => window.axe.run(document, { resultTypes: ['violations'] }));
   const bad = r.violations.filter(v => v.impact === 'serious' || v.impact === 'critical');
   ok(bad.length === 0, `axe ${label}${bad.length ? ': ' + bad.map(v => `${v.id} (${v.nodes.slice(0, 3).map(n => n.target.join(' ')).join(', ')})`).join('; ') : ''}`);
