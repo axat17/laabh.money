@@ -1,6 +1,7 @@
 // Network + location for "Stores near me". Only ever runs after the person taps the button.
 import type { Merchant } from '../schema';
 import { isNative } from '../native/platform';
+import { SUPABASE_ANON_KEY, SUPABASE_URL } from '../auth/config';
 import { buildQuery, DEFAULT_RADIUS_M, MAX_RESULTS, parseOverpass, roundCoord, type NearbyStore } from './osm';
 
 export const OVERPASS_ENDPOINTS = [
@@ -10,6 +11,8 @@ export const OVERPASS_ENDPOINTS = [
 ];
 /** Free public servers are often busy (429/504); one quick second pass over the list rescues most taps. */
 const PASSES = 2;
+/** Our own free relay (Supabase edge function) asks OpenStreetMap for us and caches answers; tried first when configured. */
+export const RELAY_URL = SUPABASE_URL ? `${SUPABASE_URL}/functions/v1/nearby` : '';
 /** Rounding to 0.01° moves the centre up to ~0.8 km, so we search a bit wider and filter by true distance locally. */
 const ROUNDING_SLACK_M = 800;
 
@@ -60,7 +63,7 @@ export async function fetchNearby(pos: Position, merchants: Merchant[], opts: Fe
   if (!json) {
     const doFetch = opts.fetcher ?? fetch;
     let lastErr: unknown = null;
-    const list = opts.endpoints ?? OVERPASS_ENDPOINTS;
+    const list = opts.endpoints ?? (RELAY_URL ? [RELAY_URL, ...OVERPASS_ENDPOINTS] : OVERPASS_ENDPOINTS);
     outer: for (let pass = 0; pass < PASSES; pass++) for (const url of list) {
       if (opts.signal?.aborted) throw new NearbyError('aborted', 'Cancelled.');
       const ctl = new AbortController();
@@ -68,7 +71,10 @@ export async function fetchNearby(pos: Position, merchants: Merchant[], opts: Fe
       opts.signal?.addEventListener('abort', onAbort);
       const timer = setTimeout(() => ctl.abort(), opts.timeoutMs ?? 25_000);
       try {
-        const res = await doFetch(url, { method: 'POST', body: new URLSearchParams({ data: query }), signal: ctl.signal, headers: { Accept: 'application/json' } });
+        const relay = url === RELAY_URL && !!RELAY_URL;
+        const res = await doFetch(url, relay
+          ? { method: 'POST', body: JSON.stringify({ data: query }), signal: ctl.signal, headers: { 'Content-Type': 'application/json', apikey: SUPABASE_ANON_KEY } }
+          : { method: 'POST', body: new URLSearchParams({ data: query }), signal: ctl.signal, headers: { Accept: 'application/json' } });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         json = await res.json();
         break outer;
