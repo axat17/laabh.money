@@ -762,5 +762,172 @@
     "title": "IHG One Rewards"
    }
   ]
+ },
+ {
+  "id": "aeroplan",
+  "name": "Aeroplan",
+  "issuer": "Air Canada",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 2,
+  "cppDefault": 1.4,
+  "partners": [],
+  "redemptionTips": [
+   "Partner awards on Star Alliance airlines have no fuel surcharges on many carriers and are often the best value.",
+   "Aeroplan prices partner awards by distance bands; compare before booking.",
+   "Chase Ultimate Rewards transfer 1:1 to Aeroplan, so points can be topped up."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aircanada.com/aeroplan",
+    "title": "Air Canada Aeroplan"
+   }
+  ]
+ },
+ {
+  "id": "jetblue-trueblue",
+  "name": "JetBlue TrueBlue",
+  "issuer": "JetBlue",
+  "type": "points",
+  "cppLow": 1.1,
+  "cppHigh": 1.5,
+  "cppDefault": 1.3,
+  "partners": [],
+  "redemptionTips": [
+   "TrueBlue award prices track cash fares, so points are worth about 1.3 cents on most JetBlue flights.",
+   "Points do not expire and can be pooled with family through Points Pooling."
+  ],
+  "sources": [
+   {
+    "url": "https://www.jetblue.com/trueblue",
+    "title": "JetBlue TrueBlue"
+   }
+  ]
+ },
+ {
+  "id": "alaska-atmos",
+  "name": "Atmos Rewards",
+  "issuer": "Alaska Airlines",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 2,
+  "cppDefault": 1.4,
+  "partners": [],
+  "redemptionTips": [
+   "Atmos Rewards (Alaska and Hawaiian Airlines) points are most valuable on oneworld partner awards.",
+   "Watch for partner award space on airlines like Japan Airlines, Qatar and Cathay Pacific.",
+   "Bank of America Atmos cards add an annual companion fare; it is not valued here."
+  ],
+  "sources": [
+   {
+    "url": "https://www.alaskaair.com/",
+    "title": "Alaska Airlines"
+   },
+   {
+    "url": "https://thepointsguy.com/credit-cards/atmos-ascent-vs-atmos-summit/",
+    "title": "TPG: Atmos cards"
+   }
+  ]
+ },
+ {
+  "id": "avios",
+  "name": "Avios",
+  "issuer": "British Airways / Iberia / Aer Lingus",
+  "type": "points",
+  "cppLow": 1,
+  "cppHigh": 2,
+  "cppDefault": 1.3,
+  "partners": [],
+  "redemptionTips": [
+   "Short-haul distance-based awards (e.g. on American within North America) are often the best Avios value.",
+   "Avios move freely between British Airways, Iberia and Aer Lingus accounts.",
+   "British Airways long-haul awards carry high surcharges; Iberia and Aer Lingus are often cheaper."
+  ],
+  "sources": [
+   {
+    "url": "https://www.britishairways.com/en-us/executive-club",
+    "title": "British Airways Executive Club"
+   }
+  ]
+ },
+ {
+  "id": "penfed-rewards",
+  "name": "PenFed Rewards Points",
+  "issuer": "PenFed Credit Union",
+  "type": "points",
+  "cppLow": 0.5,
+  "cppHigh": 1,
+  "cppDefault": 0.85,
+  "partners": [],
+  "redemptionTips": [
+   "PenFed points are worth about 0.85 cent each for most redemptions per PenFed; gift cards and travel can vary.",
+   "Compare to a flat 2% cash card before chasing the 5x gas rate."
+  ],
+  "sources": [
+   {
+    "url": "https://www.penfed.org/credit-cards/platinum-rewards-visa",
+    "title": "PenFed Platinum Rewards"
+   }
+  ]
+ },
+ {
+  "id": "navy-federal-rewards",
+  "name": "Navy Federal Rewards Points",
+  "issuer": "Navy Federal Credit Union",
+  "type": "points",
+  "cppLow": 0.5,
+  "cppHigh": 1,
+  "cppDefault": 1,
+  "partners": [],
+  "redemptionTips": [
+   "Cash back and travel redemptions are typically worth 1 cent per point; merchandise is worth less.",
+   "Points do not expire while the account is open."
+  ],
+  "sources": [
+   {
+    "url": "https://www.navyfederal.org/loans-cards/credit-cards/",
+    "title": "Navy Federal credit cards"
+   }
+  ]
+ },
+ {
+  "id": "choice-privileges",
+  "name": "Choice Privileges",
+  "issuer": "Choice Hotels",
+  "type": "points",
+  "cppLow": 0.4,
+  "cppHigh": 1,
+  "cppDefault": 0.6,
+  "partners": [],
+  "redemptionTips": [
+   "Choice points stretch furthest at partner properties and Preferred Hotels in Europe and Japan; standard US stays are often under 0.6 cent.",
+   "Amex Membership Rewards and Citi ThankYou transfer to Choice, useful for topping up."
+  ],
+  "sources": [
+   {
+    "url": "https://www.choicehotels.com/choice-privileges",
+    "title": "Choice Privileges"
+   }
+  ]
+ },
+ {
+  "id": "wyndham-rewards",
+  "name": "Wyndham Rewards",
+  "issuer": "Wyndham Hotels",
+  "type": "points",
+  "cppLow": 0.6,
+  "cppHigh": 1.2,
+  "cppDefault": 0.9,
+  "partners": [],
+  "redemptionTips": [
+   "Wyndham awards use fixed tiers (7,500 / 15,000 / 30,000 points per bedroom per night), so expensive nights give the best value.",
+   "Vacasa vacation rentals can be bookable with points per bedroom."
+  ],
+  "sources": [
+   {
+    "url": "https://www.wyndhamhotels.com/wyndham-rewards",
+    "title": "Wyndham Rewards"
+   }
+  ]
  }
 ]
