@@ -1,0 +1,43 @@
+<!doctype html><meta charset=utf-8><style>
+:root{--bg:#fff;--bg2:#F5F5F7;--line:#D2D2D7;--ink:#1D1D1F;--mute:#6E6E73;--blue:#0071E3;--link:#0066CC;--bur:#7B1E3A;--bur2:#5E1630;--yel:#FFC83D;--grn:#248A3D;--grns:#E6F4EA}
+*{box-sizing:border-box}body{margin:0;background:var(--bg2);color:var(--ink);font:14px/1.5 Inter,system-ui,sans-serif;padding:40px}
+h6{font:600 11px Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 14px}
+.g{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;max-width:1240px;margin:auto}
+.c{background:#fff;border-radius:14px;padding:26px;border:1px solid #E8E8ED}
+.s2{grid-column:span 2}.s3{grid-column:span 3}.s6{grid-column:span 6}
+.hero{display:flex;justify-content:space-between;align-items:center;padding:44px 48px}
+.lg{display:flex;align-items:center;gap:14px}.mk{width:56px;height:56px;border-radius:14px;background:var(--bur);display:grid;place-items:center;color:var(--yel)}
+.w{font:600 40px/1 Georgia,serif;color:var(--ink)}.w i{font-style:normal;color:var(--bur)}
+.pr{font:600 30px/1.15 Georgia,serif;text-align:right}.pr small{display:block;font:400 14px Inter;color:var(--mute);margin-top:8px}
+.sw{display:flex;gap:12px;flex-wrap:wrap}.sw div{width:104px;font-size:12px;color:var(--mute)}.sw b{display:block;height:60px;border-radius:10px;border:1px solid #E8E8ED;margin-bottom:6px}.sw em{font-style:normal;color:var(--ink);font-weight:600;display:block}
+.btn{display:inline-block;height:32px;line-height:30px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:#fff;margin-right:8px}
+.btn.p{background:var(--blue);color:#fff;border-color:var(--blue)}
+.row{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid #E8E8ED}.row:last-child{border:0}
+.pill{font-size:12px;padding:1px 8px;border-radius:6px;background:var(--grns);color:var(--grn);font-weight:600}
+.y{font-size:12px;padding:1px 8px;border-radius:6px;background:#FFF3CC;color:#6B4E00;font-weight:600}
+.ans{background:var(--bur);color:#fff;border-radius:14px;padding:24px}.ans .k{color:var(--yel);font:600 12px Inter}
+.ans .b{font:600 34px/1.1 Georgia,serif;margin:6px 0 4px}.ans small{color:#F0D5DD}
+.ic{display:flex;gap:14px}.ic div{width:84px;height:84px;border-radius:20px;display:grid;place-items:center}
+.nav{display:flex;gap:6px;flex-direction:column}.nav span{padding:8px 12px;border-radius:8px}.nav .on{background:#EAF3FF;color:var(--link);font-weight:600}
+</style>
+<svg width=0 height=0><defs><symbol id=pl viewBox="0 0 32 32"><path d="M5 17 27 6l-7 21-4.5-8.5z" fill="currentColor"/></symbol></defs></svg>
+<div class=g>
+<div class="c hero s6"><div class=lg><div class=mk><svg width=30 height=30><use href="#pl"/></svg></div><div class=w>Perk<i>Pilot</i></div></div>
+<div class=pr>Right card. Every time.<small>White, clear, calm — with one rich burgundy moment.</small></div></div>
+<div class="c s3"><h6>Palette — Apple-style: neutral base, one blue, small bright accents</h6><div class=sw>
+<div><b style="background:#fff"></b><em>White</em>page, cards</div>
+<div><b style="background:#F5F5F7"></b><em>Cloud</em>#F5F5F7 panels</div>
+<div><b style="background:#1D1D1F"></b><em>Ink</em>#1D1D1F text</div>
+<div><b style="background:#0071E3"></b><em>Blue</em>#0071E3 every button + link</div>
+<div><b style="background:#7B1E3A"></b><em>Burgundy</em>#7B1E3A logo + answer panel</div>
+<div><b style="background:#FFC83D"></b><em>Sunshine</em>#FFC83D plane + one highlight</div>
+<div><b style="background:#248A3D"></b><em>Money green</em>#248A3D earn, success</div>
+<div><b style="background:#6E6E73"></b><em>Grey</em>#6E6E73 secondary</div></div></div>
+<div class="c s3"><h6>Rules (like Apple)</h6><ul style="margin:0;padding-left:18px;line-height:1.9"><li><b>White first.</b> Most of every screen is white and Cloud grey.</li><li><b>One action colour.</b> Blue = tap me. Nothing else is blue.</li><li><b>Burgundy = the answer.</b> One rich panel per screen.</li><li><b>Yellow = a small spark</b> (logo, one tag). Never big.</li><li><b>Green = money back,</b> only for amounts.</li></ul></div>
+<div class="c s2"><h6>App icon</h6><div class=ic><div style="background:#7B1E3A;color:#FFC83D"><svg width=46 height=46><use href="#pl"/></svg></div><div style="background:#fff;border:1px solid #D2D2D7;color:#7B1E3A"><svg width=46 height=46><use href="#pl"/></svg></div><div style="background:#FFC83D;color:#7B1E3A"><svg width=46 height=46><use href="#pl"/></svg></div></div></div>
+<div class="c s2"><h6>Buttons + list</h6><span class="btn p">Add a card</span><span class=btn>Cancel</span><span class=y>New</span>
+<div style="margin-top:12px"><div class=row><span><b>Groceries</b><br><span style="color:var(--mute)">Amex Gold</span></span><span class=pill>$6 / $100</span></div><div class=row><span><b>Gas</b><br><span style="color:var(--mute)">Chase Freedom</span></span><span class=pill>$2.25 / $100</span></div></div></div>
+<div class="c s2"><h6>Menu</h6><div class=nav><span class=on>My cards</span><span>Which card?</span><span>Free money</span><span>More</span></div></div>
+<div class="s3"><div class=ans><div class=k>For groceries</div><div class=b>Use your Amex Gold</div><small>$6 back for every $100 · the most of your cards</small></div></div>
+<div class="c s3" style="background:var(--bg2)"><h6>Dark mode</h6><div style="background:#000;border-radius:12px;padding:18px;color:#F5F5F7"><b>You have $1,544 of free money</b><br><span style="color:#98989D">Use it by Dec 31.</span><br><br><span style="background:#2997FF;color:#00152E;border-radius:8px;padding:6px 14px;font-weight:600">See my free money</span> &nbsp;<span style="color:#FFD60A">★ ends in 22 days</span></div></div>
+</div>
