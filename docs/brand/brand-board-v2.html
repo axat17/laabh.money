@@ -1,43 +1,59 @@
 <!doctype html><meta charset=utf-8><style>
-:root{--ink:#111214;--stone:#F6F4F0;--line:#E4E0D8;--green:#0B6B4F;--brass:#A8895A;--mute:#6B6B66}
-*{box-sizing:border-box}body{margin:0;background:var(--stone);color:var(--ink);font:14px/1.5 Inter,system-ui,sans-serif;padding:40px}
-h6{font:600 11px Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 14px}
-.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;max-width:1180px;margin:auto}
-.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:28px}
-.logo{display:flex;align-items:center;gap:12px}
-.mark{width:44px;height:44px;border-radius:10px;background:var(--ink);display:grid;place-items:center}
-.word{font:600 30px/1 Georgia,'Times New Roman',serif;letter-spacing:-.01em}
-.word i{font-style:normal;color:var(--green)}
-.tag{margin-top:10px;color:var(--mute)}
-.sw{display:flex;gap:10px;flex-wrap:wrap}.sw div{width:96px}.sw b{display:block;height:56px;border-radius:6px;border:1px solid var(--line);margin-bottom:6px}
-.sw span{font-size:12px;color:var(--mute);display:block}
+:root{--teal:#0F3D3E;--teal2:#16595A;--ivory:#FAF6EE;--sand:#F2EBDD;--line:#E6DDCB;--cu:#C27A2C;--cus:#F6E7CF;--green:#1F8A5B;--ink:#14201F;--mute:#5E6B68}
+*{box-sizing:border-box}body{margin:0;background:var(--ivory);color:var(--ink);font:14px/1.5 Inter,system-ui,sans-serif;padding:40px}
+h6{font:600 11px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0 0 14px}
+.g{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;max-width:1240px;margin:auto}
+.c{background:#fff;border:1px solid var(--line);border-radius:8px;padding:26px}
+.hero{grid-column:1/7;background:var(--teal);color:var(--ivory);border:0;display:flex;justify-content:space-between;align-items:center;padding:44px}
+.lg{display:flex;align-items:center;gap:14px}.mk{width:56px;height:56px;border-radius:14px;background:var(--ivory);display:grid;place-items:center}
+.hero .mk{background:var(--cu)}
+.w{font:600 40px/1 Georgia,serif}.w i{font-style:normal;color:#E7B26E}
+.pr{font:600 30px/1.15 Georgia,serif;text-align:right}.pr small{display:block;font:400 14px Inter;color:#B9D0CB;margin-top:8px}
+.sw{display:flex;gap:10px;flex-wrap:wrap}.sw div{width:104px;font-size:12px;color:var(--mute)}.sw b{display:block;height:60px;border-radius:6px;border:1px solid var(--line);margin-bottom:6px;color:var(--ink);font-size:13px}
+.sw em{font-style:normal;color:var(--ink);font-weight:600;display:block}
+.pill{font-size:12px;padding:1px 8px;border-radius:4px;background:#E3F1E9;color:var(--green)}
 .btn{display:inline-block;height:32px;line-height:30px;padding:0 16px;border-radius:6px;border:1px solid var(--line);background:#fff;margin-right:8px}
-.btn.p{background:var(--ink);color:#fff;border-color:var(--ink)}.btn.g{background:var(--green);color:#fff;border-color:var(--green)}
-.row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
-.row:last-child{border:0}.pill{font-size:12px;padding:1px 8px;border-radius:4px;background:#E7F2EC;color:var(--green)}
-.big{font:600 34px/1.1 Georgia,serif}.dark{background:var(--ink);color:#fff;border-radius:8px;padding:24px}
-.dark .big{color:#fff}.dark small{color:#B9B6AD}.dark .k{color:var(--brass);font:600 11px Inter;letter-spacing:.12em;text-transform:uppercase}
+.btn.p{background:var(--teal);color:#fff;border-color:var(--teal)}.btn.k{background:var(--cu);color:#fff;border-color:var(--cu)}
+.row{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}
+.s2{grid-column:span 2}.s3{grid-column:span 3}
+.ans{background:var(--teal);color:#fff;border-radius:8px;padding:22px}.ans .k{color:#E7B26E;font:600 11px Inter;letter-spacing:.14em;text-transform:uppercase}
+.ans .b{font:600 32px/1.1 Georgia,serif;margin:6px 0 4px}.ans small{color:#B9D0CB}
+.ic{display:flex;gap:14px;align-items:center}.ic div{width:84px;height:84px;border-radius:20px;display:grid;place-items:center}
+.pil{display:flex;gap:18px}.pil div{flex:1;border-top:2px solid var(--cu);padding-top:10px}.pil b{display:block;font:600 16px Georgia,serif;margin-bottom:2px}
 </style>
-<div class=grid>
-<div class=card style="grid-column:1/3;display:flex;justify-content:space-between;align-items:center">
- <div><div class=logo><div class=mark><svg width=24 height=24 viewBox="0 0 24 24"><path d="M4 12.5 20 4l-5.2 16-3.1-6.2z" fill="#A8895A"/><path d="M11.7 13.8 20 4" stroke="#111214" stroke-width="1.2" fill=none /></svg></div><div class=word>Perk<i>Pilot</i></div></div>
- <div class=tag>Your cards, flown right.</div></div>
- <div style="text-align:right;color:var(--mute)">Quiet luxury.<br>Ink, stone, one green.</div></div>
-<div class=card><h6>Colour — only five, used sparingly</h6><div class=sw>
-<div><b style="background:#111214"></b>Ink<span>#111214 · text, buttons</span></div>
-<div><b style="background:#F6F4F0"></b>Stone<span>#F6F4F0 · page</span></div>
-<div><b style="background:#fff"></b>White<span>#FFFFFF · cards</span></div>
-<div><b style="background:#0B6B4F"></b>Money green<span>#0B6B4F · "you earn", success</span></div>
-<div><b style="background:#A8895A"></b>Brass<span>#A8895A · logo, one highlight</span></div></div>
-<p style="color:var(--mute);margin:18px 0 0">Green always means money back. Brass is the only "luxury" touch. Everything else is ink on stone.</p></div>
-<div class=card><h6>Type — two voices</h6>
-<div class=big>Use your Amex Gold.</div><p style="margin:6px 0 16px;color:var(--mute)">Georgia-style serif for headlines only (self-hosted Source Serif).</p>
-<div style="font:600 16px Inter">Inter for everything else</div><p style="margin:4px 0 0;color:var(--mute)">14px body · 32px controls · Ant Design's default scale, no oversizing.</p></div>
-<div class=card><h6>Components — straight Ant Design</h6>
-<span class="btn p">Add a card</span><span class=btn>Cancel</span><span class="btn g">I used it ✓</span>
-<div style="margin-top:18px"><div class=row><span><b>Groceries</b><br><span style="color:var(--mute)">Amex Gold</span></span><span class=pill>$6 per $100</span></div>
-<div class=row><span><b>Gas</b><br><span style="color:var(--mute)">Chase Freedom Unlimited</span></span><span class=pill>$2.25 per $100</span></div>
-<div class=row><span><b>Flights</b><br><span style="color:var(--mute)">Amex Platinum</span></span><span class=pill>$7.50 per $100</span></div></div></div>
-<div class=card style="padding:0;background:none;border:0"><div class=dark><div class=k>Use your</div><div class=big style="margin:6px 0 4px">Amex Gold</div><small>$6 back for every $100 · the most of your cards</small></div>
-<div style="margin-top:14px" class=card><h6>Voice</h6>Short. Plain. A little warm.<br><span style="color:var(--mute)">"You have $1,544 of free money. Use it by Dec 31."<br>Never: points, multiplier, optimize, redeem.</span></div></div>
+<svg width=0 height=0><defs><symbol id=pl viewBox="0 0 32 32"><path d="M5 17 27 6l-7 21-4.5-8.5z" fill="currentColor"/><path d="M15.5 18.5 27 6" stroke="#0F3D3E" stroke-width="1.6" fill="none"/></symbol></defs></svg>
+<div class=g>
+<div class="c hero"><div><div class=lg><div class=mk style="color:#0F3D3E"><svg width=30 height=30><use href="#pl"/></svg></div><div class=w>Perk<i>Pilot</i></div></div></div>
+<div class=pr>Right card. Every time.<small>Trust. Efficiency. Nothing else.</small></div></div>
+
+<div class="c s3"><h6>Palette — deep, warm, calm</h6><div class=sw>
+<div><b style="background:#0F3D3E"></b><em>Harbor Teal</em>#0F3D3E · trust, buttons, hero</div>
+<div><b style="background:#C27A2C"></b><em>Copper</em>#C27A2C · the "perk": logo mark, highlights</div>
+<div><b style="background:#FAF6EE"></b><em>Ivory</em>#FAF6EE · page</div>
+<div><b style="background:#F2EBDD"></b><em>Sand</em>#F2EBDD · panels</div>
+<div><b style="background:#1F8A5B"></b><em>Earn green</em>#1F8A5B · money back</div>
+<div><b style="background:#14201F"></b><em>Ink</em>#14201F · text</div></div></div>
+
+<div class="c s3"><h6>Brand promise</h6><div class=pil>
+<div><b>Trust</b>Honest numbers, sources shown, no ads, no selling data, no selling you anything.</div>
+<div><b>Efficiency</b>One answer, one tap. The right card in seconds. Nothing to learn.</div>
+<div><b>Warmth</b>Plain words a kid could follow. Never shames, never confuses.</div></div>
+<p style="color:var(--mute);margin:18px 0 0">Personality: a calm, sharp co-pilot. Quiet confidence, never loud.</p></div>
+
+<div class="c s2"><h6>App icon</h6><div class=ic>
+<div style="background:#0F3D3E;color:#C27A2C"><svg width=46 height=46><use href="#pl"/></svg></div>
+<div style="background:#FAF6EE;border:1px solid #E6DDCB;color:#0F3D3E"><svg width=46 height=46><use href="#pl"/></svg></div>
+<div style="background:#C27A2C;color:#0F3D3E"><svg width=46 height=46><use href="#pl"/></svg></div></div>
+<p style="color:var(--mute);margin:16px 0 0">One mark: a paper plane — direction, speed, lightness.</p></div>
+
+<div class="c s2"><h6>Type</h6><div style="font:600 28px/1.15 Georgia,serif">Use your Amex Gold.</div>
+<p style="margin:8px 0 14px;color:var(--mute)">Serif: wordmark + the one answer (Source Serif 4, self-hosted)</p>
+<div style="font:600 16px Inter">Inter for everything else</div><p style="color:var(--mute);margin:2px 0 0">Ant Design's default scale: 14px text, 32px controls.</p></div>
+
+<div class="c s2"><h6>Components (stock Ant Design)</h6><span class="btn p">Add a card</span><span class=btn>Cancel</span><span class="btn k">Get reminder</span>
+<div style="margin-top:12px"><div class=row><span><b>Groceries</b><br><span style="color:var(--mute)">Amex Gold</span></span><span class=pill>$6 / $100</span></div>
+<div class=row><span><b>Gas</b><br><span style="color:var(--mute)">Chase Freedom</span></span><span class=pill>$2.25 / $100</span></div></div></div>
+
+<div class="s3"><div class=ans><div class=k>Use your</div><div class=b>Amex Gold</div><small>$6 back for every $100 · the most of your cards</small></div></div>
+<div class="c s3" style="background:var(--sand)"><h6>Voice</h6>“You have <b>$1,544</b> of free money. Use it by Dec 31.”<br><span style="color:var(--mute)">Short · plain · warm. Never: points, multiplier, optimize, redeem, missed.</span></div>
 </div>
