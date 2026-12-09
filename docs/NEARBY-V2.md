@@ -20,3 +20,17 @@ Update docs/legal/PRIVACY.md, COOKIES.md, TERMS.md and DISCLAIMER (alerts are be
 
 ## D. Tests
 Unit tests: favourites store + migration + merge, quiet hours + 4-hour de-dup, notification text builder (best card per store), permission state machine, merchant matching. Component tests for the map/list toggle with the map lib mocked. e2e: web flow (list view, "Show map" lazy loads, favourite add/remove, "Get the app" on web), no third-party requests before the tap, a11y, 320px.
+
+## Decisions (implemented 2026-12-09)
+
+**Map stack: MapLibre GL JS 6 + OpenFreeMap (`https://tiles.openfreemap.org/styles/liberty`).**
+- Terms, as last known: free, no API key, no account, commercial/app use allowed, no stated rate limit for normal use; attribution "© OpenMapTiles © OpenStreetMap contributors" required (we show it as text under the map plus a link to openfreemap.org). Operated by one maintainer on donations.
+- **NOT re-verified live from the build session**: `openfreemap.org` was blocked by the session's network allow-list (WebFetch failed with a DNS error). Owner: read https://openfreemap.org/tos/ once before launch. If it ever becomes unsuitable, change only `MAP_STYLE_URL` in `src/components/NearbyMap.tsx` (Protomaps/MapTiler need keys; self-hosting a PMTiles extract on Cloudflare R2 is the no-vendor fallback).
+- Never `tile.openstreetmap.org` (its policy forbids app-scale use).
+- Lazy: `NearbyMap` (MapLibre + CSS + a separate worker file) is a `React.lazy` chunk rendered only after the user taps "Show map". The tile host is contacted only then. The map is drawn from our own rounded position; only tile coordinates reach the tile host.
+- Vite needs `worker: { format: 'es' }` and `?worker&url` for MapLibre's worker (see `NearbyMap.tsx`).
+
+**Geofence plugin: local Capacitor plugin `plugins/perkpilot-geofence` (Swift + Kotlin), no third-party SDK.** Candidates reviewed on npm: `capacitor-geofence` (0.0.1, last release 2022, unmaintained), `capacitor-plugin-geofence` (0.0.6, tiny, single maintainer), `@capacitor-community/background-geolocation` (continuous tracking, the opposite of what we want), `@transistorsoft/capacitor-background-geolocation` (paid licence for Android release builds). The OS APIs are small (CLCircularRegion, GeofencingClient), so a ~300-line local plugin is safer to review and has zero licensing risk.
+- Native side does the whole alert (quiet hours, 4-hour de-dup, notification) because the web view is not running when the app is closed. JS (`src/lib/native/alerts.ts`) hands it the places plus **ready-made text per store, rebuilt from the wallet whenever cards or favourites change**. So "best card at that time" means "as of the last time the app was opened or the wallet changed". The same rules exist in `favourites.ts` (unit-tested) and are mirrored in Kotlin/Swift (comments mark each copy).
+- Per-device prefs (switch on/off, quiet hours) are NOT synced; favourites are (`favourites` wallet field, whole-list newer-side-wins so removals stick; excluded from secret links).
+- "Pick a place on the map" is not built: favourites are saved from Near me pins, or by catalog search + "use where I am now" (Store alerts page).

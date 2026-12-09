@@ -68,3 +68,8 @@ Card facts (fees, earn rates, credits) are compiled and paraphrased from public 
 
 ### Icons
 Icons are from **Lucide** (ISC License), https://lucide.dev.
+
+### MapLibre GL JS and OpenFreeMap
+The optional map (after you tap "Show map") is drawn with **MapLibre GL JS** (BSD-3-Clause, https://maplibre.org) using vector tiles from **OpenFreeMap** (https://openfreemap.org).
+
+> © OpenMapTiles © OpenStreetMap contributors. OpenMapTiles schema (CC-BY 4.0); OpenStreetMap data under the ODbL 1.0.

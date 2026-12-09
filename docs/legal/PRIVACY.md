@@ -10,6 +10,8 @@
 > - **Account is optional.** If you make one, we keep your email, a scrambled form of your password (we never see the real one), and your card list so it can sync.
 > - **You can delete it.** Tap "Delete my account" in the app. Your account and saved cards are erased.
 > - **"Stores near me" is optional.** Only when you tap it, we send a rough location (about 1 km) to OpenStreetMap to find shops. We don't keep it.
+> - **The map is optional too.** Only when you tap "Show map", your device downloads map pictures from OpenFreeMap. They see your internet address and which map areas you look at, not your cards.
+> - **Store alerts (apps only) stay on your phone.** The stores you save as favourites, and the background location check that makes alerts work, never leave your phone. We keep no location history and send none anywhere. (If you sign in and sync, only the stores you chose are synced, never your location.)
 > - **Never type your card number or bank password here.** We will never ask for them.
 >
 > The rest of this page explains the details.
@@ -67,7 +69,17 @@ This feature runs **only when you tap it** and, where required, after your brows
 - **We do not receive or store your location.** Results are kept only in memory on your device while you use the page.
 - The Overpass API and OpenStreetMap have their own privacy policies (linked in Section 7).
 
+**Map (optional).** The map loads only when you tap "Show map". Your device then requests map tiles directly from **OpenFreeMap** (tiles.openfreemap.org), which receives your IP address and the coordinates of the tiles you view (a map area, not your exact position; the rounded position and the stores are drawn on your device and are never sent to the tile host). Before you tap, no map host is contacted.
+
 You can deny or revoke location permission at any time in your browser or phone settings. The rest of the Service works without it.
+
+### 5A. Favourite stores and Store alerts (optional, iPhone and Android apps)
+
+- You can save up to **15 favourite stores**. For each we keep the store name and the place you chose, **rounded to about 100 meters**, plus a 150 m alert radius. These are saved **on your device**, like your cards.
+- If you turn on **Store alerts**, your phone's operating system (Apple Core Location or Google Play services) watches only those saved places, **even when the app is closed**, and tells the app when you arrive at one. The app then shows a notice on your phone with your best card for that store. This needs "Always" (background) location permission, which the app asks for only after you turn alerts on and read a plain-words screen. You can turn alerts off at any time in the app (this removes every watched place from the phone) or in your phone settings.
+- **Your background location and the saved places stay on your device.** No location history is created, and none is sent to us or anyone else. The alert text is built on your phone from your saved cards; no network request is made for it.
+- If you sign in and choose to sync, **only the chosen store points** (name, rounded place, radius) are synced with your account, like your cards. Your actual location is never synced. Favourite stores are not included in "secret links".
+- Alerts are best effort (see the [Small print](DISCLAIMER.md)).
 
 ## 6. Card data and website monitoring
 
@@ -83,6 +95,7 @@ We use the following providers to operate the Service. They process information 
 | Supabase | Authentication and database for optional accounts | Email, password hash, account timestamps, 2FA settings, wallet data; technical request data | https://supabase.com/privacy |
 | Email delivery provider (for example, Resend) | Sends verification and password-reset emails | Your email address and the email content | https://resend.com/legal/privacy-policy (if Resend is used) |
 | OpenStreetMap Overpass API | Finds nearby places, only when you tap "Stores near me" | Rounded location (about 1 km) and your IP address | https://osmfoundation.org/wiki/Privacy_Policy and the policy of the Overpass server operator |
+| OpenFreeMap (map tiles) | Draws the map, only when you tap "Show map" | Your IP address and the map tiles you view | https://openfreemap.org (see its privacy statement) |
 | Apple App Store / Google Play (mobile apps only) | Distributes the mobile apps | Handled by Apple or Google under their own policies when you download the app | https://www.apple.com/legal/privacy/ and https://policies.google.com/privacy |
 
 If you open a link from PerkPilot to a card issuer's or other third-party website, that website's own privacy policy applies. Messages sent through the in-app “Tell us” form are stored without your name, email or IP address.
@@ -102,7 +115,7 @@ The Service is designed for people in the United States. If laws such as the EU 
 
 We use reasonable measures designed to protect information, including:
 
-- **HTTPS** encryption for the website and for connections to Supabase and the Overpass API;
+- **HTTPS** encryption for the website and for connections to Supabase, the Overpass API and the map tile host;
 - **Row-level security** in the database, so that each signed-in user can read and change only their own wallet row;
 - **bcrypt password hashing** handled by Supabase Auth; we never see or store your password in readable form;
 - **Email verification** and optional **authenticator-app two-factor authentication**;

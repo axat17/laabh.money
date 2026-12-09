@@ -84,7 +84,7 @@ Using the published source code under the MIT License (for example, running your
 
 ## 9. Third-party services and links
 
-The Service relies on third-party services, including a static web host (GitHub Pages or Cloudflare Pages) and Cloudflare Web Analytics (optional, cookieless visit counts), Supabase (authentication and database for optional accounts), an email delivery provider (account emails), and the OpenStreetMap Overpass API (optional "stores near me" lookups), and may link to third-party websites such as card issuers' pages. These third parties are not under our control, and your use of them is subject to their own terms and privacy policies. We are not responsible for third-party services, websites, content or practices, and a link does not imply endorsement.
+The Service relies on third-party services, including a static web host (GitHub Pages or Cloudflare Pages) and Cloudflare Web Analytics (optional, cookieless visit counts), Supabase (authentication and database for optional accounts), an email delivery provider (account emails), the OpenStreetMap Overpass API (optional "stores near me" lookups), OpenFreeMap (optional map tiles after you tap "Show map"), and may link to third-party websites such as card issuers' pages. These third parties are not under our control, and your use of them is subject to their own terms and privacy policies. We are not responsible for third-party services, websites, content or practices, and a link does not imply endorsement.
 
 ## 10. Intellectual property and trademarks
 
@@ -92,7 +92,9 @@ The Service relies on third-party services, including a static web host (GitHub 
 
 10.2 The name "PerkPilot" and the PerkPilot visual identity may not be used in a way that suggests that a modified or separate version of the Service is the official Service or is endorsed by us.
 
-10.3 Map and place data from OpenStreetMap is © OpenStreetMap contributors and is available under the Open Database License.
+10.3 Map and place data from OpenStreetMap is © OpenStreetMap contributors and is available under the Open Database License. Map tiles are provided by OpenFreeMap (© OpenMapTiles, © OpenStreetMap contributors).
+
+10.4 Store alerts are provided "as is" and on a best-effort basis (see the Small print). You can turn them off at any time.
 
 ## 11. Feedback
 

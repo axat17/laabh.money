@@ -14,6 +14,8 @@ Rankings such as "best card for groceries" are produced by a simple, published m
 
 Card information in the Service is compiled from publicly available sources, including issuer websites. Card issuers change fees, rewards, credits and offers often and without notice to us. Although the Service shows a source and "last checked" date for card data and runs daily automated checks of public issuer pages, **information may be incomplete, inaccurate or out of date**, and some information is labeled as not yet verified. Store categories and nearby-place results come from open data (such as OpenStreetMap and the name-suggestion-index) and may also be wrong.
 
+**Store alerts are best effort.** Alerts depend on your phone's operating system, GPS accuracy, battery settings, permissions and signal. An alert may arrive late, arrive in the wrong place, or not arrive at all, and the card it suggests may be wrong or out of date. Do not rely on an alert as a guarantee of any reward; check the card's terms with your issuer.
+
 **Always confirm the current terms with your card issuer before relying on them.** You can report a mistake from any card page (“Report a mistake”).
 
 ## 3. No affiliation

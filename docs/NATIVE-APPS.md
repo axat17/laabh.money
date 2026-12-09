@@ -109,3 +109,18 @@ Account deletion is required by both stores for apps with accounts — it's buil
 
 - Google Play: $25 once. Apple: $99/year. Supabase free tier and OpenStreetMap: $0.
 - A Mac is required for iOS builds (or a cloud Mac / CI such as GitHub Actions `macos` runners — free minutes are limited for private repos, free for public ones).
+
+## Store alerts (favourite-store geofences)
+
+Opt-in feature, apps only (see docs/NEARBY-V2.md). Local plugin: `plugins/perkpilot-geofence` (`PerkPilotGeofence` in JS), listed in `package.json` as `file:plugins/perkpilot-geofence`.
+After `npm i` / `npm run build:native`, `cap sync` links it into Android (`capacitor.settings.gradle`) and iOS (`CapApp-SPM/Package.swift`); those generated files are committed (hand-edited to match what `cap sync` writes, since it was not run on this machine's Node 22).
+
+- Android permissions: `ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`, `ACCESS_BACKGROUND_LOCATION`, `POST_NOTIFICATIONS` (app manifest); `RECEIVE_BOOT_COMPLETED` + receivers (plugin manifest, re-registers geofences after reboot/update). Notification channel `store_alerts`.
+- iOS: `NSLocationAlwaysAndWhenInUseUsageDescription` + existing `NSLocationWhenInUseUsageDescription`. No `UIBackgroundModes`: region monitoring wakes the app without the "location" background mode. Max 20 monitored regions (we cap at 15).
+- Consent order: switch on, our own plain-words screen (Play "prominent disclosure"), "while using" prompt, "Always" prompt, notifications prompt. Revoked permission is re-checked when the app returns to the foreground and explained on the Store alerts page.
+
+### Review notes (paste into App Store Connect / Play Console)
+
+**Apple (App Review notes):** "PerkPilot shows which credit card to use at a store. The optional Store alerts feature uses Always location only to notice when the user arrives at stores the user personally saved (max 15). It is off by default; the user turns it on in Settings > Store alerts after a screen explaining what, why and how to turn it off, then iOS asks for permission. It uses region monitoring (CLCircularRegion, 150 m) only. No location history is created and nothing is sent off the device. To test: open More > Store alerts, save a store with 'Save it where I am now', turn on Store alerts, use 'Test alert now'." Provide the purpose string text above. Mention a demo path that needs no account.
+
+**Google Play:** Declare "Background location access" in Play Console > App content. Core-functionality justification: "Notifies the user when they arrive at stores they chose, with the best card to use. User-initiated, opt-in, limited to user-chosen places, geofencing only (no continuous tracking)." The prominent disclosure is the "Alert me at my favourite stores?" screen (shown before the system permission prompt; text in `src/pages/AlertsPage.tsx`). Upload a short screen recording showing: switch, disclosure, permission, test alert, turning it off. Data safety form: location (approximate/precise) "collected: No" for off-device (processed on device only); privacy policy URL = the Privacy page.
