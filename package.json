@@ -27,6 +27,8 @@
     "@supabase/supabase-js": "^2.120.0",
     "antd": "^6.7.3",
     "lucide-react": "^1.88.0",
+    "maplibre-gl": "^6.21.0",
+    "perkpilot-geofence": "file:plugins/perkpilot-geofence",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.7",

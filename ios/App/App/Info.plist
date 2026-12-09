@@ -50,6 +50,8 @@
 	<true/>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>PerkPilot uses your rough location (about 1 km) only when you tap "Stores near me", to show nearby stores and the best card for each. It is never saved.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Only if you turn on Store alerts: PerkPilot watches for you arriving at the stores you saved (up to 15), even when the app is closed, so it can show which card to use there. It does not track other places and your location never leaves your phone.</string>
 	<key>CFBundleURLTypes</key>
 	<array>
 		<dict>

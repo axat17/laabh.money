@@ -49,6 +49,9 @@
     <!-- "Stores near me" (only when tapped; rounded to ~1 km before use) -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <!-- Favourite-store alerts (opt-in, only for the places the person saved; see docs/NATIVE-APPS.md "Review notes").
+         Asked separately and only after our own disclosure screen. -->
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
     <uses-feature android:name="android.hardware.location.gps" android:required="false" />
     <!-- Free-money deadline reminders (Android 13+ asks the person) -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />

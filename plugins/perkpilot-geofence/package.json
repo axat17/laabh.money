@@ -1,0 +1,14 @@
+{
+  "name": "perkpilot-geofence",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PerkPilot local Capacitor plugin: OS region monitoring (CLCircularRegion / GeofencingClient) for favourite-store alerts. No third-party SDKs.",
+  "license": "UNLICENSED",
+  "main": "index.js",
+  "files": ["android/src/main/", "android/build.gradle", "ios/Sources", "Package.swift", "index.js"],
+  "capacitor": {
+    "ios": { "src": "ios" },
+    "android": { "src": "android" }
+  },
+  "peerDependencies": { "@capacitor/core": ">=9.0.0" }
+}

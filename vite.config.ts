@@ -24,5 +24,6 @@ function serviceWorker(): Plugin {
 export default defineConfig({
   base: './', // works on any GitHub Pages repo path
   plugins: [react(), serviceWorker()],
+  worker: { format: 'es' }, // MapLibre's worker (lazy map chunk) is an ES module
   test: { globals: true, environment: 'jsdom', setupFiles: ['./src/test/setup.ts'] },
 });
