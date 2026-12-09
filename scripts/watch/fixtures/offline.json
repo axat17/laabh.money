@@ -11,6 +11,10 @@
     "https://www.doctorofcredit.com/feed/": "doctorofcredit-feed.xml",
     "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve": "chase-sapphire-reserve.html",
     "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited": "chase-freedom-unlimited.html",
-    "https://www.americanexpress.com/us/credit-cards/gold-card/": "amex-gold.html"
+    "https://www.americanexpress.com/us/credit-cards/gold-card/": "amex-gold.html",
+    "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html": "usbank-altitude-go.html",
+    "https://creditcards.chase.com/all-credit-cards": "chase-listing.html",
+    "https://www.consumerfinance.gov/data-research/credit-card-data/terms-credit-card-plans-survey/": "tccp-page.html",
+    "https://files.consumerfinance.gov/f/documents/cfpb_tccp-data_2025-07.csv": "tccp.csv"
   }
 }

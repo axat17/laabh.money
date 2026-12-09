@@ -1,13 +1,13 @@
 {
   "global": {
-    "userAgent": "LaabhBot/1.0 (+https://laabh.money)",
+    "userAgent": "PerkPilotBot/1.0 (+https://perkpilot.app)",
     "respectRobotsTxt": true,
     "minDelayMsPerHost": 3000,
     "timeoutMs": 20000,
     "retries": 2,
     "maxBytesPerPage": 2000000,
     "staleAfterDays": 90,
-    "refreshVerifiedAfterDays": 30
+    "dailyMinAnnualFeeUsd": 250
   },
   "watchKeywords": [
     "annual fee", "statement credit", "credit", "points", "miles", "bonus", "cash back", "earn",

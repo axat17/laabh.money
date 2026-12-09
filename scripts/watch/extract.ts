@@ -1,4 +1,3 @@
-import type { Card } from '../../src/lib/schema';
 import { cleanText } from './text';
 
 /**
@@ -73,8 +72,8 @@ export function buildNameIndex(cards: { id: string; names: string[] }[]): NameIn
   return { re, owners };
 }
 
-interface NameHit { start: number; end: number; ids: string[]; name: string }
-function findNames(text: string, idx: NameIndex): NameHit[] {
+export interface NameHit { start: number; end: number; ids: string[]; name: string }
+export function findNames(text: string, idx: NameIndex): NameHit[] {
   if (!idx.re) return [];
   const hits: NameHit[] = [];
   for (const m of text.matchAll(idx.re)) hits.push({ start: m.index!, end: m.index! + m[0].length, ids: idx.owners.get(m[0].toLowerCase()) ?? [], name: m[0] });
@@ -137,25 +136,4 @@ export function runExtractor(field: FieldPath, spec: ExtractorSpec, pages: PageT
   const value = chosen[0].value;
   const same = chosen.filter((h) => h.value === value);
   return { field, status: 'found', value, urls: urlsOf(same), snippet: same[0].snippet };
-}
-
-/** Current value of a field in cards.json (undefined if the card has no such field/benefit). */
-export function getField(card: Card, field: FieldPath): number | undefined {
-  if (field === 'annualFeeUsd') return card.annualFeeUsd;
-  if (field === 'signupBonus.amount') return card.signupBonus?.amount;
-  if (field === 'signupBonus.spendUsd') return card.signupBonus?.spendUsd;
-  if (field.startsWith('benefits.')) return card.benefits.find((b) => b.id === field.slice(9))?.valueUsd;
-  return undefined;
-}
-
-/** Set an existing field. Returns false (and changes nothing) if the field/benefit does not exist: we never create or delete. */
-export function setField(card: Card, field: FieldPath, value: number): boolean {
-  if (field === 'annualFeeUsd') { card.annualFeeUsd = value; return true; }
-  if (field === 'signupBonus.amount' && card.signupBonus) { card.signupBonus.amount = value; return true; }
-  if (field === 'signupBonus.spendUsd' && card.signupBonus) { card.signupBonus.spendUsd = value; return true; }
-  if (field.startsWith('benefits.')) {
-    const b = card.benefits.find((x) => x.id === field.slice(9));
-    if (b) { b.valueUsd = value; return true; }
-  }
-  return false;
 }

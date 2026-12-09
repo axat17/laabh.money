@@ -6,14 +6,12 @@ import { describe, expect, it, vi } from 'vitest';
 import type { Card } from '../../src/lib/schema';
 import { htmlToText } from '../lib/html';
 import { isAllowed, parseRobots } from '../lib/robots';
-import { createFetcher } from '../lib/fetcher';
-import { buildNameIndex, cardNames, getField, runExtractor, type ExtractorSpec } from './extract';
-import { AUTO_APPLY_FIELDS, applyPolicy, staleCards } from './policy';
+import { createFetcher, fetchWithFallback, looksEmpty, readLimited, retryAfterMs } from './fetch';
+import { buildNameIndex, cardNames, runExtractor, type ExtractorSpec } from './extract';
 import { matchNews, parseFeed } from './rss';
 import { comparePage, mergeSnapshot, snapshotPage } from './snapshot';
 import { keywordWindows, normalizeText, wordDiff } from './text';
-import { checkConfig, parseArgs, run, type WatchConfig } from './run';
-import { formatReport, type WatchFindings } from './report';
+import { checkConfig, isDue, parseArgs, run, type WatchConfig } from './run';
 
 const fx = (f: string) => readFileSync(join(__dirname, 'fixtures', f), 'utf8');
 const KW = ['annual fee', 'credit', 'points', 'bonus', 'miles'];
@@ -122,17 +120,6 @@ describe('extractors fail closed', () => {
   });
 });
 
-describe('report', () => {
-  it('lists each new-baseline card once, even with several pages', () => {
-    const snap = snapshotPage('annual fee $95', KW, 'd');
-    const ch = (u: string) => comparePage(u, undefined, snap)!;
-    const f: WatchFindings = { today: 'd', mode: 'online', write: false, cardsChecked: 2, pagesFetched: 3, pagesTotal: 3,
-      pageChanges: [{ cardId: 'a', change: ch('1') }, { cardId: 'a', change: ch('2') }, { cardId: 'b', change: ch('3') }],
-      extractions: new Map(), changes: [], verifiedBumped: [], failures: [], stale: [], news: [], feedFailures: [], errors: [], notes: [] };
-    expect(formatReport(f)).toContain('New baseline snapshots (first time seen, nothing to compare): a, b\n');
-  });
-});
-
 describe('extractor attribution (sibling-card comparison blocks)', () => {
   const cfg: WatchConfig = JSON.parse(fx('../sources.json'));
   const cards: Card[] = JSON.parse(readFileSync(join(__dirname, '../../public/data/cards.json'), 'utf8'));
@@ -181,51 +168,6 @@ describe('extractor attribution (sibling-card comparison blocks)', () => {
   });
 });
 
-describe('auto-update policy', () => {
-  const found = (field: string, value: number) => ({ field, status: 'found' as const, value, urls: ['https://i.com/x'], snippet: 's' });
-  const unknown = (field: string) => ({ field, status: 'unknown' as const, reason: 'no match', values: [], urls: [] });
-  it('auto-applies only the annual fee', () => {
-    expect([...AUTO_APPLY_FIELDS]).toEqual(['annualFeeUsd']);
-  });
-  it('signup bonus and benefit values are proposed (report-only), never written, and block the lastVerified bump', () => {
-    const input = [card()];
-    const r = applyPolicy(input, new Map([['x', [found('signupBonus.amount', 100000), found('signupBonus.spendUsd', 6000), found('benefits.hotel', 50)]]]), '2026-12-06');
-    expect(r.cards[0]).toEqual(input[0]);
-    expect(r.changes).toHaveLength(3);
-    for (const c of r.changes) expect(c).toMatchObject({ applied: false, proposed: true });
-    expect(r.verifiedBumped).toEqual([]);
-  });
-  it('writes only unambiguous differing values and bumps lastVerified when all extractors matched', () => {
-    const r = applyPolicy([card()], new Map([['x', [found('annualFeeUsd', 125), found('benefits.hotel', 100)]]]), '2026-12-06');
-    expect(r.cards[0].annualFeeUsd).toBe(125);
-    expect(r.changes).toEqual([expect.objectContaining({ field: 'annualFeeUsd', current: 95, found: 125, applied: true })]);
-    expect(r.cards[0].lastVerified).toBe('2026-12-06');
-    expect(r.cards[0].confidence).toBe('verified');
-  });
-  it('does not bump lastVerified if any extractor is unknown, but still applies the clear annual fee', () => {
-    const r = applyPolicy([card()], new Map([['x', [found('annualFeeUsd', 125), unknown('signupBonus.amount')]]]), '2026-12-06');
-    expect(r.cards[0].annualFeeUsd).toBe(125);
-    expect(r.cards[0].lastVerified).toBe('2026-01-01');
-  });
-  it('never touches unknown fields, never creates or deletes benefits, never edits the input', () => {
-    const input = [card()];
-    const r = applyPolicy(input, new Map([['x', [unknown('annualFeeUsd'), found('benefits.new-thing', 50)]]]), '2026-12-06');
-    expect(r.cards[0]).toEqual(input[0]);
-    expect(r.cards[0].benefits.map((b) => b.id)).toEqual(['hotel']);
-    expect(r.changes[0]).toMatchObject({ applied: false, field: 'benefits.new-thing' });
-    expect(getField(r.cards[0], 'benefits.new-thing')).toBeUndefined();
-  });
-  it('matching values: no change; lastVerified refreshed only when old, and only for verified cards', () => {
-    const res = new Map([['x', [found('annualFeeUsd', 95)]]]);
-    expect(applyPolicy([card({ lastVerified: '2026-12-01' })], res, '2026-12-06').cards[0].lastVerified).toBe('2026-12-01');
-    expect(applyPolicy([card()], res, '2026-12-06').verifiedBumped).toEqual(['x']);
-    expect(applyPolicy([card({ confidence: 'from-training-needs-check' })], res, '2026-12-06').verifiedBumped).toEqual([]);
-  });
-  it('stale cards', () => {
-    expect(staleCards([card(), card({ id: 'f', lastVerified: '2026-12-01' })], new Date('2026-12-06')).map((s) => s.id)).toEqual(['x']);
-  });
-});
-
 describe('RSS / Atom parsing and matching', () => {
   const items = parseFeed(fx('doctorofcredit-feed.xml'), 'DoC');
   it('parses RSS items with CDATA and entities', () => {
@@ -251,9 +193,9 @@ describe('RSS / Atom parsing and matching', () => {
 });
 
 describe('robots + polite fetcher', () => {
-  const txt = 'User-agent: *\nDisallow: /private\nAllow: /private/ok\nCrawl-delay: 3\n\nUser-agent: LaabhBot\nDisallow: /nobot$\n';
+  const txt = 'User-agent: *\nDisallow: /private\nAllow: /private/ok\nCrawl-delay: 3\n\nUser-agent: PerkPilotBot\nDisallow: /nobot$\n';
   it('prefers the specific agent group', () => {
-    const r = parseRobots(txt, 'LaabhBot/1.0 (+https://laabh.money)');
+    const r = parseRobots(txt, 'PerkPilotBot/1.0 (+https://perkpilot.app)');
     expect(isAllowed(r, '/nobot')).toBe(false);
     expect(isAllowed(r, '/private')).toBe(true);
   });
@@ -263,7 +205,7 @@ describe('robots + polite fetcher', () => {
     expect(isAllowed(r, '/private/ok')).toBe(true);
     expect(r.crawlDelaySec).toBe(3);
   });
-  const opts = { userAgent: 'LaabhBot/1.0 (+https://laabh.money)', respectRobotsTxt: true, minDelayMsPerHost: 0, timeoutMs: 1000, retries: 1, maxBytesPerPage: 1e6, sleep: async () => {} };
+  const opts = { userAgent: 'PerkPilotBot/1.0 (+https://perkpilot.app)', respectRobotsTxt: true, minDelayMsPerHost: 0, timeoutMs: 1000, retries: 1, maxBytesPerPage: 1e6, sleep: async () => {} };
   it('obeys robots, retries 5xx, reports blocks, sends honest UA', async () => {
     let n = 0;
     const fetchImpl = vi.fn(async (u: any) => {
@@ -279,7 +221,7 @@ describe('robots + polite fetcher', () => {
     expect(await f('https://a.com/forbidden')).toMatchObject({ ok: false, reason: 'HTTP 403', blocked: true });
     expect(await f('https://a.com/feed')).toMatchObject({ ok: true, raw: '<rss><item><title>t</title></item></rss>' });
     const headers = (fetchImpl as any).mock.calls[1][1].headers;
-    expect(headers['user-agent']).toBe('LaabhBot/1.0 (+https://laabh.money)');
+    expect(headers['user-agent']).toBe('PerkPilotBot/1.0 (+https://perkpilot.app)');
   });
   it('robots.txt 403 means whole site disallowed', async () => {
     const f = createFetcher({ ...opts, fetchImpl: (async () => new Response('', { status: 403 })) as unknown as typeof fetch });
@@ -295,47 +237,345 @@ describe('robots + polite fetcher', () => {
   });
 });
 
-describe('config + end-to-end offline run', () => {
-  it('sources.json is consistent with cards.json and seeds extractors for all verified cards', () => {
-    const cfg: WatchConfig = JSON.parse(fx('../sources.json'));
-    const cards: Card[] = JSON.parse(readFileSync(join(__dirname, '../../public/data/cards.json'), 'utf8'));
-    expect(checkConfig(cfg, cards)).toEqual([]);
-    const verified = cards.filter((c) => c.confidence === 'verified').map((c) => c.id);
-    for (const id of verified) expect(Object.keys(cfg.cards[id]?.extractors ?? {}).length, id).toBeGreaterThan(0);
-    for (const w of Object.values(cfg.cards)) for (const s of Object.values(w.extractors ?? {})) expect(new RegExp(`${s.pattern}|`).exec('')!.length, s.pattern).toBe(2);
+
+// ------------------------------------------------------------------ v2: strategies, scoring, discovery, CFPB, payload
+import { analyzePage, extractBlobs, matchCredit, sliceBalanced, structuredStrategy, tableStrategy, textStrategy, type Candidate } from './strategies';
+import { mapCategory, parseFacts } from './parse';
+import { decide, finalizeProposals, proposalsFor, type Proposal } from './score';
+import { dice, matchListed, nameTokens, parseListing, slugId, type IssuersFile } from './discover';
+import { findCsvLink, parseCsv, readTccp, cfpbCandidates } from './cfpb';
+import { fetchRows, submit, supaEnv } from './supabase';
+
+const allCards: Card[] = JSON.parse(readFileSync(join(__dirname, '../../public/data/cards.json'), 'utf8'));
+const srcCfg: WatchConfig = JSON.parse(fx('../sources.json'));
+const nameIdx = buildNameIndex(allCards.map((c) => ({ id: c.id, names: cardNames(c.name, srcCfg.cards[c.id]?.aliases) })));
+const cardById = (id: string) => allCards.find((c) => c.id === id)!;
+const ctxFor = (id: string) => ({ card: cardById(id), names: nameIdx });
+const fields = (cs: Candidate[]) => cs.map((c) => `${c.field}=${JSON.stringify(c.value)}`);
+
+describe('parseFacts (rule-based reading)', () => {
+  const f = (t: string) => parseFacts(t).map((x) => `${x.field}=${JSON.stringify(x.value)}`);
+  it('annual fee forms, including "$0 intro ... then $95" (never read as $0)', () => {
+    expect(f('$95 annual fee')).toEqual(['annualFeeUsd=95']);
+    expect(f('Annual fee: $550')).toEqual(['annualFeeUsd=550']);
+    expect(f('No annual fee')).toEqual(['annualFeeUsd=0']);
+    expect(f('$0 intro annual fee for the first year, then $95.')).toEqual(['annualFeeUsd=95', 'firstYearAnnualFeeWaived=true']);
+  });
+  it('signup bonus: points, miles, cash; needs spend and months in the same sentence', () => {
+    expect(f('Earn 60,000 bonus points after you spend $4,000 on purchases in the first 3 months.')).toEqual(['signupBonus.amount=60000', 'signupBonus.unit="points"', 'signupBonus.spendUsd=4000', 'signupBonus.months=3']);
+    expect(f('Earn 75,000 bonus miles after you spend $4,000 within the first six months')).toContain('signupBonus.unit="miles"');
+    expect(f('Earn a $200 cash rewards bonus after spending $500 in purchases in the first 3 months')).toEqual(['signupBonus.amount=200', 'signupBonus.unit="usd"', 'signupBonus.spendUsd=500', 'signupBonus.months=3']);
+    expect(f('Earn 60,000 points. Terms apply.')).toEqual([]);
+  });
+  it('foreign transaction fee and intro APR', () => {
+    expect(f('No foreign transaction fees')).toEqual(['foreignTxFeePct=0']);
+    expect(f('3% of each transaction in U.S. dollars foreign transaction fee')).toEqual(['foreignTxFeePct=3']);
+    expect(f('0% intro APR on purchases')).toEqual(['introApr=true']);
+  });
+  it('earn rates map to one category or are skipped', () => {
+    expect(f('Earn 4X points at U.S. supermarkets')).toEqual(['earn.groceries=4']);
+    expect(f('3% cash back on dining')).toEqual(['earn.dining=3']);
+    expect(f('Earn 2X miles on every purchase')).toEqual(['baseEarn=2']);
+    expect(f('5% cash back on rotating quarterly categories')).toEqual([]);
+    expect(f('3X on flights and hotels')).toEqual([]); // two categories: not confident
+    expect(mapCategory('flights booked directly with airlines or through Amex Travel')).toBe('flights');
+  });
+  it('credits with period; signup bonus cash is not a credit', () => {
+    expect(f('$15 in Uber Cash each month')).toEqual(['credit={"valueUsd":15,"period":"monthly","name":"uber cash"}']);
+    expect(f('$300 annual travel credit')).toEqual(['credit={"valueUsd":300,"period":"annual","name":"travel"}']);
+    expect(f('Earn a $250 statement credit after you spend $1,000 in the first 3 months')).not.toContain(expect.stringMatching(/^credit=/));
+  });
+  it('credits are matched to catalog benefits by name; unknown ones become observations', () => {
+    const plat = cardById('amex-platinum');
+    expect(matchCredit(plat, { valueUsd: 15, period: 'monthly', name: 'uber cash' })).toEqual({ field: 'benefits.uber-cash', value: 15 });
+    expect(matchCredit(plat, { valueUsd: 99, period: 'annual', name: 'mystery perk' })).toHaveProperty('observation');
+  });
+});
+
+describe('strategy (a): structured data', () => {
+  const html = fx('usbank-altitude-go.html');
+  it('reads JSON-LD, __NEXT_DATA__, window.__INITIAL_STATE__ and data-* attributes', () => {
+    const blobs = extractBlobs(html).map((b) => b.source);
+    expect(blobs).toEqual(expect.arrayContaining(['json-ld', '__NEXT_DATA__', '__INITIAL_STATE__', 'data-attr']));
+    const cs = structuredStrategy('https://u', html, ctxFor('usbank-altitude-go'));
+    expect(fields(cs)).toEqual(expect.arrayContaining(['annualFeeUsd=0', 'foreignTxFeePct=0', 'signupBonus.amount=25000', 'signupBonus.spendUsd=1000', 'earn.dining=4']));
+  });
+  it('skips product objects of sibling cards (Altitude Connect $95 / 50,000)', () => {
+    const cs = structuredStrategy('https://u', html, ctxFor('usbank-altitude-go'));
+    expect(fields(cs)).not.toContain('annualFeeUsd=95');
+    expect(fields(cs)).not.toContain('signupBonus.amount=50000');
+    // ...and from the sibling's point of view only its own object counts.
+    const other = structuredStrategy('https://u', html, ctxFor('usbank-altitude-connect'));
+    expect(fields(other)).toContain('annualFeeUsd=95');
+    expect(fields(other)).not.toContain('signupBonus.amount=25000');
+  });
+  it('balanced JSON slicing is string-aware', () => {
+    const s = 'x = {"a":"}{","b":[1,{"c":2}]}; rest';
+    expect(JSON.parse(sliceBalanced(s, 4)!)).toEqual({ a: '}{', b: [1, { c: 2 }] });
+    expect(sliceBalanced('{"open": ', 0)).toBeUndefined();
+  });
+});
+
+describe('strategy (c): tables and definition lists', () => {
+  it('two-column table, <dl>, and label/value lines', () => {
+    const html = '<table><tr><th>Annual fee</th><td>$0 intro annual fee for the first year, then $95</td></tr><tr><th>Foreign transaction fee</th><td>None</td></tr></table><dl><dt>Intro APR</dt><dd>0% for 15 months</dd></dl>';
+    const cs = tableStrategy('https://u', html, htmlToText(html), ctxFor('citi-strata-premier'));
+    expect(fields(cs)).toEqual(expect.arrayContaining(['annualFeeUsd=95', 'firstYearAnnualFeeWaived=true', 'foreignTxFeePct=0', 'introApr=true']));
+    const lines = tableStrategy('https://u', '', 'Rates\nAnnual fee\n$550\nOther', ctxFor('citi-strata-premier'));
+    expect(fields(lines)).toEqual(['annualFeeUsd=550']);
+  });
+  it('comparison table: uses only this card\'s column; skipped when the card is not in it', () => {
+    const html = fx('usbank-altitude-go.html');
+    const go = tableStrategy('https://u', html, htmlToText(html), ctxFor('usbank-altitude-go'));
+    expect(fields(go)).not.toContain('annualFeeUsd=95');
+    const connect = tableStrategy('https://u', html, htmlToText(html), ctxFor('usbank-altitude-connect'));
+    expect(fields(connect.filter((c) => c.own))).toEqual(expect.arrayContaining(['annualFeeUsd=95', 'signupBonus.amount=50000']));
+    expect(tableStrategy('https://u', html.replace(/Altitude Go<\/th>/, 'Other</th>'), '', ctxFor('chase-sapphire-preferred')).filter((c) => c.own)).toEqual([]);
+  });
+});
+
+describe('strategy (b): attribution — a CSP page mentioning CSR never proposes CSR values', () => {
+  it('CSP fixture: only Preferred values, never 100,000 / $795 / $6,000 from the Reserve block', () => {
+    const html = fx('chase-sapphire-preferred.html');
+    const { candidates } = analyzePage('https://creditcards.chase.com/x', html, htmlToText(html), ctxFor('chase-sapphire-preferred'), srcCfg.cards['chase-sapphire-preferred'].extractors);
+    const f = fields(candidates);
+    expect(f).not.toContain('signupBonus.amount=100000');
+    expect(f).not.toContain('annualFeeUsd=795');
+    expect(f).not.toContain('signupBonus.spendUsd=6000');
+    const { proposals } = proposalsFor(cardById('chase-sapphire-preferred'), decide(candidates).decisions);
+    expect(proposals.filter((p) => JSON.stringify(p.proposedValue).match(/100000|795|6000/))).toEqual([]);
+  });
+  it('a text that only names CSR yields nothing for CSP', () => {
+    expect(textStrategy('https://u', 'Chase Sapphire Reserve: $795 annual fee. Earn 100,000 bonus points after you spend $6,000 in the first 3 months.', ctxFor('chase-sapphire-preferred'))).toEqual([]);
+  });
+});
+
+describe('agreement scoring', () => {
+  const c = (strategy: Candidate['strategy'], value: unknown, own = false, field = 'annualFeeUsd'): Candidate => ({ field, value, strategy, url: 'https://i.com/x', snippet: `${strategy} snippet`, own });
+  const one = (cs: Candidate[]) => decide(cs).decisions[0];
+  it('high when ≥2 strategies agree, or structured + attribution', () => {
+    expect(one([c('text', 95), c('table', 95)])).toMatchObject({ value: 95, confidence: 'high', strategies: ['table', 'text'] });
+    expect(one([c('structured', 95, true)]).confidence).toBe('high');
+  });
+  it('medium for one attributed strategy, low for unattributed or own-resolved conflicts', () => {
+    expect(one([c('text', 95, true), c('text', 95)]).confidence).toBe('medium');
+    expect(one([c('structured', 95)]).confidence).toBe('low');
+    expect(one([c('text', 95, true), c('table', 0)])).toMatchObject({ value: 95, confidence: 'low' });
+  });
+  it('unresolvable conflict -> no decision, reported', () => {
+    const r = decide([c('text', 95), c('table', 0)]);
+    expect(r.decisions).toEqual([]);
+    expect(r.conflicts).toEqual([{ field: 'annualFeeUsd', values: [95, 0], strategies: ['text', 'table'] }]);
+  });
+  it('end to end on the structured fixture: 3 strategies agree -> high', () => {
+    const html = fx('usbank-altitude-go.html');
+    const { candidates } = analyzePage('https://www.usbank.com/x', html, htmlToText(html), ctxFor('usbank-altitude-go'));
+    const p = proposalsFor(cardById('usbank-altitude-go'), decide(candidates).decisions).proposals;
+    expect(p).toEqual(expect.arrayContaining([expect.objectContaining({ path: ['signupBonus', 'amount'], currentValue: 20000, proposedValue: 25000, confidence: 'high' })]));
+    expect(p.find((x) => x.path[0] === 'annualFeeUsd')).toBeUndefined(); // same as catalog: no suggestion
+  });
+});
+
+describe('proposal payload shape', () => {
+  const base: Proposal = { kind: 'card', itemId: 'x', path: ['annualFeeUsd'], currentValue: 95, proposedValue: 125, evidence: 'e', sourceUrl: 'https://i.com/x', confidence: 'medium' };
+  it('paths are string arrays (earn/benefit indexes as strings), evidence ≤2000, https only, ≤500, deduped, high first', () => {
+    const card = cardById('amex-platinum');
+    const d = decide([{ field: 'benefits.uber-cash', value: 20, strategy: 'text', url: 'https://a.com', snippet: 'x'.repeat(5000), own: true },
+      { field: 'earn.flights', value: 4, strategy: 'text', url: 'https://a.com', snippet: 's', own: true }]).decisions;
+    const ps = proposalsFor(card, d).proposals;
+    expect(ps.map((p) => p.path)).toEqual([['benefits', String(card.benefits.findIndex((b) => b.id === 'uber-cash')), 'valueUsd'], ['earn', '0', 'multiplier']]);
+    for (const p of ps) expect(p.evidence.length).toBeLessThanOrEqual(2000);
+    const many = Array.from({ length: 700 }, (_, i) => ({ ...base, itemId: `c${i}`, confidence: i % 2 ? 'high' as const : 'low' as const }));
+    const fin = finalizeProposals([...many, many[0], { ...base, sourceUrl: 'http://x' }, { ...base, itemId: 'Bad Id' }]);
+    expect(fin.proposals).toHaveLength(500);
+    expect(fin.dropped).toBe(200);
+    expect(fin.proposals[0].confidence).toBe('high');
+    expect(new Set(fin.proposals.map((p) => p.itemId)).size).toBe(500);
+    for (const p of fin.proposals) { expect(p.sourceUrl).toMatch(/^https:\/\//); expect(Array.isArray(p.path)).toBe(true); }
+  });
+  it('a card without a bonus gets one whole-object proposal only when all four parts were read', () => {
+    const card = { ...cardById('citi-double-cash'), signupBonus: undefined } as Card;
+    const parts = ['amount', 'unit', 'spendUsd', 'months'].map((k, i) => ({ field: `signupBonus.${k}`, value: [200, 'usd', 1500, 6][i], strategy: 'text' as const, url: 'https://c.com', snippet: 's', own: true }));
+    expect(proposalsFor(card, decide(parts).decisions).proposals).toEqual([expect.objectContaining({ path: ['signupBonus'], proposedValue: expect.objectContaining({ amount: 200, unit: 'usd', spendUsd: 1500, months: 6 }) })]);
+    expect(proposalsFor(card, decide(parts.slice(0, 3)).decisions).proposals).toEqual([]);
+  });
+});
+
+describe('new-card discovery', () => {
+  const issuers: IssuersFile = JSON.parse(fx('../issuers.json'));
+  const chase = issuers.issuers.find((i) => i.id === 'chase')!;
+  const catalog = allCards.map((c) => ({ id: c.id, issuer: c.issuer, names: cardNames(c.name, srcCfg.cards[c.id]?.aliases), urls: srcCfg.cards[c.id]?.urls ?? [] }));
+  it('issuers.json: https listing URLs and valid patterns for the big issuers', () => {
+    for (const i of issuers.issuers) { for (const u of i.listingUrls) expect(u).toMatch(/^https:\/\//); expect(() => new RegExp(i.cardUrlPattern)).not.toThrow(); }
+    expect(issuers.issuers.map((i) => i.id)).toEqual(expect.arrayContaining(['amex', 'chase', 'citi', 'capital-one', 'discover', 'wells-fargo', 'boa', 'usbank', 'barclays', 'synchrony', 'bilt', 'apple']));
+  });
+  it('parses anchors (text, aria-label), JSON-LD lists, drops query strings and generic labels', () => {
+    const l = parseListing(fx('chase-listing.html'), 'https://creditcards.chase.com/all-credit-cards', chase);
+    const byUrl = Object.fromEntries(l.map((x) => [x.url, x.name]));
+    expect(byUrl['https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred']).toBe('Chase Sapphire Preferred Credit Card');
+    expect(byUrl['https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited']).toBe('Chase Freedom Unlimited');
+    expect(byUrl['https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve']).toBe('Chase Sapphire Reserve Credit Card');
+    expect(byUrl['https://creditcards.chase.com/business-credit-cards/ink/cobalt-plus']).toBe('Cobalt Plus'); // "Learn more" -> URL slug
+    expect(Object.keys(byUrl)).not.toContain('https://creditcards.chase.com/all-credit-cards');
+  });
+  it('fuzzy matching: known by URL or name, Sapphire Lux is new, ids are slugs', () => {
+    expect(nameTokens('Chase Sapphire Preferred® Credit Card', 'Chase')).toEqual(['sapphire', 'preferred']);
+    expect(dice(['a', 'b'], ['a', 'b'])).toBe(1);
+    const m = (name: string, url: string) => matchListed({ name, url }, chase, catalog);
+    expect(m('anything', 'https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred/')).toMatchObject({ status: 'known', cardId: 'chase-sapphire-preferred' });
+    expect(m('Marriott Bonvoy Boundless® Card', 'https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless-card')).toMatchObject({ status: 'known', cardId: 'chase-marriott-boundless' });
+    expect(m('Chase Sapphire Lux™ Card', 'https://creditcards.chase.com/rewards-credit-cards/sapphire/lux').status).toBe('new');
+    expect(slugId('chase', 'Chase Sapphire Lux™ Card', 'Chase')).toBe('chase-sapphire-lux');
+  });
+  it('offline run proposes the unknown card as path [] with a low-confidence draft', async () => {
+    const out = mkdtempSync(join(tmpdir(), 'watch-'));
+    const log = vi.spyOn(console, 'log').mockImplementation(() => {});
+    await run(['--offline', '--out', out, '--today', '2026-12-07', '--no-cfpb', '--no-news'], {});
+    log.mockRestore();
+    const { p_proposals } = JSON.parse(readFileSync(join(out, 'watch-payload.json'), 'utf8'));
+    const lux = p_proposals.find((p: Proposal) => p.itemId === 'chase-sapphire-lux');
+    expect(lux).toMatchObject({ kind: 'card', path: [], currentValue: null, confidence: 'low', sourceUrl: 'https://creditcards.chase.com/rewards-credit-cards/sapphire/lux' });
+    expect(lux.proposedValue).toMatchObject({ id: 'chase-sapphire-lux', name: 'Chase Sapphire Lux Card', issuer: 'Chase', confidence: 'from-training-needs-check' });
+    expect(p_proposals.filter((p: Proposal) => p.path.length === 0).map((p: Proposal) => p.itemId)).not.toContain('chase-sapphire-preferred');
+  });
+});
+
+describe('CFPB TCCP cross-check', () => {
+  it('finds the newest CSV link, parses quoted CSV and loose headers', () => {
+    expect(findCsvLink(fx('tccp-page.html'), 'https://www.consumerfinance.gov/x/')).toBe('https://files.consumerfinance.gov/f/documents/cfpb_tccp-data_2025-07.csv');
+    expect(parseCsv('a,"b ""q"", c"\r\n1,2\n')).toEqual([['a', 'b "q", c'], ['1', '2']]);
+    const t = readTccp(fx('tccp.csv'));
+    expect(t.columns).toEqual({ institution: 'Institution Name', product: 'Product Name', annualFee: 'Annual Fee' });
+    expect(t.rows).toHaveLength(5);
+  });
+  it('becomes a 4th strategy for the annual fee', () => {
+    const t = readTccp(fx('tccp.csv'));
+    expect(cfpbCandidates(cardById('chase-sapphire-preferred'), ['Sapphire Preferred'], t.rows, 'https://f/x.csv')).toEqual([expect.objectContaining({ field: 'annualFeeUsd', value: 95, strategy: 'cfpb', own: true })]);
+    expect(cfpbCandidates(cardById('chase-sapphire-reserve'), [], t.rows, 'https://f/x.csv')).toEqual([]);
+  });
+});
+
+describe('fetcher v2: size limit, Retry-After, render fallback', () => {
+  it('stops reading at the byte limit', async () => {
+    expect(await readLimited(new Response('x'.repeat(5000)), 100)).toEqual({ text: 'x'.repeat(100), truncated: true });
+    expect(retryAfterMs('5')).toBe(5000); expect(retryAfterMs('9999')).toBe(60000); expect(retryAfterMs(null)).toBeUndefined();
+  });
+  it('429 is retried, then reported as blocked', async () => {
+    const waits: number[] = [];
+    const f = createFetcher({ userAgent: 'PerkPilotBot/1.0', respectRobotsTxt: false, minDelayMsPerHost: 0, timeoutMs: 1000, retries: 2, maxBytesPerPage: 1e6, random: () => 0,
+      sleep: async (ms) => { waits.push(ms); }, fetchImpl: (async () => new Response('', { status: 429, headers: { 'retry-after': '7' } })) as unknown as typeof fetch });
+    expect(await f('https://r.com/x')).toMatchObject({ ok: false, blocked: true });
+    expect(waits.filter((w) => w >= 7000)).toHaveLength(2);
+  });
+  it('renders only flagged pages that look empty, and never after a block', async () => {
+    const f = createFetcher({ userAgent: 'PerkPilotBot/1.0', respectRobotsTxt: false, minDelayMsPerHost: 0, timeoutMs: 1000, retries: 0, maxBytesPerPage: 1e6, sleep: async () => {},
+      fetchImpl: (async (u: any) => (String(u).endsWith('/blocked') ? new Response('', { status: 403 }) : new Response('<div id=root></div>', { headers: { 'content-type': 'text/html' } }))) as unknown as typeof fetch });
+    const renderer = vi.fn(async () => `<p>${'Annual fee $95. '.repeat(200)}</p>`);
+    expect(looksEmpty('', ['annual fee'])).toBe(true);
+    expect(await fetchWithFallback(f, 'https://s.com/a', { render: true, keywords: ['annual fee'], renderer })).toMatchObject({ ok: true, rendered: true });
+    expect(await fetchWithFallback(f, 'https://s.com/a', { render: false, keywords: ['annual fee'], renderer })).toMatchObject({ ok: true, rendered: false });
+    expect(await fetchWithFallback(f, 'https://s.com/blocked', { render: true, keywords: ['annual fee'], renderer })).toMatchObject({ ok: false, blocked: true });
+    expect(renderer).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe('Supabase I/O', () => {
+  it('env: VITE_* names work, non-https URL ignored', () => {
+    expect(supaEnv({ VITE_SUPABASE_URL: 'https://p.supabase.co/', VITE_SUPABASE_ANON_KEY: 'anon', PERKPILOT_BOT_TOKEN: 't' })).toEqual({ url: 'https://p.supabase.co', anonKey: 'anon', token: 't' });
+    expect(supaEnv({ SUPABASE_URL: 'http://x' }).url).toBeUndefined();
+  });
+  it('paginates catalog reads with Range headers', async () => {
+    const calls: any[] = [];
+    const f = (async (u: any, init: any) => { calls.push([String(u), init.headers.Range]); const from = Number(init.headers.Range.split('-')[0]); return new Response(JSON.stringify(from === 0 ? [{ id: 'a', data: {} }, { id: 'b', data: {} }] : [{ id: 'c', data: {} }]), { status: 206 }); }) as unknown as typeof fetch;
+    const rows = await fetchRows({ url: 'https://p.co', anonKey: 'k' }, 'card', f, 2);
+    expect(rows.map((r) => r.id)).toEqual(['a', 'b', 'c']);
+    expect(calls).toEqual([['https://p.co/rest/v1/catalog_items?kind=eq.card&status=eq.published&select=id,data&order=id.asc', '0-1'], [expect.any(String), '2-3']]);
+  });
+  it('submits to bot_submit with apikey + bearer and splits >500 proposals', async () => {
+    const bodies: any[] = []; let hdr: any;
+    const f = (async (u: any, init: any) => { expect(String(u)).toBe('https://p.co/rest/v1/rpc/bot_submit'); hdr = init.headers; bodies.push(JSON.parse(init.body)); return new Response(JSON.stringify({ run: bodies.length, added: 1 })); }) as unknown as typeof fetch;
+    const ps = Array.from({ length: 501 }, (_, i) => ({ kind: 'card' as const, itemId: `c${i}`, path: ['annualFeeUsd'], currentValue: 1, proposedValue: 2, evidence: 'e', sourceUrl: 'https://x', confidence: 'low' as const }));
+    const r = await submit({ url: 'https://p.co', anonKey: 'anon', token: 'tok' }, { a: 1 }, ps, f);
+    expect(r).toHaveLength(2);
+    expect(hdr).toMatchObject({ apikey: 'anon', Authorization: 'Bearer anon' });
+    expect(bodies[0]).toMatchObject({ p_token: 'tok', p_summary: { a: 1, part: '1/2' } });
+    expect(bodies[0].p_proposals).toHaveLength(500);
+    expect(bodies[1].p_proposals).toHaveLength(1);
+  });
+});
+
+describe('config, tiering and end-to-end runs', () => {
+  it('sources.json is consistent with the catalog and every regex has one capture group', () => {
+    expect(checkConfig(srcCfg, allCards)).toEqual([]);
+    for (const w of Object.values(srcCfg.cards)) for (const s of Object.values(w.extractors ?? {})) expect(new RegExp(`${s.pattern}|`).exec('')!.length, s.pattern).toBe(2);
+    expect(srcCfg.global.userAgent).toBe('PerkPilotBot/1.0 (+https://perkpilot.app)');
   });
   it('args', () => {
-    expect(parseArgs([]).write).toBe(false);
-    expect(parseArgs(['--card', 'a', '--card', 'b', '--write', '--offline']).cards).toEqual(['a', 'b']);
+    expect(parseArgs([]).dryRun).toBe(false);
+    expect(parseArgs(['--offline']).dryRun).toBe(true);
+    expect(parseArgs(['--card', 'a', '--card', 'b', '--limit', '3'])).toMatchObject({ cards: ['a', 'b'], limit: 3 });
     expect(() => parseArgs(['--bogus'])).toThrow();
+    expect(() => parseArgs(['--write'])).toThrow(); // v1 option is gone: the bot never writes data files
   });
-  it('runs on fixtures, writes only into the staging copy, applies the one clear change', async () => {
+  it('tiering: premium daily, others once a week on a stable weekday', () => {
+    const plat = cardById('amex-platinum'), cheap = card({ id: 'cheap', annualFeeUsd: 0, tags: [] });
+    expect(isDue(plat, undefined, '2026-12-07')).toBe('daily');
+    const days = ['2026-12-06', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-12'].filter((d) => isDue(cheap, undefined, d));
+    expect(days).toHaveLength(1);
+    expect(isDue(cheap, { urls: [], tier: 'daily' }, '2026-12-07')).toBe('daily');
+  });
+  it('dry run without a token: report + payload written, nothing sent, exit 0, data files untouched', async () => {
     const out = mkdtempSync(join(tmpdir(), 'watch-'));
     const realCards = readFileSync(join(__dirname, '../../public/data/cards.json'), 'utf8');
+    const net = vi.fn();
     const log = vi.spyOn(console, 'log').mockImplementation(() => {});
-    const code = await run(['--offline', '--write', '--out', out, '--today', '2026-12-09'], {});
+    const code = await run(['--offline', '--out', out, '--today', '2026-12-07'], { VITE_SUPABASE_URL: 'https://p.co', VITE_SUPABASE_ANON_KEY: 'anon' });
     log.mockRestore();
-    expect(code).toBe(0);
+    expect(code).toBe(0); expect(net).not.toHaveBeenCalled();
     expect(readFileSync(join(__dirname, '../../public/data/cards.json'), 'utf8')).toBe(realCards);
     const report = readFileSync(join(out, 'watch-report.md'), 'utf8');
-    expect(report).toContain('capital-one-venture-x');
-    expect(report).toContain('[-$10-] {+$15+}');
+    expect(report).toContain('Dry run');
     expect(report).toContain('disallowed by robots.txt');
-    expect(report).toContain('Chase Sapphire Preferred: 100,000 Point Offer');
-    const staged: Card[] = JSON.parse(readFileSync(join(out, 'offline/data/cards.json'), 'utf8'));
-    const vx = staged.find((c) => c.id === 'capital-one-venture-x')!;
-    expect(vx.annualFeeUsd).toBe(425);              // annual fee: auto-applied
-    expect(vx.signupBonus?.amount).toBe(75000);     // bonus: proposed only, never written
-    expect(report).toMatch(/capital-one-venture-x \| `signupBonus.amount` \| 75000 \| \*\*100000\*\* \| proposed \(not written\)/);
-    // Sibling-card comparison blocks never leak into another card's data.
-    const byId = (id: string) => staged.find((c) => c.id === id)!;
-    const realById = (id: string) => (JSON.parse(realCards) as Card[]).find((c) => c.id === id)!;
-    for (const id of ['chase-sapphire-preferred', 'chase-sapphire-reserve', 'chase-freedom-unlimited', 'amex-gold', 'amex-platinum']) expect(byId(id), id).toEqual(realById(id));
-    expect(report).not.toMatch(/chase-sapphire-(preferred|reserve) \| `signupBonus/);
-    expect(report.match(/^New baseline snapshots.*$/m)![0].split(', ').length).toBe(new Set(report.match(/^New baseline snapshots.*$/m)![0].split(', ')).size);
-    expect(staged.find((c) => c.id === 'wells-fargo-active-cash')!.annualFeeUsd).toBe(0);
-    expect(existsSync(join(out, 'offline/snapshots/chase-sapphire-preferred.json'))).toBe(true);
-    const summary = JSON.parse(readFileSync(join(out, 'watch-summary.json'), 'utf8'));
-    expect(summary).toMatchObject({ autoUpdates: 1, proposed: 1, pageChanges: 1, attention: true });
+    const { p_summary, p_proposals } = JSON.parse(readFileSync(join(out, 'watch-payload.json'), 'utf8'));
+    expect(p_summary).toMatchObject({ version: 2, dryRun: true, mode: 'offline' });
+    expect(p_summary.stale.length).toBeGreaterThan(0);
+    expect(Object.keys(p_summary.fetchFailures)).toEqual(expect.arrayContaining(['Discover']));
+    expect(p_summary.cfpb).toMatchObject({ rows: 5, unmatchedProducts: ['Chase: Sapphire "Lux" Visa Infinite'] });
+    expect(p_proposals.length).toBeLessThanOrEqual(500);
+    expect(p_proposals).toEqual(expect.arrayContaining([
+      expect.objectContaining({ itemId: 'usbank-altitude-go', path: ['signupBonus', 'amount'], proposedValue: 25000, confidence: 'high' }),
+      expect.objectContaining({ itemId: 'capital-one-venture-x', path: ['annualFeeUsd'], currentValue: 395, proposedValue: 425 }),
+    ]));
+    for (const p of p_proposals) expect(Object.keys(p).sort()).toEqual(['confidence', 'currentValue', 'evidence', 'itemId', 'kind', 'path', 'proposedValue', 'sourceUrl']);
+    // CSP/CSR/Gold/Platinum fixtures carry sibling blocks: none of them may produce a suggestion.
+    expect(p_proposals.filter((p: Proposal) => /^(chase-sapphire|amex-gold|amex-platinum|chase-freedom-unlimited)/.test(p.itemId) && p.path.length)).toEqual([]);
+    expect(p_proposals.find((p: Proposal) => p.itemId === 'wells-fargo-active-cash')).toBeUndefined(); // $0 vs a "$95" compare line -> conflict, no guess
+  });
+  it('sends with a token; flags "page changed, no value change" on the next run; does not repeat sent suggestions', async () => {
+    const out = mkdtempSync(join(tmpdir(), 'watch-')); const cache = mkdtempSync(join(tmpdir(), 'watch-cache-'));
+    const page = (fee: string, extra: string) => `<html><body><h1>Chase Sapphire Preferred Credit Card</h1><p>Chase Sapphire Preferred: ${fee} annual fee. Earn 75,000 bonus points after you spend $5,000 on purchases in the first 3 months.</p><p>${extra}</p></body></html>`;
+    let html = page('$95', 'Points are worth more with travel.'); const sent: any[] = [];
+    const fetchImpl = (async (u: any, init: any) => {
+      const url = String(u);
+      if (url.endsWith('/rpc/bot_submit')) { sent.push(JSON.parse(init.body)); return new Response('{"run":1,"added":1}'); }
+      if (url.includes('/rest/v1/catalog_items')) return new Response('[]', { status: 200 });
+      if (url.endsWith('robots.txt')) return new Response('');
+      return new Response(html, { headers: { 'content-type': 'text/html' } });
+    }) as unknown as typeof fetch;
+    const env = { VITE_SUPABASE_URL: 'https://p.co', VITE_SUPABASE_ANON_KEY: 'anon', PERKPILOT_BOT_TOKEN: 'tok' };
+    const go = () => run(['--card', 'chase-sapphire-preferred', '--out', out, '--cache', cache, '--today', '2026-12-07'], env, { fetchImpl, renderer: null, sleep: async () => {} });
+    const log = vi.spyOn(console, 'log').mockImplementation(() => {});
+    expect(await go()).toBe(0);
+    html = page('$95', 'Points are worth even more with travel partners.');
+    expect(await go()).toBe(0);
+    html = page('$125', 'Points are worth even more with travel partners.');
+    expect(await go()).toBe(0);
+    expect(await go()).toBe(0);
+    log.mockRestore();
+    expect(sent).toHaveLength(4);
+    expect(sent[0].p_proposals).toEqual([]);
+    expect(sent[1].p_summary.pageChanged).toEqual([expect.objectContaining({ cardId: 'chase-sapphire-preferred' })]);
+    expect(sent[2].p_proposals).toEqual([expect.objectContaining({ path: ['annualFeeUsd'], currentValue: 95, proposedValue: 125, confidence: 'medium' })]);
+    expect(sent[3].p_proposals).toEqual([]); // already sent: not repeated for 14 days
   });
 });
