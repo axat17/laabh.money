@@ -1,0 +1,422 @@
+{
+ "amex-blue-business-plus": {
+  "url": "https://icm.aexp-static.com/Internet/Acquisition/US_en/AppContent/OneSite/open/category/cardarts/blue-business-plus.png",
+  "w": 480,
+  "h": 304,
+  "source": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+  "checkedAt": "2026-12-09"
+ },
+ "amex-blue-cash-everyday": {
+  "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000305_480x304_straight_withname.png",
+  "w": 480,
+  "h": 304,
+  "source": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+  "checkedAt": "2026-12-09"
+ },
+ "amex-blue-cash-preferred": {
+  "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000264_480x304_straight_withname.png",
+  "w": 480,
+  "h": 304,
+  "source": "https://www.americanexpress.com/us/credit-cards/blue-cash-preferred",
+  "checkedAt": "2026-12-09"
+ },
+ "amex-business-gold": {
+  "url": "https://icm.aexp-static.com/Internet/Acquisition/US_en/AppContent/OneSite/open/category/cardarts/business-gold.png",
+  "w": 380,
+  "h": 241,
+  "source": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+  "checkedAt": "2026-12-09"
+ },
+ "amex-business-platinum": {
+  "url": "https://icm.aexp-static.com/Internet/Acquisition/US_en/AppContent/OneSite/open/category/cardarts/business-platinum.png",
+  "w": 480,
+  "h": 304,
+  "source": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+  "checkedAt": "2026-12-09"
+ },
+ "amex-delta-platinum": {
+  "url": "https://icm.aexp-static.com/acquisition/card-art/NUS000000384_480x304_straight_withname.png",
+  "w": 480,
+  "h": 304,
+  "source": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
+  "checkedAt": "2026-12-09"
+ },
+ "amex-hilton-business": {
+  "url": "https://icm.aexp-static.com/Internet/Acquisition/US_en/AppContent/OneSite/open/category/cardarts/hilton-honors.png",
+  "w": 480,
+  "h": 304,
+  "source": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors-american-express-business-credit-card-amex/",
+  "checkedAt": "2026-12-09"
+ },
+ "amex-marriott-business": {
+  "url": "https://www.marriott.com/content/dam/marriott-digital/digital-merchandising/us-canada/en_us/cobrand-cards/assets/pdt-USPC-DCA-819040541183837.png",
+  "w": 1000,
+  "h": 631,
+  "source": "https://www.marriott.com/credit-cards/american-express-credit-cards",
+  "checkedAt": "2026-12-09"
+ },
+ "apple-card": {
+  "url": "https://www.apple.com/v/apple-card/n/images/overview/routers/wallet__invyty308pui_large.jpg",
+  "w": 293,
+  "h": 180,
+  "source": "https://www.apple.com/apple-card/",
+  "checkedAt": "2026-12-09"
+ },
+ "bilt-obsidian": {
+  "url": "https://img.bilt.com/43819/1790799681-bilt-vail.webp?w=140&dpr=2",
+  "w": 280,
+  "h": 178,
+  "source": "https://bilt.com/card/obsidian",
+  "checkedAt": "2026-12-09"
+ },
+ "boa-business-travel-rewards": {
+  "url": "https://business.bankofamerica.com/content/dam/consumer/credit-cards/travel_rewards_1200x756.png",
+  "w": 1200,
+  "h": 756,
+  "source": "https://www.bankofamerica.com/smallbusiness/credit-cards/products/travel-rewards-business-credit-card/",
+  "checkedAt": "2026-12-09"
+ },
+ "boa-customized-cash": {
+  "url": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/8ckn_cshsigcm_v_250x158.png",
+  "w": 250,
+  "h": 157,
+  "source": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
+  "checkedAt": "2026-12-09"
+ },
+ "boa-premium-rewards": {
+  "url": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/8CAL_prmsigcm_v_250_158.png",
+  "w": 250,
+  "h": 158,
+  "source": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
+  "checkedAt": "2026-12-09"
+ },
+ "boa-premium-rewards-elite": {
+  "url": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/8cud_premrewelite_v_250x158.png",
+  "w": 250,
+  "h": 158,
+  "source": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/",
+  "checkedAt": "2026-12-09"
+ },
+ "boa-travel-rewards": {
+  "url": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/8blm_trvsigcm_v_250x158.png",
+  "w": 250,
+  "h": 157,
+  "source": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
+  "checkedAt": "2026-12-09"
+ },
+ "boa-unlimited-cash": {
+  "url": "https://www.bankofamerica.com/content/images/ContextualSiteGraphics/CreditCardArt/en_US/Approved_PCM/8cty_cshsigcm_v_250x157.png",
+  "w": 250,
+  "h": 157,
+  "source": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-aer-lingus": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/card-art/aer-lingus.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/aer-lingus",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-aeroplan": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/card-art/aircanada_aeroplan_cardart.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-amazon-visa": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/card-art/amazon-visa.png",
+  "w": 490,
+  "h": 313,
+  "source": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-british-airways": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/british-airways.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/british-airways",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-disney-premier": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/disney_sleeping_beauty_premier_vs_Jan_2026.png",
+  "w": 287,
+  "h": 181,
+  "source": "https://creditcards.chase.com/rewards-credit-cards/disney/premier",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-doordash": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/card-art/doordash.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/cash-back-credit-cards/doordash",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-freedom-flex": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/freedom_flex_card.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-freedom-rise": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/freedom_rise_alt_card2.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-freedom-unlimited": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/freedom_unlimited_card_alt.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-iberia": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/iberia_card.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/iberia",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-ihg-business": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/ihg-one-rewards-biz-card2026.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/business-credit-cards/IHG/business-premier",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-ihg-premier": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/ihgpremiercardart2026.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-ink-business-cash": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/ink_cash_card.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-ink-business-preferred": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/card-art/ink-business-preferred.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-ink-business-premier": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/card-art/ink-premier.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/business-credit-cards/ink/premier",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-ink-business-unlimited": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/card-art/ink-unlimited.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-instacart": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/card-art/instacart.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/cash-back-credit-cards/instacart",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-marriott-bold": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/marriott_bonvoy_bold_card_NAF.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-marriott-boundless": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/marriott-bonvoy-boundless-card.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-sapphire-preferred": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/site-assets/sapphire/preferred/sapphire-preferred-card.png",
+  "w": 358,
+  "h": 224,
+  "source": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-southwest-performance-business": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/swa_performance_biz_card.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-southwest-plus": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/swa_plus_card_New.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-southwest-premier": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/swa_premier_card.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-southwest-premier-business": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/card-art/southwest-premier-biz.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-southwest-priority": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/card-art/southwest-priority.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-united-club": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/united_club_new_infinite_card.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/united/united-club",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-united-explorer": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/united_explorer_new_card.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-united-gateway": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art//united_gateway_new_ribbon_card.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/united/united-gateway",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-united-quest": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/united_quest_new_card.png",
+  "w": 290,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-world-of-hyatt": {
+  "url": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/world_of_hyatt_card.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt",
+  "checkedAt": "2026-12-09"
+ },
+ "chase-world-of-hyatt-business": {
+  "url": "https://creditcards.chase.com/bcs/api/images/file/public-card-marketplace/card-art/world-hyatt-biz.png",
+  "w": 289,
+  "h": 181,
+  "source": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
+  "checkedAt": "2026-12-09"
+ },
+ "citi-aadvantage-executive": {
+  "url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-aadvantage-executive-world-legend-mastercard/citi-aadvantage-executive-world-legend-mastercard_306x192.webp",
+  "w": 306,
+  "h": 192,
+  "source": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-elite-mastercard",
+  "checkedAt": "2026-12-09"
+ },
+ "citi-aadvantage-globe": {
+  "url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-aadvantage-globe-mastercard/citi-aadvantage-globe-mastercard_306x192.webp",
+  "w": 306,
+  "h": 192,
+  "source": "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard",
+  "checkedAt": "2026-12-09"
+ },
+ "citi-aadvantage-platinum-select": {
+  "url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-aadvantage-platinum-elite-credit-card/citi-aadvantage-platinum-select-elite-credit-card_306x192.webp",
+  "w": 760,
+  "h": 480,
+  "source": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
+  "checkedAt": "2026-12-09"
+ },
+ "citi-best-buy-visa": {
+  "url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-best-buy-credit-cards/citi-best-buy-credit-cards_306x192.webp",
+  "w": 306,
+  "h": 192,
+  "source": "https://www.citi.com/credit-cards/citi-best-buy-credit-cards",
+  "checkedAt": "2026-12-09"
+ },
+ "citi-double-cash": {
+  "url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-double-cash-credit-card/citi-double-cash-credit-card_306x192.webp",
+  "w": 306,
+  "h": 192,
+  "source": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+  "checkedAt": "2026-12-09"
+ },
+ "citi-strata": {
+  "url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-strata-credit-card/citi-strata-credit-card_306x192.webp",
+  "w": 342,
+  "h": 215,
+  "source": "https://www.citi.com/credit-cards/citi-strata-credit-card",
+  "checkedAt": "2026-12-09"
+ },
+ "citi-strata-elite": {
+  "url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-strata-elite-credit-card/citi-strata-elite-credit-card_306x192.webp",
+  "w": 342,
+  "h": 216,
+  "source": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+  "checkedAt": "2026-12-09"
+ },
+ "citi-strata-premier": {
+  "url": "https://aemapi.citi.com/content/dam/cfs/uspb/usmkt/cards/en/static/images/citi-strata-premier-credit-card/citi-strata-premier-credit-card_306x192.webp",
+  "w": 324,
+  "h": 216,
+  "source": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+  "checkedAt": "2026-12-09"
+ },
+ "navy-federal-go-rewards": {
+  "url": "https://www.navyfederal.org/content/dam/design-assets/card-art/cardart-pngs/gorewards/gorewards_front_nocorner.png",
+  "w": 494,
+  "h": 312,
+  "source": "https://www.navyfederal.org/loans-cards/credit-cards/go-rewards.html",
+  "checkedAt": "2026-12-09"
+ },
+ "usbank-business-triple-cash": {
+  "url": "https://www.usbank.com/content/dam/usbank/en/images/illustrations/card-art/credit-cards/business-triple-cash-credit-card.webp",
+  "w": 400,
+  "h": 252,
+  "source": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
+  "checkedAt": "2026-12-09"
+ },
+ "wells-fargo-active-cash": {
+  "url": "https://creditcards.wellsfargo.com/W-Card-PaidDigital/v11-18-26/images/Products/ActiveCash/active_cash_card.png",
+  "w": 427,
+  "h": 270,
+  "source": "https://creditcards.wellsfargo.com/cards/active-cash-credit-card",
+  "checkedAt": "2026-12-09"
+ },
+ "wells-fargo-autograph": {
+  "url": "https://creditcards.wellsfargo.com/W-Card-PaidDigital/v11-18-26/images/Products/Autograph/Autograph-No-Fee-Card-RGB_d.png",
+  "w": 427,
+  "h": 269,
+  "source": "https://creditcards.wellsfargo.com/cards/autograph-visa-credit-card/",
+  "checkedAt": "2026-12-09"
+ },
+ "wells-fargo-autograph-journey": {
+  "url": "https://creditcards.wellsfargo.com/W-Card-PaidDigital/v11-18-26/images/Products/AutographJourney/autograph_journey_card.png",
+  "w": 432,
+  "h": 276,
+  "source": "https://creditcards.wellsfargo.com/cards/autograph-journey-visa-credit-card/",
+  "checkedAt": "2026-12-09"
+ }
+}
