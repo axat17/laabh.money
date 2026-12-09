@@ -2,6 +2,8 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { defineConfig, type Plugin } from 'vitest/config';
 import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
+import { fileURLToPath } from 'node:url';
 
 /** Emits dist/sw.js from src/sw-template.js with a build version + the app-shell file list (production only). */
 function serviceWorker(): Plugin {
@@ -23,7 +25,8 @@ function serviceWorker(): Plugin {
 
 export default defineConfig({
   base: './', // works on any GitHub Pages repo path
-  plugins: [react(), serviceWorker()],
+  plugins: [react(), tailwindcss(), serviceWorker()],
+  resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   worker: { format: 'es' }, // MapLibre's worker (lazy map chunk) is an ES module
   test: { globals: true, environment: 'jsdom', setupFiles: ['./src/test/setup.ts'] },
 });

@@ -1,0 +1,133 @@
+/* PerkPilot brand v4 "Midnight & Champagne" (docs/BRAND-V2.md). The ONLY place brand colours live (plus the SVGs in public/).
+   Light = ivory page, white cards, navy ink, champagne fills. Dark (.dark) = deeper midnight page, lifted navy surfaces, champagne accent.
+   Rule: champagne gold is for fills, borders, icons and big marks. Small gold TEXT on light uses --gold-text (darker, AA). Emerald = money earned only. */
+:root {
+  --navy: #0B1B3B; --ivory: #F9F5E8; --champagne: #D7B57E; --emerald: #2E6B5A; --slate: #667085;
+
+  --background: #F9F5E8;
+  --foreground: #0B1B3B;
+  --card: #FFFFFF;
+  --card-foreground: #0B1B3B;
+  --popover: #FFFFFF;
+  --popover-foreground: #0B1B3B;
+  --primary: #0B1B3B;
+  --primary-foreground: #F9F5E8;
+  --secondary: #F1EBD9;
+  --secondary-foreground: #0B1B3B;
+  --muted: #F1EBD9;
+  --muted-foreground: #5B677A;
+  --accent: #EFE3C8;
+  --accent-foreground: #0B1B3B;
+  --border: #E4DAC0;
+  --input: #8C846C;
+  --ring: #0B1B3B;
+  --destructive: #B42318;
+  --destructive-foreground: #FFFFFF;
+  --destructive-soft: #FDECEA;
+
+  --gold: #D7B57E;            /* fills, borders, icons */
+  --gold-foreground: #0B1B3B; /* text on a gold fill */
+  --gold-text: #7D5F25;       /* small gold text on light surfaces (>= 4.5:1) */
+  --success: #2E6B5A;         /* money earned / good news (text + icons) */
+  --success-soft: #E3F0EA;
+  --warning: #8A4B00;
+  --warning-soft: #FBEFD9;
+  --info-soft: #EAEFF8;
+
+  --panel: #0B1B3B;           /* the one navy "answer" panel */
+  --panel-foreground: #F9F5E8;
+  --panel-muted: #C3CBDA;
+  --panel-accent: #D7B57E;
+  --panel-border: rgba(215, 181, 126, .35);
+  --nav-active: #EFE3C8;
+  --shadow-card: 0 1px 2px rgba(11, 27, 59, .05), 0 8px 24px rgba(11, 27, 59, .06);
+  --radius: .75rem;
+  color-scheme: light;
+}
+
+.dark {
+  --background: #070F20;
+  --foreground: #F9F5E8;
+  --card: #0F1B35;
+  --card-foreground: #F9F5E8;
+  --popover: #132245;
+  --popover-foreground: #F9F5E8;
+  --primary: #D7B57E;
+  --primary-foreground: #0B1B3B;
+  --secondary: #162646;
+  --secondary-foreground: #F9F5E8;
+  --muted: #162646;
+  --muted-foreground: #A9B2C3;
+  --accent: #1C2F57;
+  --accent-foreground: #F9F5E8;
+  --border: #233559;
+  --input: #5C709B;
+  --ring: #D7B57E;
+  --destructive: #F97066;
+  --destructive-foreground: #1A0705;
+  --destructive-soft: #3A1512;
+
+  --gold: #D7B57E;
+  --gold-foreground: #0B1B3B;
+  --gold-text: #D7B57E;
+  --success: #6FC2A5;
+  --success-soft: #11302A;
+  --warning: #F2B65C;
+  --warning-soft: #2E2410;
+  --info-soft: #14264A;
+
+  --panel: #14264A;
+  --panel-foreground: #F9F5E8;
+  --panel-muted: #BAC3D4;
+  --panel-accent: #D7B57E;
+  --panel-border: rgba(215, 181, 126, .3);
+  --nav-active: #1C2F57;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .25);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-destructive-soft: var(--destructive-soft);
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-gold-text: var(--gold-text);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-info-soft: var(--info-soft);
+  --color-panel: var(--panel);
+  --color-panel-foreground: var(--panel-foreground);
+  --color-panel-muted: var(--panel-muted);
+  --color-panel-accent: var(--panel-accent);
+  --color-nav-active: var(--nav-active);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: 'Inter Variable', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+}

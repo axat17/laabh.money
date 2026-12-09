@@ -24,6 +24,7 @@ function subscribe(cb: () => void) {
 export function setTheme(t: Theme | null) {
   const root = document.documentElement;
   if (t) root.dataset.theme = t; else delete root.dataset.theme;
+  root.classList.toggle('dark', (t ?? (mq(DARK_Q)?.matches ? 'dark' : 'light')) === 'dark');
   try { if (t) localStorage.setItem(THEME_KEY, t); else localStorage.removeItem(THEME_KEY); } catch { /* private mode */ }
   subs.forEach(f => f());
 }
