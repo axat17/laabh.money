@@ -4,6 +4,7 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { z } from 'zod';
 import { Card, Currency, Merchant } from '../schema';
+import { isAllowedImage } from '../imageHosts';
 import { getSupabase } from '../auth/client';
 
 export type Kind = 'card' | 'currency' | 'merchant' | 'source';
@@ -36,7 +37,16 @@ export function validateItem(kind: Kind, id: string, data: unknown): Res<Record<
   const out = r.data as Record<string, unknown>;
   if ((kind === 'card' || kind === 'currency') && out.id !== id) return { ok: false, error: `The “id” inside the data (${String(out.id)}) must match the id (${id}).` };
   if (kind === 'merchant' && slugId(String(out.name)) !== id) return { ok: false, error: `A store’s id must be made from its name: ${slugId(String(out.name))}.` };
+  if (kind === 'card' && out.image && !isAllowedImage(out.image as { url: string })) return { ok: false, error: 'The picture must be an https link on the card issuer’s own website. Use “Remove picture” to clear it.' };
   return { ok: true, data: out };
+}
+
+/** Sets (or, with null, removes) a card's picture in its data. Size is a guess until the preview loads and reports the real one. */
+export function withImage(data: Record<string, unknown>, url: string | null, today: string, size?: { w: number; h: number }): Record<string, unknown> {
+  const { image: old, ...rest } = data as { image?: { url?: string; w?: number; h?: number } } & Record<string, unknown>;
+  if (!url) return rest;
+  const keep = old?.url === url;
+  return { ...rest, image: { url, w: size?.w ?? (keep ? old?.w : undefined) ?? 480, h: size?.h ?? (keep ? old?.h : undefined) ?? 304, source: 'manual-override', checkedAt: today } };
 }
 
 /** Top-level fields that differ between two versions (for the history view). */

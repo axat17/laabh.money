@@ -4,7 +4,7 @@ import { Affix, Alert, Button, Card, Col, Dropdown, Flex, Grid, List, Progress, 
 import { ArrowRight, BadgeCheck, CalendarClock, CreditCard, Ellipsis, Gift, Info, Lightbulb, Lock, Plus, Sparkles, Trash2, UserRoundX } from 'lucide-react';
 import { LinkButton, useToast } from '../components/common';
 import { AnswerPanel, Block, EmptyBlock, PageHeader, TileIcon } from '../components/blocks';
-import { CardArt } from '../components/CardArt';
+import { CardArt, PictureNote } from '../components/CardArt';
 import { CardSearch, PopularCards } from '../components/CardChooser';
 import { TellUs } from '../components/Feedback';
 import { benefitIcon, categoryIcon } from '../components/icons';
@@ -139,6 +139,7 @@ function WalletRow() {
           <Link to="/add" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6, aspectRatio: '1.586', border: '1px dashed currentColor', borderRadius: 8 }}><Plus {...ICON} />Add another card</Link>
         </Col>
       </Row>
+      <PictureNote style={{ marginTop: 8 }} />
     </Block>
   );
 }

@@ -3,7 +3,7 @@ import { Alert, Button, Col, Collapse, Descriptions, Flex, List, Row, Statistic,
 import { BadgeCheck, Flag, Minus, Plus, RefreshCw, Shapes, TriangleAlert } from 'lucide-react';
 import { LinkButton, Page, useToast } from '../components/common';
 import { AnswerPanel, Block, EmptyBlock, PageHeader, TileIcon } from '../components/blocks';
-import { CardArt } from '../components/CardArt';
+import { CardArt, PictureNote } from '../components/CardArt';
 import { benefitIcon, categoryIcon } from '../components/icons';
 import { useValuationCtx } from '../components/ui';
 import { STALE_DAYS, cardContext } from '../config';
@@ -90,6 +90,7 @@ export default function CardPage() {
           </Col>
         </Row>
       </AnswerPanel>
+      <PictureNote />
       {(card.confidence !== 'verified' || stale) && (
         <Typography.Text type="secondary">{card.confidence === 'verified' ? 'That was a while ago — please check with your bank too.' : 'We haven’t double-checked this card yet — check with your bank.'}</Typography.Text>
       )}

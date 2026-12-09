@@ -4,7 +4,7 @@
 `scripts/images/discover.ts` finds, for each card, the **issuer's own public card-art URL** and stores only that URL (plus
 size and provenance) in `public/data/card-images.json`. We never download, copy, resize or host issuer images. The browser
 loads the URL directly (`<img referrerpolicy="no-referrer" loading="lazy">`) and falls back to the generated art on error
-(UI wiring is a separate task). Schema: `cardImageSchema` in `src/lib/schema.ts`; loader: `loadCardImages()` in
+(UI: `useCardImage` in `src/lib/cardImages.ts`, `CardArt`; setting `showPictures` under More). Schema: `cardImageSchema` in `src/lib/schema.ts`; loader: `loadCardImages()` in
 `src/lib/data.tsx` (returns `{}` when the file is missing/invalid).
 
 ## Legal posture

@@ -40,3 +40,12 @@ describe('service worker', () => {
     expect(sw.caches.delete).toHaveBeenCalledWith('laabh-shell-old');
   });
 });
+
+describe('service worker and third-party pictures', () => {
+  it('never touches cross-origin requests (issuer card pictures are not cached)', () => {
+    const sw = loadSw();
+    let responded = false;
+    sw.handlers.fetch({ request: { method: 'GET', url: 'https://icm.aexp-static.com/card.png', mode: 'no-cors' }, respondWith: () => { responded = true; } });
+    expect(responded).toBe(false);
+  });
+});

@@ -11,7 +11,7 @@ import { bonusWords, spendOrDefault } from '../../lib/tools/words';
 import { useToday } from '../../lib/useToday';
 import { Page } from '../../components/common';
 import { Block, PageHeader, TileIcon } from '../../components/blocks';
-import { CardArt } from '../../components/CardArt';
+import { CardArt, PictureNote } from '../../components/CardArt';
 import { categoryIcon } from '../../components/icons';
 import { palette } from '../../theme/palette';
 import { CardPicker, dollars, ToolResult, useToolCtx } from './shared';
@@ -66,6 +66,7 @@ export default function ComparePage() {
             </Block>
           ))}
         </Flex>
+        <PictureNote />
         {picking !== null && <Block><CardPicker label={`Pick card ${picking + 1}`} onPick={c => pick(picking, c)} exclude={ids} /></Block>}
 
         <ToolResult aria-labelledby="cmp-sum">

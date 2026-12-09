@@ -40,3 +40,8 @@ mark{background:#FFF3CC;color:#1D1D1F;padding:0 2px;border-radius:2px}
 .ant-list-item{position:relative}
 .ant-list-item-meta-title a::after{content:'';position:absolute;inset:0}
 .ant-list-item-extra,.ant-list-item-action{position:relative;z-index:1}
+/* Card picture placeholder while the issuer's image loads */
+.pp-shimmer { background: linear-gradient(90deg, #F0F0F2 25%, #E5E5EA 50%, #F0F0F2 75%); background-size: 200% 100%; animation: pp-shimmer 1.4s linear infinite; }
+.pp-shimmer[data-dark] { background-image: linear-gradient(90deg, #3A3A3C 25%, #48484A 50%, #3A3A3C 75%); background-size: 200% 100%; }
+@keyframes pp-shimmer { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .pp-shimmer { animation: none; } }

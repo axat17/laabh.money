@@ -1,11 +1,12 @@
 import { Link } from 'react-router-dom';
-import { Card, List, Segmented, Typography } from 'antd';
+import { Card, Flex, List, Segmented, Switch, Typography } from 'antd';
 import { ChevronRight, Monitor, Moon, Sun } from 'lucide-react';
 import { MORE_NAV, type NavItem } from '../app/nav';
 import { DEBT_NAV } from '../app/debtNav';
 import { Page } from '../components/common';
 import { Block, PageHeader, TileIcon } from '../components/blocks';
 import { TellUs } from '../components/Feedback';
+import { useWallet } from '../lib/useWallet';
 import { useThemeChoice, type ThemeChoice } from '../theme/mode';
 
 /** Kept for older imports: [emoji, title, description, path]. Use MORE_NAV from src/app/nav.ts instead. */
@@ -30,6 +31,7 @@ export default function MorePage() {
   const tools = MORE_NAV.filter(i => !HELP.includes(i.to));
   const help = MORE_NAV.filter(i => HELP.includes(i.to));
   const [choice, setChoice] = useThemeChoice();
+  const { wallet, actions } = useWallet();
   return (
     <Page narrow>
       <PageHeader title="More" what="Extra tools. You don’t need these to get started." />
@@ -44,6 +46,16 @@ export default function MorePage() {
             { value: 'dark', label: 'Dark', icon: <Moon size={14} aria-hidden="true" /> },
             { value: 'system', label: 'Like my device', icon: <Monitor size={14} aria-hidden="true" /> },
           ]} />
+        </Block>
+      </section>
+      <section aria-labelledby="pictures">
+        <Typography.Title level={2} id="pictures">Card pictures</Typography.Title>
+        <Block>
+          <Flex align="center" justify="space-between" gap={12}>
+            <label htmlFor="show-pictures"><strong>Show real card pictures</strong><br /><Typography.Text type="secondary">Each picture loads from the card’s bank website, so the bank can see your device’s address. Nothing about your cards is sent. Off: no pictures are requested.</Typography.Text></label>
+            <Switch id="show-pictures" style={{ minHeight: 28, minWidth: 48, flex: "none" }} checked={wallet.settings.showPictures} onChange={v => actions.setSettings({ showPictures: v })} />
+          </Flex>
+          <Typography.Text type="secondary" style={{ fontSize: 12 }}>Card pictures belong to their issuers.</Typography.Text>
         </Block>
       </section>
       <Typography.Text type="secondary"><Link to="/faq">Questions people ask</Link> · <Link to="/privacy">Privacy</Link> · <Link to="/terms">Terms</Link> · <Link to="/disclaimer">Small print</Link><TellUs kind="other" context="more"> · Tell us something</TellUs></Typography.Text>

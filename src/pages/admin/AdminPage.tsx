@@ -6,10 +6,11 @@ import { Page, useToast } from '../../components/common';
 import { Block, PageHeader, Sheet } from '../../components/blocks';
 import { useAuth } from '../../lib/auth';
 import { useData } from '../../lib/data';
+import { isAllowedImage } from '../../lib/imageHosts';
 import { useToday } from '../../lib/useToday';
 import { NotFound } from '../../App';
 import {
-  KINDS, diffKeys, getAdminApi, isStale, startingRows, validateItem,
+  KINDS, diffKeys, getAdminApi, isStale, startingRows, validateItem, withImage,
   type AdminApi, type AdminStatus, type BotToken, type CatalogItem, type FeedbackRow, type HistoryRow, type ItemStatus, type Kind, type Proposal,
 } from '../../lib/admin';
 
@@ -149,6 +150,38 @@ function Catalog({ api, kind, onChange }: { api: AdminApi; kind: Kind; onChange:
   );
 }
 
+/** "Image URL" for a card: https on an issuer site only, with a preview and a way to remove it. Writes `image` into the JSON below. */
+function PictureField({ text, setText, today }: { text: string; setText: (t: string) => void; today: string }) {
+  let data: Record<string, unknown> | null = null;
+  try { const d = JSON.parse(text); if (d && typeof d === 'object') data = d; } catch { /* the JSON box shows that problem */ }
+  const current = (data?.image as { url?: string } | undefined)?.url ?? '';
+  const [draft, setDraft] = useState(current);
+  const [broken, setBroken] = useState(false);
+  const url = draft.trim();
+  const ok = !url || isAllowedImage({ url });
+  const apply = (u: string | null, size?: { w: number; h: number }) => { if (data) setText(json(withImage(data, u, today, size))); };
+  return (
+    <Flex vertical gap={8} data-testid="admin-picture">
+      <label htmlFor="admin-image">Image URL (card picture)</label>
+      <Input id="admin-image" value={draft} status={ok ? undefined : 'error'} placeholder="https://… (the card issuer’s own website)" disabled={!data}
+        onChange={e => { setDraft(e.target.value); setBroken(false); const u = e.target.value.trim(); if (u && isAllowedImage({ url: u })) apply(u); }} />
+      {!ok && <Typography.Text type="danger">Use an https link on the card issuer’s own website.</Typography.Text>}
+      {url && ok && (
+        <Flex gap={12} align="center">
+          <span style={{ width: 96, aspectRatio: '1.586', background: '#fff', border: '1px solid #D2D2D7', borderRadius: 8, overflow: 'hidden', display: 'block', position: 'relative', flex: 'none' }}>
+            {broken
+              ? <span style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 11, color: '#6E6E73', textAlign: 'center' }}>Can’t load it</span>
+              : <img src={url} alt="Preview of the card picture" referrerPolicy="no-referrer" loading="lazy" decoding="async" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'contain' }}
+                  onLoad={e => { const { naturalWidth: w, naturalHeight: h } = e.currentTarget; if (w && h && url === current) apply(url, { w, h }); }} onError={() => setBroken(true)} />}
+          </span>
+          <Button onClick={() => { setDraft(''); setBroken(false); apply(null); }}>Remove picture</Button>
+        </Flex>
+      )}
+      {!url && current === '' && <Typography.Text type="secondary">No picture. The generated art is used.</Typography.Text>}
+    </Flex>
+  );
+}
+
 function ItemEditor({ api, kind, item, onClose }: { api: AdminApi; kind: Kind; item: CatalogItem | null; onClose: (changed: boolean) => void }) {
   const toast = useToast();
   const [id, setId] = useState(item?.id ?? '');
@@ -159,6 +192,7 @@ function ItemEditor({ api, kind, item, onClose }: { api: AdminApi; kind: Kind; i
   const [busy, setBusy] = useState(false);
   useEffect(() => { if (item) void api.history(kind, item.id).then(r => setHist(r.ok ? r.data : [])); }, [api, kind, item]);
 
+  const today = useToday();
   const parsed = (): unknown => { try { return JSON.parse(text); } catch { return undefined; } };
   const check = () => {
     const d = parsed();
@@ -194,6 +228,7 @@ function ItemEditor({ api, kind, item, onClose }: { api: AdminApi; kind: Kind; i
         <Input id="admin-id" value={id} disabled={!!item} onChange={e => setId(e.target.value)} placeholder="like amex-gold" />
         <label htmlFor="admin-status">Status</label>
         <Select id="admin-status" value={status} onChange={setStatus} options={['draft', 'published', 'archived'].map(s => ({ value: s, label: s }))} />
+        {kind === 'card' && <PictureField text={text} setText={setText} today={today} />}
         <label htmlFor="admin-json">Data (JSON)</label>
         <Input.TextArea id="admin-json" style={{ fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: 12 }} value={text} onChange={e => setText(e.target.value)} autoSize={{ minRows: 10, maxRows: 28 }} spellCheck={false} />
         {problem && <Alert type="error" showIcon title={problem} />}

@@ -4,7 +4,7 @@ import { Alert, AutoComplete, Button, Col, Collapse, Flex, Input, Row, Typograph
 import { Search } from 'lucide-react';
 import { Page } from '../components/common';
 import { AnswerPanel, BarList, Block, EmptyBlock, PageHeader, TileIcon } from '../components/blocks';
-import { CardArt } from '../components/CardArt';
+import { CardArt, PictureNote } from '../components/CardArt';
 import { categoryIcon } from '../components/icons';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/ui';
 import { useData } from '../lib/data';
@@ -64,6 +64,7 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0 }: { rows: Rate
             }))} />
           </Block>
         )}
+        <PictureNote />
         <Collapse items={[{ key: 'why', label: 'Why?', children: <p style={{ margin: 0 }}>{whyText(best)}</p> }]} />
         {teaser && <Typography.Text type="secondary">A card you don’t have, the {shortName(teaser.card)}, would give about {usd(per100(teaser), per100(teaser) % 1 ? 2 : 0)} for every $100{teaser.card.annualFeeUsd ? ` (it has a ${usd(teaser.card.annualFeeUsd)} yearly fee)` : ''}. See <Link to="/add-next">which card to get next</Link>.</Typography.Text>}
       </Flex>

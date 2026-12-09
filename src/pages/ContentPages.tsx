@@ -47,6 +47,7 @@ export function AboutPage() {
         <li>No bank pays us. We don’t earn money when you get a card.</li>
         <li>Your cards stay on your phone. We never see them.</li>
         <li>We show where every number came from and when we last checked it.</li>
+        <li>Card pictures belong to their issuers. We only link to them, and you can switch them off in More.</li>
       </ul>
       <p>We only cover US credit cards for now.</p>
     </Content>

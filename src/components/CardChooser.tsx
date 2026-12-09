@@ -1,8 +1,9 @@
 import { useCallback, useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { AutoComplete, Button, Col, Flex, Input, Row, Tag, Typography } from 'antd';
 import { Check, Plus, Search } from 'lucide-react';
 import { Chip, useToast } from './common';
-import { CardArt } from './CardArt';
+import { CardArt, PictureNote } from './CardArt';
 import { TellUs } from './Feedback';
 import { useData } from '../lib/data';
 import { shortName } from '../lib/plain';
@@ -106,6 +107,7 @@ export function PopularCards() {
           );
         })}
       </Row>
+      <PictureNote>{' '}<Link to="/more">Pictures off?</Link></PictureNote>
     </Flex>
   );
 }

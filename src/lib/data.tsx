@@ -1,3 +1,4 @@
+import { setCardImageFile } from './cardImages';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { z } from 'zod';
 import { CardImagesFile, cardImageSchema, type CardImage, Card as CardSchema, CategoriesFile, CurrenciesFile, MerchantsFile, Meta as MetaSchema, type Card, type Category, type CategoryId, type Currency, type Merchant } from './schema';
@@ -58,6 +59,9 @@ export function DataProvider({ children, preload }: { children: ReactNode; prelo
     loadAll().then(d => live && setData(d)).catch(e => live && setError(e instanceof Error ? e.message : String(e)));
     return () => { live = false; };
   }, [tick, preload]);
+  // Card pictures load after the cards are on screen; a failure just means generated art.
+  const ready = !!data;
+  useEffect(() => { if (ready) void loadCardImages().then(setCardImageFile); }, [ready, tick]);
   const reload = useCallback(() => { setData(null); setTick(t => t + 1); }, []);
   const value = useMemo<DataState>(() => {
     const cards = data?.cards ?? [], currencies = data?.currencies ?? [], categories = data?.categories ?? [];
