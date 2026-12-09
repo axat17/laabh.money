@@ -313,7 +313,7 @@ describe('config + end-to-end offline run', () => {
     const out = mkdtempSync(join(tmpdir(), 'watch-'));
     const realCards = readFileSync(join(__dirname, '../../public/data/cards.json'), 'utf8');
     const log = vi.spyOn(console, 'log').mockImplementation(() => {});
-    const code = await run(['--offline', '--write', '--out', out, '--today', '2026-12-06'], {});
+    const code = await run(['--offline', '--write', '--out', out, '--today', '2026-12-09'], {});
     log.mockRestore();
     expect(code).toBe(0);
     expect(readFileSync(join(__dirname, '../../public/data/cards.json'), 'utf8')).toBe(realCards);
