@@ -1,6 +1,6 @@
 // Phase 1 "rewards manager" features: purchase amount, worth it, usage tracker, Today, more to get, report, subscriptions, score,
 // welcome bonus tracker, free-money lanes. Plus: plain words, 320px, one primary button, no console errors. Run: npm run e2e
-// With --shots writes docs/screenshots/v6-*.png (deviceScaleFactor 2).
+// With --shots writes docs/screenshots/v8-*.png (deviceScaleFactor 2).
 const fs = require('fs');
 const path = require('path');
 const { launch, baseUrl, reporter, watch, seed, RAVI } = require('./lib.cjs');
@@ -37,7 +37,7 @@ async function axe(page, label) {
   const bad = r.violations.filter(v => v.impact === 'serious' || v.impact === 'critical');
   ok(bad.length === 0, `axe ${label}${bad.length ? ': ' + bad.map(v => `${v.id} (${v.nodes.slice(0, 3).map(n => n.target.join(' ')).join(', ')})`).join('; ') : ''}`);
 }
-const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v6-${name}.png`), fullPage: false }); };
+const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v8-${name}.png`), fullPage: false }); };
 
 (async () => {
   const browser = await launch();

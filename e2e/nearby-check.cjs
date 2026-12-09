@@ -1,5 +1,5 @@
 // Near me v2: list first, no third-party requests before the tap, "Show map" lazy-loads MapLibre and tiles (stubbed here, no real network),
-// favourites add/remove, "Get the app" on the web, a11y, 320px. Run: npm run e2e  (writes docs/screenshots/v7-*.png with --shots)
+// favourites add/remove, "Get the app" on the web, a11y, 320px. Run: npm run e2e  (writes docs/screenshots/v8-*.png with --shots)
 const fs = require('fs');
 const path = require('path');
 const { launch, baseUrl, reporter, seed, RAVI } = require('./lib.cjs');
@@ -16,12 +16,14 @@ const OSM = { elements: [
   { type: 'node', id: 2, lat: 40.7122, lon: -74.0071, tags: { shop: 'supermarket', name: "Trader Joe's" } },
   { type: 'node', id: 3, lat: 40.7139, lon: -74.0049, tags: { amenity: 'cafe', name: 'Corner Cafe' } },
 ] };
-const STYLE = { version: 8, name: 'e2e', sources: {}, layers: [{ id: 'bg', type: 'background', paint: { 'background-color': '#EFE8D8' } }] };
+const STYLE = { version: 8, name: 'e2e', sources: {}, layers: [{ id: 'bg', type: 'background', paint: { 'background-color': '#F5F5F7' } }] };
 
 async function axe(page, label) {
   await page.addScriptTag({ content: AXE });
+  await page.addStyleTag({ content: '*,*::before,*::after{transition:none!important;animation:none!important}' }); // never sample a half-faded colour
+  await page.waitForTimeout(150);
   const r = await page.evaluate(() => window.axe.run(document, { resultTypes: ['violations'] }));
-  const bad = r.violations.filter(v => v.impact === 'serious' || v.impact === 'critical');
+  const bad = r.violations.filter(v => v.impact === 'serious' || v.impact === 'critical'); if (process.env.AXE_DEBUG) bad.forEach(v => v.nodes.forEach(n => console.log(JSON.stringify(n.any[0] && n.any[0].data))));
   ok(bad.length === 0, `axe ${label}${bad.length ? ': ' + bad.map(v => `${v.id} (${v.nodes.slice(0, 3).map(n => n.target.join(' ')).join(', ')})`).join('; ') : ''}`);
 }
 
@@ -62,17 +64,17 @@ async function axe(page, label) {
     ok(external.every(e => OVERPASS.test(e.host) || e.host === TILE_HOST), `${width}: no other third-party hosts (${[...new Set(external.map(e => e.host))].join(', ')})`);
     ok(await page.getByText(/© OpenMapTiles © OpenStreetMap contributors/).isVisible(), `${width}: map attribution shown`);
     await page.locator('[data-testid=nearby-map]').scrollIntoViewIfNeeded(); await page.waitForTimeout(2500);
-    if (SHOTS && width === 390) await page.locator('[data-testid=nearby-map]').screenshot({ path: path.join(OUT, 'v7-near-me-map-mobile.png') });
+    if (SHOTS && width === 390) await page.locator('[data-testid=nearby-map]').screenshot({ path: path.join(OUT, 'v8-near-me-map-mobile.png') });
     const pin = page.getByRole('button', { name: /^Corner Cafe.*Open details/ });
     if (await pin.count()) {
       await pin.focus(); await page.keyboard.press('Enter');
       await page.getByRole('dialog').getByText(/Use your|card match/).waitFor();
       ok(true, `${width}: pin is keyboard-reachable and opens the store sheet`);
-      if (SHOTS && width === 390) await page.screenshot({ path: path.join(OUT, 'v7-near-me-map-pin-mobile.png') });
+      if (SHOTS && width === 390) await page.screenshot({ path: path.join(OUT, 'v8-near-me-map-pin-mobile.png') });
       await page.getByRole('button', { name: 'Remind me here: Corner Cafe' }).click();
       await page.getByRole('button', { name: 'Close' }).click();
     } else ok(false, `${width}: pins rendered (WebGL unavailable?)`);
-    if (SHOTS && width === 1280) await page.screenshot({ path: path.join(OUT, 'v7-near-me-map-desktop-dark.png') });
+    if (SHOTS && width === 1280) await page.screenshot({ path: path.join(OUT, 'v8-near-me-map-desktop-dark.png') });
     await axe(page, `${width} near-me map`);
     await page.locator('.ant-segmented-item', { hasText: 'List' }).click();
     ok(await page.getByLabel('Stores near you').isVisible(), `${width}: toggle back to the list`);
@@ -86,7 +88,7 @@ async function axe(page, label) {
     await page.getByRole('button', { name: 'Remove Costco' }).click();
     await page.getByText('Favourite stores (1 of 15)').waitFor();
     ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), `${width}: no horizontal scroll on Store alerts`);
-    if (SHOTS && width === 390) { await page.evaluate(() => window.scrollTo(0, 0)); await page.screenshot({ path: path.join(OUT, 'v7-store-alerts-mobile.png') }); }
+    if (SHOTS && width === 390) { await page.evaluate(() => window.scrollTo(0, 0)); await page.screenshot({ path: path.join(OUT, 'v8-store-alerts-mobile.png') }); }
     await axe(page, `${width} store alerts`);
     ok(errors.length === 0, `${width}: no console errors${errors.length ? ': ' + errors.slice(0, 3).join(' || ') : ''}`);
     await ctx.close();

@@ -103,7 +103,7 @@ Old routes (`/wallet`, `/benefits`, `/best`, `/merchants`, etc.) must redirect t
 Same rules: first line explains, plain words, dollars not multipliers, one primary action, sensible defaults so something useful shows with zero input (e.g. planner pre-filled with "Typical family" spending the user can adjust with + / − steppers or simple sliders labelled "$ per month").
 
 ## Visual design
-- Warm, friendly, calm: cream background, deep indigo text, saffron accent for the single primary action, soft green for "used/done".
+- Warm, friendly, calm: white background, near-black text, one blue for the single primary action, burgundy for the one answer panel, soft green for "used/done".
 - Font: system UI stack, 18px base, 1.5 line-height; headings bold and short.
 - Card art: rounded rectangles with gradient from imageHue + bank name + card short name (looks like a real card).
 - Emoji icons are fine (no icon fonts / external assets).

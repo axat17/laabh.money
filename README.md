@@ -70,4 +70,4 @@ Use the "Report an error" link on any card (prefilled GitHub issue with card id 
 
 ## Screenshots
 
-<p><img src="docs/screenshots/v6-home-cards-mobile.png" width="240" alt="Home with cards"> <img src="docs/screenshots/v6-which-card-answer-mobile.png" width="240" alt="Which card answer"> <img src="docs/screenshots/v6-free-money-mobile.png" width="240" alt="Free money"></p>
+<p><img src="docs/screenshots/v8-home-cards-mobile.png" width="240" alt="Home with cards"> <img src="docs/screenshots/v8-which-card-answer-mobile.png" width="240" alt="Which card answer"> <img src="docs/screenshots/v8-free-money-mobile.png" width="240" alt="Free money"></p>

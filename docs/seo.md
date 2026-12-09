@@ -33,7 +33,7 @@ The build fails if there would be 2,000+ pages.
 Slugs: card pages use the card `id`. Store slugs come from the store name only (`Trader Joe's` → `trader-joes`); if two
 names make the same slug, each gets a short hash of its exact name, so other pages never get renamed.
 
-**Pages are**: plain HTML with a small inline stylesheet (indigo/saffron, system font, light + dark), no JavaScript, no
+**Pages are**: plain HTML with a small inline stylesheet (white/blue/burgundy, system font, light + dark), no JavaScript, no
 images except the shared OG image (absolute URL, only fetched by link previews), no external requests. All internal
 links are relative (`../../cards/…`), so the same files work at `https://axat17.github.io/laabh.money/` and at
 `https://perkpilot.app/`. Every bit of data text is HTML-escaped (`esc()` / the `html` template tag); JSON-LD is escaped so

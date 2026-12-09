@@ -1,6 +1,6 @@
 // UX acceptance check (docs/UX-SPEC.md). Run against a preview server:
 //   npm run build && npx vite preview --port 4173 &  node e2e/ux-check.cjs [baseUrl] [--shots]
-// Uses a globally available `playwright`. Writes screenshots to docs/screenshots/v6-*.png with --shots.
+// Uses a globally available `playwright`. Writes screenshots to docs/screenshots/v8-*.png with --shots.
 const { chromium } = require('playwright');
 const OPT = '.ant-select-dropdown:not(.ant-select-dropdown-hidden) .ant-select-item-option'; // antd AutoComplete options
 const fs = require('fs');
@@ -23,7 +23,7 @@ function watch(page, errors) {
   page.on('pageerror', e => errors.push(`pageerror: ${e.message}`));
   page.on('request', r => { const u = r.url(); if (!u.startsWith(BASE.replace(/#.*/, '').replace(/\/$/, '')) && !u.startsWith('data:') && !u.startsWith('blob:')) errors.push(`external request: ${u}`); });
 }
-const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v6-${name}.png`), fullPage: false }); };
+const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v8-${name}.png`), fullPage: false }); };
 async function addBySearch(page, q, name) {
   await page.getByLabel('Which cards do you have?').fill(q);
   await page.locator(OPT).filter({ hasText: new RegExp(name) }).first().click();

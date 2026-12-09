@@ -47,7 +47,7 @@ Signing & Capabilities).
 
 ## Icons and splash
 
-1. Make a 1024×1024 PNG icon (no transparency for iOS) and a 2732×2732 splash (logo centred on the brand indigo).
+1. Make a 1024×1024 PNG icon (no transparency for iOS) and a 2732×2732 splash (logo centred on white; `node scripts/gen-icons.cjs` already regenerates all native icons and splashes).
 2. `npm i -D @capacitor/assets` then put them in `assets/icon.png` and `assets/splash.png` and run
    `npx capacitor-assets generate` — it writes every Android/iOS size.
 3. Android notification icon: in Android Studio → `app/src/main/res` → New → Image Asset → **Notification Icons**, name
