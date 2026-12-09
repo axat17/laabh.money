@@ -4,6 +4,13 @@ Know which card to use. Never waste a perk. Free credit-card helper for US cardh
 purchase, and get reminded about the free money your cards give you. Live at https://perkpilot.app
 (formerly "Laabh"; the GitHub repo keeps its old name).
 
+## What it does
+- **Which card?** Tap what you're buying (or a store), optionally type the amount: "$250 → Card A $5.00, Card B $3.75".
+- **Free money** tracker with reminders, lanes (every month / 3 months / twice a year / once a year) and a "You used $410 of $1,200" bar on Home, Free money and each card.
+- **Today** on Home (credits ending soon, best card for everyday things, one tip) and a friendly **card score** from 0 to 100.
+- More tools: **Is my card worth it?**, **More you can get**, **Subscriptions** (which card pays for Netflix, Walmart+, Uber One…), **Month & year report** (print or save as PDF), welcome bonus tracker, planner, compare, trip, points.
+- All math runs on your device with free, public card data. See `docs/V5-FEATURES.md` for what is built and what is planned.
+
 ## Privacy principles
 - No account needed. Optional sign-in (email + password) only syncs your cards between devices; nothing else is stored.
 - No cookies, no ads, no third-party requests (fonts are self-hosted).

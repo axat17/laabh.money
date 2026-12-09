@@ -7,22 +7,28 @@ curated static data, or what the user types in on their device.
 
 Legend: ✅ already built (maybe enhance) · P1/P2/P3/P4 build phase · ✋ won't build (reason)
 
-## Phase 1 — "Rewards manager" core (local math on data we already have)
+## Phase 1 — "Rewards manager" core (local math on data we already have) — ✅ built
+
+Where things live: `src/lib/v5/*` (pure, unit-tested math), `src/pages/{WorthIt,MoreToGet,Report,Subscriptions}Page.tsx`,
+`src/features/v5/*` (Today panel, score, usage bar), `src/data/subscriptions.json` (curated, checked by `npm run validate:data`
+against `cards.json`). Saved on the device in the wallet (`usage`, `subscriptions`, `settings.todayDismissed`, `settings.baselinePct`);
+all additive, so old wallets, backups and secret links still load, and sync merges the new fields.
+Names in the app follow the plain-words rules: "Month & year report" (not "Monthly"), "Your card score" (not "wallet").
 
 | # | Feature | Plan |
 |---|---|---|
-| 2, 7, 10 | Purchase calculator / best card at checkout / rewards calculator | ✅ Which card? → add optional **amount** field: "$250 at Costco → Card A $5.00, Card B $3.75". Points shown in $ using pointValueCents. |
-| 3, 4, 17 | Annual fee analyzer / break-even / retention | P1 **"Is my card worth it?"** tool: fee − (credits you actually use + rewards on your spend vs. a no-fee card) → Keep / Think about it / Downgrade. Shows break-even spend. |
-| 11, 13 | Credit expiration radar / notifications | ✅ Free money + "Ends this month" + calendar + phone reminders. Enhance: monthly/quarterly/semiannual lanes. |
-| 12 | Benefit utilization tracker | P1 store each "I used it" with date + value → "You used $410 of $1,200 this year" per card. |
-| 31, 32 | PerkPilot Intelligence / daily opportunities | P1 Home "Today" panel: best card for today's top categories, credits ending soon, 1–3 tips. Rule-based. |
-| 34, 38, 6 | What am I missing / underused cards / missed rewards | P1 **"More you can get"**: credits never used, categories where another card in your wallet earns more, cards doing nothing. (Spend-based version in P3.) |
-| 35, 36 | Monthly / yearly wallet report | P1 report page (estimated): credits used, credits left, estimated rewards from spend profile, fees paid → net value. Print/save as PDF. |
-| 8 | Subscription optimizer | P1 pick your subscriptions (Netflix, Spotify, Uber One, DashPass, Disney+, Walmart+…) → which card credit or bonus category covers each. |
-| 9 | Wallet score | P1 0–100, explained in plain words (credits used, category coverage, fees covered). No shaming. |
-| 5, 37 | Wallet optimizer / spending planner | ✅ Planner + Add next. Enhance with "best card per category" grid for your wallet. |
-| 15 | Card overlap detector | P1 flags duplicate credits/categories across your cards. |
-| 18 | Welcome bonus tracker | ✅ Bonuses tool. Enhance: progress bar from spend you enter, deadline reminder. |
+| 2, 7, 10 | Purchase calculator / best card at checkout / rewards calculator | ✅ **Built.** Which card? has an optional **amount** field: "$250 at Costco → Card A $5.00, Card B $3.75". Points shown in $ using pointValueCents. |
+| 3, 4, 17 | Annual fee analyzer / break-even / retention | ✅ **Built** (`/worth-it`, "Is my card worth it?"): fee − (credits you actually use + rewards on your spend vs. a no-fee card) → Keep / Think about it / Downgrade. Shows break-even spend. |
+| 11, 13 | Credit expiration radar / notifications | ✅ **Built.** Free money + "Ends this month" + calendar + phone reminders, now with lane chips (every month / every 3 months / twice a year / once a year). |
+| 12 | Benefit utilization tracker | ✅ **Built.** store each "I used it" with date + value → "You used $410 of $1,200 this year" per card. |
+| 31, 32 | PerkPilot Intelligence / daily opportunities | ✅ **Built.** Home "Today" panel: best card for today's top categories, credits ending soon, 1–3 tips. Rule-based. |
+| 34, 38, 6 | What am I missing / underused cards / missed rewards | ✅ **Built.** **"More you can get"**: credits never used, categories where another card in your wallet earns more, cards doing nothing. (Spend-based version in P3.) |
+| 35, 36 | Monthly / yearly wallet report | ✅ **Built.** report page (estimated): credits used, credits left, estimated rewards from spend profile, fees paid → net value. Print/save as PDF. |
+| 8 | Subscription optimizer | ✅ **Built.** pick your subscriptions (Netflix, Spotify, Uber One, DashPass, Disney+, Walmart+…) → which card credit or bonus category covers each. |
+| 9 | Wallet score | ✅ **Built.** 0–100, explained in plain words (credits used, category coverage, fees covered). No shaming. |
+| 5, 37 | Wallet optimizer / spending planner | ✅ Planner + Add next. (Best-card grid still to do.) |
+| 15 | Card overlap detector | ✅ **Built.** flags duplicate credits/categories across your cards. |
+| 18 | Welcome bonus tracker | ✅ **Built.** Bonuses tool: type the day you got the card, add or take away purchases, see days left and dollars per week; reminders go in the calendar file. |
 
 ## Phase 2 — Travel & benefits (needs curated benefit data)
 
