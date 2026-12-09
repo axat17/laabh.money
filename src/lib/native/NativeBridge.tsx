@@ -1,9 +1,10 @@
 // Mounted once inside <DataProvider>. On the website it renders nothing and does nothing.
 // In the apps it keeps local deadline reminders in step with the wallet (debounced) and wires notification taps.
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { useData } from '../data';
 import { useWallet } from '../useWallet';
 import { isNative } from './platform';
+const StoreAlertsSync = lazy(() => import('./StoreAlertsSync'));
 
 export function NativeBridge() {
   const native = isNative();
@@ -12,6 +13,7 @@ export function NativeBridge() {
   useEffect(() => {
     if (!native) return;
     void import('./notifications').then(m => m.wireNotificationTaps()).catch(() => undefined);
+    void import('./alerts').then(m => m.wireStoreAlertTaps()).catch(() => undefined);
   }, [native]);
   const { cardIds, openDates, used, settings } = wallet;
   useEffect(() => {
@@ -23,5 +25,5 @@ export function NativeBridge() {
     }, 1000);
     return () => clearTimeout(t);
   }, [native, loading, cards, cardIds, openDates, used, settings]);
-  return null;
+  return native ? <Suspense fallback={null}><StoreAlertsSync /></Suspense> : null;
 }

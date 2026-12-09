@@ -1,13 +1,15 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useData } from '../data';
 import type { Merchant } from '../schema';
-import type { NearbyStore } from './osm';
+import { roundCoord, type NearbyStore } from './osm';
 import { fetchNearby, getPosition, loadMoreMerchants, NearbyError } from './overpass';
 
 export type NearbyStatus = 'idle' | 'locating' | 'loading' | 'done' | 'denied' | 'unavailable' | 'error';
 export interface UseNearbyStores {
   status: NearbyStatus;
   stores: NearbyStore[];
+  /** Where the lookup was made, rounded to ~1 km (what the map circle is centred on). */
+  origin: { lat: number; lon: number } | null;
   /** Plain-language problem, when status is denied/unavailable/error. */
   error: string | null;
   /** Ask for location (permission prompt) and look up stores. Call ONLY from a button tap. */
@@ -32,6 +34,7 @@ export function useNearbyStores(): UseNearbyStores {
   const { merchants } = useData();
   const [status, setStatus] = useState<NearbyStatus>('idle');
   const [stores, setStores] = useState<NearbyStore[]>([]);
+  const [origin, setOrigin] = useState<{ lat: number; lon: number } | null>(null);
   const [error, setError] = useState<string | null>(null);
   const ctl = useRef<AbortController | null>(null);
   useEffect(() => () => ctl.current?.abort(), []);
@@ -45,6 +48,7 @@ export function useNearbyStores(): UseNearbyStores {
     try {
       const pos = await getPosition();
       if (c.signal.aborted) return;
+      setOrigin({ lat: roundCoord(pos.lat), lon: roundCoord(pos.lon) });
       setStatus('loading');
       const more = await loadMoreMerchants();
       const all: Merchant[] = more.length ? [...merchants, ...more.filter(m => !merchants.some(x => x.name === m.name))] : merchants;
@@ -60,5 +64,5 @@ export function useNearbyStores(): UseNearbyStores {
       setStatus(kind === 'denied' ? 'denied' : kind === 'unavailable' || kind === 'timeout' ? 'unavailable' : 'error');
     }
   }, [merchants]);
-  return { status, stores, error, request, cancel };
+  return { status, stores, origin, error, request, cancel };
 }

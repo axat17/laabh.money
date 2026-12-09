@@ -72,7 +72,7 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0 }: { rows: Rate
 }
 
 /** "Or type the store name": an antd AutoComplete over every store we know (3,000+; the dropdown is virtual). */
-export function StoreSearch({ onPick }: { onPick: (m: Merchant) => void }) {
+export function StoreSearch({ onPick, label = 'Or type the store name (like Costco, Uber, Amazon)', id = 'store-search' }: { onPick: (m: Merchant) => void; label?: string; id?: string }) {
   const { merchants, categoryById } = useData();
   const [text, setText] = useState('');
   const q = useDeferredValue(text);
@@ -84,8 +84,8 @@ export function StoreSearch({ onPick }: { onPick: (m: Merchant) => void }) {
   const pick = useCallback((name: string) => { const m = found.find(x => x.name === name); setText(''); if (m) onPick(m); }, [found, onPick]);
   return (
     <Flex vertical gap={4}>
-      <label htmlFor="store-search"><Typography.Text strong>Or type the store name (like Costco, Uber, Amazon)</Typography.Text></label>
-      <AutoComplete id="store-search" value={text} options={options} onSearch={setText} onChange={v => { if (!v) setText(''); }} onSelect={pick} listHeight={320} style={{ width: '100%' }}
+      <label htmlFor={id}><Typography.Text strong>{label}</Typography.Text></label>
+      <AutoComplete id={id} value={text} options={options} onSearch={setText} onChange={v => { if (!v) setText(''); }} onSelect={pick} listHeight={320} style={{ width: '100%' }}
         notFoundContent={q.trim() ? 'We don’t know that store yet. Pick the closest picture instead.' : null}>
         <Input prefix={<Search size={16} aria-hidden="true" />} placeholder="Store name" allowClear autoComplete="off" spellCheck={false} />
       </AutoComplete>

@@ -101,3 +101,14 @@ describe('merge: v5 fields', () => {
     expect(r.wallet.usage).toEqual({}); expect(r.ts).toEqual({ cardIds: 3 });
   });
 });
+
+describe('merge: favourite stores', () => {
+  const fav = (id: string) => ({ id, merchantId: id, name: id, category: 'other', lat: 1, lng: 2, radiusM: 150 });
+  it('takes the whole list from the newer side, so a removal on one device sticks', () => {
+    const local = st({ favourites: [fav('a')] }, { favourites: 20 });
+    const remote = st({ favourites: [fav('a'), fav('b')] }, { favourites: 10 });
+    expect(merge(local, remote).wallet.favourites.map(f => f.id)).toEqual(['a']);
+    expect(merge(local, { ...remote, ts: { favourites: 30 } }).wallet.favourites.map(f => f.id)).toEqual(['a', 'b']);
+    expect(changedFields(w(), w({ favourites: [fav('a')] }))).toEqual(['favourites']);
+  });
+});

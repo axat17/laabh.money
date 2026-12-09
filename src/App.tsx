@@ -23,6 +23,7 @@ const IncomingShare = lazy(() => import('./components/IncomingShare').then(m => 
 // Read once at start-up: the /load route redirects (and the code is stripped) before the lazy chunk arrives.
 const initialShare = typeof window !== 'undefined' ? readShareCode(window.location) : null;
 const NearbyPage = lazy(() => import('./pages/NearbyPage'));
+const AlertsPage = lazy(() => import('./pages/AlertsPage'));
 const LegalPage = lazy(() => import('./pages/LegalPage'));
 const HomePage = lazy(() => import('./pages/HomePage'));
 const AddCardsPage = lazy(() => import('./pages/AddCardsPage'));
@@ -127,6 +128,7 @@ export default function App() {
               <Route path="/privacy" element={<LegalPage doc="privacy" />} />
               <Route path="/cookies" element={<LegalPage doc="cookies" />} />
               <Route path="/near-me" element={<NearbyPage />} />
+              <Route path="/alerts" element={<AlertsPage />} />
               <Route path="/terms" element={<LegalPage doc="terms" />} />
               <Route path="/methodology" element={<Content.methodology />} />
               <Route path="/faq" element={<Content.faq />} />

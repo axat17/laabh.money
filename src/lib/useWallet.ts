@@ -1,5 +1,5 @@
 import { useCallback, useMemo, useSyncExternalStore } from 'react';
-import { actions, createWalletStore, encodeWallet, exportJson, importJson, shareUrl, type KV, type WalletSettings, type WalletState, type WalletStore } from './store';
+import { actions, type Favourite, createWalletStore, encodeWallet, exportJson, importJson, shareUrl, type KV, type WalletSettings, type WalletState, type WalletStore } from './store';
 
 function getStorage(): KV | null { try { return window.localStorage; } catch { return null; } }
 let store: WalletStore | null = null;
@@ -36,6 +36,8 @@ export function useWallet() {
     setSubscription: (id: string, monthlyUsd: number | null) => s.update(w => actions.setSubscription(w, id, monthlyUsd)),
     setBalance: (currencyId: string, amount: number | null) => s.update(w => actions.setBalance(w, currencyId, amount)),
     setBonus: (cardId: string, p: { startDate: string; spentUsd?: number } | null) => s.update(w => actions.setBonus(w, cardId, p)),
+    addFavourite: (f: Favourite) => s.update(w => actions.addFavourite(w, f)),
+    removeFavourite: (id: string) => s.update(w => actions.removeFavourite(w, id)),
     setSpend: (profile: Record<string, number>) => s.update(w => actions.setSpend(w, profile)),
     setSettings: (patch: Partial<WalletSettings>) => s.update(w => actions.setSettings(w, patch)),
     replace: (w: WalletState) => s.replace(w),

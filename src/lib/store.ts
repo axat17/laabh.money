@@ -49,6 +49,22 @@ export type UsageEntry = z.infer<typeof UsageEntry>;
 /** A subscription the person pays for (id from src/data/subscriptions.json) and what they pay per month. */
 export const SubscriptionEntry = z.object({ monthlyUsd: z.number().nonnegative() });
 
+/**
+ * A favourite store (Near me v2): the place the person chose, rounded to ~100 m, with a 150 m alert radius.
+ * Stays on the device unless the person signs in and syncs. `id` = merchant name + the rounded point.
+ */
+export const MAX_FAVOURITES = 15;
+export const FavouriteSchema = z.object({
+  id: z.string().min(1).max(200),
+  merchantId: z.string().min(1).max(200),   // the catalog merchant name (or the OSM name when we have no catalog match)
+  name: z.string().min(1).max(200),
+  category: z.string().min(1).max(60),
+  lat: z.number().min(-90).max(90),
+  lng: z.number().min(-180).max(180),
+  radiusM: z.number().min(50).max(1000).default(150),
+});
+export type Favourite = z.infer<typeof FavouriteSchema>;
+
 export const WalletSchema = z.object({
   v: z.literal(STATE_VERSION).default(STATE_VERSION),
   cardIds: z.array(z.string()).default([]),
@@ -60,6 +76,8 @@ export const WalletSchema = z.object({
   // Added in v5 (additive: old wallets and backups load with these empty; STATE_VERSION stays 1 so older apps can still read new backups).
   usage: z.record(z.string(), UsageEntry).default({}),                    // used key -> { date, valueUsd }
   subscriptions: z.record(z.string(), SubscriptionEntry).default({}),     // subscriptionId -> what they pay a month
+  // Added in v7 (additive again): favourite stores for geofence alerts. Never put in secret links.
+  favourites: z.array(FavouriteSchema).max(MAX_FAVOURITES).default([]),
   settings: Settings.default(Settings.parse({})),
 });
 export type WalletState = z.infer<typeof WalletSchema>;
@@ -85,6 +103,10 @@ export function migrate(raw: unknown): WalletState {
         if (rr.success) s[k] = rr.data;
       }
       r = Settings.safeParse(s);
+    }
+    if (!r.success && key === 'favourites' && Array.isArray(o.favourites)) {
+      const ok = o.favourites.map(f => FavouriteSchema.safeParse(f)).flatMap(x => (x.success ? [x.data] : []));
+      r = field.safeParse(ok.filter((f, i) => ok.findIndex(g => g.id === f.id) === i).slice(0, MAX_FAVOURITES));
     }
     const vs = RECORD_VALUES[key as string];
     if (!r.success && vs && o[key] && typeof o[key] === 'object' && !Array.isArray(o[key])) {
@@ -217,6 +239,7 @@ export function mergeWallets(base: WalletState, incoming: WalletState): WalletSt
     spendProfile: { ...incoming.spendProfile, ...base.spendProfile },
     usage: { ...incoming.usage, ...base.usage },
     subscriptions: { ...incoming.subscriptions, ...base.subscriptions },
+    favourites: [...base.favourites, ...incoming.favourites.filter(f => !base.favourites.some(b => b.id === f.id))].slice(0, MAX_FAVOURITES),
     settings: { ...incoming.settings, ...base.settings, cppOverrides: { ...incoming.settings.cppOverrides, ...base.settings.cppOverrides } },
   });
 }
@@ -265,6 +288,13 @@ export const actions = {
     if (!p || !isValidYMD(p.startDate)) delete bonusProgress[cardId]; else bonusProgress[cardId] = { startDate: p.startDate, spentUsd: p.spentUsd ?? 0 };
     return { ...w, bonusProgress };
   },
+  /** Adds (or replaces, same id) a favourite store. Refuses a 16th. */
+  addFavourite: (w: WalletState, f: Favourite): WalletState => {
+    const rest = w.favourites.filter(x => x.id !== f.id);
+    if (rest.length >= MAX_FAVOURITES) return w;
+    return { ...w, favourites: [...rest, FavouriteSchema.parse(f)] };
+  },
+  removeFavourite: (w: WalletState, id: string): WalletState => ({ ...w, favourites: w.favourites.filter(f => f.id !== id) }),
   setSpend: (w: WalletState, profile: Record<string, number>): WalletState => ({ ...w, spendProfile: profile }),
   setSettings: (w: WalletState, patch: Partial<WalletSettings>): WalletState => ({ ...w, settings: Settings.parse({ ...w.settings, ...patch }) }),
 };

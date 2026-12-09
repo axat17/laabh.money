@@ -1,6 +1,6 @@
 // Navigation + route titles for the app shell (sidebar, rail, tab bar, top bar, command palette, document titles).
 import {
-  BadgeCheck, Calculator, CalendarDays, FileText, Lightbulb, Repeat, CirclePlus, Coins, CreditCard, Gift, Info, LayoutGrid, Map, PartyPopper, Plane, RefreshCw, Save, Scale, Sparkles, UserRound, type LucideIcon, MapPin } from 'lucide-react';
+  BadgeCheck, BellRing, Calculator, CalendarDays, FileText, Lightbulb, Repeat, CirclePlus, Coins, CreditCard, Gift, Info, LayoutGrid, Map, PartyPopper, Plane, RefreshCw, Save, Scale, Sparkles, UserRound, type LucideIcon, MapPin } from 'lucide-react';
 import { TOOLS } from '../features/tools/registry';
 import { authEnabled } from '../lib/auth/config';
 
@@ -22,6 +22,7 @@ export const MORE_NAV: NavItem[] = [
   { to: '/report', label: 'Month & year report', short: 'Report', icon: FileText, desc: 'A one-page look at what your cards gave you. Print it if you like.' },
   { to: '/calendar', label: 'Reminders calendar', short: 'Calendar', icon: CalendarDays, desc: 'See when your free money runs out, month by month.' },
   { to: '/near-me', label: 'Stores near me', short: 'Near me', icon: MapPin, desc: 'The best of your cards for shops around you.' },
+  { to: '/alerts', label: 'Store alerts', short: 'Alerts', icon: BellRing, desc: 'Get a phone alert with the best card when you reach a favourite store.' },
   { to: '/planner', label: 'Find my best card combo', short: 'Best combo', icon: Calculator, desc: 'Tell us roughly what you spend. See what your cards earn you.' },
   { to: '/add-next', label: 'Which card should I get next?', short: 'Get next', icon: CirclePlus, desc: 'See which new card would add the most for you.' },
   { to: '/compare', label: 'Compare two cards', short: 'Compare', icon: Scale, desc: 'Put cards side by side.' },
@@ -41,7 +42,7 @@ export const ROUTE_TITLES: Record<string, string> = {
   '/': 'My cards', '/add': 'Add cards', '/which-card': 'Which card?', '/free-money': 'Free money', '/more': 'More',
   '/worth-it': 'Is my card worth it?', '/more-to-get': 'More you can get', '/subscriptions': 'Subscriptions', '/report': 'Month & year report',
   '/calendar': 'Reminders calendar', '/backup': 'Save or move my cards', '/about': 'How PerkPilot works', '/privacy': 'Privacy',
-  '/methodology': 'How we count', '/faq': 'Questions', '/disclaimer': 'Small print', '/terms': 'Terms of use', '/cookies': 'Cookies and storage', '/near-me': 'Stores near me', '/admin': 'Admin',
+  '/methodology': 'How we count', '/faq': 'Questions', '/disclaimer': 'Small print', '/terms': 'Terms of use', '/cookies': 'Cookies and storage', '/near-me': 'Stores near me', '/alerts': 'Store alerts', '/admin': 'Admin',
   '/account': 'My account', '/account/verified': 'Email confirmed', '/account/reset': 'Choose a new password',
   ...Object.fromEntries(TOOLS.map(t => [t.path, t.label])),
 };
