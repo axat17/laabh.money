@@ -1,5 +1,5 @@
-// A flat card tile (burgundy / cloud / ink) with the bank and card name. Decorative (aria-hidden): always put the name in text nearby.
-import { Typography } from 'antd';
+// A flat card tile (navy / ivory / champagne) with the bank and card name. Decorative (aria-hidden): always put the name in text nearby.
+import { Typography } from './kit';
 import { createContext, useContext, useState, type CSSProperties, type ReactNode } from 'react';
 import { imageAlreadyLoaded, markImageFailed, markImageLoaded, useCardImage, usePicturesAvailable } from '../lib/cardImages';
 import { useTheme } from '../theme/mode';
@@ -14,17 +14,17 @@ export const artName = (card: Pick<Card, 'name' | 'issuer'>) => {
   return n.startsWith(bank) && /^[A-Z0-9]/.test(n.slice(bank.length)) ? n.slice(bank.length) : n;
 };
 
-/** Set by AnswerPanel: art on the burgundy panel always sits on a white plate. */
+/** Set by AnswerPanel: art on the navy panel always sits on a white plate. */
 export const OnPanelContext = createContext(false);
 
-/** The frame is a plain wrapper (white / #2C2C2E plate, hairline, soft shadow) so it can host either the generated art or a card photo. */
+/** The frame is a plain wrapper (white / lifted-navy plate, hairline, soft shadow) so it can host either the generated art or a card photo. */
 export function CardFrame({ children, small = false }: { children: ReactNode; small?: boolean }) {
   const [mode] = useTheme();
   const onPanel = useContext(OnPanelContext);
   const light = mode === 'light' || onPanel;
   const style: CSSProperties = {
-    position: 'relative', display: 'block', flex: 'none', boxSizing: 'border-box', overflow: 'hidden', background: light ? '#FFFFFF' : '#2C2C2E',
-    border: `1px solid ${light ? '#D2D2D7' : '#48484A'}`, boxShadow: small ? 'none' : '0 2px 8px rgba(0,0,0,.14)',
+    position: 'relative', display: 'block', flex: 'none', boxSizing: 'border-box', overflow: 'hidden', background: light ? '#FFFFFF' : '#1C2F57',
+    border: `1px solid ${light ? '#D9CFB4' : '#3A4E7A'}`, boxShadow: small ? 'none' : '0 2px 8px rgba(11,27,59,.16)',
     ...(small ? { width: 44, height: 28, borderRadius: 6, padding: 2 } : { width: '100%', aspectRatio: '1.586', borderRadius: 10, padding: '4%' }),
   };
   return <span aria-hidden="true" data-card-frame="" style={style}>{children}</span>;
@@ -70,5 +70,5 @@ export function CardArt({ card, size = 'fluid' }: { card: ArtCard; size?: 'sm' |
 export function PictureNote({ children, style }: { children?: ReactNode; style?: CSSProperties }) {
   const on = usePicturesAvailable();
   if (!on) return null;
-  return <Typography.Text type="secondary" data-picture-note="" style={{ fontSize: 11, display: 'block', ...style }}>Card pictures belong to their issuers.{children}</Typography.Text>;
+  return <Typography.Text type="secondary" data-picture-note="" className="block" style={{ fontSize: 12, ...style }}>Card pictures belong to their issuers.{children}</Typography.Text>;
 }

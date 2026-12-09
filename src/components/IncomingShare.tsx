@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Button, Flex } from 'antd';
+import { Button, Flex } from './kit';
 import { useData } from '../lib/data';
 import { decodeWallet, readShareCode, withoutShareCode, type WalletState } from '../lib/store';
 import { useWallet } from '../lib/useWallet';

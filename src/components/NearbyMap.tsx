@@ -1,12 +1,11 @@
 // The map (MapLibre GL + OpenFreeMap tiles). Loaded ONLY after the person taps "Show map" (lazy chunk).
 // Pins are real <button>s so they are reachable with the keyboard; the list view stays as the accessible alternative.
-import { useEffect, useRef } from 'react';
+import { useEffect, useMemo, useRef } from 'react';
 import * as maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 // Let Vite bundle MapLibre's worker as its own file (it ships as an ES module with a shared chunk).
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import type { NearbyStore } from '../lib/nearby';
-import { palette } from '../theme/palette';
 import { useTheme } from '../theme/mode';
 
 maplibregl.setWorkerUrl(workerUrl);
@@ -35,7 +34,8 @@ export interface NearbyMapProps {
 export default function NearbyMap({ origin, stores, isFav, onSelect }: NearbyMapProps) {
   const el = useRef<HTMLDivElement>(null);
   const [mode] = useTheme();
-  const p = palette[mode];
+  // map markers need real colours (not CSS variables): navy / ivory for "you" and for stores with one of your cards, champagne for saved stores
+  const p = useMemo(() => (mode === 'dark' ? { primary: '#F9F5E8', yellow: '#D7B57E' } : { primary: '#0B1B3B', yellow: '#D7B57E' }), [mode]);
   const select = useRef(onSelect); select.current = onSelect;
   const fav = useRef(isFav); fav.current = isFav;
 

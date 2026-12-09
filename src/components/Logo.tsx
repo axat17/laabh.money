@@ -1,28 +1,26 @@
-// PerkPilot paper-plane mark (yellow plane on a burgundy rounded square) + serif wordmark. Same art as public/icons/icon.svg.
+// PerkPilot v4 logo: the card-P mark (flat vector, src/components/logoMark.ts) + the wordmark.
+// Light: "Perk" navy + "Pilot" dark gold. Dark: ivory + champagne. The mark switches with the theme by CSS (no flash, no JS).
 import { Link } from 'react-router-dom';
-import { FONT_SERIF, palette } from '../theme/palette';
-import { useTheme } from '../theme/mode';
+import { cn } from '@/lib/utils';
+import { DARK, LIGHT, NAVY, markElements } from './logoMark';
 
-export function LogoMark({ size = 28 }: { size?: number }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 512 512" aria-hidden="true" style={{ flex: 'none' }}>
-      <rect width="512" height="512" rx="112" fill={palette.light.burgundy} />
-      <g transform="translate(64 58) scale(12)"><path d="M5 17 27 6l-7 21-4.5-8.5z" fill={palette.light.yellow} /><path d="M15.5 18.5 27 6" stroke={palette.light.burgundy} strokeWidth="1.6" fill="none" /></g>
-    </svg>
+export function LogoMark({ size = 32, tile = false, className }: { size?: number; tile?: boolean; className?: string }) {
+  const svg = (inner: string, cls: string) => (
+    <svg width={size} height={size} viewBox="0 0 512 512" aria-hidden="true" focusable="false" className={cn('shrink-0', cls)} dangerouslySetInnerHTML={{ __html: inner }} />
   );
+  if (tile) {
+    const inner = `<rect width="512" height="512" rx="112" fill="${NAVY}"/><g transform="translate(256 256) scale(.74) translate(-266 -274)">${markElements(DARK)}</g>`;
+    return svg(inner, className ?? '');
+  }
+  return <>{svg(markElements(LIGHT), cn('dark:hidden', className))}{svg(markElements(DARK), cn('hidden dark:block', className))}</>;
 }
 
-/** "Perk" in ink + "Pilot" in burgundy (light) or #E0607F (dark), in Source Serif. */
-export function Logo({ compact = false }: { compact?: boolean }) {
-  const [mode] = useTheme();
+/** Full lockup: mark + "PerkPilot". `compact` shows only the mark. */
+export function Logo({ compact = false, className, wordmarkClassName }: { compact?: boolean; className?: string; wordmarkClassName?: string }) {
   return (
-    <Link to="/" aria-label="PerkPilot home" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, textDecoration: 'none', color: palette[mode].text }}>
-      <LogoMark />
-      {!compact && (
-        <span style={{ fontFamily: FONT_SERIF, fontWeight: 600, fontSize: 20, lineHeight: 1 }}>
-          Perk<span style={{ color: mode === 'dark' ? palette.dark.burgundy : palette.light.burgundy }}>Pilot</span>
-        </span>
-      )}
+    <Link to="/" aria-label="PerkPilot home" className={cn('inline-flex items-center gap-2 text-foreground no-underline', className)}>
+      <LogoMark size={compact ? 32 : 36} />
+      {!compact && <span className={cn('text-[22px] leading-none font-bold tracking-tight', wordmarkClassName)}>Perk<span className="text-gold-text">Pilot</span></span>}
     </Link>
   );
 }

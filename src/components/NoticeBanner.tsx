@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Alert } from 'antd';
+import { Alert } from './kit';
 
 export default function NoticeBanner({ kind }: { kind: 'corrupt' | 'saveFailed' | 'offline' }) {
   if (kind === 'corrupt') return <Alert banner type="warning" role="alert" title={<>We couldn’t read your saved cards, so we started fresh. If you have a backup, <Link to="/backup">open it here</Link>.</>} />;

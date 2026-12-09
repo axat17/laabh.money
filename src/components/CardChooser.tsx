@@ -1,6 +1,8 @@
 import { useCallback, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { AutoComplete, Button, Col, Flex, Input, Row, Tag, Typography } from 'antd';
+import { Col, Flex, Row, Tag, Typography } from './kit';
+import { Combobox } from './Combobox';
+import { cn } from '@/lib/utils';
 import { Check, Plus, Search } from 'lucide-react';
 import { Chip, useToast } from './common';
 import { CardArt, PictureNote } from './CardArt';
@@ -34,7 +36,7 @@ export function useToggleCard() {
   }, [wallet, actions, toast]);
 }
 
-/** "Which cards do you have?": an antd AutoComplete over all cards (virtual list). Enter adds the first match; picking toggles. */
+/** "Which cards do you have?": a search box with a pick-list over all cards. Enter adds the first match; picking toggles. */
 export function CardSearch({ label = 'Which cards do you have?', hideLabel = false }: { label?: string; hideLabel?: boolean }) {
   const { cards } = useData();
   const { wallet } = useWallet();
@@ -44,12 +46,12 @@ export function CardSearch({ label = 'Which cards do you have?', hideLabel = fal
   const options = useMemo(() => found.map(c => {
     const on = wallet.cardIds.includes(c.id);
     return {
-      value: c.id, card: c,
+      id: c.id,
       label: (
         <Flex align="center" gap={12}>
           <CardArt card={c} size="sm" />
-          <Flex vertical style={{ flex: 1, minWidth: 0 }}><Typography.Text strong ellipsis>{c.name}</Typography.Text><Typography.Text type="secondary" ellipsis>{c.issuer}</Typography.Text></Flex>
-          {on ? <Tag color="success" icon={<Check size={12} aria-hidden="true" />} style={{ margin: 0 }}>Added</Tag> : <Tag icon={<Plus size={12} aria-hidden="true" />} style={{ margin: 0 }}>Add</Tag>}
+          <Flex vertical style={{ flex: 1, minWidth: 0 }}><Typography.Text strong ellipsis>{c.name}</Typography.Text><Typography.Text type="secondary" ellipsis className="text-sm">{c.issuer}</Typography.Text></Flex>
+          {on ? <Tag color="success" icon={<Check size={12} aria-hidden="true" />}>Added</Tag> : <Tag icon={<Plus size={12} aria-hidden="true" />}>Add</Tag>}
         </Flex>
       ),
     };
@@ -57,12 +59,9 @@ export function CardSearch({ label = 'Which cards do you have?', hideLabel = fal
   return (
     <Flex vertical gap={4}>
       <label htmlFor="card-search" className={hideLabel ? 'sr-only' : undefined}><Typography.Text strong>{label}</Typography.Text></label>
-      <AutoComplete id="card-search" value={text} options={options} popupMatchSelectWidth listHeight={320} style={{ width: '100%' }}
-        onSearch={setText} onChange={v => { if (!v) setText(''); }}
-        onSelect={id => { const c = found.find(x => x.id === id); setText(''); if (c) toggle(c); }}
-        notFoundContent={text.trim() ? 'No card with that name. Try the bank name, like “Chase”.' : null}>
-        <Input prefix={<Search size={16} aria-hidden="true" />} placeholder="Like Amex Gold" allowClear autoComplete="off" spellCheck={false} aria-describedby="card-search-help" />
-      </AutoComplete>
+      <Combobox id="card-search" value={text} onValueChange={setText} options={options} prefix={<Search size={16} aria-hidden="true" />} placeholder="Like Amex Gold" aria-describedby="card-search-help"
+        onPick={id => { const c = found.find(x => x.id === id); setText(''); if (c) toggle(c); }}
+        notFound="No card with that name. Try the bank name, like “Chase”." />
       <Typography.Text type="secondary" id="card-search-help">Pick from the list as you type. Press Enter to add the first one.</Typography.Text>
       <span className="sr-only" role="status" aria-live="polite">{text.trim() ? (found.length === 1 ? '1 card found' : `${found.length} cards found`) : ''}</span>
     </Flex>
@@ -94,15 +93,15 @@ export function PopularCards() {
           const on = wallet.cardIds.includes(c.id);
           return (
             <Col key={c.id} xs={12} sm={8} md={6} xl={4}>
-              <Button block aria-pressed={on} onClick={() => toggle(c)} color={on ? 'primary' : 'default'} variant={on ? 'outlined' : 'text'}
-                style={{ height: 'auto', padding: 6, display: 'block', whiteSpace: 'normal', textAlign: 'left' }}>
+              <button type="button" aria-pressed={on} onClick={() => toggle(c)}
+                className={cn('block w-full cursor-pointer rounded-xl border p-2 text-start transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring', on ? 'border-gold bg-accent ring-1 ring-gold' : 'border-transparent hover:bg-accent')}>
                 <CardArt card={c} />
-                <Flex justify="space-between" align="center" gap={4} style={{ marginTop: 6 }}>
-                  <Typography.Text strong style={{ fontSize: 13 }}>{shortName(c)}</Typography.Text>
-                  {on && <Check size={16} aria-hidden="true" />}
-                </Flex>
+                <span className="mt-2 flex items-center justify-between gap-1">
+                  <span className="text-[13px] leading-5 font-semibold">{shortName(c)}</span>
+                  {on && <Check size={16} aria-hidden="true" className="shrink-0 text-success" />}
+                </span>
                 {shortName(c) !== c.name && <span className="sr-only"> ({c.name})</span>}
-              </Button>
+              </button>
             </Col>
           );
         })}
