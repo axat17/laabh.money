@@ -1,0 +1,999 @@
+[
+ {
+  "name": "Whole Foods Market",
+  "aliases": [
+   "Whole Foods",
+   "WFM"
+  ],
+  "category": "groceries",
+  "note": "Codes as a supermarket on most cards. Amazon Prime Visa earns 5% here.",
+  "overrides": [
+   {
+    "cardId": "amazon-prime-visa",
+    "category": "groceries",
+    "note": "5% at Whole Foods with Prime"
+   }
+  ]
+ },
+ {
+  "name": "Trader Joe's",
+  "aliases": [
+   "Trader Joes"
+  ],
+  "category": "groceries",
+  "overrides": []
+ },
+ {
+  "name": "Kroger",
+  "aliases": [
+   "Ralphs",
+   "Fred Meyer",
+   "Harris Teeter",
+   "Fry's"
+  ],
+  "category": "groceries",
+  "overrides": []
+ },
+ {
+  "name": "Safeway",
+  "aliases": [
+   "Vons",
+   "Albertsons",
+   "Jewel-Osco",
+   "Acme"
+  ],
+  "category": "groceries",
+  "overrides": []
+ },
+ {
+  "name": "Publix",
+  "aliases": [],
+  "category": "groceries",
+  "overrides": []
+ },
+ {
+  "name": "Aldi",
+  "aliases": [],
+  "category": "groceries",
+  "overrides": []
+ },
+ {
+  "name": "Wegmans",
+  "aliases": [],
+  "category": "groceries",
+  "overrides": []
+ },
+ {
+  "name": "H-E-B",
+  "aliases": [
+   "HEB"
+  ],
+  "category": "groceries",
+  "overrides": []
+ },
+ {
+  "name": "Giant / Stop & Shop",
+  "aliases": [
+   "Stop & Shop",
+   "Giant Food",
+   "Giant Eagle"
+  ],
+  "category": "groceries",
+  "overrides": []
+ },
+ {
+  "name": "Sprouts Farmers Market",
+  "aliases": [
+   "Sprouts"
+  ],
+  "category": "groceries",
+  "overrides": []
+ },
+ {
+  "name": "Meijer",
+  "aliases": [],
+  "category": "groceries",
+  "note": "Often codes as a superstore; may not earn the supermarket rate.",
+  "overrides": []
+ },
+ {
+  "name": "Instacart",
+  "aliases": [],
+  "category": "groceries",
+  "note": "Delivery orders may code as the retailer or as Instacart; results vary by card.",
+  "overrides": []
+ },
+ {
+  "name": "Amazon Fresh",
+  "aliases": [],
+  "category": "groceries",
+  "note": "Amazon Fresh orders can code as Amazon online shopping rather than grocery.",
+  "overrides": []
+ },
+ {
+  "name": "Walmart",
+  "aliases": [
+   "Walmart Supercenter",
+   "Walmart.com"
+  ],
+  "category": "other",
+  "note": "Superstores often code as general retail, not grocery; excluded from most grocery bonuses. Walmart+ credit applies on Amex Platinum.",
+  "overrides": []
+ },
+ {
+  "name": "Target",
+  "aliases": [
+   "Target.com"
+  ],
+  "category": "other",
+  "note": "Superstores often code as general retail, not grocery; excluded from most grocery bonuses.",
+  "overrides": []
+ },
+ {
+  "name": "Costco",
+  "aliases": [
+   "Costco Wholesale",
+   "Costco.com"
+  ],
+  "category": "wholesale-clubs",
+  "note": "Costco requires Visa for in-warehouse purchases; Costco Anywhere Visa earns 2%.",
+  "overrides": [
+   {
+    "cardId": "citi-costco-anywhere",
+    "category": "wholesale-clubs",
+    "note": "2% at Costco and Costco.com"
+   }
+  ]
+ },
+ {
+  "name": "Sam's Club",
+  "aliases": [
+   "Sams Club"
+  ],
+  "category": "wholesale-clubs",
+  "overrides": []
+ },
+ {
+  "name": "BJ's Wholesale Club",
+  "aliases": [
+   "BJs"
+  ],
+  "category": "wholesale-clubs",
+  "overrides": []
+ },
+ {
+  "name": "Costco Gas",
+  "aliases": [
+   "Costco Fuel"
+  ],
+  "category": "gas",
+  "note": "Costco Anywhere Visa earns elevated cash back on Costco gas.",
+  "overrides": [
+   {
+    "cardId": "citi-costco-anywhere",
+    "category": "gas",
+    "note": "Up to 5% on the first $7,000 per year"
+   }
+  ]
+ },
+ {
+  "name": "Starbucks",
+  "aliases": [],
+  "category": "dining",
+  "note": "Codes as restaurant/coffee; Starbucks card reloads may code differently.",
+  "overrides": []
+ },
+ {
+  "name": "McDonald's",
+  "aliases": [
+   "McDonalds"
+  ],
+  "category": "dining",
+  "overrides": []
+ },
+ {
+  "name": "Chipotle",
+  "aliases": [],
+  "category": "dining",
+  "overrides": []
+ },
+ {
+  "name": "Chick-fil-A",
+  "aliases": [],
+  "category": "dining",
+  "overrides": []
+ },
+ {
+  "name": "Dunkin",
+  "aliases": [
+   "Dunkin'",
+   "Dunkin Donuts"
+  ],
+  "category": "dining",
+  "note": "Amex Gold has a monthly Dunkin credit with enrollment.",
+  "overrides": []
+ },
+ {
+  "name": "Subway",
+  "aliases": [],
+  "category": "dining",
+  "overrides": []
+ },
+ {
+  "name": "Panera Bread",
+  "aliases": [
+   "Panera"
+  ],
+  "category": "dining",
+  "overrides": []
+ },
+ {
+  "name": "Domino's",
+  "aliases": [
+   "Dominos"
+  ],
+  "category": "dining",
+  "overrides": []
+ },
+ {
+  "name": "Taco Bell",
+  "aliases": [],
+  "category": "dining",
+  "overrides": []
+ },
+ {
+  "name": "Wendy's",
+  "aliases": [],
+  "category": "dining",
+  "overrides": []
+ },
+ {
+  "name": "Burger King",
+  "aliases": [],
+  "category": "dining",
+  "overrides": []
+ },
+ {
+  "name": "Shake Shack",
+  "aliases": [],
+  "category": "dining",
+  "overrides": []
+ },
+ {
+  "name": "Chili's",
+  "aliases": [],
+  "category": "dining",
+  "overrides": []
+ },
+ {
+  "name": "Olive Garden",
+  "aliases": [],
+  "category": "dining",
+  "overrides": []
+ },
+ {
+  "name": "Uber Eats",
+  "aliases": [],
+  "category": "dining",
+  "note": "Delivery apps may or may not count as dining; check your card terms.",
+  "overrides": []
+ },
+ {
+  "name": "DoorDash",
+  "aliases": [
+   "Door Dash"
+  ],
+  "category": "dining",
+  "note": "Some cards treat delivery apps as dining; others as general retail.",
+  "overrides": []
+ },
+ {
+  "name": "Grubhub",
+  "aliases": [],
+  "category": "dining",
+  "note": "Amex Gold monthly dining credit has included Grubhub; partner list changes.",
+  "overrides": []
+ },
+ {
+  "name": "Resy restaurants",
+  "aliases": [
+   "Resy"
+  ],
+  "category": "dining",
+  "note": "Amex Platinum and Gold have Resy credits with enrollment.",
+  "overrides": []
+ },
+ {
+  "name": "Shell",
+  "aliases": [],
+  "category": "gas",
+  "overrides": []
+ },
+ {
+  "name": "Exxon / Mobil",
+  "aliases": [
+   "Exxon",
+   "Mobil",
+   "ExxonMobil"
+  ],
+  "category": "gas",
+  "overrides": []
+ },
+ {
+  "name": "Chevron",
+  "aliases": [
+   "Texaco"
+  ],
+  "category": "gas",
+  "overrides": []
+ },
+ {
+  "name": "BP",
+  "aliases": [
+   "Amoco"
+  ],
+  "category": "gas",
+  "overrides": []
+ },
+ {
+  "name": "Sunoco",
+  "aliases": [],
+  "category": "gas",
+  "overrides": []
+ },
+ {
+  "name": "Speedway",
+  "aliases": [],
+  "category": "gas",
+  "overrides": []
+ },
+ {
+  "name": "Wawa",
+  "aliases": [],
+  "category": "gas",
+  "overrides": []
+ },
+ {
+  "name": "7-Eleven",
+  "aliases": [
+   "7 Eleven"
+  ],
+  "category": "gas",
+  "note": "Convenience store; gas pump codes as gas, in-store as other.",
+  "overrides": []
+ },
+ {
+  "name": "Circle K",
+  "aliases": [],
+  "category": "gas",
+  "overrides": []
+ },
+ {
+  "name": "EV charging (public)",
+  "aliases": [
+   "ChargePoint",
+   "EVgo",
+   "Electrify America",
+   "Tesla Supercharger"
+  ],
+  "category": "gas",
+  "note": "Counts as gas only on cards that include EV charging.",
+  "overrides": []
+ },
+ {
+  "name": "Airbnb",
+  "aliases": [],
+  "category": "travel",
+  "note": "Often codes as travel or lodging; some cards exclude vacation rentals.",
+  "overrides": []
+ },
+ {
+  "name": "Booking.com",
+  "aliases": [
+   "Priceline",
+   "Agoda"
+  ],
+  "category": "travel",
+  "overrides": []
+ },
+ {
+  "name": "Expedia",
+  "aliases": [
+   "Hotels.com",
+   "Vrbo"
+  ],
+  "category": "travel",
+  "overrides": []
+ },
+ {
+  "name": "Hertz",
+  "aliases": [
+   "Dollar",
+   "Thrifty"
+  ],
+  "category": "travel",
+  "overrides": []
+ },
+ {
+  "name": "Avis",
+  "aliases": [
+   "Budget"
+  ],
+  "category": "travel",
+  "overrides": []
+ },
+ {
+  "name": "Enterprise Rent-A-Car",
+  "aliases": [
+   "National",
+   "Alamo"
+  ],
+  "category": "travel",
+  "overrides": []
+ },
+ {
+  "name": "Amtrak",
+  "aliases": [],
+  "category": "transit",
+  "note": "Trains typically code as transit or travel.",
+  "overrides": []
+ },
+ {
+  "name": "Chase Travel portal",
+  "aliases": [
+   "Chase Ultimate Rewards travel"
+  ],
+  "category": "travel",
+  "note": "Elevated rates apply only when booked in the Chase portal.",
+  "overrides": []
+ },
+ {
+  "name": "Amex Travel",
+  "aliases": [
+   "Amex Travel portal",
+   "AmexTravel.com"
+  ],
+  "category": "travel",
+  "note": "Amex Platinum 5x applies to prepaid hotels and flights here.",
+  "overrides": []
+ },
+ {
+  "name": "Capital One Travel",
+  "aliases": [
+   "Capital One Travel portal"
+  ],
+  "category": "travel",
+  "note": "Venture X and Venture earn elevated miles only through this portal.",
+  "overrides": []
+ },
+ {
+  "name": "Citi Travel",
+  "aliases": [
+   "CitiTravel.com"
+  ],
+  "category": "travel",
+  "note": "Strata Premier earns 10x on hotels, cars and attractions here.",
+  "overrides": []
+ },
+ {
+  "name": "Cruise lines",
+  "aliases": [
+   "Carnival",
+   "Royal Caribbean",
+   "Norwegian Cruise Line"
+  ],
+  "category": "travel",
+  "note": "Direct cruise purchases may be travel or other; check card terms.",
+  "overrides": []
+ },
+ {
+  "name": "Delta Air Lines",
+  "aliases": [
+   "Delta"
+  ],
+  "category": "flights",
+  "overrides": []
+ },
+ {
+  "name": "United Airlines",
+  "aliases": [
+   "United"
+  ],
+  "category": "flights",
+  "overrides": []
+ },
+ {
+  "name": "American Airlines",
+  "aliases": [
+   "AA"
+  ],
+  "category": "flights",
+  "overrides": []
+ },
+ {
+  "name": "Southwest Airlines",
+  "aliases": [
+   "Southwest"
+  ],
+  "category": "flights",
+  "overrides": []
+ },
+ {
+  "name": "JetBlue",
+  "aliases": [],
+  "category": "flights",
+  "overrides": []
+ },
+ {
+  "name": "Alaska Airlines",
+  "aliases": [
+   "Alaska Air"
+  ],
+  "category": "flights",
+  "overrides": []
+ },
+ {
+  "name": "Spirit Airlines",
+  "aliases": [],
+  "category": "flights",
+  "overrides": []
+ },
+ {
+  "name": "Frontier Airlines",
+  "aliases": [],
+  "category": "flights",
+  "overrides": []
+ },
+ {
+  "name": "Marriott",
+  "aliases": [
+   "Marriott Bonvoy",
+   "Sheraton",
+   "Westin",
+   "Courtyard"
+  ],
+  "category": "hotels",
+  "overrides": []
+ },
+ {
+  "name": "Hilton",
+  "aliases": [
+   "Hampton Inn",
+   "Doubletree",
+   "Embassy Suites"
+  ],
+  "category": "hotels",
+  "overrides": []
+ },
+ {
+  "name": "Hyatt",
+  "aliases": [
+   "Park Hyatt",
+   "Grand Hyatt",
+   "Hyatt Place"
+  ],
+  "category": "hotels",
+  "overrides": []
+ },
+ {
+  "name": "IHG",
+  "aliases": [
+   "Holiday Inn",
+   "InterContinental",
+   "Crowne Plaza"
+  ],
+  "category": "hotels",
+  "overrides": []
+ },
+ {
+  "name": "Wyndham",
+  "aliases": [
+   "Ramada",
+   "La Quinta"
+  ],
+  "category": "hotels",
+  "overrides": []
+ },
+ {
+  "name": "Best Western",
+  "aliases": [],
+  "category": "hotels",
+  "overrides": []
+ },
+ {
+  "name": "Uber",
+  "aliases": [
+   "Uber rides"
+  ],
+  "category": "transit",
+  "note": "Rides code as transit/rideshare. Amex Platinum and Gold have Uber Cash credits with enrollment.",
+  "overrides": []
+ },
+ {
+  "name": "Lyft",
+  "aliases": [],
+  "category": "transit",
+  "note": "Chase Sapphire Reserve has a monthly Lyft credit with enrollment.",
+  "overrides": []
+ },
+ {
+  "name": "Metro / subway / bus",
+  "aliases": [
+   "MTA",
+   "BART",
+   "CTA",
+   "MBTA"
+  ],
+  "category": "transit",
+  "overrides": []
+ },
+ {
+  "name": "Parking",
+  "aliases": [
+   "SpotHero",
+   "ParkMobile"
+  ],
+  "category": "transit",
+  "overrides": []
+ },
+ {
+  "name": "Tolls",
+  "aliases": [
+   "E-ZPass",
+   "FasTrak",
+   "SunPass"
+  ],
+  "category": "transit",
+  "overrides": []
+ },
+ {
+  "name": "Netflix",
+  "aliases": [],
+  "category": "streaming",
+  "overrides": []
+ },
+ {
+  "name": "Spotify",
+  "aliases": [],
+  "category": "streaming",
+  "overrides": []
+ },
+ {
+  "name": "Hulu",
+  "aliases": [],
+  "category": "streaming",
+  "overrides": []
+ },
+ {
+  "name": "Disney+",
+  "aliases": [
+   "Disney Plus"
+  ],
+  "category": "streaming",
+  "overrides": []
+ },
+ {
+  "name": "Max",
+  "aliases": [
+   "HBO Max"
+  ],
+  "category": "streaming",
+  "overrides": []
+ },
+ {
+  "name": "YouTube TV",
+  "aliases": [
+   "YouTube Premium"
+  ],
+  "category": "streaming",
+  "overrides": []
+ },
+ {
+  "name": "Apple TV+",
+  "aliases": [
+   "Apple Music"
+  ],
+  "category": "streaming",
+  "note": "Apple subscriptions may code as Apple.",
+  "overrides": []
+ },
+ {
+  "name": "Peacock",
+  "aliases": [],
+  "category": "streaming",
+  "overrides": []
+ },
+ {
+  "name": "Paramount+",
+  "aliases": [],
+  "category": "streaming",
+  "overrides": []
+ },
+ {
+  "name": "Amazon",
+  "aliases": [
+   "Amazon.com",
+   "AMZN"
+  ],
+  "category": "online-shopping",
+  "note": "Often excluded from online-shopping and grocery bonuses on some cards. Amazon Prime Visa earns 5%.",
+  "overrides": [
+   {
+    "cardId": "amazon-prime-visa",
+    "category": "online-shopping",
+    "note": "5% at Amazon.com with Prime"
+   }
+  ]
+ },
+ {
+  "name": "eBay",
+  "aliases": [],
+  "category": "online-shopping",
+  "overrides": []
+ },
+ {
+  "name": "Etsy",
+  "aliases": [],
+  "category": "online-shopping",
+  "overrides": []
+ },
+ {
+  "name": "Best Buy",
+  "aliases": [],
+  "category": "other",
+  "note": "Codes as general retail unless the card has an online/electronics bonus.",
+  "overrides": []
+ },
+ {
+  "name": "Apple Store",
+  "aliases": [
+   "Apple.com"
+  ],
+  "category": "other",
+  "note": "Apple Card earns 3% on Apple purchases.",
+  "overrides": [
+   {
+    "cardId": "apple-card",
+    "category": "other",
+    "note": "3% at Apple via Apple Pay"
+   }
+  ]
+ },
+ {
+  "name": "Home Depot",
+  "aliases": [],
+  "category": "other",
+  "note": "Counts as home improvement; only categories that include it (e.g. Customized Cash choice) apply.",
+  "overrides": []
+ },
+ {
+  "name": "Lowe's",
+  "aliases": [
+   "Lowes"
+  ],
+  "category": "other",
+  "note": "Counts as home improvement; check the card terms.",
+  "overrides": []
+ },
+ {
+  "name": "Nike",
+  "aliases": [],
+  "category": "other",
+  "note": "Apple Card earns 3% via Apple Pay.",
+  "overrides": []
+ },
+ {
+  "name": "Macy's",
+  "aliases": [
+   "Macys",
+   "department stores"
+  ],
+  "category": "other",
+  "note": "Department stores count in some Discover quarters.",
+  "overrides": []
+ },
+ {
+  "name": "IKEA",
+  "aliases": [],
+  "category": "other",
+  "overrides": []
+ },
+ {
+  "name": "CVS Pharmacy",
+  "aliases": [
+   "CVS"
+  ],
+  "category": "drugstore",
+  "note": "Pharmacy counter vs front-store coding may vary.",
+  "overrides": []
+ },
+ {
+  "name": "Walgreens",
+  "aliases": [],
+  "category": "drugstore",
+  "note": "Apple Card earns 3% at Walgreens via Apple Pay.",
+  "overrides": []
+ },
+ {
+  "name": "Rite Aid",
+  "aliases": [],
+  "category": "drugstore",
+  "overrides": []
+ },
+ {
+  "name": "AMC Theatres",
+  "aliases": [
+   "AMC"
+  ],
+  "category": "entertainment",
+  "overrides": []
+ },
+ {
+  "name": "Ticketmaster",
+  "aliases": [
+   "Live Nation"
+  ],
+  "category": "entertainment",
+  "overrides": []
+ },
+ {
+  "name": "StubHub",
+  "aliases": [
+   "viagogo"
+  ],
+  "category": "entertainment",
+  "note": "Chase Sapphire Reserve has a semiannual StubHub credit with enrollment.",
+  "overrides": []
+ },
+ {
+  "name": "Fandango",
+  "aliases": [],
+  "category": "entertainment",
+  "overrides": []
+ },
+ {
+  "name": "Regal Cinemas",
+  "aliases": [
+   "Regal"
+  ],
+  "category": "entertainment",
+  "overrides": []
+ },
+ {
+  "name": "Verizon",
+  "aliases": [
+   "Verizon Wireless"
+  ],
+  "category": "utilities",
+  "overrides": []
+ },
+ {
+  "name": "AT&T",
+  "aliases": [
+   "ATT"
+  ],
+  "category": "utilities",
+  "overrides": []
+ },
+ {
+  "name": "T-Mobile",
+  "aliases": [
+   "TMobile"
+  ],
+  "category": "utilities",
+  "overrides": []
+ },
+ {
+  "name": "Comcast Xfinity",
+  "aliases": [
+   "Xfinity",
+   "Comcast"
+  ],
+  "category": "utilities",
+  "overrides": []
+ },
+ {
+  "name": "Spectrum",
+  "aliases": [],
+  "category": "utilities",
+  "overrides": []
+ },
+ {
+  "name": "Electric / gas utility",
+  "aliases": [
+   "PG&E",
+   "Con Edison",
+   "ConEd",
+   "Duke Energy"
+  ],
+  "category": "utilities",
+  "note": "Utility payments are often excluded from bonus categories unless the card names utilities; card fees may apply.",
+  "overrides": []
+ },
+ {
+  "name": "Water utility",
+  "aliases": [],
+  "category": "utilities",
+  "overrides": []
+ },
+ {
+  "name": "Rent",
+  "aliases": [
+   "rent payment",
+   "landlord"
+  ],
+  "category": "other",
+  "note": "Paying rent by card typically charges a fee (about 3%) unless done via Bilt; many cards give no bonus.",
+  "overrides": []
+ },
+ {
+  "name": "Mortgage",
+  "aliases": [
+   "mortgage payment"
+  ],
+  "category": "other",
+  "note": "Usually not payable by card without a third-party fee.",
+  "overrides": []
+ },
+ {
+  "name": "PayPal",
+  "aliases": [],
+  "category": "other",
+  "note": "Coding follows the underlying merchant on some cards; others treat as general.",
+  "overrides": []
+ },
+ {
+  "name": "Venmo",
+  "aliases": [
+   "Cash App"
+  ],
+  "category": "other",
+  "note": "Peer-to-peer payments are not bonus eligible and may count as cash advances.",
+  "overrides": []
+ },
+ {
+  "name": "Gym memberships",
+  "aliases": [
+   "Planet Fitness",
+   "Equinox"
+  ],
+  "category": "other",
+  "note": "Amex Platinum has an Equinox credit with enrollment.",
+  "overrides": []
+ },
+ {
+  "name": "Walmart+",
+  "aliases": [
+   "Walmart Plus"
+  ],
+  "category": "other",
+  "note": "Amex Platinum covers the monthly membership fee with enrollment.",
+  "overrides": []
+ },
+ {
+  "name": "Taxes (IRS)",
+  "aliases": [
+   "IRS",
+   "tax payments"
+  ],
+  "category": "other",
+  "note": "Processor fee about 1.8%-2% usually exceeds rewards.",
+  "overrides": []
+ },
+ {
+  "name": "Universities / tuition",
+  "aliases": [
+   "tuition"
+  ],
+  "category": "other",
+  "note": "Often carries a convenience fee.",
+  "overrides": []
+ },
+ {
+  "name": "Gift cards",
+  "aliases": [],
+  "category": "other",
+  "note": "Usually excluded from bonus categories; check grocery gift cards carefully.",
+  "overrides": []
+ }
+]

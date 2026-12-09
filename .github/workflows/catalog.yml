@@ -1,0 +1,80 @@
+name: Store catalog
+# Rebuilds public/data/merchants.json from the open name-suggestion-index (BSD-3) + hand-curated overrides,
+# then opens a review PR. No secrets: only GITHUB_TOKEN. See docs/store-catalog.md.
+on:
+  schedule:
+    - cron: '41 9 * * 1'   # weekly, Monday 09:41 UTC (off the hour on purpose)
+  workflow_dispatch:
+    inputs:
+      nsi_version:
+        description: 'name-suggestion-index version (blank = latest)'
+        required: false
+permissions:
+  contents: write        # push the bot/store-catalog branch (never main)
+  pull-requests: write   # open/update the review PR
+concurrency:
+  group: store-catalog
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Download name-suggestion-index
+        env:
+          NSI_VERSION: ${{ inputs.nsi_version }}
+        run: |
+          mkdir -p .staging/nsi
+          npm pack "name-suggestion-index@${NSI_VERSION:-latest}" --pack-destination .staging/nsi
+          tar xzf .staging/nsi/name-suggestion-index-*.tgz -C .staging/nsi
+          test -f .staging/nsi/package/dist/json/nsi.json
+      - name: Build store catalog
+        run: npx tsx scripts/catalog/build-merchants.ts --nsi .staging/nsi/package/dist/json/nsi.json --summary .staging/catalog-summary.md
+      - run: npx vitest run scripts/catalog
+      - run: npm run validate:data
+      - name: PR body
+        run: |
+          {
+            echo 'Weekly refresh of the store list from the open [name-suggestion-index](https://github.com/osmlab/name-suggestion-index) (BSD-3-Clause), merged with the hand-curated entries in `scripts/catalog/` (those always win).'
+            echo ''
+            cat .staging/catalog-summary.md
+            echo ''
+            echo 'Review: spot-check new stores and categories. To change a store, edit `scripts/catalog/curated.json` (see docs/store-catalog.md), not the generated file.'
+          } > .staging/catalog-pr-body.md
+      - name: Open/update review PR
+        id: pr
+        # Needs repo setting "Allow GitHub Actions to create and approve pull requests". If it is off this step fails;
+        # we keep going so the summary still explains what happened.
+        continue-on-error: true
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: bot/store-catalog
+          base: main
+          add-paths: |
+            public/data/merchants*.json
+          commit-message: 'store catalog: weekly refresh from name-suggestion-index'
+          title: 'Store catalog: weekly refresh'
+          body-path: .staging/catalog-pr-body.md
+          labels: data-review
+          delete-branch: true
+      - name: Write run summary
+        if: always()
+        run: |
+          if [ -f .staging/catalog-summary.md ]; then cat .staging/catalog-summary.md >> "$GITHUB_STEP_SUMMARY"; else echo '**Store catalog build did not finish** (see the step logs).' >> "$GITHUB_STEP_SUMMARY"; fi
+          if [ "${{ steps.pr.outcome }}" = 'failure' ]; then
+            {
+              echo ''
+              echo '> **The review PR could not be created.** If the log says GitHub Actions is not permitted to create pull requests,'
+              echo '> enable it: Settings → Actions → General → Workflow permissions → tick "Allow GitHub Actions to create and approve pull requests", then re-run.'
+            } >> "$GITHUB_STEP_SUMMARY"
+          elif [ -n "${{ steps.pr.outputs.pull-request-url }}" ]; then
+            echo "" >> "$GITHUB_STEP_SUMMARY"; echo "Review PR: ${{ steps.pr.outputs.pull-request-url }}" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "" >> "$GITHUB_STEP_SUMMARY"; echo "No changes to the store list this week." >> "$GITHUB_STEP_SUMMARY"
+          fi
