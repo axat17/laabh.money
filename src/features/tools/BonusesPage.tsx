@@ -75,7 +75,7 @@ export default function BonusesPage() {
         </EmptyState></Surface>
       ) : <>
         <div className="bn-grid">{list.map(c => <BonusCard key={c.id} c={c} />)}</div>
-        <CalendarButton events={events} name="Laabh welcome bonuses" file="laabh-welcome-bonus.ics" />
+        <CalendarButton events={events} name="PerkPilot welcome bonuses" file="perkpilot-welcome-bonus.ics" />
         <Disclosure summary="Good to know">
           {list.filter(c => c.signupBonus?.note).map(c => <p key={c.id}>{shortName(c)}: {c.signupBonus!.note}</p>)}
           <p>We guess the last day by adding the months to the day you got the card. Your bank’s offer letter has the exact date.</p>

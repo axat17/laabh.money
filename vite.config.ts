@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react';
 /** Emits dist/sw.js from src/sw-template.js with a build version + the app-shell file list (production only). */
 function serviceWorker(): Plugin {
   return {
-    name: 'laabh-sw',
+    name: 'perkpilot-sw',
     apply: 'build',
     generateBundle(_, bundle) {
       const files = Object.values(bundle).map(f => f.fileName);

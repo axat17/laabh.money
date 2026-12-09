@@ -49,7 +49,7 @@ export default function StyleguidePage() {
   const items: PaletteItem[] = [{ id: '1', group: 'Pages', label: 'Free money', to: '/free-money' }, ...cards.slice(0, 8).map(c => ({ id: c.id, group: 'All cards', label: shortName(c), to: `/card/${c.id}`, icon: <CardArt card={c} size="sm" /> }))];
   return (
     <div className="styleguide stack-lg">
-      <PageHeader eyebrow="Laabh design system v3" title="Styleguide" what="Every building block in one place, in every state. Not linked from the app."
+      <PageHeader eyebrow="PerkPilot design system v3" title="Styleguide" what="Every building block in one place, in every state. Not linked from the app."
         action={<Button variant="secondary" onClick={toggleTheme}>Switch to {theme === 'dark' ? 'light' : 'dark'} colors</Button>} />
 
       <Sec title="Color tokens">
@@ -149,7 +149,7 @@ export default function StyleguidePage() {
 
       <Sec title="Disclosure & accordion">
         <Disclosure summary="Why?">This card gives 4 points for every $1. We count each point as worth about 1¢.</Disclosure>
-        <Accordion items={[{ id: '1', summary: 'All the details', content: 'Raw facts, sources and when we last checked.' }, { id: '2', summary: 'Report a mistake', content: 'Tell us on GitHub.' }]} />
+        <Accordion items={[{ id: '1', summary: 'All the details', content: 'Raw facts, sources and when we last checked.' }, { id: '2', summary: 'Report a mistake', content: 'Tell us with the in-app form.' }]} />
       </Sec>
 
       <Sec title="Timeline">

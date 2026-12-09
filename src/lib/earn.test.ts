@@ -89,6 +89,7 @@ describe('portal-only earn (real card data)', () => {
     'Booked via Chase Travel', 'Hotels and rental cars via Capital One Travel', 'Flights and vacation rentals via Capital One Travel',
     'Hotels, rental cars and vacation rentals via Capital One Travel', 'Hotels, car rentals and attractions via CitiTravel.com',
     'Prepaid hotels and car rentals via the US Bank travel center', 'Booked via the Robinhood travel portal',
+    'Flights booked via Amex Travel', 'Air travel via CitiTravel.com',
   ];
   it('classifies every note in cards.json', () => {
     const found = notes.filter(isPortalNote).sort();

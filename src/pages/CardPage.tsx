@@ -1,7 +1,8 @@
 import { Link, useParams } from 'react-router-dom';
 import { BadgeCheck, ChevronRight, CircleHelp, Flag, Minus, Plus, RefreshCw, Scale, Shapes, ThumbsUp, TriangleAlert } from 'lucide-react';
 import { useValuationCtx } from '../components/ui';
-import { STALE_DAYS, reportErrorUrl } from '../config';
+import { STALE_DAYS, cardContext } from '../config';
+import { TellUs } from '../components/Feedback';
 import { useData } from '../lib/data';
 import { activeRotating, rateFor } from '../lib/earn';
 import { diffDays, prettyDate } from '../lib/dates';
@@ -11,15 +12,15 @@ import { howOften, money100, moneyTitle, per100, plainify, portalLine, shortName
 import type { CategoryId } from '../lib/schema';
 import { useToday } from '../lib/useToday';
 import { useWallet } from '../lib/useWallet';
-import { Button, ButtonLink } from '../ui/Button';
+import { Button, Collapse, Tag } from 'antd';
 import { CardArt } from '../ui/CardArt';
-import { Badge } from '../ui/Chip';
-import { Accordion } from '../ui/Disclosure';
-import { EmptyState } from '../ui/EmptyState';
 import { benefitIcon, categoryIcon, IconTile } from '../ui/icons';
-import { PageHeader } from '../ui/PageHeader';
-import { Stat, Surface } from '../ui/Surface';
-import { useToast } from '../ui/Toast';
+import { EmptyState } from '../kit/EmptyState';
+import { LinkButton } from '../kit/LinkButton';
+import { OnVelvet } from '../kit/OnVelvet';
+import { PageHeader } from '../kit/PageHeader';
+import { Panel } from '../kit/Panel';
+import { useToast } from '../kit/toast';
 import { usePageTitle } from '../lib/usePageTitle';
 
 const CAP_WORDS = { annual: 'a year', monthly: 'a month', quarterly: 'every 3 months' } as const;
@@ -28,9 +29,9 @@ function NotFound() {
   usePageTitle('Card not found');
   return (
     <div className="page">
-      <Surface padding="lg"><EmptyState art="search" titleAs="h1" title="We can’t find that card" action={<ButtonLink to="/add" size="lg">Find a card</ButtonLink>}>
-        <p className="ui-pagehead-what">The link may be old.</p>
-      </EmptyState></Surface>
+      <Panel padding="lg"><EmptyState art="search" titleAs="h1" title="We can’t find that card" action={<LinkButton to="/add" type="primary" size="large">Find a card</LinkButton>}>
+        <p>The link may be old.</p>
+      </EmptyState></Panel>
     </div>
   );
 }
@@ -65,46 +66,48 @@ export default function CardPage() {
   };
   const VIcon = v.tone === 'yes' ? ThumbsUp : v.tone === 'maybe' ? Scale : CircleHelp;
   const fresh = card.confidence === 'verified'
-    ? <Badge tone={stale ? 'warning' : 'success'} icon={stale ? <TriangleAlert /> : <BadgeCheck />}>Checked {prettyDate(card.lastVerified)}</Badge>
-    : <Badge tone="warning" icon={<TriangleAlert />}>Not double-checked yet</Badge>;
+    ? <Tag className={stale ? 'is-warn' : 'is-ok'} icon={stale ? <TriangleAlert size={14} aria-hidden="true" /> : <BadgeCheck size={14} aria-hidden="true" />}>Checked {prettyDate(card.lastVerified)}</Tag>
+    : <Tag className="is-warn" icon={<TriangleAlert size={14} aria-hidden="true" />}>Not double-checked yet</Tag>;
   const unit = card.rewardType === 'cashback' ? '¢ back' : card.rewardType;
   return (
     <div className="page cp-page">
-      <Surface tone="hero" padding="lg" className="cp-hero">
-        <div className="cp-hero-grid">
-          <div className="cp-art"><CardArt card={card} size="fluid" /></div>
-          <div className="cp-hero-text">
-            <PageHeader eyebrow={card.network === 'amex' ? card.issuer : `${card.issuer} · ${card.network === 'mastercard' ? 'Mastercard' : card.network === 'visa' ? 'Visa' : card.network[0].toUpperCase() + card.network.slice(1)}`} title={card.name}
-              what={`Here is what ${owned ? 'your' : 'the'} ${name} gives you, in plain words.`} />
-            <div className="cp-badges">
-              <Badge tone="neutral">{card.annualFeeUsd ? `Yearly fee: ${usd(card.annualFeeUsd)}` : 'No yearly fee'}{card.firstYearAnnualFeeWaived ? ' (free the first year)' : ''}</Badge>
-              {fresh}
-              {owned && <Badge tone="brand" icon={<BadgeCheck />}>In my cards</Badge>}
-            </div>
-            <div className="btn-row cp-actions">
-              <Button variant={owned ? 'secondary' : 'primary'} size={owned ? 'md' : 'lg'} icon={owned ? <Minus /> : <Plus />} onClick={toggle}>{owned ? 'Remove from my cards' : 'Add to my cards'}</Button>
+      <Panel tone="velvet" padding="lg" className="cp-hero">
+        <OnVelvet>
+          <div className="cp-hero-grid">
+            <div className="cp-art"><CardArt card={card} size="fluid" /></div>
+            <div className="cp-hero-text">
+              <PageHeader eyebrow={card.network === 'amex' ? card.issuer : `${card.issuer} · ${card.network === 'mastercard' ? 'Mastercard' : card.network === 'visa' ? 'Visa' : card.network[0].toUpperCase() + card.network.slice(1)}`} title={card.name}
+                what={`Here is what ${owned ? 'your' : 'the'} ${name} gives you, in plain words.`} />
+              <div className="cp-badges">
+                <Tag>{card.annualFeeUsd ? `Yearly fee: ${usd(card.annualFeeUsd)}` : 'No yearly fee'}{card.firstYearAnnualFeeWaived ? ' (free the first year)' : ''}</Tag>
+                {fresh}
+                {owned && <Tag className="is-gold" icon={<BadgeCheck size={14} aria-hidden="true" />}>In my cards</Tag>}
+              </div>
+              <div className="cp-actions">
+                <Button type={owned ? 'default' : 'primary'} size="large" icon={owned ? <Minus size={18} aria-hidden="true" /> : <Plus size={18} aria-hidden="true" />} onClick={toggle}>{owned ? 'Remove from my cards' : 'Add to my cards'}</Button>
+              </div>
             </div>
           </div>
-        </div>
-      </Surface>
+        </OnVelvet>
+      </Panel>
       {(card.confidence !== 'verified' || stale) && (
-        <p className="cp-fresh-note small muted">{card.confidence === 'verified' ? 'That was a while ago — please check with your bank too.' : 'We haven’t double-checked this card yet — check with your bank.'}</p>
+        <p className="cp-fresh-note pp-small pp-muted">{card.confidence === 'verified' ? 'That was a while ago — please check with your bank too.' : 'We haven’t double-checked this card yet — check with your bank.'}</p>
       )}
 
-      <div className="split cp-split">
+      <div className="cp-split">
         <div className="page cp-main">
-          <Surface className={`cp-verdict tone-v-${v.tone}`} aria-labelledby="v-h">
+          <Panel className={`cp-verdict tone-v-${v.tone}`} aria-labelledby="v-h">
             <div className="cp-verdict-row">
               <IconTile icon={VIcon} tint={v.tone === 'yes' ? 'green' : v.tone === 'maybe' ? 'amber' : 'slate'} size={48} />
               <div className="grow">
-                <h2 id="v-h" className="eyebrow-title">Is this card worth it?</h2>
+                <h2 id="v-h" className="pp-eyebrow">Is this card worth it?</h2>
                 <p className="cp-verdict-head">{v.headline}</p>
                 <p className="cp-verdict-detail">{v.detail}</p>
               </div>
             </div>
-          </Surface>
+          </Panel>
 
-          <Surface title="What it gives you" description="Dollars back for every $100 you spend.">
+          <Panel title="What it gives you" description="Dollars back for every $100 you spend.">
             <ul className="ui-list cp-earn">
               {earnRows.map(({ c, r }) => {
                 const ci = categoryIcon(c);
@@ -130,14 +133,14 @@ export default function CardPage() {
                 <span className="ui-row-trail"><span className="amt-pill is-muted">{money100(baseCents)}</span><span className="sr-only"> back for every $100</span></span>
               </li>
             </ul>
-          </Surface>
+          </Panel>
         </div>
 
         <div className="page cp-side">
-          <Surface title="Free money" description={freeTotal > 0 ? <span data-testid="card-free-year">Up to {usd(freeTotal)} a year</span> : undefined}
-            footer={owned && card.benefits.length > 0 ? <Link className="text-link" to="/free-money">Tick off what you’ve used<ChevronRight size={16} aria-hidden="true" /></Link> : undefined}>
+          <Panel title="Free money" description={freeTotal > 0 ? <span data-testid="card-free-year">Up to {usd(freeTotal)} a year</span> : undefined}
+            footer={owned && card.benefits.length > 0 ? <Link className="pp-more-link" to="/free-money">Tick off what you’ve used<ChevronRight size={16} aria-hidden="true" /></Link> : undefined}>
             {card.benefits.length === 0
-              ? <p className="muted cp-nofree">This card doesn’t give extra free money for things like Uber or travel. That’s OK — it still pays you back every time you shop.</p>
+              ? <p className="pp-muted cp-nofree">This card doesn’t give extra free money for things like Uber or travel. That’s OK — it still pays you back every time you shop.</p>
               : <ul className="ui-list">{card.benefits.map(b => {
                   const bi = benefitIcon(b.name);
                   return (
@@ -148,18 +151,20 @@ export default function CardPage() {
                     </li>
                   );
                 })}</ul>}
-          </Surface>
+          </Panel>
           {card.signupBonus && (
-            <Stat className="ui-surface pad-md cp-bonus" label="Welcome bonus" value={card.signupBonus.unit === 'usd' ? usd(card.signupBonus.amount) : `${card.signupBonus.amount.toLocaleString('en-US')} ${card.signupBonus.unit}`}
-              helper={`After you spend ${usd(card.signupBonus.spendUsd)} in ${card.signupBonus.months} months${card.signupBonus.estValueUsd ? ` (worth about ${usd(card.signupBonus.estValueUsd)})` : ''}. Offers change.`} />
+            <Panel tone="gold" className="cp-bonus" title="Welcome bonus" titleAs="h3">
+              <p className="cp-bonus-amt num">{card.signupBonus.unit === 'usd' ? usd(card.signupBonus.amount) : `${card.signupBonus.amount.toLocaleString('en-US')} ${card.signupBonus.unit}`}</p>
+              <p className="pp-small">{`After you spend ${usd(card.signupBonus.spendUsd)} in ${card.signupBonus.months} months${card.signupBonus.estValueUsd ? ` (worth about ${usd(card.signupBonus.estValueUsd)})` : ''}. Offers change.`}</p>
+            </Panel>
           )}
         </div>
       </div>
 
       <section aria-labelledby="details-h" className="cp-details">
-        <div className="section-title"><h2 id="details-h">All the details</h2></div>
-        <Accordion items={[
-          { id: 'earn', summary: 'How much it pays back, exactly', content: (
+        <h2 id="details-h" className="pp-h2">All the details</h2>
+        <Collapse className="cp-collapse" expandIconPlacement="end" items={[
+          { key: 'earn', label: 'How much it pays back, exactly', children: (
             <div className="tablewrap" tabIndex={0} role="region" aria-label="How much this card pays back (scroll sideways)"><table className="ui-table">
               <caption className="sr-only">How much this card pays back</caption>
               <thead><tr><th>Where you shop</th><th>For each $1</th><th>Small print</th></tr></thead>
@@ -172,10 +177,10 @@ export default function CardPage() {
                 <tr><td>Everything else</td><td>{card.baseEarn} {unit}</td><td /></tr>
               </tbody></table></div>
           ) },
-          { id: 'free', summary: 'Free money, in detail', content: card.benefits.length ? (
+          { key: 'free', label: 'Free money, in detail', children: card.benefits.length ? (
             <ul className="cp-free-detail">{card.benefits.map(b => <li key={b.id}><strong>{moneyTitle(b)}.</strong> {plainify(b.description)}{b.enrollmentRequired ? ' You need to turn it on once first.' : ''}</li>)}</ul>
           ) : <p>None.</p> },
-          { id: 'facts', summary: 'Card facts', content: (
+          { key: 'facts', label: 'Card facts', children: (
             <dl className="facts">
               <dt>Points</dt><dd>{card.rewardType === 'cashback' ? 'Cash back' : `${card.currency} — we count each as about ${cur?.cppDefault ?? card.pointValueCents}¢`}</dd>
               <dt>Bank</dt><dd>{card.issuer} ({card.network.toUpperCase()})</dd>
@@ -185,11 +190,11 @@ export default function CardPage() {
               <dt>Last checked</dt><dd>{prettyDate(card.lastVerified)}</dd>
             </dl>
           ) },
-          { id: 'src', summary: 'Where we got this', content: (
+          { key: 'src', label: 'Where we got this', children: (
             <ul className="cp-sources">{card.sources.map(s => <li key={s.url}><a href={s.url} rel="noopener noreferrer nofollow" target="_blank">{s.title ?? new URL(s.url).hostname}</a></li>)}</ul>
           ) },
         ]} />
-        <p className="cp-report"><a className="text-link" href={reportErrorUrl(card)} target="_blank" rel="noopener noreferrer"><Flag size={16} aria-hidden="true" />&nbsp;Report a mistake</a> <span className="small muted">(opens a form on GitHub)</span></p>
+        <p className="cp-report"><TellUs kind="data-error" context={cardContext(card)} className="pp-more-link"><Flag size={16} aria-hidden="true" />&nbsp;Report a mistake</TellUs></p>
       </section>
     </div>
   );

@@ -46,7 +46,7 @@ export function CommandPalette({ open, onClose, items, onSelect }: { open: boole
   return createPortal(
     <div className="ui-sheet-layer v-palette">
       <div className="ui-scrim" onClick={onClose} aria-hidden="true" />
-      <div ref={box} className="ui-palette" role="dialog" aria-modal="true" aria-label="Search Laabh">
+      <div ref={box} className="ui-palette" role="dialog" aria-modal="true" aria-label="Search PerkPilot">
         <div className="ui-palette-field">
           <Search size={20} aria-hidden="true" />
           <input ref={input} type="text" role="combobox" aria-label="Search cards, stores and pages" placeholder="Search cards, stores, pages…" value={q}

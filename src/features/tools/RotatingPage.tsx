@@ -22,7 +22,7 @@ const whereWords = (r: RotatingQuarter) => r.label ? plainify(r.label.replace(/;
 export default function RotatingPage() {
   const { owned, cards, ctx } = useToolCtx();
   const today = useToday();
-  const [spent, setSpent] = useLocal<Record<string, number>>('laabh.rotating.spent', {});
+  const [spent, setSpent] = useLocal<Record<string, number>>('perkpilot.rotating.spent', {});
   const cq = quarterOf(today), nq = nextQuarter(cq);
   const rot = owned.filter(c => c.rotatingSchedule.length > 0);
   const find = (c: Card, q: { year: number; quarter: number }) => c.rotatingSchedule.find(r => r.year === q.year && r.quarter === q.quarter);
@@ -73,7 +73,7 @@ export default function RotatingPage() {
             <div className="rot-grid">{block(c, cq, true)}{block(c, nq, false)}</div>
           </Surface>
         ))}
-        <CalendarButton events={events} name="Laabh bonus stores" file="laabh-bonus-stores.ics" />
+        <CalendarButton events={events} name="PerkPilot bonus stores" file="perkpilot-bonus-stores.ics" />
         <Disclosure summary="Good to know"><p>Banks pick the stores. Sometimes we show them before the bank has said for sure — always check your bank’s app.</p></Disclosure>
       </>}
     </div>

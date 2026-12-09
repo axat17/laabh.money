@@ -1,10 +1,10 @@
-/* Laabh service worker (hand-written; built into dist/sw.js by vite.config.ts → serviceWorker()).
+/* PerkPilot service worker (hand-written; built into dist/sw.js by vite.config.ts → serviceWorker()).
    App shell + hashed assets: cache-first (a new build = new VERSION = fresh cache).
    Card data (data/*.json): network-first, falling back to the last copy when offline. */
 const VERSION = '__VERSION__';
 const SHELL = __SHELL__;
-const SHELL_CACHE = `laabh-shell-${VERSION}`;
-const DATA_CACHE = 'laabh-data-v1';
+const SHELL_CACHE = `perkpilot-shell-${VERSION}`;
+const DATA_CACHE = 'perkpilot-data-v1';
 const scoped = p => new URL(p, self.registration.scope).href;
 
 self.addEventListener('install', e => {
@@ -12,7 +12,7 @@ self.addEventListener('install', e => {
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k.startsWith('laabh-shell-') && k !== SHELL_CACHE).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => k.startsWith('perkpilot-shell-') && k !== SHELL_CACHE).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 

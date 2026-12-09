@@ -1,17 +1,18 @@
 import { Link, useLocation } from 'react-router-dom';
 import { ChevronRight, FileText, HelpCircle, Info, Lock, Sigma, type LucideIcon } from 'lucide-react';
-import { REPO_URL, STALE_DAYS } from '../config';
+import { STALE_DAYS } from '../config';
 import { Accordion } from '../ui/Disclosure';
 import { Callout } from '../ui/Callout';
 import { IconTile, type Tint } from '../ui/icons';
-import { PageHeader } from '../ui/PageHeader';
-import { Surface } from '../ui/Surface';
+import { PageHeader } from '../kit/PageHeader';
+import { Panel as Surface } from '../kit/Panel';
 
 const PAGES: { to: string; label: string; icon: LucideIcon; tint: Tint }[] = [
-  { to: '/about', label: 'How Laabh works', icon: Info, tint: 'indigo' },
+  { to: '/about', label: 'How PerkPilot works', icon: Info, tint: 'indigo' },
   { to: '/faq', label: 'Questions people ask', icon: HelpCircle, tint: 'sky' },
   { to: '/privacy', label: 'Your privacy', icon: Lock, tint: 'green' },
   { to: '/methodology', label: 'How we pick the best card', icon: Sigma, tint: 'violet' },
+  { to: '/terms', label: 'Terms of use', icon: FileText, tint: 'slate' },
   { to: '/disclaimer', label: 'The small print', icon: FileText, tint: 'slate' },
 ];
 
@@ -30,7 +31,7 @@ function Page({ title, what, children }: { title: string; what: string; children
 function MoreLinks() {
   const { pathname } = useLocation();
   return (
-    <Surface as="nav" padding="none" aria-label="More about Laabh" className="content-nav">
+    <Surface as="nav" padding="none" aria-label="More about PerkPilot" className="content-nav">
       <ul className="ui-list is-nav">
         {PAGES.filter(p => p.to !== pathname).map(p => (
           <li key={p.to}><Link to={p.to} className="ui-row"><span className="ui-row-lead"><IconTile icon={p.icon} tint={p.tint} size={32} /></span>
@@ -43,7 +44,7 @@ function MoreLinks() {
 
 export function AboutPage() {
   return (
-    <Page title="How Laabh works" what="Laabh helps you get more from the credit cards you already have. It’s free.">
+    <Page title="How PerkPilot works" what="PerkPilot helps you get more from the credit cards you already have. It’s free.">
       <ol>
         <li><strong>Pick your cards.</strong> Tap the cards you have. They’re saved on your phone.</li>
         <li><strong>See which card to use.</strong> Tap what you’re buying, like groceries or gas. We show which of your cards pays you back the most.</li>
@@ -57,7 +58,7 @@ export function AboutPage() {
         <li>Your cards stay on your phone. We never see them.</li>
         <li>We show where every number came from and when we last checked it.</li>
       </ul>
-      <p>“Laabh” means “gain” in Hindi. We only cover US credit cards for now. The code is open for anyone to see: <a href={REPO_URL} rel="noopener noreferrer">{REPO_URL.replace('https://', '')}</a>.</p>
+      <p>We only cover US credit cards for now.</p>
     </Page>
   );
 }
@@ -100,7 +101,7 @@ export function MethodologyPage() {
 }
 
 const FAQ: [string, React.ReactNode][] = [
-  ['Is Laabh really free?', 'Yes. No ads, no paid version, and no bank pays us.'],
+  ['Is PerkPilot really free?', 'Yes. No ads, no paid version, and no bank pays us.'],
   ['Do I need to sign up?', 'No. Your cards are saved on your phone.'],
   ['How do I use my cards on another phone?', <>Go to <Link to="/backup">Save or move my cards</Link> and copy your secret link. Open it on the other phone.</>],
   ['I cleared my browser and my cards are gone.', <>Sorry! That’s how browsers work. If you saved a secret link or backup file, open it on the <Link to="/backup">backup page</Link>.</>],
@@ -120,14 +121,29 @@ export function FaqPage() {
 
 export function DisclaimerPage() {
   return (
-    <Page title="The small print" what="Please read this before you rely on Laabh.">
+    <Page title="The small print" what="Please read this before you rely on PerkPilot.">
       <ul>
-        <li>Laabh gives information, <strong>not money advice</strong>.</li>
+        <li>PerkPilot gives information, <strong>not money advice</strong>.</li>
         <li>We are not part of any bank or card company. Card names belong to their owners. Our card pictures are just drawings.</li>
         <li>Banks change their rules and fees often. Always check with your bank before you count on something.</li>
         <li>When we mention a card you don’t have, it’s just for your information. We are not telling you to apply.</li>
         <li>What points are worth is our best guess. Yours may be different.</li>
       </ul>
+    </Page>
+  );
+}
+
+/** Placeholder until the full Terms page lands (wave B renders docs/legal/TERMS.md). */
+export function TermsPage() {
+  return (
+    <Page title="Terms of use" what="The short version of the rules for using PerkPilot.">
+      <ul>
+        <li><strong>Free to use.</strong> PerkPilot is free. There are no ads and no bank pays us.</li>
+        <li><strong>Not money advice.</strong> Card facts change often and can be wrong. Always check with your bank before you decide.</li>
+        <li><strong>Your account is yours.</strong> If you make an account, keep your password safe. You can delete your account and data at any time.</li>
+        <li><strong>Be kind.</strong> Don’t misuse the app or try to break it.</li>
+      </ul>
+      <p>See also <Link to="/privacy">Your privacy</Link> and <Link to="/disclaimer">The small print</Link>.</p>
     </Page>
   );
 }

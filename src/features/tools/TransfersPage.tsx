@@ -17,7 +17,7 @@ export default function TransfersPage() {
   const { currencies } = useData();
   const { owned, wallet } = useToolCtx();
   const [type, setType] = useState<'all' | 'airline' | 'hotel'>('all');
-  const [all, setAll] = useLocal('laabh.transfers.all', false);
+  const [all, setAll] = useLocal('perkpilot.transfers.all', false);
   const [q, setQ] = useState('');
   const id = useId();
   const mine = new Set([...owned.map(c => c.currencyId), ...Object.keys(wallet.balances)]);

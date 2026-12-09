@@ -1,0 +1,62 @@
+# One-click Supabase set-up for PerkPilot sign-in + sync. Run it from GitHub -> Actions -> "Supabase setup" -> Run workflow.
+# Safe to run again any time (the SQL is idempotent; auth settings are simply re-applied).
+#
+# Needs repository SECRETS (Settings -> Secrets and variables -> Actions -> Secrets):
+#   SUPABASE_ACCESS_TOKEN  personal access token (supabase.com -> Account -> Access Tokens)
+#   SUPABASE_PROJECT_REF   the project id, e.g. abcdefghijklmnopqrst (from the project URL)
+#   SUPABASE_DB_PASSWORD   (optional) database password; only used if the CLI asks for it
+# See docs/SETUP-SIGNIN.md.
+name: Supabase setup
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: supabase-setup
+  cancel-in-progress: false
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
+      SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Check secrets are set
+        run: |
+          missing=0
+          for v in SUPABASE_ACCESS_TOKEN SUPABASE_PROJECT_REF; do
+            if [ -z "${!v}" ]; then echo "::error::Repository secret $v is missing (see docs/SETUP-SIGNIN.md)"; missing=1; fi
+          done
+          exit $missing
+      - uses: supabase/setup-cli@v1
+        with:
+          version: 3.5.0
+      - name: Apply database migrations (supabase db push)
+        id: push
+        continue-on-error: true
+        run: |
+          args=(db push --remote="$SUPABASE_PROJECT_REF" --include-all --yes)
+          if [ -n "$SUPABASE_DB_PASSWORD" ]; then args+=(--password "$SUPABASE_DB_PASSWORD"); fi
+          supabase "${args[@]}"
+      - name: Fallback - apply schema.sql through the Management API
+        if: steps.push.outcome == 'failure'
+        run: |
+          echo "::warning::supabase db push failed; applying supabase/schema.sql (idempotent) through the Management API instead."
+          node supabase/setup.mjs sql supabase/schema.sql
+      - name: Verify database schema
+        run: node supabase/setup.mjs verify
+      - name: Configure Auth (email + password, verification, 2FA, templates)
+        run: node supabase/setup.mjs auth
+      - name: Summary
+        run: |
+          {
+            echo "### Supabase setup done"
+            echo "- Database: wallets table, row-level security, delete_my_account()"
+            echo "- Auth: email + password (12+ chars, 4 kinds), email verification on, authenticator-app 2FA available, other providers off"
+            echo "- Next: set up custom SMTP (Supabase -> Authentication -> Emails -> SMTP) and the two Actions variables; see docs/SETUP-SIGNIN.md"
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -63,7 +63,7 @@ async function toastsAndUndo(browser) {
     const overlap = width < 820 && t.y + t.height > tab.y;
     ok(!overlap, `${width}px: toast does not cover the tab bar`);
     await page.locator('.toast').getByRole('button', { name: 'Undo' }).click();
-    ok(await page.evaluate(() => JSON.parse(localStorage.getItem('laabh.v1')).cardIds.length) === 0, `${width}px: Undo removes the card again`);
+    ok(await page.evaluate(() => JSON.parse(localStorage.getItem('perkpilot.v1')).cardIds.length) === 0, `${width}px: Undo removes the card again`);
     await ctx.close();
   }
   {
@@ -177,9 +177,9 @@ async function clearAll(browser) {
   await page.goto(url('/backup'));
   await page.getByRole('button', { name: /Remove everything/ }).click();
   await page.getByRole('button', { name: 'Yes, remove everything' }).click();
-  ok(await page.evaluate(() => JSON.parse(localStorage.getItem('laabh.v1') || '{"cardIds":[]}').cardIds.length) === 0, 'all cards removed');
+  ok(await page.evaluate(() => JSON.parse(localStorage.getItem('perkpilot.v1') || '{"cardIds":[]}').cardIds.length) === 0, 'all cards removed');
   await page.locator('.toast').getByRole('button', { name: 'Undo' }).click();
-  ok(await page.evaluate(() => JSON.parse(localStorage.getItem('laabh.v1')).cardIds.length) === 4, 'Undo brings everything back');
+  ok(await page.evaluate(() => JSON.parse(localStorage.getItem('perkpilot.v1')).cardIds.length) === 4, 'Undo brings everything back');
   await page.getByRole('button', { name: /Remove everything/ }).click();
   await page.getByRole('button', { name: 'Yes, remove everything' }).click();
   await page.getByRole('link', { name: /My cards/ }).first().click();
@@ -204,7 +204,7 @@ async function keyboard(browser) {
   await page.getByLabel('Which cards do you have?').focus();
   await page.keyboard.type('discover');
   await page.keyboard.press('Enter');
-  ok(await page.evaluate(() => JSON.parse(localStorage.getItem('laabh.v1')).cardIds.includes('discover-it-cash-back')), 'Enter in search adds the first match');
+  ok(await page.evaluate(() => JSON.parse(localStorage.getItem('perkpilot.v1')).cardIds.includes('discover-it-cash-back')), 'Enter in search adds the first match');
   await ctx.close();
 }
 
@@ -286,7 +286,7 @@ async function secretLink(browser) {
   ok(inside, 'Tab stays inside the "Load these cards?" dialog');
   await other.page.keyboard.press('Escape');
   ok(await dlg.count() === 0 && !other.page.url().includes('?w='), 'Escape closes it and nothing is loaded');
-  ok(await other.page.evaluate(() => !localStorage.getItem('laabh.v1') || JSON.parse(localStorage.getItem('laabh.v1')).cardIds.length === 0), 'no cards loaded after Escape');
+  ok(await other.page.evaluate(() => !localStorage.getItem('perkpilot.v1') || JSON.parse(localStorage.getItem('perkpilot.v1')).cardIds.length === 0), 'no cards loaded after Escape');
   await other.page.goto(link); await other.page.reload();
   await dlg.getByRole('button', { name: 'Yes, load these cards' }).click();
   ok(await seen(other.page.getByText('You have 4 cards.')), 'Yes → the 4 cards appear');

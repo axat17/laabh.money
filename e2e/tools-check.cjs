@@ -100,7 +100,7 @@ async function run(browser, vp, tag) {
   console.log(`\n== ${tag} (${vp.width}px)`);
   const errors = [];
   const ctx = await browser.newContext({ viewport: vp, deviceScaleFactor: 2, acceptDownloads: true, isMobile: vp.width < 500, hasTouch: vp.width < 500 });
-  await ctx.addInitScript(s => { if (!localStorage.getItem('laabh.v1')) localStorage.setItem('laabh.v1', s); }, JSON.stringify(SAMPLE));
+  await ctx.addInitScript(s => { if (!localStorage.getItem('perkpilot.v1')) localStorage.setItem('perkpilot.v1', s); }, JSON.stringify(SAMPLE));
   const page = await ctx.newPage();
   watch(page, errors);
   shot = async (p, name, t) => { if (SHOTS) { await p.evaluate(() => window.scrollTo(0, 0)); await p.waitForTimeout(300); await p.screenshot({ path: path.join(OUT, `v3-${name}-${t}.png`) }); } };

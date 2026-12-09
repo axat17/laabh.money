@@ -2,3 +2,5 @@ node_modules
 dist
 .env
 .staging
+supabase/.temp
+.env.local
