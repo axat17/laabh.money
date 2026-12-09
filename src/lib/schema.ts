@@ -51,6 +51,17 @@ export const RotatingQuarter = z.object({
   activationRequired: z.boolean().default(true),
 });
 
+// Issuer-hosted card picture: we only store the issuer's own public URL and link to it (never copy/host it).
+export const cardImageSchema = z.object({
+  url: z.string().url().startsWith('https://'),
+  w: z.number().int().min(1).max(10000), h: z.number().int().min(1).max(10000),
+  source: z.string(),                    // page the image was found on, 'manual-override', or the Commons file page
+  checkedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  license: z.string().optional(), author: z.string().optional(), attribution: z.string().optional(), // Commons only
+});
+export const CardImagesFile = z.record(z.string(), cardImageSchema);
+export type CardImage = z.infer<typeof cardImageSchema>;
+
 export const Card = z.object({
   id: z.string(),                       // kebab-case e.g. "amex-platinum"
   name: z.string(),
@@ -75,6 +86,7 @@ export const Card = z.object({
   lastVerified: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   confidence: z.enum(['verified','from-training-needs-check']), // honesty flag
   imageHue: z.number().min(0).max(360).optional(), // for generated card art
+  image: cardImageSchema.optional(), // issuer-hosted card picture (see public/data/card-images.json)
 });
 
 export const Category = z.object({ id: CategoryId, label: z.string(), icon: z.string(), hint: z.string().optional() });

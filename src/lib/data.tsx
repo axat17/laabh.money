@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { z } from 'zod';
-import { Card as CardSchema, CategoriesFile, CurrenciesFile, MerchantsFile, Meta as MetaSchema, type Card, type Category, type CategoryId, type Currency, type Merchant } from './schema';
+import { CardImagesFile, cardImageSchema, type CardImage, Card as CardSchema, CategoriesFile, CurrenciesFile, MerchantsFile, Meta as MetaSchema, type Card, type Category, type CategoryId, type Currency, type Merchant } from './schema';
 
 type MetaT = z.infer<typeof MetaSchema>;
 export interface DataState {
@@ -33,6 +33,18 @@ export async function loadAll(fetcher: (n: string) => Promise<unknown> = getJson
     categories: CategoriesFile.parse(cat), merchants: MerchantsFile.parse(mer),
     currencies: CurrenciesFile.parse(cur), meta: MetaSchema.parse(meta),
   };
+}
+
+/** card-images.json -> { cardId: image }. Never throws: missing/invalid file (or entries) just means generated art. */
+export async function loadCardImages(fetcher: (n: string) => Promise<unknown> = getJson): Promise<Record<string, CardImage>> {
+  try {
+    const raw = await fetcher('card-images');
+    const whole = CardImagesFile.safeParse(raw);
+    if (whole.success) return whole.data;
+    const out: Record<string, CardImage> = {};
+    if (raw && typeof raw === 'object') for (const [id, v] of Object.entries(raw)) { const r = cardImageSchema.safeParse(v); if (r.success) out[id] = r.data; }
+    return out;
+  } catch { return {}; }
 }
 
 export function DataProvider({ children, preload }: { children: ReactNode; preload?: Awaited<ReturnType<typeof loadAll>> }) {

@@ -5,8 +5,9 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { z } from 'zod';
 import {
-  CardsFile, CategoriesFile, CurrenciesFile, MerchantsFile, Meta, CATEGORY_IDS,
+  CardsFile, CategoriesFile, CurrenciesFile, MerchantsFile, Meta, CATEGORY_IDS, CardImagesFile,
 } from '../src/lib/schema';
+import { isCommonsHost, isIssuerHost } from './images/hosts';
 import { SubscriptionsFile } from '../src/lib/v5/subscriptionsSchema';
 
 const KEBAB = /^[a-z0-9]+(-[a-z0-9]+)*$/;
@@ -113,7 +114,19 @@ export function validateAll(dir: string, now: Date = new Date()): { errors: stri
       }
     }
   }
+  if (existsSync(join(dir, 'card-images.json'))) validateCardImages(dir, cardIds, errors);
   return { errors, warnings };
+}
+
+export function validateCardImages(dir: string, cardIds: Set<string>, errors: string[]) {
+  const imgs = load(dir, 'card-images.json', CardImagesFile, errors);
+  for (const [id, e] of Object.entries(imgs ?? {})) {
+    if (cardIds.size && !cardIds.has(id)) errors.push(`card-images.json: "${id}" is not a card id in cards.json`);
+    const host = new URL(e.url).hostname;
+    const ok = isIssuerHost(host) || (isCommonsHost(host) && !!e.license && !!e.author);
+    if (!ok) errors.push(`card-images.json: ${id}: host ${host} is not an allowed issuer/network domain (Commons needs license+author)`);
+    if (e.w < 200 || e.w / e.h < 1 || e.w / e.h > 1.84) errors.push(`card-images.json: ${id}: implausible dimensions ${e.w}x${e.h}`);
+  }
 }
 
 const isMain = process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href;

@@ -1,0 +1,74 @@
+name: Card images
+# Finds each issuer's own public card-art URL (linked, never copied/hosted). Commits public/data/card-images.json to the
+# branch bot/card-images (no PR: Actions may not open PRs here; merge it yourself), uploads the file + report as
+# artifacts and in the job summary, and sends admin suggestions (kind card, path image) via bot_submit when a token exists.
+on:
+  schedule:
+    - cron: '11 4 1 * *'   # 1st of the month, 04:11 UTC
+  workflow_dispatch:
+    inputs:
+      card:
+        description: 'Only this card id (blank = all)'
+        required: false
+      dry_run:
+        description: 'Dry run: no commit, no suggestions'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: card-images
+  cancel-in-progress: false
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+      VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+      PERKPILOT_BOT_TOKEN: ${{ secrets.PERKPILOT_BOT_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Discover
+        env:
+          CARD: ${{ inputs.card }}
+          DRY: ${{ inputs.dry_run }}
+        run: |
+          a=""
+          if [ -n "$CARD" ]; then
+            if ! printf '%s' "$CARD" | grep -Eq '^[a-z0-9][a-z0-9-]{0,79}$'; then echo "bad card id"; exit 1; fi
+            a="--only $CARD"
+          fi
+          if [ "$DRY" = "true" ]; then a="$a --dry-run"; fi
+          npx tsx scripts/images/discover.ts $a
+      - run: npm run validate:data
+      - name: Summary
+        if: always()
+        run: |
+          if [ -f scripts/images/report.md ]; then cat scripts/images/report.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: card-images
+          path: |
+            public/data/card-images.json
+            scripts/images/report.md
+          if-no-files-found: ignore
+      - name: Commit to bot/card-images
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "perkpilot-bot"
+          git config user.email "perkpilot-bot@users.noreply.github.com"
+          git add public/data/card-images.json scripts/images/report.md
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git checkout -B bot/card-images
+          git commit -m "chore(data): refresh card images"
+          git push --force-with-lease origin bot/card-images || git push --force origin bot/card-images
+      - name: Send suggestions
+        if: ${{ !inputs.dry_run }}
+        run: npx tsx scripts/images/submit.ts
