@@ -29,7 +29,7 @@ export default function SubscriptionsPage() {
   const header = <PageHeader title="Subscriptions" what="Pick the things you pay for every month. We’ll show which card pays for them, or which card to use." />;
   if (!owned.length) return <Page>{header}<NoCardsYet why="Add a card to see this. Then we’ll match it to your subscriptions." /></Page>;
   const t = res.totals;
-  const copper = palette.dark.copper;
+  const spark = palette.dark.yellow;
   return (
     <Page narrow>
       {header}
@@ -57,8 +57,8 @@ export default function SubscriptionsPage() {
         <EmptyBlock title="Pick a subscription to start" role="status">We’ll check your cards for free money that pays for it.</EmptyBlock>
       ) : <>
         <AnswerPanel label="Covered by your cards">
-          <Typography.Text strong style={{ color: copper }}>Covered by your cards</Typography.Text>
-          <Typography.Title level={2} className="serif" data-testid="subs-covered" style={{ fontSize: 22, margin: '4px 0' }}>{t.coveredYear > 0 ? <>Your card free money pays about <span style={{ color: copper }}>{d2(Math.round(t.coveredMonth * 100) / 100)}</span> a month ({d2(Math.round(t.coveredYear))} a year)</> : 'None of your card free money pays for these. Use the best card for each one below.'}</Typography.Title>
+          <Typography.Text strong style={{ color: spark }}>Covered by your cards</Typography.Text>
+          <Typography.Title level={2} className="serif" data-testid="subs-covered" style={{ fontSize: 22, margin: '4px 0' }}>{t.coveredYear > 0 ? <>Your card free money pays about <span style={{ color: spark }}>{d2(Math.round(t.coveredMonth * 100) / 100)}</span> a month ({d2(Math.round(t.coveredYear))} a year)</> : 'None of your card free money pays for these. Use the best card for each one below.'}</Typography.Title>
           <Typography.Text type="secondary">You pay about {d2(Math.round(t.monthlyUsd * 100) / 100)} a month in all{t.coveredYear > 0 ? `, so about ${d2(Math.round(t.youPayMonth * 100) / 100)} comes out of your own pocket` : ''}.</Typography.Text>
         </AnswerPanel>
         <Flex vertical gap={16} role="list" aria-label="Your subscriptions">

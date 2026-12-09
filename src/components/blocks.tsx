@@ -4,6 +4,8 @@ import { Avatar, Card, ConfigProvider, Empty, Flex, List, Modal, Progress, Tag, 
 import type { LucideIcon } from 'lucide-react';
 import { usePageTitle } from '../lib/usePageTitle';
 import { palette } from '../theme/palette';
+import { OnPanelContext } from './CardArt';
+import { pinColors } from '../theme/antdTheme';
 import { useTheme } from '../theme/mode';
 
 /** A card with an optional one-line description under its title. */
@@ -32,23 +34,23 @@ export function TileIcon({ icon: Icon, size = 32 }: { icon: LucideIcon; size?: n
 }
 
 /**
- * The ONE rich element on a screen: a Harbor Teal panel. Everything inside uses dark-algorithm tokens with copper highlights,
+ * The ONE rich element on a screen: a burgundy panel (white text, yellow highlights). Everything inside uses dark-algorithm tokens,
  * so antd Typography, Progress, Steps, Inputs and Buttons just work on it, in light and dark mode.
  */
 export function AnswerPanel({ children, label, className, ...rest }: { children: ReactNode; label?: string; className?: string; 'aria-labelledby'?: string; 'data-testid'?: string }) {
   const [mode] = useTheme();
   const p = palette[mode];
   const th = useMemo(() => ({
-    algorithm: theme.darkAlgorithm, cssVar: { key: 'pp-panel' }, hashed: false,
+    algorithm: [theme.darkAlgorithm, pinColors({ colorPrimary: '#FFFFFF', colorLink: p.panelAccent, colorPrimaryText: p.panelAccent })], cssVar: { key: 'pp-panel' }, hashed: false,
     token: {
-      colorPrimary: p.panelCopper, colorLink: '#EBAF6F', colorLinkHover: '#F5C48C', colorText: p.onPanel, colorTextHeading: p.onPanel, colorTextSecondary: p.onPanelMuted, colorTextTertiary: p.onPanelMuted, colorTextDescription: p.onPanelMuted,
-      colorBgContainer: 'rgba(255,255,255,.08)', colorBgElevated: '#17302F', colorBorder: 'rgba(250,246,238,.28)', colorSplit: 'rgba(250,246,238,.16)', colorTextLightSolid: '#14201F',
+      colorPrimary: '#FFFFFF', colorLink: p.panelAccent, colorLinkHover: '#FFE680', colorText: p.onPanel, colorTextHeading: p.onPanel, colorTextSecondary: p.onPanelMuted, colorTextTertiary: p.onPanelMuted, colorTextDescription: p.onPanelMuted,
+      colorBgContainer: 'rgba(255,255,255,.1)', colorBgElevated: '#6A1A31', colorBorder: 'rgba(255,255,255,.35)', colorSplit: 'rgba(255,255,255,.18)', colorTextLightSolid: '#5E1630',
     },
-    components: { Button: { primaryColor: '#14201F', colorPrimaryHover: '#EBAF6F', colorPrimaryActive: '#C98B3C', defaultGhostColor: p.onPanel, defaultGhostBorderColor: 'rgba(250,246,238,.5)' }, Progress: { remainingColor: 'rgba(250,246,238,.2)' } },
+    components: { Button: { primaryColor: '#5E1630', colorPrimaryHover: '#F5F5F7', colorPrimaryActive: '#E8E8ED', defaultGhostColor: p.onPanel, defaultGhostBorderColor: 'rgba(255,255,255,.55)' }, Progress: { remainingColor: 'rgba(255,255,255,.22)' } },
   }), [p]);
   return (
     <ConfigProvider theme={th}>
-      <Card className={className} role={label ? 'region' : undefined} aria-label={label} style={{ background: p.panel, borderColor: p.panel, color: p.onPanel }} {...rest}>{children}</Card>
+      <Card className={className} role={label ? 'region' : undefined} aria-label={label} style={{ background: p.panel, borderColor: p.panel, color: p.onPanel }} {...rest}><OnPanelContext.Provider value>{children}</OnPanelContext.Provider></Card>
     </ConfigProvider>
   );
 }

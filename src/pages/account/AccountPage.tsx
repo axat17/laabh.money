@@ -201,7 +201,7 @@ function SignedIn({ auth }: { auth: UseAuth }) {
   return (
     <Flex vertical gap={16}>
       <AnswerPanel>
-        <Typography.Text strong style={{ color: palette.dark.copper }}>Signed in as</Typography.Text>
+        <Typography.Text strong style={{ color: palette.dark.yellow }}>Signed in as</Typography.Text>
         <Typography.Title level={2} className="serif" style={{ fontSize: 22, margin: 0, overflowWrap: 'anywhere' }}>{auth.user?.email}</Typography.Title>
         <Typography.Paragraph type="secondary" role="status" style={{ marginTop: 4 }}><CloudCheck size={16} {...ICON} /> {syncLine(sync)}</Typography.Paragraph>
         <Flex gap={8} wrap>

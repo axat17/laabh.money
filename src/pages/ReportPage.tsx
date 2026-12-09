@@ -41,9 +41,9 @@ export default function ReportPage() {
         <Button type="primary" icon={<Printer size={16} aria-hidden="true" />} onClick={() => window.print()}>Print or save as PDF</Button>
       </Flex>
       <AnswerPanel label={`Report for ${label}`}>
-        <Typography.Text strong style={{ color: palette.dark.copper }}>{label}</Typography.Text>
+        <Typography.Text strong style={{ color: palette.dark.yellow }}>{label}</Typography.Text>
         <Typography.Title level={2} className="serif" data-testid="report-net" style={{ fontSize: 24, margin: '4px 0' }}>
-          {r.net >= 0 ? <>Your cards gave you about <span style={{ color: palette.dark.copper }}>{d(r.net)}</span> {when}</> : <>Your cards cost about <span style={{ color: palette.dark.copper }}>{d(-r.net)}</span> more than they gave back {when}</>}
+          {r.net >= 0 ? <>Your cards gave you about <span style={{ color: palette.dark.yellow }}>{d(r.net)}</span> {when}</> : <>Your cards cost about <span style={{ color: palette.dark.yellow }}>{d(-r.net)}</span> more than they gave back {when}</>}
         </Typography.Title>
         <Typography.Text type="secondary">Free money you used plus what you earn, minus yearly fees. It’s an estimate.</Typography.Text>
       </AnswerPanel>

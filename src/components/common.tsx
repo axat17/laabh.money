@@ -1,7 +1,7 @@
 // The few app-specific helpers pages share. Everything renders stock Ant Design; there is no CSS here.
 import { createContext, useCallback, useContext, useMemo, useRef, type ReactNode } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Button, Flex, message, type ButtonProps } from 'antd';
+import { Button, Flex, message, theme, type ButtonProps } from 'antd';
 import { FONT_SERIF, palette } from '../theme/palette';
 
 /** A page: vertical stack with a 16px rhythm. `narrow` keeps forms and lists readable on wide screens. */
@@ -15,7 +15,7 @@ export function LinkButton({ to, ...rest }: Omit<ButtonProps, 'href'> & { to: st
 }
 
 export const serif = { fontFamily: FONT_SERIF, fontWeight: 600 } as const;
-export const copperText = (mode: 'light' | 'dark') => palette[mode].copperText;
+export const yellowText = (mode: 'light' | 'dark') => palette[mode].yellowText;
 
 
 // ---------------------------------------------------------------- toasts (antd message, with an optional action like Undo)
@@ -46,8 +46,9 @@ export function ToastProvider({ children }: { children: ReactNode }) {
 }
 export const useToast = () => useContext(Ctx);
 
-/** A toggle chip: a stock outlined antd Button with aria-pressed (teal outline when on). */
+/** A toggle chip: a stock outlined antd Button with aria-pressed (blue outline when on). */
 export function Chip({ on, onClick, icon, children, disabled }: { on: boolean; onClick: () => void; icon?: ReactNode; children: ReactNode; disabled?: boolean }) {
-  return <Button size="small" shape="round" aria-pressed={on} onClick={onClick} icon={icon} disabled={disabled} color={on ? 'primary' : 'default'} variant={on ? 'filled' : 'outlined'}>{children}</Button>;
+  const { token } = theme.useToken();
+  return <Button size="small" shape="round" style={on ? { color: token.colorLink } : undefined} aria-pressed={on} onClick={onClick} icon={icon} disabled={disabled} color={on ? 'primary' : 'default'} variant={on ? 'filled' : 'outlined'}>{children}</Button>;
 }
 

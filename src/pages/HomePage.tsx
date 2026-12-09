@@ -28,7 +28,7 @@ import { ScorePanel, UsageBar } from '../features/v5/shared';
 
 const longDate = (ymd: string) => { const [y, m, d] = parseYMD(ymd); return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }); };
 const ICON = { size: 16, 'aria-hidden': true } as const;
-const copper = { color: palette.dark.copper } as const;
+const spark = { color: palette.dark.yellow } as const;
 
 // ---------------------------------------------------------------- first visit
 function FirstVisit() {
@@ -40,7 +40,7 @@ function FirstVisit() {
       <AnswerPanel aria-labelledby="pitch">
         <Flex vertical gap={16}>
           <div>
-            <Typography.Text strong style={copper}>Right card. Every time.</Typography.Text>
+            <Typography.Text strong style={spark}>Right card. Every time.</Typography.Text>
             <Typography.Title level={1} id="pitch" className="serif" style={{ fontSize: phone ? 21 : 26, margin: '4px 0 8px' }}>Tell us which credit cards you have. We’ll tell you which card to use, and remind you about free money your cards give you.</Typography.Title>
             <Typography.Text type="secondary" data-testid="page-what">Free. No sign-up. Your info stays on your phone.</Typography.Text>
           </div>
@@ -79,12 +79,12 @@ function MonthHero({ inst, today }: { inst: Inst; today: string }) {
   if (!hasFree) { headline = 'Your cards don’t give any free money — that’s OK'; sub = 'Use “Which card?” to get the most back when you shop.'; }
   else if (m.total === 0) { headline = 'No free money ends this month'; sub = next ? 'Your next free money runs out later — see below.' : 'All your free money is used for now. Nice!'; }
   else if (m.left === 0) { headline = `You used all ${money100(m.total)} that ends this month. Nice!`; sub = 'More free money comes back soon.'; }
-  else { headline = <>You have <span style={copper}>{money100(m.left)}</span> of free money that ends this month</>; sub = m.used > 0 ? `You’ve used ${money100(m.used)} of ${money100(m.total)} so far.` : `Use it before ${prettyDate(m.end, false)} — tick it off when you do.`; }
+  else { headline = <>You have <span style={spark}>{money100(m.left)}</span> of free money that ends this month</>; sub = m.used > 0 ? `You’ve used ${money100(m.used)} of ${money100(m.total)} so far.` : `Use it before ${prettyDate(m.end, false)} — tick it off when you do.`; }
   const pct = m.total > 0 ? Math.round((m.used / m.total) * 100) : 0;
   return (
     <AnswerPanel label="This month">
       <Flex vertical gap={12}>
-        <Typography.Text strong style={copper}>This month</Typography.Text>
+        <Typography.Text strong style={spark}>This month</Typography.Text>
         <div data-testid="month-money">
           <Typography.Title level={2} className="serif" style={{ fontSize: 24, margin: 0 }}>{headline}</Typography.Title>
           <Typography.Text type="secondary">{sub}</Typography.Text>

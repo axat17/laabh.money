@@ -50,7 +50,7 @@ export default function ComparePage() {
   const ya = yearly(a), yb = yearly(b);
   const free = (c: Card) => Math.round(c.benefits.reduce((s, x) => s + annualValue(x), 0));
   const winner = (x: number, y: number, more = true) => (x === y ? null : (x > y) === more ? 0 : 1);
-  const copper = palette.dark.copper;
+  const spark = palette.dark.yellow;
   return (
     <Page>
       {header}
@@ -69,9 +69,9 @@ export default function ComparePage() {
         {picking !== null && <Block><CardPicker label={`Pick card ${picking + 1}`} onPick={c => pick(picking, c)} exclude={ids} /></Block>}
 
         <ToolResult aria-labelledby="cmp-sum">
-          <Typography.Title level={2} id="cmp-sum" style={{ fontSize: 14, margin: 0, color: copper }}>Which is better for you?</Typography.Title>
+          <Typography.Title level={2} id="cmp-sum" style={{ fontSize: 14, margin: 0, color: spark }}>Which is better for you?</Typography.Title>
           <Typography.Paragraph className="serif" style={{ fontSize: 22, margin: '6px 0' }}>
-            {ya === yb ? 'They come out about the same for you.' : <>The {shortName(ya > yb ? a : b)} gives you about <span style={{ color: copper }}>{dollars(Math.abs(ya - yb))}</span> more a year.</>}
+            {ya === yb ? 'They come out about the same for you.' : <>The {shortName(ya > yb ? a : b)} gives you about <span style={{ color: spark }}>{dollars(Math.abs(ya - yb))}</span> more a year.</>}
           </Typography.Paragraph>
           <Typography.Text>If you used only that card for {isDefault ? 'Typical family spending' : 'your spending'}, after its yearly fee and the free money you’d likely use: {shortName(a)} about {dollars(ya)}, {shortName(b)} about {dollars(yb)}. <Link to="/planner">Change what you spend</Link></Typography.Text>
         </ToolResult>

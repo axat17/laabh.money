@@ -37,17 +37,17 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0 }: { rows: Rate
   const caveats = plainCaveats(best, { categoryHint: hint, store, today });
   const teaser = store ? null : bestUnowned(cards, rows.map(r => r.card.id), best.category, today, ctx, best);
   const portal = portalLine(best);
-  const copper = palette.dark.copper;
+  const spark = palette.dark.yellow;
   return (
     <section ref={ref} tabIndex={-1} aria-labelledby="ans-h">
       <Flex vertical gap={16}>
         <AnswerPanel>
-          <Typography.Text strong style={{ color: copper }}>For {words}</Typography.Text>
+          <Typography.Text strong style={{ color: spark }}>For {words}</Typography.Text>
           <Row gutter={[16, 12]} align="middle" style={{ marginTop: 8 }}>
             <Col xs={10} md={9}><CardArt card={best.card} /></Col>
             <Col xs={14} md={15}>
               <Typography.Title level={2} id="ans-h" className="serif" style={{ fontSize: 26, margin: 0 }}>Use your {shortName(best.card)}</Typography.Title>
-              <Typography.Paragraph data-testid="answer-per100" style={{ margin: '4px 0 0' }}><Typography.Text strong style={{ fontSize: 22, color: copper }}>{money100(per100(best))}</Typography.Text> back for every $100</Typography.Paragraph>
+              <Typography.Paragraph data-testid="answer-per100" style={{ margin: '4px 0 0' }}><Typography.Text strong style={{ fontSize: 22, color: spark }}>{money100(per100(best))}</Typography.Text> back for every $100</Typography.Paragraph>
               {portal && <Typography.Text type="secondary">{portal}</Typography.Text>}
               {ranked && <Typography.Paragraph data-testid="answer-purchase" style={{ margin: 0 }}>On {moneyExact(amount).replace(/\.00$/, '')}: about <strong>{moneyExact(ranked[0].valueUsd)}</strong> back.</Typography.Paragraph>}
             </Col>

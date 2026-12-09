@@ -23,7 +23,7 @@ export default function TripPage() {
   const better = rankForTrip(cards.filter(c => c.status === 'open' && !owned.some(o => o.id === c.id)), mode, today, ctx)[0];
   const header = <PageHeader title="Planning a trip or big purchase?" what="Tap what it’s for. We’ll pick the best card you have, and tell you what to watch out for." />;
   if (!owned.length) return <Page>{header}<NoCardsYet why="Add your cards first so we can pick the best one." /></Page>;
-  const copper = palette.dark.copper;
+  const spark = palette.dark.yellow;
   return (
     <Page>
       {header}
@@ -52,12 +52,12 @@ export default function TripPage() {
           ) : (
             <Flex vertical gap={16}>
               <ToolResult aria-labelledby="trip-ans">
-                <Typography.Text strong style={{ color: copper }}>For {mode.label.toLowerCase()}</Typography.Text>
+                <Typography.Text strong style={{ color: spark }}>For {mode.label.toLowerCase()}</Typography.Text>
                 <Row gutter={[16, 12]} align="middle" style={{ marginTop: 8 }}>
                   <Col xs={10}><CardArt card={best.card} /></Col>
                   <Col xs={14}>
                     <Typography.Title level={2} id="trip-ans" className="serif" style={{ fontSize: 24, margin: 0 }}>Use your {shortName(best.card)}</Typography.Title>
-                    <Typography.Paragraph style={{ margin: '4px 0 0' }}><Typography.Text strong style={{ fontSize: 20, color: copper }}>{money100(per100(best.rate))}</Typography.Text> back for every $100</Typography.Paragraph>
+                    <Typography.Paragraph style={{ margin: '4px 0 0' }}><Typography.Text strong style={{ fontSize: 20, color: spark }}>{money100(per100(best.rate))}</Typography.Text> back for every $100</Typography.Paragraph>
                     <Typography.Text>On {dollars(amount)}, that’s about <strong data-testid="trip-back">{dollars((amount * best.centsPerDollar) / 100)}</strong> back.</Typography.Text>
                   </Col>
                 </Row>

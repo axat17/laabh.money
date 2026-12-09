@@ -1,21 +1,24 @@
-// PerkPilot brand v2 "Harbor Teal & Copper" (docs/BRAND-V2.md). The only place brand hex values live (plus public/ assets).
+// PerkPilot brand v3 "White, Blue & Burgundy" (docs/BRAND-V2.md). The only place brand hex values live (plus public/ assets).
+// Blue = every tap target. Burgundy = brand + the one answer panel. Yellow = a spark. Green = money earned only.
 export type Mode = 'light' | 'dark';
 export const palette = {
   light: {
-    primary: '#0F3D3E', primaryHover: '#16595A', primaryActive: '#0B2F30', onPrimary: '#FFFFFF',
-    copper: '#C27A2C', copperText: '#9A5C17', copperSoft: '#F6E7CF',
-    bg: '#FAF6EE', sand: '#F2EBDD', surface: '#FFFFFF', border: '#E6DDCB', borderSoft: '#EFE8D8',
-    green: '#1F8A5B', greenText: '#176B47', greenSoft: '#E3F1E9', text: '#14201F', muted: '#5E6B68',
-    warning: '#B7791F', warningText: '#8A5A12', warningSoft: '#FBF1DC', error: '#B42318',
-    panel: '#0F3D3E', onPanel: '#FAF6EE', onPanelMuted: '#CFE0DC', panelCopper: '#E09A4A',
+    primary: '#0071E3', primaryHover: '#0077ED', primaryActive: '#006EDB', onPrimary: '#FFFFFF', link: '#0066CC', linkHover: '#0058B0', primarySoft: '#EAF3FF', primarySoftHover: '#D9EAFF', infoBorder: '#B8D8FA',
+    burgundy: '#7B1E3A', burgundyDeep: '#5E1630', brandText: '#7B1E3A',
+    yellow: '#FFC83D', yellowText: '#6B4E00', yellowSoft: '#FFF3CC',
+    bg: '#FFFFFF', cloud: '#F5F5F7', surface: '#FFFFFF', border: '#D2D2D7', borderSoft: '#E8E8ED',
+    green: '#248A3D', greenText: '#1E7A34', greenSoft: '#E6F4EA', text: '#1D1D1F', muted: '#6E6E73', placeholder: '#6E6E73',
+    warning: '#C93400', warningText: '#B02E00', warningSoft: '#FFF1E8', error: '#D70015',
+    panel: '#7B1E3A', onPanel: '#FFFFFF', onPanelMuted: '#F4DCE3', panelAccent: '#FFD60A',
   },
   dark: {
-    primary: '#63D9CE', primaryHover: '#7AEDE2', primaryActive: '#4EB3AA', onPrimary: '#08201F',
-    copper: '#E09A4A', copperText: '#E09A4A', copperSoft: '#3A2A14',
-    bg: '#0A1B1C', sand: '#17302F', surface: '#112728', border: '#234241', borderSoft: '#1B3534',
-    green: '#52D39A', greenText: '#52D39A', greenSoft: '#12332A', text: '#F4EFE4', muted: '#A9B8B3',
-    warning: '#E0A84A', warningText: '#EEC27A', warningSoft: '#33290F', error: '#FF8F85',
-    panel: '#12383A', onPanel: '#FAF6EE', onPanelMuted: '#C3D6D2', panelCopper: '#E09A4A',
+    primary: '#2997FF', primaryHover: '#4DA9FF', primaryActive: '#0A84E8', onPrimary: '#00152E', link: '#2997FF', linkHover: '#4DA9FF', primarySoft: '#0B2A4A', primarySoftHover: '#103A66', infoBorder: '#1E5A9A',
+    burgundy: '#E0607F', burgundyDeep: '#5A1A2D', brandText: '#E0607F',
+    yellow: '#FFD60A', yellowText: '#FFD60A', yellowSoft: '#3A3000',
+    bg: '#000000', cloud: '#1C1C1E', surface: '#1C1C1E', border: '#38383A', borderSoft: '#2C2C2E',
+    green: '#30D158', greenText: '#30D158', greenSoft: '#0F2E18', text: '#F5F5F7', muted: '#98989D', placeholder: '#98989D',
+    warning: '#FF9F0A', warningText: '#FF9F0A', warningSoft: '#33220A', error: '#FF453A',
+    panel: '#5A1A2D', onPanel: '#FFE9EF', onPanelMuted: '#EDC9D3', panelAccent: '#FFD60A',
   },
 } as const;
 export const FONT_SANS = "'Inter Variable', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif";

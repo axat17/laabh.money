@@ -57,7 +57,7 @@ export default function NearbyMap({ origin, stores, isFav, onSelect }: NearbyMap
       const f = fav.current(s);
       b.setAttribute('aria-label', `${s.name}${f ? ', saved' : ''}. Open details`);
       const hasCard = !!s.merchant;
-      b.style.cssText = `width:28px;height:28px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:2px solid #fff;cursor:pointer;padding:0;background:${f || !hasCard ? p.copper : p.primary};box-shadow:0 1px 4px rgba(0,0,0,.35)`;
+      b.style.cssText = `width:28px;height:28px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:2px solid #fff;cursor:pointer;padding:0;background:${f || !hasCard ? p.yellow : p.primary};box-shadow:0 1px 4px rgba(0,0,0,.35)`;
       b.addEventListener('click', () => select.current(s));
       return new maplibregl.Marker({ element: b, anchor: 'bottom' }).setLngLat([s.lon, s.lat]).addTo(map);
     });

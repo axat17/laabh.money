@@ -25,7 +25,7 @@ export default function PlannerPage() {
   const set = (id: string, v: number) => actions.setSpend({ ...spend, [id]: v });
   const total = Object.values(spend).reduce((s, v) => s + (v > 0 ? v : 0), 0);
   const presetName = PRESETS.find(p => p.id === preset)?.label;
-  const copper = palette.dark.copper;
+  const spark = palette.dark.yellow;
   const header = <PageHeader title="Find my best card combo" what="Tell us roughly what you spend each month. We’ll show which of your cards to use for each thing, and how much you get back." />;
   if (!owned.length) return <Page>{header}<NoCardsYet why="Add your cards first. Then we’ll show what they can earn you." /></Page>;
   return (
@@ -33,8 +33,8 @@ export default function PlannerPage() {
       {header}
       <Flex vertical gap={16}>
         <ToolResult aria-live="polite" aria-labelledby="plan-big">
-          <Typography.Text style={{ color: copper }} strong>{presetName ? <>Based on {presetName} spending</> : <>Based on your spending</>} · about {dollars(total)} a month</Typography.Text>
-          <Typography.Title level={2} id="plan-big" className="serif" style={{ fontSize: 24, margin: '4px 0 0' }}>With your cards you’d get about <span style={{ color: copper }} data-testid="plan-gross">{dollars(plan.gross)}</span> back a year.</Typography.Title>
+          <Typography.Text style={{ color: spark }} strong>{presetName ? <>Based on {presetName} spending</> : <>Based on your spending</>} · about {dollars(total)} a month</Typography.Text>
+          <Typography.Title level={2} id="plan-big" className="serif" style={{ fontSize: 24, margin: '4px 0 0' }}>With your cards you’d get about <span style={{ color: spark }} data-testid="plan-gross">{dollars(plan.gross)}</span> back a year.</Typography.Title>
           {isDefault && <Typography.Text>Change the numbers below to match yours.</Typography.Text>}
         </ToolResult>
 

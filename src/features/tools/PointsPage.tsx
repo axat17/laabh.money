@@ -27,7 +27,7 @@ export default function PointsPage() {
             action={<LinkButton to="/which-card" size="small">Which card should I use?</LinkButton>} />
         ) : <>
           <ToolResult aria-live="polite">
-            <Typography.Title level={2} className="serif" style={{ fontSize: 24, margin: 0 }}>Your points are worth about <span style={{ color: palette.dark.copper }} data-testid="pts-mid">{dollars(tot.mid)}</span>.</Typography.Title>
+            <Typography.Title level={2} className="serif" style={{ fontSize: 24, margin: 0 }}>Your points are worth about <span style={{ color: palette.dark.yellow }} data-testid="pts-mid">{dollars(tot.mid)}</span>.</Typography.Title>
             <Typography.Text type="secondary">{tot.mid > 0 ? `It could be ${dollars(tot.low)} to ${dollars(tot.high)}, depending on how you use them.` : 'Type how many you have below — you can find it in your bank’s app.'}</Typography.Text>
           </ToolResult>
           <Row gutter={[16, 16]}>
