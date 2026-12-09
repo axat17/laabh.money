@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect } from 'react';
 import { Link, Navigate, Route, Routes, useLocation } from 'react-router-dom';
-import { Button, Flex, Layout } from 'antd';
+import { Button, Flex } from './components/kit';
 import { Shell } from './app/Shell';
 import { PageSkeleton } from './app/PageSkeleton';
 import { LinkButton, ToastProvider } from './components/common';
@@ -13,9 +13,9 @@ import { FeedbackProvider } from './components/Feedback';
 import { usePageTitle } from './lib/usePageTitle';
 import { TOOLS } from './features/tools/registry';
 
-/** First-load fallback screens: plain antd text, so Card and Empty stay out of the first download. */
+/** First-load fallback screens: plain text, so Card and Empty stay out of the first download. */
 function Notice({ title, children, action, role }: { title: string; children?: React.ReactNode; action?: React.ReactNode; role?: 'alert' }) {
-  return <Flex vertical align="center" gap={8} role={role} style={{ padding: '48px 16px', textAlign: 'center' }}><h2 style={{ margin: 0 }}>{title}</h2>{children && <span data-testid="page-what" style={{ color: 'var(--pp-color-text-secondary)' }}>{children}</span>}{action}</Flex>;
+  return <Flex vertical align="center" gap={8} role={role} className="px-4 py-12 text-center"><h2 className="text-xl font-semibold">{title}</h2>{children && <span data-testid="page-what" className="text-muted-foreground">{children}</span>}{action}</Flex>;
 }
 
 // Only loaded when the page was opened from a secret link (keeps Modal/Drawer out of the first download).
@@ -68,13 +68,15 @@ export { activeTab } from './app/nav';
 function Footer() {
   const { meta } = useData();
   return (
-    <Layout.Footer style={{ textAlign: 'center' }}>
-      <p>
-        <Link to="/about">How PerkPilot works</Link> · <Link to="/faq">Questions</Link> · <Link to="/privacy">Privacy</Link> · <Link to="/terms">Terms</Link> · <Link to="/disclaimer">Small print</Link> · <Link to="/cookies">Cookies</Link>
-      </p>
-      <p style={{ color: 'var(--pp-color-text-secondary)' }}>Free. No ads. Not part of any bank. Not money advice — always check with your bank.
+    <footer className="px-4 pt-2 pb-6 text-center text-sm md:px-8">
+      <nav aria-label="About and legal" className="mb-2 flex flex-wrap justify-center gap-x-2">
+        {[['/about', 'How PerkPilot works'], ['/faq', 'Questions'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/disclaimer', 'Small print'], ['/cookies', 'Cookies']].map(([to, label]) => (
+          <Link key={to} to={to} className="inline-flex min-h-11 items-center px-1">{label}</Link>
+        ))}
+      </nav>
+      <p className="text-muted-foreground">Free. No ads. Not part of any bank. Not money advice — always check with your bank.
         {meta && <> Card facts updated <time dateTime={meta.generatedAt}>{prettyDate(meta.generatedAt.slice(0, 10))}</time>.</>}</p>
-    </Layout.Footer>
+    </footer>
   );
 }
 

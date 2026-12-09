@@ -1,10 +1,11 @@
-// App frame on stock antd Layout: Sider + Menu on desktop, collapsed Sider on tablet, Drawer menu + bottom tab bar on phones.
-// ⌘K / Ctrl+K opens the command palette (lazy-loaded).
+// App frame: sidebar (grouped Home / Tools / Money) on desktop, icon rail on tablets, top bar + bottom tab bar on phones.
+// ⌘K / Ctrl+K opens the command palette (lazy-loaded). Colours come from the tokens in src/styles/theme.css.
 import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Avatar, Button, Flex, Grid, Layout, theme } from 'antd';
 import { CloudCheck, CloudOff, Menu as MenuIcon, Moon, Search, ShieldCheck, Sun, UserRound } from 'lucide-react';
+import { cn } from '@/lib/utils';
 import { Logo } from '../components/Logo';
+import { Button, Grid } from '../components/kit';
 import { authEnabled } from '../lib/auth/config';
 import { useAuth } from '../lib/auth/useAuth';
 import { useSync } from '../lib/sync';
@@ -16,11 +17,12 @@ const PaletteHost = lazy(() => import('./PaletteHost'));
 const NavMenu = lazy(() => import('./NavMenu'));
 const NavDrawer = lazy(() => import('./NavMenu').then(m => ({ default: m.NavDrawer })));
 const isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
-const ICON = { size: 18, strokeWidth: 1.75, 'aria-hidden': true } as const;
+const ICON = { size: 20, strokeWidth: 1.75, 'aria-hidden': true } as const;
+const longDate = () => new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
 
 function ThemeButton() {
   const [theme, toggle] = useTheme();
-  return <Button type="text" onClick={toggle} aria-label={theme === 'dark' ? 'Use light colors' : 'Use dark colors'} icon={theme === 'dark' ? <Sun {...ICON} /> : <Moon {...ICON} />} />;
+  return <Button type="text" onClick={toggle} aria-label={theme === 'dark' ? 'Use light colors' : 'Use dark colors'} icon={theme === 'dark' ? <Sun {...ICON} /> : <Moon {...ICON} />} className="size-11 px-0" />;
 }
 
 /** Bottom of the sidebar: sync status when accounts exist, else "saved on this device". */
@@ -28,19 +30,17 @@ function AccountChip({ compact }: { compact?: boolean }) {
   const { wallet } = useWallet();
   const auth = useAuth();
   const sync = useSync();
-  let to = '/backup', icon = <ShieldCheck size={16} aria-hidden="true" />, title = wallet.cardIds.length ? 'Saved on this device' : 'Stays on this device', sub = 'Save a backup', label = 'Save a backup';
+  let to = '/backup', icon = <ShieldCheck size={18} aria-hidden="true" />, title = wallet.cardIds.length ? 'Saved on this device' : 'Stays on this device', sub = 'Save a backup', label = 'Save a backup';
   if (authEnabled && auth.user) {
     const ok = sync.status === 'synced' || sync.status === 'syncing' || sync.status === 'idle';
     to = '/account'; title = auth.user.email ?? 'My account';
     sub = sync.status === 'syncing' ? 'Saving…' : sync.status === 'offline' ? 'Offline — will sync later' : sync.status === 'error' ? 'Sync paused' : 'Synced';
-    icon = ok ? <CloudCheck size={16} aria-hidden="true" /> : <CloudOff size={16} aria-hidden="true" />; label = `My account: ${sub}`;
-  } else if (authEnabled) { to = '/account'; icon = <UserRound size={16} aria-hidden="true" />; title = 'Sign in to sync'; sub = 'Your cards on every device'; label = 'Sign in to sync'; }
+    icon = ok ? <CloudCheck size={18} aria-hidden="true" /> : <CloudOff size={18} aria-hidden="true" />; label = `My account: ${sub}`;
+  } else if (authEnabled) { to = '/account'; icon = <UserRound size={18} aria-hidden="true" />; title = 'Sign in to sync'; sub = 'Your cards on every device'; label = 'Sign in to sync'; }
   return (
-    <Link to={to} aria-label={compact ? label : undefined} style={{ display: 'block', padding: 12, textDecoration: 'none' }}>
-      <Flex align="center" gap={10} justify={compact ? 'center' : undefined}>
-        <Avatar size={32} icon={icon} />
-        {!compact && <Flex vertical style={{ minWidth: 0 }}><span style={{ fontWeight: 600, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{title}</span><span style={{ fontSize: 12, color: 'var(--pp-color-text-secondary)' }}>{sub}</span></Flex>}
-      </Flex>
+    <Link to={to} aria-label={compact ? label : undefined} className="m-3 flex min-h-12 items-center gap-3 rounded-xl border bg-background p-2 no-underline hover:bg-accent" style={compact ? { justifyContent: 'center' } : undefined}>
+      <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-accent text-gold-text">{icon}</span>
+      {!compact && <span className="flex min-w-0 flex-col"><span className="truncate text-sm font-semibold">{title}</span><span className="truncate text-xs text-muted-foreground">{sub}</span></span>}
     </Link>
   );
 }
@@ -48,21 +48,20 @@ function AccountChip({ compact }: { compact?: boolean }) {
 function TabBar() {
   const { pathname } = useLocation();
   const active = activeTab(pathname);
-  const { token } = theme.useToken();
   return (
-    <nav aria-label="Main" style={{ position: 'fixed', insetInline: 0, bottom: 0, zIndex: 20, background: token.colorBgContainer, borderTop: `1px solid ${token.colorSplit}`, paddingBottom: 'env(safe-area-inset-bottom)' }}>
-      <Flex component="ul" style={{ listStyle: 'none', margin: 0, padding: 0 }}>
+    <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-30 border-t bg-card/95 backdrop-blur" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
+      <ul className="m-0 flex list-none p-0">
         {TABS.map(t => {
           const on = active === t.to;
           return (
-            <li key={t.to} style={{ flex: 1 }}>
-              <Link to={t.to} aria-current={on ? 'page' : undefined} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2, padding: '8px 2px', fontSize: 12, textDecoration: 'none', color: on ? token.colorPrimary : token.colorTextSecondary, fontWeight: on ? 600 : 400 }}>
-                <t.icon size={20} strokeWidth={on ? 2 : 1.75} aria-hidden="true" />{t.label}
+            <li key={t.to} className="flex-1">
+              <Link to={t.to} aria-current={on ? 'page' : undefined} className={cn('flex min-h-14 flex-col items-center justify-center gap-0.5 px-1 py-1.5 text-xs no-underline', on ? 'font-semibold text-foreground' : 'text-muted-foreground')}>
+                <span className={cn('flex h-7 w-12 items-center justify-center rounded-full transition-colors', on && 'bg-nav-active')}><t.icon size={20} strokeWidth={on ? 2.25 : 1.75} aria-hidden="true" className={on ? 'text-gold-text' : undefined} /></span>{t.label}
               </Link>
             </li>
           );
         })}
-      </Flex>
+      </ul>
     </nav>
   );
 }
@@ -79,7 +78,6 @@ export function Shell({ children, footer, banner }: { children: ReactNode; foote
   const [menuOpen, setMenuOpen] = useState(false);
   const screens = Grid.useBreakpoint();
   const phone = !screens.md, tablet = !!screens.md && !screens.lg;
-  const { token } = theme.useToken();
   const { pathname } = useLocation();
   useRouteTitle();
   const openPalette = () => { setPaletteLoaded(true); setPaletteOpen(true); };
@@ -89,45 +87,42 @@ export function Shell({ children, footer, banner }: { children: ReactNode; foote
     return () => document.removeEventListener('keydown', onKey);
   }, []);
   return (
-    <Layout hasSider={!phone} style={{ minHeight: '100vh' }}>
+    <div className="flex min-h-screen">
       <a className="skip" href="#main" onClick={e => { e.preventDefault(); document.getElementById('main')?.focus(); }}>Skip to content</a>
       {!phone && (
-        <Layout.Sider width={240} collapsedWidth={64} collapsed={tablet} trigger={null} aria-label="Sidebar"
-          style={{ position: 'sticky', top: 0, height: '100vh', borderInlineEnd: `1px solid ${token.colorSplit}` }}>
-          <Flex vertical style={{ height: '100%' }}>
-            <div style={{ padding: tablet ? '16px 18px' : 16 }}><Logo compact={tablet} /></div>
-            <Suspense fallback={<div style={{ flex: 1 }} />}><NavMenu /></Suspense>
-            <AccountChip compact={tablet} />
-          </Flex>
-        </Layout.Sider>
+        <aside aria-label="Sidebar" className="sticky top-0 flex h-screen shrink-0 flex-col border-e bg-card" style={{ width: tablet ? 80 : 272 }}>
+          <div className={cn('flex h-16 items-center', tablet ? 'justify-center' : 'px-5')}><Logo compact={tablet} /></div>
+          <Suspense fallback={<div className="flex-1" />}><NavMenu compact={tablet} /></Suspense>
+          <AccountChip compact={tablet} />
+        </aside>
       )}
-      <Layout>
-        <Layout.Header style={{ position: 'sticky', top: 0, zIndex: 10, borderBottom: `1px solid ${token.colorSplit}`, display: 'flex', alignItems: 'center', gap: 8 }}>
+      <div className="flex min-w-0 flex-1 flex-col">
+        <header className="sticky top-0 z-30 flex h-16 items-center gap-2 border-b bg-background/90 px-4 backdrop-blur md:px-8">
           {phone && <>
-            <Button type="text" aria-label="Menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)} icon={<MenuIcon {...ICON} />} />
-            <Logo />
+            <Button type="text" aria-label="Menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)} icon={<MenuIcon {...ICON} />} className="-ms-2 size-11 px-0" />
+            <Logo wordmarkClassName="max-[400px]:sr-only" />
           </>}
-          {!phone && <span aria-hidden="true" style={{ fontSize: 16, fontWeight: 600 }}>{sectionTitle(pathname)}</span>}
-          <Flex gap={4} align="center" style={{ marginInlineStart: 'auto' }}>
+          {!phone && <span className="truncate text-sm text-muted-foreground">{pathname === '/' ? longDate() : sectionTitle(pathname)}</span>}
+          <div className="ms-auto flex items-center gap-1">
             {!phone
-              ? <Button onClick={openPalette} aria-keyshortcuts={isMac ? 'Meta+K' : 'Control+K'} icon={<Search {...ICON} />} style={{ minWidth: tablet ? undefined : 260, justifyContent: 'flex-start' }}>
-                  <span style={{ flex: 1, textAlign: 'start' }}>Search cards, stores, pages</span>{!tablet && <span aria-hidden="true" style={{ fontSize: 12, color: 'var(--pp-color-text-secondary)' }}>{isMac ? '⌘' : 'Ctrl'} K</span>}
+              ? <Button onClick={openPalette} aria-keyshortcuts={isMac ? 'Meta+K' : 'Control+K'} icon={<Search {...ICON} />} className="justify-start text-muted-foreground" style={{ minWidth: tablet ? undefined : 288 }}>
+                  <span className="flex-1 text-start">Search cards, stores, pages</span>{!tablet && <kbd aria-hidden="true" className="rounded border bg-muted px-1.5 text-xs font-sans">{isMac ? '⌘' : 'Ctrl'} K</kbd>}
                 </Button>
-              : <Button type="text" aria-label="Search" onClick={openPalette} icon={<Search {...ICON} />} />}
+              : <Button type="text" aria-label="Search" onClick={openPalette} icon={<Search {...ICON} />} className="size-11 px-0" />}
             <ThemeButton />
-            {authEnabled && <Link to="/account" aria-label="My account" title="My account" style={{ display: 'inline-flex', padding: '0 8px', color: 'inherit' }}><UserRound {...ICON} /></Link>}
-          </Flex>
-        </Layout.Header>
+            {authEnabled && <Link to="/account" aria-label="My account" title="My account" className="inline-flex size-11 items-center justify-center rounded-lg text-foreground hover:bg-accent"><UserRound {...ICON} /></Link>}
+          </div>
+        </header>
         {banner}
-        <Layout.Content id="main" tabIndex={-1} style={{ padding: phone ? '16px 16px 24px' : 24 }}>
-          <div style={{ maxWidth: 1120, margin: '0 auto' }}>{children}</div>
-        </Layout.Content>
+        <main id="main" tabIndex={-1} className="flex-1 px-4 pt-4 pb-6 md:px-8 md:pt-8 md:pb-10">
+          <div className="mx-auto max-w-[1120px]">{children}</div>
+        </main>
         {footer}
-        {phone && <div style={{ height: 64 }} aria-hidden="true" />}
-      </Layout>
+        {phone && <div style={{ height: 72 }} aria-hidden="true" />}
+      </div>
       {phone && <TabBar />}
       {phone && menuOpen && <Suspense fallback={null}><NavDrawer open={menuOpen} onClose={() => setMenuOpen(false)}><AccountChip /></NavDrawer></Suspense>}
       {paletteLoaded && <Suspense fallback={null}><PaletteHost open={paletteOpen} onClose={() => setPaletteOpen(false)} /></Suspense>}
-    </Layout>
+    </div>
   );
 }

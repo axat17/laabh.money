@@ -1,13 +1,14 @@
-// ⌘K command palette: an antd Modal with a search Input and a short result list over pages, your cards, kinds of shopping, 3,000+ stores and every card.
+// ⌘K command palette: a dialog with a search Input and a short result list over pages, your cards, kinds of shopping, 3,000+ stores and every card.
 // Typing is debounced; each group keeps only its top matches, so it stays fast on any phone.
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Flex, Input, Modal, Typography, theme, type InputRef } from 'antd';
+import { Flex, Input, Modal, Typography } from '../components/kit';
+import { cn } from '@/lib/utils';
 import { GraduationCap, Search, Store } from 'lucide-react';
 import { CardArt } from '../components/CardArt';
 import { TileIcon } from '../components/blocks';
 import { categoryIcon } from '../components/icons';
-import { useOwnedCards } from '../components/ui';
+import { useOwnedCards } from '../components/walletUi';
 import { useData } from '../lib/data';
 import { CATEGORY_TILES, shortName } from '../lib/plain';
 import { fuzzyScore, norm } from '../lib/search';
@@ -47,11 +48,10 @@ export default function PaletteHost({ open, onClose }: { open: boolean; onClose:
   const { cards, merchants } = useData();
   const owned = useOwnedCards();
   const nav = useNavigate();
-  const { token } = theme.useToken();
   const [text, setText] = useState('');
   const [q, setQ] = useState('');
   const [active, setActive] = useState(0);
-  const input = useRef<InputRef>(null);
+  const input = useRef<HTMLInputElement>(null);
   useEffect(() => { const h = setTimeout(() => setQ(text), text ? 90 : 0); return () => clearTimeout(h); }, [text]);
   useEffect(() => { if (open) { setText(''); setQ(''); setActive(0); setTimeout(() => input.current?.focus(), 30); } }, [open]);
 
@@ -78,26 +78,26 @@ export default function PaletteHost({ open, onClose }: { open: boolean; onClose:
   };
 
   return (
-    <Modal open={open} onCancel={onClose} footer={null} closable={false} width={560} title={<span className="sr-only">Search</span>} aria-label="Search cards, stores and pages">
+    <Modal open={open} onCancel={onClose} footer={null} width={560} title="Search" srTitle aria-label="Search cards, stores and pages">
       <Input ref={input} value={text} onChange={e => setText(e.target.value)} onKeyDown={onKey} prefix={<Search size={16} aria-hidden="true" />} placeholder="Search cards, stores, pages"
         autoComplete="off" spellCheck={false} role="combobox" aria-expanded={found.length > 0} aria-controls="pal-list" aria-autocomplete="list" aria-label="Search cards, stores and pages"
         aria-activedescendant={found.length ? `pal-o${active}` : undefined} />
       {found.length ? (
-        <ul id="pal-list" role="listbox" aria-label="Results" style={{ listStyle: 'none', margin: '12px 0 0', padding: 0, maxHeight: 360, overflowY: 'auto' }}>
+        <ul id="pal-list" role="listbox" aria-label="Results" className="m-0 mt-3 max-h-[360px] list-none overflow-y-auto p-0">
           {found.map((it, i) => (
             <li key={it.id} id={`pal-o${i}`} role="option" aria-selected={i === active} aria-label={`${it.label}${it.hint ? `, ${it.hint}` : ''} (${it.group})`}
               onMouseDown={e => e.preventDefault()} onMouseMove={() => i !== active && setActive(i)} onClick={() => go(it)}
-              style={{ cursor: 'pointer', padding: '6px 8px', borderRadius: token.borderRadius, background: i === active ? token.colorPrimaryBg : undefined }}>
+              className={cn('min-h-11 cursor-pointer rounded-lg px-2 py-1.5', i === active && 'bg-accent')}>
               <Flex align="center" gap={12}>
                 {it.icon}
                 <Flex vertical style={{ flex: 1, minWidth: 0 }}><Typography.Text ellipsis>{it.label}</Typography.Text>{it.hint && <Typography.Text type="secondary" ellipsis>{it.hint}</Typography.Text>}</Flex>
-                <Typography.Text type="secondary" style={{ fontSize: 12 }}>{it.group}</Typography.Text>
+                <Typography.Text type="secondary" className="text-xs">{it.group}</Typography.Text>
               </Flex>
             </li>
           ))}
         </ul>
-      ) : <Typography.Paragraph type="secondary" role="status" style={{ margin: '12px 0 0' }}>Nothing found. Try a card name, a store, or “free money”.</Typography.Paragraph>}
-      <Typography.Paragraph type="secondary" aria-hidden="true" style={{ margin: '12px 0 0', fontSize: 12 }}>↑ ↓ to move · Enter to open · Esc to close</Typography.Paragraph>
+      ) : <Typography.Paragraph type="secondary" role="status" className="mt-3">Nothing found. Try a card name, a store, or “free money”.</Typography.Paragraph>}
+      <Typography.Paragraph type="secondary" aria-hidden="true" className="mt-3 text-xs">↑ ↓ to move · Enter to open · Esc to close</Typography.Paragraph>
     </Modal>
   );
 }

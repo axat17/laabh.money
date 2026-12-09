@@ -1,13 +1,13 @@
 // Navigation + route titles for the app shell (sidebar, rail, tab bar, top bar, command palette, document titles).
 import {
-  BadgeCheck, BellRing, Calculator, CalendarDays, FileText, Lightbulb, Repeat, CirclePlus, Coins, CreditCard, Gift, Info, LayoutGrid, Map, PartyPopper, Plane, RefreshCw, Save, Scale, Sparkles, UserRound, type LucideIcon, MapPin } from 'lucide-react';
+  BadgeCheck, BellRing, Calculator, CalendarDays, FileText, Lightbulb, Repeat, CirclePlus, Coins, Gift, House, Info, LayoutGrid, Map, PartyPopper, Plane, RefreshCw, Save, Scale, Sparkles, UserRound, type LucideIcon, MapPin } from 'lucide-react';
 import { TOOLS } from '../features/tools/registry';
 import { authEnabled } from '../lib/auth/config';
 
 export interface NavItem { to: string; label: string; short?: string; icon: LucideIcon; desc?: string; match?: (p: string) => boolean }
-/** The 3 main tabs + a quiet "More" (docs/UX-SPEC.md). */
+/** Home, Which card?, Free money + a quiet "More" (docs/UX-SPEC.md): the phone's bottom tab bar. */
 export const TABS: NavItem[] = [
-  { to: '/', label: 'My cards', icon: CreditCard, match: p => p === '/' || p === '/add' || p.startsWith('/card/') },
+  { to: '/', label: 'Home', icon: House, match: p => p === '/' || p === '/add' || p.startsWith('/card/') },
   { to: '/which-card', label: 'Which card?', icon: Sparkles, match: p => p.startsWith('/which-card') },
   { to: '/free-money', label: 'Free money', icon: Gift, match: p => p.startsWith('/free-money') },
   { to: '/more', label: 'More', icon: LayoutGrid, match: () => true },
@@ -39,7 +39,7 @@ export const MORE_NAV: NavItem[] = [
 export const DEFAULT_TITLE = 'PerkPilot — which credit card to use, and free money reminders';
 /** Titles for routes whose title doesn't depend on data. Card / answer pages set their own. */
 export const ROUTE_TITLES: Record<string, string> = {
-  '/': 'My cards', '/add': 'Add cards', '/which-card': 'Which card?', '/free-money': 'Free money', '/more': 'More',
+  '/': 'Home', '/add': 'Add cards', '/which-card': 'Which card?', '/free-money': 'Free money', '/more': 'More',
   '/worth-it': 'Is my card worth it?', '/more-to-get': 'More you can get', '/subscriptions': 'Subscriptions', '/report': 'Month & year report',
   '/calendar': 'Reminders calendar', '/backup': 'Save or move my cards', '/about': 'How PerkPilot works', '/privacy': 'Privacy',
   '/methodology': 'How we count', '/faq': 'Questions', '/disclaimer': 'Small print', '/terms': 'Terms of use', '/cookies': 'Cookies and storage', '/near-me': 'Stores near me', '/alerts': 'Store alerts', '/admin': 'Admin',
