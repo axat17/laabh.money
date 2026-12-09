@@ -1,4 +1,4 @@
-import { useId } from 'react';
+import { useId, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Plus } from 'lucide-react';
 import { addDays, addMonths, diffDays, prettyDate } from '../../lib/dates';
@@ -17,6 +17,25 @@ import { PageHeader } from '../../ui/PageHeader';
 import { ProgressBar } from '../../ui/Progress';
 import { Surface } from '../../ui/Surface';
 import { CalendarButton, dollars, Stepper, useToolCtx } from './shared';
+import { Button as AntBtn, Input } from 'antd';
+import { parseMoney } from '../../lib/v5/purchase';
+
+/** "I just spent $40": add (or take away) a purchase instead of retyping the total. */
+function AddPurchase({ name, onAdd }: { name: string; onAdd: (delta: number) => void }) {
+  const id = useId();
+  const [t, setT] = useState('');
+  const n = parseMoney(t);
+  return (
+    <div className="bn-add">
+      <label className="stepper-label" htmlFor={id}>Add a purchase</label>
+      <div className="bn-add-row">
+        <Input id={id} size="large" prefix="$" inputMode="decimal" placeholder="Like 40" value={t} onChange={e => setT(e.target.value.replace(/[^0-9.,]/g, ''))} aria-label={`Amount to add to ${name}`} />
+        <AntBtn size="large" disabled={!(n > 0)} aria-label={`Add ${dollars(n)} to ${name}`} onClick={() => { onAdd(n); setT(''); }}>Add</AntBtn>
+        <AntBtn size="large" disabled={!(n > 0)} aria-label={`Take ${dollars(n)} away from ${name}`} onClick={() => { onAdd(-n); setT(''); }}>Take away</AntBtn>
+      </div>
+    </div>
+  );
+}
 
 function BonusCard({ c }: { c: Card }) {
   const { wallet, actions } = useToolCtx();
@@ -41,11 +60,15 @@ function BonusCard({ c }: { c: Card }) {
         </div>
         {!p || !st ? <p className="muted">Tell us the day you got it, and we’ll show how much to spend each week.</p> : <>
           <Stepper label="How much have you spent on it so far?" value={p.spentUsd} onChange={v => actions.setBonus(c.id, { startDate: p.startDate, spentUsd: v })} step={100} />
+          <AddPurchase name={shortName(c)} onAdd={d => actions.setBonus(c.id, { startDate: p.startDate, spentUsd: Math.max(0, p.spentUsd + d) })} />
           <div className="bn-progress">
             <ProgressBar value={Math.min(p.spentUsd, b.spendUsd)} max={b.spendUsd} label="Welcome bonus progress" tone={st.done ? 'success' : 'brand'} />
             {st.done ? <Callout tone="success">You did it! The bonus should show up in a few weeks.</Callout>
               : st.expired ? <Callout tone="warning">The time for this bonus ended on {prettyDate(st.deadline)}. Your bank can tell you more.</Callout>
-              : <p data-testid="bonus-left">You’ve spent {dollars(p.spentUsd)} of {dollars(b.spendUsd)}. <strong>{dollars(st.remaining)} to go by {prettyDate(st.deadline)}</strong>{pace ? ` — ${pace}.` : '.'}</p>}
+              : <>
+                <p data-testid="bonus-left">You’ve spent {dollars(p.spentUsd)} of {dollars(b.spendUsd)}. <strong>{dollars(st.remaining)} to go by {prettyDate(st.deadline)}</strong>.</p>
+                <p className="bn-pace" data-testid="bonus-pace"><strong>{st.daysLeft} {st.daysLeft === 1 ? 'day' : 'days'} left.</strong>{pace ? ` Spend ${pace} to make it.` : ''}</p>
+              </>}
           </div>
         </>}
       </div>

@@ -20,6 +20,7 @@ import { OnVelvet } from '../kit/OnVelvet';
 import { PageHeader } from '../kit/PageHeader';
 import { Panel } from '../kit/Panel';
 import { useToast } from '../kit/toast';
+import { UsageBar } from '../features/v5/shared';
 
 function MonthPicker({ card }: { card: Card }) {
   const { actions } = useWallet();
@@ -41,6 +42,10 @@ function MonthPicker({ card }: { card: Card }) {
   );
 }
 
+type Lane = 'monthly' | 'quarterly' | 'semiannual' | 'annual';
+const LANES: { value: Lane; label: string }[] = [
+  { value: 'monthly', label: 'Every month' }, { value: 'quarterly', label: 'Every 3 months' }, { value: 'semiannual', label: 'Twice a year' }, { value: 'annual', label: 'Once a year' },
+];
 const keyOf = (i: BenefitInstance) => `${i.card.id}-${i.benefit.id}`;
 
 function Item({ i, groupDate, onToggle, justDone }: { i: BenefitInstance; groupDate?: string | null; onToggle: () => void; justDone?: boolean }) {
@@ -87,6 +92,7 @@ export default function FreeMoneyPage() {
   const today = useToday();
   const toast = useToast();
   const [only, setOnly] = useState<string | null>(null);
+  const [lane, setLane] = useState<Lane | null>(null);
   // Rows ticked a moment ago stay in place briefly so the tick animation can play, then move to "Done".
   const [recent, setRecent] = useState<Set<string>>(new Set());
   const timers = useRef<number[]>([]);
@@ -95,7 +101,7 @@ export default function FreeMoneyPage() {
   const left = moneyLeft(cards, wallet, today);
   const month = endsThisMonth(all, today);
   const withMoney = [...new Set(all.map(i => i.card.id))].map(id => all.find(i => i.card.id === id)!.card);
-  const inst = only ? all.filter(i => i.card.id === only) : all;
+  const inst = all.filter(i => (!only || i.card.id === only) && (!lane || i.benefit.period === lane));
   const open = inst.filter(i => !i.used || recent.has(keyOf(i)));
   const done = inst.filter(i => i.used && !recent.has(keyOf(i)));
   const seen = new Set<string>(); // one month picker per card
@@ -108,11 +114,12 @@ export default function FreeMoneyPage() {
   const toggle = (i: BenefitInstance) => {
     if (!i.usedKey) return;
     const k = keyOf(i), key = i.usedKey, was = i.used;
-    actions.toggleUsed(key);
+    const entry = { date: today, valueUsd: i.benefit.period === 'multiyear' ? i.benefit.valueUsd / 4 : i.benefit.valueUsd };
+    actions.toggleUsedWith(key, entry); // remembers the day and the dollar value (undo removes both)
     if (!was) {
       setRecent(s => new Set(s).add(k));
       timers.current.push(window.setTimeout(() => setRecent(s => { const n = new Set(s); n.delete(k); return n; }), 900));
-      toast({ text: `Nice! ${moneyTitle(i.benefit)} ticked off`, tone: 'success', action: { label: 'Undo', onClick: () => actions.toggleUsed(key) } });
+      toast({ text: `Nice! ${moneyTitle(i.benefit)} ticked off`, tone: 'success', action: { label: 'Undo', onClick: () => actions.toggleUsedWith(key, entry) } });
     }
   };
   const header = <PageHeader title="Free money" what="Your cards give you free money for certain things. If you don’t use it in time, it disappears. Tick it off when you use it." />;
@@ -154,6 +161,10 @@ export default function FreeMoneyPage() {
           options={withMoney.map(c => ({ value: c.id, label: shortName(c) }))} className="fm-filter" />
       )}
 
+      <ChipGroup label="Show free money that comes" value={lane} onChange={setLane} allLabel="All kinds"
+        options={LANES.filter(l => all.some(i => i.benefit.period === l.value))} className="fm-filter fm-lanes" />
+      {only && <UsageBar cardId={only} className="fm-card-usage" />}
+
       {groups.map(g => {
         const sum = g.items.filter(i => !i.used).reduce((s, i) => s + i.benefit.valueUsd, 0);
         const soon = g.date === month.end;
@@ -166,7 +177,10 @@ export default function FreeMoneyPage() {
           </Panel>
         );
       })}
-      {open.length === 0 && (
+      {open.length === 0 && inst.length === 0 && (
+        <Panel padding="lg"><EmptyState art="gift" compact title="Nothing like this right now" role="status">Try another kind, or pick “All kinds”.</EmptyState></Panel>
+      )}
+      {open.length === 0 && inst.length > 0 && (
         <Panel padding="lg"><EmptyState art="done" compact title="You used everything for now. Great job!" role="status">New free money shows up here when it comes back.</EmptyState></Panel>
       )}
       {done.length > 0 && (

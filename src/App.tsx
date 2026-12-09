@@ -28,6 +28,10 @@ const FreeMoneyPage = lazy(() => import('./pages/FreeMoneyPage'));
 const CardPage = lazy(() => import('./pages/CardPage'));
 const BackupPage = lazy(() => import('./pages/BackupPage'));
 const MorePage = lazy(() => import('./pages/MorePage'));
+const WorthItPage = lazy(() => import('./pages/WorthItPage'));
+const MoreToGetPage = lazy(() => import('./pages/MoreToGetPage'));
+const ReportPage = lazy(() => import('./pages/ReportPage'));
+const SubscriptionsPage = lazy(() => import('./pages/SubscriptionsPage'));
 const CalendarPage = lazy(() => import('./pages/CalendarPage'));
 const AccountPage = lazy(() => import('./pages/account/AccountPage'));
 const VerifiedPage = lazy(() => import('./pages/account/AccountPage').then(m => ({ default: m.VerifiedPage })));
@@ -115,6 +119,10 @@ export default function App() {
               <Route path="/card/:id" element={<CardPage />} />
               <Route path="/backup" element={<BackupPage />} />
               <Route path="/more" element={<MorePage />} />
+              <Route path="/worth-it" element={<WorthItPage />} />
+              <Route path="/more-to-get" element={<MoreToGetPage />} />
+              <Route path="/report" element={<ReportPage />} />
+              <Route path="/subscriptions" element={<SubscriptionsPage />} />
               <Route path="/calendar" element={<CalendarPage />} />
               <Route path="/about" element={<Content.about />} />
               <Route path="/privacy" element={<LegalPage doc="privacy" />} />

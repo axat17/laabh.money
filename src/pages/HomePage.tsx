@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Button, Dropdown, Progress, Statistic, Steps, Timeline } from 'antd';
+import { Button, Dropdown, Statistic, Steps, Timeline } from 'antd';
 import { ArrowRight, BadgeCheck, CalendarClock, ChevronRight, CreditCard, Ellipsis, Gift, Info, Lightbulb, Lock, Plus, Sparkles, Trash2, UserRoundX } from 'lucide-react';
 import { CardSearch, PopularCards } from '../components/CardChooser';
 import { TellUs } from '../components/Feedback';
@@ -26,6 +26,8 @@ import { OnVelvet } from '../kit/OnVelvet';
 import { PageHeader } from '../kit/PageHeader';
 import { Panel } from '../kit/Panel';
 import { useToast } from '../kit/toast';
+import { TodayPanel } from '../features/v5/TodayPanel';
+import { ScorePanel, UsageBar } from '../features/v5/shared';
 
 const longDate = (ymd: string) => { const [y, m, d] = parseYMD(ymd); return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }); };
 
@@ -208,7 +210,6 @@ function YearStats({ today }: { today: string }) {
   const ml = useMemo(() => moneyLeft(cards, wallet, today), [cards, wallet, today]);
   const fees = useMemo(() => walletSummary(cards, wallet.cardIds).totalFees, [cards, wallet.cardIds]);
   const total = ml.used + ml.remaining;
-  const pct = total > 0 ? Math.round((ml.used / total) * 100) : 0;
   return (
     <Panel className="year" title={`${today.slice(0, 4)} so far`}>
       <div className="year-stats">
@@ -216,12 +217,7 @@ function YearStats({ today }: { today: string }) {
         <Statistic title="Still to use this year" value={usd(ml.remaining)} />
         <Statistic title="Yearly fees" value={usd(fees)} />
       </div>
-      {total > 0 && (
-        <div className="year-bar">
-          <p className="pp-small pp-muted">{pct}% of this year’s free money used</p>
-          <Progress percent={pct} showInfo={false} strokeLinecap="round" aria-label="Free money used this year" aria-valuetext={`${usd(ml.used)} of ${usd(total)}`} />
-        </div>
-      )}
+      {total > 0 && <UsageBar className="year-usage" />}
     </Panel>
   );
 }
@@ -240,10 +236,12 @@ function Dashboard() {
       <div className="dash-grid">
         <MonthHero inst={inst} today={today} />
         <QuickAnswers today={today} />
+        <TodayPanel />
         <WalletRow />
         <ComingUp inst={inst} today={today} />
         <div className="dash-side">
           <YearStats today={today} />
+          <ScorePanel compact />
           {tip
             ? <Panel tone="gold" as="aside" className="tip-card" aria-label="Tip of the day"><Lightbulb size={22} strokeWidth={1.5} aria-hidden="true" /><p><strong>Tip of the day</strong><span>{tip}</span></p></Panel>
             : <p className="pp-badge is-ok"><BadgeCheck size={16} aria-hidden="true" />Nothing to tick off right now</p>}

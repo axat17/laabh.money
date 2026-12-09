@@ -21,6 +21,7 @@ import { OnVelvet } from '../kit/OnVelvet';
 import { PageHeader } from '../kit/PageHeader';
 import { Panel } from '../kit/Panel';
 import { useToast } from '../kit/toast';
+import { UsageBar } from '../features/v5/shared';
 import { usePageTitle } from '../lib/usePageTitle';
 
 const CAP_WORDS = { annual: 'a year', monthly: 'a month', quarterly: 'every 3 months' } as const;
@@ -103,6 +104,7 @@ export default function CardPage() {
                 <h2 id="v-h" className="pp-eyebrow">Is this card worth it?</h2>
                 <p className="cp-verdict-head">{v.headline}</p>
                 <p className="cp-verdict-detail">{v.detail}</p>
+                {owned && card.annualFeeUsd > 0 && <Link className="pp-more-link" to="/worth-it">Check it against your spending<ChevronRight size={16} aria-hidden="true" /></Link>}
               </div>
             </div>
           </Panel>
@@ -138,7 +140,7 @@ export default function CardPage() {
 
         <div className="page cp-side">
           <Panel title="Free money" description={freeTotal > 0 ? <span data-testid="card-free-year">Up to {usd(freeTotal)} a year</span> : undefined}
-            footer={owned && card.benefits.length > 0 ? <Link className="pp-more-link" to="/free-money">Tick off what you’ve used<ChevronRight size={16} aria-hidden="true" /></Link> : undefined}>
+            footer={owned && card.benefits.length > 0 ? <><UsageBar cardId={card.id} /><Link className="pp-more-link" to="/free-money">Tick off what you’ve used<ChevronRight size={16} aria-hidden="true" /></Link></> : undefined}>
             {card.benefits.length === 0
               ? <p className="pp-muted cp-nofree">This card doesn’t give extra free money for things like Uber or travel. That’s OK — it still pays you back every time you shop.</p>
               : <ul className="ui-list">{card.benefits.map(b => {

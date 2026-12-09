@@ -12,7 +12,7 @@ import { Panel } from '../kit/Panel';
 export const MORE_ITEMS = MORE_NAV.map(i => ['', i.label, i.desc ?? '', i.to] as const);
 
 const TINTS: Record<string, Tint> = {
-  '/calendar': 'indigo', '/near-me': 'teal', '/planner': 'green', '/add-next': 'violet', '/compare': 'sky', '/trip': 'sky', '/rotating': 'amber',
+  '/worth-it': 'green', '/more-to-get': 'amber', '/subscriptions': 'violet', '/report': 'sky', '/calendar': 'indigo', '/near-me': 'teal', '/planner': 'green', '/add-next': 'violet', '/compare': 'sky', '/trip': 'sky', '/rotating': 'amber',
   '/bonuses': 'rose', '/points': 'amber', '/transfers': 'teal', '/backup': 'green', '/about': 'slate', '/account': 'amber',
 };
 const HELP = ['/backup', '/about', '/account'];

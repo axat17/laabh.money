@@ -1,6 +1,6 @@
-import { useCallback, useEffect, useMemo, useRef } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { Alert, Collapse } from 'antd';
+import { Alert, Collapse, Input } from 'antd';
 import { ChevronRight, HelpCircle, Sparkles } from 'lucide-react';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/ui';
 import { useData } from '../lib/data';
@@ -19,8 +19,9 @@ import { OnVelvet } from '../kit/OnVelvet';
 import { PageHeader } from '../kit/PageHeader';
 import { Panel } from '../kit/Panel';
 import { SearchCombobox } from '../kit/SearchCombobox';
+import { moneyExact, parseMoney, rankPurchase } from '../lib/v5/purchase';
 
-function Answer({ rows, words, hint, store }: { rows: RateInfo[]; words: string; hint?: string; store?: Merchant }) {
+function Answer({ rows: baseRows, words, hint, store, amount = 0 }: { rows: RateInfo[]; words: string; hint?: string; store?: Merchant; amount?: number }) {
   const { cards } = useData();
   const ctx = useValuationCtx();
   const today = useToday();
@@ -30,6 +31,10 @@ function Answer({ rows, words, hint, store }: { rows: RateInfo[]; words: string;
     if (!wide) ref.current?.scrollIntoView?.({ block: 'start', behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     ref.current?.focus({ preventScroll: true });
   }, [words]);
+  // With an amount, cards are ranked by dollars on that purchase (points turned into dollars; portal-only rates stay out).
+  const ranked = useMemo(() => amount > 0 ? rankPurchase(baseRows, amount) : null, [baseRows, amount]);
+  const rows = ranked ? ranked.map(r => r.rate) : baseRows;
+  const cash = (r: RateInfo) => ranked?.find(x => x.rate === r)?.valueUsd ?? 0;
   const best = rows[0];
   usePageTitle(`Which card for ${words}?`);
   const caveats = plainCaveats(best, { categoryHint: hint, store, today });
@@ -46,6 +51,7 @@ function Answer({ rows, words, hint, store }: { rows: RateInfo[]; words: string;
               <h2 id="ans-h" className="wc-use">Use your {shortName(best.card)}</h2>
               <p className="wc-figure" data-testid="answer-per100"><span className="wc-amt num">{money100(per100(best))}</span> <span className="wc-per">back for every $100</span></p>
               {portal && <p className="wc-portal">{portal}</p>}
+              {ranked && <p className="wc-purchase" data-testid="answer-purchase">On {moneyExact(amount).replace(/\.00$/, '')}: about <strong className="num">{moneyExact(ranked[0].valueUsd)}</strong> back.</p>}
               <p className="wc-reason">{plainReason(best, words)}</p>
             </div>
           </div>
@@ -57,12 +63,12 @@ function Answer({ rows, words, hint, store }: { rows: RateInfo[]; words: string;
             description={<ul>{caveats.map(c => <li key={c}>{c}</li>)}</ul>} />
         )}
         {rows.length > 1 && (
-          <Panel className="wc-compare" title={`All your cards for ${words}`} titleAs="h3" description="Dollars back for every $100 you spend.">
-            <BarCompare label={`Your cards for ${words}`} format={money100} rows={rows.map((r, i) => ({
-              id: r.card.id, value: per100(r), highlight: i === 0,
+          <Panel className="wc-compare" title={`All your cards for ${words}`} titleAs="h3" description={ranked ? `Dollars back on ${moneyExact(amount).replace(/\.00$/, '')}.` : 'Dollars back for every $100 you spend.'}>
+            <BarCompare label={`Your cards for ${words}`} format={ranked ? moneyExact : money100} rows={rows.map((r, i) => ({
+              id: r.card.id, value: ranked ? cash(r) : per100(r), highlight: i === 0,
               lead: <CardArt card={r.card} size="sm" />,
               label: <Link to={`/card/${r.card.id}`} className="wc-bar-link">{shortName(r.card)}</Link>,
-              note: portalLine(r) ?? undefined,
+              note: [ranked?.find(x => x.rate === r)?.capApplied ? 'Part of this is over the spending limit, so it earns less.' : null, portalLine(r)].filter(Boolean).join(' ') || undefined,
             }))} />
           </Panel>
         )}
@@ -97,6 +103,8 @@ export default function WhichCardPage() {
   const ctx = useValuationCtx();
   const today = useToday();
   const nav = useNavigate();
+  const [amountText, setAmountText] = useState('');
+  const amount = parseMoney(amountText);
   const store = storeParam ? merchants.find(m => norm(m.name) === norm(storeParam)) : undefined;
   const tile = category ? tileFor(category) : undefined;
   const rows = useMemo(() => {
@@ -108,14 +116,20 @@ export default function WhichCardPage() {
   const header = <PageHeader title="Which card?" what="Tap what you’re buying. We’ll tell you which of your cards gives the most back." docTitle={rows.length ? false : 'Which card?'} />;
   if (!owned.length) return <div className="page">{header}<NoCardsYet why="Add your cards first so we can pick the best one." /></div>;
   const answer = rows.length > 0 && (store
-    ? <Answer rows={rows} words={store.name} store={store} />
-    : tile && <Answer rows={rows} words={tile.words} hint={categoryById(tile.id)?.hint} />);
+    ? <Answer rows={rows} words={store.name} store={store} amount={amount} />
+    : tile && <Answer rows={rows} words={tile.words} hint={categoryById(tile.id)?.hint} amount={amount} />);
   return (
     <div className="page">
       {header}
       <div className="wc-layout">
         <div className="wc-picker">
           <Panel padding="md" className="wc-search"><StoreSearch onPick={m => nav(`/which-card/store/${encodeURIComponent(m.name)}`)} /></Panel>
+          <Panel padding="md" className="wc-amount">
+            <label className="pp-field-label" htmlFor="wc-amount">How much are you spending? (you can skip this)</label>
+            <Input id="wc-amount" size="large" prefix="$" inputMode="decimal" placeholder="Like 250" value={amountText} allowClear autoComplete="off"
+              onChange={e => setAmountText(e.target.value.replace(/[^0-9.,]/g, ''))} aria-describedby="wc-amount-help" />
+            <p id="wc-amount-help" className="pp-small pp-muted">We’ll show how many dollars each card gives back on that.</p>
+          </Panel>
           <nav aria-label="What are you buying?">
             <ul className="cat-grid">
               {CATEGORY_TILES.map(t => {
