@@ -16,8 +16,8 @@ Supabase dashboard. Visitors still get a fast, free static site — they never q
  card-watch bot (GitHub Actions, daily)  --bot_submit(token)-->  proposals (open)
  feedback form (visitors)                --insert------------->  feedback (new)
  admin in #/admin  -- accept/reject --> catalog_items (draft/published) --trigger--> catalog_history
- admin "Publish"   -- admin_publish() --> pg_net POST Cloudflare deploy hook --> build
- build (Cloudflare)-- scripts/catalog/pull.ts reads published rows (anon, RLS) --> public/data/*.json
+ admin "Publish"   -- admin_publish() --> pg_net POST GitHub repository_dispatch (or Cloudflare hook) --> build
+ build (Actions)   -- scripts/catalog/pull.ts reads published rows (anon, RLS) --> public/data/*.json
                       (falls back to the committed JSON if Supabase is unreachable or empty)
 ```
 
@@ -33,7 +33,7 @@ Supabase dashboard. Visitors still get a fast, free static site — they never q
 
 ## RPCs (each re-checks `is_admin()`)
 `admin_status()`, `admin_decide_proposal(id, accept, value?, note?)`, `admin_publish()`,
-`admin_set_deploy_hook(url)`, `admin_create_bot_token(label)` (raw token shown once),
+`admin_set_deploy_hook(url)`, `admin_set_github_publish(repo, token)`, `admin_create_bot_token(label)` (raw token shown once),
 `admin_list_bot_tokens()`, `admin_revoke_bot_token(id)`. Bot: `bot_submit(token, summary, proposals)`.
 
 ## Admin screens (`#/admin`, only rendered when `admin_status()` succeeds)
@@ -50,3 +50,5 @@ Supabase dashboard. Visitors still get a fast, free static site — they never q
    "Import starting data" (one-time upsert of the bundled JSON into catalog_items).
 
 Seed SQL for CLI users: supabase/migrations/20261209000400_seed_catalog.sql.
+
+Hosting with a private repo: docs/HOSTING-GITHUB-PRIVATE.md (GitHub) or docs/HOSTING-CLOUDFLARE.md.
