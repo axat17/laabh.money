@@ -1,9 +1,32 @@
-// Wallet state: persistence (localStorage 'laabh.v1'), migration, share links, export/import.
+// Wallet state: persistence (localStorage 'perkpilot.v1'; read once from the pre-rename key 'laabh.v1'), migration, share links, export/import.
 // The full state shape (incl. balances, bonusProgress, spendProfile) is defined here; tools features only read/write it via actions.
 import { z } from 'zod';
 import { isValidYMD } from './dates';
 
-export const STORAGE_KEY = 'laabh.v1';
+export const STORAGE_KEY = 'perkpilot.v1';
+/** Key used before the Laabh → PerkPilot rename. Read once, copied to STORAGE_KEY, then removed. */
+export const LEGACY_STORAGE_KEY = 'laabh.v1';
+const LEGACY_PREFIX = 'laabh.', PREFIX = 'perkpilot.';
+
+/**
+ * Moves every pre-rename "laabh.*" key (theme, tool choices, sync bookkeeping…) to "perkpilot.*".
+ * Never overwrites a newer value; old keys are removed afterwards. Safe to call on every start.
+ */
+export function migrateLegacyKeys(storage: (KV & { length: number; key(i: number): string | null }) | null): number {
+  if (!storage) return 0;
+  let moved = 0;
+  try {
+    const old: string[] = [];
+    for (let i = 0; i < storage.length; i++) { const k = storage.key(i); if (k?.startsWith(LEGACY_PREFIX)) old.push(k); }
+    for (const k of old) {
+      const nk = PREFIX + k.slice(LEGACY_PREFIX.length);
+      const v = storage.getItem(k);
+      if (v != null && storage.getItem(nk) == null) { storage.setItem(nk, v); moved++; }
+      storage.removeItem(k);
+    }
+  } catch { /* storage blocked or full: keep the old keys, loadWallet still reads the legacy wallet */ }
+  return moved;
+}
 export const STATE_VERSION = 1;
 
 const Ymd = z.string().refine(isValidYMD, 'bad date');
@@ -68,7 +91,13 @@ export interface KV { getItem(k: string): string | null; setItem(k: string, v: s
 export function loadWallet(storage: KV | null): { wallet: WalletState; corrupt: boolean } {
   if (!storage) return { wallet: emptyWallet(), corrupt: false };
   let text: string | null = null;
-  try { text = storage.getItem(STORAGE_KEY); } catch { return { wallet: emptyWallet(), corrupt: false }; }
+  try {
+    text = storage.getItem(STORAGE_KEY);
+    if (text == null) {
+      text = storage.getItem(LEGACY_STORAGE_KEY);
+      if (text != null) { try { storage.setItem(STORAGE_KEY, text); storage.removeItem(LEGACY_STORAGE_KEY); } catch { /* keep reading the old key */ } }
+    }
+  } catch { return { wallet: emptyWallet(), corrupt: false }; }
   if (text == null) return { wallet: emptyWallet(), corrupt: false };
   try { return { wallet: migrate(JSON.parse(text)), corrupt: false }; }
   catch {
@@ -118,21 +147,46 @@ export function decodeWallet(code: string): WalletState | null {
     return migrate(parsed);
   } catch { return null; }
 }
-export function shareUrl(w: WalletState, loc: { origin: string; pathname: string }, hash = '#/wallet'): string {
-  return `${loc.origin}${loc.pathname}?w=${encodeWallet(w)}${hash}`;
+/**
+ * "Secret link". The cards ride in the URL fragment (after #), which browsers never send to the web server,
+ * so they cannot end up in server logs: https://perkpilot.app/#/load?w=1.xxxx
+ */
+export function shareUrl(w: WalletState, loc: { origin: string; pathname: string }): string {
+  return `${loc.origin}${loc.pathname}#/load?w=${encodeWallet(w)}`;
 }
 export function readShareParam(search: string): string | null {
   const v = new URLSearchParams(search).get('w');
   return v || null;
 }
+/** Finds a secret-link code: new links carry it in the fragment (#/load?w=…), old links in the query (?w=…#/…). */
+export function readShareCode(loc: { search: string; hash: string }): { code: string; legacy: boolean } | null {
+  const q = loc.hash.indexOf('?');
+  const inHash = q >= 0 ? readShareParam(loc.hash.slice(q)) : null;
+  if (inHash) return { code: inHash, legacy: false };
+  const old = readShareParam(loc.search);
+  return old ? { code: old, legacy: true } : null;
+}
+/** The same address without the secret-link code (query and fragment), for history.replaceState. */
+export function withoutShareCode(href: string): string {
+  const u = new URL(href);
+  u.searchParams.delete('w');
+  let hash = u.hash;
+  const q = hash.indexOf('?');
+  if (q >= 0) {
+    const p = new URLSearchParams(hash.slice(q + 1)); p.delete('w');
+    const route = hash.slice(0, q) === '#/load' ? '#/' : hash.slice(0, q);
+    hash = route + (p.toString() ? `?${p}` : '');
+  } else if (hash === '#/load') hash = '#/';
+  return `${u.origin}${u.pathname}${u.search}${hash}`;
+}
 
 // ---------- export / import ----------
-export const exportJson = (w: WalletState) => JSON.stringify({ app: 'laabh', ...w }, null, 2);
+export const exportJson = (w: WalletState) => JSON.stringify({ app: 'perkpilot', ...w }, null, 2);
 /** Strict import: must be valid JSON and a valid wallet; unknown fields ignored. */
 export function importJson(text: string): { ok: true; wallet: WalletState } | { ok: false; error: string } {
   let raw: unknown;
   try { raw = JSON.parse(text); } catch { return { ok: false, error: 'That file is not valid JSON.' }; }
-  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return { ok: false, error: 'That file is not a Laabh wallet export.' };
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return { ok: false, error: 'That file is not a PerkPilot wallet export.' };
   const { app: _app, ...rest } = raw as Record<string, unknown>;
   const r = WalletSchema.safeParse(rest);
   if (!r.success) return { ok: false, error: 'Wallet file is invalid: ' + r.error.issues.slice(0, 2).map(i => `${i.path.join('.')} ${i.message}`).join('; ') };

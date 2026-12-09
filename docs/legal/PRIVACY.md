@@ -18,7 +18,7 @@
 
 ## 1. Who we are
 
-Laabh ("we", "us", "our") is a free, open-source, non-commercial website at https://laabh.money and related iOS and Android apps (the "Service"). It helps people in the United States get more out of the credit cards they already have. Laabh is run by one individual as a personal learning project. It has never been monetized: there are no ads, paid features, affiliate links, donations or sponsorships.
+PerkPilot ("we", "us", "our") is a free, open-source, non-commercial website at https://perkpilot.app and related iOS and Android apps (the "Service"). It helps people in the United States get more out of the credit cards they already have. PerkPilot is run by one individual as a personal learning project. It has never been monetized: there are no ads, paid features, affiliate links, donations or sponsorships.
 
 This Privacy Policy explains what information the Service handles, why, where it is kept, for how long, and the choices and rights you have. It should be read together with our [Terms of Service](TERMS.md) and [Cookie and Storage Notice](COOKIES.md).
 
@@ -31,7 +31,7 @@ This Privacy Policy explains what information the Service handles, why, where it
 - We do **not** ask for or collect card numbers, bank account numbers, bank logins, transactions or spending amounts.
 - We do **not** use your information for automated decisions that have legal or similarly significant effects.
 
-## 3. Using Laabh without an account
+## 3. Using PerkPilot without an account
 
 You can use all core features without an account.
 
@@ -77,7 +77,7 @@ The credit card information in the Service is compiled from public sources. Once
 
 We use the following providers to operate the Service. They process information on our behalf or as independent operators of their own services, under their own terms and privacy policies.
 
-| Provider | What it does for Laabh | Information involved | Privacy policy |
+| Provider | What it does for PerkPilot | Information involved | Privacy policy |
 |---|---|---|---|
 | GitHub (GitHub Pages) | Hosts the website and the open-source code | Like any web host, GitHub may log technical data such as your IP address and the requested web address (which includes wallet data if you open a backup link) when you load the website | https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement |
 | Supabase | Authentication and database for optional accounts | Email, password hash, account timestamps, 2FA settings, wallet data; technical request data | https://supabase.com/privacy |
@@ -85,7 +85,7 @@ We use the following providers to operate the Service. They process information 
 | OpenStreetMap Overpass API | Finds nearby places, only when you tap "Stores near me" | Rounded location (about 1 km) and your IP address | https://osmfoundation.org/wiki/Privacy_Policy and the policy of the Overpass server operator |
 | Apple App Store / Google Play (mobile apps only) | Distributes the mobile apps | Handled by Apple or Google under their own policies when you download the app | https://www.apple.com/legal/privacy/ and https://policies.google.com/privacy |
 
-If you open a link from Laabh to a card issuer's or other third-party website, or report an error through GitHub issues, that website's or GitHub's own privacy policy applies. GitHub issues are public.
+If you open a link from PerkPilot to a card issuer's or other third-party website, or report an error through GitHub issues, that website's or GitHub's own privacy policy applies. GitHub issues are public.
 
 ## 8. Legal bases (for visitors outside the United States)
 
@@ -137,7 +137,7 @@ Because we do not track you across websites, sell or share personal information,
 
 ## 14. International users
 
-Laabh is operated from the United States and is focused on U.S. credit cards. If you use the Service from outside the United States, your information (for account users) will be processed in the United States and/or in the region where our providers host their services, which may have data protection laws different from your own. By creating an account, you understand that your information will be processed in this way.
+PerkPilot is operated from the United States and is focused on U.S. credit cards. If you use the Service from outside the United States, your information (for account users) will be processed in the United States and/or in the region where our providers host their services, which may have data protection laws different from your own. By creating an account, you understand that your information will be processed in this way.
 
 ## 15. Contact
 

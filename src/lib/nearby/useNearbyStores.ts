@@ -15,7 +15,7 @@ export interface UseNearbyStores {
   cancel: () => void;
 }
 const MESSAGES: Record<NearbyError['kind'], string> = {
-  denied: 'Location is turned off for Laabh. You can turn it on in your settings, or pick a store by name.',
+  denied: 'Location is turned off for PerkPilot. You can turn it on in your settings, or pick a store by name.',
   unavailable: 'We could not find where you are. Try again, or pick a store by name.',
   timeout: 'Finding your location took too long. Try again.',
   network: 'Could not reach OpenStreetMap. Check your internet and try again.',

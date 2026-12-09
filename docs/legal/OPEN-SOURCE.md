@@ -1,8 +1,8 @@
 # Open-Source and Third-Party Notices
 
-Laabh's own source code is licensed under the **MIT License** (see [`LICENSE`](../../LICENSE)), Copyright (c) 2026 Laabh contributors.
+PerkPilot's own source code is licensed under the **MIT License** (see [`LICENSE`](../../LICENSE)), Copyright (c) 2026 PerkPilot contributors.
 
-Laabh is built with the open-source software and open data listed below. Each component is the property of its respective authors and is used under its own license. Full license texts are included in each package's directory under `node_modules/` after installation, and at each project's homepage.
+PerkPilot is built with the open-source software and open data listed below. Each component is the property of its respective authors and is used under its own license. Full license texts are included in each package's directory under `node_modules/` after installation, and at each project's homepage.
 
 This list covers the direct dependencies declared in `package.json` as of December 9, 2026. Those packages have their own (transitive) dependencies, which are also under open-source licenses; a complete list can be produced with a tool such as `npx license-checker --production`. **Keep this file updated when dependencies change** (for example, when Ant Design is added).
 

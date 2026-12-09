@@ -18,7 +18,7 @@ export interface SeoData {
   curatedNames: string[];
 }
 export interface SeoOptions {
-  siteUrl: string;          // absolute, no trailing slash, e.g. https://laabh.money
+  siteUrl: string;          // absolute, no trailing slash, e.g. https://perkpilot.app
   today: YMD;               // the date used for bonuses that change every 3 months
   storeLimit: number;       // max store pages (curated stores are always included)
 }
@@ -92,9 +92,9 @@ interface LayoutIn { dir: string; title: string; description: string; h1: string
 function layout(o: SeoOptions, x: LayoutIn): string {
   const root = relRoot(x.dir);
   const canonical = `${o.siteUrl}/${x.dir}`;
-  const crumbs = [{ name: 'Laabh', path: '' }, ...x.crumbs];
+  const crumbs = [{ name: 'PerkPilot', path: '' }, ...x.crumbs];
   const ld = [
-    { '@context': 'https://schema.org', '@type': 'WebPage', name: x.title, description: x.description, url: canonical, inLanguage: 'en-US', isPartOf: { '@type': 'WebSite', name: 'Laabh', url: `${o.siteUrl}/` } },
+    { '@context': 'https://schema.org', '@type': 'WebPage', name: x.title, description: x.description, url: canonical, inLanguage: 'en-US', isPartOf: { '@type': 'WebSite', name: 'PerkPilot', url: `${o.siteUrl}/` } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: `${o.siteUrl}/${c.path}` })) },
     ...(x.ld ?? []),
   ];
@@ -110,7 +110,7 @@ function layout(o: SeoOptions, x: LayoutIn): string {
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="${root}favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Laabh">
+<meta property="og:site_name" content="PerkPilot">
 <meta property="og:title" content="${esc(x.title)}">
 <meta property="og:description" content="${esc(x.description)}">
 <meta property="og:url" content="${esc(canonical)}">
@@ -131,8 +131,8 @@ ${ld.map(l => `<script type="application/ld+json">${jsonLd(l)}</script>`).join('
 ${x.body.html}
 </main>
 <footer>
-<p><a href="${root}cards/">All cards</a><a href="${root}best-card-for/">Best card for…</a><a href="${root}stores/">Stores</a><a href="${root}#/about">About Laabh</a><a href="${root}#/disclaimer">The small print</a></p>
-<p>Laabh is free and is not paid by any bank. Card details change often and can be wrong — always check with the bank before you apply. This is not financial advice.</p>
+<p><a href="${root}cards/">All cards</a><a href="${root}best-card-for/">Best card for…</a><a href="${root}stores/">Stores</a><a href="${root}#/about">About PerkPilot</a><a href="${root}#/disclaimer">The small print</a></p>
+<p>PerkPilot is free and is not paid by any bank. Card details change often and can be wrong — always check with the bank before you apply. This is not financial advice.</p>
 </footer>
 </body>
 </html>
@@ -159,12 +159,12 @@ export function cardPage(card: Card, d: SeoData, o: SeoOptions, ctx: ValuationCt
   const v = verdict(card);
   const bestWords = best.slice(0, 3).map(x => words(x.id, d.categories));
   const bestFor = bestWords.length ? `It gives the most back on ${bestWords.join(', ').replace(/, ([^,]*)$/, ' and $1')}.` : `It gives about ${money100(rates[0]?.dollars ?? 0)} back for every $100 on everything.`;
-  const title = `${card.name}: free money, rewards & which purchases it's best for | Laabh`;
+  const title = `${card.name}: free money, rewards & which purchases it's best for | PerkPilot`;
   const description = `${name}: ${fee(card).toLowerCase()}. ${bestFor}${freeYear ? ` Up to ${usd(freeYear)} a year of free money.` : ''} See about how much you get back for every $100.`;
   const bonus = card.signupBonus;
   const unit = (n: number, u: string) => u === 'usd' ? usd(n) : `${n.toLocaleString('en-US')} ${u}`;
   const body = html`
-<a class="cta" href="${root}#/card/${encodeURIComponent(card.id)}">Open ${name} in Laabh →</a>
+<a class="cta" href="${root}#/card/${encodeURIComponent(card.id)}">Open ${name} in PerkPilot →</a>
 <div class="box"><ul class="plain">
 <li><strong>Yearly fee:</strong> ${fee(card)}${card.firstYearAnnualFeeWaived ? ' (no fee the first year)' : ''}</li>
 <li><strong>Bank:</strong> ${card.issuer} · <strong>Card type:</strong> ${card.network === 'amex' ? 'American Express' : card.network[0].toUpperCase() + card.network.slice(1)}</li>
@@ -195,7 +195,7 @@ ${card.applicationRules.length ? html`<h2>Good to know before you apply</h2><ul 
 <ul class="plain">${card.sources.map(s => html`<li><a href="${safeUrl(s.url)}" rel="nofollow noopener">${s.title ? say(s.title, card) : host(s.url)}</a> <span class="small">(${host(s.url)})</span></li>`)}</ul>
 ${disclaimer(d.meta.generatedAt)}
 <p>Want to know which of <em>your</em> cards to use, and get reminders before free money runs out?</p>
-<a class="cta" href="${root}#/card/${encodeURIComponent(card.id)}">Open ${name} in Laabh →</a>
+<a class="cta" href="${root}#/card/${encodeURIComponent(card.id)}">Open ${name} in PerkPilot →</a>
 <p><a href="${root}cards/">See all cards</a> · ${best.slice(0, 3).map((x, i) => html`${i ? ' · ' : ''}<a href="${root}best-card-for/${x.id}/">Best card for ${words(x.id, d.categories)}</a>`)}</p>`;
   const canonical = `${o.siteUrl}/${dir}`;
   const ld: object[] = [{
@@ -225,7 +225,7 @@ export function categoryPage(id: CategoryId, d: SeoData, o: SeoOptions, ctx: Val
   const rows = rankCategory(d.cards, id, o.today, ctx).slice(0, TOP_CATEGORY);
   const hint = d.categories.find(c => c.id === id)?.hint;
   const top = rows[0];
-  const title = `Best credit card for ${w}: top ${rows.length} cards ranked by money back | Laabh`;
+  const title = `Best credit card for ${w}: top ${rows.length} cards ranked by money back | PerkPilot`;
   const description = top ? `Which credit card gives the most back on ${w}? Right now the ${shortName(top.card)} gives ${per(top)}. See the top ${rows.length} cards, in plain words.` : `Which credit card gives the most back on ${w}?`;
   const body = html`
 ${hint ? html`<p><strong>What counts:</strong> ${say(hint)}</p>` : ''}
@@ -233,7 +233,7 @@ ${hint ? html`<p><strong>What counts:</strong> ${say(hint)}</p>` : ''}
 ${rankTable(rows, root)}
 <p class="small">Ranking as of ${prettyDate(o.today)}. Some bonuses change every 3 months.</p>
 ${disclaimer(d.meta.generatedAt)}
-<p>Laabh tells you which of <em>your</em> cards to use for ${w} — free, no sign-up, your info stays on your phone.</p>
+<p>PerkPilot tells you which of <em>your</em> cards to use for ${w} — free, no sign-up, your info stays on your phone.</p>
 <a class="cta" href="${root}#/which-card/${id}">Which of my cards is best for ${w}? →</a>
 <p><a href="${root}best-card-for/">Best card for other things</a></p>`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: `Best credit cards for ${w}`, itemListOrder: 'https://schema.org/ItemListOrderDescending', numberOfItems: rows.length,
@@ -265,7 +265,7 @@ export function storePage(m: Merchant, slug: string, d: SeoData, o: SeoOptions, 
     ...(/costco/i.test(m.name) && !/gas/i.test(m.name) ? ['Costco stores only take Visa cards (Costco.com takes more).'] : []),
     ...m.overrides.map(ov => { const c = d.cards.find(x => x.id === ov.cardId); return c ? `${shortName(c)}: ${say(ov.note ?? `counts as ${words(ov.category, d.categories)}`, c)}.` : ''; }),
   ].filter(Boolean).map(s => say(s).replace(/\.\.$/, '.')))];
-  const title = `Best credit card for ${m.name}: which card gives the most back | Laabh`;
+  const title = `Best credit card for ${m.name}: which card gives the most back | PerkPilot`;
   const description = `At ${m.name}, purchases usually count as ${w}.${top ? ` The ${shortName(top.card)} gives ${per(top)} there.` : ''} See the top ${rows.length} cards and what to watch out for.`;
   const body = html`
 <p><strong>What it usually counts as:</strong> ${label(m.category, d.categories)}${hint ? html` — ${say(hint)}` : ''}</p>
@@ -285,23 +285,23 @@ function cardsIndex(d: SeoData, o: SeoOptions): Page {
   const dir = 'cards/'; const root = relRoot(dir);
   const byIssuer = new Map<string, Card[]>();
   for (const c of [...d.cards].sort((a, b) => a.name.localeCompare(b.name))) byIssuer.set(c.issuer, [...(byIssuer.get(c.issuer) ?? []), c]);
-  const body = html`<a class="cta" href="${root}#/add">Add my cards in Laabh →</a>
+  const body = html`<a class="cta" href="${root}#/add">Add my cards in PerkPilot →</a>
 ${[...byIssuer.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([iss, cs]) => html`<h2>${iss}</h2><ul class="cols">${cs.map(c => html`<li><a href="${root}cards/${c.id}/">${c.name}</a> <span class="small">· ${fee(c).toLowerCase()}</span></li>`)}</ul>`)}`;
-  return { path: `${dir}index.html`, html: layout(o, { dir, title: `All ${d.cards.length} credit cards: fees, free money and money back, in plain words | Laabh`, description: `Plain-words pages for ${d.cards.length} US credit cards: the yearly fee, about how much you get back for every $100, and the free money each card gives.`, h1: 'All credit cards', lead: 'Pick a card to see what it costs, what you get back, and the free money it gives.', crumbs: [{ name: 'Cards', path: dir }], body }) };
+  return { path: `${dir}index.html`, html: layout(o, { dir, title: `All ${d.cards.length} credit cards: fees, free money and money back, in plain words | PerkPilot`, description: `Plain-words pages for ${d.cards.length} US credit cards: the yearly fee, about how much you get back for every $100, and the free money each card gives.`, h1: 'All credit cards', lead: 'Pick a card to see what it costs, what you get back, and the free money it gives.', crumbs: [{ name: 'Cards', path: dir }], body }) };
 }
 function categoriesIndex(d: SeoData, o: SeoOptions, ctx: ValuationCtx): Page {
   const dir = 'best-card-for/'; const root = relRoot(dir);
   const body = html`<ul class="plain">${ALL_CATS(d.categories).map(id => { const t = rankCategory(d.cards, id, o.today, ctx)[0]; return html`<li><a href="${root}best-card-for/${id}/">Best card for ${words(id, d.categories)}</a>${t ? html` <span class="small">— top pick: ${shortName(t.card)}, ${per(t)}</span>` : ''}</li>`; })}</ul>
 <a class="cta" href="${root}#/which-card">Which of my cards should I use? →</a>`;
-  return { path: `${dir}index.html`, html: layout(o, { dir, title: 'Best credit card for groceries, gas, restaurants and more | Laabh', description: 'Which credit card gives the most money back on groceries, gas, restaurants, flights, hotels and more? Plain-words rankings of every card we know.', h1: 'Best credit card for…', lead: 'Pick what you’re buying to see which cards give the most money back.', crumbs: [{ name: 'Best card for…', path: dir }], body }) };
+  return { path: `${dir}index.html`, html: layout(o, { dir, title: 'Best credit card for groceries, gas, restaurants and more | PerkPilot', description: 'Which credit card gives the most money back on groceries, gas, restaurants, flights, hotels and more? Plain-words rankings of every card we know.', h1: 'Best credit card for…', lead: 'Pick what you’re buying to see which cards give the most money back.', crumbs: [{ name: 'Best card for…', path: dir }], body }) };
 }
 function storesIndex(stores: { m: Merchant; slug: string }[], d: SeoData, o: SeoOptions): Page {
   const dir = 'stores/'; const root = relRoot(dir);
   const groups = new Map<CategoryId, { m: Merchant; slug: string }[]>();
   for (const s of stores) groups.set(s.m.category, [...(groups.get(s.m.category) ?? []), s]);
-  const body = html`<a class="cta" href="${root}#/which-card">Search any store in Laabh →</a>
+  const body = html`<a class="cta" href="${root}#/which-card">Search any store in PerkPilot →</a>
 ${ALL_CATS(d.categories).filter(id => groups.has(id)).map(id => html`<h2>${label(id, d.categories)}</h2><ul class="cols">${groups.get(id)!.map(s => html`<li><a href="${root}stores/${s.slug}/">${s.m.name}</a></li>`)}</ul>`)}`;
-  return { path: `${dir}index.html`, html: layout(o, { dir, title: 'Which credit card to use at popular stores | Laabh', description: `Which credit card gives the most back at ${stores.length} popular stores, from supermarkets and gas stations to restaurants and pharmacies.`, h1: 'Which card to use at popular stores', lead: 'Pick a store to see what it usually counts as and which cards give the most back there.', crumbs: [{ name: 'Stores', path: dir }], body }) };
+  return { path: `${dir}index.html`, html: layout(o, { dir, title: 'Which credit card to use at popular stores | PerkPilot', description: `Which credit card gives the most back at ${stores.length} popular stores, from supermarkets and gas stations to restaurants and pharmacies.`, h1: 'Which card to use at popular stores', lead: 'Pick a store to see what it usually counts as and which cards give the most back there.', crumbs: [{ name: 'Stores', path: dir }], body }) };
 }
 
 // ---------- sitemap / robots ----------

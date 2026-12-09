@@ -2,19 +2,19 @@
 
 **Effective date:** December 9, 2026
 
-This notice explains how Laabh (https://laabh.money and the Laabh mobile apps, the "Service") uses cookies and similar storage on your device. It is part of our [Privacy Policy](PRIVACY.md).
+This notice explains how PerkPilot (https://perkpilot.app and the PerkPilot mobile apps, the "Service") uses cookies and similar storage on your device. It is part of our [Privacy Policy](PRIVACY.md).
 
 ## 1. Summary
 
-- Laabh does **not** use tracking, advertising or analytics cookies, and does not load third-party trackers.
-- Laabh stores a small amount of data in your browser's **local storage** (or the app's storage on your phone). This storage is **strictly necessary** to provide features you ask for, so no consent banner is shown.
+- PerkPilot does **not** use tracking, advertising or analytics cookies, and does not load third-party trackers.
+- PerkPilot stores a small amount of data in your browser's **local storage** (or the app's storage on your phone). This storage is **strictly necessary** to provide features you ask for, so no consent banner is shown.
 - Data in local storage stays on your device. It is not sent to us automatically, except for wallet data you choose to sync with an optional account.
 
 ## 2. What we store on your device
 
 | Item | Type | Purpose | Set when | How long it lasts |
 |---|---|---|---|---|
-| Wallet (`laabh.v1`) | Local storage | Remembers the cards you selected, card-opening months, benefits you ticked and settings | When you use the Service | Until you clear it or clear browser/app data |
+| Wallet (`perkpilot.v1`) | Local storage | Remembers the cards you selected, card-opening months, benefits you ticked and settings | When you use the Service | Until you clear it or clear browser/app data |
 | Theme preference | Local storage | Remembers light or dark mode | When you choose a theme | Until you clear it |
 | Tool preferences (for example, calculator inputs) | Local storage | Remembers values you entered in tools | When you use a tool | Until you clear it |
 | Sync state (only with an account) | Local storage | Keeps track of changes not yet synced, so sync works offline | When you sign in | Until you sign out or clear data |
@@ -24,19 +24,19 @@ The exact key names may change as the Service is updated, but any new item will 
 
 ## 3. Third parties
 
-- **GitHub Pages**, which hosts the website, does not set tracking cookies through Laabh, but it may log technical data such as IP addresses when it serves pages (see the [Privacy Policy](PRIVACY.md)).
+- **GitHub Pages**, which hosts the website, does not set tracking cookies through PerkPilot, but it may log technical data such as IP addresses when it serves pages (see the [Privacy Policy](PRIVACY.md)).
 - **Supabase** (only if you sign in) stores your session in your device's local storage as described above.
-- **OpenStreetMap Overpass API** (only if you tap "Stores near me") receives a direct request from your device; Laabh does not set any cookies for it.
+- **OpenStreetMap Overpass API** (only if you tap "Stores near me") receives a direct request from your device; PerkPilot does not set any cookies for it.
 
 If you follow a link to another website, such as a card issuer's site, that site may use its own cookies under its own policies.
 
 ## 4. Your choices
 
-You can delete everything Laabh stores on your device at any time by clearing your browser's site data for laabh.money, or by clearing the app's data or uninstalling the app. Signing out removes your sign-in session. Note that clearing data also erases a wallet that is not backed up or synced.
+You can delete everything PerkPilot stores on your device at any time by clearing your browser's site data for perkpilot.app, or by clearing the app's data or uninstalling the app. Signing out removes your sign-in session. Note that clearing data also erases a wallet that is not backed up or synced.
 
 ## 5. Do Not Track and Global Privacy Control
 
-Because Laabh does not track you, there is nothing for Do Not Track or Global Privacy Control signals to turn off.
+Because PerkPilot does not track you, there is nothing for Do Not Track or Global Privacy Control signals to turn off.
 
 ## 6. Contact
 

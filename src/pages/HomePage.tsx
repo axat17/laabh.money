@@ -1,7 +1,9 @@
 import { useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowRight, BadgeCheck, CalendarClock, ChevronRight, CreditCard, Gift, Info, Lightbulb, Lock, Plus, Sparkles, Trash2, UserRoundX } from 'lucide-react';
-import { CardSearch, PopularCards, missingCardUrl } from '../components/CardChooser';
+import { Button, Dropdown, Progress, Statistic, Steps, Timeline } from 'antd';
+import { ArrowRight, BadgeCheck, CalendarClock, ChevronRight, CreditCard, Ellipsis, Gift, Info, Lightbulb, Lock, Plus, Sparkles, Trash2, UserRoundX } from 'lucide-react';
+import { CardSearch, PopularCards } from '../components/CardChooser';
+import { TellUs } from '../components/Feedback';
 import { useOwnedCards, useValuationCtx } from '../components/ui';
 import { buildInstances, moneyLeft, walletSummary } from '../lib/benefits';
 import { useData } from '../lib/data';
@@ -15,27 +17,20 @@ import type { CategoryId } from '../lib/schema';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useToday } from '../lib/useToday';
 import { useWallet } from '../lib/useWallet';
-import { ButtonLink } from '../ui/Button';
 import { CardArt } from '../ui/CardArt';
-import { Badge } from '../ui/Chip';
-import { EmptyState } from '../ui/EmptyState';
 import { benefitIcon, categoryIcon, IconTile } from '../ui/icons';
-import { Menu } from '../ui/Menu';
-import { ProgressBar, ProgressRing } from '../ui/Progress';
-import { Stat, Surface } from '../ui/Surface';
-import { Timeline } from '../ui/Timeline';
-import { PageHeader } from '../ui/PageHeader';
-import { useToast } from '../ui/Toast';
+import { EmptyState } from '../kit/EmptyState';
+import { LinkButton } from '../kit/LinkButton';
+import { MoneyRing } from '../kit/MoneyRing';
+import { OnVelvet } from '../kit/OnVelvet';
+import { PageHeader } from '../kit/PageHeader';
+import { Panel } from '../kit/Panel';
+import { useToast } from '../kit/toast';
 
 const longDate = (ymd: string) => { const [y, m, d] = parseYMD(ymd); return new Date(y, m - 1, d).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }); };
 
 // ---------------------------------------------------------------- first visit
-const STEPS = [
-  { icon: CreditCard, title: 'Pick your cards' },
-  { icon: Sparkles, title: 'See which card to use' },
-  { icon: Gift, title: 'Get free-money reminders' },
-] as const;
-const HERO_CARDS = ['amex-gold', 'chase-sapphire-preferred', 'capital-one-venture-x'];
+const HERO_CARDS = ['amex-platinum', 'chase-sapphire-reserve', 'amex-gold'];
 
 function FirstVisit() {
   const { wallet } = useWallet();
@@ -44,36 +39,32 @@ function FirstVisit() {
   const fan = HERO_CARDS.map(cardById).filter((c): c is NonNullable<typeof c> => !!c);
   return (
     <div className="onboard">
-      <section className="ob-hero" aria-labelledby="pitch">
-        <div className="ob-copy">
-          <h1 id="pitch" className="pitch">Tell us which credit cards you have. We’ll tell you which card to use, and remind you about free money your cards give you.</h1>
-          <p className="pitch-sub">Free. No sign-up. Your info stays on your phone.</p>
-          <ol className="ob-steps" aria-label="How it works">
-            {STEPS.map((s, i) => {
-              const state = i === 0 ? (has ? 'done' : 'current') : i === 1 && has ? 'current' : 'todo';
-              return (
-                <li key={s.title} className={`ob-step is-${state}`} aria-current={state === 'current' ? 'step' : undefined}>
-                  <span className="ob-step-dot" aria-hidden="true">{state === 'done' ? <BadgeCheck size={18} /> : <s.icon size={18} />}</span>
-                  <span className="ob-step-text"><span className="ob-step-n">Step {i + 1}</span>{s.title}</span>
-                </li>
-              );
-            })}
-          </ol>
-          <div className="ob-search"><CardSearch /></div>
-        </div>
+      <Panel tone="velvet" padding="lg" className="ob-hero" aria-labelledby="pitch">
+        <OnVelvet>
+          <div className="ob-copy">
+            <p className="pp-eyebrow is-gold">Your cards, flown right</p>
+            <h1 id="pitch" className="pitch">Tell us which credit cards you have. We’ll tell you which card to use, and remind you about free money your cards give you.</h1>
+            <p className="pitch-sub pp-what">Free. No sign-up. Your info stays on your phone.</p>
+            <div className="ob-search"><CardSearch /></div>
+            <Steps className="ob-steps" size="small" current={has ? 1 : 0} aria-label="How it works" responsive={false}
+              items={[{ title: 'Pick your cards', icon: <CreditCard size={18} strokeWidth={1.6} aria-hidden="true" /> },
+                { title: 'See which card to use', icon: <Sparkles size={18} strokeWidth={1.6} aria-hidden="true" /> },
+                { title: 'Get free-money reminders', icon: <Gift size={18} strokeWidth={1.6} aria-hidden="true" /> }]} />
+          </div>
+        </OnVelvet>
         <div className="ob-fan" aria-hidden="true">
           {fan.map((c, i) => <div key={c.id} className={`fan-card f${i}`}><CardArt card={c} /></div>)}
         </div>
-      </section>
-      <PopularCards />
+      </Panel>
+      <Panel padding="lg" className="ob-popular"><PopularCards /></Panel>
       <ul className="trust-row" aria-label="Good to know">
-        <li><IconTile icon={BadgeCheck} tint="green" size={40} /><span><strong>Free</strong><span>No ads. Not part of any bank.</span></span></li>
-        <li><IconTile icon={UserRoundX} tint="indigo" size={40} /><span><strong>No sign-up</strong><span>No account, no email.</span></span></li>
-        <li><IconTile icon={Lock} tint="amber" size={40} /><span><strong>Stays on your device</strong><span>We never see your cards.</span></span></li>
+        <li><span className="trust-icon" aria-hidden="true"><BadgeCheck size={22} strokeWidth={1.5} /></span><span><strong>Free</strong><span>No ads. Not part of any bank.</span></span></li>
+        <li><span className="trust-icon" aria-hidden="true"><UserRoundX size={22} strokeWidth={1.5} /></span><span><strong>No sign-up</strong><span>No account, no email needed.</span></span></li>
+        <li><span className="trust-icon" aria-hidden="true"><Lock size={22} strokeWidth={1.5} /></span><span><strong>Stays on your device</strong><span>We never see your cards.</span></span></li>
       </ul>
-      <p className="small center"><a href={missingCardUrl} target="_blank" rel="noopener noreferrer">Can’t find your card? Tell us</a></p>
+      <TellUs kind="missing-card" context="first visit" className="ob-tellus">Can’t find your card? Tell us</TellUs>
       {has && (
-        <div className="sticky-done"><ButtonLink to="/which-card" size="lg" iconRight={<ArrowRight />}>Done — show me my results</ButtonLink></div>
+        <div className="sticky-done"><LinkButton to="/which-card" type="primary" size="large" className="done-btn" icon={<ArrowRight size={18} aria-hidden="true" />} iconPlacement="end">Done — show me my results</LinkButton></div>
       )}
     </div>
   );
@@ -81,8 +72,9 @@ function FirstVisit() {
 
 // ---------------------------------------------------------------- dashboard
 const QUICK: CategoryId[] = ['groceries', 'dining', 'gas', 'online-shopping', 'flights', 'transit'];
+type Inst = ReturnType<typeof buildInstances>;
 
-function MonthHero({ inst, today }: { inst: ReturnType<typeof buildInstances>; today: string }) {
+function MonthHero({ inst, today }: { inst: Inst; today: string }) {
   // Same definition and number as the first group on Free money ("Use before Dec 31 · ends this month").
   const m = endsThisMonth(inst, today);
   const next = nextDeadline(inst, today);
@@ -93,35 +85,40 @@ function MonthHero({ inst, today }: { inst: ReturnType<typeof buildInstances>; t
   else if (m.left === 0) { headline = `You used all ${money100(m.total)} that ends this month. Nice!`; sub = 'More free money comes back soon.'; }
   else { headline = <>You have <span className="hero-amt num">{money100(m.left)}</span> of free money that ends this month</>; sub = m.used > 0 ? `You’ve used ${money100(m.used)} of ${money100(m.total)} so far.` : `Use it before ${prettyDate(m.end, false)} — tick it off when you do.`; }
   return (
-    <Surface className="hero-month" tone="hero" padding="lg" title={<span className="eyebrow-title">This month</span>} titleAs="h2">
-      <div data-testid="month-money">
-        <p className="hm-headline">{headline}</p>
-        <p className="hm-sub">{sub}</p>
-      </div>
-      {m.total > 0 && (
-        <div className="hm-meter">
-          <ProgressRing value={m.used} max={m.total} label="Free money that ends this month, used" size={76} stroke={8} tone="success" valueText={`${money100(m.used)} of ${money100(m.total)} used`}>
-            <span className="ring-big num">{Math.round((m.used / m.total) * 100)}%</span>
-          </ProgressRing>
+    <Panel tone="velvet" padding="lg" className="hero-month" title={<span className="pp-eyebrow is-gold">This month</span>} aria-label="This month">
+      <OnVelvet>
+        <div className="hm-grid">
+          <div data-testid="month-money" className="hm-text">
+            <p className="hm-headline">{headline}</p>
+            <p className="hm-sub">{sub}</p>
+          </div>
+          {m.total > 0 && (
+            <MoneyRing value={m.used} max={m.total} onDark size={120} label="Free money that ends this month, used" valueText={`${money100(m.used)} of ${money100(m.total)} used`}>
+              <span className="ring-big num">{Math.round((m.used / m.total) * 100)}%</span><span className="ring-small">used</span>
+            </MoneyRing>
+          )}
+        </div>
+        {m.total > 0 && (
           <dl className="hm-legend">
             <div><dt>Used</dt><dd className="num">{money100(m.used)}</dd></div>
             <div><dt>Ends this month</dt><dd className="num" data-testid="home-ends-this-month">{money100(m.left)}</dd></div>
             <div><dt>Last day</dt><dd>{prettyDate(m.end, false)}</dd></div>
           </dl>
-        </div>
-      )}
-      {next && (
-        <p className={`hm-deadline${next.days <= 14 ? ' is-soon' : ''}`}>
-          <CalendarClock size={18} aria-hidden="true" />
-          <span><strong>{deadlineSentence(next)}</strong><span className="muted"> · {prettyDate(next.date, false)}</span></span>
-        </p>
-      )}
-      <div className="hm-actions"><ButtonLink to="/free-money" size="lg" iconRight={<ArrowRight />}>See my free money</ButtonLink></div>
-    </Surface>
+        )}
+        {next && (
+          <p className={`hm-deadline${next.days <= 14 ? ' is-soon' : ''}`}>
+            <CalendarClock size={18} strokeWidth={1.6} aria-hidden="true" />
+            <span><strong>{deadlineSentence(next)}</strong><span className="hm-date"> · {prettyDate(next.date, false)}</span></span>
+            <span className="hm-count" aria-hidden="true"><span className="num">{Math.max(0, next.days)}</span>{next.days === 1 ? 'day' : 'days'}</span>
+          </p>
+        )}
+        <div className="hm-actions"><LinkButton to="/free-money" type="primary" size="large" icon={<ArrowRight size={18} aria-hidden="true" />} iconPlacement="end">See my free money</LinkButton></div>
+      </OnVelvet>
+    </Panel>
   );
 }
 
-function Wallet() {
+function WalletRow() {
   const owned = useOwnedCards();
   const { wallet, actions } = useWallet();
   const toast = useToast();
@@ -131,25 +128,26 @@ function Wallet() {
     toast({ text: `Removed ${name}`, action: { label: 'Undo', onClick: () => actions.replace(before) } });
   };
   return (
-    <section aria-labelledby="my-cards-h" className="wallet">
-      <div className="section-title"><h2 id="my-cards-h">My cards</h2><Link to="/add">Add a card<ChevronRight size={16} aria-hidden="true" /></Link></div>
+    <Panel title="My cards" description="Tap a card to see what it gives you." className="wallet" extra={<Link to="/add" className="pp-more-link">Add a card<ChevronRight size={16} aria-hidden="true" /></Link>}>
       <ul className="wallet-list" aria-label="My cards">
         {owned.map(c => (
-          <li key={c.id} className="wallet-item art-hover">
+          <li key={c.id} className="wallet-item">
             <Link to={`/card/${c.id}`} className="wi-link"><CardArt card={c} /><span className="wi-name">{shortName(c)}</span></Link>
             <span className="wi-row"><span className="wi-sub">{c.annualFeeUsd ? `${usd(c.annualFeeUsd)} a year` : 'No yearly fee'}</span>
-              <Menu label={`More options for ${shortName(c)}`} items={[
-                { label: 'See details', icon: <Info />, to: `/card/${c.id}` },
-                { label: 'Remove', icon: <Trash2 />, tone: 'danger', onSelect: () => remove(c.id, shortName(c)) },
-              ]} />
+              <Dropdown trigger={['click']} placement="bottomRight" menu={{ items: [
+                { key: 'see', label: <Link to={`/card/${c.id}`}>See details</Link>, icon: <Info size={16} aria-hidden="true" /> },
+                { key: 'remove', label: 'Remove', danger: true, icon: <Trash2 size={16} aria-hidden="true" />, onClick: () => remove(c.id, shortName(c)) },
+              ] }}>
+                <Button type="text" shape="circle" className="pp-iconbtn" aria-label={`More options for ${shortName(c)}`} icon={<Ellipsis size={20} aria-hidden="true" />} />
+              </Dropdown>
             </span>
           </li>
         ))}
         <li className="wallet-item wallet-add">
-          <Link to="/add" className="wi-add"><span className="wi-add-icon" aria-hidden="true"><Plus size={22} /></span><span>Add another card</span></Link>
+          <Link to="/add" className="wi-add"><span className="wi-add-icon" aria-hidden="true"><Plus size={22} strokeWidth={1.5} /></span><span>Add another card</span></Link>
         </li>
       </ul>
-    </section>
+    </Panel>
   );
 }
 
@@ -161,7 +159,7 @@ function QuickAnswers({ today }: { today: string }) {
     return { id, tile: CATEGORY_TILES.find(t => t.id === id)!, best };
   }), [owned, today, ctx]);
   return (
-    <Surface className="quick" title="Which card should I use?" description="Dollars back for every $100 you spend." action={<Link to="/which-card">All<ChevronRight size={16} aria-hidden="true" /></Link>}>
+    <Panel className="quick" title="Which card should I use?" description="Dollars back for every $100 you spend." extra={<Link to="/which-card" className="pp-more-link">All<ChevronRight size={16} aria-hidden="true" /></Link>}>
       <ul className="quick-grid">
         {rows.map(({ id, tile, best }) => {
           const ci = categoryIcon(id);
@@ -175,27 +173,32 @@ function QuickAnswers({ today }: { today: string }) {
           );
         })}
       </ul>
-    </Surface>
+    </Panel>
   );
 }
 
-function ComingUp({ inst, today }: { inst: ReturnType<typeof buildInstances>; today: string }) {
+function ComingUp({ inst, today }: { inst: Inst; today: string }) {
   const items = upcomingDeadlines(inst, today, 5);
   return (
-    <Surface className="coming" title="Coming up" description="Free money that runs out soon." action={<Link to="/calendar">Calendar<ChevronRight size={16} aria-hidden="true" /></Link>}>
+    <Panel className="coming" title="Coming up" description="Free money that runs out soon." extra={<Link to="/calendar" className="pp-more-link">Calendar<ChevronRight size={16} aria-hidden="true" /></Link>}>
       {items.length ? (
-        <Timeline label="Coming up" items={items.map(i => {
+        <Timeline className="pp-timeline" items={items.map(i => {
           const days = diffDays(today, i.endDate!);
           const bi = benefitIcon(i.benefit.name);
           return {
-            id: i.usedKey!, tone: days <= 14 ? 'soon' as const : 'default' as const,
-            icon: <IconTile icon={bi.icon} tint={bi.tint} size={40} />,
-            when: `${prettyDate(i.endDate!, false)} · ${endsIn(days).replace(/^ends /, '')}`,
-            title: moneyTitle(i.benefit), meta: `from your ${shortName(i.card)}`,
+            key: i.usedKey!,
+            icon: <IconTile icon={bi.icon} tint={bi.tint} size={32} />,
+            content: (
+              <div className={`tl-item${days <= 14 ? ' is-soon' : ''}`}>
+                <p className="tl-when">{prettyDate(i.endDate!, false)} · {endsIn(days).replace(/^ends /, '')}</p>
+                <p className="tl-title">{moneyTitle(i.benefit)}</p>
+                <p className="tl-meta">from your {shortName(i.card)}</p>
+              </div>
+            ),
           };
         })} />
       ) : <EmptyState art="done" compact title="Nothing runs out soon">You’re all set for now.</EmptyState>}
-    </Surface>
+    </Panel>
   );
 }
 
@@ -205,16 +208,21 @@ function YearStats({ today }: { today: string }) {
   const ml = useMemo(() => moneyLeft(cards, wallet, today), [cards, wallet, today]);
   const fees = useMemo(() => walletSummary(cards, wallet.cardIds).totalFees, [cards, wallet.cardIds]);
   const total = ml.used + ml.remaining;
+  const pct = total > 0 ? Math.round((ml.used / total) * 100) : 0;
   return (
-    <Surface className="year" title={`${today.slice(0, 4)} so far`}>
+    <Panel className="year" title={`${today.slice(0, 4)} so far`}>
       <div className="year-stats">
-        <Stat inline label="Used this year" value={usd(ml.used)} />
-        <Stat inline label="Still to use this year" value={usd(ml.remaining)} />
-        <Stat inline label="Yearly fees" value={usd(fees)} helper={fees ? 'For all your cards together' : undefined} />
+        <Statistic title="Used this year" value={usd(ml.used)} />
+        <Statistic title="Still to use this year" value={usd(ml.remaining)} />
+        <Statistic title="Yearly fees" value={usd(fees)} />
       </div>
-      {total > 0 && <p className="year-cap small muted">{Math.round((ml.used / total) * 100)}% of this year’s free money used</p>}
-      {total > 0 && <ProgressBar value={ml.used} max={total} label="Free money used this year" valueText={`${usd(ml.used)} of ${usd(total)}`} />}
-    </Surface>
+      {total > 0 && (
+        <div className="year-bar">
+          <p className="pp-small pp-muted">{pct}% of this year’s free money used</p>
+          <Progress percent={pct} showInfo={false} strokeLinecap="round" aria-label="Free money used this year" aria-valuetext={`${usd(ml.used)} of ${usd(total)}`} />
+        </div>
+      )}
+    </Panel>
   );
 }
 
@@ -232,17 +240,13 @@ function Dashboard() {
       <div className="dash-grid">
         <MonthHero inst={inst} today={today} />
         <QuickAnswers today={today} />
-        <Wallet />
+        <WalletRow />
         <ComingUp inst={inst} today={today} />
         <div className="dash-side">
           <YearStats today={today} />
-          {tip && (
-            <Surface tone="brand" className="tip-card" as="aside" aria-label="Tip of the day">
-              <IconTile icon={Lightbulb} tint="amber" size={40} />
-              <p><strong>Tip of the day</strong><span>{tip}</span></p>
-            </Surface>
-          )}
-          {!tip && <Badge tone="success" icon={<BadgeCheck />}>Nothing to tick off right now</Badge>}
+          {tip
+            ? <Panel tone="gold" as="aside" className="tip-card" aria-label="Tip of the day"><Lightbulb size={22} strokeWidth={1.5} aria-hidden="true" /><p><strong>Tip of the day</strong><span>{tip}</span></p></Panel>
+            : <p className="pp-badge is-ok"><BadgeCheck size={16} aria-hidden="true" />Nothing to tick off right now</p>}
         </div>
       </div>
     </div>

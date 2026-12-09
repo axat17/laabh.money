@@ -16,9 +16,9 @@ import { dollars, Stepper, ToolResult, TRIP_ICON, useLocal, useToolCtx } from '.
 export default function TripPage() {
   const { owned, ctx, cards } = useToolCtx();
   const today = useToday();
-  const [id, setId] = useLocal('laabh.trip.mode', TRIP_MODES[0].id);
+  const [id, setId] = useLocal('perkpilot.trip.mode', TRIP_MODES[0].id);
   const mode = TRIP_MODES.find(m => m.id === id) ?? TRIP_MODES[0];
-  const [amounts, setAmounts] = useLocal<Record<string, number>>('laabh.trip.amount', {});
+  const [amounts, setAmounts] = useLocal<Record<string, number>>('perkpilot.trip.amount', {});
   const amount = amounts[mode.id] ?? mode.amount;
   const picks = rankForTrip(owned, mode, today, ctx);
   const best = picks[0];

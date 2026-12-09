@@ -1,4 +1,4 @@
-package money.laabh.app;
+package app.perkpilot;
 
 import android.os.Bundle;
 import androidx.activity.EdgeToEdge;

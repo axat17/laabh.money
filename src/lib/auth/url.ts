@@ -40,7 +40,7 @@ export function cleanAuthUrl(href: string, route?: string | null): string {
   return `${u.origin}${u.pathname}${search ? `?${search}` : ''}${hash}`;
 }
 
-/** Where email links should land: this site (works on laabh.money and the GitHub Pages subpath), or the public
+/** Where email links should land: this site (works on perkpilot.app and the GitHub Pages subpath), or the public
  *  website when running inside the native app (capacitor:// or https://localhost are not web addresses). */
 export function emailRedirect(loc: { origin: string; pathname: string; protocol: string; hostname: string } | null, route: string, site: string, native: boolean): string {
   if (!loc || native || !/^https?:$/.test(loc.protocol)) return site + route;

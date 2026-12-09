@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { actions, createWalletStore, decodeWallet, emptyWallet, encodeWallet, exportJson, importJson, loadWallet, mergeWallets, migrate, readShareParam, shareUrl, STORAGE_KEY, type KV } from './store';
+import { actions, createWalletStore, decodeWallet, emptyWallet, encodeWallet, exportJson, importJson, loadWallet, mergeWallets, migrate, readShareCode, readShareParam, shareUrl, STORAGE_KEY, LEGACY_STORAGE_KEY, migrateLegacyKeys, withoutShareCode, type KV } from './store';
 
 const mem = (): KV & { m: Map<string, string> } => { const m = new Map<string, string>(); return { m, getItem: k => m.get(k) ?? null, setItem: (k, v) => { m.set(k, v); }, removeItem: k => { m.delete(k); } }; };
 const full = () => {
@@ -33,11 +33,48 @@ describe('share link', () => {
     const w = decodeWallet(code)!;
     expect(w.cardIds).toEqual([]); expect(w.openDates).toEqual({ b: '2024-01-01' }); expect(w.used).toEqual({ j: true });
   });
-  it('builds a real query-string URL that works with HashRouter', () => {
-    const url = shareUrl(full(), { origin: 'https://laabh.money', pathname: '/' });
-    expect(url).toMatch(/^https:\/\/laabh\.money\/\?w=1\.[\w-]+#\/wallet$/);
-    expect(readShareParam(new URL(url).search)).toBe(encodeWallet(full()));
+  it('keeps the cards in the URL fragment, never in the query string the server sees', () => {
+    const url = shareUrl(full(), { origin: 'https://perkpilot.app', pathname: '/' });
+    expect(url).toMatch(/^https:\/\/perkpilot\.app\/#\/load\?w=1\.[\w-]+$/);
+    const u = new URL(url);
+    expect(u.search).toBe('');
+    expect(readShareCode(u)).toEqual({ code: encodeWallet(full()), legacy: false });
     expect(readShareParam('?x=1')).toBeNull();
+  });
+  it('still accepts old ?w= links and strips the code from the address', () => {
+    const code = encodeWallet(full());
+    const old = new URL(`https://axat17.github.io/laabh.money/?w=${code}#/wallet`);
+    expect(readShareCode(old)).toEqual({ code, legacy: true });
+    expect(readShareCode(new URL('https://perkpilot.app/#/which-card'))).toBeNull();
+    expect(withoutShareCode(old.href)).toBe('https://axat17.github.io/laabh.money/#/wallet');
+    expect(withoutShareCode(`https://perkpilot.app/#/load?w=${code}`)).toBe('https://perkpilot.app/#/');
+    expect(withoutShareCode(`https://perkpilot.app/?a=1&w=${code}#/x?w=${code}&b=2`)).toBe('https://perkpilot.app/?a=1#/x?b=2');
+  });
+});
+
+describe('Laabh → PerkPilot rename', () => {
+  it('reads the old laabh.v1 wallet once and moves it to perkpilot.v1', () => {
+    const s = mem();
+    s.setItem(LEGACY_STORAGE_KEY, JSON.stringify({ v: 1, cardIds: ['amex-gold'] }));
+    expect(STORAGE_KEY).toBe('perkpilot.v1');
+    expect(loadWallet(s).wallet.cardIds).toEqual(['amex-gold']);
+    expect(s.m.has(LEGACY_STORAGE_KEY)).toBe(false);
+    expect(JSON.parse(s.m.get(STORAGE_KEY)!).cardIds).toEqual(['amex-gold']);
+    expect(createWalletStore(s).getState().cardIds).toEqual(['amex-gold']);
+  });
+  it('never lets the old key overwrite newer PerkPilot data', () => {
+    const s = mem();
+    s.setItem(STORAGE_KEY, JSON.stringify({ v: 1, cardIds: ['apple-card'] }));
+    s.setItem(LEGACY_STORAGE_KEY, JSON.stringify({ v: 1, cardIds: ['amex-gold'] }));
+    expect(loadWallet(s).wallet.cardIds).toEqual(['apple-card']);
+  });
+  it('moves the other laabh.* keys (theme, tool choices) without overwriting', () => {
+    const m = new Map<string, string>([['laabh.theme', 'dark'], ['laabh.trip.mode', 'x'], ['perkpilot.trip.mode', 'y'], ['other', '1']]);
+    const st = { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => { m.set(k, v); }, removeItem: (k: string) => { m.delete(k); },
+      get length() { return m.size; }, key: (i: number) => [...m.keys()][i] ?? null };
+    expect(migrateLegacyKeys(st)).toBe(1);
+    expect(Object.fromEntries(m)).toEqual({ 'perkpilot.theme': 'dark', 'perkpilot.trip.mode': 'y', other: '1' });
+    expect(migrateLegacyKeys(null)).toBe(0);
   });
 });
 

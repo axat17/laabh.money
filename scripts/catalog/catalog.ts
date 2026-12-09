@@ -1,4 +1,4 @@
-// Pure logic for building the store catalog: NSI parsing, OSM -> Laabh mapping, merge with curated data, de-dupe, split.
+// Pure logic for building the store catalog: NSI parsing, OSM -> PerkPilot mapping, merge with curated data, de-dupe, split.
 // No I/O here so it is easy to unit test (see catalog.test.ts). The CLI lives in build-merchants.ts.
 import type { CategoryId, Merchant } from '../../src/lib/schema';
 import { IDENTITY_DENY, NOTES, mapTag, type TagMapping } from './mapping';
@@ -52,7 +52,7 @@ const FOREIGN_ALIAS = /\b(deutschland|espa[nÃ±]a|france|italia|australia|uk|m[eÃ
 
 export const stripParen = (s: string) => s.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
 
-/** Turn the NSI file into candidates (one per brand item that maps to a Laabh category and is present in the US). */
+/** Turn the NSI file into candidates (one per brand item that maps to a PerkPilot category and is present in the US). */
 export function collectCandidates(file: NsiFile): Candidate[] {
   const out: Candidate[] = [];
   const vehicleMakers = new Set<string>();

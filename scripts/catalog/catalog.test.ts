@@ -43,7 +43,7 @@ describe('usScope', () => {
 });
 
 describe('mapTag', () => {
-  it('maps OSM tags to Laabh categories', () => {
+  it('maps OSM tags to PerkPilot categories', () => {
     expect(mapTag('shop/supermarket')?.category).toBe('groceries');
     expect(mapTag('amenity/fuel')?.category).toBe('gas');
     expect(mapTag('amenity/fast_food')?.category).toBe('dining');

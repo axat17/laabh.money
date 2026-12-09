@@ -1,4 +1,4 @@
-// Pure helpers for "Stores near me": Overpass query building, OSM tag -> Laabh category, brand matching, distances.
+// Pure helpers for "Stores near me": Overpass query building, OSM tag -> PerkPilot category, brand matching, distances.
 import type { CategoryId, Merchant } from '../schema';
 
 export const DEFAULT_RADIUS_M = 1500;
@@ -43,7 +43,7 @@ const GROCERY = new Set(['supermarket', 'grocery', 'greengrocer', 'butcher', 'se
 const DINING = new Set(['restaurant', 'fast_food', 'cafe', 'bar', 'pub', 'food_court', 'ice_cream', 'biergarten']);
 const FUN = new Set(['cinema', 'theatre', 'arts_centre', 'nightclub']);
 
-/** OSM tags -> the Laabh category a card most likely sees (with an honest caveat where it often differs). */
+/** OSM tags -> the PerkPilot category a card most likely sees (with an honest caveat where it often differs). */
 export function mapOsmToCategory(tags: Record<string, string | undefined>): CategoryGuess {
   const shop = tags.shop, amenity = tags.amenity, tourism = tags.tourism;
   if (amenity === 'fuel' || shop === 'fuel') return { category: 'gas' };

@@ -2,7 +2,7 @@
 
 **Effective date:** December 9, 2026
 
-This Disclaimer is part of the [Terms of Service](TERMS.md) for Laabh (https://laabh.money and the Laabh mobile apps, the "Service").
+This Disclaimer is part of the [Terms of Service](TERMS.md) for PerkPilot (https://perkpilot.app and the PerkPilot mobile apps, the "Service").
 
 ## 1. Not financial advice
 
@@ -18,7 +18,7 @@ Card information in the Service is compiled from publicly available sources, inc
 
 ## 3. No affiliation
 
-Laabh is an independent, non-commercial, open-source project run by an individual. It is **not affiliated with, endorsed by, sponsored by or connected to** any bank, card issuer, card network (such as Visa, Mastercard, American Express or Discover), loyalty program, or merchant. Laabh receives no compensation from any of them and uses no affiliate or referral links.
+PerkPilot is an independent, non-commercial, open-source project run by an individual. It is **not affiliated with, endorsed by, sponsored by or connected to** any bank, card issuer, card network (such as Visa, Mastercard, American Express or Discover), loyalty program, or merchant. PerkPilot receives no compensation from any of them and uses no affiliate or referral links.
 
 ## 4. Trademarks
 
@@ -26,4 +26,4 @@ All product names, card names, company names, logos and other marks mentioned in
 
 ## 5. Limitation
 
-The Service is provided "as is", as described in the Disclaimer of Warranties and Limitation of Liability sections of the [Terms of Service](TERMS.md). Laabh is not responsible for lost rewards, missed credits, fees, interest or any other loss resulting from reliance on information in the Service.
+The Service is provided "as is", as described in the Disclaimer of Warranties and Limitation of Liability sections of the [Terms of Service](TERMS.md). PerkPilot is not responsible for lost rewards, missed credits, fees, interest or any other loss resulting from reliance on information in the Service.

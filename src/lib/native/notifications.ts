@@ -44,7 +44,7 @@ export function planDeadlineNotifications(cards: Card[], wallet: Pick<WalletStat
       const days = n === 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`;
       const title = items.length === 1 ? `${items[0].title} ends ${days}` : `$${Math.round(total)} of free money ends ${days}`;
       const names = items.slice(0, 3).map(x => x.title).join(', ') + (items.length > 3 ? ` and ${items.length - 3} more` : '');
-      const body = items.length === 1 ? 'Use it before it is gone. Open Laabh to see how.' : `${names}. Open Laabh to see how to use them.`;
+      const body = items.length === 1 ? 'Use it before it is gone. Open PerkPilot to see how.' : `${names}. Open PerkPilot to see how to use them.`;
       const key = `${end}|${n}`;
       out.push({ id: ID_BASE + hash(key), at: when, title, body, key });
     }
@@ -76,7 +76,7 @@ async function cancelOurs(LN: Awaited<ReturnType<typeof plugin>>) {
   if (ours.length) await LN.cancel({ notifications: ours });
 }
 
-/** Replace all of Laabh's pending reminders with `plan`. No-op on the web or without permission. Returns how many were scheduled. */
+/** Replace all of PerkPilot's pending reminders with `plan`. No-op on the web or without permission. Returns how many were scheduled. */
 export async function scheduleDeadlineNotifications(plan: PlannedNotification[]): Promise<number> {
   if (!isNative()) return 0;
   const LN = await plugin();
@@ -86,7 +86,7 @@ export async function scheduleDeadlineNotifications(plan: PlannedNotification[])
   await LN.schedule({ notifications: plan.map(p => ({ id: p.id, title: p.title, body: p.body, schedule: { at: p.at, allowWhileIdle: true }, extra: { route: '#/free-money' } })) });
   return plan.length;
 }
-/** Cancel all of Laabh's pending reminders (e.g. when the person turns reminders off). */
+/** Cancel all of PerkPilot's pending reminders (e.g. when the person turns reminders off). */
 export async function cancelDeadlineNotifications(): Promise<void> {
   if (!isNative()) return;
   await cancelOurs(await plugin());

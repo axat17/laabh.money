@@ -1,55 +1,52 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { Button } from 'antd';
 import { useData } from '../lib/data';
-import { decodeWallet, readShareParam, type WalletState } from '../lib/store';
+import { decodeWallet, readShareCode, withoutShareCode, type WalletState } from '../lib/store';
 import { useWallet } from '../lib/useWallet';
 import { plural } from '../lib/format';
 import { CardArt } from '../ui/CardArt';
-import { Button } from '../ui/Button';
-import { Sheet } from '../ui/Sheet';
-import { useToast } from '../ui/Toast';
+import { Sheet } from '../kit/Sheet';
+import { useToast } from '../kit/toast';
 import { shortName } from '../lib/plain';
 
-function stripParam() {
-  const u = new URL(window.location.href);
-  u.searchParams.delete('w');
-  window.history.replaceState(null, '', u.pathname + u.search + u.hash);
-}
+/** Takes the secret-link code out of the address bar (fragment or old ?w= query) so it is not kept in history. */
+function stripCode() { window.history.replaceState(window.history.state, '', withoutShareCode(window.location.href)); }
 
-/** Opened a "secret link" (?w=…): ask "Load these cards?" Never changes anything until they choose. */
+/**
+ * Opened a "secret link" (#/load?w=… — or an old ?w=… link): ask "Load these cards?". Nothing changes until they choose.
+ * The code is read once, before any redirect, then removed from the address bar.
+ */
 export function IncomingShare() {
   const { cardById } = useData();
   const { wallet, actions } = useWallet();
   const toast = useToast();
-  const [incoming, setIncoming] = useState<WalletState | null>(null);
-  const [bad, setBad] = useState(false);
-  const first = useRef<HTMLButtonElement>(null);
-    const nav = useNavigate();
+  const nav = useNavigate();
+  const [found] = useState(() => readShareCode(window.location));
+  const [incoming, setIncoming] = useState<WalletState | null>(() => (found ? decodeWallet(found.code) : null));
   useEffect(() => {
-    const code = readShareParam(window.location.search);
-    if (!code) return;
-    const w = decodeWallet(code);
-    if (w) setIncoming(w); else setBad(true);
-  }, []);
-  useEffect(() => { if (bad) { toast({ text: 'That link did not work, so nothing changed.' }); stripParam(); setBad(false); } }, [bad, toast]);
+    if (!found) return;
+    stripCode();
+    if (!incoming) toast({ text: 'That link did not work, so nothing changed.' });
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   if (!incoming) return null;
-  const done = (msg?: string) => { setIncoming(null); stripParam(); if (msg) { toast({ text: msg, tone: 'success' }); nav('/', { state: { loaded: Date.now() } }); } };
+  const done = (msg?: string) => { setIncoming(null); stripCode(); if (msg) { toast({ text: msg, tone: 'success' }); nav('/', { state: { loaded: Date.now() } }); } };
   const cards = incoming.cardIds.map(cardById).filter((c): c is NonNullable<typeof c> => !!c);
   const keepSettings = { ...incoming.settings, bannerDismissed: true };
   const hasMine = wallet.cardIds.length > 0;
   return (
-    <Sheet open onClose={() => done()} title="Load these cards?" initialFocus={first}
+    <Sheet open onClose={() => done()} title="Load these cards?"
       description={<>This link has {plural(cards.length, 'card')}.{hasMine ? ` You already have ${plural(wallet.cardIds.length, 'card')} here.` : ''} Nothing changes until you choose.</>}
       footer={<>
         {hasMine ? <>
-          <Button ref={first} size="lg" wide onClick={() => { actions.merge(incoming); done('Cards added'); }}>Yes, add them to my cards</Button>
-          <Button variant="secondary" wide onClick={() => { actions.replace({ ...incoming, settings: keepSettings }); done('Cards loaded'); }}>Replace my cards with these</Button>
+          <Button type="primary" size="large" block autoFocus onClick={() => { actions.merge(incoming); done('Cards added'); }}>Yes, add them to my cards</Button>
+          <Button size="large" block onClick={() => { actions.replace({ ...incoming, settings: keepSettings }); done('Cards loaded'); }}>Replace my cards with these</Button>
         </> : (
-          <Button ref={first} size="lg" wide onClick={() => { actions.replace({ ...incoming, settings: keepSettings }); done('Cards loaded'); }}>Yes, load these cards</Button>
+          <Button type="primary" size="large" block autoFocus onClick={() => { actions.replace({ ...incoming, settings: keepSettings }); done('Cards loaded'); }}>Yes, load these cards</Button>
         )}
-        <Button variant="ghost" wide onClick={() => done()}>No thanks</Button>
+        <Button type="text" size="large" block onClick={() => done()}>No thanks</Button>
       </>}>
-      <ul className="mini-cards" aria-label="Cards in this link">{cards.map(c => <li key={c.id}><CardArt card={c} size="sm" /><span className="mc-label">{shortName(c)}</span></li>)}</ul>
+      <ul className="pp-mini-cards" aria-label="Cards in this link">{cards.map(c => <li key={c.id}><CardArt card={c} size="sm" /><span className="mc-label">{shortName(c)}</span></li>)}</ul>
     </Sheet>
   );
 }

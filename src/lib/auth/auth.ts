@@ -193,7 +193,7 @@ export async function sendPasswordReset(emailInput: string): Promise<Result> {
     const sb = await client();
     const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: redirectTo(RESET_ROUTE) });
     if (error) return fail(error, 'reset');
-    set({ busy: false, lastEmailAt: Date.now(), notice: `If ${email} has a Laabh account, we sent it a link to choose a new password.` });
+    set({ busy: false, lastEmailAt: Date.now(), notice: `If ${email} has a PerkPilot account, we sent it a link to choose a new password.` });
     return { ok: true };
   } catch (e) { return fail(e, 'reset'); }
 }
@@ -240,7 +240,7 @@ export async function mfaEnroll(): Promise<Result<MfaEnrollment>> {
     const sb = await client();
     // Clean up half-finished set-ups so the friendly name stays unique.
     for (const f of state.mfa.factors.filter(x => x.status === 'unverified')) await sb.auth.mfa.unenroll({ factorId: f.id }).catch(() => undefined);
-    const { data, error } = await sb.auth.mfa.enroll({ factorType: 'totp', friendlyName: `Authenticator app ${new Date().toISOString().slice(0, 10)}`, issuer: 'Laabh' });
+    const { data, error } = await sb.auth.mfa.enroll({ factorType: 'totp', friendlyName: `Authenticator app ${new Date().toISOString().slice(0, 10)}`, issuer: 'PerkPilot' });
     if (error) return fail(error, 'mfa');
     set({ busy: false });
     return { ok: true, factorId: data.id, qrSvg: data.totp.qr_code, secret: data.totp.secret, uri: data.totp.uri };

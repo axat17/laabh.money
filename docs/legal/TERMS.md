@@ -3,7 +3,7 @@
 **Effective date:** December 9, 2026
 **Last updated:** December 9, 2026
 
-These Terms of Service ("Terms") govern your access to and use of the Laabh website at https://laabh.money, the Laabh mobile applications for iOS and Android, and any related features (together, the "Service"). The Service is operated by an individual as a personal, non-commercial, open-source project ("Laabh", "we", "us" or "our").
+These Terms of Service ("Terms") govern your access to and use of the PerkPilot website at https://perkpilot.app, the PerkPilot mobile applications for iOS and Android, and any related features (together, the "Service"). The Service is operated by an individual as a personal, non-commercial, open-source project ("PerkPilot", "we", "us" or "our").
 
 Please read these Terms carefully. They include a disclaimer of warranties (Section 12) and a limitation of liability (Section 13).
 
@@ -17,13 +17,13 @@ By accessing or using the Service, you agree to be bound by these Terms and by o
 
 2.1 **General use.** You must be at least 13 years old to use the Service. The Service is not directed to children under 13. If you are under the age of majority where you live, you may use the Service only with the involvement and consent of a parent or legal guardian who agrees to these Terms on your behalf.
 
-2.2 **Accounts.** You must be at least **18 years old** to create an optional Laabh account. Because the Service relates to credit cards and personal finances, account features are intended for adults only.
+2.2 **Accounts.** You must be at least **18 years old** to create an optional PerkPilot account. Because the Service relates to credit cards and personal finances, account features are intended for adults only.
 
 2.3 **Legal capacity.** By using the Service, you represent that you meet these requirements and that your use of the Service does not violate any law that applies to you.
 
 ## 3. Description of the Service
 
-3.1 Laabh is an informational tool that helps people in the United States understand the rewards and benefits of US credit cards they already hold. Among other things, the Service lets you select the cards you hold, see which of your cards may earn the most rewards for a type of purchase, keep track of statement credits and other benefits, create reminders, and optionally look up nearby stores.
+3.1 PerkPilot is an informational tool that helps people in the United States understand the rewards and benefits of US credit cards they already hold. Among other things, the Service lets you select the cards you hold, see which of your cards may earn the most rewards for a type of purchase, keep track of statement credits and other benefits, create reminders, and optionally look up nearby stores.
 
 3.2 **Local use without an account.** You can use the Service without creating an account. In that case, your selections are stored in your browser or app on your device, as described in our Privacy Policy.
 
@@ -77,7 +77,7 @@ You agree not to, and not to attempt to:
 4. access or attempt to access any account or data that is not your own;
 5. create accounts by automated means or under false pretenses, or use the account features to send spam or abuse the email verification or password reset functions;
 6. use the Service to transmit malware or any harmful code;
-7. misrepresent the Service as being affiliated with, or endorsed by, any bank, card issuer or card network, or impersonate Laabh or any other person; or
+7. misrepresent the Service as being affiliated with, or endorsed by, any bank, card issuer or card network, or impersonate PerkPilot or any other person; or
 8. use the "stores near me" feature in a manner that violates the usage policies of OpenStreetMap or its Overpass API operators.
 
 Using the published source code under the MIT License (for example, running your own copy) is permitted under that license.
@@ -90,7 +90,7 @@ The Service relies on third-party services, including GitHub (website hosting), 
 
 10.1 Card names, bank names, card network names, merchant names, logos and other marks referenced in the Service are the property of their respective owners. Their use in the Service is for identification and informational purposes only and does not imply any affiliation, sponsorship or endorsement. Card images in the Service are generic illustrations, not reproductions of actual card designs.
 
-10.2 The name "Laabh" and the Laabh visual identity may not be used in a way that suggests that a modified or separate version of the Service is the official Service or is endorsed by us.
+10.2 The name "PerkPilot" and the PerkPilot visual identity may not be used in a way that suggests that a modified or separate version of the Service is the official Service or is endorsed by us.
 
 10.3 Map and place data from OpenStreetMap is © OpenStreetMap contributors and is available under the Open Database License.
 
@@ -106,7 +106,7 @@ Some jurisdictions do not allow the exclusion of certain warranties, so some of 
 
 ## 13. Limitation of liability
 
-13.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL LAABH, ITS OPERATOR OR ITS CONTRIBUTORS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REWARDS, POINTS, STATEMENT CREDITS, BENEFITS, SAVINGS, DATA OR GOODWILL, OR FOR ANY FEES, INTEREST OR CHARGES IMPOSED BY ANY CARD ISSUER, ARISING OUT OF OR RELATING TO THE SERVICE OR THESE TERMS, WHETHER BASED ON CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY OR ANY OTHER LEGAL THEORY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+13.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL PERKPILOT, ITS OPERATOR OR ITS CONTRIBUTORS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REWARDS, POINTS, STATEMENT CREDITS, BENEFITS, SAVINGS, DATA OR GOODWILL, OR FOR ANY FEES, INTEREST OR CHARGES IMPOSED BY ANY CARD ISSUER, ARISING OUT OF OR RELATING TO THE SERVICE OR THESE TERMS, WHETHER BASED ON CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY OR ANY OTHER LEGAL THEORY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
 
 13.2 BECAUSE THE SERVICE IS PROVIDED FREE OF CHARGE, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, OUR TOTAL AGGREGATE LIABILITY FOR ALL CLAIMS ARISING OUT OF OR RELATING TO THE SERVICE OR THESE TERMS WILL NOT EXCEED **TEN U.S. DOLLARS (US$10)**.
 
@@ -114,7 +114,7 @@ Some jurisdictions do not allow the exclusion of certain warranties, so some of 
 
 ## 14. Indemnification
 
-To the extent permitted by applicable law, you agree to indemnify and hold harmless Laabh, its operator and its contributors from any third-party claims, liabilities, damages and reasonable costs (including reasonable attorneys' fees) arising out of your violation of these Terms or your misuse of the Service. This Section does not apply to claims arising from our own negligence or misconduct.
+To the extent permitted by applicable law, you agree to indemnify and hold harmless PerkPilot, its operator and its contributors from any third-party claims, liabilities, damages and reasonable costs (including reasonable attorneys' fees) arising out of your violation of these Terms or your misuse of the Service. This Section does not apply to claims arising from our own negligence or misconduct.
 
 ## 15. Termination
 

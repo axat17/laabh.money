@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import { Plus } from 'lucide-react';
-import { ButtonLink } from '../ui/Button';
-import { EmptyState } from '../ui/EmptyState';
+import { EmptyState } from '../kit/EmptyState';
+import { LinkButton } from '../kit/LinkButton';
 import { useData } from '../lib/data';
 import type { ValuationCtx } from '../lib/earn';
 import type { Card } from '../lib/schema';
@@ -10,10 +10,12 @@ import { useWallet } from '../lib/useWallet';
 /** Empty state used when a page needs cards first. */
 export function NoCardsYet({ why = 'Add your cards first so we can help.' }: { why?: string }) {
   return (
-    <EmptyState art="cards" title="No cards yet" role="status" className="ui-surface pad-lg"
-      action={<ButtonLink to="/" size="lg" icon={<Plus />}>Add my cards</ButtonLink>}>
-      <p>{why}</p>
-    </EmptyState>
+    <div className="pp-panel pad-lg">
+      <EmptyState art="cards" title="No cards yet" role="status"
+        action={<LinkButton to="/" type="primary" size="large" icon={<Plus size={18} aria-hidden="true" />}>Add my cards</LinkButton>}>
+        <p>{why}</p>
+      </EmptyState>
+    </div>
   );
 }
 

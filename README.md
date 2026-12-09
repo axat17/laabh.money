@@ -1,9 +1,12 @@
-# Laabh
+# PerkPilot — your cards, flown right
 
-Free, static credit-card rewards optimizer for US cardholders: track benefits, pick the best card per purchase, plan points. Live at https://laabh.money.
+Know which card to use. Never waste a perk. Free credit-card helper for US cardholders: pick the best card for every
+purchase, and get reminded about the free money your cards give you. Live at https://perkpilot.app
+(formerly "Laabh"; the GitHub repo keeps its old name).
 
 ## Privacy principles
-- No accounts, no backend, no cookies, no analytics, no third-party requests.
+- No account needed. Optional sign-in (email + password) only syncs your cards between devices; nothing else is stored.
+- No cookies, no ads, no third-party requests (fonts are self-hosted).
 - Your wallet lives only in your browser (and in exports/links you create yourself).
 - Card data is public facts only, each with a source URL and a confidence flag.
 
@@ -19,12 +22,12 @@ npm run e2e                  # build + browser checks (needs: npx playwright ins
 ```
 
 ## Setup (no secrets needed)
-Laabh uses no AI service, no API keys and no paid services. Everything runs on GitHub's free tier.
+PerkPilot uses no AI service, no API keys and no paid services. Everything runs on GitHub's free tier.
 1. **Actions**: Settings > Actions > General: allow actions, "Workflow permissions" **Read and write**, and tick **Allow GitHub Actions to create and approve pull requests** (needed for the card-watch PR).
 2. **Pages**: Settings > Pages > Source: **GitHub Actions**. Merging to `main` runs `deploy.yml`.
-3. **Custom domain**: Pages > Custom domain `laabh.money` (the committed `public/CNAME` does this too); enable "Enforce HTTPS" once the certificate is issued.
+3. **Custom domain**: Pages > Custom domain `perkpilot.app` (the committed `public/CNAME` does this too); enable "Enforce HTTPS" once the certificate is issued.
 4. **DNS** at your registrar:
-   - apex `laabh.money`: `A` records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - apex `perkpilot.app`: `A` records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - `www`: `CNAME` to `<github-user>.github.io`
 
 ## Cost: zero, regardless of traffic
@@ -32,7 +35,7 @@ The site is static files on GitHub Pages. Visitors' browsers only download those
 
 ## Card watch (how data stays fresh)
 `.github/workflows/card-watch.yml` runs daily at 11:17 UTC and on demand (Actions > Card watch > Run workflow, optional card id). It runs `npm run watch -- --write`:
-1. **Fetch** each card's official issuer pages listed in `scripts/watch/sources.json`, politely: robots.txt respected, at most 1 request per 3 s per host, timeouts and retries, honest user agent `LaabhBot/1.0 (+https://laabh.money)`. Pages that block bots are reported, never worked around.
+1. **Fetch** each card's official issuer pages listed in `scripts/watch/sources.json`, politely: robots.txt respected, at most 1 request per 3 s per host, timeouts and retries, honest user agent `PerkPilotBot/1.0 (+https://perkpilot.app)`. Pages that block bots are reported, never worked around.
 2. **Watch text**: HTML to text, cut short windows around `watchKeywords` (annual fee, credit, points, bonus, ...), normalize away noise (dates, times, tracking parameters, session tokens), hash each window and compare with the previous snapshot in `data-watch/snapshots/<card>.json` (small text files committed to the repo). Changes are shown as a word diff.
 3. **Extractors**: simple regexes for a few numbers per card (`annualFeeUsd`, `signupBonus.amount`, `signupBonus.spendUsd`, `benefits.<id>`). Every match is attributed to a card: if the nearest catalog card name in the ~200 characters before it (card names from `cards.json` plus `aliases` in `sources.json`, longest name wins) is a *different* card, the match is skipped (issuer pages carry comparison blocks for sibling cards); matches next to the card's own name are preferred. They fail closed: zero matches or two different numbers means "unknown", never a guess.
 4. **News**: public RSS/Atom feeds in `scripts/watch/feeds.json` (Doctor of Credit; only feeds whose robots.txt allows us). Item titles are matched to card names/aliases; reported items go to `data-watch/seen-news.json` so they are not repeated.

@@ -4,7 +4,7 @@
 - **Data**: `public/data/{cards,categories,merchants,currencies,meta}.json`, committed to git, reviewed via PR, checked by `scripts/validate-data.ts` (`validateAll`).
 - **Card watch** (`scripts/watch/`, rule-based, no AI, no secrets):
   - `sources.json`: per card issuer URLs, news aliases, optional regex `extractors`; global politeness settings and `watchKeywords`. `feeds.json`: public RSS/Atom feeds.
-  - `../lib/fetcher.ts` (robots.txt, 1 req / 3 s per host, crawl-delay, timeout, retry, `LaabhBot/1.0 (+https://laabh.money)`; blocks reported as `blocked`, never bypassed) -> `../lib/html.ts` (HTML to text).
+  - `../lib/fetcher.ts` (robots.txt, 1 req / 3 s per host, crawl-delay, timeout, retry, `PerkPilotBot/1.0 (+https://perkpilot.app)`; blocks reported as `blocked`, never bypassed) -> `../lib/html.ts` (HTML to text).
   - `text.ts`: `normalizeText` (drops dates, times, tracking params, tokens), `keywordWindows`, `wordDiff`. `snapshot.ts`: per-window hashes vs `data-watch/snapshots/<card>.json`.
   - `extract.ts`: fail-closed regex extractors (exactly one distinct in-range value, else `unknown`). `policy.ts`: the only code that edits card data (unambiguous differing values on existing fields; `lastVerified` only if all extractors matched; never adds/deletes benefits or changes `confidence`).
   - `rss.ts`: tiny RSS/Atom parser + title matching (more specific alias wins); `data-watch/seen-news.json` avoids repeats.

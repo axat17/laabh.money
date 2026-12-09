@@ -7,7 +7,7 @@ import { buildSite, defaultCtx, MAX_PAGES, rankCategory, say, selectStores, type
 import { loadData, siteUrlFromEnv } from './generate';
 
 const data = loadData();
-const opts: SeoOptions = { siteUrl: 'https://laabh.money', today: '2026-12-09', storeLimit: 800 };
+const opts: SeoOptions = { siteUrl: 'https://perkpilot.app', today: '2026-12-09', storeLimit: 800 };
 const site = buildSite(data, opts);
 
 // Same list as e2e/qa-check.cjs (docs/UX-SPEC.md banned words), checked on visible text.
@@ -145,7 +145,7 @@ describe('generated pages', () => {
     const paths = new Set(site.pages.map(p => p.path));
     for (const p of site.pages) {
       const dir = p.path.replace(/index\.html$/, '');
-      expect(p.html).toContain(`<link rel="canonical" href="https://laabh.money/${dir}">`);
+      expect(p.html).toContain(`<link rel="canonical" href="https://perkpilot.app/${dir}">`);
       expect(p.html.match(/<h1>/g)?.length).toBe(1);
       expect(p.html).not.toMatch(/<script\s+src|<link rel="stylesheet"|<img|<iframe|@import|url\(/i);
       for (const [, href] of p.html.matchAll(/<a [^>]*href="([^"]+)"/g)) {
@@ -160,7 +160,7 @@ describe('generated pages', () => {
   it('card pages link to the app deep route and have the requested title', () => {
     const p = site.pages.find(x => x.path === 'cards/amex-gold/index.html')!;
     expect(p.html).toContain('href="../../#/card/amex-gold"');
-    expect(p.html).toMatch(/<title>[^<]+: free money, rewards &amp; which purchases it&#39;s best for \| Laabh<\/title>/);
+    expect(p.html).toMatch(/<title>[^<]+: free money, rewards &amp; which purchases it&#39;s best for \| PerkPilot<\/title>/);
     const s = site.pages.find(x => x.path === 'stores/costco/index.html')!;
     expect(s.html).toContain('href="../../#/which-card/store/Costco"');
   });
@@ -174,16 +174,16 @@ describe('sitemap and robots', () => {
     const locs = [...doc.getElementsByTagName('loc')].map(e => e.textContent!);
     expect(locs.length).toBe(site.pages.length + 1);
     expect(new Set(locs).size).toBe(locs.length);
-    for (const l of locs) expect(l).toMatch(/^https:\/\/laabh\.money\/([a-z0-9-]+\/)*$/);
+    for (const l of locs) expect(l).toMatch(/^https:\/\/perkpilot\.app\/([a-z0-9-]+\/)*$/);
     for (const e of doc.getElementsByTagName('lastmod')) expect(e.textContent).toBe(data.meta.generatedAt.slice(0, 10));
     expect(locs.length).toBeLessThan(50000);
     expect(site.sitemapXml.length).toBeLessThan(50 * 1024 * 1024);
   });
   it('robots allows all and points at the sitemap; SITE_URL is validated', () => {
-    expect(site.robotsTxt).toBe('User-agent: *\nAllow: /\n\nSitemap: https://laabh.money/sitemap.xml\n');
-    expect(siteUrlFromEnv(undefined)).toBe('https://laabh.money');
+    expect(site.robotsTxt).toBe('User-agent: *\nAllow: /\n\nSitemap: https://perkpilot.app/sitemap.xml\n');
+    expect(siteUrlFromEnv(undefined)).toBe('https://perkpilot.app');
     expect(siteUrlFromEnv('https://axat17.github.io/laabh.money/')).toBe('https://axat17.github.io/laabh.money');
-    expect(() => siteUrlFromEnv('laabh.money')).toThrow();
+    expect(() => siteUrlFromEnv('perkpilot.app')).toThrow();
     const gh = buildSite(data, { ...opts, siteUrl: 'https://axat17.github.io/laabh.money', storeLimit: 0 });
     expect(gh.sitemapXml).toContain('<loc>https://axat17.github.io/laabh.money/cards/amex-gold/</loc>');
   });

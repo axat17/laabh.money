@@ -1,5 +1,5 @@
 // Writes the static search pages into dist/ after `vite build`. Usage: npm run build:seo
-// Env: SITE_URL (default https://laabh.money), SEO_STORE_LIMIT (default 800), SEO_TODAY (YYYY-MM-DD, default today UTC),
+// Env: SITE_URL (default https://perkpilot.app), SEO_STORE_LIMIT (default 800), SEO_TODAY (YYYY-MM-DD, default today UTC),
 //      SEO_OUT (default dist). See docs/seo.md.
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -21,7 +21,7 @@ export function loadData(): SeoData {
 }
 
 export function siteUrlFromEnv(v = process.env.SITE_URL): string {
-  const u = (v || 'https://laabh.money').trim().replace(/\/+$/, '');
+  const u = (v || 'https://perkpilot.app').trim().replace(/\/+$/, '');
   if (!/^https?:\/\/[^/\s]+(\/[^\s]*)?$/.test(u)) throw new Error(`SITE_URL must be an absolute http(s) URL, got: ${v}`);
   return u;
 }

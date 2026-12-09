@@ -22,12 +22,12 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
 
-            <!-- Laabh deep links: money.laabh.app://... (reserved; sign-in email links open the website). -->
+            <!-- PerkPilot deep links: app.perkpilot://... (reserved; sign-in email links open the website). -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
-                <data android:scheme="money.laabh.app" />
+                <data android:scheme="app.perkpilot" />
             </intent-filter>
 
         </activity>

@@ -5,10 +5,15 @@ import { DataProvider } from './lib/data';
 import App from './App';
 import { initAuth } from './lib/auth/auth';
 import { initSync } from './lib/sync';
+import { migrateLegacyKeys } from './lib/store';
 import { NativeBridge } from './lib/native/NativeBridge';
 import { isNative } from './lib/native/platform';
+import { AppTheme } from './theme/AppTheme';
+import './theme/fonts.css';
 import './styles/index.css';
 
+// Laabh → PerkPilot: move old "laabh.*" saved data (cards, theme, tool choices) to the new keys before anything reads them.
+try { migrateLegacyKeys(window.localStorage); } catch { /* storage blocked */ }
 // Account sync (no-op unless VITE_SUPABASE_URL/ANON_KEY were set at build time). Sync starts tracking edits before render.
 initSync();
 void initAuth();
@@ -16,10 +21,12 @@ void initAuth();
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <HashRouter>
-      <DataProvider>
-        <App />
-        <NativeBridge />
-      </DataProvider>
+      <AppTheme>
+        <DataProvider>
+          <App />
+          <NativeBridge />
+        </DataProvider>
+      </AppTheme>
     </HashRouter>
   </StrictMode>,
 );

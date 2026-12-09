@@ -60,7 +60,7 @@ describe('email + password auth', () => {
   it('reset + resend share a 60 s cooldown and never reveal whether the account exists', async () => {
     expect(await auth.sendPasswordReset('me@x.com')).toEqual({ ok: true });
     expect(fake.auth.resetPasswordForEmail.mock.calls[0][1]).toEqual({ redirectTo: expect.stringMatching(/#\/account\/reset$/) });
-    expect(auth.getAuthState().notice).toMatch(/If me@x.com has a Laabh account/);
+    expect(auth.getAuthState().notice).toMatch(/If me@x.com has a PerkPilot account/);
     const again = await auth.resendVerification('me@x.com');
     expect(again.ok).toBe(false);
     expect(fake.auth.resend).not.toHaveBeenCalled();

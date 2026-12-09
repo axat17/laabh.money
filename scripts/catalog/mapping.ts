@@ -1,4 +1,4 @@
-// OSM tag (as used by name-suggestion-index "brands/<key>/<value>" trees) -> Laabh category.
+// OSM tag (as used by name-suggestion-index "brands/<key>/<value>" trees) -> PerkPilot category.
 // Keep this table in sync with docs/store-catalog.md.
 import type { CategoryId } from '../../src/lib/schema';
 

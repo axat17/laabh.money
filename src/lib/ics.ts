@@ -27,11 +27,11 @@ export function fold(line: string): string {
 const stamp = (now: Date) => now.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
 
 export function buildIcs(events: IcsEvent[], opts: { leadDays: number[]; now: Date; calName?: string }): string {
-  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Laabh//Benefit reminders//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
-    `X-WR-CALNAME:${esc(opts.calName ?? 'Laabh card benefits')}`];
+  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//PerkPilot//Benefit reminders//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    `X-WR-CALNAME:${esc(opts.calName ?? 'PerkPilot card benefits')}`];
   const leads = [...new Set(opts.leadDays)].filter(n => n >= 0).sort((a, b) => b - a);
   for (const e of events) {
-    lines.push('BEGIN:VEVENT', `UID:${e.uid}@laabh`, `DTSTAMP:${stamp(opts.now)}`,
+    lines.push('BEGIN:VEVENT', `UID:${e.uid}@perkpilot`, `DTSTAMP:${stamp(opts.now)}`,
       `DTSTART;VALUE=DATE:${compact(e.date)}`, `DTEND;VALUE=DATE:${compact(addDays(e.date, 1))}`);
     if (e.rrule) lines.push(`RRULE:${e.rrule}`);
     lines.push(`SUMMARY:${esc(e.summary)}`);

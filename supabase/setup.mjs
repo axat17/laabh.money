@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Configures the Laabh Supabase project through the Supabase Management API. Run by .github/workflows/supabase-setup.yml.
+// Configures the PerkPilot Supabase project through the Supabase Management API. Run by .github/workflows/supabase-setup.yml.
 //
 //   node supabase/setup.mjs auth            PATCH /v1/projects/$REF/config/auth, then read it back and verify every field
 //   node supabase/setup.mjs sql <file>      run an (idempotent) SQL file via /v1/projects/$REF/database/query
@@ -21,12 +21,13 @@ const FOUR_CLASSES = "abcdefghijklmnopqrstuvwxyz:ABCDEFGHIJKLMNOPQRSTUVWXYZ:0123
 const template = name => readFileSync(join(HERE, 'templates', `${name}.html`), 'utf8');
 
 /** Every auth setting we manage. `providerFields` = all external_*_enabled fields from the spec (all off except email). */
-export function buildAuthPayload({ siteUrl = 'https://laabh.money', providerFields = [] } = {}) {
+export function buildAuthPayload({ siteUrl = 'https://perkpilot.app', providerFields = [] } = {}) {
   const site = siteUrl.replace(/\/+$/, '');
   const payload = {
     site_url: site,
     uri_allow_list: [
       `${site}/**`,
+      'https://www.perkpilot.app/**',
       'https://axat17.github.io/laabh.money/**',
       'http://localhost:5173/**',
       'http://localhost:4173/**',
@@ -41,14 +42,14 @@ export function buildAuthPayload({ siteUrl = 'https://laabh.money', providerFiel
     security_update_password_require_reauthentication: false, // the app re-checks via the signed-in session; reset links must work
     mfa_totp_enroll_enabled: true,             // optional authenticator-app 2FA
     mfa_totp_verify_enabled: true,
-    mailer_subjects_confirmation: 'Confirm your email for Laabh',
+    mailer_subjects_confirmation: 'Confirm your email for PerkPilot',
     mailer_templates_confirmation_content: template('confirmation'),
-    mailer_subjects_recovery: 'Choose a new Laabh password',
+    mailer_subjects_recovery: 'Choose a new PerkPilot password',
     mailer_templates_recovery_content: template('recovery'),
-    mailer_subjects_email_change: 'Confirm your new email for Laabh',
+    mailer_subjects_email_change: 'Confirm your new email for PerkPilot',
     mailer_templates_email_change_content: template('email_change'),
     mailer_notifications_password_changed_enabled: true,
-    mailer_subjects_password_changed_notification: 'Your Laabh password was changed',
+    mailer_subjects_password_changed_notification: 'Your PerkPilot password was changed',
     mailer_templates_password_changed_notification_content: template('password_changed_notification'),
   };
   for (const f of providerFields) if (/^external_.+_enabled$/.test(f) && f !== 'external_email_enabled') payload[f] = false;

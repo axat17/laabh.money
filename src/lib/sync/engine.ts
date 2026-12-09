@@ -36,7 +36,7 @@ export interface SyncMeta {
   lastSyncedAt: number | null;
   dirty: boolean;
 }
-export const SYNC_META_KEY = 'laabh.sync.v1';
+export const SYNC_META_KEY = 'perkpilot.sync.v1';
 export const RETRY_MS = [5_000, 15_000, 30_000, 60_000, 120_000, 300_000];
 
 export interface SyncDeps {

@@ -24,7 +24,7 @@ function watch(page, errors, base) {
   page.on('pageerror', e => errors.push(`pageerror: ${e.message}`));
   page.on('request', r => { const u = r.url(); if (!u.startsWith(origin) && !u.startsWith('data:') && !u.startsWith('blob:')) errors.push(`external request: ${u}`); });
 }
-/** A wallet saved straight into localStorage (key laabh.v1) before the app boots. */
-const seed = (ctx, wallet) => ctx.addInitScript(w => { if (!sessionStorage.getItem('seeded')) { localStorage.setItem('laabh.v1', JSON.stringify(w)); sessionStorage.setItem('seeded', '1'); } }, { v: 1, ...wallet });
+/** A wallet saved straight into localStorage (key perkpilot.v1) before the app boots. */
+const seed = (ctx, wallet) => ctx.addInitScript(w => { if (!sessionStorage.getItem('seeded')) { localStorage.setItem('perkpilot.v1', JSON.stringify(w)); sessionStorage.setItem('seeded', '1'); } }, { v: 1, ...wallet });
 const RAVI = ['amex-platinum', 'amex-gold', 'chase-sapphire-preferred', 'chase-freedom-unlimited'];
 module.exports = { launch, baseUrl, reporter, watch, seed, RAVI };

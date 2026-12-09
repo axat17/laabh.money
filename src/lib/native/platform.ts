@@ -14,5 +14,5 @@ export function platform(): 'ios' | 'android' | 'web' {
   return p === 'ios' || p === 'android' ? p : 'web';
 }
 /** Custom URL scheme registered by the native app (reserved for future deep links; sign-in does not need it). */
-export const APP_SCHEME = 'money.laabh.app';
+export const APP_SCHEME = 'app.perkpilot';
 

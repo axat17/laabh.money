@@ -17,8 +17,8 @@ import { dollars, ToolResult, useLocal, useToolCtx } from './shared';
 export default function AddNextPage() {
   const { cards, wallet, ctx, owned, pct, cpp } = useToolCtx();
   const today = useToday();
-  const [noFee, setNoFee] = useLocal('laabh.addnext.nofee', false);
-  const [withBonus, setWithBonus] = useLocal('laabh.addnext.bonus', false);
+  const [noFee, setNoFee] = useLocal('perkpilot.addnext.nofee', false);
+  const [withBonus, setWithBonus] = useLocal('perkpilot.addnext.bonus', false);
   const { spend } = spendOrDefault(wallet.spendProfile);
   const presetName = PRESETS.find(p => p.id === matchingPreset(spend))?.label;
   const ranked = useMemo(() => rankAddNext(cards, owned, spend, today, ctx, pct, cpp)

@@ -1,4 +1,4 @@
-# One-click Supabase set-up for Laabh sign-in + sync. Run it from GitHub -> Actions -> "Supabase setup" -> Run workflow.
+# One-click Supabase set-up for PerkPilot sign-in + sync. Run it from GitHub -> Actions -> "Supabase setup" -> Run workflow.
 # Safe to run again any time (the SQL is idempotent; auth settings are simply re-applied).
 #
 # Needs repository SECRETS (Settings -> Secrets and variables -> Actions -> Secrets):
