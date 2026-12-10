@@ -9,7 +9,7 @@ const OUT = path.join(__dirname, '..', 'docs', 'screenshots');
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const { ok, finish } = reporter();
 const TILE_HOST = 'tiles.openfreemap.org'; // the ONLY third-party host allowed, and only after "Show map" is tapped
-const OVERPASS = /overpass/;
+const OVERPASS = /overpass|\.supabase\.co$/;
 
 const OSM = { elements: [
   { type: 'node', id: 1, lat: 40.7131, lon: -74.0062, tags: { shop: 'wholesale', name: 'Costco Wholesale', brand: 'Costco' } },
@@ -35,7 +35,7 @@ async function axe(page, label) {
     await seed(ctx, { cardIds: RAVI });
     const errors = []; const external = []; let tapped = false; let tilesBeforeTap = 0;
     stubImages(ctx);
-    await ctx.route(u => OVERPASS.test(u.hostname), r => r.fulfill({ json: OSM }));
+    await ctx.route(u => OVERPASS.test(u.hostname) || u.pathname.endsWith('/functions/v1/nearby'), r => r.fulfill({ json: OSM, headers: { 'access-control-allow-origin': '*' } }));
     await ctx.route(u => u.hostname === TILE_HOST, r => { if (!tapped) tilesBeforeTap++; const u = r.request().url(); return u.includes('/styles/') ? r.fulfill({ json: STYLE }) : r.fulfill({ status: 204, body: '' }); });
     const page = await ctx.newPage();
     const origin = new URL(BASE).origin;
