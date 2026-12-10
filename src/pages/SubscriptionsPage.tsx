@@ -1,9 +1,15 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { Alert, Button, Card, Flex, InputNumber, Typography } from '../components/kit';
-import { Check, Plus, X } from 'lucide-react';
-import { Chip, Page } from '../components/common';
-import { AnswerPanel, Block, EmptyBlock, PageHeader } from '../components/blocks';
+import { Link as RouterLink } from 'react-router-dom';
+import Alert from '@mui/material/Alert';
+import Box from '@mui/material/Box';
+import Card from '@mui/material/Card';
+import CardContent from '@mui/material/CardContent';
+import IconButton from '@mui/material/IconButton';
+import Link from '@mui/material/Link';
+import Stack from '@mui/material/Stack';
+import Typography from '@mui/material/Typography';
+import CloseIcon from '@mui/icons-material/Close';
+import { EmptyState, NumField, Page, PageHeader, Section, ToggleChip } from '../components/common';
 import { CardArt } from '../components/CardArt';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
 import { usd } from '../lib/format';
@@ -28,63 +34,61 @@ export default function SubscriptionsPage() {
   const header = <PageHeader title="Subscriptions" what="Pick the things you pay for every month. We’ll show which card pays for them, or which card to use." />;
   if (!owned.length) return <Page>{header}<NoCardsYet why="Add a card to see this. Then we’ll match it to your subscriptions." /></Page>;
   const t = res.totals;
-  const spark = 'var(--brand-text)';
   return (
     <Page narrow>
       {header}
-      <Block title="What do you pay for?" description="Tap the ones you have. Prices are typical; you can change them below.">
-        {!list ? <Typography.Text type="secondary" role="status">Loading the list…</Typography.Text> : (
-          <Flex vertical gap={12}>
+      <Section title="What do you pay for?" description="Tap the ones you have. Prices are typical; you can change them below.">
+        {!list ? <Typography color="text.secondary" role="status">Loading the list…</Typography> : (
+          <Stack spacing={1.5}>
             {GROUPS.map(g => {
               const items = list.filter(s => s.group === g);
               return items.length ? (
-                <div key={g} role="group" aria-label={g}>
-                  <Typography.Text strong>{g}</Typography.Text>
-                  <Flex wrap gap={8} style={{ marginTop: 6 }}>
+                <Box key={g} role="group" aria-label={g}>
+                  <Typography sx={{ fontWeight: 600 }}>{g}</Typography>
+                  <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap', mt: 0.75 }}>
                     {items.map(s => { const on = !!wallet.subscriptions[s.id]; return (
-                      <Chip key={s.id} on={on} icon={on ? <Check size={14} aria-hidden="true" /> : <Plus size={14} aria-hidden="true" />}
-                        onClick={() => actions.setSubscription(s.id, on ? null : s.monthlyUsd)}>{s.name}</Chip>
+                      <ToggleChip key={s.id} on={on} onClick={() => actions.setSubscription(s.id, on ? null : s.monthlyUsd)}>{s.name}</ToggleChip>
                     ); })}
-                  </Flex>
-                </div>
+                  </Stack>
+                </Box>
               ) : null;
             })}
-          </Flex>
+          </Stack>
         )}
-      </Block>
+      </Section>
       {chosen.length === 0 ? (
-        <EmptyBlock title="Pick a subscription to start" role="status">We’ll check your cards for free money that pays for it.</EmptyBlock>
+        <EmptyState title="Pick a subscription to start" role="status">We’ll check your cards for free money that pays for it.</EmptyState>
       ) : <>
-        <AnswerPanel label="Covered by your cards">
-          <Typography.Text strong style={{ color: spark }}>Covered by your cards</Typography.Text>
-          <Typography.Title level={2} className="h-display" data-testid="subs-covered" style={{ fontSize: 22, margin: '4px 0' }}>{t.coveredYear > 0 ? <>Your card free money pays about <span style={{ color: spark }}>{d2(Math.round(t.coveredMonth * 100) / 100)}</span> a month ({d2(Math.round(t.coveredYear))} a year)</> : 'None of your card free money pays for these. Use the best card for each one below.'}</Typography.Title>
-          <Typography.Text type="secondary">You pay about {d2(Math.round(t.monthlyUsd * 100) / 100)} a month in all{t.coveredYear > 0 ? `, so about ${d2(Math.round(t.youPayMonth * 100) / 100)} comes out of your own pocket` : ''}.</Typography.Text>
-        </AnswerPanel>
-        <Flex vertical gap={16} role="list" aria-label="Your subscriptions">
+        <Card role="region" aria-label="Covered by your cards"><CardContent>
+          <Typography sx={{ fontWeight: 600 }} color="primary.dark">Covered by your cards</Typography>
+          <Typography variant="h2" component="h2" data-testid="subs-covered" sx={{ my: 0.5 }}>{t.coveredYear > 0 ? <>Your card free money pays about <Box component="span" sx={{ color: 'success.main' }}>{d2(Math.round(t.coveredMonth * 100) / 100)}</Box> a month ({d2(Math.round(t.coveredYear))} a year)</> : 'None of your card free money pays for these. Use the best card for each one below.'}</Typography>
+          <Typography color="text.secondary">You pay about {d2(Math.round(t.monthlyUsd * 100) / 100)} a month in all{t.coveredYear > 0 ? `, so about ${d2(Math.round(t.youPayMonth * 100) / 100)} comes out of your own pocket` : ''}.</Typography>
+        </CardContent></Card>
+        <Stack spacing={2} component="ul" aria-label="Your subscriptions" sx={{ listStyle: 'none', m: 0, p: 0 }}>
           {res.rows.map(r => (
-            <div key={r.sub.id} role="listitem"><Card size="small" data-testid={`sub-${r.sub.id}`}>
-              <Flex justify="space-between" align="center" gap={8} wrap>
-                <Typography.Title level={3} style={{ margin: 0 }}>{r.sub.name}</Typography.Title>
-                <Flex align="center" gap={8}>
-                  <InputNumber prefix="$" min={0} max={999} step={1} precision={2} value={r.monthlyUsd} aria-label={`Price per month for ${r.sub.name}`}
+            <li key={r.sub.id}><Card data-testid={`sub-${r.sub.id}`}><CardContent>
+              <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between' }}>
+                <Typography variant="h3" component="h3">{r.sub.name}</Typography>
+                <Stack direction="row" spacing={1} sx={{ alignItems: 'center' }}>
+                  <NumField prefix="$" min={0} max={999} precision={2} value={r.monthlyUsd} label={`Price per month for ${r.sub.name}`} size="small" sx={{ width: 160 }}
                     onChange={v => actions.setSubscription(r.sub.id, typeof v === 'number' ? v : 0)} /> <span>a month</span>
-                  <Button type="text" aria-label={`Remove ${r.sub.name}`} icon={<X size={16} aria-hidden="true" />} onClick={() => actions.setSubscription(r.sub.id, null)} />
-                </Flex>
-              </Flex>
-              <Flex vertical gap={8} style={{ marginTop: 8 }}>
+                  <IconButton aria-label={`Remove ${r.sub.name}`} onClick={() => actions.setSubscription(r.sub.id, null)}><CloseIcon /></IconButton>
+                </Stack>
+              </Stack>
+              <Stack spacing={1} sx={{ mt: 1 }}>
                 {r.matches.filter(m => m.kind === 'covers').map(m => (
-                  <Alert key={m.card.id + m.benefit.id} type="success" icon={<CardArt card={m.card} size="sm" />} showIcon title={<><strong>Your {shortName(m.card)} can pay for this.</strong> It has {moneyTitle(m.benefit)} ({howOften(m.benefit.period)}). {m.note} {m.coveredYear > 0 ? `About ${d2(Math.round(m.coveredYear))} a year.` : ''}</>} />
+                  <Alert key={m.card.id + m.benefit.id} severity="success" icon={<CardArt card={m.card} size="sm" />}><strong>Your {shortName(m.card)} can pay for this.</strong> It has {moneyTitle(m.benefit)} ({howOften(m.benefit.period)}). {m.note} {m.coveredYear > 0 ? `About ${d2(Math.round(m.coveredYear))} a year.` : ''}</Alert>
                 ))}
                 {r.matches.filter(m => m.kind === 'maybe').map(m => (
-                  <Alert key={m.card.id + m.benefit.id} type="info" icon={<CardArt card={m.card} size="sm" />} showIcon title={<><strong>It might help:</strong> your {shortName(m.card)} has {moneyTitle(m.benefit)}. {m.note ?? 'Check that it counts for this.'}</>} />
+                  <Alert key={m.card.id + m.benefit.id} severity="info" icon={<CardArt card={m.card} size="sm" />}><strong>It might help:</strong> your {shortName(m.card)} has {moneyTitle(m.benefit)}. {m.note ?? 'Check that it counts for this.'}</Alert>
                 ))}
-                {!r.fullyCovered && r.payWith && <Typography.Text>{r.coveredYear > 0 ? 'For the rest, pay' : 'Pay'} with your <Link to={`/card/${r.payWith.card.id}`}>{shortName(r.payWith.card)}</Link>: you get about {money100(r.payWith.per100)} back for every $100.</Typography.Text>}
-              </Flex>
-            </Card></div>
+                {!r.fullyCovered && r.payWith && <Typography>{r.coveredYear > 0 ? 'For the rest, pay' : 'Pay'} with your <Link component={RouterLink} to={`/card/${r.payWith.card.id}`}>{shortName(r.payWith.card)}</Link>: you get about {money100(r.payWith.per100)} back for every $100.</Typography>}
+              </Stack>
+            </CardContent></Card></li>
           ))}
-        </Flex>
+        </Stack>
       </>}
-      <Typography.Text type="secondary">Prices are what these usually cost in the US. We only say a card pays for something when the card’s list of free money says so.</Typography.Text>
+      <Typography variant="body2" color="text.secondary">Prices are what these usually cost in the US. We only say a card pays for something when the card’s list of free money says so.</Typography>
     </Page>
   );
 }

@@ -1,6 +1,10 @@
 import { lazy, Suspense, useEffect } from 'react';
-import { Link, Navigate, Route, Routes, useLocation } from 'react-router-dom';
-import { Button, Flex } from './components/kit';
+import { Link as RouterLink, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import Box from '@mui/material/Box';
+import Button from '@mui/material/Button';
+import Link from '@mui/material/Link';
+import Stack from '@mui/material/Stack';
+import Typography from '@mui/material/Typography';
 import { Shell } from './app/Shell';
 import { PageSkeleton } from './app/PageSkeleton';
 import { LinkButton, ToastProvider } from './components/common';
@@ -13,9 +17,15 @@ import { FeedbackProvider } from './components/Feedback';
 import { usePageTitle } from './lib/usePageTitle';
 import { TOOLS } from './features/tools/registry';
 
-/** First-load fallback screens: plain text, so Card and Empty stay out of the first download. */
+/** First-load fallback screens: plain text. */
 function Notice({ title, children, action, role }: { title: string; children?: React.ReactNode; action?: React.ReactNode; role?: 'alert' }) {
-  return <Flex vertical align="center" gap={8} role={role} className="px-4 py-12 text-center"><h2 className="text-xl font-semibold">{title}</h2>{children && <span data-testid="page-what" className="text-muted-foreground">{children}</span>}{action}</Flex>;
+  return (
+    <Stack spacing={1} role={role} sx={{ alignItems: 'center', textAlign: 'center', py: 6, px: 2 }}>
+      <Typography variant="h2" component="h2">{title}</Typography>
+      {children && <Typography color="text.secondary" data-testid="page-what">{children}</Typography>}
+      {action}
+    </Stack>
+  );
 }
 
 // Only loaded when the page was opened from a secret link (keeps Modal/Drawer out of the first download).
@@ -68,15 +78,15 @@ export { activeTab } from './app/nav';
 function Footer() {
   const { meta } = useData();
   return (
-    <footer className="px-4 pt-2 pb-6 text-center text-sm md:px-8">
-      <nav aria-label="About and legal" className="mb-2 flex flex-wrap justify-center gap-x-2">
+    <Box component="footer" sx={{ px: 2, pt: 2, pb: 4, textAlign: 'center' }}>
+      <Stack component="nav" aria-label="About and legal" direction="row" spacing={2} useFlexGap sx={{ justifyContent: 'center', flexWrap: 'wrap', mb: 1 }}>
         {[['/about', 'How PerkPilot works'], ['/faq', 'Questions'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/disclaimer', 'Small print'], ['/cookies', 'Cookies']].map(([to, label]) => (
-          <Link key={to} to={to} className="inline-flex min-h-11 items-center px-1">{label}</Link>
+          <Link key={to} component={RouterLink} to={to} sx={{ display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>{label}</Link>
         ))}
-      </nav>
-      <p className="text-muted-foreground">Free. No ads. Not part of any bank. Not money advice — always check with your bank.
-        {meta && <> Card facts updated <time dateTime={meta.generatedAt}>{prettyDate(meta.generatedAt.slice(0, 10))}</time>.</>}</p>
-    </footer>
+      </Stack>
+      <Typography variant="body2" color="text.secondary">Free. No ads. Not part of any bank. Not money advice — always check with your bank.
+        {meta && <> Card facts updated <time dateTime={meta.generatedAt}>{prettyDate(meta.generatedAt.slice(0, 10))}</time>.</>}</Typography>
+    </Box>
   );
 }
 
@@ -84,7 +94,7 @@ function DataGate({ children }: { children: React.ReactNode }) {
   const { loading, error, reload } = useData();
   if (loading) return <PageSkeleton />;
   if (error) return (
-    <Notice title="We couldn’t load the card facts." role="alert" action={<Button type="primary" onClick={reload}>Try again</Button>}>
+    <Notice title="We couldn’t load the card facts." role="alert" action={<Button variant="contained" onClick={reload}>Try again</Button>}>
       Check your internet and try again. Your cards are still saved on this device.
     </Notice>
   );
@@ -95,8 +105,8 @@ export function NotFound() {
   usePageTitle('Page not found');
   return (
     <>
-      <h1 className="sr-only">We can’t find that page</h1>
-      <Notice title="We can’t find that page" action={<LinkButton to="/" type="primary">Go to my cards</LinkButton>}>The link may be old or have a typo. Your cards are still safe.</Notice>
+      <Typography variant="h1" component="h1" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>We can’t find that page</Typography>
+      <Notice title="We can’t find that page" action={<LinkButton to="/">Go to my cards</LinkButton>}>The link may be old or have a typo. Your cards are still safe.</Notice>
     </>
   );
 }

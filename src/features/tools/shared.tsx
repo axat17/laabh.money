@@ -1,7 +1,31 @@
 import { useEffect, useId, useMemo, useState, type ReactNode } from 'react';
-import { Button, Card, Col, Flex, Input, Row, Space, Typography } from '../../components/kit';
-import { BedDouble, CalendarPlus, GraduationCap, Globe, House, Minus, Plane, Plus, Search, ShoppingBag, ShoppingCart, Users, UtensilsCrossed, type LucideIcon } from 'lucide-react';
-import { AnswerPanel } from '../../components/blocks';
+import type { SvgIconComponent } from '@mui/icons-material';
+import Box from '@mui/material/Box';
+import Button from '@mui/material/Button';
+import ButtonGroup from '@mui/material/ButtonGroup';
+import Card from '@mui/material/Card';
+import CardActionArea from '@mui/material/CardActionArea';
+import CardContent from '@mui/material/CardContent';
+import Grid from '@mui/material/Grid';
+import IconButton from '@mui/material/IconButton';
+import InputAdornment from '@mui/material/InputAdornment';
+import Stack from '@mui/material/Stack';
+import TextField from '@mui/material/TextField';
+import Typography from '@mui/material/Typography';
+import AddIcon from '@mui/icons-material/Add';
+import CalendarAddIcon from '@mui/icons-material/EventAvailable';
+import FamilyIcon from '@mui/icons-material/Groups';
+import GlobeIcon from '@mui/icons-material/Public';
+import HomeIcon from '@mui/icons-material/HomeOutlined';
+import HotelIcon from '@mui/icons-material/Hotel';
+import PlaneIcon from '@mui/icons-material/Flight';
+import RemoveIcon from '@mui/icons-material/Remove';
+import SchoolIcon from '@mui/icons-material/School';
+import SearchIcon from '@mui/icons-material/Search';
+import BagIcon from '@mui/icons-material/ShoppingBag';
+import CartIcon from '@mui/icons-material/ShoppingCart';
+import DiningIcon from '@mui/icons-material/Restaurant';
+import ClearIcon from '@mui/icons-material/Clear';
 import { CardArt } from '../../components/CardArt';
 import { POPULAR_IDS } from '../../components/CardChooser';
 import { useOwnedCards, useValuationCtx } from '../../components/walletUi';
@@ -26,16 +50,24 @@ export function useToolCtx() {
 }
 
 /** Icons for the planner's "Pick a starting point" and the trip picker (data keeps emoji; the UI uses line icons). */
-export const PRESET_ICON: Record<string, LucideIcon> = { family: Users, student: GraduationCap, traveler: Plane, remote: House };
-export const TRIP_ICON: Record<string, LucideIcon> = { flights: Plane, hotels: BedDouble, foreign: Globe, dining: UtensilsCrossed, big: ShoppingBag, groceries: ShoppingCart };
+export const PRESET_ICON: Record<string, SvgIconComponent> = { family: FamilyIcon, student: SchoolIcon, traveler: PlaneIcon, remote: HomeIcon };
+export const TRIP_ICON: Record<string, SvgIconComponent> = { flights: PlaneIcon, hotels: HotelIcon, foreign: GlobeIcon, dining: DiningIcon, big: BagIcon, groceries: CartIcon };
 
-/** The big answer at the top of a tools page: the screen's one teal panel. */
+/** The big answer at the top of a tools page. */
 export function ToolResult({ children, label, ...rest }: { children: ReactNode; label?: string; 'aria-labelledby'?: string; 'aria-live'?: 'polite' }) {
-  return <AnswerPanel label={label} {...rest}>{children}</AnswerPanel>;
+  return <Card role="region" aria-label={label} {...rest}><CardContent>{children}</CardContent></Card>;
 }
 
-/** − [ $ 300 ] + : buttons step the number, typing works too (a joined Button, Input, Button). */
-export function Stepper({ label, name: nameProp, value, onChange, step = 25, prefix = '$', suffix, icon }: {
+/** A pressable option tile (aria-pressed): used for "pick a starting point" style choices. */
+export function OptionButton({ pressed, icon: Icon, children, onClick }: { pressed: boolean; icon?: SvgIconComponent; children: ReactNode; onClick: () => void }) {
+  return (
+    <Button fullWidth aria-pressed={pressed} variant={pressed ? 'contained' : 'outlined'} color={pressed ? 'primary' : 'inherit'} startIcon={Icon && <Icon />} onClick={onClick}
+      sx={{ minHeight: 48, justifyContent: 'flex-start', textAlign: 'left', borderColor: pressed ? undefined : 'divider', bgcolor: pressed ? undefined : 'background.paper' }}>{children}</Button>
+  );
+}
+
+/** − [ $ 300 ] + : buttons step the number, typing works too. */
+export function Stepper({ label, name: nameProp, value, onChange, step = 25, prefix = '$', suffix }: {
   label: ReactNode; name?: string; value: number; onChange: (v: number) => void; step?: number; prefix?: string; suffix?: string; icon?: ReactNode;
 }) {
   const id = useId();
@@ -43,18 +75,19 @@ export function Stepper({ label, name: nameProp, value, onChange, step = 25, pre
   useEffect(() => { setText(t => (parseAmount(t) === value ? t : String(value || 0))); }, [value]);
   const name = nameProp ?? (typeof label === 'string' ? label : 'this');
   return (
-    <Flex vertical gap={4}>
-      <label htmlFor={id}><Flex gap={8} align="center">{icon}<Typography.Text strong>{label}</Typography.Text></Flex></label>
-      <Flex align="center" gap={8} wrap>
-        <Space.Compact>
-          <Button aria-label={`Less for ${name}`} onClick={() => onChange(stepValue(value, -step))} icon={<Minus size={16} aria-hidden="true" />} />
-          <Input id={id} prefix={prefix || undefined} inputMode="numeric" value={text} style={{ width: 120, textAlign: 'center' }} aria-describedby={suffix ? `${id}-s` : undefined}
-            onChange={e => { setText(e.target.value); onChange(parseAmount(e.target.value)); }} onFocus={e => e.target.select()} onBlur={() => setText(String(value || 0))} />
-          <Button aria-label={`More for ${name}`} onClick={() => onChange(stepValue(value, step))} icon={<Plus size={16} aria-hidden="true" />} />
-        </Space.Compact>
-        {suffix && <Typography.Text type="secondary" id={`${id}-s`}>{suffix}</Typography.Text>}
-      </Flex>
-    </Flex>
+    <Stack spacing={0.5}>
+      <Typography component="label" htmlFor={id} sx={{ fontWeight: 600 }}>{label}</Typography>
+      <Stack direction="row" spacing={1} useFlexGap sx={{ alignItems: 'center', flexWrap: 'wrap' }}>
+        <ButtonGroup variant="outlined" color="inherit" sx={{ alignItems: 'stretch' }}>
+          <Button aria-label={`Less for ${name}`} onClick={() => onChange(stepValue(value, -step))}><RemoveIcon /></Button>
+          <TextField id={id} value={text} onChange={e => { setText(e.target.value); onChange(parseAmount(e.target.value)); }} onFocus={e => e.target.select()} onBlur={() => setText(String(value || 0))}
+            slotProps={{ htmlInput: { inputMode: 'numeric', 'aria-describedby': suffix ? `${id}-s` : undefined, style: { textAlign: 'center' } }, input: { startAdornment: prefix ? <InputAdornment position="start">{prefix}</InputAdornment> : undefined } }}
+            sx={{ width: 140, '& fieldset': { borderRadius: 0 } }} />
+          <Button aria-label={`More for ${name}`} onClick={() => onChange(stepValue(value, step))}><AddIcon /></Button>
+        </ButtonGroup>
+        {suffix && <Typography color="text.secondary" id={`${id}-s`}>{suffix}</Typography>}
+      </Stack>
+    </Stack>
   );
 }
 
@@ -63,14 +96,12 @@ export function CalendarButton({ events, name, file }: { events: IcsEvent[]; nam
   const { wallet } = useWallet();
   if (!events.length) return null;
   return (
-    <Card>
-      <Flex justify="space-between" align="center" gap={12} wrap>
-        <div><Typography.Text strong>Get a reminder</Typography.Text><br /><Typography.Text type="secondary">Your phone or computer will remind you before it’s too late.</Typography.Text></div>
-        <Button icon={<CalendarPlus size={16} aria-hidden="true" />} onClick={() => downloadText(file, buildIcs(events, { leadDays: wallet.settings.leadDays, now: new Date(), calName: name }), 'text/calendar')}>
-          Add reminders to my calendar
-        </Button>
-      </Flex>
-    </Card>
+    <Card><CardContent>
+      <Stack direction="row" spacing={1.5} useFlexGap sx={{ justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}>
+        <Box><Typography sx={{ fontWeight: 600 }}>Get a reminder</Typography><Typography color="text.secondary">Your phone or computer will remind you before it’s too late.</Typography></Box>
+        <Button variant="outlined" startIcon={<CalendarAddIcon />} onClick={() => downloadText(file, buildIcs(events, { leadDays: wallet.settings.leadDays, now: new Date(), calName: name }), 'text/calendar')}>Add reminders to my calendar</Button>
+      </Stack>
+    </CardContent></Card>
   );
 }
 
@@ -85,20 +116,20 @@ export function CardPicker({ label, onPick, exclude = [] }: { label: string; onP
     return [...new Map(base.filter(c => !exclude.includes(c.id)).map(c => [c.id, c])).values()].slice(0, q.trim() ? 6 : 8);
   }, [cards, owned, q, exclude]);
   return (
-    <Flex vertical gap={8}>
-      <label htmlFor={id}><Typography.Text strong>{label}</Typography.Text></label>
-      <Input id={id} allowClear prefix={<Search size={16} aria-hidden="true" />} placeholder="Like Amex Gold" value={q} onChange={e => setQ(e.target.value)} autoComplete="off" />
-      <Row gutter={[12, 12]} role="list" aria-label={q.trim() ? 'Matching cards' : 'Cards to pick from'}>
+    <Stack spacing={1}>
+      <TextField id={id} label={label} placeholder="Like Amex Gold" value={q} onChange={e => setQ(e.target.value)} autoComplete="off"
+        slotProps={{ input: { startAdornment: <InputAdornment position="start"><SearchIcon /></InputAdornment>, endAdornment: q ? <IconButton size="small" aria-label="Clear" onClick={() => setQ('')}><ClearIcon fontSize="small" /></IconButton> : undefined } }} />
+      <Grid container spacing={1.5} component="ul" aria-label={q.trim() ? 'Matching cards' : 'Cards to pick from'} sx={{ listStyle: 'none', m: 0, p: 0 }}>
         {list.map(c => (
-          <Col key={c.id} xs={12} sm={8} md={6} role="listitem">
-            <Button block onClick={() => { onPick(c); setQ(''); }} style={{ height: 'auto', padding: 6, display: 'block', whiteSpace: 'normal', textAlign: 'left' }}>
-              <CardArt card={c} /><Typography.Text strong style={{ fontSize: 13, display: 'block', marginTop: 6 }}>{shortName(c)}</Typography.Text>
-            </Button>
-          </Col>
+          <Grid component="li" key={c.id} size={{ xs: 6, sm: 4, md: 3 }}>
+            <Card><CardActionArea onClick={() => { onPick(c); setQ(''); }} sx={{ p: 0.75 }}>
+              <CardArt card={c} /><Typography variant="body2" sx={{ fontWeight: 600, mt: 0.75 }}>{shortName(c)}</Typography>
+            </CardActionArea></Card>
+          </Grid>
         ))}
-        {!list.length && <Col span={24}><Typography.Text type="secondary">No card with that name. Try a shorter word, like “Gold”.</Typography.Text></Col>}
-      </Row>
-    </Flex>
+        {!list.length && <Grid size={12}><Typography color="text.secondary">No card with that name. Try a shorter word, like “Gold”.</Typography></Grid>}
+      </Grid>
+    </Stack>
   );
 }
 

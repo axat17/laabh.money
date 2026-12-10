@@ -71,7 +71,7 @@ function rowNotes(r: RateInfo): string[] {
 
 // ---------- layout ----------
 const CSS = `:root{--ink:#0F172A;--brand:#1D4ED8;--bg:#F6F6F4;--line:#E3E3DF;--muted:#596273;--soft:#F1F1EE;--warn:#FDF1DC}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Inter Variable",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--brand);text-decoration:underline}a:focus-visible{outline:3px solid #2563EB;outline-offset:2px}
 header,main,footer{max-width:52rem;margin:0 auto;padding:0 1rem}header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1rem;padding-bottom:.5rem}
 .logo{font-weight:700;font-size:1.3rem;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}.tag{display:block;font-size:.85rem;font-weight:500;letter-spacing:0;color:var(--muted)}

@@ -1,14 +1,22 @@
-import { Link } from 'react-router-dom';
-import { Col, Collapse, Flex, List, Progress, Row, Tag, Typography } from '../../components/kit';
-import { Plus, Power } from 'lucide-react';
+import { Link as RouterLink } from 'react-router-dom';
+import Box from '@mui/material/Box';
+import Chip from '@mui/material/Chip';
+import Grid from '@mui/material/Grid';
+import LinearProgress from '@mui/material/LinearProgress';
+import Link from '@mui/material/Link';
+import List from '@mui/material/List';
+import ListItem from '@mui/material/ListItem';
+import ListItemIcon from '@mui/material/ListItemIcon';
+import ListItemText from '@mui/material/ListItemText';
+import Stack from '@mui/material/Stack';
+import Typography from '@mui/material/Typography';
 import { addDays, nextQuarter, quarterOf } from '../../lib/dates';
 import type { IcsEvent } from '../../lib/ics';
 import { issuerShort, plainify, shortName, tileFor } from '../../lib/plain';
 import type { Card, RotatingQuarter } from '../../lib/schema';
 import { blockEnd, blockStart, blockWords } from '../../lib/tools/words';
 import { useToday } from '../../lib/useToday';
-import { LinkButton, Page } from '../../components/common';
-import { Block, PageHeader } from '../../components/blocks';
+import { Details, LinkButton, Page, PageHeader, Section } from '../../components/common';
 import { CardArt } from '../../components/CardArt';
 import { CalendarButton, dollars, Stepper, useLocal, useToolCtx } from './shared';
 
@@ -36,21 +44,21 @@ export default function RotatingPage() {
   const block = (c: Card, q: { year: number; quarter: number }, now: boolean) => {
     const r = find(c, q);
     const when = `${now ? 'Right now' : 'Next'} (${blockWords(q.quarter)})`;
-    const title = <Typography.Title level={3} style={{ fontSize: 14, margin: 0 }}>{when}</Typography.Title>;
-    if (!r) return <Flex vertical gap={4}>{title}<Typography.Text type="secondary">The bank hasn’t said yet. We’ll show it here when they do.</Typography.Text></Flex>;
+    const title = <Typography variant="h4" component="h4">{when}</Typography>;
+    if (!r) return <Stack spacing={0.5}>{title}<Typography color="text.secondary">The bank hasn’t said yet. We’ll show it here when they do.</Typography></Stack>;
     const key = `${c.id}|${r.year}Q${r.quarter}`; const s = spent[key] ?? 0;
     return (
-      <Flex vertical gap={6} align="flex-start" style={{ width: '100%' }}>
+      <Stack spacing={0.75} sx={{ alignItems: 'flex-start', width: '100%' }}>
         {title}
-        <Typography.Text strong>{whereWords(r)}</Typography.Text>
+        <Typography sx={{ fontWeight: 600 }}>{whereWords(r)}</Typography>
         <span>About <strong>{dollars(per100(c, r))}</strong> back for every $100{r.capUsd ? `, on up to ${dollars(r.capUsd)}` : ''}.</span>
-        {r.activationRequired && <Tag color="processing" icon={<Power size={12} aria-hidden="true" />}>Turn it on first in your {issuerShort(c.issuer)} app</Tag>}
-        {now && r.capUsd && <Flex vertical gap={8} style={{ width: '100%' }}>
+        {r.activationRequired && <Chip size="small" variant="outlined" color="warning" label={`Turn it on first in your ${issuerShort(c.issuer)} app`} />}
+        {now && r.capUsd && <Stack spacing={1} sx={{ width: '100%' }}>
           <Stepper label="How much have you spent there so far?" value={s} onChange={v => setSpent({ ...spent, [key]: v })} step={50} />
-          <Progress percent={Math.round((Math.min(s, r.capUsd) / r.capUsd) * 100)} aria-label="Bonus used" />
+          <LinearProgress variant="determinate" value={Math.round((Math.min(s, r.capUsd) / r.capUsd) * 100)} aria-label="Bonus used" />
           <span>{s >= r.capUsd ? 'You used the whole bonus. Now use another card here.' : `${dollars(r.capUsd - s)} left at the bonus.`}</span>
-        </Flex>}
-      </Flex>
+        </Stack>}
+      </Stack>
     );
   };
   const examples = cards.filter(c => c.rotatingSchedule.length > 0 && c.status === 'open');
@@ -58,23 +66,27 @@ export default function RotatingPage() {
     <Page>
       <PageHeader title="Bonus stores that change every 3 months" what="Some cards give extra money back at different stores every 3 months. You have to turn it on each time." />
       {!rot.length ? (
-        <Block title="None of your cards do this. That’s okay!" description="Cards like these do:" role="status">
-          <Flex vertical gap={12} align="flex-start">
-            <List style={{ width: '100%' }} dataSource={examples} renderItem={c => { const r = find(c, cq); return <List.Item key={c.id}><List.Item.Meta avatar={<CardArt card={c} size="sm" />} title={<Link to={`/card/${c.id}`}>{shortName(c)}</Link>} description={r ? `Right now: ${whereWords(r)}` : undefined} /></List.Item>; }} />
-            <LinkButton to="/" type="primary" icon={<Plus size={16} aria-hidden="true" />}>Add a card</LinkButton>
-          </Flex>
-        </Block>
+        <Section title="None of your cards do this. That’s okay!" description="Cards like these do:" role="status">
+          <Stack spacing={1.5} sx={{ alignItems: 'flex-start' }}>
+            <List sx={{ width: '100%' }} disablePadding>{examples.map(c => { const r = find(c, cq); return (
+              <ListItem key={c.id} disableGutters divider>
+                <ListItemIcon sx={{ minWidth: 56 }}><CardArt card={c} size="sm" /></ListItemIcon>
+                <ListItemText primary={<Link component={RouterLink} to={`/card/${c.id}`}>{shortName(c)}</Link>} secondary={r ? `Right now: ${whereWords(r)}` : undefined} />
+              </ListItem>); })}</List>
+            <LinkButton to="/">Add a card</LinkButton>
+          </Stack>
+        </Section>
       ) : (
-        <Flex vertical gap={16}>
+        <Stack spacing={2}>
           {rot.map(c => (
-            <Block key={c.id} aria-labelledby={`r-${c.id}`} data-testid={`rot-${c.id}`}>
-              <Flex gap={12} align="center" style={{ marginBottom: 12 }}><CardArt card={c} size="sm" /><Typography.Title level={3} id={`r-${c.id}`} style={{ margin: 0, fontSize: 16 }}><Link to={`/card/${c.id}`}>{shortName(c)}</Link></Typography.Title></Flex>
-              <Row gutter={[16, 16]}><Col xs={24} md={12}>{block(c, cq, true)}</Col><Col xs={24} md={12}>{block(c, nq, false)}</Col></Row>
-            </Block>
+            <Section key={c.id} aria-labelledby={`r-${c.id}`} data-testid={`rot-${c.id}`}>
+              <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center', mb: 1.5 }}><CardArt card={c} size="sm" /><Typography variant="h3" component="h3" id={`r-${c.id}`}><Link component={RouterLink} to={`/card/${c.id}`}>{shortName(c)}</Link></Typography></Stack>
+              <Grid container spacing={2}><Grid size={{ xs: 12, md: 6 }}>{block(c, cq, true)}</Grid><Grid size={{ xs: 12, md: 6 }}>{block(c, nq, false)}</Grid></Grid>
+            </Section>
           ))}
-          <div><CalendarButton events={events} name="PerkPilot bonus stores" file="perkpilot-bonus-stores.ics" /></div>
-          <Collapse items={[{ key: 'g', label: 'Good to know', children: <p style={{ margin: 0 }}>Banks pick the stores. Sometimes we show them before the bank has said for sure — always check your bank’s app.</p> }]} />
-        </Flex>
+          <Box><CalendarButton events={events} name="PerkPilot bonus stores" file="perkpilot-bonus-stores.ics" /></Box>
+          <Details title="Good to know"><Typography>Banks pick the stores. Sometimes we show them before the bank has said for sure — always check your bank’s app.</Typography></Details>
+        </Stack>
       )}
     </Page>
   );

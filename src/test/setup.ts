@@ -1,4 +1,4 @@
-// jsdom lacks a few browser APIs the UI kit uses (matchMedia, ResizeObserver, pointer capture and scrollIntoView for Radix).
+// jsdom lacks a few browser APIs the UI library uses (matchMedia, ResizeObserver, pointer capture and scrollIntoView).
 if (typeof window !== 'undefined') {
   if (!window.matchMedia) {
     window.matchMedia = (query: string) => ({

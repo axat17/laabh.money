@@ -1,12 +1,19 @@
 import { useState } from 'react';
-import { useForm } from 'react-hook-form';
+import { Controller, useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { useLocation } from 'react-router-dom';
-import { Button, Input, Result, Select, Typography } from './kit';
-import { Field } from './ui/field';
+import Alert from '@mui/material/Alert';
+import Button from '@mui/material/Button';
+import Dialog from '@mui/material/Dialog';
+import DialogActions from '@mui/material/DialogActions';
+import DialogContent from '@mui/material/DialogContent';
+import DialogContentText from '@mui/material/DialogContentText';
+import DialogTitle from '@mui/material/DialogTitle';
+import MenuItem from '@mui/material/MenuItem';
+import Stack from '@mui/material/Stack';
+import TextField from '@mui/material/TextField';
 import { CONTEXT_MAX, FEEDBACK_KINDS, KIND_LABELS, MESSAGE_MAX, sendFeedback, type FeedbackKind } from '../lib/feedback';
-import { Sheet } from './blocks';
 
 const schema = z.object({
   kind: z.enum(FEEDBACK_KINDS, { error: 'Please pick what this is about.' }),
@@ -19,40 +26,49 @@ type Values = z.infer<typeof schema>;
 /** The "Tell us" form: what it's about, a message, optional context (pre-filled), a hidden honeypot. No name or email. */
 export default function FeedbackDialog({ open, onClose, kind = 'other', context }: { open: boolean; onClose: () => void; kind?: FeedbackKind; context?: string }) {
   const { pathname } = useLocation();
-  const { register, handleSubmit, watch, setValue, formState: { errors } } = useForm<Values>({
+  const { register, handleSubmit, control, formState: { errors } } = useForm<Values>({
     resolver: zodResolver(schema), defaultValues: { kind, context: (context ?? `page ${pathname}`).slice(0, CONTEXT_MAX), message: '', website: '' },
   });
   const [state, setState] = useState<'idle' | 'sending' | 'sent'>('idle');
   const [error, setError] = useState<string | null>(null);
-  const message = watch('message') ?? '';
   const submit = async (v: Values) => {
     setState('sending'); setError(null);
     const r = await sendFeedback({ kind: v.kind, message: v.message, context: v.context, website: v.website });
     if (r.ok) setState('sent'); else { setState('idle'); setError(r.error); }
   };
   return (
-    <Sheet open={open} onClose={onClose} title={state === 'sent' ? 'Thank you' : 'Tell us'}
-      description={state === 'sent' ? undefined : 'Missing a card or store, or something looks wrong? We read every message.'}
-      footer={state === 'sent'
-        ? <Button type="primary" block onClick={onClose}>Close</Button>
-        : <><Button type="primary" block htmlType="submit" form="feedback-form" loading={state === 'sending'}>Send</Button><Button type="text" block onClick={onClose}>Cancel</Button></>}>
+    <Dialog open={open} onClose={onClose} fullWidth maxWidth="sm" aria-labelledby="fb-title">
+      <DialogTitle id="fb-title">{state === 'sent' ? 'Thank you' : 'Tell us'}</DialogTitle>
       {state === 'sent' ? (
-        <Result status="success" title="Message sent" subTitle="Thanks for helping us get it right." />
+        <>
+          <DialogContent><DialogContentText role="status">Message sent. Thanks for helping us get it right.</DialogContentText></DialogContent>
+          <DialogActions><Button onClick={onClose}>Close</Button></DialogActions>
+        </>
       ) : (
-        <form id="feedback-form" noValidate onSubmit={handleSubmit(submit)} className="flex flex-col gap-4">
-          <Field id="fb-kind" label="What is it about?" error={errors.kind?.message}>
-            <Select id="fb-kind" value={watch('kind')} onChange={v => setValue('kind', v as FeedbackKind)} options={FEEDBACK_KINDS.map(k => ({ value: k, label: KIND_LABELS[k] }))} />
-          </Field>
-          <Field id="fb-message" label="Your message" error={errors.message?.message} hint="Don’t include personal info.">
-            <Input.TextArea id="fb-message" rows={4} maxLength={MESSAGE_MAX} showCount placeholder="For example: the Bilt card is missing." aria-invalid={!!errors.message} aria-describedby="fb-message-hint" {...register('message')} value={message} />
-          </Field>
-          <Field id="fb-context" label="Where (filled in for you)"><Input id="fb-context" maxLength={CONTEXT_MAX} {...register('context')} /></Field>
-          <div aria-hidden="true" style={{ position: 'absolute', left: -9999, width: 1, height: 1, overflow: 'hidden' }}>
-            <label htmlFor="fb-website">Leave this empty</label><Input id="fb-website" tabIndex={-1} autoComplete="off" {...register('website')} />
-          </div>
-          {error && <Typography.Text type="danger" role="alert">{error}</Typography.Text>}
-        </form>
+        <>
+          <DialogContent>
+            <DialogContentText sx={{ mb: 2 }}>Missing a card or store, or something looks wrong? We read every message.</DialogContentText>
+            <Stack component="form" id="feedback-form" noValidate spacing={2} onSubmit={handleSubmit(submit)}>
+              <Controller name="kind" control={control} render={({ field }) => (
+                <TextField select label="What is it about?" {...field} error={!!errors.kind} helperText={errors.kind?.message}>
+                  {FEEDBACK_KINDS.map(k => <MenuItem key={k} value={k}>{KIND_LABELS[k]}</MenuItem>)}
+                </TextField>
+              )} />
+              <TextField label="Your message" multiline minRows={4} placeholder="For example: the Bilt card is missing." {...register('message')} error={!!errors.message}
+                helperText={errors.message?.message ?? 'Don’t include personal info.'} slotProps={{ htmlInput: { maxLength: MESSAGE_MAX } }} />
+              <TextField label="Where (filled in for you)" {...register('context')} slotProps={{ htmlInput: { maxLength: CONTEXT_MAX } }} />
+              <div aria-hidden="true" style={{ position: 'absolute', left: -9999, width: '1px', height: '1px', overflow: 'hidden' }}>
+                <label htmlFor="fb-website">Leave this empty</label><input id="fb-website" tabIndex={-1} autoComplete="off" {...register('website')} />
+              </div>
+              {error && <Alert severity="error">{error}</Alert>}
+            </Stack>
+          </DialogContent>
+          <DialogActions>
+            <Button onClick={onClose}>Cancel</Button>
+            <Button variant="contained" type="submit" form="feedback-form" disabled={state === 'sending'}>Send</Button>
+          </DialogActions>
+        </>
       )}
-    </Sheet>
+    </Dialog>
   );
 }

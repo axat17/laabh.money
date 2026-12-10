@@ -1,9 +1,37 @@
 // #/admin — the owner's back office (docs/ADMIN.md). Shown only when admin_status() answers; everyone else sees
 // "Page not found" and there is no link to it anywhere. Postgres checks every read and write again (RLS + RPCs).
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { Alert, Button, Card, Col, Flex, Input, Popconfirm, Row, Select, Space, Statistic, Table, Tabs, Tag, Timeline, Typography } from '../../components/kit';
-import { Page, useToast } from '../../components/common';
-import { Block, PageHeader, Sheet } from '../../components/blocks';
+import Alert from '@mui/material/Alert';
+import Box from '@mui/material/Box';
+import Button, { type ButtonProps } from '@mui/material/Button';
+import Card from '@mui/material/Card';
+import CardContent from '@mui/material/CardContent';
+import Chip from '@mui/material/Chip';
+import Dialog from '@mui/material/Dialog';
+import DialogActions from '@mui/material/DialogActions';
+import DialogContent from '@mui/material/DialogContent';
+import DialogTitle from '@mui/material/DialogTitle';
+import Drawer from '@mui/material/Drawer';
+import Grid from '@mui/material/Grid';
+import IconButton from '@mui/material/IconButton';
+import LinearProgress from '@mui/material/LinearProgress';
+import Link from '@mui/material/Link';
+import List from '@mui/material/List';
+import ListItem from '@mui/material/ListItem';
+import Stack from '@mui/material/Stack';
+import Tab from '@mui/material/Tab';
+import Table from '@mui/material/Table';
+import TableBody from '@mui/material/TableBody';
+import TableCell from '@mui/material/TableCell';
+import TableContainer from '@mui/material/TableContainer';
+import TableHead from '@mui/material/TableHead';
+import TablePagination from '@mui/material/TablePagination';
+import TableRow from '@mui/material/TableRow';
+import Tabs from '@mui/material/Tabs';
+import TextField from '@mui/material/TextField';
+import Typography from '@mui/material/Typography';
+import CloseIcon from '@mui/icons-material/Close';
+import { Page, PageHeader, Section, useToast } from '../../components/common';
 import { useAuth } from '../../lib/auth';
 import { useData } from '../../lib/data';
 import { isAllowedImage } from '../../lib/imageHosts';
@@ -15,8 +43,52 @@ import {
 } from '../../lib/admin';
 
 const when = (s: string | null | undefined) => (s ? new Date(s).toLocaleString() : 'Never');
-const STATUS_TAG: Record<string, string> = { published: 'green', draft: 'warning', archived: 'default', new: 'blue', done: 'green', spam: 'red' };
+const STATUS_COLOR: Record<string, 'success' | 'warning' | 'default' | 'info' | 'error'> = { published: 'success', draft: 'warning', archived: 'default', new: 'info', done: 'success', spam: 'error' };
 const json = (v: unknown) => JSON.stringify(v, null, 2);
+const Block = Section;
+const Code = ({ children }: { children: React.ReactNode }) => <Box component="code" sx={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', fontSize: 12 }}>{children}</Box>;
+const Select = ({ label, value, onChange, options, ...rest }: { label: string; value: string; onChange: (v: string) => void; options: { value: string; label: string }[]; id?: string; sx?: object }) => (
+  <TextField select label={label} value={value} onChange={e => onChange(e.target.value)} slotProps={{ select: { native: true } }} {...rest}>{options.map(o => <option key={o.value} value={o.value}>{o.label}</option>)}</TextField>
+);
+
+/** A button that asks "are you sure?" first. */
+function ConfirmButton({ title, okText, danger, onConfirm, children, ...btn }: { title: string; okText: string; danger?: boolean; onConfirm: () => void | Promise<void> } & Omit<ButtonProps, 'onConfirm'>) {
+  const [open, setOpen] = useState(false);
+  return (
+    <>
+      <Button {...btn} onClick={e => { e.stopPropagation(); setOpen(true); }}>{children}</Button>
+      <Dialog open={open} onClose={() => setOpen(false)} aria-labelledby="confirm-title">
+        <DialogTitle id="confirm-title">{title}</DialogTitle>
+        <DialogActions><Button onClick={() => setOpen(false)}>Cancel</Button><Button variant="contained" color={danger ? 'error' : 'primary'} onClick={async () => { setOpen(false); await onConfirm(); }}>{okText}</Button></DialogActions>
+      </Dialog>
+    </>
+  );
+}
+
+interface Col<T> { title: string; render: (r: T) => React.ReactNode }
+/** A plain table with paging. */
+function DataRows<T extends { id: string | number }>({ rows, cols, pageSize, empty, onRow, label }: { rows: T[] | null; cols: Col<T>[]; pageSize: number; empty: string; onRow?: (r: T) => void; label: string }) {
+  const [page, setPage] = useState(0);
+  if (!rows) return <LinearProgress aria-label="Loading" />;
+  const last = Math.max(0, Math.ceil(rows.length / pageSize) - 1);
+  const p = Math.min(page, last);
+  return (
+    <>
+      <TableContainer><Table size="small" aria-label={label}>
+        <TableHead><TableRow>{cols.map(c => <TableCell key={c.title || 'actions'}>{c.title || <Box component="span" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>Actions</Box>}</TableCell>)}</TableRow></TableHead>
+        <TableBody>
+          {rows.slice(p * pageSize, (p + 1) * pageSize).map(r => (
+            <TableRow key={r.id} hover={!!onRow} onClick={onRow ? () => onRow(r) : undefined} sx={onRow ? { cursor: 'pointer' } : undefined}>
+              {cols.map(c => <TableCell key={c.title || 'actions'} sx={{ verticalAlign: 'top' }}>{c.render(r)}</TableCell>)}
+            </TableRow>
+          ))}
+          {!rows.length && <TableRow><TableCell colSpan={cols.length}><Typography color="text.secondary">{empty}</Typography></TableCell></TableRow>}
+        </TableBody>
+      </Table></TableContainer>
+      {rows.length > pageSize && <TablePagination component="div" count={rows.length} page={p} rowsPerPage={pageSize} rowsPerPageOptions={[pageSize]} onPageChange={(_, n) => setPage(n)} />}
+    </>
+  );
+}
 
 export default function AdminPage() {
   const auth = useAuth();
@@ -36,21 +108,23 @@ export default function AdminPage() {
     return () => { live = false; };
   }, [auth.loading, auth.user, refresh]);
 
-  if (state === 'checking') return <Page><PageHeader title="Admin" docTitle="Admin" /><Block><Typography.Text type="secondary" role="status">Checking your access…</Typography.Text></Block></Page>;
+  const [tab, setTab] = useState('overview');
+  if (state === 'checking') return <Page><PageHeader title="Admin" docTitle="Admin" /><Block><Typography color="text.secondary" role="status">Checking your access…</Typography></Block></Page>;
   if (state === 'no' || !api || !status) return <NotFound />;
+  const tabs: { key: string; label: string; body: React.ReactNode }[] = [
+    { key: 'overview', label: 'Overview', body: <Overview api={api} status={status} onChange={() => refresh(api)} /> },
+    { key: 'suggestions', label: `Suggestions${status.openProposals ? ` (${status.openProposals})` : ''}`, body: <Suggestions api={api} onChange={() => refresh(api)} /> },
+    ...KINDS.map(k => ({ key: k.kind, label: k.label, body: <Catalog key={k.kind} api={api} kind={k.kind} onChange={() => refresh(api)} /> })),
+    { key: 'feedback', label: `Feedback${status.newFeedback ? ` (${status.newFeedback})` : ''}`, body: <Feedback api={api} onChange={() => refresh(api)} /> },
+    { key: 'settings', label: 'Settings', body: <Settings api={api} status={status} onChange={() => refresh(api)} /> },
+  ];
   return (
     <Page>
       <PageHeader title="Admin" what="Keep the card facts right, answer suggestions and publish." />
-      <Tabs
-        defaultActiveKey="overview"
-        items={[
-          { key: 'overview', label: 'Overview', children: <Overview api={api} status={status} onChange={() => refresh(api)} /> },
-          { key: 'suggestions', label: `Suggestions${status.openProposals ? ` (${status.openProposals})` : ''}`, children: <Suggestions api={api} onChange={() => refresh(api)} /> },
-          ...KINDS.map(k => ({ key: k.kind, label: k.label, children: <Catalog api={api} kind={k.kind} onChange={() => refresh(api)} /> })),
-          { key: 'feedback', label: `Feedback${status.newFeedback ? ` (${status.newFeedback})` : ''}`, children: <Feedback api={api} onChange={() => refresh(api)} /> },
-          { key: 'settings', label: 'Settings', children: <Settings api={api} status={status} onChange={() => refresh(api)} /> },
-        ]}
-      />
+      <Tabs value={tab} onChange={(_, v) => setTab(v)} variant="scrollable" scrollButtons="auto" aria-label="Admin sections">
+        {tabs.map(t => <Tab key={t.key} value={t.key} label={t.label} id={`adm-tab-${t.key}`} aria-controls="adm-panel" />)}
+      </Tabs>
+      <Box role="tabpanel" id="adm-panel" aria-labelledby={`adm-tab-${tab}`}>{tabs.find(t => t.key === tab)?.body}</Box>
     </Page>
   );
 }
@@ -67,17 +141,19 @@ function Overview({ api, status, onChange }: { api: AdminApi; status: AdminStatu
     onChange();
   };
   return (
-    <Flex vertical gap={16}>
-      <Row gutter={[16, 16]}>
-        <Col xs={24} sm={8}><Card><Statistic title="Open suggestions" value={status.openProposals} /></Card></Col>
-        <Col xs={24} sm={8}><Card><Statistic title="New feedback" value={status.newFeedback} /></Card></Col>
-        <Col xs={24} sm={8}><Card><Statistic title="Drafts" value={status.drafts} /></Card></Col>
-      </Row>
+    <Stack spacing={2}>
+      <Grid container spacing={2}>
+        {([['Open suggestions', status.openProposals], ['New feedback', status.newFeedback], ['Drafts', status.drafts]] as const).map(([l, v]) => (
+          <Grid key={l} size={{ xs: 12, sm: 4 }}><Card><CardContent><Typography color="text.secondary">{l}</Typography><Typography variant="h1" component="p">{v}</Typography></CardContent></Card></Grid>
+        ))}
+      </Grid>
       <Block title="Publish" description={`Last published: ${when(status.lastPublishAt)}. Last checker run: ${when(status.lastRunAt)}.`}>
-        {!canPublish && <Alert type="info" showIcon title="Add a GitHub publish token or a deploy hook in Settings first." />}
-        <Button type="primary" loading={busy} disabled={!canPublish} onClick={publish}>Publish now</Button>
+        <Stack spacing={2} sx={{ alignItems: 'flex-start' }}>
+          {!canPublish && <Alert severity="info">Add a GitHub publish token or a deploy hook in Settings first.</Alert>}
+          <Button variant="contained" loading={busy} disabled={!canPublish} onClick={publish}>Publish now</Button>
+        </Stack>
       </Block>
-    </Flex>
+    </Stack>
   );
 }
 
@@ -92,18 +168,16 @@ function Suggestions({ api, onChange }: { api: AdminApi; onChange: () => void })
     toast(r.ok ? { text: accept ? 'Change saved as a draft.' : 'Suggestion dismissed.', tone: 'success' } : { text: r.error, tone: 'error' });
     void load(); onChange();
   };
-  if (err) return <Alert type="error" showIcon title={err} />;
+  if (err) return <Alert severity="error">{err}</Alert>;
   return (
-    <Table<Proposal> rowKey="id" loading={!rows} dataSource={rows ?? []} pagination={{ pageSize: 20 }} scroll={{ x: true }}
-      locale={{ emptyText: 'Nothing waiting. Nice.' }}
-      columns={[
-        { title: 'Item', render: (_, p) => <><b>{p.item_id}</b><div><Typography.Text type="secondary">{p.kind} · {p.path.join('.')}</Typography.Text></div></> },
-        { title: 'Now', render: (_, p) => <code style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', fontSize: 12 }}>{json(p.current_value)}</code> },
-        { title: 'Suggested', render: (_, p) => <code style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', fontSize: 12 }}>{json(p.proposed_value)}</code> },
-        { title: 'Why', render: (_, p) => <>{p.evidence && <div>{p.evidence}</div>}{p.source_url && <a href={p.source_url} target="_blank" rel="noreferrer noopener">Source</a>} <Tag>{p.confidence}</Tag></> },
-        { title: '', render: (_, p) => <Space wrap><Button onClick={() => decide(p, true)}>Accept</Button><Button type="text" onClick={() => decide(p, false)}>Dismiss</Button></Space> },
-      ]}
-    />
+    <DataRows<Proposal> label="Suggestions" rows={rows} pageSize={20} empty="Nothing waiting. Nice."
+      cols={[
+        { title: 'Item', render: p => <><b>{p.item_id}</b><Typography color="text.secondary" component="div">{p.kind} · {p.path.join('.')}</Typography></> },
+        { title: 'Now', render: p => <Code>{json(p.current_value)}</Code> },
+        { title: 'Suggested', render: p => <Code>{json(p.proposed_value)}</Code> },
+        { title: 'Why', render: p => <>{p.evidence && <div>{p.evidence}</div>}{p.source_url && <Link href={p.source_url} target="_blank" rel="noreferrer noopener">Source</Link>} <Chip size="small" variant="outlined" label={p.confidence} /></> },
+        { title: '', render: p => <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap' }}><Button variant="outlined" onClick={() => decide(p, true)}>Accept</Button><Button onClick={() => decide(p, false)}>Dismiss</Button></Stack> },
+      ]} />
   );
 }
 
@@ -125,28 +199,26 @@ function Catalog({ api, kind, onChange }: { api: AdminApi; kind: Kind; onChange:
     if (st === 'stale') return isStale(r, today);
     return st === 'all' || r.status === st;
   }), [rows, q, st, issuer, today]);
-  if (err) return <Alert type="error" showIcon title={err} />;
+  if (err) return <Alert severity="error">{err}</Alert>;
   return (
-    <Flex vertical gap={16}>
-      <Flex gap={8} wrap>
-        <Input.Search allowClear placeholder="Search by name or id" aria-label="Search" value={q} onChange={e => setQ(e.target.value)} />
-        {kind === 'card' && <Select aria-label="Bank" value={issuer} onChange={setIssuer} options={[{ value: 'all', label: 'All banks' }, ...issuers.map(i => ({ value: i, label: i }))]} />}
-        <Select aria-label="Status" value={st} onChange={v => setSt(v as typeof st)}
+    <Stack spacing={2}>
+      <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap', alignItems: 'flex-start' }}>
+        <TextField type="search" label="Search" placeholder="Search by name or id" value={q} onChange={e => setQ(e.target.value)} sx={{ flex: '1 1 240px', width: 'auto' }} />
+        {kind === 'card' && <Select label="Bank" value={issuer} onChange={setIssuer} options={[{ value: 'all', label: 'All banks' }, ...issuers.map(i => ({ value: i, label: i }))]} />}
+        <Select label="Status" value={st} onChange={v => setSt(v as typeof st)}
           options={[{ value: 'all', label: 'Any status' }, { value: 'published', label: 'Published' }, { value: 'draft', label: 'Draft' }, { value: 'archived', label: 'Archived' }, ...(kind === 'card' ? [{ value: 'stale', label: 'Not checked in 90 days' }] : [])]} />
-        <Button onClick={() => setEdit('new')}>Add</Button>
-      </Flex>
-      <Table<CatalogItem> rowKey="id" loading={!rows} dataSource={shown} pagination={{ pageSize: 25 }} scroll={{ x: true }}
-        locale={{ emptyText: rows?.length ? 'Nothing matches.' : 'Nothing here yet. Use “Import starting data” in Settings.' }}
-        onRow={r => ({ onClick: () => setEdit(r), style: { cursor: 'pointer' } })}
-        columns={[
-          { title: 'Name', render: (_, r) => <><b>{String(r.data.name ?? r.id)}</b><div><Typography.Text type="secondary">{r.id}</Typography.Text></div></> },
-          { title: 'Status', render: (_, r) => <Tag color={STATUS_TAG[r.status]}>{r.status}</Tag> },
-          { title: 'Updated', render: (_, r) => <span>{when(r.updated_at)}</span> },
-          { title: '', render: (_, r) => <Button type="link" onClick={e => { e.stopPropagation(); setEdit(r); }}>Edit</Button> },
-        ]}
-      />
+        <Button variant="contained" size="large" onClick={() => setEdit('new')}>Add</Button>
+      </Stack>
+      <DataRows<CatalogItem> label="Items" rows={rows ? shown : null} pageSize={25} onRow={setEdit}
+        empty={rows?.length ? 'Nothing matches.' : 'Nothing here yet. Use “Import starting data” in Settings.'}
+        cols={[
+          { title: 'Name', render: r => <><b>{String(r.data.name ?? r.id)}</b><Typography color="text.secondary" component="div">{r.id}</Typography></> },
+          { title: 'Status', render: r => <Chip size="small" color={STATUS_COLOR[r.status]} variant="outlined" label={r.status} /> },
+          { title: 'Updated', render: r => <span>{when(r.updated_at)}</span> },
+          { title: '', render: r => <Button onClick={e => { e.stopPropagation(); setEdit(r); }}>Edit</Button> },
+        ]} />
       {edit && <ItemEditor api={api} kind={kind} item={edit === 'new' ? null : edit} onClose={(changed) => { setEdit(null); if (changed) { void load(); onChange(); } }} />}
-    </Flex>
+    </Stack>
   );
 }
 
@@ -161,24 +233,23 @@ function PictureField({ text, setText, today }: { text: string; setText: (t: str
   const ok = !url || isAllowedImage({ url });
   const apply = (u: string | null, size?: { w: number; h: number }) => { if (data) setText(json(withImage(data, u, today, size))); };
   return (
-    <Flex vertical gap={8} data-testid="admin-picture">
-      <label htmlFor="admin-image">Image URL (card picture)</label>
-      <Input id="admin-image" value={draft} status={ok ? undefined : 'error'} placeholder="https://… (the card issuer’s own website)" disabled={!data}
+    <Stack spacing={1} data-testid="admin-picture">
+      <TextField id="admin-image" label="Image URL (card picture)" value={draft} error={!ok} placeholder="https://… (the card issuer’s own website)" disabled={!data}
         onChange={e => { setDraft(e.target.value); setBroken(false); const u = e.target.value.trim(); if (u && isAllowedImage({ url: u })) apply(u); }} />
-      {!ok && <Typography.Text type="danger">Use an https link on the card issuer’s own website.</Typography.Text>}
+      {!ok && <Typography color="error">Use an https link on the card issuer’s own website.</Typography>}
       {url && ok && (
-        <Flex gap={12} align="center">
-          <span style={{ width: 96, aspectRatio: '1.586', background: '#fff', border: '1px solid var(--border)', borderRadius: 8, overflow: 'hidden', display: 'block', position: 'relative', flex: 'none' }}>
+        <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center' }}>
+          <Box sx={{ width: 96, aspectRatio: '1.586', bgcolor: '#fff', border: 1, borderColor: 'divider', borderRadius: 1, overflow: 'hidden', position: 'relative', flex: 'none' }}>
             {broken
-              ? <span style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 11, color: 'var(--muted-foreground)', textAlign: 'center' }}>Can’t load it</span>
-              : <img src={url} alt="Preview of the card picture" referrerPolicy="no-referrer" loading="lazy" decoding="async" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'contain' }}
+              ? <Typography variant="caption" color="text.secondary" sx={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center' }}>Can’t load it</Typography>
+              : <Box component="img" src={url} alt="Preview of the card picture" referrerPolicy="no-referrer" loading="lazy" decoding="async" sx={{ position: 'absolute', inset: 0, width: 1, height: 1, objectFit: 'contain' }}
                   onLoad={e => { const { naturalWidth: w, naturalHeight: h } = e.currentTarget; if (w && h && url === current) apply(url, { w, h }); }} onError={() => setBroken(true)} />}
-          </span>
-          <Button onClick={() => { setDraft(''); setBroken(false); apply(null); }}>Remove picture</Button>
-        </Flex>
+          </Box>
+          <Button variant="outlined" onClick={() => { setDraft(''); setBroken(false); apply(null); }}>Remove picture</Button>
+        </Stack>
       )}
-      {!url && current === '' && <Typography.Text type="secondary">No picture. The generated art is used.</Typography.Text>}
-    </Flex>
+      {!url && current === '' && <Typography color="text.secondary">No picture. The generated art is used.</Typography>}
+    </Stack>
   );
 }
 
@@ -217,33 +288,33 @@ function ItemEditor({ api, kind, item, onClose }: { api: AdminApi; kind: Kind; i
   const restore = (h: HistoryRow) => { const d = h.before ?? h.after; if (d) { setText(json(d)); setProblem(null); toast({ text: 'Old version loaded. Check it, then save.', tone: 'info' }); } };
 
   return (
-    <Sheet open title={item ? `Edit ${String(item.data.name ?? item.id)}` : 'Add new'} onClose={() => onClose(false)} width={720}
-      footer={<Space wrap>
-        <Button type="primary" loading={busy} onClick={save}>Save</Button>
-        <Button onClick={check}>Check</Button>
-        {item && <Popconfirm title="Delete this item?" okText="Delete" okButtonProps={{ danger: true }} onConfirm={remove}><Button danger>Delete</Button></Popconfirm>}
-      </Space>}>
-      <Flex vertical gap={16}>
-        <label htmlFor="admin-id">Id</label>
-        <Input id="admin-id" value={id} disabled={!!item} onChange={e => setId(e.target.value)} placeholder="like amex-gold" />
-        <label htmlFor="admin-status">Status</label>
-        <Select id="admin-status" value={status} onChange={v => setStatus(v as ItemStatus)} options={['draft', 'published', 'archived'].map(s => ({ value: s, label: s }))} />
+    <Drawer anchor="right" open onClose={() => onClose(false)} slotProps={{ paper: { sx: { width: 720, maxWidth: '100%' }, 'aria-labelledby': 'admin-edit-title', role: 'dialog' } as never }}>
+      <Stack direction="row" sx={{ p: 2, alignItems: 'center', justifyContent: 'space-between', borderBottom: 1, borderColor: 'divider' }}>
+        <Typography variant="h2" component="h2" id="admin-edit-title">{item ? `Edit ${String(item.data.name ?? item.id)}` : 'Add new'}</Typography>
+        <IconButton aria-label="Close" onClick={() => onClose(false)}><CloseIcon /></IconButton>
+      </Stack>
+      <Stack spacing={2} sx={{ p: 2, flex: 1, overflowY: 'auto' }}>
+        <TextField id="admin-id" label="Id" value={id} disabled={!!item} onChange={e => setId(e.target.value)} placeholder="like amex-gold" />
+        <Select id="admin-status" label="Status" value={status} onChange={v => setStatus(v as ItemStatus)} options={['draft', 'published', 'archived'].map(s => ({ value: s, label: s }))} />
         {kind === 'card' && <PictureField text={text} setText={setText} today={today} />}
-        <label htmlFor="admin-json">Data (JSON)</label>
-        <Input.TextArea id="admin-json" style={{ fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: 12 }} value={text} onChange={e => setText(e.target.value)} autoSize={{ minRows: 10, maxRows: 28 }} spellCheck={false} />
-        {problem && <Alert type="error" showIcon title={problem} />}
-        {item && <Card size="small" title="History">
-          {!hist ? <Typography.Text type="secondary">Loading…</Typography.Text> : !hist.length ? <Typography.Text type="secondary">No changes yet.</Typography.Text> :
-            <Timeline items={hist.map(h => ({
-              children: <div>
-                <b>{h.action}</b> <Typography.Text type="secondary">{when(h.changed_at)}</Typography.Text>
+        <TextField id="admin-json" label="Data (JSON)" multiline minRows={10} maxRows={28} value={text} onChange={e => setText(e.target.value)} spellCheck={false} slotProps={{ htmlInput: { style: { fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: 12 } } }} />
+        {problem && <Alert severity="error">{problem}</Alert>}
+        {item && <Block title="History">
+          {!hist ? <Typography color="text.secondary">Loading…</Typography> : !hist.length ? <Typography color="text.secondary">No changes yet.</Typography> :
+            <List disablePadding>{hist.map((h, i) => (
+              <ListItem key={i} divider disableGutters sx={{ display: 'block' }}>
+                <b>{h.action}</b> <Typography component="span" color="text.secondary">{when(h.changed_at)}</Typography>
                 <div>{h.status_before !== h.status_after ? `${h.status_before ?? '—'} → ${h.status_after ?? '—'} · ` : ''}{diffKeys(h.before, h.after).join(', ') || 'no field changes'}</div>
-                {(h.before ?? h.after) && <Button size="small" type="link" onClick={() => restore(h)}>Load {h.before ? 'version before this' : 'this version'}</Button>}
-              </div>,
-            }))} />}
-        </Card>}
-      </Flex>
-    </Sheet>
+                {(h.before ?? h.after) && <Button size="small" onClick={() => restore(h)}>Load {h.before ? 'version before this' : 'this version'}</Button>}
+              </ListItem>))}</List>}
+        </Block>}
+      </Stack>
+      <Stack direction="row" spacing={1} useFlexGap sx={{ p: 2, borderTop: 1, borderColor: 'divider', flexWrap: 'wrap' }}>
+        <Button variant="contained" loading={busy} onClick={save}>Save</Button>
+        <Button variant="outlined" onClick={check}>Check</Button>
+        {item && <ConfirmButton title="Delete this item?" okText="Delete" danger color="error" variant="outlined" onConfirm={remove}>Delete</ConfirmButton>}
+      </Stack>
+    </Drawer>
   );
 }
 
@@ -254,23 +325,21 @@ function Feedback({ api, onChange }: { api: AdminApi; onChange: () => void }) {
   const load = useCallback(async () => { const r = await api.listFeedback(); if (r.ok) setRows(r.data); else setErr(r.error); }, [api]);
   useEffect(() => { void load(); }, [load]);
   const act = async (p: Promise<{ ok: boolean }>) => { await p; void load(); onChange(); };
-  if (err) return <Alert type="error" showIcon title={err} />;
+  if (err) return <Alert severity="error">{err}</Alert>;
   return (
-    <Flex vertical gap={16}>
-      <Select aria-label="Show" value={show} onChange={setShow} style={{ maxWidth: 220 }} options={[{ value: 'new', label: 'New only' }, { value: 'all', label: 'Everything' }]} />
-      <Table<FeedbackRow> rowKey="id" loading={!rows} dataSource={(rows ?? []).filter(r => show === 'all' || r.status === 'new')} pagination={{ pageSize: 20 }} scroll={{ x: true }}
-        locale={{ emptyText: 'No new messages.' }}
-        columns={[
-          { title: 'Message', render: (_, r) => <><div style={{ whiteSpace: 'pre-wrap' }}>{r.message}</div><div><Typography.Text type="secondary">{r.kind}{r.context ? ` · ${r.context}` : ''} · {when(r.created_at)}</Typography.Text></div></> },
-          { title: 'Status', render: (_, r) => <Tag color={STATUS_TAG[r.status]}>{r.status}</Tag> },
-          { title: '', render: (_, r) => <Space wrap>
-            {r.status !== 'done' && <Button onClick={() => act(api.setFeedbackStatus(r.id, 'done'))}>Done</Button>}
-            {r.status !== 'spam' && <Button type="text" onClick={() => act(api.setFeedbackStatus(r.id, 'spam'))}>Spam</Button>}
-            <Popconfirm title="Delete this message?" okText="Delete" okButtonProps={{ danger: true }} onConfirm={() => act(api.deleteFeedback(r.id))}><Button type="text" danger>Delete</Button></Popconfirm>
-          </Space> },
-        ]}
-      />
-    </Flex>
+    <Stack spacing={2}>
+      <Select label="Show" value={show} onChange={v => setShow(v as 'new' | 'all')} sx={{ maxWidth: 220 }} options={[{ value: 'new', label: 'New only' }, { value: 'all', label: 'Everything' }]} />
+      <DataRows<FeedbackRow> label="Feedback" rows={rows ? rows.filter(r => show === 'all' || r.status === 'new') : null} pageSize={20} empty="No new messages."
+        cols={[
+          { title: 'Message', render: r => <><div style={{ whiteSpace: 'pre-wrap' }}>{r.message}</div><Typography color="text.secondary" component="div">{r.kind}{r.context ? ` · ${r.context}` : ''} · {when(r.created_at)}</Typography></> },
+          { title: 'Status', render: r => <Chip size="small" color={STATUS_COLOR[r.status]} variant="outlined" label={r.status} /> },
+          { title: '', render: r => <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap' }}>
+            {r.status !== 'done' && <Button variant="outlined" onClick={() => act(api.setFeedbackStatus(r.id, 'done'))}>Done</Button>}
+            {r.status !== 'spam' && <Button onClick={() => act(api.setFeedbackStatus(r.id, 'spam'))}>Spam</Button>}
+            <ConfirmButton title="Delete this message?" okText="Delete" danger color="error" onConfirm={() => act(api.deleteFeedback(r.id))}>Delete</ConfirmButton>
+          </Stack> },
+        ]} />
+    </Stack>
   );
 }
 
@@ -302,40 +371,38 @@ function Settings({ api, status, onChange }: { api: AdminApi; status: AdminStatu
   };
 
   return (
-    <Flex vertical gap={16}>
+    <Stack spacing={2}>
       <Block title="Publish to GitHub" description={status.githubPublishSet ? `On, for ${status.githubRepo ?? 'your repo'}. Paste a new token to replace it; leave it empty and save to turn it off.` : 'Publishing commits the data files to your repo, which redeploys the site.'}>
-        <Flex vertical gap={16}>
-          <label htmlFor="gh-repo">Repo (owner/name)</label>
-          <Input id="gh-repo" value={repo} onChange={e => setRepo(e.target.value)} placeholder="owner/repo" autoComplete="off" />
-          <label htmlFor="gh-token">Fine-grained token (contents: read and write)</label>
-          <Input.Password id="gh-token" value={token} onChange={e => setToken(e.target.value)} autoComplete="off" />
-          <div><Button onClick={saveGithub}>Save</Button></div>
-        </Flex>
+        <Stack spacing={2} sx={{ alignItems: 'flex-start' }}>
+          <TextField id="gh-repo" label="Repo (owner/name)" value={repo} onChange={e => setRepo(e.target.value)} placeholder="owner/repo" autoComplete="off" />
+          <TextField id="gh-token" label="Fine-grained token (contents: read and write)" type="password" value={token} onChange={e => setToken(e.target.value)} autoComplete="off" />
+          <Button variant="outlined" onClick={saveGithub}>Save</Button>
+        </Stack>
       </Block>
       <Block title="Deploy hook" description={status.deployHookSet ? 'A deploy hook is saved.' : 'Optional: a Cloudflare Pages deploy hook URL.'}>
-        <Space.Compact style={{ width: '100%' }}>
-          <Input aria-label="Deploy hook URL" value={hook} onChange={e => setHook(e.target.value)} placeholder="https://api.cloudflare.com/…" autoComplete="off" />
-          <Button onClick={saveHook}>Save</Button>
-        </Space.Compact>
+        <Stack direction="row" spacing={1}>
+          <TextField label="Deploy hook URL" value={hook} onChange={e => setHook(e.target.value)} placeholder="https://api.cloudflare.com/…" autoComplete="off" />
+          <Button variant="outlined" onClick={saveHook}>Save</Button>
+        </Stack>
       </Block>
       <Block title="Bot tokens" description="For the price checker. A token is shown once; keep it in the bot’s secrets.">
-        <Flex vertical gap={16}>
-          {newBot && <Alert type="success" showIcon title="New token (copy it now)" description={<code style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', fontSize: 12 }}>{newBot}</code>} closable={{ onClose: () => setNewBot(null) }} />}
-          <Space.Compact style={{ width: '100%' }}>
-            <Input aria-label="Token name" value={label} onChange={e => setLabel(e.target.value)} placeholder="Name, like weekly-checker" />
-            <Button onClick={createBot}>Create</Button>
-          </Space.Compact>
-          <Table<BotToken> rowKey="id" size="small" loading={!bots} dataSource={bots ?? []} pagination={false} locale={{ emptyText: 'No tokens.' }}
-            columns={[
-              { title: 'Name', dataIndex: 'label' },
-              { title: 'Made', render: (_, b) => when(b.created_at) },
-              { title: '', render: (_, b) => <Popconfirm title="Revoke this token?" okText="Revoke" okButtonProps={{ danger: true }} onConfirm={async () => { say(await api.revokeBotToken(b.id), 'Revoked.'); void loadBots(); }}><Button type="text" danger>Revoke</Button></Popconfirm> },
+        <Stack spacing={2}>
+          {newBot && <Alert severity="success" onClose={() => setNewBot(null)}><b>New token (copy it now)</b><div><Code>{newBot}</Code></div></Alert>}
+          <Stack direction="row" spacing={1}>
+            <TextField label="Token name" value={label} onChange={e => setLabel(e.target.value)} placeholder="Name, like weekly-checker" />
+            <Button variant="outlined" onClick={createBot}>Create</Button>
+          </Stack>
+          <DataRows<BotToken> label="Bot tokens" rows={bots} pageSize={50} empty="No tokens."
+            cols={[
+              { title: 'Name', render: b => b.label },
+              { title: 'Made', render: b => when(b.created_at) },
+              { title: '', render: b => <ConfirmButton title="Revoke this token?" okText="Revoke" danger color="error" onConfirm={async () => { say(await api.revokeBotToken(b.id), 'Revoked.'); void loadBots(); }}>Revoke</ConfirmButton> },
             ]} />
-        </Flex>
+        </Stack>
       </Block>
       <Block title="Import starting data" description="Copies the cards, currencies, stores and sources the site ships with into the database as published. Items already there are not touched.">
-        <Popconfirm title="Import the starting data?" okText="Import" onConfirm={importAll}><Button loading={importing}>Import starting data</Button></Popconfirm>
+        <ConfirmButton title="Import the starting data?" okText="Import" variant="outlined" loading={importing} onConfirm={importAll}>Import starting data</ConfirmButton>
       </Block>
-    </Flex>
+    </Stack>
   );
 }

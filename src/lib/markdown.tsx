@@ -1,6 +1,16 @@
 // Tiny, safe Markdown → React renderer for the legal pages (docs/legal/*.md). No HTML passthrough, no dangerouslySetInnerHTML.
 // Supports: # headings, paragraphs (line breaks kept), - / * lists, 1. lists, > quotes, --- rules, | tables, **bold**, *italic*, `code`, [links](…), bare https:// links.
 import { Fragment, type ReactNode } from 'react';
+import Box from '@mui/material/Box';
+import Divider from '@mui/material/Divider';
+import Link from '@mui/material/Link';
+import Table from '@mui/material/Table';
+import TableBody from '@mui/material/TableBody';
+import TableCell from '@mui/material/TableCell';
+import TableContainer from '@mui/material/TableContainer';
+import TableHead from '@mui/material/TableHead';
+import TableRow from '@mui/material/TableRow';
+import Typography from '@mui/material/Typography';
 
 /** Where a link in a legal doc should go. Other docs map to in-app routes; GitHub is never linked (the repo is private). */
 export function legalHref(href: string): string | null {
@@ -21,14 +31,14 @@ export function inline(text: string, key = ''): ReactNode[] {
     if (at > last) out.push(text.slice(last, at));
     const k = `${key}-${i++}`;
     if (t.startsWith('**')) out.push(<strong key={k}>{inline(t.slice(2, -2), k)}</strong>);
-    else if (t.startsWith('`')) out.push(<code key={k}>{t.slice(1, -1)}</code>);
+    else if (t.startsWith('`')) out.push(<Box component="code" key={k} sx={{ bgcolor: 'action.hover', px: 0.5, borderRadius: 0.5 }}>{t.slice(1, -1)}</Box>);
     else if (t.startsWith('[') && t.includes('](')) {
       const [, label, href] = t.match(/^\[([^\]]+)\]\(([^)]+)\)$/)!;
       const to = legalHref(href);
-      out.push(to ? <a key={k} href={to} {...(to.startsWith('https:') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{inline(label, k)}</a> : <Fragment key={k}>{inline(label, k)}</Fragment>);
+      out.push(to ? <Link key={k} href={to} {...(to.startsWith('https:') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{inline(label, k)}</Link> : <Fragment key={k}>{inline(label, k)}</Fragment>);
     } else if (t.startsWith('https://')) {
       const to = legalHref(t);
-      out.push(to ? <a key={k} href={to} target="_blank" rel="noopener noreferrer">{t}</a> : t.replace(/^https:\/\//, ''));
+      out.push(to ? <Link key={k} href={to} target="_blank" rel="noopener noreferrer">{t}</Link> : t.replace(/^https:\/\//, ''));
     } else if (t.startsWith('[')) out.push(<mark key={k} className="pp-placeholder" title="To be filled in">{t}</mark>);
     else out.push(<em key={k}>{inline(t.slice(1, -1), k)}</em>);
     last = at + t.length;
@@ -52,12 +62,11 @@ export function renderMarkdown(md: string, { skipTitle = false } = {}): ReactNod
     if (h) {
       if (!(skipTitle && h[1].length === 1 && !out.length)) {
         const level = Math.min(4, h[1].length + 1) as 2 | 3 | 4;
-        const H = `h${level}` as const;
-        out.push(<H key={key()}>{inline(h[2])}</H>);
+        out.push(<Typography key={key()} variant={`h${level}` as 'h2'} component={`h${level}` as 'h2'} sx={{ mt: 3, mb: 1 }}>{inline(h[2])}</Typography>);
       }
       i++; continue;
     }
-    if (/^-{3,}\s*$/.test(line)) { out.push(<hr key={key()} />); i++; continue; }
+    if (/^-{3,}\s*$/.test(line)) { out.push(<Divider key={key()} component="hr" sx={{ my: 2 }} />); i++; continue; }
     if (line.startsWith('|')) {
       const rows: string[][] = [];
       while (i < lines.length && lines[i].startsWith('|')) {
@@ -67,17 +76,17 @@ export function renderMarkdown(md: string, { skipTitle = false } = {}): ReactNod
       }
       const [head, ...body] = rows; const k = key();
       out.push(
-        <div key={k} className="tablewrap" tabIndex={0} role="region" aria-label="Table (scroll sideways)">
-          <table className="ui-table"><thead><tr>{head.map((c, j) => <th key={j} scope="col">{inline(c, `${k}h${j}`)}</th>)}</tr></thead>
-            <tbody>{body.map((r, ri) => <tr key={ri}>{r.map((c, j) => <td key={j}>{inline(c, `${k}r${ri}c${j}`)}</td>)}</tr>)}</tbody></table>
-        </div>,
+        <TableContainer key={k} tabIndex={0} role="region" aria-label="Table (scroll sideways)" sx={{ my: 2 }}>
+          <Table size="small"><TableHead><TableRow>{head.map((c, j) => <TableCell key={j} component="th" scope="col" sx={{ fontWeight: 600 }}>{inline(c, `${k}h${j}`)}</TableCell>)}</TableRow></TableHead>
+            <TableBody>{body.map((r, ri) => <TableRow key={ri}>{r.map((c, j) => <TableCell key={j}>{inline(c, `${k}r${ri}c${j}`)}</TableCell>)}</TableRow>)}</TableBody></Table>
+        </TableContainer>,
       );
       continue;
     }
     if (line.startsWith('>')) {
       const q: string[] = [];
       while (i < lines.length && lines[i].startsWith('>')) { q.push(lines[i].replace(/^>\s?/, '')); i++; }
-      out.push(<blockquote key={key()}>{renderMarkdown(q.join('\n'))}</blockquote>);
+      out.push(<Box component="blockquote" key={key()} sx={{ m: 0, my: 2, pl: 2, borderLeft: 3, borderColor: 'divider' }}>{renderMarkdown(q.join('\n'))}</Box>);
       continue;
     }
     const ul = /^\s*[-*]\s+/, ol = /^\s*\d+\.\s+/;
@@ -89,13 +98,13 @@ export function renderMarkdown(md: string, { skipTitle = false } = {}): ReactNod
         items.push(item);
       }
       const k = key(), L = ordered ? 'ol' : 'ul';
-      out.push(<L key={k}>{items.map((t, j) => <li key={j}>{inline(t, `${k}-${j}`)}</li>)}</L>);
+      out.push(<Typography key={k} component={L} sx={{ pl: 3, my: 1 }}>{items.map((t, j) => <li key={j}>{inline(t, `${k}-${j}`)}</li>)}</Typography>);
       continue;
     }
     const para: string[] = [];
     while (i < lines.length && lines[i].trim() && !/^(#{1,4}\s|\||>|-{3,}\s*$)/.test(lines[i]) && !(para.length && (ul.test(lines[i])))) { para.push(lines[i].trim()); i++; }
     const k = key();
-    out.push(<p key={k}>{withBreaks(para, k)}</p>);
+    out.push(<Typography key={k} sx={{ my: 1.5, maxWidth: '75ch' }}>{withBreaks(para, k)}</Typography>);
   }
   return out;
 }

@@ -1,18 +1,29 @@
-import { Link, useLocation } from 'react-router-dom';
-import { Card, Col, Collapse, List, Row, Typography } from '../components/kit';
-import { FileText, HelpCircle, Info, Lock, Sigma, type LucideIcon } from 'lucide-react';
-import { Page } from '../components/common';
-import { PageHeader, TileIcon } from '../components/blocks';
+import { Link as RouterLink, useLocation } from 'react-router-dom';
+import Accordion from '@mui/material/Accordion';
+import AccordionDetails from '@mui/material/AccordionDetails';
+import AccordionSummary from '@mui/material/AccordionSummary';
+import Box from '@mui/material/Box';
+import Card from '@mui/material/Card';
+import CardContent from '@mui/material/CardContent';
+import Grid from '@mui/material/Grid';
+import Link from '@mui/material/Link';
+import List from '@mui/material/List';
+import ListItem from '@mui/material/ListItem';
+import ListItemButton from '@mui/material/ListItemButton';
+import ListItemText from '@mui/material/ListItemText';
+import Typography from '@mui/material/Typography';
+import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
+import { Page, PageHeader } from '../components/common';
 import { STALE_DAYS } from '../config';
 
-const PAGES: { to: string; label: string; icon: LucideIcon }[] = [
-  { to: '/about', label: 'How PerkPilot works', icon: Info },
-  { to: '/faq', label: 'Questions people ask', icon: HelpCircle },
-  { to: '/privacy', label: 'Your privacy', icon: Lock },
-  { to: '/methodology', label: 'How we pick the best card', icon: Sigma },
-  { to: '/terms', label: 'Terms of use', icon: FileText },
-  { to: '/disclaimer', label: 'The small print', icon: FileText },
-  { to: '/cookies', label: 'Cookies and storage', icon: FileText },
+const PAGES: { to: string; label: string }[] = [
+  { to: '/about', label: 'How PerkPilot works' },
+  { to: '/faq', label: 'Questions people ask' },
+  { to: '/privacy', label: 'Your privacy' },
+  { to: '/methodology', label: 'How we pick the best card' },
+  { to: '/terms', label: 'Terms of use' },
+  { to: '/disclaimer', label: 'The small print' },
+  { to: '/cookies', label: 'Cookies and storage' },
 ];
 
 function Content({ title, what, children }: { title: string; what: string; children: React.ReactNode }) {
@@ -20,14 +31,18 @@ function Content({ title, what, children }: { title: string; what: string; child
   return (
     <Page>
       <PageHeader title={title} what={what} />
-      <Row gutter={[16, 16]}>
-        <Col xs={24} lg={16}><Card><Typography>{children}</Typography></Card></Col>
-        <Col xs={24} lg={8}>
-          <Card styles={{ body: { padding: '0 16px' } }}><nav aria-label="More about PerkPilot">
-            <List dataSource={PAGES.filter(p => p.to !== pathname)} renderItem={p => <List.Item><List.Item.Meta avatar={<TileIcon icon={p.icon} />} title={<Link to={p.to}>{p.label}</Link>} /></List.Item>} />
-          </nav></Card>
-        </Col>
-      </Row>
+      <Grid container spacing={2}>
+        <Grid size={{ xs: 12, lg: 8 }}>
+          <Card><CardContent>
+            <Box sx={{ maxWidth: '70ch', '& h2': { typography: 'h2', mt: 3, mb: 1 }, '& h2:first-of-type': { mt: 0 }, '& p, & li': { typography: 'body1' }, '& p': { my: 1.5 }, '& ul, & ol': { pl: 3 } }}>{children}</Box>
+          </CardContent></Card>
+        </Grid>
+        <Grid size={{ xs: 12, lg: 4 }}>
+          <Card component="nav" aria-label="More about PerkPilot">
+            <List disablePadding>{PAGES.filter(p => p.to !== pathname).map(p => <ListItem key={p.to} disablePadding><ListItemButton component={RouterLink} to={p.to}><ListItemText primary={p.label} /></ListItemButton></ListItem>)}</List>
+          </Card>
+        </Grid>
+      </Grid>
     </Page>
   );
 }
@@ -78,8 +93,8 @@ export function MethodologyPage() {
 const FAQ: [string, React.ReactNode][] = [
   ['Is PerkPilot really free?', 'Yes. No ads, no paid version, and no bank pays us.'],
   ['Do I need to sign up?', 'No. Your cards are saved on your phone.'],
-  ['How do I use my cards on another phone?', <>Go to <Link to="/backup">Save or move my cards</Link> and copy your secret link. Open it on the other phone.</>],
-  ['I cleared my browser and my cards are gone.', <>Sorry! That’s how browsers work. If you saved a secret link or backup file, open it on the <Link to="/backup">backup page</Link>.</>],
+  ['How do I use my cards on another phone?', <>Go to <Link component={RouterLink} to="/backup">Save or move my cards</Link> and copy your secret link. Open it on the other phone.</>],
+  ['I cleared my browser and my cards are gone.', <>Sorry! That’s how browsers work. If you saved a secret link or backup file, open it on the <Link component={RouterLink} to="/backup">backup page</Link>.</>],
   ['Why did you pick that card?', 'We pick the card that gives you the most dollars back for every $100, only from the cards you have. Tap “Why?” under the answer to see the math.'],
   ['What is “free money”?', 'Many cards give you money back for certain things, like $10 for Uber every month. If you don’t use it in time, it’s gone. We help you remember.'],
   ['What does “the month you got this card” mean?', 'Some free money comes back once a year, starting from when you opened the card. Tell us the month and year, and we’ll track it.'],
@@ -89,8 +104,12 @@ const FAQ: [string, React.ReactNode][] = [
 export function FaqPage() {
   return (
     <Content title="Questions people ask" what="Quick answers. Tap a question to open it.">
-      <Collapse items={FAQ.map(([q, a]) => ({ key: q, label: q, children: <p style={{ margin: 0 }}>{a}</p> }))} />
+      {FAQ.map(([q, a]) => (
+        <Accordion key={q} disableGutters variant="outlined" sx={{ '&:not(:last-child)': { borderBottom: 0 } }}>
+          <AccordionSummary expandIcon={<ExpandMoreIcon />}><Typography sx={{ fontWeight: 600 }}>{q}</Typography></AccordionSummary>
+          <AccordionDetails><Typography>{a}</Typography></AccordionDetails>
+        </Accordion>
+      ))}
     </Content>
   );
 }
-

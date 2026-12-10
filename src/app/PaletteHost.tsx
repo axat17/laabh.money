@@ -1,12 +1,21 @@
 // ⌘K command palette: a dialog with a search Input and a short result list over pages, your cards, kinds of shopping, 3,000+ stores and every card.
 // Typing is debounced; each group keeps only its top matches, so it stays fast on any phone.
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { createElement, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Flex, Input, Modal, Typography } from '../components/kit';
-import { cn } from '@/lib/utils';
-import { GraduationCap, Search, Store } from 'lucide-react';
+import Dialog from '@mui/material/Dialog';
+import DialogContent from '@mui/material/DialogContent';
+import DialogTitle from '@mui/material/DialogTitle';
+import InputAdornment from '@mui/material/InputAdornment';
+import List from '@mui/material/List';
+import ListItemButton from '@mui/material/ListItemButton';
+import ListItemIcon from '@mui/material/ListItemIcon';
+import ListItemText from '@mui/material/ListItemText';
+import TextField from '@mui/material/TextField';
+import Typography from '@mui/material/Typography';
+import SchoolIcon from '@mui/icons-material/School';
+import SearchIcon from '@mui/icons-material/Search';
+import StoreIcon from '@mui/icons-material/Storefront';
 import { CardArt } from '../components/CardArt';
-import { TileIcon } from '../components/blocks';
 import { categoryIcon } from '../components/icons';
 import { useOwnedCards } from '../components/walletUi';
 import { useData } from '../lib/data';
@@ -58,11 +67,11 @@ export default function PaletteHost({ open, onClose }: { open: boolean; onClose:
   const items = useMemo<PaletteItem[]>(() => {
     const ownedIds = new Set(owned.map(c => c.id));
     return [
-      ...[...TABS.filter(t => t.to !== '/more'), ...MORE_NAV, ...DEBT_NAV].map(t => ({ id: 'p' + t.to, group: 'Pages', label: t.label, to: t.to, icon: <TileIcon icon={t.icon} />, keywords: t.desc })),
-      ...learn.map(t => ({ id: 'l' + t.slug, group: 'Learn', label: t.title, hint: 'Learn', to: `/learn/${t.slug}`, icon: <TileIcon icon={GraduationCap} />, keywords: `${t.summary} ${t.gist}` })),
+      ...[...TABS.filter(t => t.to !== '/more'), ...MORE_NAV, ...DEBT_NAV].map(t => ({ id: 'p' + t.to, group: 'Pages', label: t.label, to: t.to, icon: <t.icon />, keywords: t.desc })),
+      ...learn.map(t => ({ id: 'l' + t.slug, group: 'Learn', label: t.title, hint: 'Learn', to: `/learn/${t.slug}`, icon: <SchoolIcon />, keywords: `${t.summary} ${t.gist}` })),
       ...owned.map(c => ({ id: 'o' + c.id, group: 'Your cards', label: shortName(c), hint: c.issuer, to: `/card/${c.id}`, icon: <CardArt card={c} size="sm" />, keywords: c.name })),
-      ...CATEGORY_TILES.map(t => ({ id: 'c' + t.id, group: 'What are you buying?', label: t.label, to: `/which-card/${t.id}`, icon: <TileIcon icon={categoryIcon(t.id)} />, keywords: t.words })),
-      ...merchants.map(m => ({ id: 'm' + m.name, group: 'Stores', label: m.name, to: `/which-card/store/${encodeURIComponent(m.name)}`, icon: <TileIcon icon={Store} />, keywords: m.aliases.join(' ') })),
+      ...CATEGORY_TILES.map(t => ({ id: 'c' + t.id, group: 'What are you buying?', label: t.label, to: `/which-card/${t.id}`, icon: createElement(categoryIcon(t.id)), keywords: t.words })),
+      ...merchants.map(m => ({ id: 'm' + m.name, group: 'Stores', label: m.name, to: `/which-card/store/${encodeURIComponent(m.name)}`, icon: <StoreIcon />, keywords: m.aliases.join(' ') })),
       ...cards.filter(c => !ownedIds.has(c.id)).map(c => ({ id: 'a' + c.id, group: 'All cards', label: shortName(c), hint: c.issuer, to: `/card/${c.id}`, icon: <CardArt card={c} size="sm" />, keywords: c.name })),
     ];
   }, [cards, merchants, owned]);
@@ -78,26 +87,28 @@ export default function PaletteHost({ open, onClose }: { open: boolean; onClose:
   };
 
   return (
-    <Modal open={open} onCancel={onClose} footer={null} width={560} title="Search" srTitle aria-label="Search cards, stores and pages">
-      <Input ref={input} value={text} onChange={e => setText(e.target.value)} onKeyDown={onKey} prefix={<Search size={16} aria-hidden="true" />} placeholder="Search cards, stores, pages"
-        autoComplete="off" spellCheck={false} role="combobox" aria-expanded={found.length > 0} aria-controls="pal-list" aria-autocomplete="list" aria-label="Search cards, stores and pages"
-        aria-activedescendant={found.length ? `pal-o${active}` : undefined} />
-      {found.length ? (
-        <ul id="pal-list" role="listbox" aria-label="Results" className="m-0 mt-3 max-h-[360px] list-none overflow-y-auto p-0">
-          {found.map((it, i) => (
-            <li key={it.id} id={`pal-o${i}`} role="option" aria-selected={i === active} aria-label={`${it.label}${it.hint ? `, ${it.hint}` : ''} (${it.group})`}
-              onMouseDown={e => e.preventDefault()} onMouseMove={() => i !== active && setActive(i)} onClick={() => go(it)}
-              className={cn('min-h-11 cursor-pointer rounded-lg px-2 py-1.5', i === active && 'bg-accent')}>
-              <Flex align="center" gap={12}>
-                {it.icon}
-                <Flex vertical style={{ flex: 1, minWidth: 0 }}><Typography.Text ellipsis>{it.label}</Typography.Text>{it.hint && <Typography.Text type="secondary" ellipsis>{it.hint}</Typography.Text>}</Flex>
-                <Typography.Text type="secondary" className="text-xs">{it.group}</Typography.Text>
-              </Flex>
-            </li>
-          ))}
-        </ul>
-      ) : <Typography.Paragraph type="secondary" role="status" className="mt-3">Nothing found. Try a card name, a store, or “free money”.</Typography.Paragraph>}
-      <Typography.Paragraph type="secondary" aria-hidden="true" className="mt-3 text-xs">↑ ↓ to move · Enter to open · Esc to close</Typography.Paragraph>
-    </Modal>
+    <Dialog open={open} onClose={onClose} fullWidth maxWidth="sm" aria-label="Search cards, stores and pages">
+      <DialogTitle className="sr-only" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)', p: 0 }}>Search</DialogTitle>
+      <DialogContent sx={{ pt: '16px !important' }}>
+        <TextField inputRef={input} value={text} onChange={e => setText(e.target.value)} onKeyDown={onKey} placeholder="Search cards, stores, pages" autoComplete="off"
+          slotProps={{
+            input: { startAdornment: <InputAdornment position="start"><SearchIcon /></InputAdornment> },
+            htmlInput: { spellCheck: false, role: 'combobox', 'aria-expanded': found.length > 0, 'aria-controls': 'pal-list', 'aria-autocomplete': 'list', 'aria-label': 'Search cards, stores and pages', 'aria-activedescendant': found.length ? `pal-o${active}` : undefined },
+          }} />
+        {found.length ? (
+          <List id="pal-list" role="listbox" aria-label="Results" sx={{ mt: 1, maxHeight: 360, overflowY: 'auto' }}>
+            {found.map((it, i) => (
+              <ListItemButton key={it.id} id={`pal-o${i}`} role="option" aria-selected={i === active} selected={i === active} aria-label={`${it.label}${it.hint ? `, ${it.hint}` : ''} (${it.group})`}
+                onMouseDown={e => e.preventDefault()} onMouseMove={() => i !== active && setActive(i)} onClick={() => go(it)}>
+                <ListItemIcon sx={{ minWidth: 56 }}>{it.icon}</ListItemIcon>
+                <ListItemText primary={it.label} secondary={it.hint} slotProps={{ primary: { noWrap: true }, secondary: { noWrap: true } }} />
+                <Typography variant="caption" color="text.secondary">{it.group}</Typography>
+              </ListItemButton>
+            ))}
+          </List>
+        ) : <Typography color="text.secondary" role="status" sx={{ mt: 2 }}>Nothing found. Try a card name, a store, or “free money”.</Typography>}
+        <Typography variant="caption" color="text.secondary" aria-hidden="true" sx={{ display: 'block', mt: 2 }}>Arrow keys to move, Enter to open, Esc to close</Typography>
+      </DialogContent>
+    </Dialog>
   );
 }

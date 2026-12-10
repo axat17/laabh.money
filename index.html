@@ -23,8 +23,8 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://perkpilot.app/og-image.png" />
     <script>
-      // Apply a saved light/dark choice before first paint (no flash). See src/theme/mode.ts.
-      try { var t = localStorage.getItem('perkpilot.theme') || localStorage.getItem('laabh.theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; var d = t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; document.documentElement.style.background = d ? '#0B0B0C' : '#F6F6F4'; document.documentElement.classList.toggle('dark', d); } catch (e) {}
+      // Apply a saved light/dark choice before first paint (no flash). The MUI theme (src/theme) reads the same key.
+      try { var t = localStorage.getItem('perkpilot.theme') || localStorage.getItem('laabh.theme'); var d = t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches); document.documentElement.setAttribute('data-mui-color-scheme', d ? 'dark' : 'light'); document.documentElement.style.background = d ? '#0B0B0C' : '#F6F6F4'; } catch (e) {}
     </script>
   </head>
   <body>

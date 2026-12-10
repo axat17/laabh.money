@@ -1,11 +1,23 @@
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
-import { cn } from '@/lib/utils';
-import { Alert, Button, Col, Collapse, Flex, Input, Row, Typography } from '../components/kit';
-import { Combobox } from '../components/Combobox';
-import { Search } from 'lucide-react';
-import { Page } from '../components/common';
-import { AnswerPanel, BarList, Block, EmptyBlock, PageHeader, TileIcon } from '../components/blocks';
+import { Link as RouterLink, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import Accordion from '@mui/material/Accordion';
+import AccordionDetails from '@mui/material/AccordionDetails';
+import AccordionSummary from '@mui/material/AccordionSummary';
+import Alert from '@mui/material/Alert';
+import Autocomplete from '@mui/material/Autocomplete';
+import Box from '@mui/material/Box';
+import Button from '@mui/material/Button';
+import Card from '@mui/material/Card';
+import CardContent from '@mui/material/CardContent';
+import Grid from '@mui/material/Grid';
+import InputAdornment from '@mui/material/InputAdornment';
+import Link from '@mui/material/Link';
+import Stack from '@mui/material/Stack';
+import TextField from '@mui/material/TextField';
+import Typography from '@mui/material/Typography';
+import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
+import SearchIcon from '@mui/icons-material/Search';
+import { BarList, EmptyState, Page, PageHeader, Section } from '../components/common';
 import { CardArt, PictureNote } from '../components/CardArt';
 import { categoryIcon } from '../components/icons';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
@@ -26,7 +38,7 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0 }: { rows: Rate
   const today = useToday();
   const ref = useRef<HTMLElement>(null);
   useEffect(() => {
-    const wide = window.matchMedia?.('(min-width: 992px)').matches;
+    const wide = window.matchMedia?.('(min-width: 1200px)').matches;
     if (!wide) ref.current?.scrollIntoView?.({ block: 'start', behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     ref.current?.focus({ preventScroll: true });
   }, [words]);
@@ -39,45 +51,51 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0 }: { rows: Rate
   const caveats = plainCaveats(best, { categoryHint: hint, store, today });
   const teaser = store ? null : bestUnowned(cards, rows.map(r => r.card.id), best.category, today, ctx, best);
   const portal = portalLine(best);
-  const spark = 'var(--brand-text)';
   return (
-    <section ref={ref} tabIndex={-1} aria-labelledby="ans-h">
-      <Flex vertical gap={16}>
-        <AnswerPanel>
-          <Typography.Text strong style={{ color: spark }}>For {words}</Typography.Text>
-          <Row gutter={[16, 12]} align="middle" style={{ marginTop: 8 }}>
-            <Col xs={10} md={9}><CardArt card={best.card} /></Col>
-            <Col xs={14} md={15}>
-              <Typography.Title level={2} id="ans-h" className="h-display" style={{ fontSize: 26, margin: 0 }}>Use your {shortName(best.card)}</Typography.Title>
-              <Typography.Paragraph data-testid="answer-per100" style={{ margin: '4px 0 0' }}><Typography.Text strong style={{ fontSize: 22, color: spark }}>{money100(per100(best))}</Typography.Text> estimated back for every $100</Typography.Paragraph>
-              {portal && <Typography.Text type="secondary">{portal}</Typography.Text>}
-              {ranked && <Typography.Paragraph data-testid="answer-purchase" style={{ margin: 0 }}>On {moneyExact(amount).replace(/\.00$/, '')}: about <strong>{moneyExact(ranked[0].valueUsd)}</strong> back.</Typography.Paragraph>}
-            </Col>
-          </Row>
-          <Typography.Paragraph type="secondary" style={{ margin: '12px 0 0' }}>{plainReason(best, words)}</Typography.Paragraph>
-          <Typography.Paragraph type="secondary" data-testid="answer-basis" className="mt-2 text-sm">Estimate based on the card’s usual rate for this, before any spending limit, with points counted at the values we show under “Why this card?”. Card data last verified <time dateTime={best.card.lastVerified}>{prettyDate(best.card.lastVerified, false)}</time>.</Typography.Paragraph>
-        </AnswerPanel>
-        {caveats.length > 0 && <Alert type="warning" showIcon title="Good to know" description={<ul style={{ margin: 0, paddingInlineStart: 18 }}>{caveats.map(c => <li key={c}>{c}</li>)}</ul>} />}
+    <Box component="section" ref={ref} tabIndex={-1} aria-labelledby="ans-h" sx={{ outline: 'none' }}>
+      <Stack spacing={2}>
+        {/* The one bold element on the page: the answer, as a solid brand-blue card. */}
+        <Card role="region" aria-labelledby="ans-h" sx={{ bgcolor: 'primary.main', color: 'primary.contrastText', borderColor: 'primary.main' }}>
+          <CardContent>
+            <Typography sx={{ fontWeight: 600 }}>For {words}</Typography>
+            <Grid container spacing={2} sx={{ mt: 0.5, alignItems: 'center' }}>
+              <Grid size={{ xs: 5, md: 4 }}><CardArt card={best.card} /></Grid>
+              <Grid size={{ xs: 7, md: 8 }}>
+                <Typography variant="h1" component="h2" id="ans-h" sx={{ fontSize: { xs: '1.5rem', md: '2rem' } }}>Use your {shortName(best.card)}</Typography>
+                <Typography data-testid="answer-per100" sx={{ mt: 0.5 }}><Box component="span" sx={{ fontSize: '1.5rem', fontWeight: 700 }}>{money100(per100(best))}</Box> estimated back for every $100</Typography>
+                {portal && <Typography variant="body2">{portal}</Typography>}
+                {ranked && <Typography data-testid="answer-purchase">On {moneyExact(amount).replace(/\.00$/, '')}: about <strong>{moneyExact(ranked[0].valueUsd)}</strong> back.</Typography>}
+              </Grid>
+            </Grid>
+            <Typography sx={{ mt: 2 }}>{plainReason(best, words)}</Typography>
+            <Typography variant="body2" data-testid="answer-basis" sx={{ mt: 1 }}>Estimate based on the card’s usual rate for this, before any spending limit, with points counted at the values we show under “Why this card?”. Card data last verified <time dateTime={best.card.lastVerified}>{prettyDate(best.card.lastVerified, false)}</time>.</Typography>
+          </CardContent>
+        </Card>
+        {caveats.length > 0 && <Alert severity="warning"><Typography sx={{ fontWeight: 600 }}>Good to know</Typography><Box component="ul" sx={{ m: 0, pl: 2.5 }}>{caveats.map(c => <li key={c}>{c}</li>)}</Box></Alert>}
         {rows.length > 1 && (
-          <Block title={`Next best: all your cards for ${words}`} description={ranked ? `Dollars back on ${moneyExact(amount).replace(/\.00$/, '')}.` : 'Dollars back for every $100 you spend.'}>
+          <Section title={`Next best: all your cards for ${words}`} description={ranked ? `Dollars back on ${moneyExact(amount).replace(/\.00$/, '')}.` : 'Dollars back for every $100 you spend.'}>
             <BarList label={`Your cards for ${words}`} format={ranked ? moneyExact : money100} rows={rows.map((r, i) => ({
               id: r.card.id, value: ranked ? cash(r) : per100(r), highlight: i === 0, lead: <CardArt card={r.card} size="sm" />,
-              label: <Link to={`/card/${r.card.id}`}>{shortName(r.card)}</Link>,
+              label: <Link component={RouterLink} to={`/card/${r.card.id}`}>{shortName(r.card)}</Link>,
               note: [ranked?.find(x => x.rate === r)?.capApplied ? 'Part of this is over the spending limit, so it earns less.' : null, portalLine(r)].filter(Boolean).join(' ') || undefined,
             }))} />
-          </Block>
+          </Section>
         )}
         <PictureNote />
-        <Collapse items={[{ key: 'why', label: 'Why this card?', children: (
-          <ul className="m-0 flex list-disc flex-col gap-1.5 ps-5">
-            <li><strong>How we worked it out:</strong> {whyText(best)}</li>
-            <li><strong>Limits:</strong> {best.cap ? `Only the first ${usd(best.cap.amountUsd)} a ${best.cap.period === 'monthly' ? 'month' : best.cap.period === 'quarterly' ? 'quarter' : 'year'} earns this rate.` : 'We found no spending limit on this rate.'}</li>
-            <li><strong>Exclusions and conditions:</strong> {caveats.length ? caveats.join(' ') : 'None listed in our data. Stores can still be coded differently by the card network, so check your bank’s terms.'}</li>
-            <li><strong>Compared against:</strong> {rows.length > 1 ? `the other ${rows.length - 1} ${rows.length === 2 ? 'card' : 'cards'} you have, using the same method.` : 'the only card you have. Add more cards to compare.'}</li>
-          </ul>) }]} />
-        {teaser && <Typography.Text type="secondary">A card you don’t have, the {shortName(teaser.card)}, would give about {usd(per100(teaser), per100(teaser) % 1 ? 2 : 0)} for every $100{teaser.card.annualFeeUsd ? ` (it has a ${usd(teaser.card.annualFeeUsd)} yearly fee)` : ''}. See <Link to="/add-next">which card to get next</Link>.</Typography.Text>}
-      </Flex>
-    </section>
+        <Accordion variant="outlined" disableGutters>
+          <AccordionSummary expandIcon={<ExpandMoreIcon />}><Typography sx={{ fontWeight: 600 }}>Why this card?</Typography></AccordionSummary>
+          <AccordionDetails>
+            <Box component="ul" sx={{ m: 0, pl: 2.5, '& li': { mb: 0.75 } }}>
+              <li><strong>How we worked it out:</strong> {whyText(best)}</li>
+              <li><strong>Limits:</strong> {best.cap ? `Only the first ${usd(best.cap.amountUsd)} a ${best.cap.period === 'monthly' ? 'month' : best.cap.period === 'quarterly' ? 'quarter' : 'year'} earns this rate.` : 'We found no spending limit on this rate.'}</li>
+              <li><strong>Exclusions and conditions:</strong> {caveats.length ? caveats.join(' ') : 'None listed in our data. Stores can still be coded differently by the card network, so check your bank’s terms.'}</li>
+              <li><strong>Compared against:</strong> {rows.length > 1 ? `the other ${rows.length - 1} ${rows.length === 2 ? 'card' : 'cards'} you have, using the same method.` : 'the only card you have. Add more cards to compare.'}</li>
+            </Box>
+          </AccordionDetails>
+        </Accordion>
+        {teaser && <Typography color="text.secondary">A card you don’t have, the {shortName(teaser.card)}, would give about {usd(per100(teaser), per100(teaser) % 1 ? 2 : 0)} for every $100{teaser.card.annualFeeUsd ? ` (it has a ${usd(teaser.card.annualFeeUsd)} yearly fee)` : ''}. See <Link component={RouterLink} to="/add-next">which card to get next</Link>.</Typography>}
+      </Stack>
+    </Box>
   );
 }
 
@@ -85,20 +103,22 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0 }: { rows: Rate
 export function StoreSearch({ onPick, label = 'Search for a store: type the store name (like Costco, Uber, Amazon)', id = 'store-search', initial = '' }: { onPick: (m: Merchant) => void; label?: string; id?: string; initial?: string }) {
   const { merchants, categoryById } = useData();
   const [text, setText] = useState(initial);
+  const [open, setOpen] = useState(false);
   const q = useDeferredValue(text);
   const found = useMemo(() => (q.trim() ? searchMerchants(merchants, q).slice(0, 50) : []), [merchants, q]);
-  const options = useMemo(() => found.map(m => ({
-    id: m.name,
-    label: <Flex align="center" gap={12}><TileIcon icon={categoryIcon(m.category)} /><Flex vertical style={{ minWidth: 0 }}><Typography.Text strong ellipsis>{m.name}</Typography.Text><Typography.Text type="secondary" ellipsis className="text-sm">{tileFor(m.category)?.label ?? categoryById(m.category)?.label}</Typography.Text></Flex></Flex>,
-  })), [found, categoryById]);
-  const pick = useCallback((name: string) => { const m = found.find(x => x.name === name); setText(''); if (m) onPick(m); }, [found, onPick]);
   return (
-    <Flex vertical gap={4}>
-      <label htmlFor={id}><Typography.Text strong>{label}</Typography.Text></label>
-      <Combobox id={id} value={text} onValueChange={setText} options={options} onPick={pick} prefix={<Search size={16} aria-hidden="true" />} placeholder="Store name"
-        notFound={q.trim() ? 'We don’t know that store yet. Pick the closest picture instead.' : null} />
-      <span className="sr-only" role="status" aria-live="polite">{q.trim() && q === text ? (found.length === 1 ? '1 store found' : `${found.length} stores found`) : ''}</span>
-    </Flex>
+    <Autocomplete<Merchant> id={id} options={found} value={null} inputValue={text} autoHighlight filterOptions={x => x} open={open && text.trim().length > 0} onOpen={() => setOpen(true)} onClose={() => setOpen(false)}
+      getOptionLabel={m => m.name} isOptionEqualToValue={(a, b) => a.name === b.name}
+      onInputChange={(_, v, reason) => { if (reason !== 'reset') setText(v); }} onChange={(_, m) => { setText(''); if (m) onPick(m); }}
+      noOptionsText="We don’t know that store yet. Pick the closest picture instead."
+      renderOption={(props, m) => {
+        const { key, ...rest } = props as typeof props & { key: string };
+        const Icon = categoryIcon(m.category);
+        return <Box component="li" key={key} {...rest} sx={{ gap: 1.5 }}><Icon color="action" /><Box sx={{ minWidth: 0 }}><Typography noWrap sx={{ fontWeight: 600 }}>{m.name}</Typography><Typography variant="body2" color="text.secondary" noWrap>{tileFor(m.category)?.label ?? categoryById(m.category)?.label}</Typography></Box></Box>;
+      }}
+      renderInput={params => (
+        <TextField {...params} label={label} placeholder="Store name" slotProps={{ ...params.slotProps, input: { ...params.slotProps.input, startAdornment: <InputAdornment position="start"><SearchIcon /></InputAdornment> } }} />
+      )} />
   );
 }
 
@@ -131,39 +151,43 @@ export default function WhichCardPage() {
   return (
     <Page>
       {header}
-      <Row gutter={[16, 16]}>
-        <Col xs={24} lg={10}>
-          <Flex vertical gap={16}>
-            <Block><StoreSearch initial={q} onPick={m => nav(`/which-card/store/${encodeURIComponent(m.name)}`)} />{q && !typed && !category && !storeParam && <Typography.Text type="secondary" role="status" className="mt-2 block text-sm">We don’t know “{q}” yet. Tap a picture below instead.</Typography.Text>}</Block>
-            <Block>
-              <Flex vertical gap={4}>
-                <label htmlFor="wc-amount"><Typography.Text strong>How much are you spending? <span className="font-normal text-muted-foreground">Optional, you can skip this.</span></Typography.Text></label>
-                <Input id="wc-amount" prefix="$" inputMode="decimal" placeholder="Like 250" value={amountText} allowClear autoComplete="off" aria-describedby="wc-amount-help"
-                  onChange={e => setAmountText(e.target.value.replace(/[^0-9.,]/g, ''))} />
-                <Typography.Text type="secondary" id="wc-amount-help">Add an amount to see estimated dollars back on that purchase. Leave it empty to see dollars back per $100.</Typography.Text>
-              </Flex>
-            </Block>
-            <nav aria-label="What are you buying?">
-              <Row gutter={[8, 8]} role="list">
+      <Grid container spacing={2}>
+        <Grid size={{ xs: 12, lg: 5 }}>
+          <Stack spacing={2}>
+            <Card><CardContent>
+              <StoreSearch initial={q} onPick={m => nav(`/which-card/store/${encodeURIComponent(m.name)}`)} />
+              {q && !typed && !category && !storeParam && <Typography color="text.secondary" role="status" variant="body2" sx={{ mt: 1 }}>We don’t know “{q}” yet. Tap a picture below instead.</Typography>}
+            </CardContent></Card>
+            <Card><CardContent>
+              <TextField id="wc-amount" label="How much are you spending? (optional)" placeholder="Like 250" value={amountText} autoComplete="off" helperText="Add an amount to see estimated dollars back on that purchase. Leave it empty to see dollars back per $100."
+                onChange={e => setAmountText(e.target.value.replace(/[^0-9.,]/g, ''))} slotProps={{ htmlInput: { inputMode: 'decimal' }, input: { startAdornment: <InputAdornment position="start">$</InputAdornment> } }} />
+            </CardContent></Card>
+            <Box component="nav" aria-label="What are you buying?">
+              <Grid container spacing={1} component="ul" role="list" sx={{ listStyle: 'none', m: 0, p: 0 }}>
                 {CATEGORY_TILES.map(t => {
                   const Icon = categoryIcon(t.id);
                   const on = tile?.id === t.id;
-                  return <Col key={t.id} xs={12} sm={8} lg={12} role="listitem"><a href={`#/which-card/${t.id}`} aria-current={on ? 'page' : undefined} className={cn('flex min-h-12 w-full items-center gap-2 rounded-xl border px-3 py-2 text-sm font-medium no-underline transition-colors hover:bg-accent', on ? 'border-brand bg-accent ring-1 ring-brand' : 'bg-card')}><Icon size={18} aria-hidden="true" className="shrink-0 text-brand-text" />{t.label}</a></Col>;
+                  return (
+                    <Grid component="li" key={t.id} size={{ xs: 6, sm: 4, lg: 6 }}>
+                      <Button component={RouterLink} to={`/which-card/${t.id}`} aria-current={on ? 'page' : undefined} variant="outlined" color={on ? 'primary' : 'inherit'} startIcon={<Icon />}
+                        sx={{ width: '100%', minHeight: 48, justifyContent: 'flex-start', textAlign: 'left', borderColor: on ? undefined : 'divider', bgcolor: on ? undefined : 'background.paper' }}>{t.label}</Button>
+                    </Grid>
+                  );
                 })}
-              </Row>
-            </nav>
-          </Flex>
-        </Col>
-        <Col xs={24} lg={14}>
-          <Flex vertical gap={16}>
-            {category && !tile && <Alert type="warning" showIcon role="status" title="We don’t know that one. Tap a picture instead." />}
-            {storeParam && !store && <Alert type="warning" showIcon role="status" title="We don’t know that store yet. Tap a picture instead." />}
+              </Grid>
+            </Box>
+          </Stack>
+        </Grid>
+        <Grid size={{ xs: 12, lg: 7 }}>
+          <Stack spacing={2}>
+            {category && !tile && <Alert severity="warning" role="status">We don’t know that one. Tap a picture instead.</Alert>}
+            {storeParam && !store && <Alert severity="warning" role="status">We don’t know that store yet. Tap a picture instead.</Alert>}
             {answer || (!(category && !tile) && !(storeParam && !store) && (
-              <EmptyBlock title="Pick what you’re buying">We’ll show the best card here, and how much each of your cards gives back. Tip: press {navigator.platform?.includes('Mac') ? '⌘' : 'Ctrl'} K anywhere to search.</EmptyBlock>
+              <EmptyState title="Pick what you’re buying">We’ll show the best card here, and how much each of your cards gives back. Tip: press {navigator.platform?.includes('Mac') ? '⌘' : 'Ctrl'} K anywhere to search.</EmptyState>
             ))}
-          </Flex>
-        </Col>
-      </Row>
+          </Stack>
+        </Grid>
+      </Grid>
     </Page>
   );
 }

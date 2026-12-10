@@ -10,8 +10,10 @@ import { migrateLegacyKeys } from './lib/store';
 import { NativeBridge } from './lib/native/NativeBridge';
 import { isNative } from './lib/native/platform';
 import { AppTheme } from './theme/AppTheme';
-import './styles/fonts.css';
-import './styles/index.css';
+import '@fontsource/figtree/latin-400.css';
+import '@fontsource/figtree/latin-500.css';
+import '@fontsource/figtree/latin-600.css';
+import '@fontsource/figtree/latin-700.css';
 
 // Laabh → PerkPilot: move old "laabh.*" saved data (cards, theme, tool choices) to the new keys before anything reads them.
 try { migrateLegacyKeys(window.localStorage); } catch { /* storage blocked */ }

@@ -104,7 +104,7 @@ describe('My debts', () => {
 describe('Payoff plan', () => {
   it('asks to add debts first when there are none', () => {
     mount(<PayoffPage />);
-    expect(screen.getByRole('link', { name: 'Add what you owe' }).getAttribute('href')).toBe('#/debts');
+    expect(screen.getByRole('link', { name: 'Add what you owe' }).getAttribute('href')).toBe('/debts');
   });
   it('recommends avalanche, shows debt-free time, three ways, order, and the $100 what-if', () => {
     mount(<PayoffPage />, [visa, loan]);

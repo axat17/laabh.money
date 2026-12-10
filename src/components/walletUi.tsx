@@ -1,7 +1,6 @@
 import { useMemo } from 'react';
-import { Plus } from 'lucide-react';
-import { LinkButton } from './common';
-import { EmptyBlock } from './blocks';
+import AddIcon from '@mui/icons-material/Add';
+import { LinkButton, EmptyState } from './common';
 import { useData } from '../lib/data';
 import type { ValuationCtx } from '../lib/earn';
 import type { Card } from '../lib/schema';
@@ -9,9 +8,7 @@ import { useWallet } from '../lib/useWallet';
 
 /** Empty state used when a page needs cards first. */
 export function NoCardsYet({ why = 'Add your cards first so we can help.' }: { why?: string }) {
-  return (
-    <EmptyBlock title="No cards yet" role="status" action={<LinkButton to="/" type="primary" icon={<Plus size={16} aria-hidden="true" />}>Add my cards</LinkButton>}>{why}</EmptyBlock>
-  );
+  return <EmptyState title="No cards yet" role="status" action={<LinkButton to="/" startIcon={<AddIcon />}>Add my cards</LinkButton>}>{why}</EmptyState>;
 }
 
 /** The user's cards (objects) in the order they added them. */

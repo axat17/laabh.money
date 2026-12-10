@@ -1,8 +1,18 @@
 // Add / edit one debt in a bottom sheet (phone) or side sheet (desktop). Only the 4 things that matter first; the rest is behind "More details".
 import { useEffect, useMemo, useState } from 'react';
-import { Alert, Button, Collapse, Flex, Select, Switch, Typography } from '../../components/kit';
-import { Combobox } from '../../components/Combobox';
-import { Sheet, SheetContent, SheetFooter, SheetHeader, SheetTitle } from '@/components/ui/sheet';
+import Alert from '@mui/material/Alert';
+import Autocomplete from '@mui/material/Autocomplete';
+import Button from '@mui/material/Button';
+import Dialog from '@mui/material/Dialog';
+import DialogActions from '@mui/material/DialogActions';
+import DialogContent from '@mui/material/DialogContent';
+import DialogTitle from '@mui/material/DialogTitle';
+import FormControlLabel from '@mui/material/FormControlLabel';
+import Stack from '@mui/material/Stack';
+import Switch from '@mui/material/Switch';
+import TextField from '@mui/material/TextField';
+import Typography from '@mui/material/Typography';
+import { Details } from '../../components/common';
 import { useData } from '../../lib/data';
 import { shortName } from '../../lib/plain';
 import { monthlyRate, money, round2 } from '../../lib/debt/money';
@@ -54,55 +64,46 @@ export function DebtSheet({ open, debt, onClose, onSave, onRemindOn }: { open: b
   const short = d.minPayment != null && d.balance != null && d.aprPct != null && d.balance > 0 && d.aprPct > 0 && d.minPayment <= interest;
   const submit = () => { setTried(true); if (res.ok) { onSave({ ...res.debt, id: debt?.id ?? newDebtId() }); if (res.debt.remind) onRemindOn?.(); } };
 
+  const Err = ({ m }: { m?: string }) => (m ? <Typography color="error" role="alert" variant="body2">{m}</Typography> : null);
   return (
-    <Sheet open={open} onOpenChange={o => { if (!o) onClose(); }}>
-     <SheetContent side={phone ? 'bottom' : 'right'} className="gap-0 p-0 md:[--sheet-w:480px]" aria-describedby={undefined}>
-      <SheetHeader className="border-b p-5 pe-14"><SheetTitle className="text-lg font-semibold">{debt ? 'Edit this debt' : 'Add what you owe'}</SheetTitle></SheetHeader>
-      <div className="flex-1 overflow-y-auto p-5">
-      <form onSubmit={e => { e.preventDefault(); submit(); }} noValidate aria-label={debt ? 'Edit debt' : 'Add a debt'}>
-        <Flex vertical gap={24}>
-          <Flex vertical gap={8}>
-            <label htmlFor="debt-type" className="debt-label"><Typography.Text strong>What kind is it?</Typography.Text></label>
-            <Select id="debt-type" size="large" value={d.type} onChange={(t: DebtType) => set({ type: t, ...(t !== 'card' ? { limit: null, walletCardId: undefined } : {}) })} options={DEBT_TYPES.map(t => ({ value: t, label: DEBT_TYPE_LABEL[t] }))} />
-          </Flex>
-          <Flex vertical gap={8}>
-            <label htmlFor="debt-name" className="debt-label"><Typography.Text strong>Name</Typography.Text></label>
-            <Combobox id="debt-name" value={d.name} openOnFocus invalid={!!errs.name}
-              options={options.filter(o => !d.name || o.value.toLowerCase().includes(d.name.toLowerCase())).map(o => ({ id: o.value, label: o.label }))}
-              onValueChange={v => set({ name: v, walletCardId: undefined })}
-              onPick={v => set({ name: v, walletCardId: options.find(o => o.value === v)?.id || undefined })} placeholder={d.type === 'card' ? 'Pick one of your cards or type a name' : 'Type a name'} />
-            {errs.name && <Typography.Text type="danger" role="alert">{errs.name}</Typography.Text>}
-          </Flex>
-          <NumField id="debt-balance" label="How much you owe" prefix="$" value={d.balance} onChange={v => set({ balance: v })} />
-          {errs.balance && <Typography.Text type="danger" role="alert">{errs.balance}</Typography.Text>}
-          <NumField id="debt-apr" label="Yearly interest rate" suffix="%" step={0.25} max={100} value={d.aprPct} onChange={v => set({ aprPct: v })} help={<WhatsThis slug="apr-vs-interest-rate" />}
-            hint="It is on your statement, called APR." />
-          {errs.aprPct && <Typography.Text type="danger" role="alert">{errs.aprPct}</Typography.Text>}
-          <NumField id="debt-min" label="Smallest monthly payment" prefix="$" value={d.minPayment} onChange={v => set({ minPayment: v })} help={d.type === 'card' ? <WhatsThis slug="minimum-payment-trap" /> : undefined} />
-          {errs.minPayment && <Typography.Text type="danger" role="alert">{errs.minPayment}</Typography.Text>}
-          {short && <Alert type="warning" showIcon role="status" title={`That payment doesn’t cover the interest (${money(interest, true)} a month). The balance would grow. You need more than ${money(interest, true)} to make progress.`} />}
-          <Collapse ghost items={[{
-            key: 'more', label: 'More details (you can skip these)',
-            children: (
-              <Flex vertical gap={24}>
+    <Dialog open={open} onClose={onClose} fullScreen={phone} fullWidth maxWidth="sm" aria-labelledby="debt-sheet-title">
+      <DialogTitle id="debt-sheet-title">{debt ? 'Edit this debt' : 'Add what you owe'}</DialogTitle>
+      <DialogContent>
+        <form id="debt-form" onSubmit={e => { e.preventDefault(); submit(); }} noValidate aria-label={debt ? 'Edit debt' : 'Add a debt'}>
+          <Stack spacing={3} sx={{ pt: 1 }}>
+            <TextField select id="debt-type" label="What kind is it?" value={d.type} slotProps={{ select: { native: true } }}
+              onChange={e => { const t = e.target.value as DebtType; set({ type: t, ...(t !== 'card' ? { limit: null, walletCardId: undefined } : {}) }); }}>
+              {DEBT_TYPES.map(t => <option key={t} value={t}>{DEBT_TYPE_LABEL[t]}</option>)}
+            </TextField>
+            <Stack spacing={0.5}>
+              <Autocomplete freeSolo openOnFocus options={options.map(o => o.value)} inputValue={d.name}
+                onInputChange={(_, v, reason) => { if (reason === 'input' || reason === 'clear') set({ name: v, walletCardId: undefined }); else if (reason === 'reset' && v) set({ name: v, walletCardId: options.find(o => o.value === v)?.id || undefined }); }}
+                filterOptions={o => o.filter(x => !d.name || x.toLowerCase().includes(d.name.toLowerCase()))}
+                renderInput={params => <TextField {...params} id="debt-name" label="Name" error={!!errs.name} placeholder={d.type === 'card' ? 'Pick one of your cards or type a name' : 'Type a name'} />} />
+              <Err m={errs.name} />
+            </Stack>
+            <Stack spacing={0.5}><NumField id="debt-balance" label="How much you owe" prefix="$" value={d.balance} onChange={v => set({ balance: v })} /><Err m={errs.balance} /></Stack>
+            <Stack spacing={0.5}><NumField id="debt-apr" label="Yearly interest rate" suffix="%" step={0.25} max={100} value={d.aprPct} onChange={v => set({ aprPct: v })} help={<WhatsThis slug="apr-vs-interest-rate" />} hint="It is on your statement, called APR." /><Err m={errs.aprPct} /></Stack>
+            <Stack spacing={0.5}><NumField id="debt-min" label="Smallest monthly payment" prefix="$" value={d.minPayment} onChange={v => set({ minPayment: v })} help={d.type === 'card' ? <WhatsThis slug="minimum-payment-trap" /> : undefined} /><Err m={errs.minPayment} /></Stack>
+            {short && <Alert severity="warning" role="status">{`That payment doesn’t cover the interest (${money(interest, true)} a month). The balance would grow. You need more than ${money(interest, true)} to make progress.`}</Alert>}
+            <Details title="More details (you can skip these)">
+              <Stack spacing={3}>
                 {d.type === 'card' && <NumField id="debt-limit" label="Credit limit" prefix="$" value={d.limit} onChange={v => set({ limit: v })} hint="Shows how full the card is." help={<WhatsThis slug="credit-utilization" />} />}
                 <NumField id="debt-due" label="Payment due on day of the month" suffix="(1 to 28)" min={1} max={28} value={d.dueDay} onChange={v => set({ dueDay: v == null ? null : Math.round(v) })} />
-                <Flex align="center" justify="space-between" gap={16}>
-                  <label htmlFor="debt-remind" className="debt-label">Remind me 2 days before</label>
-                  <Switch id="debt-remind" checked={d.remind && !!d.dueDay} disabled={!d.dueDay} onChange={v => set({ remind: v })} aria-label="Remind me 2 days before the due day" />
-                </Flex>
+                <FormControlLabel control={<Switch id="debt-remind" checked={d.remind && !!d.dueDay} disabled={!d.dueDay} onChange={(_, v) => set({ remind: v })} />} label="Remind me 2 days before" slotProps={{ typography: { component: 'span' } }} />
                 {d.type !== 'card' && <>
                   <NumField id="debt-orig" label="Amount you first borrowed" prefix="$" value={d.originalAmount} onChange={v => set({ originalAmount: v })} />
                   <NumField id="debt-term" label="Length of the loan" suffix="months" max={1200} value={d.termMonths} onChange={v => set({ termMonths: v == null ? null : Math.round(v) })} />
                 </>}
-              </Flex>
-            ),
-          }]} />
-        </Flex>
-      </form>
-      </div>
-      <SheetFooter className="border-t p-5"><Button type="primary" size="large" block onClick={submit}>{debt ? 'Save' : 'Add'}</Button><Button size="large" block onClick={onClose}>Cancel</Button></SheetFooter>
-     </SheetContent>
-    </Sheet>
+              </Stack>
+            </Details>
+          </Stack>
+        </form>
+      </DialogContent>
+      <DialogActions sx={{ p: 2, gap: 1 }}>
+        <Button onClick={onClose}>Cancel</Button>
+        <Button variant="contained" onClick={submit}>{debt ? 'Save' : 'Add'}</Button>
+      </DialogActions>
+    </Dialog>
   );
 }

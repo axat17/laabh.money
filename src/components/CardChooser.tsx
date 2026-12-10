@@ -1,10 +1,19 @@
 import { useCallback, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { Col, Flex, Row, Tag, Typography } from './kit';
-import { Combobox } from './Combobox';
-import { cn } from '@/lib/utils';
-import { Check, Plus, Search } from 'lucide-react';
-import { Chip, useToast } from './common';
+import { Link as RouterLink } from 'react-router-dom';
+import Autocomplete from '@mui/material/Autocomplete';
+import Box from '@mui/material/Box';
+import MuiCard from '@mui/material/Card';
+import CardActionArea from '@mui/material/CardActionArea';
+import Chip from '@mui/material/Chip';
+import Grid from '@mui/material/Grid';
+import InputAdornment from '@mui/material/InputAdornment';
+import Link from '@mui/material/Link';
+import Stack from '@mui/material/Stack';
+import TextField from '@mui/material/TextField';
+import Typography from '@mui/material/Typography';
+import CheckIcon from '@mui/icons-material/Check';
+import SearchIcon from '@mui/icons-material/Search';
+import { ToggleChip, useToast } from './common';
 import { CardArt, PictureNote } from './CardArt';
 import { TellUs } from './Feedback';
 import { useData } from '../lib/data';
@@ -37,34 +46,38 @@ export function useToggleCard() {
 }
 
 /** "Which cards do you have?": a search box with a pick-list over all cards. Enter adds the first match; picking toggles. */
-export function CardSearch({ label = 'Which cards do you have?', hideLabel = false }: { label?: string; hideLabel?: boolean }) {
+export function CardSearch({ label = 'Which cards do you have?' }: { label?: string; hideLabel?: boolean }) {
   const { cards } = useData();
   const { wallet } = useWallet();
   const toggle = useToggleCard();
   const [text, setText] = useState('');
+  const [open, setOpen] = useState(false);
   const found = useMemo(() => (text.trim() ? searchCards(cards, text).slice(0, 80) : []), [cards, text]);
-  const options = useMemo(() => found.map(c => {
-    const on = wallet.cardIds.includes(c.id);
-    return {
-      id: c.id,
-      label: (
-        <Flex align="center" gap={12}>
-          <CardArt card={c} size="sm" />
-          <Flex vertical style={{ flex: 1, minWidth: 0 }}><Typography.Text strong ellipsis>{c.name}</Typography.Text><Typography.Text type="secondary" ellipsis className="text-sm">{c.issuer}</Typography.Text></Flex>
-          {on ? <Tag color="success" icon={<Check size={12} aria-hidden="true" />}>Added</Tag> : <Tag icon={<Plus size={12} aria-hidden="true" />}>Add</Tag>}
-        </Flex>
-      ),
-    };
-  }), [found, wallet.cardIds]);
   return (
-    <Flex vertical gap={4}>
-      <label htmlFor="card-search" className={hideLabel ? 'sr-only' : undefined}><Typography.Text strong>{label}</Typography.Text></label>
-      <Combobox id="card-search" value={text} onValueChange={setText} options={options} prefix={<Search size={16} aria-hidden="true" />} placeholder="Like Amex Gold" aria-describedby="card-search-help"
-        onPick={id => { const c = found.find(x => x.id === id); setText(''); if (c) toggle(c); }}
-        notFound="No card with that name. Try the bank name, like “Chase”." />
-      <Typography.Text type="secondary" id="card-search-help">Pick from the list as you type. Press Enter to add the first one.</Typography.Text>
-      <span className="sr-only" role="status" aria-live="polite">{text.trim() ? (found.length === 1 ? '1 card found' : `${found.length} cards found`) : ''}</span>
-    </Flex>
+    <Stack spacing={0.5}>
+      <Autocomplete<Card> id="card-search" options={found} value={null} inputValue={text} autoHighlight blurOnSelect={false} filterOptions={x => x} open={open && text.trim().length > 0} onOpen={() => setOpen(true)} onClose={() => setOpen(false)}
+        getOptionLabel={c => c.name} isOptionEqualToValue={(a, b) => a.id === b.id}
+        onInputChange={(_, v, reason) => { if (reason !== 'reset') setText(v); }}
+        onChange={(_, c) => { setText(''); if (c) toggle(c); }}
+        noOptionsText="No card with that name. Try the bank name, like “Chase”."
+        renderOption={(props, c) => {
+          const { key, ...rest } = props as typeof props & { key: string };
+          const on = wallet.cardIds.includes(c.id);
+          return (
+            <Box component="li" key={key} {...rest} sx={{ gap: 1.5 }}>
+              <CardArt card={c} size="sm" />
+              <Box sx={{ flex: 1, minWidth: 0 }}><Typography noWrap sx={{ fontWeight: 600 }}>{c.name}</Typography><Typography variant="body2" color="text.secondary" noWrap>{c.issuer}</Typography></Box>
+              {on ? <Chip size="small" color="success" variant="outlined" icon={<CheckIcon />} label="Added" /> : <Chip size="small" variant="outlined" label="Add" />}
+            </Box>
+          );
+        }}
+        renderInput={params => (
+          <TextField {...params} label={label} placeholder="Like Amex Gold" helperText="Pick from the list as you type. Press Enter to add the first one." slotProps={{
+            ...params.slotProps, input: { ...params.slotProps.input, startAdornment: <InputAdornment position="start"><SearchIcon /></InputAdornment> }, htmlInput: { ...params.slotProps.htmlInput, spellCheck: false, autoComplete: 'off' },
+          }} />
+        )} />
+      <Box className="sr-only" role="status" aria-live="polite" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>{text.trim() ? (found.length === 1 ? '1 card found' : `${found.length} cards found`) : ''}</Box>
+    </Stack>
   );
 }
 
@@ -79,45 +92,46 @@ export function PopularCards() {
     return cards.filter(c => bank === '' ? !KNOWN.includes(c.issuer) : c.issuer === bank);
   }, [cards, bank]);
   return (
-    <Flex vertical gap={12} component="section" aria-label="Popular cards">
-      <div>
-        <Typography.Title level={2} style={{ margin: 0 }}>{bank === null ? 'Popular cards' : `${BANKS.find(b => b[1] === bank)?.[0]} cards`}</Typography.Title>
-        <Typography.Text type="secondary">Tap the ones you have.</Typography.Text>
-      </div>
-      <Flex wrap gap={8} role="group" aria-label="Show cards from a bank">
-        <Chip on={bank === null} onClick={() => setBank(null)}>Popular</Chip>
-        {BANKS.map(([l, issuer]) => <Chip key={l} on={bank === issuer} onClick={() => setBank(issuer)}>{l}</Chip>)}
-      </Flex>
-      <Row gutter={[12, 12]}>
+    <Stack component="section" aria-label="Popular cards" spacing={1.5}>
+      <Box>
+        <Typography variant="h2" component="h2">{bank === null ? 'Popular cards' : `${BANKS.find(b => b[1] === bank)?.[0]} cards`}</Typography>
+        <Typography color="text.secondary">Tap the ones you have.</Typography>
+      </Box>
+      <Stack direction="row" role="group" aria-label="Show cards from a bank" spacing={1} useFlexGap sx={{ flexWrap: 'wrap' }}>
+        <ToggleChip on={bank === null} onClick={() => setBank(null)}>Popular</ToggleChip>
+        {BANKS.map(([l, issuer]) => <ToggleChip key={l} on={bank === issuer} onClick={() => setBank(issuer)}>{l}</ToggleChip>)}
+      </Stack>
+      <Grid container spacing={1.5}>
         {grid.map(c => {
           const on = wallet.cardIds.includes(c.id);
           return (
-            <Col key={c.id} xs={12} sm={8} md={6} xl={4}>
-              <button type="button" aria-pressed={on} onClick={() => toggle(c)}
-                className={cn('block w-full cursor-pointer rounded-xl border p-2 text-start transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring', on ? 'border-brand bg-accent ring-1 ring-brand' : 'border-transparent hover:bg-accent')}>
-                <CardArt card={c} />
-                <span className="mt-2 flex items-center justify-between gap-1">
-                  <span className="text-[13px] leading-5 font-semibold">{shortName(c)}</span>
-                  {on && <Check size={16} aria-hidden="true" className="shrink-0 text-success" />}
-                </span>
-                {shortName(c) !== c.name && <span className="sr-only"> ({c.name})</span>}
-              </button>
-            </Col>
+            <Grid key={c.id} size={{ xs: 6, sm: 4, md: 3, xl: 2 }}>
+              <MuiCard sx={{ height: '100%', borderColor: on ? 'primary.main' : undefined, borderWidth: on ? 2 : 1 }}>
+                <CardActionArea aria-pressed={on} onClick={() => toggle(c)} sx={{ height: '100%', p: 1 }}>
+                  <CardArt card={c} />
+                  <Stack direction="row" sx={{ mt: 1, justifyContent: 'space-between', alignItems: 'center', gap: 0.5 }}>
+                    <Typography variant="body2" sx={{ fontWeight: 600 }}>{shortName(c)}</Typography>
+                    {on && <CheckIcon fontSize="small" color="success" aria-hidden="true" />}
+                  </Stack>
+                  {shortName(c) !== c.name && <Box component="span" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}> ({c.name})</Box>}
+                </CardActionArea>
+              </MuiCard>
+            </Grid>
           );
         })}
-      </Row>
-      <PictureNote>{' '}<Link to="/more">Pictures off?</Link></PictureNote>
-    </Flex>
+      </Grid>
+      <PictureNote>{' '}<Link component={RouterLink} to="/more">Pictures off?</Link></PictureNote>
+    </Stack>
   );
 }
 
 /** Search + popular pictures + bank chips (used on the first visit and on "Add cards"). */
 export function CardChooser() {
   return (
-    <Flex vertical gap={16}>
+    <Stack spacing={2}>
       <CardSearch />
       <PopularCards />
-      <Typography.Text type="secondary"><TellUs kind="missing-card" context="add cards">Can’t find your card? Tell us</TellUs></Typography.Text>
-    </Flex>
+      <Typography color="text.secondary"><TellUs kind="missing-card" context="add cards">Can’t find your card? Tell us</TellUs></Typography>
+    </Stack>
   );
 }

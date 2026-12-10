@@ -1,10 +1,29 @@
 import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { Alert, Button, Checkbox, Col, Flex, List, Row, Segmented, Tag, Typography } from '../components/kit';
-import { CalendarPlus, Check, ChevronLeft, ChevronRight } from 'lucide-react';
-import { Page } from '../components/common';
-import { AnswerPanel, Block, PageHeader, TileIcon } from '../components/blocks';
-import { benefitIcon } from '../components/icons';
+import { Link as RouterLink } from 'react-router-dom';
+import Alert from '@mui/material/Alert';
+import Box from '@mui/material/Box';
+import Button from '@mui/material/Button';
+import Card from '@mui/material/Card';
+import CardContent from '@mui/material/CardContent';
+import Checkbox from '@mui/material/Checkbox';
+import Chip from '@mui/material/Chip';
+import FormControlLabel from '@mui/material/FormControlLabel';
+import FormGroup from '@mui/material/FormGroup';
+import FormLabel from '@mui/material/FormLabel';
+import Grid from '@mui/material/Grid';
+import IconButton from '@mui/material/IconButton';
+import Link from '@mui/material/Link';
+import List from '@mui/material/List';
+import ListItem from '@mui/material/ListItem';
+import ListItemText from '@mui/material/ListItemText';
+import Stack from '@mui/material/Stack';
+import ToggleButton from '@mui/material/ToggleButton';
+import ToggleButtonGroup from '@mui/material/ToggleButtonGroup';
+import Typography from '@mui/material/Typography';
+import CalendarAddIcon from '@mui/icons-material/EventAvailable';
+import ChevronLeftIcon from '@mui/icons-material/ChevronLeft';
+import ChevronRightIcon from '@mui/icons-material/ChevronRight';
+import { Page, PageHeader, Section } from '../components/common';
 import { NoCardsYet } from '../components/walletUi';
 import { eventsInRange, type CalEvent } from '../lib/calendar';
 import { useData } from '../lib/data';
@@ -22,16 +41,19 @@ function MonthBlock({ year, month, events, isNow }: { year: number; month: numbe
   const open = events.filter(e => !e.used).reduce((s, e) => s + e.benefit.valueUsd, 0);
   const ym = `${year}-${String(month).padStart(2, '0')}`;
   return (
-    <Block title={`${monthName(month)} ${year}`} extra={open > 0 ? <Tag color={isNow ? 'warning' : undefined}><span data-testid={`month-open-${ym}`}>{money100(open)}</span> to use</Tag> : undefined}>
-      {events.length === 0 ? <Typography.Text type="secondary">Nothing runs out this month.</Typography.Text> : (
-        <List dataSource={events} renderItem={e => (
-          <List.Item extra={e.used ? <Tag color="success" icon={<Check size={12} aria-hidden="true" />}>Used</Tag> : <TileIcon icon={benefitIcon(e.benefit.name)} />}>
-            <List.Item.Meta avatar={<Typography.Text strong style={{ display: 'inline-block', width: 40, textAlign: 'center' }}>{Number(e.date.slice(8))}<br /><Typography.Text type="secondary" style={{ fontSize: 11, fontWeight: 400 }}>{monthName(month).slice(0, 3)}</Typography.Text></Typography.Text>}
-              title={<span style={e.used ? { textDecoration: 'line-through' } : undefined}>{moneyTitle(e.benefit)}</span>} description={shortName(e.card)} />
-          </List.Item>
-        )} />
+    <Section title={`${monthName(month)} ${year}`} action={open > 0 ? <Chip size="small" variant="outlined" color={isNow ? 'warning' : 'default'} label={<><span data-testid={`month-open-${ym}`}>{money100(open)}</span> to use</>} sx={{ mr: 1 }} /> : undefined}>
+      {events.length === 0 ? <Typography color="text.secondary">Nothing runs out this month.</Typography> : (
+        <List disablePadding>
+          {events.map((e, i) => (
+            <ListItem key={i} disableGutters divider>
+              <Box sx={{ width: 44, textAlign: 'center', flexShrink: 0, mr: 1.5 }}><Typography sx={{ fontWeight: 700, lineHeight: 1.2 }}>{Number(e.date.slice(8))}</Typography><Typography variant="caption" color="text.secondary">{monthName(month).slice(0, 3)}</Typography></Box>
+              <ListItemText primary={<span style={e.used ? { textDecoration: 'line-through' } : undefined}>{moneyTitle(e.benefit)}</span>} secondary={shortName(e.card)} slotProps={{ primary: { sx: { fontWeight: 600 } } }} />
+              {e.used && <Chip size="small" color="success" variant="outlined" label="Used" />}
+            </ListItem>
+          ))}
+        </List>
       )}
-    </Block>
+    </Section>
   );
 }
 
@@ -59,30 +81,33 @@ export default function CalendarPage() {
   return (
     <Page>
       {header}
-      <AnswerPanel>
-        <Typography.Title level={2} style={{ fontSize: 18, margin: 0 }}>Add reminders to my calendar</Typography.Title>
-        <Typography.Paragraph type="secondary">Works with iPhone, Google and Outlook calendars. Your phone will remind you before free money runs out.</Typography.Paragraph>
-        <Flex gap={16} wrap align="flex-end" justify="space-between">
-          <fieldset style={{ border: 0, padding: 0, margin: 0 }}>
-            <legend style={{ padding: 0, marginBottom: 6 }}>Remind me:</legend>
-            <Checkbox.Group value={leads} onChange={v => actions.setSettings({ leadDays: v as number[] })} options={LEADS.map(([n, l]) => ({ value: n, label: l }))} />
-          </fieldset>
-          <Button type="primary" icon={<CalendarPlus size={16} aria-hidden="true" />} onClick={download}>Add reminders to my calendar</Button>
-        </Flex>
-      </AnswerPanel>
-      <Flex gap={12} wrap align="center" justify="space-between">
-        <Segmented aria-label="How much to show" value={view} onChange={v => { setView(v as 'quarter' | 'year'); setOffset(0); }} options={[{ value: 'quarter', label: 'Next 3 months' }, { value: 'year', label: 'Whole year' }]} />
-        <Flex align="center" gap={8}>
-          <Button aria-label="Earlier" icon={<ChevronLeft size={16} aria-hidden="true" />} onClick={() => setOffset(o => o - 1)} />
-          <Typography.Text strong aria-live="polite">{title}</Typography.Text>
-          <Button aria-label="Later" icon={<ChevronRight size={16} aria-hidden="true" />} onClick={() => setOffset(o => o + 1)} />
-          {offset !== 0 && <Button type="text" onClick={() => setOffset(0)}>Back to today</Button>}
-        </Flex>
-      </Flex>
-      {needDate && <Alert type="info" showIcon title={<>Some free money comes once per card year. Tell us the month you got the card on the <Link to="/free-money">Free money</Link> page to see it here.</>} />}
-      <Row gutter={[16, 16]}>{months.map(([y, m]) => <Col key={`${y}-${m}`} xs={24} md={12} xl={8}><MonthBlock year={y} month={m} isNow={y === y0 && m === m0}
-        events={events.filter(e => e.date.startsWith(`${y}-${String(m).padStart(2, '0')}`))} /></Col>)}</Row>
-      <Typography.Text type="secondary">Dates show the last day you can use the money.</Typography.Text>
+      <Card><CardContent>
+        <Typography variant="h2" component="h2">Add reminders to my calendar</Typography>
+        <Typography color="text.secondary" sx={{ mb: 2 }}>Works with iPhone, Google and Outlook calendars. Your phone will remind you before free money runs out.</Typography>
+        <Stack direction="row" spacing={2} useFlexGap sx={{ flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between' }}>
+          <Box component="fieldset" sx={{ border: 0, p: 0, m: 0 }}>
+            <FormLabel component="legend">Remind me:</FormLabel>
+            <FormGroup row>{LEADS.map(([n, l]) => <FormControlLabel key={n} control={<Checkbox checked={leads.includes(n)} onChange={() => toggleLead(n)} />} label={l} />)}</FormGroup>
+          </Box>
+          <Button variant="contained" startIcon={<CalendarAddIcon />} onClick={download}>Add reminders to my calendar</Button>
+        </Stack>
+      </CardContent></Card>
+      <Stack direction="row" spacing={1.5} useFlexGap sx={{ flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between' }}>
+        <ToggleButtonGroup exclusive aria-label="How much to show" value={view} onChange={(_, v: 'quarter' | 'year' | null) => { if (v) { setView(v); setOffset(0); } }}>
+          <ToggleButton value="quarter">Next 3 months</ToggleButton>
+          <ToggleButton value="year">Whole year</ToggleButton>
+        </ToggleButtonGroup>
+        <Stack direction="row" spacing={1} sx={{ alignItems: 'center' }}>
+          <IconButton aria-label="Earlier" onClick={() => setOffset(o => o - 1)}><ChevronLeftIcon /></IconButton>
+          <Typography sx={{ fontWeight: 600 }} aria-live="polite">{title}</Typography>
+          <IconButton aria-label="Later" onClick={() => setOffset(o => o + 1)}><ChevronRightIcon /></IconButton>
+          {offset !== 0 && <Button onClick={() => setOffset(0)}>Back to today</Button>}
+        </Stack>
+      </Stack>
+      {needDate && <Alert severity="info">Some free money comes once per card year. Tell us the month you got the card on the <Link component={RouterLink} to="/free-money">Free money</Link> page to see it here.</Alert>}
+      <Grid container spacing={2}>{months.map(([y, m]) => <Grid key={`${y}-${m}`} size={{ xs: 12, md: 6, xl: 4 }}><MonthBlock year={y} month={m} isNow={y === y0 && m === m0}
+        events={events.filter(e => e.date.startsWith(`${y}-${String(m).padStart(2, '0')}`))} /></Grid>)}</Grid>
+      <Typography variant="body2" color="text.secondary">Dates show the last day you can use the money.</Typography>
     </Page>
   );
 }

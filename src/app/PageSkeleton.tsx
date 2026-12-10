@@ -1,9 +1,14 @@
-/** Placeholder while a page (or the card facts) loads: grey bars, no extra components. */
+import Skeleton from '@mui/material/Skeleton';
+import Stack from '@mui/material/Stack';
+
+/** Placeholder while a page (or the card facts) loads. */
 export function PageSkeleton() {
-  const bar = (w: string, h = 14) => <div className="skel" style={{ width: w, height: h }} />;
   return (
-    <div role="status" aria-label="Loading" className="flex flex-col gap-3">
-      {bar('min(360px,70%)', 28)}{bar('55%')}{bar('100%', 96)}{bar('100%', 96)}
-    </div>
+    <Stack spacing={1.5} role="status" aria-label="Loading">
+      <Skeleton variant="text" width="min(360px,70%)" height={40} />
+      <Skeleton variant="text" width="55%" />
+      <Skeleton variant="rounded" height={96} />
+      <Skeleton variant="rounded" height={96} />
+    </Stack>
   );
 }

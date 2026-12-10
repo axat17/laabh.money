@@ -1,9 +1,19 @@
 import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { Button, Card, Divider, Flex, List, Tag, Typography } from '../../components/kit';
-import { CalendarPlus, Pencil, Plus, Trash2 } from 'lucide-react';
-import { LinkButton, Page, useToast } from '../../components/common';
-import { EmptyBlock, PageHeader } from '../../components/blocks';
+import { Link as RouterLink } from 'react-router-dom';
+import Box from '@mui/material/Box';
+import Button from '@mui/material/Button';
+import Chip from '@mui/material/Chip';
+import Divider from '@mui/material/Divider';
+import Link from '@mui/material/Link';
+import List from '@mui/material/List';
+import ListItem from '@mui/material/ListItem';
+import Stack from '@mui/material/Stack';
+import Typography from '@mui/material/Typography';
+import AddIcon from '@mui/icons-material/Add';
+import CalendarIcon from '@mui/icons-material/EventAvailable';
+import DeleteIcon from '@mui/icons-material/DeleteOutlined';
+import EditIcon from '@mui/icons-material/EditOutlined';
+import { EmptyState, LinkButton, Page, PageHeader, Section, useToast } from '../../components/common';
 import { debtEvents } from '../../lib/debt/reminders';
 import { buildIcs } from '../../lib/ics';
 import { downloadText } from '../../lib/format';
@@ -32,61 +42,63 @@ export default function MyDebtsPage() {
   const calendar = () => downloadText('perkpilot-debt-reminders.ics', buildIcs(debtEvents(debts, new Date()), { leadDays: [2], now: new Date(), calName: 'PerkPilot payment reminders' }), 'text/calendar');
 
   return (
-    <Page narrow className="debt-page">
+    <Page narrow>
       <PageHeader title="My debts" what="Type in what you owe. It stays on this device. We never connect to a bank." />
       {debts.length === 0 ? (
-        <EmptyBlock title="Nothing here yet" action={<Button type="primary" size="large" icon={<Plus size={16} aria-hidden="true" />} onClick={add}>Add what you owe</Button>}>
+        <EmptyState title="Nothing here yet" action={<Button variant="contained" size="large" startIcon={<AddIcon />} onClick={add}>Add what you owe</Button>}>
           Add a card or loan to see the best way to pay it off.
-        </EmptyBlock>
+        </EmptyState>
       ) : (
         <>
-          <Card className="debt-card" styles={{ body: { padding: 24 } }} aria-label="Totals">
-            <Flex vertical gap={16}>
+          <Section aria-label="Totals">
+            <Stack spacing={2}>
               <Big size="hero" label="You owe" value={money(t.owed)} />
-              <Typography.Text type="secondary" className="debt-label debt-num" aria-live="polite">
+              <Typography color="text.secondary" aria-live="polite" sx={{ fontVariantNumeric: 'tabular-nums' }}>
                 Smallest payments {money(t.minimums)}/month · average rate {pct(t.avgRatePct)} <WhatsThis slug="apr-vs-interest-rate" />
-              </Typography.Text>
+              </Typography>
               {overall && (
-                <Flex vertical gap={8}>
-                  <Flex justify="space-between" align="center"><Typography.Text strong>Cards are {Math.round(overall.pct)}% full</Typography.Text><Typography.Text type="secondary">{overall.label}</Typography.Text></Flex>
+                <Stack spacing={1}>
+                  <Stack direction="row" sx={{ justifyContent: 'space-between', alignItems: 'center' }}><Typography sx={{ fontWeight: 600 }}>Cards are {Math.round(overall.pct)}% full</Typography><Typography color="text.secondary">{overall.label}</Typography></Stack>
                   <Gauge pct={overall.pct} band={overall.band} label="All cards together, share of the limit used" />
-                  <Typography.Text type="secondary" className="debt-small">{overall.note} <WhatsThis slug="credit-utilization" /></Typography.Text>
-                </Flex>
+                  <Typography color="text.secondary">{overall.note} <WhatsThis slug="credit-utilization" /></Typography>
+                </Stack>
               )}
-              <LinkButton to="/payoff" type="primary" size="large" block>See my payoff plan</LinkButton>
-            </Flex>
-          </Card>
-          <Card className="debt-card" styles={{ body: { padding: '8px 24px' } }}>
-            <List dataSource={debts} aria-label="My debts" renderItem={d => {
-              const u = d.type === 'card' && d.limit ? utilization(d.balance, d.limit) : null;
-              return (
-                <List.Item style={{ paddingBlock: 24 }}>
-                  <Flex vertical gap={8} style={{ width: '100%' }}>
-                    <Flex justify="space-between" align="flex-start" gap={16}>
-                      <Flex vertical gap={4} style={{ minWidth: 0 }}>
-                        <Typography.Text strong className="debt-label">{d.name} <Tag bordered={false} style={{ marginInlineStart: 8 }}>{DEBT_TYPE_LABEL[d.type]}</Tag></Typography.Text>
-                        <Typography.Text type="secondary" className="debt-num">{pct(d.aprPct, 2)} a year · smallest payment {money(d.minPayment)}/month{d.dueDay ? ` · due the ${d.dueDay}${ord(d.dueDay)}` : ''}</Typography.Text>
-                      </Flex>
-                      <p className="debt-mid" aria-label={`Owed ${money(d.balance)}`}>{money(d.balance)}</p>
-                    </Flex>
-                    {u && <Flex vertical gap={4}><Gauge pct={u.pct} band={u.band} label={`${d.name}, share of the limit used`} /><Typography.Text type="secondary" className="debt-small">{Math.round(u.pct)}% of your {money(d.limit!)} limit · {u.label}</Typography.Text></Flex>}
-                    <Flex gap={8}>
-                      <Button className="debt-tap" icon={<Pencil size={16} aria-hidden="true" />} onClick={() => { setEditing(d); setOpen(true); }} aria-label={`Edit ${d.name}`}>Edit</Button>
-                      <Button className="debt-tap" danger icon={<Trash2 size={16} aria-hidden="true" />} onClick={() => remove(d)} aria-label={`Remove ${d.name}`}>Remove</Button>
-                    </Flex>
-                  </Flex>
-                </List.Item>
-              );
-            }} />
-          </Card>
-          <Flex vertical gap={8} align="flex-start">
-            <Button size="large" icon={<Plus size={16} aria-hidden="true" />} onClick={add} disabled={debts.length >= MAX_DEBTS}>Add what you owe</Button>
-            {reminders && !supported && <Button type="link" icon={<CalendarPlus size={16} aria-hidden="true" />} onClick={calendar}>Add payment reminders to my calendar</Button>}
-          </Flex>
+              <LinkButton to="/payoff" size="large" fullWidth>See my payoff plan</LinkButton>
+            </Stack>
+          </Section>
+          <Section>
+            <List aria-label="My debts" disablePadding>
+              {debts.map(d => {
+                const u = d.type === 'card' && d.limit ? utilization(d.balance, d.limit) : null;
+                return (
+                  <ListItem key={d.id} divider disableGutters sx={{ py: 3, display: 'block' }}>
+                    <Stack spacing={1}>
+                      <Stack direction="row" spacing={2} sx={{ justifyContent: 'space-between', alignItems: 'flex-start' }}>
+                        <Stack spacing={0.5} sx={{ minWidth: 0 }}>
+                          <Typography sx={{ fontWeight: 600 }}>{d.name} <Chip size="small" variant="outlined" label={DEBT_TYPE_LABEL[d.type]} sx={{ ml: 1 }} /></Typography>
+                          <Typography color="text.secondary" sx={{ fontVariantNumeric: 'tabular-nums' }}>{pct(d.aprPct, 2)} a year · smallest payment {money(d.minPayment)}/month{d.dueDay ? ` · due the ${d.dueDay}${ord(d.dueDay)}` : ''}</Typography>
+                        </Stack>
+                        <Typography variant="h3" component="p" aria-label={`Owed ${money(d.balance)}`} sx={{ whiteSpace: 'nowrap', flex: 'none', fontVariantNumeric: 'tabular-nums' }}>{money(d.balance)}</Typography>
+                      </Stack>
+                      {u && <Stack spacing={0.5}><Gauge pct={u.pct} band={u.band} label={`${d.name}, share of the limit used`} /><Typography color="text.secondary">{Math.round(u.pct)}% of your {money(d.limit!)} limit · {u.label}</Typography></Stack>}
+                      <Stack direction="row" spacing={1}>
+                        <Button variant="outlined" startIcon={<EditIcon />} onClick={() => { setEditing(d); setOpen(true); }} aria-label={`Edit ${d.name}`}>Edit</Button>
+                        <Button variant="outlined" color="error" startIcon={<DeleteIcon />} onClick={() => remove(d)} aria-label={`Remove ${d.name}`}>Remove</Button>
+                      </Stack>
+                    </Stack>
+                  </ListItem>
+                );
+              })}
+            </List>
+          </Section>
+          <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>
+            <Button variant="outlined" size="large" startIcon={<AddIcon />} onClick={add} disabled={debts.length >= MAX_DEBTS}>Add what you owe</Button>
+            {reminders && !supported && <Button startIcon={<CalendarIcon />} onClick={calendar}>Add payment reminders to my calendar</Button>}
+          </Stack>
         </>
       )}
-      <Divider style={{ margin: '8px 0' }} />
-      <Typography.Text type="secondary" className="debt-small">These numbers are typed in by you and stay on this device. They are not shared or saved on our servers. <Link to="/learn">Learn how interest works</Link></Typography.Text>
+      <Divider />
+      <Box><Typography variant="body2" color="text.secondary">These numbers are typed in by you and stay on this device. They are not shared or saved on our servers. <Link component={RouterLink} to="/learn">Learn how interest works</Link></Typography></Box>
       <DebtSheet open={open} debt={editing} onClose={() => setOpen(false)} onSave={save} onRemindOn={supported ? () => { void enable(); } : undefined} />
     </Page>
   );

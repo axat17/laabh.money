@@ -1,17 +1,34 @@
 import { useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
-import { Button, Collapse, Flex, Typography } from '../../components/kit';
-import { Check, Gift, Globe, PartyPopper, Receipt } from 'lucide-react';
+import { Link as RouterLink, useSearchParams } from 'react-router-dom';
+import Box from '@mui/material/Box';
+import Button from '@mui/material/Button';
+import MuiCard from '@mui/material/Card';
+import CardContent from '@mui/material/CardContent';
+import Link from '@mui/material/Link';
+import Stack from '@mui/material/Stack';
+import Table from '@mui/material/Table';
+import TableBody from '@mui/material/TableBody';
+import TableCell from '@mui/material/TableCell';
+import TableContainer from '@mui/material/TableContainer';
+import TableHead from '@mui/material/TableHead';
+import TableRow from '@mui/material/TableRow';
+import Typography from '@mui/material/Typography';
+import CheckIcon from '@mui/icons-material/Check';
+import GiftIcon from '@mui/icons-material/CardGiftcard';
+import GlobeIcon from '@mui/icons-material/Public';
+import PartyIcon from '@mui/icons-material/Celebration';
+import ReceiptIcon from '@mui/icons-material/ReceiptLong';
+import type { SvgIconComponent } from '@mui/icons-material';
 import { rateFor } from '../../lib/earn';
 import { CATEGORY_TILES, money100, per100, shortName } from '../../lib/plain';
 import { prettyDate } from '../../lib/dates';
 import { annualValue } from '../../lib/periods';
 import type { Card } from '../../lib/schema';
+type Card_ = Card;
 import { planSpend } from '../../lib/tools/planner';
 import { bonusWords, spendOrDefault } from '../../lib/tools/words';
 import { useToday } from '../../lib/useToday';
-import { Page } from '../../components/common';
-import { Block, PageHeader, TileIcon } from '../../components/blocks';
+import { Details, Page, PageHeader, Section } from '../../components/common';
 import { CardArt, PictureNote } from '../../components/CardArt';
 import { categoryIcon } from '../../components/icons';
 import { CardPicker, dollars, ToolResult, useToolCtx } from './shared';
@@ -19,38 +36,39 @@ import { CardPicker, dollars, ToolResult, useToolCtx } from './shared';
 const FALLBACK = ['amex-gold', 'chase-sapphire-preferred'];
 
 type Cell = { text: React.ReactNode; note?: React.ReactNode };
-interface CmpRow { key: string; icon: React.ReactNode; label: React.ReactNode; a: Cell; b: Cell; win?: 0 | 1 | null }
-/** A real table (row headers, sticky first column on small screens): groups are separate header rows so fees, credits, rates, caps and the welcome offer never blur together. */
-function CmpTable({ caption, a, b, groups, className }: { caption: string; a: Card; b: Card; groups: { title?: string; rows: CmpRow[] }[]; className?: string }) {
+interface CmpRow { key: string; icon: SvgIconComponent; label: React.ReactNode; a: Cell; b: Cell; win?: 0 | 1 | null }
+/** A real table (row headers, sticky first column): groups are separate header rows so fees, credits, rates, caps and the welcome offer never blur together. */
+function CmpTable({ caption, a, b, groups }: { caption: string; a: Card_; b: Card_; groups: { title?: string; rows: CmpRow[] }[] }) {
   return (
-    <div className="tablewrap" tabIndex={0} role="region" aria-label={caption}>
-      <table className={className}>
-        <caption className="sr-only">{caption}</caption>
-        <thead>
-          <tr>
-            <th scope="col" className="sr-only">What</th>
-            <th scope="col" className="!border-x-0 text-sm font-medium text-muted-foreground">{shortName(a)}</th>
-            <th scope="col" className="!border-x-0 text-sm font-medium text-muted-foreground">{shortName(b)}</th>
-          </tr>
-        </thead>
+    <TableContainer tabIndex={0} role="region" aria-label={caption}>
+      <Table size="small" aria-label={caption}>
+        <TableHead>
+          <TableRow>
+            <TableCell component="th" scope="col"><Box component="span" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>What</Box></TableCell>
+            <TableCell component="th" scope="col">{shortName(a)}</TableCell>
+            <TableCell component="th" scope="col">{shortName(b)}</TableCell>
+          </TableRow>
+        </TableHead>
         {groups.map((g, gi) => (
-          <tbody key={gi}>
-            {g.title && <tr><th scope="colgroup" colSpan={3} className="!border-x-0 bg-muted text-xs font-semibold tracking-wide text-muted-foreground uppercase">{g.title}</th></tr>}
+          <TableBody key={gi}>
+            {g.title && <TableRow><TableCell component="th" scope="colgroup" colSpan={3} sx={{ bgcolor: 'action.hover', fontWeight: 600 }}>{g.title}</TableCell></TableRow>}
             {g.rows.map(r => (
-              <tr key={r.key}>
-                <th scope="row" className="!border-x-0 sticky start-0 bg-card text-start font-normal"><Flex align="center" gap={8}>{r.icon}<span>{r.label}</span></Flex></th>
+              <TableRow key={r.key}>
+                <TableCell component="th" scope="row" sx={{ position: 'sticky', left: 0, bgcolor: 'background.paper', fontWeight: 400 }}>
+                  <Stack direction="row" spacing={1} sx={{ alignItems: 'center' }}><r.icon fontSize="small" color="action" aria-hidden="true" /><span>{r.label}</span></Stack>
+                </TableCell>
                 {[r.a, r.b].map((v, i) => (
-                  <td key={i} className={'!border-x-0 align-top ' + (r.win === i ? 'font-semibold text-success' : '')}>
-                    {v.text}{r.win === i && <><Check size={14} strokeWidth={3} aria-hidden="true" className="ms-1 inline align-[-2px]" /><span className="sr-only"> (better)</span></>}
-                    {v.note && <div className="text-xs font-normal text-muted-foreground">{v.note}</div>}
-                  </td>
+                  <TableCell key={i} sx={{ verticalAlign: 'top', ...(r.win === i ? { fontWeight: 600, color: 'success.main' } : {}) }}>
+                    {v.text}{r.win === i && <><CheckIcon fontSize="inherit" aria-hidden="true" sx={{ ml: 0.5, verticalAlign: '-2px' }} /><Box component="span" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}> (better)</Box></>}
+                    {v.note && <Typography variant="caption" color="text.secondary" component="div" sx={{ fontWeight: 400 }}>{v.note}</Typography>}
+                  </TableCell>
                 ))}
-              </tr>
+              </TableRow>
             ))}
-          </tbody>
+          </TableBody>
         ))}
-      </table>
-    </div>
+      </Table>
+    </TableContainer>
   );
 }
 
@@ -68,67 +86,70 @@ export default function ComparePage() {
   const pick = (slot: 0 | 1, c: Card) => { const n = [...ids]; n[slot] = c.id; setSp({ cards: n.join(',') }, { replace: true }); setPicking(null); };
   const { spend, isDefault } = spendOrDefault(wallet.spendProfile);
   const header = <PageHeader title="Compare two cards" what="Pick two cards. We’ll show them side by side, in dollars." />;
-  if (sel.length < 2) return <Page>{header}<Block><CardPicker label="Pick a card" onPick={c => pick(sel.length ? 1 : 0, c)} /></Block></Page>;
+  if (sel.length < 2) return <Page>{header}<Section><CardPicker label="Pick a card" onPick={c => pick(sel.length ? 1 : 0, c)} /></Section></Page>;
   const [a, b] = sel;
   const yearly = (c: Card) => planSpend([c], spend, today, ctx, pct).net;
   const ya = yearly(a), yb = yearly(b);
   const free = (c: Card) => Math.round(c.benefits.reduce((s, x) => s + annualValue(x), 0));
   const winner = (x: number, y: number, more = true) => (x === y ? null : (x > y) === more ? 0 : 1);
-  const spark = 'var(--brand-text)';
-  const rateRows: CmpRow[] = CATEGORY_TILES.map(t => {
+    const rateRows: CmpRow[] = CATEGORY_TILES.map(t => {
     const x = rateFor(a, t.id, today, ctx), y = rateFor(b, t.id, today, ctx);
     const ra = per100(x), rb = per100(y);
-    return { key: t.id, icon: <TileIcon icon={categoryIcon(t.id)} size={28} />, label: t.label, a: { text: money100(ra), note: capNote(x.cap) }, b: { text: money100(rb), note: capNote(y.cap) }, win: winner(ra, rb) };
+    return { key: t.id, icon: categoryIcon(t.id), label: t.label, a: { text: money100(ra), note: capNote(x.cap) }, b: { text: money100(rb), note: capNote(y.cap) }, win: winner(ra, rb) };
   });
   const bonus = (c: Card) => (c.signupBonus ? bonusWords(c.signupBonus) : 'None listed');
   return (
     <Page>
       {header}
-      <Flex vertical gap={16}>
+      <Stack spacing={2}>
         <ToolResult aria-labelledby="cmp-sum">
-          <Typography.Title level={2} id="cmp-sum" className="text-sm" style={{ margin: 0, color: spark }}>Verdict for your spending</Typography.Title>
-          <Typography.Paragraph className="h-display" style={{ fontSize: 20, margin: '6px 0' }}>
-            {ya === yb ? 'They come out about the same for you.' : <>The {shortName(ya > yb ? a : b)} comes out about <span style={{ color: spark }}>{dollars(Math.abs(ya - yb))}</span> a year ahead.</>}
-          </Typography.Paragraph>
-          <Typography.Paragraph data-testid="cmp-assumptions" type="secondary" className="text-sm">
-            Assumptions: you use only that card for {isDefault ? 'typical family spending' : 'your spending profile'}. Yearly value = rewards earned (points at a careful dollar value) + {pct}% of its free money − its yearly fee. {shortName(a)} about {dollars(ya)}, {shortName(b)} about {dollars(yb)} a year. <Link to="/planner" className="underline">Change what you spend</Link>
-          </Typography.Paragraph>
+          <Typography variant="h3" component="h2" id="cmp-sum" color="primary.dark">Verdict for your spending</Typography>
+          <Typography variant="h2" component="p" sx={{ my: 0.75 }}>
+            {ya === yb ? 'They come out about the same for you.' : <>The {shortName(ya > yb ? a : b)} comes out about <Box component="span" sx={{ color: 'success.main' }}>{dollars(Math.abs(ya - yb))}</Box> a year ahead.</>}
+          </Typography>
+          <Typography data-testid="cmp-assumptions" color="text.secondary" variant="body2">
+            Assumptions: you use only that card for {isDefault ? 'typical family spending' : 'your spending profile'}. Yearly value = rewards earned (points at a careful dollar value) + {pct}% of its free money − its yearly fee. {shortName(a)} about {dollars(ya)}, {shortName(b)} about {dollars(yb)} a year. <Link component={RouterLink} to="/planner">Change what you spend</Link>
+          </Typography>
         </ToolResult>
 
-        <Flex gap={12}>
+        <Stack direction="row" spacing={1.5}>
           {sel.map((c, i) => (
-            <Block key={c.id} size="small" className="cmp-card min-w-0 flex-1">
-              <Flex vertical gap={8} align="flex-start">
-                <div style={{ width: '100%', maxWidth: 160 }}><CardArt card={c} size="fluid" /></div>
-                <Typography.Text strong>{shortName(c)}</Typography.Text>
-                <Typography.Text type="secondary" className="text-xs">Data last verified {prettyDate(c.lastVerified, false)}</Typography.Text>
-                <Button size="small" aria-expanded={picking === i} onClick={() => setPicking(picking === i ? null : (i as 0 | 1))}>Change card {i + 1}</Button>
-              </Flex>
-            </Block>
+            <MuiCard key={c.id} className="cmp-card" sx={{ flex: 1, minWidth: 0 }}>
+              <CardContent>
+                <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>
+                  <Box sx={{ width: '100%', maxWidth: 160 }}><CardArt card={c} size="fluid" /></Box>
+                  <Typography sx={{ fontWeight: 600 }}>{shortName(c)}</Typography>
+                  <Typography variant="caption" color="text.secondary">Data last verified {prettyDate(c.lastVerified, false)}</Typography>
+                  <Button size="small" variant="outlined" aria-expanded={picking === i} onClick={() => setPicking(picking === i ? null : (i as 0 | 1))}>Change card {i + 1}</Button>
+                </Stack>
+              </CardContent>
+            </MuiCard>
           ))}
-        </Flex>
+        </Stack>
         <PictureNote />
-        {picking !== null && <Block><CardPicker label={`Pick card ${picking + 1}`} onPick={c => pick(picking, c)} exclude={ids} /></Block>}
+        {picking !== null && <Section><CardPicker label={`Pick card ${picking + 1}`} onPick={c => pick(picking, c)} exclude={ids} /></Section>}
 
-        <Block title="Fees, free money and welcome offer" description="Yearly fee and free money are separate from reward rates. Free money only counts if you use it.">
+        <Section title="Fees, free money and welcome offer" description="Yearly fee and free money are separate from reward rates. Free money only counts if you use it.">
           <CmpTable caption="Fees, free money and welcome offer" a={a} b={b} groups={[
-            { title: 'Yearly fee', rows: [{ key: 'fee', icon: <TileIcon icon={Receipt} size={28} />, label: 'Yearly fee', a: { text: dollars(a.annualFeeUsd) }, b: { text: dollars(b.annualFeeUsd) }, win: winner(a.annualFeeUsd, b.annualFeeUsd, false) }] },
-            { title: 'Free money you can use', rows: [{ key: 'free', icon: <TileIcon icon={Gift} size={28} />, label: 'Free money each year', a: { text: dollars(free(a)), note: 'If you use all of it' }, b: { text: dollars(free(b)), note: 'If you use all of it' }, win: winner(free(a), free(b)) }] },
-            { title: 'Welcome offer', rows: [{ key: 'bonus', icon: <TileIcon icon={PartyPopper} size={28} />, label: 'Welcome bonus', a: { text: bonus(a) }, b: { text: bonus(b) } }] },
-            { title: 'Other', rows: [{ key: 'fx', icon: <TileIcon icon={Globe} size={28} />, label: 'Extra fee in other countries', a: { text: a.foreignTxFeePct ? `${a.foreignTxFeePct}%` : 'None' }, b: { text: b.foreignTxFeePct ? `${b.foreignTxFeePct}%` : 'None' }, win: winner(a.foreignTxFeePct, b.foreignTxFeePct, false) }] },
+            { title: 'Yearly fee', rows: [{ key: 'fee', icon: ReceiptIcon, label: 'Yearly fee', a: { text: dollars(a.annualFeeUsd) }, b: { text: dollars(b.annualFeeUsd) }, win: winner(a.annualFeeUsd, b.annualFeeUsd, false) }] },
+            { title: 'Free money you can use', rows: [{ key: 'free', icon: GiftIcon, label: 'Free money each year', a: { text: dollars(free(a)), note: 'If you use all of it' }, b: { text: dollars(free(b)), note: 'If you use all of it' }, win: winner(free(a), free(b)) }] },
+            { title: 'Welcome offer', rows: [{ key: 'bonus', icon: PartyIcon, label: 'Welcome bonus', a: { text: bonus(a) }, b: { text: bonus(b) } }] },
+            { title: 'Other', rows: [{ key: 'fx', icon: GlobeIcon, label: 'Extra fee in other countries', a: { text: a.foreignTxFeePct ? `${a.foreignTxFeePct}%` : 'None' }, b: { text: b.foreignTxFeePct ? `${b.foreignTxFeePct}%` : 'None' }, win: winner(a.foreignTxFeePct, b.foreignTxFeePct, false) }] },
           ]} />
-        </Block>
+        </Section>
 
-        <Block title="Money back for every $100 you spend" description="Reward rates at each card’s usual rate. Spending limits (caps) are shown under the rate.">
-          <CmpTable className="cmp-list" caption="Reward rates per $100 by kind of shopping" a={a} b={b} groups={[{ rows: rateRows }]} />
-        </Block>
+        <Section title="Money back for every $100 you spend" description="Reward rates at each card’s usual rate. Spending limits (caps) are shown under the rate.">
+          <CmpTable caption="Reward rates per $100 by kind of shopping" a={a} b={b} groups={[{ rows: rateRows }]} />
+        </Section>
 
-        <Collapse items={[{ key: 'd', label: 'See the details', children: <Flex vertical gap={8}>
-          <p style={{ margin: 0 }}>The green numbers with a tick are the better one in each row.</p>
-          <p style={{ margin: 0 }}>Free money only counts if you use it. Points are counted at a careful dollar value.</p>
-          <p style={{ margin: 0 }}>See each card’s page for all the details: <Link to={`/card/${a.id}`}>{shortName(a)}</Link>, <Link to={`/card/${b.id}`}>{shortName(b)}</Link>.</p>
-        </Flex> }]} />
-      </Flex>
+        <Details title="See the details">
+          <Stack spacing={1}>
+            <Typography>The green numbers with a tick are the better one in each row.</Typography>
+            <Typography>Free money only counts if you use it. Points are counted at a careful dollar value.</Typography>
+            <Typography>See each card’s page for all the details: <Link component={RouterLink} to={`/card/${a.id}`}>{shortName(a)}</Link>, <Link component={RouterLink} to={`/card/${b.id}`}>{shortName(b)}</Link>.</Typography>
+          </Stack>
+        </Details>
+      </Stack>
     </Page>
   );
 }

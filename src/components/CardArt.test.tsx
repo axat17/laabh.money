@@ -31,7 +31,10 @@ describe('card pictures', () => {
     expect(i.getAttribute('loading')).toBe('lazy'); expect(i.getAttribute('decoding')).toBe('async');
     expect(i.getAttribute('referrerpolicy')).toBe('no-referrer'); expect(i.hasAttribute('crossorigin')).toBe(false);
     expect(i.getAttribute('width')).toBe('480'); expect(i.getAttribute('height')).toBe('304');
-    expect((container.querySelector('[data-card-frame]') as HTMLElement).style.aspectRatio).toMatch(/^1.586/);
+    // Styles come from the MUI theme (emotion class), so read the computed style (or the emitted rule).
+    const frame = container.querySelector('[data-card-frame]') as HTMLElement;
+    const css = [...document.querySelectorAll('style')].map(s => s.textContent + [...(s.sheet?.cssRules ?? [])].map(r => r.cssText).join('')).join('');
+    expect(getComputedStyle(frame).aspectRatio || (css.match(/aspect-ratio:\s*([\d.]+)/)?.[1] ?? '')).toMatch(/^1.586/);
   });
 
   it('a card\'s own image overrides the file; a disallowed one is ignored', () => {

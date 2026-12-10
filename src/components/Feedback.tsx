@@ -1,6 +1,6 @@
 // "Tell us" links + the in-app feedback form (lazy). Hidden entirely when the Supabase project is not configured.
 import { createContext, lazy, Suspense, useCallback, useContext, useMemo, useState, type ReactNode } from 'react';
-import { Button } from './kit';
+import Button from '@mui/material/Button';
 import { feedbackEnabled, type FeedbackKind } from '../lib/feedback';
 
 export interface FeedbackOpen { kind?: FeedbackKind; context?: string }
@@ -24,8 +24,8 @@ export function FeedbackProvider({ children }: { children: ReactNode }) {
 export const useFeedback = () => useContext(Ctx);
 
 /** A quiet link-style button that opens the form. Renders nothing when feedback is not available. */
-export function TellUs({ kind, context, children }: FeedbackOpen & { children: ReactNode; className?: string }) {
+export function TellUs({ kind, context, children }: FeedbackOpen & { children: ReactNode }) {
   const open = useFeedback();
   if (!open) return null;
-  return <Button type="link" size="small" onClick={() => open({ kind, context })}>{children}</Button>;
+  return <Button size="small" onClick={() => open({ kind, context })}>{children}</Button>;
 }

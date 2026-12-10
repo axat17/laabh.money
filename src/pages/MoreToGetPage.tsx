@@ -1,9 +1,11 @@
 import { useMemo } from 'react';
-import { Link } from 'react-router-dom';
-import { List, Typography } from '../components/kit';
-import { Gift, Layers, Moon, TrendingUp, type LucideIcon } from 'lucide-react';
-import { Page } from '../components/common';
-import { Block, EmptyBlock, PageHeader, TileIcon } from '../components/blocks';
+import { Link as RouterLink } from 'react-router-dom';
+import Link from '@mui/material/Link';
+import List from '@mui/material/List';
+import ListItem from '@mui/material/ListItem';
+import ListItemText from '@mui/material/ListItemText';
+import Typography from '@mui/material/Typography';
+import { EmptyState, Page, PageHeader, Section } from '../components/common';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
 import { useSpend } from '../features/v5/shared';
 import { usd } from '../lib/format';
@@ -11,13 +13,13 @@ import { useToday } from '../lib/useToday';
 import { useWallet } from '../lib/useWallet';
 import { moreToGet, type Suggestion } from '../lib/v5/moreToGet';
 
-function Section({ title, description, icon, items, empty }: { title: string; description?: string; icon: LucideIcon; items: Suggestion[]; empty: string }) {
+function Group({ title, description, items, empty }: { title: string; description?: string; items: Suggestion[]; empty: string }) {
   return (
-    <Block title={<><TileIcon icon={icon} size={24} /> {title}</>} description={description}>
-      {!items.length ? <Typography.Text type="secondary">{empty}</Typography.Text> : (
-        <List dataSource={items} renderItem={s => <List.Item><List.Item.Meta title={<Link to={s.to}>{s.title}</Link>} description={s.body} /></List.Item>} />
+    <Section title={title} description={description}>
+      {!items.length ? <Typography color="text.secondary">{empty}</Typography> : (
+        <List disablePadding>{items.map((s, i) => <ListItem key={i} disableGutters divider><ListItemText primary={<Link component={RouterLink} to={s.to}>{s.title}</Link>} secondary={s.body} slotProps={{ primary: { sx: { fontWeight: 600 } } }} /></ListItem>)}</List>
       )}
-    </Block>
+    </Section>
   );
 }
 
@@ -34,14 +36,14 @@ export default function MoreToGetPage() {
   return (
     <Page narrow>
       {header}
-      {isDefault && <Typography.Text type="secondary">Spending tips use a typical family’s spending until you tell us yours in <Link to="/planner">Find my best card combo</Link>.</Typography.Text>}
-      {r.all.length === 0 && <EmptyBlock title="You’re getting a lot from your cards" role="status">We don’t see anything to add right now. Nice!</EmptyBlock>}
-      <Section title="Free money you haven’t used yet" icon={Gift} description={r.unused.length ? `Worth up to ${usd(unusedTotal)} a year in all.` : undefined} items={r.unused.slice(0, 8)} empty="You’ve used every kind of free money your cards give. Great job!" />
-      {r.unused.length > 8 && <Typography.Text type="secondary">And {r.unused.length - 8} more on <Link to="/free-money">Free money</Link>.</Typography.Text>}
-      <Section title="A better card for the job" icon={TrendingUp} description="Where another card of yours pays more than the one you’d normally use." items={r.better.slice(0, 6)} empty={owned.length > 1 ? 'You’re already using the right card for what you spend on.' : 'Add a second card and we’ll show where it could help.'} />
-      <Section title="Cards that are resting" icon={Moon} description="Cards that aren’t the best pick for anything right now." items={r.sleeping} empty="Every card of yours is the best pick for something. Nice!" />
-      <Section title="Two cards, same thing" icon={Layers} description="Free money or bonus rates that more than one of your cards give." items={r.overlap} empty="No overlap. Each card does its own job." />
-      <Typography.Text type="secondary">These tips come from your cards and your spending, on your device. <Link to="/worth-it">Is my card worth it?</Link></Typography.Text>
+      {isDefault && <Typography variant="body2" color="text.secondary">Spending tips use a typical family’s spending until you tell us yours in <Link component={RouterLink} to="/planner">Find my best card combo</Link>.</Typography>}
+      {r.all.length === 0 && <EmptyState title="You’re getting a lot from your cards" role="status">We don’t see anything to add right now. Nice!</EmptyState>}
+      <Group title="Free money you haven’t used yet" description={r.unused.length ? `Worth up to ${usd(unusedTotal)} a year in all.` : undefined} items={r.unused.slice(0, 8)} empty="You’ve used every kind of free money your cards give. Great job!" />
+      {r.unused.length > 8 && <Typography variant="body2" color="text.secondary">And {r.unused.length - 8} more on <Link component={RouterLink} to="/free-money">Free money</Link>.</Typography>}
+      <Group title="A better card for the job" description="Where another card of yours pays more than the one you’d normally use." items={r.better.slice(0, 6)} empty={owned.length > 1 ? 'You’re already using the right card for what you spend on.' : 'Add a second card and we’ll show where it could help.'} />
+      <Group title="Cards that are resting" description="Cards that aren’t the best pick for anything right now." items={r.sleeping} empty="Every card of yours is the best pick for something. Nice!" />
+      <Group title="Two cards, same thing" description="Free money or bonus rates that more than one of your cards give." items={r.overlap} empty="No overlap. Each card does its own job." />
+      <Typography variant="body2" color="text.secondary">These tips come from your cards and your spending, on your device. <Link component={RouterLink} to="/worth-it">Is my card worth it?</Link></Typography>
     </Page>
   );
 }

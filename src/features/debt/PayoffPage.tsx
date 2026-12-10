@@ -1,14 +1,21 @@
 import { useMemo, useState } from 'react';
-import { Alert, Card, Collapse, Flex, Segmented, Select, Table, Typography } from '../../components/kit';
-import { LinkButton, Page } from '../../components/common';
-import { EmptyBlock, PageHeader } from '../../components/blocks';
+import Alert from '@mui/material/Alert';
+import Box from '@mui/material/Box';
+import FormControlLabel from '@mui/material/FormControlLabel';
+import Grid from '@mui/material/Grid';
+import Paper from '@mui/material/Paper';
+import Radio from '@mui/material/Radio';
+import RadioGroup from '@mui/material/RadioGroup';
+import Stack from '@mui/material/Stack';
+import TextField from '@mui/material/TextField';
+import Typography from '@mui/material/Typography';
+import { Details, EmptyState, LinkButton, Page, PageHeader, Section } from '../../components/common';
 import { balanceTransfer, compare, underwaterDebts, type Method, type PlanResult } from '../../lib/debt/payoff';
 import { MAX_MONTHS } from '../../lib/debt/amortization';
 import { money, monthYear, monthsPlain } from '../../lib/debt/money';
 import { toInputs } from '../../lib/debt/summary';
 import { useWallet } from '../../lib/useWallet';
-import { BalanceChart, Big, ExtraSlider, NumField, WhatsThis } from './shared';
-import { token } from '../../styles/tokens';
+import { BalanceChart, Big, DataTable, ExtraSlider, NumField, Swatch, useTones, WhatsThis } from './shared';
 
 const NAME: Record<Method, string> = { avalanche: 'Avalanche', snowball: 'Snowball', minimums: 'Minimums' };
 const HOW: Record<Method, string> = { avalanche: 'Highest rate first. Costs the least.', snowball: 'Smallest balance first. Quick wins.', minimums: 'Just the smallest payments. For comparison.' };
@@ -17,6 +24,7 @@ function doneIn(p: PlanResult) { return p.capped ? 'Not within 50 years' : month
 
 export default function PayoffPage() {
   const { wallet } = useWallet();
+  const tones = useTones();
   const debts = wallet.debts ?? [];
   const inputs = useMemo(() => toInputs(debts), [debts]);
   const [extra, setExtra] = useState(0);
@@ -29,9 +37,9 @@ export default function PayoffPage() {
   const budget = Math.round(open.reduce((s, d) => s + d.minPayment, 0) * 100) / 100 + extra;
 
   if (!debts.length) return (
-    <Page narrow className="debt-page">
+    <Page narrow>
       <PageHeader title="Payoff plan" what="The best way to pay off your cards and loans." />
-      <EmptyBlock title="Add what you owe first" action={<LinkButton to="/debts" type="primary" size="large">Add what you owe</LinkButton>}>We use your balances, rates and smallest payments to build a plan.</EmptyBlock>
+      <EmptyState title="Add what you owe first" action={<LinkButton to="/debts" size="large">Add what you owe</LinkButton>}>We use your balances, rates and smallest payments to build a plan.</EmptyState>
     </Page>
   );
 
@@ -41,105 +49,96 @@ export default function PayoffPage() {
   const mini = plus100[method === 'minimums' ? 'avalanche' : method];
   const miniBase = method === 'minimums' ? cmp.avalanche : plan;
   const series = [
-    { name: NAME[method === 'minimums' ? 'avalanche' : method], values: [open.reduce((s, d) => s + d.balance, 0), ...(method === 'minimums' ? cmp.avalanche : plan).rows.map(r => r.balance)], color: token.primary },
-    ...(method === 'minimums' ? [] : [{ name: 'Minimums only', values: [open.reduce((s, d) => s + d.balance, 0), ...cmp.minimums.rows.map(r => r.balance)], color: token.muted, dashed: true }]),
+    { name: NAME[method === 'minimums' ? 'avalanche' : method], values: [open.reduce((s, d) => s + d.balance, 0), ...(method === 'minimums' ? cmp.avalanche : plan).rows.map(r => r.balance)], color: tones.primary },
+    ...(method === 'minimums' ? [] : [{ name: 'Minimums only', values: [open.reduce((s, d) => s + d.balance, 0), ...cmp.minimums.rows.map(r => r.balance)], color: tones.muted, dashed: true }]),
   ];
 
   return (
-    <Page narrow className="debt-page">
+    <Page narrow>
       <PageHeader title="Payoff plan" what="The best way to pay off all your cards and loans." />
-      {under.length > 0 && (
-        <Alert type="warning" showIcon role="alert" title={under.map(u => `${u.name}: your smallest payment doesn’t cover the ${money(u.interest, true)} of interest each month. You need to pay more than that for it to ever go down.`).join(' ')} />
-      )}
-      <Card className="debt-card" styles={{ body: { padding: 24 } }}>
-        <Flex vertical gap={24}>
-          <ExtraSlider id="payoff-extra" value={extra} onChange={setExtra} label="How much extra can you pay each month beyond the smallest payments?" />
-          <Typography.Text type="secondary" className="debt-label debt-num" aria-live="polite">Your total each month: <strong>{money(budget)}</strong> ({money(budget - extra)} smallest payments + {money(extra)} extra)</Typography.Text>
-        </Flex>
-      </Card>
+      {under.length > 0 && <Alert severity="warning" role="alert">{under.map(u => `${u.name}: your smallest payment doesn’t cover the ${money(u.interest, true)} of interest each month. You need to pay more than that for it to ever go down.`).join(' ')}</Alert>}
+      <Section>
+        <Stack spacing={3}>
+          <ExtraSlider id="payoff-extra" value={extra} onChange={setExtra} label="Extra each month beyond the smallest payments" />
+          <Typography color="text.secondary" aria-live="polite" sx={{ fontVariantNumeric: 'tabular-nums' }}>Your total each month: <strong>{money(budget)}</strong> ({money(budget - extra)} smallest payments + {money(extra)} extra)</Typography>
+        </Stack>
+      </Section>
 
-      <Card className="debt-card" styles={{ body: { padding: 24 } }}>
-        <Flex vertical gap={24}>
-          <Flex vertical gap={8}>
-            <Typography.Text type="secondary" className="debt-label">Our pick for you: <strong>{NAME[cmp.recommended]}</strong></Typography.Text>
-            <div aria-live="polite" aria-atomic="true">
-              <Big size="hero" label="You could be debt-free in" value={doneIn(best)} extra={!best.capped && <Typography.Text className="debt-label debt-num">{monthYear(now, best.months)}</Typography.Text>} />
-            </div>
-          </Flex>
-          <Typography.Text className="debt-label">{cmp.verdict}</Typography.Text>
-          {best.capped && <Alert type="warning" showIcon title={`At this pace the debts aren’t paid off within ${MAX_MONTHS / 12} years. Try paying a bit extra each month.`} />}
-          <Segmented block size="large" value={method} onChange={v => setMethod(v as Method)} aria-label="Way to pay off"
-            options={(['avalanche', 'snowball', 'minimums'] as Method[]).map(m => ({ value: m, label: NAME[m] }))} />
-          <Typography.Text type="secondary">{HOW[method]} <WhatsThis slug="avalanche-vs-snowball" /></Typography.Text>
-        </Flex>
-      </Card>
+      <Section>
+        <Stack spacing={3}>
+          <Stack spacing={1}>
+            <Typography color="text.secondary">Our pick for you: <strong>{NAME[cmp.recommended]}</strong></Typography>
+            <Box aria-live="polite" aria-atomic="true">
+              <Big size="hero" label="You could be debt-free in" value={doneIn(best)} extra={!best.capped && <Typography sx={{ fontVariantNumeric: 'tabular-nums' }}>{monthYear(now, best.months)}</Typography>} />
+            </Box>
+          </Stack>
+          <Typography>{cmp.verdict}</Typography>
+          {best.capped && <Alert severity="warning">{`At this pace the debts aren’t paid off within ${MAX_MONTHS / 12} years. Try paying a bit extra each month.`}</Alert>}
+          <RadioGroup row aria-label="Way to pay off" value={method} onChange={(_, v) => setMethod(v as Method)} sx={{ gap: 1 }}>
+            {(['avalanche', 'snowball', 'minimums'] as Method[]).map(m => <FormControlLabel key={m} value={m} control={<Radio />} label={NAME[m]} />)}
+          </RadioGroup>
+          <Typography color="text.secondary">{HOW[method]} <WhatsThis slug="avalanche-vs-snowball" /></Typography>
+        </Stack>
+      </Section>
 
-      <Card className="debt-card" styles={{ body: { padding: 24 } }} aria-label="Side by side">
-        <div className="debt-grid3" role="table" aria-label="The three ways side by side">
+      <Section aria-label="Side by side">
+        <Grid container spacing={1} role="table" aria-label="The three ways side by side">
           {(['avalanche', 'snowball', 'minimums'] as Method[]).map(m => {
             const p = cmp[m];
             return (
-              <div key={m} role="row" className="debt-pick" style={{ background: m === method ? token.primaryBg : token.fill, borderColor: m === method ? token.primary : 'transparent' }}>
-                <Flex vertical gap={8}>
-                  <Typography.Text strong role="columnheader">{NAME[m]}</Typography.Text>
-                  <Typography.Text className="debt-num" role="cell">{p.capped ? '50+ yrs' : monthsPlain(p.months)}</Typography.Text>
-                  <Typography.Text className="debt-num" role="cell">{money(p.totalInterest)} interest</Typography.Text>
-                  <Typography.Text type="secondary" className="debt-num" role="cell">{m === 'minimums' ? 'The baseline' : `Saves ${money(cmp.interestSaved[m])}`}</Typography.Text>
-                </Flex>
-              </div>
+              <Grid key={m} size={{ xs: 12, sm: 4 }} role="row">
+                <Paper variant="outlined" sx={{ p: 2, height: 1, ...(m === method ? { borderColor: 'primary.main', bgcolor: 'action.hover' } : {}) }}>
+                  <Stack spacing={1}>
+                    <Typography sx={{ fontWeight: 600 }} role="columnheader">{NAME[m]}</Typography>
+                    <Typography role="cell" sx={{ fontVariantNumeric: 'tabular-nums' }}>{p.capped ? '50+ yrs' : monthsPlain(p.months)}</Typography>
+                    <Typography role="cell" sx={{ fontVariantNumeric: 'tabular-nums' }}>{money(p.totalInterest)} interest</Typography>
+                    <Typography color="text.secondary" role="cell" sx={{ fontVariantNumeric: 'tabular-nums' }}>{m === 'minimums' ? 'The baseline' : `Saves ${money(cmp.interestSaved[m])}`}</Typography>
+                  </Stack>
+                </Paper>
+              </Grid>
             );
           })}
-        </div>
-      </Card>
+        </Grid>
+      </Section>
 
-      <Card className="debt-card" styles={{ body: { padding: 24 } }} title={<Typography.Title level={2} style={{ margin: 0, fontSize: 24, lineHeight: '32px' }}>Order you’ll pay them off</Typography.Title>}>
-        <ol style={{ margin: 0, paddingInlineStart: 24, display: 'flex', flexDirection: 'column', gap: 8 }}>
+      <Section title="Order you’ll pay them off">
+        <Box component="ol" sx={{ m: 0, pl: 3, display: 'flex', flexDirection: 'column', gap: 1 }}>
           {shown.order.map(o => (
-            <li key={o.id}><Typography.Text strong>{o.name}</Typography.Text> <Typography.Text type="secondary" className="debt-num">{o.month == null ? ' · not paid off in 50 years' : o.month === 0 ? ' · already paid' : ` · paid off ${monthYear(now, o.month)} (month ${o.month})`}</Typography.Text></li>
+            <li key={o.id}><strong>{o.name}</strong> <Box component="span" sx={{ color: 'text.secondary', fontVariantNumeric: 'tabular-nums' }}>{o.month == null ? ' · not paid off in 50 years' : o.month === 0 ? ' · already paid' : ` · paid off ${monthYear(now, o.month)} (month ${o.month})`}</Box></li>
           ))}
-        </ol>
-      </Card>
+        </Box>
+      </Section>
 
-      <Card className="debt-card" styles={{ body: { padding: 24 } }} title={<Typography.Title level={2} style={{ margin: 0, fontSize: 24, lineHeight: '32px' }}>How your balance goes down</Typography.Title>}>
-        <Flex vertical gap={8}>
+      <Section title="How your balance goes down">
+        <Stack spacing={1}>
           <BalanceChart series={series} label={`Total owed over time. ${NAME[method === 'minimums' ? 'avalanche' : method]} reaches zero in ${monthsPlain(miniBase.months)}.`} />
-          <Flex gap={16} wrap>
-            <Typography.Text className="debt-small"><span className="debt-dot" style={{ background: token.primary }} aria-hidden="true" />{NAME[method === 'minimums' ? 'avalanche' : method]}</Typography.Text>
-            {method !== 'minimums' && <Typography.Text className="debt-small"><span className="debt-dot" style={{ background: token.muted }} aria-hidden="true" />Minimums only</Typography.Text>}
-          </Flex>
-        </Flex>
-      </Card>
+          <Stack direction="row" spacing={2} useFlexGap sx={{ flexWrap: 'wrap' }}>
+            <Typography><Swatch color={tones.primary} />{NAME[method === 'minimums' ? 'avalanche' : method]}</Typography>
+            {method !== 'minimums' && <Typography><Swatch color={tones.muted} />Minimums only</Typography>}
+          </Stack>
+        </Stack>
+      </Section>
 
-      <Card className="debt-card" styles={{ body: { padding: 24 } }}>
-        <Flex vertical gap={8} aria-live="polite">
-          <Typography.Title level={2} style={{ margin: 0, fontSize: 24, lineHeight: '32px' }}>What if I pay $100 more?</Typography.Title>
-          <Typography.Text className="debt-label debt-num">
+      <Section>
+        <Stack spacing={1} aria-live="polite">
+          <Typography variant="h2" component="h2">What if I pay $100 more?</Typography>
+          <Typography sx={{ fontVariantNumeric: 'tabular-nums' }}>
             {mini.months < miniBase.months || mini.totalInterest < miniBase.totalInterest
               ? <>You finish <strong>{monthsPlain(Math.max(0, miniBase.months - mini.months))}</strong> sooner and pay <strong>{money(Math.max(0, miniBase.totalInterest - mini.totalInterest))}</strong> less interest.</>
               : 'It would not change much for these debts.'}
-          </Typography.Text>
-        </Flex>
-      </Card>
+          </Typography>
+        </Stack>
+      </Section>
 
-      <Collapse items={[
-        { key: 'months', label: 'Show the months', children: <Schedule plan={shown} now={now} /> },
-        { key: 'transfer', label: 'Move a card balance to a low-rate card?', children: <Transfer extraBudget={extra} /> },
-        { key: 'how', label: 'How we work this out', children: <Typography.Paragraph type="secondary">Each month we add interest at your yearly rate divided by 12, then take off your payment. When a debt is paid off, its payment moves to the next one. Real cards add interest every day, so these are close estimates, not exact figures. Nothing here is financial advice.</Typography.Paragraph> },
-      ]} />
+      <Details title="Show the months"><Schedule plan={shown} now={now} /></Details>
+      <Details title="Move a card balance to a low-rate card?"><Transfer extraBudget={extra} /></Details>
+      <Details title="How we work this out"><Typography color="text.secondary">Each month we add interest at your yearly rate divided by 12, then take off your payment. When a debt is paid off, its payment moves to the next one. Real cards add interest every day, so these are close estimates, not exact figures. Nothing here is financial advice.</Typography></Details>
     </Page>
   );
 }
 
 function Schedule({ plan, now }: { plan: PlanResult; now: Date }) {
-  return (
-    <Table size="small" rowKey="month" dataSource={plan.rows} pagination={{ pageSize: 12, showSizeChanger: false, hideOnSinglePage: true }} scroll={{ x: 480 }} aria-label="Month by month"
-      columns={[
-        { title: 'Month', dataIndex: 'month', render: (m: number) => monthYear(now, m) },
-        { title: 'You pay', dataIndex: 'payment', align: 'right', render: (v: number) => money(v, true) },
-        { title: 'Interest', dataIndex: 'interest', align: 'right', render: (v: number) => money(v, true) },
-        { title: 'Still owed', dataIndex: 'balance', align: 'right', render: (v: number) => money(v, true) },
-      ]} />
-  );
+  return <DataTable label="Month by month" maxHeight={360} head={['Month', 'You pay', 'Interest', 'Still owed']} rows={plan.rows.map(r => [monthYear(now, r.month), money(r.payment, true), money(r.interest, true), money(r.balance, true)])} />;
 }
 
 function Transfer({ extraBudget }: { extraBudget: number }) {
@@ -151,32 +150,32 @@ function Transfer({ extraBudget }: { extraBudget: number }) {
   const [intro, setIntro] = useState<number | null>(12);
   const [apr, setApr] = useState<number | null>(22);
   const [pay, setPay] = useState<number | null>(null);
-  if (!card) return <Typography.Text type="secondary">Add a credit card in My debts to try this.</Typography.Text>;
+  if (!card) return <Typography color="text.secondary">Add a credit card in My debts to try this.</Typography>;
   const payment = pay ?? card.minPayment + extraBudget;
   const r = balanceTransfer({ balance: card.balance, currentAprPct: card.aprPct, payment, feePct: fee ?? 0, introMonths: Math.round(intro ?? 0), newAprPct: apr ?? 0 });
   return (
-    <Flex vertical gap={24}>
-      <Typography.Text type="secondary">A balance transfer moves a card’s balance to a new card, often with a low rate for a while and a fee. <WhatsThis slug="balance-transfers" /></Typography.Text>
-      {cards.length > 1 && <Select aria-label="Which card" size="large" value={card.id} onChange={setId} options={cards.map(c => ({ value: c.id, label: `${c.name} (${money(c.balance)})` }))} />}
-      <div className="debt-grid2">
-        <NumField id="bt-fee" label="Transfer fee" suffix="%" step={0.5} value={fee} onChange={setFee} />
-        <NumField id="bt-intro" label="Low-rate months" suffix="months" value={intro} onChange={setIntro} />
-        <NumField id="bt-apr" label="Rate after that" suffix="%" step={0.5} value={apr} onChange={setApr} />
-        <NumField id="bt-pay" label="You pay a month" prefix="$" value={payment} onChange={setPay} />
-      </div>
-      <div aria-live="polite">
-        <Table size="small" pagination={false} rowKey="k" showHeader dataSource={[
-          { k: 'months', label: 'Paid off in', keep: r.keep.months == null ? 'Never at this payment' : monthsPlain(r.keep.months), move: r.move.months == null ? 'Never at this payment' : monthsPlain(r.move.months) },
-          { k: 'int', label: 'Interest', keep: money(r.keep.interest), move: money(r.move.interest) },
-          { k: 'fee', label: 'Transfer fee', keep: '$0', move: money(r.move.fee) },
-          { k: 'tot', label: 'Total cost', keep: money(r.keep.interest), move: money(r.move.interest + r.move.fee) },
-        ]} columns={[{ title: '', dataIndex: 'label' }, { title: `Keep it`, dataIndex: 'keep', align: 'right' }, { title: 'Move it', dataIndex: 'move', align: 'right' }]} />
-        <Typography.Paragraph className="debt-label" style={{ marginTop: 16 }}>
+    <Stack spacing={3}>
+      <Typography color="text.secondary">A balance transfer moves a card’s balance to a new card, often with a low rate for a while and a fee. <WhatsThis slug="balance-transfers" /></Typography>
+      {cards.length > 1 && <TextField select label="Which card" value={card.id} onChange={e => setId(e.target.value)} slotProps={{ select: { native: true } }}>{cards.map(c => <option key={c.id} value={c.id}>{`${c.name} (${money(c.balance)})`}</option>)}</TextField>}
+      <Grid container spacing={2}>
+        <Grid size={{ xs: 12, sm: 6 }}><NumField id="bt-fee" label="Transfer fee" suffix="%" step={0.5} value={fee} onChange={setFee} /></Grid>
+        <Grid size={{ xs: 12, sm: 6 }}><NumField id="bt-intro" label="Low-rate months" suffix="months" value={intro} onChange={setIntro} /></Grid>
+        <Grid size={{ xs: 12, sm: 6 }}><NumField id="bt-apr" label="Rate after that" suffix="%" step={0.5} value={apr} onChange={setApr} /></Grid>
+        <Grid size={{ xs: 12, sm: 6 }}><NumField id="bt-pay" label="You pay a month" prefix="$" value={payment} onChange={setPay} /></Grid>
+      </Grid>
+      <Box aria-live="polite">
+        <DataTable label="Keep it or move it" head={['', 'Keep it', 'Move it']} rows={[
+          ['Paid off in', r.keep.months == null ? 'Never at this payment' : monthsPlain(r.keep.months), r.move.months == null ? 'Never at this payment' : monthsPlain(r.move.months)],
+          ['Interest', money(r.keep.interest), money(r.move.interest)],
+          ['Transfer fee', '$0', money(r.move.fee)],
+          ['Total cost', money(r.keep.interest), money(r.move.interest + r.move.fee)],
+        ]} />
+        <Typography sx={{ mt: 2 }}>
           {r.saves == null ? (r.worthIt ? 'Moving it would let you finally pay it off.' : 'Even after moving, this payment is too small.')
             : r.saves > 0 ? <>Moving it saves about <strong>{money(r.saves)}</strong>.{r.introPaidOff ? ' You would be done before the low rate ends.' : ''}</>
               : <>Moving it would cost about <strong>{money(-r.saves)}</strong> more. Keeping it is cheaper.</>}
-        </Typography.Paragraph>
-      </div>
-    </Flex>
+        </Typography>
+      </Box>
+    </Stack>
   );
 }

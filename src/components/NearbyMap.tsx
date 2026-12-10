@@ -6,6 +6,9 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 // Let Vite bundle MapLibre's worker as its own file (it ships as an ES module with a shared chunk).
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import type { NearbyStore } from '../lib/nearby';
+import Box from '@mui/material/Box';
+import Link from '@mui/material/Link';
+import Typography from '@mui/material/Typography';
 import { useTheme } from '../theme/mode';
 
 maplibregl.setWorkerUrl(workerUrl);
@@ -69,9 +72,9 @@ export default function NearbyMap({ origin, stores, isFav, onSelect }: NearbyMap
   }, [origin.lat, origin.lon, stores, p]);
 
   return (
-    <div>
-      <div ref={el} role="region" aria-label="Map of stores near you. The same stores are in the list view." style={{ height: 'min(60vh, 420px)', width: '100%', borderRadius: 8, overflow: 'hidden' }} data-testid="nearby-map" />
-      <small>{MAP_ATTRIBUTION}. Tiles from <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>.</small>
-    </div>
+    <Box>
+      <Box ref={el} role="region" aria-label="Map of stores near you. The same stores are in the list view." sx={{ height: 'min(60vh, 420px)', width: '100%', borderRadius: 1, overflow: 'hidden' }} data-testid="nearby-map" />
+      <Typography variant="body2" color="text.secondary">{MAP_ATTRIBUTION}. Tiles from <Link href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</Link>.</Typography>
+    </Box>
   );
 }

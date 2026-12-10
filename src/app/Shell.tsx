@@ -1,11 +1,32 @@
-// App frame: sidebar (grouped Home / Tools / Money) on desktop, icon rail on tablets, top bar + bottom tab bar on phones.
-// ⌘K / Ctrl+K opens the command palette (lazy-loaded). Colours come from the tokens in src/styles/theme.css.
+// App frame: permanent drawer (grouped Home / Tools / Money) on desktop; top app bar + bottom navigation + a temporary drawer on phones.
+// Cmd/Ctrl+K opens the command palette (lazy-loaded). All styling comes from the MUI theme (src/theme/theme.ts).
 import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
-import { Link, useLocation } from 'react-router-dom';
-import { CloudCheck, CloudOff, Menu as MenuIcon, Moon, Search, ShieldCheck, Sun, UserRound } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { Link as RouterLink, useLocation } from 'react-router-dom';
+import AppBar from '@mui/material/AppBar';
+import BottomNavigation from '@mui/material/BottomNavigation';
+import BottomNavigationAction from '@mui/material/BottomNavigationAction';
+import Box from '@mui/material/Box';
+import Button from '@mui/material/Button';
+import Container from '@mui/material/Container';
+import Drawer from '@mui/material/Drawer';
+import IconButton from '@mui/material/IconButton';
+import ListItemButton from '@mui/material/ListItemButton';
+import ListItemIcon from '@mui/material/ListItemIcon';
+import ListItemText from '@mui/material/ListItemText';
+import Paper from '@mui/material/Paper';
+import Toolbar from '@mui/material/Toolbar';
+import Typography from '@mui/material/Typography';
+import useMediaQuery from '@mui/material/useMediaQuery';
+import { useTheme as useMuiTheme } from '@mui/material/styles';
+import CloudDoneIcon from '@mui/icons-material/CloudDone';
+import CloudOffIcon from '@mui/icons-material/CloudOff';
+import DarkModeIcon from '@mui/icons-material/DarkModeOutlined';
+import LightModeIcon from '@mui/icons-material/LightModeOutlined';
+import MenuIcon from '@mui/icons-material/Menu';
+import PersonIcon from '@mui/icons-material/PersonOutlined';
+import SearchIcon from '@mui/icons-material/Search';
+import ShieldIcon from '@mui/icons-material/VerifiedUserOutlined';
 import { Logo } from '../components/Logo';
-import { Button, Grid } from '../components/kit';
 import { authEnabled } from '../lib/auth/config';
 import { useAuth } from '../lib/auth/useAuth';
 import { useSync } from '../lib/sync';
@@ -15,33 +36,42 @@ import { TABS, activeTab, docTitle, sectionTitle } from './nav';
 
 const PaletteHost = lazy(() => import('./PaletteHost'));
 const NavMenu = lazy(() => import('./NavMenu'));
-const NavDrawer = lazy(() => import('./NavMenu').then(m => ({ default: m.NavDrawer })));
 const isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
-const ICON = { size: 20, strokeWidth: 1.75, 'aria-hidden': true } as const;
 const longDate = () => new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+const DRAWER = 264;
 
 function ThemeButton() {
   const [theme, toggle] = useTheme();
-  return <Button type="text" onClick={toggle} aria-label={theme === 'dark' ? 'Use light colors' : 'Use dark colors'} icon={theme === 'dark' ? <Sun {...ICON} /> : <Moon {...ICON} />} className="size-11 px-0" />;
+  return <IconButton onClick={toggle} aria-label={theme === 'dark' ? 'Use light colors' : 'Use dark colors'}>{theme === 'dark' ? <LightModeIcon /> : <DarkModeIcon />}</IconButton>;
 }
 
-/** Bottom of the sidebar: sync status when accounts exist, else "saved on this device". */
-function AccountChip({ compact }: { compact?: boolean }) {
+/** Bottom of the drawer: sync status when accounts exist, else "saved on this device". */
+function AccountChip({ onNavigate }: { onNavigate?: () => void }) {
   const { wallet } = useWallet();
   const auth = useAuth();
   const sync = useSync();
-  let to = '/backup', icon = <ShieldCheck size={18} aria-hidden="true" />, title = wallet.cardIds.length ? 'Saved on this device' : 'Stays on this device', sub = 'Save a backup', label = 'Save a backup';
+  let to = '/backup', icon = <ShieldIcon />, title = wallet.cardIds.length ? 'Saved on this device' : 'Stays on this device', sub = 'Save a backup';
   if (authEnabled && auth.user) {
     const ok = sync.status === 'synced' || sync.status === 'syncing' || sync.status === 'idle';
     to = '/account'; title = auth.user.email ?? 'My account';
     sub = sync.status === 'syncing' ? 'Saving…' : sync.status === 'offline' ? 'Offline — will sync later' : sync.status === 'error' ? 'Sync paused' : 'Synced';
-    icon = ok ? <CloudCheck size={18} aria-hidden="true" /> : <CloudOff size={18} aria-hidden="true" />; label = `My account: ${sub}`;
-  } else if (authEnabled) { to = '/account'; icon = <UserRound size={18} aria-hidden="true" />; title = 'Sign in to sync'; sub = 'Your cards on every device'; label = 'Sign in to sync'; }
+    icon = ok ? <CloudDoneIcon /> : <CloudOffIcon />;
+  } else if (authEnabled) { to = '/account'; icon = <PersonIcon />; title = 'Sign in to sync'; sub = 'Your cards on every device'; }
   return (
-    <Link to={to} aria-label={compact ? label : undefined} className="m-3 flex min-h-12 items-center gap-3 rounded-xl border bg-background p-2 no-underline hover:bg-accent" style={compact ? { justifyContent: 'center' } : undefined}>
-      <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-accent text-brand-text">{icon}</span>
-      {!compact && <span className="flex min-w-0 flex-col"><span className="truncate text-sm font-semibold">{title}</span><span className="truncate text-xs text-muted-foreground">{sub}</span></span>}
-    </Link>
+    <ListItemButton component={RouterLink} to={to} onClick={onNavigate} sx={{ m: 1, borderRadius: 1, border: 1, borderColor: 'divider', flexGrow: 0 }}>
+      <ListItemIcon sx={{ minWidth: 40 }}>{icon}</ListItemIcon>
+      <ListItemText primary={title} secondary={sub} slotProps={{ primary: { noWrap: true, sx: { fontWeight: 600 } }, secondary: { noWrap: true } }} />
+    </ListItemButton>
+  );
+}
+
+function DrawerBody({ onNavigate }: { onNavigate?: () => void }) {
+  return (
+    <Box sx={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
+      <Toolbar><Logo /></Toolbar>
+      <Box sx={{ flex: 1, overflowY: 'auto' }}><Suspense fallback={null}><NavMenu onNavigate={onNavigate} /></Suspense></Box>
+      <AccountChip onNavigate={onNavigate} />
+    </Box>
   );
 }
 
@@ -49,20 +79,11 @@ function TabBar() {
   const { pathname } = useLocation();
   const active = activeTab(pathname);
   return (
-    <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-30 border-t bg-card/95 backdrop-blur" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
-      <ul className="m-0 flex list-none p-0">
-        {TABS.map(t => {
-          const on = active === t.to;
-          return (
-            <li key={t.to} className="flex-1">
-              <Link to={t.to} aria-current={on ? 'page' : undefined} className={cn('flex min-h-14 flex-col items-center justify-center gap-0.5 px-1 py-1.5 text-xs no-underline', on ? 'font-semibold text-foreground' : 'text-muted-foreground')}>
-                <span className={cn('flex h-7 w-12 items-center justify-center rounded-full transition-colors', on && 'bg-nav-active')}><t.icon size={20} strokeWidth={on ? 2.25 : 1.75} aria-hidden="true" className={on ? 'text-brand-text' : undefined} /></span>{t.label}
-              </Link>
-            </li>
-          );
-        })}
-      </ul>
-    </nav>
+    <Paper component="nav" aria-label="Main" square sx={{ position: 'fixed', left: 0, right: 0, bottom: 0, zIndex: 'appBar', borderTop: 1, borderColor: 'divider', pb: 'env(safe-area-inset-bottom)' }}>
+      <BottomNavigation showLabels value={active}>
+        {TABS.map(t => <BottomNavigationAction key={t.to} value={t.to} component={RouterLink} to={t.to} label={t.label} icon={<t.icon />} aria-current={active === t.to ? 'page' : undefined} />)}
+      </BottomNavigation>
+    </Paper>
   );
 }
 
@@ -76,8 +97,8 @@ export function Shell({ children, footer, banner }: { children: ReactNode; foote
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [paletteLoaded, setPaletteLoaded] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const screens = Grid.useBreakpoint();
-  const phone = !screens.md, tablet = !!screens.md && !screens.lg;
+  const muiTheme = useMuiTheme();
+  const phone = !useMediaQuery(muiTheme.breakpoints.up('md'), { noSsr: true });
   const { pathname } = useLocation();
   useRouteTitle();
   const openPalette = () => { setPaletteLoaded(true); setPaletteOpen(true); };
@@ -87,42 +108,43 @@ export function Shell({ children, footer, banner }: { children: ReactNode; foote
     return () => document.removeEventListener('keydown', onKey);
   }, []);
   return (
-    <div className="flex min-h-screen">
-      <a className="skip" href="#main" onClick={e => { e.preventDefault(); document.getElementById('main')?.focus(); }}>Skip to content</a>
+    <Box sx={{ display: 'flex', minHeight: '100vh' }}>
+      <Button href="#main" className="skip" onClick={e => { e.preventDefault(); document.getElementById('main')?.focus(); }}
+        sx={{ position: 'absolute', left: -9999, top: 8, zIndex: 'tooltip', bgcolor: 'background.paper', '&:focus': { left: 8 } }}>Skip to content</Button>
       {!phone && (
-        <aside aria-label="Sidebar" className="sticky top-0 flex h-screen shrink-0 flex-col border-e bg-card" style={{ width: tablet ? 80 : 272 }}>
-          <div className={cn('flex h-16 items-center', tablet ? 'justify-center' : 'px-5')}><Logo compact={tablet} /></div>
-          <Suspense fallback={<div className="flex-1" />}><NavMenu compact={tablet} /></Suspense>
-          <AccountChip compact={tablet} />
-        </aside>
+        <Drawer variant="permanent" aria-label="Sidebar" sx={{ width: DRAWER, flexShrink: 0, '& .MuiDrawer-paper': { width: DRAWER, boxSizing: 'border-box' } }}>
+          <DrawerBody />
+        </Drawer>
       )}
-      <div className="flex min-w-0 flex-1 flex-col">
-        <header className="sticky top-0 z-30 flex h-16 items-center gap-2 border-b bg-background/90 px-4 backdrop-blur md:px-8">
-          {phone && <>
-            <Button type="text" aria-label="Menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)} icon={<MenuIcon {...ICON} />} className="-ms-2 size-11 px-0" />
-            <Logo wordmarkClassName="max-[400px]:sr-only" />
-          </>}
-          {!phone && <span className="truncate text-sm text-muted-foreground">{pathname === '/' ? longDate() : sectionTitle(pathname)}</span>}
-          <div className="ms-auto flex items-center gap-1">
+      {phone && <Drawer variant="temporary" open={menuOpen} onClose={() => setMenuOpen(false)} ModalProps={{ keepMounted: false }} sx={{ '& .MuiDrawer-paper': { width: DRAWER, maxWidth: '85vw' } }}>
+        <DrawerBody onNavigate={() => setMenuOpen(false)} />
+      </Drawer>}
+      <Box sx={{ display: 'flex', flexDirection: 'column', flex: 1, minWidth: 0 }}>
+        <AppBar position="sticky" sx={{ bgcolor: 'background.default' }}>
+          <Toolbar sx={{ gap: 1 }}>
+            {phone && <>
+              <IconButton edge="start" aria-label="Menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)}><MenuIcon /></IconButton>
+              <Logo hideWordmark />
+            </>}
+            {!phone && <Typography color="text.secondary" noWrap>{pathname === '/' ? longDate() : sectionTitle(pathname)}</Typography>}
+            <Box sx={{ flex: 1 }} />
             {!phone
-              ? <Button onClick={openPalette} aria-keyshortcuts={isMac ? 'Meta+K' : 'Control+K'} icon={<Search {...ICON} />} className="justify-start text-muted-foreground" style={{ minWidth: tablet ? undefined : 288 }}>
-                  <span className="flex-1 text-start">Search cards, stores, pages</span>{!tablet && <kbd aria-hidden="true" className="rounded border bg-muted px-1.5 text-xs font-sans">{isMac ? '⌘' : 'Ctrl'} K</kbd>}
+              ? <Button variant="outlined" color="inherit" onClick={openPalette} aria-keyshortcuts={isMac ? 'Meta+K' : 'Control+K'} startIcon={<SearchIcon />} sx={{ minWidth: 300, justifyContent: 'flex-start', color: 'text.secondary', borderColor: 'divider' }}>
+                  <Box component="span" sx={{ flex: 1, textAlign: 'start' }}>Search cards, stores, pages</Box>
+                  <Typography component="kbd" variant="caption" aria-hidden="true">{isMac ? '⌘' : 'Ctrl'} K</Typography>
                 </Button>
-              : <Button type="text" aria-label="Search" onClick={openPalette} icon={<Search {...ICON} />} className="size-11 px-0" />}
+              : <IconButton aria-label="Search" onClick={openPalette}><SearchIcon /></IconButton>}
             <ThemeButton />
-            {authEnabled && <Link to="/account" aria-label="My account" title="My account" className="inline-flex size-11 items-center justify-center rounded-lg text-foreground hover:bg-accent"><UserRound {...ICON} /></Link>}
-          </div>
-        </header>
+            {authEnabled && <IconButton component={RouterLink} to="/account" aria-label="My account" title="My account"><PersonIcon /></IconButton>}
+          </Toolbar>
+        </AppBar>
         {banner}
-        <main id="main" tabIndex={-1} className="flex-1 px-4 pt-4 pb-6 md:px-8 md:pt-8 md:pb-10">
-          <div className="mx-auto max-w-[1120px]">{children}</div>
-        </main>
+        <Container component="main" id="main" tabIndex={-1} maxWidth="lg" sx={{ flex: 1, minWidth: 0, width: '100%', pt: { xs: 2, md: 4 }, pb: { xs: 3, md: 5 }, outline: 'none' }}>{children}</Container>
         {footer}
-        {phone && <div style={{ height: 72 }} aria-hidden="true" />}
-      </div>
+        {phone && <Box sx={{ height: 72 }} aria-hidden="true" />}
+      </Box>
       {phone && <TabBar />}
-      {phone && menuOpen && <Suspense fallback={null}><NavDrawer open={menuOpen} onClose={() => setMenuOpen(false)}><AccountChip /></NavDrawer></Suspense>}
       {paletteLoaded && <Suspense fallback={null}><PaletteHost open={paletteOpen} onClose={() => setPaletteOpen(false)} /></Suspense>}
-    </div>
+    </Box>
   );
 }

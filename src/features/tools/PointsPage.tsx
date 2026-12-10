@@ -1,7 +1,9 @@
-import { Alert, Col, Collapse, Flex, Row, Typography } from '../../components/kit';
-import { ArrowRight, Coins } from 'lucide-react';
-import { LinkButton, Page } from '../../components/common';
-import { Block, PageHeader, TileIcon } from '../../components/blocks';
+import Alert from '@mui/material/Alert';
+import Box from '@mui/material/Box';
+import Grid from '@mui/material/Grid';
+import Stack from '@mui/material/Stack';
+import Typography from '@mui/material/Typography';
+import { Details, LinkButton, Page, PageHeader, Section } from '../../components/common';
 import { NoCardsYet } from '../../components/walletUi';
 import { useData } from '../../lib/data';
 import { shortName } from '../../lib/plain';
@@ -22,34 +24,32 @@ export default function PointsPage() {
       <PageHeader title="What are my points worth?" what="Type how many points or miles you have. We’ll show about how much money that is." />
       {!owned.length && !shown.length ? <NoCardsYet why="Add your cards first. Then type your points here." />
         : !shown.length ? (
-          <Alert type="success" showIcon role="status" title="Your cards give cash back, so your rewards are already in dollars. Nothing to work out here."
-            action={<LinkButton to="/which-card" size="small">Which card should I use?</LinkButton>} />
+          <Alert severity="success" role="status" action={<LinkButton to="/which-card" size="small" variant="outlined" color="inherit">Which card should I use?</LinkButton>}>Your cards give cash back, so your rewards are already in dollars. Nothing to work out here.</Alert>
         ) : <>
           <ToolResult aria-live="polite">
-            <Typography.Title level={2} className="h-display" style={{ fontSize: 24, margin: 0 }}>Your points are worth about <span style={{ color: 'var(--brand-text)' }} data-testid="pts-mid">{dollars(tot.mid)}</span>.</Typography.Title>
-            <Typography.Text type="secondary">{tot.mid > 0 ? `It could be ${dollars(tot.low)} to ${dollars(tot.high)}, depending on how you use them.` : 'Type how many you have below — you can find it in your bank’s app.'}</Typography.Text>
+            <Typography variant="h2" component="h2">Your points are worth about <Box component="span" sx={{ color: 'success.main' }} data-testid="pts-mid">{dollars(tot.mid)}</Box>.</Typography>
+            <Typography color="text.secondary">{tot.mid > 0 ? `It could be ${dollars(tot.low)} to ${dollars(tot.high)}, depending on how you use them.` : 'Type how many you have below — you can find it in your bank’s app.'}</Typography>
           </ToolResult>
-          <Row gutter={[16, 16]}>
+          <Grid container spacing={2}>
             {shown.map(c => {
               const from = owned.filter(o => o.currencyId === c.id);
               const bal = wallet.balances[c.id] ?? 0;
               return (
-                <Col key={c.id} xs={24} md={12}>
-                  <Block aria-labelledby={`p-${c.id}`} title={<Flex align="center" gap={8}><TileIcon icon={Coins} /><span id={`p-${c.id}`}>{pointsName(c)}</span></Flex>}
-                    description={from.length > 0 ? `From your ${from.map(shortName).join(', ')}` : undefined}>
-                    <Flex vertical gap={8}>
+                <Grid key={c.id} size={{ xs: 12, md: 6 }}>
+                  <Section aria-labelledby={`p-${c.id}`} title={<span id={`p-${c.id}`}>{pointsName(c)}</span>} description={from.length > 0 ? `From your ${from.map(shortName).join(', ')}` : undefined}>
+                    <Stack spacing={1}>
                       <Stepper label={`How many ${pointsName(c)} do you have?`} value={bal} prefix="" step={1000} onChange={v => actions.setBalance(c.id, v || null)} />
-                      <Typography.Text>That’s about <strong>{dollars(pointsToDollars(bal, value(c.id)))}</strong>.</Typography.Text>
-                    </Flex>
-                  </Block>
-                </Col>
+                      <Typography>That’s about <strong>{dollars(pointsToDollars(bal, value(c.id)))}</strong>.</Typography>
+                    </Stack>
+                  </Section>
+                </Grid>
               );
             })}
-          </Row>
-          {shown.some(c => c.partners.length) && <div><LinkButton to="/transfers" icon={<ArrowRight size={16} aria-hidden="true" />} iconPlacement="end">Turn points into flights & hotels</LinkButton></div>}
-          <Collapse items={[{ key: 'how', label: 'How we count', children: <>
-            {shown.map(c => <p key={c.id}>{pointsName(c)} (the bank calls them “{c.name}”): we count 1,000 as about {dollars(pointsToDollars(1000, value(c.id)))}. Used well for travel, 1,000 can be worth up to {dollars(pointsToDollars(1000, c.cppHigh))}.</p>)}
-            <p>Points can disappear if you close the card, so use them first. Airline and hotel points can run out if you don’t use them for a long time.</p></> }]} />
+          </Grid>
+          {shown.some(c => c.partners.length) && <Box><LinkButton to="/transfers" variant="outlined">Turn points into flights & hotels</LinkButton></Box>}
+          <Details title="How we count"><Stack spacing={1}>
+            {shown.map(c => <Typography key={c.id}>{pointsName(c)} (the bank calls them “{c.name}”): we count 1,000 as about {dollars(pointsToDollars(1000, value(c.id)))}. Used well for travel, 1,000 can be worth up to {dollars(pointsToDollars(1000, c.cppHigh))}.</Typography>)}
+            <Typography>Points can disappear if you close the card, so use them first. Airline and hotel points can run out if you don’t use them for a long time.</Typography></Stack></Details>
         </>}
     </Page>
   );

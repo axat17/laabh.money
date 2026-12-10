@@ -1,11 +1,30 @@
 // Stores near me: one tap asks for location, looks up nearby shops on OpenStreetMap, and shows the best of your cards for each.
 // Nothing is requested (no location, no network) until the button is tapped. Results are not stored.
 import { lazy, Suspense, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { Alert, Button, Flex, List, Segmented, Skeleton, Tag, Typography } from '../components/kit';
-import { BellPlus, LocateFixed, Map as MapIcon } from 'lucide-react';
-import { Page } from '../components/common';
-import { AnswerPanel, Block, EmptyBlock, PageHeader, Sheet, TileIcon } from '../components/blocks';
+import { Link as RouterLink } from 'react-router-dom';
+import Alert from '@mui/material/Alert';
+import Box from '@mui/material/Box';
+import Button from '@mui/material/Button';
+import Card from '@mui/material/Card';
+import CardContent from '@mui/material/CardContent';
+import Chip from '@mui/material/Chip';
+import Dialog from '@mui/material/Dialog';
+import DialogActions from '@mui/material/DialogActions';
+import DialogContent from '@mui/material/DialogContent';
+import DialogTitle from '@mui/material/DialogTitle';
+import Link from '@mui/material/Link';
+import List from '@mui/material/List';
+import ListItem from '@mui/material/ListItem';
+import ListItemIcon from '@mui/material/ListItemIcon';
+import ListItemText from '@mui/material/ListItemText';
+import Skeleton from '@mui/material/Skeleton';
+import Stack from '@mui/material/Stack';
+import ToggleButton from '@mui/material/ToggleButton';
+import ToggleButtonGroup from '@mui/material/ToggleButtonGroup';
+import Typography from '@mui/material/Typography';
+import MapIcon from '@mui/icons-material/MapOutlined';
+import MyLocationIcon from '@mui/icons-material/MyLocation';
+import { EmptyState, Page, PageHeader, Section } from '../components/common';
 import { CardArt } from '../components/CardArt';
 import { categoryIcon } from '../components/icons';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
@@ -31,33 +50,41 @@ function RemindButton({ s, size }: { s: NearbyStore; size?: 'small' }) {
   const saved = isFavourite(wallet.favourites, s);
   const full = !saved && !canAddFavourite(wallet.favourites);
   return saved
-    ? <Button size={size} onClick={() => actions.removeFavourite(favouriteFromStore(s).id)} aria-label={`Saved. Remove: ${s.name}`}>Saved. Remove</Button>
-    : <Button size={size} icon={<BellPlus size={16} aria-hidden="true" />} disabled={full} onClick={() => actions.addFavourite(favouriteFromStore(s))} aria-label={`${full ? 'Favourites full (15)' : 'Remind me here'}: ${s.name}`}>{full ? 'Favourites full (15)' : 'Remind me here'}</Button>;
+    ? <Button size={size} variant="outlined" onClick={() => actions.removeFavourite(favouriteFromStore(s).id)} aria-label={`Saved. Remove: ${s.name}`}>Saved. Remove</Button>
+    : <Button size={size} variant="outlined" disabled={full} onClick={() => actions.addFavourite(favouriteFromStore(s))} aria-label={`${full ? 'Favourites full (15)' : 'Remind me here'}: ${s.name}`}>{full ? 'Favourites full (15)' : 'Remind me here'}</Button>;
 }
 
 function StoreRow({ s }: { s: NearbyStore }) {
   const best = useBest(s);
+  const Icon = categoryIcon(s.category);
   return (
-    <List.Item actions={[<RemindButton key="r" s={s} size="small" />]} extra={best && (
-      <Link to={`/which-card/store/${encodeURIComponent(s.merchant?.name ?? s.name)}`}>
-        <Flex align="center" gap={8} wrap><CardArt card={best.card} size="sm" /><span>{shortName(best.card)}</span><Tag color="success" style={{ margin: 0 }}>{money100(per100(best))}</Tag><span className="sr-only"> back for every $100 at {s.name}</span></Flex>
-      </Link>
-    )}>
-      <List.Item.Meta avatar={<TileIcon icon={categoryIcon(s.category)} />} title={s.name}
-        description={<>{dist(s.distanceM)}{s.address ? ` · ${s.address}` : ''}{s.caveat && <><br /><Typography.Text type="warning">{s.caveat}</Typography.Text></>}</>} />
-    </List.Item>
+    <ListItem divider disableGutters alignItems="flex-start" sx={{ flexWrap: 'wrap', columnGap: 2, rowGap: 1 }}>
+      <ListItemIcon sx={{ minWidth: 40, mt: 1 }}><Icon /></ListItemIcon>
+      <ListItemText sx={{ flex: '1 1 220px' }} primary={s.name} slotProps={{ primary: { sx: { fontWeight: 600 } }, secondary: { component: 'div' } }}
+        secondary={<>{dist(s.distanceM)}{s.address ? `, ${s.address}` : ''}{s.caveat && <Typography variant="body2" color="warning.main">{s.caveat}</Typography>}
+          {best && (
+            <Link component={RouterLink} to={`/which-card/store/${encodeURIComponent(s.merchant?.name ?? s.name)}`} sx={{ display: 'flex', alignItems: 'center', gap: 1, mt: 0.5, flexWrap: 'wrap' }}>
+              <CardArt card={best.card} size="sm" /><span>{shortName(best.card)}</span><Chip size="small" color="success" variant="outlined" label={money100(per100(best))} /><Box component="span" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}> back for every $100 at {s.name}</Box>
+            </Link>
+          )}</>} />
+      <RemindButton s={s} size="small" />
+    </ListItem>
   );
 }
 
 function PinSheet({ s, onClose }: { s: NearbyStore | null; onClose: () => void }) {
   const best = useBest(s);
   return (
-    <Sheet open={!!s} onClose={onClose} title={s?.name} description={s ? `${dist(s.distanceM)}${s.address ? ` · ${s.address}` : ''}` : undefined}
-      footer={s && <RemindButton s={s} />}>
-      {s && (best ? <Typography.Paragraph strong>Use your {shortName(best.card)}: {money100(per100(best))} back per $100.</Typography.Paragraph> : <Typography.Paragraph>We don’t have a card match for this store yet.</Typography.Paragraph>)}
-      {s?.caveat && <Typography.Paragraph type="warning">{s.caveat}</Typography.Paragraph>}
-      {s && <Link to={`/which-card/store/${encodeURIComponent(s.merchant?.name ?? s.name)}`}>See why</Link>}
-    </Sheet>
+    <Dialog open={!!s} onClose={onClose} fullWidth maxWidth="xs" aria-labelledby="pin-title">
+      <DialogTitle id="pin-title">{s?.name}</DialogTitle>
+      <DialogContent>
+        {s && <Typography color="text.secondary" sx={{ mb: 1 }}>{dist(s.distanceM)}{s.address ? `, ${s.address}` : ''}</Typography>}
+        {s && (best ? <Typography sx={{ fontWeight: 600 }}>Use your {shortName(best.card)}: {money100(per100(best))} back per $100.</Typography> : <Typography>We don’t have a card match for this store yet.</Typography>)}
+        {s?.caveat && <Typography color="warning.main">{s.caveat}</Typography>}
+        {s && <Link component={RouterLink} to={`/which-card/store/${encodeURIComponent(s.merchant?.name ?? s.name)}`}>See why</Link>}
+      </DialogContent>
+      <DialogActions>{s && <RemindButton s={s} />}<Button onClick={onClose}>Close</Button></DialogActions>
+    </Dialog>
   );
 }
 
@@ -74,38 +101,38 @@ export default function NearbyPage() {
   return (
     <Page narrow>
       {header}
-      <AnswerPanel>
-        <Typography.Title level={2} className="h-display" style={{ fontSize: 22, margin: 0 }}>{status === 'done' ? `${stores.length} stores near you` : 'Find stores near me'}</Typography.Title>
-        <Typography.Paragraph type="secondary">Uses your phone’s location once, rounded to about 1 km. Shop names come from OpenStreetMap.</Typography.Paragraph>
-        <Flex gap={8}>
-          <Button type="primary" icon={<LocateFixed size={16} aria-hidden="true" />} loading={busy} onClick={() => request()}>
+      <Card><CardContent>
+        <Typography variant="h2" component="h2">{status === 'done' ? `${stores.length} stores near you` : 'Find stores near me'}</Typography>
+        <Typography color="text.secondary" sx={{ mb: 2 }}>Uses your phone’s location once, rounded to about 1 km. Shop names come from OpenStreetMap.</Typography>
+        <Stack direction="row" spacing={1}>
+          <Button variant="contained" startIcon={<MyLocationIcon />} disabled={busy} onClick={() => request()}>
             {status === 'done' ? 'Look again' : busy ? (status === 'locating' ? 'Finding you…' : 'Looking up stores…') : 'Find stores near me'}
           </Button>
-          {busy && <Button ghost onClick={cancel}>Stop</Button>}
-        </Flex>
-      </AnswerPanel>
-      {error && <Alert type="warning" showIcon role="alert" title={error} action={<Link to="/which-card">Pick a store by name</Link>} />}
-      {busy && <Block><Skeleton active avatar paragraph={{ rows: 3 }} /></Block>}
+          {busy && <Button variant="outlined" onClick={cancel}>Stop</Button>}
+        </Stack>
+      </CardContent></Card>
+      {error && <Alert severity="warning" role="alert" action={<Link component={RouterLink} to="/which-card">Pick a store by name</Link>}>{error}</Alert>}
+      {busy && <Card><CardContent><Skeleton variant="text" width="60%" /><Skeleton variant="text" /><Skeleton variant="text" /></CardContent></Card>}
       {status === 'done' && (stores.length ? (
-        <Block title="Best card for each store" description="Closest first. Tap one to see why."
-          extra={mapAsked && <Segmented aria-label="How to show the stores" value={view} onChange={v => setView(v as 'list' | 'map')} options={[{ value: 'list', label: 'List' }, { value: 'map', label: 'Map' }]} />}>
+        <Section title="Best card for each store" description="Closest first. Tap one to see why."
+          action={mapAsked && <ToggleButtonGroup exclusive size="small" aria-label="How to show the stores" value={view} onChange={(_, v: 'list' | 'map' | null) => v && setView(v)} sx={{ mr: 1 }}><ToggleButton value="list">List</ToggleButton><ToggleButton value="map">Map</ToggleButton></ToggleButtonGroup>}>
           {!mapAsked && (
-            <Flex vertical gap={4} align="flex-start" style={{ marginBottom: 12 }}>
-              <Button icon={<MapIcon size={16} aria-hidden="true" />} onClick={() => { setMapAsked(true); setView('map'); }}>Show map</Button>
-              <Typography.Text type="secondary">The map loads picture tiles from OpenFreeMap. They see your internet address and which map tiles you look at, nothing else.</Typography.Text>
-            </Flex>
+            <Stack spacing={0.5} sx={{ alignItems: 'flex-start', mb: 1.5 }}>
+              <Button variant="outlined" startIcon={<MapIcon />} onClick={() => { setMapAsked(true); setView('map'); }}>Show map</Button>
+              <Typography variant="body2" color="text.secondary">The map loads picture tiles from OpenFreeMap. They see your internet address and which map tiles you look at, nothing else.</Typography>
+            </Stack>
           )}
           {mapAsked && view === 'map' && origin && (
-            <Suspense fallback={<Skeleton.Node active style={{ width: '100%', height: 300 }}>Loading map</Skeleton.Node>}>
+            <Suspense fallback={<Skeleton variant="rounded" height={300} aria-label="Loading map" />}>
               <NearbyMap origin={origin} stores={stores} isFav={s => isFavourite(wallet.favourites, s)} onSelect={setPin} />
             </Suspense>
           )}
-          {(view === 'list' || !mapAsked) ? <List aria-label="Stores near you" dataSource={stores} renderItem={s => <StoreRow key={s.id} s={s} />} /> : <Typography.Text type="secondary">Pins match the stores in the list view. Switch to List to see them as text.</Typography.Text>}
-          <Typography.Paragraph type="secondary" style={{ marginTop: 12 }}>Want a phone alert at your favourites? <Link to="/alerts">Set up Store alerts</Link> ({wallet.favourites.length} saved).</Typography.Paragraph>
-        </Block>
-      ) : <EmptyBlock title="No stores found nearby">Try again somewhere else, or <Link to="/which-card">pick a store by name</Link>.</EmptyBlock>)}
+          {(view === 'list' || !mapAsked) ? <List aria-label="Stores near you" disablePadding>{stores.map(s => <StoreRow key={s.id} s={s} />)}</List> : <Typography color="text.secondary">Pins match the stores in the list view. Switch to List to see them as text.</Typography>}
+          <Typography color="text.secondary" sx={{ mt: 1.5 }}>Want a phone alert at your favourites? <Link component={RouterLink} to="/alerts">Set up Store alerts</Link> ({wallet.favourites.length} saved).</Typography>
+        </Section>
+      ) : <EmptyState title="No stores found nearby">Try again somewhere else, or <Link component={RouterLink} to="/which-card">pick a store by name</Link>.</EmptyState>)}
       <PinSheet s={pin} onClose={() => setPin(null)} />
-      <Typography.Text type="secondary">Map data <a href={OSM_COPYRIGHT_URL} target="_blank" rel="noopener noreferrer">{OSM_ATTRIBUTION}</a>, available under the Open Database License.</Typography.Text>
+      <Typography variant="body2" color="text.secondary">Map data <Link href={OSM_COPYRIGHT_URL} target="_blank" rel="noopener noreferrer">{OSM_ATTRIBUTION}</Link>, available under the Open Database License.</Typography>
     </Page>
   );
 }
