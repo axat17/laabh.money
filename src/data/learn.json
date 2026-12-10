@@ -578,5 +578,147 @@
    "credit-utilization",
    "avalanche-vs-snowball"
   ]
+ },
+ {
+  "slug": "how-credit-works-in-the-us",
+  "title": "How credit works in the US",
+  "summary": "What a credit history and a credit score are, in plain words.",
+  "gist": "Your credit history is a record of how you borrow and repay. A credit score sums it up in one number.",
+  "group": "new-to-us",
+  "verified": "2026-12-10",
+  "body": [
+   "In the US, lenders look at your credit history to decide if they can trust you with money. It is a record of the loans and cards you have had, and whether you paid them back on time.",
+   "Credit bureaus keep these records. They are private companies that collect the information from banks and lenders.",
+   "If you are new to the US, your history usually starts at zero. That does not mean you have bad credit. It means there is nothing to look at yet.",
+   "A credit score is one number that sums up your history. Different scoring companies use different formulas. Lenders use the score to help decide whether to approve you, and what to charge you.",
+   "The main things that usually go into a score are these.",
+   "Paying on time. This is commonly the biggest factor.",
+   "How much of your limit you use. Using less of it usually looks better.",
+   "How long you have had credit. Older accounts usually help.",
+   "New applications. Many in a short time can look risky.",
+   "The mix of accounts you have, such as cards and loans.",
+   "Nobody can promise what your score will be. Scores move slowly, and they depend on your own history.",
+   "Not financial advice. Rules differ by bank."
+  ],
+  "links": [
+   {
+    "to": "/due",
+    "label": "Due dates"
+   },
+   {
+    "to": "/applications",
+    "label": "Card applications"
+   }
+  ],
+  "related": [
+   "minimum-payment-trap"
+  ]
+ },
+ {
+  "slug": "building-credit-from-zero",
+  "title": "Building credit from zero",
+  "summary": "Simple, slow steps that many people use to start a credit history.",
+  "gist": "Start small, pay on time, and keep your balance low. Building credit is steady and slow.",
+  "group": "new-to-us",
+  "verified": "2026-12-10",
+  "body": [
+   "With no history, it can be hard to get approved. Many people start with something small and build up.",
+   "A secured card is one way to start. You put down a deposit, and that deposit usually becomes your limit. You use it like a normal card. Ask if the bank reports to the credit bureaus, because that is what builds a history.",
+   "Some banks offer starter cards for people with no credit history. Look for ones that say they welcome people new to credit. Compare the yearly fee and the interest rate before you apply.",
+   "Being an authorized user means you are added to someone else's card. If their account is handled well and the bank reports it, it may show up on your history. Only do this with someone you trust. Their mistakes can show up on yours too.",
+   "Whatever you start with, the habits are the same.",
+   "Pay on time, every time. Set up a reminder or an automatic payment.",
+   "Keep your balance low compared to your limit.",
+   "Pay the full balance when you can. That way you pay no interest.",
+   "Do not apply for lots of cards at once.",
+   "This takes time. We can't say how fast it will go or what score you will get.",
+   "Not financial advice. Rules differ by bank."
+  ],
+  "links": [
+   {
+    "to": "/due",
+    "label": "Due dates"
+   },
+   {
+    "to": "/applications",
+    "label": "Card applications"
+   },
+   {
+    "to": "/add-next",
+    "label": "Which card should I get next?"
+   }
+  ],
+  "related": [
+   "how-credit-works-in-the-us"
+  ]
+ },
+ {
+  "slug": "moving-to-the-us-what-carries-over",
+  "title": "Moving to the US: what carries over",
+  "summary": "Why your history from another country may not follow you.",
+  "gist": "Credit history from another country usually does not carry over by itself. Some banks may take it into account. Ask them.",
+  "group": "new-to-us",
+  "verified": "2026-12-10",
+  "body": [
+   "If you had good credit in another country, it is natural to hope it comes with you. Usually it does not carry over by itself.",
+   "Credit bureaus in the US keep their own records. They generally do not see your history from home. So when you arrive, your US file often starts empty.",
+   "Some lenders and banks have programs that may take your home-country history into account. Others do not. Each bank decides for itself, and what they offer can change.",
+   "Here is what you can do.",
+   "Ask your bank directly if they have a program for people who are new to the US.",
+   "Ask what documents they would want to see, if any.",
+   "Keep records from your old bank or lender in case someone asks for them.",
+   "If nothing is available, start small and build a US history. See our guide on building credit from zero.",
+   "We can't tell you what any bank will accept. This guide is not legal or immigration advice.",
+   "Not financial advice. Rules differ by bank."
+  ],
+  "links": [
+   {
+    "to": "/applications",
+    "label": "Card applications"
+   },
+   {
+    "to": "/add-next",
+    "label": "Which card should I get next?"
+   }
+  ],
+  "related": [
+   "building-credit-from-zero"
+  ]
+ },
+ {
+  "slug": "credit-mistakes-to-avoid",
+  "title": "Mistakes to avoid",
+  "summary": "Six common slips that can hurt a young credit history.",
+  "gist": "Late payments, maxed-out cards and many applications at once are common mistakes. All of them can be avoided.",
+  "group": "new-to-us",
+  "verified": "2026-12-10",
+  "body": [
+   "Most credit problems come from a few simple slips. Here are six to watch for.",
+   "Missing a payment. Late payments can stay on your history for years. Set a reminder or an automatic payment.",
+   "Maxing out a card. Using nearly all of your limit can look risky. Try to keep your balance low.",
+   "Applying for many cards quickly. Each application can leave a mark. A lot of them in a short time may look risky, and some banks may decline you.",
+   "Closing your oldest card. A long history usually helps you. If it has no yearly fee, you may want to keep it open and use it now and then.",
+   "Paying only the minimum. The rest of the balance grows with interest, and it can take years to clear.",
+   "Ignoring due dates. Know the day each card is due, and check it when you get a statement.",
+   "If you have already made one of these, you can start fixing it today. Pay what you owe on time, and keep going.",
+   "Not financial advice. Rules differ by bank."
+  ],
+  "links": [
+   {
+    "to": "/due",
+    "label": "Due dates"
+   },
+   {
+    "to": "/applications",
+    "label": "Card applications"
+   },
+   {
+    "to": "/debts",
+    "label": "My debts"
+   }
+  ],
+  "related": [
+   "minimum-payment-trap"
+  ]
  }
 ]

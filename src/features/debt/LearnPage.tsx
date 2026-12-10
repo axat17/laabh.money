@@ -14,6 +14,7 @@ import learn from '../../data/learn.json';
 import { LinkButton, Page, PageHeader, Section } from '../../components/common';
 import { widgetOut } from '../../lib/debt/learnMath';
 import type { WidgetId } from '../../lib/debt/learnTypes';
+import { prettyLong } from '../../lib/applications/calc';
 import { DISCLAIMER } from '../../lib/debt/learnSchema';
 
 type Topic = typeof learn[number];
@@ -21,13 +22,14 @@ const fmtVal = (v: number, unit: string) => (unit === '$' ? `$${v.toLocaleString
 
 /** One tiny example the reader can change. */
 function Live({ topic }: { topic: Topic }) {
-  const [vals, setVals] = useState<Record<string, number>>(() => Object.fromEntries(topic.widget.inputs.map(i => [i.id, i.value])));
-  const out = useMemo(() => widgetOut(topic.widget.id as WidgetId, vals), [topic, vals]);
+  const widget = topic.widget!;
+  const [vals, setVals] = useState<Record<string, number>>(() => Object.fromEntries(widget.inputs.map(i => [i.id, i.value])));
+  const out = useMemo(() => widgetOut(widget.id as WidgetId, vals), [topic, vals]);
   return (
     <Section aria-label="Try it">
       <Stack spacing={3}>
         <Typography color="text.secondary">Try it. Move the sliders.</Typography>
-        {topic.widget.inputs.map(i => (
+        {widget.inputs.map(i => (
           <Stack spacing={0.5} key={i.id}>
             <Stack direction="row" sx={{ justifyContent: 'space-between' }}><Typography id={`l-${i.id}`}>{i.label}</Typography><Typography sx={{ fontWeight: 600, fontVariantNumeric: 'tabular-nums' }}>{fmtVal(vals[i.id], i.unit)}</Typography></Stack>
             <Slider min={i.min} max={i.max} step={i.step} value={vals[i.id]} onChange={(_, v) => setVals(s => ({ ...s, [i.id]: v as number }))} aria-labelledby={`l-${i.id}`} />
@@ -42,6 +44,19 @@ function Live({ topic }: { topic: Topic }) {
   );
 }
 
+function TopicList({ topics }: { topics: Topic[] }) {
+  return (
+    <List disablePadding>
+      {topics.map(t => (
+        <ListItem key={t.slug} disablePadding><ListItemButton component={RouterLink} to={`/learn/${t.slug}`} divider>
+          <ListItemText primary={t.title} secondary={t.summary} slotProps={{ primary: { sx: { fontWeight: 600 } } }} />
+          <ChevronRightIcon aria-hidden="true" color="action" />
+        </ListItemButton></ListItem>
+      ))}
+    </List>
+  );
+}
+
 export default function LearnPage() {
   const { slug } = useParams();
   const topic = slug ? learn.find(t => t.slug === slug) : undefined;
@@ -51,14 +66,10 @@ export default function LearnPage() {
       <PageHeader title="Learn" what="Short, plain explainers about interest and debt. Each has a little example you can change." />
       <Section>
         <nav aria-label="Topics">
-          <List disablePadding>
-            {learn.map(t => (
-              <ListItem key={t.slug} disablePadding><ListItemButton component={RouterLink} to={`/learn/${t.slug}`} divider>
-                <ListItemText primary={t.title} secondary={t.summary} slotProps={{ primary: { sx: { fontWeight: 600 } } }} />
-                <ChevronRightIcon aria-hidden="true" color="action" />
-              </ListItemButton></ListItem>
-            ))}
-          </List>
+          <TopicList topics={learn.filter(t => !t.group)} />
+          <Typography variant="h2" component="h2" sx={{ mt: 3 }}>New to the US?</Typography>
+          <Typography color="text.secondary">Plain guides to credit if you are just starting out here.</Typography>
+          <TopicList topics={learn.filter(t => t.group)} />
         </nav>
       </Section>
     </Page>
@@ -68,15 +79,22 @@ export default function LearnPage() {
     <Page narrow>
       <PageHeader title={topic.title} what={topic.summary} extra={<Link component={RouterLink} to="/learn">Back to Learn</Link>} />
       <Section><Stack spacing={2}>{body.map(p => <Typography key={p}>{p}</Typography>)}</Stack></Section>
-      <Live key={topic.slug} topic={topic} />
-      <Typography variant="body2" color="text.secondary">{DISCLAIMER}</Typography>
+      {topic.widget && <Live key={topic.slug} topic={topic} />}
+      {topic.verified && <Typography variant="body2" color="text.secondary">Last checked {prettyLong(topic.verified)}.</Typography>}
+      <Typography variant="body2" color="text.secondary">{topic.group ? topic.body.at(-1) : DISCLAIMER}</Typography>
+      {(topic.links?.length ?? 0) > 0 && (
+        <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>
+          <Typography sx={{ fontWeight: 600 }}>Useful tools</Typography>
+          {topic.links?.map(k => <Link key={k.to} component={RouterLink} to={k.to}>{k.label}</Link>)}
+        </Stack>
+      )}
       {topic.related.length > 0 && (
         <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>
           <Typography sx={{ fontWeight: 600 }}>Keep reading</Typography>
           {topic.related.map(r => <Link key={r} component={RouterLink} to={`/learn/${r}`}>{learn.find(t => t.slug === r)?.title}</Link>)}
         </Stack>
       )}
-      <LinkButton to="/debts" size="large" fullWidth>Go to My debts</LinkButton>
+      {!topic.group && <LinkButton to="/debts" size="large" fullWidth>Go to My debts</LinkButton>}
     </Page>
   );
 }

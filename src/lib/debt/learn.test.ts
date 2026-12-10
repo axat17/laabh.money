@@ -1,21 +1,27 @@
 import { describe, expect, it } from 'vitest';
 import type { WidgetId } from './learnTypes';
 import topics from '../../data/learn.json';
-import { DISCLAIMER, LearnFile, WIDGET_IDS, wordCount } from './learnSchema';
+import { DISCLAIMER, NEWCOMER_DISCLAIMER, LearnFile, WIDGET_IDS, wordCount } from './learnSchema';
 import { effectiveApr, minimumTrap, widgetOut } from './learnMath';
 import { monthlyPayment } from './amortization';
 
 describe('learn.json', () => {
   const parsed = LearnFile.safeParse(topics);
   it('validates', () => { expect(parsed.success, JSON.stringify(parsed.error?.issues.slice(0, 3))).toBe(true); });
+  const main = topics.filter(t => !('group' in t)), guides = topics.filter(t => 'group' in t);
   it('has the 13 topics, each under 150 words, each ending with the disclaimer', () => {
-    expect(topics).toHaveLength(13);
-    for (const t of topics) { expect(wordCount(t.body)).toBeLessThanOrEqual(150); expect(t.body.at(-1)).toBe(DISCLAIMER); }
+    expect(main).toHaveLength(13);
+    for (const t of main) { expect(wordCount(t.body)).toBeLessThanOrEqual(150); expect(t.body.at(-1)).toBe(DISCLAIMER); }
+  });
+  it('has 4 newcomer guides under 350 words, with a date, the bank line and no banned words', () => {
+    expect(guides).toHaveLength(4);
+    for (const t of guides) { expect(wordCount(t.body)).toBeLessThanOrEqual(350); expect(t.body.at(-1)).toBe(NEWCOMER_DISCLAIMER); expect(t.verified).toBe('2026-12-10'); expect(t.links!.length).toBeGreaterThan(0); }
+    expect(JSON.stringify(guides)).not.toMatch(/wallet|benefits|visa status|immigration (lawyer|status)/i);
   });
   it('every widget id is used once and every widget renders with its default inputs', () => {
-    expect(new Set(topics.map(t => t.widget.id))).toEqual(new Set(WIDGET_IDS));
-    for (const t of topics) {
-      const out = widgetOut(t.widget.id as WidgetId, Object.fromEntries(t.widget.inputs.map(i => [i.id, i.value])));
+    expect(new Set(main.map(t => t.widget!.id))).toEqual(new Set(WIDGET_IDS));
+    for (const t of main) {
+      const out = widgetOut(t.widget!.id as WidgetId, Object.fromEntries(t.widget!.inputs.map(i => [i.id, i.value])));
       expect(out.headline.length, t.slug).toBeGreaterThan(0); expect(out.lines.length).toBeGreaterThan(0);
       expect(JSON.stringify(out)).not.toMatch(/NaN|Infinity|undefined/);
     }

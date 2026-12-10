@@ -83,6 +83,26 @@ const PAGES = {
     await page.getByTestId('due-summary').waitFor({ state: 'detached' });
     ok(true, 'due: Clear removes the details');
   },
+  '/applications': async (page, tag) => {
+    await page.getByRole('button', { name: 'Add application' }).waitFor();
+    ok(/0\s+new personal cards in the last 24 months/.test(await mainText(page)) && /You are at 0 of 5/.test(await mainText(page)), 'applications: starts at 0 with the 5/24 rule shown');
+    ok(/Rules change\. Check with the issuer before you apply\./.test(await mainText(page)), 'applications: rules caveat is shown');
+    await page.getByRole('button', { name: 'Add application' }).click();
+    await page.getByLabel('Card', { exact: true }).fill('Test starter card');
+    await page.getByRole('button', { name: 'Save' }).click();
+    await page.getByTestId('app-row').waitFor();
+    ok(/1\s+new personal card in the last 24 months/.test(await mainText(page)) && /You are at 1 of 5/.test(await mainText(page)), 'applications: an approved personal card counts');
+    await page.getByTestId('app-row').click();
+    await page.getByRole('button', { name: 'Delete' }).click();
+    await page.getByTestId('app-row').waitFor({ state: 'detached' });
+    await page.getByRole('button', { name: 'Undo' }).click();
+    await page.getByTestId('app-row').waitFor();
+    ok(true, 'applications: delete then Undo brings it back');
+    await page.getByLabel(/^Month the .* fee posts/).first().selectOption({ label: 'March' });
+    ok(/posts in March \(in \d+ days\)/.test(await mainText(page)), 'applications: fee month shows days to go');
+    ok(await readIcs(page, () => page.getByRole('button', { name: 'Add fee reminders to my calendar' }).click()), 'applications: fee reminders file downloads');
+    await shot(page, 'applications', tag);
+  },
   '/goals': async (page, tag) => {
     await page.getByRole('button', { name: 'Add goal' }).first().waitFor();
     ok(/Save for something specific/.test(await mainText(page)), 'goals: empty state explains in one sentence');

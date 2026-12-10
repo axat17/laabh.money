@@ -47,6 +47,7 @@ export const MORE_NAV: NavItem[] = [
   { to: '/report', label: 'Month & year report', short: 'Report', icon: ReportIcon, desc: 'A one-page look at what your cards gave you. Print it if you like.' },
   { to: '/budget', label: 'Budget', short: 'Budget', icon: SavingsIcon, desc: 'Plan your month and see how much you have left to spend.' },
   { to: '/due', label: 'Due dates', short: 'Due dates', icon: EventIcon, desc: 'See when each card needs paying and how much of your limit you use.' },
+  { to: '/applications', label: 'Card applications', short: 'Applications', icon: EventIcon, desc: 'Keep track of cards you applied for and the rules banks often use.' },
   { to: '/goals', label: 'Savings goals', short: 'Goals', icon: FlagIcon, desc: 'Save for something specific and see how you’re doing.' },
   { to: '/net-worth', label: 'Net worth', short: 'Net worth', icon: TrendingIcon, desc: 'What you own minus what you owe, month by month.' },
   { to: '/calendar', label: 'Reminders calendar', short: 'Calendar', icon: CalendarIcon, desc: 'See when your free money runs out, month by month.' },
@@ -70,7 +71,7 @@ export const DEFAULT_TITLE = 'PerkPilot — which credit card to use, and free m
 export const ROUTE_TITLES: Record<string, string> = {
   '/': 'Home', '/add': 'Add cards', '/which-card': 'Which card?', '/free-money': 'Free money', '/more': 'More',
   '/worth-it': 'Is my card worth it?', '/more-to-get': 'More you can get', '/subscriptions': 'Subscriptions', '/report': 'Month & year report',
-  '/calendar': 'Reminders calendar', '/budget': 'Budget', '/due': 'Due dates', '/goals': 'Savings goals', '/net-worth': 'Net worth', '/backup': 'Save or move my cards', '/about': 'How PerkPilot works', '/privacy': 'Privacy',
+  '/calendar': 'Reminders calendar', '/budget': 'Budget', '/due': 'Due dates', '/applications': 'Card applications', '/goals': 'Savings goals', '/net-worth': 'Net worth', '/backup': 'Save or move my cards', '/about': 'How PerkPilot works', '/privacy': 'Privacy',
   '/methodology': 'How we count', '/faq': 'Questions', '/disclaimer': 'Small print', '/terms': 'Terms of use', '/cookies': 'Cookies and storage', '/near-me': 'Stores near me', '/alerts': 'Store alerts', '/admin': 'Admin',
   '/debts': 'My debts', '/payoff': 'Payoff plan', '/loans': 'Loan calculator', '/learn': 'Learn',
   '/account': 'My account', '/account/verified': 'Email confirmed', '/account/reset': 'Choose a new password',

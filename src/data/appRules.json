@@ -1,0 +1,52 @@
+[
+ {
+  "id": "chase-5-24",
+  "issuer": "Chase",
+  "title": "Chase 5/24",
+  "text": "Chase commonly declines applications when you have opened 5 or more personal cards, from any bank, in the last 24 months.",
+  "counts": true,
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "Issuer terms and common community reports; confirm with the issuer."
+ },
+ {
+  "id": "amex-limits",
+  "issuer": "American Express",
+  "title": "American Express",
+  "text": "Welcome bonuses are often limited to once per card for life. Amex also commonly limits how many cards you can apply for in a short window.",
+  "counts": false,
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "Issuer terms and common community reports; confirm with the issuer."
+ },
+ {
+  "id": "citi-waits",
+  "issuer": "Citi",
+  "title": "Citi",
+  "text": "Some Citi cards have waiting periods between bonuses. These are commonly reported as 24 or 48 months. Check the terms of the card you want.",
+  "counts": false,
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "Issuer terms and common community reports; confirm with the issuer."
+ },
+ {
+  "id": "capital-one-pace",
+  "issuer": "Capital One",
+  "title": "Capital One",
+  "text": "Capital One commonly approves about one new card application at a time, and often asks you to wait a while before the next one.",
+  "counts": false,
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "Issuer terms and common community reports; confirm with the issuer."
+ },
+ {
+  "id": "others-recent",
+  "issuer": "Barclays and others",
+  "title": "Barclays and other banks",
+  "text": "Many banks, Barclays among them, may decline you if you have a lot of recent applications. It is often reported, not promised.",
+  "counts": false,
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "Issuer terms and common community reports; confirm with the issuer."
+ }
+]

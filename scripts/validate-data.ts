@@ -10,6 +10,7 @@ import {
 import { isCommonsHost, isIssuerHost } from './images/hosts';
 import { SubscriptionsFile } from '../src/lib/v5/subscriptionsSchema';
 import { LearnFile } from '../src/lib/debt/learnSchema';
+import { AppRulesFile } from '../src/lib/applications/rules';
 
 const KEBAB = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
@@ -126,6 +127,7 @@ export function validateAll(dir: string, now: Date = new Date()): { errors: stri
     }
   }
   if (existsSync(join(subsPath, 'learn.json'))) load(subsPath, 'learn.json', LearnFile, errors); // Learn topics (Debt & loans)
+  if (existsSync(join(subsPath, 'appRules.json'))) load(subsPath, 'appRules.json', AppRulesFile, errors); // Card application rules
   if (existsSync(join(dir, 'card-images.json'))) validateCardImages(dir, cardIds, errors);
   return { errors, warnings };
 }
