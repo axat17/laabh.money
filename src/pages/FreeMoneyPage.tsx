@@ -120,7 +120,7 @@ export default function FreeMoneyPage() {
       <EmptyBlock title="Your cards don’t give free money like this" action={<Link to="/which-card">See which card to use</Link>}>Your cards don’t give free money like this. That’s OK — they still pay you back when you shop.</EmptyBlock>
     </Page>
   );
-  const spark = 'var(--panel-accent)';
+  const spark = 'var(--brand-text)';
   return (
     <Page>
       {header}
@@ -128,7 +128,7 @@ export default function FreeMoneyPage() {
         <Row gutter={[24, 16]}>
           <Col xs={24} md={8}>
             <Typography.Text strong style={{ color: spark }}>Ends this month</Typography.Text>
-            <Typography.Title level={2} className="serif" style={{ fontSize: 30, margin: 0 }}><span data-testid="ends-this-month">{money100(month.left)}</span></Typography.Title>
+            <Typography.Title level={2} className="h-display" style={{ fontSize: 30, margin: 0 }}><span data-testid="ends-this-month">{money100(month.left)}</span></Typography.Title>
             <Typography.Text type="secondary">{month.left > 0 ? `Use it before ${prettyDate(month.end, false)}.` : month.total > 0 ? 'You used all of it. Nice!' : 'Nothing runs out this month.'}</Typography.Text>
           </Col>
           <Col xs={24} md={9}>

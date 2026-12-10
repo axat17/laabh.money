@@ -1,6 +1,31 @@
-# PerkPilot brand: v4 "Midnight, Ivory & Champagne" (BINDING), on shadcn/ui + Tailwind CSS v4
+# PerkPilot brand: v5 "plain" (BINDING), on shadcn/ui + Tailwind CSS v4
 
-**v4 is the binding brand. Everything below the "Superseded v3" line is historical (v3 White, Blue & Burgundy on Ant Design) and no longer applies.** Reference: docs/brand/logo-v4-reference.png. Tokens live in ONE place: `src/styles/theme.css` (`:root` light, `.dark` dark; `.pp-panel` re-scopes them for the navy answer panel). Components: shadcn/ui (Radix) in `src/components/ui`, Tailwind v4, lucide-react icons, self-hosted Inter + Source Serif 4.
+**v5 "plain" is the binding brand. v4 (Midnight, Ivory & Champagne) and everything below it are superseded and must not be followed.** The owner rejected gold, navy panels and serif type as "very Donald Trumpy". Tokens live in ONE place: `src/styles/theme.css` (`:root` light, `.dark` dark). Components: shadcn/ui (Radix) in `src/components/ui`, Tailwind v4, lucide-react icons, ONE self-hosted font (Inter).
+
+## v5 promise
+- Tagline: **Make every swipe count.** (app, index.html meta, manifest, SEO pages, README, OG image, logo lockup)
+- No eyebrow lines, no serif headline. Home H1 is a modest sans heading; the search box comes first.
+
+## v5 colour (all in theme.css; AA enforced by `src/styles/tokens.test.ts`)
+- Light: page #F6F6F4 (very light warm grey), surfaces #FFFFFF, ink #0F172A, muted text #596273, borders #E3E3DF, control borders #868B95 (>= 3:1).
+- ONE accent blue: #2563EB for fills, buttons, focus ring, bars and icons; #1D4ED8 (`brand-text`) for small blue text (AA 4.5:1).
+- Green #15703A only for money earned / completed. Amber #8A4B00 for approaching deadlines. Red #B42318 for errors / urgent.
+- Dark: page #0B0B0C, surfaces #141414, text #F4F4F5, muted #A1A1AA, accent #60A5FA (text #7DB4FB), green #5FCB8A, amber #F2B65C, red #F87171.
+- No gold / champagne, no gradients, no glow, shadows are a single 1px hairline. Radii 8-12px (`--radius` .75rem; xl and 2xl are the same as lg). No large saturated panels: the "answer" element (`AnswerPanel`) is a white bordered card with a 4px blue (or green) left edge.
+
+## v5 logo
+A flat geometric "P" (stem + round bowl with a D-shaped counter), one colour, no chip, swoosh, pencil, card, gradient or stroke. Path in `src/components/logoMark.ts` (single source for `Logo.tsx` and `scripts/brand/gen.ts`). Wordmark "PerkPilot" in Inter Bold, one colour. Mark colour: #2563EB on light, #60A5FA on dark; app icon = white P on a #2563EB tile; works in monochrome and at 16px. `npm run gen:icons` regenerates the lockups (with tagline), one-colour dark lockup, app icon, favicon, PWA 192/512/maskable, apple-touch, OG image and the Capacitor / Android / iOS icon and splash sources.
+
+## v5 layout
+Desktop: slim sidebar grouped Home / Tools / Money. Mobile: bottom tab bar. Touch targets >= 44px. Home order: search ("Where are you shopping today?" + "Find my best card"), expiring free money + "Which card should I use?" module, compact cards preview with "View all cards", two compact totals (labelled with their period), then secondary insights. Answers always state their basis (usual rate, before caps, points valuation) and show the card's "last verified" date.
+
+## v5 voice
+Banned in UI copy: "wallet", "benefits" (use "cards you have", "free money"). Never show invented values; show empty states.
+
+---
+## Superseded v4 and earlier (historical, do not follow)
+
+Historical note: v4 was binding until v5; everything below the "Superseded v3" line was already historical (v3 White, Blue & Burgundy on Ant Design) and no longer applies.** Reference: docs/brand/logo-v4-reference.png. Tokens live in ONE place: `src/styles/theme.css` (`:root` light, `.dark` dark; `.pp-panel` re-scopes them for the navy answer panel). Components: shadcn/ui (Radix) in `src/components/ui`, Tailwind v4, lucide-react icons, self-hosted Inter + Source Serif 4.
 
 ## v4 promise
 - Tagline: **The right card. Right where you are.** (replaces "Right card. Every time." everywhere)

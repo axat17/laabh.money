@@ -1,3 +1,4 @@
+import { prettyDate } from '../../lib/dates';
 import { Link } from 'react-router-dom';
 import { Alert, Col, Flex, OptionButton, Row, Typography } from '../../components/kit';
 import { CirclePlus } from 'lucide-react';
@@ -22,7 +23,7 @@ export default function TripPage() {
   const better = rankForTrip(cards.filter(c => c.status === 'open' && !owned.some(o => o.id === c.id)), mode, today, ctx)[0];
   const header = <PageHeader title="Planning a trip or big purchase?" what="Tap what it’s for. We’ll pick the best card you have, and tell you what to watch out for." />;
   if (!owned.length) return <Page>{header}<NoCardsYet why="Add your cards first so we can pick the best one." /></Page>;
-  const spark = 'var(--panel-accent)';
+  const spark = 'var(--brand-text)';
   return (
     <Page>
       {header}
@@ -55,17 +56,19 @@ export default function TripPage() {
                 <Row gutter={[16, 12]} align="middle" style={{ marginTop: 8 }}>
                   <Col xs={10}><CardArt card={best.card} /></Col>
                   <Col xs={14}>
-                    <Typography.Title level={2} id="trip-ans" className="serif" style={{ fontSize: 24, margin: 0 }}>Use your {shortName(best.card)}</Typography.Title>
-                    <Typography.Paragraph style={{ margin: '4px 0 0' }}><Typography.Text strong style={{ fontSize: 20, color: spark }}>{money100(per100(best.rate))}</Typography.Text> back for every $100</Typography.Paragraph>
+                    <Typography.Title level={2} id="trip-ans" className="h-display" style={{ fontSize: 24, margin: 0 }}>Use your {shortName(best.card)}</Typography.Title>
+                    <Typography.Paragraph style={{ margin: '4px 0 0' }}><Typography.Text strong style={{ fontSize: 20, color: spark }}>{money100(per100(best.rate))}</Typography.Text> estimated back for every $100</Typography.Paragraph>
                     <Typography.Text>On {dollars(amount)}, that’s about <strong data-testid="trip-back">{dollars((amount * best.centsPerDollar) / 100)}</strong> back.</Typography.Text>
                   </Col>
                 </Row>
+                <Typography.Paragraph type="secondary" className="mt-3 text-sm" data-testid="trip-basis">Estimated return = the card’s usual rate for this kind of spending, with points at a careful dollar value, before any spending limit. Card data last verified {prettyDate(best.card.lastVerified, false)}.</Typography.Paragraph>
               </ToolResult>
-              {(best.caveats.length > 0 || mode.big) && <Alert type="info" showIcon title="Good to know" description={<ul style={{ margin: 0, paddingInlineStart: 18 }}>
+              <Alert type="info" showIcon title="Watch out for (caps, fees, protections)" description={<ul style={{ margin: 0, paddingInlineStart: 18 }}>
                 {best.caveats.map(c => <li key={c}>{c}</li>)}
-                {mode.big && <li>{best.protections.length ? `This card may also protect what you buy: ${best.protections.map(plainify).join(', ')}.` : 'We don’t know of any extra protection on this card. Check with your bank.'}</li>}
-              </ul>} />}
-              {picks.length > 1 && <Block title="Your cards for this">
+                <li>{best.card.foreignTxFeePct ? `This card adds about ${best.card.foreignTxFeePct}% when you pay in another country.` : 'Our data shows no extra fee for paying in another country on this card.'}</li>
+                <li>{best.protections.length ? `Our data lists these protections: ${best.protections.map(plainify).join(', ')}. Coverage rules and limits apply, so read your card’s guide to benefits.` : 'Our data does not list any travel or purchase protection for this card. Don’t count on it: check with your bank.'}</li>
+              </ul>} />
+              {picks.length > 1 && <Block title="Compare your other cards" description="Estimated dollars back for every $100 on this.">
                 <BarList label="Your cards for this" format={money100} rows={picks.slice(0, 5).map((p, i) => ({ id: p.card.id, value: per100(p.rate), highlight: i === 0, lead: <CardArt card={p.card} size="sm" />, label: <Link to={`/card/${p.card.id}`}>{shortName(p.card)}</Link> }))} />
               </Block>}
               {better && better.centsPerDollar > best.centsPerDollar && <Typography.Text type="secondary">A card you don’t have, the {shortName(better.card)}, would give about {dollars((amount * better.centsPerDollar) / 100)} back on this. See <Link to="/add-next">which card to get next</Link>.</Typography.Text>}

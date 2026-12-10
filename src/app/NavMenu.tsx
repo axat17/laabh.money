@@ -36,7 +36,7 @@ function Item({ it, on, compact, onNavigate }: { it: NavItem; on: boolean; compa
   return (
     <Link to={it.to} onClick={onNavigate} aria-current={on ? 'page' : undefined} aria-label={compact ? label : undefined} title={compact ? label : undefined}
       className={cn('flex min-h-11 items-center gap-3 rounded-xl px-3 text-[15px] no-underline transition-colors hover:bg-accent', compact && 'justify-center px-0', on ? 'bg-nav-active font-semibold text-foreground' : 'text-foreground/85')}>
-      <it.icon size={20} strokeWidth={on ? 2.25 : 1.75} aria-hidden="true" className={cn('shrink-0', on ? 'text-gold-text' : 'text-muted-foreground')} />
+      <it.icon size={20} strokeWidth={on ? 2.25 : 1.75} aria-hidden="true" className={cn('shrink-0', on ? 'text-brand-text' : 'text-muted-foreground')} />
       {!compact && <span className="truncate">{label}</span>}
     </Link>
   );

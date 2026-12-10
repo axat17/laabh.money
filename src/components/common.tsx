@@ -15,10 +15,8 @@ export function LinkButton({ to, ...rest }: Omit<ButtonProps, 'href'> & { to: st
   return <Button {...rest} href={`#${to.startsWith('/') ? to : '/' + to}`} />;
 }
 
-/** Serif for the one headline per screen and for money numbers. */
-export const serif = { fontFamily: 'var(--font-serif)', fontWeight: 600 } as const;
-/** Champagne accent colour for text that sits on the navy answer panel. */
-export const spark = { color: 'var(--panel-accent)' } as const;
+/** Blue accent colour for highlighted numbers inside an answer card. */
+export const spark = { color: 'var(--brand-text)' } as const;
 
 // ---------------------------------------------------------------- toasts (with an optional action like Undo)
 export interface ToastAction { label: string; onClick?: () => void; to?: string }
@@ -49,7 +47,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
           <div key={t.key} role="status" className={cn('toast pointer-events-auto flex w-full max-w-md items-center gap-2 rounded-xl border bg-popover py-1.5 ps-4 pe-1.5 text-sm text-popover-foreground shadow-lg animate-in fade-in-0 slide-in-from-top-2',
             t.tone === 'success' && 'border-success/50', t.tone === 'error' && 'border-destructive/60')}>
             <span className="min-w-0 flex-1">{t.text}</span>
-            {t.action && <Button type="text" size="small" className="font-semibold text-gold-text" onClick={() => { t.action!.onClick?.(); if (t.action!.to) nav(t.action!.to); drop(t.key); }}>{t.action.label}</Button>}
+            {t.action && <Button type="text" size="small" className="font-semibold text-brand-text" onClick={() => { t.action!.onClick?.(); if (t.action!.to) nav(t.action!.to); drop(t.key); }}>{t.action.label}</Button>}
             <button type="button" aria-label="Dismiss" onClick={() => drop(t.key)} className="flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-lg text-muted-foreground hover:bg-accent"><X size={16} aria-hidden="true" /></button>
           </div>
         ))}
@@ -59,7 +57,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
 }
 export const useToast = () => useContext(Ctx);
 
-/** A toggle chip: an outlined round button with aria-pressed (filled navy / champagne when on). */
+/** A toggle chip: an outlined round button with aria-pressed (filled blue when on). */
 export function Chip({ on, onClick, icon, children, disabled }: { on: boolean; onClick: () => void; icon?: ReactNode; children: ReactNode; disabled?: boolean }) {
   return (
     <button type="button" aria-pressed={on} onClick={onClick} disabled={disabled}

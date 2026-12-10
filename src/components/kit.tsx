@@ -94,7 +94,7 @@ function Text({ type, strong, ellipsis, code, className, ...rest }: TextProps) {
   const T = strong ? 'strong' : 'span';
   return <T className={cn(type && TONE[type], strong && 'font-semibold', ellipsis && 'block truncate', code && 'rounded bg-muted px-1 font-mono text-[.9em]', className)} {...rest} />;
 }
-const TITLE_CLASS = ['', 'text-[28px] leading-9 font-semibold tracking-tight md:text-4xl md:leading-[44px]', 'text-xl leading-7 font-semibold md:text-2xl md:leading-8', 'text-lg leading-6 font-semibold', 'text-base font-semibold'];
+const TITLE_CLASS = ['', 'text-2xl leading-8 font-semibold tracking-tight md:text-3xl md:leading-9', 'text-lg leading-7 font-semibold md:text-xl md:leading-7', 'text-lg leading-6 font-semibold', 'text-base font-semibold'];
 function Title({ level = 1, className, ...rest }: HTMLAttributes<HTMLHeadingElement> & { level?: 1 | 2 | 3 | 4 }) {
   const H = `h${level}` as 'h1';
   return <H className={cn(TITLE_CLASS[level], className)} {...rest} />;
@@ -108,13 +108,13 @@ export const Typography = Object.assign(TypographyRoot, { Text, Title, Paragraph
 
 // ------------------------------------------------------------------ buttons, tags, alerts
 export interface ButtonProps extends Omit<UiButtonProps, 'variant' | 'size' | 'type' | 'color'> {
-  type?: 'primary' | 'default' | 'text' | 'link' | 'dashed' | 'gold'; size?: 'small' | 'middle' | 'large'; block?: boolean; danger?: boolean; ghost?: boolean; loading?: boolean;
+  type?: 'primary' | 'default' | 'text' | 'link' | 'dashed'; size?: 'small' | 'middle' | 'large'; block?: boolean; danger?: boolean; ghost?: boolean; loading?: boolean;
   icon?: ReactNode; iconPlacement?: 'start' | 'end'; href?: string; shape?: 'round'; htmlType?: 'button' | 'submit' | 'reset';
 }
 /** Button with a friendly prop set: type (primary / default / text / link), size, block, danger, icon, loading, href. */
 export function Button({ type = 'default', size = 'middle', block, danger, ghost, loading, icon, iconPlacement = 'start', href, shape, htmlType, className, children, disabled, onClick, ...rest }: ButtonProps) {
   const variant = type === 'primary' ? (ghost ? (danger ? 'outline-destructive' : 'outline') : danger ? 'destructive' : 'default')
-    : type === 'gold' ? 'gold' : type === 'text' ? (danger ? 'ghost-destructive' : 'ghost') : type === 'link' ? 'link' : danger ? 'outline-destructive' : 'outline';
+    : type === 'text' ? (danger ? 'ghost-destructive' : 'ghost') : type === 'link' ? 'link' : danger ? 'outline-destructive' : 'outline';
   const cls = cn(size === 'large' && 'h-12 px-6 text-base', size === 'small' && 'h-9 px-3', block && 'w-full', shape === 'round' && 'rounded-full', type === 'dashed' && 'border-dashed', type === 'link' && 'h-auto min-h-11 px-1', className);
   const content = <>{iconPlacement === 'start' && (loading ? <Spinner /> : icon)}{children}{iconPlacement === 'end' && (loading ? <Spinner /> : icon)}</>;
   if (href !== undefined) {
@@ -125,7 +125,7 @@ export function Button({ type = 'default', size = 'middle', block, danger, ghost
 }
 const Spinner = () => <span aria-hidden="true" className="size-4 animate-spin rounded-full border-2 border-current border-t-transparent" />;
 
-const TAG_COLOR: Record<string, 'success' | 'warning' | 'gold' | 'default' | 'destructive'> = { success: 'success', green: 'success', warning: 'warning', gold: 'gold', error: 'destructive', red: 'destructive', default: 'default', blue: 'default', processing: 'default' };
+const TAG_COLOR: Record<string, 'success' | 'warning' | 'info' | 'default' | 'destructive'> = { success: 'success', green: 'success', warning: 'warning', error: 'destructive', red: 'destructive', default: 'default', blue: 'info', processing: 'info' };
 export function Tag({ color, icon, children, className, style }: { bordered?: boolean; variant?: string; color?: string; icon?: ReactNode; children?: ReactNode; className?: string; style?: CSSProperties }) {
   return <Badge variant={TAG_COLOR[color ?? 'default'] ?? 'default'} className={className} style={style}>{icon}{children}</Badge>;
 }
@@ -215,7 +215,7 @@ export function Timeline({ items }: { items: { key?: string; color?: string; con
       {items.map((it, i) => (
         <li key={it.key ?? i} className="relative flex gap-3 pb-4 last:pb-0">
           <span className="relative flex w-3 shrink-0 justify-center" aria-hidden="true">
-            <span className={cn('z-10 mt-1.5 size-3 rounded-full border-2 bg-card', it.color === 'orange' ? 'border-warning' : 'border-gold')} />
+            <span className={cn('z-10 mt-1.5 size-3 rounded-full border-2 bg-card', it.color === 'orange' ? 'border-warning' : 'border-brand')} />
             {i < items.length - 1 && <span className="absolute top-5 -bottom-4 w-px bg-border" />}
           </span>
           <div className="min-w-0 flex-1">{it.content ?? it.children}</div>
@@ -229,8 +229,8 @@ export function Steps({ items, current = 0, ...rest }: { items: { title: ReactNo
   return (
     <ol className="m-0 flex list-none flex-wrap gap-x-6 gap-y-2 p-0" aria-label={rest['aria-label']}>
       {items.map((it, i) => (
-        <li key={i} aria-current={i === current ? 'step' : undefined} className={cn('flex items-center gap-2 text-sm', i <= current ? 'text-panel-foreground' : 'text-panel-muted')}>
-          <span className={cn('flex size-7 items-center justify-center rounded-full border border-panel-accent/60', i < current && 'bg-panel-accent text-gold-foreground', i === current && 'text-panel-accent')}>{i < current ? <Check size={14} aria-hidden="true" /> : it.icon ?? i + 1}</span>
+        <li key={i} aria-current={i === current ? 'step' : undefined} className={cn('flex items-center gap-2 text-sm', i <= current ? 'text-foreground' : 'text-muted-foreground')}>
+          <span className={cn('flex size-7 items-center justify-center rounded-full border border-brand', i < current && 'bg-brand text-brand-foreground', i === current && 'text-brand-text')}>{i < current ? <Check size={14} aria-hidden="true" /> : it.icon ?? i + 1}</span>
           {it.title}
         </li>
       ))}
@@ -242,7 +242,7 @@ export function Result({ status, title, subTitle, icon, extra }: { status?: 'suc
   const I = status === 'success' ? CircleCheck : status === 'warning' ? TriangleAlert : status === 'error' ? OctagonAlert : Info;
   return (
     <div className="flex flex-col items-center gap-2 px-4 py-6 text-center" role="status">
-      <span className={status === 'success' ? 'text-success' : status === 'warning' ? 'text-warning' : status === 'error' ? 'text-destructive' : 'text-gold-text'}>{icon ?? <I size={48} aria-hidden="true" />}</span>
+      <span className={status === 'success' ? 'text-success' : status === 'warning' ? 'text-warning' : status === 'error' ? 'text-destructive' : 'text-brand-text'}>{icon ?? <I size={48} aria-hidden="true" />}</span>
       <h2 className="text-xl font-semibold">{title}</h2>
       {subTitle && <p className="text-muted-foreground">{subTitle}</p>}
       {extra && <div className="mt-2 flex flex-wrap justify-center gap-2">{extra}</div>}
@@ -276,7 +276,7 @@ export function Progress({ percent = 0, showInfo = true, size, type, status, for
       <div role="progressbar" aria-valuenow={Math.round(p)} aria-valuemin={0} aria-valuemax={100} className={cn('relative shrink-0', className)} style={{ width: d, height: d, ...style }} {...aria}>
         <svg width={d} height={d} viewBox={`0 0 ${d} ${d}`} aria-hidden="true">
           <circle cx={d / 2} cy={d / 2} r={r} fill="none" strokeWidth="8" className="stroke-muted" />
-          <circle cx={d / 2} cy={d / 2} r={r} fill="none" strokeWidth="8" strokeLinecap="round" strokeDasharray={`${(p / 100) * c} ${c}`} transform={`rotate(-90 ${d / 2} ${d / 2})`} className={status === 'success' ? 'stroke-success' : 'stroke-gold'} />
+          <circle cx={d / 2} cy={d / 2} r={r} fill="none" strokeWidth="8" strokeLinecap="round" strokeDasharray={`${(p / 100) * c} ${c}`} transform={`rotate(-90 ${d / 2} ${d / 2})`} className={status === 'success' ? 'stroke-success' : 'stroke-brand'} />
         </svg>
         <span className="absolute inset-0 flex items-center justify-center text-xl font-semibold" aria-hidden="true">{format ? format() : `${Math.round(p)}%`}</span>
       </div>
@@ -285,7 +285,7 @@ export function Progress({ percent = 0, showInfo = true, size, type, status, for
   return (
     <div className={cn('flex items-center gap-3', className)} style={style}>
       <div role="progressbar" aria-valuenow={Math.round(p)} aria-valuemin={0} aria-valuemax={100} className={cn('relative w-full overflow-hidden rounded-full bg-muted', size === 'small' ? 'h-1.5' : 'h-2')} {...aria}>
-        <div className={cn('h-full rounded-full transition-[width] duration-300', status === 'success' ? 'bg-success' : 'bg-gold')} style={{ width: `${p}%` }} />
+        <div className={cn('h-full rounded-full transition-[width] duration-300', status === 'success' ? 'bg-success' : 'bg-brand')} style={{ width: `${p}%` }} />
       </div>
       {showInfo && <span className="w-10 shrink-0 text-end text-sm" aria-hidden="true">{Math.round(p)}%</span>}
     </div>
@@ -295,7 +295,7 @@ export function Progress({ percent = 0, showInfo = true, size, type, status, for
 // ------------------------------------------------------------------ collapse
 export function Collapse({ items, ghost, size: _s }: { items: { key: string; label: ReactNode; children: ReactNode }[]; ghost?: boolean; size?: string }) {
   return (
-    <div className={cn('overflow-hidden', !ghost && 'rounded-2xl border bg-card shadow-[var(--shadow-card)]')}>
+    <div className={cn('overflow-hidden', !ghost && 'rounded-xl border bg-card shadow-[var(--shadow-card)]')}>
       {items.map((it, i) => (
         <Collapsible.Root key={it.key} className={cn(!ghost && i > 0 && 'border-t')}>
           <Collapsible.Trigger className={cn('group flex min-h-12 w-full cursor-pointer items-center justify-between gap-3 py-3 text-start text-base font-medium outline-none focus-visible:ring-2 focus-visible:ring-ring', ghost ? 'px-0' : 'px-5')}>
@@ -413,8 +413,8 @@ export function Segmented<T extends string | number>({ options, value, onChange,
 export function OptionButton({ pressed, icon, children, onClick }: { pressed: boolean; icon?: ReactNode; children: ReactNode; onClick: () => void }) {
   return (
     <button type="button" aria-pressed={pressed} onClick={onClick}
-      className={cn('flex min-h-12 w-full cursor-pointer items-center gap-2 rounded-xl border px-3 py-2 text-start text-sm font-medium transition-colors outline-none hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring', pressed ? 'border-gold bg-accent ring-1 ring-gold' : 'bg-card')}>
-      {icon && <span aria-hidden="true" className="shrink-0 text-gold-text">{icon}</span>}{children}
+      className={cn('flex min-h-12 w-full cursor-pointer items-center gap-2 rounded-xl border px-3 py-2 text-start text-sm font-medium transition-colors outline-none hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring', pressed ? 'border-brand bg-accent ring-1 ring-brand' : 'bg-card')}>
+      {icon && <span aria-hidden="true" className="shrink-0 text-brand-text">{icon}</span>}{children}
     </button>
   );
 }

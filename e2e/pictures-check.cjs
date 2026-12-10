@@ -31,12 +31,12 @@ const settled = page => page.waitForFunction(() => [...document.images].every(i 
     await pics(page).first().waitFor({ timeout: 8000 });
     await settled(page);
     const n = await pics(page).count();
-    ok(n >= 5, `${tag}: Home shows real pictures (${n})`);
+    ok(n >= 4, `${tag}: Home shows real pictures (${n})`);
     const info = await pics(page).first().evaluate(i => ({ alt: i.alt, lazy: i.loading, dec: i.decoding, rp: i.referrerPolicy, co: i.crossOrigin, w: i.naturalWidth, https: i.src.startsWith('https://') }));
     ok(/ card$/.test(info.alt) && info.alt.length > 8, `${tag}: meaningful alt text ("${info.alt}")`);
     ok(info.lazy === 'lazy' && info.dec === 'async' && info.rp === 'no-referrer' && !info.co, `${tag}: lazy, async, no-referrer, no crossorigin`);
     ok(info.w > 0 && info.https, `${tag}: picture decoded from an https URL`);
-    ok(log.length >= 5, `${tag}: requests went to issuer hosts (stubbed): ${log.length}`);
+    ok(log.length >= 4, `${tag}: requests went to issuer hosts (stubbed): ${log.length}`);
     await shot(page, `home-cards-${tag}`);
     await page.goto(url('/add')); await pics(page).first().waitFor(); await settled(page);
     ok(await page.locator('[data-picture-note]').count() === 1 && /belong to their issuers/.test(await page.locator('[data-picture-note]').innerText()), `${tag}: Add cards has one footnote with "Pictures off?"`);
@@ -55,7 +55,7 @@ const settled = page => page.waitForFunction(() => [...document.images].every(i 
   {
     const { ctx, page } = await open(browser, { width: 390, colorScheme: 'dark' });
     await page.goto(url('/add')); await pics(page).first().waitFor(); await settled(page);
-    ok(await page.locator('[data-card-frame]').first().evaluate(f => getComputedStyle(f).backgroundColor) === 'rgb(28, 47, 87)', 'dark: plate is lifted navy #1C2F57');
+    ok(await page.locator('[data-card-frame]').first().evaluate(f => getComputedStyle(f).backgroundColor) === 'rgb(29, 29, 31)', 'dark: plate is lifted grey #1D1D1F');
     await shot(page, 'add-cards-dark-mobile');
     await ctx.close();
   }

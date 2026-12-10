@@ -70,21 +70,21 @@ function rowNotes(r: RateInfo): string[] {
 }
 
 // ---------- layout ----------
-const CSS = `:root{--ink:#0B1B3B;--brand:#0B1B3B;--brand-d:#0B1B3B;--burg:#7D5F25;--accent:#D7B57E;--bg:#F9F5E8;--line:#DDD3BC;--muted:#5B677A;--soft:#F1EBD8;--warn:#F6EBCF}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:var(--brand);text-decoration:underline}a:focus-visible{outline:3px solid #7D5F25;outline-offset:2px}
+const CSS = `:root{--ink:#0F172A;--brand:#1D4ED8;--bg:#F6F6F4;--line:#E3E3DF;--muted:#596273;--soft:#F1F1EE;--warn:#FDF1DC}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Inter Variable",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--brand);text-decoration:underline}a:focus-visible{outline:3px solid #2563EB;outline-offset:2px}
 header,main,footer{max-width:52rem;margin:0 auto;padding:0 1rem}header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1rem;padding-bottom:.5rem}
-.logo{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:1.4rem;text-decoration:none;color:var(--ink)}.logo span{color:var(--burg)}
+.logo{font-weight:700;font-size:1.3rem;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}.tag{display:block;font-size:.85rem;font-weight:500;letter-spacing:0;color:var(--muted)}
 nav.crumbs ol{list-style:none;padding:0;margin:.5rem 0;display:flex;flex-wrap:wrap;gap:.25rem;font-size:.95rem;color:var(--muted)}nav.crumbs li+li:before{content:"›";margin-right:.25rem}
 h1{font-size:1.75rem;line-height:1.2;margin:.5rem 0}h2{font-size:1.3rem;margin:2rem 0 .5rem}.lead{font-size:1.1rem;color:var(--muted)}
-.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;margin:1rem 0}.note{background:var(--warn);border-color:#D7B57E}
-.cta{display:inline-block;background:#0B1B3B;color:#F9F5E8;font-weight:700;font-size:1.15rem;padding:.9rem 1.4rem;border-radius:12px;text-decoration:none;min-height:48px;margin:1rem 0}.cta:hover{background:#14264A}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;margin:1rem 0}.note{background:var(--warn);border-color:#E8C98A}
+.cta{display:inline-block;background:#2563EB;color:#fff;font-weight:600;font-size:1.1rem;padding:.9rem 1.4rem;border-radius:10px;text-decoration:none;min-height:48px;margin:1rem 0}.cta:hover{background:#1D4ED8}
 table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}th,td{text-align:left;padding:.6rem;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--soft);font-size:.95rem}
 td.num{white-space:nowrap;font-weight:700}.small{font-size:.9rem;color:var(--muted)}ul.plain{padding-left:1.2rem}ul.cols{columns:16rem;padding-left:1.2rem}li{margin:.25rem 0}
 details summary{cursor:pointer;color:var(--brand);font-weight:600;min-height:44px;display:flex;align-items:center}
 footer{margin-top:3rem;padding-bottom:2rem;border-top:1px solid var(--line);font-size:.95rem;color:var(--muted)}footer a{margin-right:1rem;display:inline-block;padding:.4rem 0}
 @media (max-width:40rem){th.opt,td.opt{display:none}h1{font-size:1.5rem}}
-@media (prefers-color-scheme:dark){:root{--ink:#F5F5F7;--brand:#2997FF;--bg:#000;--line:#38383A;--muted:#98989D;--soft:#2C2C2E;--warn:#2A2410}.box,table{background:#1C1C1E}.logo span{color:#E0607F}.note{border-color:#5C4A12}}`;
+@media (prefers-color-scheme:dark){:root{--ink:#F4F4F5;--brand:#7DB4FB;--bg:#0B0B0C;--line:#2A2A2D;--muted:#A1A1AA;--soft:#1D1D1F;--warn:#2B2110}.box,table{background:#141414}.note{border-color:#5C4A12}.cta{background:#60A5FA;color:#0B0B0C}.cta:hover{background:#7DB4FB}a:focus-visible{outline-color:#60A5FA}}`;
 
 export interface Crumb { name: string; path: string /* site-relative dir, "" = app home */ }
 interface LayoutIn { dir: string; title: string; description: string; h1: string; lead: string; crumbs: Crumb[]; body: Raw; ld?: object[] }
@@ -123,7 +123,7 @@ ${ld.map(l => `<script type="application/ld+json">${jsonLd(l)}</script>`).join('
 <style>${CSS}</style>
 </head>
 <body>
-<header><a class="logo" href="${root}">Laa<span>bh</span></a><a href="${root}">Open the app</a></header>
+<header><a class="logo" href="${root}">PerkPilot<span class="tag">Make every swipe count.</span></a><a href="${root}">Open the app</a></header>
 <main id="main">
 <nav class="crumbs" aria-label="You are here"><ol>${crumbs.map((c, i) => i === crumbs.length - 1 ? `<li aria-current="page">${esc(c.name)}</li>` : `<li><a href="${root}${esc(c.path)}">${esc(c.name)}</a></li>`).join('')}</ol></nav>
 <h1>${esc(x.h1)}</h1>

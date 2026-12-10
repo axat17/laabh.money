@@ -75,7 +75,7 @@ export default function NearbyPage() {
     <Page narrow>
       {header}
       <AnswerPanel>
-        <Typography.Title level={2} className="serif" style={{ fontSize: 22, margin: 0 }}>{status === 'done' ? `${stores.length} stores near you` : 'Find stores near me'}</Typography.Title>
+        <Typography.Title level={2} className="h-display" style={{ fontSize: 22, margin: 0 }}>{status === 'done' ? `${stores.length} stores near you` : 'Find stores near me'}</Typography.Title>
         <Typography.Paragraph type="secondary">Uses your phone’s location once. Shop names come from OpenStreetMap.</Typography.Paragraph>
         <Flex gap={8}>
           <Button type="primary" icon={<LocateFixed size={16} aria-hidden="true" />} loading={busy} onClick={() => request()}>

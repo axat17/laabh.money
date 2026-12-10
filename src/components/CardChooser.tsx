@@ -94,7 +94,7 @@ export function PopularCards() {
           return (
             <Col key={c.id} xs={12} sm={8} md={6} xl={4}>
               <button type="button" aria-pressed={on} onClick={() => toggle(c)}
-                className={cn('block w-full cursor-pointer rounded-xl border p-2 text-start transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring', on ? 'border-gold bg-accent ring-1 ring-gold' : 'border-transparent hover:bg-accent')}>
+                className={cn('block w-full cursor-pointer rounded-xl border p-2 text-start transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring', on ? 'border-brand bg-accent ring-1 ring-brand' : 'border-transparent hover:bg-accent')}>
                 <CardArt card={c} />
                 <span className="mt-2 flex items-center justify-between gap-1">
                   <span className="text-[13px] leading-5 font-semibold">{shortName(c)}</span>

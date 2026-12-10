@@ -24,7 +24,7 @@ export default function AddNextPage() {
   const top = ranked.slice(0, 6);
   const best = top[0];
   const amount = (r: typeof best) => (withBonus ? r.yearOne : r.marginal);
-  const spark = 'var(--panel-accent)';
+  const spark = 'var(--brand-text)';
   return (
     <Page>
       <PageHeader title="Which card should I get next?" what="We look at the cards you have and what you spend. Then we show which new card would add the most money for you each year." />
@@ -46,7 +46,7 @@ export default function AddNextPage() {
               <Col xs={24} sm={15}>
                 <Flex vertical gap={4} align="flex-start">
                   <Typography.Text style={{ color: spark }} strong>Best next card for you:</Typography.Text>
-                  <Typography.Title level={2} id="an-best" className="serif" style={{ margin: 0, fontSize: 26 }}>{shortName(best.card)}</Typography.Title>
+                  <Typography.Title level={2} id="an-best" className="h-display" style={{ margin: 0, fontSize: 26 }}>{shortName(best.card)}</Typography.Title>
                   <Typography.Text>{amount(best) > 0
                     ? <>About <strong style={{ color: spark, fontSize: 18 }} data-testid="marginal">{dollars(amount(best))}</strong> more for you each year{withBonus ? ' (first year)' : ''}.</>
                     : <>None of these would add much for you. Your cards already do a great job!</>}</Typography.Text>

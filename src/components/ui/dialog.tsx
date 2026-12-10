@@ -23,8 +23,8 @@ export function DialogContent({ className, children, sheet = false, hideClose = 
         className={cn(
           'fixed z-50 flex max-h-[92dvh] w-full flex-col gap-4 overflow-y-auto border bg-popover p-5 text-popover-foreground shadow-xl outline-none sm:p-6',
           sheet
-            ? 'inset-x-0 bottom-0 rounded-t-2xl data-[state=open]:animate-in data-[state=open]:slide-in-from-bottom data-[state=closed]:animate-out data-[state=closed]:slide-out-to-bottom md:inset-x-auto md:bottom-auto md:left-1/2 md:top-1/2 md:max-w-[var(--dlg-w,480px)] md:-translate-x-1/2 md:-translate-y-1/2 md:rounded-2xl'
-            : 'left-1/2 top-1/2 max-w-[min(var(--dlg-w,480px),calc(100vw-32px))] -translate-x-1/2 -translate-y-1/2 rounded-2xl data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0',
+            ? 'inset-x-0 bottom-0 rounded-t-2xl data-[state=open]:animate-in data-[state=open]:slide-in-from-bottom data-[state=closed]:animate-out data-[state=closed]:slide-out-to-bottom md:inset-x-auto md:bottom-auto md:left-1/2 md:top-1/2 md:max-w-[var(--dlg-w,480px)] md:-translate-x-1/2 md:-translate-y-1/2 md:rounded-xl'
+            : 'left-1/2 top-1/2 max-w-[min(var(--dlg-w,480px),calc(100vw-32px))] -translate-x-1/2 -translate-y-1/2 rounded-xl data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0',
           className,
         )}
         {...props}>

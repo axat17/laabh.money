@@ -41,8 +41,8 @@ function FirstVisit() {
       <AnswerPanel aria-labelledby="pitch">
         <Flex vertical gap={16}>
           <div>
-            <Typography.Text strong style={spark}>The right card. Right where you are.</Typography.Text>
-            <Typography.Title level={1} id="pitch" className="serif" style={{ fontSize: phone ? 21 : 26, margin: '4px 0 8px' }}>Tell us which credit cards you have. We’ll tell you which card to use, and remind you about free money your cards give you.</Typography.Title>
+            <Typography.Text strong style={spark}>Make every swipe count.</Typography.Text>
+            <Typography.Title level={1} id="pitch" className="h-display" style={{ fontSize: phone ? 20 : 24, margin: '4px 0 8px' }}>Tell us which credit cards you have. We’ll tell you which card to use, and remind you about free money your cards give you.</Typography.Title>
             <Typography.Text type="secondary" data-testid="page-what">Free. No sign-up. Your info stays on your phone.</Typography.Text>
           </div>
           <CardSearch />
@@ -86,7 +86,7 @@ function MonthHero({ inst, today }: { inst: Inst; today: string }) {
     <Block title="This month">
       <Flex vertical gap={12}>
         <div data-testid="month-money">
-          <Typography.Title level={3} className="serif text-xl leading-7 md:text-2xl md:leading-8">{headline}</Typography.Title>
+          <Typography.Title level={3} className="h-display text-xl leading-7 md:text-2xl md:leading-8">{headline}</Typography.Title>
           <Typography.Text type="secondary">{sub}</Typography.Text>
         </div>
         {m.total > 0 && <>
@@ -121,7 +121,7 @@ function HomeSearch() {
   const go = () => nav(text.trim() ? `/which-card?q=${encodeURIComponent(text.trim())}` : '/which-card');
   return (
     <section aria-label="Find the best card for a store" className="flex flex-col gap-2">
-      <form role="search" onSubmit={e => { e.preventDefault(); go(); }} className="flex flex-col gap-2 rounded-2xl border bg-card p-2 shadow-[var(--shadow-card)] focus-within:ring-2 focus-within:ring-ring sm:flex-row sm:items-center">
+      <form role="search" onSubmit={e => { e.preventDefault(); go(); }} className="flex flex-col gap-2 rounded-xl border bg-card p-2 shadow-[var(--shadow-card)] focus-within:ring-2 focus-within:ring-ring sm:flex-row sm:items-center">
         <label htmlFor="home-search" className="sr-only">Where are you shopping today? Search {count} stores</label>
         <Combobox id="home-search" value={text} onValueChange={setText} options={options} onPick={name => nav(`/which-card/store/${encodeURIComponent(name)}`)} aria-describedby="home-search-help"
           prefix={<Search size={18} aria-hidden="true" />} placeholder="Where are you shopping today?" inputClassName="h-12 border-0 bg-transparent shadow-none focus-visible:ring-0" enterKeyHint="search"
@@ -133,7 +133,7 @@ function HomeSearch() {
   );
 }
 
-/** The navy panel: the one thing most worth doing next (soonest-ending free money, else the biggest "More you can get" tip). */
+/** The one thing most worth doing next: soonest-ending free money (amber when it ends within 30 days), else the biggest "More you can get" tip. */
 function NextOpportunity({ inst, today }: { inst: Inst; today: string }) {
   const owned = useOwnedCards();
   const ctx = useValuationCtx();
@@ -142,19 +142,20 @@ function NextOpportunity({ inst, today }: { inst: Inst; today: string }) {
   const next = nextDeadline(inst, today);
   const tips = useMemo(() => moreToGet({ owned, wallet, spend, today, ctx, creditPct: wallet.settings.creditUsagePct }), [owned, wallet, spend, today, ctx]);
   const best = [...tips.all].sort((a, b) => b.valueUsd - a.valueUsd)[0];
-  let title: string, body: string, to: string, cta: string;
-  if (next) { title = deadlineSentence(next); body = `Use it before ${prettyDate(next.date, false)}. Tick it off when you do.`; to = '/free-money'; cta = 'See my free money'; }
-  else if (best) { title = best.title; body = best.body; to = best.to; cta = 'See how'; }
-  else { title = 'You’re all set for now'; body = 'Nothing runs out soon. Check which card is best at your next store.'; to = '/which-card'; cta = 'Which card should I use?'; }
+  let label: string, title: string, body: string, to: string, cta: string;
+  if (next) { label = 'Expiring free money'; title = deadlineSentence(next); body = `Use it before ${prettyDate(next.date, false)} (${Math.max(0, next.days)} ${next.days === 1 ? 'day' : 'days'} left). Tick it off when you do.`; to = '/free-money'; cta = 'See my free money'; }
+  else if (best) { label = 'Your next opportunity'; title = best.title; body = best.body; to = best.to; cta = 'See how'; }
+  else { label = 'Your next opportunity'; title = 'You’re all set for now'; body = 'Nothing runs out soon. Check which card is best at your next store.'; to = '/which-card'; cta = 'Which card should I use?'; }
+  const urgent = !!next && next.days <= 30;
   return (
-    <AnswerPanel label="Your next opportunity" data-testid="next-opportunity" className="flex flex-col justify-between gap-4">
-      <div className="flex flex-col gap-2">
-        <span className="text-xs font-semibold tracking-[.16em] uppercase" style={spark}>Your next opportunity</span>
-        <Typography.Title level={2} className="serif text-2xl leading-8">{title}</Typography.Title>
+    <div role="region" aria-label="Your next opportunity" data-testid="next-opportunity" className={cn('flex flex-col justify-between gap-4 rounded-xl border border-l-4 bg-card p-5 shadow-[var(--shadow-card)]', urgent ? 'border-l-warning' : 'border-l-brand')}>
+      <div className="flex flex-col gap-1.5">
+        <span className={cn('text-xs font-semibold tracking-wide uppercase', urgent ? 'text-warning' : 'text-brand-text')}>{label}</span>
+        <Typography.Title level={2} className="h-display text-lg leading-7">{title}</Typography.Title>
         <Typography.Paragraph type="secondary">{body}</Typography.Paragraph>
       </div>
-      <Link to={to} className="inline-flex min-h-11 items-center gap-2 font-semibold no-underline hover:underline" style={spark}>{cta}<ArrowRight {...ICON} /></Link>
-    </AnswerPanel>
+      <div><LinkButton to={to} type={next ? 'primary' : 'default'} icon={<ArrowRight {...ICON} />} iconPlacement="end">{cta}</LinkButton></div>
+    </div>
   );
 }
 
@@ -171,15 +172,15 @@ function WalletRow() {
     <section aria-labelledby="my-cards-h" className="flex flex-col gap-3">
       <Flex justify="space-between" align="flex-end" gap={12}>
         <div>
-          <Typography.Title level={2} id="my-cards-h" className="serif text-2xl leading-8">My cards</Typography.Title>
+          <Typography.Title level={2} id="my-cards-h" className="h-display text-lg leading-7">My cards</Typography.Title>
           <Typography.Text type="secondary">You have {owned.length} {owned.length === 1 ? 'card' : 'cards'}. Tap a card to see what it gives you.</Typography.Text>
         </div>
-        <Link to="/add" className="inline-flex min-h-11 shrink-0 items-center gap-1 font-semibold text-gold-text">View all cards<ArrowRight {...ICON} /></Link>
+        <Link to="/add" className="inline-flex min-h-11 shrink-0 items-center gap-1 font-medium text-brand-text">View all cards{owned.length > 4 ? ` (${owned.length})` : ''}<ArrowRight {...ICON} /></Link>
       </Flex>
-      <ul role="list" aria-label="My cards" className="m-0 flex list-none snap-x gap-4 overflow-x-auto p-0 pb-2 md:grid md:grid-cols-3 md:overflow-visible lg:grid-cols-4">
-        {owned.map(c => (
-          <li key={c.id} className="relative w-[min(72vw,260px)] shrink-0 snap-start md:w-auto">
-            <Link to={`/card/${c.id}`} className="block rounded-xl transition-transform hover:-translate-y-0.5"><CardArt card={c} /><span className="sr-only">{shortName(c)}</span></Link>
+      <ul role="list" aria-label="My cards" className="m-0 flex list-none snap-x gap-3 overflow-x-auto p-0 pb-2 md:grid md:grid-cols-2 md:overflow-visible">
+        {owned.slice(0, 4).map(c => (
+          <li key={c.id} className="relative w-[min(56vw,200px)] shrink-0 snap-start md:w-auto">
+            <Link to={`/card/${c.id}`} className="block rounded-xl"><CardArt card={c} /><span className="sr-only">{shortName(c)}</span></Link>
             <Flex justify="space-between" align="center" gap={4} className="mt-2">
               <Flex vertical style={{ minWidth: 0 }}>
                 <Link to={`/card/${c.id}`}><Typography.Text strong ellipsis>{shortName(c)}</Typography.Text></Link>
@@ -194,9 +195,9 @@ function WalletRow() {
             </Flex>
           </li>
         ))}
-        <li className="w-[min(72vw,260px)] shrink-0 snap-start md:w-auto">
+        {owned.length <= 3 && <li className="w-[min(56vw,200px)] shrink-0 snap-start md:w-auto">
           <Link to="/add" className="flex aspect-[1.586] items-center justify-center gap-2 rounded-xl border-2 border-dashed border-input text-sm font-medium hover:bg-accent"><Plus {...ICON} />Add another card</Link>
-        </li>
+        </li>}
       </ul>
       <PictureNote />
     </section>
@@ -211,7 +212,7 @@ function QuickAnswers({ today }: { today: string }) {
     return { id, tile: CATEGORY_TILES.find(t => t.id === id)!, best };
   }), [owned, today, ctx]);
   return (
-    <Block title="Which card should I use?" description="Dollars back for every $100 you spend." extra={<Link to="/which-card">All</Link>}>
+    <Block title="Which card should I use?" description="Best card from the cards you have, in dollars back per $100 spent (usual rate, before caps)." extra={<Link to="/which-card">All categories</Link>}>
       <List dataSource={rows} renderItem={({ id, tile, best }) => (
         <List.Item extra={best && <Typography.Text strong>{money100(per100(best))}</Typography.Text>}>
           <List.Item.Meta avatar={<TileIcon icon={categoryIcon(id)} />} title={<Link to={`/which-card/${id}`}>{tile.label}</Link>} description={best ? shortName(best.card) : undefined} />
@@ -266,35 +267,36 @@ function Dashboard() {
   const inst = useMemo(() => buildInstances(cards, wallet, today), [cards, wallet, today]);
   const left = useMemo(() => moneyLeft(cards, wallet, today), [cards, wallet, today]);
   const tip = tipOfDay(inst, today);
+  const year = today.slice(0, 4);
   return (
-    <div className="flex flex-col gap-8 md:gap-10">
-      <header className="flex flex-col gap-3">
-        <span className="text-xs font-semibold tracking-[.18em] text-gold-text uppercase md:text-sm">Your personal rewards companion</span>
-        <h1 className="serif text-[40px] leading-[1.1] md:text-6xl">Make every swipe <span className="text-gold-text">count.</span></h1>
-        <p data-testid="page-what" className="max-w-xl text-lg text-muted-foreground">Find the right card for every purchase and never leave free money behind.</p>
+    <div className="flex flex-col gap-6">
+      <header className="flex flex-col gap-1">
+        <h1 className="h-display text-2xl leading-8">Make every swipe count.</h1>
+        <p data-testid="page-what" className="text-muted-foreground">Find the right card for every purchase and never leave free money behind.</p>
       </header>
       <HomeSearch />
-      <div className="grid grid-cols-2 gap-4 lg:grid-cols-[1fr_1fr_1.6fr]">
+      <div className="grid items-start gap-4 lg:grid-cols-2">
+        <div className="flex flex-col gap-6"><NextOpportunity inst={inst} today={today} /><WalletRow /></div>
+        <QuickAnswers today={today} />
+      </div>
+      <div className="grid grid-cols-2 gap-3 sm:gap-4">
         <Card className="p-0" data-testid="stat-cards">
-          <div className="flex h-full flex-col justify-between gap-2 p-5 sm:p-6">
-            <span className="serif text-3xl leading-none whitespace-nowrap sm:text-4xl md:text-5xl">{owned.length}</span>
+          <div className="flex h-full flex-col gap-0.5 px-4 py-3">
+            <span className="h-display text-2xl leading-none">{owned.length}</span>
             <span className="text-sm text-muted-foreground">{owned.length === 1 ? 'Card you have' : 'Cards you have'}</span>
           </div>
         </Card>
         <Card className="p-0" data-testid="stat-free-money">
-          <div className="flex h-full flex-col justify-between gap-2 p-5 sm:p-6">
-            <span className="serif text-3xl leading-none whitespace-nowrap text-success sm:text-4xl md:text-5xl">{usd(left.remaining)}</span>
-            <span className="text-sm text-muted-foreground">Free money to use this year</span>
+          <div className="flex h-full flex-col gap-0.5 px-4 py-3">
+            <span className="h-display text-2xl leading-none text-success">{usd(left.remaining)}</span>
+            <span className="text-sm text-muted-foreground">Free money still to use in {year}</span>
           </div>
         </Card>
-        <div className="col-span-2 lg:col-span-1"><NextOpportunity inst={inst} today={today} /></div>
       </div>
-      <WalletRow />
       <Row gutter={[16, 16]}>
         <Col xs={24} lg={15}>
           <Flex vertical gap={16}>
             <MonthHero inst={inst} today={today} />
-            <QuickAnswers today={today} />
             <TodayPanel />
           </Flex>
         </Col>

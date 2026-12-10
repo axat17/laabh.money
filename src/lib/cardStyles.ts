@@ -1,11 +1,11 @@
-// Card pictures are flat tiles (midnight navy / warm ivory / champagne), chosen from the card's hue. No real logos, no gradients.
+// Card pictures are flat tiles (slate / white / blue), chosen from the card's hue. No real logos, no gradients.
 import type { Card } from './schema';
 
 export interface CardTile { bg: string; fg: string; border: string }
 export const CARD_TILES: CardTile[] = [
-  { bg: '#0B1B3B', fg: '#F9F5E8', border: '#0B1B3B' },
-  { bg: '#F9F5E8', fg: '#0B1B3B', border: '#D9CFB4' },
-  { bg: '#D7B57E', fg: '#0B1B3B', border: '#D7B57E' },
+  { bg: '#1E293B', fg: '#F8FAFC', border: '#1E293B' },
+  { bg: '#FFFFFF', fg: '#0F172A', border: '#D4D4CF' },
+  { bg: '#2563EB', fg: '#FFFFFF', border: '#2563EB' },
 ];
 
 /** Stable hue for a card without one (from its bank name). */

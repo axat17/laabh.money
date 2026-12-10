@@ -8,7 +8,7 @@ export const badgeVariants = cva('inline-flex w-fit items-center gap-1 rounded-f
       default: 'border-border bg-secondary text-secondary-foreground',
       success: 'border-transparent bg-success-soft text-success',
       warning: 'border-transparent bg-warning-soft text-warning',
-      gold: 'border-gold bg-gold text-gold-foreground',
+      info: 'border-transparent bg-info-soft text-brand-text',
       outline: 'border-input text-foreground',
       destructive: 'border-transparent bg-destructive-soft text-destructive',
     },

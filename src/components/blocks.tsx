@@ -3,7 +3,6 @@ import type { ReactNode } from 'react';
 import type { LucideIcon } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { usePageTitle } from '../lib/usePageTitle';
-import { OnPanelContext } from './CardArt';
 import { Card, Flex, Progress, Tag, Typography, List, Modal } from './kit';
 
 /** A card with an optional one-line description under its title. */
@@ -11,7 +10,7 @@ export function Block({ title, description, extra, children, className, ...rest 
   title?: ReactNode; description?: ReactNode; extra?: ReactNode; children?: ReactNode; size?: 'small' | 'default'; id?: string; 'aria-labelledby'?: string; 'data-testid'?: string; role?: string; className?: string;
 }) {
   return (
-    <Card title={title ? <Typography.Title level={2} className="text-base leading-6">{title}</Typography.Title> : undefined} extra={extra} className={className} {...rest}>
+    <Card title={title ? <Typography.Title level={2} className="text-base leading-6 md:text-base md:leading-6">{title}</Typography.Title> : undefined} extra={extra} className={className} {...rest}>
       {description && <Typography.Paragraph type="secondary" className="mb-3 text-sm">{description}</Typography.Paragraph>}
       {children}
     </Card>
@@ -23,7 +22,7 @@ export function EmptyBlock({ title, children, action, role }: { title: ReactNode
   return (
     <Card role={role}>
       <div className="flex flex-col items-center gap-3 px-2 py-4 text-center">
-        <span aria-hidden="true" className="flex size-12 items-center justify-center rounded-full bg-accent"><span className="size-3 rounded-full bg-gold" /></span>
+        <span aria-hidden="true" className="flex size-12 items-center justify-center rounded-full bg-accent"><span className="size-3 rounded-full bg-brand" /></span>
         <Flex vertical gap={4}><Typography.Text strong data-testid="empty-title">{title}</Typography.Text>{children && <Typography.Text type="secondary" data-empty-description="">{children}</Typography.Text>}</Flex>
         {action}
       </div>
@@ -35,19 +34,19 @@ export function EmptyBlock({ title, children, action, role }: { title: ReactNode
 export function TileIcon({ icon: Icon, size = 40 }: { icon: LucideIcon; size?: number }) {
   return (
     <span aria-hidden="true" className="inline-flex shrink-0 items-center justify-center rounded-xl bg-accent text-foreground" style={{ width: size, height: size }}>
-      <Icon size={Math.round(size * 0.5)} strokeWidth={1.75} className="text-gold-text" />
+      <Icon size={Math.round(size * 0.5)} strokeWidth={1.75} className="text-brand-text" />
     </span>
   );
 }
 
 /**
- * The ONE rich element on a screen: a navy panel (ivory text, champagne highlights). Inside it the colour tokens are re-scoped (see .pp-panel in
- * src/styles/index.css), so Typography, Progress, Inputs and Buttons just work on it, in light and dark mode.
+ * The one "answer" card on a screen: a plain white card with a blue (or green) left accent. No saturated fill: text, buttons and inputs
+ * inside use the normal tokens.
  */
-export function AnswerPanel({ children, label, className, ...rest }: { children: ReactNode; label?: string; className?: string; 'aria-labelledby'?: string; 'data-testid'?: string }) {
+export function AnswerPanel({ children, label, className, tone = 'brand', ...rest }: { children: ReactNode; label?: string; className?: string; tone?: 'brand' | 'success'; 'aria-labelledby'?: string; 'data-testid'?: string }) {
   return (
-    <div className={cn('pp-panel rounded-2xl border p-5 shadow-[var(--shadow-card)] sm:p-6', className)} role={label || rest['aria-labelledby'] ? 'region' : undefined} aria-label={label} {...rest}>
-      <OnPanelContext.Provider value>{children}</OnPanelContext.Provider>
+    <div className={cn('rounded-xl border border-l-4 bg-card p-5 text-card-foreground shadow-[var(--shadow-card)] sm:p-6', tone === 'success' ? 'border-l-success' : 'border-l-brand', className)} role={label || rest['aria-labelledby'] ? 'region' : undefined} aria-label={label} {...rest}>
+      {children}
     </div>
   );
 }

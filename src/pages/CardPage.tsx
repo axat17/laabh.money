@@ -84,7 +84,7 @@ export default function CardPage() {
             <Flex wrap gap={8} style={{ margin: '12px 0' }}>
               <Tag style={{ margin: 0 }}>{card.annualFeeUsd ? `Yearly fee: ${usd(card.annualFeeUsd)}` : 'No yearly fee'}{card.firstYearAnnualFeeWaived ? ' (free the first year)' : ''}</Tag>
               {fresh}
-              {owned && <Tag color="gold" icon={<BadgeCheck {...ICON} />}>In my cards</Tag>}
+              {owned && <Tag color="blue" icon={<BadgeCheck {...ICON} />}>In my cards</Tag>}
             </Flex>
             <Button type={owned ? 'default' : 'primary'} ghost={owned} icon={owned ? <Minus size={16} aria-hidden="true" /> : <Plus size={16} aria-hidden="true" />} onClick={toggle}>{owned ? 'Remove from my cards' : 'Add to my cards'}</Button>
           </Col>

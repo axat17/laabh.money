@@ -15,7 +15,7 @@ import {
 } from '../../lib/admin';
 
 const when = (s: string | null | undefined) => (s ? new Date(s).toLocaleString() : 'Never');
-const STATUS_TAG: Record<string, string> = { published: 'green', draft: 'gold', archived: 'default', new: 'blue', done: 'green', spam: 'red' };
+const STATUS_TAG: Record<string, string> = { published: 'green', draft: 'warning', archived: 'default', new: 'blue', done: 'green', spam: 'red' };
 const json = (v: unknown) => JSON.stringify(v, null, 2);
 
 export default function AdminPage() {

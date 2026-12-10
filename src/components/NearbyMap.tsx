@@ -34,8 +34,8 @@ export interface NearbyMapProps {
 export default function NearbyMap({ origin, stores, isFav, onSelect }: NearbyMapProps) {
   const el = useRef<HTMLDivElement>(null);
   const [mode] = useTheme();
-  // map markers need real colours (not CSS variables): navy / ivory for "you" and for stores with one of your cards, champagne for saved stores
-  const p = useMemo(() => (mode === 'dark' ? { primary: '#F9F5E8', yellow: '#D7B57E' } : { primary: '#0B1B3B', yellow: '#D7B57E' }), [mode]);
+  // map markers need real colours (not CSS variables): blue for "you" and for stores with one of your cards, green for saved stores
+  const p = useMemo(() => (mode === 'dark' ? { primary: '#60A5FA', yellow: '#5FCB8A' } : { primary: '#2563EB', yellow: '#15703A' }), [mode]);
   const select = useRef(onSelect); select.current = onSelect;
   const fav = useRef(isFav); fav.current = isFav;
 

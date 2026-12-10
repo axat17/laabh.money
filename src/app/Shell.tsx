@@ -39,7 +39,7 @@ function AccountChip({ compact }: { compact?: boolean }) {
   } else if (authEnabled) { to = '/account'; icon = <UserRound size={18} aria-hidden="true" />; title = 'Sign in to sync'; sub = 'Your cards on every device'; label = 'Sign in to sync'; }
   return (
     <Link to={to} aria-label={compact ? label : undefined} className="m-3 flex min-h-12 items-center gap-3 rounded-xl border bg-background p-2 no-underline hover:bg-accent" style={compact ? { justifyContent: 'center' } : undefined}>
-      <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-accent text-gold-text">{icon}</span>
+      <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-accent text-brand-text">{icon}</span>
       {!compact && <span className="flex min-w-0 flex-col"><span className="truncate text-sm font-semibold">{title}</span><span className="truncate text-xs text-muted-foreground">{sub}</span></span>}
     </Link>
   );
@@ -56,7 +56,7 @@ function TabBar() {
           return (
             <li key={t.to} className="flex-1">
               <Link to={t.to} aria-current={on ? 'page' : undefined} className={cn('flex min-h-14 flex-col items-center justify-center gap-0.5 px-1 py-1.5 text-xs no-underline', on ? 'font-semibold text-foreground' : 'text-muted-foreground')}>
-                <span className={cn('flex h-7 w-12 items-center justify-center rounded-full transition-colors', on && 'bg-nav-active')}><t.icon size={20} strokeWidth={on ? 2.25 : 1.75} aria-hidden="true" className={on ? 'text-gold-text' : undefined} /></span>{t.label}
+                <span className={cn('flex h-7 w-12 items-center justify-center rounded-full transition-colors', on && 'bg-nav-active')}><t.icon size={20} strokeWidth={on ? 2.25 : 1.75} aria-hidden="true" className={on ? 'text-brand-text' : undefined} /></span>{t.label}
               </Link>
             </li>
           );
