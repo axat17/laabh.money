@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect } from 'react';
+import { RouteErrorBoundary } from './components/RouteErrorBoundary';
 import { Link as RouterLink, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
@@ -123,7 +124,7 @@ export default function App() {
       <FeedbackProvider>
       <Shell footer={<Footer />} banner={<SaveNotices />}>
         <ScrollTop />
-        <Suspense fallback={<PageSkeleton />}>
+        <RouteErrorBoundary><Suspense fallback={<PageSkeleton />}>
           <DataGate>
             {initialShare && <Suspense fallback={null}><IncomingShare initial={initialShare} /></Suspense>}
             <Routes>
@@ -166,7 +167,7 @@ export default function App() {
               <Route path="*" element={<NotFound />} />
             </Routes>
           </DataGate>
-        </Suspense>
+        </Suspense></RouteErrorBoundary>
       </Shell>
       </FeedbackProvider>
     </ToastProvider>

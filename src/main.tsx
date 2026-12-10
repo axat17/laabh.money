@@ -1,3 +1,4 @@
+import { freshReload } from './lib/recover';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { HashRouter } from 'react-router-dom';
@@ -34,6 +35,9 @@ createRoot(document.getElementById('root')!).render(
     </HashRouter>
   </StrictMode>,
 );
+
+// A screen file that no longer exists (stale offline copy after an update): clear saved copies and reload once.
+window.addEventListener('vite:preloadError', e => { e.preventDefault(); void freshReload(); });
 
 // Offline support (production website builds only; see src/sw-template.js). The native apps ship the files locally.
 if (import.meta.env.PROD && !isNative() && 'serviceWorker' in navigator) {
