@@ -131,3 +131,16 @@ export type SignupBonus = z.infer<typeof SignupBonus>;
 export type Merchant = z.infer<typeof Merchant>;
 export type CategoryId = z.infer<typeof CategoryId>;
 // Files: public/data/{cards,categories,merchants,currencies}.json and meta.json
+
+// src/data/airlines.json: each airline loyalty program -> airline name + alliance (for "book a different airline" paths).
+export const ALLIANCES = ['Star Alliance', 'oneworld', 'SkyTeam', 'none'] as const;
+export const AirlineEntry = z.object({
+  program: z.string().min(1),
+  airline: z.string().min(1),
+  alliance: z.enum(ALLIANCES),
+  verified: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  confidence: z.enum(['verified', 'from-training-needs-check']),
+  source: z.string().min(1),
+});
+export const AirlinesFile = z.array(AirlineEntry).min(1);
+export type AirlineEntry = z.infer<typeof AirlineEntry>;

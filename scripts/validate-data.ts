@@ -5,7 +5,7 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { z } from 'zod';
 import {
-  CardsFile, CategoriesFile, CurrenciesFile, MerchantsFile, Meta, CATEGORY_IDS, CardImagesFile,
+  CardsFile, CategoriesFile, CurrenciesFile, MerchantsFile, Meta, CATEGORY_IDS, CardImagesFile, AirlinesFile,
 } from '../src/lib/schema';
 import { isCommonsHost, isIssuerHost } from './images/hosts';
 import { SubscriptionsFile } from '../src/lib/v5/subscriptionsSchema';
@@ -113,6 +113,16 @@ export function validateAll(dir: string, now: Date = new Date()): { errors: stri
         if (cards && !card) errors.push(`subscriptions.json: ${s.id}: cardId "${c.cardId}" not in cards.json`);
         else if (card && !card.benefits.some(b => b.id === c.benefitId)) errors.push(`subscriptions.json: ${s.id}: ${c.cardId} has no benefit "${c.benefitId}"`);
       }
+    }
+  }
+  if (existsSync(join(subsPath, 'airlines.json'))) {
+    const air = load(subsPath, 'airlines.json', AirlinesFile, errors);
+    if (air) {
+      for (const d of dupes(air.map(a => a.program))) errors.push(`airlines.json: duplicate program "${d}"`);
+      for (const d of dupes(air.map(a => a.airline))) errors.push(`airlines.json: duplicate airline "${d}"`);
+      for (const a of air) if (!validDate(a.verified)) errors.push(`airlines.json: ${a.program}: invalid verified date`);
+      const known = new Set(air.map(a => a.program));
+      for (const c of currencies ?? []) for (const p of c.partners) if (p.type === 'airline' && !known.has(p.name)) errors.push(`airlines.json: missing program "${p.name}" (partner of ${c.id})`);
     }
   }
   if (existsSync(join(subsPath, 'learn.json'))) load(subsPath, 'learn.json', LearnFile, errors); // Learn topics (Debt & loans)

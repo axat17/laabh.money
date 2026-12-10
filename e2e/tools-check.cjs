@@ -94,6 +94,11 @@ const PAGES = {
     await page.getByLabel('Which airline or hotel do you like?').fill('Hyatt');
     const t = await mainText(page);
     ok(/Hyatt/.test(t) && /become/.test(t), 'transfers: search finds a hotel with plain ratio words');
+    await page.getByText('Book a different airline').first().waitFor();
+    await page.getByLabel(/Which airline do you want to fly/).fill('United');
+    await page.getByRole('option', { name: 'United' }).click();
+    const t2 = await mainText(page);
+    ok(/Which of my points can get me onto United\?/.test(t2) && /Check the airline’s site for seats and price/.test(t2), 'transfers: pick an airline shows paths and the warning');
   },
 };
 let shot = async () => {};

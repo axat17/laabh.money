@@ -1,0 +1,186 @@
+[
+ {
+  "program": "ANA Mileage Club",
+  "airline": "ANA",
+  "alliance": "Star Alliance",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Air Canada Aeroplan",
+  "airline": "Air Canada",
+  "alliance": "Star Alliance",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Avianca LifeMiles",
+  "airline": "Avianca",
+  "alliance": "Star Alliance",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Singapore KrisFlyer",
+  "airline": "Singapore Airlines",
+  "alliance": "Star Alliance",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Turkish Miles&Smiles",
+  "airline": "Turkish Airlines",
+  "alliance": "Star Alliance",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "United MileagePlus",
+  "airline": "United",
+  "alliance": "Star Alliance",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "TAP Air Portugal Miles&Go",
+  "airline": "TAP Air Portugal",
+  "alliance": "Star Alliance",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "American AAdvantage",
+  "airline": "American Airlines",
+  "alliance": "oneworld",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "British Airways Executive Club",
+  "airline": "British Airways",
+  "alliance": "oneworld",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Cathay Pacific Asia Miles",
+  "airline": "Cathay Pacific",
+  "alliance": "oneworld",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Finnair Plus",
+  "airline": "Finnair",
+  "alliance": "oneworld",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Iberia Plus",
+  "airline": "Iberia",
+  "alliance": "oneworld",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Qantas Frequent Flyer",
+  "airline": "Qantas",
+  "alliance": "oneworld",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Qatar Privilege Club",
+  "airline": "Qatar Airways",
+  "alliance": "oneworld",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Alaska Atmos Rewards",
+  "airline": "Alaska Airlines",
+  "alliance": "oneworld",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Delta SkyMiles",
+  "airline": "Delta",
+  "alliance": "SkyTeam",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Air France-KLM Flying Blue",
+  "airline": "Air France-KLM",
+  "alliance": "SkyTeam",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Emirates Skywards",
+  "airline": "Emirates",
+  "alliance": "none",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Etihad Guest",
+  "airline": "Etihad",
+  "alliance": "none",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "JetBlue TrueBlue",
+  "airline": "JetBlue",
+  "alliance": "none",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Southwest Rapid Rewards",
+  "airline": "Southwest",
+  "alliance": "none",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Virgin Atlantic Flying Club",
+  "airline": "Virgin Atlantic",
+  "alliance": "none",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ },
+ {
+  "program": "Aer Lingus AerClub",
+  "airline": "Aer Lingus",
+  "alliance": "none",
+  "verified": "2026-12-10",
+  "confidence": "from-training-needs-check",
+  "source": "alliance websites; confirm before moving points"
+ }
+]
