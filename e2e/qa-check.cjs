@@ -130,7 +130,7 @@ async function numbersMatch(browser) {
   await solo.page.goto(url('/which-card/other'));
   await solo.page.getByTestId('answer-per100').waitFor();
   const t = await solo.page.locator('main').innerText();
-  ok(/^\$1\.50\s+back for every \$100/.test(await solo.page.getByTestId('answer-per100').innerText()), 'lone Freedom Unlimited: $1.50 per $100 on everything else');
+  ok(/^\$1\.50\s+estimated back for every \$100/.test(await solo.page.getByTestId('answer-per100').innerText()), 'lone Freedom Unlimited: $1.50 per $100 on everything else');
   ok(!/Freedom Flex, would give about \$5/.test(t), 'rotating donation bonus is not shown as "everything else"');
   await solo.ctx.close();
 }

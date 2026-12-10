@@ -110,8 +110,8 @@ export default function ComparePage() {
         <PictureNote />
         {picking !== null && <Block><CardPicker label={`Pick card ${picking + 1}`} onPick={c => pick(picking, c)} exclude={ids} /></Block>}
 
-        <Block title="Fees, free money and welcome offer" description="Yearly fee and free money are separate from reward rates. Credits only count if you use them.">
-          <CmpTable caption="Fees, credits and welcome offer" a={a} b={b} groups={[
+        <Block title="Fees, free money and welcome offer" description="Yearly fee and free money are separate from reward rates. Free money only counts if you use it.">
+          <CmpTable caption="Fees, free money and welcome offer" a={a} b={b} groups={[
             { title: 'Yearly fee', rows: [{ key: 'fee', icon: <TileIcon icon={Receipt} size={28} />, label: 'Yearly fee', a: { text: dollars(a.annualFeeUsd) }, b: { text: dollars(b.annualFeeUsd) }, win: winner(a.annualFeeUsd, b.annualFeeUsd, false) }] },
             { title: 'Free money you can use', rows: [{ key: 'free', icon: <TileIcon icon={Gift} size={28} />, label: 'Free money each year', a: { text: dollars(free(a)), note: 'If you use all of it' }, b: { text: dollars(free(b)), note: 'If you use all of it' }, win: winner(free(a), free(b)) }] },
             { title: 'Welcome offer', rows: [{ key: 'bonus', icon: <TileIcon icon={PartyPopper} size={28} />, label: 'Welcome bonus', a: { text: bonus(a) }, b: { text: bonus(b) } }] },
