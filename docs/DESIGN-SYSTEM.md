@@ -1,15 +1,15 @@
 # Design system
 
-shadcn/ui + Tailwind CSS v4 with the v5 "plain" brand in [BRAND-V2.md](BRAND-V2.md). No Ant Design.
+MUI (`@mui/material`) as the component library, with PerkPilot's own brand ("plain on MUI", [BRAND-V2.md](BRAND-V2.md) v6) expressed **only through the theme**. No Ant Design, Tailwind, shadcn or Radix.
 
-- Tokens: `src/styles/theme.css` only (CSS variables for light `:root` and `.dark`, mapped into Tailwind with `@theme inline`). Never hard-code colours in components.
-- Primitives: shadcn components (Radix) in `src/components/ui`; `cn()` in `src/lib/utils.ts`. `src/components/kit.tsx` is a thin prop-compatible layer used by pages.
-- Font: Inter only (no serif), self-hosted via @fontsource-variable/inter. Headings use `.h-display` (semibold, slightly tight).
-- Colour tokens: `--primary`/`--brand` blue for actions, `--brand-text` for small blue text, `--success` green (money earned/done), `--warning` amber (approaching), `--destructive` red. No gold, gradients or glow. Radii 8-12px.
-- Answer screens use one `AnswerPanel` (`src/components/blocks.tsx`): a white bordered card with a blue (or `tone="success"` green) left edge. One filled primary button per screen.
-- Tables (Compare): real `<table>` with row headers, group header rows and a sticky first column, inside `.tablewrap` (scrolls sideways on narrow screens).
-- Screenshots: `node e2e/shots.cjs [baseUrl] [outDir] [prefix]` writes the v12 set.
-- App-specific pieces: `CardArt`, `Logo`, and wrappers in `src/components/common.tsx` and `blocks.tsx`.
-- Icons: lucide-react, tree-shaken through `src/components/icons.ts`.
-- Keep the first download small: lazy routes, no heavy libs in the entry chunk (budget 230 KB gzip).
+- **Theme-only rule:** all colour, type, shape and component defaults live in `src/theme/theme.ts` (`createTheme`, light and dark colour schemes, CSS variables). Components never hard-code colours; they use stock MUI components with palette keys (`primary.main`, `text.secondary`, `success.main` ...) and minimal `sx` for spacing and layout. No `.css` files in `src` (print and focus-ring rules are theme overrides).
+- **Modes:** `AppTheme` (ThemeProvider + CssBaseline) with system / light / dark, saved under `perkpilot.theme`; `src/theme/mode.ts` wraps `useColorScheme`. `index.html` sets `data-mui-color-scheme` before first paint.
+- **Font:** Figtree only, self-hosted via `@fontsource/figtree` (no external font requests).
+- **Icons:** `@mui/icons-material`, always path imports (`@mui/icons-material/Add`), never the barrel.
+- **Components:** stock MUI. Thin helpers only: `src/components/common.tsx` (Page, PageHeader, Section, EmptyState, Details, LinkButton, toasts, NumField, BarList) and `src/features/tools/shared.tsx`. App-specific pieces: `CardArt`, `Logo`.
+- **Answer screens:** the Which card answer is one solid primary card (the only bold surface). One contained button per screen.
+- **Tables (Compare, debt schedules):** real MUI `Table` with row headers and group header rows, inside a scrollable `TableContainer`.
+- **Contrast:** `src/theme/theme.test.ts` checks every text/background pair in both schemes (AA); axe runs in `e2e/a11y-check.cjs` (light and dark).
+- **Bundle budget:** initial JS <= 290 KB gzip (entry chunk). Routes are `React.lazy`; the map is its own lazy chunk.
+- Screenshots: `node e2e/shots.cjs [baseUrl] [outDir] [prefix]` writes the v13 set.
 - Plain-language rules: [UX-SPEC.md](UX-SPEC.md).

@@ -1,25 +1,39 @@
-# PerkPilot brand: v5 "plain" (BINDING), on shadcn/ui + Tailwind CSS v4
+# PerkPilot brand: v6 "plain on MUI" (BINDING)
 
-**v5 "plain" is the binding brand. v4 (Midnight, Ivory & Champagne) and everything below it are superseded and must not be followed.** The owner rejected gold, navy panels and serif type as "very Donald Trumpy". Tokens live in ONE place: `src/styles/theme.css` (`:root` light, `.dark` dark). Components: shadcn/ui (Radix) in `src/components/ui`, Tailwind v4, lucide-react icons, ONE self-hosted font (Inter).
+**v6 is the binding brand.** It keeps the v5 plain look (white and warm-neutral surfaces, near-black ink, one restrained blue accent, flat, no gold, no gradients, no glow) and moves the whole UI onto stock MUI (`@mui/material`). MUI is only the component library. It is NOT a Material or Google look: every colour, the typeface, the shape and the component defaults come from our own theme in `src/theme/theme.ts`. v5 and everything below it are superseded.
 
-## v5 promise
+## v6 rules
+- Pages compose stock MUI components (AppBar, Drawer, BottomNavigation, Card, Button, TextField, Autocomplete, Tabs, Accordion, Dialog, Table, Alert, Slider, Switch ...). No custom component library, no `.css` files, no Tailwind, no shadcn. Styling comes only from the theme (light + dark via CSS variables, `data-mui-color-scheme`) plus minimal `sx` for spacing and layout.
+- Thin composition helpers only: `src/components/common.tsx` (Page, PageHeader, Section, EmptyState, Details, toasts, NumField, BarList) and `src/features/tools/shared.tsx`.
+- Colour: single source `palettes` in `src/theme/theme.ts`; AA is enforced by `src/theme/theme.test.ts`. Light: page #F6F6F4, paper #FFFFFF, ink #0F172A, muted #596273, divider #E3E3DF, input border #868B95. Primary #2563EB for fills, #1D4ED8 for small blue text. Green #15703A (money earned only), amber #8A4B00 (deadlines), red #B42318 (errors). Dark: page #0B0B0C, paper #141414, text #F4F4F5, muted #A1A1AA, primary #60A5FA (text #7DB4FB), green #5FCB8A, amber #F2B65C, red #F87171.
+- Type: Figtree (self-hosted via @fontsource/figtree, OFL), one family. h1 1.75rem/600, h2 1.25rem/600, h3 1.0625rem/600, body 1rem. Sentence case, no ALL-CAPS tracked labels, buttons are not upper-cased.
+- Shape: `theme.shape.borderRadius` 10 px. Cards are outlined (1px hairline), Paper and Button have no elevation. No shadows, gradients or glow.
+- Boldness is spent in ONE place: the Which card answer is a solid primary-blue card. Everything else stays quiet. One filled (contained) button per screen at most.
+- Layout: permanent left Drawer on desktop (Home / Tools / Money, List subheaders), top AppBar with search and theme toggle, BottomNavigation on phones with a temporary Drawer for the rest. Touch targets >= 44px on phones.
+- Logo: flat geometric "P" (`src/components/logoMark.ts`). Tagline: **Make every swipe count.**
+- Voice: plain active sentences, sentence case. Banned in UI copy: "wallet", "benefits" (use "cards you have", "free money"). Never show invented values; show empty states with a next step.
+- Static SEO pages (`scripts/seo`) stay plain HTML with their own small CSS; they only share the colours and the font name.
+
+## Superseded v5 "plain" (historical, replaced by v6 above; colours and layout carried over)
+
+### v5 promise
 - Tagline: **Make every swipe count.** (app, index.html meta, manifest, SEO pages, README, OG image, logo lockup)
 - No eyebrow lines, no serif headline. Home H1 is a modest sans heading; the search box comes first.
 
-## v5 colour (all in theme.css; AA enforced by `src/styles/tokens.test.ts`)
+### v5 colour
 - Light: page #F6F6F4 (very light warm grey), surfaces #FFFFFF, ink #0F172A, muted text #596273, borders #E3E3DF, control borders #868B95 (>= 3:1).
 - ONE accent blue: #2563EB for fills, buttons, focus ring, bars and icons; #1D4ED8 (`brand-text`) for small blue text (AA 4.5:1).
 - Green #15703A only for money earned / completed. Amber #8A4B00 for approaching deadlines. Red #B42318 for errors / urgent.
 - Dark: page #0B0B0C, surfaces #141414, text #F4F4F5, muted #A1A1AA, accent #60A5FA (text #7DB4FB), green #5FCB8A, amber #F2B65C, red #F87171.
 - No gold / champagne, no gradients, no glow, shadows are a single 1px hairline. Radii 8-12px (`--radius` .75rem; xl and 2xl are the same as lg). No large saturated panels: the "answer" element (`AnswerPanel`) is a white bordered card with a 4px blue (or green) left edge.
 
-## v5 logo
+### v5 logo
 A flat geometric "P" (stem + round bowl with a D-shaped counter), one colour, no chip, swoosh, pencil, card, gradient or stroke. Path in `src/components/logoMark.ts` (single source for `Logo.tsx` and `scripts/brand/gen.ts`). Wordmark "PerkPilot" in Inter Bold, one colour. Mark colour: #2563EB on light, #60A5FA on dark; app icon = white P on a #2563EB tile; works in monochrome and at 16px. `npm run gen:icons` regenerates the lockups (with tagline), one-colour dark lockup, app icon, favicon, PWA 192/512/maskable, apple-touch, OG image and the Capacitor / Android / iOS icon and splash sources.
 
-## v5 layout
+### v5 layout
 Desktop: slim sidebar grouped Home / Tools / Money. Mobile: bottom tab bar. Touch targets >= 44px. Home order: search ("Where are you shopping today?" + "Find my best card"), expiring free money + "Which card should I use?" module, compact cards preview with "View all cards", two compact totals (labelled with their period), then secondary insights. Answers always state their basis (usual rate, before caps, points valuation) and show the card's "last verified" date.
 
-## v5 voice
+### v5 voice
 Banned in UI copy: "wallet", "benefits" (use "cards you have", "free money"). Never show invented values; show empty states.
 
 ---

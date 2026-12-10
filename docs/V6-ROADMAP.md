@@ -23,4 +23,4 @@ Then deploy as ONE release. After that, in this order (each wave: build → vite
 13. Browser extension (Chrome/Edge/Firefox) showing best card on supported store sites; fully local; store-review notes.
 
 ## Each wave must include
-Legal/privacy updates, a11y (axe), 320px, dark mode, screenshots, docs, tests, bundle budget (initial ≤ 230 KB gz), and a deploy with CI green.
+Legal/privacy updates, a11y (axe), 320px, dark mode, screenshots, docs, tests, bundle budget (initial ≤ 290 KB gz), and a deploy with CI green.
