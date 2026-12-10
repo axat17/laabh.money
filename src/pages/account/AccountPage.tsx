@@ -146,7 +146,7 @@ function MfaChallenge({ auth }: { auth: UseAuth }) {
 export function syncLine(sync: Pick<UseSync, 'status' | 'lastSyncedAt' | 'pending'>, now = Date.now()): string {
   if (sync.status === 'syncing') return 'Saving to your account…';
   if (sync.status === 'offline') return 'You’re offline. We’ll save when you’re back online.';
-  if (sync.status === 'error') return 'We couldn’t save just now. Try “Sync now”.';
+  if (sync.status === 'error') return 'We couldn’t save just now. Try “Save now”.';
   if (sync.status === 'disabled') return 'Sync is off on this device.';
   if (!sync.lastSyncedAt) return sync.pending ? 'Waiting to save…' : 'Your cards are saved to your account.';
   const min = Math.round((now - sync.lastSyncedAt) / 60000);
@@ -214,7 +214,7 @@ function SignedIn({ auth }: { auth: UseAuth }) {
         <Typography.Title level={2} className="h-display" style={{ fontSize: 22, margin: 0, overflowWrap: 'anywhere' }}>{auth.user?.email}</Typography.Title>
         <Typography.Paragraph type="secondary" role="status" style={{ marginTop: 4 }}><CloudCheck size={16} {...ICON} /> {syncLine(sync)}</Typography.Paragraph>
         <Flex gap={8} wrap>
-          <Button type="primary" icon={<RefreshCw size={18} {...ICON} />} loading={sync.status === 'syncing'} onClick={() => sync.syncNow()} disabled={!sync.enabled}>Sync now</Button>
+          <Button type="primary" icon={<RefreshCw size={18} {...ICON} />} loading={sync.status === 'syncing'} onClick={() => sync.syncNow()} disabled={!sync.enabled}>Save now</Button>
           <Button ghost icon={<LogOut size={18} {...ICON} />} onClick={() => auth.signOut()}>Sign out</Button>
         </Flex>
       </AnswerPanel>
@@ -246,7 +246,7 @@ export default function AccountPage() {
   );
   return (
     <Page narrow>
-      <PageHeader title="My account" what={auth.user ? 'Your cards are saved to your account and sync to your other devices.' : 'Optional. Sign in to keep your cards in sync on all your devices. Without an account, cards stay on this device.'} />
+      <PageHeader title="My account" what={auth.user ? 'Your cards are saved to your account and appear on your other devices.' : 'Optional. Sign in to keep your cards saved and available on all your devices. Without an account, cards stay on this device.'} />
       <Messages auth={auth} />
       {body}
     </Page>

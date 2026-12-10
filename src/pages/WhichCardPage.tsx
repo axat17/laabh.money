@@ -82,7 +82,7 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0 }: { rows: Rate
 }
 
 /** "Search for a store": a search box with a pick-list over every store we know (3,000+; the list shows the best 50). */
-export function StoreSearch({ onPick, label = 'Search for a store (like Costco, Uber, Amazon)', id = 'store-search', initial = '' }: { onPick: (m: Merchant) => void; label?: string; id?: string; initial?: string }) {
+export function StoreSearch({ onPick, label = 'Search for a store: type the store name (like Costco, Uber, Amazon)', id = 'store-search', initial = '' }: { onPick: (m: Merchant) => void; label?: string; id?: string; initial?: string }) {
   const { merchants, categoryById } = useData();
   const [text, setText] = useState(initial);
   const q = useDeferredValue(text);

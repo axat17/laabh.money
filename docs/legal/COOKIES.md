@@ -26,7 +26,7 @@ The exact key names may change as the Service is updated, but any new item will 
 
 - **The website host (GitHub Pages or Cloudflare Pages)**, does not set tracking cookies through PerkPilot (its optional Web Analytics is cookieless), but it may log technical data such as IP addresses when it serves pages (see the [Privacy Policy](PRIVACY.md)).
 - **Supabase** (only if you sign in) stores your session in your device's local storage as described above.
-- **OpenStreetMap Overpass API** (only if you tap "Stores near me") receives a direct request from your device; PerkPilot does not set any cookies for it.
+- **OpenStreetMap Overpass API** (only if you tap "Stores near me") is asked through our Supabase relay (or directly from your device if the relay is down); PerkPilot does not set any cookies for it.
 - **OpenFreeMap** (only if you tap "Show map") receives direct requests for map tiles from your device, with your IP address. PerkPilot sets no cookies for it and the map software does not store anything about you.
 - **Card issuers' image servers** (unless you switch off **More, Show real card pictures**) receive a direct request from your browser for each card picture shown, with your IP address and browser details. PerkPilot sets no cookies for these requests and sends no information about your wallet; the issuer's own cookie and privacy policies apply to its servers. We do not cache these pictures on your device.
 - **Store alerts (apps only)** keep your switch, quiet hours and the times of recent alerts in the app's private storage on your phone (and your favourite stores with your saved cards). They are strictly necessary for the feature you turned on and are never sent anywhere.

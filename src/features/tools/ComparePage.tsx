@@ -24,7 +24,7 @@ interface CmpRow { key: string; icon: React.ReactNode; label: React.ReactNode; a
 function CmpTable({ caption, a, b, groups, className }: { caption: string; a: Card; b: Card; groups: { title?: string; rows: CmpRow[] }[]; className?: string }) {
   return (
     <div className="tablewrap" tabIndex={0} role="region" aria-label={caption}>
-      <table className={className} style={{ minWidth: 340 }}>
+      <table className={className}>
         <caption className="sr-only">{caption}</caption>
         <thead>
           <tr>
@@ -91,7 +91,7 @@ export default function ComparePage() {
             {ya === yb ? 'They come out about the same for you.' : <>The {shortName(ya > yb ? a : b)} comes out about <span style={{ color: spark }}>{dollars(Math.abs(ya - yb))}</span> a year ahead.</>}
           </Typography.Paragraph>
           <Typography.Paragraph data-testid="cmp-assumptions" type="secondary" className="text-sm">
-            Assumptions: you use only that card for {isDefault ? 'typical family spending' : 'your spending profile'}. Yearly value = rewards earned (points at a careful dollar value) + {pct}% of its free money (credits) − its yearly fee. {shortName(a)} about {dollars(ya)}, {shortName(b)} about {dollars(yb)} a year. <Link to="/planner" className="underline">Change what you spend</Link>
+            Assumptions: you use only that card for {isDefault ? 'typical family spending' : 'your spending profile'}. Yearly value = rewards earned (points at a careful dollar value) + {pct}% of its free money − its yearly fee. {shortName(a)} about {dollars(ya)}, {shortName(b)} about {dollars(yb)} a year. <Link to="/planner" className="underline">Change what you spend</Link>
           </Typography.Paragraph>
         </ToolResult>
 
@@ -110,10 +110,10 @@ export default function ComparePage() {
         <PictureNote />
         {picking !== null && <Block><CardPicker label={`Pick card ${picking + 1}`} onPick={c => pick(picking, c)} exclude={ids} /></Block>}
 
-        <Block title="Fees, free money and welcome offer" description="Yearly fee and credits are separate from reward rates. Credits only count if you use them.">
+        <Block title="Fees, free money and welcome offer" description="Yearly fee and free money are separate from reward rates. Credits only count if you use them.">
           <CmpTable caption="Fees, credits and welcome offer" a={a} b={b} groups={[
             { title: 'Yearly fee', rows: [{ key: 'fee', icon: <TileIcon icon={Receipt} size={28} />, label: 'Yearly fee', a: { text: dollars(a.annualFeeUsd) }, b: { text: dollars(b.annualFeeUsd) }, win: winner(a.annualFeeUsd, b.annualFeeUsd, false) }] },
-            { title: 'Credits (free money)', rows: [{ key: 'free', icon: <TileIcon icon={Gift} size={28} />, label: 'Free money each year', a: { text: dollars(free(a)), note: 'If you use all of it' }, b: { text: dollars(free(b)), note: 'If you use all of it' }, win: winner(free(a), free(b)) }] },
+            { title: 'Free money you can use', rows: [{ key: 'free', icon: <TileIcon icon={Gift} size={28} />, label: 'Free money each year', a: { text: dollars(free(a)), note: 'If you use all of it' }, b: { text: dollars(free(b)), note: 'If you use all of it' }, win: winner(free(a), free(b)) }] },
             { title: 'Welcome offer', rows: [{ key: 'bonus', icon: <TileIcon icon={PartyPopper} size={28} />, label: 'Welcome bonus', a: { text: bonus(a) }, b: { text: bonus(b) } }] },
             { title: 'Other', rows: [{ key: 'fx', icon: <TileIcon icon={Globe} size={28} />, label: 'Extra fee in other countries', a: { text: a.foreignTxFeePct ? `${a.foreignTxFeePct}%` : 'None' }, b: { text: b.foreignTxFeePct ? `${b.foreignTxFeePct}%` : 'None' }, win: winner(a.foreignTxFeePct, b.foreignTxFeePct, false) }] },
           ]} />

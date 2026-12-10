@@ -9,7 +9,7 @@
 > - **No account? Your cards stay on your device.** What you pick is saved in your browser or app. We can't see it.
 > - **Account is optional.** If you make one, we keep your email, a scrambled form of your password (we never see the real one), and your card list so it can sync.
 > - **You can delete it.** Tap "Delete my account" in the app. Your account and saved cards are erased.
-> - **"Stores near me" is optional.** Only when you tap it, we send a rough location (about 1 km) to OpenStreetMap to find shops. We don't keep it.
+> - **"Stores near me" is optional.** Only when you tap it, we send a rough location (about 1 km) to our own small relay (a Supabase function), which asks OpenStreetMap to find shops. The relay doesn't store or log it; it only keeps the answer for a day, by area.
 > - **The map is optional too.** Only when you tap "Show map", your device downloads map pictures from OpenFreeMap. They see your internet address and which map areas you look at, not your cards.
 > - **Store alerts (apps only) stay on your phone.** The stores you save as favourites, and the background location check that makes alerts work, never leave your phone. We keep no location history and send none anywhere. (If you sign in and sync, only the stores you chose are synced, never your location.)
 > - **Never type your card number or bank password here.** We will never ask for them.
@@ -65,8 +65,8 @@ If you choose to create an account, we use **Supabase** (a database and authenti
 This feature runs **only when you tap it** and, where required, after your browser or phone asks for your permission.
 
 - Your device's location is **rounded to about 1 kilometer** (about 0.6 miles) on your device before anything is sent.
-- The rounded location is sent directly from your device to the public **OpenStreetMap Overpass API** to find nearby shops and places. The Overpass server receives the request along with your IP address, as with any web request.
-- **We do not receive or store your location.** Results are kept only in memory on your device while you use the page.
+- The rounded location is sent from your device to a small relay function we run on **Supabase**, which asks the public **OpenStreetMap Overpass API** for nearby shops and places and returns the answer. The relay receives your IP address as any web server does, but we do not store or log your location. It keeps the shop list for that rounded area in memory for up to a day so repeat lookups are fast. If the relay is unavailable, your device asks the Overpass API directly, and the Overpass server then receives the request along with your IP address.
+- **We do not store your location.** Results are kept only in memory on your device while you use the page.
 - The Overpass API and OpenStreetMap have their own privacy policies (linked in Section 7).
 
 **Map (optional).** The map loads only when you tap "Show map". Your device then requests map tiles directly from **OpenFreeMap** (tiles.openfreemap.org), which receives your IP address and the coordinates of the tiles you view (a map area, not your exact position; the rounded position and the stores are drawn on your device and are never sent to the tile host). Before you tap, no map host is contacted.

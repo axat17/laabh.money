@@ -62,7 +62,7 @@ describe('AccountPage', () => {
     auth.current = base({ user: { id: 'u', email: 'pat@example.com', emailVerified: true }, emailVerified: true });
     view();
     expect(screen.getByText('pat@example.com')).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'Sync now' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Save now' })).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Delete my account and data' }));
     const del = await screen.findByRole('button', { name: 'Delete forever' });
     expect((del as HTMLButtonElement).disabled).toBe(true);

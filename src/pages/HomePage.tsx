@@ -154,7 +154,7 @@ function NextOpportunity({ inst, today }: { inst: Inst; today: string }) {
         <Typography.Title level={2} className="h-display text-lg leading-7">{title}</Typography.Title>
         <Typography.Paragraph type="secondary">{body}</Typography.Paragraph>
       </div>
-      <div><LinkButton to={to} type={next ? 'primary' : 'default'} icon={<ArrowRight {...ICON} />} iconPlacement="end">{cta}</LinkButton></div>
+      <div><LinkButton to={to} type="default" icon={<ArrowRight {...ICON} />} iconPlacement="end">{cta}</LinkButton></div>
     </div>
   );
 }
@@ -276,7 +276,7 @@ function Dashboard() {
       </header>
       <HomeSearch />
       <div className="grid items-start gap-4 lg:grid-cols-2">
-        <div className="flex flex-col gap-6"><NextOpportunity inst={inst} today={today} /><WalletRow /></div>
+        <div className="flex min-w-0 flex-col gap-6"><NextOpportunity inst={inst} today={today} /><WalletRow /></div>
         <QuickAnswers today={today} />
       </div>
       <div className="grid grid-cols-2 gap-3 sm:gap-4">
