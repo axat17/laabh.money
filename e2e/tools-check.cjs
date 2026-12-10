@@ -32,6 +32,38 @@ const mainText = page => page.locator('main').innerText();
 const money = async (page, testid) => Number((await page.getByTestId(testid).first().innerText()).replace(/[^0-9.]/g, ''));
 
 const PAGES = {
+  '/budget': async (page, tag) => {
+    const left = page.getByTestId('budget-left');
+    if (await page.getByRole('button', { name: 'Set up budget' }).count()) {
+      await page.getByRole('button', { name: 'Set up budget' }).click();
+      await page.getByTestId('budget-setup-total').waitFor();
+      ok(/\$2,000 a month/.test(await page.getByTestId('budget-setup-total').innerText()), 'budget: setup adds up the starter categories');
+      await page.getByRole('button', { name: 'Save budget' }).click();
+    }
+    await left.waitFor();
+    ok(/\$2,000 left to spend/.test(await left.innerText()), 'budget: shows the whole budget left to spend');
+    await page.getByRole('button', { name: 'Add spending' }).click();
+    const amt = page.getByRole('textbox', { name: 'Amount in dollars' });
+    ok(await amt.evaluate(el => el === document.activeElement), 'budget: amount field is focused when the sheet opens');
+    await amt.fill('12.50'); await amt.press('Enter');
+    await page.getByText(/\$1,987\.50 left to spend/).waitFor();
+    ok(true, 'budget: Enter saves and the amount left goes down');
+    await shot(page, 'budget', tag);
+    await page.getByRole('button', { name: /^Groceries, .*See spending/ }).click();
+    await page.getByTestId('budget-cat-left').waitFor();
+    ok(await page.getByTestId('budget-best-card').count() === 1, 'budget: category shows the best card for it');
+    await page.getByRole('button', { name: /^Edit \$12\.50/ }).click();
+    const amt2 = page.getByRole('textbox', { name: 'Amount in dollars' });
+    await amt2.fill('20'); await page.getByRole('button', { name: 'Save', exact: true }).click();
+    await page.getByText(/\$580 left/).first().waitFor();
+    ok(true, 'budget: editing an entry updates the amount left');
+    await page.getByRole('button', { name: /^Delete \$20/ }).click();
+    await page.getByText(/\$600 left/).first().waitFor();
+    await page.getByRole('button', { name: 'Undo' }).click();
+    await page.getByText(/\$580 left/).first().waitFor();
+    ok(true, 'budget: delete then Undo brings the entry back');
+    await page.getByRole('button', { name: 'Back to budget' }).click();
+  },
   '/planner': async (page, tag) => {
     await page.getByText(/With your cards you’d get about/).waitFor();
     ok(await page.getByRole('button', { name: /Typical family/ }).getAttribute('aria-pressed') === 'true', 'planner: Typical family preset is the default');

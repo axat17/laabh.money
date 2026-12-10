@@ -22,6 +22,7 @@ Then deploy as ONE release. After that, in this order (each wave: build → vite
 12. Home-screen widgets (iOS WidgetKit + Android App Widget) showing best card per chosen category from on-device data.
 13. Browser extension (Chrome/Edge/Firefox) showing best card on supported store sites; fully local; store-review notes.
 14. Done: "Book a different airline" on /transfers: 1- and 2-step (same-alliance) points paths from src/data/airlines.json via src/lib/tools/paths.ts (no prices/availability; data needs check).
+15. Done: Budget (/budget): a simple monthly budget you type in (no bank links). Starter categories, "left to spend", per-category bars, best-card hint per category from your own cards. Pure logic in src/lib/budget/, page in src/features/budget/, on-device only (`perkpilot.budget.v1`); not in backups, share links or account sync (kept separate on purpose).
 
 ## Each wave must include
 Legal/privacy updates, a11y (axe), 320px, dark mode, screenshots, docs, tests, bundle budget (initial ≤ 290 KB gz), and a deploy with CI green.

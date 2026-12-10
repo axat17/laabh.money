@@ -16,7 +16,7 @@ import PinIcon from '@mui/icons-material/PlaceOutlined';
 import CalcIcon from '@mui/icons-material/Calculate';
 import BulbIcon from '@mui/icons-material/LightbulbOutlined';
 import AppsIcon from '@mui/icons-material/Apps';
-import { TABS, type NavItem } from './nav';
+import { MORE_NAV, TABS, type NavItem } from './nav';
 import { DEBT_NAV } from './debtNav';
 
 const HOME: NavItem[] = [
@@ -34,6 +34,7 @@ const TOOLS: NavItem[] = [
 ];
 const MONEY: NavItem[] = [
   ...DEBT_NAV.filter(d => d.to !== '/learn'),
+  MORE_NAV.find(n => n.to === '/budget')!,
   { to: '/calendar', label: 'Reminders calendar', short: 'Calendar', icon: CalendarIcon },
   DEBT_NAV.find(d => d.to === '/learn')!,
 ];

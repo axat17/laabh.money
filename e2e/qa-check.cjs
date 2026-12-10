@@ -244,7 +244,7 @@ async function navigation(browser) {
 
 // Banned words (docs/UX-SPEC.md) on EVERY page, outside opened-on-demand details. "credit card" is fine.
 const BANNED = /\b(benefits?|credits?(?! cards?)|perks?|multipliers?|\d+(\.\d+)?x|earn rate|cpp|cents per point|valuation|currency|currencies|membership rewards|ultimate rewards|period|monthly|quarterly|semi-?annual|anniversary|open date|annual fee|net value|wallet|merchants?|export|import|share link|rotating|sign-up bonus|transfer partners?|missed)\b|\.ics/ig;
-const ALL_ROUTES = ['/', '/add', '/which-card', '/which-card/groceries', '/which-card/store/costco', '/free-money', '/more', '/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers', '/worth-it', '/more-to-get', '/report', '/subscriptions', '/card/amex-gold', '/card/citi-double-cash', '/backup', '/about', '/faq', '/privacy', '/methodology', '/disclaimer', '/calendar', '/nope'];
+const ALL_ROUTES = ['/', '/add', '/which-card', '/which-card/groceries', '/which-card/store/costco', '/free-money', '/more', '/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers', '/worth-it', '/more-to-get', '/report', '/subscriptions', '/budget', '/card/amex-gold', '/card/citi-double-cash', '/backup', '/about', '/faq', '/privacy', '/methodology', '/disclaimer', '/calendar', '/nope'];
 async function kidWords(browser) {
   console.log('\n== Kid test: plain words on every page');
   for (const cards of [[], RAVI]) {

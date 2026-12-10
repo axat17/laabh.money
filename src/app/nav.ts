@@ -21,6 +21,7 @@ import SaveIcon from '@mui/icons-material/SaveOutlined';
 import ScaleIcon from '@mui/icons-material/Balance';
 import SparklesIcon from '@mui/icons-material/AutoAwesome';
 import AccountIcon from '@mui/icons-material/AccountCircleOutlined';
+import SavingsIcon from '@mui/icons-material/SavingsOutlined';
 import PinIcon from '@mui/icons-material/PlaceOutlined';
 import { TOOLS } from '../features/tools/registry';
 import { authEnabled } from '../lib/auth/config';
@@ -41,6 +42,7 @@ export const MORE_NAV: NavItem[] = [
   { to: '/more-to-get', label: 'More you can get', short: 'More to get', icon: BulbIcon, desc: 'Easy ways to get more from the cards you already have.' },
   { to: '/subscriptions', label: 'Subscriptions', short: 'Subscriptions', icon: RepeatIcon, desc: 'See which card pays for Netflix, Uber One and more.' },
   { to: '/report', label: 'Month & year report', short: 'Report', icon: ReportIcon, desc: 'A one-page look at what your cards gave you. Print it if you like.' },
+  { to: '/budget', label: 'Budget', short: 'Budget', icon: SavingsIcon, desc: 'Plan your month and see how much you have left to spend.' },
   { to: '/calendar', label: 'Reminders calendar', short: 'Calendar', icon: CalendarIcon, desc: 'See when your free money runs out, month by month.' },
   { to: '/near-me', label: 'Stores near me', short: 'Near me', icon: PinIcon, desc: 'The best of your cards for shops around you.' },
   { to: '/alerts', label: 'Store alerts', short: 'Alerts', icon: BellIcon, desc: 'Get a phone alert with the best card when you reach a favourite store.' },
@@ -62,7 +64,7 @@ export const DEFAULT_TITLE = 'PerkPilot — which credit card to use, and free m
 export const ROUTE_TITLES: Record<string, string> = {
   '/': 'Home', '/add': 'Add cards', '/which-card': 'Which card?', '/free-money': 'Free money', '/more': 'More',
   '/worth-it': 'Is my card worth it?', '/more-to-get': 'More you can get', '/subscriptions': 'Subscriptions', '/report': 'Month & year report',
-  '/calendar': 'Reminders calendar', '/backup': 'Save or move my cards', '/about': 'How PerkPilot works', '/privacy': 'Privacy',
+  '/calendar': 'Reminders calendar', '/budget': 'Budget', '/backup': 'Save or move my cards', '/about': 'How PerkPilot works', '/privacy': 'Privacy',
   '/methodology': 'How we count', '/faq': 'Questions', '/disclaimer': 'Small print', '/terms': 'Terms of use', '/cookies': 'Cookies and storage', '/near-me': 'Stores near me', '/alerts': 'Store alerts', '/admin': 'Admin',
   '/debts': 'My debts', '/payoff': 'Payoff plan', '/loans': 'Loan calculator', '/learn': 'Learn',
   '/account': 'My account', '/account/verified': 'Email confirmed', '/account/reset': 'Choose a new password',
