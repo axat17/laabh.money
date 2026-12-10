@@ -3,7 +3,7 @@ const { stubImages, isIssuerImage } = require('./lib.cjs');
 //   npm run build && npx vite preview --port 4173 &  node e2e/ux-check.cjs [baseUrl] [--shots]
 // Uses a globally available `playwright`. Writes screenshots to docs/screenshots/v8-*.png with --shots.
 const { chromium } = require('playwright');
-const OPT = '[data-combobox] [role=option]'; // store/card combobox options
+const OPT = '[role=listbox] [role=option]'; // store/card combobox options
 const fs = require('fs');
 const path = require('path');
 const BASE = (process.argv.find(a => a.startsWith('http')) || 'http://localhost:4173/').replace(/\/?$/, '/');
@@ -27,9 +27,9 @@ function watch(page, errors) {
 }
 const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v8-${name}.png`), fullPage: false }); };
 async function addBySearch(page, q, name) {
-  await page.getByLabel('Which cards do you have?').fill(q);
+  await page.getByRole('combobox', { name: 'Which cards do you have?' }).fill(q);
   await page.locator(OPT).filter({ hasText: new RegExp(name) }).first().click();
-  await page.getByLabel('Which cards do you have?').fill('');
+  await page.getByRole('combobox', { name: 'Which cards do you have?' }).fill('');
 }
 
 async function run(browser, vp, tag) {
@@ -42,7 +42,7 @@ async function run(browser, vp, tag) {
   await page.getByText('Tell us which credit cards you have').waitFor();
   ok(await page.getByText('Free. No sign-up. Your info stays on your phone.').isVisible(), 'pitch sub-line visible');
   await shot(page, `home-empty-${tag}`);
-  await page.getByLabel('Which cards do you have?').fill('Discover');
+  await page.getByRole('combobox', { name: 'Which cards do you have?' }).fill('Discover');
   let taps = 0;
   await page.locator(OPT).filter({ hasText: /Discover it Cash Back/ }).click(); taps++;
   ok(await page.getByText('Added Discover it Cash Back').first().waitFor({ timeout: 4000 }).then(() => true, () => false), 'added toast with Undo shown');

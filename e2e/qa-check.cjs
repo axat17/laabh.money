@@ -1,7 +1,7 @@
 // QA regression checks found in the exploratory pass (docs/QA-REPORT.md): layout at 320–1280px, numbers that must
 // match between pages, dates on tricky days, undo, clear-all, keyboard use, back button, deep links, 404, data failure.
 const { launch, baseUrl, reporter, watch, seed, RAVI } = require('./lib.cjs');
-const OPT = '[data-combobox] [role=option]'; // store/card combobox options
+const OPT = '[role=listbox] [role=option]'; // store/card combobox options
 const BASE = baseUrl();
 const { ok, finish } = reporter();
 const url = p => `${BASE}#${p}`;
@@ -24,7 +24,7 @@ async function homeFold(browser) {
   for (const width of [320, 390]) {
     const { ctx, page } = await ctxFor(browser, { width, height: width === 320 ? 640 : 844 });
     await page.goto(url('/'));
-    const box = page.getByLabel('Which cards do you have?');
+    const box = page.getByRole('combobox', { name: 'Which cards do you have?' });
     await box.waitFor();
     const r = await box.boundingBox();
     const tabTop = await page.locator('nav[aria-label=Main]').evaluate(e => e.getBoundingClientRect().top);
@@ -44,10 +44,10 @@ async function typos(browser) {
   console.log('\n== Misspelled card names');
   const { ctx, page } = await ctxFor(browser);
   await page.goto(url('/'));
-  const box = page.getByLabel('Which cards do you have?');
+  const box = page.getByRole('combobox', { name: 'Which cards do you have?' });
   for (const [q, want] of [['saphire', /Sapphire/], ['amx gold', /American Express.*Gold/], ['capitol one', /Capital One/], ['amex plat', /^The Platinum Card/]]) {
     await box.fill(q);
-    const first = await page.locator(OPT).first().locator('strong').innerText().catch(() => '');
+    const first = await page.locator(OPT).first().locator('p').first().innerText().catch(() => '');
     ok(want.test(first), `"${q}" → ${first}`);
   }
   await ctx.close();
@@ -70,7 +70,7 @@ async function toastsAndUndo(browser) {
   {
     const { ctx, page } = await ctxFor(browser, { width: 320, height: 640 });
     await page.goto(url('/'));
-    await page.getByLabel('Which cards do you have?').fill('discover');
+    await page.getByRole('combobox', { name: 'Which cards do you have?' }).fill('discover');
     await page.locator(OPT).first().click();
     await page.locator('.toast').nth(1).waitFor(); await page.waitForTimeout(300);
     const free = await page.getByRole('link', { name: /Done — show me my results/ }).evaluate(b => { const r = b.getBoundingClientRect(); const e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return b.contains(e); });
@@ -184,7 +184,7 @@ async function clearAll(browser) {
   await page.getByRole('button', { name: /Remove everything/ }).click();
   await page.getByRole('button', { name: 'Yes, remove everything' }).click();
   await page.getByRole('link', { name: /^Home$/ }).first().click();
-  ok(await seen(page.getByLabel('Which cards do you have?')), 'home shows the first-visit picker after removing everything');
+  ok(await seen(page.getByRole('combobox', { name: 'Which cards do you have?' })), 'home shows the first-visit picker after removing everything');
   await ctx.close();
 }
 
@@ -192,7 +192,7 @@ async function keyboard(browser) {
   console.log('\n== Keyboard only');
   const { ctx, page } = await ctxFor(browser, { width: 1280 });
   await page.goto(url('/'));
-  await page.getByLabel('Which cards do you have?').waitFor();
+  await page.getByRole('combobox', { name: 'Which cards do you have?' }).waitFor();
   await page.keyboard.press('Tab');
   ok(await page.evaluate(() => document.activeElement.classList.contains('skip') && document.activeElement.getBoundingClientRect().left >= 0), 'first Tab shows "Skip to content"');
   let noRing = [];
@@ -202,7 +202,7 @@ async function keyboard(browser) {
     if (!r.ok) noRing.push(r.name);
   }
   ok(noRing.length === 0, `focus ring visible on every stop${noRing.length ? ': missing on ' + noRing.join(', ') : ''}`);
-  await page.getByLabel('Which cards do you have?').focus();
+  await page.getByRole('combobox', { name: 'Which cards do you have?' }).focus();
   await page.keyboard.type('discover');
   await page.keyboard.press('Enter');
   ok(await page.evaluate(() => JSON.parse(localStorage.getItem('perkpilot.v1')).cardIds.includes('discover-it-cash-back')), 'Enter in search adds the first match');
@@ -257,7 +257,7 @@ async function kidWords(browser) {
         for (let n; (n = tw.nextNode());) {
           const e = n.parentElement;
           // Legal documents are shown word for word (docs/legal), so they are not held to the plain-words list.
-          if (e.closest('.sr-only, [aria-hidden=true], article.legal, .legal') || (e.closest('details') && !e.closest('summary'))) continue;
+          if (e.closest('.sr-only, [aria-hidden=true], article.legal, .legal, .MuiCollapse-hidden') || (e.closest('details') && !e.closest('summary'))) continue;
           if (e.getBoundingClientRect().width) out.push(n.textContent);
         }
         return out.join(' ');
@@ -266,7 +266,7 @@ async function kidWords(browser) {
       ok(bad.length === 0, `${cards.length} cards ${r}: no jargon${bad.length ? ' — found: ' + bad.join(', ') : ''}`);
       const intro = await page.locator('main [data-testid=page-what]').first().innerText().catch(() => '');
       ok(intro.length > 10, `${cards.length} cards ${r}: first line explains the page`);
-      const filled = await page.locator('main [data-btn][data-variant=default], main .btn:not(.secondary):not(.ghost):not(.danger):not(.done):not([aria-pressed=true])').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
+      const filled = await page.locator('main .MuiButton-contained').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
       ok(filled <= 1, `${cards.length} cards ${r}: at most one filled main button (${filled})`);
     }
     await ctx.close();
@@ -283,7 +283,7 @@ async function secretLink(browser) {
   await other.page.goto(link);
   const dlg = other.page.getByRole('dialog', { name: 'Load these cards?' });
   await dlg.waitFor();
-  // Radix Dialog: aria-modal dialog, focus is trapped inside it
+  // MUI Dialog: aria-modal dialog, focus is trapped inside it
   await other.page.keyboard.press('Tab');
   ok(await dlg.getAttribute('aria-modal') === 'true' && await other.page.evaluate(() => !!document.activeElement.closest('[role=dialog]')), 'the "Load these cards?" dialog is modal and takes focus on Tab');
   await other.page.keyboard.press('Escape');

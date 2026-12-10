@@ -19,14 +19,14 @@ async function visibleText(page) {
     const tw = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
     for (let n; (n = tw.nextNode());) {
       const e = n.parentElement;
-      if (e.closest('.sr-only, [aria-hidden=true]') || (e.closest('details') && !e.closest('summary'))) continue;
+      if (e.closest('.sr-only, [aria-hidden=true], .MuiCollapse-hidden') || (e.closest('details') && !e.closest('summary'))) continue;
       if (e.getBoundingClientRect().width) out.push(n.textContent);
     }
     return out.join(' ');
   });
 }
 const pickLane = async (page, name) => { await page.locator('#fm-lane').selectOption({ label: name }); };
-const primaryCount = page => page.locator('main [data-btn][data-variant=default]').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
+const primaryCount = page => page.locator('main .MuiButton-contained').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
 async function axe(page, label) {
   await page.addScriptTag({ content: AXE });
   // Freeze colour transitions so axe never samples a half-faded colour (CI is slower than local).

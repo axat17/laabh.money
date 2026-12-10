@@ -1,11 +1,11 @@
-// Screenshots for docs/screenshots/v12-*.png (and quick visual review):  node e2e/shots.cjs [baseUrl] [outDir] [prefix] [pages,comma]
+// Screenshots for docs/screenshots/v13-*.png (and quick visual review):  node e2e/shots.cjs [baseUrl] [outDir] [prefix] [pages,comma]
 // Seeds the demo wallet (RAVI), stubs card pictures, shoots 390 and 1280 px in light and dark.
 const { chromium } = require('playwright');
 const path = require('path');
 const { stubImages, seed, RAVI, launch } = require('./lib.cjs');
 const BASE = (process.argv[2] || 'http://localhost:4173/').replace(/\/?$/, '/');
 const OUT = process.argv[3] || path.join(__dirname, '..', 'docs', 'screenshots');
-const PREFIX = process.argv[4] || 'v12';
+const PREFIX = process.argv[4] || 'v13';
 const PAGES = {
   home: '/', which: '/which-card/store/Costco', compare: '/compare', trip: '/trip', card: '/card/chase-sapphire-preferred', add: '/add',
   free: '/free-money', more: '/more', debts: '/debts', admin: '/admin', calendar: '/calendar', whichempty: '/which-card',

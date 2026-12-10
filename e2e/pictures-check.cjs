@@ -55,7 +55,7 @@ const settled = page => page.waitForFunction(() => [...document.images].every(i 
   {
     const { ctx, page } = await open(browser, { width: 390, colorScheme: 'dark' });
     await page.goto(url('/add')); await pics(page).first().waitFor(); await settled(page);
-    ok(await page.locator('[data-card-frame]').first().evaluate(f => getComputedStyle(f).backgroundColor) === 'rgb(29, 29, 31)', 'dark: plate is lifted grey #1D1D1F');
+    ok(await page.locator('[data-card-frame]').first().evaluate(f => getComputedStyle(f).backgroundColor) === 'rgb(20, 20, 20)', 'dark: plate is the dark paper colour #141414');
     await shot(page, 'add-cards-dark-mobile');
     await ctx.close();
   }
@@ -108,7 +108,7 @@ const settled = page => page.waitForFunction(() => [...document.images].every(i 
     await page.goto(url('/more'));
     const sw = page.getByRole('switch', { name: /Show real card pictures/ });
     await sw.waitFor();
-    ok(await sw.getAttribute('aria-checked') === 'true', 'More: "Show real card pictures" is on by default');
+    ok(await sw.isChecked(), 'More: "Show real card pictures" is on by default');
     await sw.click();
     const base = log.length;
     await page.goto(url('/')); await page.getByText('My cards').first().waitFor(); await page.waitForTimeout(400);

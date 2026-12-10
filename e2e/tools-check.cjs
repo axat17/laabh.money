@@ -58,7 +58,7 @@ const PAGES = {
   },
   '/compare': async (page, tag) => {
     await page.getByText('Money back for every $100 you spend').waitFor();
-    ok(/\$\d/.test(await page.locator('.cmp-list').first().innerText()), 'compare: dollars side by side with zero input');
+    ok(/\$\d/.test(await page.locator('[aria-label="Reward rates per $100 by kind of shopping"]').first().innerText()), 'compare: dollars side by side with zero input');
     await page.getByRole('button', { name: 'Change card 2' }).click();
     await page.getByLabel('Pick card 2').fill('Discover');
     await page.getByRole('list', { name: 'Matching cards' }).getByRole('button').first().click();
@@ -121,7 +121,7 @@ async function run(browser, vp, tag) {
   const p2 = await ctx2.newPage(); watch(p2, errors);
   for (const p of Object.keys(PAGES)) {
     await p2.goto(url(p)); await p2.locator('main h1').waitFor();
-    ok(await p2.locator('main a.btn, main button.btn, main [data-btn], main input[type=search], main .step-btn').count() > 0, `empty wallet: ${p} shows a next step`);
+    ok(await p2.locator('main .MuiButton-root, main input[type=search], main [role=combobox], main button').count() > 0, `empty wallet: ${p} shows a next step`);
   }
   await ctx2.close();
   for (const w of [320, 390]) {

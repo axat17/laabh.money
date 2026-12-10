@@ -77,7 +77,7 @@ async function axe(page, label) {
     } else ok(false, `${width}: pins rendered (WebGL unavailable?)`);
     if (SHOTS && width === 1280) await page.screenshot({ path: path.join(OUT, 'v8-near-me-map-desktop-dark.png') });
     await axe(page, `${width} near-me map`);
-    await page.getByRole('radio', { name: 'List' }).click();
+    await page.getByRole('button', { name: 'List' }).click();
     ok(await page.getByLabel('Stores near you').isVisible(), `${width}: toggle back to the list`);
     ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), `${width}: no horizontal scroll on Near me`);
 

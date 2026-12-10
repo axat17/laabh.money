@@ -1,6 +1,6 @@
 // Accessibility: runs axe-core on every route at 390px and 1280px, light and dark. Fails on serious/critical violations.
 const fs = require('fs');
-const OPT = '[data-combobox] [role=option]'; // store/card combobox options
+const OPT = '[role=listbox] [role=option]'; // store/card combobox options
 const { launch, baseUrl, reporter, seed, stubImages, isIssuerImage, RAVI } = require('./lib.cjs');
 const TOOL_PATHS = ['/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers', '/worth-it', '/more-to-get', '/report', '/subscriptions'];
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
@@ -28,9 +28,9 @@ async function scan(page, label) {
     let ctx = await browser.newContext({ viewport: { width, height: 844 }, colorScheme, reducedMotion: 'reduce' });
     stubImages(ctx);
     let page = await ctx.newPage();
-    await page.goto(`${BASE}#/`); await page.getByLabel('Which cards do you have?').waitFor();
+    await page.goto(`${BASE}#/`); await page.getByRole('combobox', { name: 'Which cards do you have?' }).waitFor();
     await scan(page, `${width} ${colorScheme} / (no cards)`);
-    await page.getByLabel('Which cards do you have?').fill('gold');
+    await page.getByRole('combobox', { name: 'Which cards do you have?' }).fill('gold');
     await page.locator(OPT).first().waitFor();
     await page.locator(OPT).first().click();
     await page.locator('.toast').first().waitFor(); await page.waitForTimeout(400);
