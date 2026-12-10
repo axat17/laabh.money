@@ -53,6 +53,7 @@ const MoreToGetPage = lazy(() => import('./pages/MoreToGetPage'));
 const ReportPage = lazy(() => import('./pages/ReportPage'));
 const SubscriptionsPage = lazy(() => import('./pages/SubscriptionsPage'));
 const BudgetPage = lazy(() => import('./features/budget/BudgetPage'));
+const DuePage = lazy(() => import('./features/due/DuePage'));
 const CalendarPage = lazy(() => import('./pages/CalendarPage'));
 const AccountPage = lazy(() => import('./pages/account/AccountPage'));
 const VerifiedPage = lazy(() => import('./pages/account/AccountPage').then(m => ({ default: m.VerifiedPage })));
@@ -144,6 +145,7 @@ export default function App() {
               <Route path="/subscriptions" element={<SubscriptionsPage />} />
               <Route path="/calendar" element={<CalendarPage />} />
               <Route path="/budget" element={<BudgetPage />} />
+              <Route path="/due" element={<DuePage />} />
               <Route path="/about" element={<Content.about />} />
               <Route path="/privacy" element={<LegalPage doc="privacy" />} />
               <Route path="/cookies" element={<LegalPage doc="cookies" />} />

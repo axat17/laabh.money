@@ -64,6 +64,25 @@ const PAGES = {
     ok(true, 'budget: delete then Undo brings the entry back');
     await page.getByRole('button', { name: 'Back to budget' }).click();
   },
+  '/due': async (page, tag) => {
+    await page.getByTestId('due-row').first().waitFor();
+    ok(await page.getByTestId('due-summary').count() === 0, 'due: no summary until a card has a limit and balance');
+    await page.getByTestId('due-row').first().click();
+    await page.getByLabel(/Card limit/).fill('10000');
+    await page.getByLabel(/Balance now/).fill('1200');
+    await page.getByLabel(/Statement closing day/).fill('5');
+    await page.getByLabel(/Payment due day/).fill('15');
+    await page.getByRole('button', { name: 'Save' }).click();
+    await page.getByTestId('due-summary').waitFor();
+    ok(/12% of your limits/.test(await page.getByTestId('due-summary').innerText()), 'due: summary shows percent of limits used');
+    ok(/Using 12% of your limit/.test(await mainText(page)) && /Due (today|tomorrow|in \d+ days) \(/.test(await mainText(page)), 'due: row shows due text and utilization');
+    ok(await readIcs(page, () => page.getByRole('button', { name: 'Add due dates to my calendar' }).click()), 'due: calendar file downloads');
+    await shot(page, 'due', tag);
+    await page.getByTestId('due-row').first().click();
+    await page.getByRole('button', { name: 'Clear' }).click();
+    await page.getByTestId('due-summary').waitFor({ state: 'detached' });
+    ok(true, 'due: Clear removes the details');
+  },
   '/planner': async (page, tag) => {
     await page.getByText(/With your cards you’d get about/).waitFor();
     ok(await page.getByRole('button', { name: /Typical family/ }).getAttribute('aria-pressed') === 'true', 'planner: Typical family preset is the default');

@@ -35,6 +35,7 @@ const TOOLS: NavItem[] = [
 const MONEY: NavItem[] = [
   ...DEBT_NAV.filter(d => d.to !== '/learn'),
   MORE_NAV.find(n => n.to === '/budget')!,
+  MORE_NAV.find(n => n.to === '/due')!,
   { to: '/calendar', label: 'Reminders calendar', short: 'Calendar', icon: CalendarIcon },
   DEBT_NAV.find(d => d.to === '/learn')!,
 ];
