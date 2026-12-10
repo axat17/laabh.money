@@ -44,8 +44,8 @@ export function BudgetSetup({ state, onSave, onCancel }: { state: BudgetState; o
               {rows.map(r => (
                 <Stack key={r.id} direction="row" spacing={1} sx={{ alignItems: 'flex-start' }}>
                   <TextField label="Name" value={r.name} onChange={e => set(r.id, { name: e.target.value })} error={tried && nameBad(r)} helperText={tried && nameBad(r) ? 'Give it a name.' : undefined} sx={{ flex: 1, minWidth: 0 }} slotProps={{ htmlInput: { maxLength: 40 } }} />
-                  <TextField label={`${r.name || 'Category'} each month`} value={r.amount} onChange={e => set(r.id, { amount: e.target.value })} error={bad(r)} helperText={bad(r) ? 'Numbers only.' : undefined}
-                    sx={{ width: 136, flexShrink: 0 }} autoComplete="off" slotProps={{ htmlInput: { inputMode: 'decimal' }, input: { startAdornment: <InputAdornment position="start">$</InputAdornment> } }} />
+                  <TextField label="Per month" value={r.amount} onChange={e => set(r.id, { amount: e.target.value })} error={bad(r)} helperText={bad(r) ? 'Numbers only.' : undefined}
+                    sx={{ width: 136, flexShrink: 0 }} autoComplete="off" slotProps={{ htmlInput: { inputMode: 'decimal', 'aria-label': `${r.name || 'Category'} each month` }, input: { startAdornment: <InputAdornment position="start">$</InputAdornment> } }} />
                   <IconButton aria-label={`Remove ${r.name || 'category'}`} disabled={rows.length <= 1} onClick={() => setRows(x => x.filter(y => y.id !== r.id))} sx={{ width: 48, height: 48, mt: 0.5 }}><CloseIcon /></IconButton>
                 </Stack>
               ))}
