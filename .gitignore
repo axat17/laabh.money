@@ -4,3 +4,6 @@ dist
 .staging
 supabase/.temp
 .env.local
+
+# Screenshots written by e2e runs
+docs/screenshots/v6-*.png
