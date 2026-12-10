@@ -40,7 +40,7 @@ interface CmpRow { key: string; icon: SvgIconComponent; label: React.ReactNode; 
 /** A real table (row headers, sticky first column): groups are separate header rows so fees, credits, rates, caps and the welcome offer never blur together. */
 function CmpTable({ caption, a, b, groups }: { caption: string; a: Card_; b: Card_; groups: { title?: string; rows: CmpRow[] }[] }) {
   return (
-    <TableContainer tabIndex={0} role="region" aria-label={caption}>
+    <TableContainer tabIndex={0} role="region" aria-label={caption} sx={{ position: 'relative' }}>
       <Table size="small" aria-label={caption}>
         <TableHead>
           <TableRow>
