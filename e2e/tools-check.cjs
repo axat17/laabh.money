@@ -83,6 +83,51 @@ const PAGES = {
     await page.getByTestId('due-summary').waitFor({ state: 'detached' });
     ok(true, 'due: Clear removes the details');
   },
+  '/goals': async (page, tag) => {
+    await page.getByRole('button', { name: 'Add goal' }).first().waitFor();
+    ok(/Save for something specific/.test(await mainText(page)), 'goals: empty state explains in one sentence');
+    await page.getByRole('button', { name: 'Trip' }).click();
+    ok(await page.getByLabel('What are you saving for?').inputValue() === 'Trip', 'goals: example name pre-fills the form');
+    await page.getByLabel('Goal amount').fill('1200');
+    await page.getByLabel('Saved so far').fill('200');
+    const d = new Date(); d.setFullYear(d.getFullYear() + 1);
+    await page.getByLabel(/Date you want it by/).fill(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-28`);
+    await page.getByRole('button', { name: 'Save' }).click();
+    await page.getByTestId('goal-row').waitFor();
+    ok(/\$200 of \$1,200/.test(await mainText(page)) && /Save about \$[\d.]+ a month to get there by/.test(await mainText(page)), 'goals: row shows progress and a monthly suggestion');
+    await shot(page, 'goals', tag);
+    await page.getByTestId('goal-row').click();
+    await page.getByLabel('Add money', { exact: true }).fill('100');
+    await page.getByRole('button', { name: 'Add', exact: true }).click();
+    await page.waitForFunction(() => /\$300 of \$1,200/.test(document.querySelector('main').innerText));
+    await page.getByRole('button', { name: 'Undo' }).click();
+    await page.waitForFunction(() => /\$200 of \$1,200/.test(document.querySelector('main').innerText));
+    ok(true, 'goals: add money then Undo restores the amount');
+    await page.getByTestId('goal-row').click();
+    await page.getByRole('button', { name: 'Delete this goal' }).click();
+    await page.getByRole('button', { name: 'Undo' }).click();
+    await page.getByTestId('goal-row').waitFor();
+    ok(true, 'goals: delete then Undo brings the goal back');
+  },
+  '/net-worth': async (page, tag) => {
+    await page.getByRole('button', { name: 'Add what you own' }).click();
+    await page.getByLabel('Name').fill('Savings');
+    await page.getByLabel('Amount').fill('5000');
+    await page.getByRole('button', { name: 'Save' }).click();
+    await page.getByTestId('networth-total').waitFor();
+    ok(/\$5,000/.test(await page.getByTestId('networth-total').innerText()), 'net worth: big number is what you own minus owe');
+    await page.getByRole('button', { name: 'Add what you owe' }).click();
+    await page.getByLabel('Name').fill('Loan');
+    await page.getByLabel('Amount').fill('6000');
+    await page.getByRole('button', { name: 'Save' }).click();
+    await page.waitForFunction(() => /-\$1,000/.test(document.querySelector('[data-testid=networth-total]').innerText));
+    ok(/You own \$5,000 and owe \$6,000/.test(await page.getByTestId('networth-split').innerText()), 'net worth: shows own and owe lines');
+    await page.getByRole('button', { name: /Save this month/ }).click();
+    await page.getByTestId('networth-history-row').first().waitFor();
+    await page.getByRole('button', { name: /Save this month/ }).click();
+    ok(await page.getByTestId('networth-history-row').count() === 1, 'net worth: saving twice in a month keeps one snapshot');
+    await shot(page, 'networth', tag);
+  },
   '/planner': async (page, tag) => {
     await page.getByText(/With your cards you’d get about/).waitFor();
     ok(await page.getByRole('button', { name: /Typical family/ }).getAttribute('aria-pressed') === 'true', 'planner: Typical family preset is the default');

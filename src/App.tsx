@@ -52,6 +52,8 @@ const WorthItPage = lazy(() => import('./pages/WorthItPage'));
 const MoreToGetPage = lazy(() => import('./pages/MoreToGetPage'));
 const ReportPage = lazy(() => import('./pages/ReportPage'));
 const SubscriptionsPage = lazy(() => import('./pages/SubscriptionsPage'));
+const GoalsPage = lazy(() => import('./features/goals/GoalsPage'));
+const NetWorthPage = lazy(() => import('./features/networth/NetWorthPage'));
 const BudgetPage = lazy(() => import('./features/budget/BudgetPage'));
 const DuePage = lazy(() => import('./features/due/DuePage'));
 const CalendarPage = lazy(() => import('./pages/CalendarPage'));
@@ -146,6 +148,8 @@ export default function App() {
               <Route path="/calendar" element={<CalendarPage />} />
               <Route path="/budget" element={<BudgetPage />} />
               <Route path="/due" element={<DuePage />} />
+              <Route path="/goals" element={<GoalsPage />} />
+              <Route path="/net-worth" element={<NetWorthPage />} />
               <Route path="/about" element={<Content.about />} />
               <Route path="/privacy" element={<LegalPage doc="privacy" />} />
               <Route path="/cookies" element={<LegalPage doc="cookies" />} />

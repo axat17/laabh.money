@@ -2,7 +2,7 @@
 const fs = require('fs');
 const OPT = '[role=listbox] [role=option]'; // store/card combobox options
 const { launch, baseUrl, reporter, seed, stubImages, isIssuerImage, RAVI } = require('./lib.cjs');
-const TOOL_PATHS = ['/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers', '/worth-it', '/more-to-get', '/report', '/subscriptions', '/budget', '/due'];
+const TOOL_PATHS = ['/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers', '/worth-it', '/more-to-get', '/report', '/subscriptions', '/budget', '/due', '/goals', '/net-worth'];
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const BASE = baseUrl();
 const { ok, finish } = reporter();

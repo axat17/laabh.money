@@ -23,8 +23,8 @@ Then deploy as ONE release. After that, in this order (each wave: build → vite
 13. Browser extension (Chrome/Edge/Firefox) showing best card on supported store sites; fully local; store-review notes.
 14. Done: "Book a different airline" on /transfers: 1- and 2-step (same-alliance) points paths from src/data/airlines.json via src/lib/tools/paths.ts (no prices/availability; data needs check).
 15. Done: Budget (/budget): a simple monthly budget you type in (no bank links). Starter categories, "left to spend", per-category bars, best-card hint per category from your own cards. Pure logic in src/lib/budget/, page in src/features/budget/, on-device only (`perkpilot.budget.v1`); not in backups, share links or account sync (kept separate on purpose).
-
 ## Each wave must include
 16. Done: Due dates (/due): optional limit, balance, statement closing day and payment due day per card; list sorted by next due date, share of limit used with plain-word bands (under 30% / 30-50% / over 50%), a total across cards, and an .ics with a monthly due-date event per card. Pure logic in src/lib/due/, page in src/features/due/, on-device only (`perkpilot.due.v1`); not in backups, share links or account sync.
+17. Done: Savings goals (/goals) and Net worth (/net-worth): typed-in goals with on-track hints, and a monthly own-minus-owe snapshot that also shows your My debts total (read only). Pure logic in src/lib/goals/ and src/lib/networth/, on-device only (`perkpilot.goals.v1`, `perkpilot.networth.v1`); not in backups, share links or account sync.
 
 Legal/privacy updates, a11y (axe), 320px, dark mode, screenshots, docs, tests, bundle budget (initial ≤ 290 KB gz), and a deploy with CI green.
