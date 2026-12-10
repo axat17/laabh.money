@@ -76,7 +76,10 @@ export async function fetchNearby(pos: Position, merchants: Merchant[], opts: Fe
           ? { method: 'POST', body: JSON.stringify({ data: query }), signal: ctl.signal, headers: { 'Content-Type': 'application/json', apikey: SUPABASE_ANON_KEY } }
           : { method: 'POST', body: new URLSearchParams({ data: query }), signal: ctl.signal, headers: { Accept: 'application/json' } });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        json = await res.json();
+        const parsed = await res.json() as { elements?: unknown; remark?: unknown };
+        // Overpass answers 200 with an empty list and a "remark" when it timed out; that is a failure, not "no stores".
+        if (!parsed || !Array.isArray(parsed.elements) || (typeof parsed.remark === 'string' && /error|timed out|out of memory|too busy|rate/i.test(parsed.remark))) throw new Error('Overpass gave no usable answer');
+        json = parsed;
         break outer;
       } catch (e) {
         if (opts.signal?.aborted) throw new NearbyError('aborted', 'Cancelled.');

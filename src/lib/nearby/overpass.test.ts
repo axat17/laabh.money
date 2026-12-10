@@ -27,6 +27,13 @@ describe('fetchNearby', () => {
     expect(fetcher).toHaveBeenCalledTimes(3);
     expect(r).toHaveLength(1);
   });
+  it('treats a 200 answer with a timeout remark as a failure and tries the next server', async () => {
+    let n = 0;
+    const fetcher = vi.fn(async () => (++n === 1 ? ({ ok: true, status: 200, json: async () => ({ elements: [], remark: 'runtime error: Query timed out in "query" at line 3' }) }) as unknown as Response : ok([el])));
+    const r = await fetchNearby({ lat: 40.75, lon: -73.99 }, [], { fetcher: fetcher as unknown as typeof fetch, endpoints: ['https://a', 'https://b'] });
+    expect(fetcher).toHaveBeenCalledTimes(2);
+    expect(r).toHaveLength(1);
+  });
   it('caches in memory and filters by the real radius', async () => {
     const fetcher = vi.fn(async () => ok([el, { ...el, id: 2, lat: 40.80, name: 'far' }]));
     const opts = { fetcher: fetcher as unknown as typeof fetch, endpoints: ['https://a'], radiusM: 1500 };
