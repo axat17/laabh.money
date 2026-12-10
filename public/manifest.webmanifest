@@ -1,12 +1,12 @@
 {
   "name": "PerkPilot — which card to use, and free money reminders",
   "short_name": "PerkPilot",
-  "description": "Tell us which credit cards you have. We’ll tell you which card to use, and remind you about free money your cards give you.",
+  "description": "Make every swipe count. Tell us which credit cards you have. We’ll tell you which card to use, and remind you about free money your cards give you.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#F9F5E8",
-  "theme_color": "#F9F5E8",
+  "background_color": "#F6F6F4",
+  "theme_color": "#F6F6F4",
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },

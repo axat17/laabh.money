@@ -19,14 +19,14 @@
 }
 
 /* links inside running text stay underlined (colour alone is not enough to tell them apart) */
-main :is(p, li, dd, td, .prose-links) a:not([data-btn]) { text-decoration: underline; text-underline-offset: 3px; }
+main :is(p, li, dd, td, .prose-links) a:not([data-btn]) { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
 main a:not([data-btn]) { text-underline-offset: 3px; }
 
 /* layout: keep long words and wide content inside the screen (320px) */
 main { overflow-wrap: anywhere; }
 main > * { min-width: 0; }
 
-.serif { font-family: var(--font-serif); font-weight: 600; letter-spacing: -.01em; }
+.h-display { font-weight: 600; letter-spacing: -.015em; }
 .skip { position: absolute; left: 8px; top: -56px; z-index: 1100; padding: 8px 16px; border-radius: 8px; background: var(--primary); color: var(--primary-foreground); }
 .skip:focus { top: 8px; }
 
@@ -43,11 +43,11 @@ main > * { min-width: 0; }
 .pp-li a[data-row-link]::after { content: ''; position: absolute; inset: 0; }
 .pp-li [data-row-extra] { position: relative; z-index: 1; }
 
-mark { background: #F3E3BD; color: #0B1B3B; padding: 0 2px; border-radius: 2px; }
+mark { background: #DCE8FD; color: #0F172A; padding: 0 2px; border-radius: 2px; }
 .skel { background: var(--muted); border-radius: 8px; animation: pp-pulse 1.4s ease-in-out infinite; }
 @keyframes pp-pulse { 50% { opacity: .5; } }
-.pp-shimmer { background: linear-gradient(90deg, #EFE9D8 25%, #E4DCC4 50%, #EFE9D8 75%); background-size: 200% 100%; animation: pp-shimmer 1.4s linear infinite; }
-.pp-shimmer[data-dark] { background-image: linear-gradient(90deg, #1C2F57 25%, #29406F 50%, #1C2F57 75%); }
+.pp-shimmer { background: linear-gradient(90deg, #EDEDEA 25%, #E1E1DD 50%, #EDEDEA 75%); background-size: 200% 100%; animation: pp-shimmer 1.4s linear infinite; }
+.pp-shimmer[data-dark] { background-image: linear-gradient(90deg, #1D1D1F 25%, #2A2A2D 50%, #1D1D1F 75%); }
 @keyframes pp-shimmer { to { background-position: -200% 0; } }
 
 .tablewrap { max-width: 100%; overflow-x: auto; }
@@ -57,17 +57,6 @@ mark { background: #F3E3BD; color: #0B1B3B; padding: 0 2px; border-radius: 2px; 
 /* printing (report page) */
 @media print { nav, aside, header, footer, .no-print { display: none !important; } body { background: #fff !important; color: #000 !important; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0ms !important; transition-duration: 0ms !important; scroll-behavior: auto !important; } .pp-shimmer { animation: none; } }
-
-/* The navy answer panel: re-scope the tokens so every control inside it just works (ivory text, champagne accents). */
-.pp-panel {
-  --foreground: var(--panel-foreground); --card-foreground: var(--panel-foreground);
-  --muted-foreground: var(--panel-muted);
-  --card: rgb(255 255 255 / .08); --muted: rgb(255 255 255 / .2); --accent: rgb(255 255 255 / .14);
-  --border: var(--panel-border); --input: rgb(249 245 232 / .55); --ring: var(--panel-accent);
-  --primary: var(--panel-accent); --primary-foreground: #0B1B3B; --gold-text: var(--panel-accent);
-  --success: #8FD6BC; --success-soft: #12403A; --warning: #F2B65C; --warning-soft: #3A2E12; --destructive: #F97066; --destructive-soft: #4A1D1A; --info-soft: #1C2F57;
-  background: var(--panel); color: var(--panel-foreground); border-color: var(--panel-border);
-}
 
 /* long-form text (legal pages, About, Learn): headings, paragraphs, lists, links, tables */
 .prose-pp { line-height: 1.7; }
@@ -80,6 +69,6 @@ mark { background: #F3E3BD; color: #0B1B3B; padding: 0 2px; border-radius: 2px; 
 .prose-pp ol { list-style: decimal; }
 .prose-pp li + li { margin-top: .375rem; }
 .prose-pp a { text-decoration: underline; text-underline-offset: 3px; }
-.prose-pp blockquote { border-inline-start: 3px solid var(--gold); padding-inline-start: 1rem; color: var(--muted-foreground); }
+.prose-pp blockquote { border-inline-start: 3px solid var(--brand); padding-inline-start: 1rem; color: var(--muted-foreground); }
 .prose-pp code { background: var(--muted); border-radius: 4px; padding: 0 .25rem; font-size: .9em; }
 .prose-pp hr { border: 0; border-top: 1px solid var(--border); }

@@ -8,7 +8,7 @@ const config: CapacitorConfig = {
   plugins: {
     LocalNotifications: {
       smallIcon: 'ic_stat_perkpilot', // add res/drawable/ic_stat_perkpilot.png (white, transparent) in Android Studio; falls back to the app icon
-      iconColor: '#0B1B3B',
+      iconColor: '#2563EB',
     },
   },
 };

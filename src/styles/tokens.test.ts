@@ -16,10 +16,10 @@ const ratio = (a: string, b: string) => { const [x, y] = [lum(a), lum(b)].sort((
 
 const TEXT_PAIRS: [string, string][] = [
   ['foreground', 'background'], ['card-foreground', 'card'], ['muted-foreground', 'background'], ['muted-foreground', 'card'],
-  ['muted-foreground', 'muted'], ['primary-foreground', 'primary'], ['gold-foreground', 'gold'], ['gold-text', 'background'],
-  ['gold-text', 'card'], ['success', 'card'], ['success', 'background'], ['panel-foreground', 'panel'], ['panel-muted', 'panel'],
-  ['panel-accent', 'panel'], ['destructive', 'card'], ['destructive', 'background'], ['warning', 'card'], ['accent-foreground', 'accent'],
-  ['foreground', 'nav-active'], ['popover-foreground', 'popover'],
+  ['muted-foreground', 'muted'], ['primary-foreground', 'primary'], ['brand-foreground', 'brand'], ['brand-text', 'background'],
+  ['brand-text', 'card'], ['brand-text', 'info-soft'], ['brand-text', 'accent'], ['success', 'card'], ['success', 'background'], ['success', 'success-soft'],
+  ['destructive', 'card'], ['destructive', 'background'], ['destructive', 'destructive-soft'], ['warning', 'card'], ['warning', 'warning-soft'],
+  ['accent-foreground', 'accent'], ['foreground', 'nav-active'], ['popover-foreground', 'popover'], ['secondary-foreground', 'secondary'],
 ]
 
 describe('brand tokens meet WCAG AA', () => {

@@ -17,7 +17,6 @@ This list covers the direct dependencies declared in `package.json` as of Decemb
 | @capacitor/local-notifications | 9.0.0 | MIT | https://github.com/ionic-team/capacitor-plugins |
 | @supabase/supabase-js | 2.120.0 | MIT | https://github.com/supabase/supabase-js |
 | @fontsource-variable/inter | 5.3.1 | OFL-1.1 (font) | https://fontsource.org |
-| @fontsource/source-serif-4 | 5.3.2 | OFL-1.1 (font) | https://fontsource.org |
 | @hookform/resolvers | 7.0.12 | MIT | https://react-hook-form.com |
 | @radix-ui/* (alert-dialog, checkbox, collapsible, dialog, dropdown-menu, label, popover, progress, select, slider, slot, switch, tabs, toggle-group, tooltip) | 1.x / 2.x | MIT | https://www.radix-ui.com |
 | class-variance-authority | 0.7.1 | Apache-2.0 | https://cva.style |
