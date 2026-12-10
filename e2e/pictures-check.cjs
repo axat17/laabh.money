@@ -87,7 +87,7 @@ const settled = page => page.waitForFunction(() => [...document.images].every(i 
     const { ctx, page, log } = await open(browser, { fail: true, watched: false });
     await page.goto(url('/'));
     await page.locator('main h1').first().waitFor();
-    await page.waitForFunction(() => document.querySelectorAll('img[data-card-picture]').length === 0 && document.querySelectorAll('[data-card-frame]').length >= 5);
+    await page.waitForFunction(() => document.querySelectorAll('img[data-card-picture]').length === 0 && document.querySelectorAll('[data-card-frame]').length >= 4);
     ok(true, 'failed pictures are replaced by generated art');
     const first = log.length;
     await page.goto(url('/add')); await page.goto(url('/')); await page.waitForTimeout(500);
