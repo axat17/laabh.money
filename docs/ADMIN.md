@@ -52,3 +52,13 @@ Supabase dashboard. Visitors still get a fast, free static site — they never q
 Seed SQL for CLI users: supabase/migrations/20261209000400_seed_catalog.sql.
 
 Hosting with a private repo: docs/HOSTING-GITHUB-PRIVATE.md (GitHub) or docs/HOSTING-CLOUDFLARE.md.
+
+## Brand-only bonuses, bot guards and publishing (Dec 2026)
+
+- A bonus that counts at one brand only ("Delta purchases") must have `earn[].brand` (ids in `src/lib/brands.ts`). It never
+  counts for the whole kind of shopping. `npm run validate:data` rejects a bonus on "other" without a brand.
+- The card watch no longer suggests readings that are usually misread pages ($0 fee on a paid card, yearly total as a monthly
+  amount, "total points" rates, one bonus on 3+ cards of a bank). They are listed in the run summary instead (`implausible`,
+  `dropBoilerplate` in `scripts/watch/score.ts`).
+- At build time a published card replaces the committed one only if its `lastVerified` is the same or newer. When you edit a
+  card in the admin page, update its "last checked" date.

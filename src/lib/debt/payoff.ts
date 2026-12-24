@@ -18,6 +18,9 @@ export interface PlanResult {
   remaining: number;                       // balance left when capped
 }
 
+/** One extra payment in one month (a tax refund, a bonus): goes to the next debt in line on top of everything else. */
+export interface OneTime { month: number; amount: number }
+
 const EPS = 0.005;
 
 /** Order in which extra money is aimed. Avalanche: highest rate first (ties: smaller balance). Snowball: smallest balance first (ties: higher rate). */
@@ -31,7 +34,7 @@ export function priorityOrder(debts: DebtInput[], method: Method): DebtInput[] {
   return [...debts].sort(cmp);
 }
 
-export function simulate(input: DebtInput[], extra: number, method: Method, cap = MAX_MONTHS): PlanResult {
+export function simulate(input: DebtInput[], extra: number, method: Method, cap = MAX_MONTHS, once?: OneTime): PlanResult {
   const debts = input.filter(d => d.balance > EPS);
   const bal: Record<string, number> = Object.fromEntries(debts.map(d => [d.id, round2(d.balance)]));
   const payoffMonth: Record<string, number | null> = Object.fromEntries(input.map(d => [d.id, d.balance > EPS ? null : 0]));
@@ -45,7 +48,7 @@ export function simulate(input: DebtInput[], extra: number, method: Method, cap 
     let interestM = 0, paidM = 0;
     const owed: Record<string, number> = {};
     for (const d of debts) if (bal[d.id] > EPS) { const i = round2(bal[d.id] * monthlyRate(d.aprPct)); owed[d.id] = round2(bal[d.id] + i); interestM = round2(interestM + i); }
-    let pool = budget;
+    let pool = round2(budget + (once && once.month === month && method !== 'minimums' ? Math.max(0, once.amount) : 0));
     const pay: Record<string, number> = {};
     // 1) minimums on everything still open
     for (const d of debts) if (owed[d.id] !== undefined) { let p = Math.min(d.minPayment, owed[d.id]);
@@ -95,8 +98,8 @@ export interface Comparison {
 }
 
 /** Plain words: avalanche unless snowball costs about the same (under $150 more, or finishes in the same month). */
-export function compare(debts: DebtInput[], extra: number): Comparison {
-  const avalanche = simulate(debts, extra, 'avalanche'), snowball = simulate(debts, extra, 'snowball'), minimums = simulate(debts, 0, 'minimums');
+export function compare(debts: DebtInput[], extra: number, once?: OneTime): Comparison {
+  const avalanche = simulate(debts, extra, 'avalanche', MAX_MONTHS, once), snowball = simulate(debts, extra, 'snowball', MAX_MONTHS, once), minimums = simulate(debts, 0, 'minimums');
   const saved = (p: PlanResult) => Math.max(0, round2(minimums.totalInterest - p.totalInterest));
   const snowballExtraCost = Math.max(0, round2(snowball.totalInterest - avalanche.totalInterest));
   const monthsDiff = snowball.months - avalanche.months;

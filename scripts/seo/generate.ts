@@ -34,7 +34,7 @@ function main() {
   const storeLimit = Number(process.env.SEO_STORE_LIMIT ?? DEFAULT_STORE_LIMIT);
   const siteUrl = siteUrlFromEnv();
   const site = buildSite(loadData(), { siteUrl, today, storeLimit });
-  for (const d of ['cards', 'best-card-for', 'stores']) rmSync(join(out, d), { recursive: true, force: true });
+  for (const d of ['cards', 'best-card-for', 'stores', 'guides']) rmSync(join(out, d), { recursive: true, force: true });
   for (const p of site.pages) {
     const f = join(out, p.path);
     mkdirSync(dirname(f), { recursive: true });
@@ -43,7 +43,7 @@ function main() {
   writeFileSync(join(out, 'sitemap.xml'), site.sitemapXml);
   writeFileSync(join(out, 'robots.txt'), site.robotsTxt);
   const n = (pre: string) => site.pages.filter(p => p.path.startsWith(pre) && p.path.split('/').length > 2).length;
-  console.log(`SEO pages: ${site.pages.length} (cards ${n('cards/')}, categories ${n('best-card-for/')}, stores ${n('stores/')}, 3 index) → ${out} for ${siteUrl} in ${Date.now() - t0} ms`);
+  console.log(`SEO pages: ${site.pages.length} (cards ${n('cards/')}, categories ${n('best-card-for/')}, stores ${n('stores/')}, guides ${n('guides/')}, 4 index) → ${out} for ${siteUrl} in ${Date.now() - t0} ms`);
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

@@ -28,10 +28,14 @@ export default function PayoffPage() {
   const debts = wallet.debts ?? [];
   const inputs = useMemo(() => toInputs(debts), [debts]);
   const [extra, setExtra] = useState(0);
+  const [onceAmount, setOnceAmount] = useState<number | null>(null);
+  const [onceMonth, setOnceMonth] = useState(1);
   const [method, setMethod] = useState<Method>('avalanche');
   const now = useMemo(() => new Date(), []);
-  const cmp = useMemo(() => compare(inputs, extra), [inputs, extra]);
-  const plus100 = useMemo(() => compare(inputs, extra + 100), [inputs, extra]);
+  const once = useMemo(() => (onceAmount && onceAmount > 0 ? { month: onceMonth, amount: onceAmount } : undefined), [onceAmount, onceMonth]);
+  const cmp = useMemo(() => compare(inputs, extra, once), [inputs, extra, once]);
+  const without = useMemo(() => (once ? compare(inputs, extra) : null), [inputs, extra, once]);
+  const plus100 = useMemo(() => compare(inputs, extra + 100, once), [inputs, extra, once]);
   const under = useMemo(() => underwaterDebts(inputs), [inputs]);
   const open = inputs.filter(d => d.balance > 0);
   const budget = Math.round(open.reduce((s, d) => s + d.minPayment, 0) * 100) / 100 + extra;
@@ -45,6 +49,7 @@ export default function PayoffPage() {
 
   const plan = cmp[method];
   const best = cmp[cmp.recommended];
+  const onceWay = method === 'minimums' ? 'avalanche' : method;
   const shown = method === 'minimums' ? cmp.minimums : plan;
   const mini = plus100[method === 'minimums' ? 'avalanche' : method];
   const miniBase = method === 'minimums' ? cmp.avalanche : plan;
@@ -61,6 +66,20 @@ export default function PayoffPage() {
         <Stack spacing={3}>
           <ExtraSlider id="payoff-extra" value={extra} onChange={setExtra} label="Extra each month beyond the smallest payments" />
           <Typography color="text.secondary" aria-live="polite" sx={{ fontVariantNumeric: 'tabular-nums' }}>Your total each month: <strong>{money(budget)}</strong> ({money(budget - extra)} smallest payments + {money(extra)} extra)</Typography>
+          <Typography variant="h3" component="h2">One-time payment</Typography>
+          <Typography color="text.secondary">Expecting a tax refund or a bonus? See what happens if you put it toward what you owe.</Typography>
+          <Grid container spacing={2}>
+            <Grid size={{ xs: 12, sm: 6 }}><NumField id="payoff-once" label="One-time amount" prefix="$" value={onceAmount} onChange={setOnceAmount} /></Grid>
+            <Grid size={{ xs: 12, sm: 6 }}>
+              <TextField select fullWidth id="payoff-once-month" label="When" value={onceMonth} onChange={e => setOnceMonth(Number(e.target.value))} slotProps={{ select: { native: true } }}>
+                {Array.from({ length: 24 }, (_, i) => <option key={i + 1} value={i + 1}>{monthYear(now, i + 1)}</option>)}
+              </TextField>
+            </Grid>
+          </Grid>
+          {once && without && <Typography aria-live="polite" sx={{ fontVariantNumeric: 'tabular-nums' }}>
+            {cmp[onceWay].months < once.month ? 'You would already be done before then.'
+              : <>That one payment saves <strong>{money(Math.max(0, without[onceWay].totalInterest - cmp[onceWay].totalInterest))}</strong> in interest{without[onceWay].months > cmp[onceWay].months && <> and you finish <strong>{monthsPlain(without[onceWay].months - cmp[onceWay].months)}</strong> sooner</>}.</>}
+          </Typography>}
         </Stack>
       </Section>
 

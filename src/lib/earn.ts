@@ -1,5 +1,5 @@
 import type { Card, CategoryId, Currency, Earn, RotatingQuarter } from './schema';
-import { BRANDS, storeIsBrand, type BrandId } from './brands';
+import { BRANDS, otherBonusCovers, storeIsBrand, type BrandId } from './brands';
 import { nextQuarter, quarterOf, type YMD } from './dates';
 
 export interface ValuationCtx {
@@ -78,7 +78,8 @@ export function rateFor(card: Card, category: CategoryId, today: YMD, ctx: Valua
   const portals: Cand[] = [];
   const brands: Earn[] = [];
   // A rotating bonus tagged "other" means a few specific odd stores (e.g. donations) — never "everything else".
-  const active = category === 'other' ? undefined : activeRotating(card, today);
+  const covers = (r: RotatingQuarter | undefined) => (category === 'other' && !otherBonusCovers(r?.label, store) ? undefined : r);
+  const active = covers(activeRotating(card, today));
   const consider = (cat: CategoryId, viaParent: boolean) => {
     for (const e of card.earn) {
       if (e.brand) { if (e.category === cat && !viaParent && !storeIsBrand(store, e.brand)) brands.push(e); continue; }
@@ -127,7 +128,7 @@ export function rateFor(card: Card, category: CategoryId, today: YMD, ctx: Valua
     r.brand = { id: brand.brand!, multiplier: brand.multiplier, centsPerDollar: brand.multiplier * cpp, where: BRANDS[brand.brand!].where };
     notes.push(`${fmtX(brand.multiplier)} ${r.brand.where}.`);
   }
-  const nextRot = upcomingRotating(card, today);
+  const nextRot = covers(upcomingRotating(card, today));
   if (nextRot && nextRot.categories.includes(category) && !(best?.rot)) {
     r.rotatingNext = nextRot;
     notes.push(`Next quarter (Q${nextRot.quarter}) this card has ${fmtX(nextRot.multiplier)} on this category${nextRot.activationRequired ? ' (activation required)' : ''}.`);

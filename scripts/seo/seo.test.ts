@@ -136,6 +136,15 @@ describe('generated pages', () => {
     }
     expect(bad).toEqual([]);
   });
+  it('guides: this season’s and next season’s bonus stores, and worked examples from the app’s own math', () => {
+    const g = (slug: string) => visibleText(site.pages.find(p => p.path === `guides/${slug}/index.html`)!.html);
+    expect(g('bonus-stores')).toContain('Right now: Oct 1, 2026'); expect(g('bonus-stores')).toContain('Next: Jan 1, 2027');
+    expect(g('credit-card-payoff')).toContain('If you owe $5,000'); expect(g('balance-transfer')).toContain('Cost if you move'); expect(g('chase-5-24')).toContain('March 11, 2027');
+  });
+  it('a hotel card page leads with its own hotels', () => {
+    const t = visibleText(site.pages.find(p => p.path === 'cards/amex-hilton-aspire/index.html')!.html);
+    expect(t).toContain('It gives the most back at Hilton hotels: about $7 for every $100.');
+  });
   it('say() rewrites data jargon', () => {
     expect(say('3x on dining; quarterly bonus; statement credit; monthly perks', { rewardType: 'points' }))
       .toBe('3 points per $1 on dining; every-3-months bonus; money back on your bill; every-month extras');

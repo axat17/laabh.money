@@ -86,3 +86,9 @@ Do this once the site is live at the final address (`https://perkpilot.app`). It
 4. **Sitemaps** → **Submit sitemap** → `https://perkpilot.app/sitemap.xml`.
 
 `robots.txt` already lists the sitemap, so other search engines find it on their own.
+
+## Guides (`/guides/…`)
+
+`scripts/seo/guides.ts` writes a guides index plus four pages: this season's and next season's bonus stores (from
+`rotatingSchedule`), credit card payoff, balance transfer, and Chase 5/24. All numbers come from the app's own functions,
+so they cannot drift from the app. The daily deploy keeps the bonus-store page current.

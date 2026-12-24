@@ -59,4 +59,12 @@ describe('brand-only bonuses never win a whole category', () => {
     const r = rateFor(card('amex-hilton-aspire'), 'transit', today, ctx);
     expect(r.multiplier).toBe(3); expect(portalLine(r)).toBeNull();
   });
+  it('a 3-month bonus on home improvement and department stores covers those stores, never "everything else"', () => {
+    const d = [card('discover-it-cash-back')], jan = '2027-01-05';
+    expect(rankForStore(d, store('Home Depot'), jan, ctx)[0].multiplier).toBe(5);
+    expect(rankForStore(d, store("Macy's"), jan, ctx)[0].multiplier).toBe(5);
+    expect(rankForStore(d, store('Nike'), jan, ctx)[0].multiplier).toBe(1);
+    expect(rateFor(d[0], 'other', jan, ctx).multiplier).toBe(1);
+    expect(rateFor(d[0], 'other', today, ctx).rotatingNext).toBeUndefined();
+  });
 });

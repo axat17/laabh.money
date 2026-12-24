@@ -27,13 +27,13 @@
   "id": "flights",
   "label": "Flights",
   "icon": "✈️",
-  "hint": "Airline tickets, direct or via issuer portal."
+  "hint": "Airline tickets, booked any way."
  },
  {
   "id": "hotels",
   "label": "Hotels",
   "icon": "🏨",
-  "hint": "Hotel stays, direct or via issuer portal."
+  "hint": "Hotel stays, booked any way."
  },
  {
   "id": "transit",

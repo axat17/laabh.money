@@ -9,6 +9,8 @@ import {
 import { annualValue } from '../../src/lib/periods';
 import { usd } from '../../src/lib/format';
 import { prettyDate, type YMD } from '../../src/lib/dates';
+import { BRANDS } from '../../src/lib/brands';
+import { guidePages } from './guides';
 import { esc, html, jsonLd, raw, relRoot, uniqueSlugs, type Raw } from './html';
 
 export interface SeoData {
@@ -87,9 +89,9 @@ footer{margin-top:3rem;padding-bottom:2rem;border-top:1px solid var(--line);font
 @media (prefers-color-scheme:dark){:root{--ink:#F4F4F5;--brand:#7DB4FB;--bg:#0B0B0C;--line:#2A2A2D;--muted:#A1A1AA;--soft:#1D1D1F;--warn:#2B2110}.box,table{background:#141414}.note{border-color:#5C4A12}.cta{background:#60A5FA;color:#0B0B0C}.cta:hover{background:#7DB4FB}a:focus-visible{outline-color:#60A5FA}}`;
 
 export interface Crumb { name: string; path: string /* site-relative dir, "" = app home */ }
-interface LayoutIn { dir: string; title: string; description: string; h1: string; lead: string; crumbs: Crumb[]; body: Raw; ld?: object[] }
+export interface LayoutIn { dir: string; title: string; description: string; h1: string; lead: string; crumbs: Crumb[]; body: Raw; ld?: object[] }
 
-function layout(o: SeoOptions, x: LayoutIn): string {
+export function layout(o: SeoOptions, x: LayoutIn): string {
   const root = relRoot(x.dir);
   const canonical = `${o.siteUrl}/${x.dir}`;
   const crumbs = [{ name: 'PerkPilot', path: '' }, ...x.crumbs];
@@ -131,7 +133,7 @@ ${ld.map(l => `<script type="application/ld+json">${jsonLd(l)}</script>`).join('
 ${x.body.html}
 </main>
 <footer>
-<p><a href="${root}cards/">All cards</a><a href="${root}best-card-for/">Best card for…</a><a href="${root}stores/">Stores</a><a href="${root}#/about">About PerkPilot</a><a href="${root}#/disclaimer">The small print</a></p>
+<p><a href="${root}cards/">All cards</a><a href="${root}best-card-for/">Best card for…</a><a href="${root}stores/">Stores</a><a href="${root}guides/">Guides</a><a href="${root}#/about">About PerkPilot</a><a href="${root}#/disclaimer">The small print</a></p>
 <p>PerkPilot is free and is not paid by any bank. Card details change often and can be wrong — always check with the bank before you apply. This is not financial advice.</p>
 </footer>
 </body>
@@ -139,7 +141,7 @@ ${x.body.html}
 `;
 }
 
-const disclaimer = (gen: string) => html`<div class="box note" role="note"><p><strong>Please check before you apply.</strong> We look at public information from the banks. Offers, fees and rewards change often, so this page may be out of date (our information was last updated on ${prettyDate(ymd(gen))}). “About $X back for every $100” counts points at our usual value; what they are really worth depends on how you use them.</p></div>`;
+export const disclaimer = (gen: string) => html`<div class="box note" role="note"><p><strong>Please check before you apply.</strong> We look at public information from the banks. Offers, fees and rewards change often, so this page may be out of date (our information was last updated on ${prettyDate(ymd(gen))}). “About $X back for every $100” counts points at our usual value; what they are really worth depends on how you use them.</p></div>`;
 
 // ---------- card pages ----------
 const ALL_CATS = (cats: Category[]): CategoryId[] => {
@@ -158,7 +160,11 @@ export function cardPage(card: Card, d: SeoData, o: SeoOptions, ctx: ValuationCt
   const freeYear = Math.round(card.benefits.reduce((s, b) => s + annualValue(b), 0));
   const v = verdict(card);
   const bestWords = best.slice(0, 3).map(x => words(x.id, d.categories));
-  const bestFor = bestWords.length ? `It gives the most back on ${bestWords.join(', ').replace(/, ([^,]*)$/, ' and $1')}.` : `It gives about ${money100(rates[0]?.dollars ?? 0)} back for every $100 on everything.`;
+  // Hotel, airline and store cards: their own brand comes first ("at Hilton hotels"), it is why people have the card.
+  const cpp = rates[0]?.r.cpp ?? card.pointValueCents;
+  const brandRows = card.earn.filter(e => e.brand && !e.rotating).sort((a, b) => b.multiplier - a.multiplier).map(e => ({ b: BRANDS[e.brand!], dollars: Math.round(e.multiplier * cpp * 100) / 100 }));
+  const topBrand = brandRows.find(x => x.dollars > (best[0]?.dollars ?? 0));
+  const bestFor = topBrand ? `It gives the most back ${topBrand.b.where}: about ${money100(topBrand.dollars)} for every $100.` : bestWords.length ? `It gives the most back on ${bestWords.join(', ').replace(/, ([^,]*)$/, ' and $1')}.` : `It gives about ${money100(rates[0]?.dollars ?? 0)} back for every $100 on everything.`;
   const title = `${card.name}: free money, rewards & which purchases it's best for | PerkPilot`;
   const description = `${name}: ${fee(card).toLowerCase()}. ${bestFor}${freeYear ? ` Up to ${usd(freeYear)} a year of free money.` : ''} See about how much you get back for every $100.`;
   const bonus = card.signupBonus;
@@ -176,6 +182,7 @@ ${card.status !== 'open' ? html`<li><strong>Not open to new people right now.</s
 <h2>How much you get back</h2>
 <p>${bestFor} Here is about how much you get back for every $100 you spend, by what you buy:</p>
 <table><thead><tr><th scope="col">What you buy</th><th scope="col">Back for every $100</th><th scope="col" class="opt">Good to know</th></tr></thead><tbody>
+${brandRows.map(x => html`<tr><td>${x.b.label}</td><td class="num">about ${money100(x.dollars)}</td><td class="opt small">Only ${x.b.where}.</td></tr>`)}
 ${shown.map(x => {
   const notes = [...rowNotes(x.r).filter(n => !/^Not open/.test(n)), ...(x.r.source === 'earn' && x.r.note && !x.r.portal ? [`Counts at: ${say(x.r.note, card)}.`] : [])];
   return html`<tr><td>${label(x.id, d.categories)}</td><td class="num">about ${money100(x.dollars)}</td><td class="opt small">${notes.join(' ')}</td></tr>`;
@@ -331,6 +338,7 @@ export function buildSite(d: SeoData, o: SeoOptions): { pages: Page[]; sitemapXm
     ...d.cards.map(c => cardPage(c, d, o, ctx)),
     ...ALL_CATS(d.categories).map(id => categoryPage(id, d, o, ctx)),
     ...storeList.map(s => storePage(s.m, s.slug, d, o, ctx)),
+    ...guidePages(d, o, ctx),
   ];
   if (pages.length >= MAX_PAGES) throw new Error(`Too many SEO pages (${pages.length}); lower SEO_STORE_LIMIT`);
   const urls = [`${o.siteUrl}/`, ...pages.map(p => `${o.siteUrl}/${p.path.replace(/index\.html$/, '')}`)];

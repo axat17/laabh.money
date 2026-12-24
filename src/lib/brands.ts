@@ -38,3 +38,12 @@ export const BRAND_IDS = Object.keys(BRANDS) as [BrandId, ...BrandId[]];
 export function storeIsBrand(store: string | undefined, brand: BrandId): boolean {
   return !!store && BRANDS[brand].re.test(store.trim().toLowerCase());
 }
+
+/** 3-month bonuses can name kinds of store we file under "other". Which stores those words mean: */
+const OTHER_KINDS: [RegExp, RegExp][] = [
+  [/home improvement/i, /^(the )?home depot|^lowe['’]?s$|^menards|^ace hardware|^true value/],
+  [/department store/i, /^(macy|nordstrom|kohl['’]?s|jc ?penney|dillard|bloomingdale|saks|neiman marcus|belk$)/],
+];
+/** Does a 3-month bonus tagged "other" cover this store? Without a store the answer is no: it is never "everything else". */
+export const otherBonusCovers = (label: string | undefined, store: string | undefined): boolean =>
+  !!label && !!store && OTHER_KINDS.some(([l, s]) => l.test(label) && s.test(store.trim().toLowerCase()));

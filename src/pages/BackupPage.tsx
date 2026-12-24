@@ -20,6 +20,7 @@ import DeleteIcon from '@mui/icons-material/DeleteOutlined';
 import { Page, PageHeader, useToast } from '../components/common';
 import { downloadText, plural } from '../lib/format';
 import { shareUrl } from '../lib/store';
+import { readTools, restoreTools, toolLabels, toolsIn, withTools } from '../lib/toolBackup';
 import { useWallet } from '../lib/useWallet';
 
 function Action({ title, text, children }: { title: string; text: string; children: ReactNode }) {
@@ -41,6 +42,9 @@ export default function BackupPage() {
   const [link, setLink] = useState('');
   const [sure, setSure] = useState(false);
   const [withDebts, setWithDebts] = useState(false); // "Include my debts": off unless the person ticks it
+  const [tools, setTools] = useState(readTools);
+  const [withToolData, setWithToolData] = useState(false); // "Include my money tools": off unless the person ticks it
+  const names = toolLabels(tools);
   const has = wallet.cardIds.length > 0;
   const copy = async () => {
     const url = shareUrl(wallet, window.location);
@@ -51,8 +55,18 @@ export default function BackupPage() {
   const open = async (f: File | undefined) => {
     if (!f) return;
     const before = wallet;
-    const r = actions.importJson(await f.text());
-    if (r.ok) toast({ text: `Opened your backup (${plural(r.wallet.cardIds.length, 'card')})`, tone: 'success', action: { label: 'Undo', onClick: () => actions.replace(before) } });
+    const text = await f.text();
+    const r = actions.importJson(text);
+    if (r.ok) {
+      const data = toolsIn(text);
+      const t = restoreTools(data);
+      setTools(readTools());
+      const also = toolLabels(data);
+      toast({
+        text: t.ok ? `Opened your backup (${[plural(r.wallet.cardIds.length, 'card'), ...also].join(', ')})` : 'Your cards are back, but this browser would not save your money tools.', tone: 'success',
+        action: { label: 'Undo', onClick: () => { actions.replace(before); restoreTools(t.before); setTools(readTools()); } },
+      });
+    }
     else toast({ text: 'That file isn’t a PerkPilot backup, so nothing changed.' });
     if (file.current) file.current.value = '';
   };
@@ -66,17 +80,21 @@ export default function BackupPage() {
         {link && <TextField id="link" label="Your link" multiline minRows={3} value={link} onFocus={e => e.target.select()} slotProps={{ input: { readOnly: true } }} />}
       </Action>
       <Action title="Save a backup" text="Saves a small file with your cards. Keep it in your email or cloud drive.">
-        <Button variant="outlined" startIcon={<DownloadIcon />} disabled={!has && !wallet.debts?.length} onClick={() => downloadText('perkpilot-my-cards.json', actions.exportJson({ includeDebts: withDebts }), 'application/json')}>Download a backup file</Button>
+        <Button variant="outlined" startIcon={<DownloadIcon />} disabled={!has && !wallet.debts?.length && !names.length} onClick={() => downloadText('perkpilot-my-cards.json', withTools(actions.exportJson({ includeDebts: withDebts }), withToolData ? readTools() : {}), 'application/json')}>Download a backup file</Button>
         {!!wallet.debts?.length && <>
           <FormControlLabel control={<Checkbox checked={withDebts} onChange={e => setWithDebts(e.target.checked)} />} label="Include my debts" />
           <Typography variant="body2" color="text.secondary">Your debts are never sent anywhere. They only go in the file if you tick this box.</Typography>
         </>}
+        {names.length > 0 && <>
+          <FormControlLabel control={<Checkbox checked={withToolData} onChange={e => setWithToolData(e.target.checked)} />} label="Include my money tools" />
+          <Typography variant="body2" color="text.secondary">{`This adds your ${names.join(', ').replace(/, ([^,]*)$/, ' and $1')}. They stay on this device unless you tick this box.`}</Typography>
+        </>}
       </Action>
-      <Action title="Open my backup" text="Pick a backup file you saved before. Your cards come back.">
+      <Action title="Open my backup" text="Pick a backup file you saved before. Your cards come back, and your money tools too if you put them in the file.">
         <Button variant="outlined" startIcon={<FolderIcon />} onClick={() => file.current?.click()}>Open a backup file</Button>
         <input ref={file} type="file" accept=".json,application/json" hidden aria-label="Backup file" onChange={e => open(e.target.files?.[0])} />
       </Action>
-      <Action title="Start over" text="Removes all your cards and ticks from this device.">
+      <Action title="Start over" text="Removes all your cards and ticks from this device. Your budget and other money tools stay.">
         <Button variant="outlined" color="error" startIcon={<DeleteIcon />} onClick={() => setSure(true)} disabled={!has}>Remove everything</Button>
       </Action>
       <Dialog open={sure} onClose={() => setSure(false)} aria-labelledby="sure-title" fullWidth maxWidth="xs">

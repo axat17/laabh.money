@@ -207,3 +207,18 @@ describe('totals and reminders', () => {
     expect(n.length).toBe(3); expect(n[0].at.getDate()).toBe(3); expect(n[0].at.getHours()).toBe(9); expect(new Set(n.map(x => x.id)).size).toBe(3);
   });
 });
+
+describe('one-time payment', () => {
+  const debts = [{ id: 'a', name: 'A', balance: 5000, aprPct: 24, minPayment: 150 }, { id: 'b', name: 'B', balance: 2000, aprPct: 10, minPayment: 50 }];
+  it('lowers interest, lands in its month, and never touches the minimums baseline', () => {
+    const plain = compare(debts, 50), once = compare(debts, 50, { month: 3, amount: 1000 });
+    expect(once.avalanche.rows[2].payment).toBe(plain.avalanche.rows[2].payment + 1000);
+    expect(once.avalanche.rows[1]).toEqual(plain.avalanche.rows[1]);
+    expect(once.avalanche.totalInterest).toBeLessThan(plain.avalanche.totalInterest);
+    expect(once.minimums).toEqual(plain.minimums);
+  });
+  it('never pays more than is owed', () => {
+    const p = compare(debts, 0, { month: 1, amount: 999999 }).snowball;
+    expect(p.months).toBe(1); expect(p.totalPaid).toBeCloseTo(7000 + p.totalInterest, 2);
+  });
+});
