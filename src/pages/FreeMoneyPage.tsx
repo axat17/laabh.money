@@ -36,6 +36,7 @@ import { deadlineGroups, endsThisMonth, howOften, issuerShort, money100, moneyTi
 import type { Card } from '../lib/schema';
 import { useToday } from '../lib/useToday';
 import { useWallet } from '../lib/useWallet';
+import { useTick } from '../features/habits/useTick';
 import { UsageBar } from '../features/v5/shared';
 
 function MonthPicker({ card }: { card: Card }) {
@@ -104,9 +105,9 @@ function PhoneReminders() {
 
 export default function FreeMoneyPage() {
   const { cards } = useData();
-  const { wallet, actions } = useWallet();
+  const { wallet } = useWallet();
   const today = useToday();
-  const toast = useToast();
+  const tick = useTick();
   const [only, setOnly] = useState<string | null>(null);
   const [lane, setLane] = useState<Lane | null>(null);
   // Rows ticked a moment ago stay in place briefly, then move to "Done".
@@ -129,13 +130,11 @@ export default function FreeMoneyPage() {
   const download = () => downloadText('perkpilot-reminders.ics', buildIcs([...benefitEvents(cards, wallet, today), ...debtEvents(wallet.debts ?? [], new Date())], { leadDays: wallet.settings.leadDays, now: new Date(), calName: 'PerkPilot free money reminders' }), 'text/calendar');
   const toggle = (i: BenefitInstance) => {
     if (!i.usedKey) return;
-    const k = keyOf(i), key = i.usedKey, was = i.used;
-    const entry = { date: today, valueUsd: i.benefit.period === 'multiyear' ? i.benefit.valueUsd / 4 : i.benefit.valueUsd };
-    actions.toggleUsedWith(key, entry); // remembers the day and the dollar value (undo removes both)
-    if (!was) {
+    const k = keyOf(i);
+    tick(i); // remembers the day and the dollar value (undo removes both)
+    if (!i.used) {
       setRecent(s => new Set(s).add(k));
       timers.current.push(window.setTimeout(() => setRecent(s => { const n = new Set(s); n.delete(k); return n; }), 900));
-      toast({ text: `Nice! ${moneyTitle(i.benefit)} ticked off`, tone: 'success', action: { label: 'Undo', onClick: () => actions.toggleUsedWith(key, entry) } });
     }
   };
   const header = <PageHeader title="Free money" what="Your cards give you free money for certain things. If you don’t use it in time, it disappears. Tick it off when you use it." />;

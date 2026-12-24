@@ -12,7 +12,6 @@ import MoreToGetPage from '../../pages/MoreToGetPage';
 import ReportPage from '../../pages/ReportPage';
 import SubscriptionsPage from '../../pages/SubscriptionsPage';
 import { ScorePanel, UsageBar } from './shared';
-import { TodayPanel } from './TodayPanel';
 
 const mem = (): KV => { const m = new Map<string, string>(); return { getItem: k => m.get(k) ?? null, setItem: (k, v) => { m.set(k, v); }, removeItem: k => { m.delete(k); } }; };
 const pre = { cards: fx.cards, categories: fx.categories, merchants: fx.merchants, currencies: fx.currencies, meta: fx.meta, warnings: [] as string[] };
@@ -59,7 +58,7 @@ describe('More you can get', () => {
   });
 });
 
-describe('Usage bar, score and Today', () => {
+describe('Usage bar and score', () => {
   it('shows "You used $10 of ..." after a tick', () => {
     mount(<UsageBar cardId="amex-gold" />, ['amex-gold'], { used: { [`amex-gold|uber-cash|${toYMD(new Date()).slice(0, 7)}`]: true } });
     expect(screen.getByTestId('card-usage').textContent).toMatch(/You used \$10 of \$/);
@@ -68,13 +67,6 @@ describe('Usage bar, score and Today', () => {
     mount(<ScorePanel />, ['amex-gold', 'citi-double-cash']);
     expect(screen.getByRole('progressbar', { name: /Score \d+ out of 100/ })).toBeTruthy();
     expect(screen.getAllByRole('listitem').filter(li => li.closest('ol')).length).toBe(3);
-  });
-  it('Today shows items and can be dismissed for the day (stored)', async () => {
-    const { store } = mount(<TodayPanel />, ['amex-gold', 'citi-double-cash']);
-    expect(screen.getByTestId('today-panel')).toBeTruthy();
-    fireEvent.click(screen.getByRole('button', { name: /Not today/ }));
-    await waitFor(() => expect(screen.queryByTestId('today-panel')).toBeNull());
-    expect(store.getState().settings.todayDismissed).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   });
 });
 

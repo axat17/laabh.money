@@ -22,6 +22,7 @@ import { DEBT_NAV } from './debtNav';
 const HOME: NavItem[] = [
   ...TABS.filter(t => t.to !== '/more').map(t => ({ ...t, match: t.to === '/' ? (p: string) => p === '/' || p.startsWith('/card/') : t.match })),
   { to: '/add', label: 'Add cards', icon: AddIcon, match: p => p === '/add' },
+  { ...MORE_NAV.find(n => n.to === '/progress')!, match: p => p === '/progress' || p === '/check-in' },
 ];
 const TOOLS: NavItem[] = [
   { to: '/worth-it', label: 'Is my card worth it?', short: 'Worth it?', icon: VerifiedIcon },

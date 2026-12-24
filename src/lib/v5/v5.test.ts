@@ -8,7 +8,6 @@ import { parseMoney, purchaseValueUsd, rankPurchase } from './purchase';
 import { buildReport, feeForYear } from './report';
 import { matchSubscriptions } from './subscriptions';
 import { SubscriptionsFile, type Subscription } from './subscriptionsSchema';
-import { todayItems, commonCategories } from './today';
 import { keyStartDate, usedEntries, yearUsage } from './usage';
 import { bandFor, walletScore } from './walletScore';
 import { breakEvenSpend, evaluateCard, verdictFor } from './worthIt';
@@ -214,19 +213,3 @@ describe('subscriptions', () => {
   });
 });
 
-describe('today panel', () => {
-  const owned = ['amex-gold', 'citi-double-cash'].map(card);
-  const wallet = W({ cardIds: owned.map(c => c.id) });
-  it('1-3 items; credits ending soon come first', () => {
-    const d = '2026-12-28';
-    const items = todayItems({ owned, wallet, spend, today: d, ctx, creditPct: 70, instances: buildInstances(fx.cards, wallet, d) });
-    expect(items.length).toBeGreaterThanOrEqual(1); expect(items.length).toBeLessThanOrEqual(3);
-    expect(items[0].kind).toBe('ending'); expect(items.some(i => i.kind === 'best')).toBe(true);
-  });
-  it('mid-month: no "ending" item; common categories fall back to everyday ones', () => {
-    const items = todayItems({ owned, wallet, spend: {}, today: '2026-12-02', ctx, creditPct: 70, instances: buildInstances(fx.cards, wallet, '2026-12-02') });
-    expect(items.some(i => i.kind === 'ending')).toBe(false);
-    expect(commonCategories({})).toEqual(['groceries', 'dining', 'gas']);
-    expect(commonCategories({ dining: 500, gas: 10, groceries: 300 })).toEqual(['dining', 'groceries', 'gas']);
-  });
-});

@@ -529,7 +529,7 @@ describe('config, tiering and end-to-end runs', () => {
     const realCards = readFileSync(join(__dirname, '../../public/data/cards.json'), 'utf8');
     const net = vi.fn();
     const log = vi.spyOn(console, 'log').mockImplementation(() => {});
-    const code = await run(['--offline', '--out', out, '--today', '2026-12-07'], { VITE_SUPABASE_URL: 'https://p.co', VITE_SUPABASE_ANON_KEY: 'anon' });
+    const code = await run(['--offline', '--out', out, '--today', '2028-12-07'], { VITE_SUPABASE_URL: 'https://p.co', VITE_SUPABASE_ANON_KEY: 'anon' }); // far enough ahead that every card needs a fresh look
     log.mockRestore();
     expect(code).toBe(0); expect(net).not.toHaveBeenCalled();
     expect(readFileSync(join(__dirname, '../../public/data/cards.json'), 'utf8')).toBe(realCards);

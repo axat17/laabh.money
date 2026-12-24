@@ -1934,10 +1934,18 @@
    {
     "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt",
     "title": "World of Hyatt Card"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/world-of-hyatt",
+    "title": "NerdWallet: World of Hyatt"
+   },
+   {
+    "url": "https://www.chase.com/personal/credit-cards/education/chase-cards/world-of-hyatt-credit-card-full-guide",
+    "title": "Chase guide"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 300
  },
  {
@@ -2155,10 +2163,14 @@
    {
     "url": "https://www.capitalone.com/credit-cards/savorone-dining-rewards/",
     "title": "SavorOne"
+   },
+   {
+    "url": "https://awardwallet.com/blog/capital-one-savorone-now-savor/",
+    "title": "SavorOne renamed Savor"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 20
  },
  {
@@ -2352,10 +2364,14 @@
    {
     "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
     "title": "Citi Double Cash"
+   },
+   {
+    "url": "https://upgradedpoints.com/news/citi-permanent-5x-earnings-double-cash-custom-cash/",
+    "title": "Citi Travel rate now permanent"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 215
  },
  {
@@ -2874,10 +2890,14 @@
    {
     "url": "https://www.discover.com/credit-cards/travel/it-miles.html",
     "title": "Discover it Miles"
+   },
+   {
+    "url": "https://www.bankrate.com/credit-cards/issuers/discover/",
+    "title": "Bankrate: Discover cards"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 40
  },
  {
@@ -3158,7 +3178,8 @@
   "rotatingSchedule": [],
   "applicationRules": [
    "Bank of America reportedly applies the 2/3/4 rule (2 cards in 2 months, 3 in 12, 4 in 24).",
-   "Preferred Rewards members earn a 25-75% rewards bonus."
+   "Preferred Rewards members earn a 25-75% rewards bonus.",
+   "New cards may earn a higher rate for the first year; check the offer page."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1,
@@ -3169,10 +3190,14 @@
    {
     "url": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
     "title": "BoA Unlimited Cash"
+   },
+   {
+    "url": "https://www.nerdwallet.com/card-details/card-name/Bank-of-America-Unlimited-Cash-Rewards",
+    "title": "NerdWallet: Unlimited Cash"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 350
  },
  {
@@ -3234,10 +3259,14 @@
    {
     "url": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
     "title": "BoA Premium Rewards"
+   },
+   {
+    "url": "https://www.experian.com/credit-cards/details/bank-of-america-premium-rewards-credit-card/",
+    "title": "Experian: Premium Rewards"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 345
  },
  {
@@ -3273,6 +3302,11 @@
    {
     "category": "dining",
     "multiplier": 4,
+    "cap": {
+     "amountUsd": 2000,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
     "note": "Incl. takeout and delivery",
     "rotating": false
    },
@@ -3309,10 +3343,14 @@
    {
     "url": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
     "title": "Altitude Go"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/us-bank-altitude-go",
+    "title": "NerdWallet: Altitude Go"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 235
  },
  {
@@ -3471,7 +3509,7 @@
    "amount": 200,
    "unit": "usd",
    "spendUsd": 1000,
-   "months": 4,
+   "months": 3,
    "estValueUsd": 200,
    "note": "Offers vary."
   },
@@ -3483,6 +3521,12 @@
   "pointValueCents": 1,
   "baseEarn": 1,
   "earn": [
+   {
+    "category": "travel",
+    "multiplier": 5,
+    "note": "Prepaid trips via the US Bank travel center",
+    "rotating": false
+   },
    {
     "category": "gas",
     "multiplier": 2,
@@ -3507,10 +3551,14 @@
    {
     "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
     "title": "US Bank Cash+"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/us-bank-cash-plus",
+    "title": "NerdWallet: Cash+"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 230
  },
  {
@@ -3752,10 +3800,11 @@
    "cash-back",
    "flat-rate"
   ],
-  "foreignTxFeePct": 0,
+  "foreignTxFeePct": 3,
   "rotatingSchedule": [],
   "applicationRules": [
-   "Requires a Robinhood Gold membership (counted here as the annual fee)."
+   "Requires a Robinhood Gold membership (counted here as the annual fee).",
+   "People who got the card since July 1, 2026 pay 3% on purchases made abroad. Earlier cardholders do not, for now."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1,
@@ -3773,10 +3822,14 @@
    {
     "url": "https://robinhood.com/creditcard/",
     "title": "Robinhood Gold Card"
+   },
+   {
+    "url": "https://www.uscreditcardguide.com/robinhood-gold-credit-card/",
+    "title": "US Credit Card Guide: Robinhood Gold"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 140
  },
  {
@@ -3834,10 +3887,14 @@
    {
     "url": "https://www.delta.com/creditcards",
     "title": "Delta credit cards"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/blue-delta-skymiles",
+    "title": "NerdWallet: Delta Blue"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 205
  },
  {
@@ -4401,10 +4458,14 @@
    {
     "url": "https://www.marriott.com/credit-cards/american-express-credit-cards",
     "title": "Marriott: Amex cards"
+   },
+   {
+    "url": "https://www.bankrate.com/credit-cards/reviews/marriott-bonvoy-business-american-express-card",
+    "title": "Bankrate: Marriott Business Amex"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 8
  },
  {
@@ -4426,7 +4487,8 @@
   "rotatingSchedule": [],
   "applicationRules": [
    "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer.",
-   "Business card: requires a business (sole proprietors qualify)."
+   "Business card: requires a business (sole proprietors qualify).",
+   "Also 2x on US shipping and US advertising. The 2x rates stop after $50,000 a year in each group."
   ],
   "firstYearAnnualFeeWaived": true,
   "pointValueCents": 1.1,
@@ -4455,10 +4517,14 @@
    {
     "url": "https://www.delta.com/us/en/skymiles/airline-credit-cards/business-card-comparison",
     "title": "Delta business card comparison"
+   },
+   {
+    "url": "https://awardwallet.com/credit-cards/delta-skymiles/delta-gold-business/",
+    "title": "AwardWallet: Delta Gold Business"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 350
  },
  {
@@ -4545,7 +4611,8 @@
   "rotatingSchedule": [],
   "applicationRules": [
    "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer.",
-   "Business card: requires a business (sole proprietors qualify)."
+   "Business card: requires a business (sole proprietors qualify).",
+   "Also 1.5x on US shipping and US office supply stores, and on everything after $150,000 in a year."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1.1,
@@ -4557,6 +4624,11 @@
     "note": "Delta purchases",
     "rotating": false,
     "brand": "delta"
+   },
+   {
+    "category": "transit",
+    "multiplier": 1.5,
+    "rotating": false
    }
   ],
   "benefits": [],
@@ -4568,10 +4640,14 @@
    {
     "url": "https://www.delta.com/us/en/skymiles/airline-credit-cards/business-card-comparison",
     "title": "Delta business card comparison"
+   },
+   {
+    "url": "https://awardwallet.com/credit-cards/delta-skymiles/delta-reserve-business/",
+    "title": "AwardWallet: Delta Reserve Business"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 240
  },
  {
@@ -4628,8 +4704,8 @@
     "title": "NerdWallet review"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 225
  },
  {
@@ -4758,7 +4834,7 @@
   "earn": [
    {
     "category": "flights",
-    "multiplier": 4,
+    "multiplier": 5,
     "note": "United purchases",
     "rotating": false,
     "brand": "united"
@@ -4784,10 +4860,14 @@
    {
     "url": "https://www.nerdwallet.com/reviews/credit-cards/united-club",
     "title": "NerdWallet review"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/united-club",
+    "title": "NerdWallet: United Club"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 232
  },
  {
@@ -4808,7 +4888,8 @@
   "foreignTxFeePct": 0,
   "rotatingSchedule": [],
   "applicationRules": [
-   "Chase 5/24 rule applies to business cards too (count is based on personal cards); a business (sole proprietors qualify) is required."
+   "Chase 5/24 rule applies to business cards too (count is based on personal cards); a business (sole proprietors qualify) is required.",
+   "Also 2x at office supply stores. $125 United travel credit after five United flight purchases of $100 or more in a year."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1.2,
@@ -4843,10 +4924,14 @@
    {
     "url": "https://creditcards.chase.com/business-credit-cards/united/united-business",
     "title": "United Business card"
+   },
+   {
+    "url": "https://www.creditcards.com/reviews/united-business-card-review",
+    "title": "CreditCards.com: United Business"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 222
  },
  {
@@ -4957,6 +5042,27 @@
     "multiplier": 2,
     "note": "Hotel accommodations booked directly",
     "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "transit",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "utilities",
+    "multiplier": 2,
+    "note": "Internet, cable and phone services",
+    "rotating": false
    }
   ],
   "benefits": [],
@@ -4968,11 +5074,23 @@
    {
     "url": "https://www.chase.com/personal/credit-cards/education/basics/southwest-rapid-rewards-business-card-guide",
     "title": "Chase guide"
+   },
+   {
+    "url": "https://onemileatatime.com/reviews/southwest-performance-business-card/",
+    "title": "One Mile at a Time: Performance Business"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
-  "imageHue": 245
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
+  "imageHue": 245,
+  "signupBonus": {
+   "amount": 80000,
+   "unit": "points",
+   "spendUsd": 5000,
+   "months": 3,
+   "estValueUsd": 1040,
+   "note": "Offers vary."
+  }
  },
  {
   "id": "chase-southwest-premier-business",
@@ -5004,6 +5122,28 @@
     "note": "Southwest purchases",
     "rotating": false,
     "brand": "southwest"
+   },
+   {
+    "category": "gas",
+    "multiplier": 2,
+    "cap": {
+     "amountUsd": 8000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "note": "Gas stations; shares an $8,000 yearly limit with restaurants",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 2,
+    "cap": {
+     "amountUsd": 8000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "note": "Restaurants; shares an $8,000 yearly limit with gas",
+    "rotating": false
    }
   ],
   "benefits": [],
@@ -5011,11 +5151,23 @@
    {
     "url": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
     "title": "Southwest Premier Business"
+   },
+   {
+    "url": "https://onemileatatime.com/reviews/credit-cards/chase/southwest-premier-business-card/",
+    "title": "One Mile at a Time: Premier Business"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
-  "imageHue": 238
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
+  "imageHue": 238,
+  "signupBonus": {
+   "amount": 60000,
+   "unit": "points",
+   "spendUsd": 3000,
+   "months": 3,
+   "estValueUsd": 780,
+   "note": "Offers vary."
+  }
  },
  {
   "id": "chase-world-of-hyatt-business",
@@ -5544,10 +5696,14 @@
    {
     "url": "https://creditcards.chase.com/rewards-credit-cards/disney/visa",
     "title": "Disney Visa"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/disney-visa",
+    "title": "NerdWallet: Disney Visa"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 255
  },
  {
@@ -5619,10 +5775,14 @@
    {
     "url": "https://www.kiplinger.com/personal-finance/chases-co-branded-amazon-credit-cards-have-both-undergone-a-revamp-including-a-dollar150-bonus",
     "title": "Kiplinger: Amazon cards"
+   },
+   {
+    "url": "https://www.cnbc.com/select/amazon-visa-review/",
+    "title": "CNBC Select: Amazon Visa"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 30
  },
  {
@@ -5680,11 +5840,27 @@
    {
     "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
     "title": "Marriott Bonvoy Bold"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/marriott-bonvoy-bold",
+    "title": "NerdWallet: Marriott Bold"
+   },
+   {
+    "url": "https://awardwallet.com/credit-cards/marriott-bonvoy/bold-card-refresh-2024/",
+    "title": "AwardWallet: Bold categories"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
-  "imageHue": 15
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
+  "imageHue": 15,
+  "signupBonus": {
+   "amount": 30000,
+   "unit": "points",
+   "spendUsd": 1000,
+   "months": 3,
+   "estValueUsd": 240,
+   "note": "Offers vary."
+  }
  },
  {
   "id": "chase-british-airways",
@@ -5728,11 +5904,23 @@
    {
     "url": "https://creditcards.chase.com/travel-credit-cards/british-airways",
     "title": "British Airways Visa"
+   },
+   {
+    "url": "https://onemileatatime.com/reviews/credit-cards/chase/british-airways-credit-card/",
+    "title": "One Mile at a Time: British Airways card"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
-  "imageHue": 215
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
+  "imageHue": 215,
+  "signupBonus": {
+   "amount": 75000,
+   "unit": "points",
+   "spendUsd": 5000,
+   "months": 3,
+   "estValueUsd": 975,
+   "note": "Offers vary."
+  }
  },
  {
   "id": "chase-instacart",
@@ -5762,7 +5950,12 @@
    {
     "category": "groceries",
     "multiplier": 5,
-    "note": "Instacart orders",
+    "cap": {
+     "amountUsd": 6000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "note": "Instacart orders; first $6,000 a year",
     "rotating": false,
     "brand": "instacart"
    },
@@ -5794,10 +5987,14 @@
    {
     "url": "https://creditcards.chase.com/cash-back-credit-cards/instacart",
     "title": "Instacart Mastercard"
+   },
+   {
+    "url": "https://www.chase.com/personal/credit-cards/education/basics/guide-to-instacart-mastercard",
+    "title": "Chase guide: Instacart Mastercard"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 120
  },
  {
@@ -5850,10 +6047,18 @@
    {
     "url": "https://creditcards.chase.com/cash-back-credit-cards/doordash",
     "title": "DoorDash Rewards Mastercard"
+   },
+   {
+    "url": "https://www.mastercard.com/news/press/2023/march/everyday-spending-made-more-rewarding-chase-doordash-and-mastercard-launch-first-ever-doordash-rewards-mastercard",
+    "title": "Mastercard: card rates"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/doordash-rewards",
+    "title": "NerdWallet: DoorDash card"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 8
  },
  {
@@ -5971,10 +6176,14 @@
    {
     "url": "https://www.capitalone.com/credit-cards/quicksilverone/",
     "title": "QuicksilverOne"
+   },
+   {
+    "url": "https://www.experian.com/credit-cards/details/capital-one-quicksilverone-cash-rewards-credit-card/",
+    "title": "Experian: QuicksilverOne"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 190
  },
  {
@@ -6570,10 +6779,14 @@
    {
     "url": "https://www.citi.com/credit-cards/citi-aadvantage-mileup-credit-card",
     "title": "AAdvantage MileUp"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/citi-aadvantage-mileup",
+    "title": "NerdWallet: AAdvantage MileUp"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 210
  },
  {
@@ -6595,7 +6808,8 @@
   "rotatingSchedule": [],
   "applicationRules": [
    "Citi generally restricts new-cardmember bonuses if you received a bonus on the same card family in the past 48 months.",
-   "Business card: requires a business (sole proprietors qualify)."
+   "Business card: requires a business (sole proprietors qualify).",
+   "The yearly fee goes from $99 to $150 on January 24, 2027. New cards still get the first year free."
   ],
   "firstYearAnnualFeeWaived": true,
   "pointValueCents": 1.4,
@@ -6632,10 +6846,14 @@
    {
     "url": "https://www.citi.com/credit-cards/citibusiness-aadvantage-platinum-select-world-mastercard",
     "title": "CitiBusiness AAdvantage"
+   },
+   {
+    "url": "https://frequentmiler.com/citi-american-airlines-platinum-select-business-changes-higher-fees-more-benefits/",
+    "title": "Frequent Miler: fee and changes"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 212
  },
  {
@@ -6709,10 +6927,14 @@
    {
     "url": "https://www.citi.com/credit-cards/costco-anywhere-visa-business-credit-card",
     "title": "Costco Anywhere Visa Business"
+   },
+   {
+    "url": "https://financebuzz.com/costco-anywhere-visa-business-card-review",
+    "title": "FinanceBuzz: Costco Business"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 0
  },
  {
@@ -6930,11 +7152,23 @@
    {
     "url": "https://www.wellsfargo.com/biz/credit-cards/signify-business-cash/",
     "title": "Signify Business Cash"
+   },
+   {
+    "url": "https://awardwallet.com/credit-cards/cash-back/wells-fargo-signify-business/",
+    "title": "AwardWallet: Signify Business Cash"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
-  "imageHue": 5
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
+  "imageHue": 5,
+  "signupBonus": {
+   "amount": 500,
+   "unit": "usd",
+   "spendUsd": 5000,
+   "months": 3,
+   "estValueUsd": 500,
+   "note": "Offers vary."
+  }
  },
  {
   "id": "boa-travel-rewards",
@@ -6968,10 +7202,14 @@
    {
     "url": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
     "title": "BoA Travel Rewards"
+   },
+   {
+    "url": "https://www.experian.com/credit-cards/details/bank-of-america-travel-rewards-credit-card/",
+    "title": "Experian: Travel Rewards"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 0
  },
  {
@@ -7173,11 +7411,23 @@
    {
     "url": "https://www.bankofamerica.com/smallbusiness/credit-cards/products/unlimited-cash-back-business-credit-card/",
     "title": "Business Advantage Unlimited Cash"
+   },
+   {
+    "url": "https://upgradedpoints.com/credit-cards/business/best-bank-of-america-business-credit-cards/",
+    "title": "Upgraded Points: Bank of America business cards"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
-  "imageHue": 355
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
+  "imageHue": 355,
+  "signupBonus": {
+   "amount": 500,
+   "unit": "usd",
+   "spendUsd": 5000,
+   "months": 3,
+   "estValueUsd": 500,
+   "note": "Offers vary."
+  }
  },
  {
   "id": "boa-business-customized-cash",
@@ -7235,10 +7485,14 @@
    {
     "url": "https://www.bankofamerica.com/smallbusiness/credit-cards/products/cash-back-business-credit-card/",
     "title": "Business Advantage Customized Cash"
+   },
+   {
+    "url": "https://awardwallet.com/find-a-card/BOABizCustomCash/",
+    "title": "AwardWallet: Business Customized Cash"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 350
  },
  {
@@ -7291,7 +7545,7 @@
    "no-annual-fee",
    "cash-back"
   ],
-  "foreignTxFeePct": 0,
+  "foreignTxFeePct": 3,
   "rotatingSchedule": [],
   "applicationRules": [
    "Business card: requires a business (sole proprietors qualify).",
@@ -7301,6 +7555,12 @@
   "pointValueCents": 1,
   "baseEarn": 1,
   "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 5,
+    "note": "Prepaid hotels and car rentals via the US Bank travel center",
+    "rotating": false
+   },
    {
     "category": "gas",
     "multiplier": 3,
@@ -7318,15 +7578,33 @@
     "rotating": false
    }
   ],
-  "benefits": [],
+  "benefits": [
+   {
+    "id": "software-credit",
+    "name": "Software credit",
+    "valueUsd": 100,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Once a year for a software subscription your business pays for, such as FreshBooks or QuickBooks. Check the bank’s rules for how many months in a row you need to pay.",
+    "enrollmentRequired": false
+   }
+  ],
   "sources": [
    {
     "url": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
     "title": "Business Triple Cash"
+   },
+   {
+    "url": "https://www.moneycrashers.com/us-bank-triple-cash-business-review/",
+    "title": "Money Crashers: Triple Cash"
+   },
+   {
+    "url": "https://financebuzz.com/us-bank-business-triple-cash-rewards-world-elite-mastercard-review",
+    "title": "FinanceBuzz: Triple Cash"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 355
  },
  {
@@ -7559,17 +7837,41 @@
     "note": "JetBlue, JetBlue Vacations and TrueBlue Travel purchases",
     "rotating": false,
     "brand": "jetblue"
+   },
+   {
+    "category": "dining",
+    "multiplier": 2,
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 2,
+    "rotating": false
    }
   ],
-  "benefits": [],
+  "benefits": [
+   {
+    "id": "trueblue-travel",
+    "name": "TrueBlue Travel credit",
+    "valueUsd": 300,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Up to $300 a year back on TrueBlue Travel purchases.",
+    "enrollmentRequired": false
+   }
+  ],
   "sources": [
    {
     "url": "https://www.jetblue.com/trueblue/earning-points/jetblue-card-comparison",
     "title": "JetBlue card comparison"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/jetblue-premier",
+    "title": "NerdWallet: JetBlue Premier"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 230
  },
  {
@@ -7590,7 +7892,8 @@
   "foreignTxFeePct": 0,
   "rotatingSchedule": [],
   "applicationRules": [
-   "Business card: requires a business (sole proprietors qualify)."
+   "Business card: requires a business (sole proprietors qualify).",
+   "Also 2x at office supply stores."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1.3,
@@ -7614,10 +7917,14 @@
    {
     "url": "https://www.jetblue.com/trueblue/earning-points/jetblue-business-card",
     "title": "JetBlue Business Card"
+   },
+   {
+    "url": "https://www.bankrate.com/credit-cards/reviews/jetblue-business-card-review",
+    "title": "Bankrate: JetBlue Business"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 222
  },
  {
@@ -7835,7 +8142,8 @@
   "foreignTxFeePct": 0,
   "rotatingSchedule": [],
   "applicationRules": [
-   "2% requires redeeming rewards into a SoFi account."
+   "2% requires redeeming rewards into a SoFi account.",
+   "The 2% card may be by invitation only. Some earlier cardholders were moved to a fee of a few dollars each month in 2026; check your notice."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1,
@@ -7846,10 +8154,14 @@
    {
     "url": "https://www.sofi.com/credit-card/",
     "title": "SoFi credit card"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/sofi-credit-card",
+    "title": "NerdWallet: SoFi card"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 195
  },
  {
@@ -7947,8 +8259,8 @@
     "title": "NerdWallet review"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 218
  },
  {
@@ -7984,10 +8296,14 @@
    {
     "url": "https://www.navyfederal.org/loans-cards/credit-cards/visa-signature-flagship-rewards/",
     "title": "Flagship Rewards"
+   },
+   {
+    "url": "https://www.nerdwallet.com/best/credit-cards/navy-federal-cards",
+    "title": "NerdWallet: Navy Federal cards"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 222
  },
  {
@@ -8032,8 +8348,8 @@
     "title": "GO REWARDS"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 212
  },
  {
@@ -8120,10 +8436,14 @@
    {
     "url": "https://www.penfed.org/credit-cards/power-cash-rewards-visa-signature",
     "title": "PenFed Power Cash Rewards"
+   },
+   {
+    "url": "https://www.creditcards.com/reviews/penfed-power-cash-rewards-card-review",
+    "title": "CreditCards.com: Power Cash"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 200
  },
  {
@@ -8220,10 +8540,14 @@
    {
     "url": "https://www.usaa.com/banking/credit-cards/preferred-cash-rewards/",
     "title": "USAA Preferred Cash Rewards"
+   },
+   {
+    "url": "https://www.moneycrashers.com/usaa-preferred-cash-rewards-review/",
+    "title": "Money Crashers: Preferred Cash"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 212
  },
  {
@@ -8349,7 +8673,7 @@
    "cash-back",
    "flat-rate"
   ],
-  "foreignTxFeePct": 3,
+  "foreignTxFeePct": 0,
   "rotatingSchedule": [],
   "applicationRules": [],
   "firstYearAnnualFeeWaived": false,
@@ -8361,11 +8685,23 @@
    {
     "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-unlimited-visa-signature-credit-card.html",
     "title": "PNC Cash Unlimited"
+   },
+   {
+    "url": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-unlimited.html",
+    "title": "PNC Cash Unlimited"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
-  "imageHue": 28
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
+  "imageHue": 28,
+  "signupBonus": {
+   "amount": 250,
+   "unit": "usd",
+   "spendUsd": 1000,
+   "months": 3,
+   "estValueUsd": 250,
+   "note": "Offers vary."
+  }
  },
  {
   "id": "truist-enjoy-cash",
@@ -8382,7 +8718,7 @@
    "cash-back",
    "gas"
   ],
-  "foreignTxFeePct": 3,
+  "foreignTxFeePct": 0,
   "rotatingSchedule": [],
   "applicationRules": [
    "You pick a rewards option at application and cannot change it later; the gas/groceries/utilities option is shown here."
@@ -8430,10 +8766,18 @@
    {
     "url": "https://www.truist.com/credit-cards/enjoy-cash",
     "title": "Truist Enjoy Cash"
+   },
+   {
+    "url": "https://www.moneycrashers.com/truist-enjoy-cash-review/",
+    "title": "Money Crashers: Enjoy Cash"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/learn/truist-credit-cards",
+    "title": "NerdWallet: Truist cards"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 280
  },
  {
@@ -8463,10 +8807,14 @@
    {
     "url": "https://www.td.com/us/en/personal-banking/credit-cards/double-up",
     "title": "TD Double Up"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/td-double-up",
+    "title": "NerdWallet: TD Double Up"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 130
  },
  {
@@ -8511,11 +8859,23 @@
    {
     "url": "https://creditcards.chase.com/travel-credit-cards/aer-lingus",
     "title": "Aer Lingus Visa Signature"
+   },
+   {
+    "url": "https://onemileatatime.com/reviews/credit-cards/chase/aer-lingus-credit-card/",
+    "title": "One Mile at a Time: Aer Lingus card"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
-  "imageHue": 140
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
+  "imageHue": 140,
+  "signupBonus": {
+   "amount": 75000,
+   "unit": "points",
+   "spendUsd": 5000,
+   "months": 3,
+   "estValueUsd": 975,
+   "note": "Offers vary."
+  }
  },
  {
   "id": "chase-iberia",
@@ -8559,11 +8919,23 @@
    {
     "url": "https://creditcards.chase.com/travel-credit-cards/iberia",
     "title": "Iberia Visa Signature"
+   },
+   {
+    "url": "https://onemileatatime.com/reviews/credit-cards/chase/iberia-credit-card/",
+    "title": "One Mile at a Time: Iberia card"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
-  "imageHue": 355
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
+  "imageHue": 355,
+  "signupBonus": {
+   "amount": 75000,
+   "unit": "points",
+   "spendUsd": 5000,
+   "months": 3,
+   "estValueUsd": 975,
+   "note": "Offers vary."
+  }
  },
  {
   "id": "chase-ihg-business",
@@ -8584,11 +8956,12 @@
   "rotatingSchedule": [],
   "applicationRules": [
    "Chase 5/24 rule applies to business cards too (count is based on personal cards); a business (sole proprietors qualify) is required.",
-   "Formerly IHG One Rewards Premier Business; the 2026 refresh raised the fee from $99 to $200 and changed some earn rates. Only the IHG hotel rate is listed here; check Chase for other categories."
+   "Formerly IHG One Rewards Premier Business. The October 2026 refresh raised the fee from $99 to $200; people who already had it pay the new fee from their 2027 renewal.",
+   "Also 5x on social media and search advertising."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 0.5,
-  "baseEarn": 1,
+  "baseEarn": 3,
   "earn": [
    {
     "category": "hotels",
@@ -8596,6 +8969,29 @@
     "note": "IHG hotels",
     "rotating": false,
     "brand": "ihg"
+   },
+   {
+    "category": "flights",
+    "multiplier": 5,
+    "note": "Booked directly with airlines",
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 5,
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 5,
+    "rotating": false
+   },
+   {
+    "category": "travel",
+    "multiplier": 5,
+    "note": "Car rentals",
+    "rotating": false,
+    "brand": "car-rentals"
    }
   ],
   "benefits": [],
@@ -8607,11 +9003,27 @@
    {
     "url": "https://thepointsguy.com/news/ihg-credit-card-refresh-2026/",
     "title": "TPG: IHG card refresh 2026"
+   },
+   {
+    "url": "https://frequentmiler.com/all-the-existing-ihg-credit-cards-have-been-refreshed-here-are-the-changes/",
+    "title": "Frequent Miler: IHG changes"
+   },
+   {
+    "url": "https://onemileatatime.com/reviews/credit-cards/chase/ihg-one-rewards-business-card/",
+    "title": "One Mile at a Time: IHG Business"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
-  "imageHue": 150
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
+  "imageHue": 150,
+  "signupBonus": {
+   "amount": 190000,
+   "unit": "points",
+   "spendUsd": 5000,
+   "months": 3,
+   "estValueUsd": 950,
+   "note": "Offers vary."
+  }
  },
  {
   "id": "discover-it-student-chrome",
@@ -8668,10 +9080,14 @@
    {
     "url": "https://www.discover.com/credit-cards/student/chrome-card.html",
     "title": "Discover it Student Chrome"
+   },
+   {
+    "url": "https://thepointsguy.com/credit-cards/discover-it-student-chrome/",
+    "title": "TPG: Student Chrome"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 185
  },
  {
@@ -8683,7 +9099,7 @@
   "currency": "Cashback Bonus",
   "currencyId": "discover-cash",
   "rewardType": "cashback",
-  "status": "open",
+  "status": "closed-to-new",
   "tags": [
    "no-annual-fee",
    "cash-back",
@@ -8693,7 +9109,8 @@
   "rotatingSchedule": [],
   "applicationRules": [
    "Cashback Match doubles all cash back earned in your first year (new cardmembers).",
-   "Requires a refundable security deposit."
+   "Requires a refundable security deposit.",
+   "Discover stopped taking new applications on June 2, 2026. People who have it keep it."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1,
@@ -8727,10 +9144,14 @@
    {
     "url": "https://www.discover.com/credit-cards/secured/",
     "title": "Discover it Secured"
+   },
+   {
+    "url": "https://wtop.com/news/2026/06/discover-discontinues-its-secured-credit-card/",
+    "title": "Secured card closed to new applicants"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 180
  },
  {
@@ -8742,7 +9163,7 @@
   "currency": "Cashback Bonus",
   "currencyId": "discover-cash",
   "rewardType": "cashback",
-  "status": "open",
+  "status": "closed-to-new",
   "tags": [
    "business",
    "no-annual-fee",
@@ -8753,7 +9174,8 @@
   "rotatingSchedule": [],
   "applicationRules": [
    "Business card: requires a business (sole proprietors qualify).",
-   "Cashback Match doubles all cash back earned in your first year (new cardmembers)."
+   "Cashback Match doubles all cash back earned in your first year (new cardmembers).",
+   "No longer open to new applicants."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1,
@@ -8764,10 +9186,14 @@
    {
     "url": "https://www.discover.com/credit-cards/business/",
     "title": "Discover it Business"
+   },
+   {
+    "url": "https://www.bankrate.com/credit-cards/reviews/discover-it-business-card/",
+    "title": "Bankrate: no longer available"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 30
  },
  {
@@ -8832,8 +9258,8 @@
     "title": "NerdWallet review"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 30
  },
  {
@@ -8899,8 +9325,8 @@
     "title": "NerdWallet review"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 35
  },
  {
@@ -8921,7 +9347,7 @@
   "foreignTxFeePct": 0,
   "rotatingSchedule": [],
   "applicationRules": [
-   "Launched June 2026; only the Wyndham hotel rate was confirmed and is listed here."
+   "Launched June 2026."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 0.9,
@@ -8933,6 +9359,28 @@
     "note": "Hotels by Wyndham",
     "rotating": false,
     "brand": "wyndham"
+   },
+   {
+    "category": "travel",
+    "multiplier": 4,
+    "rotating": false
+   },
+   {
+    "category": "gas",
+    "multiplier": 4,
+    "note": "Gas and EV charging",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 4,
+    "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 4,
+    "note": "Excludes Target and Walmart",
+    "rotating": false
    }
   ],
   "benefits": [],
@@ -8940,10 +9388,18 @@
    {
     "url": "https://investor.wyndhamhotels.com/news-events/press-releases/detail/422/wyndham-and-barclays-launch-updated-credit-card-suite",
     "title": "Wyndham press release"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/learn/wyndham-rewards-earner-premier",
+    "title": "NerdWallet: Earner Premier"
+   },
+   {
+    "url": "https://thepointsguy.com/credit-cards/reviews/wyndham-rewards-earner-premier-review/",
+    "title": "TPG: Earner Premier"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 260
  },
  {
@@ -8979,10 +9435,14 @@
    {
     "url": "https://www.bankofamerica.com/smallbusiness/credit-cards/products/travel-rewards-business-credit-card/",
     "title": "Business Advantage Travel Rewards"
+   },
+   {
+    "url": "https://www.bankrate.com/finance/credit-cards/reviews/bank-of-america-business-advantage-travel-rewards-world-mastercard-credit-card/",
+    "title": "Bankrate: Business Travel Rewards"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 2
  },
  {
@@ -9000,7 +9460,7 @@
    "cash-back",
    "flat-rate"
   ],
-  "foreignTxFeePct": 0,
+  "foreignTxFeePct": 3,
   "rotatingSchedule": [],
   "applicationRules": [
    "Cash back is earned when you pay the balance (installment-style card)."
@@ -9014,10 +9474,14 @@
    {
     "url": "https://www.upgrade.com/credit-card/",
     "title": "Upgrade card"
+   },
+   {
+    "url": "https://www.bankrate.com/credit-cards/reviews/upgrade-card",
+    "title": "Bankrate: Upgrade card"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 160
  },
  {
@@ -9035,7 +9499,7 @@
    "cash-back",
    "flat-rate"
   ],
-  "foreignTxFeePct": 3,
+  "foreignTxFeePct": 0,
   "rotatingSchedule": [],
   "applicationRules": [],
   "firstYearAnnualFeeWaived": false,
@@ -9047,10 +9511,14 @@
    {
     "url": "https://www.citizensbank.com/credit-cards/cash-back-plus-world-mastercard.aspx",
     "title": "Citizens Cash Back Plus"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/learn/citizens-bank-cash-back-plus-credit-card",
+    "title": "NerdWallet: Cash Back Plus"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-24",
+  "confidence": "verified",
   "imageHue": 120
  }
 ]

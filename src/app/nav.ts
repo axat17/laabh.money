@@ -26,6 +26,7 @@ import FlagIcon from '@mui/icons-material/FlagOutlined';
 import TrendingIcon from '@mui/icons-material/TrendingUpOutlined';
 import EventIcon from '@mui/icons-material/EventOutlined';
 import PinIcon from '@mui/icons-material/PlaceOutlined';
+import TrophyIcon from '@mui/icons-material/EmojiEventsOutlined';
 import { TOOLS } from '../features/tools/registry';
 import { authEnabled } from '../lib/auth/config';
 
@@ -41,6 +42,7 @@ export const activeTab = (path: string) => TABS.find(t => t.match!(path))!.to;
 
 /** Everything under "More" (also the sidebar's second group on desktop). */
 export const MORE_NAV: NavItem[] = [
+  { to: '/progress', label: 'My progress', short: 'My progress', icon: TrophyIcon, desc: 'The free money you’ve used, milestones and your weekly check-in.' },
   { to: '/worth-it', label: 'Is my card worth it?', short: 'Worth it?', icon: VerifiedIcon, desc: 'See if a card gives you back more than its yearly fee.' },
   { to: '/more-to-get', label: 'More you can get', short: 'More to get', icon: BulbIcon, desc: 'Easy ways to get more from the cards you already have.' },
   { to: '/subscriptions', label: 'Subscriptions', short: 'Subscriptions', icon: RepeatIcon, desc: 'See which card pays for Netflix, Uber One and more.' },
@@ -70,7 +72,7 @@ export const DEFAULT_TITLE = 'PerkPilot — which credit card to use, and free m
 /** Titles for routes whose title doesn't depend on data. Card / answer pages set their own. */
 export const ROUTE_TITLES: Record<string, string> = {
   '/': 'Home', '/add': 'Add cards', '/which-card': 'Which card?', '/free-money': 'Free money', '/more': 'More',
-  '/worth-it': 'Is my card worth it?', '/more-to-get': 'More you can get', '/subscriptions': 'Subscriptions', '/report': 'Month & year report',
+  '/progress': 'My progress', '/check-in': 'Weekly check-in', '/worth-it': 'Is my card worth it?', '/more-to-get': 'More you can get', '/subscriptions': 'Subscriptions', '/report': 'Month & year report',
   '/calendar': 'Reminders calendar', '/budget': 'Budget', '/due': 'Due dates', '/applications': 'Card applications', '/goals': 'Savings goals', '/net-worth': 'Net worth', '/backup': 'Save or move my cards', '/about': 'How PerkPilot works', '/privacy': 'Privacy',
   '/methodology': 'How we count', '/faq': 'Questions', '/disclaimer': 'Small print', '/terms': 'Terms of use', '/cookies': 'Cookies and storage', '/near-me': 'Stores near me', '/alerts': 'Store alerts', '/admin': 'Admin',
   '/debts': 'My debts', '/payoff': 'Payoff plan', '/loans': 'Loan calculator', '/learn': 'Learn',

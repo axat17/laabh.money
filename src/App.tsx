@@ -52,6 +52,8 @@ const WorthItPage = lazy(() => import('./pages/WorthItPage'));
 const MoreToGetPage = lazy(() => import('./pages/MoreToGetPage'));
 const ReportPage = lazy(() => import('./pages/ReportPage'));
 const SubscriptionsPage = lazy(() => import('./pages/SubscriptionsPage'));
+const ProgressPage = lazy(() => import('./features/habits/ProgressPage'));
+const CheckInPage = lazy(() => import('./features/habits/CheckInPage'));
 const GoalsPage = lazy(() => import('./features/goals/GoalsPage'));
 const NetWorthPage = lazy(() => import('./features/networth/NetWorthPage'));
 const BudgetPage = lazy(() => import('./features/budget/BudgetPage'));
@@ -150,6 +152,8 @@ export default function App() {
               <Route path="/budget" element={<BudgetPage />} />
               <Route path="/due" element={<DuePage />} />
               <Route path="/applications" element={<ApplicationsPage />} />
+              <Route path="/progress" element={<ProgressPage />} />
+              <Route path="/check-in" element={<CheckInPage />} />
               <Route path="/goals" element={<GoalsPage />} />
               <Route path="/net-worth" element={<NetWorthPage />} />
               <Route path="/about" element={<Content.about />} />

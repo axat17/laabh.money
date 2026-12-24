@@ -39,8 +39,17 @@ export function UsageBar({ cardId }: { cardId?: string }) {
   );
 }
 
-/** The 0-100 wallet score with a plain breakdown and 3 ways to improve. */
-export function ScorePanel({ compact: _compact }: { compact?: boolean }) {
+function ScoreRing({ score, band }: { score: number; band: string }) {
+  return (
+      <Box sx={{ position: 'relative', display: 'inline-flex' }} role="progressbar" aria-valuenow={score} aria-valuemin={0} aria-valuemax={100} aria-label={`Score ${score} out of 100: ${band}`}>
+        <CircularProgress variant="determinate" value={score} size={80} aria-hidden="true" />
+        <Typography variant="h2" component="span" aria-hidden="true" sx={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{score}</Typography>
+      </Box>
+  );
+}
+
+/** The 0-100 wallet score with a plain breakdown and 3 ways to improve. `compact` (Home): the number and the first thing to do. */
+export function ScorePanel({ compact }: { compact?: boolean }) {
   const owned = useOwnedCards();
   const ctx = useValuationCtx();
   const { wallet } = useWallet();
@@ -48,14 +57,21 @@ export function ScorePanel({ compact: _compact }: { compact?: boolean }) {
   const { spend, isDefault } = useSpend();
   const s = useMemo(() => walletScore({ owned, wallet, spend, spendIsDefault: isDefault, today, ctx, creditPct: wallet.settings.creditUsagePct }), [owned, wallet, spend, isDefault, today, ctx]);
   if (!s) return null;
+  // Home already shows the free money to use, so suggest something else there.
+  const first = s.improvements.find(i => i.id !== 'credits') ?? s.improvements[0];
+  if (compact) return (
+    <Section title="Your card score" data-testid="wallet-score" action={<Link component={RouterLink} to="/report" sx={{ mr: 1 }}>See why</Link>}>
+      <Stack direction="row" spacing={2} sx={{ alignItems: 'center' }}>
+        <ScoreRing score={s.score} band={s.band} />
+        <Box><Typography sx={{ fontWeight: 600 }}>{s.band}</Typography><Link component={RouterLink} to={first.to}>{first.text}</Link></Box>
+      </Stack>
+    </Section>
+  );
   return (
     <Section title="Your card score" description="A friendly 0 to 100 check-up of how well your cards work for you." data-testid="wallet-score">
       <Stack spacing={1.5}>
         <Stack direction="row" spacing={2} sx={{ alignItems: 'center' }}>
-          <Box sx={{ position: 'relative', display: 'inline-flex' }} role="progressbar" aria-valuenow={s.score} aria-valuemin={0} aria-valuemax={100} aria-label={`Score ${s.score} out of 100: ${s.band}`}>
-            <CircularProgress variant="determinate" value={s.score} size={80} aria-hidden="true" />
-            <Typography variant="h2" component="span" aria-hidden="true" sx={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{s.score}</Typography>
-          </Box>
+          <ScoreRing score={s.score} band={s.band} />
           <Box><Typography sx={{ fontWeight: 600 }}>{s.band}</Typography><Typography color="text.secondary">{s.summary}</Typography></Box>
         </Stack>
         {s.parts.filter(p => p.applies).map(p => (

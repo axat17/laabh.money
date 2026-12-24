@@ -11,7 +11,7 @@ const { ok, finish } = reporter();
 const url = p => `${BASE}#${p}`;
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const BANNED = /\b(benefits?|credits?(?! cards?)|perks?|multipliers?|\d+(\.\d+)?x|earn rate|cpp|cents per point|valuation|currency|currencies|membership rewards|ultimate rewards|period|monthly|quarterly|semi-?annual|anniversary|open date|annual fee|net value|wallet|merchants?|export|import|share link|rotating|sign-up bonus|transfer partners?|missed)\b|\.ics/ig;
-const NEW_ROUTES = ['/worth-it', '/more-to-get', '/report', '/subscriptions'];
+const NEW_ROUTES = ['/progress', '/check-in', '/worth-it', '/more-to-get', '/report', '/subscriptions'];
 
 async function visibleText(page) {
   return page.evaluate(() => {
@@ -123,20 +123,48 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     await page.getByRole('button', { name: /^I used it: .*Uber/ }).first().click();
     await page.waitForTimeout(150);
 
-    // 4. Today panel + score on Home
+    // 4. Home to-do, weekly check-in, progress, score
     await page.goto(url('/'));
-    await page.getByTestId('today-panel').waitFor();
-    const items = await page.locator('[data-testid^="today-"]:not([data-testid="today-panel"])').count();
-    ok(items >= 1 && items <= 3, `today: ${items} item(s)`);
-    ok(await page.getByTestId('wallet-score').isVisible(), 'score: shown on Home');
-    ok(await page.getByTestId('wallet-score').locator('ol li').count() === 3, 'score: 3 ways to improve');
+    await page.getByTestId('this-week').waitFor();
+    const rows = await page.getByTestId('this-week').getByRole('listitem').count();
+    ok(rows >= 1 && rows <= 3, `home: ${rows} thing(s) to use next`);
+    ok(await page.getByTestId('wallet-score').getByRole('link').count() === 2, 'score: one next step on Home');
     ok(await primaryCount(page) <= 1, 'home: one filled button');
-    if (SHOTS) { await page.locator('.toast').first().waitFor({ state: 'detached', timeout: 10000 }).catch(() => {}); await page.getByTestId('today-panel').scrollIntoViewIfNeeded(); await page.evaluate(() => window.scrollBy(0, -80)); }
-    await shot(page, `home-today-${tag}`);
-    await page.getByRole('button', { name: /Not today/ }).click();
-    ok(!(await page.getByTestId('today-panel').count()), 'today: dismissed');
-    await page.reload(); await page.locator('main h1').first().waitFor();
-    ok(!(await page.getByTestId('today-panel').count()), 'today: stays dismissed after reload (stored per day)');
+    await shot(page, `home-${tag}`);
+    const year = async () => Number((await page.getByTestId('year-usage').first().innerText()).match(/You used \$([\d,]+)/)[1].replace(/,/g, ''));
+    const y0 = await year();
+    await page.getByTestId('this-week').getByRole('button', { name: /^I used it/ }).first().click();
+    const said = await page.locator('.toast').last().innerText();
+    ok(/ticked off/.test(said) && /this year|New milestone/.test(said), `home: tick says the running total (${said.split('\n')[0]})`);
+    ok(await year() > y0, 'home: the tick counts at once');
+    await page.locator('.toast').last().getByRole('button', { name: 'Undo' }).click();
+    ok(await year() === y0, 'home: Undo takes it back');
+    // the check-in: yes, not yet, back
+    await page.getByRole('link', { name: /1-minute check-in/ }).click();
+    await page.getByTestId('check-in-question').waitFor();
+    const total = Number((await page.getByText(/^Question 1 of/).innerText()).match(/of (\d)/)[1]);
+    ok(total >= 2 && total <= 5, `check-in: ${total} questions`);
+    await page.getByRole('button', { name: 'Yes, I used it' }).dblclick();
+    ok(await page.getByText(`Question 2 of ${total}`).isVisible(), 'check-in: a double tap answers only one question');
+    await page.getByRole('button', { name: 'Back' }).click();
+    ok(await page.getByText(`Question 1 of ${total}`).isVisible() && await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('perkpilot.v1')).used).length) === 1, 'check-in: Back takes the answer away');
+    for (let n = 0; n < total; n++) { await page.waitForTimeout(400); await page.getByRole('button', { name: n ? 'Not yet' : 'Yes, I used it' }).click(); }
+    await page.getByTestId('check-in-done').waitFor();
+    ok(/You ticked off \$\d+/.test(await page.locator('main').innerText()) && await page.getByText('Still to use').isVisible(), 'check-in: ends with what you ticked off and what is left');
+    await shot(page, `check-in-done-${tag}`);
+    await page.getByRole('link', { name: 'Go to Home' }).click();
+    await page.getByTestId('checked-in').waitFor();
+    ok(await year() > y0 && !(await page.getByRole('link', { name: /1-minute check-in/ }).count()), 'home: checked in, not asked again this week');
+    await page.reload(); await page.getByTestId('checked-in').waitFor();
+    ok(true, 'home: check-in survives a reload');
+    await page.goto(url('/progress'));
+    await page.getByTestId('milestones').waitFor();
+    ok(await page.getByTestId('milestones').locator('title', { hasText: 'Done' }).count() >= 2, 'progress: milestones earned');
+    ok(await page.getByTestId('year-look').isVisible(), 'progress: the year so far');
+    await shot(page, `progress-${tag}`);
+    await page.getByRole('switch', { name: /Show the check-in/ }).click();
+    await page.goto(url('/')); await page.reload(); await page.getByTestId('this-week').waitFor();
+    ok(!(await page.getByTestId('checked-in').count()), 'progress: the check-in can be turned off');
 
     // 5. More you can get
     await page.goto(url('/more-to-get'));

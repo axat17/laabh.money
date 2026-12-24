@@ -52,7 +52,7 @@ function BookDifferentAirline({ list, mine, label }: { list: Currency[]; mine: S
           {list.map(c => <ToggleChip key={c.id} on={cur?.id === c.id} onClick={() => setPick(c.id)}>{label(c)}</ToggleChip>)}
         </Stack>
         <Autocomplete options={AIRLINE_NAMES} value={airline} onChange={(_, v) => setAirline(v)} autoHighlight noOptionsText="We don’t know that airline yet."
-          renderInput={params => <TextField {...params} label="Which airline do you want to fly? (optional)" placeholder="Like United or Qantas" />} />
+          renderInput={params => <TextField {...params} label="Airline to fly (optional)" placeholder="Like United or Qantas" />} />
         {airline ? (
           <Stack spacing={1.5} aria-live="polite">
             <Typography component="h3" variant="subtitle1" sx={{ fontWeight: 700 }}>Which of my points can get me onto {airline}?</Typography>

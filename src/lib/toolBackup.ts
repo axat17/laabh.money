@@ -1,9 +1,10 @@
-// The money tools (budget, due dates, goals, net worth, card applications) each save under their own key on this device.
+// The money tools (budget, due dates, goals, net worth, card applications, weekly check-ins) each save under their own key on this device.
 // This puts them in the backup file, only when the person ticks the box, and reads them back through each tool's own checks.
 import { parseApps, readApps, writeApps } from './applications/store';
 import { parseBudget, readBudget, writeBudget } from './budget/store';
 import { parseDue, readDue, writeDue } from './due/store';
 import { parseGoals, readGoals, writeGoals } from './goals/store';
+import { parseHabits, readHabits, writeHabits } from './habits/store';
 import { parseNetWorth, readNetWorth, writeNetWorth } from './networth/store';
 
 type KV = Pick<Storage, 'getItem' | 'setItem'>;
@@ -14,6 +15,7 @@ export const TOOLS: Record<string, Tool<unknown>> = {
   due: tool({ label: 'due dates', read: readDue, write: writeDue, parse: parseDue, empty: v => !Object.keys(v.cards).length }),
   goals: tool({ label: 'savings goals', read: readGoals, write: writeGoals, parse: parseGoals, empty: v => !v.goals.length }),
   networth: tool({ label: 'net worth', read: readNetWorth, write: writeNetWorth, parse: parseNetWorth, empty: v => !v.own.length && !v.owe.length && !v.snapshots.length }),
+  habits: tool({ label: 'weekly check-ins', read: readHabits, write: writeHabits, parse: parseHabits, empty: v => !v.weeks.length && !v.off }),
   applications: tool({ label: 'card applications', read: readApps, write: writeApps, parse: parseApps, empty: v => !v.apps.length && !Object.keys(v.feeMonths).length }),
 };
 export type ToolData = Record<string, unknown>;

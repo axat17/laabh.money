@@ -1,6 +1,5 @@
-import { useDeferredValue, useMemo, useState, type ReactNode } from 'react';
+import { useDeferredValue, useMemo, useState } from 'react';
 import { Link as RouterLink, useLocation, useNavigate } from 'react-router-dom';
-import Alert from '@mui/material/Alert';
 import Autocomplete from '@mui/material/Autocomplete';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
@@ -8,12 +7,10 @@ import Card from '@mui/material/Card';
 import CardActionArea from '@mui/material/CardActionArea';
 import CardActions from '@mui/material/CardActions';
 import CardContent from '@mui/material/CardContent';
-import Chip from '@mui/material/Chip';
 import Grid from '@mui/material/Grid';
 import IconButton from '@mui/material/IconButton';
 import InputAdornment from '@mui/material/InputAdornment';
 import Link from '@mui/material/Link';
-import LinearProgress from '@mui/material/LinearProgress';
 import List from '@mui/material/List';
 import ListItem from '@mui/material/ListItem';
 import ListItemButton from '@mui/material/ListItemButton';
@@ -36,29 +33,24 @@ import { LinkButton, Section, useToast } from '../components/common';
 import { CardArt, PictureNote } from '../components/CardArt';
 import { CardSearch, PopularCards } from '../components/CardChooser';
 import { TellUs } from '../components/Feedback';
-import { benefitIcon, categoryIcon } from '../components/icons';
+import { categoryIcon } from '../components/icons';
 import { useOwnedCards, useValuationCtx } from '../components/walletUi';
-import { buildInstances, moneyLeft, walletSummary } from '../lib/benefits';
+import { buildInstances } from '../lib/benefits';
 import { useData } from '../lib/data';
-import { diffDays, prettyDate } from '../lib/dates';
 import { compareRates, rateFor } from '../lib/earn';
 import { usd } from '../lib/format';
 import {
-  CATEGORY_TILES, deadlineSentence, endsIn, endsThisMonth, money100, moneyTitle, nextDeadline, per100, shortName, tileFor, tipOfDay, upcomingDeadlines,
+  CATEGORY_TILES, money100, per100, shortName, tileFor,
 } from '../lib/plain';
 import type { CategoryId, Merchant } from '../lib/schema';
 import { searchMerchants } from '../lib/search';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useToday } from '../lib/useToday';
 import { useWallet } from '../lib/useWallet';
-import { moreToGet } from '../lib/v5/moreToGet';
-import { TodayPanel } from '../features/v5/TodayPanel';
+import { ProgressCard } from '../features/habits/ProgressCard';
+import { ThisWeek } from '../features/habits/ThisWeek';
 import DebtHomeCard from '../features/debt/HomeCard';
-import { ScorePanel, UsageBar, useSpend } from '../features/v5/shared';
-
-function Stat({ title, value, ...rest }: { title: ReactNode; value: ReactNode; 'data-testid'?: string }) {
-  return <Box {...rest}><Typography variant="body2" color="text.secondary">{title}</Typography><Typography variant="h2" component="p" sx={{ fontVariantNumeric: 'tabular-nums' }}>{value}</Typography></Box>;
-}
+import { ScorePanel } from '../features/v5/shared';
 
 // ---------------------------------------------------------------- first visit
 function FirstVisit() {
@@ -101,42 +93,6 @@ function FirstVisit() {
 
 // ---------------------------------------------------------------- dashboard
 const QUICK: CategoryId[] = ['groceries', 'dining', 'gas', 'online-shopping', 'flights', 'transit'];
-type Inst = ReturnType<typeof buildInstances>;
-
-function MonthHero({ inst, today }: { inst: Inst; today: string }) {
-  // Same definition and number as the first group on Free money ("Use before Dec 31 · ends this month").
-  const m = endsThisMonth(inst, today);
-  const next = nextDeadline(inst, today);
-  const hasFree = inst.some(i => i.benefit.valueUsd > 0);
-  let headline: ReactNode, sub: ReactNode;
-  if (!hasFree) { headline = 'Your cards don’t give any free money — that’s OK'; sub = 'Use “Which card?” to get the most back when you shop.'; }
-  else if (m.total === 0) { headline = 'No free money ends this month'; sub = next ? 'Your next free money runs out later — see below.' : 'All your free money is used for now. Nice!'; }
-  else if (m.left === 0) { headline = `You used all ${money100(m.total)} that ends this month. Nice!`; sub = 'More free money comes back soon.'; }
-  else { headline = <>You have <Box component="span" sx={{ color: 'success.main' }}>{money100(m.left)}</Box> of free money that ends this month</>; sub = m.used > 0 ? `You’ve used ${money100(m.used)} of ${money100(m.total)} so far.` : `Use it before ${prettyDate(m.end, false)} — tick it off when you do.`; }
-  const pct = m.total > 0 ? Math.round((m.used / m.total) * 100) : 0;
-  return (
-    <Section title="This month">
-      <Stack spacing={1.5}>
-        <Box data-testid="month-money">
-          <Typography variant="h3" component="p">{headline}</Typography>
-          <Typography color="text.secondary">{sub}</Typography>
-        </Box>
-        {m.total > 0 && <>
-          <LinearProgress variant="determinate" value={pct} color="success" aria-label="Free money that ends this month, used" aria-valuetext={`${money100(m.used)} of ${money100(m.total)} used`} />
-          <Stack direction="row" spacing={4} useFlexGap sx={{ flexWrap: 'wrap' }}>
-            <Stat title="Used" value={money100(m.used)} />
-            <Stat title="Ends this month" value={money100(m.left)} data-testid="home-ends-this-month" />
-            <Stat title="Last day" value={prettyDate(m.end, false)} />
-          </Stack>
-        </>}
-        {next && (
-          <Typography><strong>{deadlineSentence(next)}</strong>, {prettyDate(next.date, false)} <Chip size="small" color="warning" variant="outlined" label={`${Math.max(0, next.days)} ${next.days === 1 ? 'day' : 'days'}`} sx={{ ml: 0.5 }} /></Typography>
-        )}
-        <Box><LinkButton to="/free-money" variant="outlined">See my free money</LinkButton></Box>
-      </Stack>
-    </Section>
-  );
-}
 
 /** "Where are you shopping today?": the way into Which card. Picking a store goes straight to its answer; the button sends what was typed. */
 function HomeSearch() {
@@ -165,32 +121,6 @@ function HomeSearch() {
         <Button type="submit" variant="contained" size="large" data-primary="" sx={{ flexShrink: 0, minHeight: 56, whiteSpace: 'nowrap' }}>Find my best card</Button>
       </Stack>
     </Box>
-  );
-}
-
-/** The one thing most worth doing next: soonest-ending free money (amber when it ends within 30 days), else the biggest "More you can get" tip. */
-function NextOpportunity({ inst, today }: { inst: Inst; today: string }) {
-  const owned = useOwnedCards();
-  const ctx = useValuationCtx();
-  const { wallet } = useWallet();
-  const { spend } = useSpend();
-  const next = nextDeadline(inst, today);
-  const tips = useMemo(() => moreToGet({ owned, wallet, spend, today, ctx, creditPct: wallet.settings.creditUsagePct }), [owned, wallet, spend, today, ctx]);
-  const best = [...tips.all].sort((a, b) => b.valueUsd - a.valueUsd)[0];
-  let label: string, title: string, body: string, to: string, cta: string;
-  if (next) { label = 'Expiring free money'; title = deadlineSentence(next); body = `Use it before ${prettyDate(next.date, false)} (${Math.max(0, next.days)} ${next.days === 1 ? 'day' : 'days'} left). Tick it off when you do.`; to = '/free-money'; cta = 'See my free money'; }
-  else if (best) { label = 'Your next opportunity'; title = best.title; body = best.body; to = best.to; cta = 'See how'; }
-  else { label = 'Your next opportunity'; title = 'You’re all set for now'; body = 'Nothing runs out soon. Check which card is best at your next store.'; to = '/which-card'; cta = 'Which card should I use?'; }
-  const urgent = !!next && next.days <= 30;
-  return (
-    <Card role="region" aria-label="Your next opportunity" data-testid="next-opportunity" sx={urgent ? { borderColor: 'warning.main' } : undefined}>
-      <CardContent>
-        <Typography variant="body2" sx={{ fontWeight: 600 }} color={urgent ? 'warning.main' : 'primary.dark'}>{label}</Typography>
-        <Typography variant="h2" component="h2" sx={{ mt: 0.5 }}>{title}</Typography>
-        <Typography color="text.secondary" sx={{ mt: 0.5 }}>{body}</Typography>
-      </CardContent>
-      <CardActions sx={{ px: 2, pb: 2 }}><LinkButton to={to} variant="outlined">{cta}</LinkButton></CardActions>
-    </Card>
   );
 }
 
@@ -255,14 +185,14 @@ function QuickAnswers({ today }: { today: string }) {
     return { id, tile: CATEGORY_TILES.find(t => t.id === id)!, best };
   }), [owned, today, ctx]);
   return (
-    <Section title="Which card should I use?" description="Best card from the cards you have, in dollars back per $100 spent (usual rate, before caps)." action={<Link component={RouterLink} to="/which-card" sx={{ mr: 1 }}>All categories</Link>}>
+    <Section title="Which card should I use?" description="Your best card, and about how much you get back per $100." action={<Link component={RouterLink} to="/which-card" sx={{ mr: 1 }}>All categories</Link>}>
       <List disablePadding>
         {rows.map(({ id, tile, best }) => {
           const Icon = categoryIcon(id);
           return (
-            <ListItem key={id} disableGutters divider secondaryAction={best && <Typography sx={{ fontWeight: 700 }}>{money100(per100(best))}</Typography>}>
-              <ListItemButton component={RouterLink} to={`/which-card/${id}`} sx={{ pr: 10 }}>
-                <ListItemIcon><Icon /></ListItemIcon>
+            <ListItem key={id} disablePadding divider secondaryAction={best && <Typography sx={{ fontWeight: 700 }}>{money100(per100(best))}</Typography>}>
+              <ListItemButton component={RouterLink} to={`/which-card/${id}`} sx={{ px: 0, pr: 10, minHeight: 56 }}>
+                <ListItemIcon sx={{ minWidth: 40 }}><Icon /></ListItemIcon>
                 <ListItemText primary={tile.label} secondary={best ? shortName(best.card) : undefined} />
               </ListItemButton>
             </ListItem>
@@ -273,56 +203,11 @@ function QuickAnswers({ today }: { today: string }) {
   );
 }
 
-function ComingUp({ inst, today }: { inst: Inst; today: string }) {
-  const items = upcomingDeadlines(inst, today, 5);
-  return (
-    <Section title="Coming up" description="Free money that runs out soon." action={<Link component={RouterLink} to="/calendar" sx={{ mr: 1 }}>Calendar</Link>}>
-      {items.length ? (
-        <List disablePadding>
-          {items.map(i => {
-            const days = diffDays(today, i.endDate!);
-            const Icon = benefitIcon(i.benefit.name);
-            return (
-              <ListItem key={i.usedKey!} disableGutters divider>
-                <ListItemIcon sx={{ minWidth: 40, color: days <= 14 ? 'warning.main' : undefined }}><Icon /></ListItemIcon>
-                <ListItemText primary={moneyTitle(i.benefit)} secondary={`${prettyDate(i.endDate!, false)}, ${endsIn(days).replace(/^ends /, '')}. From your ${shortName(i.card)}`} slotProps={{ primary: { sx: { fontWeight: 600 } } }} />
-              </ListItem>
-            );
-          })}
-        </List>
-      ) : <Typography color="text.secondary">Nothing runs out soon. You’re all set for now.</Typography>}
-    </Section>
-  );
-}
-
-function YearStats({ today }: { today: string }) {
-  const { cards } = useData();
-  const { wallet } = useWallet();
-  const ml = useMemo(() => moneyLeft(cards, wallet, today), [cards, wallet, today]);
-  const fees = useMemo(() => walletSummary(cards, wallet.cardIds).totalFees, [cards, wallet.cardIds]);
-  return (
-    <Section title={`${today.slice(0, 4)} so far`}>
-      <Stack spacing={1.5}>
-        <Stack direction="row" spacing={3} useFlexGap sx={{ flexWrap: 'wrap' }}>
-          <Stat title="Used this year" value={usd(ml.used)} />
-          <Stat title="Still to use this year" value={usd(ml.remaining)} />
-          <Stat title="Yearly fees" value={usd(fees)} />
-        </Stack>
-        {ml.used + ml.remaining > 0 && <UsageBar />}
-      </Stack>
-    </Section>
-  );
-}
-
 function Dashboard() {
   const { cards } = useData();
   const { wallet } = useWallet();
-  const owned = useOwnedCards();
   const today = useToday();
   const inst = useMemo(() => buildInstances(cards, wallet, today), [cards, wallet, today]);
-  const left = useMemo(() => moneyLeft(cards, wallet, today), [cards, wallet, today]);
-  const tip = tipOfDay(inst, today);
-  const year = today.slice(0, 4);
   return (
     <Stack spacing={3}>
       <Box component="header">
@@ -330,25 +215,9 @@ function Dashboard() {
         <Typography color="text.secondary" data-testid="page-what" sx={{ mt: 0.5 }}>Find the right card for every purchase and never leave free money behind.</Typography>
       </Box>
       <HomeSearch />
-      <Grid container spacing={2} sx={{ alignItems: 'flex-start' }}>
-        <Grid size={{ xs: 12, lg: 6 }}><Stack spacing={3}><NextOpportunity inst={inst} today={today} /><WalletRow /></Stack></Grid>
-        <Grid size={{ xs: 12, lg: 6 }}><QuickAnswers today={today} /></Grid>
-      </Grid>
-      <Grid container spacing={2}>
-        <Grid size={6}><Card data-testid="stat-cards"><CardContent><Stat title={owned.length === 1 ? 'Card you have' : 'Cards you have'} value={owned.length} /></CardContent></Card></Grid>
-        <Grid size={6}><Card data-testid="stat-free-money"><CardContent><Box sx={{ '& p': { color: 'success.main' } }}><Stat title={`Free money still to use in ${year}`} value={usd(left.remaining)} /></Box></CardContent></Card></Grid>
-      </Grid>
-      <Grid container spacing={2}>
-        <Grid size={{ xs: 12, lg: 7 }}><Stack spacing={2}><MonthHero inst={inst} today={today} /><TodayPanel /></Stack></Grid>
-        <Grid size={{ xs: 12, lg: 5 }}>
-          <Stack spacing={2}>
-            <ComingUp inst={inst} today={today} />
-            <YearStats today={today} />
-            <ScorePanel compact />
-            <DebtHomeCard />
-            {tip ? <Alert severity="info"><Typography sx={{ fontWeight: 600 }}>Tip of the day</Typography>{tip}</Alert> : <Alert severity="success" icon={false}>Nothing to tick off right now</Alert>}
-          </Stack>
-        </Grid>
+      <Grid container spacing={3} sx={{ alignItems: 'flex-start' }}>
+        <Grid size={{ xs: 12, lg: 6 }}><Stack spacing={3}><ThisWeek inst={inst} today={today} /><WalletRow /></Stack></Grid>
+        <Grid size={{ xs: 12, lg: 6 }}><Stack spacing={3}><QuickAnswers today={today} /><ProgressCard /><ScorePanel compact /><DebtHomeCard /></Stack></Grid>
       </Grid>
     </Stack>
   );
