@@ -77,6 +77,7 @@ function Item({ i, groupDate, onToggle }: { i: BenefitInstance; groupDate?: stri
   const id = useId();
   const Icon = benefitIcon(b.name);
   const title = moneyTitle(b);
+  const how = b.enrollmentRequired ? 'Turn it on first' : 'How to use it';
   const ends = i.endDate && i.endDate < '9999' && i.endDate !== groupDate ? `ends ${prettyDate(i.endDate, false)}` : null;
   return (
     <ListItem disableGutters divider alignItems="flex-start" sx={{ flexWrap: 'wrap', columnGap: 1 }}>
@@ -85,7 +86,7 @@ function Item({ i, groupDate, onToggle }: { i: BenefitInstance; groupDate?: stri
         primary={<span data-testid="fm-item-title" style={i.used ? { textDecoration: 'line-through' } : undefined}>{title}</span>} slotProps={{ primary: { sx: { fontWeight: 600 } }, secondary: { component: 'div' } }}
         secondary={<>
           <div>{[shortName(card), howOften(b.period, b.resetBasis).replace(/ \(.*\)$/, ''), ends].filter(Boolean).join(', ')}</div>
-          {!i.used && <Button size="small" onClick={() => setOpen(o => !o)} aria-expanded={open} aria-controls={id} aria-label={`How to use it: ${title} from ${shortName(card)}`} endIcon={<ExpandMoreIcon sx={{ transform: open ? 'rotate(180deg)' : 'none' }} />} sx={{ ml: -0.625 }}>{b.enrollmentRequired ? 'Turn it on first' : 'How to use it'}</Button>}
+          {!i.used && <Button size="small" onClick={() => setOpen(o => !o)} aria-expanded={open} aria-controls={id} aria-label={`${how}: ${title} from ${shortName(card)}`} endIcon={<ExpandMoreIcon sx={{ transform: open ? 'rotate(180deg)' : 'none' }} />} sx={{ ml: -0.625 }}>{how}</Button>}
         </>} />
       {i.usedKey && <Button size="small" variant={i.used ? 'text' : 'outlined'} aria-pressed={i.used} onClick={onToggle} startIcon={i.used ? <CheckIcon /> : undefined} aria-label={`${i.used ? 'Used' : 'I used it'}: ${title} from ${shortName(card)}`} sx={{ mt: 0.75, minHeight: 40, flexShrink: 0 }}>{i.used ? 'Used — undo' : 'I used it'}</Button>}
       {!i.usedKey && <Box sx={{ width: '100%', pl: 5, pb: 1 }}><MonthPicker card={card} /></Box>}
