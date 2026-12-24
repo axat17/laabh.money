@@ -33,6 +33,7 @@ import { useAuth } from '../lib/auth/useAuth';
 import { useSync } from '../lib/sync';
 import { useWallet } from '../lib/useWallet';
 import { useTheme } from '../theme/mode';
+import { useLanding } from '../features/landing/useLanding';
 import { TABS, activeTab, docTitle, sectionTitle } from './nav';
 
 const PaletteHost = lazy(() => import('./PaletteHost'));
@@ -101,6 +102,8 @@ export function Shell({ children, footer, banner }: { children: ReactNode; foote
   const muiTheme = useMuiTheme();
   const phone = !useMediaQuery(muiTheme.breakpoints.up('md'), { noSsr: true });
   const { pathname } = useLocation();
+  const landing = useLanding();
+  const auth = useAuth();
   useRouteTitle();
   // Phones: pages below a tab get a back arrow. It goes back in the app, or up to the tab when the page was opened from a link.
   const nav = useNavigate();
@@ -116,7 +119,7 @@ export function Shell({ children, footer, banner }: { children: ReactNode; foote
     <Box sx={{ display: 'flex', minHeight: '100vh' }}>
       <Button href="#main" className="skip" onClick={e => { e.preventDefault(); document.getElementById('main')?.focus(); }}
         sx={{ position: 'absolute', left: -9999, top: 8, zIndex: 'tooltip', bgcolor: 'background.paper', '&:focus': { left: 8 } }}>Skip to content</Button>
-      {!phone && (
+      {!phone && !landing && (
         <Drawer variant="permanent" aria-label="Sidebar" sx={{ width: DRAWER, flexShrink: 0, '& .MuiDrawer-paper': { width: DRAWER, boxSizing: 'border-box' } }}>
           <DrawerBody />
         </Drawer>
@@ -127,30 +130,31 @@ export function Shell({ children, footer, banner }: { children: ReactNode; foote
       <Box sx={{ display: 'flex', flexDirection: 'column', flex: 1, minWidth: 0 }}>
         <AppBar position="sticky" sx={{ bgcolor: 'background.default' }}>
           <Toolbar sx={{ gap: 1 }}>
-            {phone && <>
+            {landing && <Logo />}
+            {phone && !landing && <>
               {parent
                 ? <IconButton edge="start" aria-label="Go to the previous page" onClick={goBack}><ArrowBackIcon /></IconButton>
                 : <IconButton edge="start" aria-label="Menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)}><MenuIcon /></IconButton>}
               <Logo hideWordmark />
             </>}
-            {!phone && <Typography color="text.secondary" noWrap>{pathname === '/' ? longDate() : sectionTitle(pathname)}</Typography>}
+            {!phone && !landing && <Typography color="text.secondary" noWrap>{pathname === '/' ? longDate() : sectionTitle(pathname)}</Typography>}
             <Box sx={{ flex: 1 }} />
-            {!phone
+            {landing ? null : !phone
               ? <Button variant="outlined" color="inherit" onClick={openPalette} aria-keyshortcuts={isMac ? 'Meta+K' : 'Control+K'} startIcon={<SearchIcon />} sx={{ minWidth: 300, justifyContent: 'flex-start', color: 'text.secondary', borderColor: 'divider' }}>
                   <Box component="span" sx={{ flex: 1, textAlign: 'start' }}>Search cards, stores, pages</Box>
                   <Typography component="kbd" variant="caption" aria-hidden="true">{isMac ? '⌘' : 'Ctrl'} K</Typography>
                 </Button>
               : <IconButton aria-label="Search" onClick={openPalette}><SearchIcon /></IconButton>}
             <ThemeButton />
-            {authEnabled && <IconButton component={RouterLink} to="/account" aria-label="My account" title="My account"><PersonIcon /></IconButton>}
+            {landing ? authEnabled && !auth.user && <Button component={RouterLink} to="/account" variant="outlined">Sign in</Button> : authEnabled && <IconButton component={RouterLink} to="/account" aria-label="My account" title="My account"><PersonIcon /></IconButton>}
           </Toolbar>
         </AppBar>
         {banner}
         <Container component="main" id="main" tabIndex={-1} maxWidth="lg" sx={{ flex: 1, minWidth: 0, width: '100%', pt: { xs: 2, md: 4 }, pb: { xs: 3, md: 5 }, outline: 'none' }}>{children}</Container>
         {footer}
-        {phone && <Box sx={{ height: 72 }} aria-hidden="true" />}
+        {phone && !landing && <Box sx={{ height: 72 }} aria-hidden="true" />}
       </Box>
-      {phone && <TabBar />}
+      {phone && !landing && <TabBar />}
       {paletteLoaded && <Suspense fallback={null}><PaletteHost open={paletteOpen} onClose={() => setPaletteOpen(false)} /></Suspense>}
     </Box>
   );

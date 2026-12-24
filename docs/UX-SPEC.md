@@ -2,6 +2,11 @@
 
 **Goal:** a person who barely uses computers (or a 10-year-old) understands in 5 seconds what PerkPilot does and gets an answer in 3 taps. UX decides whether people come back. This spec overrides any earlier UI decisions.
 
+## Front page
+
+- New visitors (no cards, not signed in) see `src/features/landing/LandingPage.tsx` at `/`, with no app menus. Anyone can open it at `/welcome`.
+- One job: pick a first card. Signing in is offered but never needed.
+
 ## Calculators
 
 - Small calculators are data: add one to `src/lib/calc/defs.ts` and it appears in the list, the search and the tests.

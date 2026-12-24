@@ -1,4 +1,4 @@
-import { useDeferredValue, useMemo, useState } from 'react';
+import { lazy, Suspense, useDeferredValue, useMemo, useState } from 'react';
 import { Link as RouterLink, useLocation, useNavigate } from 'react-router-dom';
 import Autocomplete from '@mui/material/Autocomplete';
 import Box from '@mui/material/Box';
@@ -47,12 +47,16 @@ import { searchMerchants } from '../lib/search';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useToday } from '../lib/useToday';
 import { useWallet } from '../lib/useWallet';
+import { PageSkeleton } from '../app/PageSkeleton';
+import { useLanding } from '../features/landing/useLanding';
 import { ProgressCard } from '../features/habits/ProgressCard';
 import { ThisWeek } from '../features/habits/ThisWeek';
 import DebtHomeCard from '../features/debt/HomeCard';
 import { ScorePanel } from '../features/v5/shared';
 
-// ---------------------------------------------------------------- first visit
+const LandingPage = lazy(() => import('../features/landing/LandingPage'));
+
+// ---------------------------------------------------------------- picking cards (after the front page, once there is a first card)
 function FirstVisit() {
   const { wallet } = useWallet();
   const has = wallet.cardIds.length > 0;
@@ -228,6 +232,8 @@ export default function HomePage() {
   const { wallet } = useWallet();
   // Someone who arrives with no cards stays on the picker until they tap "Done".
   const [onboarding] = useState(() => wallet.cardIds.length === 0);
+  const landing = useLanding();
   const loaded = !!(useLocation().state as { loaded?: number } | null)?.loaded; // cards just came from a secret link
+  if (landing) return <Suspense fallback={<PageSkeleton />}><LandingPage /></Suspense>;
   return wallet.cardIds.length && (!onboarding || loaded) ? <Dashboard /> : <FirstVisit />;
 }

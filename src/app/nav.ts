@@ -74,7 +74,7 @@ export const MORE_NAV: NavItem[] = [
 export const DEFAULT_TITLE = 'PerkPilot — which credit card to use, and free money reminders';
 /** Titles for routes whose title doesn't depend on data. Card / answer pages set their own. */
 export const ROUTE_TITLES: Record<string, string> = {
-  '/': 'Home', '/add': 'Add cards', '/which-card': 'Which card?', '/free-money': 'Free money', '/more': 'More',
+  '/': 'Home', '/welcome': 'Welcome', '/add': 'Add cards', '/which-card': 'Which card?', '/free-money': 'Free money', '/more': 'More',
   '/progress': 'My progress', '/check-in': 'Weekly check-in', '/worth-it': 'Is my card worth it?', '/more-to-get': 'More you can get', '/subscriptions': 'Subscriptions', '/report': 'Month & year report',
   '/calendar': 'Reminders calendar', '/budget': 'Budget', '/due': 'Due dates', '/applications': 'Card applications', '/goals': 'Savings goals', '/net-worth': 'Net worth', '/backup': 'Save or move my cards', '/about': 'How PerkPilot works', '/privacy': 'Privacy',
   '/methodology': 'How we count', '/faq': 'Questions', '/disclaimer': 'Small print', '/terms': 'Terms of use', '/cookies': 'Cookies and storage', '/near-me': 'Stores near me', '/alerts': 'Store alerts', '/admin': 'Admin',

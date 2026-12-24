@@ -27,8 +27,8 @@ async function homeFold(browser) {
     const box = page.getByRole('combobox', { name: 'Which cards do you have?' });
     await box.waitFor();
     const r = await box.boundingBox();
-    const tabTop = await page.locator('nav[aria-label=Main]').evaluate(e => e.getBoundingClientRect().top);
-    if (width === 390) ok(r.y + r.height <= tabTop, `${width}px: search box visible without scrolling (bottom ${Math.round(r.y + r.height)} ≤ tab bar ${Math.round(tabTop)})`);
+    const tabTop = page.viewportSize().height;
+    if (width === 390) ok(r.y + r.height <= tabTop, `${width}px: search box visible without scrolling (bottom ${Math.round(r.y + r.height)} ≤ screen ${Math.round(tabTop)})`);
     const fits = await box.evaluate(el => {
       const cs = getComputedStyle(el), c = document.createElement('canvas').getContext('2d');
       c.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
@@ -198,7 +198,7 @@ async function keyboard(browser) {
   let noRing = [];
   for (let i = 0; i < 14; i++) {
     await page.keyboard.press('Tab');
-    const r = await page.evaluate(() => { const e = document.activeElement, cs = getComputedStyle(e); return { ok: cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) >= 2, name: (e.innerText || e.getAttribute('aria-label') || e.tagName).slice(0, 25) }; });
+    const r = await page.evaluate(() => { const e = document.activeElement, cs = getComputedStyle(e), field = e.closest('.MuiOutlinedInput-root')?.querySelector('fieldset'); /* text fields thicken their border instead */ return { ok: (cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) >= 2) || (!!field && parseFloat(getComputedStyle(field).borderTopWidth) >= 2), name: (e.innerText || e.getAttribute('aria-label') || e.tagName).slice(0, 25) }; });
     if (!r.ok) noRing.push(r.name);
   }
   ok(noRing.length === 0, `focus ring visible on every stop${noRing.length ? ': missing on ' + noRing.join(', ') : ''}`);
@@ -244,7 +244,7 @@ async function navigation(browser) {
 
 // Banned words (docs/UX-SPEC.md) on EVERY page, outside opened-on-demand details. "credit card" and "credit score" are fine.
 const BANNED = /\b(benefits?|credits?(?! (?:cards?|scores?))|perks?|multipliers?|\d+(\.\d+)?x|earn rate|cpp|cents per point|valuation|currency|currencies|membership rewards|ultimate rewards|period|monthly|quarterly|semi-?annual|anniversary|open date|annual fee|net value|wallet|merchants?|export|import|share link|rotating|sign-up bonus|transfer partners?|missed)\b|\.ics/ig;
-const ALL_ROUTES = ['/buy-a-home', '/calculators', '/calculators/rent-or-buy', '/calculators/take-home', '/', '/add', '/which-card', '/which-card/groceries', '/which-card/store/costco', '/free-money', '/more', '/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers', '/worth-it', '/more-to-get', '/report', '/subscriptions', '/budget', '/due', '/applications', '/goals', '/net-worth', '/progress', '/check-in', '/card/amex-gold', '/card/citi-double-cash', '/backup', '/about', '/faq', '/privacy', '/methodology', '/disclaimer', '/calendar', '/nope'];
+const ALL_ROUTES = ['/welcome', '/buy-a-home', '/calculators', '/calculators/rent-or-buy', '/calculators/take-home', '/', '/add', '/which-card', '/which-card/groceries', '/which-card/store/costco', '/free-money', '/more', '/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers', '/worth-it', '/more-to-get', '/report', '/subscriptions', '/budget', '/due', '/applications', '/goals', '/net-worth', '/progress', '/check-in', '/card/amex-gold', '/card/citi-double-cash', '/backup', '/about', '/faq', '/privacy', '/methodology', '/disclaimer', '/calendar', '/nope'];
 async function kidWords(browser) {
   console.log('\n== Kid test: plain words on every page');
   for (const cards of [[], RAVI]) {

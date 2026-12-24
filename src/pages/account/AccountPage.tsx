@@ -1,7 +1,7 @@
 // Accounts UI: sign up / sign in, email confirmation, password reset, 2-step sign-in, sync, delete.
 // Only routed when `authEnabled` (Supabase env present). Copy follows docs/UX-SPEC.md (plain words, one primary per screen).
 import { useState } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink, useSearchParams } from 'react-router-dom';
 import { Controller, useForm, type UseFormRegisterReturn } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -263,8 +263,9 @@ function SignedIn({ auth }: { auth: UseAuth }) {
 type View = { k: 'tabs'; tab: 'in' | 'up' } | { k: 'sent'; email: string } | { k: 'forgot'; email: string };
 
 export default function AccountPage() {
+  const [params] = useSearchParams();
   const auth = useAuth();
-  const [view, setView] = useState<View>({ k: 'tabs', tab: 'in' });
+  const [view, setView] = useState<View>({ k: 'tabs', tab: params.get('new') ? 'up' : 'in' });
   const go = (v: View) => { auth.clearMessages(); setView(v); };
   let body: React.ReactNode;
   if (auth.loading) body = <Block><Typography color="text.secondary" role="status">Checking your account…</Typography></Block>;

@@ -43,6 +43,7 @@ const LearnPage = lazy(() => import('./features/debt/LearnPage'));
 const CalculatorsPage = lazy(() => import('./features/calc/CalculatorsPage'));
 const CalcPage = lazy(() => import('./features/calc/CalcPage'));
 const BuyHomePage = lazy(() => import('./features/home-cost/BuyHomePage'));
+const LandingPage = lazy(() => import('./features/landing/LandingPage'));
 const LegalPage = lazy(() => import('./pages/LegalPage'));
 const HomePage = lazy(() => import('./pages/HomePage'));
 const AddCardsPage = lazy(() => import('./pages/AddCardsPage'));
@@ -139,6 +140,7 @@ export default function App() {
             {initialShare && <Suspense fallback={null}><IncomingShare initial={initialShare} /></Suspense>}
             <Routes>
               <Route path="/" element={<HomePage />} />
+              <Route path="/welcome" element={<LandingPage />} />
               <Route path="/add" element={<AddCardsPage />} />
               <Route path="/which-card" element={<WhichCardPage />} />
               <Route path="/which-card/store/:store" element={<WhichCardPage />} />
