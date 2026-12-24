@@ -57,6 +57,7 @@ export const theme = createTheme({
     MuiLink: { defaultProps: { color: 'primary.dark' } },
     MuiTextField: { defaultProps: { size: 'medium', fullWidth: true } },
     MuiOutlinedInput: { styleOverrides: { notchedOutline: ({ theme: t }) => ({ borderColor: t.palette.mode === 'dark' ? palettes.dark.input : palettes.light.input }) } },
+    MuiBottomNavigationAction: { styleOverrides: { root: { minWidth: 0, paddingInline: 4 }, label: { whiteSpace: 'nowrap', fontSize: '0.75rem', '&.Mui-selected': { fontSize: '0.75rem', fontWeight: 600 } } } }, // the picked tab keeps its size, so nothing jumps or wraps
     MuiCardHeader: { defaultProps: { slotProps: { subheader: { variant: 'body2' } } } },
     MuiListSubheader: { styleOverrides: { root: { lineHeight: '36px', fontWeight: 600 } } },
   },

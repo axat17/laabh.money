@@ -1,7 +1,7 @@
 // App frame: permanent drawer (grouped Home / Tools / Money) on desktop; top app bar + bottom navigation + a temporary drawer on phones.
 // Cmd/Ctrl+K opens the command palette (lazy-loaded). All styling comes from the MUI theme (src/theme/theme.ts).
 import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
-import { Link as RouterLink, useLocation } from 'react-router-dom';
+import { Link as RouterLink, useLocation, useNavigate } from 'react-router-dom';
 import AppBar from '@mui/material/AppBar';
 import BottomNavigation from '@mui/material/BottomNavigation';
 import BottomNavigationAction from '@mui/material/BottomNavigationAction';
@@ -18,6 +18,7 @@ import Toolbar from '@mui/material/Toolbar';
 import Typography from '@mui/material/Typography';
 import useMediaQuery from '@mui/material/useMediaQuery';
 import { useTheme as useMuiTheme } from '@mui/material/styles';
+import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import CloudDoneIcon from '@mui/icons-material/CloudDone';
 import CloudOffIcon from '@mui/icons-material/CloudOff';
 import DarkModeIcon from '@mui/icons-material/DarkModeOutlined';
@@ -101,6 +102,10 @@ export function Shell({ children, footer, banner }: { children: ReactNode; foote
   const phone = !useMediaQuery(muiTheme.breakpoints.up('md'), { noSsr: true });
   const { pathname } = useLocation();
   useRouteTitle();
+  // Phones: pages below a tab get a back arrow. It goes back in the app, or up to the tab when the page was opened from a link.
+  const nav = useNavigate();
+  const parent = TABS.some(t => t.to === pathname) ? null : activeTab(pathname);
+  const goBack = () => { if ((window.history.state as { idx?: number } | null)?.idx) nav(-1); else nav(parent ?? '/', { replace: true }); };
   const openPalette = () => { setPaletteLoaded(true); setPaletteOpen(true); };
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => { if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); setPaletteLoaded(true); setPaletteOpen(o => !o); } };
@@ -123,7 +128,9 @@ export function Shell({ children, footer, banner }: { children: ReactNode; foote
         <AppBar position="sticky" sx={{ bgcolor: 'background.default' }}>
           <Toolbar sx={{ gap: 1 }}>
             {phone && <>
-              <IconButton edge="start" aria-label="Menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)}><MenuIcon /></IconButton>
+              {parent
+                ? <IconButton edge="start" aria-label="Go to the previous page" onClick={goBack}><ArrowBackIcon /></IconButton>
+                : <IconButton edge="start" aria-label="Menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)}><MenuIcon /></IconButton>}
               <Logo hideWordmark />
             </>}
             {!phone && <Typography color="text.secondary" noWrap>{pathname === '/' ? longDate() : sectionTitle(pathname)}</Typography>}

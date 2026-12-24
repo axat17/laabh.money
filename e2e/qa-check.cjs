@@ -264,7 +264,8 @@ async function kidWords(browser) {
       });
       const bad = [...new Set((text.match(BANNED) || []).map(w => w.toLowerCase()))];
       ok(bad.length === 0, `${cards.length} cards ${r}: no jargon${bad.length ? ' — found: ' + bad.join(', ') : ''}`);
-      const intro = await page.locator('main [data-testid=page-what]').first().innerText().catch(() => '');
+      // Answer pages open with the answer itself.
+      const intro = await page.locator(r.startsWith('/which-card/') && cards.length ? '#ans-h' : 'main [data-testid=page-what]').first().innerText().catch(() => '');
       ok(intro.length > 10, `${cards.length} cards ${r}: first line explains the page`);
       const filled = await page.locator('main .MuiButton-contained').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
       ok(filled <= 1, `${cards.length} cards ${r}: at most one filled main button (${filled})`);

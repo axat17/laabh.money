@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link as RouterLink } from 'react-router-dom';
 import Accordion from '@mui/material/Accordion';
 import AccordionDetails from '@mui/material/AccordionDetails';
@@ -7,13 +7,14 @@ import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import MuiCard from '@mui/material/Card';
 import CardContent from '@mui/material/CardContent';
+import Collapse from '@mui/material/Collapse';
 import Chip from '@mui/material/Chip';
 import Grid from '@mui/material/Grid';
 import LinearProgress from '@mui/material/LinearProgress';
 import Link from '@mui/material/Link';
 import List from '@mui/material/List';
 import ListItem from '@mui/material/ListItem';
-import ListItemAvatar from '@mui/material/ListItemAvatar';
+import ListItemIcon from '@mui/material/ListItemIcon';
 import ListItemText from '@mui/material/ListItemText';
 import Stack from '@mui/material/Stack';
 import TextField from '@mui/material/TextField';
@@ -23,7 +24,7 @@ import CheckIcon from '@mui/icons-material/Check';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import NotificationsIcon from '@mui/icons-material/NotificationsActiveOutlined';
 import { LinkButton, EmptyState, Page, PageHeader, Section, useToast } from '../components/common';
-import { CardArt } from '../components/CardArt';
+import { benefitIcon } from '../components/icons';
 import { NoCardsYet } from '../components/walletUi';
 import { buildInstances, moneyLeft, type BenefitInstance } from '../lib/benefits';
 import { useData } from '../lib/data';
@@ -69,23 +70,33 @@ const LANES: { value: Lane; label: string }[] = [
 ];
 const keyOf = (i: BenefitInstance) => `${i.card.id}-${i.benefit.id}`;
 
+/** One line you can act on; how to use it opens on tap. */
 function Item({ i, groupDate, onToggle }: { i: BenefitInstance; groupDate?: string | null; onToggle: () => void }) {
   const { benefit: b, card } = i;
+  const [open, setOpen] = useState(false);
+  const id = useId();
+  const Icon = benefitIcon(b.name);
   const title = moneyTitle(b);
-  const ends = i.endDate && i.endDate < '9999' && i.endDate !== groupDate ? `Ends ${prettyDate(i.endDate, false)}` : null;
+  const ends = i.endDate && i.endDate < '9999' && i.endDate !== groupDate ? `ends ${prettyDate(i.endDate, false)}` : null;
   return (
-    <ListItem divider alignItems="flex-start" sx={{ flexWrap: 'wrap', columnGap: 2, rowGap: 1 }}>
-      <ListItemAvatar sx={{ minWidth: 56, mt: 0.5 }}><CardArt card={card} size="sm" /></ListItemAvatar>
-      <ListItemText sx={{ flex: '1 1 240px' }}
+    <ListItem disableGutters divider alignItems="flex-start" sx={{ flexWrap: 'wrap', columnGap: 1 }}>
+      <ListItemIcon sx={{ minWidth: 32, mt: 1 }}><Icon /></ListItemIcon>
+      <ListItemText sx={{ flex: '1 1 0', minWidth: 0 }}
         primary={<span data-testid="fm-item-title" style={i.used ? { textDecoration: 'line-through' } : undefined}>{title}</span>} slotProps={{ primary: { sx: { fontWeight: 600 } }, secondary: { component: 'div' } }}
-        secondary={<Stack spacing={0.25}>
-          <span>from your {shortName(card)}, {howOften(b.period, b.resetBasis).replace(/ \(.*\)$/, '')}{ends ? `, ${ends}` : ''}</span>
-          {!i.used && <span>How: {plainify(b.howToUse ?? b.description)}</span>}
-          {!i.used && b.enrollmentRequired && <Typography variant="body2" color="warning.main">Needs a quick sign-up first: turn it on once in your {issuerShort(card.issuer)} app</Typography>}
-        </Stack>} />
-      {i.usedKey
-        ? <Button variant={i.used ? 'text' : 'outlined'} aria-pressed={i.used} onClick={onToggle} startIcon={i.used ? <CheckIcon /> : undefined} aria-label={`${i.used ? 'Used' : 'I used it'}: ${title} from ${shortName(card)}`}>{i.used ? 'Used — undo' : 'I used it'}</Button>
-        : <MonthPicker card={card} />}
+        secondary={<>
+          <div>{[shortName(card), howOften(b.period, b.resetBasis).replace(/ \(.*\)$/, ''), ends].filter(Boolean).join(', ')}</div>
+          {!i.used && <Button size="small" onClick={() => setOpen(o => !o)} aria-expanded={open} aria-controls={id} aria-label={`How to use it: ${title} from ${shortName(card)}`} endIcon={<ExpandMoreIcon sx={{ transform: open ? 'rotate(180deg)' : 'none' }} />} sx={{ ml: -0.625 }}>{b.enrollmentRequired ? 'Turn it on first' : 'How to use it'}</Button>}
+        </>} />
+      {i.usedKey && <Button size="small" variant={i.used ? 'text' : 'outlined'} aria-pressed={i.used} onClick={onToggle} startIcon={i.used ? <CheckIcon /> : undefined} aria-label={`${i.used ? 'Used' : 'I used it'}: ${title} from ${shortName(card)}`} sx={{ mt: 0.75, minHeight: 40, flexShrink: 0 }}>{i.used ? 'Used — undo' : 'I used it'}</Button>}
+      {!i.usedKey && <Box sx={{ width: '100%', pl: 5, pb: 1 }}><MonthPicker card={card} /></Box>}
+      {!i.used && (
+        <Collapse in={open} id={id} unmountOnExit sx={{ width: '100%' }}>
+          <Box sx={{ pl: 5, pb: 1 }}>
+            {b.enrollmentRequired && <Typography variant="body2" color="warning.main">Needs a quick sign-up first: turn it on once in your {issuerShort(card.issuer)} app.</Typography>}
+            <Typography variant="body2">{plainify(b.howToUse ?? b.description)}</Typography>
+          </Box>
+        </Collapse>
+      )}
     </ListItem>
   );
 }
@@ -137,7 +148,7 @@ export default function FreeMoneyPage() {
       timers.current.push(window.setTimeout(() => setRecent(s => { const n = new Set(s); n.delete(k); return n; }), 900));
     }
   };
-  const header = <PageHeader title="Free money" what="Your cards give you free money for certain things. If you don’t use it in time, it disappears. Tick it off when you use it." />;
+  const header = <PageHeader title="Free money" what="Your cards pay for certain things. Use each one before it runs out, then tick it off." />;
   if (!wallet.cardIds.length) return <Page>{header}<NoCardsYet why="Add your cards first. Then we’ll show the free money they give you." /></Page>;
   if (!all.length) return (
     <Page>{header}
@@ -148,7 +159,7 @@ export default function FreeMoneyPage() {
     <Page>
       {header}
       <MuiCard role="region" aria-label="Your progress"><CardContent>
-        <Grid container spacing={3}>
+        <Grid container spacing={{ xs: 2, md: 3 }}>
           <Grid size={{ xs: 12, md: 4 }}>
             <Typography sx={{ fontWeight: 600 }}>Ends this month</Typography>
             <Typography variant="h1" component="p" data-testid="ends-this-month" sx={{ color: month.left > 0 ? 'warning.main' : undefined }}>{money100(month.left)}</Typography>
@@ -160,7 +171,7 @@ export default function FreeMoneyPage() {
           </Grid>
           <Grid size={{ xs: 12, md: 3 }}>
             <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>
-              <Button variant="contained" startIcon={<CalendarAddIcon />} onClick={download}>Add reminders to my calendar</Button>
+              <Button variant="outlined" startIcon={<CalendarAddIcon />} onClick={download}>Add reminders to my calendar</Button>
               <PhoneReminders />
               <Typography variant="body2" color="text.secondary">Your phone will remind you a week before money runs out.</Typography>
             </Stack>
@@ -168,13 +179,13 @@ export default function FreeMoneyPage() {
         </Grid>
       </CardContent></MuiCard>
 
-      <Stack direction="row" spacing={2} useFlexGap sx={{ flexWrap: 'wrap' }}>
+      <Stack direction="row" spacing={1.5}>
         {withMoney.length > 1 && (
-          <TextField select id="fm-card" label="Show free money from" size="small" value={only ?? 'all'} onChange={e => setOnly(e.target.value === 'all' ? null : e.target.value)} slotProps={{ select: { native: true } }} sx={{ minWidth: 220, width: 'auto' }}>
+          <TextField select id="fm-card" label="Card" size="small" value={only ?? 'all'} onChange={e => setOnly(e.target.value === 'all' ? null : e.target.value)} slotProps={{ select: { native: true } }} sx={{ flex: 1, minWidth: 0, maxWidth: 260 }}>
             <option value="all">All cards</option>{withMoney.map(c => <option key={c.id} value={c.id}>{shortName(c)}</option>)}
           </TextField>
         )}
-        <TextField select id="fm-lane" label="Show free money that comes" size="small" value={lane ?? 'all'} onChange={e => setLane(e.target.value === 'all' ? null : (e.target.value as Lane))} slotProps={{ select: { native: true } }} sx={{ minWidth: 220, width: 'auto' }}>
+        <TextField select id="fm-lane" label="How often" size="small" value={lane ?? 'all'} onChange={e => setLane(e.target.value === 'all' ? null : (e.target.value as Lane))} slotProps={{ select: { native: true } }} sx={{ flex: 1, minWidth: 0, maxWidth: 260 }}>
           <option value="all">All kinds</option>{LANES.filter(l => all.some(i => i.benefit.period === l.value)).map(l => <option key={l.value} value={l.value}>{l.label}</option>)}
         </TextField>
       </Stack>

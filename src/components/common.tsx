@@ -155,7 +155,7 @@ export function BarList({ rows, format, label }: { rows: BarRow[]; format: (v: n
   return (
     <List aria-label={label} disablePadding>
       {rows.map(r => (
-        <ListItem key={r.id} divider sx={{ display: 'block', py: 1.5 }}>
+        <ListItem key={r.id} disableGutters divider sx={{ display: 'block', py: 1.5 }}>
           <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center', justifyContent: 'space-between' }}>
             <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center', minWidth: 0 }}>
               {r.lead}

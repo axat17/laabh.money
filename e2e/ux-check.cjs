@@ -103,7 +103,7 @@ async function run(browser, vp, tag) {
   await shot(page, `card-page-${tag}`);
   // store search
   await page.goto(url('/which-card'));
-  await page.getByLabel(/type the store name/).fill('costco');
+  await page.getByLabel('Search for a store').fill('costco');
   await page.locator(OPT).filter({ hasText: /Costco/ }).first().click();
   await page.getByRole('heading', { name: /Use your/ }).waitFor();
   ok(/only take Visa/.test(await page.locator('main').innerText()), 'Costco Visa caveat shown');

@@ -124,3 +124,9 @@ Personas:
 - Home has one to-do card ("$X of free money ends this month"), then quick answers, cards, progress and the score. Say each number once.
 - Weekly check-in (`/check-in`): up to 5 yes / not yet questions about free money that ends within 45 days. Progress (`/progress`): total used, milestones, the year, a weekly calendar reminder.
 - Habit rules: count only free money people already have. Never reward spending or opening cards. Never say a streak was lost, never compare people, no countdown pressure beyond real end dates. The check-in can be turned off. Data stays in `perkpilot.habits.v1` on the device and goes in the backup with the other money tools.
+
+## Structure rules (December 2026)
+- Answer first: a page opens with its result, then the controls that change it (`Which card?` on phones, `Is my card worth it?`).
+- One line per item, details on tap. Say when something must be turned on first without opening it.
+- Phones: tab pages show the menu, pages below a tab show a back arrow. Tab labels stay on one line.
+- `More` is grouped by what people want to do and can be searched. Tools without a group land in "Backup & help", so add new ones to `GROUPS` in `MorePage.tsx`.

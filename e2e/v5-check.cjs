@@ -83,6 +83,8 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     await page.getByTestId('worth-amex-platinum').waitFor();
     const t = await page.getByTestId('worth-amex-gold').innerText();
     ok(/Keep it|Think about it|Look at a cheaper card/.test(t), 'worth it: a plain verdict for Amex Gold');
+    await page.getByTestId('worth-amex-gold').getByRole('button', { name: 'See the numbers' }).click(); await page.waitForTimeout(350);
+    ok(!/--\$/.test(await page.locator('main').innerText()), 'worth it: no double minus');
     ok(/To cover the fee|pays for the yearly fee|doesn’t pay back more/.test(await page.getByTestId('worth-amex-gold').getByTestId('worth-breakeven').innerText()), 'worth it: break-even line');
     ok(await page.getByRole('slider').count() === 5, 'worth it: 5 spending sliders when nothing is saved');
     const net0 = await page.getByTestId('worth-amex-gold').getByTestId('worth-net').innerText();
@@ -91,7 +93,6 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     await page.waitForTimeout(150);
     ok((await page.getByTestId('worth-amex-gold').getByTestId('worth-net').innerText()) !== net0, 'worth it: sliding spending changes the answer');
     await page.getByText('1.5%', { exact: true }).click();
-    await page.getByText('How we figured this out').first().click();
     ok(/plain card with no yearly fee that gives 1.5% back/.test(await page.locator('main').innerText()), 'worth it: assumptions shown (1.5% baseline)');
     ok(await primaryCount(page) === 0, 'worth it: no filled button');
     await shot(page, `worth-it-${tag}`);
@@ -165,6 +166,30 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     await page.getByRole('switch', { name: /Show the check-in/ }).click();
     await page.goto(url('/')); await page.reload(); await page.getByTestId('this-week').waitFor();
     ok(!(await page.getByTestId('checked-in').count()), 'progress: the check-in can be turned off');
+
+    // 4b. Finding your way: back arrow, tool search, answer first, compact free money
+    if (tag === 'mobile') {
+      await page.goto(url('/more')); await page.reload();
+      await page.getByLabel('Find a tool').fill('loan');
+      await page.getByRole('link', { name: /Loan calculator/ }).click();
+      await page.getByRole('button', { name: 'Go to the previous page' }).click();
+      await page.getByLabel('Find a tool').waitFor();
+      ok(true, 'more: search finds a tool, and the back arrow returns');
+      const direct = await ctx.newPage();
+      await direct.goto(url('/card/amex-gold'));
+      await direct.getByRole('button', { name: 'Go to the previous page' }).click();
+      await direct.getByTestId('this-week').waitFor();
+      ok(true, 'back arrow: a page opened from a link goes up to Home'); await direct.close();
+      await page.goto(url('/which-card/dining'));
+      const box = await page.getByRole('heading', { name: /Use your/ }).boundingBox();
+      ok(box.y > 0 && box.y < 500, `which card: the answer shows without scrolling (${Math.round(box.y)}px)`);
+      const tabs = await page.locator('.MuiBottomNavigationAction-label').evaluateAll(els => els.map(e => e.getBoundingClientRect().height));
+      ok(Math.max(...tabs) < 24, 'tabs: every label stays on one line');
+    }
+    await page.goto(url('/free-money'));
+    const how = page.getByRole('button', { name: /^How to use it/ }).first();
+    await how.click();
+    ok(await how.getAttribute('aria-expanded') === 'true', 'free money: how to use it opens on tap');
 
     // 5. More you can get
     await page.goto(url('/more-to-get'));

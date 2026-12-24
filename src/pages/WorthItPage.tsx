@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { Link as RouterLink } from 'react-router-dom';
 import Accordion from '@mui/material/Accordion';
 import AccordionDetails from '@mui/material/AccordionDetails';
@@ -45,7 +45,7 @@ function CardRow({ w, baselinePct, creditPct }: { w: WorthIt; baselinePct: numbe
   const facts: [string, React.ReactNode][] = [
     ['Yearly fee', <>{w.fee ? d(w.fee) : '$0'}{w.firstYearFree && <Typography component="span" color="text.secondary"> (free this first year)</Typography>}</>],
     [w.creditsBasis === 'used' ? 'Free money you used' : 'Free money you might use', d(w.creditsCounted)],
-    [`More than a plain ${baselinePct}% card`, `${w.extraRewards >= 0 ? '+' : '-'}${d(w.extraRewards)}`],
+    [`More than a plain ${baselinePct}% card`, `${w.extraRewards >= 0 ? '+' : '-'}${d(Math.abs(w.extraRewards))}`],
     ['You get', <strong data-testid="worth-net">{w.net >= 0 ? `${d(w.net)} more than you pay` : `${d(w.net)} less than a plain card`}</strong>],
   ];
   return (
@@ -54,6 +54,9 @@ function CardRow({ w, baselinePct, creditPct }: { w: WorthIt; baselinePct: numbe
       action={<Chip size="small" variant="outlined" color={v.tone === 'yes' ? 'success' : v.tone === 'maybe' ? 'warning' : 'default'} label={v.head} sx={{ mr: 1 }} />}>
       <Stack spacing={1.5}>
         <Typography>{verdictSentence(w)}</Typography>
+        <Accordion variant="outlined" disableGutters>
+          <AccordionSummary expandIcon={<ExpandMoreIcon />}>See the numbers</AccordionSummary>
+          <AccordionDetails><Stack spacing={1.5}>
         <Grid container spacing={1} component="dl" sx={{ m: 0 }}>
           {facts.map(([k, val]) => <Grid key={k} size={{ xs: 12, sm: 6 }}><Typography component="dt" variant="body2" color="text.secondary">{k}</Typography><Typography component="dd" sx={{ m: 0, fontWeight: 500 }}>{val}</Typography></Grid>)}
         </Grid>
@@ -62,9 +65,7 @@ function CardRow({ w, baselinePct, creditPct }: { w: WorthIt; baselinePct: numbe
             : be.kind === 'never' ? 'On the spending we looked at, this card doesn’t pay back more than a plain card, so spending more won’t cover the fee.'
             : <>To cover the fee you’d put about <strong>{d(be.usd)}</strong> a year on this card (you spend about {d(w.totalSpend)} a year in all).</>}
         </Typography>
-        <Accordion variant="outlined" disableGutters>
-          <AccordionSummary expandIcon={<ExpandMoreIcon />}>How we figured this out</AccordionSummary>
-          <AccordionDetails>
+            <Typography variant="h4" component="h3">How we figured this out</Typography>
             <Box component="ul" sx={{ m: 0, pl: 2.5 }}>
               <li>We pretend all the spending on this page goes on this card: about {d(w.totalSpend)} a year. That gives about {d(w.rewards)} back.</li>
               <li>A plain card with no yearly fee that gives {baselinePct}% back on everything would give about {d(w.baseline)}. We take that away, so you only see what this card adds.</li>
@@ -72,7 +73,7 @@ function CardRow({ w, baselinePct, creditPct }: { w: WorthIt; baselinePct: numbe
               <li>{w.card.firstYearAnnualFeeWaived ? 'The first year’s fee is waived on this card, so we use the regular yearly fee of ' + d(w.fee) + ' for the long run.' : `Yearly fee: ${d(w.fee)}.`}</li>
               <li>Points are turned into dollars with the value we show on the card page. Bonus rates that only work in a bank’s travel website are not counted. Welcome bonuses are not counted.</li>
             </Box>
-          </AccordionDetails>
+          </Stack></AccordionDetails>
         </Accordion>
       </Stack>
     </Section>
@@ -87,6 +88,7 @@ export default function WorthItPage() {
   const { wallet, actions } = useWallet();
   const { spend, isDefault } = useSpend();
   const simple = isDefault || Object.keys(wallet.spendProfile).every(k => SIMPLE.has(k));
+  const spendRef = useRef<HTMLDivElement>(null);
   const [draft, setDraft] = useState<Vals | null>(null);
   const vals: Vals = draft ?? (isDefault ? Object.fromEntries(SLIDERS.map(s => [s.id, s.def])) as Vals : fromProfile(spend));
   const profile = isDefault && !draft ? toProfile(vals) : spend;
@@ -100,7 +102,9 @@ export default function WorthItPage() {
   return (
     <Page narrow>
       {header}
-      <Section title="What do you spend?" description={isDefault && !draft ? 'We started with a typical amount each month. Slide to match yours.' : `About ${usd(monthly)} a month. Slide to change it.`}>
+      <Typography>Based on about <strong>{usd(monthly)}</strong> a month of spending. <Link component="button" type="button" onClick={() => spendRef.current?.scrollIntoView({ block: 'start' })} sx={{ verticalAlign: 'baseline', font: 'inherit' }}>Change it</Link></Typography>
+      {rows.map(w => <CardRow key={w.card.id} w={w} baselinePct={baselinePct} creditPct={creditPct} />)}
+      <Box ref={spendRef} sx={{ scrollMarginTop: 72 }}><Section title="What do you spend?" description={isDefault && !draft ? 'We started with a typical amount each month. Slide to match yours.' : `About ${usd(monthly)} a month. Slide to change it.`}>
         <Stack spacing={1}>
           {simple ? SLIDERS.map(s => (
             <Box key={s.id}>
@@ -115,8 +119,7 @@ export default function WorthItPage() {
             </ToggleButtonGroup>
           </Stack>
         </Stack>
-      </Section>
-      {rows.map(w => <CardRow key={w.card.id} w={w} baselinePct={baselinePct} creditPct={creditPct} />)}
+      </Section></Box>
       {rows.every(r => r.fee === 0) && <EmptyState title="None of your cards has a yearly fee">That means there’s nothing to pay back. Keep them all.</EmptyState>}
       <Typography variant="body2" color="text.secondary">These are estimates from the numbers above, not advice. Check with your bank before you close a card.</Typography>
     </Page>
