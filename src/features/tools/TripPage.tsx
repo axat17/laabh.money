@@ -7,7 +7,7 @@ import Link from '@mui/material/Link';
 import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
 import { LinkButton, Page, PageHeader, BarList, Section } from '../../components/common';
-import { CardArt } from '../../components/CardArt';
+import { CardLogo } from '../../components/CardLogo';
 import { NoCardsYet } from '../../components/walletUi';
 import { money100, per100, plainify, shortName } from '../../lib/plain';
 import { TRIP_MODES, rankForTrip } from '../../lib/tools/planner';
@@ -52,9 +52,9 @@ export default function TripPage() {
             <Stack spacing={2}>
               <ToolResult aria-labelledby="trip-ans">
                 <Typography sx={{ fontWeight: 600 }} color="primary.dark">For {mode.label.toLowerCase()}</Typography>
-                <Grid container spacing={2} sx={{ mt: 0.5, alignItems: 'center' }}>
-                  <Grid size={{ xs: 5, md: 4 }}><CardArt card={best.card} /></Grid>
-                  <Grid size={{ xs: 7, md: 8 }}>
+                <Grid container spacing={2} wrap="nowrap" sx={{ mt: 0.5, alignItems: 'center' }}>
+                  <Grid size="auto"><CardLogo card={best.card} size="lg" /></Grid>
+                  <Grid size="grow">
                     <Typography variant="h2" component="h2" id="trip-ans">Use your {shortName(best.card)}</Typography>
                     <Typography sx={{ mt: 0.5 }}><Box component="span" sx={{ fontSize: '1.25rem', fontWeight: 700 }}>{money100(per100(best.rate))}</Box> estimated back for every $100</Typography>
                     <Typography>On {dollars(amount)}, that’s about <strong data-testid="trip-back">{dollars((amount * best.centsPerDollar) / 100)}</strong> back.</Typography>
@@ -71,7 +71,7 @@ export default function TripPage() {
                 </Box>
               </Alert>
               {picks.length > 1 && <Section title="Compare your other cards" description="Estimated dollars back for every $100 on this.">
-                <BarList label="Your cards for this" format={money100} rows={picks.slice(0, 5).map((p, i) => ({ id: p.card.id, value: per100(p.rate), highlight: i === 0, lead: <CardArt card={p.card} size="sm" />, label: <Link component={RouterLink} to={`/card/${p.card.id}`}>{shortName(p.card)}</Link> }))} />
+                <BarList label="Your cards for this" format={money100} rows={picks.slice(0, 5).map((p, i) => ({ id: p.card.id, value: per100(p.rate), highlight: i === 0, lead: <CardLogo card={p.card} />, label: <Link component={RouterLink} to={`/card/${p.card.id}`}>{shortName(p.card)}</Link> }))} />
               </Section>}
               {better && better.centsPerDollar > best.centsPerDollar && <Typography color="text.secondary">A card you don’t have, the {shortName(better.card)}, would give about {dollars((amount * better.centsPerDollar) / 100)} back on this. See <Link component={RouterLink} to="/add-next">which card to get next</Link>.</Typography>}
             </Stack>

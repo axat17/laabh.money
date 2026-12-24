@@ -29,7 +29,7 @@ import { planSpend } from '../../lib/tools/planner';
 import { bonusWords, spendOrDefault } from '../../lib/tools/words';
 import { useToday } from '../../lib/useToday';
 import { Details, Page, PageHeader, Section } from '../../components/common';
-import { CardArt, PictureNote } from '../../components/CardArt';
+import { CardLogo } from '../../components/CardLogo';
 import { categoryIcon } from '../../components/icons';
 import { CardPicker, dollars, ToolResult, useToolCtx } from './shared';
 
@@ -117,7 +117,7 @@ export default function ComparePage() {
             <MuiCard key={c.id} className="cmp-card" sx={{ flex: 1, minWidth: 0 }}>
               <CardContent>
                 <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>
-                  <Box sx={{ width: '100%', maxWidth: 160 }}><CardArt card={c} size="fluid" /></Box>
+                  <CardLogo card={c} size="lg" />
                   <Typography sx={{ fontWeight: 600 }}>{shortName(c)}</Typography>
                   <Typography variant="caption" color="text.secondary">Data last verified {prettyDate(c.lastVerified, false)}</Typography>
                   <Button size="small" variant="outlined" aria-expanded={picking === i} onClick={() => setPicking(picking === i ? null : (i as 0 | 1))}>Change card {i + 1}</Button>
@@ -126,7 +126,6 @@ export default function ComparePage() {
             </MuiCard>
           ))}
         </Stack>
-        <PictureNote />
         {picking !== null && <Section><CardPicker label={`Pick card ${picking + 1}`} onPick={c => pick(picking, c)} exclude={ids} /></Section>}
 
         <Section title="Fees, free money and welcome offer" description="Yearly fee and free money are separate from reward rates. Free money only counts if you use it.">

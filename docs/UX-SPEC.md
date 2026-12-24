@@ -142,3 +142,6 @@ Personas:
 - One line per item, details on tap. Say when something must be turned on first without opening it.
 - Phones: tab pages show the menu, pages below a tab show a back arrow. Tab labels stay on one line.
 - `More` is grouped by what people want to do and can be searched. Tools without a group land in "Backup & help", so add new ones to `GROUPS` in `MorePage.tsx`.
+
+## Showing a card (24 Dec 2026)
+A card is its name plus a small bank logo (`CardLogo`: 36px in lists, 56px beside a page's main answer). Never a card-size tile and never a photo of the card: photos took too much room and could be wrong. Banks without a free logo get letters.

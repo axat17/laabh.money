@@ -28,7 +28,7 @@ import RemoveIcon from '@mui/icons-material/Remove';
 import RefreshIcon from '@mui/icons-material/Autorenew';
 import ShapesIcon from '@mui/icons-material/Category';
 import { LinkButton, EmptyState, Page, PageHeader, Section, useToast } from '../components/common';
-import { CardArt, PictureNote } from '../components/CardArt';
+import { CardLogo } from '../components/CardLogo';
 import { benefitIcon, categoryIcon } from '../components/icons';
 import { useValuationCtx } from '../components/walletUi';
 import { STALE_DAYS, cardContext } from '../config';
@@ -114,9 +114,9 @@ export default function CardPage() {
   return (
     <Page>
       <Card><CardContent>
-        <Grid container spacing={3} sx={{ alignItems: 'center' }}>
-          <Grid size={{ xs: 8, sm: 5, md: 4 }}><CardArt card={card} /></Grid>
-          <Grid size={{ xs: 12, md: 8 }}>
+        <Grid container spacing={2} wrap="nowrap" sx={{ alignItems: 'flex-start' }}>
+          <Grid size="auto"><CardLogo card={card} size="lg" /></Grid>
+          <Grid size="grow" sx={{ minWidth: 0 }}>
             <Typography color="text.secondary">{network}</Typography>
             <PageHeader title={card.name} what={`Here is what ${owned ? 'your' : 'the'} ${name} gives you, in plain words.`} />
             <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap', my: 1.5 }}>
@@ -130,7 +130,6 @@ export default function CardPage() {
           </Grid>
         </Grid>
       </CardContent></Card>
-      <PictureNote />
       {(card.confidence !== 'verified' || stale) && (
         <Typography color="text.secondary">{card.confidence === 'verified' ? 'That was a while ago — please check with your bank too.' : 'We haven’t double-checked this card yet — check with your bank.'}</Typography>
       )}

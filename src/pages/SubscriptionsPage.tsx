@@ -10,7 +10,7 @@ import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
 import CloseIcon from '@mui/icons-material/Close';
 import { EmptyState, NumField, Page, PageHeader, Section, ToggleChip } from '../components/common';
-import { CardArt } from '../components/CardArt';
+import { CardLogo } from '../components/CardLogo';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
 import { usd } from '../lib/format';
 import { howOften, moneyTitle, money100, shortName } from '../lib/plain';
@@ -77,10 +77,10 @@ export default function SubscriptionsPage() {
               </Stack>
               <Stack spacing={1} sx={{ mt: 1 }}>
                 {r.matches.filter(m => m.kind === 'covers').map(m => (
-                  <Alert key={m.card.id + m.benefit.id} severity="success" icon={<CardArt card={m.card} size="sm" />}><strong>Your {shortName(m.card)} can pay for this.</strong> It has {moneyTitle(m.benefit)} ({howOften(m.benefit.period)}). {m.note} {m.coveredYear > 0 ? `About ${d2(Math.round(m.coveredYear))} a year.` : ''}</Alert>
+                  <Alert key={m.card.id + m.benefit.id} severity="success" icon={<CardLogo card={m.card} />}><strong>Your {shortName(m.card)} can pay for this.</strong> It has {moneyTitle(m.benefit)} ({howOften(m.benefit.period)}). {m.note} {m.coveredYear > 0 ? `About ${d2(Math.round(m.coveredYear))} a year.` : ''}</Alert>
                 ))}
                 {r.matches.filter(m => m.kind === 'maybe').map(m => (
-                  <Alert key={m.card.id + m.benefit.id} severity="info" icon={<CardArt card={m.card} size="sm" />}><strong>It might help:</strong> your {shortName(m.card)} has {moneyTitle(m.benefit)}. {m.note ?? 'Check that it counts for this.'}</Alert>
+                  <Alert key={m.card.id + m.benefit.id} severity="info" icon={<CardLogo card={m.card} />}><strong>It might help:</strong> your {shortName(m.card)} has {moneyTitle(m.benefit)}. {m.note ?? 'Check that it counts for this.'}</Alert>
                 ))}
                 {!r.fullyCovered && r.payWith && <Typography>{r.coveredYear > 0 ? 'For the rest, pay' : 'Pay'} with your <Link component={RouterLink} to={`/card/${r.payWith.card.id}`}>{shortName(r.payWith.card)}</Link>: you get about {money100(r.payWith.per100)} back for every $100.</Typography>}
               </Stack>

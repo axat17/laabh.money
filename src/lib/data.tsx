@@ -1,7 +1,6 @@
-import { setCardImageFile } from './cardImages';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { z } from 'zod';
-import { CardImagesFile, cardImageSchema, type CardImage, Card as CardSchema, CategoriesFile, CurrenciesFile, MerchantsFile, Meta as MetaSchema, type Card, type Category, type CategoryId, type Currency, type Merchant } from './schema';
+import { Card as CardSchema, CategoriesFile, CurrenciesFile, MerchantsFile, Meta as MetaSchema, type Card, type Category, type CategoryId, type Currency, type Merchant } from './schema';
 
 type MetaT = z.infer<typeof MetaSchema>;
 export interface DataState {
@@ -36,18 +35,6 @@ export async function loadAll(fetcher: (n: string) => Promise<unknown> = getJson
   };
 }
 
-/** card-images.json -> { cardId: image }. Never throws: missing/invalid file (or entries) just means generated art. */
-export async function loadCardImages(fetcher: (n: string) => Promise<unknown> = getJson): Promise<Record<string, CardImage>> {
-  try {
-    const raw = await fetcher('card-images');
-    const whole = CardImagesFile.safeParse(raw);
-    if (whole.success) return whole.data;
-    const out: Record<string, CardImage> = {};
-    if (raw && typeof raw === 'object') for (const [id, v] of Object.entries(raw)) { const r = cardImageSchema.safeParse(v); if (r.success) out[id] = r.data; }
-    return out;
-  } catch { return {}; }
-}
-
 export function DataProvider({ children, preload }: { children: ReactNode; preload?: Awaited<ReturnType<typeof loadAll>> }) {
   const [data, setData] = useState<Awaited<ReturnType<typeof loadAll>> | null>(preload ?? null);
   const [error, setError] = useState<string | null>(null);
@@ -59,9 +46,6 @@ export function DataProvider({ children, preload }: { children: ReactNode; prelo
     loadAll().then(d => live && setData(d)).catch(e => live && setError(e instanceof Error ? e.message : String(e)));
     return () => { live = false; };
   }, [tick, preload]);
-  // Card pictures load after the cards are on screen; a failure just means generated art.
-  const ready = !!data;
-  useEffect(() => { if (ready) void loadCardImages().then(setCardImageFile); }, [ready, tick]);
   const reload = useCallback(() => { setData(null); setTick(t => t + 1); }, []);
   const value = useMemo<DataState>(() => {
     const cards = data?.cards ?? [], currencies = data?.currencies ?? [], categories = data?.categories ?? [];

@@ -43,7 +43,7 @@ const Settings = z.object({
   /** Which flat card the "Is my card worth it?" page compares with: 2% or 1.5% back on everything. */
   baselinePct: z.union([z.literal(2), z.literal(1.5)]).default(2),
   /** "Show real card pictures": when off, no picture is ever requested from the card issuers. */
-  showPictures: z.boolean().default(true),
+  showPictures: z.boolean().default(true), // no longer used; kept so older backups still load
 });
 const BonusProgress = z.object({ startDate: Ymd, spentUsd: z.number().nonnegative().default(0) });
 /** One tick of "I used it": the day it happened and how much it was worth. Key = the same `${cardId}|${benefitId}|${periodKey}` as `used`. */

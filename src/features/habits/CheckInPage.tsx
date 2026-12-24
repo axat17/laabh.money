@@ -10,7 +10,7 @@ import ListItemText from '@mui/material/ListItemText';
 import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
 import Box from '@mui/material/Box';
-import { CardArt } from '../../components/CardArt';
+import { CardLogo } from '../../components/CardLogo';
 import { LinkButton, Page, PageHeader, Section } from '../../components/common';
 import { NoCardsYet } from '../../components/walletUi';
 import { buildInstances } from '../../lib/benefits';
@@ -102,7 +102,7 @@ export default function CheckInPage() {
       <Card data-testid="check-in-question"><CardContent>
         <Stack spacing={2}>
           <Stack direction="row" spacing={2} sx={{ alignItems: 'center' }}>
-            <Box sx={{ flexShrink: 0 }}><CardArt card={i.card} size="sm" /></Box>
+            <Box sx={{ flexShrink: 0 }}><CardLogo card={i.card} /></Box>
             <Typography color="text.secondary">{shortName(i.card)}, {endsIn(diffDays(today, i.endDate!))}</Typography>
           </Stack>
           <Typography variant="h2" component="h2" ref={heading} tabIndex={-1} sx={{ outline: 'none' }}>Did you use your {moneyTitle(b)}?</Typography>

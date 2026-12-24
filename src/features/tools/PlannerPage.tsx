@@ -14,7 +14,7 @@ import Typography from '@mui/material/Typography';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import { NoCardsYet } from '../../components/walletUi';
 import { LinkButton, Page, PageHeader, Section, ToggleChip } from '../../components/common';
-import { CardArt } from '../../components/CardArt';
+import { CardLogo } from '../../components/CardLogo';
 import { categoryIcon } from '../../components/icons';
 import { CATEGORY_TILES, shortName, tileFor } from '../../lib/plain';
 import { PRESETS, planSpend } from '../../lib/tools/planner';
@@ -59,7 +59,7 @@ export default function PlannerPage() {
                 const t = tileFor(r.category);
                 const Icon = categoryIcon(r.category);
                 return (
-                  <ListItem key={r.category} disableGutters divider secondaryAction={<CardArt card={r.card} size="sm" />}>
+                  <ListItem key={r.category} disableGutters divider secondaryAction={<CardLogo card={r.card} />}>
                     <ListItemIcon sx={{ minWidth: 40 }}><Icon /></ListItemIcon>
                     <ListItemText sx={{ pr: 7 }} primary={<>{t?.label ?? r.category}: use your <Link component={RouterLink} to={`/card/${r.card.id}`}>{shortName(r.card)}</Link></>} secondary={<>{dollars(r.monthly)} a month, about <strong>{dollars(r.annual)}</strong> back a year</>} />
                   </ListItem>

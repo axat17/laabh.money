@@ -86,15 +86,6 @@ export default function MorePage() {
           </ToggleButtonGroup>
         </CardContent></Card>
       </section>
-      <section aria-labelledby="pictures">
-        <Typography variant="h2" component="h2" id="pictures" sx={{ mb: 1 }}>Card pictures</Typography>
-        <Card><CardContent>
-          <FormControlLabel sx={{ m: 0, alignItems: 'flex-start', justifyContent: 'space-between', width: '100%' }} labelPlacement="start"
-            control={<Switch checked={wallet.settings.showPictures} onChange={(_, v) => actions.setSettings({ showPictures: v })} />}
-            label={<Stack><Typography sx={{ fontWeight: 600 }}>Show real card pictures</Typography><Typography variant="body2" color="text.secondary">Each picture loads from the card’s bank website, so the bank can see your device’s address. Nothing about your cards is sent. Off: no pictures are requested.</Typography></Stack>} />
-          <Typography variant="caption" color="text.secondary">Card pictures belong to their issuers.</Typography>
-        </CardContent></Card>
-      </section>
       </>}
       <Typography variant="body2" color="text.secondary" component="div">
         <Link component={RouterLink} to="/faq">Questions people ask</Link>, <Link component={RouterLink} to="/privacy">Privacy</Link>, <Link component={RouterLink} to="/terms">Terms</Link>, <Link component={RouterLink} to="/disclaimer">Small print</Link>

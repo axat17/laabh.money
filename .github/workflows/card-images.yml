@@ -1,10 +1,9 @@
 name: Card images
+# Not scheduled any more: the site shows bank logos instead of card pictures (src/components/CardLogo.tsx).
 # Finds each issuer's own public card-art URL (linked, never copied/hosted). Commits public/data/card-images.json to the
 # branch bot/card-images (no PR: Actions may not open PRs here; merge it yourself), uploads the file + report as
 # artifacts and in the job summary, and sends admin suggestions (kind card, path image) via bot_submit when a token exists.
 on:
-  schedule:
-    - cron: '11 4 1 * *'   # 1st of the month, 04:11 UTC
   workflow_dispatch:
     inputs:
       card:

@@ -20,7 +20,7 @@ import SearchIcon from '@mui/icons-material/Search';
 import { BarList, EmptyState, Page, PageHeader, Section } from '../components/common';
 import useMediaQuery from '@mui/material/useMediaQuery';
 import { useTheme } from '@mui/material/styles';
-import { CardArt, PictureNote } from '../components/CardArt';
+import { CardLogo } from '../components/CardLogo';
 import { categoryIcon } from '../components/icons';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
 import { useData } from '../lib/data';
@@ -60,9 +60,9 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0, children }: { 
         <Card role="region" aria-labelledby="ans-h" sx={{ bgcolor: 'primary.main', color: 'primary.contrastText', borderColor: 'primary.main' }}>
           <CardContent>
             <Typography sx={{ fontWeight: 600 }}>For {words}</Typography>
-            <Grid container spacing={2} sx={{ mt: 0.5, alignItems: 'center' }}>
-              <Grid size={{ xs: 5, md: 4 }}><CardArt card={best.card} /></Grid>
-              <Grid size={{ xs: 7, md: 8 }}>
+            <Grid container spacing={2} wrap="nowrap" sx={{ mt: 0.5, alignItems: 'center' }}>
+              <Grid size="auto"><CardLogo card={best.card} size="lg" /></Grid>
+              <Grid size="grow">
                 <Typography variant="h1" component="h2" id="ans-h" sx={{ fontSize: { xs: '1.5rem', md: '2rem' } }}>Use your {shortName(best.card)}</Typography>
                 <Typography data-testid="answer-per100" sx={{ mt: 0.5 }}><Box component="span" sx={{ fontSize: '1.5rem', fontWeight: 700 }}>{money100(per100(best))}</Box> estimated back for every $100</Typography>
                 {portal && <Typography variant="body2">{portal}</Typography>}
@@ -78,13 +78,12 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0, children }: { 
         {rows.length > 1 && (
           <Section title={`All your cards for ${words}`} description={ranked ? `Dollars back on ${moneyExact(amount).replace(/\.00$/, '')}.` : 'Dollars back for every $100 you spend.'}>
             <BarList label={`Your cards for ${words}`} format={ranked ? moneyExact : money100} rows={rows.map((r, i) => ({
-              id: r.card.id, value: ranked ? cash(r) : per100(r), highlight: i === 0, lead: <CardArt card={r.card} size="sm" />,
+              id: r.card.id, value: ranked ? cash(r) : per100(r), highlight: i === 0, lead: <CardLogo card={r.card} />,
               label: <Link component={RouterLink} to={`/card/${r.card.id}`}>{shortName(r.card)}</Link>,
               note: [ranked?.find(x => x.rate === r)?.capApplied ? 'Part of this is over the spending limit, so it earns less.' : null, portalLine(r)].filter(Boolean).join(' ') || undefined,
             }))} />
           </Section>
         )}
-        <PictureNote />
         <Accordion variant="outlined" disableGutters>
           <AccordionSummary expandIcon={<ExpandMoreIcon />}><Typography sx={{ fontWeight: 600 }}>Why this card?</Typography></AccordionSummary>
           <AccordionDetails>

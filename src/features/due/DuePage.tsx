@@ -10,7 +10,7 @@ import ListItemButton from '@mui/material/ListItemButton';
 import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
 import CalendarAddIcon from '@mui/icons-material/EventOutlined';
-import { CardArt } from '../../components/CardArt';
+import { CardLogo } from '../../components/CardLogo';
 import { Details, EmptyState, Page, PageHeader } from '../../components/common';
 import { useOwnedCards } from '../../components/walletUi';
 import { prettyDate } from '../../lib/dates';
@@ -73,7 +73,7 @@ export default function DuePage() {
           return (
             <ListItem key={c.id} disablePadding divider={i < rows.length - 1}>
               <ListItemButton onClick={() => setEditId(c.id)} data-testid="due-row" sx={{ minHeight: 64, py: 1.5, gap: 2, alignItems: 'flex-start' }}>
-                <Box sx={{ pt: 0.25 }}><CardArt card={c} size="sm" /></Box>
+                <Box sx={{ pt: 0.25 }}><CardLogo card={c} /></Box>
                 <Stack spacing={0.5} sx={{ flex: 1, minWidth: 0 }}>
                   <Typography sx={{ fontWeight: 600 }}>{name}</Typography>
                   {next ? <Typography>{dueText(daysUntil(today, next))} ({prettyDate(next, false)})</Typography>

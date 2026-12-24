@@ -14,7 +14,7 @@ import ToggleButtonGroup from '@mui/material/ToggleButtonGroup';
 import Typography from '@mui/material/Typography';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import { EmptyState, Page, PageHeader, Section } from '../components/common';
-import { CardArt } from '../components/CardArt';
+import { CardLogo } from '../components/CardLogo';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
 import { useSpend } from '../features/v5/shared';
 import { usd } from '../lib/format';
@@ -50,7 +50,7 @@ function CardRow({ w, baselinePct, creditPct }: { w: WorthIt; baselinePct: numbe
   ];
   return (
     <Section data-testid={`worth-${w.card.id}`} aria-labelledby={`w-${w.card.id}`}
-      title={<Stack direction="row" spacing={1.5} component="span" sx={{ alignItems: 'center' }}><CardArt card={w.card} size="sm" /><span id={`w-${w.card.id}`}><Link component={RouterLink} to={`/card/${w.card.id}`}>{name}</Link></span></Stack>}
+      title={<Stack direction="row" spacing={1.5} component="span" sx={{ alignItems: 'center' }}><CardLogo card={w.card} /><span id={`w-${w.card.id}`}><Link component={RouterLink} to={`/card/${w.card.id}`}>{name}</Link></span></Stack>}
       action={<Chip size="small" variant="outlined" color={v.tone === 'yes' ? 'success' : v.tone === 'maybe' ? 'warning' : 'default'} label={v.head} sx={{ mr: 1 }} />}>
       <Stack spacing={1.5}>
         <Typography>{verdictSentence(w)}</Typography>

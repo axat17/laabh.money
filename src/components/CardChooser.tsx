@@ -1,5 +1,4 @@
 import { useCallback, useMemo, useState } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
 import Autocomplete from '@mui/material/Autocomplete';
 import Box from '@mui/material/Box';
 import MuiCard from '@mui/material/Card';
@@ -7,14 +6,14 @@ import CardActionArea from '@mui/material/CardActionArea';
 import Chip from '@mui/material/Chip';
 import Grid from '@mui/material/Grid';
 import InputAdornment from '@mui/material/InputAdornment';
-import Link from '@mui/material/Link';
 import Stack from '@mui/material/Stack';
 import TextField from '@mui/material/TextField';
 import Typography from '@mui/material/Typography';
+import AddIcon from '@mui/icons-material/Add';
 import CheckIcon from '@mui/icons-material/Check';
 import SearchIcon from '@mui/icons-material/Search';
 import { ToggleChip, useToast } from './common';
-import { CardArt, PictureNote } from './CardArt';
+import { CardLogo } from './CardLogo';
 import { TellUs } from './Feedback';
 import { useData } from '../lib/data';
 import { shortName } from '../lib/plain';
@@ -65,7 +64,7 @@ export function CardSearch({ label = 'Which cards do you have?' }: { label?: str
           const on = wallet.cardIds.includes(c.id);
           return (
             <Box component="li" key={key} {...rest} sx={{ gap: 1.5 }}>
-              <CardArt card={c} size="sm" />
+              <CardLogo card={c} />
               <Box sx={{ flex: 1, minWidth: 0 }}><Typography noWrap sx={{ fontWeight: 600 }}>{c.name}</Typography><Typography variant="body2" color="text.secondary" noWrap>{c.issuer}</Typography></Box>
               {on ? <Chip size="small" color="success" variant="outlined" icon={<CheckIcon />} label="Added" /> : <Chip size="small" variant="outlined" label="Add" />}
             </Box>
@@ -81,7 +80,7 @@ export function CardSearch({ label = 'Which cards do you have?' }: { label?: str
   );
 }
 
-/** Popular card pictures with bank filter chips. Tapping a picture adds it (or removes it again). */
+/** Popular cards with bank filter chips. Tapping one adds it (or removes it again). */
 export function PopularCards() {
   const { cards } = useData();
   const { wallet } = useWallet();
@@ -101,18 +100,16 @@ export function PopularCards() {
         <ToggleChip on={bank === null} onClick={() => setBank(null)}>Popular</ToggleChip>
         {BANKS.map(([l, issuer]) => <ToggleChip key={l} on={bank === issuer} onClick={() => setBank(issuer)}>{l}</ToggleChip>)}
       </Stack>
-      <Grid container spacing={1.5}>
+      <Grid container spacing={1}>
         {grid.map(c => {
           const on = wallet.cardIds.includes(c.id);
           return (
-            <Grid key={c.id} size={{ xs: 6, sm: 4, md: 3, xl: 2 }}>
-              <MuiCard sx={{ height: '100%', borderColor: on ? 'primary.main' : undefined, borderWidth: on ? 2 : 1 }}>
-                <CardActionArea aria-pressed={on} onClick={() => toggle(c)} sx={{ height: '100%', p: 1 }}>
-                  <CardArt card={c} />
-                  <Stack direction="row" sx={{ mt: 1, justifyContent: 'space-between', alignItems: 'center', gap: 0.5 }}>
-                    <Typography variant="body2" sx={{ fontWeight: 600 }}>{shortName(c)}</Typography>
-                    {on && <CheckIcon fontSize="small" color="success" aria-hidden="true" />}
-                  </Stack>
+            <Grid key={c.id} size={{ xs: 12, sm: 6, md: 4 }}>
+              <MuiCard sx={{ height: '100%', borderColor: on ? 'primary.main' : undefined }}>
+                <CardActionArea aria-pressed={on} onClick={() => toggle(c)} sx={{ height: '100%', p: 1, display: 'flex', justifyContent: 'flex-start', gap: 1.5 }}>
+                  <CardLogo card={c} />
+                  <Typography variant="body2" sx={{ fontWeight: 600, flex: 1, minWidth: 0 }}>{shortName(c)}</Typography>
+                  {on ? <CheckIcon fontSize="small" color="success" aria-hidden="true" /> : <AddIcon fontSize="small" color="action" aria-hidden="true" />}
                   {shortName(c) !== c.name && <Box component="span" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}> ({c.name})</Box>}
                 </CardActionArea>
               </MuiCard>
@@ -120,12 +117,11 @@ export function PopularCards() {
           );
         })}
       </Grid>
-      <PictureNote>{' '}<Link component={RouterLink} to="/more">Pictures off?</Link></PictureNote>
     </Stack>
   );
 }
 
-/** Search + popular pictures + bank chips (used on the first visit and on "Add cards"). */
+/** Search + popular cards + bank chips (used on the first visit and on "Add cards"). */
 export function CardChooser() {
   return (
     <Stack spacing={2}>

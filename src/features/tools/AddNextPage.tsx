@@ -16,7 +16,7 @@ import { PRESETS, rankAddNext } from '../../lib/tools/planner';
 import { bonusWords, matchingPreset, spendOrDefault } from '../../lib/tools/words';
 import { useToday } from '../../lib/useToday';
 import { Details, LinkButton, Page, PageHeader, Section, ToggleChip } from '../../components/common';
-import { CardArt } from '../../components/CardArt';
+import { CardLogo } from '../../components/CardLogo';
 import { dollars, ToolResult, useLocal, useToolCtx } from './shared';
 
 export default function AddNextPage() {
@@ -48,9 +48,9 @@ export default function AddNextPage() {
         </Stack>
         {!best ? <Alert severity="warning" role="status">No cards match. Try turning off “Only cards with no yearly fee”.</Alert> : <>
           <ToolResult aria-labelledby="an-best">
-            <Grid container spacing={2} sx={{ alignItems: 'center' }}>
-              <Grid size={{ xs: 12, sm: 4 }}><CardArt card={best.card} size="fluid" /></Grid>
-              <Grid size={{ xs: 12, sm: 8 }}>
+            <Grid container spacing={2} wrap="nowrap" sx={{ alignItems: 'flex-start' }}>
+              <Grid size="auto"><CardLogo card={best.card} size="lg" /></Grid>
+              <Grid size="grow">
                 <Stack spacing={0.5} sx={{ alignItems: 'flex-start' }}>
                   <Typography sx={{ fontWeight: 600 }} color="primary.dark">Best next card for you:</Typography>
                   <Typography variant="h2" component="h2" id="an-best">{shortName(best.card)}</Typography>
@@ -67,7 +67,7 @@ export default function AddNextPage() {
             <List aria-label="Other cards" disablePadding>
               {top.slice(1).map(r => (
                 <ListItem key={r.card.id} disableGutters divider secondaryAction={<Stack sx={{ alignItems: 'flex-end' }}><Chip size="small" variant="outlined" color={amount(r) > 0 ? 'success' : 'default'} label={amount(r) > 0 ? `+${dollars(amount(r))}` : '$0'} /><Typography variant="caption" color="text.secondary">a year</Typography></Stack>}>
-                  <ListItemIcon sx={{ minWidth: 56 }}><CardArt card={r.card} size="sm" /></ListItemIcon>
+                  <ListItemIcon sx={{ minWidth: 56 }}><CardLogo card={r.card} /></ListItemIcon>
                   <ListItemText sx={{ pr: 8 }} primary={<Link component={RouterLink} to={`/card/${r.card.id}`}>{shortName(r.card)}</Link>}
                     secondary={`${r.card.annualFeeUsd ? `Yearly fee ${dollars(r.card.annualFeeUsd)}` : 'No yearly fee'}${r.card.signupBonus ? `, welcome bonus ${bonusWords(r.card.signupBonus)}` : ''}`} />
                 </ListItem>

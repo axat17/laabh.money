@@ -15,7 +15,7 @@ import Typography from '@mui/material/Typography';
 import SchoolIcon from '@mui/icons-material/School';
 import SearchIcon from '@mui/icons-material/Search';
 import StoreIcon from '@mui/icons-material/Storefront';
-import { CardArt } from '../components/CardArt';
+import { CardLogo } from '../components/CardLogo';
 import { categoryIcon } from '../components/icons';
 import { useOwnedCards } from '../components/walletUi';
 import { useData } from '../lib/data';
@@ -69,10 +69,10 @@ export default function PaletteHost({ open, onClose }: { open: boolean; onClose:
     return [
       ...[...TABS.filter(t => t.to !== '/more'), ...MORE_NAV, ...DEBT_NAV].map(t => ({ id: 'p' + t.to, group: 'Pages', label: t.label, to: t.to, icon: <t.icon />, keywords: t.desc })),
       ...learn.map(t => ({ id: 'l' + t.slug, group: 'Learn', label: t.title, hint: 'Learn', to: `/learn/${t.slug}`, icon: <SchoolIcon />, keywords: `${t.summary} ${t.gist}` })),
-      ...owned.map(c => ({ id: 'o' + c.id, group: 'Your cards', label: shortName(c), hint: c.issuer, to: `/card/${c.id}`, icon: <CardArt card={c} size="sm" />, keywords: c.name })),
+      ...owned.map(c => ({ id: 'o' + c.id, group: 'Your cards', label: shortName(c), hint: c.issuer, to: `/card/${c.id}`, icon: <CardLogo card={c} />, keywords: c.name })),
       ...CATEGORY_TILES.map(t => ({ id: 'c' + t.id, group: 'What are you buying?', label: t.label, to: `/which-card/${t.id}`, icon: createElement(categoryIcon(t.id)), keywords: t.words })),
       ...merchants.map(m => ({ id: 'm' + m.name, group: 'Stores', label: m.name, to: `/which-card/store/${encodeURIComponent(m.name)}`, icon: <StoreIcon />, keywords: m.aliases.join(' ') })),
-      ...cards.filter(c => !ownedIds.has(c.id)).map(c => ({ id: 'a' + c.id, group: 'All cards', label: shortName(c), hint: c.issuer, to: `/card/${c.id}`, icon: <CardArt card={c} size="sm" />, keywords: c.name })),
+      ...cards.filter(c => !ownedIds.has(c.id)).map(c => ({ id: 'a' + c.id, group: 'All cards', label: shortName(c), hint: c.issuer, to: `/card/${c.id}`, icon: <CardLogo card={c} />, keywords: c.name })),
     ];
   }, [cards, merchants, owned]);
   const found = useMemo(() => rankPalette(items, q), [items, q]);

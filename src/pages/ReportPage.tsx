@@ -17,7 +17,7 @@ import ToggleButtonGroup from '@mui/material/ToggleButtonGroup';
 import Typography from '@mui/material/Typography';
 import PrintIcon from '@mui/icons-material/PrintOutlined';
 import { Page, PageHeader, Section } from '../components/common';
-import { CardArt } from '../components/CardArt';
+import { CardLogo } from '../components/CardLogo';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
 import { ScorePanel, UsageBar, useSpend } from '../features/v5/shared';
 import { usd } from '../lib/format';
@@ -78,7 +78,7 @@ export default function ReportPage() {
         <List disablePadding>
           {r.topCards.map((t, i) => (
             <ListItem key={t.card.id} disableGutters divider secondaryAction={<Typography sx={{ fontWeight: 700 }}>{t.value >= 0 ? d(t.value) : `-${d(-t.value)}`}</Typography>}>
-              <ListItemIcon sx={{ minWidth: 56 }}><CardArt card={t.card} size="sm" /></ListItemIcon>
+              <ListItemIcon sx={{ minWidth: 56 }}><CardLogo card={t.card} /></ListItemIcon>
               <ListItemText primary={<>{i + 1}. <Link component={RouterLink} to={`/card/${t.card.id}`}>{shortName(t.card)}</Link></>} secondary={`${d(t.rewards)} earned back, ${d(t.credits)} free money used${t.fee ? `, ${d(t.fee)} yearly fee` : ''}`} sx={{ pr: 8 }} />
             </ListItem>
           ))}

@@ -26,7 +26,7 @@ import BagIcon from '@mui/icons-material/ShoppingBag';
 import CartIcon from '@mui/icons-material/ShoppingCart';
 import DiningIcon from '@mui/icons-material/Restaurant';
 import ClearIcon from '@mui/icons-material/Clear';
-import { CardArt } from '../../components/CardArt';
+import { CardLogo } from '../../components/CardLogo';
 import { POPULAR_IDS } from '../../components/CardChooser';
 import { useOwnedCards, useValuationCtx } from '../../components/walletUi';
 import { useData } from '../../lib/data';
@@ -105,7 +105,7 @@ export function CalendarButton({ events, name, file }: { events: IcsEvent[]; nam
   );
 }
 
-/** Pick a card by its picture: search box + your cards + popular cards. */
+/** Pick a card by its name: search box + your cards + popular cards. */
 export function CardPicker({ label, onPick, exclude = [] }: { label: string; onPick: (c: CardT) => void; exclude?: string[] }) {
   const { cards } = useData();
   const owned = useOwnedCards();
@@ -119,11 +119,11 @@ export function CardPicker({ label, onPick, exclude = [] }: { label: string; onP
     <Stack spacing={1}>
       <TextField id={id} label={label} placeholder="Like Amex Gold" value={q} onChange={e => setQ(e.target.value)} autoComplete="off"
         slotProps={{ input: { startAdornment: <InputAdornment position="start"><SearchIcon /></InputAdornment>, endAdornment: q ? <IconButton size="small" aria-label="Clear" onClick={() => setQ('')}><ClearIcon fontSize="small" /></IconButton> : undefined } }} />
-      <Grid container spacing={1.5} component="ul" aria-label={q.trim() ? 'Matching cards' : 'Cards to pick from'} sx={{ listStyle: 'none', m: 0, p: 0 }}>
+      <Grid container spacing={1} component="ul" aria-label={q.trim() ? 'Matching cards' : 'Cards to pick from'} sx={{ listStyle: 'none', m: 0, p: 0 }}>
         {list.map(c => (
-          <Grid component="li" key={c.id} size={{ xs: 6, sm: 4, md: 3 }}>
-            <Card><CardActionArea onClick={() => { onPick(c); setQ(''); }} sx={{ p: 0.75 }}>
-              <CardArt card={c} /><Typography variant="body2" sx={{ fontWeight: 600, mt: 0.75 }}>{shortName(c)}</Typography>
+          <Grid component="li" key={c.id} size={{ xs: 12, sm: 6 }}>
+            <Card><CardActionArea onClick={() => { onPick(c); setQ(''); }} sx={{ p: 1, display: 'flex', justifyContent: 'flex-start', gap: 1.5 }}>
+              <CardLogo card={c} /><Typography variant="body2" sx={{ fontWeight: 600 }}>{shortName(c)}</Typography>
             </CardActionArea></Card>
           </Grid>
         ))}

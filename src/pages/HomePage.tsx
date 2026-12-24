@@ -4,8 +4,6 @@ import Autocomplete from '@mui/material/Autocomplete';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import Card from '@mui/material/Card';
-import CardActionArea from '@mui/material/CardActionArea';
-import CardActions from '@mui/material/CardActions';
 import CardContent from '@mui/material/CardContent';
 import Grid from '@mui/material/Grid';
 import IconButton from '@mui/material/IconButton';
@@ -30,7 +28,7 @@ import AddIcon from '@mui/icons-material/Add';
 import MoreVertIcon from '@mui/icons-material/MoreVert';
 import SearchIcon from '@mui/icons-material/Search';
 import { LinkButton, Section, useToast } from '../components/common';
-import { CardArt, PictureNote } from '../components/CardArt';
+import { CardLogo } from '../components/CardLogo';
 import { CardSearch, PopularCards } from '../components/CardChooser';
 import { TellUs } from '../components/Feedback';
 import { categoryIcon } from '../components/icons';
@@ -159,24 +157,17 @@ function WalletRow() {
         </Box>
         <Link component={RouterLink} to="/add" sx={{ flexShrink: 0, minHeight: 44, display: 'inline-flex', alignItems: 'center' }}>View all cards{owned.length > 4 ? ` (${owned.length})` : ''}</Link>
       </Stack>
-      <Grid container spacing={1.5} component="ul" aria-label="My cards" sx={{ listStyle: 'none', m: 0, p: 0 }}>
+      <Card><List disablePadding aria-label="My cards">
         {owned.slice(0, 4).map(c => (
-          <Grid component="li" key={c.id} size={{ xs: 6, md: 6 }}>
-            <Card>
-              <CardActionArea component={RouterLink} to={`/card/${c.id}`} sx={{ p: 1 }}>
-                <CardArt card={c} />
-                <Typography noWrap sx={{ fontWeight: 600, mt: 1 }}>{shortName(c)}</Typography>
-                <Typography variant="caption" color="text.secondary">{c.annualFeeUsd ? `${usd(c.annualFeeUsd)} a year` : 'No yearly fee'}</Typography>
-              </CardActionArea>
-              <CardActions sx={{ justifyContent: 'flex-end', py: 0 }}><CardMenu id={c.id} name={shortName(c)} onRemove={() => remove(c.id, shortName(c))} /></CardActions>
-            </Card>
-          </Grid>
+          <ListItem key={c.id} disablePadding divider secondaryAction={<CardMenu id={c.id} name={shortName(c)} onRemove={() => remove(c.id, shortName(c))} />}>
+            <ListItemButton component={RouterLink} to={`/card/${c.id}`}>
+              <ListItemIcon sx={{ minWidth: 52 }}><CardLogo card={c} /></ListItemIcon>
+              <ListItemText primary={shortName(c)} secondary={c.annualFeeUsd ? `${usd(c.annualFeeUsd)} a year` : 'No yearly fee'} slotProps={{ primary: { noWrap: true, sx: { fontWeight: 600 } } }} />
+            </ListItemButton>
+          </ListItem>
         ))}
-        {owned.length <= 3 && <Grid component="li" size={{ xs: 6, md: 6 }}>
-          <Button component={RouterLink} to="/add" variant="outlined" startIcon={<AddIcon />} sx={{ width: '100%', minHeight: 96 }}>Add another card</Button>
-        </Grid>}
-      </Grid>
-      <PictureNote />
+        <ListItem disablePadding><ListItemButton component={RouterLink} to="/add" sx={{ minHeight: 52 }}><ListItemIcon sx={{ minWidth: 52, pl: 0.75 }}><AddIcon color="primary" /></ListItemIcon><ListItemText primary="Add another card" /></ListItemButton></ListItem>
+      </List></Card>
     </Box>
   );
 }

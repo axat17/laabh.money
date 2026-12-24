@@ -1,3 +1,5 @@
+> **Not in use since 24 December 2026.** The site shows small bank logos (`src/components/CardLogo.tsx`) and loads no card pictures. This page is kept for the old finder script.
+
 # Card images
 
 ## Approach

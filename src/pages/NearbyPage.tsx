@@ -25,7 +25,7 @@ import Typography from '@mui/material/Typography';
 import MapIcon from '@mui/icons-material/MapOutlined';
 import MyLocationIcon from '@mui/icons-material/MyLocation';
 import { EmptyState, Page, PageHeader, Section } from '../components/common';
-import { CardArt } from '../components/CardArt';
+import { CardLogo } from '../components/CardLogo';
 import { categoryIcon } from '../components/icons';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
 import { canAddFavourite, favouriteFromStore, isFavourite } from '../lib/nearby/favourites';
@@ -64,7 +64,7 @@ function StoreRow({ s }: { s: NearbyStore }) {
         secondary={<>{dist(s.distanceM)}{s.address ? `, ${s.address}` : ''}{s.caveat && <Typography variant="body2" color="warning.main">{s.caveat}</Typography>}
           {best && (
             <Link component={RouterLink} to={`/which-card/store/${encodeURIComponent(s.merchant?.name ?? s.name)}`} sx={{ display: 'flex', alignItems: 'center', gap: 1, mt: 0.5, flexWrap: 'wrap' }}>
-              <CardArt card={best.card} size="sm" /><span>{shortName(best.card)}</span><Chip size="small" color="success" variant="outlined" label={money100(per100(best))} /><Box component="span" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}> back for every $100 at {s.name}</Box>
+              <CardLogo card={best.card} /><span>{shortName(best.card)}</span><Chip size="small" color="success" variant="outlined" label={money100(per100(best))} /><Box component="span" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}> back for every $100 at {s.name}</Box>
             </Link>
           )}</>} />
       <RemindButton s={s} size="small" />

@@ -17,7 +17,7 @@ import type { Card, RotatingQuarter } from '../../lib/schema';
 import { blockEnd, blockStart, blockWords } from '../../lib/tools/words';
 import { useToday } from '../../lib/useToday';
 import { Details, LinkButton, Page, PageHeader, Section } from '../../components/common';
-import { CardArt } from '../../components/CardArt';
+import { CardLogo } from '../../components/CardLogo';
 import { CalendarButton, dollars, Stepper, useLocal, useToolCtx } from './shared';
 
 /** "Grocery stores, dining" — the bank's own label, cleaned of notes in brackets. */
@@ -70,7 +70,7 @@ export default function RotatingPage() {
           <Stack spacing={1.5} sx={{ alignItems: 'flex-start' }}>
             <List sx={{ width: '100%' }} disablePadding>{examples.map(c => { const r = find(c, cq); return (
               <ListItem key={c.id} disableGutters divider>
-                <ListItemIcon sx={{ minWidth: 56 }}><CardArt card={c} size="sm" /></ListItemIcon>
+                <ListItemIcon sx={{ minWidth: 56 }}><CardLogo card={c} /></ListItemIcon>
                 <ListItemText primary={<Link component={RouterLink} to={`/card/${c.id}`}>{shortName(c)}</Link>} secondary={r ? `Right now: ${whereWords(r)}` : undefined} />
               </ListItem>); })}</List>
             <LinkButton to="/">Add a card</LinkButton>
@@ -80,7 +80,7 @@ export default function RotatingPage() {
         <Stack spacing={2}>
           {rot.map(c => (
             <Section key={c.id} aria-labelledby={`r-${c.id}`} data-testid={`rot-${c.id}`}>
-              <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center', mb: 1.5 }}><CardArt card={c} size="sm" /><Typography variant="h3" component="h3" id={`r-${c.id}`}><Link component={RouterLink} to={`/card/${c.id}`}>{shortName(c)}</Link></Typography></Stack>
+              <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center', mb: 1.5 }}><CardLogo card={c} /><Typography variant="h3" component="h3" id={`r-${c.id}`}><Link component={RouterLink} to={`/card/${c.id}`}>{shortName(c)}</Link></Typography></Stack>
               <Grid container spacing={2}><Grid size={{ xs: 12, md: 6 }}>{block(c, cq, true)}</Grid><Grid size={{ xs: 12, md: 6 }}>{block(c, nq, false)}</Grid></Grid>
             </Section>
           ))}

@@ -14,7 +14,7 @@ import { useData } from '../lib/data';
 import { decodeWallet, readShareCode, withoutShareCode, type WalletState } from '../lib/store';
 import { useWallet } from '../lib/useWallet';
 import { plural } from '../lib/format';
-import { CardArt } from './CardArt';
+import { CardLogo } from './CardLogo';
 import { useToast } from './common';
 import { shortName } from '../lib/plain';
 
@@ -48,7 +48,7 @@ export function IncomingShare({ initial }: { initial?: { code: string; legacy: b
       <DialogTitle id="share-title">Load these cards?</DialogTitle>
       <DialogContent>
         <DialogContentText>This link has {plural(cards.length, 'card')}.{hasMine ? ` You already have ${plural(wallet.cardIds.length, 'card')} here.` : ''} Nothing changes until you choose.</DialogContentText>
-        <List aria-label="Cards in this link">{cards.map(c => <ListItem key={c.id} disableGutters><ListItemIcon><CardArt card={c} size="sm" /></ListItemIcon><ListItemText primary={shortName(c)} /></ListItem>)}</List>
+        <List aria-label="Cards in this link">{cards.map(c => <ListItem key={c.id} disableGutters><ListItemIcon><CardLogo card={c} /></ListItemIcon><ListItemText primary={shortName(c)} /></ListItem>)}</List>
       </DialogContent>
       <DialogActions sx={{ flexWrap: 'wrap', gap: 1 }}>
         <Button onClick={() => done()}>No thanks</Button>

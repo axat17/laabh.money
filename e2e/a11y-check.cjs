@@ -1,7 +1,7 @@
 // Accessibility: runs axe-core on every route at 390px and 1280px, light and dark. Fails on serious/critical violations.
 const fs = require('fs');
 const OPT = '[role=listbox] [role=option]'; // store/card combobox options
-const { launch, baseUrl, reporter, seed, stubImages, isIssuerImage, RAVI } = require('./lib.cjs');
+const { launch, baseUrl, reporter, seed, RAVI } = require('./lib.cjs');
 const TOOL_PATHS = ['/welcome', '/buy-a-home', '/calculators', '/calculators/rent-or-buy', '/calculators/take-home', '/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers', '/worth-it', '/more-to-get', '/report', '/subscriptions', '/budget', '/due', '/applications', '/goals', '/net-worth', '/progress', '/check-in'];
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const BASE = baseUrl();
@@ -26,7 +26,6 @@ async function scan(page, label) {
     console.log(`\n== ${width}px ${colorScheme}`);
     // Empty first visit
     let ctx = await browser.newContext({ viewport: { width, height: 844 }, colorScheme, reducedMotion: 'reduce' });
-    stubImages(ctx);
     let page = await ctx.newPage();
     await page.goto(`${BASE}#/`); await page.getByRole('combobox', { name: 'Which cards do you have?' }).waitFor();
     await scan(page, `${width} ${colorScheme} / (no cards)`);
@@ -38,7 +37,6 @@ async function scan(page, label) {
     await ctx.close();
     // With cards
     ctx = await browser.newContext({ viewport: { width, height: 844 }, colorScheme, reducedMotion: 'reduce', permissions: ['clipboard-read', 'clipboard-write'] });
-    stubImages(ctx);
     await seed(ctx, { cardIds: RAVI });
     page = await ctx.newPage();
     for (const r of ROUTES) {
@@ -52,7 +50,6 @@ async function scan(page, label) {
     await page.getByRole('button', { name: /Copy my secret link/ }).click();
     const link = await page.getByLabel('Your link').inputValue();
     const other = await browser.newContext({ viewport: { width, height: 844 }, colorScheme, reducedMotion: 'reduce' });
-    stubImages(other);
     const p2 = await other.newPage();
     await p2.goto(link);
     await p2.getByRole('dialog', { name: 'Load these cards?' }).waitFor();

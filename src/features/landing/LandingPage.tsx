@@ -21,7 +21,7 @@ import HouseIcon from '@mui/icons-material/HolidayVillageOutlined';
 import PinIcon from '@mui/icons-material/PlaceOutlined';
 import PlaneIcon from '@mui/icons-material/FlightOutlined';
 import TrendingDownIcon from '@mui/icons-material/TrendingDownOutlined';
-import { CardArt } from '../../components/CardArt';
+import { CardLogo } from '../../components/CardLogo';
 import { CardSearch, PopularCards } from '../../components/CardChooser';
 import { LinkButton, ToggleChip } from '../../components/common';
 import { TellUs } from '../../components/Feedback';
@@ -55,15 +55,14 @@ function Demo() {
         {PLACES.map(id => <ToggleChip key={id} on={at === id} onClick={() => setAt(id)}>{CATEGORY_TILES.find(t => t.id === id)?.label ?? id}</ToggleChip>)}
       </Stack>
       <Typography aria-live="polite" data-testid="demo-answer" sx={{ fontSize: '1.125rem', mb: 2 }}>Use your <strong>{shortName(best.card)}</strong>. You get about <strong>{money100(per100(best))}</strong> back for every $100.</Typography>
-      <Grid container spacing={{ xs: 1.5, md: 3 }} component="ul" aria-label="Example cards, best first" sx={{ listStyle: 'none', m: 0, p: 0 }}>
+      <Card sx={{ maxWidth: 640 }}><List disablePadding aria-label="Example cards, best first">
         {rows.map((r, i) => (
-          <Grid component="li" key={r.card.id} size={4}>
-            <CardArt card={r.card} />
-            <Typography variant="body2" sx={{ mt: 1, fontWeight: i ? 400 : 700 }}>{shortName(r.card)}</Typography>
-            <Typography variant="body2" sx={{ fontWeight: i ? 400 : 700 }}>{money100(per100(r))}</Typography>
-          </Grid>
+          <ListItem key={r.card.id} divider={i < rows.length - 1} secondaryAction={<Typography sx={{ fontWeight: i ? 400 : 700, fontVariantNumeric: 'tabular-nums' }}>{money100(per100(r))}</Typography>}>
+            <ListItemIcon sx={{ minWidth: 52 }}><CardLogo card={r.card} /></ListItemIcon>
+            <ListItemText primary={shortName(r.card)} slotProps={{ primary: { sx: { fontWeight: i ? 400 : 700, pr: 5 } } }} />
+          </ListItem>
         ))}
-      </Grid>
+      </List></Card>
     </Box>
   );
 }

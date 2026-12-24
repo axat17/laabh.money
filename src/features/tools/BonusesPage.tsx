@@ -19,7 +19,7 @@ import { bonusWords, paceWords } from '../../lib/tools/words';
 import { useToday } from '../../lib/useToday';
 import { parseMoney } from '../../lib/v5/purchase';
 import { Details, EmptyState, LinkButton, Page, PageHeader, Section } from '../../components/common';
-import { CardArt } from '../../components/CardArt';
+import { CardLogo } from '../../components/CardLogo';
 import { CalendarButton, dollars, Stepper, useToolCtx } from './shared';
 
 /** "I just spent $40": add (or take away) a purchase instead of retyping the total. */
@@ -52,7 +52,7 @@ function BonusCard({ c }: { c: Card }) {
   return (
     <Section aria-labelledby={`b-${c.id}`} data-testid={`bonus-${c.id}`}>
       <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center', mb: 1.5 }}>
-        <CardArt card={c} size="sm" />
+        <CardLogo card={c} />
         <Box sx={{ flex: 1, minWidth: 0 }}>
           <Typography variant="h3" component="h3" id={`b-${c.id}`}><Link component={RouterLink} to={`/card/${c.id}`}>{shortName(c)}</Link></Typography>
           <Typography>Spend {dollars(b.spendUsd)} in {b.months} months and get <strong>{bonusWords(b)}</strong>{b.estValueUsd != null && b.unit !== 'usd' ? <> (about <strong>{dollars(b.estValueUsd)}</strong>)</> : null}.</Typography>

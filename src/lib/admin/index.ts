@@ -41,14 +41,6 @@ export function validateItem(kind: Kind, id: string, data: unknown): Res<Record<
   return { ok: true, data: out };
 }
 
-/** Sets (or, with null, removes) a card's picture in its data. Size is a guess until the preview loads and reports the real one. */
-export function withImage(data: Record<string, unknown>, url: string | null, today: string, size?: { w: number; h: number }): Record<string, unknown> {
-  const { image: old, ...rest } = data as { image?: { url?: string; w?: number; h?: number } } & Record<string, unknown>;
-  if (!url) return rest;
-  const keep = old?.url === url;
-  return { ...rest, image: { url, w: size?.w ?? (keep ? old?.w : undefined) ?? 480, h: size?.h ?? (keep ? old?.h : undefined) ?? 304, source: 'manual-override', checkedAt: today } };
-}
-
 /** Top-level fields that differ between two versions (for the history view). */
 export function diffKeys(a: Record<string, unknown> | null, b: Record<string, unknown> | null): string[] {
   const keys = new Set([...Object.keys(a ?? {}), ...Object.keys(b ?? {})]);

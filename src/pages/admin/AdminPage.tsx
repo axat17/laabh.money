@@ -38,7 +38,7 @@ import { isAllowedImage } from '../../lib/imageHosts';
 import { useToday } from '../../lib/useToday';
 import { NotFound } from '../../App';
 import {
-  KINDS, diffKeys, getAdminApi, isStale, startingRows, validateItem, withImage,
+  KINDS, diffKeys, getAdminApi, isStale, startingRows, validateItem,
   type AdminApi, type AdminStatus, type BotToken, type CatalogItem, type FeedbackRow, type HistoryRow, type ItemStatus, type Kind, type Proposal,
 } from '../../lib/admin';
 
@@ -222,37 +222,6 @@ function Catalog({ api, kind, onChange }: { api: AdminApi; kind: Kind; onChange:
   );
 }
 
-/** "Image URL" for a card: https on an issuer site only, with a preview and a way to remove it. Writes `image` into the JSON below. */
-function PictureField({ text, setText, today }: { text: string; setText: (t: string) => void; today: string }) {
-  let data: Record<string, unknown> | null = null;
-  try { const d = JSON.parse(text); if (d && typeof d === 'object') data = d; } catch { /* the JSON box shows that problem */ }
-  const current = (data?.image as { url?: string } | undefined)?.url ?? '';
-  const [draft, setDraft] = useState(current);
-  const [broken, setBroken] = useState(false);
-  const url = draft.trim();
-  const ok = !url || isAllowedImage({ url });
-  const apply = (u: string | null, size?: { w: number; h: number }) => { if (data) setText(json(withImage(data, u, today, size))); };
-  return (
-    <Stack spacing={1} data-testid="admin-picture">
-      <TextField id="admin-image" label="Image URL (card picture)" value={draft} error={!ok} placeholder="https://… (the card issuer’s own website)" disabled={!data}
-        onChange={e => { setDraft(e.target.value); setBroken(false); const u = e.target.value.trim(); if (u && isAllowedImage({ url: u })) apply(u); }} />
-      {!ok && <Typography color="error">Use an https link on the card issuer’s own website.</Typography>}
-      {url && ok && (
-        <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center' }}>
-          <Box sx={{ width: 96, aspectRatio: '1.586', bgcolor: '#fff', border: 1, borderColor: 'divider', borderRadius: 1, overflow: 'hidden', position: 'relative', flex: 'none' }}>
-            {broken
-              ? <Typography variant="caption" color="text.secondary" sx={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center' }}>Can’t load it</Typography>
-              : <Box component="img" src={url} alt="Preview of the card picture" referrerPolicy="no-referrer" loading="lazy" decoding="async" sx={{ position: 'absolute', inset: 0, width: 1, height: 1, objectFit: 'contain' }}
-                  onLoad={e => { const { naturalWidth: w, naturalHeight: h } = e.currentTarget; if (w && h && url === current) apply(url, { w, h }); }} onError={() => setBroken(true)} />}
-          </Box>
-          <Button variant="outlined" onClick={() => { setDraft(''); setBroken(false); apply(null); }}>Remove picture</Button>
-        </Stack>
-      )}
-      {!url && current === '' && <Typography color="text.secondary">No picture. The generated art is used.</Typography>}
-    </Stack>
-  );
-}
-
 function ItemEditor({ api, kind, item, onClose }: { api: AdminApi; kind: Kind; item: CatalogItem | null; onClose: (changed: boolean) => void }) {
   const toast = useToast();
   const [id, setId] = useState(item?.id ?? '');
@@ -296,7 +265,6 @@ function ItemEditor({ api, kind, item, onClose }: { api: AdminApi; kind: Kind; i
       <Stack spacing={2} sx={{ p: 2, flex: 1, overflowY: 'auto' }}>
         <TextField id="admin-id" label="Id" value={id} disabled={!!item} onChange={e => setId(e.target.value)} placeholder="like amex-gold" />
         <Select id="admin-status" label="Status" value={status} onChange={v => setStatus(v as ItemStatus)} options={['draft', 'published', 'archived'].map(s => ({ value: s, label: s }))} />
-        {kind === 'card' && <PictureField text={text} setText={setText} today={today} />}
         <TextField id="admin-json" label="Data (JSON)" multiline minRows={10} maxRows={28} value={text} onChange={e => setText(e.target.value)} spellCheck={false} slotProps={{ htmlInput: { style: { fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: 12 } } }} />
         {problem && <Alert severity="error">{problem}</Alert>}
         {item && <Block title="History">
