@@ -3,8 +3,10 @@ import { Alert, Button, Stack } from '../ui';
 import { freshReload } from '../lib/recover';
 
 /** Shows a plain "reload" message instead of a blank page if a screen fails to load (for example after an update). */
-export class RouteErrorBoundary extends Component<{ children: ReactNode }, { failed: boolean }> {
+export class RouteErrorBoundary extends Component<{ children: ReactNode; at?: string }, { failed: boolean }> {
   state = { failed: false };
+  /** Going to another page (`at` is its address) gives that page a fresh try, so one broken page can't take the rest down. */
+  componentDidUpdate(prev: { at?: string }) { if (this.state.failed && prev.at !== this.props.at) this.setState({ failed: false }); }
   static getDerivedStateFromError() { return { failed: true }; }
   componentDidCatch(error: unknown) {
     if (/Failed to fetch dynamically imported module|Importing a module script failed|error loading dynamically imported module/i.test(String((error as Error)?.message ?? error))) void freshReload();

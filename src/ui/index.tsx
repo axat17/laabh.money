@@ -71,7 +71,10 @@ export function Grid({ container, size, component, className, style, role, child
   if (container) return <IonRow role={role ?? (component === 'ul' ? 'list' : undefined)} className={className} style={{ margin: '0 -5px', ...style }} {...rest}>{children}</IonRow>;
   return <IonCol role={role ?? (component === 'li' ? 'listitem' : undefined)} size={v(s.xs)} sizeSm={v(s.sm)} sizeMd={v(s.md)} sizeLg={v(s.lg)} className={className} style={style} {...rest}>{children}</IonCol>;
 }
-export const Divider = (p: Base) => <hr {...p} />;
+/** A thin line. With text inside ("or"), the line runs on both sides of it. */
+export const Divider = ({ children, ...p }: Base) => children
+  ? <div {...p} className={cx('divider', p.className)}><hr /><Text component="span" variant="body2" color="secondary">{children}</Text><hr /></div>
+  : <hr {...p} />;
 export const Skeleton = ({ width, height = 20, ...rest }: Base & { width?: number | string; height?: number | string }) => <IonSkeletonText animated {...rest} style={{ width, height, borderRadius: 8 }} />;
 export const Spinner = () => <IonSpinner aria-hidden="true" />;
 

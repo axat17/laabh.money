@@ -42,6 +42,9 @@ jobs:
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
           VITE_CF_ANALYTICS_TOKEN: ${{ vars.VITE_CF_ANALYTICS_TOKEN }}
+      - name: Open every page of the exact files we are about to publish
+        run: node e2e/signin-check.cjs --dist dist
+        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && vars.VITE_SUPABASE_URL != ''
       - uses: actions/upload-pages-artifact@v3
         if: vars.SITE_REPO == ''
         with:

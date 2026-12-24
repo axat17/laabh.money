@@ -61,3 +61,5 @@ ion-chip.ion-color-primary { color: var(--app-link); }
 /* a clear ring for people using a keyboard */
 ion-button::part(native):focus-visible, ion-tab-button::part(native):focus-visible, ion-item::part(native):focus-visible, .field:focus-within { outline: 2px solid var(--app-link); outline-offset: -2px; }
 ion-checkbox::part(label) { white-space: normal; }
+.divider { display: flex; align-items: center; gap: 12px; }
+.divider hr { flex: 1; }

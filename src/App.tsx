@@ -1,6 +1,6 @@
 import { lazy, Suspense } from 'react';
 import { RouteErrorBoundary } from './components/RouteErrorBoundary';
-import { Link as RouterLink, Navigate, Route, Routes } from 'react-router-dom';
+import { useLocation, Link as RouterLink, Navigate, Route, Routes } from 'react-router-dom';
 import { Box, Button, Stack, Text } from './ui';
 import { Shell } from './app/Shell';
 import { PageSkeleton } from './app/PageSkeleton';
@@ -120,11 +120,12 @@ export function NotFound() {
 }
 
 export default function App() {
+  const { pathname } = useLocation();
   return (
     <ToastProvider>
       <FeedbackProvider>
       <Shell footer={<Footer />} banner={<SaveNotices />}>
-        <RouteErrorBoundary><Suspense fallback={<PageSkeleton />}>
+        <RouteErrorBoundary at={pathname}><Suspense fallback={<PageSkeleton />}>
           <DataGate>
             {initialShare && <Suspense fallback={null}><IncomingShare initial={initialShare} /></Suspense>}
             <Routes>
