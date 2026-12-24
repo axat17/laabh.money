@@ -16,7 +16,11 @@ export interface Listed { name: string; url: string }
 
 const GENERIC = /^(?:learn more|apply now|apply|see details|details|compare|view (?:card )?details|see rates (?:&|and) fees|rates (?:&|and) fees|pricing (?:&|and) terms|terms|offer details|more|see more|select|check (?:if|offers)|get started|view all|see all|card details|explore|read more|\d+)$/i;
 const slugName = (url: string) => decodeURIComponent(new URL(url).pathname.split('/').filter(Boolean).pop() ?? '').replace(/\.html?$/, '').replace(/[-_]+/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
-const tidy = (s: string) => cleanText(s).replace(/\s+/g, ' ').replace(/^(?:apply (?:now )?for|learn more about|the)\s+/i, '').trim();
+const tidy = (s: string) => cleanText(s).replace(/\s+/g, ' ')
+  .replace(/[,.(]?\s*\bopens?\b[^.]*\b(?:window|tab|page|overlay)\b\)?\.?/gi, ' ').replace(/\s+(?:product )?page$/i, '').trim().replace(/^(?:apply (?:now )?for|learn more about|the)\s+/i, '').trim();
+
+/** Menu links and category counters ("Chase for Business (5)", "Travel cards", "All credit cards"), not one card. */
+export const notACard = (name: string) => /\(\d+\)\s*$|^(?:all|our|see|view|browse|compare|explore|find)\b|\bcards$|\bfor business$/i.test(name.trim()) || !nameTokens(name).length;
 
 /** Card links on a listing page: anchors (text, aria-label, title) and JSON-LD/embedded lists ({name, url}). */
 export function parseListing(html: string, baseUrl: string, issuer: IssuerCfg): Listed[] {
@@ -92,7 +96,7 @@ export function matchListed(listed: Listed, issuer: IssuerCfg, catalog: CatalogE
   }
   if (best.score >= 0.8) return { listed, status: 'known', cardId: best.id, score: best.score };
   if (best.score >= 0.6) return { listed, status: 'possible', cardId: best.id, score: best.score };
-  return { listed, status: 'new', score: best.score };
+  return { listed, status: notACard(listed.name) ? 'possible' : 'new', cardId: best.id || undefined, score: best.score };
 }
 
 export function slugId(prefix: string, name: string, issuerName: string): string {

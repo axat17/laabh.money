@@ -22,7 +22,7 @@ import { buildNameIndex, cardNames, isSupportedField, type ExtractorSpec } from 
 import { createFetcher, createRenderer, fetchWithFallback, USER_AGENT, type Renderer } from './fetch';
 import { capSummary, formatReport, type Summary } from './report';
 import { matchNews, parseFeed } from './rss';
-import { decide, finalizeProposals, proposalsFor, type Proposal } from './score';
+import { decide, finalizeProposals, dropBoilerplate, proposalsFor, type Proposal } from './score';
 import { comparePage, snapshotPage, type PageSnapshot } from './snapshot';
 import { analyzePage, type Candidate } from './strategies';
 import { fetchCards, fetchRows, submit, supaEnv } from './supabase';
@@ -276,8 +276,11 @@ export async function run(argv: string[], env: NodeJS.ProcessEnv = process.env, 
   const pkey = (p: Proposal) => sha(`${p.itemId}|${p.path.join('.')}|${JSON.stringify(p.proposedValue)}`);
   const resendDays = cfg.global.resendAfterDays ?? 14;
   for (const [k, d] of Object.entries(state.sent!)) if ((Date.parse(args.today) - Date.parse(d)) / 86400000 >= resendDays) delete state.sent![k];
-  const fresh = proposals.filter((p) => !state.sent![pkey(p)]);
-  if (fresh.length < proposals.length) notes.push(`${proposals.length - fresh.length} suggestion(s) already sent in the last ${resendDays} days were not repeated.`);
+  const issuerOf = (id: string) => byId.get(id)?.issuer ?? id;
+  const clean = dropBoilerplate(proposals, issuerOf);
+  notes.push(...clean.dropped);
+  const fresh = clean.proposals.filter((p) => !state.sent![pkey(p)]);
+  if (fresh.length < clean.proposals.length) notes.push(`${clean.proposals.length - fresh.length} suggestion(s) already sent in the last ${resendDays} days were not repeated.`);
   const fin = finalizeProposals(fresh);
   s.proposals = { total: fin.proposals.length, high: fin.proposals.filter((p) => p.confidence === 'high').length, medium: fin.proposals.filter((p) => p.confidence === 'medium').length,
     low: fin.proposals.filter((p) => p.confidence === 'low').length, newCards: fin.proposals.filter((p) => !p.path.length).length, dropped: fin.dropped };

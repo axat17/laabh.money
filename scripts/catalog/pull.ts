@@ -12,6 +12,21 @@ export type Kind = 'card' | 'currency' | 'merchant';
 export interface Row { kind: string; id: string; data: Record<string, unknown> }
 export const FILES: Record<Kind, string> = { card: 'cards.json', currency: 'currencies.json', merchant: 'merchants.json' };
 const PAGE = 1000;
+/** The project address with or without a trailing path (".../rest/v1/"): keep only the origin. */
+const origin = (raw: string) => { try { return new URL(raw.trim()).origin; } catch { return raw.trim().replace(/\/+$/, ''); } };
+/** Published card vs the committed one: the card that was checked more recently wins, so an old database copy never undoes
+ *  a newer correction. Brand-only markers (earn.brand) missing from an older row are carried over from the committed card. */
+export function newerCard(committed: Record<string, any>, row: Record<string, any>): Record<string, any> {
+  if (String(committed.lastVerified ?? '') > String(row.lastVerified ?? '')) return committed;
+  if (!Array.isArray(row.earn) || !Array.isArray(committed.earn)) return row;
+  let touched = false;
+  const earn = row.earn.map((e: any) => {
+    const same = e.brand ? undefined : committed.earn.find((c: any) => c.brand && c.category === e.category && c.note === e.note);
+    if (!same) return e;
+    touched = true; return { ...e, brand: same.brand };
+  });
+  return touched ? { ...row, earn } : row;
+}
 
 /** Merchant ids in the catalog are slugs of the store name ('+' becomes '-plus'), as in the seed migration. */
 export const slug = (s: string) => s.toLowerCase().replace(/\+/g, '-plus').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
@@ -27,7 +42,7 @@ export function mergeKind(kind: Kind, committed: Record<string, unknown>[], rows
   if (!mine.length) return null;
   const byId = new Map(mine.map(r => [r.id, kind === 'card' || kind === 'currency' ? { ...r.data, id: r.id } : r.data]));
   const out: Record<string, unknown>[] = [];
-  for (const item of committed) { const k = keyOf(kind, item); const next = byId.get(k); if (next) { out.push(next); byId.delete(k); } }
+  for (const item of committed) { const k = keyOf(kind, item); const next = byId.get(k); if (next) { out.push(kind === 'card' ? newerCard(item, next) : next); byId.delete(k); } }
   for (const id of [...byId.keys()].sort()) out.push(byId.get(id)!);
   return out;
 }
@@ -35,7 +50,7 @@ export function mergeKind(kind: Kind, committed: Record<string, unknown>[], rows
 async function fetchPublished(url: string, key: string, fetchImpl: typeof fetch = fetch): Promise<Row[]> {
   const rows: Row[] = [];
   for (let from = 0; ; from += PAGE) {
-    const res = await fetchImpl(`${url.replace(/\/$/, '')}/rest/v1/catalog_items?select=kind,id,data&status=eq.published&kind=in.(card,currency,merchant)&order=kind,id`, {
+    const res = await fetchImpl(`${origin(url)}/rest/v1/catalog_items?select=kind,id,data&status=eq.published&kind=in.(card,currency,merchant)&order=kind,id`, {
       headers: { apikey: key, Authorization: `Bearer ${key}`, Range: `${from}-${from + PAGE - 1}`, 'Range-Unit': 'items' },
       signal: AbortSignal.timeout(20000),
     });

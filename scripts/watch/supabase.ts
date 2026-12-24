@@ -5,7 +5,8 @@ import type { Proposal } from './score';
 
 export interface SupaEnv { url?: string; anonKey?: string; token?: string }
 export function supaEnv(env: NodeJS.ProcessEnv): SupaEnv {
-  const url = (env.SUPABASE_URL || env.VITE_SUPABASE_URL || '').trim().replace(/\/+$/, '');
+  const raw = (env.SUPABASE_URL || env.VITE_SUPABASE_URL || '').trim();
+  let url = raw; try { url = new URL(raw).origin; } catch { /* not a URL: rejected below */ } // drops a pasted "/rest/v1/"
   const anonKey = (env.SUPABASE_ANON_KEY || env.VITE_SUPABASE_ANON_KEY || '').trim();
   const token = (env.PERKPILOT_BOT_TOKEN || '').trim();
   return { url: /^https:\/\//.test(url) ? url : undefined, anonKey: anonKey || undefined, token: token || undefined };

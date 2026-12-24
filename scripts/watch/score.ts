@@ -74,6 +74,44 @@ export function evidenceText(d: Decision): string {
   return truncate(lines.join('\n'), 2000);
 }
 
+const PERIODS: Record<string, number> = { monthly: 12, quarterly: 4, semiannual: 2 };
+/** Readings that are far more often a misread page than a real change. They go to the summary for a human, never to the
+ *  inbox as a one-tap "accept" (Dec 2026 dry run: $895 -> $0 fees, $10 a month -> $120, 4x -> 20x "total" points). */
+export function implausible(card: Card, d: Decision, current: unknown): string | undefined {
+  const now = Number(current), next = Number(d.value);
+  if (d.field === 'annualFeeUsd' && now > 0) {
+    if (next === 0) return 'a $0 fee is usually another card, an extra-user card or a first-year offer';
+    if (next > now * 2 || next < now / 2) return 'the fee would more than double or halve';
+  }
+  if (d.field === 'firstYearAnnualFeeWaived' && d.value === true) {
+    if (!card.annualFeeUsd) return 'the card has no yearly fee to waive';
+    if (d.confidence !== 'high') return 'a free first year needs two sources that agree';
+  }
+  if (d.field.startsWith('benefits.') && now > 0) {
+    const b = card.benefits.find((x) => x.id === d.field.slice(9)); const n = PERIODS[b?.period ?? ''];
+    if (n && next === now * n) return `that is the yearly total of the same $${now} ${b!.period} credit`;
+    if (next > now * 3 || next < now / 3) return 'the credit would change more than three times over';
+  }
+  if ((d.field.startsWith('earn.') || d.field === 'baseEarn') && now > 0) {
+    if (next > now * 2 || next - now > 4) return 'probably a "total" rate that adds hotel status points or a travel-website rate';
+  }
+  if (d.field === 'signupBonus.unit' && d.value !== 'usd' && card.rewardType !== 'cashback' && d.value !== card.rewardType) return `this card earns ${card.rewardType}`;
+  return undefined;
+}
+
+/** The same bonus or fee "found" on 3+ cards of one bank is page furniture (a banner, a shared footer), not card facts. */
+export function dropBoilerplate(ps: Proposal[], issuerOf: (id: string) => string): { proposals: Proposal[]; dropped: string[] } {
+  const k = (p: Proposal) => `${issuerOf(p.itemId)}|${p.path.join('.')}|${key(p.proposedValue)}`;
+  const shared = (p: Proposal) => p.path[0] === 'signupBonus' || p.path[0] === 'annualFeeUsd' || p.path[0] === 'firstYearAnnualFeeWaived';
+  const ids = new Map<string, Set<string>>();
+  for (const p of ps) if (shared(p)) ids.set(k(p), (ids.get(k(p)) ?? new Set()).add(p.itemId));
+  const bad = new Set([...ids].filter(([, s]) => s.size >= 3).map(([x]) => x));
+  return {
+    proposals: ps.filter((p) => !shared(p) || !bad.has(k(p))),
+    dropped: [...bad].map((x) => `${x.split('|').slice(1).join(' = ')} was read on ${ids.get(x)!.size} ${x.split('|')[0]} cards at once: ignored as shared page text`),
+  };
+}
+
 /** Turn decisions for one card into proposals (only values that differ from the catalog). */
 export function proposalsFor(card: Card, decisions: Decision[]): { proposals: Proposal[]; observations: string[] } {
   const proposals: Proposal[] = []; const observations: string[] = [];
@@ -84,6 +122,8 @@ export function proposalsFor(card: Card, decisions: Decision[]): { proposals: Pr
     const loc = locate(card, d.field);
     if (!loc) { if (!d.field.startsWith('signupBonus.')) observations.push(`${d.field} = ${JSON.stringify(d.value)} on the page (${d.confidence}); no single catalog field to compare`); continue; }
     if (key(loc.current) === key(d.value)) continue;
+    const odd = implausible(card, d, loc.current);
+    if (odd) { observations.push(`${d.field}: page seems to say ${key(d.value)}, catalog has ${key(loc.current)}; not suggested (${odd})`); continue; }
     const url = src(d); if (!url) continue;
     proposals.push({ kind: 'card', itemId: card.id, path: loc.path, currentValue: loc.current ?? null, proposedValue: d.value, evidence: evidenceText(d), sourceUrl: url, confidence: d.confidence });
   }

@@ -2,7 +2,7 @@ import { cpSync, mkdtempSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { mergeKind, pull, slug, type Row } from './pull';
+import { mergeKind, newerCard, pull, slug, type Row } from './pull';
 
 const DATA = join(__dirname, '../../public/data');
 const copy = () => { const d = mkdtempSync(join(tmpdir(), 'pp-pull-test-')); cpSync(DATA, d, { recursive: true }); return d; };
@@ -41,5 +41,16 @@ describe('catalog pull (build time)', () => {
     const rows: Row[] = cards.map(c => ({ kind: 'card', id: String(c.id), data: c.id === cards[0].id ? { ...c, annualFeeUsd: Number(c.annualFeeUsd) + 1 } : c }));
     expect(await pull({ dir, url: 'https://x.supabase.co', key: 'k', fetchImpl: fakeFetch(rows), log: silent })).toBe('pulled');
     expect(JSON.parse(readFileSync(join(dir, 'cards.json'), 'utf8'))[0].annualFeeUsd).toBe(Number(cards[0].annualFeeUsd) + 1);
+  });
+  it('works when the address already ends in /rest/v1/', async () => {
+    const urls: string[] = [];
+    await pull({ dir: copy(), url: 'https://x.supabase.co/rest/v1/', key: 'k', log: silent, fetchImpl: (async (u: string) => { urls.push(String(u)); return new Response('[]'); }) as never });
+    expect(urls[0]).toMatch(/^https:\/\/x\.supabase\.co\/rest\/v1\/catalog_items/);
+  });
+  it('an older database copy never undoes a newer correction, and keeps brand markers', () => {
+    const now = { id: 'a', lastVerified: '2026-12-23', annualFeeUsd: 0 }, old = { id: 'a', lastVerified: '2025-10-01', annualFeeUsd: 95 };
+    expect(newerCard(now, old)).toBe(now);
+    const e = { category: 'hotels', multiplier: 7, note: 'Hilton hotels' };
+    expect(newerCard({ lastVerified: '1', earn: [{ ...e, brand: 'hilton' }] }, { lastVerified: '1', earn: [e] }).earn[0].brand).toBe('hilton');
   });
 });

@@ -241,8 +241,8 @@ describe('robots + polite fetcher', () => {
 // ------------------------------------------------------------------ v2: strategies, scoring, discovery, CFPB, payload
 import { analyzePage, extractBlobs, matchCredit, sliceBalanced, structuredStrategy, tableStrategy, textStrategy, type Candidate } from './strategies';
 import { mapCategory, parseFacts } from './parse';
-import { decide, finalizeProposals, proposalsFor, type Proposal } from './score';
-import { dice, matchListed, nameTokens, parseListing, slugId, type IssuersFile } from './discover';
+import { decide, dropBoilerplate, finalizeProposals, proposalsFor, type Proposal } from './score';
+import { dice, matchListed, nameTokens, notACard, parseListing, slugId, type IssuersFile } from './discover';
 import { findCsvLink, parseCsv, readTccp, cfpbCandidates } from './cfpb';
 import { fetchRows, submit, supaEnv } from './supabase';
 
@@ -577,5 +577,32 @@ describe('config, tiering and end-to-end runs', () => {
     expect(sent[1].p_summary.pageChanged).toEqual([expect.objectContaining({ cardId: 'chase-sapphire-preferred' })]);
     expect(sent[2].p_proposals).toEqual([expect.objectContaining({ path: ['annualFeeUsd'], currentValue: 95, proposedValue: 125, confidence: 'medium' })]);
     expect(sent[3].p_proposals).toEqual([]); // already sent: not repeated for 14 days
+  });
+});
+
+describe('guards against misread pages', () => {
+  const cand = (field: string, value: unknown) => (['structured', 'text'] as const).map((strategy) => ({ field, value, strategy, url: 'https://i.com/x', snippet: 's', own: true }));
+  const c = card({ earn: [{ category: 'dining', multiplier: 4, rotating: false }], benefits: [
+    { id: 'uber', name: 'Uber', valueUsd: 10, period: 'monthly', resetBasis: 'calendar', description: 'd', enrollmentRequired: false }] } as Partial<Card>);
+  const props = (field: string, value: unknown) => proposalsFor(c, decide(cand(field, value)).decisions);
+  it('never suggests a $0 fee, a yearly total as a monthly credit, or a "total points" rate', () => {
+    for (const [f, v] of [['annualFeeUsd', 0], ['benefits.uber', 120], ['earn.dining', 20], ['signupBonus.unit', 'miles']] as const) {
+      const r = props(f, v); expect(r.proposals, f).toEqual([]); expect(r.observations.join(), f).toContain('not suggested');
+    }
+  });
+  it('still suggests ordinary changes', () => {
+    for (const [f, v] of [['annualFeeUsd', 150], ['benefits.uber', 15], ['earn.dining', 3], ['firstYearAnnualFeeWaived', true]] as const) expect(props(f, v).proposals, f).toHaveLength(1);
+  });
+  it('drops the same bonus read on three cards of one bank', () => {
+    const p = (itemId: string, v: number): Proposal => ({ kind: 'card', itemId, path: ['signupBonus', 'amount'], currentValue: 1, proposedValue: v, evidence: '', sourceUrl: 'https://i.com', confidence: 'high' });
+    const r = dropBoilerplate([p('a', 80000), p('b', 80000), p('c', 80000), p('d', 60000)], () => 'Amex');
+    expect(r.proposals.map((x) => x.itemId)).toEqual(['d']); expect(r.dropped).toHaveLength(1);
+  });
+  it('menu links are not cards', () => {
+    for (const n of ['Chase for Business (5)', 'Travel cards', 'All Credit Cards']) expect(notACard(n), n).toBe(true);
+    expect(notACard('IHG One Rewards Premier Select')).toBe(false);
+  });
+  it('accepts a project address with a pasted path', () => {
+    expect(supaEnv({ VITE_SUPABASE_URL: 'https://p.supabase.co/rest/v1/' }).url).toBe('https://p.supabase.co');
   });
 });
