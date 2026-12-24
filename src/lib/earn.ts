@@ -1,4 +1,5 @@
 import type { Card, CategoryId, Currency, Earn, RotatingQuarter } from './schema';
+import { BRANDS, storeIsBrand, type BrandId } from './brands';
 import { nextQuarter, quarterOf, type YMD } from './dates';
 
 export interface ValuationCtx {
@@ -23,6 +24,9 @@ export interface RateInfo {
   /** A higher rate you only get when booking through the bank's travel website ("Booked via Chase Travel").
    *  Never used for ranking — shown as an extra line ("Or $X back per $100 if you book through Chase Travel"). */
   portal?: { multiplier: number; centsPerDollar: number; where: string };
+  /** A higher rate that only counts at one brand ("Hilton hotels"). Like `portal`: an extra line, never used for ranking.
+   *  When the store IS that brand, its rate is the headline instead and this is empty. */
+  brand?: { id: BrandId; multiplier: number; centsPerDollar: number; where: string };
   rotatingNext?: RotatingQuarter;
   reason: string;
 }
@@ -65,16 +69,19 @@ const PERIOD_WORD = { monthly: 'month', quarterly: 'quarter', annual: 'year' } a
 const money = (n: number) => `$${n.toLocaleString('en-US')}`;
 const fmtX = (n: number) => `${Number.isInteger(n) ? n : n.toFixed(1).replace(/\.0$/, '')}x`;
 
-/** Effective earn for one card in one category (headline first-dollar rate, with cap info). */
-export function rateFor(card: Card, category: CategoryId, today: YMD, ctx: ValuationCtx): RateInfo {
+/** Effective earn for one card in one category (headline first-dollar rate, with cap info).
+ *  Pass the store name when there is one: brand-only bonuses ("Delta purchases") count only there. */
+export function rateFor(card: Card, category: CategoryId, today: YMD, ctx: ValuationCtx, store?: string): RateInfo {
   const cpp = cppFor(card, ctx);
   type Cand = { mult: number; earn?: Earn; rot?: RotatingQuarter; source: RateInfo['source']; viaParent?: boolean };
   const cands: Cand[] = [];
   const portals: Cand[] = [];
+  const brands: Earn[] = [];
   // A rotating bonus tagged "other" means a few specific odd stores (e.g. donations) — never "everything else".
   const active = category === 'other' ? undefined : activeRotating(card, today);
   const consider = (cat: CategoryId, viaParent: boolean) => {
     for (const e of card.earn) {
+      if (e.brand) { if (e.category === cat && !viaParent && !storeIsBrand(store, e.brand)) brands.push(e); continue; }
       if (e.category !== cat) continue;
       if (e.rotating) { if (active && active.categories.includes(cat)) cands.push({ mult: active.multiplier, earn: e, rot: active, source: 'rotating', viaParent }); }
       else if (isPortalNote(e.note)) {
@@ -88,8 +95,10 @@ export function rateFor(card: Card, category: CategoryId, today: YMD, ctx: Valua
   };
   consider(category, false);
   const parent = PARENT[category];
-  if (!cands.length && parent) consider(parent, true);
-  else if (parent) for (const e of card.earn) if (e.category === parent && !e.rotating && isPortalNote(e.note)) portals.push({ mult: e.multiplier, earn: e, source: 'parent', viaParent: true });
+  const general = cands.length;
+  for (const e of card.earn) if (e.brand && storeIsBrand(store, e.brand)) cands.push({ mult: e.multiplier, earn: e, source: 'earn' });
+  if (!general && parent) consider(parent, true);
+  else if (parent) for (const e of card.earn) if (e.category === parent && !e.rotating && !e.brand && isPortalNote(e.note)) portals.push({ mult: e.multiplier, earn: e, source: 'parent', viaParent: true });
   const best = cands.sort((a, b) => b.mult - a.mult)[0];
   const notes: string[] = [];
   let r: Omit<RateInfo, 'reason'>;
@@ -112,6 +121,11 @@ export function rateFor(card: Card, category: CategoryId, today: YMD, ctx: Valua
   if (portal && portal.mult > r.multiplier) {
     r.portal = { multiplier: portal.mult, centsPerDollar: portal.mult * cpp, where: portalWhere(portal.earn!.note!) };
     notes.push(`${fmtX(portal.mult)} when ${portal.earn!.note![0].toLowerCase()}${portal.earn!.note!.slice(1)}.`);
+  }
+  const brand = brands.sort((a, b) => b.multiplier - a.multiplier)[0];
+  if (brand && brand.multiplier > r.multiplier) {
+    r.brand = { id: brand.brand!, multiplier: brand.multiplier, centsPerDollar: brand.multiplier * cpp, where: BRANDS[brand.brand!].where };
+    notes.push(`${fmtX(brand.multiplier)} ${r.brand.where}.`);
   }
   const nextRot = upcomingRotating(card, today);
   if (nextRot && nextRot.categories.includes(category) && !(best?.rot)) {

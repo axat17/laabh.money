@@ -34,6 +34,7 @@ import { useValuationCtx } from '../components/walletUi';
 import { STALE_DAYS, cardContext } from '../config';
 import { TellUs } from '../components/Feedback';
 import { useData } from '../lib/data';
+import { BRANDS } from '../lib/brands';
 import { activeRotating, rateFor } from '../lib/earn';
 import { diffDays, prettyDate } from '../lib/dates';
 import { usd } from '../lib/format';
@@ -84,8 +85,10 @@ export default function CardPage() {
   const cats = [...new Set(card.earn.filter(e => !e.rotating).map(e => e.category))];
   const earnRows = cats.map(c => ({ c, r: rateFor(card, c as CategoryId, today, ctx) }))
     .filter(x => x.r.source !== 'base' || x.r.portal)
+    .map(x => ({ c: x.c, r: { ...x.r, brand: undefined } })) // brand-only bonuses get their own rows below
     .sort((a, b) => b.r.centsPerDollar - a.r.centsPerDollar);
   const base = rateFor(card, 'other', today, { ...ctx });
+  const brandRows = card.earn.filter(e => e.brand && !e.rotating).sort((a, b) => b.multiplier - a.multiplier);
   const baseCents = Math.round(card.baseEarn * base.cpp * 100) / 100;
   const freeTotal = Math.round(card.benefits.reduce((s, b) => s + annualValue(b), 0));
   const stale = diffDays(card.lastVerified, today) > STALE_DAYS;
@@ -96,6 +99,10 @@ export default function CardPage() {
   };
   const unit = card.rewardType === 'cashback' ? '¢ back' : card.rewardType;
   const earnItems = [
+    ...brandRows.map(e => ({
+      key: `brand-${e.brand}-${e.category}`, testid: `earn-brand-${e.brand}`, icon: categoryIcon(e.category), title: BRANDS[e.brand!].label, amt: money100(Math.round(e.multiplier * base.cpp * 100) / 100),
+      small: [e.note ? plainify(e.note) : null, e.cap ? `On the first ${usd(e.cap.amountUsd)} ${CAP_WORDS[e.cap.period]}` : null].filter(Boolean).join(' · '),
+    })),
     ...earnRows.map(({ c, r }) => ({
       key: c, testid: `earn-${c}`, icon: categoryIcon(c), title: c === 'other' ? 'Some stores' : label(c), amt: money100(per100(r)),
       small: [r.note && r.source !== 'base' ? plainify(r.note) : null, r.cap ? `On the first ${usd(r.cap.amountUsd)} ${CAP_WORDS[r.cap.period]}` : null, portalLine(r)].filter(Boolean).join(' · '),
@@ -187,7 +194,7 @@ export default function CardPage() {
             <TableHead><TableRow><TableCell>Where you shop</TableCell><TableCell>For each $1</TableCell><TableCell>Small print</TableCell></TableRow></TableHead>
             <TableBody>
               {[...card.earn.map(e => ({
-                where: categoryById(e.category)?.label ?? e.category,
+                where: e.brand ? BRANDS[e.brand].label : categoryById(e.category)?.label ?? e.category,
                 each: `${e.multiplier} ${unit}${e.cap ? `, on the first ${usd(e.cap.amountUsd)} ${CAP_WORDS[e.cap.period]}` : ''}`,
                 print: plainify([e.rotating ? 'Bonus stores that change every 3 months' : '', e.note].filter(Boolean).join(' · ')),
               })), { where: 'Everything else', each: `${card.baseEarn} ${unit}`, print: '' }].map((r, i) => <TableRow key={i}><TableCell>{r.where}</TableCell><TableCell>{r.each}</TableCell><TableCell>{r.print}</TableCell></TableRow>)}

@@ -1,5 +1,6 @@
 // SHARED CONTRACT. Frontend, data files and pipeline all depend on this. Do not change without telling the lead.
 import { z } from 'zod';
+import { BRAND_IDS } from './brands';
 
 export const CATEGORY_IDS = [
   'groceries','dining','gas','travel','flights','hotels','transit','streaming',
@@ -33,6 +34,7 @@ export const Earn = z.object({
   multiplierAfterCap: z.number().nonnegative().optional(), // defaults to baseEarn
   note: z.string().optional(),          // e.g. "Booked via Amex Travel only"
   rotating: z.boolean().default(false), // true = only active in some quarters
+  brand: z.enum(BRAND_IDS).optional(),  // only counts at this brand (src/lib/brands.ts), never for the whole category
 });
 
 export const SignupBonus = z.object({

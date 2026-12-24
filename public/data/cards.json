@@ -303,14 +303,14 @@
  },
  {
   "id": "amex-green",
-  "name": "American Express Green Card",
+  "name": "American Express Classic Green Card",
   "issuer": "American Express",
   "network": "amex",
   "annualFeeUsd": 150,
   "currency": "Membership Rewards",
   "currencyId": "amex-mr",
   "rewardType": "points",
-  "status": "open",
+  "status": "closed-to-new",
   "tags": [
    "travel",
    "dining"
@@ -326,7 +326,7 @@
   },
   "rotatingSchedule": [],
   "applicationRules": [
-   "Amex limits welcome offers on a card to once per lifetime per card product; check the pre-approval tool for your offer."
+   "Renamed the Classic Green Card in August 2026. Amex stopped taking new applications in July 2026; people who have it keep it."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1.5,
@@ -353,7 +353,7 @@
    {
     "id": "clear-plus",
     "name": "CLEAR+ credit",
-    "valueUsd": 209,
+    "valueUsd": 219,
     "period": "annual",
     "resetBasis": "calendar",
     "description": "Covers a CLEAR+ membership.",
@@ -364,10 +364,18 @@
    {
     "url": "https://www.americanexpress.com/us/credit-cards/card/green/",
     "title": "Amex Green"
+   },
+   {
+    "url": "https://thepointsparty.com/articles/amex-classic-green-card-name-change",
+    "title": "Green Card renamed and closed"
+   },
+   {
+    "url": "https://upgradedpoints.com/news/clear-plus-membership-price-increase-july-2026/",
+    "title": "CLEAR+ price and credit now $219"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 150
  },
  {
@@ -520,8 +528,8 @@
     "title": "Amex Blue Cash Everyday"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 195
  },
  {
@@ -559,7 +567,8 @@
     "category": "flights",
     "multiplier": 2,
     "note": "Delta purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "delta"
    },
    {
     "category": "dining",
@@ -588,10 +597,14 @@
    {
     "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
     "title": "Delta SkyMiles Gold"
+   },
+   {
+    "url": "https://thepointsguy.com/credit-cards/reviews/gold-delta-skymiles-amex-credit-card-review",
+    "title": "TPG: Delta Gold"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 355
  },
  {
@@ -630,7 +643,8 @@
     "category": "flights",
     "multiplier": 3,
     "note": "Delta purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "delta"
    },
    {
     "category": "hotels",
@@ -654,7 +668,7 @@
    {
     "id": "delta-stays",
     "name": "Delta Stays credit",
-    "valueUsd": 200,
+    "valueUsd": 150,
     "period": "annual",
     "resetBasis": "calendar",
     "description": "Prepaid hotel or vacation-rental stays booked via Delta Stays.",
@@ -663,7 +677,7 @@
    {
     "id": "resy",
     "name": "Resy credit",
-    "valueUsd": 20,
+    "valueUsd": 10,
     "period": "monthly",
     "resetBasis": "calendar",
     "description": "Resy dining and select Resy purchases.",
@@ -683,10 +697,14 @@
    {
     "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
     "title": "Delta SkyMiles Platinum"
+   },
+   {
+    "url": "https://creditcardcoups.com/cards/amex-delta-platinum",
+    "title": "Delta Platinum credits 2026"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 345
  },
  {
@@ -726,7 +744,8 @@
     "category": "flights",
     "multiplier": 3,
     "note": "Delta purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "delta"
    }
   ],
   "benefits": [
@@ -762,10 +781,14 @@
    {
     "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/",
     "title": "Delta SkyMiles Reserve"
+   },
+   {
+    "url": "https://www.travelsummary.com/credit-card-reviews/delta-skymiles-reserve-amex/",
+    "title": "Delta Reserve 2026"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 335
  },
  {
@@ -803,7 +826,8 @@
     "category": "hotels",
     "multiplier": 12,
     "note": "Hilton hotels and resorts",
-    "rotating": false
+    "rotating": false,
+    "brand": "hilton"
    },
    {
     "category": "dining",
@@ -844,10 +868,14 @@
    {
     "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
     "title": "Hilton Surpass"
+   },
+   {
+    "url": "https://maxworth.app/guides/every-amex-hilton-surpass-credit-2026",
+    "title": "Surpass credits 2026"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 215
  },
  {
@@ -886,7 +914,8 @@
     "category": "hotels",
     "multiplier": 14,
     "note": "Hilton hotels and resorts",
-    "rotating": false
+    "rotating": false,
+    "brand": "hilton"
    },
    {
     "category": "flights",
@@ -903,7 +932,8 @@
     "category": "travel",
     "multiplier": 7,
     "note": "US car rentals",
-    "rotating": false
+    "rotating": false,
+    "brand": "car-rentals"
    }
   ],
   "benefits": [
@@ -924,16 +954,29 @@
     "resetBasis": "calendar",
     "description": "Flights booked directly with airlines ($200 per year).",
     "enrollmentRequired": true
+   },
+   {
+    "id": "clear-plus",
+    "name": "CLEAR+ credit",
+    "valueUsd": 219,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "CLEAR+ membership (faster airport security).",
+    "enrollmentRequired": true
    }
   ],
   "sources": [
    {
     "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
     "title": "Hilton Aspire"
+   },
+   {
+    "url": "https://global.americanexpress.com/card-benefits/detail/clear-credit/hilton-aspire",
+    "title": "Amex: Aspire CLEAR+ credit"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 225
  },
  {
@@ -972,7 +1015,8 @@
     "category": "hotels",
     "multiplier": 6,
     "note": "Marriott Bonvoy hotels",
-    "rotating": false
+    "rotating": false,
+    "brand": "marriott"
    },
    {
     "category": "dining",
@@ -1003,8 +1047,8 @@
     "title": "Marriott Bonvoy Brilliant"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 15
  },
  {
@@ -1061,7 +1105,8 @@
     "category": "groceries",
     "multiplier": 3,
     "note": "Online grocery only; excludes Walmart, Target and wholesale clubs",
-    "rotating": false
+    "rotating": false,
+    "brand": "online-groceries"
    }
   ],
   "benefits": [
@@ -1364,7 +1409,7 @@
      "streaming"
     ],
     "multiplier": 5,
-    "label": "Grocery stores (excl. Walmart and Target) and select streaming; reported pre-announcement, confirm on Chase (activation opens Dec 15, 2026)",
+    "label": "Grocery stores (excl. Walmart and Target) and select streaming services; turn on by March 14, 2027",
     "capUsd": 1500,
     "activationRequired": true
    }
@@ -1424,9 +1469,13 @@
    {
     "url": "https://www.nerdwallet.com/credit-cards/learn/chase-freedom-calendar",
     "title": "NerdWallet calendar"
+   },
+   {
+    "url": "https://media.chase.com/news/chase-freedom-2027-q1-categories",
+    "title": "Chase: Q1 2027 categories"
    }
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-23",
   "confidence": "verified",
   "imageHue": 200
  },
@@ -1465,7 +1514,8 @@
     "category": "flights",
     "multiplier": 3,
     "note": "United purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "united"
    },
    {
     "category": "dining",
@@ -1488,10 +1538,14 @@
    {
     "url": "https://www.nerdwallet.com/credit-cards/news/united-cards-hike-welcome-bonuses-april-2026",
     "title": "NerdWallet: United card changes April 2026"
+   },
+   {
+    "url": "https://www.walletflo.com/cards/united-explorer",
+    "title": "United Explorer 2026"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 225
  },
  {
@@ -1527,20 +1581,31 @@
   "earn": [
    {
     "category": "flights",
-    "multiplier": 3,
+    "multiplier": 2,
     "note": "Southwest purchases",
+    "rotating": false,
+    "brand": "southwest"
+   },
+   {
+    "category": "gas",
+    "multiplier": 2,
+    "cap": {
+     "amountUsd": 5000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "note": "Gas stations; shares a $5,000 yearly limit with groceries",
     "rotating": false
    },
    {
-    "category": "transit",
+    "category": "groceries",
     "multiplier": 2,
-    "note": "Local transit and commuting",
-    "rotating": false
-   },
-   {
-    "category": "streaming",
-    "multiplier": 2,
-    "note": "Internet, cable, phone services and select streaming",
+    "cap": {
+     "amountUsd": 5000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "note": "Grocery stores; shares a $5,000 yearly limit with gas",
     "rotating": false
    }
   ],
@@ -1549,10 +1614,14 @@
    {
     "url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
     "title": "Southwest Plus"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/learn/benefits-southwest-airlines-credit-cards",
+    "title": "NerdWallet: Southwest cards"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 235
  },
  {
@@ -1571,11 +1640,11 @@
   ],
   "foreignTxFeePct": 0,
   "signupBonus": {
-   "amount": 50000,
+   "amount": 60000,
    "unit": "points",
-   "spendUsd": 1000,
+   "spendUsd": 2000,
    "months": 3,
-   "estValueUsd": 650,
+   "estValueUsd": 780,
    "note": "Offers vary."
   },
   "rotatingSchedule": [],
@@ -1588,42 +1657,41 @@
   "earn": [
    {
     "category": "flights",
-    "multiplier": 3,
+    "multiplier": 4,
     "note": "Southwest purchases",
+    "rotating": false,
+    "brand": "southwest"
+   },
+   {
+    "category": "gas",
+    "multiplier": 2,
+    "note": "Gas stations",
     "rotating": false
    },
    {
-    "category": "transit",
+    "category": "dining",
     "multiplier": 2,
-    "note": "Local transit and commuting",
-    "rotating": false
-   },
-   {
-    "category": "streaming",
-    "multiplier": 2,
-    "note": "Internet, cable, phone services and select streaming",
+    "note": "Restaurants",
     "rotating": false
    }
   ],
-  "benefits": [
-   {
-    "id": "southwest-credit",
-    "name": "Southwest travel credit",
-    "valueUsd": 75,
-    "period": "annual",
-    "resetBasis": "anniversary",
-    "description": "Southwest purchases each cardmember year.",
-    "enrollmentRequired": false
-   }
-  ],
+  "benefits": [],
   "sources": [
    {
     "url": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
     "title": "Southwest Priority"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/best/southwest-airlines-cards",
+    "title": "NerdWallet: best Southwest cards"
+   },
+   {
+    "url": "https://onemileatatime.com/reviews/credit-cards/chase/southwest-priority-card/",
+    "title": "Priority card review: $75 credit ended"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 240
  },
  {
@@ -1662,7 +1730,8 @@
     "category": "hotels",
     "multiplier": 10,
     "note": "IHG hotels",
-    "rotating": false
+    "rotating": false,
+    "brand": "ihg"
    },
    {
     "category": "travel",
@@ -1678,9 +1747,35 @@
     "category": "dining",
     "multiplier": 5,
     "rotating": false
+   },
+   {
+    "category": "groceries",
+    "multiplier": 5,
+    "note": "Grocery stores",
+    "rotating": false
    }
   ],
-  "benefits": [],
+  "benefits": [
+   {
+    "id": "ihg-food",
+    "name": "IHG food and drink credit",
+    "valueUsd": 25,
+    "period": "quarterly",
+    "resetBasis": "calendar",
+    "description": "A $25 voucher every 3 months for food and drinks charged to your room at IHG hotels that take part.",
+    "enrollmentRequired": false
+   },
+   {
+    "id": "airline-credit",
+    "name": "Airline credit",
+    "valueUsd": 100,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "When you spend $250 or more on one flight purchase made directly with an airline.",
+    "enrollmentRequired": false,
+    "expiresOn": "2027-12-31"
+   }
+  ],
   "sources": [
    {
     "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
@@ -1689,10 +1784,18 @@
    {
     "url": "https://thepointsguy.com/news/ihg-credit-card-refresh-2026/",
     "title": "TPG: IHG card refresh 2026"
+   },
+   {
+    "url": "https://awardwallet.com/credit-cards/ihg-one-rewards/ihg-premier-card/",
+    "title": "IHG Premier review"
+   },
+   {
+    "url": "https://travelingformiles.com/ihg-one-rewards-premier-card-review/",
+    "title": "IHG Premier refresh"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 150
  },
  {
@@ -1722,7 +1825,8 @@
     "category": "hotels",
     "multiplier": 6,
     "note": "Marriott Bonvoy hotels",
-    "rotating": false
+    "rotating": false,
+    "brand": "marriott"
    },
    {
     "category": "groceries",
@@ -1760,10 +1864,14 @@
    {
     "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
     "title": "Marriott Boundless"
+   },
+   {
+    "url": "https://financialcalculator.io/us/credit-cards/chase-marriott-bonvoy-boundless",
+    "title": "Marriott Boundless (Dec 2026)"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 20
  },
  {
@@ -1801,7 +1909,8 @@
     "category": "hotels",
     "multiplier": 4,
     "note": "Hyatt hotels",
-    "rotating": false
+    "rotating": false,
+    "brand": "hyatt"
    },
    {
     "category": "dining",
@@ -2096,10 +2205,14 @@
    {
     "url": "https://www.capitalone.com/credit-cards/quicksilver/",
     "title": "Quicksilver"
+   },
+   {
+    "url": "https://maxworth.app/guides/capital-one-savor-vs-quicksilver/",
+    "title": "Savor vs Quicksilver 2026"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 0
  },
  {
@@ -2144,7 +2257,13 @@
    {
     "category": "flights",
     "multiplier": 3,
-    "note": "Air travel and other hotel purchases",
+    "note": "Air travel",
+    "rotating": false
+   },
+   {
+    "category": "hotels",
+    "multiplier": 3,
+    "note": "Booked directly with hotels",
     "rotating": false
    },
    {
@@ -2248,24 +2367,17 @@
   "currency": "ThankYou Points (cash back)",
   "currencyId": "cash",
   "rewardType": "cashback",
-  "status": "open",
+  "status": "closed-to-new",
   "tags": [
    "no-annual-fee",
    "cash-back",
    "flexible"
   ],
   "foreignTxFeePct": 3,
-  "signupBonus": {
-   "amount": 200,
-   "unit": "usd",
-   "spendUsd": 1500,
-   "months": 6,
-   "estValueUsd": 200,
-   "note": "Offers vary."
-  },
   "rotatingSchedule": [],
   "applicationRules": [
-   "5% applies to your top eligible spend category each billing cycle automatically."
+   "5% applies to your top eligible spend category each billing cycle automatically.",
+   "Citi stopped taking new applications on May 28, 2026. People who have it keep the same rates."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1,
@@ -2365,10 +2477,14 @@
    {
     "url": "https://www.citi.com/credit-cards/citi-custom-cash-credit-card",
     "title": "Citi Custom Cash"
+   },
+   {
+    "url": "https://keyrateguide.com/2026/09/22/citi-custom-cash-vs-double-cash-2026/",
+    "title": "Custom Cash closed to new applicants"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 200
  },
  {
@@ -2397,8 +2513,20 @@
   "earn": [
    {
     "category": "gas",
+    "multiplier": 5,
+    "cap": {
+     "amountUsd": 7000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "note": "Costco gas; shares the $7,000 yearly limit with other gas",
+    "rotating": false,
+    "brand": "costco-gas"
+   },
+   {
+    "category": "gas",
     "multiplier": 4,
-    "note": "Eligible gas worldwide incl. Costco; Costco gas earns 5% on the first $7,000 combined",
+    "note": "Gas and EV charging away from Costco",
     "cap": {
      "amountUsd": 7000,
      "period": "annual"
@@ -2420,7 +2548,8 @@
     "category": "wholesale-clubs",
     "multiplier": 2,
     "note": "Costco and Costco.com purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "costco"
    }
   ],
   "benefits": [],
@@ -2428,10 +2557,14 @@
    {
     "url": "https://www.citi.com/credit-cards/costco-anywhere-visa-credit-card",
     "title": "Costco Anywhere Visa"
+   },
+   {
+    "url": "https://financeradar.com/credit-cards/costco-anywhere-visa",
+    "title": "Costco Anywhere Visa rates (Dec 2026)"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 355
  },
  {
@@ -2458,7 +2591,9 @@
    "note": "Offers vary."
   },
   "rotatingSchedule": [],
-  "applicationRules": [],
+  "applicationRules": [
+   "The yearly fee goes from $99 to $150 on January 24, 2027. New cards still get the first year free."
+  ],
   "firstYearAnnualFeeWaived": true,
   "pointValueCents": 1.4,
   "baseEarn": 1,
@@ -2467,7 +2602,8 @@
     "category": "flights",
     "multiplier": 2,
     "note": "American Airlines purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "american"
    },
    {
     "category": "dining",
@@ -2485,10 +2621,14 @@
    {
     "url": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
     "title": "AAdvantage Platinum Select"
+   },
+   {
+    "url": "https://thriftytraveler.com/news/credit-card/citi-aadvantage-platinum-select-changes-2026/",
+    "title": "AAdvantage Platinum Select changes"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 215
  },
  {
@@ -2496,7 +2636,7 @@
   "name": "Citi / AAdvantage Executive",
   "issuer": "Citi",
   "network": "mastercard",
-  "annualFeeUsd": 595,
+  "annualFeeUsd": 695,
   "currency": "American AAdvantage",
   "currencyId": "american-aadvantage",
   "rewardType": "miles",
@@ -2517,7 +2657,9 @@
    "note": "Offers vary."
   },
   "rotatingSchedule": [],
-  "applicationRules": [],
+  "applicationRules": [
+   "The yearly fee went from $595 to $695 on August 23, 2026. People who already had the card pay the new fee at a later renewal."
+  ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1.4,
   "baseEarn": 1,
@@ -2526,7 +2668,8 @@
     "category": "flights",
     "multiplier": 4,
     "note": "American Airlines purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "american"
    }
   ],
   "benefits": [
@@ -2538,16 +2681,42 @@
     "resetBasis": "calendar",
     "description": "Application fee credit every 4 years.",
     "enrollmentRequired": false
+   },
+   {
+    "id": "aa-vacations",
+    "name": "American Airlines Vacations credit",
+    "valueUsd": 250,
+    "period": "semiannual",
+    "resetBasis": "calendar",
+    "description": "American Airlines Vacations purchases: up to $250 from January to June and $250 from July to December.",
+    "enrollmentRequired": false
+   },
+   {
+    "id": "aa-inflight",
+    "name": "Inflight and Admirals Club credit",
+    "valueUsd": 100,
+    "period": "annual",
+    "resetBasis": "calendar",
+    "description": "Purchases on American Airlines flights and in Admirals Club lounges.",
+    "enrollmentRequired": false
    }
   ],
   "sources": [
    {
     "url": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-elite-mastercard",
     "title": "AAdvantage Executive"
+   },
+   {
+    "url": "https://thepointsguy.com/news/citi-aadvantage-executive-mastercard-refresh-2026",
+    "title": "AAdvantage Executive refresh 2026"
+   },
+   {
+    "url": "https://www.doctorofcredit.com/citi-aadvantage-executive-125000-signup-bonus/",
+    "title": "AAdvantage Executive credits"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 205
  },
  {
@@ -2666,9 +2835,13 @@
    {
     "url": "https://www.capitalone.com/about/newsroom/discover-reveals-5-percent-cash-back-categories-for-q1-2027/",
     "title": "Capital One: Q1 2027 categories"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/news/discover-q1-2027-categories",
+    "title": "NerdWallet: Discover Q1 2027"
    }
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-23",
   "confidence": "verified",
   "imageHue": 30
  },
@@ -2820,10 +2993,14 @@
    {
     "url": "https://creditcards.wellsfargo.com/cards/autograph-visa-credit-card/",
     "title": "Wells Fargo Autograph"
+   },
+   {
+    "url": "https://thepointsparty.com/articles/wells-fargo-rewards",
+    "title": "Wells Fargo cards 2026"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 5
  },
  {
@@ -2855,7 +3032,8 @@
   "applicationRules": [
    "Bank of America reportedly applies the 2/3/4 rule (2 cards in 2 months, 3 in 12, 4 in 24).",
    "Preferred Rewards members earn a 25-75% rewards bonus.",
-   "You choose one 3% category each month."
+   "You choose one 3% category each month.",
+   "New cards get 6% instead of 3% in your chosen category for the first year."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1,
@@ -2942,10 +3120,14 @@
    {
     "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
     "title": "BoA Customized Cash"
+   },
+   {
+    "url": "https://www.nextcard.com/articles/bank-of-america-customized-cash-rewards-review",
+    "title": "Customized Cash review (Oct 2026)"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 355
  },
  {
@@ -3138,22 +3320,29 @@
   "name": "U.S. Bank Altitude Connect Visa Signature",
   "issuer": "U.S. Bank",
   "network": "visa",
-  "annualFeeUsd": 95,
+  "annualFeeUsd": 0,
   "currency": "US Bank Altitude Points",
   "currencyId": "us-bank-altitude",
   "rewardType": "points",
   "status": "open",
   "tags": [
    "travel",
-   "gas"
+   "gas",
+   "no-annual-fee"
   ],
   "foreignTxFeePct": 0,
   "rotatingSchedule": [],
   "applicationRules": [],
-  "firstYearAnnualFeeWaived": true,
+  "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1,
   "baseEarn": 1,
   "earn": [
+   {
+    "category": "hotels",
+    "multiplier": 5,
+    "note": "Prepaid hotels and car rentals via the US Bank travel center",
+    "rotating": false
+   },
    {
     "category": "travel",
     "multiplier": 4,
@@ -3162,6 +3351,11 @@
    {
     "category": "gas",
     "multiplier": 4,
+    "cap": {
+     "amountUsd": 1000,
+     "period": "quarterly"
+    },
+    "multiplierAfterCap": 1,
     "note": "Gas stations and EV charging",
     "rotating": false
    },
@@ -3186,10 +3380,14 @@
    {
     "url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
     "title": "Altitude Connect"
+   },
+   {
+    "url": "https://creditcardscreener.com/cards/usbank-altitude-connect",
+    "title": "Altitude Connect: no yearly fee (Nov 2026)"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 240
  },
  {
@@ -3201,16 +3399,18 @@
   "currency": "US Bank Altitude Points",
   "currencyId": "us-bank-altitude",
   "rewardType": "points",
-  "status": "open",
+  "status": "closed-to-new",
   "tags": [
    "premium",
    "travel"
   ],
   "foreignTxFeePct": 0,
   "rotatingSchedule": [],
-  "applicationRules": [],
+  "applicationRules": [
+   "Closed to new applicants. Since December 15, 2025 the 3x on phone payments stops after $5,000 a month."
+  ],
   "firstYearAnnualFeeWaived": false,
-  "pointValueCents": 1.5,
+  "pointValueCents": 1,
   "baseEarn": 1,
   "earn": [
    {
@@ -3222,7 +3422,7 @@
    {
     "category": "travel",
     "multiplier": 3,
-    "note": "Travel and mobile wallet purchases",
+    "note": "Travel; also anything you pay for with your phone",
     "rotating": false
    }
   ],
@@ -3241,10 +3441,14 @@
    {
     "url": "https://www.usbank.com/credit-cards/altitude-reserve-visa-infinite-credit-card.html",
     "title": "Altitude Reserve"
+   },
+   {
+    "url": "https://airlinelocations.com/blog/u-s-bank-altitude-reserve-card-new-updates-explained/",
+    "title": "Altitude Reserve changes"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 250
  },
  {
@@ -3327,7 +3531,8 @@
   "foreignTxFeePct": 0,
   "rotatingSchedule": [],
   "applicationRules": [
-   "2% requires paying with Apple Pay; the physical card earns 1%. Issuer arrangements have been changing; check Apple for the current bank."
+   "2% needs Apple Pay; the physical card gives 1%.",
+   "Chase is taking over from Goldman Sachs. Apple says rates and the no-fee promise stay the same during the move."
   ],
   "firstYearAnnualFeeWaived": false,
   "pointValueCents": 1,
@@ -3337,7 +3542,8 @@
     "category": "other",
     "multiplier": 3,
     "note": "Apple and select partners (e.g. Uber, Uber Eats, Nike, Walgreens, Exxon) when paid via Apple Pay",
-    "rotating": false
+    "rotating": false,
+    "brand": "apple-partners"
    }
   ],
   "benefits": [],
@@ -3345,10 +3551,14 @@
    {
     "url": "https://www.apple.com/apple-card/",
     "title": "Apple Card"
+   },
+   {
+    "url": "https://learn.applecard.apple/transition",
+    "title": "Apple: moving to Chase"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 0
  },
  {
@@ -3379,10 +3589,14 @@
    {
     "url": "https://www.nerdwallet.com/credit-cards/news/bilt-launches-blue-obsidian-palladium",
     "title": "NerdWallet: Bilt 2.0 cards"
+   },
+   {
+    "url": "https://support.biltrewards.com/hc/en-us/articles/42897766682381-Bilt-Card-2-0-Program-Overview",
+    "title": "Bilt Card 2.0 overview"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 270
  },
  {
@@ -3431,10 +3645,14 @@
    {
     "url": "https://www.nerdwallet.com/credit-cards/reviews/bilt-palladium",
     "title": "NerdWallet: Bilt Palladium"
+   },
+   {
+    "url": "https://support.biltrewards.com/hc/en-us/articles/42897766682381-Bilt-Card-2-0-Program-Overview",
+    "title": "Bilt Card 2.0 overview"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 280
  },
  {
@@ -3473,13 +3691,15 @@
     "category": "online-shopping",
     "multiplier": 5,
     "note": "Amazon.com",
-    "rotating": false
+    "rotating": false,
+    "brand": "amazon"
    },
    {
     "category": "groceries",
     "multiplier": 5,
     "note": "Whole Foods Market",
-    "rotating": false
+    "rotating": false,
+    "brand": "whole-foods"
    },
    {
     "category": "dining",
@@ -3495,6 +3715,12 @@
     "category": "transit",
     "multiplier": 2,
     "rotating": false
+   },
+   {
+    "category": "travel",
+    "multiplier": 5,
+    "note": "Booked via Chase Travel",
+    "rotating": false
    }
   ],
   "benefits": [],
@@ -3502,10 +3728,14 @@
    {
     "url": "https://www.amazon.com/Prime-Visa/dp/BT00LN946S",
     "title": "Amazon Prime Visa"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/reviews/amazon-prime-rewards",
+    "title": "NerdWallet: Prime Visa"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 35
  },
  {
@@ -3585,7 +3815,8 @@
     "category": "flights",
     "multiplier": 2,
     "note": "Delta purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "delta"
    },
    {
     "category": "dining",
@@ -3637,7 +3868,8 @@
     "category": "hotels",
     "multiplier": 7,
     "note": "Hilton hotels and resorts",
-    "rotating": false
+    "rotating": false,
+    "brand": "hilton"
    },
    {
     "category": "dining",
@@ -3700,7 +3932,8 @@
     "category": "hotels",
     "multiplier": 6,
     "note": "Marriott Bonvoy hotels",
-    "rotating": false
+    "rotating": false,
+    "brand": "marriott"
    },
    {
     "category": "dining",
@@ -4079,7 +4312,8 @@
     "category": "hotels",
     "multiplier": 12,
     "note": "Hilton hotels and resorts",
-    "rotating": false
+    "rotating": false,
+    "brand": "hilton"
    }
   ],
   "benefits": [
@@ -4136,7 +4370,8 @@
     "category": "hotels",
     "multiplier": 6,
     "note": "Marriott Bonvoy hotels",
-    "rotating": false
+    "rotating": false,
+    "brand": "marriott"
    },
    {
     "category": "dining",
@@ -4201,7 +4436,8 @@
     "category": "flights",
     "multiplier": 2,
     "note": "Delta purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "delta"
    },
    {
     "category": "dining",
@@ -4263,7 +4499,8 @@
     "category": "flights",
     "multiplier": 3,
     "note": "Delta purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "delta"
    },
    {
     "category": "hotels",
@@ -4318,7 +4555,8 @@
     "category": "flights",
     "multiplier": 3,
     "note": "Delta purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "delta"
    }
   ],
   "benefits": [],
@@ -4364,7 +4602,8 @@
     "category": "flights",
     "multiplier": 2,
     "note": "United purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "united"
    },
    {
     "category": "gas",
@@ -4421,7 +4660,8 @@
     "category": "flights",
     "multiplier": 4,
     "note": "United purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "united"
    },
    {
     "category": "travel",
@@ -4444,7 +4684,8 @@
     "category": "hotels",
     "multiplier": 5,
     "note": "Prepaid Renowned Hotels and Resorts stays",
-    "rotating": false
+    "rotating": false,
+    "brand": "united-hotels"
    }
   ],
   "benefits": [
@@ -4519,7 +4760,8 @@
     "category": "flights",
     "multiplier": 4,
     "note": "United purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "united"
    },
    {
     "category": "travel",
@@ -4576,7 +4818,8 @@
     "category": "flights",
     "multiplier": 2,
     "note": "United purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "united"
    },
    {
     "category": "dining",
@@ -4633,6 +4876,29 @@
     "category": "flights",
     "multiplier": 3,
     "note": "Southwest purchases",
+    "rotating": false,
+    "brand": "southwest"
+   },
+   {
+    "category": "groceries",
+    "multiplier": 2,
+    "cap": {
+     "amountUsd": 8000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "note": "Grocery stores; shares an $8,000 yearly limit with restaurants",
+    "rotating": false
+   },
+   {
+    "category": "dining",
+    "multiplier": 2,
+    "cap": {
+     "amountUsd": 8000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "note": "Restaurants; shares an $8,000 yearly limit with groceries",
     "rotating": false
    }
   ],
@@ -4645,10 +4911,14 @@
    {
     "url": "https://www.nerdwallet.com/credit-cards/reviews/southwest-rapid-rewards-premier",
     "title": "NerdWallet review"
+   },
+   {
+    "url": "https://www.nerdwallet.com/credit-cards/learn/benefits-southwest-airlines-credit-cards",
+    "title": "NerdWallet: Southwest cards"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 240
  },
  {
@@ -4679,7 +4949,8 @@
     "category": "flights",
     "multiplier": 4,
     "note": "Southwest purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "southwest"
    },
    {
     "category": "hotels",
@@ -4731,7 +5002,8 @@
     "category": "flights",
     "multiplier": 3,
     "note": "Southwest purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "southwest"
    }
   ],
   "benefits": [],
@@ -4783,7 +5055,8 @@
     "category": "hotels",
     "multiplier": 4,
     "note": "Hyatt hotels (plus up to 5 base points as a Hyatt member)",
-    "rotating": false
+    "rotating": false,
+    "brand": "hyatt"
    },
    {
     "category": "dining",
@@ -5162,7 +5435,8 @@
     "category": "flights",
     "multiplier": 3,
     "note": "Purchases directly with Air Canada",
-    "rotating": false
+    "rotating": false,
+    "brand": "air-canada"
    },
    {
     "category": "dining",
@@ -5304,13 +5578,15 @@
     "category": "online-shopping",
     "multiplier": 3,
     "note": "Amazon.com",
-    "rotating": false
+    "rotating": false,
+    "brand": "amazon"
    },
    {
     "category": "groceries",
     "multiplier": 3,
     "note": "Whole Foods Market",
-    "rotating": false
+    "rotating": false,
+    "brand": "whole-foods"
    },
    {
     "category": "travel",
@@ -5377,7 +5653,8 @@
     "category": "hotels",
     "multiplier": 3,
     "note": "Marriott Bonvoy hotels",
-    "rotating": false
+    "rotating": false,
+    "brand": "marriott"
    },
    {
     "category": "groceries",
@@ -5436,7 +5713,8 @@
     "category": "flights",
     "multiplier": 3,
     "note": "British Airways, Aer Lingus, Iberia and LEVEL purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "avios"
    },
    {
     "category": "hotels",
@@ -5481,6 +5759,13 @@
   "pointValueCents": 1,
   "baseEarn": 1,
   "earn": [
+   {
+    "category": "groceries",
+    "multiplier": 5,
+    "note": "Instacart orders",
+    "rotating": false,
+    "brand": "instacart"
+   },
    {
     "category": "travel",
     "multiplier": 5,
@@ -5540,6 +5825,13 @@
   "pointValueCents": 1,
   "baseEarn": 1,
   "earn": [
+   {
+    "category": "dining",
+    "multiplier": 4,
+    "note": "DoorDash and Caviar orders",
+    "rotating": false,
+    "brand": "doordash"
+   },
    {
     "category": "dining",
     "multiplier": 3,
@@ -5723,8 +6015,8 @@
     "title": "VentureOne"
    }
   ],
-  "lastVerified": "2025-10-01",
-  "confidence": "from-training-needs-check",
+  "lastVerified": "2026-12-23",
+  "confidence": "verified",
   "imageHue": 15
  },
  {
@@ -6190,13 +6482,15 @@
     "category": "flights",
     "multiplier": 3,
     "note": "American Airlines purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "american"
    },
    {
     "category": "hotels",
     "multiplier": 6,
     "note": "AAdvantage Hotels bookings",
-    "rotating": false
+    "rotating": false,
+    "brand": "aadvantage-hotels"
    }
   ],
   "benefits": [
@@ -6261,7 +6555,8 @@
     "category": "flights",
     "multiplier": 2,
     "note": "American Airlines purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "american"
    },
    {
     "category": "groceries",
@@ -6310,7 +6605,8 @@
     "category": "flights",
     "multiplier": 2,
     "note": "American Airlines purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "american"
    },
    {
     "category": "gas",
@@ -6327,7 +6623,8 @@
     "category": "travel",
     "multiplier": 2,
     "note": "Car rentals",
-    "rotating": false
+    "rotating": false,
+    "brand": "car-rentals"
    }
   ],
   "benefits": [],
@@ -6368,8 +6665,20 @@
   "earn": [
    {
     "category": "gas",
+    "multiplier": 5,
+    "cap": {
+     "amountUsd": 7000,
+     "period": "annual"
+    },
+    "multiplierAfterCap": 1,
+    "note": "Costco gas; shares the $7,000 yearly limit with other gas",
+    "rotating": false,
+    "brand": "costco-gas"
+   },
+   {
+    "category": "gas",
     "multiplier": 4,
-    "note": "Eligible gas and EV charging incl. Costco; first $7,000 per year",
+    "note": "Gas and EV charging away from Costco",
     "cap": {
      "amountUsd": 7000,
      "period": "annual"
@@ -6391,7 +6700,8 @@
     "category": "wholesale-clubs",
     "multiplier": 2,
     "note": "Costco and Costco.com purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "costco"
    }
   ],
   "benefits": [],
@@ -6539,7 +6849,7 @@
   "rotatingSchedule": [],
   "applicationRules": [],
   "firstYearAnnualFeeWaived": false,
-  "pointValueCents": 1.0,
+  "pointValueCents": 1,
   "baseEarn": 1,
   "earn": [
    {
@@ -6650,7 +6960,7 @@
    "Also earns 3x on travel booked through the Bank of America Travel Center."
   ],
   "firstYearAnnualFeeWaived": false,
-  "pointValueCents": 1.0,
+  "pointValueCents": 1,
   "baseEarn": 1.5,
   "earn": [],
   "benefits": [],
@@ -6688,7 +6998,7 @@
    "Includes airline incidental, lifestyle and Global Entry/TSA PreCheck credits; amounts were not confirmed and are not listed here."
   ],
   "firstYearAnnualFeeWaived": false,
-  "pointValueCents": 1.0,
+  "pointValueCents": 1,
   "baseEarn": 1.5,
   "earn": [
    {
@@ -6746,7 +7056,8 @@
     "category": "flights",
     "multiplier": 3,
     "note": "Alaska Airlines and Hawaiian Airlines purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "alaska"
    },
    {
     "category": "gas",
@@ -6806,7 +7117,8 @@
     "category": "flights",
     "multiplier": 3,
     "note": "Alaska Airlines and Hawaiian Airlines purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "alaska"
    },
    {
     "category": "dining",
@@ -7053,7 +7365,15 @@
      "period": "annual"
     },
     "multiplierAfterCap": 1,
-    "rotating": false
+    "rotating": false,
+    "brand": "amazon"
+   },
+   {
+    "category": "groceries",
+    "multiplier": 5,
+    "note": "Whole Foods Market with Prime",
+    "rotating": false,
+    "brand": "whole-foods"
    }
   ],
   "benefits": [],
@@ -7136,7 +7456,8 @@
     "category": "flights",
     "multiplier": 3,
     "note": "JetBlue, JetBlue Vacations and TrueBlue Travel purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "jetblue"
    },
    {
     "category": "dining",
@@ -7185,7 +7506,8 @@
     "category": "flights",
     "multiplier": 6,
     "note": "JetBlue, JetBlue Vacations and TrueBlue Travel purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "jetblue"
    },
    {
     "category": "dining",
@@ -7235,7 +7557,8 @@
     "category": "flights",
     "multiplier": 6,
     "note": "JetBlue, JetBlue Vacations and TrueBlue Travel purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "jetblue"
    }
   ],
   "benefits": [],
@@ -7277,7 +7600,8 @@
     "category": "flights",
     "multiplier": 6,
     "note": "JetBlue purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "jetblue"
    },
    {
     "category": "dining",
@@ -7382,7 +7706,8 @@
     "category": "wholesale-clubs",
     "multiplier": 3,
     "note": "Sam's Club purchases for Plus members (1% for Club members)",
-    "rotating": false
+    "rotating": false,
+    "brand": "sams-club"
    }
   ],
   "benefits": [],
@@ -7585,7 +7910,7 @@
    "Credit union membership is required to apply."
   ],
   "firstYearAnnualFeeWaived": false,
-  "pointValueCents": 1.0,
+  "pointValueCents": 1,
   "baseEarn": 1,
   "earn": [
    {
@@ -7645,7 +7970,7 @@
    "Credit union membership is required to apply."
   ],
   "firstYearAnnualFeeWaived": false,
-  "pointValueCents": 1.0,
+  "pointValueCents": 1,
   "baseEarn": 2,
   "earn": [
    {
@@ -7686,7 +8011,7 @@
    "Credit union membership is required to apply."
   ],
   "firstYearAnnualFeeWaived": false,
-  "pointValueCents": 1.0,
+  "pointValueCents": 1,
   "baseEarn": 1,
   "earn": [
    {
@@ -8171,7 +8496,8 @@
     "category": "flights",
     "multiplier": 3,
     "note": "Aer Lingus, British Airways, Iberia and LEVEL purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "avios"
    },
    {
     "category": "hotels",
@@ -8218,7 +8544,8 @@
     "category": "flights",
     "multiplier": 3,
     "note": "Iberia, Aer Lingus, British Airways and LEVEL purchases",
-    "rotating": false
+    "rotating": false,
+    "brand": "avios"
    },
    {
     "category": "hotels",
@@ -8267,7 +8594,8 @@
     "category": "hotels",
     "multiplier": 10,
     "note": "IHG hotels",
-    "rotating": false
+    "rotating": false,
+    "brand": "ihg"
    }
   ],
   "benefits": [],
@@ -8468,7 +8796,8 @@
     "category": "hotels",
     "multiplier": 5,
     "note": "Choice Hotels",
-    "rotating": false
+    "rotating": false,
+    "brand": "choice"
    },
    {
     "category": "gas",
@@ -8534,7 +8863,8 @@
     "category": "hotels",
     "multiplier": 10,
     "note": "Choice Hotels",
-    "rotating": false
+    "rotating": false,
+    "brand": "choice"
    },
    {
     "category": "gas",
@@ -8601,7 +8931,8 @@
     "category": "hotels",
     "multiplier": 8,
     "note": "Hotels by Wyndham",
-    "rotating": false
+    "rotating": false,
+    "brand": "wyndham"
    }
   ],
   "benefits": [],
@@ -8640,7 +8971,7 @@
    "Preferred Rewards for Business members earn a 25-75% rewards bonus."
   ],
   "firstYearAnnualFeeWaived": false,
-  "pointValueCents": 1.0,
+  "pointValueCents": 1,
   "baseEarn": 1.5,
   "earn": [],
   "benefits": [],

@@ -80,6 +80,9 @@ export function validateAll(dir: string, now: Date = new Date()): { errors: stri
         if (!KEBAB.test(b.id)) errors.push(`${w}: benefit id "${b.id}" not kebab-case`);
         if (b.expiresOn && !validDate(b.expiresOn)) errors.push(`${w}: benefit ${b.id} invalid expiresOn "${b.expiresOn}"`);
       }
+      // "3x on everything else" must be baseEarn; a store-only bonus must carry its brand, or it would win every store.
+      for (const e of c.earn) if (e.category === 'other' && !e.rotating && !e.brand) errors.push(`${w}: a bonus on "other" needs a brand (or use baseEarn)`);
+      for (const e of c.earn) if (!e.brand && !e.rotating && e.note && /^[A-Z][\w’'. ]+ purchases$/.test(e.note)) errors.push(`${w}: "${e.note}" looks like one brand only; set earn.brand`);
       for (const e of c.earn) if (!catIds.has(e.category)) errors.push(`${w}: earn category "${e.category}" not in categories.json`);
       for (const q of c.rotatingSchedule) for (const k of q.categories) if (!catIds.has(k)) errors.push(`${w}: rotating category "${k}" unknown`);
       if (c.rotatingSchedule.length && !c.earn.some(e => e.rotating) && !c.tags.includes('rotating')) warnings.push(`${w}: has rotatingSchedule but no rotating earn/tag`);

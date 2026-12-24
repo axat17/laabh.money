@@ -119,10 +119,14 @@ export function plainReason(r: RateInfo, words: string): string {
   return `It gives ${what} on ${words}${cash ? '' : ' — the most of your cards'}.`;
 }
 
-/** "Or $6.25 back per $100 if you book through Chase Travel." — the portal-only rate, never the headline. */
-export function portalLine(r: Pick<RateInfo, 'portal'>): string | null {
-  if (!r.portal) return null;
-  return `Or ${money100(Math.round(r.portal.centsPerDollar * 100) / 100)} back per $100 if you book through ${r.portal.where}.`;
+/** "Or $6.25 back per $100 if you book through Chase Travel." / "Or $7 back per $100 at Hilton hotels." —
+ *  rates that need the bank's travel website or one brand, never the headline. */
+export function portalLine(r: Pick<RateInfo, 'portal' | 'brand'>): string | null {
+  const back = (cents: number) => `Or ${money100(Math.round(cents * 100) / 100)} back per $100`;
+  return [
+    r.brand ? `${back(r.brand.centsPerDollar)} ${r.brand.where}.` : null,
+    r.portal ? `${back(r.portal.centsPerDollar)} if you book through ${r.portal.where}.` : null,
+  ].filter(Boolean).join(' ') || null;
 }
 
 /** Plain "Why?" text: the math in kid words. */
@@ -175,7 +179,7 @@ export interface StoreRate { rate: RateInfo; category: CategoryId }
 /** Rank owned cards for a store, honoring per-card overrides and preferring cards that actually work there. */
 export function rankForStore(cards: Card[], store: Merchant, today: YMD, ctx: ValuationCtx): RateInfo[] {
   const visaOnly = /costco/i.test(store.name) && !/gas/i.test(store.name);
-  return cards.map(c => rateFor(c, store.overrides.find(o => o.cardId === c.id)?.category ?? store.category, today, ctx))
+  return cards.map(c => rateFor(c, store.overrides.find(o => o.cardId === c.id)?.category ?? store.category, today, ctx, store.name))
     .sort((a, b) => (visaOnly ? (a.card.network === 'visa' ? 0 : 1) - (b.card.network === 'visa' ? 0 : 1) : 0) || compareRates(a, b, 'value'));
 }
 

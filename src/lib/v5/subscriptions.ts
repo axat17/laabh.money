@@ -35,7 +35,7 @@ export function matchSubscriptions(selected: { sub: Subscription; monthlyUsd: nu
       matches.push({ card, benefit, kind: c.kind, note: c.note, coveredYear: take });
     }
     const coveredYear = matches.reduce((s, m) => s + m.coveredYear, 0);
-    const best = owned.length ? owned.map(c => rateFor(c, sub.category, today, ctx)).sort((a, b) => b.centsPerDollar - a.centsPerDollar || a.card.annualFeeUsd - b.card.annualFeeUsd)[0] : null;
+    const best = owned.length ? owned.map(c => rateFor(c, sub.category, today, ctx, sub.name)).sort((a, b) => b.centsPerDollar - a.centsPerDollar || a.card.annualFeeUsd - b.card.annualFeeUsd)[0] : null;
     return {
       sub, monthlyUsd, yearlyUsd, matches, coveredYear, coveredMonth: coveredYear / 12, fullyCovered: coveredYear >= yearlyUsd - 0.5,
       payWith: best ? { card: best.card, per100: per100(best) } : null,
