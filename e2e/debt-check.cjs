@@ -20,7 +20,7 @@ const { launch, baseUrl, reporter, watch, seed } = require('./lib.cjs');
     await page.goto(base + '#/payoff'); await page.getByText('You could be debt-free in').waitFor();
     ok(!(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)), `${w}px: payoff has no sideways scroll`);
     await page.goto(base + '#/loans'); await page.getByText('Your payment').first().waitFor();
-    ok(await page.getByText('$1,896.20').first().isVisible(), `${w}px: loan payment shown`);
+    ok(await page.getByText('$2,026.22').first().isVisible(), `${w}px: loan payment shown`);
     await page.goto(base + '#/learn/apr-vs-interest-rate');
     await page.getByText('This is general information, not financial advice.').waitFor({ timeout: 5000 }).catch(() => {});
     ok(await page.getByText('This is general information, not financial advice.').isVisible(), `${w}px: learn topic`);

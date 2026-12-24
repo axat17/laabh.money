@@ -29,6 +29,7 @@
     "@hookform/resolvers": "^7.0.12",
     "@mui/icons-material": "^9.6.0",
     "@mui/material": "^9.6.0",
+    "@mui/x-charts": "^9.20.0",
     "@supabase/supabase-js": "^2.120.0",
     "maplibre-gl": "^6.21.0",
     "perkpilot-geofence": "file:plugins/perkpilot-geofence",

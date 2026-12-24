@@ -11,7 +11,7 @@ const { ok, finish } = reporter();
 const url = p => `${BASE}#${p}`;
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const BANNED = /\b(benefits?|credits?(?! cards?)|perks?|multipliers?|\d+(\.\d+)?x|earn rate|cpp|cents per point|valuation|currency|currencies|membership rewards|ultimate rewards|period|monthly|quarterly|semi-?annual|anniversary|open date|annual fee|net value|wallet|merchants?|export|import|share link|rotating|sign-up bonus|transfer partners?|missed)\b|\.ics/ig;
-const NEW_ROUTES = ['/progress', '/check-in', '/worth-it', '/more-to-get', '/report', '/subscriptions'];
+const NEW_ROUTES = ['/buy-a-home', '/calculators', '/calculators/rent-or-buy', '/calculators/take-home', '/progress', '/check-in', '/worth-it', '/more-to-get', '/report', '/subscriptions'];
 
 async function visibleText(page) {
   return page.evaluate(() => {
@@ -53,7 +53,9 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     const { ctx, page } = await mk({ width: 390, height: 844 }, null);
     for (const r of NEW_ROUTES) {
       await page.goto(url(r)); await page.locator('main h1').first().waitFor();
-      ok(/Add a card to see this/.test(await page.locator('main').innerText()), `${r}: "Add a card to see this" with no cards`);
+      const asks = /Add a card to see this/.test(await page.locator('main').innerText());
+      if (/^\/(buy-a-home|calculators)/.test(r)) ok(!asks, `${r}: works with no cards`);
+      else ok(asks, `${r}: "Add a card to see this" with no cards`);
     }
     await ctx.close();
   }

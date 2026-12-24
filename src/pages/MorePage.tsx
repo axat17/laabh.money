@@ -34,6 +34,7 @@ const GROUPS: [id: string, label: string, paths: string[]][] = [
   ['more-cards', 'Get more from my cards', ['/progress', '/more-to-get', '/worth-it', '/subscriptions', '/calendar', '/report']],
   ['more-new', 'Choose a card', ['/add-next', '/compare', '/planner', '/bonuses', '/rotating', '/applications']],
   ['more-shop', 'Shopping & travel', ['/near-me', '/alerts', '/trip', '/points', '/transfers']],
+  ['more-calc', 'Calculators', ['/buy-a-home', '/calculators']],
   ['more-money', 'My money', ['/budget', '/due', '/goals', '/net-worth']],
   ['more-debt', 'Debt & loans', DEBT_NAV.map(i => i.to)],
 ];

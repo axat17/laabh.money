@@ -2,6 +2,13 @@
 
 **Goal:** a person who barely uses computers (or a 10-year-old) understands in 5 seconds what PerkPilot does and gets an answer in 3 taps. UX decides whether people come back. This spec overrides any earlier UI decisions.
 
+## Calculators
+
+- Small calculators are data: add one to `src/lib/calc/defs.ts` and it appears in the list, the search and the tests.
+- Answer first; on phones it stays in view while you type. Every number is an editable estimate, with its source and date.
+- State home costs live in `src/data/homeCosts.ts`. Update `HOME_CHECKED` and `HOME_RATE` when you check them again.
+- Charts use `@mui/x-charts`, loaded lazily, and always sit next to the same numbers as text.
+
 ## The one-sentence pitch (shown on the home screen, huge)
 > **Tell us which credit cards you have. We'll tell you which card to use, and remind you about free money your cards give you.**
 Sub-line: "Free. No sign-up. Your info stays on your phone."

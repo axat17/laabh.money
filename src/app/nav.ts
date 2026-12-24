@@ -11,6 +11,7 @@ import AddCircleIcon from '@mui/icons-material/AddCircleOutlineOutlined';
 import CoinsIcon from '@mui/icons-material/Paid';
 import GiftIcon from '@mui/icons-material/CardGiftcard';
 import HomeIcon from '@mui/icons-material/Home';
+import HouseIcon from '@mui/icons-material/HolidayVillageOutlined';
 import InfoIcon from '@mui/icons-material/InfoOutlined';
 import AppsIcon from '@mui/icons-material/Apps';
 import MapIcon from '@mui/icons-material/Map';
@@ -47,6 +48,8 @@ export const MORE_NAV: NavItem[] = [
   { to: '/more-to-get', label: 'More you can get', short: 'More to get', icon: BulbIcon, desc: 'Easy ways to get more from the cards you already have.' },
   { to: '/subscriptions', label: 'Subscriptions', short: 'Subscriptions', icon: RepeatIcon, desc: 'See which card pays for Netflix, Uber One and more.' },
   { to: '/report', label: 'Month & year report', short: 'Report', icon: ReportIcon, desc: 'A one-page look at what your cards gave you. Print it if you like.' },
+  { to: '/buy-a-home', label: 'What it costs to buy a home', short: 'Buy a home', icon: HouseIcon, desc: 'Every cost, line by line, in all 50 states and DC.' },
+  { to: '/calculators', label: 'Calculators', short: 'Calculators', icon: CalcIcon, desc: 'Mortgage, refinance, rent or buy, loans, cars, savings, retirement, pay and tips.', match: p => p.startsWith('/calculators') },
   { to: '/budget', label: 'Budget', short: 'Budget', icon: SavingsIcon, desc: 'Plan your month and see how much you have left to spend.' },
   { to: '/due', label: 'Due dates', short: 'Due dates', icon: EventIcon, desc: 'See when each card needs paying and how much of your limit you use.' },
   { to: '/applications', label: 'Card applications', short: 'Applications', icon: EventIcon, desc: 'Keep track of cards you applied for and the rules banks often use.' },
@@ -75,13 +78,13 @@ export const ROUTE_TITLES: Record<string, string> = {
   '/progress': 'My progress', '/check-in': 'Weekly check-in', '/worth-it': 'Is my card worth it?', '/more-to-get': 'More you can get', '/subscriptions': 'Subscriptions', '/report': 'Month & year report',
   '/calendar': 'Reminders calendar', '/budget': 'Budget', '/due': 'Due dates', '/applications': 'Card applications', '/goals': 'Savings goals', '/net-worth': 'Net worth', '/backup': 'Save or move my cards', '/about': 'How PerkPilot works', '/privacy': 'Privacy',
   '/methodology': 'How we count', '/faq': 'Questions', '/disclaimer': 'Small print', '/terms': 'Terms of use', '/cookies': 'Cookies and storage', '/near-me': 'Stores near me', '/alerts': 'Store alerts', '/admin': 'Admin',
-  '/debts': 'My debts', '/payoff': 'Payoff plan', '/loans': 'Loan calculator', '/learn': 'Learn',
+  '/calculators': 'Calculators', '/buy-a-home': 'What it really costs to buy a home', '/debts': 'My debts', '/payoff': 'Payoff plan', '/loans': 'Loan calculator', '/learn': 'Learn',
   '/account': 'My account', '/account/verified': 'Email confirmed', '/account/reset': 'Choose a new password',
   ...Object.fromEntries(TOOLS.map(t => [t.path, t.label])),
 };
 /** Section name for the top bar ("My cards", "Which card?", or a More page's name). */
 export function sectionTitle(path: string): string {
-  return ROUTE_TITLES[path] ?? TABS.find(t => t.to !== '/more' && t.match!(path))?.label ?? 'PerkPilot';
+  return ROUTE_TITLES[path] ?? (path.startsWith('/calculators/') ? 'Calculators' : undefined) ?? TABS.find(t => t.to !== '/more' && t.match!(path))?.label ?? 'PerkPilot';
 }
 /** document.title for a path, or null when the page sets its own (cards, answers). */
 export function docTitle(path: string): string | null {

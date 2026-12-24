@@ -129,10 +129,10 @@ describe('Payoff plan', () => {
 });
 
 describe('Loan calculator', () => {
-  it('home: $375,000 with $75,000 down at 6.5% for 30 years is $1,896.20 a month', () => {
+  it('home: $375,000 with $75,000 down at 7.15% for 30 years is $2,026.22 a month', () => {
     mount(<LoansPage />);
     expect(screen.getByText('Your payment')).toBeTruthy();
-    expect(screen.getAllByText(/\$1,896\.20/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/\$2,026\.22/).length).toBeGreaterThan(0);
     expect(screen.getByText(/Add this to My debts/)).toBeTruthy();
   });
   it('under 20% down mentions PMI; car tab shows the payment', () => {
@@ -152,7 +152,7 @@ describe('Loan calculator', () => {
     const { store } = mount(<LoansPage />);
     fireEvent.click(screen.getByRole('button', { name: /Add this to My debts/ }));
     await waitFor(() => expect(store.getState().debts).toHaveLength(1));
-    expect(store.getState().debts![0]).toMatchObject({ type: 'home', balance: 300000, minPayment: 1896.2, termMonths: 360 });
+    expect(store.getState().debts![0]).toMatchObject({ type: 'home', balance: 300000, minPayment: 2026.22, termMonths: 360 });
   });
   it('compare toggle shows two payments', () => {
     mount(<LoansPage />);

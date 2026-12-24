@@ -40,6 +40,9 @@ const MyDebtsPage = lazy(() => import('./features/debt/MyDebtsPage'));
 const PayoffPage = lazy(() => import('./features/debt/PayoffPage'));
 const LoansPage = lazy(() => import('./features/debt/LoansPage'));
 const LearnPage = lazy(() => import('./features/debt/LearnPage'));
+const CalculatorsPage = lazy(() => import('./features/calc/CalculatorsPage'));
+const CalcPage = lazy(() => import('./features/calc/CalcPage'));
+const BuyHomePage = lazy(() => import('./features/home-cost/BuyHomePage'));
 const LegalPage = lazy(() => import('./pages/LegalPage'));
 const HomePage = lazy(() => import('./pages/HomePage'));
 const AddCardsPage = lazy(() => import('./pages/AddCardsPage'));
@@ -162,6 +165,9 @@ export default function App() {
               <Route path="/debts" element={<MyDebtsPage />} />
               <Route path="/payoff" element={<PayoffPage />} />
               <Route path="/loans" element={<LoansPage />} />
+              <Route path="/calculators" element={<CalculatorsPage />} />
+              <Route path="/calculators/:id" element={<CalcPage />} />
+              <Route path="/buy-a-home" element={<BuyHomePage />} />
               <Route path="/learn" element={<LearnPage />} />
               <Route path="/learn/:slug" element={<LearnPage />} />
               <Route path="/near-me" element={<NearbyPage />} />

@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import FormControlLabel from '@mui/material/FormControlLabel';
@@ -53,8 +54,9 @@ function calcStudent(s: StuS, years: number): Result {
 }
 
 export default function LoansPage() {
-  const [kind, setKind] = useState<Kind>('home');
-  const [home, setHome] = useState<HomeS>({ price: 375000, down: 75000, apr: 6.5, years: 30, tax: null, ins: null, hoa: null, closing: null });
+  const [params] = useSearchParams();
+  const [kind, setKind] = useState<Kind>(() => { const k = params.get('kind') as Kind; return ['home', 'car', 'personal', 'student', 'card'].includes(k) ? k : 'home'; });
+  const [home, setHome] = useState<HomeS>({ price: 375000, down: 75000, apr: 7.15, years: 30, tax: null, ins: null, hoa: null, closing: null });
   const [car, setCar] = useState<CarS>({ price: 30000, down: 3000, trade: null, apr: 7, months: 60, tax: null });
   const [per, setPer] = useState<PerS>({ amount: 10000, apr: 11, months: 36 });
   const [stu, setStu] = useState<StuS>({ amount: 30000, apr: 5.5, years: 10, grace: null });

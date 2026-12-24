@@ -34,6 +34,8 @@ const TOOLS: NavItem[] = [
   { to: '/near-me', label: 'Stores near me', short: 'Near me', icon: PinIcon },
 ];
 const MONEY: NavItem[] = [
+  MORE_NAV.find(n => n.to === '/calculators')!,
+  MORE_NAV.find(n => n.to === '/buy-a-home')!,
   ...DEBT_NAV.filter(d => d.to !== '/learn'),
   MORE_NAV.find(n => n.to === '/budget')!,
   MORE_NAV.find(n => n.to === '/due')!,
