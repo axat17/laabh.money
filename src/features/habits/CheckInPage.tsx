@@ -1,15 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import Alert from '@mui/material/Alert';
-import Button from '@mui/material/Button';
-import Card from '@mui/material/Card';
-import CardContent from '@mui/material/CardContent';
-import LinearProgress from '@mui/material/LinearProgress';
-import List from '@mui/material/List';
-import ListItem from '@mui/material/ListItem';
-import ListItemText from '@mui/material/ListItemText';
-import Stack from '@mui/material/Stack';
-import Typography from '@mui/material/Typography';
-import Box from '@mui/material/Box';
+import { Alert, Box, Button, Card, CardContent, List, ListItem, ListText, Progress, Stack, Text } from '../../ui';
 import { CardLogo } from '../../components/CardLogo';
 import { LinkButton, Page, PageHeader, Section } from '../../components/common';
 import { NoCardsYet } from '../../components/walletUi';
@@ -70,11 +60,11 @@ export default function CheckInPage() {
     return (
       <Page narrow>{header}
         <Card><CardContent>
-          <Typography variant="h2" component="h2" ref={heading} tabIndex={-1} data-testid="check-in-done" sx={{ outline: 'none' }}>{queue.length === 0 ? 'Nothing runs out soon' : 'All done for this week'}</Typography>
-          <Typography sx={{ mt: 0.5 }}>{gained > 0 ? <>You ticked off <strong>{usd(gained)}</strong>. </> : null}That makes <strong>{usd(yearUsage(cards, wallet, today).used)}</strong> of free money used this year.</Typography>
-          <Typography color="text.secondary">{checkInWords(habits, today)}</Typography>
-          {mile && <Alert severity="success" sx={{ mt: 2 }}>New milestone: {moneyStepText(mile)}.</Alert>}
-          <Stack direction="row" spacing={1} useFlexGap sx={{ mt: 2, flexWrap: 'wrap' }}>
+          <Text variant="h2" component="h2" ref={heading} tabIndex={-1} data-testid="check-in-done">{queue.length === 0 ? 'Nothing runs out soon' : 'All done for this week'}</Text>
+          <Text style={{ marginTop: 4 }}>{gained > 0 ? <>You ticked off <strong>{usd(gained)}</strong>. </> : null}That makes <strong>{usd(yearUsage(cards, wallet, today).used)}</strong> of free money used this year.</Text>
+          <Text color="secondary">{checkInWords(habits, today)}</Text>
+          {mile && <Alert severity="success" style={{ marginTop: 16 }}>New milestone: {moneyStepText(mile)}.</Alert>}
+          <Stack direction="row" spacing={1} style={{ marginTop: 16, flexWrap: 'wrap' }}>
             <LinkButton to="/">Go to Home</LinkButton>
             <LinkButton to="/progress" variant="text">See my progress</LinkButton>
             {queue.length > 0 && <Button onClick={back}>Back</Button>}
@@ -82,8 +72,8 @@ export default function CheckInPage() {
         </CardContent></Card>
         {left.length > 0 && (
           <Section title="Still to use" description="Only use these for things you’d buy anyway.">
-            <List disablePadding>{left.map(i => (
-              <ListItem key={i.usedKey!} disableGutters divider><ListItemText primary={`${moneyTitle(i.benefit)}, before ${prettyDate(i.endDate!, false)}`} secondary={`${shortName(i.card)}. ${plainify(i.benefit.howToUse ?? i.benefit.description)}`} slotProps={{ primary: { sx: { fontWeight: 600 } } }} /></ListItem>
+            <List>{left.map(i => (
+              <ListItem key={i.usedKey!} divider><ListText primary={`${moneyTitle(i.benefit)}, before ${prettyDate(i.endDate!, false)}`} secondary={`${shortName(i.card)}. ${plainify(i.benefit.howToUse ?? i.benefit.description)}`} bold /></ListItem>
             ))}</List>
           </Section>
         )}
@@ -96,21 +86,21 @@ export default function CheckInPage() {
   return (
     <Page narrow>{header}
       <Box>
-        <Typography variant="body2" color="text.secondary" sx={{ mb: 0.5 }}>Question {step + 1} of {queue.length}</Typography>
-        <LinearProgress variant="determinate" value={(step / queue.length) * 100} aria-label="Check-in progress" />
+        <Text variant="body2" color="secondary" style={{ marginBottom: 4 }}>Question {step + 1} of {queue.length}</Text>
+        <Progress value={(step / queue.length) * 100} aria-label="Check-in progress" />
       </Box>
       <Card data-testid="check-in-question"><CardContent>
         <Stack spacing={2}>
-          <Stack direction="row" spacing={2} sx={{ alignItems: 'center' }}>
-            <Box sx={{ flexShrink: 0 }}><CardLogo card={i.card} /></Box>
-            <Typography color="text.secondary">{shortName(i.card)}, {endsIn(diffDays(today, i.endDate!))}</Typography>
+          <Stack direction="row" spacing={2} style={{ alignItems: 'center' }}>
+            <Box style={{ flexShrink: 0 }}><CardLogo card={i.card} /></Box>
+            <Text color="secondary">{shortName(i.card)}, {endsIn(diffDays(today, i.endDate!))}</Text>
           </Stack>
-          <Typography variant="h2" component="h2" ref={heading} tabIndex={-1} sx={{ outline: 'none' }}>Did you use your {moneyTitle(b)}?</Typography>
-          <Typography>{plainify(b.howToUse ?? b.description)}</Typography>
-          {b.enrollmentRequired && <Typography variant="body2" color="warning.main">Needs a quick sign-up first: turn it on once in your {issuerShort(i.card.issuer)} app.</Typography>}
-          <Stack direction={{ xs: 'column', sm: 'row' }} spacing={1}>
-            <Button variant="contained" size="large" onClick={() => answer(true)} sx={{ minHeight: 56, flex: 1 }}>Yes, I used it</Button>
-            <Button variant="outlined" size="large" onClick={() => answer(false)} sx={{ minHeight: 56, flex: 1 }}>Not yet</Button>
+          <Text variant="h2" component="h2" ref={heading} tabIndex={-1}>Did you use your {moneyTitle(b)}?</Text>
+          <Text>{plainify(b.howToUse ?? b.description)}</Text>
+          {b.enrollmentRequired && <Text variant="body2" color="warning">Needs a quick sign-up first: turn it on once in your {issuerShort(i.card.issuer)} app.</Text>}
+          <Stack direction="column" spacing={1}>
+            <Button variant="contained" size="large" onClick={() => answer(true)} style={{ flex: 1 }}>Yes, I used it</Button>
+            <Button variant="outlined" size="large" onClick={() => answer(false)} style={{ flex: 1 }}>Not yet</Button>
           </Stack>
           {step > 0 && <Box><Button onClick={back}>Back</Button></Box>}
         </Stack>

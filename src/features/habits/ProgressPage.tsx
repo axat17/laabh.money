@@ -1,20 +1,6 @@
 import { useMemo, useState } from 'react';
-import Button from '@mui/material/Button';
-import Card from '@mui/material/Card';
-import CardContent from '@mui/material/CardContent';
-import FormControlLabel from '@mui/material/FormControlLabel';
-import LinearProgress from '@mui/material/LinearProgress';
-import List from '@mui/material/List';
-import ListItem from '@mui/material/ListItem';
-import ListItemIcon from '@mui/material/ListItemIcon';
-import ListItemText from '@mui/material/ListItemText';
-import Stack from '@mui/material/Stack';
-import Switch from '@mui/material/Switch';
-import Typography from '@mui/material/Typography';
-import Box from '@mui/material/Box';
-import DoneIcon from '@mui/icons-material/CheckCircle';
-import OpenIcon from '@mui/icons-material/RadioButtonUnchecked';
-import ShareIcon from '@mui/icons-material/IosShare';
+import { Box, Button, Card, CardContent, List, ListIcon, ListItem, ListText, Progress, Stack, Switch, Text } from '../../ui';
+import { DoneIcon, OpenIcon, ShareIcon } from '../../ui/icons';
 import { BarList, LinkButton, Page, PageHeader, Section, useToast } from '../../components/common';
 import { NoCardsYet, useOwnedCards } from '../../components/walletUi';
 import { useData } from '../../lib/data';
@@ -62,20 +48,20 @@ export default function ProgressPage() {
     <Page narrow>
       {header}
       <Card><CardContent>
-        <Typography color="text.secondary">Free money used in {year}</Typography>
-        <Typography variant="h1" component="p" data-testid="progress-used" sx={{ color: used > 0 ? 'success.main' : undefined }}>{usd(used)}</Typography>
-        <Typography>{feeWords}</Typography>
-        {next && <Box sx={{ mt: 2 }}>
-          <Typography variant="body2">Next milestone: {moneyStepText(next.to)}. {usd(next.left)} to go.</Typography>
-          <LinearProgress variant="determinate" value={next.pct} color="success" aria-label="Next milestone" sx={{ mt: 1 }} />
+        <Text color="secondary">Free money used in {year}</Text>
+        <Text variant="h1" component="p" data-testid="progress-used" style={{ color: used > 0 ? 'var(--app-green)' : undefined }}>{usd(used)}</Text>
+        <Text>{feeWords}</Text>
+        {next && <Box style={{ marginTop: 16 }}>
+          <Text variant="body2">Next milestone: {moneyStepText(next.to)}. {usd(next.left)} to go.</Text>
+          <Progress value={next.pct} color="success" aria-label="Next milestone" style={{ marginTop: 8 }} />
         </Box>}
       </CardContent></Card>
       <Section title="Milestones" data-testid="milestones">
-        <List disablePadding>
+        <List>
           {marks.map(m => (
-            <ListItem key={m.id} disableGutters divider>
-              <ListItemIcon sx={{ minWidth: 40 }}>{m.done ? <DoneIcon color="success" titleAccess="Done" /> : <OpenIcon color="disabled" titleAccess="Not yet" />}</ListItemIcon>
-              <ListItemText primary={m.label} slotProps={{ primary: { color: m.done ? undefined : 'text.secondary' } }} />
+            <ListItem key={m.id} divider>
+              <ListIcon>{m.done ? <DoneIcon color="success" /> : <OpenIcon color="secondary" />}</ListIcon>
+              <ListText primary={<span className={m.done ? undefined : 'c-muted'}>{m.label}<span className="sr-only">{m.done ? ', done' : ', not yet'}</span></span>} />
             </ListItem>
           ))}
         </List>
@@ -83,20 +69,20 @@ export default function ProgressPage() {
       {look.count > 0 && (
         <Section title={`Your ${year}`} data-testid="year-look">
           <Stack spacing={2}>
-            <Typography>
+            <Text>
               You used free money {look.count === 1 ? 'once' : `${look.count} times`}.
               {bestCard && bestMoney && <> Your biggest was {moneyTitle(bestMoney)} from your {shortName(bestCard)}.</>}
               {topCard && look.count > 1 && <> Your {shortName(topCard)} gave you the most: {usd(look.topCardValue)}.</>}
-            </Typography>
+            </Text>
             <BarList label="Free money used, by month" format={v => usd(v)} rows={look.months.map(m => ({ id: String(m.month), label: m.label, value: m.value }))} />
-            <Box><Button variant="outlined" startIcon={<ShareIcon />} onClick={share}>Share my {year}</Button><Typography variant="caption" color="text.secondary" component="p" sx={{ mt: 0.5 }}>Shares one total. Never your cards.</Typography></Box>
+            <Box><Button variant="outlined" startIcon={<ShareIcon />} onClick={share}>Share my {year}</Button><Text variant="caption" color="secondary" component="p" style={{ marginTop: 4 }}>Shares one total. Never your cards.</Text></Box>
           </Stack>
         </Section>
       )}
       <Section title="Weekly check-in" description={checkInWords(habits, today)}>
-        <Stack spacing={1.5} sx={{ alignItems: 'flex-start' }}>
+        <Stack spacing={1.5} style={{ alignItems: 'flex-start' }}>
           {!checkedIn(habits, today) && <LinkButton to="/check-in">Check in now</LinkButton>}
-          <FormControlLabel control={<Switch checked={!habits.off} onChange={(_, v) => setOn(v)} />} label="Show the check-in on Home" />
+          <Switch checked={!habits.off} onChange={(_, v) => setOn(v)}>Show the check-in on Home</Switch>
         </Stack>
       </Section>
       <WeeklyReminderButton />

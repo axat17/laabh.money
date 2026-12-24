@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import AddIcon from '@mui/icons-material/Add';
+import { AddIcon } from '../ui/icons';
 import { LinkButton, EmptyState } from './common';
 import { useData } from '../lib/data';
 import type { ValuationCtx } from '../lib/earn';

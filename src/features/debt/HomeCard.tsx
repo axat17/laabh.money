@@ -1,9 +1,5 @@
 import { useMemo } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
-import Card from '@mui/material/Card';
-import CardActionArea from '@mui/material/CardActionArea';
-import CardContent from '@mui/material/CardContent';
-import Typography from '@mui/material/Typography';
+import { Card, CardAction, CardContent, Text } from '../../ui';
 import { monthsPlain } from '../../lib/debt/money';
 import { simulate } from '../../lib/debt/payoff';
 import { toInputs } from '../../lib/debt/summary';
@@ -18,9 +14,9 @@ export default function DebtHomeCard() {
   const text = plan.capped ? 'See how to pay off what you owe' : `Debt-free in ${monthsPlain(plan.months)}`;
   return (
     <Card>
-      <CardActionArea component={RouterLink} to="/payoff" aria-label={`${text} — see plan`}>
-        <CardContent><Typography sx={{ fontWeight: 600 }}>{text}</Typography><Typography variant="body2" color="text.secondary">See plan</Typography></CardContent>
-      </CardActionArea>
+      <CardAction to="/payoff" aria-label={`${text} — see plan`}>
+        <CardContent><Text style={{ fontWeight: 600 }}>{text}</Text><Text variant="body2" color="secondary">See plan</Text></CardContent>
+      </CardAction>
     </Card>
   );
 }

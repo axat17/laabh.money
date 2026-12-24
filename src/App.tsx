@@ -1,11 +1,7 @@
-import { lazy, Suspense, useEffect } from 'react';
+import { lazy, Suspense } from 'react';
 import { RouteErrorBoundary } from './components/RouteErrorBoundary';
-import { Link as RouterLink, Navigate, Route, Routes, useLocation } from 'react-router-dom';
-import Box from '@mui/material/Box';
-import Button from '@mui/material/Button';
-import Link from '@mui/material/Link';
-import Stack from '@mui/material/Stack';
-import Typography from '@mui/material/Typography';
+import { Link as RouterLink, Navigate, Route, Routes } from 'react-router-dom';
+import { Box, Button, Stack, Text } from './ui';
 import { Shell } from './app/Shell';
 import { PageSkeleton } from './app/PageSkeleton';
 import { LinkButton, ToastProvider } from './components/common';
@@ -21,9 +17,9 @@ import { TOOLS } from './features/tools/registry';
 /** First-load fallback screens: plain text. */
 function Notice({ title, children, action, role }: { title: string; children?: React.ReactNode; action?: React.ReactNode; role?: 'alert' }) {
   return (
-    <Stack spacing={1} role={role} sx={{ alignItems: 'center', textAlign: 'center', py: 6, px: 2 }}>
-      <Typography variant="h2" component="h2">{title}</Typography>
-      {children && <Typography color="text.secondary" data-testid="page-what">{children}</Typography>}
+    <Stack spacing={1} role={role} style={{ alignItems: 'center', textAlign: 'center', paddingBlock: 48, paddingInline: 16 }}>
+      <Text variant="h2" component="h2">{title}</Text>
+      {children && <Text color="secondary" data-testid="page-what">{children}</Text>}
       {action}
     </Stack>
   );
@@ -90,14 +86,14 @@ export { activeTab } from './app/nav';
 function Footer() {
   const { meta } = useData();
   return (
-    <Box component="footer" sx={{ px: 2, pt: 2, pb: 4, textAlign: 'center' }}>
-      <Stack component="nav" aria-label="About and legal" direction="row" spacing={2} useFlexGap sx={{ justifyContent: 'center', flexWrap: 'wrap', mb: 1 }}>
+    <Box component="footer" style={{ paddingInline: 16, paddingTop: 16, paddingBottom: 32, textAlign: 'center' }}>
+      <Stack component="nav" aria-label="About and legal" direction="row" spacing={2} style={{ justifyContent: 'center', flexWrap: 'wrap', marginBottom: 8 }}>
         {[['/about', 'How PerkPilot works'], ['/faq', 'Questions'], ['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/disclaimer', 'Small print'], ['/cookies', 'Cookies']].map(([to, label]) => (
-          <Link key={to} component={RouterLink} to={to} sx={{ display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>{label}</Link>
+          <RouterLink key={to} to={to} style={{ padding: '4px 0' }}>{label}</RouterLink>
         ))}
       </Stack>
-      <Typography variant="body2" color="text.secondary">Free. No ads. Not part of any bank. Not money advice — always check with your bank.
-        {meta && <> Card facts updated <time dateTime={meta.generatedAt}>{prettyDate(meta.generatedAt.slice(0, 10))}</time>.</>}</Typography>
+      <Text variant="body2" color="secondary">Free. No ads. Not part of any bank. Not money advice — always check with your bank.
+        {meta && <> Card facts updated <time dateTime={meta.generatedAt}>{prettyDate(meta.generatedAt.slice(0, 10))}</time>.</>}</Text>
     </Box>
   );
 }
@@ -117,16 +113,10 @@ export function NotFound() {
   usePageTitle('Page not found');
   return (
     <>
-      <Typography variant="h1" component="h1" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>We can’t find that page</Typography>
+      <Text variant="h1" component="h1" className="sr-only">We can’t find that page</Text>
       <Notice title="We can’t find that page" action={<LinkButton to="/">Go to my cards</LinkButton>}>The link may be old or have a typo. Your cards are still safe.</Notice>
     </>
   );
-}
-
-function ScrollTop() {
-  const { pathname } = useLocation();
-  useEffect(() => { if (!pathname.startsWith('/which-card/')) window.scrollTo(0, 0); }, [pathname]);
-  return null;
 }
 
 export default function App() {
@@ -134,7 +124,6 @@ export default function App() {
     <ToastProvider>
       <FeedbackProvider>
       <Shell footer={<Footer />} banner={<SaveNotices />}>
-        <ScrollTop />
         <RouteErrorBoundary><Suspense fallback={<PageSkeleton />}>
           <DataGate>
             {initialShare && <Suspense fallback={null}><IncomingShare initial={initialShare} /></Suspense>}

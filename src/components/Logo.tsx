@@ -1,7 +1,6 @@
 // PerkPilot logo: the flat "P" mark (src/components/logoMark.ts) + a plain wordmark. One colour each; the mark switches with the theme.
 import { Link as RouterLink } from 'react-router-dom';
-import Link from '@mui/material/Link';
-import Typography from '@mui/material/Typography';
+import { Text } from '../ui';
 import { useTheme } from '../theme/mode';
 import { BLUE, BLUE_DARK, WHITE, markElements } from './logoMark';
 
@@ -16,9 +15,9 @@ export function LogoMark({ size = 32, tile = false }: { size?: number; tile?: bo
 /** Full lockup: mark + "PerkPilot". `compact` shows only the mark; `hideWordmark` hides the word visually (still read aloud). */
 export function Logo({ compact = false, hideWordmark = false }: { compact?: boolean; hideWordmark?: boolean }) {
   return (
-    <Link component={RouterLink} to="/" aria-label="PerkPilot home" color="text.primary" underline="none" sx={{ display: 'inline-flex', alignItems: 'center', gap: 1 }}>
+    <RouterLink to="/" aria-label="PerkPilot home" style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
       <LogoMark size={compact ? 28 : 30} />
-      {!compact && !hideWordmark && <Typography component="span" sx={{ fontSize: '1.25rem', fontWeight: 700, lineHeight: 1 }}>PerkPilot</Typography>}
-    </Link>
+      {!compact && !hideWordmark && <Text component="span" style={{ fontWeight: 700 }}>PerkPilot</Text>}
+    </RouterLink>
   );
 }

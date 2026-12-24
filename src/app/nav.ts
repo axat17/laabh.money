@@ -1,37 +1,9 @@
 // Navigation + route titles for the app shell (sidebar, rail, tab bar, top bar, command palette, document titles).
-import type { SvgIconComponent } from '@mui/icons-material';
-import VerifiedIcon from '@mui/icons-material/Verified';
-import BellIcon from '@mui/icons-material/NotificationsActive';
-import CalcIcon from '@mui/icons-material/Calculate';
-import CalendarIcon from '@mui/icons-material/CalendarMonth';
-import ReportIcon from '@mui/icons-material/Description';
-import BulbIcon from '@mui/icons-material/LightbulbOutlined';
-import RepeatIcon from '@mui/icons-material/Repeat';
-import AddCircleIcon from '@mui/icons-material/AddCircleOutlineOutlined';
-import CoinsIcon from '@mui/icons-material/Paid';
-import GiftIcon from '@mui/icons-material/CardGiftcard';
-import HomeIcon from '@mui/icons-material/Home';
-import HouseIcon from '@mui/icons-material/HolidayVillageOutlined';
-import InfoIcon from '@mui/icons-material/InfoOutlined';
-import AppsIcon from '@mui/icons-material/Apps';
-import MapIcon from '@mui/icons-material/Map';
-import CelebrationIcon from '@mui/icons-material/Celebration';
-import PlaneIcon from '@mui/icons-material/Flight';
-import RefreshIcon from '@mui/icons-material/Autorenew';
-import SaveIcon from '@mui/icons-material/SaveOutlined';
-import ScaleIcon from '@mui/icons-material/Balance';
-import SparklesIcon from '@mui/icons-material/AutoAwesome';
-import AccountIcon from '@mui/icons-material/AccountCircleOutlined';
-import SavingsIcon from '@mui/icons-material/SavingsOutlined';
-import FlagIcon from '@mui/icons-material/FlagOutlined';
-import TrendingIcon from '@mui/icons-material/TrendingUpOutlined';
-import EventIcon from '@mui/icons-material/EventOutlined';
-import PinIcon from '@mui/icons-material/PlaceOutlined';
-import TrophyIcon from '@mui/icons-material/EmojiEventsOutlined';
+import { AccountIcon, AddCircleIcon, AppsIcon, BellIcon, BulbIcon, CalcIcon, CalendarIcon, CelebrationIcon, CoinsIcon, EventIcon, FlagIcon, GiftIcon, HomeIcon, HouseIcon, InfoIcon, MapIcon, PinIcon, PlaneIcon, RefreshIcon, RepeatIcon, ReportIcon, SaveIcon, SavingsIcon, ScaleIcon, SparklesIcon, TrendingIcon, TrophyIcon, VerifiedIcon, type Icon } from '../ui/icons';
 import { TOOLS } from '../features/tools/registry';
 import { authEnabled } from '../lib/auth/config';
 
-export interface NavItem { to: string; label: string; short?: string; icon: SvgIconComponent; desc?: string; match?: (p: string) => boolean }
+export interface NavItem { to: string; label: string; short?: string; icon: Icon; desc?: string; match?: (p: string) => boolean }
 /** Home, Which card?, Free money + a quiet "More" (docs/UX-SPEC.md): the phone's bottom tab bar. */
 export const TABS: NavItem[] = [
   { to: '/', label: 'Home', icon: HomeIcon, match: p => p === '/' || p === '/add' || p.startsWith('/card/') },

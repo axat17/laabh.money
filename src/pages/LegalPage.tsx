@@ -1,11 +1,7 @@
 // Terms, Privacy, Disclaimer and Cookies, rendered from docs/legal/*.md (one source of truth; bundled at build time).
 import { useMemo } from 'react';
 import { Link as RouterLink } from 'react-router-dom';
-import Alert from '@mui/material/Alert';
-import Card from '@mui/material/Card';
-import CardContent from '@mui/material/CardContent';
-import Link from '@mui/material/Link';
-import Stack from '@mui/material/Stack';
+import { Alert, Card, CardContent, Stack } from '../ui';
 import terms from '../../docs/legal/TERMS.md?raw';
 import privacy from '../../docs/legal/PRIVACY.md?raw';
 import disclaimer from '../../docs/legal/DISCLAIMER.md?raw';
@@ -30,8 +26,8 @@ export default function LegalPage({ doc }: { doc: LegalDoc }) {
   return (
     <Page narrow>
       <PageHeader title={d.title} what={d.what} />
-      <Stack component="nav" aria-label="Legal pages" direction="row" spacing={2} useFlexGap sx={{ flexWrap: 'wrap' }}>
-        {NAV.map(([k, l]) => <Link key={k} component={RouterLink} to={`/${k}`} aria-current={k === doc ? 'page' : undefined} sx={{ fontWeight: k === doc ? 700 : 400 }}>{l}</Link>)}
+      <Stack component="nav" aria-label="Legal pages" direction="row" spacing={2} style={{ flexWrap: 'wrap' }}>
+        {NAV.map(([k, l]) => <RouterLink key={k} to={`/${k}`} aria-current={k === doc ? 'page' : undefined} style={{ fontWeight: k === doc ? 700 : 400 }}>{l}</RouterLink>)}
       </Stack>
       <Card component="article" className="legal"><CardContent>{body ?? <Alert severity="warning">This page couldn’t be shown right now. Please try again later.</Alert>}</CardContent></Card>
     </Page>

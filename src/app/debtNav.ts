@@ -1,8 +1,5 @@
 // "Debt & loans" nav group. Kept out of nav.ts so its icons stay out of the first download (only More, the menu and the palette use it).
-import BankIcon from '@mui/icons-material/AccountBalance';
-import CalcIcon from '@mui/icons-material/Calculate';
-import SchoolIcon from '@mui/icons-material/School';
-import TrendingDownIcon from '@mui/icons-material/TrendingDown';
+import { BankIcon, CalcIcon, SchoolIcon, TrendingDownIcon } from '../ui/icons';
 import type { NavItem } from './nav';
 
 /** "Debt & loans": exactly four entries, shown as their own group under More. Everything is typed in and stays on the device. */

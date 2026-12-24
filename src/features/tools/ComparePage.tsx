@@ -1,30 +1,12 @@
 import { useState } from 'react';
 import { Link as RouterLink, useSearchParams } from 'react-router-dom';
-import Box from '@mui/material/Box';
-import Button from '@mui/material/Button';
-import MuiCard from '@mui/material/Card';
-import CardContent from '@mui/material/CardContent';
-import Link from '@mui/material/Link';
-import Stack from '@mui/material/Stack';
-import Table from '@mui/material/Table';
-import TableBody from '@mui/material/TableBody';
-import TableCell from '@mui/material/TableCell';
-import TableContainer from '@mui/material/TableContainer';
-import TableHead from '@mui/material/TableHead';
-import TableRow from '@mui/material/TableRow';
-import Typography from '@mui/material/Typography';
-import CheckIcon from '@mui/icons-material/Check';
-import GiftIcon from '@mui/icons-material/CardGiftcard';
-import GlobeIcon from '@mui/icons-material/Public';
-import PartyIcon from '@mui/icons-material/Celebration';
-import ReceiptIcon from '@mui/icons-material/ReceiptLong';
-import type { SvgIconComponent } from '@mui/icons-material';
+import { Box, Button, Card, CardContent, Stack, Table, Text } from '../../ui';
+import { CheckIcon, GiftIcon, GlobeIcon, PartyIcon, ReceiptIcon, type Icon } from '../../ui/icons';
 import { rateFor } from '../../lib/earn';
 import { CATEGORY_TILES, money100, per100, shortName } from '../../lib/plain';
 import { prettyDate } from '../../lib/dates';
 import { annualValue } from '../../lib/periods';
-import type { Card } from '../../lib/schema';
-type Card_ = Card;
+import type { Card as CardT } from '../../lib/schema';
 import { planSpend } from '../../lib/tools/planner';
 import { bonusWords, spendOrDefault } from '../../lib/tools/words';
 import { useToday } from '../../lib/useToday';
@@ -36,39 +18,37 @@ import { CardPicker, dollars, ToolResult, useToolCtx } from './shared';
 const FALLBACK = ['amex-gold', 'chase-sapphire-preferred'];
 
 type Cell = { text: React.ReactNode; note?: React.ReactNode };
-interface CmpRow { key: string; icon: SvgIconComponent; label: React.ReactNode; a: Cell; b: Cell; win?: 0 | 1 | null }
+interface CmpRow { key: string; icon: Icon; label: React.ReactNode; a: Cell; b: Cell; win?: 0 | 1 | null }
 /** A real table (row headers, sticky first column): groups are separate header rows so fees, credits, rates, caps and the welcome offer never blur together. */
-function CmpTable({ caption, a, b, groups }: { caption: string; a: Card_; b: Card_; groups: { title?: string; rows: CmpRow[] }[] }) {
+function CmpTable({ caption, a, b, groups }: { caption: string; a: CardT; b: CardT; groups: { title?: string; rows: CmpRow[] }[] }) {
   return (
-    <TableContainer tabIndex={0} role="region" aria-label={caption} sx={{ position: 'relative' }}>
-      <Table size="small" aria-label={caption}>
-        <TableHead>
-          <TableRow>
-            <TableCell component="th" scope="col"><Box component="span" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>What</Box></TableCell>
-            <TableCell component="th" scope="col">{shortName(a)}</TableCell>
-            <TableCell component="th" scope="col">{shortName(b)}</TableCell>
-          </TableRow>
-        </TableHead>
+      <Table wrap={caption} aria-label={caption}>
+        <thead>
+          <tr>
+            <th scope="col"><Box component="span" className="sr-only">What</Box></th>
+            <th scope="col">{shortName(a)}</th>
+            <th scope="col">{shortName(b)}</th>
+          </tr>
+        </thead>
         {groups.map((g, gi) => (
-          <TableBody key={gi}>
-            {g.title && <TableRow><TableCell component="th" scope="colgroup" colSpan={3} sx={{ bgcolor: 'action.hover', fontWeight: 600 }}>{g.title}</TableCell></TableRow>}
+          <tbody key={gi}>
+            {g.title && <tr><th scope="colgroup" colSpan={3} style={{ fontWeight: 600 }}>{g.title}</th></tr>}
             {g.rows.map(r => (
-              <TableRow key={r.key}>
-                <TableCell component="th" scope="row" sx={{ position: 'sticky', left: 0, bgcolor: 'background.paper', fontWeight: 400 }}>
-                  <Stack direction="row" spacing={1} sx={{ alignItems: 'center' }}><r.icon fontSize="small" color="action" aria-hidden="true" /><span>{r.label}</span></Stack>
-                </TableCell>
+              <tr key={r.key}>
+                <th scope="row" style={{ fontWeight: 400 }}>
+                  <Stack direction="row" spacing={1} style={{ alignItems: 'center' }}><r.icon color="secondary" size={20} /><span>{r.label}</span></Stack>
+                </th>
                 {[r.a, r.b].map((v, i) => (
-                  <TableCell key={i} sx={{ verticalAlign: 'top', ...(r.win === i ? { fontWeight: 600, color: 'success.main' } : {}) }}>
-                    {v.text}{r.win === i && <><CheckIcon fontSize="inherit" aria-hidden="true" sx={{ ml: 0.5, verticalAlign: '-2px' }} /><Box component="span" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}> (better)</Box></>}
-                    {v.note && <Typography variant="caption" color="text.secondary" component="div" sx={{ fontWeight: 400 }}>{v.note}</Typography>}
-                  </TableCell>
+                  <td key={i}>
+                    {v.text}{r.win === i && <><CheckIcon style={{ marginLeft: 4 }} /><Box component="span" className="sr-only"> (better)</Box></>}
+                    {v.note && <Text variant="caption" color="secondary" component="div" style={{ fontWeight: 400 }}>{v.note}</Text>}
+                  </td>
                 ))}
-              </TableRow>
+              </tr>
             ))}
-          </TableBody>
+          </tbody>
         ))}
       </Table>
-    </TableContainer>
   );
 }
 
@@ -82,48 +62,48 @@ export default function ComparePage() {
   const fromUrl = (sp.get('cards') ?? '').split(',').filter(id => cards.some(c => c.id === id));
   const defaults = owned.length >= 2 ? owned.slice(0, 2).map(c => c.id) : [...owned.map(c => c.id), ...FALLBACK.filter(f => !owned.some(o => o.id === f))].slice(0, 2);
   const ids = [fromUrl[0] ?? defaults[0], fromUrl[1] ?? defaults.find(d => d !== (fromUrl[0] ?? defaults[0])) ?? defaults[1]];
-  const sel = ids.map(id => cards.find(c => c.id === id)).filter((c): c is Card => !!c);
-  const pick = (slot: 0 | 1, c: Card) => { const n = [...ids]; n[slot] = c.id; setSp({ cards: n.join(',') }, { replace: true }); setPicking(null); };
+  const sel = ids.map(id => cards.find(c => c.id === id)).filter((c): c is CardT => !!c);
+  const pick = (slot: 0 | 1, c: CardT) => { const n = [...ids]; n[slot] = c.id; setSp({ cards: n.join(',') }, { replace: true }); setPicking(null); };
   const { spend, isDefault } = spendOrDefault(wallet.spendProfile);
   const header = <PageHeader title="Compare two cards" what="Pick two cards. We’ll show them side by side, in dollars." />;
   if (sel.length < 2) return <Page>{header}<Section><CardPicker label="Pick a card" onPick={c => pick(sel.length ? 1 : 0, c)} /></Section></Page>;
   const [a, b] = sel;
-  const yearly = (c: Card) => planSpend([c], spend, today, ctx, pct).net;
+  const yearly = (c: CardT) => planSpend([c], spend, today, ctx, pct).net;
   const ya = yearly(a), yb = yearly(b);
-  const free = (c: Card) => Math.round(c.benefits.reduce((s, x) => s + annualValue(x), 0));
+  const free = (c: CardT) => Math.round(c.benefits.reduce((s, x) => s + annualValue(x), 0));
   const winner = (x: number, y: number, more = true) => (x === y ? null : (x > y) === more ? 0 : 1);
     const rateRows: CmpRow[] = CATEGORY_TILES.map(t => {
     const x = rateFor(a, t.id, today, ctx), y = rateFor(b, t.id, today, ctx);
     const ra = per100(x), rb = per100(y);
     return { key: t.id, icon: categoryIcon(t.id), label: t.label, a: { text: money100(ra), note: capNote(x.cap) }, b: { text: money100(rb), note: capNote(y.cap) }, win: winner(ra, rb) };
   });
-  const bonus = (c: Card) => (c.signupBonus ? bonusWords(c.signupBonus) : 'None listed');
+  const bonus = (c: CardT) => (c.signupBonus ? bonusWords(c.signupBonus) : 'None listed');
   return (
     <Page>
       {header}
       <Stack spacing={2}>
         <ToolResult aria-labelledby="cmp-sum">
-          <Typography variant="h3" component="h2" id="cmp-sum" color="primary.dark">Verdict for your spending</Typography>
-          <Typography variant="h2" component="p" sx={{ my: 0.75 }}>
-            {ya === yb ? 'They come out about the same for you.' : <>The {shortName(ya > yb ? a : b)} comes out about <Box component="span" sx={{ color: 'success.main' }}>{dollars(Math.abs(ya - yb))}</Box> a year ahead.</>}
-          </Typography>
-          <Typography data-testid="cmp-assumptions" color="text.secondary" variant="body2">
-            Assumptions: you use only that card for {isDefault ? 'typical family spending' : 'your spending profile'}. Yearly value = rewards earned (points at a careful dollar value) + {pct}% of its free money − its yearly fee. {shortName(a)} about {dollars(ya)}, {shortName(b)} about {dollars(yb)} a year. <Link component={RouterLink} to="/planner">Change what you spend</Link>
-          </Typography>
+          <Text variant="h3" component="h2" id="cmp-sum" color="primary">Verdict for your spending</Text>
+          <Text variant="h2" component="p" style={{ marginBlock: 6 }}>
+            {ya === yb ? 'They come out about the same for you.' : <>The {shortName(ya > yb ? a : b)} comes out about <Box component="span" style={{ color: 'var(--app-green)' }}>{dollars(Math.abs(ya - yb))}</Box> a year ahead.</>}
+          </Text>
+          <Text data-testid="cmp-assumptions" color="secondary" variant="body2">
+            Assumptions: you use only that card for {isDefault ? 'typical family spending' : 'your spending profile'}. Yearly value = rewards earned (points at a careful dollar value) + {pct}% of its free money − its yearly fee. {shortName(a)} about {dollars(ya)}, {shortName(b)} about {dollars(yb)} a year. <RouterLink to="/planner">Change what you spend</RouterLink>
+          </Text>
         </ToolResult>
 
         <Stack direction="row" spacing={1.5}>
           {sel.map((c, i) => (
-            <MuiCard key={c.id} className="cmp-card" sx={{ flex: 1, minWidth: 0 }}>
+            <Card key={c.id} className="cmp-card" style={{ flex: 1, minWidth: 0 }}>
               <CardContent>
-                <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>
+                <Stack spacing={1} style={{ alignItems: 'flex-start' }}>
                   <CardLogo card={c} size="lg" />
-                  <Typography sx={{ fontWeight: 600 }}>{shortName(c)}</Typography>
-                  <Typography variant="caption" color="text.secondary">Data last verified {prettyDate(c.lastVerified, false)}</Typography>
+                  <Text style={{ fontWeight: 600 }}>{shortName(c)}</Text>
+                  <Text variant="caption" color="secondary">Data last verified {prettyDate(c.lastVerified, false)}</Text>
                   <Button size="small" variant="outlined" aria-expanded={picking === i} onClick={() => setPicking(picking === i ? null : (i as 0 | 1))}>Change card {i + 1}</Button>
                 </Stack>
               </CardContent>
-            </MuiCard>
+            </Card>
           ))}
         </Stack>
         {picking !== null && <Section><CardPicker label={`Pick card ${picking + 1}`} onPick={c => pick(picking, c)} exclude={ids} /></Section>}
@@ -143,9 +123,9 @@ export default function ComparePage() {
 
         <Details title="See the details">
           <Stack spacing={1}>
-            <Typography>The green numbers with a tick are the better one in each row.</Typography>
-            <Typography>Free money only counts if you use it. Points are counted at a careful dollar value.</Typography>
-            <Typography>See each card’s page for all the details: <Link component={RouterLink} to={`/card/${a.id}`}>{shortName(a)}</Link>, <Link component={RouterLink} to={`/card/${b.id}`}>{shortName(b)}</Link>.</Typography>
+            <Text>The green numbers with a tick are the better one in each row.</Text>
+            <Text>Free money only counts if you use it. Points are counted at a careful dollar value.</Text>
+            <Text>See each card’s page for all the details: <RouterLink to={`/card/${a.id}`}>{shortName(a)}</RouterLink>, <RouterLink to={`/card/${b.id}`}>{shortName(b)}</RouterLink>.</Text>
           </Stack>
         </Details>
       </Stack>

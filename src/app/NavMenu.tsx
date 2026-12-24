@@ -1,21 +1,7 @@
 // Lazy chunk: the sidebar / menu-drawer navigation, grouped Home / Tools / Money, plus one "More" link.
-import { Link as RouterLink, useLocation } from 'react-router-dom';
-import List from '@mui/material/List';
-import ListItemButton from '@mui/material/ListItemButton';
-import ListItemIcon from '@mui/material/ListItemIcon';
-import ListItemText from '@mui/material/ListItemText';
-import ListSubheader from '@mui/material/ListSubheader';
-import Divider from '@mui/material/Divider';
-import AddIcon from '@mui/icons-material/Add';
-import CalendarIcon from '@mui/icons-material/CalendarMonth';
-import AddCircleIcon from '@mui/icons-material/AddCircleOutlineOutlined';
-import ScaleIcon from '@mui/icons-material/Balance';
-import VerifiedIcon from '@mui/icons-material/Verified';
-import PlaneIcon from '@mui/icons-material/Flight';
-import PinIcon from '@mui/icons-material/PlaceOutlined';
-import CalcIcon from '@mui/icons-material/Calculate';
-import BulbIcon from '@mui/icons-material/LightbulbOutlined';
-import AppsIcon from '@mui/icons-material/Apps';
+import { useLocation } from 'react-router-dom';
+import { Divider, ListButton, ListIcon, ListText, Text } from '../ui';
+import { AddCircleIcon, AddIcon, AppsIcon, BulbIcon, CalcIcon, CalendarIcon, PinIcon, PlaneIcon, ScaleIcon, VerifiedIcon } from '../ui/icons';
 import { MORE_NAV, TABS, type NavItem } from './nav';
 import { DEBT_NAV } from './debtNav';
 
@@ -53,10 +39,10 @@ const isOn = (it: NavItem, path: string) => (it.match ? it.match(path) : path ==
 function Item({ it, on, onNavigate }: { it: NavItem; on: boolean; onNavigate?: () => void }) {
   const Icon = it.icon;
   return (
-    <ListItemButton component={RouterLink} to={it.to} selected={on} onClick={onNavigate} aria-current={on ? 'page' : undefined} sx={{ borderRadius: 1, minHeight: 44 }}>
-      <ListItemIcon sx={{ minWidth: 40 }}><Icon fontSize="small" color={on ? 'primary' : 'inherit'} /></ListItemIcon>
-      <ListItemText primary={it.short ?? it.label} slotProps={{ primary: { noWrap: true } }} />
-    </ListItemButton>
+    <ListButton detail={false} to={it.to} selected={on} onClick={onNavigate} aria-current={on ? 'page' : undefined}>
+      <ListIcon><Icon size={20} color={on ? 'primary' : 'inherit'} /></ListIcon>
+      <ListText primary={it.short ?? it.label} />
+    </ListButton>
   );
 }
 
@@ -65,14 +51,15 @@ export default function NavMenu({ onNavigate }: { onNavigate?: () => void }) {
   return (
     <nav aria-label="Main">
       {GROUPS.map(g => (
-        <List key={g.id} dense component="div" role="group" aria-labelledby={`nav-${g.id}`} subheader={<ListSubheader id={`nav-${g.id}`} component="div" disableSticky>{g.label}</ListSubheader>} sx={{ px: 1 }}>
+        <div key={g.id} role="group" aria-labelledby={`nav-${g.id}`}>
+          <Text variant="body2" component="div" color="secondary" id={`nav-${g.id}`} style={{ padding: '16px 20px 4px' }}>{g.label}</Text>
           {g.items.map(it => <Item key={it.to} it={it} on={isOn(it, pathname)} onNavigate={onNavigate} />)}
-        </List>
+        </div>
       ))}
       <Divider />
-      <List dense component="div" sx={{ px: 1 }}>
+      <div>
         <Item it={{ ...MORE, label: 'More tools & settings', short: 'More tools & settings', icon: AppsIcon }} on={pathname === '/more'} onNavigate={onNavigate} />
-      </List>
+      </div>
     </nav>
   );
 }

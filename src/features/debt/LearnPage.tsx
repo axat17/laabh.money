@@ -1,15 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link as RouterLink, Navigate, useParams } from 'react-router-dom';
-import Box from '@mui/material/Box';
-import Link from '@mui/material/Link';
-import List from '@mui/material/List';
-import ListItem from '@mui/material/ListItem';
-import ListItemButton from '@mui/material/ListItemButton';
-import ListItemText from '@mui/material/ListItemText';
-import Slider from '@mui/material/Slider';
-import Stack from '@mui/material/Stack';
-import Typography from '@mui/material/Typography';
-import ChevronRightIcon from '@mui/icons-material/ChevronRight';
+import { Box, List, ListButton, ListItem, ListText, Slider, Stack, Text } from '../../ui';
+import { ChevronRightIcon } from '../../ui/icons';
 import learn from '../../data/learn.json';
 import { LinkButton, Page, PageHeader, Section } from '../../components/common';
 import { widgetOut } from '../../lib/debt/learnMath';
@@ -28,16 +20,16 @@ function Live({ topic }: { topic: Topic }) {
   return (
     <Section aria-label="Try it">
       <Stack spacing={3}>
-        <Typography color="text.secondary">Try it. Move the sliders.</Typography>
+        <Text color="secondary">Try it. Move the sliders.</Text>
         {widget.inputs.map(i => (
           <Stack spacing={0.5} key={i.id}>
-            <Stack direction="row" sx={{ justifyContent: 'space-between' }}><Typography id={`l-${i.id}`}>{i.label}</Typography><Typography sx={{ fontWeight: 600, fontVariantNumeric: 'tabular-nums' }}>{fmtVal(vals[i.id], i.unit)}</Typography></Stack>
+            <Stack direction="row" style={{ justifyContent: 'space-between' }}><Text id={`l-${i.id}`}>{i.label}</Text><Text style={{ fontWeight: 600 }}>{fmtVal(vals[i.id], i.unit)}</Text></Stack>
             <Slider min={i.min} max={i.max} step={i.step} value={vals[i.id]} onChange={(_, v) => setVals(s => ({ ...s, [i.id]: v as number }))} aria-labelledby={`l-${i.id}`} />
           </Stack>
         ))}
-        <Box aria-live="polite" aria-atomic="true" sx={{ bgcolor: 'action.hover', borderRadius: 1, p: 3 }}>
-          <Typography variant="h3" component="p">{out.headline}</Typography>
-          {out.lines.map(l => <Typography key={l} sx={{ mt: 1 }}>{l}</Typography>)}
+        <Box aria-live="polite" aria-atomic="true" style={{ padding: 24 }}>
+          <Text variant="h3" component="p">{out.headline}</Text>
+          {out.lines.map(l => <Text key={l} style={{ marginTop: 8 }}>{l}</Text>)}
         </Box>
       </Stack>
     </Section>
@@ -46,12 +38,12 @@ function Live({ topic }: { topic: Topic }) {
 
 function TopicList({ topics }: { topics: Topic[] }) {
   return (
-    <List disablePadding>
+    <List>
       {topics.map(t => (
-        <ListItem key={t.slug} disablePadding><ListItemButton component={RouterLink} to={`/learn/${t.slug}`} divider>
-          <ListItemText primary={t.title} secondary={t.summary} slotProps={{ primary: { sx: { fontWeight: 600 } } }} />
-          <ChevronRightIcon aria-hidden="true" color="action" />
-        </ListItemButton></ListItem>
+        <ListItem key={t.slug} flush><ListButton to={`/learn/${t.slug}`} divider>
+          <ListText primary={t.title} secondary={t.summary} bold />
+          <ChevronRightIcon color="action" />
+        </ListButton></ListItem>
       ))}
     </List>
   );
@@ -67,8 +59,8 @@ export default function LearnPage() {
       <Section>
         <nav aria-label="Topics">
           <TopicList topics={learn.filter(t => !t.group)} />
-          <Typography variant="h2" component="h2" sx={{ mt: 3 }}>New to the US?</Typography>
-          <Typography color="text.secondary">Plain guides to credit if you are just starting out here.</Typography>
+          <Text variant="h2" component="h2" style={{ marginTop: 24 }}>New to the US?</Text>
+          <Text color="secondary">Plain guides to credit if you are just starting out here.</Text>
           <TopicList topics={learn.filter(t => t.group)} />
         </nav>
       </Section>
@@ -77,21 +69,21 @@ export default function LearnPage() {
   const body = topic.body.slice(0, -1);
   return (
     <Page narrow>
-      <PageHeader title={topic.title} what={topic.summary} extra={<Link component={RouterLink} to="/learn">Back to Learn</Link>} />
-      <Section><Stack spacing={2}>{body.map(p => <Typography key={p}>{p}</Typography>)}</Stack></Section>
+      <PageHeader title={topic.title} what={topic.summary} extra={<RouterLink to="/learn">Back to Learn</RouterLink>} />
+      <Section><Stack spacing={2}>{body.map(p => <Text key={p}>{p}</Text>)}</Stack></Section>
       {topic.widget && <Live key={topic.slug} topic={topic} />}
-      {topic.verified && <Typography variant="body2" color="text.secondary">Last checked {prettyLong(topic.verified)}.</Typography>}
-      <Typography variant="body2" color="text.secondary">{topic.group ? topic.body.at(-1) : DISCLAIMER}</Typography>
+      {topic.verified && <Text variant="body2" color="secondary">Last checked {prettyLong(topic.verified)}.</Text>}
+      <Text variant="body2" color="secondary">{topic.group ? topic.body.at(-1) : DISCLAIMER}</Text>
       {(topic.links?.length ?? 0) > 0 && (
-        <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>
-          <Typography sx={{ fontWeight: 600 }}>Useful tools</Typography>
-          {topic.links?.map(k => <Link key={k.to} component={RouterLink} to={k.to}>{k.label}</Link>)}
+        <Stack spacing={1} style={{ alignItems: 'flex-start' }}>
+          <Text style={{ fontWeight: 600 }}>Useful tools</Text>
+          {topic.links?.map(k => <RouterLink key={k.to} to={k.to}>{k.label}</RouterLink>)}
         </Stack>
       )}
       {topic.related.length > 0 && (
-        <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>
-          <Typography sx={{ fontWeight: 600 }}>Keep reading</Typography>
-          {topic.related.map(r => <Link key={r} component={RouterLink} to={`/learn/${r}`}>{learn.find(t => t.slug === r)?.title}</Link>)}
+        <Stack spacing={1} style={{ alignItems: 'flex-start' }}>
+          <Text style={{ fontWeight: 600 }}>Keep reading</Text>
+          {topic.related.map(r => <RouterLink key={r} to={`/learn/${r}`}>{learn.find(t => t.slug === r)?.title}</RouterLink>)}
         </Stack>
       )}
       {!topic.group && <LinkButton to="/debts" size="large" fullWidth>Go to My debts</LinkButton>}

@@ -1,17 +1,6 @@
 // Add / edit one debt in a bottom sheet (phone) or side sheet (desktop). Only the 4 things that matter first; the rest is behind "More details".
 import { useEffect, useMemo, useState } from 'react';
-import Alert from '@mui/material/Alert';
-import Autocomplete from '@mui/material/Autocomplete';
-import Button from '@mui/material/Button';
-import Dialog from '@mui/material/Dialog';
-import DialogActions from '@mui/material/DialogActions';
-import DialogContent from '@mui/material/DialogContent';
-import DialogTitle from '@mui/material/DialogTitle';
-import FormControlLabel from '@mui/material/FormControlLabel';
-import Stack from '@mui/material/Stack';
-import Switch from '@mui/material/Switch';
-import TextField from '@mui/material/TextField';
-import Typography from '@mui/material/Typography';
+import { Alert, Button, Dialog, DialogActions, DialogContent, DialogTitle, ListText, SearchPick, SelectOption, Stack, Switch, Text, TextField } from '../../ui';
 import { Details } from '../../components/common';
 import { useData } from '../../lib/data';
 import { shortName } from '../../lib/plain';
@@ -46,7 +35,6 @@ export function draftToDebt(d: Draft, id: string): { ok: true; debt: Debt } | { 
 }
 
 export function DebtSheet({ open, debt, onClose, onSave, onRemindOn }: { open: boolean; debt: Debt | null; onClose: () => void; onSave: (d: Debt) => void; onRemindOn?: () => void }) {
-  const phone = useIsPhone();
   const { cardById } = useData();
   const { wallet } = useWallet();
   const [d, setD] = useState<Draft>(blank());
@@ -64,22 +52,21 @@ export function DebtSheet({ open, debt, onClose, onSave, onRemindOn }: { open: b
   const short = d.minPayment != null && d.balance != null && d.aprPct != null && d.balance > 0 && d.aprPct > 0 && d.minPayment <= interest;
   const submit = () => { setTried(true); if (res.ok) { onSave({ ...res.debt, id: debt?.id ?? newDebtId() }); if (res.debt.remind) onRemindOn?.(); } };
 
-  const Err = ({ m }: { m?: string }) => (m ? <Typography color="error" role="alert" variant="body2">{m}</Typography> : null);
+  const Err = ({ m }: { m?: string }) => (m ? <Text color="error" role="alert" variant="body2">{m}</Text> : null);
   return (
-    <Dialog open={open} onClose={onClose} fullScreen={phone} fullWidth maxWidth="sm" aria-labelledby="debt-sheet-title">
+    <Dialog open={open} onClose={onClose} aria-labelledby="debt-sheet-title">
       <DialogTitle id="debt-sheet-title">{debt ? 'Edit this debt' : 'Add what you owe'}</DialogTitle>
       <DialogContent>
         <form id="debt-form" onSubmit={e => { e.preventDefault(); submit(); }} noValidate aria-label={debt ? 'Edit debt' : 'Add a debt'}>
-          <Stack spacing={3} sx={{ pt: 1 }}>
-            <TextField select id="debt-type" label="What kind is it?" value={d.type} slotProps={{ select: { native: true } }}
+          <Stack spacing={3} style={{ paddingTop: 8 }}>
+            <TextField select id="debt-type" label="What kind is it?" value={d.type}
               onChange={e => { const t = e.target.value as DebtType; set({ type: t, ...(t !== 'card' ? { limit: null, walletCardId: undefined } : {}) }); }}>
-              {DEBT_TYPES.map(t => <option key={t} value={t}>{DEBT_TYPE_LABEL[t]}</option>)}
+              {DEBT_TYPES.map(t => <SelectOption key={t} value={t}>{DEBT_TYPE_LABEL[t]}</SelectOption>)}
             </TextField>
             <Stack spacing={0.5}>
-              <Autocomplete freeSolo openOnFocus options={options.map(o => o.value)} inputValue={d.name}
-                onInputChange={(_, v, reason) => { if (reason === 'input' || reason === 'clear') set({ name: v, walletCardId: undefined }); else if (reason === 'reset' && v) set({ name: v, walletCardId: options.find(o => o.value === v)?.id || undefined }); }}
-                filterOptions={o => o.filter(x => !d.name || x.toLowerCase().includes(d.name.toLowerCase()))}
-                renderInput={params => <TextField {...params} id="debt-name" label="Name" error={!!errs.name} placeholder={d.type === 'card' ? 'Pick one of your cards or type a name' : 'Type a name'} />} />
+              <SearchPick<(typeof options)[number]> free id="debt-name" label="Name" error={!!errs.name} placeholder={d.type === 'card' ? 'Pick one of your cards or type a name' : 'Type a name'} listLabel="Names to pick from"
+                value={d.name} onChange={v => set({ name: v, walletCardId: undefined })} found={options.filter(o => o.value !== d.name && !options.some(x => x.value === d.name) && o.value.toLowerCase().includes(d.name.toLowerCase())).slice(0, 4)}
+                keyOf={o => o.value} onPick={o => set({ name: o.value, walletCardId: o.id || undefined })} row={o => <ListText primary={o.label} />} />
               <Err m={errs.name} />
             </Stack>
             <Stack spacing={0.5}><NumField id="debt-balance" label="How much you owe" prefix="$" value={d.balance} onChange={v => set({ balance: v })} /><Err m={errs.balance} /></Stack>
@@ -90,7 +77,7 @@ export function DebtSheet({ open, debt, onClose, onSave, onRemindOn }: { open: b
               <Stack spacing={3}>
                 {d.type === 'card' && <NumField id="debt-limit" label="Credit limit" prefix="$" value={d.limit} onChange={v => set({ limit: v })} hint="Shows how full the card is." help={<WhatsThis slug="credit-utilization" />} />}
                 <NumField id="debt-due" label="Payment due on day of the month" suffix="(1 to 28)" min={1} max={28} value={d.dueDay} onChange={v => set({ dueDay: v == null ? null : Math.round(v) })} />
-                <FormControlLabel control={<Switch id="debt-remind" checked={d.remind && !!d.dueDay} disabled={!d.dueDay} onChange={(_, v) => set({ remind: v })} />} label="Remind me 2 days before" slotProps={{ typography: { component: 'span' } }} />
+                <Switch id="debt-remind" checked={d.remind && !!d.dueDay} disabled={!d.dueDay} onChange={(_, v) => set({ remind: v })}>Remind me 2 days before</Switch>
                 {d.type !== 'card' && <>
                   <NumField id="debt-orig" label="Amount you first borrowed" prefix="$" value={d.originalAmount} onChange={v => set({ originalAmount: v })} />
                   <NumField id="debt-term" label="Length of the loan" suffix="months" max={1200} value={d.termMonths} onChange={v => set({ termMonths: v == null ? null : Math.round(v) })} />
@@ -100,7 +87,7 @@ export function DebtSheet({ open, debt, onClose, onSave, onRemindOn }: { open: b
           </Stack>
         </form>
       </DialogContent>
-      <DialogActions sx={{ p: 2, gap: 1 }}>
+      <DialogActions style={{ padding: 16, gap: 8 }}>
         <Button onClick={onClose}>Cancel</Button>
         <Button variant="contained" onClick={submit}>{debt ? 'Save' : 'Add'}</Button>
       </DialogActions>

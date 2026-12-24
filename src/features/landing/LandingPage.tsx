@@ -1,26 +1,8 @@
 // The front page for people who are new here. One job: get them to pick a card. Everything else shows what they'd get.
 import { useMemo, useState } from 'react';
 import { Link as RouterLink } from 'react-router-dom';
-import Box from '@mui/material/Box';
-import Button from '@mui/material/Button';
-import Card from '@mui/material/Card';
-import CardContent from '@mui/material/CardContent';
-import Divider from '@mui/material/Divider';
-import Grid from '@mui/material/Grid';
-import Link from '@mui/material/Link';
-import List from '@mui/material/List';
-import ListItem from '@mui/material/ListItem';
-import ListItemButton from '@mui/material/ListItemButton';
-import ListItemIcon from '@mui/material/ListItemIcon';
-import ListItemText from '@mui/material/ListItemText';
-import Stack from '@mui/material/Stack';
-import Typography from '@mui/material/Typography';
-import CalcIcon from '@mui/icons-material/CalculateOutlined';
-import GiftIcon from '@mui/icons-material/CardGiftcardOutlined';
-import HouseIcon from '@mui/icons-material/HolidayVillageOutlined';
-import PinIcon from '@mui/icons-material/PlaceOutlined';
-import PlaneIcon from '@mui/icons-material/FlightOutlined';
-import TrendingDownIcon from '@mui/icons-material/TrendingDownOutlined';
+import { Box, Button, Card, CardContent, Divider, Grid, List, ListButton, ListIcon, ListItem, ListText, Stack, Text } from '../../ui';
+import { CalcIcon, GiftIcon, HouseIcon, PinIcon, PlaneIcon, TrendingDownIcon } from '../../ui/icons';
 import { CardLogo } from '../../components/CardLogo';
 import { CardSearch, PopularCards } from '../../components/CardChooser';
 import { LinkButton, ToggleChip } from '../../components/common';
@@ -50,16 +32,16 @@ function Demo() {
   const best = rows[0];
   return (
     <Box component="section" aria-labelledby="demo-h">
-      <Typography variant="h2" component="h2" id="demo-h" sx={{ fontSize: { xs: '1.5rem', md: '2rem' } }}>Say you have these three cards. Where are you paying?</Typography>
-      <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap', my: 2 }}>
+      <Text variant="h2" component="h2" id="demo-h">Say you have these three cards. Where are you paying?</Text>
+      <Stack direction="row" spacing={1} style={{ flexWrap: 'wrap', marginBlock: 16 }}>
         {PLACES.map(id => <ToggleChip key={id} on={at === id} onClick={() => setAt(id)}>{CATEGORY_TILES.find(t => t.id === id)?.label ?? id}</ToggleChip>)}
       </Stack>
-      <Typography aria-live="polite" data-testid="demo-answer" sx={{ fontSize: '1.125rem', mb: 2 }}>Use your <strong>{shortName(best.card)}</strong>. You get about <strong>{money100(per100(best))}</strong> back for every $100.</Typography>
-      <Card sx={{ maxWidth: 640 }}><List disablePadding aria-label="Example cards, best first">
+      <Text aria-live="polite" data-testid="demo-answer" style={{ marginBottom: 16 }}>Use your <strong>{shortName(best.card)}</strong>. You get about <strong>{money100(per100(best))}</strong> back for every $100.</Text>
+      <Card style={{ maxWidth: 640 }}><List aria-label="Example cards, best first">
         {rows.map((r, i) => (
-          <ListItem key={r.card.id} divider={i < rows.length - 1} secondaryAction={<Typography sx={{ fontWeight: i ? 400 : 700, fontVariantNumeric: 'tabular-nums' }}>{money100(per100(r))}</Typography>}>
-            <ListItemIcon sx={{ minWidth: 52 }}><CardLogo card={r.card} /></ListItemIcon>
-            <ListItemText primary={shortName(r.card)} slotProps={{ primary: { sx: { fontWeight: i ? 400 : 700, pr: 5 } } }} />
+          <ListItem key={r.card.id} divider={i < rows.length - 1} secondaryAction={<Text style={{ fontWeight: i ? 400 : 700 }}>{money100(per100(r))}</Text>}>
+            <ListIcon><CardLogo card={r.card} /></ListIcon>
+            <ListText primary={shortName(r.card)} bold={!i} />
           </ListItem>
         ))}
       </List></Card>
@@ -82,24 +64,24 @@ export default function LandingPage() {
   const auth = useAuth();
   const has = wallet.cardIds.length > 0;
   return (
-    <Stack spacing={{ xs: 6, md: 10 }} sx={{ pb: { xs: 4, md: 8 } }}>
-      <Grid container spacing={{ xs: 3, md: 8 }} sx={{ alignItems: 'center', pt: { md: 6 } }}>
+    <Stack spacing={6} style={{ paddingBottom: 32 }}>
+      <Grid container spacing={{ xs: 3, md: 8 }} style={{ alignItems: 'center', paddingTop: 48 }}>
         <Grid size={{ xs: 12, md: 7 }}>
-          <Typography variant="h1" component="h1" sx={{ fontSize: { xs: '2.25rem', md: '4rem' }, lineHeight: 1.05, letterSpacing: '-0.02em', textWrap: 'balance' }}>Make every swipe count.</Typography>
-          <Typography sx={{ fontSize: { xs: '1.0625rem', md: '1.375rem' }, mt: { xs: 1.5, md: 3 }, maxWidth: '34ch' }}>Tell us which credit cards you have. We’ll tell you which one to use, and remind you about free money they give you.</Typography>
+          <Text variant="h1" component="h1">Make every swipe count.</Text>
+          <Text style={{ marginTop: 12, maxWidth: '34ch' }}>Tell us which credit cards you have. We’ll tell you which one to use, and remind you about free money they give you.</Text>
         </Grid>
         <Grid size={{ xs: 12, md: 5 }}>
-          <Card component="section" aria-label="Get started"><CardContent sx={{ p: { md: 3 } }}>
+          <Card component="section" aria-label="Get started"><CardContent style={{ padding: 24 }}>
             <Stack spacing={2}>
-              {has ? <><Typography variant="h2" component="h2">Welcome back</Typography><LinkButton to="/" size="large" fullWidth>Go to my cards</LinkButton></> : <CardSearch />}
-              <Typography variant="body2" color="text.secondary" data-testid="page-what">Free. No sign-up. Your info stays on your phone.</Typography>
+              {has ? <><Text variant="h2" component="h2">Welcome back</Text><LinkButton to="/" size="large" fullWidth>Go to my cards</LinkButton></> : <CardSearch />}
+              <Text variant="body2" color="secondary" data-testid="page-what">Free. No sign-up. Your info stays on your phone.</Text>
               {authEnabled && !auth.user && <>
                 <Divider>or</Divider>
                 <Stack direction="row" spacing={1}>
-                  <Button component={RouterLink} to="/account" variant="outlined" fullWidth>Sign in</Button>
-                  <Button component={RouterLink} to="/account?new=1" variant="outlined" fullWidth>Create an account</Button>
+                  <Button to="/account" variant="outlined" fullWidth>Sign in</Button>
+                  <Button to="/account?new=1" variant="outlined" fullWidth>Create an account</Button>
                 </Stack>
-                <Typography variant="body2" color="text.secondary">An account is optional. It keeps your cards on all your devices.</Typography>
+                <Text variant="body2" color="secondary">An account is optional. It keeps your cards on all your devices.</Text>
               </>}
             </Stack>
           </CardContent></Card>
@@ -109,20 +91,18 @@ export default function LandingPage() {
       <Demo />
 
       <Box component="section" aria-labelledby="does-h">
-        <Typography variant="h2" component="h2" id="does-h" sx={{ fontSize: { xs: '1.5rem', md: '2rem' }, mb: 1 }}>What else it does</Typography>
-        <Grid container columnSpacing={6} component={List} aria-labelledby="does-h">
-          {DOES.map(([Icon, to, title, what]) => (
-            <Grid component={ListItem} disablePadding key={to} size={{ xs: 12, md: 6 }}><ListItemButton component={RouterLink} to={to} divider sx={{ px: 1, py: 1.5 }}>
-              <ListItemIcon><Icon color="primary" /></ListItemIcon><ListItemText primary={title} secondary={what} slotProps={{ primary: { sx: { fontWeight: 600 } } }} />
-            </ListItemButton></Grid>
+        <Text variant="h2" component="h2" id="does-h" style={{ marginBottom: 8 }}>What else it does</Text>
+        <List inset aria-labelledby="does-h">
+          {DOES.map(([Icon, to, title, what], i) => (
+            <ListItem key={to} flush divider={i < DOES.length - 1}><ListButton to={to}><ListIcon><Icon color="primary" /></ListIcon><ListText primary={title} secondary={what} bold /></ListButton></ListItem>
           ))}
-        </Grid>
-        <Link component={RouterLink} to="/more" sx={{ display: 'inline-flex', alignItems: 'center', minHeight: 44, mt: 1 }}>See every tool</Link>
+        </List>
+        <RouterLink to="/more" style={{ display: 'inline-flex', alignItems: 'center', marginTop: 8 }}>See every tool</RouterLink>
       </Box>
 
-      <Box component="section" aria-labelledby="catch-h" sx={{ maxWidth: 640 }}>
-        <Typography variant="h2" component="h2" id="catch-h" sx={{ fontSize: { xs: '1.5rem', md: '2rem' }, mb: 1 }}>What’s the catch?</Typography>
-        <Typography>There isn’t one. PerkPilot has no ads, isn’t paid by any bank, and never asks for a card number or a bank login. Your cards stay on your device unless you choose to make an account.</Typography>
+      <Box component="section" aria-labelledby="catch-h" style={{ maxWidth: 640 }}>
+        <Text variant="h2" component="h2" id="catch-h" style={{ marginBottom: 8 }}>What’s the catch?</Text>
+        <Text>There isn’t one. PerkPilot has no ads, isn’t paid by any bank, and never asks for a card number or a bank login. Your cards stay on your device unless you choose to make an account.</Text>
       </Box>
 
       {!has && <Box component="section" aria-label="Pick your cards"><PopularCards /><TellUs kind="missing-card" context="first visit">Can’t find your card? Tell us</TellUs></Box>}

@@ -22,10 +22,26 @@ function serviceWorker(): Plugin {
   };
 }
 
+/** Ionic's packages don't say they are safe to trim, so one button would pull in the whole library. They are: keep only the parts we use. */
+const trimIonic: Plugin = {
+  name: 'perkpilot-trim-ionic', enforce: 'pre', apply: 'build',
+  async resolveId(id, importer, opts) {
+    if (!/ionic|stencil/.test(id + (importer ?? '')) || id.endsWith('.css')) return null;
+    const r = await this.resolve(id, importer, { ...opts, skipSelf: true });
+    return r && /node_modules\/(@ionic|ionicons|@stencil)\//.test(r.id) && !r.id.endsWith('.css') ? { ...r, moduleSideEffects: false } : r;
+  },
+  // We always use the iPhone look, so the Android look's styles can stay out of the download.
+  transform(code, id) {
+    if (!/node_modules\/@ionic\/core\/components\//.test(id)) return null;
+    return { code: code.replace(/,md:('(?:[^'\\]|\\.)*'|"(?:[^"\\]|\\.)*")\}/g, ',md:""}'), map: null };
+  },
+};
+
 export default defineConfig({
   base: './', // works on any GitHub Pages repo path
-  plugins: [react(), serviceWorker()],
+  plugins: [trimIonic, react(), serviceWorker()],
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   worker: { format: 'es' }, // MapLibre's worker (lazy map chunk) is an ES module
-  test: { globals: true, environment: 'jsdom', setupFiles: ['./src/test/setup.ts'] },
+  // Ionic's parts draw inside a real browser only, so unit tests get plain HTML stand-ins (the e2e checks use the real ones).
+  test: { globals: true, environment: 'jsdom', setupFiles: ['./src/test/setup.ts'], alias: { '@ionic/react': fileURLToPath(new URL('./src/test/ionic.tsx', import.meta.url)) } },
 });

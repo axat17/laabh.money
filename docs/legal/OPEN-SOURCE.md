@@ -16,10 +16,10 @@ This list covers the direct dependencies declared in `package.json` as of Decemb
 | @capacitor/ios | 9.1.1 | MIT | https://capacitorjs.com |
 | @capacitor/local-notifications | 9.0.0 | MIT | https://github.com/ionic-team/capacitor-plugins |
 | @mui/material | 9.6.0 | MIT | https://mui.com |
-| @mui/icons-material (Material Design icons) | 9.6.0 | MIT (package); icons Apache-2.0 | https://mui.com/material-ui/material-icons/ |
+| @ionic/react, @ionic/core | 9.1.2 | MIT | https://ionicframework.com |
+| ionicons | 8 | MIT | https://ionic.io/ionicons |
 | @supabase/supabase-js | 2.120.0 | MIT | https://github.com/supabase/supabase-js |
 | @emotion/react and @emotion/styled | 11.x | MIT | https://emotion.sh |
-| @fontsource/figtree (Figtree typeface) | 5.3.1 | OFL-1.1 (font) | https://fontsource.org/fonts/figtree |
 | @hookform/resolvers | 7.0.12 | MIT | https://react-hook-form.com |
 | maplibre-gl | 6.21.0 | BSD-3-Clause | https://maplibre.org |
 | react-hook-form | 7.93.0 | MIT | https://react-hook-form.com |
@@ -76,10 +76,7 @@ Card facts (fees, earn rates, credits) are compiled and paraphrased from public 
 Card pictures are not part of PerkPilot and are not stored in this repository. Each is the issuer's own public image, loaded by your browser straight from the issuer's website (the address list is `public/data/card-images.json`, limited to issuer and card-network domains) and used only to identify the card. The pictures and marks in them belong to their issuers; there is no affiliation or endorsement. Delete a card's entry to stop showing its picture.
 
 ### Icons
-Icons are the Material Design icons from **@mui/icons-material** (package MIT License; icon artwork Apache License 2.0, Copyright Google LLC), https://mui.com/material-ui/material-icons/.
-
-### Figtree
-The **Figtree** typeface (Copyright 2022 The Figtree Project Authors, https://github.com/erikdkennedy/figtree) is licensed under the SIL Open Font License 1.1 and is self-hosted through `@fontsource/figtree`.
+Icons are **Ionicons** (MIT License, Copyright Ionic), https://ionic.io/ionicons.
 
 ### MapLibre GL JS and OpenFreeMap
 The optional map (after you tap "Show map") is drawn with **MapLibre GL JS** (BSD-3-Clause, https://maplibre.org) using vector tiles from **OpenFreeMap** (https://openfreemap.org).

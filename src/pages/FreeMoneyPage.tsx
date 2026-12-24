@@ -1,28 +1,7 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link as RouterLink } from 'react-router-dom';
-import Accordion from '@mui/material/Accordion';
-import AccordionDetails from '@mui/material/AccordionDetails';
-import AccordionSummary from '@mui/material/AccordionSummary';
-import Box from '@mui/material/Box';
-import Button from '@mui/material/Button';
-import MuiCard from '@mui/material/Card';
-import CardContent from '@mui/material/CardContent';
-import Collapse from '@mui/material/Collapse';
-import Chip from '@mui/material/Chip';
-import Grid from '@mui/material/Grid';
-import LinearProgress from '@mui/material/LinearProgress';
-import Link from '@mui/material/Link';
-import List from '@mui/material/List';
-import ListItem from '@mui/material/ListItem';
-import ListItemIcon from '@mui/material/ListItemIcon';
-import ListItemText from '@mui/material/ListItemText';
-import Stack from '@mui/material/Stack';
-import TextField from '@mui/material/TextField';
-import Typography from '@mui/material/Typography';
-import CalendarAddIcon from '@mui/icons-material/EventAvailable';
-import CheckIcon from '@mui/icons-material/Check';
-import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
-import NotificationsIcon from '@mui/icons-material/NotificationsActiveOutlined';
+import { Accordion, AccordionDetails, AccordionSummary, Box, Button, Card, CardContent, Chip, Grid, List, ListIcon, ListItem, Progress, SelectOption, Stack, Switch, Text, TextField } from '../ui';
+import { CalendarAddIcon, NotificationsIcon } from '../ui/icons';
 import { LinkButton, EmptyState, Page, PageHeader, Section, useToast } from '../components/common';
 import { benefitIcon } from '../components/icons';
 import { NoCardsYet } from '../components/walletUi';
@@ -34,13 +13,13 @@ import { benefitEvents, buildIcs } from '../lib/ics';
 import { debtEvents } from '../lib/debt/reminders';
 import { useNotifications } from '../lib/native/useNotifications';
 import { deadlineGroups, endsThisMonth, howOften, issuerShort, money100, moneyTitle, plainify, shortName } from '../lib/plain';
-import type { Card } from '../lib/schema';
+import type { Card as CardT } from '../lib/schema';
 import { useToday } from '../lib/useToday';
 import { useWallet } from '../lib/useWallet';
 import { useTick } from '../features/habits/useTick';
 import { UsageBar } from '../features/v5/shared';
 
-function MonthPicker({ card }: { card: Card }) {
+function MonthPicker({ card }: { card: CardT }) {
   const { actions } = useWallet();
   const today = useToday();
   const ty = Number(today.slice(0, 4));
@@ -49,15 +28,13 @@ function MonthPicker({ card }: { card: Card }) {
   const save = (mm?: string, yy?: string) => { if (mm && yy) actions.setOpenDate(card.id, `${yy}-${mm.padStart(2, '0')}-01`); };
   return (
     <Stack role="group" aria-label={`When did you get your ${shortName(card)}?`} spacing={0.5}>
-      <Typography variant="body2">When did you get this card?</Typography>
+      <Text variant="body2">When did you get this card?</Text>
       <Stack direction="row" spacing={1}>
-        <TextField select label="Month" size="small" value={m} onChange={e => { setM(e.target.value); save(e.target.value, y); }} slotProps={{ select: { native: true }, inputLabel: { shrink: true } }} sx={{ minWidth: 120 }}>
-          <option value="" disabled hidden>Month</option>
-          {Array.from({ length: 12 }, (_, i) => <option key={i} value={String(i + 1)}>{monthName(i + 1)}</option>)}
+        <TextField select label="Month" value={m} onChange={e => { setM(e.target.value); save(e.target.value, y); }} style={{ minWidth: 120 }}>
+          {Array.from({ length: 12 }, (_, i) => <SelectOption key={i} value={String(i + 1)}>{monthName(i + 1)}</SelectOption>)}
         </TextField>
-        <TextField select label="Year" size="small" value={y} onChange={e => { setY(e.target.value); save(m, e.target.value); }} slotProps={{ select: { native: true }, inputLabel: { shrink: true } }} sx={{ minWidth: 100 }}>
-          <option value="" disabled hidden>Year</option>
-          {Array.from({ length: 30 }, (_, i) => String(ty - i)).map(v => <option key={v} value={v}>{v}</option>)}
+        <TextField select label="Year" value={y} onChange={e => { setY(e.target.value); save(m, e.target.value); }} style={{ minWidth: 100 }}>
+          {Array.from({ length: 30 }, (_, i) => String(ty - i)).map(v => <SelectOption key={v} value={v}>{v}</SelectOption>)}
         </TextField>
       </Stack>
     </Stack>
@@ -80,24 +57,25 @@ function Item({ i, groupDate, onToggle }: { i: BenefitInstance; groupDate?: stri
   const how = b.enrollmentRequired ? 'Turn it on first' : 'How to use it';
   const ends = i.endDate && i.endDate < '9999' && i.endDate !== groupDate ? `ends ${prettyDate(i.endDate, false)}` : null;
   return (
-    <ListItem disableGutters divider alignItems="flex-start" sx={{ flexWrap: 'wrap', columnGap: 1 }}>
-      <ListItemIcon sx={{ minWidth: 32, mt: 1 }}><Icon /></ListItemIcon>
-      <ListItemText sx={{ flex: '1 1 0', minWidth: 0 }}
-        primary={<span data-testid="fm-item-title" style={i.used ? { textDecoration: 'line-through' } : undefined}>{title}</span>} slotProps={{ primary: { sx: { fontWeight: 600 } }, secondary: { component: 'div' } }}
-        secondary={<>
-          <div>{[shortName(card), howOften(b.period, b.resetBasis).replace(/ \(.*\)$/, ''), ends].filter(Boolean).join(', ')}</div>
-          {!i.used && <Button size="small" onClick={() => setOpen(o => !o)} aria-expanded={open} aria-controls={id} aria-label={`${how}: ${title} from ${shortName(card)}`} endIcon={<ExpandMoreIcon sx={{ transform: open ? 'rotate(180deg)' : 'none' }} />} sx={{ ml: -0.625 }}>{how}</Button>}
-        </>} />
-      {i.usedKey && <Button size="small" variant={i.used ? 'text' : 'outlined'} aria-pressed={i.used} onClick={onToggle} startIcon={i.used ? <CheckIcon /> : undefined} aria-label={`${i.used ? 'Used' : 'I used it'}: ${title} from ${shortName(card)}`} sx={{ mt: 0.75, minHeight: 40, flexShrink: 0 }}>{i.used ? 'Used — undo' : 'I used it'}</Button>}
-      {!i.usedKey && <Box sx={{ width: '100%', pl: 5, pb: 1 }}><MonthPicker card={card} /></Box>}
-      {!i.used && (
-        <Collapse in={open} id={id} unmountOnExit sx={{ width: '100%' }}>
-          <Box sx={{ pl: 5, pb: 1 }}>
-            {b.enrollmentRequired && <Typography variant="body2" color="warning.main">Needs a quick sign-up first: turn it on once in your {issuerShort(card.issuer)} app.</Typography>}
-            <Typography variant="body2">{plainify(b.howToUse ?? b.description)}</Typography>
-          </Box>
-        </Collapse>
-      )}
+    <ListItem divider>
+      <ListIcon><Icon color="primary" /></ListIcon>
+      <div>
+        <Stack direction="row" spacing={1} style={{ alignItems: 'center' }}>
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <div data-testid="fm-item-title" style={{ fontWeight: 600, textDecoration: i.used ? 'line-through' : undefined }}>{title}</div>
+            <Text variant="body2" color="secondary" component="div">{[shortName(card), howOften(b.period, b.resetBasis).replace(/ \(.*\)$/, ''), ends].filter(Boolean).join(', ')}</Text>
+          </div>
+          {i.usedKey && <Switch checked={i.used} onChange={onToggle} aria-label={`I used it: ${title} from ${shortName(card)}`} />}
+        </Stack>
+        {!i.usedKey && <MonthPicker card={card} />}
+        {!i.used && <Button size="small" onClick={() => setOpen(o => !o)} aria-expanded={open} aria-controls={id} aria-label={`${how}: ${title} from ${shortName(card)}`} style={{ marginLeft: -10 }}>{how}</Button>}
+        {!i.used && open && (
+          <div id={id}>
+            {b.enrollmentRequired && <Text variant="body2" color="warning">Needs a quick sign-up first: turn it on once in your {issuerShort(card.issuer)} app.</Text>}
+            <Text variant="body2">{plainify(b.howToUse ?? b.description)}</Text>
+          </div>
+        )}
+      </div>
     </ListItem>
   );
 }
@@ -106,7 +84,7 @@ function PhoneReminders() {
   const n = useNotifications();
   const toast = useToast();
   if (!n.supported) return null;
-  if (n.permission === 'granted') return <Typography variant="body2" color="text.secondary">Phone reminders are on. We’ll remind you a week and a day before money runs out.</Typography>;
+  if (n.permission === 'granted') return <Text variant="body2" color="secondary">Phone reminders are on. We’ll remind you a week and a day before money runs out.</Text>;
   return (
     <Button variant="outlined" startIcon={<NotificationsIcon />} disabled={n.permission === 'denied'}
       onClick={async () => { const p = await n.enable(); toast({ text: p === 'granted' ? 'Phone reminders are on.' : 'Reminders are off. You can turn them on in your phone settings.', tone: p === 'granted' ? 'success' : 'default' }); }}>
@@ -159,35 +137,35 @@ export default function FreeMoneyPage() {
   return (
     <Page>
       {header}
-      <MuiCard role="region" aria-label="Your progress"><CardContent>
+      <Card role="region" aria-label="Your progress"><CardContent>
         <Grid container spacing={{ xs: 2, md: 3 }}>
           <Grid size={{ xs: 12, md: 4 }}>
-            <Typography sx={{ fontWeight: 600 }}>Ends this month</Typography>
-            <Typography variant="h1" component="p" data-testid="ends-this-month" sx={{ color: month.left > 0 ? 'warning.main' : undefined }}>{money100(month.left)}</Typography>
-            <Typography color="text.secondary">{month.left > 0 ? `Use it before ${prettyDate(month.end, false)}.` : month.total > 0 ? 'You used all of it. Nice!' : 'Nothing runs out this month.'}</Typography>
+            <Text style={{ fontWeight: 600 }}>Ends this month</Text>
+            <Text variant="h1" component="p" data-testid="ends-this-month" style={{ color: month.left > 0 ? 'var(--app-amber)' : undefined }}>{money100(month.left)}</Text>
+            <Text color="secondary">{month.left > 0 ? `Use it before ${prettyDate(month.end, false)}.` : month.total > 0 ? 'You used all of it. Nice!' : 'Nothing runs out this month.'}</Text>
           </Grid>
           <Grid size={{ xs: 12, md: 5 }}>
-            <Typography>{left.used > 0 ? <>You’ve used <strong>{usd(left.used)}</strong> of <strong data-testid="year-total">{usd(total)}</strong> this year</> : <>Your cards give you up to <strong data-testid="year-total">{usd(total)}</strong> of free money this year</>}</Typography>
-            <LinearProgress variant="determinate" value={pct} color="success" aria-label="Free money used this year" aria-valuetext={`${usd(left.used)} of ${usd(total)}`} sx={{ mt: 1 }} />
+            <Text>{left.used > 0 ? <>You’ve used <strong>{usd(left.used)}</strong> of <strong data-testid="year-total">{usd(total)}</strong> this year</> : <>Your cards give you up to <strong data-testid="year-total">{usd(total)}</strong> of free money this year</>}</Text>
+            <Progress value={pct} color="success" aria-label="Free money used this year" aria-valuetext={`${usd(left.used)} of ${usd(total)}`} style={{ marginTop: 8 }} />
           </Grid>
           <Grid size={{ xs: 12, md: 3 }}>
-            <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>
+            <Stack spacing={1} style={{ alignItems: 'flex-start' }}>
               <Button variant="outlined" startIcon={<CalendarAddIcon />} onClick={download}>Add reminders to my calendar</Button>
               <PhoneReminders />
-              <Typography variant="body2" color="text.secondary">Your phone will remind you a week before money runs out.</Typography>
+              <Text variant="body2" color="secondary">Your phone will remind you a week before money runs out.</Text>
             </Stack>
           </Grid>
         </Grid>
-      </CardContent></MuiCard>
+      </CardContent></Card>
 
       <Stack direction="row" spacing={1.5}>
         {withMoney.length > 1 && (
-          <TextField select id="fm-card" label="Card" size="small" value={only ?? 'all'} onChange={e => setOnly(e.target.value === 'all' ? null : e.target.value)} slotProps={{ select: { native: true } }} sx={{ flex: 1, minWidth: 0, maxWidth: 260 }}>
-            <option value="all">All cards</option>{withMoney.map(c => <option key={c.id} value={c.id}>{shortName(c)}</option>)}
+          <TextField select id="fm-card" label="Card" value={only ?? 'all'} onChange={e => setOnly(e.target.value === 'all' ? null : e.target.value)} style={{ flex: 1, minWidth: 0, maxWidth: 260 }}>
+            <SelectOption value="all">All cards</SelectOption>{withMoney.map(c => <SelectOption key={c.id} value={c.id}>{shortName(c)}</SelectOption>)}
           </TextField>
         )}
-        <TextField select id="fm-lane" label="How often" size="small" value={lane ?? 'all'} onChange={e => setLane(e.target.value === 'all' ? null : (e.target.value as Lane))} slotProps={{ select: { native: true } }} sx={{ flex: 1, minWidth: 0, maxWidth: 260 }}>
-          <option value="all">All kinds</option>{LANES.filter(l => all.some(i => i.benefit.period === l.value)).map(l => <option key={l.value} value={l.value}>{l.label}</option>)}
+        <TextField select id="fm-lane" label="How often" value={lane ?? 'all'} onChange={e => setLane(e.target.value === 'all' ? null : (e.target.value as Lane))} style={{ flex: 1, minWidth: 0, maxWidth: 260 }}>
+          <SelectOption value="all">All kinds</SelectOption>{LANES.filter(l => all.some(i => i.benefit.period === l.value)).map(l => <SelectOption key={l.value} value={l.value}>{l.label}</SelectOption>)}
         </TextField>
       </Stack>
       {only && <UsageBar cardId={only} />}
@@ -196,20 +174,20 @@ export default function FreeMoneyPage() {
         const sum = g.items.filter(i => !i.used).reduce((s, i) => s + i.benefit.valueUsd, 0);
         const soon = g.date === month.end;
         return (
-          <Section key={g.key} data-testid="fm-group" title={g.label} action={sum > 0 ? <Chip size="small" variant="outlined" color={soon ? 'warning' : 'default'} label={`${money100(sum)} to use`} sx={{ mr: 1 }} /> : undefined}>
-            <List aria-label={g.label} disablePadding>{g.items.map(i => <Item key={keyOf(i)} i={i} groupDate={g.date} onToggle={() => toggle(i)} />)}</List>
+          <Section key={g.key} data-testid="fm-group" title={g.label} action={sum > 0 ? <Chip size="small" variant="outlined" color={soon ? 'warning' : 'default'} label={`${money100(sum)} to use`} style={{ marginRight: 8 }} /> : undefined}>
+            <List aria-label={g.label}>{g.items.map(i => <Item key={keyOf(i)} i={i} groupDate={g.date} onToggle={() => toggle(i)} />)}</List>
           </Section>
         );
       })}
       {open.length === 0 && inst.length === 0 && <EmptyState title="Nothing like this right now" role="status">Try another kind, or pick “All kinds”.</EmptyState>}
       {open.length === 0 && inst.length > 0 && <EmptyState title="You used everything for now. Great job!" role="status">New free money shows up here when it comes back.</EmptyState>}
       {done.length > 0 && (
-        <Accordion variant="outlined" disableGutters>
-          <AccordionSummary expandIcon={<ExpandMoreIcon />}><Typography sx={{ fontWeight: 600 }}>Done <Box component="span" sx={{ color: 'text.secondary', fontWeight: 400 }}>{done.length} used, {money100(done.reduce((s, i) => s + i.benefit.valueUsd, 0))}</Box></Typography></AccordionSummary>
-          <AccordionDetails><List aria-label="Done" disablePadding>{done.map(i => <Item key={keyOf(i)} i={i} onToggle={() => toggle(i)} />)}</List></AccordionDetails>
+        <Accordion>
+          <AccordionSummary><Text style={{ fontWeight: 600 }}>Done <Box component="span" style={{ color: 'var(--app-muted)', fontWeight: 400 }}>{done.length} used, {money100(done.reduce((s, i) => s + i.benefit.valueUsd, 0))}</Box></Text></AccordionSummary>
+          <AccordionDetails><List aria-label="Done">{done.map(i => <Item key={keyOf(i)} i={i} onToggle={() => toggle(i)} />)}</List></AccordionDetails>
         </Accordion>
       )}
-      <Typography variant="body2" color="text.secondary">Ticks start fresh when new free money arrives (for example, every month). <Link component={RouterLink} to="/calendar">See the reminders calendar</Link></Typography>
+      <Text variant="body2" color="secondary">Ticks start fresh when new free money arrives (for example, every month). <RouterLink to="/calendar">See the reminders calendar</RouterLink></Text>
     </Page>
   );
 }

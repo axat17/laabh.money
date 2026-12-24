@@ -1,18 +1,7 @@
 import { useMemo, useRef, useState } from 'react';
 import { Link as RouterLink } from 'react-router-dom';
-import Accordion from '@mui/material/Accordion';
-import AccordionDetails from '@mui/material/AccordionDetails';
-import AccordionSummary from '@mui/material/AccordionSummary';
-import Box from '@mui/material/Box';
-import Chip from '@mui/material/Chip';
-import Grid from '@mui/material/Grid';
-import Link from '@mui/material/Link';
-import Slider from '@mui/material/Slider';
-import Stack from '@mui/material/Stack';
-import ToggleButton from '@mui/material/ToggleButton';
-import ToggleButtonGroup from '@mui/material/ToggleButtonGroup';
-import Typography from '@mui/material/Typography';
-import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
+import { Accordion, AccordionDetails, AccordionSummary, Box, Button, Chip, Grid, Segment, SegmentButton, Slider, Stack, Text } from '../ui';
+
 import { EmptyState, Page, PageHeader, Section } from '../components/common';
 import { CardLogo } from '../components/CardLogo';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
@@ -43,30 +32,30 @@ function CardRow({ w, baselinePct, creditPct }: { w: WorthIt; baselinePct: numbe
   const v = VERDICT_WORDS[w.verdict];
   const name = shortName(w.card);
   const facts: [string, React.ReactNode][] = [
-    ['Yearly fee', <>{w.fee ? d(w.fee) : '$0'}{w.firstYearFree && <Typography component="span" color="text.secondary"> (free this first year)</Typography>}</>],
+    ['Yearly fee', <>{w.fee ? d(w.fee) : '$0'}{w.firstYearFree && <Text component="span" color="secondary"> (free this first year)</Text>}</>],
     [w.creditsBasis === 'used' ? 'Free money you used' : 'Free money you might use', d(w.creditsCounted)],
     [`More than a plain ${baselinePct}% card`, `${w.extraRewards >= 0 ? '+' : '-'}${d(Math.abs(w.extraRewards))}`],
     ['You get', <strong data-testid="worth-net">{w.net >= 0 ? `${d(w.net)} more than you pay` : `${d(w.net)} less than a plain card`}</strong>],
   ];
   return (
     <Section data-testid={`worth-${w.card.id}`} aria-labelledby={`w-${w.card.id}`}
-      title={<Stack direction="row" spacing={1.5} component="span" sx={{ alignItems: 'center' }}><CardLogo card={w.card} /><span id={`w-${w.card.id}`}><Link component={RouterLink} to={`/card/${w.card.id}`}>{name}</Link></span></Stack>}
-      action={<Chip size="small" variant="outlined" color={v.tone === 'yes' ? 'success' : v.tone === 'maybe' ? 'warning' : 'default'} label={v.head} sx={{ mr: 1 }} />}>
+      title={<Stack direction="row" spacing={1.5} component="span" style={{ alignItems: 'center' }}><CardLogo card={w.card} /><span id={`w-${w.card.id}`}><RouterLink to={`/card/${w.card.id}`}>{name}</RouterLink></span></Stack>}
+      action={<Chip size="small" variant="outlined" color={v.tone === 'yes' ? 'success' : v.tone === 'maybe' ? 'warning' : 'default'} label={v.head} style={{ marginRight: 8 }} />}>
       <Stack spacing={1.5}>
-        <Typography>{verdictSentence(w)}</Typography>
-        <Accordion variant="outlined" disableGutters>
-          <AccordionSummary expandIcon={<ExpandMoreIcon />}>See the numbers</AccordionSummary>
+        <Text>{verdictSentence(w)}</Text>
+        <Accordion>
+          <AccordionSummary>See the numbers</AccordionSummary>
           <AccordionDetails><Stack spacing={1.5}>
-        <Grid container spacing={1} component="dl" sx={{ m: 0 }}>
-          {facts.map(([k, val]) => <Grid key={k} size={{ xs: 12, sm: 6 }}><Typography component="dt" variant="body2" color="text.secondary">{k}</Typography><Typography component="dd" sx={{ m: 0, fontWeight: 500 }}>{val}</Typography></Grid>)}
+        <Grid container spacing={1} component="dl" style={{ margin: 0 }}>
+          {facts.map(([k, val]) => <Grid key={k} size={{ xs: 12, sm: 6 }}><Text component="dt" variant="body2" color="secondary">{k}</Text><Text component="dd" style={{ margin: 0, fontWeight: 500 }}>{val}</Text></Grid>)}
         </Grid>
-        <Typography data-testid="worth-breakeven">
+        <Text data-testid="worth-breakeven">
           {be.kind === 'covered' ? 'The free money alone pays for the yearly fee.'
             : be.kind === 'never' ? 'On the spending we looked at, this card doesn’t pay back more than a plain card, so spending more won’t cover the fee.'
             : <>To cover the fee you’d put about <strong>{d(be.usd)}</strong> a year on this card (you spend about {d(w.totalSpend)} a year in all).</>}
-        </Typography>
-            <Typography variant="h4" component="h3">How we figured this out</Typography>
-            <Box component="ul" sx={{ m: 0, pl: 2.5 }}>
+        </Text>
+            <Text variant="h4" component="h3">How we figured this out</Text>
+            <Box component="ul" style={{ margin: 0, paddingLeft: 20 }}>
               <li>We pretend all the spending on this page goes on this card: about {d(w.totalSpend)} a year. That gives about {d(w.rewards)} back.</li>
               <li>A plain card with no yearly fee that gives {baselinePct}% back on everything would give about {d(w.baseline)}. We take that away, so you only see what this card adds.</li>
               <li>Free money: {w.creditsUsed > 0 ? `you ticked off ${d(w.creditsUsed)} this year. ` : 'you haven’t ticked any off yet. '}We guess you’ll use about {creditPct}% of {d(w.creditsPossible / (creditPct / 100 || 1))} a year, which is {d(w.creditsPossible)}. We count the bigger of the two.</li>
@@ -102,26 +91,26 @@ export default function WorthItPage() {
   return (
     <Page narrow>
       {header}
-      <Typography>Based on about <strong>{usd(monthly)}</strong> a month of spending. <Link component="button" type="button" onClick={() => spendRef.current?.scrollIntoView({ block: 'start' })} sx={{ verticalAlign: 'baseline', font: 'inherit' }}>Change it</Link></Typography>
+      <Text>Based on about <strong>{usd(monthly)}</strong> a month of spending. <Button size="small" onClick={() => spendRef.current?.scrollIntoView({ block: 'start' })}>Change it</Button></Text>
       {rows.map(w => <CardRow key={w.card.id} w={w} baselinePct={baselinePct} creditPct={creditPct} />)}
-      <Box ref={spendRef} sx={{ scrollMarginTop: 72 }}><Section title="What do you spend?" description={isDefault && !draft ? 'We started with a typical amount each month. Slide to match yours.' : `About ${usd(monthly)} a month. Slide to change it.`}>
+      <Box ref={spendRef} style={{ scrollMarginTop: 72 }}><Section title="What do you spend?" description={isDefault && !draft ? 'We started with a typical amount each month. Slide to match yours.' : `About ${usd(monthly)} a month. Slide to change it.`}>
         <Stack spacing={1}>
           {simple ? SLIDERS.map(s => (
             <Box key={s.id}>
-              <Stack direction="row" sx={{ justifyContent: 'space-between' }}><Typography id={`sl-${s.id}`}>{s.label}</Typography><Typography sx={{ fontWeight: 600 }}>{usd(vals[s.id])} a month</Typography></Stack>
+              <Stack direction="row" style={{ justifyContent: 'space-between' }}><Text id={`sl-${s.id}`}>{s.label}</Text><Text style={{ fontWeight: 600 }}>{usd(vals[s.id])} a month</Text></Stack>
               <Slider min={0} max={s.max} step={s.step} value={vals[s.id]} onChange={(_, v) => set(s.id, v as number)} aria-label={`${s.label}, dollars a month`} />
             </Box>
-          )) : <Typography>We’re using the spending you entered in <Link component={RouterLink} to="/planner">Find my best card combo</Link>: about {usd(monthly)} a month.</Typography>}
+          )) : <Text>We’re using the spending you entered in <RouterLink to="/planner">Find my best card combo</RouterLink>: about {usd(monthly)} a month.</Text>}
           <Stack spacing={0.5}>
-            <Typography id="bl-label">Compare with a plain card with no yearly fee that gives back</Typography>
-            <ToggleButtonGroup exclusive aria-labelledby="bl-label" value={baselinePct} onChange={(_, v) => v && actions.setSettings({ baselinePct: v as 2 | 1.5 })} sx={{ alignSelf: 'flex-start' }}>
-              <ToggleButton value={2}>2%</ToggleButton><ToggleButton value={1.5}>1.5%</ToggleButton>
-            </ToggleButtonGroup>
+            <Text id="bl-label">Compare with a plain card with no yearly fee that gives back</Text>
+            <Segment aria-labelledby="bl-label" value={baselinePct} onChange={(_, v) => v && actions.setSettings({ baselinePct: v as 2 | 1.5 })} style={{ alignSelf: 'flex-start' }}>
+              <SegmentButton value={2}>2%</SegmentButton><SegmentButton value={1.5}>1.5%</SegmentButton>
+            </Segment>
           </Stack>
         </Stack>
       </Section></Box>
       {rows.every(r => r.fee === 0) && <EmptyState title="None of your cards has a yearly fee">That means there’s nothing to pay back. Keep them all.</EmptyState>}
-      <Typography variant="body2" color="text.secondary">These are estimates from the numbers above, not advice. Check with your bank before you close a card.</Typography>
+      <Text variant="body2" color="secondary">These are estimates from the numbers above, not advice. Check with your bank before you close a card.</Text>
     </Page>
   );
 }

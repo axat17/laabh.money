@@ -3,7 +3,7 @@
 // With --shots writes docs/screenshots/v8-*.png (deviceScaleFactor 2).
 const fs = require('fs');
 const path = require('path');
-const { launch, baseUrl, reporter, watch, seed, RAVI } = require('./lib.cjs');
+const { launch, baseUrl, reporter, watch, seed, RAVI, pick, MAIN_BUTTON } = require('./lib.cjs');
 const BASE = baseUrl();
 const SHOTS = process.argv.includes('--shots');
 const OUT = path.join(__dirname, '..', 'docs', 'screenshots');
@@ -15,18 +15,18 @@ const NEW_ROUTES = ['/buy-a-home', '/calculators', '/calculators/rent-or-buy', '
 
 async function visibleText(page) {
   return page.evaluate(() => {
-    const out = []; const main = document.querySelector('main');
+    const out = []; const main = document.querySelector('#main');
     const tw = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
     for (let n; (n = tw.nextNode());) {
       const e = n.parentElement;
-      if (e.closest('.sr-only, [aria-hidden=true], .MuiCollapse-hidden') || (e.closest('details') && !e.closest('summary'))) continue;
+      if (e.closest('.sr-only, [aria-hidden=true], .accordion-collapsed [slot=content], .accordion-collapsing [slot=content]') || (e.closest('details') && !e.closest('summary'))) continue;
       if (e.getBoundingClientRect().width) out.push(n.textContent);
     }
     return out.join(' ');
   });
 }
-const pickLane = async (page, name) => { await page.locator('#fm-lane').selectOption({ label: name }); };
-const primaryCount = page => page.locator('main .MuiButton-contained').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
+const pickLane = async (page, name) => { await pick(page, page.locator('#fm-lane'), name); };
+const primaryCount = page => page.locator(MAIN_BUTTON).evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
 async function axe(page, label) {
   await page.addScriptTag({ content: AXE });
   // Freeze colour transitions so axe never samples a half-faded colour (CI is slower than local).
@@ -52,8 +52,8 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
   {
     const { ctx, page } = await mk({ width: 390, height: 844 }, null);
     for (const r of NEW_ROUTES) {
-      await page.goto(url(r)); await page.locator('main h1').first().waitFor();
-      const asks = /Add a card to see this/.test(await page.locator('main').innerText());
+      await page.goto(url(r)); await page.locator('#main h1').first().waitFor();
+      const asks = /Add a card to see this/.test(await page.locator('#main').innerText());
       if (/^\/(buy-a-home|calculators)/.test(r)) ok(!asks, `${r}: works with no cards`);
       else ok(asks, `${r}: "Add a card to see this" with no cards`);
     }
@@ -78,6 +78,7 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     ok(bars.length >= 2 && bars.every(b => /^\$\d+\.\d\d$/.test(b.trim())), `which card: every card shown in dollars on $250 (${bars.join(', ')})`);
     ok(await primaryCount(page) === 0, 'which card: no filled button');
     await page.getByLabel(/How much are you spending/).fill('');
+    await page.getByTestId('answer-purchase').waitFor({ state: 'detached' }).catch(() => {});
     ok(!(await page.getByTestId('answer-purchase').count()), 'which card: clearing the amount goes back');
 
     // 2. Is my card worth it?
@@ -86,29 +87,29 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     const t = await page.getByTestId('worth-amex-gold').innerText();
     ok(/Keep it|Think about it|Look at a cheaper card/.test(t), 'worth it: a plain verdict for Amex Gold');
     await page.getByTestId('worth-amex-gold').getByRole('button', { name: 'See the numbers' }).click(); await page.waitForTimeout(350);
-    ok(!/--\$/.test(await page.locator('main').innerText()), 'worth it: no double minus');
+    ok(!/--\$/.test(await page.locator('#main').innerText()), 'worth it: no double minus');
     ok(/To cover the fee|pays for the yearly fee|doesn’t pay back more/.test(await page.getByTestId('worth-amex-gold').getByTestId('worth-breakeven').innerText()), 'worth it: break-even line');
     ok(await page.getByRole('slider').count() === 5, 'worth it: 5 spending sliders when nothing is saved');
     const net0 = await page.getByTestId('worth-amex-gold').getByTestId('worth-net').innerText();
     await page.getByRole('slider', { name: /Restaurants/ }).focus();
-    await page.keyboard.press('End');
+    for (let i = 0; i < 5; i++) await page.keyboard.press('ArrowRight');
     await page.waitForTimeout(150);
     ok((await page.getByTestId('worth-amex-gold').getByTestId('worth-net').innerText()) !== net0, 'worth it: sliding spending changes the answer');
-    await page.getByText('1.5%', { exact: true }).click();
-    ok(/plain card with no yearly fee that gives 1.5% back/.test(await page.locator('main').innerText()), 'worth it: assumptions shown (1.5% baseline)');
+    await page.locator('ion-segment-button', { hasText: '1.5%' }).click();
+    ok(/plain card with no yearly fee that gives 1.5% back/.test(await page.locator('#main').innerText()), 'worth it: assumptions shown (1.5% baseline)');
     ok(await primaryCount(page) === 0, 'worth it: no filled button');
     await shot(page, `worth-it-${tag}`);
 
     // 3. Usage tracker: tick, see it on Card page / Free money / Home, undo
     await page.goto(url('/free-money'));
-    await page.getByRole('button', { name: /^I used it: .*Uber/ }).first().click();
+    await page.getByRole('switch', { name: /^I used it: .*Uber/ }).first().click();
     await page.locator('.toast').first().waitFor();
     await page.goto(url('/card/amex-platinum'));
     ok(/You used \$15 of \$/.test(await page.getByTestId('card-usage').innerText()), 'usage: card page says "You used $15 of $…"');
     await page.goto(url('/'));
     ok(/You used \$\d+ of \$[\d,]+/.test(await page.getByTestId('year-usage').first().innerText()), 'usage: Home shows the yearly bar');
     await page.goto(url('/free-money'));
-    ok(/You’ve used \$\d+/.test(await page.getByRole('region', { name: 'Your progress' }).innerText()), 'usage: Free money summary');
+    ok(/You’ve used \$\d+/.test(await page.locator('[aria-label="Your progress"]').innerText()), 'usage: Free money summary');
     // lanes
     await pickLane(page, 'Every month');
     const lane = await page.getByTestId('fm-group').first().innerText();
@@ -117,13 +118,13 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     ok(!/every month/.test(await page.getByTestId('fm-group').first().innerText()), 'free money: "Once a year" lane filters');
     await pickLane(page, 'All kinds');
     // undo
-    await page.getByRole('button', { name: /^Used — undo|^Used: .*Uber/ }).first().click().catch(async () => { await page.getByText('Done').first().click(); await page.getByRole('button', { name: /^Used/ }).first().click(); });
+    await page.getByRole('button', { name: /^Done/ }).click(); await page.getByRole('switch', { name: /Uber/, checked: true }).first().click();
     await page.waitForTimeout(150);
     await page.goto(url('/card/amex-platinum'));
     ok(/Up to \$/.test(await page.getByTestId('card-usage').innerText()), 'usage: undo removes it again');
     await page.goto(url('/free-money'));
-    ok(await page.getByRole('button', { name: /^I used it: .*Uber/ }).first().isVisible(), 'usage: item is back to "I used it"');
-    await page.getByRole('button', { name: /^I used it: .*Uber/ }).first().click();
+    ok(await page.getByRole('switch', { name: /^I used it: .*Uber/ }).first().isVisible(), 'usage: item is back to "I used it"');
+    await page.getByRole('switch', { name: /^I used it: .*Uber/ }).first().click();
     await page.waitForTimeout(150);
 
     // 4. Home to-do, weekly check-in, progress, score
@@ -153,7 +154,7 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     ok(await page.getByText(`Question 1 of ${total}`).isVisible() && await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('perkpilot.v1')).used).length) === 1, 'check-in: Back takes the answer away');
     for (let n = 0; n < total; n++) { await page.waitForTimeout(400); await page.getByRole('button', { name: n ? 'Not yet' : 'Yes, I used it' }).click(); }
     await page.getByTestId('check-in-done').waitFor();
-    ok(/You ticked off \$\d+/.test(await page.locator('main').innerText()) && await page.getByText('Still to use').isVisible(), 'check-in: ends with what you ticked off and what is left');
+    ok(/You ticked off \$\d+/.test(await page.locator('#main').innerText()) && await page.getByText('Still to use').isVisible(), 'check-in: ends with what you ticked off and what is left');
     await shot(page, `check-in-done-${tag}`);
     await page.getByRole('link', { name: 'Go to Home' }).click();
     await page.getByTestId('checked-in').waitFor();
@@ -162,7 +163,7 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     ok(true, 'home: check-in survives a reload');
     await page.goto(url('/progress'));
     await page.getByTestId('milestones').waitFor();
-    ok(await page.getByTestId('milestones').locator('title', { hasText: 'Done' }).count() >= 2, 'progress: milestones earned');
+    ok(await page.getByTestId('milestones').getByText(', done').count() >= 2, 'progress: milestones earned');
     ok(await page.getByTestId('year-look').isVisible(), 'progress: the year so far');
     await shot(page, `progress-${tag}`);
     await page.getByRole('switch', { name: /Show the check-in/ }).click();
@@ -185,7 +186,7 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
       await page.goto(url('/which-card/dining'));
       const box = await page.getByRole('heading', { name: /Use your/ }).boundingBox();
       ok(box.y > 0 && box.y < 500, `which card: the answer shows without scrolling (${Math.round(box.y)}px)`);
-      const tabs = await page.locator('.MuiBottomNavigationAction-label').evaluateAll(els => els.map(e => e.getBoundingClientRect().height));
+      const tabs = await page.locator('ion-tab-button ion-label').evaluateAll(els => els.map(e => e.getBoundingClientRect().height));
       ok(Math.max(...tabs) < 24, 'tabs: every label stays on one line');
     }
     await page.goto(url('/free-money'));
@@ -196,7 +197,7 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     // 5. More you can get
     await page.goto(url('/more-to-get'));
     await page.getByText('Free money you haven’t used yet').waitFor();
-    const m = await page.locator('main').innerText();
+    const m = await page.locator('#main').innerText();
     ok(/waiting on your/.test(m) && /A better card for the job/.test(m) && /Two cards, same thing/.test(m) && /Cards that are resting/.test(m), 'more to get: four friendly sections');
     ok(await page.getByText(/Uber money on 2 of your cards|Uber money/).first().isVisible(), 'more to get: overlap of Uber money on Amex Platinum + Gold');
     await shot(page, `more-to-get-${tag}`);
@@ -206,7 +207,8 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     await page.getByTestId('report-net').waitFor();
     const used = (await page.getByTestId('report-used').innerText()).split('\n').pop();
     ok(/^\$\d+/.test(used), `report: month view credits used (${used})`);
-    await page.getByText('By year', { exact: true }).click();
+    await page.locator('ion-segment-button', { hasText: 'By year' }).click();
+    await page.locator('[aria-label^="Report for"]').filter({ hasText: /\d{4}/ }).waitFor(); await page.waitForTimeout(300);
     const hero = (await page.getByRole('region', { name: /^Report for/ }).innerText()).split('\n')[0];
     ok(/\d{4}/.test(hero) && !/January|February|March|April|May|June|July|August|September|October|November|December/.test(hero), 'report: year view');
     ok(/\$\d/.test(await page.getByTestId('report-fees').innerText()), 'report: fees paid shown');
@@ -214,8 +216,10 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
     await page.evaluate(() => { window.__printed = 0; window.print = () => { window.__printed++; }; });
     await page.getByRole('button', { name: /Print or save as PDF/ }).click();
     ok(await page.evaluate(() => window.__printed) === 1, 'report: Print / save as PDF calls window.print()');
+    const pages = ((await page.pdf({ format: 'Letter' })).toString('latin1').match(/\/Type \/Page\b/g) || []).length;
+    ok(pages >= 1 && pages <= 6, `report: the whole report prints (${pages} pages)`);
     await page.emulateMedia({ media: 'print' });
-    ok(await page.locator('nav[aria-label=Main]').first().evaluate(e => getComputedStyle(e).display) === 'none' && await page.locator('.no-print').first().evaluate(e => getComputedStyle(e).display) === 'none', 'report: print view hides the app bars and buttons');
+    ok(await page.locator('ion-header').last().evaluate(e => getComputedStyle(e).display) === 'none' && await page.locator('.no-print').first().evaluate(e => getComputedStyle(e).display) === 'none', 'report: print view hides the app bars and buttons');
     await page.emulateMedia({ media: 'screen' });
     ok(await primaryCount(page) === 1, 'report: exactly one filled button');
     await shot(page, `report-${tag}`);
@@ -255,7 +259,7 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
 
     // all new routes: plain words, one primary, no horizontal scroll
     for (const r of NEW_ROUTES) {
-      await page.goto(url(r)); await page.locator('main h1').first().waitFor(); await page.waitForTimeout(150);
+      await page.goto(url(r)); await page.locator('#main h1').first().waitFor(); await page.waitForTimeout(150);
       const bad = [...new Set((await visibleText(page)).match(BANNED) || [])];
       ok(bad.length === 0, `${tag} ${r}: plain words${bad.length ? ' — found ' + bad.join(', ') : ''}`);
       ok(await primaryCount(page) <= 1, `${tag} ${r}: at most one filled button`);
@@ -267,8 +271,8 @@ const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: pa
   {
     const { ctx, page } = await mk({ width: 320, height: 700 }, RAVI);
     for (const r of ['/', '/which-card/dining', '/free-money', '/card/amex-gold', '/bonuses', ...NEW_ROUTES]) {
-      await page.goto(url(r)); await page.locator('main h1').first().waitFor(); await page.waitForTimeout(200);
-      const w = await page.evaluate(() => ({ s: document.documentElement.scrollWidth, c: document.documentElement.clientWidth }));
+      await page.goto(url(r)); await page.locator('#main h1').first().waitFor(); await page.waitForTimeout(200);
+      const w = await page.evaluate(() => ({ s: (m => innerWidth + Math.max(0, m.scrollWidth - m.clientWidth))(document.querySelector('#main')), c: document.documentElement.clientWidth }));
       ok(w.s <= w.c, `320px ${r}: no overflow (${w.s} <= ${w.c})`);
     }
     await ctx.close();

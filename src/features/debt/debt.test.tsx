@@ -104,7 +104,7 @@ describe('My debts', () => {
 describe('Payoff plan', () => {
   it('asks to add debts first when there are none', () => {
     mount(<PayoffPage />);
-    expect(screen.getByRole('link', { name: 'Add what you owe' }).getAttribute('href')).toBe('/debts');
+    expect(screen.getByRole('link', { name: 'Add what you owe' }).getAttribute('href')).toBe('#/debts');
   });
   it('recommends avalanche, shows debt-free time, three ways, order, and the $100 what-if', () => {
     mount(<PayoffPage />, [visa, loan]);
@@ -171,7 +171,7 @@ describe('Learn', () => {
     mount(<LearnPage />, [], '/learn/minimum-payment-trap');
     expect(screen.getByRole('heading', { name: 'The minimum payment trap' })).toBeTruthy();
     const before = screen.getByLabelText('Try it').textContent;
-    fireEvent.keyDown(screen.getAllByRole('slider')[2], { key: 'End', keyCode: 35 });
+    fireEvent.change(screen.getAllByRole('slider')[2], { target: { value: 200 } });
     expect(screen.getByLabelText('Try it').textContent).not.toBe(before);
     expect(screen.getByText('This is general information, not financial advice.')).toBeTruthy();
   });
@@ -182,6 +182,6 @@ describe('Home card', () => {
   it('shows "Debt-free in …" with a link to the plan', () => {
     mount(<DebtHomeCard />, [visa, loan]);
     expect(screen.getByText(/Debt-free in \d+ yrs?/)).toBeTruthy();
-    expect(screen.getByRole('link').getAttribute('href')).toBe('/payoff');
+    expect(screen.getByRole('link').getAttribute('href')).toBe('#/payoff');
   });
 });

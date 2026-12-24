@@ -1,15 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import Box from '@mui/material/Box';
-import Button from '@mui/material/Button';
-import FormControlLabel from '@mui/material/FormControlLabel';
-import Grid from '@mui/material/Grid';
-import Radio from '@mui/material/Radio';
-import RadioGroup from '@mui/material/RadioGroup';
-import Stack from '@mui/material/Stack';
-import Switch from '@mui/material/Switch';
-import Typography from '@mui/material/Typography';
-import AddIcon from '@mui/icons-material/Add';
+import { Box, Button, Grid, Radio, RadioGroup, Stack, Switch, Text } from '../../ui';
+import { AddIcon } from '../../ui/icons';
 import { Details, LinkButton, Page, PageHeader, Section, useToast } from '../../components/common';
 import { amortize, carLoan, homeLoan, payoffTime, personalLoan, studentLoan, withExtra, type Amortization } from '../../lib/debt/amortization';
 import { money, monthYear, monthsPlain, round2 } from '../../lib/debt/money';
@@ -76,8 +68,8 @@ export default function LoansPage() {
   return (
     <Page narrow>
       <PageHeader title="Loan calculator" what="See what a loan really costs. Nothing you type leaves this device." />
-      <RadioGroup row aria-label="Kind of loan" value={kind} onChange={(_, v) => { setKind(v as Kind); setCmp(false); setCmpTerm(null); setExtra(0); }} sx={{ gap: 1 }}>
-        {([['home', 'Home'], ['car', 'Car'], ['personal', 'Personal'], ['student', 'Student'], ['card', 'Card']] as const).map(([v, l]) => <FormControlLabel key={v} value={v} control={<Radio />} label={l} />)}
+      <RadioGroup aria-label="Kind of loan" value={kind} onChange={(_, v) => { setKind(v as Kind); setCmp(false); setCmpTerm(null); setExtra(0); }} style={{ gap: 8 }}>
+        {([['home', 'Home'], ['car', 'Car'], ['personal', 'Personal'], ['student', 'Student'], ['card', 'Card']] as const).map(([v, l]) => <Radio key={v} value={v}>{l}</Radio>)}
       </RadioGroup>
 
       {kind === 'card' ? <CardPayoff s={card} set={setCard} /> : (
@@ -88,14 +80,14 @@ export default function LoansPage() {
               {kind === 'car' && <CarInputs s={car} set={setCar} />}
               {kind === 'personal' && <PerInputs s={per} set={setPer} />}
               {kind === 'student' && <StuInputs s={stu} set={setStu} />}
-              <FormControlLabel control={<Switch id="cmp" checked={cmp} onChange={(_, v) => setCmp(v)} />} label="Compare with another length" sx={{ justifyContent: 'space-between', ml: 0 }} labelPlacement="start" />
+              <Switch id="cmp" checked={cmp} onChange={(_, v) => setCmp(v)}>Compare with another length</Switch>
               {cmp && <NumField id="cmp-term" label="Other length" suffix={unit} min={1} max={unit === 'years' ? 40 : 120} value={alt} onChange={setCmpTerm} />}
             </Stack>
           </Section>
           {a && <Results a={a} b={b} labelA={`${term} ${unit}`} labelB={`${alt} ${unit}`} extra={extra} setExtra={setExtra} apr={a.apr} />}
         </>
       )}
-      <Typography variant="body2" color="text.secondary">Estimates only, not financial advice. We use the standard loan formula, with interest added each month. Your lender’s numbers may differ a little. We never connect to a lender or ask for account numbers.</Typography>
+      <Text variant="body2" color="secondary">Estimates only, not financial advice. We use the standard loan formula, with interest added each month. Your lender’s numbers may differ a little. We never connect to a lender or ask for account numbers.</Text>
     </Page>
   );
 }
@@ -114,7 +106,7 @@ function Results({ a, b, labelA, labelB, extra, setExtra, apr }: { a: Result; b:
   const one = (r: Result, label?: string) => (
     <Stack spacing={3}>
       <Box aria-live="polite" aria-atomic="true">
-        <Big size="hero" label={label ? `Your payment · ${label}` : 'Your payment'} value={<>{money(r.payment, true)} <Typography component="span" sx={{ fontWeight: 400 }}>{r.paymentLabel}</Typography></>} extra={r.breakdown && <Typography color="text.secondary">{r.breakdown}</Typography>} />
+        <Big size="hero" label={label ? `Your payment · ${label}` : 'Your payment'} value={<>{money(r.payment, true)} <Text component="span" style={{ fontWeight: 400 }}>{r.paymentLabel}</Text></>} extra={r.breakdown && <Text color="secondary">{r.breakdown}</Text>} />
       </Box>
       <Grid container spacing={2}>
         {([['Total interest', money(r.totalInterest)], ['Total you pay', money(r.totalCost)], ['Paid off in', monthYear(now, r.months)], ['Length', monthsPlain(r.months)]] as const).map(([l, v]) => <Grid key={l} size={6}><Big size="mid" label={l} value={v} /></Grid>)}
@@ -125,7 +117,7 @@ function Results({ a, b, labelA, labelB, extra, setExtra, apr }: { a: Result; b:
     <>
       <Section>
         {b ? <Grid container spacing={3}><Grid size={{ xs: 12, sm: 6 }}>{one(a, labelA)}</Grid><Grid size={{ xs: 12, sm: 6 }}>{one(b, labelB)}</Grid></Grid> : one(a)}
-        {b && <Typography sx={{ mt: 3 }}>{labelB} {b.totalInterest < a.totalInterest ? `costs ${money(a.totalInterest - b.totalInterest)} less in interest` : `costs ${money(b.totalInterest - a.totalInterest)} more in interest`}, with a payment that is {money(Math.abs(b.payment - a.payment), true)} {b.payment > a.payment ? 'higher' : 'lower'}.</Typography>}
+        {b && <Text style={{ marginTop: 24 }}>{labelB} {b.totalInterest < a.totalInterest ? `costs ${money(a.totalInterest - b.totalInterest)} less in interest` : `costs ${money(b.totalInterest - a.totalInterest)} more in interest`}, with a payment that is {money(Math.abs(b.payment - a.payment), true)} {b.payment > a.payment ? 'higher' : 'lower'}.</Text>}
       </Section>
       <Section title="Where the money goes">
         <Donut label={`Where the money goes: ${a.parts.map(p => `${p.label} ${money(p.value)}`).join(', ')}`} parts={a.parts.map(p => ({ ...p, color: colors[p.kind], text: money(p.value) }))} />
@@ -133,14 +125,14 @@ function Results({ a, b, labelA, labelB, extra, setExtra, apr }: { a: Result; b:
       <Section>
         <Stack spacing={2}>
           <ExtraSlider id="loan-extra" label="Pay extra each month" value={extra} onChange={setExtra} max={1000} step={25} />
-          <Typography aria-live="polite" sx={{ fontVariantNumeric: 'tabular-nums' }}>
-            {fast && fast.monthsSaved > 0 ? <>Pay {money(extra)} more a month and you save <strong>{money(fast.interestSaved)}</strong> and finish <strong>{monthsPlain(fast.monthsSaved)}</strong> sooner.</> : <Box component="span" sx={{ color: 'text.secondary' }}>Try an amount to see how much you could save.</Box>}
-          </Typography>
+          <Text aria-live="polite">
+            {fast && fast.monthsSaved > 0 ? <>Pay {money(extra)} more a month and you save <strong>{money(fast.interestSaved)}</strong> and finish <strong>{monthsPlain(fast.monthsSaved)}</strong> sooner.</> : <Box component="span" style={{ color: 'var(--app-muted)' }}>Try an amount to see how much you could save.</Box>}
+          </Text>
         </Stack>
       </Section>
-      <Stack spacing={1} sx={{ alignItems: 'stretch' }}>
+      <Stack spacing={1} style={{ alignItems: 'stretch' }}>
         <Button variant="contained" size="large" startIcon={<AddIcon />} onClick={addToDebts}>Add this to My debts</Button>
-        <LinkButton to="/learn/what-is-amortization" variant="text" sx={{ alignSelf: 'center' }}>Why is so much of the first payments interest?</LinkButton>
+        <LinkButton to="/learn/what-is-amortization" variant="text" style={{ alignSelf: 'center' }}>Why is so much of the first payments interest?</LinkButton>
       </Stack>
       <Details title="Show every payment"><AmortTable s={a.schedule} now={now} /></Details>
     </>
@@ -227,16 +219,16 @@ function CardPayoff({ s, set }: { s: CardS; set: (s: CardS) => void }) {
       </Section>
       <Section>
         <Box aria-live="polite" aria-atomic="true">
-          {bal <= 0 ? <Typography color="text.secondary">Enter what you owe.</Typography> : r ? (
+          {bal <= 0 ? <Text color="secondary">Enter what you owe.</Text> : r ? (
             <Stack spacing={3}>
-              <Big size="hero" label="You’d be paid off in" value={monthsPlain(r.months)} extra={<Typography>{monthYear(now, r.months)}</Typography>} />
+              <Big size="hero" label="You’d be paid off in" value={monthsPlain(r.months)} extra={<Text>{monthYear(now, r.months)}</Text>} />
               <Grid container spacing={2}><Grid size={6}><Big size="mid" label="Total interest" value={money(r.totalInterest)} /></Grid><Grid size={6}><Big size="mid" label="Total you pay" value={money(bal + r.totalInterest)} /></Grid></Grid>
-              <Typography color="text.secondary">Paying more each month shortens this a lot. <WhatsThis slug="minimum-payment-trap" /></Typography>
+              <Text color="secondary">Paying more each month shortens this a lot. <WhatsThis slug="minimum-payment-trap" /></Text>
             </Stack>
           ) : (
             <Stack spacing={1}>
-              <Typography sx={{ fontWeight: 600, color: 'warning.main' }} role="alert">That payment is not enough.</Typography>
-              <Typography>Interest alone is {money(interest, true)} a month. You need to pay more than that, for example {money(Math.ceil(interest + 1))}, for the balance to go down.</Typography>
+              <Text style={{ fontWeight: 600, color: 'var(--app-amber)' }} role="alert">That payment is not enough.</Text>
+              <Text>Interest alone is {money(interest, true)} a month. You need to pay more than that, for example {money(Math.ceil(interest + 1))}, for the balance to go down.</Text>
             </Stack>
           )}
         </Box>

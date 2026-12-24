@@ -1,12 +1,7 @@
 // Small pieces shared by the v5 pages (worth it, more to get, report, subscriptions) and Home / Card page.
 import { useMemo } from 'react';
 import { Link as RouterLink } from 'react-router-dom';
-import Box from '@mui/material/Box';
-import CircularProgress from '@mui/material/CircularProgress';
-import LinearProgress from '@mui/material/LinearProgress';
-import Link from '@mui/material/Link';
-import Stack from '@mui/material/Stack';
-import Typography from '@mui/material/Typography';
+import { Box, Progress, Stack, Text } from '../../ui';
 import { Section } from '../../components/common';
 import { useOwnedCards, useValuationCtx } from '../../components/walletUi';
 import { useData } from '../../lib/data';
@@ -33,18 +28,18 @@ export function UsageBar({ cardId }: { cardId?: string }) {
   const year = today.slice(0, 4);
   return (
     <Box data-testid={cardId ? 'card-usage' : 'year-usage'}>
-      <Typography>{u.used > 0 ? <>You used <strong>{usd(u.used)}</strong> of <strong>{usd(u.total)}</strong> {cardId ? 'of its free money ' : ''}this year</> : <>Up to <strong>{usd(u.total)}</strong> of free money {cardId ? 'on this card ' : ''}to use in {year}</>}</Typography>
-      <LinearProgress variant="determinate" value={u.pct} color="success" aria-label={`Free money used in ${year}`} aria-valuetext={`${usd(u.used)} of ${usd(u.total)}`} sx={{ mt: 1 }} />
+      <Text>{u.used > 0 ? <>You used <strong>{usd(u.used)}</strong> of <strong>{usd(u.total)}</strong> {cardId ? 'of its free money ' : ''}this year</> : <>Up to <strong>{usd(u.total)}</strong> of free money {cardId ? 'on this card ' : ''}to use in {year}</>}</Text>
+      <Progress value={u.pct} color="success" aria-label={`Free money used in ${year}`} aria-valuetext={`${usd(u.used)} of ${usd(u.total)}`} style={{ marginTop: 8 }} />
     </Box>
   );
 }
 
 function ScoreRing({ score, band }: { score: number; band: string }) {
   return (
-      <Box sx={{ position: 'relative', display: 'inline-flex' }} role="progressbar" aria-valuenow={score} aria-valuemin={0} aria-valuemax={100} aria-label={`Score ${score} out of 100: ${band}`}>
-        <CircularProgress variant="determinate" value={score} size={80} aria-hidden="true" />
-        <Typography variant="h2" component="span" aria-hidden="true" sx={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{score}</Typography>
-      </Box>
+    <div role="progressbar" aria-valuenow={score} aria-valuemin={0} aria-valuemax={100} aria-label={`Score ${score} out of 100: ${band}`} style={{ width: 88, flex: 'none', textAlign: 'center' }}>
+      <Text variant="h1" component="div" aria-hidden="true">{score}</Text>
+      <Progress value={score} color="success" aria-hidden="true" />
+    </div>
   );
 }
 
@@ -60,30 +55,30 @@ export function ScorePanel({ compact }: { compact?: boolean }) {
   // Home already shows the free money to use, so suggest something else there.
   const first = s.improvements.find(i => i.id !== 'credits') ?? s.improvements[0];
   if (compact) return (
-    <Section title="Your card score" data-testid="wallet-score" action={<Link component={RouterLink} to="/report" sx={{ mr: 1 }}>See why</Link>}>
-      <Stack direction="row" spacing={2} sx={{ alignItems: 'center' }}>
+    <Section title="Your card score" data-testid="wallet-score" action={<RouterLink to="/report" style={{ marginRight: 8 }}>See why</RouterLink>}>
+      <Stack direction="row" spacing={2} style={{ alignItems: 'center' }}>
         <ScoreRing score={s.score} band={s.band} />
-        <Box><Typography sx={{ fontWeight: 600 }}>{s.band}</Typography><Link component={RouterLink} to={first.to}>{first.text}</Link></Box>
+        <Box><Text style={{ fontWeight: 600 }}>{s.band}</Text><RouterLink to={first.to}>{first.text}</RouterLink></Box>
       </Stack>
     </Section>
   );
   return (
     <Section title="Your card score" description="A friendly 0 to 100 check-up of how well your cards work for you." data-testid="wallet-score">
       <Stack spacing={1.5}>
-        <Stack direction="row" spacing={2} sx={{ alignItems: 'center' }}>
+        <Stack direction="row" spacing={2} style={{ alignItems: 'center' }}>
           <ScoreRing score={s.score} band={s.band} />
-          <Box><Typography sx={{ fontWeight: 600 }}>{s.band}</Typography><Typography color="text.secondary">{s.summary}</Typography></Box>
+          <Box><Text style={{ fontWeight: 600 }}>{s.band}</Text><Text color="secondary">{s.summary}</Text></Box>
         </Stack>
         {s.parts.filter(p => p.applies).map(p => (
           <Box key={p.id}>
-            <Stack direction="row" sx={{ justifyContent: 'space-between' }}><Typography>{p.label}</Typography><Typography>{Math.round(p.value * 100)}%</Typography></Stack>
-            <LinearProgress variant="determinate" value={Math.round(p.value * 100)} aria-label={p.label} />
-            <Typography variant="caption" color="text.secondary">{p.words}</Typography>
+            <Stack direction="row" style={{ justifyContent: 'space-between' }}><Text>{p.label}</Text><Text>{Math.round(p.value * 100)}%</Text></Stack>
+            <Progress value={Math.round(p.value * 100)} aria-label={p.label} />
+            <Text variant="caption" color="secondary">{p.words}</Text>
           </Box>
         ))}
         <Box>
-          <Typography sx={{ fontWeight: 600 }}>3 ways to make it better</Typography>
-          <Box component="ol" sx={{ m: 0, mt: 0.5, pl: 2.5 }}>{s.improvements.map(i => <li key={i.id}><Link component={RouterLink} to={i.to}>{i.text}</Link></li>)}</Box>
+          <Text style={{ fontWeight: 600 }}>3 ways to make it better</Text>
+          <Box component="ol" style={{ margin: 0, marginTop: 4, paddingLeft: 20 }}>{s.improvements.map(i => <li key={i.id}><RouterLink to={i.to}>{i.text}</RouterLink></li>)}</Box>
         </Box>
       </Stack>
     </Section>

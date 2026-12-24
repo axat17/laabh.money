@@ -1,40 +1,12 @@
 // #/admin — the owner's back office (docs/ADMIN.md). Shown only when admin_status() answers; everyone else sees
 // "Page not found" and there is no link to it anywhere. Postgres checks every read and write again (RLS + RPCs).
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import Alert from '@mui/material/Alert';
-import Box from '@mui/material/Box';
-import Button, { type ButtonProps } from '@mui/material/Button';
-import Card from '@mui/material/Card';
-import CardContent from '@mui/material/CardContent';
-import Chip from '@mui/material/Chip';
-import Dialog from '@mui/material/Dialog';
-import DialogActions from '@mui/material/DialogActions';
-import DialogContent from '@mui/material/DialogContent';
-import DialogTitle from '@mui/material/DialogTitle';
-import Drawer from '@mui/material/Drawer';
-import Grid from '@mui/material/Grid';
-import IconButton from '@mui/material/IconButton';
-import LinearProgress from '@mui/material/LinearProgress';
-import Link from '@mui/material/Link';
-import List from '@mui/material/List';
-import ListItem from '@mui/material/ListItem';
-import Stack from '@mui/material/Stack';
-import Tab from '@mui/material/Tab';
-import Table from '@mui/material/Table';
-import TableBody from '@mui/material/TableBody';
-import TableCell from '@mui/material/TableCell';
-import TableContainer from '@mui/material/TableContainer';
-import TableHead from '@mui/material/TableHead';
-import TablePagination from '@mui/material/TablePagination';
-import TableRow from '@mui/material/TableRow';
-import Tabs from '@mui/material/Tabs';
-import TextField from '@mui/material/TextField';
-import Typography from '@mui/material/Typography';
-import CloseIcon from '@mui/icons-material/Close';
+import { Alert, Box, Button, Card, CardContent, Chip, Dialog, DialogActions, DialogContent, DialogTitle, Grid, List, ListItem, Segment, SegmentButton, Stack, Table, Text, TextField, SelectOption } from '../../ui';
+
 import { Page, PageHeader, Section, useToast } from '../../components/common';
 import { useAuth } from '../../lib/auth';
 import { useData } from '../../lib/data';
-import { isAllowedImage } from '../../lib/imageHosts';
+
 import { useToday } from '../../lib/useToday';
 import { NotFound } from '../../App';
 import {
@@ -46,13 +18,13 @@ const when = (s: string | null | undefined) => (s ? new Date(s).toLocaleString()
 const STATUS_COLOR: Record<string, 'success' | 'warning' | 'default' | 'info' | 'error'> = { published: 'success', draft: 'warning', archived: 'default', new: 'info', done: 'success', spam: 'error' };
 const json = (v: unknown) => JSON.stringify(v, null, 2);
 const Block = Section;
-const Code = ({ children }: { children: React.ReactNode }) => <Box component="code" sx={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', fontSize: 12 }}>{children}</Box>;
-const Select = ({ label, value, onChange, options, ...rest }: { label: string; value: string; onChange: (v: string) => void; options: { value: string; label: string }[]; id?: string; sx?: object }) => (
-  <TextField select label={label} value={value} onChange={e => onChange(e.target.value)} slotProps={{ select: { native: true } }} {...rest}>{options.map(o => <option key={o.value} value={o.value}>{o.label}</option>)}</TextField>
+const Code = ({ children }: { children: React.ReactNode }) => <Box component="code" style={{ whiteSpace: 'pre-wrap' }}>{children}</Box>;
+const Select = ({ label, value, onChange, options, ...rest }: { label: string; value: string; onChange: (v: string) => void; options: { value: string; label: string }[]; id?: string; style?: React.CSSProperties }) => (
+  <TextField select label={label} value={value} onChange={e => onChange(e.target.value)} {...rest}>{options.map(o => <SelectOption key={o.value} value={o.value}>{o.label}</SelectOption>)}</TextField>
 );
 
 /** A button that asks "are you sure?" first. */
-function ConfirmButton({ title, okText, danger, onConfirm, children, ...btn }: { title: string; okText: string; danger?: boolean; onConfirm: () => void | Promise<void> } & Omit<ButtonProps, 'onConfirm'>) {
+function ConfirmButton({ title, okText, danger, onConfirm, children, ...btn }: { title: string; okText: string; danger?: boolean; onConfirm: () => void | Promise<void> } & Omit<React.ComponentProps<typeof Button>, 'onClick'>) {
   const [open, setOpen] = useState(false);
   return (
     <>
@@ -69,23 +41,23 @@ interface Col<T> { title: string; render: (r: T) => React.ReactNode }
 /** A plain table with paging. */
 function DataRows<T extends { id: string | number }>({ rows, cols, pageSize, empty, onRow, label }: { rows: T[] | null; cols: Col<T>[]; pageSize: number; empty: string; onRow?: (r: T) => void; label: string }) {
   const [page, setPage] = useState(0);
-  if (!rows) return <LinearProgress aria-label="Loading" />;
+  if (!rows) return <Text color="secondary" role="status">Loading…</Text>;
   const last = Math.max(0, Math.ceil(rows.length / pageSize) - 1);
   const p = Math.min(page, last);
   return (
     <>
-      <TableContainer><Table size="small" aria-label={label}>
-        <TableHead><TableRow>{cols.map(c => <TableCell key={c.title || 'actions'}>{c.title || <Box component="span" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>Actions</Box>}</TableCell>)}</TableRow></TableHead>
-        <TableBody>
+      <Table wrap={label}>
+        <thead><tr>{cols.map(c => <th scope="col" key={c.title || 'actions'}>{c.title || <Box component="span" className="sr-only">Actions</Box>}</th>)}</tr></thead>
+        <tbody>
           {rows.slice(p * pageSize, (p + 1) * pageSize).map(r => (
-            <TableRow key={r.id} hover={!!onRow} onClick={onRow ? () => onRow(r) : undefined} sx={onRow ? { cursor: 'pointer' } : undefined}>
-              {cols.map(c => <TableCell key={c.title || 'actions'} sx={{ verticalAlign: 'top' }}>{c.render(r)}</TableCell>)}
-            </TableRow>
+            <tr key={r.id} onClick={onRow ? () => onRow(r) : undefined} style={onRow ? { cursor: 'pointer' } : undefined}>
+              {cols.map(c => <td key={c.title || 'actions'}>{c.render(r)}</td>)}
+            </tr>
           ))}
-          {!rows.length && <TableRow><TableCell colSpan={cols.length}><Typography color="text.secondary">{empty}</Typography></TableCell></TableRow>}
-        </TableBody>
-      </Table></TableContainer>
-      {rows.length > pageSize && <TablePagination component="div" count={rows.length} page={p} rowsPerPage={pageSize} rowsPerPageOptions={[pageSize]} onPageChange={(_, n) => setPage(n)} />}
+          {!rows.length && <tr><td colSpan={cols.length}><Text color="secondary">{empty}</Text></td></tr>}
+        </tbody>
+      </Table>
+      {rows.length > pageSize && <Stack direction="row" spacing={1} style={{ alignItems: 'center', justifyContent: 'flex-end' }}><Text variant="body2">Page {p + 1} of {last + 1}</Text><Button size="small" disabled={p === 0} onClick={() => setPage(p - 1)}>Back</Button><Button size="small" disabled={p === last} onClick={() => setPage(p + 1)}>Next</Button></Stack>}
     </>
   );
 }
@@ -109,7 +81,7 @@ export default function AdminPage() {
   }, [auth.loading, auth.user, refresh]);
 
   const [tab, setTab] = useState('overview');
-  if (state === 'checking') return <Page><PageHeader title="Admin" docTitle="Admin" /><Block><Typography color="text.secondary" role="status">Checking your access…</Typography></Block></Page>;
+  if (state === 'checking') return <Page><PageHeader title="Admin" docTitle="Admin" /><Block><Text color="secondary" role="status">Checking your access…</Text></Block></Page>;
   if (state === 'no' || !api || !status) return <NotFound />;
   const tabs: { key: string; label: string; body: React.ReactNode }[] = [
     { key: 'overview', label: 'Overview', body: <Overview api={api} status={status} onChange={() => refresh(api)} /> },
@@ -121,9 +93,9 @@ export default function AdminPage() {
   return (
     <Page>
       <PageHeader title="Admin" what="Keep the card facts right, answer suggestions and publish." />
-      <Tabs value={tab} onChange={(_, v) => setTab(v)} variant="scrollable" scrollButtons="auto" aria-label="Admin sections">
-        {tabs.map(t => <Tab key={t.key} value={t.key} label={t.label} id={`adm-tab-${t.key}`} aria-controls="adm-panel" />)}
-      </Tabs>
+      <Segment scrollable value={tab} onChange={(_, v) => setTab(v)} aria-label="Admin sections">
+        {tabs.map(t => <SegmentButton key={t.key} value={t.key} id={`adm-tab-${t.key}`} aria-controls="adm-panel">{t.label}</SegmentButton>)}
+      </Segment>
       <Box role="tabpanel" id="adm-panel" aria-labelledby={`adm-tab-${tab}`}>{tabs.find(t => t.key === tab)?.body}</Box>
     </Page>
   );
@@ -144,11 +116,11 @@ function Overview({ api, status, onChange }: { api: AdminApi; status: AdminStatu
     <Stack spacing={2}>
       <Grid container spacing={2}>
         {([['Open suggestions', status.openProposals], ['New feedback', status.newFeedback], ['Drafts', status.drafts]] as const).map(([l, v]) => (
-          <Grid key={l} size={{ xs: 12, sm: 4 }}><Card><CardContent><Typography color="text.secondary">{l}</Typography><Typography variant="h1" component="p">{v}</Typography></CardContent></Card></Grid>
+          <Grid key={l} size={{ xs: 12, sm: 4 }}><Card><CardContent><Text color="secondary">{l}</Text><Text variant="h1" component="p">{v}</Text></CardContent></Card></Grid>
         ))}
       </Grid>
       <Block title="Publish" description={`Last published: ${when(status.lastPublishAt)}. Last checker run: ${when(status.lastRunAt)}.`}>
-        <Stack spacing={2} sx={{ alignItems: 'flex-start' }}>
+        <Stack spacing={2} style={{ alignItems: 'flex-start' }}>
           {!canPublish && <Alert severity="info">Add a GitHub publish token or a deploy hook in Settings first.</Alert>}
           <Button variant="contained" loading={busy} disabled={!canPublish} onClick={publish}>Publish now</Button>
         </Stack>
@@ -172,11 +144,11 @@ function Suggestions({ api, onChange }: { api: AdminApi; onChange: () => void })
   return (
     <DataRows<Proposal> label="Suggestions" rows={rows} pageSize={20} empty="Nothing waiting. Nice."
       cols={[
-        { title: 'Item', render: p => <><b>{p.item_id}</b><Typography color="text.secondary" component="div">{p.kind} · {p.path.join('.')}</Typography></> },
+        { title: 'Item', render: p => <><b>{p.item_id}</b><Text color="secondary" component="div">{p.kind} · {p.path.join('.')}</Text></> },
         { title: 'Now', render: p => <Code>{json(p.current_value)}</Code> },
         { title: 'Suggested', render: p => <Code>{json(p.proposed_value)}</Code> },
-        { title: 'Why', render: p => <>{p.evidence && <div>{p.evidence}</div>}{p.source_url && <Link href={p.source_url} target="_blank" rel="noreferrer noopener">Source</Link>} <Chip size="small" variant="outlined" label={p.confidence} /></> },
-        { title: '', render: p => <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap' }}><Button variant="outlined" onClick={() => decide(p, true)}>Accept</Button><Button onClick={() => decide(p, false)}>Dismiss</Button></Stack> },
+        { title: 'Why', render: p => <>{p.evidence && <div>{p.evidence}</div>}{p.source_url && <a href={p.source_url} target="_blank" rel="noreferrer noopener">Source</a>} <Chip size="small" variant="outlined" label={p.confidence} /></> },
+        { title: '', render: p => <Stack direction="row" spacing={1} style={{ flexWrap: 'wrap' }}><Button variant="outlined" onClick={() => decide(p, true)}>Accept</Button><Button onClick={() => decide(p, false)}>Dismiss</Button></Stack> },
       ]} />
   );
 }
@@ -202,8 +174,8 @@ function Catalog({ api, kind, onChange }: { api: AdminApi; kind: Kind; onChange:
   if (err) return <Alert severity="error">{err}</Alert>;
   return (
     <Stack spacing={2}>
-      <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap', alignItems: 'flex-start' }}>
-        <TextField type="search" label="Search" placeholder="Search by name or id" value={q} onChange={e => setQ(e.target.value)} sx={{ flex: '1 1 240px', width: 'auto' }} />
+      <Stack direction="row" spacing={1} style={{ flexWrap: 'wrap', alignItems: 'flex-start' }}>
+        <TextField type="search" label="Search" placeholder="Search by name or id" value={q} onChange={e => setQ(e.target.value)} style={{ flex: '1 1 240px', width: 'auto' }} />
         {kind === 'card' && <Select label="Bank" value={issuer} onChange={setIssuer} options={[{ value: 'all', label: 'All banks' }, ...issuers.map(i => ({ value: i, label: i }))]} />}
         <Select label="Status" value={st} onChange={v => setSt(v as typeof st)}
           options={[{ value: 'all', label: 'Any status' }, { value: 'published', label: 'Published' }, { value: 'draft', label: 'Draft' }, { value: 'archived', label: 'Archived' }, ...(kind === 'card' ? [{ value: 'stale', label: 'Not checked in 90 days' }] : [])]} />
@@ -212,7 +184,7 @@ function Catalog({ api, kind, onChange }: { api: AdminApi; kind: Kind; onChange:
       <DataRows<CatalogItem> label="Items" rows={rows ? shown : null} pageSize={25} onRow={setEdit}
         empty={rows?.length ? 'Nothing matches.' : 'Nothing here yet. Use “Import starting data” in Settings.'}
         cols={[
-          { title: 'Name', render: r => <><b>{String(r.data.name ?? r.id)}</b><Typography color="text.secondary" component="div">{r.id}</Typography></> },
+          { title: 'Name', render: r => <><b>{String(r.data.name ?? r.id)}</b><Text color="secondary" component="div">{r.id}</Text></> },
           { title: 'Status', render: r => <Chip size="small" color={STATUS_COLOR[r.status]} variant="outlined" label={r.status} /> },
           { title: 'Updated', render: r => <span>{when(r.updated_at)}</span> },
           { title: '', render: r => <Button onClick={e => { e.stopPropagation(); setEdit(r); }}>Edit</Button> },
@@ -232,7 +204,6 @@ function ItemEditor({ api, kind, item, onClose }: { api: AdminApi; kind: Kind; i
   const [busy, setBusy] = useState(false);
   useEffect(() => { if (item) void api.history(kind, item.id).then(r => setHist(r.ok ? r.data : [])); }, [api, kind, item]);
 
-  const today = useToday();
   const parsed = (): unknown => { try { return JSON.parse(text); } catch { return undefined; } };
   const check = () => {
     const d = parsed();
@@ -257,32 +228,30 @@ function ItemEditor({ api, kind, item, onClose }: { api: AdminApi; kind: Kind; i
   const restore = (h: HistoryRow) => { const d = h.before ?? h.after; if (d) { setText(json(d)); setProblem(null); toast({ text: 'Old version loaded. Check it, then save.', tone: 'info' }); } };
 
   return (
-    <Drawer anchor="right" open onClose={() => onClose(false)} slotProps={{ paper: { sx: { width: 720, maxWidth: '100%' }, 'aria-labelledby': 'admin-edit-title', role: 'dialog' } as never }}>
-      <Stack direction="row" sx={{ p: 2, alignItems: 'center', justifyContent: 'space-between', borderBottom: 1, borderColor: 'divider' }}>
-        <Typography variant="h2" component="h2" id="admin-edit-title">{item ? `Edit ${String(item.data.name ?? item.id)}` : 'Add new'}</Typography>
-        <IconButton aria-label="Close" onClick={() => onClose(false)}><CloseIcon /></IconButton>
-      </Stack>
-      <Stack spacing={2} sx={{ p: 2, flex: 1, overflowY: 'auto' }}>
+    <Dialog open onClose={() => onClose(false)}>
+      <DialogTitle>{item ? `Edit ${String(item.data.name ?? item.id)}` : 'Add new'}</DialogTitle>
+      <DialogContent><Stack spacing={2}>
         <TextField id="admin-id" label="Id" value={id} disabled={!!item} onChange={e => setId(e.target.value)} placeholder="like amex-gold" />
         <Select id="admin-status" label="Status" value={status} onChange={v => setStatus(v as ItemStatus)} options={['draft', 'published', 'archived'].map(s => ({ value: s, label: s }))} />
-        <TextField id="admin-json" label="Data (JSON)" multiline minRows={10} maxRows={28} value={text} onChange={e => setText(e.target.value)} spellCheck={false} slotProps={{ htmlInput: { style: { fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: 12 } } }} />
+        <TextField id="admin-json" label="Data (JSON)" multiline minRows={10} value={text} onChange={e => setText(e.target.value)} spellCheck={false} style={{ fontFamily: 'ui-monospace, Menlo, Consolas, monospace', fontSize: 12 }} />
         {problem && <Alert severity="error">{problem}</Alert>}
         {item && <Block title="History">
-          {!hist ? <Typography color="text.secondary">Loading…</Typography> : !hist.length ? <Typography color="text.secondary">No changes yet.</Typography> :
-            <List disablePadding>{hist.map((h, i) => (
-              <ListItem key={i} divider disableGutters sx={{ display: 'block' }}>
-                <b>{h.action}</b> <Typography component="span" color="text.secondary">{when(h.changed_at)}</Typography>
+          {!hist ? <Text color="secondary">Loading…</Text> : !hist.length ? <Text color="secondary">No changes yet.</Text> :
+            <List>{hist.map((h, i) => (
+              <ListItem key={i} divider>
+                <b>{h.action}</b> <Text component="span" color="secondary">{when(h.changed_at)}</Text>
                 <div>{h.status_before !== h.status_after ? `${h.status_before ?? '—'} → ${h.status_after ?? '—'} · ` : ''}{diffKeys(h.before, h.after).join(', ') || 'no field changes'}</div>
                 {(h.before ?? h.after) && <Button size="small" onClick={() => restore(h)}>Load {h.before ? 'version before this' : 'this version'}</Button>}
               </ListItem>))}</List>}
         </Block>}
-      </Stack>
-      <Stack direction="row" spacing={1} useFlexGap sx={{ p: 2, borderTop: 1, borderColor: 'divider', flexWrap: 'wrap' }}>
+      </Stack></DialogContent>
+      <DialogActions>
+        <Button onClick={() => onClose(false)}>Close</Button>
         <Button variant="contained" loading={busy} onClick={save}>Save</Button>
         <Button variant="outlined" onClick={check}>Check</Button>
         {item && <ConfirmButton title="Delete this item?" okText="Delete" danger color="error" variant="outlined" onConfirm={remove}>Delete</ConfirmButton>}
-      </Stack>
-    </Drawer>
+      </DialogActions>
+    </Dialog>
   );
 }
 
@@ -296,12 +265,12 @@ function Feedback({ api, onChange }: { api: AdminApi; onChange: () => void }) {
   if (err) return <Alert severity="error">{err}</Alert>;
   return (
     <Stack spacing={2}>
-      <Select label="Show" value={show} onChange={v => setShow(v as 'new' | 'all')} sx={{ maxWidth: 220 }} options={[{ value: 'new', label: 'New only' }, { value: 'all', label: 'Everything' }]} />
+      <Select label="Show" value={show} onChange={v => setShow(v as 'new' | 'all')} style={{ maxWidth: 220 }} options={[{ value: 'new', label: 'New only' }, { value: 'all', label: 'Everything' }]} />
       <DataRows<FeedbackRow> label="Feedback" rows={rows ? rows.filter(r => show === 'all' || r.status === 'new') : null} pageSize={20} empty="No new messages."
         cols={[
-          { title: 'Message', render: r => <><div style={{ whiteSpace: 'pre-wrap' }}>{r.message}</div><Typography color="text.secondary" component="div">{r.kind}{r.context ? ` · ${r.context}` : ''} · {when(r.created_at)}</Typography></> },
+          { title: 'Message', render: r => <><div style={{ whiteSpace: 'pre-wrap' }}>{r.message}</div><Text color="secondary" component="div">{r.kind}{r.context ? ` · ${r.context}` : ''} · {when(r.created_at)}</Text></> },
           { title: 'Status', render: r => <Chip size="small" color={STATUS_COLOR[r.status]} variant="outlined" label={r.status} /> },
-          { title: '', render: r => <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap' }}>
+          { title: '', render: r => <Stack direction="row" spacing={1} style={{ flexWrap: 'wrap' }}>
             {r.status !== 'done' && <Button variant="outlined" onClick={() => act(api.setFeedbackStatus(r.id, 'done'))}>Done</Button>}
             {r.status !== 'spam' && <Button onClick={() => act(api.setFeedbackStatus(r.id, 'spam'))}>Spam</Button>}
             <ConfirmButton title="Delete this message?" okText="Delete" danger color="error" onConfirm={() => act(api.deleteFeedback(r.id))}>Delete</ConfirmButton>
@@ -341,7 +310,7 @@ function Settings({ api, status, onChange }: { api: AdminApi; status: AdminStatu
   return (
     <Stack spacing={2}>
       <Block title="Publish to GitHub" description={status.githubPublishSet ? `On, for ${status.githubRepo ?? 'your repo'}. Paste a new token to replace it; leave it empty and save to turn it off.` : 'Publishing commits the data files to your repo, which redeploys the site.'}>
-        <Stack spacing={2} sx={{ alignItems: 'flex-start' }}>
+        <Stack spacing={2} style={{ alignItems: 'flex-start' }}>
           <TextField id="gh-repo" label="Repo (owner/name)" value={repo} onChange={e => setRepo(e.target.value)} placeholder="owner/repo" autoComplete="off" />
           <TextField id="gh-token" label="Fine-grained token (contents: read and write)" type="password" value={token} onChange={e => setToken(e.target.value)} autoComplete="off" />
           <Button variant="outlined" onClick={saveGithub}>Save</Button>

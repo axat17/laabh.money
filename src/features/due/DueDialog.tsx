@@ -1,13 +1,6 @@
 // Edit one card's four optional fields. Enter saves; Clear removes them.
 import { useEffect, useState } from 'react';
-import Button from '@mui/material/Button';
-import Dialog from '@mui/material/Dialog';
-import DialogActions from '@mui/material/DialogActions';
-import DialogContent from '@mui/material/DialogContent';
-import DialogTitle from '@mui/material/DialogTitle';
-import InputAdornment from '@mui/material/InputAdornment';
-import Stack from '@mui/material/Stack';
-import TextField from '@mui/material/TextField';
+import { Button, Dialog, DialogActions, DialogContent, DialogTitle, Stack, TextField } from '../../ui';
 import { parseMoney } from '../../lib/due/calc';
 import type { DueDetails } from '../../lib/due/types';
 
@@ -39,28 +32,28 @@ export function DueDialog({ name, details, onClose, onSave, onClear }: {
   };
   const money = (label: string, v: string, set: (s: string) => void, err: boolean) => (
     <TextField label={label} value={v} onChange={e => set(e.target.value)} error={err} fullWidth autoComplete="off" helperText={err ? 'Enter an amount like 5000 or 1250.50.' : undefined}
-      slotProps={{ htmlInput: { inputMode: 'decimal' }, input: { startAdornment: <InputAdornment position="start">$</InputAdornment> } }} />
+      inputMode={'decimal'} start="$" />
   );
   const day = (label: string, v: string, set: (s: string) => void, err: boolean) => (
     <TextField label={label} value={v} onChange={e => set(e.target.value)} error={err} fullWidth autoComplete="off" helperText={err ? 'Enter a day from 1 to 31.' : 'Day of the month, 1 to 31'}
-      slotProps={{ htmlInput: { inputMode: 'numeric', maxLength: 2 } }} />
+      inputMode={'numeric'} maxLength={2} />
   );
   return (
-    <Dialog open={open} onClose={onClose} fullWidth maxWidth="xs" aria-labelledby="due-title">
+    <Dialog open={open} onClose={onClose} aria-labelledby="due-title">
       <form onSubmit={submit} noValidate>
         <DialogTitle id="due-title">{name}</DialogTitle>
         <DialogContent>
-          <Stack spacing={2} sx={{ pt: 1 }}>
+          <Stack spacing={2} style={{ paddingTop: 8 }}>
             {money('Card limit (optional)', limit, setLimit, bad.limit)}
             {money('Balance now (optional)', balance, setBalance, bad.balance)}
             {day('Statement closing day (optional)', closing, setClosing, bad.closing)}
             {day('Payment due day (optional)', due, setDue, bad.due)}
           </Stack>
         </DialogContent>
-        <DialogActions sx={{ px: 3, pb: 2 }}>
-          <Button color="error" onClick={onClear} sx={{ minHeight: 48, mr: 'auto' }}>Clear</Button>
-          <Button onClick={onClose} sx={{ minHeight: 48 }}>Cancel</Button>
-          <Button type="submit" variant="contained" sx={{ minHeight: 48 }}>Save</Button>
+        <DialogActions style={{ paddingInline: 24, paddingBottom: 16 }}>
+          <Button color="error" onClick={onClear} style={{ marginRight: 'auto' }}>Clear</Button>
+          <Button onClick={onClose}>Cancel</Button>
+          <Button type="submit" variant="contained">Save</Button>
         </DialogActions>
       </form>
     </Dialog>

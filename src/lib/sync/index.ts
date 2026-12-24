@@ -3,7 +3,7 @@ import { useMemo, useSyncExternalStore } from 'react';
 import { authEnabled } from '../auth/config';
 import { onBeforeSignOut, subscribeAuth, syncUserId } from '../auth/auth';
 import { getWalletStore } from '../useWallet';
-import { createSyncEngine, type SyncEngine, type SyncSnapshot, type SyncStatus } from './engine';
+import { createSyncEngine, type SyncEngine, type SyncSnapshot } from './engine';
 import { supabaseRemote } from './supabaseRemote';
 
 export { merge, type Stamped, type FieldTimes } from './merge';

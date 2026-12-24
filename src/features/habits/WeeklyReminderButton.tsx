@@ -1,10 +1,5 @@
-import Button from '@mui/material/Button';
-import Card from '@mui/material/Card';
-import CardContent from '@mui/material/CardContent';
-import Stack from '@mui/material/Stack';
-import Typography from '@mui/material/Typography';
-import Box from '@mui/material/Box';
-import CalendarAddIcon from '@mui/icons-material/EventAvailable';
+import { Box, Button, Card, CardContent, Stack, Text } from '../../ui';
+import { CalendarAddIcon } from '../../ui/icons';
 import { downloadText } from '../../lib/format';
 import { weeklyReminder } from '../../lib/habits/habits';
 import { buildIcs } from '../../lib/ics';
@@ -16,8 +11,8 @@ export function WeeklyReminderButton() {
   const save = () => downloadText('perkpilot-weekly.ics', buildIcs([weeklyReminder(today)], { leadDays: [0], now: new Date(), calName: 'PerkPilot check-in' }), 'text/calendar');
   return (
     <Card><CardContent>
-      <Stack direction="row" spacing={1.5} useFlexGap sx={{ justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}>
-        <Box><Typography sx={{ fontWeight: 600 }}>Remind me every Sunday</Typography><Typography color="text.secondary">Adds it to your own calendar. Delete it there any time.</Typography></Box>
+      <Stack direction="row" spacing={1.5} style={{ justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap' }}>
+        <Box><Text style={{ fontWeight: 600 }}>Remind me every Sunday</Text><Text color="secondary">Adds it to your own calendar. Delete it there any time.</Text></Box>
         <Button variant="outlined" startIcon={<CalendarAddIcon />} onClick={save}>Add to my calendar</Button>
       </Stack>
     </CardContent></Card>

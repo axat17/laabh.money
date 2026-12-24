@@ -1,20 +1,9 @@
 // ⌘K command palette: a dialog with a search Input and a short result list over pages, your cards, kinds of shopping, 3,000+ stores and every card.
 // Typing is debounced; each group keeps only its top matches, so it stays fast on any phone.
-import { createElement, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { createElement, useDeferredValue, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useNavigate } from 'react-router-dom';
-import Dialog from '@mui/material/Dialog';
-import DialogContent from '@mui/material/DialogContent';
-import DialogTitle from '@mui/material/DialogTitle';
-import InputAdornment from '@mui/material/InputAdornment';
-import List from '@mui/material/List';
-import ListItemButton from '@mui/material/ListItemButton';
-import ListItemIcon from '@mui/material/ListItemIcon';
-import ListItemText from '@mui/material/ListItemText';
-import TextField from '@mui/material/TextField';
-import Typography from '@mui/material/Typography';
-import SchoolIcon from '@mui/icons-material/School';
-import SearchIcon from '@mui/icons-material/Search';
-import StoreIcon from '@mui/icons-material/Storefront';
+import { Button, Dialog, DialogActions, DialogContent, DialogTitle, ListIcon, ListText, SearchPick } from '../ui';
+import { SchoolIcon, StoreIcon } from '../ui/icons';
 import { CardLogo } from '../components/CardLogo';
 import { categoryIcon } from '../components/icons';
 import { useOwnedCards } from '../components/walletUi';
@@ -58,11 +47,8 @@ export default function PaletteHost({ open, onClose }: { open: boolean; onClose:
   const owned = useOwnedCards();
   const nav = useNavigate();
   const [text, setText] = useState('');
-  const [q, setQ] = useState('');
-  const [active, setActive] = useState(0);
-  const input = useRef<HTMLInputElement>(null);
-  useEffect(() => { const h = setTimeout(() => setQ(text), text ? 90 : 0); return () => clearTimeout(h); }, [text]);
-  useEffect(() => { if (open) { setText(''); setQ(''); setActive(0); setTimeout(() => input.current?.focus(), 30); } }, [open]);
+  const q = useDeferredValue(text);
+  useEffect(() => { if (open) setText(''); }, [open]);
 
   const items = useMemo<PaletteItem[]>(() => {
     const ownedIds = new Set(owned.map(c => c.id));
@@ -76,39 +62,17 @@ export default function PaletteHost({ open, onClose }: { open: boolean; onClose:
     ];
   }, [cards, merchants, owned]);
   const found = useMemo(() => rankPalette(items, q), [items, q]);
-  useEffect(() => { setActive(0); }, [found]);
-  useEffect(() => { document.getElementById(`pal-o${active}`)?.scrollIntoView?.({ block: 'nearest' }); }, [active]);
-
-  const go = (it: PaletteItem | undefined) => { if (!it) return; onClose(); nav(it.to); };
-  const onKey = (e: React.KeyboardEvent) => {
-    if (e.key === 'ArrowDown') { e.preventDefault(); setActive(a => Math.min(found.length - 1, a + 1)); }
-    else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(a => Math.max(0, a - 1)); }
-    else if (e.key === 'Enter') { e.preventDefault(); go(q === text ? found[active] : rankPalette(items, text)[0]); }
-  };
+  const go = (it: PaletteItem) => { onClose(); nav(it.to); };
 
   return (
-    <Dialog open={open} onClose={onClose} fullWidth maxWidth="sm" aria-label="Search cards, stores and pages">
-      <DialogTitle className="sr-only" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)', p: 0 }}>Search</DialogTitle>
-      <DialogContent sx={{ pt: '16px !important' }}>
-        <TextField inputRef={input} value={text} onChange={e => setText(e.target.value)} onKeyDown={onKey} placeholder="Search cards, stores, pages" autoComplete="off"
-          slotProps={{
-            input: { startAdornment: <InputAdornment position="start"><SearchIcon /></InputAdornment> },
-            htmlInput: { spellCheck: false, role: 'combobox', 'aria-expanded': found.length > 0, 'aria-controls': 'pal-list', 'aria-autocomplete': 'list', 'aria-label': 'Search cards, stores and pages', 'aria-activedescendant': found.length ? `pal-o${active}` : undefined },
-          }} />
-        {found.length ? (
-          <List id="pal-list" role="listbox" aria-label="Results" sx={{ mt: 1, maxHeight: 360, overflowY: 'auto' }}>
-            {found.map((it, i) => (
-              <ListItemButton key={it.id} id={`pal-o${i}`} role="option" aria-selected={i === active} selected={i === active} aria-label={`${it.label}${it.hint ? `, ${it.hint}` : ''} (${it.group})`}
-                onMouseDown={e => e.preventDefault()} onMouseMove={() => i !== active && setActive(i)} onClick={() => go(it)}>
-                <ListItemIcon sx={{ minWidth: 56 }}>{it.icon}</ListItemIcon>
-                <ListItemText primary={it.label} secondary={it.hint} slotProps={{ primary: { noWrap: true }, secondary: { noWrap: true } }} />
-                <Typography variant="caption" color="text.secondary">{it.group}</Typography>
-              </ListItemButton>
-            ))}
-          </List>
-        ) : <Typography color="text.secondary" role="status" sx={{ mt: 2 }}>Nothing found. Try a card name, a store, or “free money”.</Typography>}
-        <Typography variant="caption" color="text.secondary" aria-hidden="true" sx={{ display: 'block', mt: 2 }}>Arrow keys to move, Enter to open, Esc to close</Typography>
+    <Dialog open={open} onClose={onClose} aria-label="Search cards, stores and pages">
+      <DialogTitle>Search</DialogTitle>
+      <DialogContent>
+        <SearchPick<PaletteItem> autoFocus always aria-label="Search cards, stores and pages" placeholder="Search cards, stores, pages" value={text} onChange={setText} listLabel="Results"
+          found={found} keyOf={it => it.id} onPick={go} none="Nothing found. Try a card name, a store, or “free money”."
+          row={it => <><ListIcon>{it.icon}</ListIcon><ListText primary={it.label} secondary={it.hint ?? it.group} /></>} />
       </DialogContent>
+      <DialogActions><Button onClick={onClose}>Close</Button></DialogActions>
     </Dialog>
   );
 }

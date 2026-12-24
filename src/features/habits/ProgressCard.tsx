@@ -1,8 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link as RouterLink } from 'react-router-dom';
-import Link from '@mui/material/Link';
-import Stack from '@mui/material/Stack';
-import Typography from '@mui/material/Typography';
+import { Stack, Text } from '../../ui';
 import { Section } from '../../components/common';
 import { useData } from '../../lib/data';
 import { checkInWords, moneyStepText, nextStep, totalUsed } from '../../lib/habits/habits';
@@ -22,11 +20,11 @@ export function ProgressCard() {
   const next = useMemo(() => nextStep(totalUsed(cards, wallet)), [cards, wallet]);
   if (yearUsage(cards, wallet, today).total <= 0) return null;
   return (
-    <Section title="My progress" data-testid="progress-card" action={<Link component={RouterLink} to="/progress" sx={{ mr: 1 }}>See more</Link>}>
+    <Section title="My progress" data-testid="progress-card" action={<RouterLink to="/progress" style={{ marginRight: 8 }}>See more</RouterLink>}>
       <Stack spacing={1}>
         <UsageBar />
-        {next && <Typography variant="body2" color="text.secondary">Next milestone: {moneyStepText(next.to)}. {usd(next.left)} to go.</Typography>}
-        {!habits.off && habits.weeks.length > 0 && <Typography variant="body2" color="text.secondary">Weekly check-in: {checkInWords(habits, today)}</Typography>}
+        {next && <Text variant="body2" color="secondary">Next milestone: {moneyStepText(next.to)}. {usd(next.left)} to go.</Text>}
+        {!habits.off && habits.weeks.length > 0 && <Text variant="body2" color="secondary">Weekly check-in: {checkInWords(habits, today)}</Text>}
       </Stack>
     </Section>
   );

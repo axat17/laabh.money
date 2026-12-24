@@ -27,4 +27,13 @@ function watch(page, errors, base) {
 /** A wallet saved straight into localStorage (key perkpilot.v1) before the app boots. */
 const seed = (ctx, wallet) => ctx.addInitScript(w => { try { if (!sessionStorage.getItem('seeded')) { localStorage.setItem('perkpilot.v1', JSON.stringify(w)); sessionStorage.setItem('seeded', '1'); } } catch { /* opaque frame (about:blank / data:) */ } }, { v: 1, ...wallet });
 const RAVI = ['amex-platinum', 'amex-gold', 'chase-sapphire-preferred', 'chase-freedom-unlimited'];
-module.exports = { launch, baseUrl, reporter, watch, seed, RAVI };
+/** Pick from a "choose one" box: tap it, then tap the choice in the list that opens. `box` is a locator for the ion-select. */
+async function pick(page, box, option) {
+  await box.click();
+  const list = page.locator('ion-select-popover, ion-select-modal');
+  await list.getByText(option, { exact: typeof option === 'string' }).first().click();
+  await list.waitFor({ state: 'detached' });
+}
+/** Filled main buttons on the page (small round pick-me buttons don't count). */
+const MAIN_BUTTON = '#main ion-button.button-solid:not(.button-small)';
+module.exports = { pick, MAIN_BUTTON, launch, baseUrl, reporter, watch, seed, RAVI };

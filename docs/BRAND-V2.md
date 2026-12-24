@@ -1,4 +1,6 @@
-# PerkPilot brand: v6 "plain on MUI" (BINDING)
+# PerkPilot brand (older notes)
+
+> Replaced in December 2026 by the Ionic, iPhone-style look. See [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md). Kept for the logo and wording history.
 
 **v6 is the binding brand.** It keeps the v5 plain look (white and warm-neutral surfaces, near-black ink, one restrained blue accent, flat, no gold, no gradients, no glow) and moves the whole UI onto stock MUI (`@mui/material`). MUI is only the component library. It is NOT a Material or Google look: every colour, the typeface, the shape and the component defaults come from our own theme in `src/theme/theme.ts`. v5 and everything below it are superseded.
 

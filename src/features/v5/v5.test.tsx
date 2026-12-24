@@ -44,7 +44,7 @@ describe('Is my card worth it?', () => {
   it('moving a slider saves the spending and the numbers change', async () => {
     const { store } = mount(<WorthItPage />, ['amex-gold']);
     const before = screen.getByTestId('worth-net').textContent;
-    fireEvent.keyDown(screen.getAllByRole('slider')[1], { key: 'End', keyCode: 35 });
+    fireEvent.change(screen.getAllByRole('slider')[1], { target: { value: 900 } });
     await waitFor(() => expect(store.getState().spendProfile.dining).toBeGreaterThan(250));
     expect(screen.getByTestId('worth-net').textContent).not.toBe(before);
   });

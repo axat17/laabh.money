@@ -1,22 +1,22 @@
 // QA regression checks found in the exploratory pass (docs/QA-REPORT.md): layout at 320–1280px, numbers that must
 // match between pages, dates on tricky days, undo, clear-all, keyboard use, back button, deep links, 404, data failure.
-const { launch, baseUrl, reporter, watch, seed, RAVI } = require('./lib.cjs');
-const OPT = '[role=listbox] [role=option]'; // store/card combobox options
+const { launch, baseUrl, reporter, watch, seed, RAVI, pick, MAIN_BUTTON } = require('./lib.cjs');
+const OPT = '[aria-label^="Matching"] ion-item'; // store/card combobox options
 const BASE = baseUrl();
 const { ok, finish } = reporter();
 const url = p => `${BASE}#${p}`;
 const money = s => Number(String(s).replace(/[$,]/g, ''));
 const errors = [];
 
-async function ctxFor(browser, { width = 390, height = 844, cards, clock, colorScheme } = {}) {
+async function ctxFor(browser, { width = 390, height = 844, cards, clock, colorScheme, quiet } = {}) {
   const ctx = await browser.newContext({ viewport: { width, height }, colorScheme, serviceWorkers: 'block', isMobile: width < 500, hasTouch: width < 500, permissions: ['clipboard-read', 'clipboard-write'] });
   if (cards) await seed(ctx, { cardIds: cards });
   const page = await ctx.newPage();
   if (clock) await page.clock.setFixedTime(new Date(clock));
-  watch(page, errors, BASE);
+  if (!quiet) watch(page, errors, BASE);
   return { ctx, page };
 }
-const h1 = page => page.locator('main h1').first();
+const h1 = page => page.locator('#main h1').first();
 const seen = loc => loc.first().waitFor({ timeout: 8000 }).then(() => true, () => false);
 
 async function homeFold(browser) {
@@ -24,7 +24,7 @@ async function homeFold(browser) {
   for (const width of [320, 390]) {
     const { ctx, page } = await ctxFor(browser, { width, height: width === 320 ? 640 : 844 });
     await page.goto(url('/'));
-    const box = page.getByRole('combobox', { name: 'Which cards do you have?' });
+    const box = page.getByRole('textbox', { name: 'Which cards do you have?' });
     await box.waitFor();
     const r = await box.boundingBox();
     const tabTop = page.viewportSize().height;
@@ -44,10 +44,10 @@ async function typos(browser) {
   console.log('\n== Misspelled card names');
   const { ctx, page } = await ctxFor(browser);
   await page.goto(url('/'));
-  const box = page.getByRole('combobox', { name: 'Which cards do you have?' });
+  const box = page.getByRole('textbox', { name: 'Which cards do you have?' });
   for (const [q, want] of [['saphire', /Sapphire/], ['amx gold', /American Express.*Gold/], ['capitol one', /Capital One/], ['amex plat', /^The Platinum Card/]]) {
     await box.fill(q);
-    const first = await page.locator(OPT).first().locator('p').first().innerText().catch(() => '');
+    const first = await page.locator(OPT).first().locator('ion-label > div').first().innerText().catch(() => '');
     ok(want.test(first), `"${q}" → ${first}`);
   }
   await ctx.close();
@@ -60,7 +60,7 @@ async function toastsAndUndo(browser) {
     await page.goto(url('/'));
     await page.getByRole('button', { name: /^Amex Gold/ }).first().click();
     const t = await page.locator('.toast').first().boundingBox();
-    const tab = width < 820 ? await page.locator('nav[aria-label=Main]').boundingBox() : null;
+    const tab = width < 820 ? await page.locator('ion-tab-bar').boundingBox() : null;
     const overlap = width < 820 && t.y + t.height > tab.y;
     ok(!overlap, `${width}px: toast does not cover the tab bar`);
     await page.locator('.toast').getByRole('button', { name: 'Undo' }).click();
@@ -70,17 +70,17 @@ async function toastsAndUndo(browser) {
   {
     const { ctx, page } = await ctxFor(browser, { width: 320, height: 640 });
     await page.goto(url('/'));
-    await page.getByRole('combobox', { name: 'Which cards do you have?' }).fill('discover');
+    await page.getByRole('textbox', { name: 'Which cards do you have?' }).fill('discover');
     await page.locator(OPT).first().click();
     await page.locator('.toast').nth(1).waitFor(); await page.waitForTimeout(300);
-    const free = await page.getByRole('link', { name: /Done — show me my results/ }).evaluate(b => { const r = b.getBoundingClientRect(); const e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return b.contains(e); });
+    const free = await page.getByRole('link', { name: /Done — show me my results/ }).evaluate(b => { const r = b.getBoundingClientRect(); const e = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return b.contains(e) || b.getRootNode().host === e || !!b.getRootNode().host?.contains(e); });
     ok(free, '320×640: messages after the first card do not cover the "Done" button');
     await ctx.close();
   }
   const { ctx, page } = await ctxFor(browser, { cards: RAVI });
   await page.goto(url('/'));
   await page.getByRole('button', { name: /More options for .*Gold/ }).click(); // the card's overflow menu
-  await page.getByRole('menuitem', { name: 'Remove' }).click();
+  await page.getByRole('button', { name: 'Remove', exact: true }).click();
   ok(await seen(page.getByText('You have 3 cards.')), 'remove card from home');
   await page.locator('.toast').getByRole('button', { name: 'Undo' }).click();
   ok(await seen(page.getByText('You have 4 cards.')), 'Undo brings the card back');
@@ -122,14 +122,14 @@ async function numbersMatch(browser) {
   await page.goto(url('/card/amex-gold')); await page.reload(); await h1(page).waitFor();
   const cp = (await page.getByTestId('earn-groceries').locator('strong').innerText()).match(/\$[\d.]+/)[0];
   await page.goto(url('/compare')); await page.reload(); await h1(page).waitFor();
-  const cmpRow = await page.locator('main').innerText();
+  const cmpRow = await page.locator('#main').innerText();
   ok(wc === cp && cmpRow.includes(wc), `groceries with Amex Gold: Which card ${wc} = card page ${cp} = compare`);
   await ctx.close();
   // A lone Freedom Unlimited is plain cash back: 1.5% = $1.50 per $100, and the reason must not contradict the number.
   const solo = await ctxFor(browser, { cards: ['chase-freedom-unlimited'] });
   await solo.page.goto(url('/which-card/other'));
   await solo.page.getByTestId('answer-per100').waitFor();
-  const t = await solo.page.locator('main').innerText();
+  const t = await solo.page.locator('#main').innerText();
   ok(/^\$1\.50\s+estimated back for every \$100/.test(await solo.page.getByTestId('answer-per100').innerText()), 'lone Freedom Unlimited: $1.50 per $100 on everything else');
   ok(!/Freedom Flex, would give about \$5/.test(t), 'rotating donation bonus is not shown as "everything else"');
   await solo.ctx.close();
@@ -183,8 +183,8 @@ async function clearAll(browser) {
   ok(await page.evaluate(() => JSON.parse(localStorage.getItem('perkpilot.v1')).cardIds.length) === 4, 'Undo brings everything back');
   await page.getByRole('button', { name: /Remove everything/ }).click();
   await page.getByRole('button', { name: 'Yes, remove everything' }).click();
-  await page.getByRole('link', { name: /^Home$/ }).first().click();
-  ok(await seen(page.getByRole('combobox', { name: 'Which cards do you have?' })), 'home shows the first-visit picker after removing everything');
+  await page.locator('ion-tab-button', { hasText: 'Home' }).click();
+  ok(await seen(page.getByRole('textbox', { name: 'Which cards do you have?' })), 'home shows the first-visit picker after removing everything');
   await ctx.close();
 }
 
@@ -192,17 +192,22 @@ async function keyboard(browser) {
   console.log('\n== Keyboard only');
   const { ctx, page } = await ctxFor(browser, { width: 1280 });
   await page.goto(url('/'));
-  await page.getByRole('combobox', { name: 'Which cards do you have?' }).waitFor();
+  await page.getByRole('textbox', { name: 'Which cards do you have?' }).waitFor();
   await page.keyboard.press('Tab');
   ok(await page.evaluate(() => document.activeElement.classList.contains('skip') && document.activeElement.getBoundingClientRect().left >= 0), 'first Tab shows "Skip to content"');
   let noRing = [];
   for (let i = 0; i < 14; i++) {
     await page.keyboard.press('Tab');
-    const r = await page.evaluate(() => { const e = document.activeElement, cs = getComputedStyle(e), field = e.closest('.MuiOutlinedInput-root')?.querySelector('fieldset'); /* text fields thicken their border instead */ return { ok: (cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) >= 2) || (!!field && parseFloat(getComputedStyle(field).borderTopWidth) >= 2), name: (e.innerText || e.getAttribute('aria-label') || e.tagName).slice(0, 25) }; });
+    const r = await page.evaluate(() => {
+      let e = document.activeElement; const name = (e.innerText || e.getAttribute('aria-label') || e.tagName).slice(0, 25);
+      while (e.shadowRoot?.activeElement) e = e.shadowRoot.activeElement; // Ionic keeps the real button inside
+      const ring = x => { const cs = x && getComputedStyle(x); return !!cs && cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) >= 2; };
+      return { ok: ring(e) || ring(e.closest('.field')), name };
+    });
     if (!r.ok) noRing.push(r.name);
   }
   ok(noRing.length === 0, `focus ring visible on every stop${noRing.length ? ': missing on ' + noRing.join(', ') : ''}`);
-  await page.getByRole('combobox', { name: 'Which cards do you have?' }).focus();
+  await page.getByRole('textbox', { name: 'Which cards do you have?' }).focus();
   await page.keyboard.type('discover');
   await page.keyboard.press('Enter');
   ok(await page.evaluate(() => JSON.parse(localStorage.getItem('perkpilot.v1')).cardIds.includes('discover-it-cash-back')), 'Enter in search adds the first match');
@@ -213,7 +218,7 @@ async function navigation(browser) {
   console.log('\n== Back button, deep links, 404, data failure');
   const { ctx, page } = await ctxFor(browser, { cards: RAVI });
   await page.goto(url('/'));
-  await page.getByRole('link', { name: 'Which card?', exact: true }).first().click();
+  await page.locator('ion-tab-button', { hasText: 'Which card?' }).click();
   await page.getByRole('link', { name: /Groceries/ }).click();
   await page.getByRole('heading', { name: /Use your/ }).waitFor();
   await page.goBack();
@@ -229,8 +234,7 @@ async function navigation(browser) {
   ok(/can’t find that page/.test(await h1(page).innerText()) && await seen(page.getByText(/link may be old/)), '404 is friendly and explains');
   ok(await seen(page.getByRole('link', { name: 'Go to my cards' })), '404 offers a way home');
   await ctx.close();
-  const errs = errors.length;
-  const f = await ctxFor(browser);
+  const f = await ctxFor(browser, { quiet: true }); // failed requests below are expected
   await f.page.route('**/data/*.json', r => r.abort());
   await f.page.goto(url('/free-money'));
   ok(await seen(f.page.getByText('We couldn’t load the card facts.')), 'data load failure shows a friendly message');
@@ -238,7 +242,6 @@ async function navigation(browser) {
   await f.page.getByRole('button', { name: 'Try again' }).click();
   await h1(f.page).waitFor();
   ok(/Free money/.test(await h1(f.page).innerText()), '"Try again" recovers');
-  errors.splice(errs); // failed requests above are expected
   await f.ctx.close();
 }
 
@@ -252,12 +255,12 @@ async function kidWords(browser) {
     for (const r of ALL_ROUTES) {
       await page.goto(url(r)); await page.reload(); await h1(page).waitFor(); await page.waitForTimeout(100);
       const text = await page.evaluate(() => {
-        const main = document.querySelector('main'), out = [];
+        const main = document.querySelector('#main'), out = [];
         const tw = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
         for (let n; (n = tw.nextNode());) {
           const e = n.parentElement;
           // Legal documents are shown word for word (docs/legal), so they are not held to the plain-words list.
-          if (e.closest('.sr-only, [aria-hidden=true], article.legal, .legal, .MuiCollapse-hidden') || (e.closest('details') && !e.closest('summary'))) continue;
+          if (e.closest('.sr-only, [aria-hidden=true], article.legal, .legal, .accordion-collapsed [slot=content], .accordion-collapsing [slot=content]') || (e.closest('details') && !e.closest('summary'))) continue;
           if (e.getBoundingClientRect().width) out.push(n.textContent);
         }
         return out.join(' ');
@@ -265,9 +268,9 @@ async function kidWords(browser) {
       const bad = [...new Set((text.match(BANNED) || []).map(w => w.toLowerCase()))];
       ok(bad.length === 0, `${cards.length} cards ${r}: no jargon${bad.length ? ' — found: ' + bad.join(', ') : ''}`);
       // Answer pages open with the answer itself.
-      const intro = await page.locator(r.startsWith('/which-card/') && cards.length ? '#ans-h' : 'main [data-testid=page-what]').first().innerText().catch(() => '');
+      const intro = await page.locator(r.startsWith('/which-card/') && cards.length ? '#ans-h' : '#main [data-testid=page-what]').first().innerText().catch(() => '');
       ok(intro.length > 10, `${cards.length} cards ${r}: first line explains the page`);
-      const filled = await page.locator('main .MuiButton-contained').evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
+      const filled = await page.locator(MAIN_BUTTON).evaluateAll(els => els.filter(e => e.getBoundingClientRect().width && !e.closest('.toast')).length);
       ok(filled <= 1, `${cards.length} cards ${r}: at most one filled main button (${filled})`);
     }
     await ctx.close();
@@ -284,14 +287,15 @@ async function secretLink(browser) {
   await other.page.goto(link);
   const dlg = other.page.getByRole('dialog', { name: 'Load these cards?' });
   await dlg.waitFor();
-  // MUI Dialog: aria-modal dialog, focus is trapped inside it
+  await other.page.waitForTimeout(600); // the sheet slides up
   await other.page.keyboard.press('Tab');
-  ok(await dlg.getAttribute('aria-modal') === 'true' && await other.page.evaluate(() => !!document.activeElement.closest('[role=dialog]')), 'the "Load these cards?" dialog is modal and takes focus on Tab');
+  ok(await dlg.getAttribute('aria-modal') === 'true' && await other.page.evaluate(() => !!document.activeElement.closest('ion-modal')), 'the "Load these cards?" dialog is modal and takes focus on Tab');
   await other.page.keyboard.press('Escape');
+  await dlg.waitFor({ state: 'detached' }).catch(() => {});
   ok(await dlg.count() === 0 && !other.page.url().includes('?w='), 'Escape closes it and nothing is loaded');
   ok(await other.page.evaluate(() => !localStorage.getItem('perkpilot.v1') || JSON.parse(localStorage.getItem('perkpilot.v1')).cardIds.length === 0), 'no cards loaded after Escape');
   await other.page.goto(link); await other.page.reload();
-  await dlg.getByRole('button', { name: 'Yes, load these cards' }).click();
+  await other.page.getByRole('button', { name: 'Yes, load these cards' }).click();
   ok(await seen(other.page.getByText('You have 4 cards.')), 'Yes → the 4 cards appear');
   await other.ctx.close(); await ctx.close();
 }
@@ -299,7 +303,8 @@ async function secretLink(browser) {
 (async () => {
   const browser = await launch();
   try {
-    for (const fn of [homeFold, kidWords, typos, toastsAndUndo, numbersMatch, dates, noFreeMoney, clearAll, keyboard, secretLink, navigation]) await fn(browser);
+    // Two lines of work side by side: the long word check, and everything else.
+    await Promise.all([[kidWords], [homeFold, typos, toastsAndUndo, numbersMatch, dates, noFreeMoney, clearAll, keyboard, secretLink, navigation]].map(async fns => { for (const fn of fns) await fn(browser); }));
   } catch (e) { ok(false, String(e && e.stack || e)); }
   ok(errors.length === 0, `no console errors / external requests${errors.length ? ': ' + [...new Set(errors)].slice(0, 5).join(' || ') : ''}`);
   await browser.close();

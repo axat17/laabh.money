@@ -3,6 +3,7 @@
 // Or just: npm run e2e  (builds, starts a preview server and runs every e2e/*-check.cjs).
 // With --shots writes docs/screenshots/v2-tools-<name>-mobile.png for planner, add-next, compare.
 const { chromium } = require('playwright');
+const { pick } = require('./lib.cjs');
 const fs = require('fs');
 const path = require('path');
 const BASE = (process.argv.find(a => a.startsWith('http')) || 'http://localhost:4173/').replace(/\/?$/, '/');
@@ -26,7 +27,7 @@ async function readIcs(page, click) {
   const t = fs.readFileSync(await dl.path(), 'utf8');
   return t.startsWith('BEGIN:VCALENDAR') && t.includes('BEGIN:VEVENT') && t.trim().endsWith('END:VCALENDAR');
 }
-const mainText = page => page.locator('main').innerText();
+const mainText = page => page.locator('#main').innerText();
 const money = async (page, testid) => Number((await page.getByTestId(testid).first().innerText()).replace(/[^0-9.]/g, ''));
 
 const PAGES = {
@@ -42,7 +43,7 @@ const PAGES = {
     ok(/\$2,000 left to spend/.test(await left.innerText()), 'budget: shows the whole budget left to spend');
     await page.getByRole('button', { name: 'Add spending' }).click();
     const amt = page.getByRole('textbox', { name: 'Amount in dollars' });
-    ok(await amt.evaluate(el => el === document.activeElement), 'budget: amount field is focused when the sheet opens');
+    ok(await amt.evaluate(async el => { for (let i = 0; i < 40 && el !== document.activeElement; i++) await new Promise(r => setTimeout(r, 100)); return el === document.activeElement; }), 'budget: amount field is focused when the sheet opens');
     await amt.fill('12.50'); await amt.press('Enter');
     await page.getByText(/\$1,987\.50 left to spend/).waitFor();
     ok(true, 'budget: Enter saves and the amount left goes down');
@@ -70,7 +71,7 @@ const PAGES = {
     await page.getByLabel(/Balance now/).fill('1200');
     await page.getByLabel(/Statement closing day/).fill('5');
     await page.getByLabel(/Payment due day/).fill('15');
-    await page.getByRole('button', { name: 'Save' }).click();
+    await page.getByRole('button', { name: 'Save', exact: true }).click();
     await page.getByTestId('due-summary').waitFor();
     ok(/12% of your limits/.test(await page.getByTestId('due-summary').innerText()), 'due: summary shows percent of limits used');
     ok(/Using 12% of your limit/.test(await mainText(page)) && /Due (today|tomorrow|in \d+ days) \(/.test(await mainText(page)), 'due: row shows due text and utilization');
@@ -87,7 +88,7 @@ const PAGES = {
     ok(/Rules change\. Check with the issuer before you apply\./.test(await mainText(page)), 'applications: rules caveat is shown');
     await page.getByRole('button', { name: 'Add application' }).click();
     await page.getByLabel('Card', { exact: true }).fill('Test starter card');
-    await page.getByRole('button', { name: 'Save' }).click();
+    await page.getByRole('button', { name: 'Save', exact: true }).click();
     await page.getByTestId('app-row').waitFor();
     ok(/1\s+new personal card in the last 24 months/.test(await mainText(page)) && /You are at 1 of 5/.test(await mainText(page)), 'applications: an approved personal card counts');
     await page.getByTestId('app-row').click();
@@ -96,7 +97,7 @@ const PAGES = {
     await page.getByRole('button', { name: 'Undo' }).click();
     await page.getByTestId('app-row').waitFor();
     ok(true, 'applications: delete then Undo brings it back');
-    await page.getByLabel(/^Month the .* fee posts/).first().selectOption({ label: 'March' });
+    await pick(page, page.locator('ion-select').first(), 'March');
     ok(/posts in March \(in \d+ days\)/.test(await mainText(page)), 'applications: fee month shows days to go');
     ok(await readIcs(page, () => page.getByRole('button', { name: 'Add fee reminders to my calendar' }).click()), 'applications: fee reminders file downloads');
     await shot(page, 'applications', tag);
@@ -110,16 +111,16 @@ const PAGES = {
     await page.getByLabel('Saved so far').fill('200');
     const d = new Date(); d.setFullYear(d.getFullYear() + 1);
     await page.getByLabel(/Date you want it by/).fill(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-28`);
-    await page.getByRole('button', { name: 'Save' }).click();
+    await page.getByRole('button', { name: 'Save', exact: true }).click();
     await page.getByTestId('goal-row').waitFor();
     ok(/\$200 of \$1,200/.test(await mainText(page)) && /Save about \$[\d.]+ a month to get there by/.test(await mainText(page)), 'goals: row shows progress and a monthly suggestion');
     await shot(page, 'goals', tag);
     await page.getByTestId('goal-row').click();
     await page.getByLabel('Add money', { exact: true }).fill('100');
     await page.getByRole('button', { name: 'Add', exact: true }).click();
-    await page.waitForFunction(() => /\$300 of \$1,200/.test(document.querySelector('main').innerText));
+    await page.waitForFunction(() => /\$300 of \$1,200/.test(document.querySelector('#main').innerText));
     await page.getByRole('button', { name: 'Undo' }).click();
-    await page.waitForFunction(() => /\$200 of \$1,200/.test(document.querySelector('main').innerText));
+    await page.waitForFunction(() => /\$200 of \$1,200/.test(document.querySelector('#main').innerText));
     ok(true, 'goals: add money then Undo restores the amount');
     await page.getByTestId('goal-row').click();
     await page.getByRole('button', { name: 'Delete this goal' }).click();
@@ -131,13 +132,13 @@ const PAGES = {
     await page.getByRole('button', { name: 'Add what you own' }).click();
     await page.getByLabel('Name').fill('Savings');
     await page.getByLabel('Amount').fill('5000');
-    await page.getByRole('button', { name: 'Save' }).click();
+    await page.getByRole('button', { name: 'Save', exact: true }).click();
     await page.getByTestId('networth-total').waitFor();
     ok(/\$5,000/.test(await page.getByTestId('networth-total').innerText()), 'net worth: big number is what you own minus owe');
     await page.getByRole('button', { name: 'Add what you owe' }).click();
     await page.getByLabel('Name').fill('Loan');
     await page.getByLabel('Amount').fill('6000');
-    await page.getByRole('button', { name: 'Save' }).click();
+    await page.getByRole('button', { name: 'Save', exact: true }).click();
     await page.waitForFunction(() => /-\$1,000/.test(document.querySelector('[data-testid=networth-total]').innerText));
     ok(/You own \$5,000 and owe \$6,000/.test(await page.getByTestId('networth-split').innerText()), 'net worth: shows own and owe lines');
     await page.getByRole('button', { name: /Save this month/ }).click();
@@ -210,7 +211,6 @@ const PAGES = {
     ok(/Hyatt/.test(t) && /become/.test(t), 'transfers: search finds a hotel with plain ratio words');
     await page.getByText('Book a different airline').first().waitFor();
     await page.getByLabel(/Airline to fly/).fill('United');
-    await page.getByRole('option', { name: 'United' }).click();
     const t2 = await mainText(page);
     ok(/Which of my points can get me onto United\?/.test(t2) && /Check the airline’s site for seats and price/.test(t2), 'transfers: pick an airline shows paths and the warning');
   },
@@ -227,27 +227,27 @@ async function run(browser, vp, tag) {
   shot = async (p, name, t) => { if (SHOTS) { await p.evaluate(() => window.scrollTo(0, 0)); await p.waitForTimeout(300); await p.screenshot({ path: path.join(OUT, `v6-${name}-${t}.png`) }); } };
   for (const [p, act] of Object.entries(PAGES)) {
     await page.goto(url(p));
-    await page.locator('main h1').waitFor();
+    await page.locator('#main h1').waitFor();
     try { await act(page, tag); } catch (e) { ok(false, `${p}: main interaction (${String(e.message || e).split('\n')[0]})`); }
     await page.waitForTimeout(100);
     const m = (await page.locator('body').innerText()).match(BANNED);
     ok(!m, `no banned words on ${p}${m ? ` (found "${m[0]}")` : ''}`);
-    const small = await page.$$eval('main button, main input, main select, main .pick, main .cat-tile', els => els.filter(e => { const t = e; const r = t.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.height < 24 || r.width < 24); }).map(e => (e.getAttribute('aria-label') || e.textContent || e.tagName).trim().slice(0, 30)));
+    const small = await page.$$eval('#main button, main input, main select, main .pick, main .cat-tile', els => els.filter(e => { const t = e; const r = t.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.height < 24 || r.width < 24); }).map(e => (e.getAttribute('aria-label') || e.textContent || e.tagName).trim().slice(0, 30)));
     ok(small.length === 0, `tap targets >= 24px (WCAG 2.2 AA) on ${p}${small.length ? ': ' + small.join(' | ') : ''}`);
   }
   // empty wallet: friendly empty states with a next step
   const ctx2 = await browser.newContext({ viewport: vp });
   const p2 = await ctx2.newPage(); watch(p2, errors);
   for (const p of Object.keys(PAGES)) {
-    await p2.goto(url(p)); await p2.locator('main h1').waitFor();
-    ok(await p2.locator('main .MuiButton-root, main input[type=search], main [role=combobox], main button').count() > 0, `empty wallet: ${p} shows a next step`);
+    await p2.goto(url(p)); await p2.locator('#main h1').waitFor();
+    ok(await p2.locator('#main ion-button, #main input').count() > 0, `empty wallet: ${p} shows a next step`);
   }
   await ctx2.close();
   for (const w of [320, 390]) {
     await page.setViewportSize({ width: w, height: 800 });
     for (const p of Object.keys(PAGES)) {
-      await page.goto(url(p)); await page.locator('main h1').waitFor(); await page.waitForTimeout(100);
-      const sw = await page.evaluate(() => document.documentElement.scrollWidth);
+      await page.goto(url(p)); await page.locator('#main h1').waitFor(); await page.waitForTimeout(100);
+      const sw = await page.evaluate(() => (m => innerWidth + Math.max(0, m.scrollWidth - m.clientWidth))(document.querySelector('#main')));
       ok(sw <= w, `no horizontal scroll at ${w}px on ${p} (${sw})`);
     }
   }

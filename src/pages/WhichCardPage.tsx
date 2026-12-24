@@ -1,26 +1,9 @@
-import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Link as RouterLink, useNavigate, useParams, useSearchParams } from 'react-router-dom';
-import Accordion from '@mui/material/Accordion';
-import AccordionDetails from '@mui/material/AccordionDetails';
-import AccordionSummary from '@mui/material/AccordionSummary';
-import Alert from '@mui/material/Alert';
-import Autocomplete from '@mui/material/Autocomplete';
-import Box from '@mui/material/Box';
-import Button from '@mui/material/Button';
-import Card from '@mui/material/Card';
-import CardContent from '@mui/material/CardContent';
-import Grid from '@mui/material/Grid';
-import InputAdornment from '@mui/material/InputAdornment';
-import Link from '@mui/material/Link';
-import Stack from '@mui/material/Stack';
-import TextField from '@mui/material/TextField';
-import Typography from '@mui/material/Typography';
-import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
-import SearchIcon from '@mui/icons-material/Search';
+import { Accordion, AccordionDetails, AccordionSummary, Alert, Box, Card, CardContent, Grid, List, ListButton, ListIcon, ListItem, ListText, SearchPick, Stack, Text, TextField, useWide } from '../ui';
 import { BarList, EmptyState, Page, PageHeader, Section } from '../components/common';
-import useMediaQuery from '@mui/material/useMediaQuery';
-import { useTheme } from '@mui/material/styles';
 import { CardLogo } from '../components/CardLogo';
+import { StoreRow } from '../components/StoreRow';
 import { categoryIcon } from '../components/icons';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
 import { useData } from '../lib/data';
@@ -40,8 +23,7 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0, children }: { 
   const today = useToday();
   const ref = useRef<HTMLElement>(null);
   useEffect(() => {
-    const wide = window.matchMedia?.('(min-width: 1200px)').matches;
-    if (!wide && window.scrollY > 0) window.scrollTo({ top: 0, behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    void ref.current?.closest('ion-content')?.scrollToTop?.(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 0 : 300);
     ref.current?.focus({ preventScroll: true });
   }, [words]);
   // With an amount, cards are ranked by dollars on that purchase (points turned into dollars; portal-only rates stay out).
@@ -54,40 +36,36 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0, children }: { 
   const teaser = store ? null : bestUnowned(cards, rows.map(r => r.card.id), best.category, today, ctx, best);
   const portal = portalLine(best);
   return (
-    <Box component="section" ref={ref} tabIndex={-1} aria-labelledby="ans-h" sx={{ outline: 'none' }}>
+    <Box component="section" ref={ref} tabIndex={-1} aria-labelledby="ans-h">
       <Stack spacing={2}>
-        {/* The one bold element on the page: the answer, as a solid brand-blue card. */}
-        <Card role="region" aria-labelledby="ans-h" sx={{ bgcolor: 'primary.main', color: 'primary.contrastText', borderColor: 'primary.main' }}>
-          <CardContent>
-            <Typography sx={{ fontWeight: 600 }}>For {words}</Typography>
-            <Grid container spacing={2} wrap="nowrap" sx={{ mt: 0.5, alignItems: 'center' }}>
-              <Grid size="auto"><CardLogo card={best.card} size="lg" /></Grid>
-              <Grid size="grow">
-                <Typography variant="h1" component="h2" id="ans-h" sx={{ fontSize: { xs: '1.5rem', md: '2rem' } }}>Use your {shortName(best.card)}</Typography>
-                <Typography data-testid="answer-per100" sx={{ mt: 0.5 }}><Box component="span" sx={{ fontSize: '1.5rem', fontWeight: 700 }}>{money100(per100(best))}</Box> estimated back for every $100</Typography>
-                {portal && <Typography variant="body2">{portal}</Typography>}
-                {ranked && <Typography data-testid="answer-purchase">On {moneyExact(amount).replace(/\.00$/, '')}: about <strong>{moneyExact(ranked[0].valueUsd)}</strong> back.</Typography>}
-              </Grid>
-            </Grid>
-            <Typography sx={{ mt: 2 }}>{plainReason(best, words)}</Typography>
-            <Typography variant="body2" data-testid="answer-basis" sx={{ mt: 1 }}>Estimate at the card’s usual rate. Card facts checked <time dateTime={best.card.lastVerified}>{prettyDate(best.card.lastVerified, false)}</time>.</Typography>
+        {/* The one bold element on the page: the answer, big and centered. */}
+        <Card role="region" aria-labelledby="ans-h">
+          <CardContent className="ion-text-center">
+            <CardLogo card={best.card} size="lg" />
+            <Text color="secondary" style={{ marginTop: 8 }}>For {words}</Text>
+            <Text variant="h1" component="h2" id="ans-h">Use your {shortName(best.card)}</Text>
+            <Text data-testid="answer-per100" style={{ marginTop: 8 }}><strong className="t-h2 c-success">{money100(per100(best))}</strong> estimated back for every $100</Text>
+            {portal && <Text variant="body2">{portal}</Text>}
+            {ranked && <Text data-testid="answer-purchase">On {moneyExact(amount).replace(/\.00$/, '')}: about <strong>{moneyExact(ranked[0].valueUsd)}</strong> back.</Text>}
+            <Text style={{ marginTop: 12 }}>{plainReason(best, words)}</Text>
+            <Text variant="caption" component="p" color="secondary" data-testid="answer-basis" style={{ marginTop: 8 }}>Estimate at the card’s usual rate. Card facts checked <time dateTime={best.card.lastVerified}>{prettyDate(best.card.lastVerified, false)}</time>.</Text>
           </CardContent>
         </Card>
         {children}
-        {caveats.length > 0 && <Alert severity="info"><Typography sx={{ fontWeight: 600 }}>Good to know</Typography><Box component="ul" sx={{ m: 0, pl: 2.5 }}>{caveats.map(c => <li key={c}>{c}</li>)}</Box></Alert>}
+        {caveats.length > 0 && <Alert severity="info"><Text style={{ fontWeight: 600 }}>Good to know</Text><Box component="ul" style={{ margin: 0, paddingLeft: 20 }}>{caveats.map(c => <li key={c}>{c}</li>)}</Box></Alert>}
         {rows.length > 1 && (
           <Section title={`All your cards for ${words}`} description={ranked ? `Dollars back on ${moneyExact(amount).replace(/\.00$/, '')}.` : 'Dollars back for every $100 you spend.'}>
             <BarList label={`Your cards for ${words}`} format={ranked ? moneyExact : money100} rows={rows.map((r, i) => ({
               id: r.card.id, value: ranked ? cash(r) : per100(r), highlight: i === 0, lead: <CardLogo card={r.card} />,
-              label: <Link component={RouterLink} to={`/card/${r.card.id}`}>{shortName(r.card)}</Link>,
+              label: <RouterLink to={`/card/${r.card.id}`}>{shortName(r.card)}</RouterLink>,
               note: [ranked?.find(x => x.rate === r)?.capApplied ? 'Part of this is over the spending limit, so it earns less.' : null, portalLine(r)].filter(Boolean).join(' ') || undefined,
             }))} />
           </Section>
         )}
-        <Accordion variant="outlined" disableGutters>
-          <AccordionSummary expandIcon={<ExpandMoreIcon />}><Typography sx={{ fontWeight: 600 }}>Why this card?</Typography></AccordionSummary>
+        <Accordion>
+          <AccordionSummary><Text style={{ fontWeight: 600 }}>Why this card?</Text></AccordionSummary>
           <AccordionDetails>
-            <Box component="ul" sx={{ m: 0, pl: 2.5, '& li': { mb: 0.75 } }}>
+            <Box component="ul" style={{ margin: 0, paddingLeft: 20 }}>
               <li><strong>How we worked it out:</strong> {whyText(best)} This is the usual rate, before any spending limit.</li>
               <li><strong>Limits:</strong> {best.cap ? `Only the first ${usd(best.cap.amountUsd)} a ${best.cap.period === 'monthly' ? 'month' : best.cap.period === 'quarterly' ? 'quarter' : 'year'} earns this rate.` : 'We found no spending limit on this rate.'}</li>
               <li><strong>Exclusions and conditions:</strong> {caveats.length ? caveats.join(' ') : 'None listed in our data. Stores can still be coded differently by the card network, so check your bank’s terms.'}</li>
@@ -95,7 +73,7 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0, children }: { 
             </Box>
           </AccordionDetails>
         </Accordion>
-        {teaser && <Typography color="text.secondary">A card you don’t have, the {shortName(teaser.card)}, would give about {usd(per100(teaser), per100(teaser) % 1 ? 2 : 0)} for every $100{teaser.card.annualFeeUsd ? ` (it has a ${usd(teaser.card.annualFeeUsd)} yearly fee)` : ''}. See <Link component={RouterLink} to="/add-next">which card to get next</Link>.</Typography>}
+        {teaser && <Text color="secondary">A card you don’t have, the {shortName(teaser.card)}, would give about {usd(per100(teaser), per100(teaser) % 1 ? 2 : 0)} for every $100{teaser.card.annualFeeUsd ? ` (it has a ${usd(teaser.card.annualFeeUsd)} yearly fee)` : ''}. See <RouterLink to="/add-next">which card to get next</RouterLink>.</Text>}
       </Stack>
     </Box>
   );
@@ -103,25 +81,12 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0, children }: { 
 
 /** "Search for a store": a search box with a pick-list over every store we know (3,000+; the list shows the best 50). */
 export function StoreSearch({ onPick, label = 'Search for a store', id = 'store-search', initial = '' }: { onPick: (m: Merchant) => void; label?: string; id?: string; initial?: string }) {
-  const { merchants, categoryById } = useData();
+  const { merchants } = useData();
   const [text, setText] = useState(initial);
-  const [open, setOpen] = useState(false);
   const q = useDeferredValue(text);
   const found = useMemo(() => (q.trim() ? searchMerchants(merchants, q).slice(0, 50) : []), [merchants, q]);
-  return (
-    <Autocomplete<Merchant> id={id} options={found} value={null} inputValue={text} autoHighlight filterOptions={x => x} open={open && text.trim().length > 0} onOpen={() => setOpen(true)} onClose={() => setOpen(false)}
-      getOptionLabel={m => m.name} isOptionEqualToValue={(a, b) => a.name === b.name}
-      onInputChange={(_, v, reason) => { if (reason !== 'reset') setText(v); }} onChange={(_, m) => { setText(''); if (m) onPick(m); }}
-      noOptionsText="We don’t know that store yet. Pick the closest picture instead."
-      renderOption={(props, m) => {
-        const { key, ...rest } = props as typeof props & { key: string };
-        const Icon = categoryIcon(m.category);
-        return <Box component="li" key={key} {...rest} sx={{ gap: 1.5 }}><Icon color="action" /><Box sx={{ minWidth: 0 }}><Typography noWrap sx={{ fontWeight: 600 }}>{m.name}</Typography><Typography variant="body2" color="text.secondary" noWrap>{tileFor(m.category)?.label ?? categoryById(m.category)?.label}</Typography></Box></Box>;
-      }}
-      renderInput={params => (
-        <TextField {...params} label={label} placeholder="Costco, Uber, Amazon…" slotProps={{ ...params.slotProps, input: { ...params.slotProps.input, startAdornment: <InputAdornment position="start"><SearchIcon /></InputAdornment> } }} />
-      )} />
-  );
+  return <SearchPick<Merchant> id={id} label={label} placeholder="Costco, Uber, Amazon…" value={text} onChange={setText} found={found} keyOf={m => m.name} listLabel="Matching stores"
+    onPick={m => { setText(''); onPick(m); }} row={m => <StoreRow m={m} />} none="We don’t know that store yet. Pick the closest one below instead." />;
 }
 
 export default function WhichCardPage() {
@@ -137,7 +102,7 @@ export default function WhichCardPage() {
   const typed = useMemo(() => (q && !category && !storeParam ? searchMerchants(merchants, q)[0] : undefined), [q, category, storeParam, merchants]);
   useEffect(() => { if (typed) nav(`/which-card/store/${encodeURIComponent(typed.name)}`, { replace: true }); }, [typed, nav]);
   const amount = parseMoney(amountText);
-  const wide = useMediaQuery(useTheme().breakpoints.up('lg'));
+  const wide = useWide();
   const store = storeParam ? merchants.find(m => norm(m.name) === norm(storeParam)) : undefined;
   const tile = category ? tileFor(category) : undefined;
   const rows = useMemo(() => {
@@ -153,34 +118,32 @@ export default function WhichCardPage() {
   const search = (
     <Box>
       <StoreSearch initial={q} onPick={m => nav(`/which-card/store/${encodeURIComponent(m.name)}`)} />
-      {q && !typed && !category && !storeParam && <Typography color="text.secondary" role="status" variant="body2" sx={{ mt: 1 }}>We don’t know “{q}” yet. Tap a picture below instead.</Typography>}
+      {q && !typed && !category && !storeParam && <Text color="secondary" role="status" variant="body2" style={{ marginTop: 8 }}>We don’t know “{q}” yet. Pick one below instead.</Text>}
     </Box>
   );
   const amountField = (
     <TextField id="wc-amount" label="How much are you spending? (optional)" placeholder="Like 250" value={amountText} autoComplete="off"
-      onChange={e => setAmountText(e.target.value.replace(/[^0-9.,]/g, ''))} slotProps={{ htmlInput: { inputMode: 'decimal' }, input: { startAdornment: <InputAdornment position="start">$</InputAdornment> } }} />
+      onChange={e => setAmountText(e.target.value.replace(/[^0-9.,]/g, ''))} inputMode={'decimal'} start="$" />
   );
   const tiles = (
     <Box component="nav" aria-label="What are you buying?">
-      {answered && !wide && <Typography variant="h2" component="h2" sx={{ mb: 1 }}>Buying something else?</Typography>}
-      <Grid container spacing={1} component="ul" role="list" sx={{ listStyle: 'none', m: 0, p: 0 }}>
-        {CATEGORY_TILES.map(t => {
-          const Icon = categoryIcon(t.id);
-          const on = tile?.id === t.id;
+      {answered && !wide && <Text variant="h2" component="h2" style={{ marginBottom: 8 }}>Buying something else?</Text>}
+      <List inset aria-label="What are you buying?">
+        {CATEGORY_TILES.map((t, i) => {
+          const Icon = categoryIcon(t.id), on = tile?.id === t.id;
           return (
-            <Grid component="li" key={t.id} size={{ xs: 6, sm: 4, lg: 6 }}>
-              <Button component={RouterLink} to={`/which-card/${t.id}`} aria-current={on ? 'page' : undefined} variant="outlined" color={on ? 'primary' : 'inherit'} startIcon={<Icon />}
-                sx={{ width: '100%', height: '100%', minHeight: 56, justifyContent: 'flex-start', textAlign: 'left', lineHeight: 1.3, borderColor: on ? undefined : 'divider', bgcolor: on ? undefined : 'background.paper' }}>{t.label}</Button>
-            </Grid>
+            <ListItem key={t.id} flush divider={i < CATEGORY_TILES.length - 1}>
+              <ListButton to={`/which-card/${t.id}`} selected={on} aria-current={on ? 'page' : undefined}><ListIcon><Icon color="primary" /></ListIcon><ListText primary={t.label} /></ListButton>
+            </ListItem>
           );
         })}
-      </Grid>
+      </List>
     </Box>
   );
   const answer = answered && (store
     ? <Answer rows={rows} words={store.name} store={store} amount={amount}>{amountField}</Answer>
     : tile && <Answer rows={rows} words={tile.words} hint={categoryById(tile.id)?.hint} amount={amount}>{amountField}</Answer>);
-  const notFound = unknown && <Alert severity="warning" role="status">{category ? 'We don’t know that one. Tap a picture instead.' : 'We don’t know that store yet. Tap a picture instead.'}</Alert>;
+  const notFound = unknown && <Alert severity="warning" role="status">{category ? 'We don’t know that one. Pick one instead.' : 'We don’t know that store yet. Pick one instead.'}</Alert>;
   // Phones: the answer sits right under the search box, and the other choices follow it. Wide screens: choices left, answer right.
   if (!wide) return <Page>{header}{search}{notFound}{answer}{tiles}</Page>;
   return (

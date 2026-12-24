@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { fx } from '../../test/fixtures';
-import { buildInstances } from '../benefits';
+
 import { rankCards, rateFor, type ValuationCtx } from '../earn';
 import { emptyWallet, actions, WalletSchema, type WalletState } from '../store';
 import { moreToGet, bucketOf } from './moreToGet';

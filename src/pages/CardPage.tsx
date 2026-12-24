@@ -1,32 +1,6 @@
 import { Link as RouterLink, useParams } from 'react-router-dom';
-import Accordion from '@mui/material/Accordion';
-import AccordionDetails from '@mui/material/AccordionDetails';
-import AccordionSummary from '@mui/material/AccordionSummary';
-import Alert from '@mui/material/Alert';
-import Box from '@mui/material/Box';
-import Button from '@mui/material/Button';
-import Card from '@mui/material/Card';
-import CardContent from '@mui/material/CardContent';
-import Chip from '@mui/material/Chip';
-import Grid from '@mui/material/Grid';
-import Link from '@mui/material/Link';
-import List from '@mui/material/List';
-import ListItem from '@mui/material/ListItem';
-import ListItemIcon from '@mui/material/ListItemIcon';
-import ListItemText from '@mui/material/ListItemText';
-import Stack from '@mui/material/Stack';
-import Table from '@mui/material/Table';
-import TableBody from '@mui/material/TableBody';
-import TableCell from '@mui/material/TableCell';
-import TableContainer from '@mui/material/TableContainer';
-import TableHead from '@mui/material/TableHead';
-import TableRow from '@mui/material/TableRow';
-import Typography from '@mui/material/Typography';
-import AddIcon from '@mui/icons-material/Add';
-import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
-import RemoveIcon from '@mui/icons-material/Remove';
-import RefreshIcon from '@mui/icons-material/Autorenew';
-import ShapesIcon from '@mui/icons-material/Category';
+import { Accordion, AccordionDetails, AccordionSummary, Alert, Box, Button, Card, CardContent, Chip, Grid, List, ListIcon, ListItem, ListText, Stack, Table, Text } from '../ui';
+import { AddIcon, RefreshIcon, RemoveIcon, ShapesIcon } from '../ui/icons';
 import { LinkButton, EmptyState, Page, PageHeader, Section, useToast } from '../components/common';
 import { CardLogo } from '../components/CardLogo';
 import { benefitIcon, categoryIcon } from '../components/icons';
@@ -52,7 +26,7 @@ function NotFound() {
   usePageTitle('Card not found');
   return (
     <Page>
-      <Typography variant="h1" component="h1" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>We can’t find that card</Typography>
+      <Text variant="h1" component="h1" className="sr-only">We can’t find that card</Text>
       <EmptyState title="We can’t find that card" action={<LinkButton to="/add">Find a card</LinkButton>}>The link may be old.</EmptyState>
     </Page>
   );
@@ -60,8 +34,8 @@ function NotFound() {
 
 function Detail({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <Accordion variant="outlined" disableGutters>
-      <AccordionSummary expandIcon={<ExpandMoreIcon />}><Typography sx={{ fontWeight: 600 }}>{title}</Typography></AccordionSummary>
+    <Accordion>
+      <AccordionSummary><Text style={{ fontWeight: 600 }}>{title}</Text></AccordionSummary>
       <AccordionDetails>{children}</AccordionDetails>
     </Accordion>
   );
@@ -114,12 +88,12 @@ export default function CardPage() {
   return (
     <Page>
       <Card><CardContent>
-        <Grid container spacing={2} wrap="nowrap" sx={{ alignItems: 'flex-start' }}>
+        <Grid container spacing={2} wrap="nowrap" style={{ alignItems: 'flex-start' }}>
           <Grid size="auto"><CardLogo card={card} size="lg" /></Grid>
-          <Grid size="grow" sx={{ minWidth: 0 }}>
-            <Typography color="text.secondary">{network}</Typography>
+          <Grid size="grow" style={{ minWidth: 0 }}>
+            <Text color="secondary">{network}</Text>
             <PageHeader title={card.name} what={`Here is what ${owned ? 'your' : 'the'} ${name} gives you, in plain words.`} />
-            <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap', my: 1.5 }}>
+            <Stack direction="row" spacing={1} style={{ flexWrap: 'wrap', marginBlock: 12 }}>
               <Chip variant="outlined" label={`${card.annualFeeUsd ? `Yearly fee: ${usd(card.annualFeeUsd)}` : 'No yearly fee'}${card.firstYearAnnualFeeWaived ? ' (free the first year)' : ''}`} />
               {card.confidence === 'verified'
                 ? <Chip variant="outlined" color={stale ? 'warning' : 'success'} label={`Checked ${prettyDate(card.lastVerified)}`} />
@@ -131,7 +105,7 @@ export default function CardPage() {
         </Grid>
       </CardContent></Card>
       {(card.confidence !== 'verified' || stale) && (
-        <Typography color="text.secondary">{card.confidence === 'verified' ? 'That was a while ago — please check with your bank too.' : 'We haven’t double-checked this card yet — check with your bank.'}</Typography>
+        <Text color="secondary">{card.confidence === 'verified' ? 'That was a while ago — please check with your bank too.' : 'We haven’t double-checked this card yet — check with your bank.'}</Text>
       )}
 
       <Grid container spacing={2}>
@@ -139,18 +113,18 @@ export default function CardPage() {
           <Stack spacing={2}>
             <Section title="Is this card worth it?">
               <Alert severity={v.tone === 'yes' ? 'success' : v.tone === 'maybe' ? 'warning' : 'info'}>
-                <Typography sx={{ fontWeight: 600 }}>{v.headline}</Typography>
-                {v.detail}{owned && card.annualFeeUsd > 0 && <> <Link component={RouterLink} to="/worth-it">Check it against your spending</Link></>}
+                <Text style={{ fontWeight: 600 }}>{v.headline}</Text>
+                {v.detail}{owned && card.annualFeeUsd > 0 && <> <RouterLink to="/worth-it">Check it against your spending</RouterLink></>}
               </Alert>
             </Section>
             <Section title="What it gives you" description="Dollars back for every $100 you spend.">
-              <List disablePadding>
+              <List>
                 {earnItems.map(e => {
                   const Icon = e.icon;
                   return (
-                    <ListItem key={e.key} disableGutters divider data-testid={e.testid} secondaryAction={<Typography component="strong" sx={{ fontWeight: 700 }}>{e.amt}<Box component="span" sx={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)' }}> back for every $100</Box></Typography>}>
-                      <ListItemIcon sx={{ minWidth: 40 }}><Icon /></ListItemIcon>
-                      <ListItemText primary={e.title} secondary={e.small || undefined} sx={{ pr: 8 }} />
+                    <ListItem key={e.key} divider data-testid={e.testid} secondaryAction={<Text component="strong" style={{ fontWeight: 700 }}>{e.amt}<Box component="span" className="sr-only"> back for every $100</Box></Text>}>
+                      <ListIcon><Icon /></ListIcon>
+                      <ListText primary={e.title} secondary={e.small || undefined} style={{ paddingRight: 64 }} />
                     </ListItem>
                   );
                 })}
@@ -162,24 +136,24 @@ export default function CardPage() {
           <Stack spacing={2}>
             <Section title="Free money" description={freeTotal > 0 ? <span data-testid="card-free-year">Up to {usd(freeTotal)} a year</span> : undefined}>
               {card.benefits.length === 0
-                ? <Typography color="text.secondary">This card doesn’t give extra free money for things like Uber or travel. That’s OK — it still pays you back every time you shop.</Typography>
-                : <List disablePadding>
+                ? <Text color="secondary">This card doesn’t give extra free money for things like Uber or travel. That’s OK — it still pays you back every time you shop.</Text>
+                : <List>
                     {card.benefits.map(b => {
                       const Icon = benefitIcon(b.name);
                       return (
-                        <ListItem key={b.id} disableGutters divider>
-                          <ListItemIcon sx={{ minWidth: 40 }}><Icon /></ListItemIcon>
-                          <ListItemText primary={moneyTitle(b)} secondary={`${howOften(b.period, b.resetBasis)}${b.enrollmentRequired ? ', turn it on once first' : ''}${b.expiresOn ? `, ends ${prettyDate(b.expiresOn)}` : ''}`} />
+                        <ListItem key={b.id} divider>
+                          <ListIcon><Icon /></ListIcon>
+                          <ListText primary={moneyTitle(b)} secondary={`${howOften(b.period, b.resetBasis)}${b.enrollmentRequired ? ', turn it on once first' : ''}${b.expiresOn ? `, ends ${prettyDate(b.expiresOn)}` : ''}`} />
                         </ListItem>
                       );
                     })}
                   </List>}
-              {owned && card.benefits.length > 0 && <Stack spacing={1} sx={{ mt: 1.5 }}><UsageBar cardId={card.id} /><Link component={RouterLink} to="/free-money">Tick off what you’ve used</Link></Stack>}
+              {owned && card.benefits.length > 0 && <Stack spacing={1} style={{ marginTop: 12 }}><UsageBar cardId={card.id} /><RouterLink to="/free-money">Tick off what you’ve used</RouterLink></Stack>}
             </Section>
             {card.signupBonus && (
               <Section title="Welcome bonus">
-                <Typography variant="h2" component="p">{card.signupBonus.unit === 'usd' ? usd(card.signupBonus.amount) : `${card.signupBonus.amount.toLocaleString('en-US')} ${card.signupBonus.unit}`}</Typography>
-                <Typography color="text.secondary">{`After you spend ${usd(card.signupBonus.spendUsd)} in ${card.signupBonus.months} months${card.signupBonus.estValueUsd ? ` (worth about ${usd(card.signupBonus.estValueUsd)})` : ''}. Offers change.`}</Typography>
+                <Text variant="h2" component="p">{card.signupBonus.unit === 'usd' ? usd(card.signupBonus.amount) : `${card.signupBonus.amount.toLocaleString('en-US')} ${card.signupBonus.unit}`}</Text>
+                <Text color="secondary">{`After you spend ${usd(card.signupBonus.spendUsd)} in ${card.signupBonus.months} months${card.signupBonus.estValueUsd ? ` (worth about ${usd(card.signupBonus.estValueUsd)})` : ''}. Offers change.`}</Text>
               </Section>
             )}
           </Stack>
@@ -187,26 +161,26 @@ export default function CardPage() {
       </Grid>
 
       <Box component="section" aria-labelledby="details-h">
-        <Typography variant="h2" component="h2" id="details-h" sx={{ mb: 1 }}>All the details</Typography>
+        <Text variant="h2" component="h2" id="details-h" style={{ marginBottom: 8 }}>All the details</Text>
         <Detail title="How much it pays back, exactly">
-          <TableContainer><Table size="small" aria-label="How much this card pays back">
-            <TableHead><TableRow><TableCell>Where you shop</TableCell><TableCell>For each $1</TableCell><TableCell>Small print</TableCell></TableRow></TableHead>
-            <TableBody>
+          <Table wrap="How much this card pays back">
+            <thead><tr><th scope="col">Where you shop</th><th scope="col">For each $1</th><th scope="col">Small print</th></tr></thead>
+            <tbody>
               {[...card.earn.map(e => ({
                 where: e.brand ? BRANDS[e.brand].label : categoryById(e.category)?.label ?? e.category,
                 each: `${e.multiplier} ${unit}${e.cap ? `, on the first ${usd(e.cap.amountUsd)} ${CAP_WORDS[e.cap.period]}` : ''}`,
                 print: plainify([e.rotating ? 'Bonus stores that change every 3 months' : '', e.note].filter(Boolean).join(' · ')),
-              })), { where: 'Everything else', each: `${card.baseEarn} ${unit}`, print: '' }].map((r, i) => <TableRow key={i}><TableCell>{r.where}</TableCell><TableCell>{r.each}</TableCell><TableCell>{r.print}</TableCell></TableRow>)}
-            </TableBody>
-          </Table></TableContainer>
+              })), { where: 'Everything else', each: `${card.baseEarn} ${unit}`, print: '' }].map((r, i) => <tr key={i}><td>{r.where}</td><td>{r.each}</td><td>{r.print}</td></tr>)}
+            </tbody>
+          </Table>
         </Detail>
         <Detail title="Free money, in detail">
           {card.benefits.length ? (
-            <Box component="ul" sx={{ m: 0, pl: 2.5 }}>{card.benefits.map(b => <li key={b.id}><strong>{moneyTitle(b)}.</strong> {plainify(b.description)}{b.enrollmentRequired ? ' You need to turn it on once first.' : ''}</li>)}</Box>
-          ) : <Typography>None.</Typography>}
+            <Box component="ul" style={{ margin: 0, paddingLeft: 20 }}>{card.benefits.map(b => <li key={b.id}><strong>{moneyTitle(b)}.</strong> {plainify(b.description)}{b.enrollmentRequired ? ' You need to turn it on once first.' : ''}</li>)}</Box>
+          ) : <Text>None.</Text>}
         </Detail>
         <Detail title="Card facts">
-          <Box component="dl" sx={{ m: 0, '& dt': { color: 'text.secondary' }, '& dd': { m: 0, mb: 1.5, fontWeight: 500 } }}>
+          <Box component="dl" style={{ margin: 0 }}>
             {[
               ['Points', card.rewardType === 'cashback' ? 'Cash back' : `${card.currency} — we count each as about ${cur?.cppDefault ?? card.pointValueCents}¢`],
               ['Bank', `${card.issuer} (${card.network.toUpperCase()})`],
@@ -218,9 +192,9 @@ export default function CardPage() {
           </Box>
         </Detail>
         <Detail title="Where we got this">
-          <Box component="ul" sx={{ m: 0, pl: 2.5 }}>{card.sources.map(s => <li key={s.url}><Link href={s.url} rel="noopener noreferrer nofollow" target="_blank">{s.title ?? new URL(s.url).hostname}</Link></li>)}</Box>
+          <Box component="ul" style={{ margin: 0, paddingLeft: 20 }}>{card.sources.map(s => <li key={s.url}><a href={s.url} rel="noopener noreferrer nofollow" target="_blank">{s.title ?? new URL(s.url).hostname}</a></li>)}</Box>
         </Detail>
-        <Box sx={{ mt: 1.5 }}><TellUs kind="data-error" context={cardContext(card)}>Report a mistake</TellUs></Box>
+        <Box style={{ marginTop: 12 }}><TellUs kind="data-error" context={cardContext(card)}>Report a mistake</TellUs></Box>
       </Box>
     </Page>
   );

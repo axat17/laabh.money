@@ -1,15 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import Button from '@mui/material/Button';
-import Dialog from '@mui/material/Dialog';
-import DialogActions from '@mui/material/DialogActions';
-import DialogContent from '@mui/material/DialogContent';
-import DialogContentText from '@mui/material/DialogContentText';
-import DialogTitle from '@mui/material/DialogTitle';
-import List from '@mui/material/List';
-import ListItem from '@mui/material/ListItem';
-import ListItemIcon from '@mui/material/ListItemIcon';
-import ListItemText from '@mui/material/ListItemText';
+import { Button, Dialog, DialogActions, DialogContent, DialogText, DialogTitle, List, ListIcon, ListItem, ListText } from '../ui';
 import { useData } from '../lib/data';
 import { decodeWallet, readShareCode, withoutShareCode, type WalletState } from '../lib/store';
 import { useWallet } from '../lib/useWallet';
@@ -44,13 +35,13 @@ export function IncomingShare({ initial }: { initial?: { code: string; legacy: b
   const keepDebts = wallet.debts ? { debts: wallet.debts } : {}; // debts are never in a secret link: keep mine
   const hasMine = wallet.cardIds.length > 0;
   return (
-    <Dialog open onClose={() => done()} fullWidth maxWidth="xs" aria-labelledby="share-title">
+    <Dialog open onClose={() => done()} aria-labelledby="share-title">
       <DialogTitle id="share-title">Load these cards?</DialogTitle>
       <DialogContent>
-        <DialogContentText>This link has {plural(cards.length, 'card')}.{hasMine ? ` You already have ${plural(wallet.cardIds.length, 'card')} here.` : ''} Nothing changes until you choose.</DialogContentText>
-        <List aria-label="Cards in this link">{cards.map(c => <ListItem key={c.id} disableGutters><ListItemIcon><CardLogo card={c} /></ListItemIcon><ListItemText primary={shortName(c)} /></ListItem>)}</List>
+        <DialogText>This link has {plural(cards.length, 'card')}.{hasMine ? ` You already have ${plural(wallet.cardIds.length, 'card')} here.` : ''} Nothing changes until you choose.</DialogText>
+        <List aria-label="Cards in this link">{cards.map(c => <ListItem key={c.id}><ListIcon><CardLogo card={c} /></ListIcon><ListText primary={shortName(c)} /></ListItem>)}</List>
       </DialogContent>
-      <DialogActions sx={{ flexWrap: 'wrap', gap: 1 }}>
+      <DialogActions style={{ flexWrap: 'wrap', gap: 8 }}>
         <Button onClick={() => done()}>No thanks</Button>
         {hasMine ? <>
           <Button variant="outlined" onClick={() => { actions.replace({ ...incoming, ...keepDebts, settings: keepSettings }); done('Cards loaded'); }}>Replace my cards with these</Button>

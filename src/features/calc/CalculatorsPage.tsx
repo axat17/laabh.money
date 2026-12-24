@@ -1,18 +1,7 @@
 // Every calculator in one searchable list.
 import { useState } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
-import Card from '@mui/material/Card';
-import CardActionArea from '@mui/material/CardActionArea';
-import CardContent from '@mui/material/CardContent';
-import Grid from '@mui/material/Grid';
-import InputAdornment from '@mui/material/InputAdornment';
-import List from '@mui/material/List';
-import ListItem from '@mui/material/ListItem';
-import ListItemButton from '@mui/material/ListItemButton';
-import ListItemText from '@mui/material/ListItemText';
-import TextField from '@mui/material/TextField';
-import Typography from '@mui/material/Typography';
-import SearchIcon from '@mui/icons-material/Search';
+import { Card, CardAction, CardContent, Grid, List, ListButton, ListItem, ListText, Text, TextField } from '../../ui';
+import { SearchIcon } from '../../ui/icons';
 import { EmptyState, Page, PageHeader } from '../../components/common';
 import { CALCS } from '../../lib/calc/defs';
 import { CALC_GROUPS, type GroupId } from '../../lib/calc/types';
@@ -33,9 +22,9 @@ const ALL: Item[] = [...PAGES, ...CALCS.map(c => ({ to: `/calculators/${c.id}`, 
 function Rows({ items, label, id }: { items: Item[]; label: string; id: string }) {
   return (
     <section aria-labelledby={id}>
-      <Typography variant="h2" component="h2" id={id} sx={{ mb: 1 }}>{label}</Typography>
-      <Card><List disablePadding>{items.map((c, n) => (
-        <ListItem key={c.to} disablePadding><ListItemButton component={RouterLink} to={c.to} divider={n < items.length - 1}><ListItemText primary={c.title} secondary={c.what} /></ListItemButton></ListItem>
+      <Text variant="h2" component="h2" id={id} style={{ marginBottom: 8 }}>{label}</Text>
+      <Card><List>{items.map((c, n) => (
+        <ListItem key={c.to} flush><ListButton to={c.to} divider={n < items.length - 1}><ListText primary={c.title} secondary={c.what} /></ListButton></ListItem>
       ))}</List></Card>
     </section>
   );
@@ -48,14 +37,14 @@ export default function CalculatorsPage() {
   return (
     <Page>
       <PageHeader title="Calculators" what="Simple answers about homes, loans, cars, savings and pay. Nothing you type leaves this device." />
-      <TextField id="calc-search" label="Find a calculator" placeholder="Like refinance or tip" value={text} onChange={e => setText(e.target.value)} autoComplete="off" sx={{ maxWidth: 480 }} slotProps={{ input: { startAdornment: <InputAdornment position="start"><SearchIcon /></InputAdornment> } }} />
+      <TextField id="calc-search" label="Find a calculator" placeholder="Like refinance or tip" value={text} onChange={e => setText(e.target.value)} autoComplete="off" style={{ maxWidth: 480 }} start={<SearchIcon />} />
       {words.length ? (found.length ? <Rows id="calc-found" label={found.length === 1 ? '1 calculator' : `${found.length} calculators`} items={found} />
         : <EmptyState title="No calculator like that" role="status">Try a simpler word, like “car” or “save”.</EmptyState>)
       : <>
-        <Card><CardActionArea component={RouterLink} to="/buy-a-home"><CardContent>
-          <Typography variant="h2" component="h2">Buying a home?</Typography>
-          <Typography color="text.secondary" sx={{ mt: 0.5 }}>See every cost before it surprises you, in all 50 states and DC.</Typography>
-        </CardContent></CardActionArea></Card>
+        <Card><CardAction to="/buy-a-home"><CardContent>
+          <Text variant="h2" component="h2">Buying a home?</Text>
+          <Text color="secondary" style={{ marginTop: 4 }}>See every cost before it surprises you, in all 50 states and DC.</Text>
+        </CardContent></CardAction></Card>
         <Grid container spacing={3}>{CALC_GROUPS.map(([id, label]) => <Grid key={id} size={{ xs: 12, md: 6 }}><Rows id={`calc-${id}`} label={label} items={ALL.filter(c => c.group === id)} /></Grid>)}</Grid>
       </>}
     </Page>

@@ -10,14 +10,23 @@ import { initAnalytics } from './lib/analytics';
 import { migrateLegacyKeys } from './lib/store';
 import { NativeBridge } from './lib/native/NativeBridge';
 import { isNative } from './lib/native/platform';
-import { AppTheme } from './theme/AppTheme';
-import '@fontsource/figtree/latin-400.css';
-import '@fontsource/figtree/latin-500.css';
-import '@fontsource/figtree/latin-600.css';
-import '@fontsource/figtree/latin-700.css';
+import { setupIonicReact } from '@ionic/react';
+import { initTheme } from './theme/mode';
+import '@ionic/react/css/core.css';
+import '@ionic/react/css/normalize.css';
+import '@ionic/react/css/structure.css';
+import '@ionic/react/css/typography.css';
+import '@ionic/react/css/padding.css';
+import '@ionic/react/css/text-alignment.css';
+import '@ionic/react/css/text-transformation.css';
+import '@ionic/react/css/palettes/dark.class.css';
+import './ui/ui.css';
 
 // Laabh → PerkPilot: move old "laabh.*" saved data (cards, theme, tool choices) to the new keys before anything reads them.
 try { migrateLegacyKeys(window.localStorage); } catch { /* storage blocked */ }
+// The iOS look everywhere, on every device.
+setupIonicReact({ mode: 'ios' });
+initTheme();
 // Account sync (no-op unless VITE_SUPABASE_URL/ANON_KEY were set at build time). Sync starts tracking edits before render.
 initSync();
 initAnalytics();
@@ -26,12 +35,10 @@ void initAuth();
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <HashRouter>
-      <AppTheme>
-        <DataProvider>
-          <App />
-          <NativeBridge />
-        </DataProvider>
-      </AppTheme>
+      <DataProvider>
+        <App />
+        <NativeBridge />
+      </DataProvider>
     </HashRouter>
   </StrictMode>,
 );

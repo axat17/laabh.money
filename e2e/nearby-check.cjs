@@ -19,6 +19,7 @@ const OSM = { elements: [
 const STYLE = { version: 8, name: 'e2e', sources: {}, layers: [{ id: 'bg', type: 'background', paint: { 'background-color': '#F5F5F7' } }] };
 
 async function axe(page, label) {
+  await page.mouse.move(0, 400); // buttons are paler under the pointer
   await page.addScriptTag({ content: AXE });
   await page.addStyleTag({ content: '*,*::before,*::after{transition:none!important;animation:none!important}' }); // never sample a half-faded colour
   await page.waitForTimeout(150);
@@ -68,17 +69,18 @@ async function axe(page, label) {
     const pin = page.getByRole('button', { name: /^Corner Cafe.*Open details/ });
     if (await pin.count()) {
       await pin.focus(); await page.keyboard.press('Enter');
-      await page.getByRole('dialog').getByText(/Use your|card match/).waitFor();
+      await page.locator('ion-modal').getByText(/Use your|card match/).waitFor();
       ok(true, `${width}: pin is keyboard-reachable and opens the store sheet`);
       if (SHOTS && width === 390) await page.screenshot({ path: path.join(OUT, 'v8-near-me-map-pin-mobile.png') });
       await page.getByRole('button', { name: 'Remind me here: Corner Cafe' }).click();
       await page.getByRole('button', { name: 'Close' }).click();
+      await page.locator('ion-modal').waitFor({ state: 'hidden' });
     } else ok(false, `${width}: pins rendered (WebGL unavailable?)`);
     if (SHOTS && width === 1280) await page.screenshot({ path: path.join(OUT, 'v8-near-me-map-desktop-dark.png') });
     await axe(page, `${width} near-me map`);
-    await page.getByRole('button', { name: 'List' }).click();
+    await page.locator('ion-segment-button', { hasText: 'List' }).click();
     ok(await page.getByLabel('Stores near you').isVisible(), `${width}: toggle back to the list`);
-    ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), `${width}: no horizontal scroll on Near me`);
+    ok(await page.evaluate(() => (m => innerWidth + Math.max(0, m.scrollWidth - m.clientWidth))(document.querySelector('#main')) <= window.innerWidth), `${width}: no horizontal scroll on Near me`);
 
     // Store alerts on the web
     await page.goto(`${BASE}#/alerts`);
@@ -87,7 +89,7 @@ async function axe(page, label) {
     ok(await page.getByText('Favourite stores (2 of 15)').isVisible(), `${width}: two favourites saved from Near me`);
     await page.getByRole('button', { name: 'Remove Costco' }).click();
     await page.getByText('Favourite stores (1 of 15)').waitFor();
-    ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), `${width}: no horizontal scroll on Store alerts`);
+    ok(await page.evaluate(() => (m => innerWidth + Math.max(0, m.scrollWidth - m.clientWidth))(document.querySelector('#main')) <= window.innerWidth), `${width}: no horizontal scroll on Store alerts`);
     if (SHOTS && width === 390) { await page.evaluate(() => window.scrollTo(0, 0)); await page.screenshot({ path: path.join(OUT, 'v8-store-alerts-mobile.png') }); }
     await axe(page, `${width} store alerts`);
     ok(errors.length === 0, `${width}: no console errors${errors.length ? ': ' + errors.slice(0, 3).join(' || ') : ''}`);

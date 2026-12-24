@@ -1,4 +1,4 @@
-// The "rule of 8": every px value we write in the debt components must be a multiple of 8 (4 is allowed for tight icon gaps; 1-2 px hairlines are allowed). There is no CSS here any more: everything comes from the MUI theme.
+// The "rule of 8": every px value we write in the debt components must be a multiple of 8 (4 is allowed for tight icon gaps; 1-2 px hairlines are allowed). There is no CSS here: everything comes from src/ui.
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -8,7 +8,7 @@ const ALLOWED_SMALL = new Set([0, 1, 2, 4]);
 
 describe('8-pt grid in the debt pages', () => {
   const files = readdirSync(dir).filter(f => f.endsWith('.css'));
-  it('has no CSS files (styling comes only from the MUI theme)', () => { expect(files).toEqual([]); });
+  it('has no CSS files (styling comes only from src/ui)', () => { expect(files).toEqual([]); });
   for (const f of files) {
     it(`${f}: every px value is a multiple of 8 (or 0/1/2/4)`, () => {
       const bad: string[] = [];

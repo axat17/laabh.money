@@ -1,16 +1,6 @@
 // Add or edit one card application. Card name is a free-text box with suggestions from the app's cards. Enter saves.
 import { useEffect, useState } from 'react';
-import Autocomplete from '@mui/material/Autocomplete';
-import Button from '@mui/material/Button';
-import Dialog from '@mui/material/Dialog';
-import DialogActions from '@mui/material/DialogActions';
-import DialogContent from '@mui/material/DialogContent';
-import DialogTitle from '@mui/material/DialogTitle';
-import FormControlLabel from '@mui/material/FormControlLabel';
-import MenuItem from '@mui/material/MenuItem';
-import Stack from '@mui/material/Stack';
-import Switch from '@mui/material/Switch';
-import TextField from '@mui/material/TextField';
+import { Button, Dialog, DialogActions, DialogContent, DialogTitle, ListText, SearchPick, SelectOption, Stack, Switch, TextField } from '../../ui';
 import { isValidYMD, type YMD } from '../../lib/dates';
 import { newId, type Application, type Outcome } from '../../lib/applications/types';
 
@@ -41,30 +31,30 @@ export function AppDialog({ open, entry, cards, today, onClose, onSave, onDelete
     });
   };
   return (
-    <Dialog open={open} onClose={onClose} fullWidth maxWidth="xs" aria-labelledby="app-title">
+    <Dialog open={open} onClose={onClose} aria-labelledby="app-title">
       <form onSubmit={submit} noValidate>
         <DialogTitle id="app-title">{entry ? 'Edit application' : 'Add application'}</DialogTitle>
         <DialogContent>
-          <Stack spacing={2} sx={{ pt: 1 }}>
-            <Autocomplete freeSolo options={cards.map(c => c.name)} inputValue={name} onInputChange={(_, v) => setName(v)}
-              renderInput={p => <TextField {...p} label="Card" error={bad.name} helperText={bad.name ? 'Type or pick a card.' : 'Pick one or type any name'} autoComplete="off" />} />
+          <Stack spacing={2} style={{ paddingTop: 8 }}>
+            <SearchPick<string> free label="Card" value={name} onChange={setName} error={bad.name} helperText={bad.name ? 'Type or pick a card.' : 'Pick one or type any name'} listLabel="Matching cards"
+              found={name.trim() ? cards.map(c => c.name).filter(n => n !== name && n.toLowerCase().includes(name.trim().toLowerCase())).slice(0, 4) : []} keyOf={n => n} onPick={setName} row={n => <ListText primary={n} />} />
             <TextField label="Date you applied" type="date" value={applied} onChange={e => setApplied(e.target.value)} error={bad.applied} fullWidth
-              helperText={bad.applied ? 'Enter a real date.' : undefined} slotProps={{ inputLabel: { shrink: true } }} />
+              helperText={bad.applied ? 'Enter a real date.' : undefined} />
             <TextField select label="What happened?" value={outcome} onChange={e => setOutcome(e.target.value as Outcome)} fullWidth>
-              {(Object.keys(LABEL) as Outcome[]).map(o => <MenuItem key={o} value={o}>{LABEL[o]}</MenuItem>)}
+              {(Object.keys(LABEL) as Outcome[]).map(o => <SelectOption key={o} value={o}>{LABEL[o]}</SelectOption>)}
             </TextField>
             {outcome === 'approved' && (
               <TextField label="Date the account was opened (optional)" type="date" value={opened} onChange={e => setOpened(e.target.value)} error={bad.opened} fullWidth
-                helperText={bad.opened ? 'Enter a real date.' : 'Leave empty to use the date you applied'} slotProps={{ inputLabel: { shrink: true } }} />
+                helperText={bad.opened ? 'Enter a real date.' : 'Leave empty to use the date you applied'} />
             )}
-            <TextField label="Note (optional)" value={note} onChange={e => setNote(e.target.value)} fullWidth autoComplete="off" slotProps={{ htmlInput: { maxLength: 200 } }} />
-            <FormControlLabel control={<Switch checked={personal} onChange={e => setPersonal(e.target.checked)} />} label={personal ? 'Personal card' : 'Business card (not counted)'} />
+            <TextField label="Note (optional)" value={note} onChange={e => setNote(e.target.value)} fullWidth autoComplete="off" maxLength={200} />
+            <Switch checked={personal} onChange={e => setPersonal(e.target.checked)}>{personal ? 'Personal card' : 'Business card (not counted)'}</Switch>
           </Stack>
         </DialogContent>
-        <DialogActions sx={{ px: 3, pb: 2 }}>
-          {entry && <Button color="error" onClick={onDelete} sx={{ minHeight: 48, mr: 'auto' }}>Delete</Button>}
-          <Button onClick={onClose} sx={{ minHeight: 48 }}>Cancel</Button>
-          <Button type="submit" variant="contained" sx={{ minHeight: 48 }}>Save</Button>
+        <DialogActions style={{ paddingInline: 24, paddingBottom: 16 }}>
+          {entry && <Button color="error" onClick={onDelete} style={{ marginRight: 'auto' }}>Delete</Button>}
+          <Button onClick={onClose}>Cancel</Button>
+          <Button type="submit" variant="contained">Save</Button>
         </DialogActions>
       </form>
     </Dialog>

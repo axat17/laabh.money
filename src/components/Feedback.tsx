@@ -1,6 +1,6 @@
 // "Tell us" links + the in-app feedback form (lazy). Hidden entirely when the Supabase project is not configured.
 import { createContext, lazy, Suspense, useCallback, useContext, useMemo, useState, type ReactNode } from 'react';
-import Button from '@mui/material/Button';
+import { Button } from '../ui';
 import { feedbackEnabled, type FeedbackKind } from '../lib/feedback';
 
 export interface FeedbackOpen { kind?: FeedbackKind; context?: string }

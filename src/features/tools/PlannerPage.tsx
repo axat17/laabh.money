@@ -1,17 +1,6 @@
 import { Link as RouterLink } from 'react-router-dom';
-import Accordion from '@mui/material/Accordion';
-import AccordionDetails from '@mui/material/AccordionDetails';
-import AccordionSummary from '@mui/material/AccordionSummary';
-import Box from '@mui/material/Box';
-import Grid from '@mui/material/Grid';
-import Link from '@mui/material/Link';
-import List from '@mui/material/List';
-import ListItem from '@mui/material/ListItem';
-import ListItemIcon from '@mui/material/ListItemIcon';
-import ListItemText from '@mui/material/ListItemText';
-import Stack from '@mui/material/Stack';
-import Typography from '@mui/material/Typography';
-import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
+import { Accordion, AccordionDetails, AccordionSummary, Box, Grid, List, ListIcon, ListItem, ListText, Stack, Text } from '../../ui';
+
 import { NoCardsYet } from '../../components/walletUi';
 import { LinkButton, Page, PageHeader, Section, ToggleChip } from '../../components/common';
 import { CardLogo } from '../../components/CardLogo';
@@ -46,22 +35,22 @@ export default function PlannerPage() {
     <Page>
       {header}
       <ToolResult aria-live="polite" aria-labelledby="plan-big">
-        <Typography sx={{ fontWeight: 600 }} color="primary.dark">{presetName ? <>Based on {presetName} spending</> : <>Based on your spending</>}, about {dollars(total)} a month</Typography>
-        <Typography variant="h2" component="h2" id="plan-big" sx={{ mt: 0.5 }}>With your cards you’d get about <Box component="span" sx={{ color: 'success.main' }} data-testid="plan-gross">{dollars(plan.gross)}</Box> back a year.</Typography>
-        {isDefault && <Typography>Change the numbers below to match yours.</Typography>}
+        <Text style={{ fontWeight: 600 }} color="primary">{presetName ? <>Based on {presetName} spending</> : <>Based on your spending</>}, about {dollars(total)} a month</Text>
+        <Text variant="h2" component="h2" id="plan-big" style={{ marginTop: 4 }}>With your cards you’d get about <Box component="span" style={{ color: 'var(--app-green)' }} data-testid="plan-gross">{dollars(plan.gross)}</Box> back a year.</Text>
+        {isDefault && <Text>Change the numbers below to match yours.</Text>}
       </ToolResult>
 
       <Grid container spacing={2}>
         <Grid size={{ xs: 12, lg: 6 }}>
           <Section title="Which card to use for each thing" description="Tap a card to see all it gives you.">
-            <List disablePadding>
+            <List>
               {plan.rows.map(r => {
                 const t = tileFor(r.category);
                 const Icon = categoryIcon(r.category);
                 return (
-                  <ListItem key={r.category} disableGutters divider secondaryAction={<CardLogo card={r.card} />}>
-                    <ListItemIcon sx={{ minWidth: 40 }}><Icon /></ListItemIcon>
-                    <ListItemText sx={{ pr: 7 }} primary={<>{t?.label ?? r.category}: use your <Link component={RouterLink} to={`/card/${r.card.id}`}>{shortName(r.card)}</Link></>} secondary={<>{dollars(r.monthly)} a month, about <strong>{dollars(r.annual)}</strong> back a year</>} />
+                  <ListItem key={r.category} divider secondaryAction={<CardLogo card={r.card} />}>
+                    <ListIcon><Icon /></ListIcon>
+                    <ListText style={{ paddingRight: 56 }} primary={<>{t?.label ?? r.category}: use your <RouterLink to={`/card/${r.card.id}`}>{shortName(r.card)}</RouterLink></>} secondary={<>{dollars(r.monthly)} a month, about <strong>{dollars(r.annual)}</strong> back a year</>} />
                   </ListItem>
                 );
               })}
@@ -71,13 +60,13 @@ export default function PlannerPage() {
         <Grid size={{ xs: 12, lg: 6 }}>
           <Section title="What about yearly fees and free money?" description="Some cards cost money each year, but also give you free money. How much of that free money do you really use?">
             <Stack spacing={1}>
-              <Stack direction="row" spacing={1} useFlexGap role="group" aria-label="How much free money you use" sx={{ flexWrap: 'wrap' }}>
+              <Stack direction="row" spacing={1} role="group" aria-label="How much free money you use" style={{ flexWrap: 'wrap' }}>
                 {USE_CHOICES.map(([v, l]) => <ToggleChip key={v} on={pct === v} onClick={() => actions.setSettings({ creditUsagePct: v })}>{l}</ToggleChip>)}
               </Stack>
-              <List disablePadding>
+              <List>
                 {breakdown.map(r => (
-                  <ListItem key={r.k} disableGutters divider secondaryAction={<strong data-testid={r.k === 't' ? 'plan-net' : undefined}>{r.value}</strong>}>
-                    <ListItemText primary={r.label} slotProps={{ primary: { sx: { fontWeight: r.k === 't' ? 700 : 400 } } }} sx={{ pr: 12 }} />
+                  <ListItem key={r.k} divider secondaryAction={<strong data-testid={r.k === 't' ? 'plan-net' : undefined}>{r.value}</strong>}>
+                    <ListText primary={r.label} bold={r.k === 't'} />
                   </ListItem>
                 ))}
               </List>
@@ -97,12 +86,12 @@ export default function PlannerPage() {
         </Stack>
       </Section>
 
-      <Accordion variant="outlined" disableGutters>
-        <AccordionSummary expandIcon={<ExpandMoreIcon />}>How we figured this out</AccordionSummary>
+      <Accordion>
+        <AccordionSummary>How we figured this out</AccordionSummary>
         <AccordionDetails><Stack spacing={1}>
-          <Typography>For each kind of shopping we pick the card that gives you the most back, and count it for a whole year.</Typography>
-          <Typography>Some bonuses stop after you spend a certain amount, and some change every 3 months. We count those too.</Typography>
-          <Typography>Points are counted at a careful dollar value. These are guesses — your bank decides the real numbers.</Typography>
+          <Text>For each kind of shopping we pick the card that gives you the most back, and count it for a whole year.</Text>
+          <Text>Some bonuses stop after you spend a certain amount, and some change every 3 months. We count those too.</Text>
+          <Text>Points are counted at a careful dollar value. These are guesses — your bank decides the real numbers.</Text>
         </Stack></AccordionDetails>
       </Accordion>
 

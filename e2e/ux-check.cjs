@@ -2,7 +2,7 @@
 //   npm run build && npx vite preview --port 4173 &  node e2e/ux-check.cjs [baseUrl] [--shots]
 // Uses a globally available `playwright`. Writes screenshots to docs/screenshots/v8-*.png with --shots.
 const { chromium } = require('playwright');
-const OPT = '[role=listbox] [role=option]'; // store/card combobox options
+const OPT = '[aria-label^="Matching"] ion-item'; // store/card combobox options
 const fs = require('fs');
 const path = require('path');
 const BASE = (process.argv.find(a => a.startsWith('http')) || 'http://localhost:4173/').replace(/\/?$/, '/');
@@ -25,9 +25,9 @@ function watch(page, errors) {
 }
 const shot = async (page, name) => { if (SHOTS) await page.screenshot({ path: path.join(OUT, `v8-${name}.png`), fullPage: false }); };
 async function addBySearch(page, q, name) {
-  await page.getByRole('combobox', { name: 'Which cards do you have?' }).fill(q);
+  await page.getByRole('textbox', { name: 'Which cards do you have?' }).fill(q);
   await page.locator(OPT).filter({ hasText: new RegExp(name) }).first().click();
-  await page.getByRole('combobox', { name: 'Which cards do you have?' }).fill('');
+  await page.getByRole('textbox', { name: 'Which cards do you have?' }).fill('');
 }
 
 async function run(browser, vp, tag) {
@@ -40,7 +40,7 @@ async function run(browser, vp, tag) {
   await page.getByText('Tell us which credit cards you have').waitFor();
   ok(await page.getByText('Free. No sign-up. Your info stays on your phone.').isVisible(), 'pitch sub-line visible');
   await shot(page, `home-empty-${tag}`);
-  await page.getByRole('combobox', { name: 'Which cards do you have?' }).fill('Discover');
+  await page.getByRole('textbox', { name: 'Which cards do you have?' }).fill('Discover');
   let taps = 0;
   await page.locator(OPT).filter({ hasText: /Discover it Cash Back/ }).click(); taps++;
   ok(await page.getByText('Added Discover it Cash Back').first().waitFor({ timeout: 4000 }).then(() => true, () => false), 'added toast with Undo shown');
@@ -48,7 +48,7 @@ async function run(browser, vp, tag) {
   await page.getByRole('link', { name: /Done — show me my results/ }).click(); taps++;
   await page.getByRole('link', { name: /Groceries/ }).click(); taps++;
   await page.getByRole('heading', { name: /Use your Discover it/ }).waitFor();
-  ok(/back for every \$100/.test(await page.locator('main').innerText()), 'Asha sees $ per $100');
+  ok(/back for every \$100/.test(await page.locator('#main').innerText()), 'Asha sees $ per $100');
   ok(taps <= 5, `Asha answer in ${taps} taps after typing`);
   await ctx.close();
 
@@ -76,14 +76,14 @@ async function run(browser, vp, tag) {
   const transit = await page.getByRole('heading', { name: /Use your/ }).innerText();
   ok(!/Freedom Unlimited/.test(transit) && !/^\$7\.50$/.test(await page.getByTestId('answer-per100').innerText()), `Uber/taxi answer is not the Chase Travel rate (${transit})`);
   await page.goto(url('/free-money'));
-  const uber = page.getByRole('button', { name: /^I used it: \$10 Uber money/ });
+  const uber = page.getByRole('switch', { name: /^I used it: \$10 Uber money/ });
   await uber.first().click();
   await page.reload();
   await page.getByRole('button', { name: /^Done/ }).click(); // the "Done" list starts folded
-  ok(await page.getByRole('button', { name: /^Used: \$10 Uber money/ }).first().getAttribute('aria-pressed') === 'true', 'Uber tick survives reload');
+  ok(await page.getByRole('switch', { name: /^I used it: \$10 Uber money/ }).first().getAttribute('aria-checked') === 'true', 'Uber tick survives reload');
   await page.getByRole('button', { name: /^Done/ }).click();
   ok(!/missed/i.test(await page.locator('body').innerText()), 'no "missed" on free money');
-  await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(300);
+  await page.waitForTimeout(300);
   await shot(page, `free-money-${tag}`);
   const [dl] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: /Add reminders to my calendar/ }).click()]);
   const ics = fs.readFileSync(await dl.path(), 'utf8');
@@ -104,7 +104,7 @@ async function run(browser, vp, tag) {
   await page.getByLabel('Search for a store').fill('costco');
   await page.locator(OPT).filter({ hasText: /Costco/ }).first().click();
   await page.getByRole('heading', { name: /Use your/ }).waitFor();
-  ok(/only take Visa/.test(await page.locator('main').innerText()), 'Costco Visa caveat shown');
+  ok(/only take Visa/.test(await page.locator('#main').innerText()), 'Costco Visa caveat shown');
   // mover
   await page.goto(url('/backup'));
   await page.getByRole('button', { name: /Copy my secret link/ }).click();
@@ -130,14 +130,14 @@ async function run(browser, vp, tag) {
   // tools render inside shell
   for (const p of ['/calendar', '/planner', '/add-next', '/compare', '/trip', '/rotating', '/bonuses', '/points', '/transfers', '/about', '/faq', '/privacy']) {
     await page.goto(url(p)); await page.waitForTimeout(150);
-    ok(await page.locator('main h1').count() > 0, `renders ${p}`);
+    ok(await page.locator('#main h1').count() > 0, `renders ${p}`);
   }
   // horizontal scroll at 320 and 390
   for (const w of [320, 390]) {
     await page.setViewportSize({ width: w, height: 800 });
     for (const p of ['/', '/which-card/groceries', '/free-money', '/card/amex-platinum', '/more', '/backup', '/calendar']) {
       await page.goto(url(p)); await page.waitForTimeout(150);
-      const sw = await page.evaluate(() => document.documentElement.scrollWidth);
+      const sw = await page.evaluate(() => (m => innerWidth + Math.max(0, m.scrollWidth - m.clientWidth))(document.querySelector('#main')));
       ok(sw <= w, `no horizontal scroll at ${w}px on ${p} (${sw})`);
     }
   }

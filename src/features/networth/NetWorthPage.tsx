@@ -1,12 +1,6 @@
 import { useCallback, useMemo, useState } from 'react';
-import Alert from '@mui/material/Alert';
-import Button from '@mui/material/Button';
-import List from '@mui/material/List';
-import ListItem from '@mui/material/ListItem';
-import ListItemButton from '@mui/material/ListItemButton';
-import Stack from '@mui/material/Stack';
-import Typography from '@mui/material/Typography';
-import AddIcon from '@mui/icons-material/Add';
+import { Alert, Button, List, ListButton, ListItem, Stack, Text } from '../../ui';
+import { AddIcon } from '../../ui/icons';
 import { EmptyState, Page, PageHeader, useToast } from '../../components/common';
 import { debtsToCents, history, saveSnapshot, totals } from '../../lib/networth/calc';
 import { readNetWorth, writeNetWorth } from '../../lib/networth/store';
@@ -50,11 +44,11 @@ export default function NetWorthPage() {
   };
   const header = <PageHeader title="Net worth" what="What you own minus what you owe. You type it in. It stays on this device." />;
   const dialog = <LineDialog open={!!dlg} kind={dlg?.kind ?? 'own'} line={dlg?.line ?? null} onClose={() => setDlg(null)} onSave={save} onDelete={remove} />;
-  const disclaimer = <Typography variant="body2" color="text.secondary">Estimates for your own planning. Not financial advice.</Typography>;
+  const disclaimer = <Text variant="body2" color="secondary">Estimates for your own planning. Not financial advice.</Text>;
 
   if (state.own.length === 0 && state.owe.length === 0 && debtCents === 0 && rows.length === 0) return (
     <Page narrow>{header}
-      <EmptyState title="Nothing added yet" action={<Button variant="contained" size="large" startIcon={<AddIcon />} onClick={() => setDlg({ kind: 'own', line: null })} sx={{ minHeight: 48 }}>Add what you own</Button>}>
+      <EmptyState title="Nothing added yet" action={<Button variant="contained" size="large" startIcon={<AddIcon />} onClick={() => setDlg({ kind: 'own', line: null })}>Add what you own</Button>}>
         Add what you own, like cash and savings, and what you owe. We’ll show the difference.
       </EmptyState>
       {disclaimer}{dialog}
@@ -63,25 +57,25 @@ export default function NetWorthPage() {
 
   const section = (kind: 'own' | 'owe', title: string, addLabel: string) => (
     <Stack spacing={1}>
-      <Typography variant="h2" component="h2">{title}</Typography>
-      <List aria-label={title} disablePadding>
+      <Text variant="h2" component="h2">{title}</Text>
+      <List aria-label={title}>
         {kind === 'owe' && debtCents > 0 && (
-          <ListItem divider sx={{ minHeight: 56 }} data-testid="networth-debts">
-            <Typography>Debts you added in My debts: {cash(debtCents)}</Typography>
+          <ListItem divider data-testid="networth-debts">
+            <Text>Debts you added in My debts: {cash(debtCents)}</Text>
           </ListItem>
         )}
         {state[kind].map(l => (
-          <ListItem key={l.id} disablePadding divider>
-            <ListItemButton onClick={() => setDlg({ kind, line: l })} sx={{ minHeight: 56 }} aria-label={`Edit ${l.name}, ${cash(l.cents)}`}>
-              <Stack direction="row" spacing={2} sx={{ width: '100%', justifyContent: 'space-between', minWidth: 0 }}>
-                <Typography sx={{ overflowWrap: 'anywhere' }}>{l.name}</Typography>
-                <Typography sx={{ fontWeight: 600, fontVariantNumeric: 'tabular-nums' }}>{cash(l.cents)}</Typography>
+          <ListItem key={l.id} flush divider>
+            <ListButton onClick={() => setDlg({ kind, line: l })} aria-label={`Edit ${l.name}, ${cash(l.cents)}`}>
+              <Stack direction="row" spacing={2} style={{ width: '100%', justifyContent: 'space-between', minWidth: 0 }}>
+                <Text>{l.name}</Text>
+                <Text style={{ fontWeight: 600 }}>{cash(l.cents)}</Text>
               </Stack>
-            </ListItemButton>
+            </ListButton>
           </ListItem>
         ))}
       </List>
-      <div><Button startIcon={<AddIcon />} onClick={() => setDlg({ kind, line: null })} disabled={state[kind].length >= MAX_LINES} sx={{ minHeight: 48 }}>{addLabel}</Button></div>
+      <div><Button startIcon={<AddIcon />} onClick={() => setDlg({ kind, line: null })} disabled={state[kind].length >= MAX_LINES}>{addLabel}</Button></div>
     </Stack>
   );
 
@@ -89,26 +83,26 @@ export default function NetWorthPage() {
     <Page narrow>
       {header}
       {!saved && <Alert severity="warning">This browser would not save your numbers. Don’t close this tab, or they will be lost.</Alert>}
-      <Stack spacing={0.5} sx={{ py: 1 }}>
-        <Typography component="p" data-testid="networth-total" aria-live="polite" sx={{ fontSize: { xs: '2.5rem', md: '4rem' }, lineHeight: 1.1, fontWeight: 700, fontVariantNumeric: 'tabular-nums', color: t.netCents < 0 ? 'error.main' : 'text.primary' }}>
+      <Stack spacing={0.5} style={{ paddingBlock: 8 }}>
+        <Text component="p" data-testid="networth-total" aria-live="polite" style={{ fontWeight: 700, color: t.netCents < 0 ? 'var(--app-red)' : 'inherit' }}>
           {cash(t.netCents)}
-        </Typography>
-        <Typography color="text.secondary" data-testid="networth-split">You own {cash(t.ownCents)} and owe {cash(t.oweCents)}</Typography>
+        </Text>
+        <Text color="secondary" data-testid="networth-split">You own {cash(t.ownCents)} and owe {cash(t.oweCents)}</Text>
       </Stack>
       {section('own', 'What I own', 'Add what you own')}
       {section('owe', 'What I owe', 'Add what you owe')}
-      <Button variant="contained" size="large" fullWidth onClick={snapshot} sx={{ minHeight: 56 }}>Save this month’s snapshot</Button>
+      <Button variant="contained" size="large" fullWidth onClick={snapshot}>Save this month’s snapshot</Button>
       {rows.length > 0 && (
         <Stack spacing={1}>
-          <Typography variant="h2" component="h2">Month by month</Typography>
-          <List aria-label="Snapshots" disablePadding>
+          <Text variant="h2" component="h2">Month by month</Text>
+          <List aria-label="Snapshots">
             {rows.map(r => (
-              <ListItem key={r.month} divider data-testid="networth-history-row" sx={{ minHeight: 56 }}>
-                <Stack direction="row" spacing={2} sx={{ width: '100%', justifyContent: 'space-between' }}>
-                  <Typography>{monthLabel(r.month)}</Typography>
-                  <Stack sx={{ textAlign: 'right' }}>
-                    <Typography sx={{ fontWeight: 600, fontVariantNumeric: 'tabular-nums', color: r.netCents < 0 ? 'error.main' : 'text.primary' }}>{cash(r.netCents)}</Typography>
-                    {r.changeCents != null && <Typography variant="body2" color="text.secondary" sx={{ fontVariantNumeric: 'tabular-nums' }}>{r.changeCents >= 0 ? '+' : '-'}{cash(Math.abs(r.changeCents))}</Typography>}
+              <ListItem key={r.month} divider data-testid="networth-history-row">
+                <Stack direction="row" spacing={2} style={{ width: '100%', justifyContent: 'space-between' }}>
+                  <Text>{monthLabel(r.month)}</Text>
+                  <Stack style={{ textAlign: 'right' }}>
+                    <Text style={{ fontWeight: 600, color: r.netCents < 0 ? 'var(--app-red)' : 'inherit' }}>{cash(r.netCents)}</Text>
+                    {r.changeCents != null && <Text variant="body2" color="secondary">{r.changeCents >= 0 ? '+' : '-'}{cash(Math.abs(r.changeCents))}</Text>}
                   </Stack>
                 </Stack>
               </ListItem>

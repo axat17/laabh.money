@@ -1,15 +1,5 @@
 import { Link as RouterLink } from 'react-router-dom';
-import Box from '@mui/material/Box';
-import Chip from '@mui/material/Chip';
-import Grid from '@mui/material/Grid';
-import LinearProgress from '@mui/material/LinearProgress';
-import Link from '@mui/material/Link';
-import List from '@mui/material/List';
-import ListItem from '@mui/material/ListItem';
-import ListItemIcon from '@mui/material/ListItemIcon';
-import ListItemText from '@mui/material/ListItemText';
-import Stack from '@mui/material/Stack';
-import Typography from '@mui/material/Typography';
+import { Box, Chip, Grid, List, ListIcon, ListItem, ListText, Progress, Stack, Text } from '../../ui';
 import { addDays, nextQuarter, quarterOf } from '../../lib/dates';
 import type { IcsEvent } from '../../lib/ics';
 import { issuerShort, plainify, shortName, tileFor } from '../../lib/plain';
@@ -44,18 +34,18 @@ export default function RotatingPage() {
   const block = (c: Card, q: { year: number; quarter: number }, now: boolean) => {
     const r = find(c, q);
     const when = `${now ? 'Right now' : 'Next'} (${blockWords(q.quarter)})`;
-    const title = <Typography variant="h4" component="h4">{when}</Typography>;
-    if (!r) return <Stack spacing={0.5}>{title}<Typography color="text.secondary">The bank hasn’t said yet. We’ll show it here when they do.</Typography></Stack>;
+    const title = <Text variant="h4" component="h4">{when}</Text>;
+    if (!r) return <Stack spacing={0.5}>{title}<Text color="secondary">The bank hasn’t said yet. We’ll show it here when they do.</Text></Stack>;
     const key = `${c.id}|${r.year}Q${r.quarter}`; const s = spent[key] ?? 0;
     return (
-      <Stack spacing={0.75} sx={{ alignItems: 'flex-start', width: '100%' }}>
+      <Stack spacing={0.75} style={{ alignItems: 'flex-start', width: '100%' }}>
         {title}
-        <Typography sx={{ fontWeight: 600 }}>{whereWords(r)}</Typography>
+        <Text style={{ fontWeight: 600 }}>{whereWords(r)}</Text>
         <span>About <strong>{dollars(per100(c, r))}</strong> back for every $100{r.capUsd ? `, on up to ${dollars(r.capUsd)}` : ''}.</span>
         {r.activationRequired && <Chip size="small" variant="outlined" color="warning" label={`Turn it on first in your ${issuerShort(c.issuer)} app`} />}
-        {now && r.capUsd && <Stack spacing={1} sx={{ width: '100%' }}>
+        {now && r.capUsd && <Stack spacing={1} style={{ width: '100%' }}>
           <Stepper label="How much have you spent there so far?" value={s} onChange={v => setSpent({ ...spent, [key]: v })} step={50} />
-          <LinearProgress variant="determinate" value={Math.round((Math.min(s, r.capUsd) / r.capUsd) * 100)} aria-label="Bonus used" />
+          <Progress value={Math.round((Math.min(s, r.capUsd) / r.capUsd) * 100)} aria-label="Bonus used" />
           <span>{s >= r.capUsd ? 'You used the whole bonus. Now use another card here.' : `${dollars(r.capUsd - s)} left at the bonus.`}</span>
         </Stack>}
       </Stack>
@@ -67,11 +57,11 @@ export default function RotatingPage() {
       <PageHeader title="Bonus stores that change every 3 months" what="Some cards give extra money back at different stores every 3 months. You have to turn it on each time." />
       {!rot.length ? (
         <Section title="None of your cards do this. That’s okay!" description="Cards like these do:" role="status">
-          <Stack spacing={1.5} sx={{ alignItems: 'flex-start' }}>
-            <List sx={{ width: '100%' }} disablePadding>{examples.map(c => { const r = find(c, cq); return (
-              <ListItem key={c.id} disableGutters divider>
-                <ListItemIcon sx={{ minWidth: 56 }}><CardLogo card={c} /></ListItemIcon>
-                <ListItemText primary={<Link component={RouterLink} to={`/card/${c.id}`}>{shortName(c)}</Link>} secondary={r ? `Right now: ${whereWords(r)}` : undefined} />
+          <Stack spacing={1.5} style={{ alignItems: 'flex-start' }}>
+            <List style={{ width: '100%' }}>{examples.map(c => { const r = find(c, cq); return (
+              <ListItem key={c.id} divider>
+                <ListIcon><CardLogo card={c} /></ListIcon>
+                <ListText primary={<RouterLink to={`/card/${c.id}`}>{shortName(c)}</RouterLink>} secondary={r ? `Right now: ${whereWords(r)}` : undefined} />
               </ListItem>); })}</List>
             <LinkButton to="/">Add a card</LinkButton>
           </Stack>
@@ -80,12 +70,12 @@ export default function RotatingPage() {
         <Stack spacing={2}>
           {rot.map(c => (
             <Section key={c.id} aria-labelledby={`r-${c.id}`} data-testid={`rot-${c.id}`}>
-              <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center', mb: 1.5 }}><CardLogo card={c} /><Typography variant="h3" component="h3" id={`r-${c.id}`}><Link component={RouterLink} to={`/card/${c.id}`}>{shortName(c)}</Link></Typography></Stack>
+              <Stack direction="row" spacing={1.5} style={{ alignItems: 'center', marginBottom: 12 }}><CardLogo card={c} /><Text variant="h3" component="h3" id={`r-${c.id}`}><RouterLink to={`/card/${c.id}`}>{shortName(c)}</RouterLink></Text></Stack>
               <Grid container spacing={2}><Grid size={{ xs: 12, md: 6 }}>{block(c, cq, true)}</Grid><Grid size={{ xs: 12, md: 6 }}>{block(c, nq, false)}</Grid></Grid>
             </Section>
           ))}
           <Box><CalendarButton events={events} name="PerkPilot bonus stores" file="perkpilot-bonus-stores.ics" /></Box>
-          <Details title="Good to know"><Typography>Banks pick the stores. Sometimes we show them before the bank has said for sure — always check your bank’s app.</Typography></Details>
+          <Details title="Good to know"><Text>Banks pick the stores. Sometimes we show them before the bank has said for sure — always check your bank’s app.</Text></Details>
         </Stack>
       )}
     </Page>
