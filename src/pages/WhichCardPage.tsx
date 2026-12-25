@@ -3,6 +3,7 @@ import { Link as RouterLink, useNavigate, useParams, useSearchParams } from 'rea
 import { Accordion, AccordionDetails, AccordionSummary, Alert, Box, Card, CardContent, Grid, List, ListButton, ListIcon, ListItem, ListText, SearchPick, Stack, Text, TextField, useWide } from '../ui';
 import { BarList, EmptyState, Page, PageHeader, Section } from '../components/common';
 import { CardLogo } from '../components/CardLogo';
+import { AnyPlace } from '../components/AnyPlace';
 import { StoreRow } from '../components/StoreRow';
 import { categoryIcon } from '../components/icons';
 import { NoCardsYet, useOwnedCards, useValuationCtx } from '../components/walletUi';
@@ -12,12 +13,13 @@ import { prettyDate } from '../lib/dates';
 import { usd } from '../lib/format';
 import { CATEGORY_TILES, money100, per100, plainCaveats, plainReason, portalLine, rankForStore, shortName, tileFor, whyText } from '../lib/plain';
 import type { CategoryId, Merchant } from '../lib/schema';
+import { kindOf, placeName, resolvePlace } from '../lib/place';
 import { norm, searchMerchants } from '../lib/search';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useToday } from '../lib/useToday';
 import { moneyExact, parseMoney, rankPurchase } from '../lib/v5/purchase';
 
-function Answer({ rows: baseRows, words, hint, store, amount = 0, children }: { rows: RateInfo[]; words: string; hint?: string; store?: Merchant; amount?: number; children?: ReactNode }) {
+function Answer({ rows: baseRows, words, hint, kindNote, store, amount = 0, children }: { kindNote?: string; rows: RateInfo[]; words: string; hint?: string; store?: Merchant; amount?: number; children?: ReactNode }) {
   const { cards } = useData();
   const ctx = useValuationCtx();
   const today = useToday();
@@ -48,6 +50,7 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0, children }: { 
             {portal && <Text variant="body2">{portal}</Text>}
             {ranked && <Text data-testid="answer-purchase">On {moneyExact(amount).replace(/\.00$/, '')}: about <strong>{moneyExact(ranked[0].valueUsd)}</strong> back.</Text>}
             <Text style={{ marginTop: 12 }}>{plainReason(best, words)}</Text>
+            {kindNote && <Text variant="body2" color="secondary" data-testid="answer-kind" style={{ marginTop: 8 }}>{kindNote}</Text>}
             <Text variant="caption" component="p" color="secondary" data-testid="answer-basis" style={{ marginTop: 8 }}>Estimate at the card’s usual rate. Card facts checked <time dateTime={best.card.lastVerified}>{prettyDate(best.card.lastVerified, false)}</time>.</Text>
           </CardContent>
         </Card>
@@ -80,13 +83,13 @@ function Answer({ rows: baseRows, words, hint, store, amount = 0, children }: { 
 }
 
 /** "Search for a store": a search box with a pick-list over every store we know (3,000+; the list shows the best 50). */
-export function StoreSearch({ onPick, label = 'Search for a store', id = 'store-search', initial = '' }: { onPick: (m: Merchant) => void; label?: string; id?: string; initial?: string }) {
+export function StoreSearch({ onPick, label = 'Search for a store', id = 'store-search', initial = '', anyPlace }: { /** Also offer names we don't have. */ anyPlace?: boolean; onPick: (m: Merchant) => void; label?: string; id?: string; initial?: string }) {
   const { merchants } = useData();
   const [text, setText] = useState(initial);
   const q = useDeferredValue(text);
   const found = useMemo(() => (q.trim() ? searchMerchants(merchants, q).slice(0, 50) : []), [merchants, q]);
   return <SearchPick<Merchant> id={id} label={label} placeholder="Costco, Uber, Amazon…" value={text} onChange={setText} found={found} keyOf={m => m.name} listLabel="Matching stores"
-    onPick={m => { setText(''); onPick(m); }} row={m => <StoreRow m={m} />} none="We don’t know that store yet. Pick the closest one below instead." />;
+    onPick={m => { setText(''); onPick(m); }} row={m => <StoreRow m={m} />} none={anyPlace ? undefined : 'We don’t know that store yet. Try another name.'} below={anyPlace && <AnyPlace typed={q} found={found} />} />;
 }
 
 export default function WhichCardPage() {
@@ -97,10 +100,13 @@ export default function WhichCardPage() {
   const today = useToday();
   const nav = useNavigate();
   const [amountText, setAmountText] = useState('');
-  // "Find my best card" on Home sends what was typed as ?q=…: a known store opens its answer, otherwise it fills the store box.
-  const q = useSearchParams()[0].get('q')?.trim() ?? '';
-  const typed = useMemo(() => (q && !category && !storeParam ? searchMerchants(merchants, q)[0] : undefined), [q, category, storeParam, merchants]);
-  useEffect(() => { if (typed) nav(`/which-card/store/${encodeURIComponent(typed.name)}`, { replace: true }); }, [typed, nav]);
+  // "Find my best card" on Home sends what was typed as ?q=…: it opens the answer when we can tell what the place is, otherwise it fills the store box and asks.
+  const [params] = useSearchParams();
+  const q = params.get('q')?.trim() ?? '';
+  const goTo = useMemo(() => (q && !category && !storeParam ? resolvePlace(q, searchMerchants(merchants, q)) : undefined), [q, category, storeParam, merchants]);
+  useEffect(() => { if (goTo) nav(goTo, { replace: true }); }, [goTo, nav]);
+  // A place we don't have by name (?at=Ani Ramen): the answer is the one for its kind.
+  const at = placeName(params.get('at') ?? ''), kind = at ? kindOf(category) : undefined;
   const amount = parseMoney(amountText);
   const wide = useWide();
   const store = storeParam ? merchants.find(m => norm(m.name) === norm(storeParam)) : undefined;
@@ -117,8 +123,7 @@ export default function WhichCardPage() {
   const unknown = (category && !tile) || (storeParam && !store);
   const search = (
     <Box>
-      <StoreSearch initial={q} onPick={m => nav(`/which-card/store/${encodeURIComponent(m.name)}`)} />
-      {q && !typed && !category && !storeParam && <Text color="secondary" role="status" variant="body2" style={{ marginTop: 8 }}>We don’t know “{q}” yet. Pick one below instead.</Text>}
+      <StoreSearch key={q} anyPlace initial={q} onPick={m => nav(`/which-card/store/${encodeURIComponent(m.name)}`)} />
     </Box>
   );
   const amountField = (
@@ -142,7 +147,7 @@ export default function WhichCardPage() {
   );
   const answer = answered && (store
     ? <Answer rows={rows} words={store.name} store={store} amount={amount}>{amountField}</Answer>
-    : tile && <Answer rows={rows} words={tile.words} hint={categoryById(tile.id)?.hint} amount={amount}>{amountField}</Answer>);
+    : tile && <Answer rows={rows} words={kind ? at : tile.words} kindNote={kind && `We counted ${at} as ${kind.a}. Not right? Pick another kind from the list.`} hint={categoryById(tile.id)?.hint} amount={amount}>{amountField}</Answer>);
   const notFound = unknown && <Alert severity="warning" role="status">{category ? 'We don’t know that one. Pick one instead.' : 'We don’t know that store yet. Pick one instead.'}</Alert>;
   // Phones: the answer sits right under the search box, and the other choices follow it. Wide screens: choices left, answer right.
   if (!wide) return <Page>{header}{search}{notFound}{answer}{tiles}</Page>;

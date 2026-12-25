@@ -40,6 +40,10 @@ const regional = JSON.parse(readFileSync(join(here, 'regional-grocers.json'), 'u
 
 const cands = collectCandidates(nsi);
 const groups = groupCandidates(cands);
+// Well-known restaurants NSI doesn't list (it only covers chains). Hand-kept; any other name still works in the app.
+const restaurants = JSON.parse(readFileSync(join(here, 'restaurants.json'), 'utf8')) as { name: string; aliases?: string[] }[];
+const known = new Set(groups.map(g => g.key));
+for (const r of restaurants) if (!known.has(normKey(r.name))) groups.push({ key: normKey(r.name), name: r.name, category: 'dining', aliases: r.aliases ?? [], tier: 'main', priority: 60, tagPaths: [] });
 const entries = mergeCatalog(curated, regional, groups);
 const { main, more } = splitCatalog(entries, Buffer.byteLength(serialize(entries)) <= splitOver ? Infinity : budget);
 

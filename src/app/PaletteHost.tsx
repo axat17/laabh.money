@@ -9,6 +9,7 @@ import { categoryIcon } from '../components/icons';
 import { useOwnedCards } from '../components/walletUi';
 import { useData } from '../lib/data';
 import { CATEGORY_TILES, shortName } from '../lib/plain';
+import { placeName } from '../lib/place';
 import { fuzzyScore, norm } from '../lib/search';
 import { MORE_NAV, TABS } from './nav';
 import { DEBT_NAV } from './debtNav';
@@ -61,7 +62,11 @@ export default function PaletteHost({ open, onClose }: { open: boolean; onClose:
       ...cards.filter(c => !ownedIds.has(c.id)).map(c => ({ id: 'a' + c.id, group: 'All cards', label: shortName(c), hint: c.issuer, to: `/card/${c.id}`, icon: <CardLogo card={c} />, keywords: c.name })),
     ];
   }, [cards, merchants, owned]);
-  const found = useMemo(() => rankPalette(items, q), [items, q]);
+  // A name we don't have ("Ani Ramen") still leads to an answer.
+  const found = useMemo(() => {
+    const top = rankPalette(items, q), n = norm(q);
+    return n.length < 2 || top.some(x => norm(x.label) === n) ? top : [...top, { id: 'any', group: 'Stores', label: `Best card for “${placeName(q)}”`, hint: 'A store or restaurant not listed here', to: `/which-card?q=${encodeURIComponent(q.trim())}`, icon: <StoreIcon /> }];
+  }, [items, q]);
   const go = (it: PaletteItem) => { onClose(); nav(it.to); };
 
   return (

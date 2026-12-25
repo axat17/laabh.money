@@ -16,6 +16,7 @@ import { compareRates, rateFor } from '../lib/earn';
 import { usd } from '../lib/format';
 import { CATEGORY_TILES, money100, per100, shortName } from '../lib/plain';
 import type { CategoryId, Merchant } from '../lib/schema';
+import { AnyPlace } from '../components/AnyPlace';
 import { searchMerchants } from '../lib/search';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useToday } from '../lib/useToday';
@@ -62,8 +63,8 @@ function HomeSearch() {
   return (
     <section aria-label="Find the best card for a store">
       <Stack component="form" role="search" spacing={1.5} onSubmit={e => { e.preventDefault(); go(); }}>
-        <SearchPick<Merchant> id="home-search" label="Where are you shopping today?" helperText={`Search ${count} stores, like Costco, Uber or Amazon.`} value={text} onChange={setText}
-          found={found} keyOf={m => m.name} onPick={m => nav(`/which-card/store/${encodeURIComponent(m.name)}`)} row={m => <StoreRow m={m} />} listLabel="Matching stores" />
+        <SearchPick<Merchant> id="home-search" label="Where are you shopping today?" helperText={`Type any store or restaurant. We know ${count}.`} value={text} onChange={setText}
+          found={found} keyOf={m => m.name} onPick={m => nav(`/which-card/store/${encodeURIComponent(m.name)}`)} row={m => <StoreRow m={m} />} listLabel="Matching stores" below={<AnyPlace typed={q} found={found} />} />
         <Button type="submit" variant="contained" size="large" fullWidth data-primary="">Find my best card</Button>
       </Stack>
     </section>

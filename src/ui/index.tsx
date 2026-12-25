@@ -191,8 +191,8 @@ export function TextField({ label, value, onChange, onBlur, onFocus, helperText,
 export const SelectOption = ({ value, children, disabled }: { value: string | number; children: ReactNode; disabled?: boolean }) => <IonSelectOption value={String(value)} disabled={disabled}>{children}</IonSelectOption>;
 
 /** A search box with a list of matches under it. Tapping one picks it; Enter picks the first. With `free`, any text is fine and the list is only a shortcut. */
-export function SearchPick<T>({ value, onChange, found, row, keyOf, onPick, none, listLabel = 'Matches', free, always, ...rest }: Omit<FieldProps, 'value' | 'onChange' | 'children'> & {
-  value: string; onChange: (v: string) => void; found: T[]; row: (x: T) => ReactNode; keyOf: (x: T) => string; onPick: (x: T) => void; none?: ReactNode; listLabel?: string; free?: boolean; always?: boolean;
+export function SearchPick<T>({ value, onChange, found, row, keyOf, onPick, none, listLabel = 'Matches', free, always, below, ...rest }: Omit<FieldProps, 'value' | 'onChange' | 'children'> & {
+  value: string; onChange: (v: string) => void; found: T[]; row: (x: T) => ReactNode; keyOf: (x: T) => string; onPick: (x: T) => void; none?: ReactNode; listLabel?: string; free?: boolean; always?: boolean; /** Shown under the matches while something is typed. */ below?: ReactNode;
 }) {
   const typed = value.trim().length > 0;
   return (
@@ -203,6 +203,7 @@ export function SearchPick<T>({ value, onChange, found, row, keyOf, onPick, none
         {found.map((x, i) => <ListItem key={keyOf(x)} flush divider={i < found.length - 1}><ListButton onClick={() => onPick(x)}>{row(x)}</ListButton></ListItem>)}
       </List>}
       {typed && !found.length && none && <Text color="secondary" variant="body2" style={{ padding: '8px 16px' }}>{none}</Text>}
+      {typed && below}
       {!free && <div className="sr-only" role="status" aria-live="polite">{typed ? (found.length === 1 ? '1 match' : `${found.length} matches`) : ''}</div>}
     </div>
   );

@@ -89,6 +89,7 @@ Other rules:
 - **Change a category, add a caveat note or a per-card override**: add/edit the entry in `scripts/catalog/curated.json` (same shape as
   `Merchant` in `src/lib/schema.ts`; `overrides[].cardId` must exist in `cards.json`). Use the store's common name; if NSI has the same
   name (ignoring case/punctuation) your entry replaces it. Notes should be plain language and only state issuer behavior you are confident of.
+- **Add a missing restaurant**: append `{ "name": "...", "aliases": [...] }` to `scripts/catalog/restaurants.json`. This is only for nicer search: any name a person types already works (`src/lib/place.ts`).
 - **Add a missing grocer**: append `{ "name": "...", "aliases": [...] }` to `scripts/catalog/regional-grocers.json`.
 - **Change how a kind of store maps**: edit `TAG_MAP` in `scripts/catalog/mapping.ts` and update the table above.
 - **Fix NSI itself** (wrong name/location): contribute upstream to name-suggestion-index; it flows in on the next weekly run.
