@@ -1,0 +1,630 @@
+B.Good	d	33	Boston MA;Charlotte NC;Cambridge MA
+B.Good	o	26	Boston MA;Vienna VA;Albany NY
+B & G Automotive	o	14	Fort Collins CO;Basehor KS;Longmont CO
+BGR The Burger Joint	d	11	Frederick MD;Germantown MD;Coral Gables FL
+BGR Burgers Grilled Right	d	9	Linthicum Heights MD;Salt Lake City UT;Fairfax VA
+B & G Auto Sales	o	6	Jennings LA;Flagstaff AZ;Uniontown PA
+BG&S Transmissions	o	5	Hastings NE;Oneill NE;Grand Island NE
+B&G Tire	o	5	Bowling Green KY;Napa CA;Vallejo CA
+B & G Auto	o	4	Farmville VA;Carthage TN;Hollywood FL
+B & G Foods	g	3	Roseland NJ;Lebanon TN;Lower Nazareth Twp PA
+B & G Grocery	d	1	Astoria NY
+B & G Grocery	g	1	Colfax LA
+B & G Grocery	o	1	Rennert NC
+BG Liquor	o	3	Buffalo Grove IL;Denver CO;Chippewa Falls WI
+B & G Milkyway	d	3	Sioux Falls SD;Brandon SD;Harrisburg SD
+B & G Motors	o	3	Edgewood TX;Sherwood OR;Sacramento CA
+BG's Barber Shop	o	3	Montclair CA;Wichita Falls TX;Norman OK
+B G's Lounge	d	3	Chicago IL;Jackson CA;Bishopville SC
+B & G Auto Body	o	2	Newark DE;Byram MS
+B&G Auto Center	o	2	South Holland IL;Indianapolis IN
+BG Auto Glass	o	2	West Palm Beach FL;Newark DE
+Bg Auto Parts	o	2	Newman CA;Corsicana TX
+B & G Auto Repair	o	2	Harvey IL;San Francisco CA
+BG Barbershop	o	2	Bowling Green OH;Ocean Twp NJ
+B G Cafe	d	2	Blooming Grove TX;Bowling Green OH
+B&G Cash Market	o	1	Grundy VA
+B&G Cash Market	g	1	Grundy VA
+B G Customs	o	2	Hartford KY;Orland Park IL
+B & G Enterprises	o	2	Wanatah IN;Ormond Beach FL
+B & G Food Mart	o	2	Memphis TN;Hamilton GA
+BG Grooming	o	2	Espanola NM;Owego NY
+BG Hair Salon	o	2	Grapevine TX;Spring TX
+Bgh Chicago Holdings Llc	h	2	Bolingbrook IL;Saint Louis MO
+B & G Hospitality, Llc	h	1	Nevada MO
+B & G Hospitality, Llc	d	1	Portland OR
+B. Glam Beauty	o	2	Greensboro NC;High Point NC
+Bg&l Inc	d	2	Waltham MA;Salem OR
+B&G Liquors	o	2	Paducah KY;Minneapolis MN
+B G Mini Mart	o	2	Colona IL;Bethlehem PA
+B&G Nutrition	d	1	Cleveland TX
+B&G Nutrition	o	1	Homestead FL
+B_Golden Tan	o	2	North Londonderry Twp PA;Palmyra PA
+B & G Plumbing	o	2	Bremerton WA;Tracy CA
+BGR Holdings	d	2	Lansdowne VA;Mobile AL
+Bgr Hospitality, Llc	d	2	Milford MA;Portland ME
+B. Grizzly's Pizza	d	2	Excelsior MN;Minneapolis MN
+BG's	f	1	Martinsville VA
+BG's	d	1	Goshen VA
+BG Sales	o	2	Rigby ID;Peru IN
+B&G's Cafe	d	2	Phoenix AZ;Oxnard CA
+B & G Seafood	d	2	Fredericksburg VA;Des Allemands LA
+BGs Fireworks	o	2	Plant City FL;Porter TX
+BG's Grill	d	2	Cincinnati OH;Sherman TX
+B & G Shoe Repair	o	2	Monroeville PA;Hialeah FL
+B & G Sports	o	2	Waterbury CT;Westfield MA
+B G's Pub	d	2	Baltimore MD;Ira Township MI
+B&G Trucking	v	2	Ware MA;Montgomery TX
+B&g Window Fashions	o	2	North Venice FL;Lakewood Ranch FL
+BG Window Tint, LLC	o	2	Scott LA;Lafayette LA
+BG1	d	1	Baldwinsville NY
+BG10 Cafe	d	1	Cashion OK
+BG 127 Truck Stop LLC	f	1	Lawrenceburg KY
+Bg2 The Farm Stand At 14th Llc	d	1	Ocean City NJ
+Bg3 Capital Group, Llc	d	1	Tulsa OK
+BG4G Barber Studio	o	1	Mission TX
+BGA Automotive	o	1	Beaumont TX
+B'Gabs	d	1	Chicago IL
+Bga Carpet & Flooring	o	1	Staten Island NY
+Bg Acquisitions Llc	o	1	Hayden ID
+Bgactivateclub	d	1	Bell Gardens CA
+Bga International Usa Inc	d	1	Staten Island NY
+BG Air Conditioning Pros Inc of Horizon City	o	1	Horizon City TX
+B.G Alignment Service	o	1	Tulsa OK
+BG and Son	o	1	Stockton CA
+B.G. and SONS	o	1	Masontown PA
+B&G Antique Lighting	o	1	Fairfield NJ
+B & G Antiques	o	1	Alabaster AL
+B Garage PDX	o	1	Portland OR
+BG Armory LLC	o	1	Abbottstown PA
+Bg Artforms Llc	o	1	Bensalem PA
+Bga School Buses, Inc	o	1	Hudson FL
+BG Asian Grocery	g	1	Deerfield Beach FL
+BG & Associates Real Estate Team - KW KC Metro	h	1	Lansing KS
+B Gastrobar	d	1	Gilbert AZ
+B Gate Barber Shop	o	1	Odenton MD
+BG Athletics	o	1	Kernersville NC
+BGatorCoins	o	1	Dunedin FL
+BGA Towing	o	1	Chantilly VA
+Bga Truck and Trailer Repair	o	1	Dewey AZ
+Bga Truck Trailer & Tire Service Repair	o	1	Flagstaff AZ
+B&G Auction Co	o	1	Hayden AL
+BG Auto and Performance	o	1	Edgewood MD
+BG Auto and Tire Inc	o	1	Granite City IL
+B & G Auto and Tires	o	1	Schaumburg IL
+BG Auto Body and Paint	o	1	Hayward CA
+BG Autobody, Collision & Customs	o	1	San Diego CA
+B & G Autobody Collision Repair	o	1	Gardner KS
+B & G Auto Brokers Inc	o	1	Franklin MA
+BG Auto Brokers, LLC	o	1	Woodstock GA
+BG Auto Care	o	1	Alpharetta GA
+B&G Auto Detailing Services	o	1	Bristol RI
+B & G Auto Doctors	o	1	Marengo OH
+B & G Auto & Marine Repair	o	1	Stevensville MD
+B&G Automotive Detailing	o	1	Tiptonville TN
+B&G Automotive Domestic & Foreign	o	1	Yucaipa CA
+Bg Automotive, Llc	o	1	Union Grove WI
+B & G Automotive Machine Services	o	1	Alvin TX
+BG Automotive Performance LLC	o	1	West Chester PA
+BG Automotive Riverside	o	1	Fort Collins CO
+BG Automotive Topaz	o	1	Loveland CO
+B & G Auto Parts Warehouse Inc	o	1	Miami FL
+B & G Auto Repair LLC	o	1	Fort Wayne IN
+Bg Auto Sales And Service , Llc	o	1	Camp Hill PA
+B&G Auto Sales Llc	o	1	Knoxville TN
+B & G Auto Sales & Service	o	1	Federal Way WA
+B & G Auto Service	o	1	Milwaukee WI
+B & G Auto Service And Alignment Llc	o	1	Garden City KS
+Bg Auto Shop & Logistics	o	1	Houston TX
+BG AUTO Shop & Logistics, LLC	o	1	Houston TX
+B & G Auto Therapists	o	1	Chicago IL
+B&G Auto & Towing	o	1	Stroudsburg PA
+BG Auto & Truck Accessories	o	1	Bowling Green OH
+B'gauze	o	1	Scottsdale AZ
+BGB	o	1	Oakland KY
+B&G Bagels and Catering	d	1	Ramsey NJ
+B & G Bait & Sport Shop	o	1	Springfield Twp PA
+B&g Bakery	d	1	Brooklyn NY
+BG Bar And Grill	d	1	Des Moines IA
+B.g Barber	o	1	Tempe AZ
+BG Battery	o	1	Bowling Green OH
+B & G Bbq	d	1	Eudora AR
+BGB Cafe & Coffeehouse	d	1	Brownsville KY
+BGB Corner Store	o	1	Texarkana TX
+Bgb Crossfit	o	1	Fayetteville GA
+Bgb Distributions	o	1	Los Angeles CA
+Bg Beauty	o	1	Mesa AZ
+B & G Beauty Studio	o	1	El Paso TX
+BG Beverage Center	o	1	Bowling Green OH
+BGB Fit kids	o	1	Fayetteville GA
+BGB Fitness	o	1	Elmhurst IL
+BG Bicycles-A Professional Bicycle Shop	o	1	Houma LA
+B&G Bingo	e	1	Salem OR
+BG Bistro	d	1	Las Vegas NV
+Bg Bistro Las Vegas	d	1	Las Vegas NV
+B&g Blinds Llc	o	1	Crofton MD
+Bgb Llc	o	1	Norwich CT
+Bg Bloom Room	o	1	Bowling Green KY
+BGB Motor Sports	o	1	Ormond Beach FL
+B & G Body Shop	o	1	Albion NE
+Bg Body Shop, Llc	o	1	Bowling Green KY
+B G Bowling Centers	e	1	Albuquerque NM
+BG Bows- By Appointment Only	o	1	Pasadena CA
+BGB Pet Supplies	o	1	Flushing MI
+BGB Photography	o	1	Glendale CA
+BG Brewing Braddock	d	1	Braddock PA
+Bg Brewing (brew Gentlemen)	d	1	Braddock PA
+BG Brick Girls	o	1	Albert Lea MN
+BGB Salon	o	1	Waterbury VT
+BGB Studios (Baby Got Bikes)	o	1	Tyrone PA
+BgB Supply	o	1	Omaha NE
+BGB Truck Wash, Inc	f	1	Eddyville KY
+Bgbudz Llc	g	1	Flanders NJ
+B&GC	d	1	Denver CO
+BG Calls	o	1	Memphis TN
+B&g Capital & Gulf Coast Ventures, Llc	d	1	Morgan City LA
+B&g Capital Ventures	d	1	Lake Forest CA
+BG Car	o	1	Bowling Green OH
+BG Carpet and Flooring	o	1	Raynham MA
+BG Carry Out	o	1	Bowling Green OH
+B&G Car Wash	o	1	Wichita Falls TX
+B&G Cater	d	1	Pasadena CA
+BGC Auto Express	o	1	Beckley WV
+BGC Bar & Grill	d	1	Bonita CA
+Bgc - Brookshire Grocery Company Distribution Center	g	1	Tyler TX
+Bgc Culinary Center	g	1	Tyler TX
+B G Chair	h	1	Bowling Green OH
+B&G Civic Center - Backside	e	1	Allendale SC
+BG Clothing	o	1	Bell Gardens CA
+BGCM Community Center & Sportsplex	h	1	Lawrence Twp NJ
+BGC Metal Fabrication	o	1	Skippack Twp PA
+BGCN Bike Exchange	o	1	Newark NJ
+B G & Co	o	1	Pasadena TX
+B G Collision Repair	o	1	Paramount CA
+B & G Color Nursery	o	1	Carpinteria CA
+B & G Conleys Quick Stop	f	1	Pomona MO
+BG Contractors	o	1	Cincinnati OH
+BG Cosmetic	o	1	Inglewood CA
+Bg costumes	o	1	Belmont NH
+B & G Creations	o	1	Arden NC
+Bg Crossfit	o	1	Bowling Green OH
+B & G Crossing	o	1	South Saint Paul MN
+Bgc Salon	o	1	Phoenix AZ
+Bgc Services Llc	d	1	Brooklyn NY
+BGC Seymour Tots Indoor Playground	e	1	Seymour IN
+B & G Custom Blinds & Awnings	o	1	New Orleans LA
+BG Customs and Engraving	o	1	Cropwell AL
+BG Custom Windows	o	1	Wake Forest NC
+BG Cuts	o	1	Indianapolis IN
+Bgcvm	d	1	Arcadia CA
+B & G Cyclery Inc	o	1	Round Lake Beach IL
+B & G Cycles	o	1	Milton WV
+B & G Dairy Bar and Grill	d	1	Sunman IN
+BG Davis Distributing	o	1	Savannah MO
+Bgdc buliding d	o	1	Forest Park GA
+Bgd Corporation	d	1	Newark CA
+BG Design Center	o	1	Sulphur Springs TX
+BG Diesel & AG LLC	o	1	Armstrong IA
+BG Diesel Service LLC	o	1	Bloomsburg PA
+Bg Dining Group	d	1	West Hartford CT
+BGD Interest Crown Wigs	o	1	Houston TX
+B & G Dirt & Construction	o	1	Silsbee TX
+B & G Discount	o	1	Schoolcraft MI
+BG Discount Store	o	1	Federalsburg MD
+B G Distributors	o	1	Louisville IL
+B G Distributors of Indiana	o	1	Indianapolis IN
+B & G Diversified Concepts, Ll	d	1	Morgan City LA
+B G Downtown	d	1	Ocala FL
+BG Drive-In & Ice Cream	d	1	Newton KS
+B G Drive Thru	o	1	Bowling Green OH
+B & G Drywall	o	1	Lake Park MN
+BG Eagles 2180	d	1	Bowling Green OH
+B' Geai's Salon	o	1	Holt FL
+BGear Apparel	o	1	Inglewood CA
+B "Gee" Nails	o	1	New Albany MS
+BG&E Field	e	1	Lusby MD
+BGE Go Kart Track Support LLC	o	1	New Albany IN
+BGE Grooming	o	1	Oviedo FL
+B & G Electric	o	1	Pampa TX
+BG Elite Training at Gladiator fitness	o	1	Houston TX
+B. gems lapidary, Inc	o	1	Boca Raton FL
+B. Gentle Hair Studio	o	1	Huntsville AL
+Bg Equestrian Resort Weddings	v	1	Ocala FL
+B&G Equipment and Supply	f	1	Franklin TN
+B & G Equipment of Magnolia	o	1	Magnolia MS
+BGE's Tabletop	o	1	Los Angeles CA
+Bg Events And Catering	h	1	Brighton MA
+BG Exotics LLC	o	1	Sonora CA
+B G Extra Clean Mobile Detail	o	1	Pompano Beach FL
+BG-Eyes	o	1	El Paso TX
+B&G Family Center	h	1	Hershey PA
+B & G Farm Fresh Products	g	1	Whitwell TN
+BGF Bobby Q's	d	1	Freeport NY
+B.G. Fellows	d	1	Alsip IL
+BGF - Indian Food Truck	d	1	Tampa FL
+B & G Fireworks	o	1	Lordsburg NM
+B & G Fish Fry	d	1	Grand Rapids MI
+B&g Fit Club	o	1	Riverdale NJ
+B&G Fitness Center	o	1	Tarboro NC
+BGFitnessPro	o	1	Akron OH
+B & G fix flats and car wash	o	1	Odessa TX
+Bg Flooring Hubb	o	1	Bowling Green KY
+Bg Food Garden City Llc	d	1	Cranston RI
+B & G Foods Inc	d	1	Carson City NV
+B & G Formal	o	1	Los Angeles CA
+BG Fountains, Orlando, Florida	h	1	Orlando FL
+BGF Repairs LLC	o	1	Hanson KY
+B & G Fresh Market	g	1	Chalmette LA
+BGF Tampa	d	1	Tampa FL
+BG Galleries	o	1	Hanover MA
+BG Garage	o	1	Essex MD
+B & G Garage & Tire	o	1	Kentland IN
+B G Gators	d	1	Crown Point IN
+Bg Gear Co	o	1	Plantation FL
+bgg Fashion	o	1	Columbia SC
+B & G Glass Co	o	1	Novato CA
+B & G Glass Co Inc	o	1	Reidsville NC
+Bgg Men	o	1	Atlanta GA
+B & G Golf Carts Inc	o	1	Eustis FL
+B&G Goods	g	1	Front Royal VA
+Bg Gourmet Soups And Sandwiches Llc	d	1	Kapolei HI
+BG Greentag Fire Equipment	o	1	Wichita Falls TX
+B & G Gulf Freeway	d	1	Houston TX
+BG Gunsmithing & Training	o	1	Saint Charles MO
+BG Hair Artist	o	1	Houston TX
+B & G Hair Co	o	1	Cottage Grove MN
+BG Haircuts	o	1	Richmond CA
+BG_HairDesign	o	1	Des Plaines IL
+B&G Hair Salon and Spa	o	1	Reynoldsburg OH
+B G Halko and Sons	o	1	New Castle DE
+B & G Hand Car Wash	o	1	Bronx NY
+B & G Hardware	o	1	New York NY
+Bg Hardwood Direct	o	1	Bowling Green KY
+B & G Hardwood Flooring	o	1	Santa Rosa CA
+Bgh Builds	o	1	Centennial CO
+BGH Cafe LLC	d	1	Dauphin Island AL
+BG Healing Arts Apothecary	g	1	Battle Ground WA
+BG Hearing	o	1	Troy MI
+B&G Heating and Air	o	1	Jacksonville FL
+B&G Heating and Cooling LLC	o	1	Evans WV
+Bgh, Inc. Dba Holiday Inn Express	h	1	Three Rivers MI
+BGH Medical Legal Consulting	o	1	Dunnellon FL
+BGHNC - Equine & Events Exhibition Center	e	1	Lake Waccamaw NC
+B&G Home & Floral	o	1	Knob Noster MO
+BG Home Improvements LLC	o	1	Des Moines IA
+B G Hookah Lounge	d	1	Oklahoma City OK
+B&g Hospitality	h	1	Pharr TX
+Bg Hospitality Group Llc	d	1	Geneva IL
+BGHS Field	e	1	Brooklyn NY
+Bg Hunters Pub	d	1	Chicopee MA
+B Giambrone and Co	g	1	Rochester NY
+Bgi Collingswood, Inc	d	1	Collingswood NJ
+BGI Fitness	o	1	Jupiter FL
+BGI Fitness Commercial Division	o	1	Indianapolis IN
+B'Gifted	o	1	Grove City PA
+Bginagins	o	1	Aitkin MN
+B-g Industrial Supply	o	1	Irwin PA
+BG Industrial Surplus	o	1	Milford CT
+B G Industries	o	1	Northridge CA
+B & G Instruments	o	1	Miami FL
+B G International Gems Inc	o	1	Los Angeles CA
+BGI Pro Auto Detailing: Window Tinting, PPF, Ceramic Coating	o	1	Roseville CA
+Bgi-rilg Inc	h	1	La Grande OR
+Bgi-s8l8 Inc	h	1	La Grande OR
+BG Italian Clothing & Accessories	o	1	Dallas TX
+B & G Italian Market	g	1	Port Charlotte FL
+Bgi Tooling Co	o	1	Colville WA
+Bgi Washington Township Inc	d	1	Sewell NJ
+B G Jazz Grill Llc	d	1	Los Angeles CA
+BG Jewelers	o	1	Hutchinson MN
+BG Karaoke 'On The Hill'	d	1	Bartonville IL
+B.G. Karaoke Saloon	d	1	Bartonville IL
+Bg Katz Nurseries	o	1	Parkland FL
+BGK auto	o	1	Newburgh NY
+Bgk Heavy Truck Repair Inc	o	1	Mineral Point MO
+B & G Kuntry Store	g	1	Atmore AL
+BGL	d	1	Nutley NJ
+B. Glad Bodyworks	o	1	Phoenix AZ
+B'Glam	o	1	Brookline MA
+B Glam Beauty Bar	o	1	Portsmouth VA
+B-Glam’d Luxury Aesthetics	o	1	Jacksonville FL
+Bglam Hair	o	1	Baltimore MD
+B'glammed , Llc	o	1	Houston TX
+B Glamorous Hair Studio	o	1	Philadelphia PA
+B Glamorous Nails	o	1	Ho-Ho-Kus NJ
+B' Glam Salon	o	1	Orlando FL
+B'Glam Studio LLC	o	1	Boston MA
+B Glam Styling Services	o	1	Sarasota FL
+B&G Land and Tree	d	1	Vicksburg MS
+B & G Landscape Creations	o	1	Grass Lake MI
+Bg Lash Lounge	o	1	Bowling Green KY
+B & G Lawn Mower Repair	o	1	West Portsmouth OH
+Bgl Bolingbrook Holdings Llc	h	1	Bolingbrook IL
+BG Leather Shop and Custom Boots	o	1	Lubbock TX
+Bgleatherworks	o	1	Springdale AR
+Bgl Grocers,inc	g	1	Slidell LA
+BGLH Marketplace	o	1	Brooklyn NY
+Bg Lighting	o	1	Lexington KY
+BGlounge	d	1	Beverly Hills CA
+The B & G LOUNGE and Stage Room	d	1	South Windsor CT
+B Glow Aesthetics	o	1	Tucson AZ
+BGlow Beautique & Spa	o	1	Portage IN
+B-Glowing	d	1	Portland OR
+Bglp, Llc	d	1	Bettendorf IA
+B & G Lumber	o	1	Elizabethtown PA
+Bgluxe	o	1	Brockton MA
+B.G. Luxury Salon	o	1	New York NY
+Bg Luxusrious Enterprise	o	1	Hilton Head Island SC
+BG Makeovers Advanced Skin Care	o	1	Raymond NH
+BG MAKEOVERS Advanced Skin Care & Day Spa	o	1	Raymond NH
+BGM America	o	1	Marion SC
+B & G Manufacturing Co Inc	o	1	Houston TX
+Bg Market	g	1	El Monte CA
+B G Marketplace	g	1	Staten Island NY
+BGM Automotive	o	1	Arnold MO
+BGMC Atrium Parking Garage	t	1	Fort Lauderdale FL
+B.G. Mcgee's	d	1	Greensboro NC
+B & G Meats	g	1	Anchorage AK
+B & G Men's Suits	o	1	Zion IL
+BGM Enterprises	d	1	Memphis TN
+B&G Mercantile	o	1	Gorman TX
+BGM Gift Shop	o	1	Johnson City NY
+Bgmicro Electronics	o	1	Garland TX
+B&G Milkyway Cliff	d	1	Sioux Falls SD
+B&G Milkyway Mitchell	d	1	Mitchell SD
+B & G Mini Storage & Store & U-Haul	o	1	Cushing OK
+BG Minnesota	o	1	Dundas MN
+Bgm Liquors	o	1	Wilmington DE
+B & G Mobile Home Services	o	1	Liberty NC
+Bg Mobile Mechanic	o	1	Alvaton KY
+BG Motor Cars	o	1	Naperville IL
+B G Motorcycle Accessories	o	1	Bowling Green OH
+B & G Motorwerks	o	1	La Porte IN
+Bgmr Hazbw Llc	h	1	Hazelwood MO
+Bgmr Sshd Llc	h	1	Saint Louis MO
+BGM Service	o	1	Hilltown Twp PA
+BGM Supply	o	1	Utica NY
+B & G Mufflers	o	1	Grapevine TX
+B & G Nails	o	1	Harlingen TX
+B&G Nail Salon	o	1	Cleveland TX
+BG Nail Salon LLC	o	1	Abilene TX
+BG Nails and Spa	o	1	Bowling Green KY
+Bg Nail Spa Salon	o	1	Williston Park NY
+BG Nail Therapy, LLC	o	1	Northfield OH
+BG Nebraska	o	1	Lincoln NE
+B&G New and Used Tires	o	1	Petersburg VA
+BG Nutrition (Bowling Green Nutrition)	g	1	Bowling Green KY
+B & G Nutrition Griffith In	d	1	Griffith IN
+BGNW Marlins Swimming	o	1	Mt Kisco NY
+Bg Nyc	d	1	New York NY
+BG Offroad	o	1	Cedar Park TX
+B & G Oil Inc	o	1	Glenview IL
+B.g.o., Inc	g	1	Bellingham WA
+BG Olive Saloon-Historical Bar	d	1	Hastings NE
+B & G One Stop	o	1	Somerset KY
+BGood Barbecue &Catering	d	1	Buffalo NY
+B.good Llc	d	1	Boston MA
+Bgood Recreational Cannabis Dispensary Englewood	o	1	Englewood CO
+B*Goods Apothecary	o	1	Denver CO
+B Good Soil	o	1	Oakland CA
+bgood West Wash Park	o	1	Denver CO
+BG Open Air	d	1	Braddock PA
+B & G Optics Inc	o	1	Philadelphia PA
+B & G Organics Skin Products	o	1	Randolph MA
+Bgorgeousbrows	o	1	Memphis TN
+B Gorgeous Hair Studio	o	1	Sarasota FL
+B'Gorgeous International. Multi-Ethnic Salon	o	1	Emeryville CA
+B Gorgeous, LLC	o	1	Woodhaven MI
+B Gourmet	d	1	Sewickley PA
+B&G Outdoor Power Equipment, Ltd	o	1	West Unity OH
+B Gover Limited	o	1	Dallas TX
+B&G Oysters	d	1	Boston MA
+B G Pacific Inc	g	1	Seattle WA
+B & G Paper Products Inc	o	1	New Holland PA
+BG Parkway Marathon	f	1	Lawrenceburg KY
+BGP Beauty Salon	o	1	Las Vegas NV
+Bgp Enterprises Llc	d	1	Lakewood NJ
+B&G Petroleum Inc	f	1	Plymouth IN
+Bgp Group Inc	d	1	North Aurora IL
+B & G Pharmacy Inc	p	1	Los Angeles CA
+BG Pho	d	1	Battle Ground WA
+BG Pizza	d	1	Beaverton OR
+BG Pizzeria	d	1	Carpentersville IL
+Bgp Llc	d	1	Plainfield IL
+B & G Pools & Spas	o	1	Durham NC
+B&g Popcorn Inc	d	1	Houston TX
+B & G Pottery	o	1	Derby KS
+BG Powerhouse	o	1	Bowling Green KY
+B&G Prestige Jamaican Restaurant	d	1	Bartow FL
+BGPR Fitness Facility	o	1	Bowling Green KY
+B & G Processing	g	1	Greenfield MO
+B & G Produce	g	1	Dietrich ID
+BG Productions Photography and Videography	o	1	Philadelphia PA
+B G Products	o	1	Fort Worth TX
+BG Products and Services	o	1	Temple Hills MD
+BG Products of Oklahoma	o	1	Oklahoma City OK
+BG Products Veterans Sports Complex	e	1	El Dorado KS
+BG Products Veterans Stadium	e	1	El Dorado KS
+B&G Property Maintenance	o	1	Miami FL
+B & G Pro-Shop and Sportsman's Club	o	1	Bluefield WV
+BGQ's Doner Kebab	d	1	Cottage Grove OR
+B&g Quality Salon	o	1	Orlando FL
+BGR8 Fitness	o	1	Newport News VA
+B.Graber&sonsllc	h	1	Saint Joe IN
+B & G Radiator	o	1	Santa Ana CA
+BGR Auctions	o	1	Columbus OH
+B Graves	d	1	Troy AL
+BGR Bargain Hunters	o	1	Leitchfield KY
+Bgr Bloomfield	d	1	Bloomfield NJ
+BG Recovery	o	1	Colleyville TX
+B Greek Kitchen	d	1	Lynbrook NY
+B. Green And Company, Inc	g	1	Baltimore MD
+BGreen Branding	o	1	Encinitas CA
+B Green & Co Inc	o	1	Baltimore MD
+Bgreen Salon & Hair Extensions	o	1	Coral Gables FL
+B&G Refinery	o	1	Dayton OH
+B&G Resale Shop	o	1	Beaumont TX
+B/G Restaurant	d	1	Cincinnati OH
+B & G Restaurant Food Service Llc	d	1	Gt Barrington MA
+BG Retail Group	o	1	San Mateo CA
+Bgr Fication North Myrtle Beach Llc	d	1	Lexington KY
+BGR Grille	d	1	East Point GA
+B Griffin Visuals	o	1	Titusville FL
+B Grill by Boa Steakhouse	d	1	Los Angeles CA
+BG Robata	d	1	Clearwater FL
+B G Roofing & Repair	o	1	Austin TX
+Bg Room 101	e	1	Blooming Grove TX
+B’ Groomed Men’s Salon	o	1	Woodville TX
+B Gross Men's Wear	o	1	Media PA
+Bgroup Detailing	o	1	Delray Beach FL
+BGR - Tysons	d	1	McLean VA
+B & G RV Park and Rentals	h	1	Morrilton AR
+BGSA Coffee Counter	d	1	Arcata CA
+BG's Bar	d	1	Enid OK
+Bgs Bar And Grill	d	1	Council Grove KS
+BG's Bar-B-Que	d	1	Monmouth OR
+BG's Bar B Que Goodness	d	1	Decatur TN
+BG's Bar & Grill	d	1	Virginia MN
+B G's Beauty Salon	o	1	Fort Myers FL
+BG’s Bike Worx	o	1	Winterport ME
+Bgs bins	o	1	Albion MI
+BG's Boat House Restaurant & Marina	d	1	Rye NH
+BGs Boutique, LLC	o	1	Gonzales LA
+BGS / Bridgeport Jeweler's	o	1	Bridgeport TX
+BG's Burgers and More	d	1	Hobbs NM
+BG's Busted Knuckle	o	1	Vashon WA
+B&Gs cafe breakfast burritos	d	1	Phoenix AZ
+BG's Campground	h	1	Cross Hill SC
+Bg's Carry Out	g	1	Columbus OH
+BG's Car Wash	o	1	Glen Burnie MD
+BG's Catch	d	1	Kingston OK
+Bgsc Dining Venture	d	1	Pittsburgh PA
+B&Gs Cigar Lounge	d	1	West Carrollton City OH
+B&G Scoops	d	1	Knob Noster MO
+BG's Corner	f	1	Sutton NE
+Bg'S Drive Thru	o	1	Weatherford OK
+B & G Seed Processors	o	1	Williston FL
+B G's Electronic Service	o	1	Burke SD
+BG's El Paseo	o	1	Palm Desert CA
+B&G Services	o	1	Odenton MD
+BG Services LLC	o	1	Branford CT
+Bgs Express	f	1	Martinsville VA
+BG's Family Restaurant	d	1	Craigsville VA
+BG's Farm Market	g	1	Rising Sun MD
+Bg"s Fireworks/bgs Seasonal Sales	o	1	Sebring FL
+BG's Fireworks Plant City Location	e	1	Plant City FL
+B G's Florist	o	1	San Diego CA
+BG's Food Mart	f	1	Calhoun KY
+BG's Frosty Fare	d	1	Bowling Green OH
+BG’s Gifts N Thrifts	o	1	New Kensington PA
+Bg's Golf Course	o	1	Fort Myers FL
+BGS Grocery Express	g	1	Gulliver MI
+B G's Hair Designs	o	1	Sweetwater TN
+BG's Hair Salon	o	1	Arlington VA
+B G's Highlander Tavern	d	1	Cleveland OH
+Bg Siam Food	d	1	Deerfield Beach FL
+BG's IGA Market	o	1	Gulliver MI
+B.g.s. Inc	d	1	Hickman KY
+BG's Indian Kitchen	d	1	Winter Haven FL
+Bgs Internationa Llc	d	1	Washington DC
+BGS Jewelers/Bob's Gem Shop	o	1	Escondido CA
+BG Skate	e	1	Bowling Green KY
+B&G Skid Removal	o	1	New Bloomfield MO
+Bgs Llc	d	1	Kalamazoo MI
+BG's Main Event	d	1	Rittman OH
+B&G Small Engine Repair	o	1	Windsor Locks CT
+B.g Small Engine Service Shop	o	1	Pembroke Pines FL
+BGS Marine Sales	o	1	Pensacola FL
+BG's Market	g	1	Pine Grove PA
+BG's Market Inc	g	1	Hartland VT
+B & G Smokehouse	g	1	Morgan City LA
+BGS Motorwerks LLC	o	1	Lodi CA
+BG Southern Nevada	o	1	North Las Vegas NV
+B G Southside Motors	o	1	Bowling Green OH
+B G Spa & Nail Salon	o	1	Mineola NY
+Bgs Patel Llc	h	1	Marshalltown IA
+B & G Specialty Co	o	1	Derry NH
+Bgs Pizzeria and Bratwurst	d	1	El Paso TX
+BG’s Plumbing and Rooter	o	1	Fontana CA
+B G Sporting Inc	o	1	Westfield MA
+The B&G Spot	d	1	Islamorada FL
+B G's Restaurant & Lounge	d	1	North Star OH
+B.G.'s Resturant And Spirits	d	1	Greenville SC
+BG's Revamp Services, LLC	o	1	Eastford CT
+BG's Seafood Co-op	d	1	Tybee Island GA
+B & G's Smokehouse and Saloon	d	1	McKenney VA
+B&G's Soup Stop	g	1	Sarasota FL
+B&G's Spot	d	1	Sunbury PA
+BGS Stain Glass	o	1	Levelland TX
+B&G’s Sweets	d	1	Charlotte NC
+B G's Take Out	d	1	Fort Lauderdale FL
+B.G's Takeout 2.0_The Legacy	d	1	Fort Lauderdale FL
+Bg's Tire & Wheel	o	1	Noel MO
+BG&S Transmissions of Grand Island	o	1	Grand Island NE
+B G & S Transmissions & Towing	o	1	North Platte NE
+BG Strength	o	1	Bowling Green KY
+B&G Studio	o	1	San Diego CA
+bg studios	o	1	Ypsilanti MI
+Bg Super Market Inc	g	1	Brandon FL
+Bg Super Wash	o	1	Oklahoma City OK
+B & G Supply Co	o	1	Smithville TN
+Bg Surfboards	o	1	San Pedro CA
+B&G Surplus	o	1	Conesville IA
+BGSU Speech & Hearing Clinic	o	1	Bowling Green OH
+BG's Value Market	g	1	Minersville PA
+BG's Value Market of Jonestown	g	1	Swatara Twp PA
+Bg's Value Market Of Millersburg	g	1	Millersburg PA
+BG's V-Twin Service	o	1	Diehlstadt MO
+BG’s Watering Hole	d	1	Mason OH
+B & G Tasty Foods	d	1	Omaha NE
+Bg Tavern Inc	d	1	Hawley PA
+Bg Technologies	o	1	The Woodlands TX
+B & G Thrift store	o	1	Whitesburg KY
+B&G Tire and Auto	o	1	Vancouver WA
+BG Tire & Auto	o	1	Bowling Green MO
+B&G Tire Service	o	1	Lumberton NC
+B&G Tire Shop	o	1	Phoenix AZ
+B & G Total Alignment	o	1	Mesilla Park NM
+BG Towing and Repair	o	1	Bowling Green OH
+B.g. Towing & Repair Findlay	o	1	Findlay OH
+Bgt Professional Detailing: Detail Studio	o	1	Upland CA
+B&G Tractor and Auto Repair, LLC	o	1	Hereford TX
+B&g Tractor & Auto Repair, Llc	o	1	Hereford TX
+B & G Trade Llc	d	1	Smyrna GA
+Bg Traders, Llc	o	1	Dallas TX
+B&G Trailers	o	1	DeLand FL
+Bg Travel Services	v	1	Pompano Beach FL
+B&G Trees & Nursery	o	1	Houtzdale PA
+Bgt Repair & Trucking Inc	o	1	Bishopville SC
+Bg Truck And Catering Llc	d	1	Los Angeles CA
+BG Truck and Trailer Repair	o	1	Wilmington IL
+B & G Truck Conversions	o	1	Argos IN
+B&G Truck Wash	o	1	Kingsport TN
+BG Uniforms	o	1	Bowling Green KY
+B. Gunther & Company	o	1	St Charles IL
+BGU's OASIS	d	1	Bloomington MN
+B Guyaux Jr Roofing	o	1	Pittsburgh PA
+B G Vacuum Cleaner Co Inc	o	1	Bowling Green KY
+B&G Variedades	o	1	New York NY
+BGV Hair Colorist	o	1	Fresno CA
+B.G. Vibrations	o	1	Arlington TX
+Bg Voice	o	1	Mt Prospect IL
+BGW - Coffee Equipment Services	o	1	Wichita KS
+BGW Gunsmithing Cerakote and Engraving	o	1	Nampa ID
+Bgw Gunsmithing Cerakote & Engraving	o	1	Nampa ID
+Bg Wholesale	o	1	Houston TX
+Bg Wild	v	1	Phoenix AZ
+B&G Window & Screen	o	1	Springfield MO
+BG Window Tint	o	1	Springfield MA
+B & G Winery LLC	d	1	Jessup PA
+Bg Wireless	o	1	Chicago IL
+BG World Class Gymnastics	o	1	Clinton MI
+Bg wrecker service & auto sales	o	1	Corpus Christi TX
+Bgw Spectre Ltd	o	1	Phelps WI
+Bgx1 Corp	d	1	Annapolis MD
+B Gym Club	o	1	New York NY
+BG Yoga Studio	o	1	Bowling Green OH
+Bgz Brands	o	1	Lehi UT
+BGZ Hair Couture	o	1	Bethpage NY
+BG'z Ice cream and more	d	1	Deep River IA
+B&G Meadery	d	1	

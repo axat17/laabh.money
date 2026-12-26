@@ -1,0 +1,796 @@
+Midtown Cafe	d	20	Mobile AL;Nashville TN;Palmetto FL
+Midtown Market	g	14	West Point MS;Kansas City MO;North Andover MA
+Midtown Market	o	6	Hattiesburg MS;Bend OR;Racine WI
+Midtown Barber Shop	o	15	New York NY;Austin MN;Washington DC
+Midtown Grill	d	13	Myrtle Creek OR;Clarkesville GA;Ventura CA
+Midtown Pharmacy	p	13	Columbus GA;Kearny NJ;Whitsett NC
+Midtown Tavern	d	12	Cheyenne WY;Bozeman MT;Tucson AZ
+Midtown Motel	h	10	Burlington IA;Great Falls MT;Boothbay Harbor ME
+Midtown Motors	o	9	Newport News VA;St Louis MO;Greenbrier TN
+Midtown Deli	d	8	Post Falls ID;Asheboro NC;Webster MA
+Midtown Salon	o	8	Coeur D'Alene ID;Paducah KY;Jefferson City MO
+Midtown Auto Sales	o	7	Detroit MI;Winfield AL;Trenton NJ
+Midtown Bar & Grill	d	7	Manhattan IL;Charleston SC;Houston TX
+Midtown Garage	t	4	Rochester NY;Philadelphia PA;Elizabeth NJ
+Midtown Garage	o	3	Stony Creek NY;St Louis MO;Pratt KS
+Midtown	d	4	Cape Girardeau MO;Las Vegas NV;Gainesville FL
+Midtown Athletic Club	o	6	Willowbrook IL;Palatine IL;Rochester NY
+Midtown Auto Repair	o	6	Chicago IL;Des Moines IA;Fowlerville MI
+Midtown Farmers' Market	g	5	Atlanta GA;Oxford MS;Raleigh NC
+Midtown Liquor	o	4	Harrington DE;Rockaway NJ;Paterson NJ
+Midtown Tire	o	6	Marietta GA;Atlanta GA;Acworth GA
+Midtown Animal Hospital	o	5	Trenton MI;Gering NE;Sacramento CA
+Midtown Automotive	o	5	Vernon TX;Moncks Corner SC;Jonesboro AR
+Midtown Center	o	4	Milwaukee WI;Saddle Brook NJ;Seattle WA
+Midtown Eats	d	5	Rochester NY;Honolulu HI;Ruidoso NM
+Midtown Fitness	o	5	Helena MT;Rockford IL;Putnam CT
+Midtown Hair Studio	o	5	Houston TX;Los Altos CA;Valley Center CA
+Midtown Inn	h	5	Springfield IL;Beaumont TX;North Hills CA
+Midtown Liquors	o	5	Greenville SC;Tucson AZ;Atco NJ
+Midtown Mall	o	5	Sanford ME;Iron Mountain MI;Anchorage AK
+Midtown Nutrition	d	5	La Crosse WI;Middletown OH;Florence AL
+Midtown Package Liquors	o	5	Wayne City IL;Flora IL;Olney IL
+Midtown Plaza	o	4	Montgomery AL;Charlotte NC;South Glens Falls NY
+Mid-Town Auto	o	4	Mt Morris MI;Houston TX;Farmington NH
+Midtown Bar	d	4	Avon MN;Roseville OH;Las Vegas NV
+Midtown Bar and Grill	d	3	Cambridge OH;St Cloud MN;St Louis MO
+Midtown Bar and Grill	g	1	Tucson AZ
+Midtown Bistro	d	4	Santa Fe NM;Queens NY;Sunbury PA
+Midtown Food Mart	o	3	Houston TX;Toledo OH;Charlotte NC
+Midtown Food Mart	g	1	Jackson MS
+Midtown Hair	o	4	Canton NY;Saint Cloud MN;Santa Cruz CA
+Midtown Marketplace	o	4	Hot Springs AR;Grand Forks ND;Baltimore MD
+Midtown Nails	o	4	Tuscaloosa AL;Sacramento CA;Atlanta GA
+Midtown Olive Oil	g	3	Raleigh NC;Greensboro NC;New Bern NC
+Midtown Pizza	d	4	Harriman TN;Harrisburg PA;Gainesville FL
+Midtown Pub	d	4	Middleton WI;Mobile AL;Jonesboro IL
+Midtown Social	d	4	New York NY;Cookeville TN;Easttown Twp PA
+Midtown Spirits	d	2	Sacramento CA;El Paso TX
+Midtown Spirits	o	2	Mountain Home AR;Decherd TN
+Midtown Barber	o	3	Bellingham WA;Lexington KY;Elkin NC
+Midtown Barbers	o	3	Oklahoma City OK;Michigan City IN;Stockton CA
+Midtown Beauty Bar	o	3	Reno NV;Lake Wales FL;Atlanta GA
+Midtown Car Wash	o	3	West Palm Beach FL;Kansas City MO;St Charles MO
+Midtown Coffee	d	3	Madras OR;Quincy CA;Russellville AR
+Midtown Collision	o	3	Canton NC;Brooklyn NY;Newton NJ
+Midtown Creamery	d	3	Miami FL;Miami Beach FL;Fort Lauderdale FL
+Midtown Diner	d	3	Atlanta GA;Adamsville TN;New Point IN
+Midtown District	o	3	Evansville IN;Atlanta GA;Grand Forks ND
+Midtowne Spa	o	2	Los Angeles CA;Austin TX
+Midtowne Spa	d	1	Houston TX
+Midtown Hardware	o	3	Tulsa OK;New York NY;Midland City AL
+Midtown Jewelers	o	3	Herndon VA;Reston VA;Atlanta GA
+The Midtown Lounge	d	2	Cape Coral FL;Sacramento CA
+The Midtown Lounge	g	1	Port Arthur TX
+Midtown Mini Mart	o	3	Rochester NY;Memphis TN;Red Springs NC
+Midtown Music	o	3	Easley SC;Owensboro KY;Biddeford ME
+Midtown Shoe Repair	o	3	Syracuse NY;Palo Alto CA;Atlanta GA
+Midtown Station	d	3	Cedar Rapids IA;Ocala FL;Sumner WA
+Midtown Sundries	d	3	Charlotte NC;Denver NC;Cornelius NC
+Midtown Vapor	o	3	McHenry IL;Vero Beach FL;Marengo IL
+Midtown Veterinary Hospital	o	3	Rochester NY;Houston TX;Palo Alto CA
+Midtown Wine & Spirits	o	3	Ballston Spa NY;Winona MN;Memphis TN
+Midtown Yoga	o	3	Richmond VA;Raleigh NC;Durham NC
+Mid Tex Hearing Center	o	2	Granbury TX;Stephenville TX
+Mid-TN Express Lube	o	2	Dickson TN;Lyles TN
+Midtown Ace Hardware	o	2	Kalamazoo MI;Houston TX
+Midtown Animal Clinic	o	2	Flagstaff AZ;Davis CA
+Midtown Antique Mall	o	2	Stillwater MN;Jefferson NC
+Midtown Auto Brokers	o	2	Savannah GA;St Louis MO
+Midtown Auto Center	o	2	Kingman AZ;Raleigh NC
+Midtown Auto Group	o	2	Houston TX;Cohoes NY
+Midtown Auto Service	o	2	Omaha NE;Cleveland OH
+Midtown Ballroom	e	1	Bend OR
+Midtown Ballroom	o	1	Charlotte NC
+Midtown Billiards	d	2	Poplar Bluff MO;Little Rock AR
+Midtown Boba	d	2	Miami FL;Tampa FL
+Mid Town Body Shop	o	2	Tulsa OK;Tekamah NE
+Midtown Cafe & Grill	d	2	Daytona Beach FL;Fort Payne AL
+Midtown Center Auto Repair	o	2	New York NY;Long Island City NY
+Midtown Crossing	o	2	Los Angeles CA;Plantation FL
+Midtown Day Spa	o	2	Houston TX;Baltimore MD
+Midtown Discount Pharmacy	p	2	Baltimore MD;Miami FL
+Midtown Donuts	d	2	Semmes AL;Memphis TN
+Midtowne Market	o	1	Harrisonburg VA
+Midtowne Market	g	1	St Charles MO
+Midtowner Motel	h	2	Sikeston MO;Chelan WA
+Midtown Family Restaurant	d	2	Iowa City IA;Norwood Young America MN
+Midtown Florist	o	2	Brooklyn NY;Kenosha WI
+Midtown Foods	d	1	Nashville TN
+Midtown Foods	g	1	Winona MN
+Midtown Food Store	g	2	Houston TX;Chicago IL
+Midtown Golf Club	o	2	College Station TX;Kansas City MO
+Midtown Grille	d	2	Raleigh NC;Marshall MI
+Mid-Town Grocery	g	2	Chillicothe MO;Greenville NC
+MidTown Haircutters	o	2	Toms River NJ;Sacramento CA
+Midtown Hospitality Group Llc	d	2	Sacramento CA;Charlottesville VA
+Midtown Hospitality Llc	h	1	Little Rock AR
+Midtown Hospitality Llc	d	1	Wildwood NJ
+The Midtown Hotel	h	2	Midland TX;Boston MA
+Midtown Inn and Suites	h	2	La Junta CO;Kingston Springs TN
+Midtown Liquor Store	o	1	Atlanta GA
+Midtown Liquor Store	d	1	Collinsville IL
+Midtown Live	d	1	Austin TX
+Midtown Live	e	1	New York NY
+Midtown Lumber	o	2	New York NY;Jersey City NJ
+Mid Town Massage	o	2	New York NY;Montgomery AL
+Midtown Massage & Bodywork	o	2	Memphis TN;Oklahoma City OK
+Midtown Motors Inc	o	2	San Jose CA;Englewood CO
+Midtown Motors Llc	o	2	Branford CT;Marshfield WI
+Midtown Mutts	o	2	Reno NV;Sacramento CA
+Midtown News	o	2	Stamford CT;Atlanta GA
+Midtown Oyster Bar	d	2	Newport RI;Miami FL
+Midtown Parking Garage	t	2	St. Petersbrug FL;St Petersburg FL
+Midtown Pilates	o	2	Starkville MS;Montgomery AL
+Midtown Pizza Kitchen	d	2	Montgomery AL;Prattville AL
+Midtown Produce	g	2	Chicago IL;Daytona Beach FL
+Midtown Service	o	2	Rose Hill KS;Storm Lake IA
+Midtown Shopping Center	o	2	Columbus GA;Palo Alto CA
+Midtown Smokehouse	d	2	San Antonio TX;Southfield MI
+Midtown Smoke Shop	o	2	Miami FL;Reno NV
+Midtown Sports	o	2	Visalia CA;Fresno CA
+Midtown Square	o	2	Troy MI;Saint Cloud MN
+Midtown Studios	e	1	Tallahassee FL
+Midtown Studios	o	1	Bakersfield CA
+Midtown Supermarket	g	2	St Petersburg FL;Rocky Mount NC
+Midtown Tire & Auto	o	2	Cedar City UT;Harrisburg PA
+Midtown Tulsa	d	1	Tulsa OK
+Midtown Tulsa	o	1	Tulsa OK
+Midtown West Hotel	h	2	Brooklyn NY;New York NY
+Midtown Wine and Spirits	o	2	Hattiesburg MS;Manteno IL
+Mid Tap	d	1	Baton Rouge LA
+Midtech Dynamics	o	1	Saluda SC
+Midtech Sales	o	1	St Paul MN
+Mid Tenn Caddy Shop	o	1	Nashville TN
+Mid Tenn Collision Center	o	1	Nashville TN
+Mid Tenn Diesel Repair	o	1	Hendersonville TN
+Mid-Tennessee Office Equipment Co	o	1	Carthage TN
+Mid-Tenn Ford Truck Sales	o	1	Nashville TN
+Mid Tenn Furniture	o	1	Murfreesboro TN
+Mid Tenn Powersports	o	1	Lebanon TN
+MidTenn Supply	o	1	Columbia TN
+Mid Tenn Tire and Auto Service	o	1	Hendersonville TN
+Mid Tenn Wholesale	o	1	Gallatin TN
+Mid Ten Taxi	t	1	Murfreesboro TN
+Midterm, Inc	o	1	Fresno CA
+Mid Texas International Center	o	1	Midlothian TX
+Mid-texas Symphony	e	1	Seguin TX
+Mid-Texas Veterinary Associates, PC	o	1	Gustine TX
+Mid-Tex Automotive	o	1	Big Spring TX
+Mid-Tex Auto Sales	o	1	Red Oak TX
+Mid-Tex Auto Sales Inc	o	1	Austin TX
+Mid Tex Frame & Axle	o	1	Lorena TX
+Mid Tex Livestock Auction Llc	o	1	Navasota TX
+Mid-Tex of Midland	o	1	Midland TX
+Mid-Tex Paint & Body	o	1	Copperas Cove TX
+Mid Tex Parts and Sales	o	1	San Antonio TX
+Mid-tex Parts & Service	o	1	Midland TX
+MidTex RV Park	h	1	Midlothian TX
+Mid Tex Trailers LLC	o	1	Abilene TX
+Mid TN Auto ReNew	o	1	Nashville TN
+Mid TN Computers	o	1	Hendersonvlle TN
+Mid-Tn Detail	o	1	Sparta TN
+Mid-TN Embroidery	o	1	Sparta TN
+Mid-tn Embroidery Custom Gifts & Apparel	o	1	Sparta TN
+MidTN Hydroponics & Gardening	o	1	Murfreesboro TN
+Mid TN Mobile Auto Repair	o	1	Murfreesboro TN
+MIDTN Offroad	o	1	Lobelville TN
+Mid-TN Vapor Shop	o	1	Manchester TN
+Mid Towing, LLC	o	1	Glendale AZ
+Midtown 1 Stop Shop	o	1	Rockford IL
+Midtown 38 Wines	o	1	New York NY
+Midtown & 3rd Restaurant & Lounge	d	1	Tallahassee FL
+Midtown 66	f	1	Saint Charles MO
+Midtown Ace	o	1	Hattiesburg MS
+Midtown Adult Superstore	o	1	Tulsa OK
+Midtown Aesthetics Ada	o	1	Ada OK
+Midtown Agean Auto Works	o	1	Houston TX
+Midtown Alignment & Brake Center	o	1	Pueblo CO
+Midtown Anchorage Farmers Market	g	1	Anchorage AK
+Midtown Animal Clinic of Ocala	o	1	Ocala FL
+Midtown Animal Medical Center	o	1	Coeur D Alene ID
+Midtown Antiques	o	1	Reno NV
+The Midtown Apartment	h	1	Tyler TX
+Midtown Appliance	o	1	Tyler TX
+Midtown Appliance Repair	o	1	Houston TX
+Midtown Arena	o	1	Chattanooga TN
+Midtown Arts Cinema	e	1	Tucker GA
+Midtown Arts & Theatre Center Houston	e	1	Houston TX
+Midtown A Salon	o	1	Boca Raton FL
+Midtown A Salon by Marion Adams	o	1	Boca Raton FL
+Midtown Athletic Clubs (corporate Office)	o	1	Chicago IL
+Midtown Athletics	o	1	Tulsa OK
+Midtown Atlanta	d	1	Atlanta GA
+Midtown at Stillwater	h	1	Stillwater OK
+Mid-Town Auctions, LLC	o	1	Eastman GA
+Midtown Auto and Welding	o	1	West Plains MO
+Midtown Auto Auction	o	1	Tulsa OK
+Midtown Auto Bike	o	1	Maple Heights OH
+Midtown Auto Body	o	1	Harriman TN
+Mid-town Autobody Inc	o	1	Bridgeport CT
+Midtown Auto Care	o	1	Houston TX
+Midtown Auto Clinic	o	1	Austin MN
+Mid-Town Auto & Coast to Coast Carports	t	1	Alamogordo NM
+Mid-Town Auto Detailing	o	1	Killeen TX
+Midtown Auto & Diesel	o	1	Sapulpa OK
+Midtown Auto Enterprises Llc	o	1	New York NY
+Midtown Auto Glass	o	1	Carroll IA
+Midtown Auto Group LLC	o	1	Cohoes NY
+Midtown Auto, Inc	o	1	Elkhorn WI
+Mid-Town Auto Mart Tire And Garage	o	1	Springfield IL
+Midtown Automotive Repair Center	o	1	Springfield MO
+Midtown Automotive Repair Specialist	o	1	Tulsa OK
+Midtown Automotive Repair Specialists	o	1	Tulsa OK
+Midtown Automotive Sales LLC	o	1	Independence MO
+Midtown Auto Parts	o	1	Thomaston CT
+Midtown Auto Parts & Machine	o	1	Anchorage AK
+Mid-Town Auto Parts & Salvage	o	1	Memphis TN
+Midtown Auto pros	o	1	Detroit MI
+Midtown Auto Repair & Service Center	o	1	Sacramento CA
+Midtown Auto Repair Services	o	1	Kodiak AK
+Midtown Auto Sales Fayette	o	1	Fayette AL
+Midtown Auto Service & Repair	o	1	Houston TX
+Midtown Auto Spa	o	1	Pella IA
+Midtown Autowerks	o	1	Memphis TN
+Midtown Auto Wholesale	o	1	St Petersburg FL
+Midtown Autoworks	o	1	Sacramento CA
+Midtown Autoworld	o	1	Herkimer NY
+Midtown Backgammon and Chess	o	1	New York NY
+Midtown Bait	o	1	Channing MI
+Midtown Bakery	d	1	Sacramento CA
+Midtown Bakery & Cafe	d	1	Negaunee MI
+Midtown Bake Shop	d	1	Wichita KS
+Midtown Barber Company	o	1	Gilroy CA
+Mid Town Barber & Salon	o	1	Yadkinville NC
+Midtown Barbershop Lubbock Texas	o	1	Lubbock TX
+Midtown Barbers Ventura	o	1	Ventura CA
+Midtown Barfly	d	1	Sacramento CA
+Midtown Bar & Kitchen	d	1	Los Angeles CA
+Midtown BBQ and Grill	d	1	Monticello MS
+Midtown Bbq & Brew	d	1	Baltimore MD
+Midtown beauty and company	o	1	Ocala FL
+Midtown Beauty at J.Walker Salon	o	1	Greenwood AR
+Midtown Beauty Co	o	1	Ventura CA
+Midtown Beauty Salon	o	1	Bend OR
+Midtown Beauty Studio	o	1	Miami FL
+Midtown Beauty Supply	o	1	Rockford IL
+Midtown Bed & Breakfast	h	1	Frankenmuth MI
+Midtown Beef Co	d	1	Fitchburg MA
+Midtown Beer Garden	d	1	Portland OR
+Midtown Bend Therapeutic Massage	o	1	Bend OR
+Mid Town Bicycle Shop	o	1	Los Angeles CA
+Midtown Bier Garten	d	1	Sacramento CA
+Midtown Biscuits	d	1	Sacramento CA
+Midtown Bistro & Lounge	d	1	Spartanburg SC
+Midtown Bluebird	d	1	Coeur D'Alene ID
+Midtown Body and Paint	o	1	Lincoln NE
+Midtown Body & Glass	o	1	El Paso TX
+Mid-Town Body Repair	o	1	Greensboro NC
+Mid Town Booths Tavern	d	1	Lakewood OH
+Midtown Bowl	e	1	Atlanta GA
+Midtown Bramble and Bloom	o	1	Memphis TN
+Midtown Brewing Co	d	1	Lansing MI
+Midtown Buffet	d	1	New York NY
+Midtown Building Offices	e	1	Woodland CA
+Midtown Building Supply	o	1	Mondovi WI
+Midtown Burger	d	1	Bar Harbor ME
+The Midtown Burger Club	d	1	Aledo IL
+Midtown Burgers And Wings	d	1	Detroit MI
+Midtown Butcher Shoppe	g	1	Atlanta GA
+Midtown by Brookside	h	1	Columbia MO
+Midtown Cabinetry & Designs	o	1	Clear Lake Shores TX
+Midtown Caboose	d	1	Tallahassee FL
+Midtown Cafe At The Beacon	d	1	Manchester NH
+Midtown Cafe Daytona	d	1	Daytona Beach FL
+Midtown Cafe & Deli	d	1	Houston TX
+Midtown Cafe & Dessertery	d	1	Winston-Salem NC
+Midtown Cakes	d	1	Columbus GA
+Midtown Cannabis	o	1	Oklahoma City OK
+Midtown Car Care	o	1	Eldon MO
+Midtown Car Care Center	o	1	Havre MT
+Midtown Cars	o	1	Richmond IN
+Midtown Catch Seafood	d	1	New York NY
+Midtown Central Square	e	1	Houston TX
+Midtown Centre Oriental Nails	o	1	Gary IN
+Midtown Cheesesteak	d	1	New York NY
+Midtown Chelsea Center	o	1	New York NY
+Midtown Chimney Sweeps	o	1	American Fork UT
+Midtown Chimney Sweeps of Denver	o	1	Denver CO
+Midtown Chiropractic	o	1	Anchorage AK
+Midtown Christian Fellowship	e	1	Sacramento CA
+Midtown Cigar Lounge & Bar	d	1	Bryan TX
+Midtown Cinema	e	1	Harrisburg PA
+Midtown Citgo	f	1	Franklin WI
+Midtown Club	d	1	Lewiston ME
+Midtown Cocktail Lounge	d	1	Tallahassee FL
+Midtown Coffee, El Paso	d	1	Russellville AR
+Midtown Coffee House	d	1	Columbus GA
+Midtown Coffee Roasters	d	1	Tallahassee FL
+Midtown Collaborative & Event Room	e	1	Bellevue OH
+Midtown Collision And Service Inc	o	1	Atlanta GA
+Midtown Comics	o	1	New York NY
+Midtown Comics Astoria Outlet	o	1	Astoria NY
+Midtown Comics Downtown	o	1	New York NY
+Midtown Commons	o	1	Fort Collins CO
+Midtown Community Center (wildcat Den)	e	1	Oak Ridge TN
+Midtown Community Health Center	p	1	Ogden UT
+Midtown Community Market	g	1	Savannah GA
+Midtown Community Mental Health Center Pharmacy	p	1	Indianapolis IN
+Midtown Community Yoga	o	1	Reno NV
+Midtown Coney Island	d	1	Monroe MI
+Midtown Connection	o	1	Warrensburg MO
+Mid-town convenience	o	1	Farmington IL
+Midtown Convenience Store	o	1	Kansas City MO
+Midtown Cottages	h	1	Bethel AK
+Midtown CountryMark	f	1	Richmond IN
+Midtown Creperie & Café	d	1	Stockton CA
+Midtown Crestview Farmers Market	g	1	Crestview FL
+Midtown Crossing at Turner Park	o	1	Omaha NE
+Midtown Crossing Grill	d	1	Memphis TN
+Midtown Crossing Parking Garage	t	1	Omaha NE
+Midtown Cruiser Shop	o	1	Sacramento CA
+Midtown Curls	o	1	Reno NV
+Midtown Cuts	o	1	Miami FL
+Midtown Cuts Barbershop	o	1	Los Angeles CA
+Mid-town Daiquiri Bar & Grill	d	1	Macon GA
+Midtown Daiquirie & Cafe	d	1	Amite LA
+Midtown Dance And Fitness Studio	o	1	Fort Lauderdale FL
+Midtown Day Club	d	1	Columbia MO
+Midtown Deck	t	1	Montclair NJ
+Midtown Deli and Cafe	d	1	Southfield MI
+Midtown Deli And Grocery	d	1	Long Island City NY
+Midtown Deli & Bagel Shop	d	1	Savannah GA
+Midtown Deli & Cafe	d	1	Jacksonville FL
+Midtown Deli & Cafe Lite	d	1	Jacksonville FL
+Midtown Deli & Grill	d	1	Wilmington NC
+Mid Town Deli Grocery	d	1	Roosevelt NY
+Midtown Deli Grocery Corp	d	1	New York NY
+Midtown Deli Group	d	1	New York NY
+Midtown Depot	d	1	Jackson MS
+Midtown Diamonds	o	1	Reno NV
+Midtown Diamond Source	o	1	Tampa FL
+Mid-Town Dinette	d	1	Worcester MA
+Midtown Direct Smoke Shop	o	1	Bend OR
+Midtown Discount Beverage	o	1	Johnstown NY
+Midtown Discount Liquor & Wine	o	1	Prentiss MS
+Midtown Discount Tire	o	1	Harriman TN
+Mid-Town Dixie Express Fuel	o	1	Asheboro NC
+Midtown Doctor's Lot	t	1	Minneapolis MN
+Midtown Doctor's Lot - Lot #205	t	1	Minneapolis MN
+Midtown Doral Xperience	o	1	Doral FL
+Midtown Downtown Memphis	h	1	Memphis TN
+Midtown Drinkery Bar & Grill	d	1	Houston TX
+Mid-Town Drive-In	d	1	Mayfield KY
+Midtown Drug	p	1	Oklahoma City OK
+Midtown Drug Company	p	1	Morristown TN
+Midtown Drugs	p	1	Bainbridge GA
+Midtown East	o	1	Raleigh NC
+Midtown East Barbers	o	1	New York NY
+Midtown East Barber Shop	o	1	New York NY
+Midtown East Hotel Llc	h	1	Raleigh NC
+Midtown East Pharmacy & Surgical	p	1	New York NY
+Midtown East Pizza	g	1	New York NY
+Midtown Eatery	d	1	New York NY
+Midtown Eats Raleigh	d	1	Raleigh NC
+Mid-Towne Auto Center	o	1	Franklin OH
+Mid Towne Auto Wash	o	1	Middletown OH
+Mid Towne Barber and Styling	o	1	Asheboro NC
+Midtowne Bottle Shop	o	1	Harrisonburg VA
+Midtowne Butcher	g	1	Florence AL
+Mid-Towne Carwash	o	1	Shamokin PA
+Mid Towne Center	o	1	Gary IN
+MidTowne Charm Village Shoppes	o	1	Booneville AR
+Mid-Towne Collision Inc	o	1	Howell MI
+Midtowne Donuts	d	1	Midlothian TX
+Mid Towne Hospitality Llc	h	1	Grand Rapids MI
+Mid Towne Inn and Suites	h	1	San Antonio TX
+Midtowne Kitchen & Cocktails	d	1	Springfield MO
+Midtown Electric Supply Corp	o	1	Long Island City NY
+Midtown Electronics Hardware	o	1	Brooklyn NY
+Midtowne Little Rock	o	1	Little Rock AR
+Midtowne, Llc	g	1	Clayton MO
+Midtowne Mart & Spirits	o	1	Hastings NE
+Midtowne Oil and Wash	o	1	Wagner SD
+Midtowne Oven	d	1	Lafayette IN
+Midtowne Park	o	1	Anderson SC
+The Midtowner	d	1	Hattiesburg MS
+Midtowne Restaurant Group Llc	d	1	Raleigh NC
+The Midtowner Hotel, SureStay Collection by Best Western	h	1	Sacramento CA
+Midtowners Market	o	1	Portland OR
+Mid-Towner Village	o	1	Sikeston MO
+Mid Towne Salon Suites	o	1	Madison AL
+MidTowne Shopping Center	o	1	Little Rock AR
+Midtown E Smoke 36	o	1	New York NY
+Midtowne Smoke Shop	o	1	Grand Rapids MI
+Midtowne Sports Bar & Grill	d	1	Emporium PA
+Midtown Espresso	d	1	Seattle WA
+Mid-towne Tavern Inc	d	1	Troy MI
+Midtowne Wellness and Aesthetics	o	1	Midlothian TX
+Midtown Exchange Apartments	h	1	Minneapolis MN
+Midtown Exchange Hotel Llc	h	1	Minneapolis MN
+Midtown Exchange Parking Ramp	t	1	Minneapolis MN
+Midtown Experience Barber Shop and Salon	o	1	Kennesaw GA
+Midtown Express Auto Body Repair	o	1	Atlanta GA
+Midtown Express Cafe	d	1	Detroit MI
+Midtown Express Essential	o	1	New York NY
+Midtown Express Pharmacy	p	1	Nashville TN
+Midtown Family Fitness & Racquetball Club	o	1	Milford MA
+Midtown Family Hair Care	o	1	St Charles MO
+Midtown Fashion	o	1	New York NY
+Midtown Fashions	o	1	Orangeburg SC
+Midtown Fast Food	d	1	Milwaukee WI
+Midtown Feed & Beer Barn	o	1	Midway TX
+Midtown Fit	o	1	Harrisburg PA
+Midtown Flea Market	o	1	Chesterfield IN
+Midtown Fleet and Mercedes	o	1	Houston TX
+Midtown Flooring	o	1	Los Angeles CA
+Midtown Floral and Gifts	o	1	Ada OK
+Midtown Florist & Gifts	o	1	Harriman TN
+Midtown Flowers	o	1	Naples FL
+Midtown FOOD and Liquor	o	1	McHenry IL
+Midtown Food & Drink Inc	d	1	New York NY
+Midtown Foodmart II	o	1	Toledo OH
+MidTown FoodMart III	o	1	Toledo OH
+Midtown Food Truck Lot	g	1	Batesville AR
+Midtown Forklift Company	o	1	Staten Island NY
+Midtown Framer And Art	o	1	Memphis TN
+Midtown Fresh Market	g	1	Kalamazoo MI
+Midtown Fringe Salon	o	1	Reno NV
+Midtown Furniture	o	1	Sioux City IA
+Midtown Furniture & More	o	1	Sacramento CA
+Midtown Furniture Outlet	o	1	Crest Hill IL
+Midtown Furniture Superstore and Mattress Center	o	1	Madison NC
+Midtown Gallery Framers	o	1	Nashville TN
+Midtown Garden Center	o	1	Miami FL
+Midtown Garden Hotel	h	1	Phoenix AZ
+Midtown Gas	g	1	Houston TX
+Midtown Gas and Grocery	o	1	Omaha NE
+Midtown Gas & Groceries	f	1	Omaha NE
+Midtown Gas & Grocery	f	1	Omaha NE
+Mid-Town Gas-N-Grill	d	1	Boonville NC
+Midtown Gastrobar	d	1	Sacramento CA
+Midtown Gift & Souvenirs	o	1	New York NY
+Midtown Girls	o	1	Mobile AL
+Midtown Glamour LLC	o	1	Jonesboro AR
+Mid Town Glass	o	1	Atlanta GA
+Midtown Global Market	o	1	Minneapolis MN
+Midtown Gold Buyers	o	1	New York NY
+Midtown Grand	d	1	Toms River NJ
+Mid Town Grill and Pizza	d	1	Spartanburg SC
+Midtown Grill & Bar	d	1	Fort Pierce FL
+Midtown Grocery & Cafe	o	1	Austin TX
+Midtown Grocery Inc	g	1	Jeffersonville GA
+Midtown Groom & Board	o	1	Austin TX
+Mid-Town Grooming	o	1	Marion WI
+Midtown Guitar Company	o	1	Yachats OR
+Midtown Hair Company	o	1	York PA
+Midtown Hair Lab	o	1	Atlanta GA
+Midtown Hairstyling LLC	o	1	Fort Madison IA
+Mid-Town Hand Car Wash	o	1	Bridgeport CT
+Midtown Hand Car Wash & Detail Center	o	1	Perth Amboy NJ
+Midtown Handmade	o	1	Longmont CO
+Midtown Hardware and Plumbing	o	1	Memphis TN
+Mid Town HB Wig	o	1	Los Angeles CA
+Midtown Hoboken Parking	t	1	Hoboken NJ
+Midtown Home Improvements, Incorporated	o	1	O Fallon MO
+Midtown Home & Vintage Market	o	1	Coeur D'Alene ID
+Midtown Hotel Group Llc	h	1	Phoenix AZ
+Midtown Hotel Investment Llc	h	1	Miami FL
+Midtown Hotel New Orleans	h	1	New Orleans LA
+Midtown HV Bottle Shop	g	1	Omaha NE
+Midtown Ice Cream	d	1	Harriman TN
+Midtown II Diner	d	1	Philadelphia PA
+Midtown Iii Restaurant Inc	d	1	Philadelphia PA
+Midtown Imports	o	1	Charlotte NC
+The Midtown Inn & Cottages	h	1	Myrtle Beach SC
+Midtown Inn Miami Hotel	h	1	Miami FL
+Midtown Interior Finishes	o	1	Detroit MI
+Midtown Inventory Liquidation Services	o	1	New York NY
+Midtown Investments Inc	h	1	Los Angeles CA
+Midtown iParkit Ramp	t	1	Minneapolis MN
+Midtown Jazzercise	o	1	Memphis TN
+Midtown Juice Lab	d	1	Harrisburg PA
+Midtown Kabob	d	1	Reston VA
+Midtown Kava	d	1	Kansas City MO
+Midtown Kava Lounge	d	1	Tallahassee FL
+Midtown Kia	o	1	Tulsa OK
+Midtown Kitchen + Bar	d	1	Naples FL
+Midtown Kitchen Collective	d	1	Houston TX
+Midtown Kitchen Llc	d	1	New York NY
+Midtown Kutz	o	1	Atlanta GA
+Midtown Lanier Parking Inc	t	1	Atlanta GA
+Midtown Laser Spa + BOTOX, FILLERS	o	1	New York NY
+Midtown Lashes	o	1	New York NY
+Mid-Town License Services	o	1	Cleveland OH
+Midtown Lighting	o	1	Tulsa OK
+Midtown Liquidation	o	1	Menifee CA
+Midtown Liquidation Sales	o	1	Raytown MO
+Midtown Liquor and Vape	o	1	Mason City IA
+Midtown Liquor & Deli	d	1	Tucson AZ
+Midtown Liquors and Tobacco	o	1	Centralia IL
+Midtown Live Sports Pub & Venue	d	1	Sacramento CA
+Midtown local	d	1	Chico CA
+Midtown Lodge	h	1	Houston TX
+Midtown Lodge & Golden Ox Lounge	h	1	Jacksonville FL
+Midtown Lodging	h	1	New York NY
+Midtown Lodging Llc	h	1	Chattanooga TN
+Midtown Long Beach	o	1	Long Beach CA
+Mid-town Lounge Inc	d	1	Clarksburg WV
+Midtown Lounge SA	d	1	San Antonio TX
+Midtown Magazines	o	1	Atlanta GA
+Midtown Mall Furniture And Home Goods	o	1	Springdale AR
+Midtown Management	d	1	Anderson SC
+Midtown Manhattan 47	d	1	New York NY
+Midtown Mann Salon	o	1	Atlanta GA
+Midtown Manor Llc	d	1	New York NY
+Mid-town Marina	d	1	East Dubuque IL
+Midtown Market and Garden	o	1	North Wilkesboro NC
+Midtown Market and Lounge	d	1	Arroyo Hondo NM
+Midtown Market and Spirits	g	1	Arroyo Hondo NM
+Midtown Market & Deli	o	1	Sacramento CA
+Midtown Market Dist	g	1	Harrisburg PA
+Midtown Market Food & Liquor	o	1	Chicago IL
+Mid-town Market, Llc	g	1	Detroit MI
+Midtown Market RVA	o	1	Richmond VA
+Midtown Market Wine and Spirits	o	1	Hattiesburg MS
+Midtown Mart And Liquor	o	1	Wilmington IL
+Mid-Town Massage & Spa	o	1	Phoenix AZ
+Midtown Massage Studio	o	1	Columbus GA
+Midtown Meat Market	g	1	New York NY
+Midtown Meats	g	1	Worcester MA
+MidTown MedAesthetics	o	1	Tulsa OK
+Midtown Medical Aesthetics	o	1	Nashville TN
+Midtown Medical Center	o	1	Tampa FL
+Midtown Medical Spa and Lasers of NYC	o	1	New York NY
+Midtown Medicine	p	1	New York NY
+Midtown Medi-Spa	o	1	Raleigh NC
+Midtown Med Spa	o	1	Houston TX
+Midtown Meetup	o	1	San Antonio TX
+Midtown Memphis App Llc	d	1	Memphis TN
+Midtown Men's Health & Med Spa	o	1	Tallahassee FL
+Midtown Mercantile	o	1	Lowell AR
+Midtown Mercantile Merchants	o	1	Tucson AZ
+Midtown Miami Adoptions	o	1	Miami FL
+Midtown Miami Printing, Inc	d	1	Miami FL
+Midtown Microneedling	o	1	New York NY
+Midtown Mike DBA K-PAC LLC	o	1	Melbourne FL
+Midtown Mindfulness	o	1	Reno NV
+Mid-Town Minute Mart	o	1	Lakeland GA
+Midtown Mod	o	1	Portland OR
+Midtown Monarch	d	1	Coeur D Alene ID
+Midtown Montgomery	o	1	Montgomery AL
+Midtown Moon	d	1	Atlanta GA
+Mid-town Motel Inc	h	1	Belington WV
+Mid-Town Motel, LLC	h	1	Tionesta PA
+Midtown Motel Management Inc	h	1	Sacramento CA
+Mid-Town Motel of Bennington	h	1	Bennington VT
+Midtown Moto Garage	o	1	San Diego CA
+Mid-town Motor Cars	o	1	Murfreesboro TN
+Midtown Motor Company	o	1	San Antonio TX
+Midtown Motorcycles and Scooters	o	1	Daytona Beach FL
+Midtown Motor Inn	h	1	Gastonia NC
+Midtown Motorplex	o	1	Middletown OH
+Midtown Motors Car Wash and Detailing Services	o	1	Lynchburg VA
+Midtown Motors Ii Llc	o	1	Branford CT
+Midtown Motorsource LLC	o	1	Burlington WI
+Midtown Motorsports Inc	o	1	Westport MA
+Midtown Motors Raleigh LLC	o	1	Raleigh NC
+Midtown Motors & Surplus	o	1	Madison IN
+Midtown Motor Trends	o	1	Houston TX
+MidTown MotorWorks	o	1	Coeur D'Alene ID
+Midtown Mountain Campground & RV Park	h	1	Ruidoso NM
+Midtown Movement	o	1	Tallahassee FL
+Midtown Movement and Dance Company	o	1	New York NY
+Midtown Moves	o	1	Ventura CA
+MidTown Muffler	o	1	Columbus GA
+Midtown Music Academy	o	1	Biddeford ME
+Midtown Music Loft	o	1	New York NY
+Midtown Music Shop	o	1	Memphis TN
+Midtown Mutts Veterinary Care	o	1	Savannah GA
+Midtown Nail	o	1	Charlotte NC
+Midtown Nail Lounge	o	1	Phoenix AZ
+Midtown Nails and Spa	o	1	Houston TX
+Midtown Nail Spa	o	1	Raleigh NC
+Midtown National Little League	o	1	Edison NJ
+Midtown Neurology MD	o	1	New York NY
+Midtown Noodles Bar	d	1	Tallahassee FL
+Midtown Noodles & Grill	d	1	Tallahassee FL
+Midtown Nursery	o	1	Memphis TN
+Midtown Nutrition Brainerd Herbalife	d	1	Brainerd MN
+Midtown Nutrition Club	d	1	Monroe LA
+Midtown Nutrition Spot	d	1	Kerrville TX
+Midtown Ny Trading Inc	o	1	Ridgewood NY
+Midtown Office Supplies	o	1	New Hyde Park NY
+Midtown Oil and Lube	o	1	Lucedale MS
+Midtown Olive Press	g	1	Raleigh NC
+Midtown Omaha, NE	o	1	Midtown Omaha NE
+Mid-Town on Broad	d	1	Sumter SC
+Midtown Operating Corp	t	1	New York NY
+Midtown Overstocks & Liquidations	o	1	Harriman TN
+Midtown Package Liquor Flora	o	1	Flora IL
+Midtown Package Store	o	1	Vidalia GA
+Midtown - Palm Beach Gardens	o	1	Palm Beach Gardens FL
+Mid-town Park Garage	t	1	Wilmington DE
+Mid-town Parking	t	1	Washington DC
+Midtown Parking Deck	t	1	Charlotte NC
+Midtown Parking - Zone 6	t	1	Nashville TN
+Midtown Park Townhomes	h	1	Raleigh NC
+Midtown Party Store	o	1	Bridgman MI
+Midtown Party Supplies	o	1	Jonesboro AR
+Midtown Paw Spa	o	1	Owensboro KY
+Midtown Perk	d	1	Alice TX
+Midtown Pet Studio	o	1	Stewartstown PA
+Midtown Pharmacy Express	p	1	Beaver Dam KY
+MidTown Pharmacy & Gifts	p	1	Bay St Louis MS
+Midtown Pharmacy LLC	p	1	Gadsden AL
+Midtown Philly Steaks	d	1	Hoboken NJ
+Midtown Pho	d	1	Raleigh NC
+Midtown Pies	d	1	Tallahassee FL
+Midtown Pizza Corp Dba	d	1	New York NY
+Midtown Pizza II	d	1	Jackson NJ
+Midtown Pizza of Middletown	d	1	Middletown PA
+Midtown Pizzeria	d	1	Toms River NJ
+Midtown Pizzeria and Pub	d	1	Liberal KS
+Midtown Place	o	1	Atlanta GA
+Midtown Play	o	1	Milwaukee WI
+Midtown Plaza Cafe	d	1	Atlanta GA
+Midtown Plaza Court	o	1	Oklahoma City OK
+Midtown Plumbing Co	o	1	Midland TX
+Midtown Pool Club	d	1	Denver CO
+Midtown POP	g	1	Wilmington NC
+Midtown Powersports	o	1	Hendersonville TN
+Midtown Prescriptions	p	1	Richmond IN
+Midtown Productions	e	1	North Charleston SC
+Midtown Promenade	o	1	Atlanta GA
+Midtown Provisions and Spirits	g	1	Columbus GA
+Midtown Public House	d	1	Port Angeles WA
+Midtown Quick Lube	o	1	Iron Mountain MI
+Midtown QuickLube Tire & Service	o	1	Raleigh NC
+Mid Town Quick Stop	f	1	Gate City VA
+Midtown Race Club	e	1	Newport RI
+Midtown Raleigh	o	1	Raleigh NC
+Midtown Reader	o	1	Tallahassee FL
+Midtown Reality Coffee	d	1	Omaha NE
+Midtown Records at Citywalk	o	1	Tallahassee FL
+Midtown Red Salon	o	1	Reno NV
+Midtown Reflexology	o	1	Houston TX
+Midtown Reno Auto Sales	o	1	Reno NV
+Midtown Reserve	d	1	Cedar Rapids IA
+Midtown Restaurant	d	1	Melbourne FL
+Midtown Roadhouse	d	1	Ocean City MD
+Midtown Roots	o	1	Malone NY
+Midtown RV and Camper Park	h	1	Anchorage AK
+Midtown Rx Pharmacy	p	1	Detroit MI
+Midtown Salad Spot	d	1	New York NY
+Midtown Sales and Service	o	1	Sauk Centre MN
+Midtown Salon & Spa	o	1	Reidsville NC
+Midtown Salon & Suites	o	1	Alexandria LA
+Midtown Sandwiches	d	1	New York NY
+Midtown Santa Cruz	d	1	Santa Cruz CA
+Midtown Sawdust	o	1	Oklahoma City OK
+Midtown’s Bar and Grill	d	1	Chattanooga TN
+Midtown's Cantina Alley	d	1	Sacramento CA
+Midtown Scholar Bookstore	o	1	Harrisburg PA
+Midtown Seafood Corp	d	1	New York NY
+Midtown Seafood Restaurant	d	1	Wilmington NC
+Midtown Self-park Garage	t	1	Minneapolis MN
+Midtown service and tire	o	1	Memphis TN
+Midtown Service Inc	o	1	Cleveland OH
+Midtown Settlement And Abstract Llc	d	1	Lynbrook NY
+Midtown's Finest	o	1	Harrisburg PA
+Midtown Shangri-La	d	1	Detroit MI
+The Midtown Shave	o	1	New York NY
+The Midtown Shave - Barber Spa	o	1	New York NY
+Midtown Shell	o	1	Kilmarnock VA
+Midtown Shoes	o	1	Tallahassee FL
+Midtown Shoppes	o	1	Houston TX
+Midtown Shopping Center - GameStop	o	1	Montgomery AL
+Midtown Shopping Plaza	o	1	Morristown NJ
+Midtown Sip, Savor, Social	d	1	West Reading PA
+Midtown Sloshies + Snacks	o	1	Jackson WY
+Midtown Smog	o	1	Sacramento CA
+Midtown Smoke and Vape	o	1	Flagstaff AZ
+Midtown Smoke & Cigar	o	1	New York NY
+Midtown Smoke Shop and Vape	o	1	New York NY
+Midtown Smoke Shop & Casino	o	1	Watertown SD
+Midtown Smoke & Vape Llc	o	1	Lake Havasu City AZ
+Midtown Social Restaurant & Bar	d	1	Atlanta GA
+Midtown Spa and Fitness	o	1	Oak Brook IL
+MidTown Spa & Resort	h	1	Houston TX
+Mid Town Specialty Rx	p	1	Houston TX
+Midtown Spirits Wine & Bites	d	1	Reno NV
+Midtown Sports Bar	d	1	Miami FL
+Midtown Sports Bar & Grill	d	1	St. Louis MO
+Midtown Sports Grill	d	1	Savannah GA
+Midtown Square Homeowners	o	1	Atlanta GA
+Midtown's Spot Fur Friends	o	1	Houston TX
+Midtown 'Stadium 51'	d	1	Charlotte NC
+Midtown Station Inc	d	1	Whiting IN
+Midtown steel fitness	o	1	Pueblo CO
+Midtown Stockyards	t	1	Atlanta GA
+Midtown Strength and Fitness	o	1	Joplin MO
+Midtown Strength & Conditioning	o	1	Sacramento CA
+Midtown Studio	o	1	Zanesville OH
+Midtown Studios Salon	o	1	Nashville TN
+Midtown Suite NY	h	1	New York NY
+Midtown Sundries Grill & Bar	d	1	Fort Mill SC
+Midtown Surf Shop	o	1	Carmel-by-the-Sea CA
+Midtown Surf Shop + Coffee Bar	o	1	Santa Cruz CA
+Midtown Sushi	d	1	Sacramento CA
+Midtown Sushi and Ramen	d	1	St Louis MO
+Midtown Swings	o	1	New York NY
+Midtown Table	d	1	Jacksonville FL
+Midtown Taco	d	1	Middletown NY
+Midtown Tacos	d	1	Reno NV
+Mid Town Tag Agency	o	1	Tulsa OK
+Midtown Taj Inc	d	1	New York NY
+Midtown Tampa	o	1	Tampa FL
+Midtown Tap and Tea Room	d	1	Albany NY
+Midtown Taqueria	d	1	Sacramento CA
+Midtown Tavern - Augusta, GA	d	1	Augusta GA
+Midtown Tent Rental	o	1	Binghamton NY
+Midtown Terrace	o	1	Charlotte NC
+Midtown Terrace Suites	h	1	Houston TX
+Midtown Thermolysis	o	1	Ventura CA
+Midtown Tinting and Graphics	o	1	Mobile AL
+Midtown Tire and Auto	o	1	Pine Bluff AR
+Mid-Town Tire and Automotive	o	1	Pottstown PA
+Midtown Tire Brookstone	o	1	Kennesaw GA
+Midtown Tire Co	o	1	Pella IA
+Midtown Tires	o	1	Racine WI
+Mid-town Tire & Supply	o	1	Hartford CT
+Midtown Tobacco, Vapes, and More	o	1	North Wilkesboro NC
+midtown tours	v	1	New York NY
+Midtown Towers	h	1	Newton KS
+Midtown Towing	o	1	Miami FL
+Midtown Towing & Collision Repair	o	1	Oklahoma City OK
+Midtown Towing & Repair	o	1	Muscatine IA
+Midtown Transmission	o	1	Chippewa Falls WI
+Midtown Travel	v	1	New York NY
+Midtown Treasures	o	1	Mitchell SD
+Midtown Tuina	o	1	New York NY
+Midtown Tulsa Belly Dance	o	1	Tulsa OK
+Midtown Upholstery Co	o	1	Denver CO
+Midtown Used Appliances	o	1	Sacramento CA
+Midtown Vape	o	1	Holden MO
+Midtown Vape Refinery	o	1	Lebanon OR
+MidTown Vapes	o	1	Middletown OH
+MidTown Vapor Lounge & Emporium	o	1	Las Vegas NV
+Midtown Vapors	o	1	Geneva OH
+Midtown Vegan Deli and Market	d	1	Tucson AZ
+Midtown Vendor Mall	o	1	Beaver Dam KY
+Midtown Ventura Certified Farmers Market	g	1	Ventura CA
+Midtown Veterinary Clinic	o	1	Thousand Oaks CA
+Midtown Veterinary Medical Center	o	1	Fort Collins CO
+Midtown Veterinary Practice	o	1	Huntsville AL
+Midtown Veterinary Services & Hospital	o	1	Winchester TN
+Midtown Vets	o	1	Oklahoma City OK
+Midtown Village	o	1	Tuscaloosa AL
+Midtown Village Philadelphia	o	1	Philadelphia PA
+Midtown Vintage Market	o	1	Little Rock AR
+Midtown Warehouse Tucson	o	1	Tucson AZ
+Midtown Watch Inc	o	1	New York NY
+Midtown Waxing and Spa	o	1	Raleigh NC
+Midtown Wax Studio	o	1	Bend OR
+Midtown Web Marketing	d	1	New York NY
+Midtown West Building Materials	o	1	Atlanta GA
+Midtown Western Inn	h	1	Kearney NE
+Midtown West, NYC 8Th Ave	o	1	New York NY
+midtown wig	o	1	Los Angeles CA
+Midtown Wig Shop	o	1	Slocomb AL
+Midtown Wine and Liquors Shop	o	1	New York NY
+Midtown Wine Bar	d	1	Reno NV
+Midtown Wine Merchant	o	1	Morristown NJ
+Midtown Wine Merchants	o	1	Morristown NJ
+Mid-Town Wine Shoppe and Spirits	o	1	Jackson TN
+Midtown Wings & Wheels Inc	o	1	Ilion NY
+Midtown Wireless	o	1	Rockford IL
+Midtown Xpress	d	1	Chicago IL
+Midtown Yacht Club	d	1	Bend OR
+Midtown Yard	d	1	Payson AZ
+Midtown YMCA	o	1	Oklahoma City OK
+Midtown Yoga Downtown- 91 S Front St	o	1	Memphis TN
+Midtown Yoga Wellness Center	o	1	Detroit MI
+Midtown Zef's	d	1	Detroit MI
+Mid-Trail Motel	h	1	Wilton WI
+Midtown rooftop	d	1	

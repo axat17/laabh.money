@@ -1,0 +1,570 @@
+Hong Kong Restaurant	d	148	Philadelphia PA;Chicago IL;Lansing MI
+Hong Kong Chinese Restaurant	d	132	Lake Placid FL;Newport News VA;Kennesaw GA
+Hong Kong Express	d	119	Los Angeles CA;Long Beach CA;Anaheim CA
+Hong Kong Buffet	d	98	Orangeburg SC;Loganville GA;Manitowoc WI
+Hong Kong	d	65	Tampa FL;Bronx NY;Pennington Gap VA
+Hong Kong Kitchen	d	52	Buffalo NY;Bronx NY;New York NY
+Hong Kong Cafe	d	34	Monterey Park CA;Omaha NE;McDonough GA
+Hong Kong Garden	d	26	Philadelphia PA;Macon GA;Dallas TX
+Hong Kong City	d	15	Atlanta GA;Brooklyn NY;Stoneham MA
+Hong Kong House	d	15	Virginia Beach VA;Alpharetta GA;Alton IL
+Hong Kong Chef	d	13	Mechanicsburg PA;Hershey PA;Harrisburg PA
+Hong Kong Chinese Food	d	13	West Babylon NY;Hawthorne CA;Saint Petersburg FL
+Hong Kong King Buffet	d	12	Geneva OH;Avondale AZ;Roanoke AL
+Hong Kong Market	g	10	Columbia MO;Federal Way WA;Portland ME
+Hong Kong Banjum	d	8	Fullerton CA;San Diego CA;Los Angeles CA
+Hong Kong Super Buffet	d	7	Norfolk VA;Casey IL;Medford OR
+Hong Kong BBQ	d	7	Houston TX;Westminster CA;Billings MT
+Hong Kong Palace	d	7	Millbrae CA;Allen TX;Boca Raton FL
+Hong Kong Wok	d	7	Clarksville TN;Pottstown PA;Hollywood FL
+Hong Kong Bistro	d	6	Jacksonville FL;Apalachicola FL;Seattle WA
+Hong Kong Chinese	d	6	Congers NY;Clifton NJ;Lincoln Park NJ
+Hong Kong Star	d	6	Woodbridge NJ;Philadelphia PA;Billings MO
+Hong Kong Bakery	d	5	Mountain View CA;Charlotte NC;Atlanta GA
+Hong Kong Gourmet	d	5	Odenton MD;Richboro PA;New York NY
+Hong Kong Massage	o	5	Miami FL;Reno NV;Port St Lucie FL
+Hong Kong Taste	d	5	Etna PA;Clanton AL;Long Island City NY
+Hong Kong China Buffet	d	4	Perry GA;Kokomo IN;Princeton IN
+Hong Kong Chop Suey	d	4	Libertyville IL;Captain Cook HI;Orosi CA
+Hong Kong City Restaurant	d	4	Taunton MA;Alameda CA;Riverdale GA
+Hong Kong Express Chinese Food	d	4	Lawndale CA;Burbank CA;Phoenix AZ
+Hong Kong Garden Restaurant	d	4	Lakewood NJ;Sonora CA;Katy TX
+Hong Kong Inn	d	4	Springfield MO;Lincoln Park MI;Ventura CA
+Hong Kong Nails	o	4	Rome GA;Matteson IL;St Petersburg FL
+Hong Kong Seafood Restaurant	d	4	Seattle WA;Hayward CA;Hanover PA
+Hong Kong Spa	o	4	Weymouth MA;Cloquet MN;New Orleans LA
+Hong Kong Station	d	4	New York NY;Madison WI;Centennial CO
+Hong Am Kitchen	d	3	Jersey City NJ;Richmond Hill NY;Paterson NJ
+Hong Kong 2	d	2	Suffolk VA;Tallahassee FL
+Hong Kong 2	g	1	Houston TX
+Hong Kong Asian Cuisine	d	3	Drexel Hill PA;Orlando FL;Scottsdale AZ
+Hong Kong Chinese Kitchen	d	3	Caldwell NJ;Jamaica NY;Clifton Springs NY
+Hong Kong City Chinese Restaurant	d	3	Miami FL;Stone Mountain GA;Jonesboro GA
+Hong Kong Cuisine	d	3	Fishers IN;Plainfield IL;Tilton NH
+Hong Kong Deli	d	2	Los Angeles CA;Stockton CA
+Hong Kong Deli	g	1	Philadelphia PA
+Hong Kong Delight	d	3	Chicago IL;Coffeyville KS;Saint Francis MN
+Hong Kong Dim Sum	d	3	Lynnwood WA;Brooklyn NY;Coral Springs FL
+Hong Kong Island Restaurant	d	3	Worcester MA;Mesa AZ;Plymouth WI
+Hong Massage	o	3	Knoxville TN;Jonesboro AR;Norcross GA
+Hong Phat Market	g	3	Lacey WA;Denver CO;Portland OR
+Hong's Garden	d	3	Poteau OK;Renton WA;Parachute CO
+Hong Thai	d	3	Rio Rancho NM;Maple Grove MN;Rogers MN
+Hong Thai Restaurant	d	3	West Allis WI;Hales Corners WI;Salem OR
+Hong Truong	h	3	Hurst TX;Ceres CA;Missoula MT
+Hong Yun Massage	o	3	Everett WA;Albuquerque NM;Bakersfield CA
+Hong Bbq & Hot Pot	d	2	Brandon FL;Bradenton FL
+Hong Chun Cheon	d	2	Flushing NY;New York NY
+HongDa	d	2	North Plains OR;Flint MI
+Hong Dae Pocha	d	2	Santa Clara CA;New York NY
+Hong Express	d	2	Inglewood CA;Algonquin IL
+Hong Fu	d	2	Orlando FL;Kingston NY
+Hong Hing Restaurant	d	2	Westwood NJ;Omaha NE
+Hong Kong 1	d	2	Monroe NC;Ferndale MI
+Hong Kong 1 Chinese Restaurant	d	2	East Stroudsburg PA;Hartford City IN
+Hong Kong Asian Supermarket	g	2	McAllen TX;Corpus Christi TX
+Hong Kong Buffet & Grill	d	2	Sidney OH;Shoreline WA
+Hong Kong Carryout	d	2	Washington DC;Lombard IL
+Hong Kong Chinese Buffet	d	2	Newberry SC;Columbus OH
+Hong Kong Chinese Cuisine	d	2	Kennesaw GA;Twin Falls ID
+Hong Kong Combo	d	2	Hawthorne CA;North Hollywood CA
+Hong Kong Delights	d	2	Oakland CA;San Francisco CA
+Hong Kong Dim Sum House	d	2	San Gabriel CA;South El Monte CA
+Hong Kong Diner	d	2	Houston TX;Van Nuys CA
+Hong Kong Dragon	d	2	Philadelphia PA;Winthrop MA
+Hong Kong Eatery	d	2	Boston MA;Quincy MA
+Hong Kong Fast Food	d	2	Oakland CA;Baldwin Park CA
+Hong Kong Food Market	g	2	Houston TX;Gretna LA
+Hong Kong Food Street	d	2	Houston TX;Katy TX
+Hong Kong Gardens	d	2	Hialeah FL;Westfield NJ
+Hong Kong Harbor	d	2	Boston MA;Lynn MA
+Hong Kong Harry's Fireworks	d	1	Black Eagle MT
+Hong Kong Harry's Fireworks	o	1	Columbia Falls MT
+Hong Kong House Restaurant	d	2	Miami Gardens FL;Roanoke Rapids NC
+Hong Kong Inn - Chinese	d	2	Placerville CA;Springfield MO
+Hong Kong island	d	2	San Antonio TX;Rockland ME
+Hong Kong King	d	2	Fairhope AL;Salem MA
+Hong Kong Nail Salon	o	2	Tampa FL;Reno NV
+Hong Kong Pearl Seafood Restaurant	d	2	Falls Church VA;Gaithersburg MD
+Hong Kong Plaza	o	2	West Covina CA;Rowland Heights CA
+Hong Kong Restaurant | Chinese	d	2	Newport News VA;Indianapolis IN
+Hong Kong's Cafe	d	2	Houston TX;Katy TX
+Hong Kong Seafood City	g	2	Chicago IL;Houston TX
+Hong Kong Star Chinese Cuisine	d	2	Acworth GA;Marietta GA
+Hong Kong Star Chinese Restaurant	d	2	Marietta GA;Torrington CT
+Hong Kong Tokyo	d	2	South Saint Paul MN;Stratford CT
+Hong Massage & Reflexology	o	2	Florence KY;Paducah KY
+Hong Massage Spa	o	2	Tulsa OK;McCandless Twp PA
+Hong Minh	d	2	Harvey LA;Terrytown LA
+Hong Min Restaurant	d	2	Chicago IL;Palos Hills IL
+hong phat	o	1	Garden Grove CA
+hong phat	d	1	Philadelphia PA
+Hongry Kong	d	2	Belmont CA;San Francisco Bay Area CA
+Hong's Chinese Restaurant	d	2	Crookston MN;Estacada OR
+Hongs Fish Market	g	1	Brooklyn NY
+Hongs Fish Market	d	1	Bronx NY
+Hong's Garden Chinese Restaurant	d	2	Bayfield CO;New Castle CO
+Hong Tai Massage	o	2	Scottsdale AZ;Southfield MI
+Hong 2 Express Chinese Food	d	1	Los Angeles CA
+Hong 2k, Corporation	h	1	Miles City MT
+Hong Am Chinese Kitchen	d	1	Orange NJ
+Hong &amp Sun Llc	d	1	Oxford AL
+Hong An Bo 7 Mon	d	1	Garden Grove CA
+Hong Anh Palace	d	1	Mequon WI
+Hong Anh Vietnamese Restaurant	d	1	Annandale VA
+Honga Oyster Co	g	1	Toddville MD
+Honga Restaurant	d	1	Salem MA
+HONG Asian Noodle Bar	d	1	Dover NH
+Hong Auto Body	o	1	Santa Clara CA
+Hong Auto Service	o	1	San Diego CA
+Hongbanjang	d	1	Fort Lee NJ
+Hongbanjang Suwanee	d	1	Suwanee GA
+홍반장 타판 (Hong Ban Jang Tappan)	d	1	Tappan NY
+Hong Bao Bakery Inc	d	1	Brooklyn NY
+Hong Bao Kitchen	d	1	Highland CA
+Hong Bao Restaurant	d	1	Brooklyn NY
+Hong BBQ & Hot Pot Fowler	d	1	Tampa FL
+Hong BBQ & Hot Pot Grandville	d	1	Grandville MI
+Hong BBQ & Hot Pot Lakeland	d	1	Lakeland FL
+Hong beauty Salon	o	1	Annandale VA
+Hong Bo Restaraunt & Dumpling House	d	1	Philadelphia PA
+Hong Bo Suk	d	1	Tenafly NJ
+Hong Buffet	d	1	Chino Hills CA
+Hong cafe	d	1	Honolulu HI
+Hong Cha 香茶	d	1	Brooklyn NY
+Hong Chau Llc	d	1	Sterling VA
+Hong Cheng Grocery	g	1	Brooklyn NY
+Hong Cheong Kitchen	d	1	New York NY
+Hong Cheung	d	1	New York NY
+Hong Chun Cheon Cheese Dak Galbi	d	1	Palisades Park NJ
+Hongchun Korean BBQ	d	1	New York NY
+Hong coffee & Bakery	d	1	Monterey Park CA
+Hong Color Photo Lab	o	1	New York NY
+Hong Cong Nails Supply Inc	o	1	Brooklyn Park MN
+Hong Cong Nail Supplies	o	1	Brooklyn Park MN
+Hồng Cúc Grand Eatery	d	1	Lowell MA
+Hongda Chinese Chinese Restaurant	d	1	El Paso TX
+Hongdae 33 Korean BBQ	d	1	Houston TX
+Hongdae Dakgalbi	d	1	San Diego CA
+Hongdae Pocha Karaoke	e	1	Katy TX
+Hong Da Llc	d	1	Stamford CT
+Hong Dance Studio	o	1	Vienna VA
+Hong Doo Ke Restaurant	d	1	Woodside NY
+Hongdou	o	1	Monterey Park CA
+Hong Dragon	d	1	Versailles IN
+Hong Duc 1 Diamonds and Fine Jewelry	o	1	Charlotte NC
+Hong Duc Jewelry	o	1	Doraville GA
+Hong Dumpling House	d	1	Dallas TX
+Hồng Dũng quán - 58 Tân Xuân	o	1	Olympia WA
+Hong Fa	d	1	Grangeville ID
+Hong Fa Corporation	o	1	New York NY
+Hong Fa Ks Inc	d	1	Kansas City KS
+Hong Fa Market	g	1	Honolulu HI
+Hong Fa Market Inc	g	1	Brooklyn NY
+Hong Fa Restaurant	d	1	Philadelphia PA
+Hong Far Food Service	d	1	Ypsilanti MI
+Hong Foot Massage & Bodywork	o	1	Methuen MA
+HONG FRESH Seafood	d	1	Thomasville NC
+Hong Fu Chinese Cusine	d	1	Highland Park NJ
+Hong Fu Chinese & Japanese Restaurant	d	1	Slate Hill NY
+Hong Fu Chinese Restaurant	d	1	Westminster CO
+Hong Fu Foot Massage	o	1	Morgan Hill CA
+Hong Fu Gourmet Chinese Restaurant	d	1	Cupertino CA
+Hong Galbi	d	1	Los Angeles CA
+Hong Garden	d	1	Paoli PA
+Hong Gong Kitchen	d	1	Des Plaines IL
+Hong Guan	d	1	Broomfield CO
+Hong Hai Dining	d	1	Fountain Valley CA
+Hong Hair Design	o	1	Rosemead CA
+Hong Ha Restaurant	d	1	Stockton CA
+Hong Heng Market	g	1	Modesto CA
+Hong Heng Restaurant Inc	d	1	Philadelphia PA
+Hong Hiep Mobile	o	1	Chicago IL
+Hong Hing	d	1	Bay Shore NY
+Hong Hing Chinese Restaurant	d	1	Wilmington DE
+Hong Hon Coffee Shop	d	1	Atlanta GA
+Hong Hong Chinese Restaurant	d	1	Fresno CA
+Hong Hong Spa	o	1	Fort Lauderdale FL
+Hong Hot Pot & BBQ Pittsburgh	d	1	Pittsburgh PA
+Hóng hớt đường phố	o	1	Hillsdale NY
+Hong Hsi	d	1	Bronx NY
+Hong Hua	d	1	Farmington Hills MI
+Hong Huah	d	1	Chicago IL
+Hong Hua Inc	d	1	Cleveland OH
+Hong Huang	h	1	Medical Lake WA
+Hong Huong	d	1	Garden Grove CA
+Hong International Travel	v	1	Oakland CA
+Hong Jie Special Noodles And Dumplings	d	1	Hurst TX
+Hong Ji Inc	d	1	York ME
+Hong Jin Fish Market	g	1	Brooklyn NY
+Hong Jing Inc	d	1	West Milford NJ
+Hong Kee Chinese Seafood Restaurant	d	1	Elk Grove CA
+Hong Kee & Kim	d	1	San Francisco CA
+Hong Key Market Inc	g	1	Brooklyn NY
+Hong King Lum Restaurant	d	1	Sacramento CA
+Hong Kong 168 Llc	d	1	Phoenix AZ
+Hong Kong 3	d	1	California MD
+Hong Kong 47 Inc	g	1	New York NY
+Hong Kong 888 Cafe	d	1	Roslindale MA
+Hong Kong 88 Chinese Cuisine	d	1	Canoga Park CA
+Hong Kong 97	d	1	Portland OR
+Hong Kong 97 Restaurant	d	1	Milwaukie OR
+Hong Kong Alleys Kitchen	d	1	Orlando FL
+Hong Kong Art Salon	o	1	San Francisco CA
+Hong Kong Asian Diner	d	1	Tempe AZ
+Hong Kong Asian Fusion	d	1	East Meadow NY
+Hong Kong Asian Market	g	1	Benton LA
+Hong Kong Auctions International Ny	o	1	New York NY
+Hong Kong Auto Service	o	1	Wilmette IL
+Hong Kong Bakery & Bistro	d	1	Albany NY
+Hong Kong Bakery & Deli	d	1	Torrance CA
+Hong Kong Bakery & Dim Sum	d	1	Duluth GA
+Hong Kong Bakery Shop	d	1	Philadelphia PA
+Hongkong Banjum0410_6th	d	1	Los Angeles CA
+Hong Kong Banjum By Paik's Noodle	d	1	Granada Hills CA
+Hong Kong Banjum San Jose / Paik's Noodle	d	1	Santa Clara CA
+Hong Kong Bar And Restaurant	d	1	Uniontown PA
+Hong Kong Barbecue	d	1	Denver CO
+Hong Kong Barber Shop	o	1	New York NY
+Hong Kong BBQ Dim Sum and Kitchen	d	1	San Diego CA
+Hong Kong BBQ Restaurant	d	1	San Francisco CA
+Hong Kong BBQ Restaurant | Chinese	d	1	Castro Valley CA
+Hong Kong Beauty Salon	o	1	St Louis MO
+Hongkong Beauty Supply Nails	d	1	Wichita KS
+Hongkong Bistro Hotpot Buffet At Chinatown	d	1	Seattle WA
+Hong Kong Bowl	d	1	Los Angeles CA
+Hong Kong Boy	d	1	Brooklyn NY
+Hong Kong Buffet & Carryout	d	1	Marion OH
+Hong Kong BUFF International Co., Limited	o	1	Ontario CA
+Hong Kong Cafe 1997	d	1	San Jose CA
+Hong Kong Cafe - Arlington	d	1	Arlington TX
+Hong Kong Café & Ginza Sushi	d	1	Bound Brook NJ
+Hong Kong Cafe Restaurant	d	1	Denver CO
+Hong Kong Cakes	d	1	New York NY
+Hong Kong Chattanooga Inc	d	1	Chattanooga TN
+Hong Kong Che	d	1	Dallas TX
+Hong Kong Chef 5	d	1	Bloomsburg PA
+Hong Kong Chef Chinese	d	1	West Dundee IL
+Hong Kong Chef Vi Inc	d	1	York PA
+Hong Kong Chinese & American Restaurant	d	1	Lake Geneva WI
+Hong Kong Chinese - Bryan Dairy	d	1	Seminole FL
+Hong Kong - Chinese food and sushi	d	1	Oswego NY
+Hong Kong Chinese Food & Take Out	d	1	Tallahassee FL
+Hong Kong Chinese Restaraunt	d	1	Douglasville GA
+Hong Kong Chinese Restaurant and Sushi Bar	d	1	Paris TN
+Hong Kong Chinese Restaurant Inc	d	1	Paris TN
+Hong Kong Chinese Restaurants	d	1	Philadelphia MS
+The Hong Kong Chinese Restaurant Store	d	1	Bronx NY
+Hong Kong Chinese Resteraunt	d	1	Huntington Station NY
+Hong Kong Chop Suey - Cantonese & Chinese Takeout	d	1	Hanford CA
+Hong Kong Chop Suey Downers Grove	d	1	Downers Grove IL
+Hong Kong Chop Suey (mundelein)	d	1	Mundelein IL
+Hong Kong Chop Suey Restaurant	d	1	Morris IL
+Hong Kong City BBQ	d	1	Tamarac FL
+Hong Kong City II	d	1	Houston TX
+Hong Kong City Mall	o	1	Houston TX
+Hong Kong Clay Pot Restaurant	d	1	San Francisco CA
+Hong Kong Collectibles	o	1	Lynn MA
+Hong Kong Dee Noodle Shack	d	1	Long Beach CA
+Hong Kong Deli & Market	d	1	Gainesville FL
+Hong Kong Development	o	1	Houston TX
+Hong Kong Diner II	d	1	Reno NV
+Hong Kong Dollar Scoop	d	1	Douglasville GA
+Hong Kong Dragon Express	d	1	Scottsdale AZ
+Hong Kong East Ocean	d	1	Emeryville CA
+Hong Kong East Ocean Rest	d	1	Emeryville CA
+Hong Kong East Ocean Seafood Restaurant	d	1	Emeryville CA
+Hong Kong Eating Place	d	1	Long Beach CA
+Hong Kong Eats	d	1	Flushing NY
+Hong Kong Express And Lousiana Fried Chicken	d	1	Redondo Beach CA
+Hong Kong Express Cafe	d	1	San Francisco CA
+Hong Kong Express (COFCO, Inside Market)	d	1	Phoenix AZ
+Hong Kong Express 香港快運 | Drive-Thru & Restaurant	d	1	Milwaukee WI
+Hong Kong Express Ii	d	1	Pittsburgh PA
+Hong Kong Express N.R.H	d	1	North Richland Hills TX
+Hong Kong Fashion & Shoes	o	1	St Petersburg FL
+Hong Kong Flower Lounge	d	1	Millbrae CA
+Hong Kong Food Court	d	1	Missouri City TX
+Hong Kong Foodie To Go	d	1	Henderson KY
+Hong Kong Foods	d	1	Plano TX
+HongKong FoodTown	d	1	New York NY
+Hong Kong Foot Massage	o	1	Houston TX
+Hong Kong Foot Spa	o	1	Portland OR
+Hong Kong Fresh	d	1	Chapman KS
+Hong Kong Fusion	d	1	Cherry Hill NJ
+Hong Kong Garden (All Day Buffet)	d	1	Blackfoot ID
+Hong Kong Garden Chinese Food	d	1	Costa Mesa CA
+Hong Kong Garden Chinese restaurant Power By The Licking	d	1	Hialeah FL
+Hong Kong Garden Seafood & BBQ Cafe	d	1	Las Vegas NV
+Hong Kong Garden Seafood & Dim Sum Cafe	d	1	Las Vegas NV
+Hong Kong Gifts	o	1	Mesa AZ
+Hong Kong Grocery Llc	g	1	New Haven CT
+Hong Kong Hair	o	1	San Francisco CA
+Hong Kong Hair & Beauty	o	1	San Jose CA
+Hong Kong Hair Design 2	o	1	San Francisco CA
+Hong Kong Hair Place II	o	1	Boston MA
+Hong Kong Hair Salon	o	1	Memphis TN
+Hong Kong Harbor Grill & Seafood Buffet	d	1	San Antonio TX
+Hong Kong Harbor Restaurant	d	1	Los Angeles CA
+Hong Kong Harbour	d	1	Atlanta GA
+Hong Kong Hee Kee Seafood	d	1	Millbrae CA
+Hong Kong Hollywood spa	o	1	Millbrae CA
+Hong Kong House Chinese Restaurant	d	1	Locust Grove VA
+Hong Kong House & Lounge	d	1	Salem OR
+Hong Kong II	d	1	Old Lyme CT
+Hong Kong Import Co	o	1	Los Angeles CA
+Hong Kong Inc	d	1	West Warwick RI
+Hong Kong Inn - Battlefield Location	d	1	Springfield MO
+Hong Kong Inn Chinese Restaurant	d	1	Orange Park FL
+Hong Kong Inn Ozark	d	1	Ozark MO
+Hong Kong Inn Restaurant	d	1	Springfield MO
+Hong Kong Island Cafe	d	1	Honolulu HI
+Hong Kong Island Carryout	d	1	Sykesville MD
+Hong Kong Island Chinese	d	1	Wareham MA
+Hong Kong Island Restaurant II	d	1	Walpole MA
+Hong Kong Jackie Chinese Rest. Inc	d	1	Bronx NY
+Hong Kong Jacks chinese restaurant	d	1	Doylestown PA
+Hong Kong Jade Buffet	d	1	Plattsburgh NY
+Hong Kong Jade Garden Restaurant	d	1	Kansas City MO
+Hong Kong Jewelry Llc	o	1	Los Angeles CA
+Hong Kong Jham Phong	d	1	Los Angeles CA
+Hong Kong Kei One	d	1	New York NY
+Hong Kong King Chinese	d	1	Etowah TN
+Hong Kong King Palace	d	1	Brooklyn NY
+Hong Kong Kitchen 1 Inc	d	1	Lindenhurst NY
+Hong Kong Kitchen 2	d	1	Gilbert AZ
+Hong Kong Kitchen & Dim Sum	d	1	San Diego CA
+Hong Kong Kitchen Inc	d	1	Easton MD
+Hong Kong Kitchen Of 88 Inc	d	1	Astoria NY
+Hong Kong Kitchens	d	1	Easton MD
+Hong Kong Lash Bar | Sugar Land	o	1	Sugar Land TX
+Hong Kong Lee	d	1	Norcross GA
+Hong Kong Lian	d	1	Murrells Inlet SC
+Hong Kong Lite	d	1	Palatine IL
+Hongkong Lithicore Ltd	o	1	Houston TX
+Hong Kong Lounge	d	1	San Francisco CA
+Hong Kong Lounge II	d	1	San Francisco CA
+Hong KONG Lounge Restaurant	d	1	San Francisco CA
+Hong Kong Low Deli	d	1	Los Angeles CA
+Hong Kong Lucky Massage	o	1	Chico CA
+Hong Kong Market Burien	g	1	Burien WA
+Hong Kong Market Place	g	1	Grand Prairie TX
+Hong Kong Marketplace/Star Ferry Pier Chinese Cuisine	d	1	Beaverton OR
+Hong Kong Massage Center	o	1	Bellevue WA
+Hong Kong Massage Spa	o	1	St Louis MO
+Hong Kong Massage Studio (U Quality Spa)	o	1	Pflugerville TX
+Hong Kong Massage Therapy	o	1	Bloomington IL
+Hong Kong Meat Market No 2	g	1	Arlington TX
+Hong Kong Modern Hair Design	o	1	San Francisco CA
+Hong Kong Mona Hair Studio	o	1	San Francisco CA
+Hong Kong Motors	o	1	South El Monte CA
+Hong Kong Nail	o	1	Fort Oglethorpe GA
+Hong Kong No. 1	d	1	Cary NC
+Hong Kong Noodle and Sariku Sushi	d	1	New York NY
+Hong Kong Noodle Co	d	1	Chicago IL
+Hong Kong Noodle & Duck House	d	1	Drexel Hill PA
+Hong Kong Noodle House	d	1	Honolulu HI
+Hong Kong Noodle Inc	d	1	Minneapolis MN
+Hong Kong Noodles	d	1	Bloomington MN
+Hong Kong Noodle Shop	d	1	Flushing NY
+Hong Kong Noodles Restaurant	d	1	North Miami Beach FL
+Hong Kong Oil Spa	o	1	Spokane Valley WA
+Hong Kong One	d	1	Rochester NY
+Hong Kong Palace Asian Restaurant	d	1	Forsyth GA
+Hong Kong Palace Restaurant	d	1	Lexington SC
+Hongkong Pavilion Restaurant	d	1	Millbrae CA
+Hong Kong Pearl	d	1	Levittown PA
+Hong Kong Pharmacy	p	1	Brooklyn NY
+Hong Kong Plaza Llc	g	1	Kentwood MI
+Hong Kong Restaurant and Lounge	d	1	Red Bluff CA
+Hong Kong Restaurant & Bar	d	1	Ceres CA
+Hong Kong Restaurant - Cantonese-Style Chinese	d	1	Manteca CA
+Hong Kong Restaurant & Cocktail Lounge	d	1	Portland OR
+Hong Kong Restaurant Inc	d	1	Essex CT
+Hong Kong Restaurant Llc	d	1	Farmington NM
+Hong Kong Restaurant & Lounge	d	1	Airway Heights WA
+Hong Kong Restaurants	d	1	Bushnell FL
+Hong Kong Restaurant Ww Llc	d	1	Glenolden PA
+Hong Kong Rice Box	d	1	Oviedo FL
+Hong Kong Royal Restaurant	d	1	Carrollton TX
+Hong Kong Ruby	d	1	Harrisburg PA
+Hong Kong Sakura	d	1	Woodbury NJ
+Hong Kong's Cuisine	d	1	Buffalo NY
+Hong Kong Seafood	d	1	Birmingham AL
+Hong Kong Seafood and Chinese Restaurant	d	1	Maple Grove MN
+Hong Kong Seafood Co., Inc	d	1	Philadelphia PA
+Hong Kong Seafood Company Inc	d	1	Philadelphia PA
+Hong Kong Shot Bar	d	1	Brownsville TX
+Hong Kong Snack House	d	1	Richmond CA
+Hong Kong Spa and Massage Clinic	o	1	Chicago IL
+Hong Kong Spirit Food	d	1	Anchorage AK
+Hong Kong Star Express	d	1	Ontario CA
+Hong Kong Star Noodle House	d	1	Bensalem PA
+Hong Kong Star Restaurant	d	1	Olathe KS
+Hong Kong Station 2Go	d	1	Denver CO
+Hong Kong Station 3	d	1	Denver CO
+Hong Kong Station Roasted Meat	d	1	Jacksonville FL
+Hong Kong Stir Fry	d	1	Fairview NJ
+Hong Kong Street Cart	d	1	New York NY
+Hong Kong Style Milk Tea	d	1	Santee CA
+Hong Kong Sulphur Louisiana	d	1	Houston TX
+Hong Kong Sunny	d	1	New Hope PA
+Hong Kong Supermarket with cashback	g	1	Idaho Falls ID
+Hong Kong Taco	d	1	Astoria OR
+Hong Kong Tailor	d	1	New York NY
+Hong Kong Take Out	d	1	Kings Mountain NC
+Hong Kong Taste Cafe	d	1	Elmhurst NY
+Hong Kong Tea House	d	1	Centreville VA
+Hong Kong Tea House | Chinese • Dim Sum	d	1	Salt Lake City UT
+Hong Kong Tea Restaurant	d	1	Glendora CA
+Hong Kong Tire Co	o	1	Escondido CA
+Hong Kong Tokyo Chinese Restaurant	d	1	Fort Lauderdale FL
+Hong Kong Tourist Association	h	1	Chicago IL
+Hong Kong Treasure	d	1	Attleboro MA
+Hong Kong Treasures	d	1	Lowell MA
+Hong Kong Tropical Fish	o	1	Artesia CA
+Hong Kong V	d	1	Dunkirk MD
+Hong Kong Villa	d	1	Berkeley CA
+Hong Kong Vintage	o	1	Charlotte NC
+Hong Kong Vip Kitchen	d	1	San Gabriel CA
+Hong Kong Wigs	o	1	Lafayette LA
+Hong Kong Wireless & Jewelry	o	1	Houston TX
+Hong Kong Wok Express	d	1	Long Beach CA
+Hong Kong Wok N Grill	d	1	Jupiter FL
+Hong Kong Xpress	d	1	Poway CA
+Hong Kun Chinese Herb	g	1	San Francisco CA
+Hong Kyo	d	1	Buena Park CA
+Hong Land Corporation	g	1	Houston TX
+Hong Lan Queen Eggrolls	d	1	Westminster CA
+HongLe Beauty Salon & Academy	o	1	San Jose CA
+Hong Li	d	1	Brooklyn NY
+Hong Li Chinese Restaurant	d	1	Atlanta GA
+Honglien Advanced Cosmetics	o	1	New Orleans LA
+Hong Lih Food Products	d	1	Oakland CA
+Hong Li Meat Market	g	1	New York NY
+Hong Ling Corporation	d	1	Elmwood Park IL
+Hong Liquors	o	1	New York NY
+Hong Loi Deli	d	1	South El Monte CA
+Hong-Lok-Lau Restaurant	d	1	Warren MI
+Hong Long	d	1	Houston TX
+Hong Lou	d	1	Las Vegas NV
+Hong Luck Restaurant	d	1	Levittown PA
+Hong Mai Catinat Restaurant	d	1	Westminster CA
+Hong Mai Restaurant	d	1	Westminster CA
+Hong Man	d	1	New York NY
+Hong Massage and Spa	o	1	Land O Lakes FL
+Hong Meas	d	1	East Providence RI
+Hong Meas Restaurant	d	1	Fall River MA
+Hong Ming Gourmet Inc	d	1	Amarillo TX
+Hong Minh Kitchen	d	1	Westwego LA
+Hong Moy	d	1	Detroit MI
+Hong Nail Spa	o	1	New York NY
+Hong Ngoc	o	1	Oklahoma City OK
+Hong Ngu	d	1	Chicago IL
+Hong Nguyen Llc	d	1	Burien WA
+hong ngy market	g	1	Long Beach CA
+Hong Nien Chinese Restaurant	d	1	Honolulu HI
+Hong Ning Chinese Herb	d	1	Seattle WA
+Hong Ning Filipino Restaurant & Grill	d	1	Carol Stream IL
+Hong Noodle	d	1	Bellevue WA
+Hong Noodle Redmond	d	1	Redmond WA
+Hong Pharmacy	p	1	Garden Grove CA
+Hong Phat Deli	d	1	Charlotte NC
+Hong Phat Food Center	g	1	Portland OR
+Hong Phat Gift Shop	o	1	Garland TX
+Hong Phat Supercenter	g	1	Portland OR
+Hong Phat Supermarket Llc	g	1	Lake City GA
+Hong Phat (Tigard)	g	1	Tigard OR
+Hong Phuc	o	1	Westminster CA
+Hong Phung Bakery	d	1	Los Angeles CA
+Hong Qi Automotive	o	1	Urbana IL
+洪七公 Hongqigong Hot Pot	d	1	Philadelphia PA
+Hongrui Globel Investment Llc	d	1	Mt Juliet TN
+Hongrun Inc Restaurant	d	1	Bloomington IL
+Hongry Llc	d	1	Hendersonville NC
+Hong's Advanced Skin Care	o	1	Sugar Land TX
+Hongsamgalbi Korean BBQ	d	1	San Gabriel CA
+Hong Sang Lung Co	g	1	Los Angeles CA
+Hong's Asian Bistro	d	1	Oak Ridge TN
+Hong's Asian Noodle Bar	d	1	Rochester NH
+Hong's Auto Center	o	1	Marietta GA
+Hong's Barber & Nail Spa	o	1	Honolulu HI
+Hong's BBQ	d	1	Davie FL
+Hong's Beauty Supply	o	1	Islip NY
+Hong's Buffet & Mongolian Grill	d	1	Kansas City MO
+Hong's Cafe	d	1	East Lansing MI
+Hong's Chinese Dumplings	d	1	Burlington VT
+Hongs Chinese Gourmet	d	1	Los Angeles CA
+Hong's Chinese Kitchen	d	1	Palisades Park NJ
+Hong's Chop Suey Take-Home	d	1	Chicago Heights IL
+Hong's Day Spa	o	1	Washington Twp NJ
+Hong's Fashion & Alterations	o	1	Abilene TX
+Hong's Garden Restaurant	d	1	Milton-Freewater OR
+Hong's Gem Cutters	o	1	San Francisco CA
+Hong's General Construction	o	1	San Francisco CA
+Hong's Gourmet	d	1	Saratoga CA
+Hong's Grocery	g	1	Honolulu HI
+Hong Sheng Foot Massage	o	1	San Gabriel CA
+Hong Sheng Inc	d	1	Knoxville TN
+Hong Sheng Llc	d	1	Honolulu HI
+Hong Sheng Market	d	1	Brooklyn NY
+Hong Sing	d	1	San Francisco CA
+Hong's Kitchen	d	1	San Francisco CA
+Hong's Landscape & Nursery, Inc	o	1	Wichita KS
+Hongs Lynnwood Restaurant	d	1	Lynnwood WA
+Hongs Market	g	1	Marina CA
+Hong's Massage	o	1	Buford GA
+Hong's Mongolian	d	1	Kennewick WA
+Hong's Nails	o	1	Marrero LA
+Hong's Quality Auto Metal Work	o	1	San Luis Obispo CA
+Hong's Restaurant	d	1	Lakewood WA
+Hong's Shoe Repair	o	1	New York NY
+Hongs Spa	o	1	St Petersburg FL
+Hong's Stationery & Gift Shop	o	1	Philadelphia PA
+Hong's Szechuan	d	1	San Francisco CA
+Hong' S Take Out	d	1	San Jose CA
+Hong's Taste	d	1	Baltimore MD
+Hong's Trading Company	o	1	Chesterfield MO
+Hong Succeed Convenient Store	g	1	Philadelphia PA
+Hong’s Wok	d	1	Middletown PA
+Hongtat International Foods Inc	d	1	Wolf Point MT
+Hong Thai Albertville	d	1	Albertville MN
+Hong Thai Express	d	1	Salem OR
+Hong Thai Foods Corp	g	1	Brooklyn NY
+Hong Thong Oriental Food	d	1	Haltom City TX
+Hongthong Thai & Boba Tea	d	1	Haltom City TX
+Hồng Đức 2 Diamonds and Jewelry LiveStream	o	1	Atlanta GA
+Honguito School Uniforms	o	1	Miami FL
+Hong Van Bakery	d	1	San Jose CA
+Hong Wah Restaurant	d	1	Penfield NY
+Hong Wang	d	1	Flushing NY
+Hong Wo Chinese Restaurant	d	1	Hollywood FL
+Hong Wong Restaurant	d	1	Eagan MN
+Hong Xin Garden Corporation	d	1	Ebensburg PA
+Hong Xing Chinese Restaurant	d	1	Lyman SC
+Hong Xing Inc	d	1	Boulder CO
+Hong Xing Lou Asian Cuisine	d	1	Sandusky OH
+Hongxing Massage	o	1	Columbus OH
+Hong Xing Restaurant 鸿兴大排档	d	1	Flushing NY
+Hong Xuong Bakery	d	1	Chicago IL
+Hongyan Spa	o	1	Miami FL
+Hong Yei	d	1	San Gabriel CA
+Hong Ye Massage	o	1	Las Vegas NV
+Hong Yen Food To Go	d	1	Houston TX
+Hong Yen Restaurant	d	1	Springfield MO
+Hong Yeon	d	1	Los Angeles CA
+Hong Ying Rice Shoppe	d	1	New York NY
+Hong Yip	d	1	Lake City FL
+Hong Yip Restaurant	d	1	Thomasville GA
+Hong Yuan 88 Inc	d	1	East Brunswick NJ
+Hong Yuan Beauty Salon Inc	o	1	Elmhurst NY
+HongYuan Dumplings & Noodles	d	1	Plano TX
+Hongyuan Kebab 홍원꼬치구이 洪苑串	d	1	San Diego CA
+Hongyu Hair Salon	o	1	New York NY
+Hong Yun Cafe	d	1	Plano TX
+Hong Yun Chinese Restaurant	d	1	Bayville NJ
+HongYun Dance Studio	o	1	Hacienda Heights CA
+Hong Yun Grocery Store	g	1	Brooklyn NY
+Hong Yun Massage & Spa	o	1	Clearwater FL
+Hongyun Oriental Gourmet Inc	d	1	Euless TX
+HongYu Restaurant	d	1	Cambria Heights NY

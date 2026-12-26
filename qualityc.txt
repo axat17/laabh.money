@@ -1,0 +1,322 @@
+Quality Car Care	o	24	Darlington SC;Whitehall MI;Cedar Park TX
+Quality Car Wash	o	20	Holland MI;Chicago IL;Chester IL
+Quality Cuts	o	16	El Paso TX;Fort Pierce FL;Upper Chichester Twp PA
+Quality Collision	o	14	Conroe TX;Levelland TX;Kingston PA
+Quality Cuts Barbershop	o	14	Pittsburgh PA;Akron OH;Milwaukee WI
+Quality Collision Center	o	11	Colonial Beach VA;Douglas WY;Tallahassee FL
+Quality Care Pharmacy	p	10	Pinehurst NC;Farmington Hills MI;West End NC
+Quality Collision Repair	o	10	Piqua OH;Albuquerque NM;Victoria TX
+Quality Cars	o	8	Nashville TN;Grants Pass OR;Longs SC
+Quality Care Automotive	o	5	Milford OH;Rolesville NC;Universal City TX
+Quality Carpet	o	5	New York NY;Braham MN;Cedar Hill TX
+Quality Car Connection	o	4	Temecula CA;Griffith IN;Great Falls MT
+Quality Care Animal Hospital	o	4	Four Oaks NC;Herrin IL;Miramar FL
+Quality Car Sales	o	4	North Ridgeville OH;Whittier CA;Butler PA
+Quality Chef	d	4	Dallas GA;Bronx NY;Edison NJ
+Quality Cafe	d	3	Los Angeles CA;Boston MA;Lawrence KS
+Quality Car Care Center	o	3	Bluffton IN;Natchez MS;Marquette MI
+Quality Carpet and Flooring	o	3	Simi Valley CA;Amarillo TX;Akron OH
+Quality Carpets	o	3	Rochester NY;Graham TX;Ripley MS
+Quality Cars Inc	o	3	Marietta GA;Taylorsville NC;Spokane WA
+Quality Cars Llc	o	3	Boise ID;Geraldine AL;Memphis TN
+Quality Car Stereo	o	3	Gilbert AZ;Pensacola FL;Mesa AZ
+Quality Coffee Service	d	2	Westminster SC;Hudson NH
+Quality Coffee Service	g	1	Seneca SC
+Quality Collision Services	o	3	Greenville MI;Orlando FL;Bloomsburg PA
+Quality Consignment	o	3	Medford OR;Fountain Hills AZ;St George UT
+Quality Cutz	o	3	Dallas TX;Greenville NC;Pittsburgh PA
+Quality Car Accessories	o	2	Fresno CA;Kerman CA
+Quality Car Co	o	2	Franklin Twp MI;Fort Worth TX
+Quality Car Detailing	o	2	Gambrills MD;Fresno CA
+Quality Care Autobody	o	2	Portland OR;Tampa FL
+Quality Care Auto Repair	o	2	Tacoma WA;Fort Myers FL
+Quality Care Pharmacy and Compounding	o	1	Ennis TX
+Quality Care Pharmacy and Compounding	p	1	Wylie TX
+Quality Carpet and Tile	o	2	Hesperia CA;San Angelo TX
+Quality Car Service	o	2	Bedford TX;Chicago IL
+Quality Cheese	g	2	Fort Myers FL;Seattle WA
+Quality Chef Chinese Restaurant	d	2	Bronx NY;Dallas GA
+Quality Clean	o	2	Boothwyn PA;Upper Chichester PA
+Quality CoachWorks	o	2	Marion AL;Redwood City CA
+Quality Collectibles	o	2	Deep River CT;Jasper AL
+Quality Computers	o	2	Macon GA;Bakersfield CA
+Quality Concrete	o	2	Baton Rouge LA;Fargo ND
+Quality Consignments	o	2	Boonton NJ;Colchester CT
+Quality Construction Supply	o	2	Oakland CA;Franklin WI
+Quality Convenience	o	2	New Iberia LA;Owensboro KY
+Quality Custom Distribution	g	1	Pineville NC
+Quality Custom Distribution	o	1	Las Vegas NV
+Quality Cutz Barbershop	o	2	Jonesboro GA;Pittsburgh PA
+Quality Cab	t	1	North Fond du Lac WI
+Quality Cabinet Coatings	o	1	Montgomery AL
+Quality Cabinet Company	o	1	Rocky Mount NC
+Quality Cabinets and Counters, Inc	o	1	Bonita Springs FL
+Quality Cabinets & Bath inc	o	1	Westland MI
+Quality Cabinets LLC	o	1	Honea Path SC
+Quality Cables Usa Inc	o	1	Clearwater FL
+Quality Cafe And Restaurant	d	1	Bronx NY
+Quality Cafe Food Truck	d	1	Philadelphia PA
+Quality Cage Company	o	1	Portland OR
+Quality Cakes	d	1	New York NY
+Quality Call, Inc	o	1	Berkley MI
+Quality Campground	h	1	Marshall MI
+Quality Camping Inc	h	1	Marshall MI
+Quality Cannabis	o	1	Cincinnati OH
+Quality Caps & Truck Accessories	o	1	St Clair Shores MI
+Quality Car and Truck Repair	o	1	Big Rapids MI
+Quality Car Care Auto Sales	o	1	Manheim PA
+Quality Car Care Center of Evans	o	1	Evans GA
+Quality Car Care Inc	o	1	Ocoee FL
+Quality Car Care, LLC	o	1	Huntsville AL
+Quality Car Care Products	o	1	Carson CA
+Quality Car Cleaning & Detail	o	1	Marietta OH
+Quality Car Company & Suzuki	o	1	Midway City CA
+Quality Car Corner	o	1	Chicago IL
+Quality Car Credit Inc	o	1	Peru IN
+Quality Car Deal	o	1	Tulsa OK
+Quality Car Dealer	o	1	Thonotosassa FL
+Quality Car Deals, LLC	o	1	Glendale AZ
+Quality Care Auto	o	1	Lisbon ME
+Quality Care Auto Body & Accessories	o	1	Lawrenceville GA
+Quality Care Auto Lube	o	1	Bullhead City AZ
+Quality CARE Automotive LLC	o	1	Pflugerville TX
+Quality Care Auto Services	o	1	Williamsburg KY
+Quality Care Collision	o	1	Keene NH
+Quality Care Hair Clinic	o	1	Aurora CO
+Quality Care Homes	o	1	Lewes DE
+Quality Care Internal Medicine & Medspa	o	1	Allen TX
+Quality Care Ipa Inland Empire, Inc	d	1	San Bernardino CA
+Quality Care Land and Tree Inc	o	1	Fredericksburg VA
+Quality Care Lawn	o	1	Coralville IA
+Quality Care Massage Clinic	o	1	Plant City FL
+Quality Care Partners	o	1	Raleigh NC
+Quality Care Pharmacy and Compounding II	p	1	Wylie TX
+Quality Care Pharmacy Baltimore	p	1	Baltimore MD
+Quality Care Rx	p	1	New York NY
+Quality Care Tire & Auto	o	1	Bloomington MN
+Quality Cargo Packing	o	1	Rayne LA
+Quality Caribbean Restaurant & Lounge	d	1	Palm Bay FL
+Quality Car & Limousine Service	t	1	Brooklyn NY
+Quality Carpet At Discount Prices	o	1	North Augusta SC
+Quality Carpet Brothers Inc	o	1	Tilton IL
+Quality Carpet Care Inc	o	1	Camden NC
+Quality Carpet Care & Restoration	o	1	Lexington SC
+Quality Carpet Cleaners	o	1	Charlottesville VA
+Quality Carpet Cleaning Memphis	o	1	Millington TN
+Quality Carpet Decor and Gifts	o	1	Weston WV
+Quality Carpet + Flooring	o	1	Englewood FL
+Quality Carpet One	o	1	Crofton MD
+Quality Carpet One Floor And Home	o	1	Crofton MD
+Quality Carpet One Floor & Home	o	1	Crofton MD
+Quality Carpet Repair & Sales	o	1	West Jordan UT
+Quality Carpets Design Center	o	1	Clovis CA
+Quality Carpet Servive	o	1	Centerville IA
+Quality Carpets & Floors, Inc	o	1	Munster IN
+Quality Carpets, Inc	o	1	Glassboro NJ
+Quality Carpets Of New Albany	o	1	New Albany MS
+Quality Carpets Sales & Services	o	1	Dallas GA
+Quality Carpet & Tile	o	1	Del Rio TX
+Quality Carpet & Upholstery	o	1	Maysville KY
+Quality Carpet & Vinyl Inc	o	1	Norcross GA
+Quality Car Rental	o	1	Greentown PA
+Quality Car Repair	o	1	Hammond IN
+Quality Carriers	d	1	Pleasant Prairie WI
+Quality Carryout	d	1	Waldorf MD
+Quality Cars 2	o	1	Spokane Valley WA
+Quality Cars and Carts	o	1	Bloomingdale GA
+Quality Cars Detail	o	1	Victorville CA
+Quality Car Services Ltd	o	1	Rockville MD
+Quality Cars For Less	o	1	Madison WI
+Quality Cars Kentucky	o	1	Lexington KY
+Quality Cars Of Ocala	o	1	Ocala FL
+Quality Cars of Oregon	o	1	Salem OR
+Quality Cars of South Elgin	o	1	South Elgin IL
+Quality Cars On Your Terms Llc	o	1	Rossville GA
+Quality Cars QC	o	1	Xenia OH
+Quality Cars Repair, Inc	o	1	Chicago IL
+quality cars sc llc	o	1	Elgin SC
+Quality Car Store	o	1	Baldwin PA
+Qualitycarstruckskissimmeefl	o	1	Kissimmee FL
+Quality Cars USA	o	1	Longwood FL
+Quality Cars U-Sell-Lot	o	1	Conroe TX
+Quality Car & Truck Rentals	o	1	Portsmouth OH
+Quality Carts	o	1	Batesville IN
+Quality Carts, Marine, And Rv	o	1	Wellington FL
+Quality Carts, Marine & RV	o	1	Wellington FL
+Quality Car Wash Loveland Milford	o	1	Loveland OH
+Quality Car Wash - Shawnee	o	1	Shawnee OK
+Quality Carz and More LLC	o	1	Lorain OH
+Quality Cash Cars	o	1	North Little Rock AR
+Quality Catering Cuisine	d	1	Commerce CA
+Quality CBD Store	o	1	South Portland ME
+Quality CBD Wellness Center	o	1	Houston TX
+Quality Ceiling Refinishing	o	1	Clearwater FL
+Quality Cellular	o	1	Rockford IL
+Quality Ceramic Coatings	o	1	Scottsdale AZ
+Quality Certification Services Incorporated Dba Qcs &amp Da	d	1	Houston TX
+Quality Certified Transmission	o	1	Bloomington IN
+Quality Chain and Cargo Control	o	1	Hillsboro OR
+Quality Chassis Shop	o	1	Oviedo FL
+Quality Chevrolet Commercial Truck	o	1	Escondido CA
+Quality Chevrolet GMC	o	1	Englewood NJ
+Quality Chevrolet of Escondido Service	o	1	Escondido CA
+Quality Choice	p	1	Colorado Springs CO
+Quality Choices Nutrition Center	g	1	Aberdeen SD
+Quality Christmas Tree Ltd	o	1	Houston TX
+Quality Chrysler Dodge Jeep Ram	o	1	Jerseyville IL
+Quality Chrysler Dodge Jeep Ram FIAT	o	1	Greenwood SC
+Quality Chrysler/quality Nissan/kia Of Greenwood	h	1	Corpus Christi TX
+Quality Cigarette Store	o	1	Sacramento CA
+Quality Cigars	o	1	Fayetteville NC
+Quality Circle	o	1	Los Angeles CA
+Quality Circuit Breaker	o	1	Anaheim CA
+Quality Classic Parts	o	1	Santa Ynez CA
+Quality Classics	o	1	Northlake TX
+Quality Cleaners	o	1	Price UT
+Quality Cleaners Millis	o	1	Millis MA
+Quality Cleaning and Restoration	o	1	Farmington MO
+Quality Cleaning & Restoration, Inc	o	1	Brattleboro VT
+Quality Cleaning Systems	o	1	Murrieta CA
+Quality Cleaning Team	o	1	Murfreesboro TN
+Quality Cleans LLC	o	1	Gardner MA
+Quality Clean-Up	o	1	Bismarck ND
+Quality Clothing	o	1	China Grove NC
+Quality Clucks	d	1	Gainesville FL
+Quality Clutch +	o	1	Tucson AZ
+Quality Clutch & Transmission	o	1	Fallbrook CA
+Quality Coach Collision	o	1	Troy MI
+Quality Coaches	o	1	Minneapolis MN
+Quality Coast Gourmet Street Kitchen	d	1	San Diego CA
+Quality Coating Co	o	1	Princeton IL
+Quality Coatings	o	1	Fowlerville MI
+Quality Cobbler	o	1	Muscatine IA
+Quality College of Culinary Careers	d	1	Fresno CA
+Quality Collision and Towing	o	1	Columbia IL
+Quality Collision Auto Body	o	1	Mesquite TX
+Quality Collision & Automotive Repair	o	1	Riverhead NY
+Quality Collision Carstar	o	1	Prescott Valley AZ
+Quality Collision Center Inc	o	1	Rhinelander WI
+Quality Collision Center LLC	o	1	Meridian MS
+Quality Collision & Customs	o	1	Saint James MN
+Quality Collision & Hail Repair	o	1	Colorado Springs CO
+Quality Collision Inc Truck and RV Center	o	1	Courtdale PA
+Quality Collision Ltd	o	1	Detroit MI
+Quality Collision Motors	o	1	Whittier CA
+Quality Collision Of Auburn	o	1	Auburn WA
+Quality Collision & Painting Inc	o	1	Paterson NJ
+Quality Collision Repair Center	o	1	Lafayette LA
+Quality Collision Repair Center: Body Shop	o	1	Garland TX
+Quality Collision Repair Center Inc	o	1	Garland TX
+Quality Collision Repair East	o	1	Greenville NC
+Quality Collision Repair & Glass	o	1	Levelland TX
+Quality Collision Repair Inc	o	1	Frederick MD
+Quality Collision Repair & Refinish	o	1	Washington Court House OH
+Quality Collision Repair & Service	o	1	Palco KS
+Quality Collision Service	o	1	Manteca CA
+Quality Collision Solutions	o	1	Graham NC
+Quality Collision & Towing: Columbia	o	1	Columbia IL
+Quality Collision West	o	1	Albuquerque NM
+Quality Collison Center	o	1	Los Angeles CA
+Quality Collison Repair Center	o	1	Newberry FL
+Quality Colors	o	1	Greenville IN
+Quality Colors Collision Pro Shop	o	1	Dallas TX
+Quality Color Service	o	1	Wenatchee WA
+Quality Comfort Mattress	o	1	Fullerton CA
+Quality Comfort Mattress & Furniture	o	1	Brea CA
+Quality Comix	o	1	Montgomery AL
+Quality Commercial Refinishers	o	1	Cottontown TN
+Quality Committed Auto Repair	o	1	Manchester NH
+Quality Communications of Virginia, Inc	o	1	Henrico VA
+Quality Companies	o	1	Waxahachie TX
+Quality Complete Auto Care	o	1	Griffin GA
+Quality Components Company (qcc)	o	1	Mentor OH
+Quality Compounding Solutions	p	1	Kent WA
+Quality Computer & Info Cnslnt	o	1	Lebanon PA
+Quality Computer Services	o	1	Bayside WI
+Quality computer Services & Game Console Repair	o	1	Weslaco TX
+Quality Computer Technology	o	1	Woodland Hills CA
+Quality Concepts Manufacturing Inc. (QCMI)	o	1	Colorado Springs CO
+Quality Concierge Transportation of Atlanta	t	1	Atlanta GA
+Quality Concrete Construction	o	1	Dubuque IA
+Quality Concrete Contracting	o	1	Waverly WV
+Quality Concrete Cutting Inc	o	1	Brooksville FL
+Quality Concrete LLC	o	1	Louisville KY
+Quality Concrete Products	o	1	Clarkston WA
+Quality Connections Audio & Video Design, Llc	o	1	Chicago IL
+Quality Consignment Shop Used Clthng	o	1	Middlebury CT
+Quality Construction and Restoration Co	o	1	Charlotte NC
+Quality Construction by VM	o	1	Rancho Cordova CA
+Quality Construction Cleaners LLC	o	1	Rochester MN
+Quality Construction Pro	o	1	Jeffersonville IN
+Quality Construction Products	o	1	Terrell TX
+Quality Consulting Group	o	1	Tampa FL
+Quality Container	o	1	Pomona CA
+Quality Continuous Gutters	o	1	Lebanon OH
+Quality Control Automotive	o	1	Kansas City MO
+Quality Control Auto Repair LLC	o	1	Greensboro NC
+Quality Control Barbershop	o	1	Fort Worth TX
+Quality Control Contracting LLC	o	1	Wayne NJ
+Quality Control Detailing	o	1	Charlotte NC
+Quality Control K9s	o	1	Humble TX
+Quality Control Music	o	1	Atlanta GA
+Quality Control Qc Auto Repair	o	1	Xenia OH
+Quality Convenience Mart	f	1	Dalton GA
+Quality Cooperative Inc	o	1	Greenville AL
+Quality Copier Company, Inc	o	1	Albuquerque NM
+Quality Cores Recycling	o	1	Yorktown VA
+Quality Cornerstone Services	o	1	Aurora CO
+Quality Countertops	o	1	Everett WA
+Quality Counter Tops LLC	o	1	Mansfield OH
+Quality Couture	o	1	Riverside CA
+Quality Crab Co	g	1	Shiloh NC
+Quality Crab Co. Inc	d	1	Elizabeth City NC
+Quality Crab & Oyster Bah	d	1	Chicago IL
+Quality Craft Appliance Repairs	o	1	Houston TX
+Quality Craft Chimney and Masonry	o	1	Minneapolis MN
+Quality Craft Construction	o	1	Gresham OR
+Quality Craft Marine	o	1	Greenfield IN
+Quality Craftsman LLC	o	1	Marlborough CT
+Quality Craft South Inc	o	1	Fort Myers FL
+Quality Crash Autobody Parts	o	1	New York NY
+Quality Critter Care	o	1	Shorewood IL
+Quality Crowns Barbershop	o	1	Rockledge FL
+Quality Cruises Rllp	d	1	Colorado Springs CO
+Quality Cure	p	1	Garden City MI
+Quality Custom Auto Collision Llc	o	1	Phoenix AZ
+Quality Custom Carts	o	1	Bay St Louis MS
+Quality Custom Fabricators	d	1	Grand Prairie TX
+Quality Custom Floors	o	1	Fort Worth TX
+Quality Custom Furniture QCF	o	1	Pomona CA
+Quality Custom Muffler Shop	o	1	Poughkeepsie NY
+Quality Custom Rides LLC	o	1	Lancaster PA
+Quality Customs Auto Body	o	1	Montclair CA
+Quality Customs & Collision Repair Llc	o	1	Morgan City LA
+Quality Custom Shop	o	1	Kissimmee FL
+Quality Custom Tailors	o	1	Houston TX
+Quality Custom Uniforms	o	1	Pensacola FL
+Quality Custom Window Tinting	o	1	Fort Myers FL
+Quality Customz	o	1	McDonough GA
+Quality Cut Life Style	o	1	Ypsilanti MI
+Quality Cut Meats	g	1	Cascade WI
+Quality Cuts and Styles	o	1	Jennings MO
+Quality Cuts Barbering	o	1	Charlotte NC
+Quality cuts - Beauty & Barber	o	1	Omaha NE
+Quality Cuts Grooming Lounge LLC	o	1	Sanford NC
+Quality Cuts Hair & Now	o	1	Crawfordville FL
+Quality Cuts & More	o	1	Laurens SC
+Quality Cuts On Sky Lake	o	1	Miami FL
+Quality Cuts on Slope	o	1	New York NY
+Quality Cuts Processing	g	1	Mitchell SD
+Quality Cuts & Styles	o	1	Ayden NC
+Quality Cutting	g	1	Pascoag RI
+Quality Cutting & Fusing Services	o	1	Los Angeles CA
+Quality Cuttz	o	1	Texarkana TX
+Quality Cutz Barber and Beauty	o	1	Gaithersburg MD
+Quality Cutz Barber Lounge	o	1	Queen Creek AZ
+Quality Cutz Barber Studio	o	1	Hillsboro TX
+Quality Cutz in Oakhurst, NJ	o	1	Ocean Twp NJ
+Qualitycutzwaxahachie	o	1	Waxahachie TX
+Quality Cycle Service	o	1	Mesa AZ
+Quality Cylinderhead & Engine Service	o	1	Rossville GA
+Quality Cylinder Heads	o	1	Pacheco CA
+Quality Copier Systems	o	1	

@@ -1,0 +1,612 @@
+King Donuts	d	25	Louisville KY;Los Angeles CA;Williamsburg KY
+Kingdom Kutz	o	11	Glen Burnie MD;Brewton AL;Vista CA
+King Deli	d	8	Haltom City TX;Valdosta GA;Chesterfield VA
+King Dollar	o	9	Houston TX;Tomball TX;Detroit MI
+King Dragon	d	9	Strongsville OH;Bronx NY;Blue Springs MO
+Kingdom Sushi	d	8	Orlando FL;Windermere FL;Fort Lauderdale FL
+Kingdom	o	4	El Paso TX;Calabasas CA;Carlsbad CA
+Kingdom	d	2	Brooklyn NY;Miami FL
+Kingdom Barbershop	o	7	Austin TX;Clovis CA;Kent WA
+Kingdom Buffet	d	7	Fort Myers FL;Newington CT;Menomonie WI
+Kingdom Kuts	o	7	Gilbert AZ;Cumming GA;Mansfield TX
+King Donut	d	6	Los Angeles CA;Newington CT;London KY
+Kingdom Automotive	o	6	St Louisville OH;Manchester NH;Grandview MO
+Kingdom Coffee	d	6	Springfield MO;Maple Grove MN;Beaumont TX
+Kingdom Cuts	o	6	Auburn Hills MI;Dallas TX;Vacaville CA
+Kingdom Fitness	o	6	Dania Beach FL;Lenoir City TN;Galveston TX
+Kingdom Acai	d	5	Orlando FL;Boca Raton FL;Port Orange FL
+Kingdom Animal Hospital	o	5	St Johnsbury VT;Saint Johnsbury VT;Clear Brook VA
+Kingdom Cafe	d	5	Toledo OH;High Point NC;Jeffersonville IN
+Kingdom Kutz Barbershop	o	5	Muscle Shoals AL;Indio CA;Abilene TX
+Kingdom Cuts Barbershop	o	4	Verner WV;Catasauqua PA;Picayune MS
+Kingdom Kafe'	d	4	Lima OH;Albany NY;Gary IN
+King Discount	o	3	Flushing NY;Memphis TN;Chicago IL
+Kingdom Auto Sales	o	3	Eastover NC;Haltom City TX;Chesapeake VA
+Kingdom Cutz	o	3	Selma NC;Baltimore MD;Margate FL
+Kingdom Gym	o	3	Temecula CA;Katy TX;Marlboro Twp NJ
+Kingdom Kuttz	o	3	Galloway NJ;Lake Charles LA;Rocky Mount VA
+King Dough	d	3	Bloomington IN;Indianapolis IN;Carmel IN
+King Dragon Chinese Restaurant	d	3	Stow OH;Grand Prairie TX;Kansas City KS
+King Drug and Home Care	p	3	Hartford KY;Madisonville KY;Owensboro KY
+King David's Restaurant	d	2	Syracuse NY;Fayetteville NY
+King David Tacos	d	2	Brooklyn NY;New York NY
+King Discount Liquor	o	2	Bridgeport CT;Camden NJ
+Kingdom Arts Academy	o	2	Bradenton FL;Philadelphia PA
+Kingdom Auto Brokers	o	2	Oxford GA;Saint Johnsbury Center VT
+Kingdom Auto Repair	o	2	Waco TX;Garden Grove CA
+Kingdom Auto Salon	o	2	Saint Petersburg FL;St Petersburg FL
+Kingdom Barbers	o	2	Largo FL;Orange City FL
+Kingdom Barber Studio	o	2	Katy TX;Bryan TX
+Kingdom Campground	h	2	Lyndonville VT;Galena KS
+Kingdom Chicken Wings	d	2	Chickasaw AL;Hammond LA
+Kingdom Christian Book Store	o	2	Toledo OH;San Antonio TX
+Kingdom Cords	o	2	Powderly KY;Owensboro KY
+Kingdom Corner	o	2	Mt Pleasant NC;Chattanooga TN
+Kingdom Fit	o	2	Scott LA;Saint Joseph MO
+Kingdom Flooring	o	2	Murrieta CA;Honolulu HI
+Kingdom Games	o	2	Lakeport CA;Middletown CA
+Kingdom Harvest Waynesville	o	1	Waynesville NC
+Kingdom Harvest Waynesville	g	1	Waynesville NC
+Kingdom Healing Stone	o	2	Chesapeake VA;Virginia Beach VA
+Kingdomkakes	d	2	Youngstown OH;Baton Rouge LA
+Kingdom Kloset	o	2	Pryor OK;Elgin SC
+Kingdom Kutz and Designz	o	2	Pearl City HI;Kaneohe HI
+Kingdom Market	g	1	Island Pond VT
+Kingdom Market	o	1	Vallejo CA
+Kingdom Massage	o	2	Hardwick VT;Breckenridge CO
+Kingdom Nails & Spa	o	2	Newnan GA;Derby VT
+Kingdom Nutrition	o	1	Rancho Santa Margarita CA
+Kingdom Nutrition	d	1	Bartlesville OK
+Kingdom Of Dumpling	d	1	San Francisco CA
+Kingdom Of Dumpling	g	1	San Francisco CA
+Kingdom Plaza	o	2	Jacksonville FL;Seneca Falls NY
+Kingdom Spa	o	2	New York NY;Middletown DE
+Kingdom Styles Hair Salon	o	2	Carencro LA;Lafayette LA
+Kingdom Wheels	o	1	Jonesboro GA
+Kingdom Wheels	e	1	Katy TX
+Kingdom Window Tint	o	2	Carlsbad CA;Lewisville TX
+King Dong Restaurant	d	2	Berkeley CA;Middletown NY
+King Dumpling	d	2	Louisville CO;Buena Park CA
+King Dynasty Massage	o	2	Seattle WA;Snohomish WA
+Kingdaddy Auto & Fleet Repair	o	1	Tulsa OK
+King Daddy's Chicken and Waffles	d	1	Asheville NC
+King Daily	g	1	Newburgh NY
+King DaJour Body Spa	o	1	Cambridge MD
+Kingdale Kennels	o	1	Eden Prairie MN
+King Dance Academy	o	1	Milford MA
+King Daughters and Sons	o	1	Ocean Springs MS
+King David Barber Shop	o	1	New York NY
+King David Beauty Salon	o	1	Rego Park NY
+King David Christian Conservatory	e	1	Charlotte NC
+King David Coffee Roasters Inc	d	1	Nashua NH
+King David Community Center	o	1	Atlanta GA
+King David Cuisine	d	1	Boynton Beach FL
+King David Delicatessen	d	1	Brooklyn NY
+King David Dinettes	o	1	Staten Island NY
+King David Dogs	d	1	Indianapolis IN
+King David Glatt Kosher Grill	d	1	Encino CA
+King David Grand Lodge	h	1	Detroit MI
+King David Grill & Deli	d	1	Houston TX
+King David Hot Dogs	d	1	Indianapolis IN
+King David Jewelry	o	1	Hialeah FL
+King David Jewelry Inc	o	1	Queens NY
+King David Komedy	e	1	Gary IN
+King David Kwon Llc	d	1	Bossier City LA
+King David Lodge	h	1	Muskegon MI
+King David Lodge 15 F & AM	h	1	Trenton NJ
+king david massage	o	1	Miami FL
+King David Restaurant	d	1	New York NY
+King David's Airsoft & Hobbies	o	1	Mundelein IL
+King Davids All Natural Foods Inc	d	1	Syracuse NY
+King David's Mobile Detail	o	1	Plano TX
+King David Smoke Shop	d	1	Houston TX
+King David's Product & Services	o	1	Fort Wayne IN
+King David Star	d	1	Brooklyn NY
+King David Style Center	o	1	Greenville SC
+King David's Winery, Meadery and Brewery	d	1	Poplar Bluff MO
+King David the Barber	o	1	Denton TX
+King David Therapy - Mobile Spa - Brickell Downtown	o	1	Miami FL
+King Day Spa	o	1	Sun City AZ
+King D BBQ	d	1	Tucson AZ
+King Deal Auto Llc	o	1	Birmingham AL
+King Dee Bone Sucking Jerk Chicken	d	1	New York NY
+King Delicious	d	1	Dickson TN
+King Deli & Grill	d	1	Brooklyn NY
+King Deli & Grill 3	d	1	Brooklyn NY
+King Deli Of The Island	o	1	Staten Island NY
+King Deli & Sundries	d	1	Seattle WA
+The King Design Group	o	1	Germantown MD
+King Detail	o	1	Farmington NM
+KING Detailing	o	1	Aransas Pass TX
+king Detailing Tampa	o	1	Tampa FL
+King devil wine and liquor	o	1	New York NY
+Kingd Family Restaurant	d	1	Jeannette PA
+King Diamonds Llc	o	1	New York NY
+King Digital Ipad Iphone Repair	o	1	New York NY
+King Dinettes Inc	o	1	Green Brook NJ
+King Dining Inc	d	1	Farmington Hills MI
+king discount beauty	o	1	Washington DC
+King Discount Beauty Supply	o	1	Panorama City CA
+King Discount Cigarette and Tobacco	o	1	Nixa MO
+King Discount & Crazy Deals	o	1	Fayetteville NC
+King Discount Drug	p	1	Chipley FL
+King Discount Tires	o	1	Cape May NJ
+King Distillery	d	1	Centralia WA
+King Dog	d	1	Los Angeles CA
+King Dogs	d	1	Mobile AL
+King Doh Restaurant	d	1	St Louis MO
+King Dollar Hillcroft	o	1	Houston TX
+Kingdom7 Jewelry	o	1	Miami FL
+Kingdom Acai Wp Llc	d	1	Orlando FL
+Kingdom Acres CBD	o	1	Bell Buckle TN
+Kingdom Acres CBD & Hemp	o	1	Bell Buckle TN
+Kingdom Allure Salons, Llc	o	1	Maple Heights OH
+Kingdom Apparel	o	1	Concord Township OH
+Kingdom Apparel and More	o	1	Vicksburg MS
+Kingdom Appliance Repairs	o	1	Saint Francis WI
+Kingdom Appliance Repair Services	o	1	Bradenton FL
+Kingdom Arms	o	1	Marshville NC
+Kingdom Athletics FL	o	1	Hernando FL
+Kingdom Autocare LLC	o	1	Mayville WI
+Kingdom Auto Centers	o	1	Litchfield IL
+Kingdom Auto Detailing	o	1	Buford GA
+Kingdom Auto Glass	o	1	Hugo MN
+Kingdom Autohaus	o	1	Landisville PA
+Kingdom Automotive 361	o	1	Kingsville TX
+Kingdom Automotive LLC	o	1	Powhatan VA
+Kingdom Automotive Repair	o	1	Del City OK
+Kingdom Automotives	o	1	Harrisburg PA
+Kingdom Automotive Services	o	1	Baltimore MD
+Kingdom Auto Repair Llc	o	1	Defiance OH
+Kingdom Auto Repair Services	o	1	San Antonio TX
+Kingdom Autos	o	1	Winston-Salem NC
+Kingdom Auto Service - Mobile Mechanic	o	1	Flowery Branch GA
+Kingdom Auto & Truck Sales,llc	o	1	Nassau Bay TX
+Kingdom Auto Works	o	1	Saint Cloud FL
+Kingdom Autoworx	o	1	Muncie IN
+Kingdom Bakery	d	1	Katy TX
+Kingdom Baking	d	1	Circle Pines MN
+Kingdom Baking & FreshMix	d	1	Stacy MN
+The Kingdom Banquet Hall & Event Hub	e	1	Warren MI
+The Kingdom Barber	o	1	Taylors SC
+Kingdom Barber Lounge	o	1	Fredericksburg VA
+Kingdom Barber Shop LLC	o	1	Newark NJ
+Kingdom Barbershop Renton	o	1	Renton WA
+Kingdom Bar & Grill	d	1	Charleston SC
+The Kingdom Bar & Grille	d	1	Overland Park KS
+Kingdom Batting & Training Facility	e	1	Sundown TX
+Kingdom BBQ	d	1	Greenville MS
+Kingdom BBQ & GRILL	d	1	Orlando FL
+Kingdom Bean Coffee Roastery	d	1	Louisville KY
+Kingdom Beauty Salon	o	1	El Paso TX
+Kingdom Bikes	o	1	Blue Hill ME
+The Kingdom Bike Shop	o	1	West Burke VT
+Kingdom Billiards	o	1	Sacramento CA
+Kingdom Blendz	o	1	Angleton TX
+Kingdom Books And Things	o	1	Giddings TX
+Kingdom Books Christian Bookstore	o	1	Lufkin TX
+The Kingdom Bookstore	o	1	Worcester MA
+Kingdom Boxing	o	1	Philadelphia PA
+Kingdom Brewing	d	1	Newport VT
+Kingdom Brick Supply	o	1	Sunnyvale CA
+Kingdom Brothers Auto	o	1	Chelsea AL
+Kingdom Buffet II	d	1	Boynton Beach FL
+Kingdom Builder Books	o	1	Roseville CA
+Kingdom Builders	o	1	San Antonio TX
+Kingdom Builders Construction	o	1	Philadelphia PA
+Kingdom Builders Construction Company	o	1	Elk River MN
+Kingdom Builders Thrift Store	o	1	Oakland CA
+Kingdom Building Supply LLC	o	1	Williamsburg MO
+Kingdom Burger	d	1	Aurora CO
+Kingdom Business Printing	o	1	Calumet City IL
+Kingdom Cafe African Restaurant, Greensboro NC	d	1	Greensboro NC
+Kingdom Cafe and Grill	d	1	Nashville TN
+Kingdom Cake	d	1	San Francisco CA
+Kingdom Canines	o	1	Raleigh NC
+Kingdom Car Center	o	1	Dubuque IA
+Kingdom Cards & Games	o	1	Kokomo IN
+Kingdom Cars	o	1	Bartlett TX
+Kingdom Car Sale	o	1	Kissimmee FL
+Kingdom Car Service	t	1	Orlando FL
+Kingdom Castle Food Corp	g	1	Staten Island NY
+Kingdom Caviar	o	1	Brooklyn NY
+Kingdom Chariots Auto Detailing	o	1	Sun City AZ
+Kingdom Chasers, Inc	d	1	Dallas TX
+Kingdom Chevy	o	1	Chicago IL
+Kingdom Christian Bookstore and Gifts	o	1	San Benito TX
+Kingdom Cigar Company	o	1	Canyon TX
+Kingdom City Boxing-Fitness	o	1	Normal IL
+Kingdom City Coffeehouse	d	1	Salem OR
+Kingdom City Inn Llc	h	1	Kingdom City MO
+Kingdom City Swap Meet	o	1	Kingdom City MO
+Kingdom Claw	e	1	Lufkin TX
+Kingdom Closet	o	1	South Bend IN
+Kingdom Clothiers	o	1	Raleigh NC
+KingdomClothing	o	1	Tulsa OK
+Kingdom Coaster	e	1	East Lampeter Twp PA
+Kingdom Coffee Bus	d	1	Santa Rosa Beach FL
+Kingdom Coffee & Cafe	d	1	Ripley TN
+Kingdom Coffee Chickamauga	d	1	Chickamauga GA
+Kingdom Coffee Company WI	d	1	Baraboo WI
+Kingdom Coffee House	d	1	Klamath Falls OR
+Kingdom Coffee Houses	d	1	Costa Mesa CA
+Kingdom Coffee Roasters	d	1	Folsom CA
+Kingdom Coffee Roasting Co	d	1	Cameron MO
+KINGDOM Coffee Roasting Company	d	1	Chillicothe MO
+Kingdom Coffee Truck	d	1	Zanesville OH
+Kingdom Collectibles	o	1	Fresno CA
+Kingdom Collision Works	o	1	San Antonio TX
+Kingdom Come Apparel LLC | Kingdom Come Entrepreneurs	o	1	Wellington FL
+Kingdom Come Festival	e	1	Greentown IN
+Kingdom Come Gifts And More	o	1	Whitesburg KY
+Kingdom Comics Inc	o	1	Vestavia AL
+Kingdom Commons	o	1	Lowell VT
+Kingdom Connection	o	1	Plantersville TX
+Kingdom Connection Shoes	o	1	Ferriday LA
+Kingdom Construction	o	1	Brooklyn NY
+Kingdom Construction Texas	o	1	San Antonio TX
+Kingdom Convenience Grocery Corp	g	1	Far Rockaway NY
+Kingdom Corners	o	1	Fayetteville GA
+Kingdom Corn Maze & Pumpkin Patch at Simpson Farm	e	1	Sutton VT
+The Kingdom Course at Solid Rock	o	1	Eastland TX
+Kingdom Courts	e	1	Des Moines IA
+Kingdom Creamery of Vermont	d	1	East Hardwick VT
+Kingdom Creations Beauty Salon	o	1	Hammond LA
+Kingdom Creations Smoke Shop	o	1	Los Angeles CA
+Kingdom CrossFit	o	1	Berthoud CO
+Kingdom Crowning LLC	o	1	Houston TX
+Kingdom Crust Company	d	1	St Johnsbury VT
+Kingdom Cup	d	1	Brandon FL
+Kingdom Cup Coffee	d	1	Lake Charles LA
+Kingdom Custom Automotive	o	1	Enid OK
+Kingdom Custom Decks	o	1	Mechanicsburg PA
+Kingdom Cute Hair Boutique Salon	o	1	Warner Robins GA
+Kingdom Cuts 2 Barbershop	o	1	Spartanburg SC
+Kingdom Cuts Barber and Salon	o	1	Greensboro NC
+Kingdom cuts Barber and stylist	o	1	Ennis TX
+Kingdom Cuts Barbershop - Lancaster	o	1	Lancaster CA
+Kingdom Cuts Barbershop LLC	o	1	Elizabethtown KY
+Kingdom Cuts Barbershop & Salon	o	1	Statesboro GA
+Kingdom Cuts by Artesha	o	1	Conroe TX
+Kingdom Cuts LLC	o	1	Charlotte NC
+Kingdom Cutters' - Barber & Beauty Salon	o	1	Bridgeport CT
+Kingdom Cutz Barbershop . (NELO)	o	1	Lehigh Acres FL
+Kingdom Cutz Grooming Lounge	o	1	Suffolk VA
+Kingdom Cutz Tanning Salon	o	1	Savannah TN
+Kingdom Cutz (titusville)	o	1	Titusville FL
+Kingdom Design and Build	o	1	Waldorf MD
+Kingdom Designs	o	1	Farmington AR
+Kingdom Detail Mobile Wash	o	1	Lubbock TX
+Kingdom Details	o	1	Marshfield MO
+Kingdom Dezigns LLC	o	1	Hartford CT
+Kingdom Diesel and Fleet	o	1	Buda TX
+Kingdom Diesel & Fleet	o	1	Buda TX
+Kingdom Dim Sum	d	1	Los Angeles CA
+Kingdom Distribution	o	1	Aurora CO
+Kingdom Dough, Llc	d	1	Millbrook AL
+Kingdom Dreams	o	1	Lansing MI
+Kingdom eagle net	o	1	Bolingbrook IL
+The Kingdome Barbershop	o	1	Clarksville TN
+The Kingdom Economy	d	1	Houston TX
+Kingdome Deli	d	1	Seattle WA
+King Dome Fish Market	o	1	New York NY
+Kingdome Kuttz	o	1	Charlotte NC
+Kingdom Elite All Star Cheerleading	o	1	Springfield OR
+Kingdom Elite Grooming LLC	o	1	Edgard LA
+Kingdom Energy & Nutrition	g	1	Loudon TN
+Kingdom Escape Games	e	1	Key Largo FL
+Kingdom Excellence Beauty	o	1	Summerville SC
+Kingdom Expeditions	v	1	Colorado Springs CO
+Kingdom Experience	o	1	Madison AL
+Kingdom Exteriors	o	1	Waynesville OH
+Kingdom Fades Barbershop	o	1	Brandon FL
+Kingdom Family Barbershop	o	1	Spring Hill FL
+Kingdom Farm Lodge & Vacation Rentals	h	1	East Burke VT
+Kingdom Farms Rv Park	h	1	Okmulgee OK
+Kingdom Feed Services	o	1	Fulton MO
+Kingdom Fireworks	o	1	Santa Fe NM
+Kingdom Fish Market	g	1	Perris CA
+Kingdom FIT Harrisburg	o	1	Lemoyne PA
+Kingdom Fit MN - Gym	o	1	New Hope MN
+Kingdom Fit Nation	d	1	Lake Charles LA
+Kingdom Fitness and Wellness LLC	o	1	Chesapeake VA
+Kingdom Fitness & Boxing	o	1	Tyler TX
+Kingdom Fitness in Training	o	1	Snoqualmie WA
+Kingdom Fitness Training Corporation	o	1	Waukegan IL
+Kingdom Fleece and Fiberworks	o	1	East Hardwick VT
+Kingdom Food Chinese	d	1	Brooklyn NY
+Kingdom Food Latin Style	d	1	Orlando FL
+Kingdom For Dogs	o	1	Norfolk VA
+Kingdom Game Club	d	1	New Hartford CT
+Kingdom Games | Clearlake - Community Gaming & Hobby Shop	o	1	Clearlake CA
+Kingdom Garage	o	1	New York NY
+Kingdom Garage Door Repairs	o	1	Houston TX
+Kingdom Gardens	o	1	St Johnsbury VT
+Kingdom Geekdom	o	1	Hillsdale MI
+Kingdom Gelato	d	1	Yeadon PA
+Kingdom Giant Game Rentals and More	o	1	Fresno CA
+Kingdom Gifts Variety Market Place	o	1	Edgefield SC
+Kingdom Glam The Beauty Depot	o	1	Atlanta GA
+Kingdom Global Customs LLC	o	1	Safety Harbor FL
+Kingdom Global Life Center	o	1	Tucson AZ
+Kingdom GLOW Tanning Salon	o	1	Loudon TN
+Kingdom Grill	d	1	Naperville IL
+Kingdom Grille	d	1	Island Pond VT
+Kingdom Grillers BBQ	d	1	Chadron NE
+Kingdom Grooming	o	1	Monrovia IN
+Kingdom Grooming Barber Lounge	o	1	Hope Mills NC
+Kingdom Grooming LLC -Barbershop	o	1	Eastpointe MI
+Kingdom Grounds Cafe	d	1	Elliottsburg PA
+Kingdom Grounds Coffee Co	d	1	Olathe KS
+Kingdom Grounds Coffee Shoppe	d	1	Demopolis AL
+Kingdom Grounds Coffee Shoppe Thomasville	d	1	Thomasville AL
+Kingdom Growers	d	1	Forney TX
+Kingdom Gymnastics	o	1	St Johnsbury VT
+Kingdom Hair Braiding	o	1	Baltimore MD
+Kingdom Hair & Company	o	1	West Columbia SC
+Kingdom Haircuts	o	1	Greensboro NC
+Kingdom Hair Cuts & Styles	o	1	Baton Rouge LA
+Kingdom hair salon	o	1	Las Vegas NV
+Kingdom Hair Slayer	o	1	Clinton MD
+Kingdom Hand Carwash	o	1	Cypress TX
+Kingdom Hands Ltd. Co	o	1	Oklahoma City OK
+Kingdom Harvest - Brevard, NC	d	1	Brevard NC
+Kingdom Harvest Landrum	o	1	Landrum SC
+Kingdom Healing Massage	o	1	Amarillo TX
+Kingdom Hearts	e	1	Springdale PA
+Kingdom Heating & Air, Inc	o	1	Sacramento CA
+Kingdom Heirs	e	1	Pigeon Forge TN
+Kingdom Home & Antiques	o	1	Saint Johnsbury VT
+Kingdom Home Improvement	o	1	Fairfield OH
+Kingdom Horse Trailers	o	1	Henderson NC
+Kingdom Horse Trailers LLC	o	1	Elkton MD
+Kingdom Hotel Llc	h	1	Louisville KY
+Kingdom Images Danz Studios	o	1	Hurst TX
+Kingdom Imports	o	1	Lyndonville VT
+Kingdom Inflatables	o	1	Temple Hills MD
+Kingdom Ink Signs & Graphics	o	1	Cleveland TN
+Kingdom International Salon & Spa	o	1	Marietta GA
+Kingdom Island Chicken	d	1	Shirley NY
+Kingdom Jade Jewelry & Watches	o	1	Honolulu HI
+Kingdom Jewelers	o	1	Chester NY
+Kingdom Jiu-Jitsu	o	1	Fresno CA
+Kingdom Jiu-Jitsu Ministries	o	1	Fresno CA
+Kingdom K-9 Boarding & Training Academy	o	1	Ashville AL
+Kingdom K9 Poway	o	1	Poway CA
+Kingdom K9 Training	o	1	Darlington SC
+Kingdom Kafe & Lounge	d	1	Odenton MD
+Kingdom Kandy	d	1	Gardner KS
+Kingdom Kars Auto Sales	o	1	North Chesterfield VA
+Kingdom Kebob	d	1	Lincoln Park MI
+Kingdom Kia	o	1	Rolla MO
+Kingdom Kids Play And Learning Center	e	1	Kennesaw GA
+Kingdom Kind	o	1	Barton VT
+Kingdom Kitchen Ep	o	1	El Paso TX
+Kingdom Kitchen Outreach Center	d	1	Northport AL
+Kingdom Kloset Men’s Store	o	1	Tucson AZ
+Kingdom Klothez	o	1	Durham NC
+Kingdom Knives	o	1	Saint Johnsbury VT
+Kingdom Koffee	d	1	Eugene OR
+Kingdom K-Pop & More	o	1	Clemmons NC
+Kingdom Krafts	o	1	Mountain House CA
+Kingdom Kreations Salon	o	1	Memphis TN
+Kingdom Kreationz	o	1	Dallas TX
+Kingdom Krêperie	d	1	Groton VT
+Kingdom Kulture Llc	o	1	Albany NY
+Kingdom Kupkakes Galore	d	1	Spartanburg SC
+Kingdom Kustom Garage	o	1	Maryville TN
+Kingdom Kustoms	o	1	Cleveland OH
+Kingdom Kustom Wheels	o	1	Evergreen Park IL
+Kingdom Kut Barbershop	o	1	West Columbia TX
+Kingdom Kuts Hair Studio	o	1	Beaufort SC
+Kingdom Kuts Kid's Salon	o	1	Appleton WI
+Kingdom Kutz inc	o	1	Tarboro NC
+Kingdom Kutz LLC	o	1	Brandon FL
+Kingdom Kutz Salon Charlotte	o	1	Charlotte NC
+Kingdom kutz style	o	1	Augusta GA
+Kingdom Lawn Care	o	1	Champaign IL
+Kingdom Life & Bike	o	1	Tempe AZ
+Kingdom Life Experience	o	1	Atlanta GA
+Kingdom Liquors	o	1	Newark NJ
+Kingdom Living Barber & Beauty Shop	o	1	Tyrone GA
+Kingdom Living Bed & Breakfast	h	1	Avondale AZ
+Kingdom Living Fitness7	o	1	Houston TX
+Kingdom Lux Barbershop	o	1	West Palm Beach FL
+Kingdom Made Treats	d	1	North Little Rock AR
+Kingdom Magic Vacations, Inc	v	1	Vero Beach FL
+Kingdom Man Cafe	d	1	Bradenton FL
+Kingdom Master Jewelers	o	1	Holyoke MA
+Kingdom Mattress	o	1	Houston TX
+Kingdom Mattress Co	o	1	Houston TX
+Kingdom Mattress & Furniture	o	1	Kingsville TX
+Kingdom Medical Equipment	o	1	Lawton OK
+Kingdom Medical Supply	o	1	Greensboro GA
+Kingdom Medical Supply Inc	o	1	San Francisco CA
+Kingdom Menswear	o	1	North Miami Beach FL
+Kingdom Mercantile	o	1	Lebanon OH
+Kingdom minded mobile detailing	o	1	Laurinburg NC
+Kingdom Mobile Mechanic	o	1	Fair Haven VT
+Kingdom Motors Inc	o	1	Cartersville GA
+Kingdom Motorsport	o	1	New Lenox IL
+Kingdom Motorsports	o	1	Groveland FL
+Kingdom Movement Llc	o	1	Orlando FL
+Kingdommtc	e	1	New York NY
+Kingdom Nail Bar Okc	o	1	Oklahoma City OK
+Kingdom Nails	o	1	Tampa FL
+Kingdom Nail Salon	o	1	New York NY
+Kingdom Nails by DMA	o	1	Miami FL
+Kingdom Nails Spa by Tina Barnette	o	1	Douglasville GA
+Kingdom Nutrition Company	o	1	Colts Neck NJ
+Kingdom Nutrition - Franklin	g	1	Franklin TN
+Kingdom Nutrition Inc. - San Clemente	o	1	San Clemente CA
+Kingdom Of Animals Inn & Spa	o	1	Buffalo NY
+Kingdom of Arms	o	1	Jackson TN
+Kingdom of Brothers Construction	o	1	Salem OR
+Kingdom of Callaway Historical Society	e	1	Fulton MO
+Kingdom of Casual Wear 114	o	1	Alameda CA
+Kingdom Of Comics	o	1	Melbourne FL
+The Kingdom of David	h	1	Sinton TX
+Kingdom Of Freedom Of Of Kratom M	e	1	Zephyrhills FL
+The Kingdom of God Flag Company _TRINITY	o	1	Chicago IL
+Kingdom of Gold	o	1	Hot Springs AR
+Kingdom of Hair	o	1	Milwaukee WI
+Kingdom of Jimania	o	1	Chardon OH
+The Kingdom of Juices	d	1	West Palm Beach FL
+Kingdom of Kush Temple & Spa	o	1	Roswell GA
+Kingdom of Pho	d	1	Rexburg ID
+Kingdom of Riverssance	e	1	Sioux City IA
+The Kingdom of Roosevelt	d	1	Portland OR
+Kingdom of smoke	o	1	Rostraver Township PA
+Kingdom of Stonia	o	1	Mamaroneck NY
+The Kingdom of Thailand	d	1	Washington DC
+Kingdom Of The Hawk Vineyard	d	1	North Stonington CT
+Kingdom of the Sun Concert Band	e	1	Ocala FL
+Kingdom of Vegetarians Restaurant	d	1	Philadelphia PA
+Kingdom Operating Co Llc	d	1	Columbia MO
+Kingdom Optical and Watch Company	o	1	Rosemead CA
+Kingdom Paint & Boards	o	1	Perris CA
+Kingdom Palace	o	1	Kinston NC
+Kingdom Partners Global, Inc	d	1	Kenosha WI
+Kingdom Performance Academy	o	1	Plano TX
+Kingdom Performance & Wellness Club	o	1	Palm Harbor FL
+Kingdom Pet Boarding	o	1	Ben Wheeler TX
+Kingdom Pet Hospital	o	1	Gibsonton FL
+Kingdom Pets Dog Grooming	o	1	Mt Vernon IL
+Kingdom Pet Supply	o	1	Lyman SC
+Kingdom Pharmacy	p	1	Upper Darby PA
+Kingdom Photo Booth	o	1	Bel Air MD
+Kingdom Pie Co	d	1	Blue Hill ME
+Kingdom Pizza	d	1	New York NY
+Kingdom Poke	d	1	Orlando FL
+Kingdom Quads	o	1	North Wilkesboro NC
+Kingdom Quality	o	1	Brockton MA
+Kingdom Quality Auto Care LLC	o	1	Chesapeake VA
+Kingdom Racquet & Fitness Club	o	1	Newport VT
+Kingdom Restaurant	d	1	Madison WI
+Kingdom Retreat Salon and More	o	1	Houston TX
+Kingdom Revival	o	1	Clarksville TN
+Kingdom Rise Athletics	o	1	Oklahoma City OK
+Kingdom Rods and Customs	o	1	Forney TX
+Kingdomroses1	o	1	Moreno Valley CA
+Kingdom Royale Hair N Body Spa	o	1	Bronx NY
+Kingdom Royal-T	o	1	Amarillo TX
+Kingdom Sandwich	d	1	Dallas TX
+Kingdoms at Legoland Hotel	h	1	Carlsbad CA
+KingDom's Barbershop	o	1	Conyers GA
+The Kingdom's Basket Vintage & Handcrafted Treasures	o	1	Centerbrook CT
+Kingdom's Best Tamales	o	1	Pensacola FL
+Kingdom's Corner Christian Store	o	1	Northfield NJ
+Kingdom's Donuts	d	1	Scottsdale AZ
+Kingdomseafoodhouse	d	1	Snellville GA
+Kingdom Seafood Market	d	1	Atlanta GA
+Kingdom Sea Moss	g	1	Richmond CA
+KINGDOM Services	o	1	Graford TX
+Kingdom Sewing and Vacuum Center	o	1	Simi Valley CA
+Kingdom Sewing and Vacuum of Northridge	o	1	Northridge CA
+Kingdom Shears Unisex Salon LLC	o	1	Suffolk VA
+Kingdom Shelbyville Llc	h	1	Shelbyville KY
+The Kingdom's Hope Chest	o	1	Breckenridge TX
+Kingdom's Kitchen	d	1	Albany GA
+Kingdom's Meals	d	1	Jamaica NY
+Kingdom Smoke	o	1	Petal MS
+Kingdom Snow	d	1	Owensboro KY
+Kingdom Spa 2	o	1	Middletown DE
+Kingdom Splash Fest - Panama City	e	1	Panama City FL
+Kingdom Sports	o	1	Breckenridge CO
+Kingdom Sports World	o	1	Hershey PA
+Kingdom Strength Studio	o	1	Columbia TN
+Kingdom Strollers	o	1	Winter Garden FL
+Kingdom Strongholds Ltd	d	1	Watertown NY
+Kingdom Studio Salon	o	1	St. Louis MO
+Kingdom Stylez	o	1	Fresno CA
+Kingdom Stylez Royal Hair and Beauty	o	1	Monroe LA
+The Kingdom Suites - Family Suite - Justice Suite	h	1	New York NY
+Kingdom Suites Furniture	o	1	New York NY
+Kingdom Supplements	o	1	Sikeston MO
+Kingdom Surf and Skate	o	1	Melbourne FL
+Kingdom Sweets, Inc	o	1	South Holland IL
+The Kingdom Tacos	d	1	Katy TX
+Kingdom Tech	o	1	Huntington Beach CA
+Kingdom Textbooks	o	1	Tucson AZ
+Kingdom Thread	o	1	Holiday FL
+Kingdom Threadz	o	1	Valdosta GA
+Kingdom Tint	o	1	Carlsbad CA
+Kingdom Tinting LLC	o	1	Las Vegas NV
+Kingdom Tire & Battery	o	1	Austell GA
+Kingdom Tire Pros	o	1	Post TX
+Kingdom Tires	o	1	Takoma Park MD
+Kingdom Tires Complete Auto Care	o	1	North Las Vegas NV
+Kingdom Tire Service	o	1	Montgomery AL
+Kingdom Touch	o	1	Taunton MA
+Kingdom Touch Hair Studios	o	1	Clarksville IN
+Kingdom Tours	v	1	Omaha NE
+Kingdom Towers	h	1	Lubbock TX
+Kingdom Towing	o	1	Peachtree Corners GA
+Kingdom Trailers	o	1	Danville VT
+Kingdom Trailer Sales & Svc	o	1	Lyndonville VT
+Kingdom Trails Nordic Adventure Center	h	1	Lyndonville VT
+Kingdom Training Center	o	1	Radcliff KY
+Kingdom Travel And Tours	v	1	Washington DC
+Kingdom Travel And Tours Corporation	v	1	New York NY
+Kingdom Treasures-Whitney	o	1	Whitney TX
+Kingdom Truck Repair	o	1	Orlando FL
+Kingdom Truck Sales	o	1	Miami Gardens FL
+Kingdom Truck & Trailer Repair	o	1	Sharon PA
+Kingdom United Auto Incorporation	o	1	Lawrenceville GA
+The Kingdom Unlimited	o	1	Anderson IN
+Kingdom Upscale Cutz	o	1	Waterbury CT
+Kingdom Vape	o	1	Vernon CT
+Kingdom Vapor Wholesale	o	1	Butler PA
+Kingdom Vehicles	o	1	Duluth GA
+Kingdom Veterinary Clinic	o	1	Flint TX
+Kingdom Veterinary Hospital	o	1	Shippensburg PA
+Kingdomvisioncutzllc	o	1	Atlanta GA
+Kingdom Vogue Kreole Llc	o	1	Houma LA
+Kingdom Warriors	o	1	Pembroke Pines FL
+Kingdom Wear	o	1	Antelope CA
+Kingdom Wellness	o	1	Tallulah LA
+Kingdom Wellness Massage Therapy	o	1	Sarasota FL
+Kingdom Wellness Penfield	o	1	Rochester NY
+Kingdom Wellness Teas	d	1	Savannah GA
+Kingdom Wine & Spirits帝国酒庄	g	1	Edison NJ
+Kingdom Wings	d	1	Horn Lake MS
+Kingdom Wings with Heavenly Flavors	d	1	Texas City TX
+Kingdom Within Kitchen	d	1	Sioux City IA
+Kingdom Wood Design	o	1	King Of Prussia PA
+Kingdom Woodworking Company	o	1	Lindenhurst NY
+Kingdom Works Service and Repair	o	1	Brogue PA
+Kingdon Dugouts	e	1	Greensburg IN
+King Donkatsu	d	1	Los Angeles CA
+Kingdon kutz and salon	o	1	Douglasville GA
+King Don Motors	o	1	Tampa FL
+Kingdon Poke Llc	d	1	Orlando FL
+Kingdon's Home Center	o	1	Watseka IL
+King Donts in Prospect Kentucky	d	1	Prospect KY
+King donut and deli of Daytona Beach	d	1	Daytona Beach FL
+King Donut AZ	d	1	Mesa AZ
+King Donut & Hong Kong Express	d	1	Los Angeles CA
+King Donuts AZ	d	1	Phoenix AZ
+King Donuts & Coffee	d	1	Bellmead TX
+King Donuts, Llc	d	1	Utica NY
+King Donuts Lyndon	d	1	Lyndon KY
+King Donuts of Charlestown	d	1	Charlestown IN
+King Do Restaurant	d	1	Dorchester MA
+King Doughnut	d	1	Tustin CA
+King Dr	o	1	Daly City CA
+King Dragon 188	d	1	New York NY
+King Dragon Buffet	d	1	Sturgis MI
+King Dragon | Chinese	d	1	Walworth WI
+King Dragon Chinese Food	d	1	La Mesa CA
+King Dragon II	d	1	Philadelphia PA
+King Drive Commons III	h	1	Milwaukee WI
+King Drive station	t	1	Chicago IL
+King Drug Co	p	1	King NC
+King Drug Company	p	1	Samson AL
+King Drug & Home Care	p	1	Morgantown KY
+King D Tobacco And Vape	o	1	Durham NC
+King & Duck	o	1	Scottsdale AZ
+King Duck Chinese BBQ	d	1	Miami FL
+King + Duke	d	1	Atlanta GA
+King Duke's	o	1	Beaverton OR
+King Dynasty	o	1	San Francisco CA
+King Dynasty barber shop	o	1	Lutz FL

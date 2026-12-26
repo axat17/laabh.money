@@ -1,0 +1,3034 @@
+Pizza Pro	d	353	Harrison AR;Louisville KY;Mountain Home AR
+Pizza King	d	192	Muncie IN;Lafayette IN;Anderson IN
+Pizza Plus	d	156	Kingsport TN;Utica NY;Sparks NV
+Pizza Express	d	123	Waterford MI;Denver CO;Pontiac MI
+Pizza Place	d	113	Stephenville TX;New York NY;Philadelphia PA
+Pizza Guys	d	98	Sacramento CA;San Jose CA;Stockton CA
+Pizza Man	d	96	Los Angeles CA;Glendale CA;Sioux Falls SD
+Pizza Palace	d	94	Jacksonville FL;Somerset NJ;Brockton MA
+Pizza House	d	89	Oklahoma City OK;Cicero IN;Las Vegas NV
+Pizza Time	d	74	Bennettsville SC;Federal Way WA;Boca Raton FL
+Pizza Twist	d	72	Sacramento CA;Jersey City NJ;Seattle WA
+Pizza Shack	d	67	Bismarck AR;New York NY;Montgomery TX
+Pizza Stop	d	42	New York NY;Rochester NY;Hogansville GA
+Pizza Joe's	d	42	Youngstown OH;New Castle PA;Andover OH
+Pizza Pan	d	40	Cleveland OH;Columbus OH;Akron OH
+Pizza Bella	d	39	Baytown TX;Palatine IL;Coraopolis PA
+Pizza Depot	d	36	Tulsa OK;Bald Knob AR;North Easton MA
+Pizza Shoppe	d	35	Overland Park KS;Kansas City MO;Olathe KS
+Pizza Pit	d	35	Madison WI;New Albany MS;Fresno CA
+Pizza Pub	d	35	New York NY;Sellersville PA;Portsmouth OH
+Pizza Box	d	34	San Jose CA;Blackwood NJ;Pennsboro WV
+Pizza Chef	d	33	San Angelo TX;Fairport NY;Davenport IA
+Pizza Works	d	33	Fairfield CT;Pawtucket RI;Philadelphia PA
+The Pizza Joint	d	32	El Paso TX;San Francisco CA;Nevada City CA
+Pizza Mia	d	32	Staten Island NY;Phoenix AZ;New York NY
+Pizza City	d	30	New Brunswick NJ;Philadelphia PA;Phillipsburg MO
+Pizza Roma	d	30	Owensboro KY;New York NY;Lake City SC
+The Pizza Shop	d	30	New York NY;Philadelphia PA;Hoboken NJ
+Pizza Villa	d	30	Land O' Lakes FL;Rehoboth Beach DE;Saegertown PA
+The Pizza Press	d	28	Anaheim CA;Orange CA;Pearl City HI
+Pizza Oven	d	27	Canton OH;North Canton OH;Evansville IN
+Pizza Station	d	26	Lima OH;Connell WA;Alma GA
+PizzaRev	d	25	San Diego CA;Sacramento CA;Los Angeles CA
+PizzaForno	d	24	Houston TX;New Orleans LA;Mobile AL
+Pizza Heaven	d	24	Cisco TX;Breckenridge TX;Fyffe AL
+Pizza Studio	d	23	Los Angeles CA;Bronx CO;Littleton CO
+Pizza Barn	d	22	Baldwinville MA;Kernville CA;Franklin IN
+PizzaFire	d	22	Cypress TX;Medina OH;Fairlawn OH
+Pizza Parlor	d	22	Espanola NM;Staten Island NY;Bigfork MN
+Pizza World	d	22	St Louis MO;Florissant MO;Granite City IL
+Pizza Market	d	21	Bakersfield CA;Mascoutah IL;Keene NH
+Pizza Italia	d	20	New York NY;Los Angeles CA;Pittsburgh PA
+Pizza Planet	d	20	Amarillo TX;Katy TX;Lowell MA
+Pizza Town	d	20	Punxsutawney PA;New York NY;Marlboro NY
+Pizza Pizza	d	19	Venice CA;Mt Vernon NY;San Diego CA
+Pizza Zone	d	19	Spring TX;Oklahoma City OK;Harrisburg PA
+Pizza Amore	d	17	Escondido CA;Zebulon NC;Altamont NY
+Pizza Bar	d	17	Kansas City MO;Philadelphia PA;Newport Beach CA
+Pizza Corner	d	16	Cliffside Park NJ;Wallace NC;New Britain CT
+Pizza Land	d	17	Oklahoma City OK;Savoy IL;Costa Mesa CA
+Pizzarama	d	17	Douglas AZ;Buckley MI;New York NY
+Pizza Rustica	d	17	Miami Beach FL;Columbus OH;West Hollywood CA
+Pizza Street	d	17	Independence MO;Evans CO;O Fallon MO
+Pizza Pipeline	d	16	Spokane WA;Pullman WA;Spokane Valley WA
+Pizza & More	d	15	Winchester VA;Claflin KS;Grand Junction CO
+Pizza Paradise	d	15	Boynton Beach FL;Gladewater TX;New York NY
+Pizza Pie Cafe	d	15	Provo UT;Orem UT;Rexburg ID
+The Pizza Company	d	13	Pittsburgh PA;Belle Vernon PA;West Mifflin PA
+Pizza Den	d	14	Salem VA;Pocahontas AR;Princeton NJ
+Pizza Pie	d	14	Butler PA;Half Moon Bay CA;Center Twp PA
+Pizza Village	d	14	Lafayette LA;Burlington NJ;Whiteville NC
+Pizza 9	d	13	Albuquerque NM;Moriarty NM;Santa Fe NM
+Pizza Connection	d	13	Lumber City GA;Lahaina HI;Nickerson KS
+Pizza Fusion	d	13	San Luis Obispo CA;Monroeville PA;Weston FL
+Pizza Loca	d	13	Los Angeles CA;Baldwin Park CA;Azusa CA
+Pizza Pro's	d	13	El Paso TX;Altoona PA;Killeen TX
+Pizza To Go	d	13	Marengo OH;Jersey Shore PA;Bridgeton NJ
+Pizza Mania	d	12	Orlando FL;Miami FL;Yonkers NY
+Pizza One	d	12	Sparta NJ;Wayne NJ;Livonia MI
+The Pizza Spot	d	12	Plymouth MI;Mableton GA;Jellico TN
+Pizza Boy	d	11	Ocean City MD;East Wareham MA;Plano TX
+Pizza Cafe	d	11	New York NY;McDonough GA;Hicksville NY
+Pizza Kitchen	d	11	Dearborn MI;Las Vegas NV;Rosemead CA
+Pizza Pazza	d	11	Miami FL;Farmers Branch TX;Haddonfield NJ
+Pizza Plaza	d	11	Sioux City IA;New York NY;Yonkers NY
+Pizza Garden	d	10	Manitowoc WI;Pitman NJ;Lompoc CA
+Pizza Junction	d	10	Olla LA;Huntington IN;Elkins AR
+Pizza Lovers	d	10	Kissimmee FL;Saugus MA;Chelsea MA
+Pizza Ria	d	10	Chicago IL;Ford City PA;Melrose Park IL
+Pizzas By Marchelloni	d	10	Fairbury IL;Crest Hill IL;Hermitage PA
+Pizza Xpress	d	10	Redlands CA;Selma NC;Vista CA
+Pizzazz	d	5	San Antonio TX;Salisbury MD;Norwood MA
+Pizzazz	o	5	Tupelo MS;Dover DE;Menominee MI
+Pizza Boys	d	8	Bristol PA;Riverdale NJ;Sandusky OH
+Pizza Co	d	9	Oxnard CA;Lees Summit MO;Southgate MI
+Pizza Cottage	d	9	Lancaster OH;Zanesville OH;Newark OH
+The Pizza Guy	d	9	Studio City CA;Wales WI;Agawam MA
+Pizza K	d	9	Duluth GA;Lilburn GA;Marietta GA
+Pizza Machine	d	9	Imlay City MI;Gwinn MI;Cookeville TN
+Pizza Man Pizza	d	9	Detroit MI;Stacy MN;Cottage Grove MN
+Pizza Milano	d	9	Pittsburgh PA;Bellevue PA;Arlington VA
+Pizza N Pasta	d	9	Rosemount MN;Eagan MN;Burnsville MN
+Pizzaoki	d	9	San Francisco CA;Los Angeles CA;La Mesa CA
+Pizza Perfect	d	9	Nashville TN;Montgomery AL;Kalamazoo MI
+Pizza Shuttle	d	9	Norman OK;Milwaukee WI;Lawrence KS
+Pizza Bros	d	8	Iowa City IA;Sandusky OH;Visalia CA
+Pizza Club	d	8	Sacramento CA;La Habra CA;Garfield NJ
+Pizza Cucina	d	8	Elgin IL;Westbury NY;Montville Twp NJ
+Pizza Delight	d	8	Philadelphia PA;Gaithersburg MD;Miami FL
+Pizza Dude	d	8	Beaver Falls PA;Apex NC;Port Orange FL
+Pizza Etc	d	8	Santa Fe NM;Philip SD;Brighton MA
+Pizza Gallery	d	8	Terre Haute IN;Bloomington MN;Santa Fe NM
+Pizza Grill	d	8	San Jose CA;Hastings-on-Hudson NY;Guttenberg NJ
+PizzaMan Dan's	d	8	Oxnard CA;Ventura CA;Port Hueneme CA
+Pizza Mart	d	8	Washington DC;Brentwood MD;Marysville WA
+Pizza Mill	d	8	Limerick ME;Holton MI;Ketchikan AK
+Pizza on Main	d	8	East Hampton CT;Bradley Beach NJ;Texarkana TX
+Pizza Party	d	8	San Bernardino CA;Lauderhill FL;New York NY
+Pizza Pete's	d	8	Poughkeepsie NY;Iron Mountain MI;Cudahy WI
+Pizza 101	d	7	Sugar Land TX;Fontana CA;Columbus Grove OH
+Pizza 3.14	d	7	Cambridge City IN;Boulder CO;Kennesaw GA
+Pizza Alley	d	7	Mechanicsburg OH;Denver CO;Columbus OH
+Pizza Antica	d	7	Mill Valley CA;Granite Bay CA;San Jose CA
+Pizza Artista	d	7	Lake Charles LA;Groves TX;Clarksville TN
+Pizza Bistro	d	7	Fort Worth TX;Pearl River NY;West Mifflin PA
+Pizza Brothers	d	7	Pikesville MD;Chico CA;Lake Hiawatha NJ
+Pizza Corral	d	7	Elgin OK;Trempealeau WI;Poynette WI
+Pizza Di Roma	d	7	Cincinnati OH;Madison WI;North Hollywood CA
+Pizza D'Oro	d	7	Washington DC;Paterson NJ;Costa Mesa CA
+Pizza Edge	d	7	Kayenta AZ;Chinle AZ;Tuba City AZ
+Pizza Haus	d	7	Batesville IN;Williamsburg IA;Westphalia MO
+Pizza Lucé	d	7	St Paul MN;Eden Prairie MN;Hopkins MN
+Pizza Masters	d	7	Aliquippa PA;Shrewsbury MA;Kalamazoo MI
+Pizzano's	d	7	Westerville OH;Columbus OH;Dublin OH
+Pizza Now	d	7	Albany OR;Euclid OH;Aurora IL
+Pizza Pasta	d	7	Newark NJ;Piscataway NJ;Hempstead NY
+Pizza Pi	d	7	East Lansing MI;Fraser MI;Delmar MD
+Pizza Point	d	7	Philadelphia PA;Bayard NE;North Judson IN
+Pizza Post	d	7	Oxford MA;Gastonia NC;Sloan IA
+Pizzaroni	d	7	Bell Gardens CA;Bloomsburg PA;Vienna VA
+Pizza Supreme	d	7	Garden City NY;Philadelphia PA;Williamsville NY
+Pizza Time Theatre	d	7	Pico Rivera CA;Ventura CA;Manchester NH
+Pizza Vino	d	7	High Point NC;Santa Clara CA;Chicago IL
+Pizza Way	d	7	Anderson SC;Garland TX;Redford MI
+Pizza Bogo	d	6	University Heights OH;Barberton OH;North Olmsted OH
+Pizza Boss	d	6	Ocean City MD;Philadelphia PA;Venice FL
+Pizza Castle	d	6	Hickory Hills IL;Phoenix AZ;Albuquerque NM
+Pizza Cat	d	6	Toledo OH;Oak Park MI;Madison Heights MI
+Pizza Cucinova	d	6	Westerville OH;Cincinnati OH;Cypress TX
+Pizza Days	d	6	Quincy MA;Burlington MA;Miami Beach FL
+Pizza Hotline	d	6	Jackson MI;Lincolnton NC;La Plata MD
+Pizzalicious	d	6	San Francisco CA;Las Vegas NV;Mathis TX
+Pizzano's Pizza	d	6	Tucson AZ;Lake Wales FL;Holmes Beach FL
+Pizza Nostra	d	6	Miami FL;Santa Paula CA;Totowa NJ
+Pizza Outlet	d	6	Pittsburgh PA;Beaver Falls PA;Swissvale PA
+Pizza Pantry	d	6	Spencer IN;Corfu NY;Darlington WI
+Pizza Peddler	d	6	West Chester PA;Midway GA;Corvallis OR
+Pizza Pizzazz	d	6	Shrub Oak NY;Killingly CT;Yuba City CA
+Pizza Ranchini	d	6	Bryan TX;Frederick OK;Mc Kees Rocks PA
+Pizza Rio	d	6	Hillsboro OR;Canonsburg PA;Salida CO
+Pizza Warehouse	d	6	Philadelphia PA;Paducah KY;West Mifflin PA
+Pizza 2 Go	d	5	Longwood FL;New York NY;Baltimore MD
+Pizza Buffet	d	5	Anderson SC;Gastonia NC;Phoenix AZ
+Pizza By The Slice	d	5	San Francisco CA;Venice CA;Branson MO
+Pizza Cellar	d	5	Rockaway Beach MO;Princeton IL;Osceola WI
+Pizza D'Amore	d	5	Brooklyn NY;Jackson NJ;Stanton CA
+Pizza Di Napoli	d	5	Sunrise FL;Brighton MA;Brooklyn NY
+Pizza For U	d	5	Joliet IL;Shorewood IL;Manhattan IL
+Pizza Gourmet	d	5	Plymouth MI;Metairie LA;Hampden ME
+The Pizza Grille	d	5	Providence RI;Carlisle PA;Mystic CT
+Pizza Hub	d	5	Stone Park IL;Winter Haven FL;Baltimore MD
+Pizza Lounge	d	5	Laguna Niguel CA;Pasadena TX;Dallas TX
+Pizza Napoli	d	5	New York NY;Westchester CA;Tampa FL
+Pizzano's Pizza & Grinderz	d	5	Davenport FL;Sebring FL;Leesburg FL
+Pizza N Stuff	d	5	Westfield PA;Springfield OH;La Verne CA
+Pizza Palooza	d	5	Hershey PA;Secaucus NJ;Wilmington VT
+PizzaPapalis	d	5	Bloomfield Hills MI;Rochester Hills MI;Detroit MI
+Pizza Plus Inc	d	5	Honaker VA;Hartford CT;Sparks NV
+Pizza Pronto	d	5	La Jolla CA;San Diego CA;Columbus GA
+Pizza Queen	d	5	Carlisle PA;Bloomington IN;Providence RI
+Pizza Quick	d	5	Tallahassee FL;Valdosta GA;Tifton GA
+Pizzarella	d	5	Carrollton TX;Deerfield Beach FL;Hollywood FL
+Pizza Rita	d	5	Spokane WA;Spokane Valley WA;Ellensburg WA
+Pizza Shoppe & Pub	d	5	Lee's Summit MO;Independence MO;Mission KS
+Pizza Star	d	5	Martinsburg PA;Peoria AZ;Saugerties NY
+Pizzaville	d	5	Avon IN;Indianapolis IN;Fond du Lac WI
+Pizzawala's	d	5	Las Vegas NV;Canton MI;Des Plaines IL
+Pizzazz Hair Design	o	5	Wellington FL;Anchorage AK;West Palm Beach FL
+Pizza 151	d	4	North Chili NY;Lancaster NY;Batavia NY
+Pizza 2000	d	4	Harrison NY;Newark NJ;Fort Myers FL
+Pizza A Go Go	d	4	Rio Vista CA;Portland OR;St Louis MO
+Pizza Baron	d	4	Reno NV;Great Falls MT;Sparks NV
+Pizza Boyz	d	4	Oakland CA;Citrus Heights CA;Palatka FL
+Pizza Burg	d	4	Centerburg OH;Johnstown OH;Mt Gilead OH
+Pizza Capri	d	4	Chicago IL;Mc Donald PA;Woodstock GA
+Pizza Center	d	4	Winthrop MA;Orange NJ;Philadelphia PA
+Pizza Chicago	d	4	Palo Alto CA;San Mateo CA;San Francisco CA
+Pizza Choice	d	4	Springfield MA;Glen Burnie MD;Hamden CT
+Pizza Classics	d	4	San Antonio TX;Austin TX;Kyle TX
+Pizza Deli	d	4	New York NY;Kamas UT;Atlanta GA
+Pizza De Roma	d	4	Myrtle Beach SC;Las Vegas NV;West Palm Beach FL
+Pizza Empire	d	4	New Haven CT;Burlington NJ;Federalsburg MD
+Pizza Extreme	d	4	Madison WI;Kissimmee FL;Fitchburg WI
+Pizza for Less	d	4	Springhill LA;Batesville AR;Paragould AR
+Pizza Fresca	d	4	Fulton MD;Columbus OH;Chicago IL
+Pizza Galley	d	4	Vermilion OH;Richmond IL;Wasilla AK
+Pizza Grande	d	4	Redlands CA;Warren MI;National City CA
+Pizza Haven	d	4	Morehead KY;Rindge NH;New York NY
+Pizza King Indiana	d	4	Middletown IN;Selma IN;Fort Wayne IN
+The Pizza Kings	d	4	Beaver Dam KY;East Meadow NY;Las Vegas NV
+Pizza Lab	d	4	Lawrence Twp NJ;Central City SD;Fort Myers FL
+Pizza Love	d	3	Houston TX;Atlanta GA;Wyckoff NJ
+Pizza Magia	d	4	Indianapolis IN;Jacksonville NC;Muncie IN
+Pizza Mambo	d	4	Ocean City MD;Douglas MI;West Palm Beach FL
+Pizza Maria	d	4	San Jose CA;Flushing NY;Brockton MA
+Pizza Master	d	4	Brownsville TX;Baltimore MD;Wethersfield CT
+Pizza Movers	d	4	Baltimore MD;Takoma Park MD;Seat Pleasant MD
+Pizzana	d	4	Los Angeles CA;Dallas TX;Houston TX
+Pizza N More	d	4	Carlisle AR;Salyersville KY;Mt Olivet KY
+Pizza Palermo	d	4	Turtle Creek PA;Pittsburgh PA;Penn Hills PA
+Pizza Paradiso	d	4	Northampton MA;Orlando FL;Canton GA
+Pizza Pie On The Fly	d	4	Watford City ND;Odessa MO;New Town ND
+Pizza Pino	d	4	Baltimore MD;Ann Arbor MI;San Francisco CA
+Pizza & Pints	d	4	Redwood City CA;Davis CA;Raleigh NC
+Pizza Pirates	d	4	Ontario CA;Jurupa Valley CA;Pomona CA
+Pizza Port	d	4	San Diego CA;Jamul CA;Wagoner OK
+Pizza Professional	d	4	Springtown TX;Dequincy LA;Coral Springs FL
+Pizza Ranch FunZone Arcade	e	3	Casper WY;Lisbon WI;Boone IA
+Pizza Ranch FunZone Arcade	d	1	Bettendorf IA
+Pizza Republic	d	4	San Luis Obispo CA;Hoboken NJ;Henrico VA
+Pizza Royal	d	4	Rancho Cucamonga CA;San Francisco CA;Springfield MA
+Pizza Square	d	4	Eastpointe MI;Andover MN;Houston TX
+The Pizza Stone	d	4	Golden CO;Roseville CA;McAlpin FL
+The Pizza Store	d	4	Philadelphia PA;Placentia CA;Dierks AR
+Pizza Tower	d	4	Sewell NJ;Cincinnati OH;Weehawken Township NJ
+Pizza Town USA	d	4	Spencer IN;Elmwood Park NJ;Oceanside CA
+Pizzaville USA	d	4	Youngsville LA;Carencro LA;Lafayette LA
+Pizza Wagon	d	4	Framingham MA;Redstone Twp PA;Mt Sterling IL
+Pizza West	d	4	Shawnee KS;La Vista NE;Omaha NE
+Pizza & Wings	d	4	Fremont CA;West Babylon NY;Ward AL
+Pizzazz Pizza	d	3	Corolla NC;Cleveland OH;Duck NC
+Pizzazz Pizza	h	1	Pearland TX
+Pizza Al's	d	3	Morgantown WV;Canonsburg PA;Granville WV
+Pizza Americana	d	3	Willow Springs MO;San Francisco CA;Heidelberg PA
+Pizza and Beyond	d	3	Locust NC;Brooklyn NY;Midland NC
+Pizza And More	d	3	Houston TX;Rapid City SD;Charlotte NC
+Pizza And Then Some	d	3	Easley SC;Greenville SC;Belton SC
+Pizza at the Cove	d	3	Sevierville TN;Shady Cove OR;Pigeon Forge TN
+Pizza Bell	d	3	Brooklyn NY;Elk Grove CA;Sacramento CA
+Pizza Bene	d	3	Wayne NJ;Princeton NJ;Bristol NH
+Pizza Bob's	d	3	Tonawanda NY;Bakersfield CA;Ann Arbor MI
+Pizza Bolli	d	3	Remington VA;Fredericksburg VA;Charlottesville VA
+Pizza Brava	d	3	Seattle WA;Snohomish WA;Lilburn GA
+Pizza Burgh	d	3	Munhall PA;Pittsburgh PA;McKeesport PA
+Pizza By Marco	d	3	Dallas TX;Carrollton TX;The Woodlands TX
+Pizza by the Chef	d	3	Hollister MO;Kimberling City MO;Branson West MO
+The Pizza Cart	d	3	Bend OR;Temple City CA;Cedar City UT
+Pizza Cave	d	3	Dripping Springs TX;Jacksonville FL;Teaneck NJ
+Pizza Central	d	3	Milaca MN;Albany NY;Winter Haven FL
+Pizza Chalet	d	3	Perris CA;Covina CA;Auburn CA
+Pizza Chief	d	3	Ventura CA;Oxnard CA;Strongsville OH
+Pizza City & Subs	d	3	Winston-Salem NC;New Bloomfield PA;Landisburg PA
+Pizza Como USA	d	3	Mahoning Twp PA;Temple PA;Lehighton PA
+Pizza Crust	d	3	Brooklyn NY;Buffalo NY;Somerville MA
+Pizza Cutter	d	3	Avon Lake OH;North Fort Myers FL;Northville MI
+Pizza D	d	3	Port Richey FL;Bath NY;Salem AL
+Pizza Daddy	d	3	Hollywood FL;New York NY;Cedar Rapids IA
+Pizza Done Right	d	3	Fargo ND;Cullman AL;Pleasant View TN
+Pizza E Birra	d	3	Middletown NY;San Diego CA;Poughkeepsie NY
+Pizza E Vino	d	3	Rio Rico AZ;Rancho Sta Marg CA;Plymouth MI
+Pizza Express & More	d	3	Scranton PA;Ulysses KY;Haverhill MA
+Pizza Fiesta	d	3	New Orleans LA;Berkeley CA;Pittsburgh PA
+Pizza Fino	d	3	Houston TX;Katy TX;Cypress TX
+Pizza Forte	d	2	Las Vegas NV;Chicago IL
+Pizza Forte	o	1	Henderson NV
+Pizza Forum	d	3	Kendallville IN;Fort Wayne IN;Auburn IN
+Pizza Fresh	d	3	Makawao HI;Essex MD;Philadelphia PA
+Pizza & Gyro Express	d	3	Irwin PA;Tampa FL;McKeesport PA
+Pizza Harbour	d	3	Sheridan IN;Noblesville IN;Atlanta IN
+Pizzaiola	d	3	Oceanside NY;Babylon NY;Leola PA
+Pizzaioli	d	3	Chanhassen MN;Chino CA;New York NY
+Pizzaiolo's	d	3	Magnolia TX;Tomball TX;Brenham TX
+Pizza Italiano	d	3	Woodridge IL;Greensburg PA;Flintstone GA
+Pizza Jerks	d	3	Killington VT;Glens Falls NY;Lake George NY
+Pizza Lino	d	3	Lyndhurst NJ;Riviera Beach FL;Chicopee MA
+Pizza Louie's	d	3	Connellsville PA;Lemont Furnace PA;Uniontown PA
+Pizza Luca	d	3	Elmsford NY;Yorktown Heights NY;Staunton VA
+Pizza Man He Delivers	d	3	Culver City CA;Lakewood CA;Los Angeles CA
+Pizza Marsala	d	3	Irwin PA;Greensburg PA;Monroeville PA
+Pizza Max	d	3	Houston TX;Allentown PA;Jonesboro AR
+Pizza Me	d	3	Toledo OR;Memphis TN;Scottsdale AZ
+PizzaMex	d	3	Bridgeport CT;Spring TX;Mesa AZ
+Pizza Mizza	d	3	Brooklyn NY;Santa Barbara CA;Encino CA
+Pizza Near Me	d	3	Plano TX;Brookhaven NY;Coeymans NY
+Pizzanini	d	3	New York NY;Ferndale WA;Marlborough MA
+Pizza Odyssey	d	3	Drexel Hill PA;Mulberry FL;Lakeland FL
+Pizza On The Run	d	3	Brooklyn NY;Cody WY;Dillon CO
+Pizza On Wheels	d	3	Tybee Island GA;San Gabriel CA;Lakewood NJ
+Pizza Palace Cafe	d	3	Snohomish WA;Jackson Heights NY;Forest Hills NY
+Pizza Palace Restaurant	d	3	Burien WA;Lake Worth FL;Vernon Rockville CT
+Pizza & Pasta House	d	3	Vero Beach FL;Warminster PA;Hatboro PA
+Pizza Patch	d	3	Lepanto AR;Butler OH;Kincheloe MI
+Pizza Patio	d	3	Flagstaff AZ;Fremont CA;Alamogordo NM
+Pizza Paul's	d	3	Lakeville NY;Geneseo NY;Pittsburgh PA
+Pizza Peel	d	3	Cathedral City CA;Berlin MD;Lacon IL
+Pizza Perfection	d	3	Bakersfield CA;Pullman WA;Moscow ID
+Pizza Pete	d	3	Brookville IN;Griffith IN;Orland Park IL
+Pizza Pie-er	d	3	Boston MA;Providence RI;Cambridge MA
+Pizza Pirate	d	3	Benicia CA;Parlier CA;Middleboro MA
+The Pizza Plant	d	3	Pasadena CA;Williamsville NY;Van Nuys CA
+Pizza Primo	d	3	Temperance MI;Redwood City CA;Cumming GA
+The Pizza Prof	d	3	Los Angeles CA;Marina Del Rey CA;Manhattan Beach CA
+Pizza Project	d	3	Owensboro KY;Miami FL;Boston MA
+Pizza Rock	d	3	Las Vegas NV;Brandon FL;Henderson NV
+Pizza Romano	d	3	San Tan Valley AZ;Pittsburgh PA;Mesa AZ
+Pizza Roto	d	3	Madison OH;Highland Heights OH;Geneva OH
+Pizza Sam's	d	3	Battle Creek MI;Midland MI;Newport News VA
+Pizza Shack 2	d	3	Rochester NY;North Chili NY;East Chicago IN
+Pizza Shark	d	3	Minneapolis MN;Chatham MA;Dennis MA
+The Pizza Slice	d	3	Key Largo FL;Slatyfork WV;Miami FL
+Pizzasmith	d	3	Tigard OR;West Sacramento CA;Lititz PA
+Pizzatalia	d	3	Herndon VA;San Diego CA;Boston MA
+Pizza Tascio	d	3	Mission KS;Saint Joseph MO;Olathe KS
+Pizza Tonight	d	3	Harned KY;Hardinsburg KY;The Woodlands TX
+Pizza University	d	3	West Chester PA;Newark DE;Glassboro NJ
+Pizza USA	d	3	Dresden TN;Bellflower CA;Cordova TN
+Pizzava	d	3	Reno NV;Carson City NV;Sparks NV
+Pizza Valley	d	3	Gainesville GA;East Point GA;Bridgeport CT
+Pizza Vibes	d	3	The Colony TX;McKinney TX;Barboursville WV
+Pizza Village Cafe	d	3	Phillipsburg NJ;Newark NJ;Belleville NJ
+Pizza Vita	d	3	Jersey City NJ;Summit NJ;Westerly RI
+Pizza Vito	d	3	Gainesville FL;Alpharetta GA;Kissimmee FL
+PizzaVola	d	3	Melbourne FL;Cocoa Beach FL;Indian Harbour Beach FL
+PizzaVola Express	d	3	Rockledge FL;Charleston SC;Riverview FL
+Pizza & Wings Express	d	3	Chandler AZ;Mesa AZ;Queen Creek AZ
+Pizza Wings & Things	d	3	Monticello GA;Barker NY;Portsmouth VA
+Pizza X	d	3	Bloomington IN;Bedford IN;Anaheim CA
+Pizzayolo	d	2	Orlando FL;Fresno CA
+Pizzayolo	g	1	San Diego CA
+Pizzazio's	d	3	Seville OH;Creston OH;Medina OH
+Pizzaz Pizza	d	3	Syracuse NY;Woodlyn PA;Kitty Hawk NC
+Pizzazz Hair Salon	o	3	Mandeville LA;Albany OR;Oak Park IL
+Pizza #1	o	1	San Jose CA
+Pizza #1	d	1	Stroudsburg PA
+Pizza 17	d	2	Holden MA;Carlstadt NJ
+Pizza 1 & Subs 2	d	2	Marstons Mills MA;East Falmouth MA
+Pizza 22	d	2	Pawling NY;Escondido CA
+Pizza 239	d	2	Naples FL;Marco Island FL
+Pizza 24	d	2	Boston MA;Los Angeles CA
+Pizza 360	d	2	Ashburn VA;Tuttle OK
+Pizza 4 Less	d	2	Fairbanks AK;Malvern AR
+pizza 4 you	d	2	Bunnell FL;Spring TX
+Pizza 54	d	2	Peachtree City GA;Tularosa NM
+Pizza 7	d	2	Los Angeles CA;Saratoga Springs NY
+Pizza 8	d	2	Whittier CA;Los Angeles CA
+Pizza 90	d	2	Sherman Oaks CA;Riverside CA
+Pizza A' Fetta	d	2	Seaside OR;Cannon Beach OR
+Pizza Al Bacio	d	2	New Salem PA;York PA
+Pizza Al Forno	d	2	Los Angeles CA;Philadelphia PA
+Pizza Alla Pala	d	2	Santa Clara CA;Chicago IL
+Pizza America	d	2	Jamestown TN;Waverly MN
+Pizza A Metro	d	2	Gilbert AZ;Phoenix AZ
+Pizza and Wings	d	2	Trumann AR;Earlimart CA
+Pizza Autentica	d	2	Arlington VA;College Park MD
+Pizza Baby	d	2	Charlotte NC;North Las Vegas NV
+The Pizza Bakery	d	2	Newport Beach CA;Horton KS
+Pizza Bandit	d	2	Los Angeles CA;Denver CO
+Pizza Barbone	d	2	Hyannis MA;Cotuit MA
+Pizza Barn Inc	d	2	Mehoopany PA;Pioneer OH
+Pizza Beat	d	2	Briarcliff Manor NY;Yonkers NY
+Pizza Beer and Wings	d	2	Pomona CA;Los Angeles CA
+Pizza Bella's	d	2	Chicago IL;Akron NY
+Pizza Best	d	2	Kissimmee FL;Johnston RI
+Pizza Bhavan	d	2	Sunnyvale CA;San Jose CA
+Pizzability	d	2	Denver CO;Englewood CO
+Pizza Bite	d	2	Lake Forest CA;Brooklyn NY
+Pizza Blast	d	2	Salida CA;Greeley CO
+Pizzabolla	d	1	New York NY
+Pizzabolla	o	1	New York NY
+Pizza Bonez	d	2	Jacksonville NC;Salem UT
+Pizza Bono	d	2	King George VA;Plattsburgh NY
+Pizza Booyah	d	2	Willoughby OH;Willoughby Hills OH
+Pizza Boulevard	d	2	Altoona PA;Palo Alto CA
+The Pizza Box & Hoagie Shop	d	2	Dover PA;Manchester PA
+Pizza Boy Pizza	d	2	Lake City FL;Old River-Winfree TX
+Pizza & Brew	d	2	Oakland Park FL;Coral Springs FL
+Pizza Bruno	d	2	Orlando FL;Brooklyn NY
+Pizza By Alex	d	2	Chicago IL;Biddeford ME
+Pizza by Design	d	2	Abilene TX;Weymouth MA
+Pizza By Geneo	d	2	Harvey IL;Calumet City IL
+Pizza By Paras	d	2	York ME;Wells ME
+Pizza by Robert	d	2	Westlake OH;Sheffield Village OH
+Pizza By The Bay	d	2	Brooklyn NY;Myrtle Point OR
+Pizza By The Guy	d	2	Owensboro KY;Philpot KY
+Pizza by The Pound	d	2	Calvert City KY;Paducah KY
+Pizza by the Sea	d	2	Santa Rosa Beach FL;Inlet Beach FL
+Pizzacake	d	2	New Orleans LA;Chicago IL
+Pizza Casa	d	2	West New York NJ;Avella PA
+Pizza Chef Gourmet Pizza	d	2	Sunrise FL;Hamilton OH
+Pizza & Chicken Love Letter	d	2	Sacramento CA;Artesia CA
+Pizza Chop	d	2	Bronx NY;Chicopee MA
+Pizza Classica	d	2	New York NY;Flushing NY
+Pizzaco Llc	d	2	Des Moines IA;Bluffton SC
+Pizza Collective	d	2	New York NY;Reno NV
+Pizza Como	d	2	Hamburg PA;Clinton NJ
+Pizza Cravings	d	2	Burien WA;Seattle WA
+Pizza Crek	d	2	Los Angeles CA;Oakland Park FL
+Pizza Cubana	d	2	Miami FL;Hialeah FL
+The Pizza Cutters	d	2	Syracuse NY;Salina NY
+Pizza D'Action	d	2	Little Rock AR;Holyoke MA
+Pizza Day	d	2	Austin TX;Stockbridge GA
+Pizza Degree	d	2	Waterville ME;Augusta ME
+Pizza DeLeon	d	2	De Leon Springs FL;Fitchburg MA
+Pizza D'Light	d	2	North Bay Village FL;Miami Beach FL
+Pizza Dog	g	1	Las Vegas NV
+Pizza Dog	d	1	Houston TX
+Pizza Dudes	d	2	Renton WA;Anaheim CA
+Pizza Ed	d	2	Guntersville AL;Hartselle AL
+Pizza Enterprises, Inc	d	2	El Cajon CA;Wilson NC
+Pizza Face	d	2	Norwich CT;Maplewood NJ
+Pizza Farm	d	2	Rockmart GA;Tallapoosa GA
+Pizzafarro's	d	2	Scottsdale AZ;Carefree AZ
+Pizza Fast	d	2	La Habra CA;Olney IL
+Pizza Fiore	d	2	Miami Beach FL;Miami FL
+Pizza Five85	d	2	Los Angeles CA;Chandler AZ
+Pizza Friendly Pizza	d	2	New York NY;Chicago IL
+Pizza Fuego	d	2	Corona CA;San Bernardino CA
+Pizza Getti	d	2	Dallas TX;Nevada TX
+Pizza Ghetti	d	2	Astoria NY;Pearsall TX
+Pizza Girl	d	2	Onalaska WA;West Hollywood CA
+Pizza Girl Llc	d	2	Akron OH;Danville IL
+Pizza Glen	d	2	Glenwood NY;Clinton MO
+Pizza Go	d	2	Los Angeles CA;Stockton CA
+The Pizza Guys Llc	d	2	Vero Beach FL;Martinez GA
+Pizza Harbor	d	2	Baltimore MD;Seaside OR
+Pizza House & Family Restaurant	d	2	Milford PA;Harrisville WV
+Pizza House West	d	2	Bellevue OH;Sandusky OH
+Pizza Hut Of Columbus Inc	d	2	Miami OK;Columbus KS
+Pizza Inc	d	2	Midwest City OK;Plano TX
+Pizza in the Square	d	2	Darien Center NY;Yonkers NY
+Pizzaiolo	d	2	Portland ME;Oakland CA
+Pizzaiolo Gourmet Eatery	d	2	Commack NY;Oakdale NY
+Pizza Italian	d	2	New York NY;Jacksonville FL
+Pizza J	d	2	Mableton GA;Providence RI
+Pizza John's	d	2	Essex MD;Derby KS
+Pizza Joint Llc	d	2	Lafayette LA;Jonesboro AR
+Pizza Jones	d	2	Louisville KY;Los Angeles CA
+Pizza Kaiju	d	2	National City CA;San Diego CA
+Pizza Karma	d	2	Eden Prairie MN;Minneapolis MN
+Pizza Kingdom	d	2	Lowell MA;College Park MD
+Pizza Knight	d	2	Johnstown PA;Hackensack NJ
+Pizza Kraft	d	2	Overland Park KS;Lomita CA
+Pizza LaBella	d	2	Pittsburgh PA;Allison Park PA
+Pizza La Nova	d	2	Philadelphia PA;San Luis Obispo CA
+Pizza Latina	d	2	Miami FL;Oklahoma City OK
+Pizza Leon	d	2	Austin TX;Kyle TX
+Pizzalina	d	2	Walnut Creek CA;East Brunswick NJ
+Pizza L'Oven	d	2	Hanover Twp PA;Exeter PA
+Pizza Lovers Bistro	d	2	Plantation FL;Weston FL
+Pizza Luna	d	2	Tucson AZ;New Orleans LA
+Pizza Lupo	d	2	Pittsburgh PA;Louisville KY
+Pizza Makers	d	2	Springfield MA;Country Club Hills IL
+Pizza Man Restaurant	d	2	Baltimore MD;Columbia MD
+Pizza Man's Pizza	d	2	Johnstown PA;New Castle PA
+Pizza Maru	d	2	Flushing NY;Palisades Park NJ
+Pizza Marvelous	d	2	Hamtramck MI;Novi MI
+PizzAmerica	d	2	Raleigh NC;Fall River MA
+Pizza Mia Gourmet	d	2	Sweetwater FL;Miami FL
+Pizza Mia Inc	d	2	Bridgeport CT;Colorado Springs CO
+Pizza Mike's Pizzeria	d	2	Chaplin CT;Storrs CT
+Pizza Mill & Sub Factory	d	2	Hobbs NM;Alamogordo NM
+Pizza MODA	d	2	Berkeley CA;Pompano Beach FL
+Pizza Moon	d	2	Los Angeles CA;Orlando FL
+Pizza My Dear	d	2	San Jose CA;Las Vegas NV
+Pizza My Way	d	2	Pacific Grove CA;Seaside CA
+Pizza Nation	d	2	Emeryville CA;Las Vegas NV
+Pizza Network	d	2	Oakdale NY;Hollywood FL
+Pizzania House	d	2	Cranberry Twp PA;Connellsville PA
+Pizzanista!	d	2	Long Beach CA;Los Angeles CA
+Pizza N Motion	d	2	Blanchester OH;Springboro OH
+Pizza Nomad	d	2	Amarillo TX;West Warwick RI
+Pizza Nook	d	2	Ballston Spa NY;Milton NH
+Pizza Nosh	d	2	Agoura Hills CA;Brooklyn NY
+Pizza Now - Hanover Park	d	2	Streamwood IL;Hanover Park IL
+Pizza Oasis	d	2	Portland OR;Brownsville OR
+Pizza On 5th	d	2	Naples FL;San Diego CA
+Pizza On Broadway	d	2	Hardesty OK;Hooker OK
+Pizza On Earth	d	2	Wisconsin Dells WI;Charlotte VT
+Pizza on the 9	d	2	Jackson NJ;Lakewood NJ
+Pizza On The Edge	d	2	Edgewater NJ;Hackensack NJ
+Pizza Paesano	d	2	Seattle WA;Royal Oak MI
+Pizza Pal	d	2	San Diego CA;Thomaston CT
+Pizza Palazzo	d	2	Oak Park IL;Las Cruces NM
+Pizza Park	d	2	Massapequa Park NY;New York NY
+The Pizza Parlour	d	2	Montvale NJ;Alma AR
+Pizza & Pasta Factory	d	2	Marlboro NJ;Port Monmouth NJ
+Pizza & Pasta Villa	d	2	Pittsburgh PA;Denver CO
+Pizza Pazzo	d	2	Sammamish WA;Mt Pleasant SC
+Pizza Peddler Deli	d	2	Wellesley MA;Natick MA
+Pizza Peddlers	d	2	Noble OK;Lapeer MI
+Pizza People	d	2	Saint Paul MN;Phoenix AZ
+Pizza Perfect Italian Restaurant and Delivery	d	2	Centerfield UT;Centerville UT
+Pizza Perfect On Main	d	2	Marion VA;Hillsville VA
+Pizza Pie Eatery	d	2	Woodland Hills CA;Glendale CA
+Pizza PieRos	d	2	Belton TX;Georgetown TX
+Pizza Pie-Zazz	d	2	Heber Springs AR;Wynne AR
+The Pizza Pitt	d	2	Atlanta GA;Vinalhaven ME
+Pizza Pizazz	d	2	Federal Way WA;Lakewood WA
+Pizza Pizza Etc	d	2	Reisterstown MD;Baltimore MD
+Pizza Platter	d	2	Excelsior MN;Berwyn IL
+Pizza Ponte	d	2	Lake Buena Vista FL;Oakland CA
+Pizza Prada	d	2	Jacksonville FL;San Francisco CA
+Pizza Presto	d	2	Milwaukee WI;Cupertino CA
+Pizza Prima	d	2	Mashpee MA;Pittsburgh PA
+Pizza Primo & Sub Express	d	2	Pasadena MD;Nettie WV
+The Pizza Prince	d	2	Canton GA;Brooklyn NY
+Pizza Pub 516	d	2	Bowling Green OH;Perrysburg OH
+Pizza Pub Essex	d	2	Centerbrook CT;Essex CT
+Pizza Q	d	2	Colton CA;Willowbrook IL
+Pizza Rac	d	2	Baltimore OH;Wheeling WV
+Pizza Rasoi	d	2	Redmond WA;Sammamish WA
+Pizza Ravens	d	2	Glen Burnie MD;Pasadena MD
+Pizzarelli	d	2	Las Vegas NV;Brooklyn NY
+Pizza Revolution	d	2	Memphis TN;Evansville IN
+Pizzariffic	d	2	Reading PA;Allentown PA
+Pizza Romana	d	2	Myrtle Beach SC;Los Angeles CA
+Pizzaro's Pizzeria	d	2	Seymour CT;Middle Smithfield Twp PA
+Pizza Round Up	d	2	Marysville CA;Lincoln CA
+Pizzarriffic	d	2	Beeville TX;George West TX
+PizzArte	d	2	New York NY;Colorado Springs CO
+Pizza Run	d	2	Houston TX;Saddle Brook NJ
+Pizza Rush	d	2	Houston TX;Tigard OR
+Pizzas And Cream	d	2	South Charleston WV;Lakeway TX
+Pizza & Sandwich Express	d	2	Philadelphia PA;Little Falls NJ
+Pizzasaurus Rex	d	2	Sacramento CA;Los Angeles CA
+Pizza Scene	d	2	Hialeah FL;Miami Lakes FL
+Pizza Schmizza Pub & Grub	d	2	Vancouver WA;Eagle Point OR
+Pizzas & Cream	d	2	Nebo WV;Kimball MI
+Pizza Shack Inc	d	2	Opelousas LA;Tipton IN
+Pizza Shak	d	2	Myrtle Beach SC;Mullins SC
+Pizza Shed	d	2	Fryeburg ME;Varna IL
+Pizza Snob	d	2	Fort Worth TX;Denton TX
+Pizza Social	d	2	Anna Maria FL;Bartlett TN
+Pizza Soul	d	2	Warren VT;Waitsfield VT
+Pizza Speedway	d	2	Kennewick WA;Richland WA
+The Pizza Stand	d	2	Point Pleasant Boro NJ;Stockton CA
+Pizza Sub Shoppe	d	2	South Chesterfield VA;Mill Creek WV
+Pizza & Sub Stop	d	2	Lowell MA;Cohoes NY
+Pizza Suprema	d	2	New York NY;Lutz FL
+Pizza Systems Inc	d	2	Rehoboth Beach DE;Binghamton NY
+Pizza Tempo	d	2	Bowie MD;Bethesda MD
+Pizza Terra	d	2	Chesterton IN;Austin TX
+Pizza The Bay	d	2	San Mateo CA;Castro Valley CA
+The Pizza Thyme	d	2	East Bridgewater MA;Bentleyville PA
+Pizza Time Buffet	d	2	Claremore OK;Huntington Beach CA
+Pizza Time Restaurant	d	2	Avenel NJ;Wappingers Falls NY
+Pizza Time Saloon	d	2	Conshohocken PA;West Point PA
+Pizza Tonite	d	2	Gaylord MI;Chicago IL
+Pizza Track	d	2	Willowbrook IL;Chicago IL
+Pizza Trails	d	2	Pittsfield MA;Castleton-On-Hudson NY
+Pizza Transit	d	2	Niles MI;Elkhart IN
+The Pizza Truck	d	2	Oceanside NY;Waco TX
+Pizza Tyme	d	2	Norton MA;Birmingham AL
+Pizza Uncommon	d	2	Zionsville IN;West Lafayette IN
+Pizza Union	d	2	Newburgh NY;San Marcos CA
+Pizza Universe	d	2	Miami FL;Cutler Bay FL
+Pizza Uno	d	2	Philadelphia PA;Largo FL
+Pizza Vault	d	2	Port Washington WI;Lake Tomahawk WI
+Pizzavia	d	2	St Louis MO;Chesterfield VA
+Pizza Villa and Restaurant	d	2	Brooksville FL;Spring Hill FL
+Pizza Vinoteca	d	2	Arlington VA;New York NY
+Pizza Wagon of Brooklyn	d	2	Sherman Oaks CA;Los Angeles CA
+Pizza Walley	d	2	Stone Mountain GA;Decatur GA
+Pizza Window	d	2	Lake Buena Vista FL;Chicago IL
+Pizza Wings and Things	d	2	Yorkville NY;Monticello GA
+Pizza Wings Steaks & Things	d	2	Burlington NJ;Trenton NJ
+Pizza X Two	d	2	Long Beach CA;Lakewood CA
+Pizza Y Tacos El Rancho	d	2	Dallas TX;Kaufman TX
+Pizza Zilla	d	2	Colonie NY;Coral Gables FL
+Pizzazio's Pizza	d	2	Wadsworth OH;Doylestown OH
+Pizzazz Hair Studio	o	2	New Port Richey FL;Upland CA
+Pizza 101 & Family Restaurant	d	1	Pomfret Center CT
+Pizza 101 South	d	1	Bonne Terre MO
+Pizza 108	d	1	Las Vegas NV
+Pizza 11:11	d	1	Los Angeles CA
+Pizza 120	d	1	Mountain Brk AL
+Pizza 120 La Habra	d	1	La Habra CA
+Pizza 13	d	1	Jamaica NY
+Pizza 14	d	1	Windermere FL
+Pizza 15	d	1	Jefferson Township NJ
+Pizza 150 Inc	d	1	Edwards IL
+Pizza 19	d	1	Southborough MA
+Pizza 1905	d	1	Winter Park FL
+Pizza 1905 Apopka	d	1	Apopka FL
+Pizza 1905 Lake Mary	d	1	Lake Mary FL
+Pizza206	d	1	Tabernacle NJ
+Pizza 21	d	1	Whittier CA
+Pizza 216	d	1	Cleveland OH
+Pizza 21St	d	1	Queens NY
+Pizza 22 Llc	d	1	Lumberton NC
+Pizza 23	d	1	Oklahoma City OK
+Pizza 238	d	1	Millwood NY
+Pizza 23 West	d	1	Oneonta NY
+Pizza 261	d	1	Newburgh IN
+Pizza 26 Llc	d	1	New York NY
+Pizza 27	d	1	New York NY
+Pizza 2 U	d	1	Littlestown PA
+Pizza 300	d	1	Newburgh NY
+Pizza 31	d	1	Trinidad TX
+Pizza 313	d	1	Tulsa OK
+The Pizza 3.14 Company	d	1	Savannah GA
+Pizza 316	d	1	West Chester PA
+Pizza 317	d	1	Carmel IN
+Pizza 33	d	1	New York NY
+Pizza 38	d	1	Cherry Hill NJ
+Pizza 395	d	1	Bishop CA
+Pizza 412	d	1	Pittsburgh PA
+Pizza 414, Inc	d	1	Travelers Rest SC
+Pizza 44	d	1	Burlington VT
+Pizza 44 Shelburne	d	1	Shelburne VT
+Pizza 45	d	1	Corona CA
+Pizza 4588 Inc	d	1	Summit NJ
+Pizza4593 Inc	d	1	Morristown NJ
+Pizza 46	d	1	Little Falls NJ
+Pizza 46 Inc	d	1	Little Falls NJ
+Pizza 4 Life	d	1	Annapolis Junction MD
+Pizza 4P'S	d	1	Brooklyn NY
+Pizza 4 U	d	1	Raleigh NC
+Pizza 500	d	1	Clarksburg MD
+Pizza 501	d	1	Conway SC
+Pizza 51	d	1	Kansas City MO
+Pizza 5 16 Llc	d	1	Columbus GA
+Pizza 51 South	d	1	Olathe KS
+Pizza 51 West	d	1	Fairway KS
+Pizza 53	d	1	Windsor Mill MD
+Pizza 541	d	1	Burlington NJ
+Pizza 54 Inc	d	1	New York NY
+Pizza 5 Dollar	d	1	Minneapolis MN
+Pizza 67	d	1	Hicksville NY
+Pizza 69 Kitchen	d	1	Wolcott CT
+Pizza 72	d	1	Aurora CO
+Pizza 750	d	1	Willow Springs IL
+Pizza 77 On Main	d	1	Akron OH
+Pizza 786	d	1	Halethorpe MD
+Pizza 84 Llc	d	1	New York NY
+Pizza 85	d	1	Milford MA
+Pizza 8 Llc	d	1	Burnsville MN
+Pizza 900	d	1	Laguna Hills CA
+Pizza90210	d	1	Egg Harbor Township NJ
+Pizza 911	d	1	Manchester NH
+Pizza 919 L.l.c	d	1	Louisville KY
+Pizza 92	d	1	Harding PA
+Pizza 949	d	1	Irvine CA
+Pizza 99 Co	d	1	Southampton MA
+Pizza 9 Corporate Office	d	1	Albuquerque NM
+Pizza 9 Franchise System Llc	d	1	Albuquerque NM
+Pizza 9 Gallup	d	1	Gallup NM
+Pizza 9 Golf Course	d	1	Albuquerque NM
+Pizza 9 Grants	d	1	Grants NM
+Pizza 9 Revel	d	1	Albuquerque NM
+Pizza ABQ	d	1	Laurel MD
+Pizza Academy	d	1	Exeter NH
+Pizza Academy Foundation	d	1	New York NY
+Pizza A Cone	d	1	Kissimmee FL
+Pizza Addict	d	1	Renton WA
+Pizza AF	d	1	Louisville KY
+Pizza A'fetta And Coffee House	d	1	Portland OR
+Pizza Agave	d	1	Pasadena TX
+The Pizza Agency, Llc	d	1	Washington UT
+Pizza A La Griglia	d	1	Los Angeles CA
+Pizza A La Roma Inc	d	1	Myrtle Beach SC
+Pizza Ala Slice	d	1	Hilo HI
+Pizza Alberinis	d	1	Glassport PA
+Pizza Al Fresco	d	1	Palm Beach FL
+Pizza Alla Gargiulo	d	1	Jersey City NJ
+Pizza Allegria	d	1	Salem NH
+The Pizza Alliance 1, Llc	d	1	Campbell CA
+The Pizza Alliance 2, Llc	d	1	Burlingame CA
+The Pizza Alliance 3, Llc	d	1	Mountain View CA
+The Pizza Alliance 5, Llc	d	1	San Carlos CA
+The Pizza Alliance 7, Llc	d	1	Danville CA
+The Pizza Alliance Collective, Llc	d	1	Los Gatos CA
+Pizza Al's 2 Sabraton	d	1	Morgantown WV
+Pizza Al's and Bar	d	1	Star City WV
+Pizza Alta	d	1	Eugene OR
+Pizza Al Taglio Inc	d	1	San Diego CA
+Pizza Althea	d	1	Pittston PA
+Pizza Amanti	d	1	Chesapeake VA
+Pizza Americana Llc	d	1	Richardson TX
+Pizza Amier	d	1	Pittsburgh PA
+Pizza Amigos	d	1	Emeryville CA
+Pizza Amigos Franchising Inc	d	1	Antioch CA
+Pizza A Modo Mio and Cafe	d	1	Hollywood SC
+Pizza A Modo Mio (new York Pizzeria)	d	1	Charleston SC
+Pizza Amore Cafe	d	1	San Juan Capistrano CA
+Pizza Amore Inc	d	1	Deerfield IL
+Pizza Amore Llc	d	1	Wake Forest NC
+Pizza amore miami	d	1	Medley FL
+Pizza Amore the Wood Fire Way	d	1	North Tonawanda NY
+Pizza &amp Pollo Of Ulster Co., Inc	d	1	Kingston NY
+Pizza and A Movie	d	1	Woodbine GA
+Pizza and Bagels On 3rd	d	1	Brooklyn NY
+Pizza and Bakery La Sorpreca	d	1	Central Falls RI
+Pizza And Beer	d	1	Miami FL
+Pizza And Beer Llc	d	1	Asheville NC
+Pizza and Bread	d	1	Miami FL
+Pizza and Brew	d	1	Larchmont NY
+Pizza and Burger	d	1	Miami Beach FL
+Pizza and Calzone	d	1	Cleveland OH
+Pizza and Chicken Express	d	1	Indianapolis IN
+Pizza and Chicken Stop	d	1	Ypsilanti MI
+Pizza and Company	d	1	Corbin KY
+Pizza and Cream	d	1	Centralia IL
+Pizza and Fish Express	d	1	Detroit MI
+Pizza and French Taste	d	1	New York NY
+Pizza and Grill	d	1	Levittown PA
+Pizza And Grill | Denver Pizza	d	1	Denver CO
+Pizza and Grill Express	d	1	Sugar Land TX
+Pizza And Grotto	d	1	Seattle WA
+Pizza and Gyro Express	d	1	Monroeville PA
+Pizza And Halal Fried Chicken	d	1	East Elmhurst NY
+Pizza and Ice Cream Land	d	1	Lead Hill AR
+Pizza and Italian cuisine	d	1	Bayonne NJ
+The Pizza And Kabob Place	d	1	Glassboro NJ
+Pizza and Libations	d	1	Bargersville IN
+Pizza and Panini	d	1	Toms River NJ
+Pizza and Pasta	d	1	New Orleans LA
+Pizza and Pasta Bar	d	1	Seattle WA
+Pizza and Pasta Buffet	d	1	Carlsbad CA
+Pizza and Pasta Express	d	1	Carterville IL
+Pizza and Pasta Factory	d	1	Marlboro Township NJ
+Pizza and Pasta House	d	1	Houston TX
+Pizza and Pasta Lovers	d	1	Beaumont CA
+Pizza and Pasta Magazine	d	1	Chicago IL
+Pizza and Pastries	d	1	Kentland IN
+Pizza And Pipes	d	1	Redwood City CA
+Pizza and Stuff II	d	1	Beacon NY
+Pizza and Sub	d	1	Lorton VA
+Pizza and Subs	d	1	Hurst TX
+Pizza and Sub Shop	d	1	Zelienople PA
+Pizza And Sub Shop, Inc	d	1	Pewaukee WI
+Pizza And Tingzs	d	1	Tamarac FL
+Pizza and Vape	d	1	Cannelton IN
+Pizza and Wing Factory	d	1	Baltimore MD
+Pizza Anela	d	1	Harrisburg PA
+Pizza Anonymous	d	1	Las Vegas NV
+Pizza Appetito	d	1	Elizabeth NJ
+The Pizza Arcade	d	1	Ellsworth WI
+Pizza Arcadia	d	1	Bluffton OH
+Pizza Archeese	d	1	Hartsville TN
+Pizza Arena Ltd	d	1	Mattoon IL
+Pizza Armani	d	1	Los Angeles CA
+Pizza Aroma	d	1	Ithaca NY
+Pizza Art	d	1	New York NY
+Pizza Art Cafe	d	1	Chicago IL
+Pizza Art Wine	d	1	Baton Rouge LA
+Pizza Associates Inc	d	1	Harveys Lake PA
+Pizza Assurda	d	1	Nashville TN
+&pizza - Astor	d	1	New York NY
+Pizza At Cos Cob Llc	d	1	Cos Cob CT
+Pizza At Hammock Landing	d	1	West Melbourne FL
+Pizza Athena	d	1	Palmer AK
+Pizza At Hwy 21	d	1	Oshkosh WI
+Pizza At Pointe Orlando	d	1	Orlando FL
+Pizza at Primm Valley Resort	d	1	Jean NV
+Pizza at the Branch	d	1	Westwood CA
+Pizza at the Cove - Newport	d	1	Newport TN
+Pizza At The Pass	d	1	Orange Beach AL
+Pizza at the Ranch	d	1	San Diego CA
+Pizza At The Square	d	1	Abbeville SC
+Pizza at the Wharf	d	1	Grandville MI
+Pizza Attic	d	1	Mantua OH
+Pizza Authority	d	1	Buena Vista PA
+Pizza Automation	d	1	Frankfort IL
+Pizza Ave	d	1	Winter Park FL
+Pizza Avenue	d	1	Scranton PA
+Pizza Azteca	d	1	Dallas TX
+Pizza Azzip	d	1	Boston MA
+Pizza Baby East	d	1	Charlotte NC
+Pizza Bae	d	1	Boston MA
+Pizza, Bagel, Burger	d	1	Brooklyn NY
+Pizza Bagels And Sushi Cafe Corp-sba Small 7a Term	d	1	Forest Hills NY
+Pizza Bags	d	1	West Chicago IL
+Pizza Baker	d	1	Midland MI
+Pizza Baker Inc	d	1	Logan OH
+Pizza Bakers	d	1	Villa Rica GA
+Pizza Bakers On Ponce, Inc	d	1	Decatur GA
+Pizzabaker, Spring Hill	d	1	Spring Hill TN
+Pizza Bali's	d	1	Ansonia CT
+The Pizza Bank	d	1	Thompsonville IL
+Pizza Bank Restaurant	d	1	Kirkland WA
+Pizzabar 141	d	1	Woodbury NY
+Pizza Barbarossa	d	1	Charleston WV
+Pizza Bar Camp Creek	d	1	East Point GA
+Pizza Bari	d	1	Pittsburgh PA
+Pizza Bar, Llc	d	1	Miami FL
+Pizza Bar Louisville	d	1	Louisville KY
+Pizza Bar Miami Beach	d	1	Miami Beach FL
+Pizza Barn Elko	d	1	Elko NV
+Pizza Bar New York	d	1	New York NY
+Pizza Barn LLC	d	1	Clay KY
+Pizza Bar None, Llc	d	1	Fort Worth TX
+Pizza Barn Plus	d	1	Scottville MI
+Pizza Barn Too	d	1	Plattsburgh NY
+Pizza Baron, Llc	d	1	Henderson NV
+Pizza Bar & Restaurant in Milwaukie	d	1	Portland OR
+Pizza Bar West Ave	d	1	Miami Beach FL
+Pizza Bayern	d	1	Pacoima CA
+Pizza Bear	d	1	Coral Gables FL
+Pizza & Beer Bonanza	d	1	Rocky Hill NJ
+Pizza & Beer of Richmond	d	1	Richmond VA
+Pizza & Beer of Richmond - Hanover	d	1	Mechanicsville VA
+Pizza Beer Whiskey	d	1	Sycamore IL
+Pizza Bella 2 Inc	d	1	West Palm Beach FL
+Pizza Bella and More	d	1	Worcester MA
+Pizza Bella Deer Park, TX	d	1	Deer Park TX
+Pizza Bella Devens	d	1	Devens MA
+Pizza Bella Family Restaurant	d	1	Bedford NH
+Pizza Bella - Florida NY	d	1	Florida NY
+Pizza Bellagio	d	1	Pittsburgh PA
+Pizza Bella Italian Bistro	d	1	San Diego CA
+Pizza Bella Italian Restaurant	d	1	Ottsville PA
+Pizza Bella Mia	d	1	Danvers MA
+Pizza Bella Monte	d	1	Pittsburgh PA
+Pizza Bella & More	d	1	Buffalo NY
+Pizzabella Plains Llc	d	1	West Pittston PA
+Pizza Bella Restaurant	d	1	Delta Junction AK
+Pizza Bell Hop	d	1	Minneapolis MN
+Pizza Bellino	d	1	Pittsburgh PA
+Pizza Bello	d	1	Pleasanton CA
+Pizza Belly	d	1	Katy TX
+Pizza Belly Blairsville	d	1	Blairsville GA
+Pizza Bianca	d	1	Columbus OH
+Pizza Bianca Quatro Formaggio Llc	d	1	Alexandria VA
+Pizza Bianco	d	1	Sunny Isles Beach FL
+Pizza & Bibletime	d	1	Roosevelt NY
+Pizza Biga	d	1	Minneapolis MN
+pizzabilities	d	1	Los Angeles CA
+Pizzabilities - Alpine	d	1	Alpine CA
+Pizza Bill's	d	1	Plymouth IN
+Pizza Bilmos	d	1	Vancouver WA
+Pizza Birra Vino	d	1	Houston TX
+Pizza Bite Restaurant	d	1	Secaucus NJ
+Pizza Bites	d	1	Somerset NJ
+Pizza Biz Enterprises, Llc	d	1	Washington MO
+Pizza Bizzar	d	1	Clearwater FL
+Pizza Blends	d	1	Indianapolis IN
+Pizza Blitz	d	1	Frederick MD
+Pizza Blitz Of Quarry Lake	d	1	Baltimore MD
+Pizza Block	d	1	Bronx NY
+Pizza Bob's Stryker	d	1	Stryker OH
+Pizza Bocca Lupo	d	1	San Jose CA
+Pizza BOGO Alliance	d	1	Alliance OH
+Pizza Boils	d	1	Woodbridge VA
+Pizza Boli	d	1	Fishersville VA
+Pizza Bolis North Bethesda / Rockville MD	d	1	Rockville MD
+Pizza Bomb	d	1	Louisville KY
+Pizza Bomonti	d	1	Bellevue PA
+Pizza Bona	d	1	San Antonio TX
+Pizza Bones	d	1	Richmond VA
+Pizza Bones Llc	d	1	Portland OR
+Pizza Bonus	d	1	Falls Church VA
+Pizzabonz	d	1	Orlando FL
+Pizza Booth	d	1	Lawrenceville GA
+Pizza & Borekas	d	1	Cedarhurst NY
+Pizzaboro Pizza	d	1	Pittsboro IN
+Pizza Bosa	d	1	Pittsburgh PA
+Pizza Bowl	d	1	Lake Elsinore CA
+The Pizza Box 509	d	1	Prosser WA
+The Pizza Box AK	d	1	Anchorage AK
+Pizza Boxes Inc. Dba Pbi Sales	d	1	Hicksville NY
+Pizza Box & Hoagie Shop (York)	d	1	York PA
+The Pizza Box Llc	d	1	Indianola IA
+The Pizza Box NY	d	1	New York NY
+The Pizza Box Of Fowlerville Ii	d	1	Fowlerville MI
+Pizza box statesville	d	1	Statesville NC
+Pizza Box Store	o	1	North Hollywood CA
+Pizza Box Thorndale	d	1	Downingtown PA
+Pizzaboy Chicago	d	1	Chicago IL
+Pizza Boy II	d	1	Woodside NY
+Pizza Boy Inc	d	1	Schererville IN
+Pizza Boy (Liberty City)	d	1	Kilgore TX
+Pizza Boy McCoy	d	1	Redding CA
+Pizza Boys Llc	d	1	Orland Park IL
+Pizza Boys Pizzeria Llc	d	1	Sagamore Beach MA
+Pizza Boyz Pizzeria	d	1	Folsom PA
+Pizza Brain Restaurant Llc	d	1	Philadelphia PA
+Pizza Bravo Plus	d	1	Baltimore MD
+Pizza Break	d	1	San Antonio TX
+Pizza & Brew Scarsdale	d	1	Scarsdale NY
+Pizza Brook	d	1	Brooklyn NY
+Pizza Bros East Ridge	d	1	East Ridge TN
+Pizza Bros, Llc	d	1	Tallahassee FL
+Pizza Bros Northshore	d	1	Chattanooga TN
+Pizza Bros Southside	d	1	Chattanooga TN
+Pizza Brothers Bedminster	d	1	Bedminster NJ
+Pizza Brothers Greenbrook	d	1	Green Brook Township NJ
+Pizza Brothers Inc	d	1	Worcester MA
+Pizza Brothers of Hillsborough	d	1	Hillsborough NJ
+Pizza Brothers Of Martinsville	d	1	Martinsville NJ
+Pizza Brothers of Norwalk	d	1	Norwalk OH
+Pizza Brothers of Raritan	d	1	Raritan NJ
+Pizza Brothers - Sandusky, OH	d	1	Sandusky OH
+Pizza Bruno College Park	d	1	Orlando FL
+Pizza Brutta	d	1	Madison WI
+Pizza Brutta Middleton	d	1	Middleton WI
+Pizza B's	d	1	Cisne IL
+Pizza Bucket	d	1	Adrian MI
+Pizza Buddha	d	1	Henderson NV
+Pizza Bueno	d	1	Escondido CA
+Pizza Buffet Inc	d	1	Kissimmee FL
+The Pizza Buggy	d	1	Richfield PA
+Pizza Bungalow	d	1	New York NY
+Pizza Bunny	d	1	Roselle IL
+Pizza Buona	d	1	Los Angeles CA
+Pizza Buono	d	1	Niskayuna NY
+Pizza Burger	d	1	Orlando FL
+Pizza & Burger Hub	d	1	Slatington PA
+Pizza & Burgers	d	1	Calumet City IL
+Pizza Burger & Sub	d	1	Arlington TX
+Pizzaburghs	d	1	Pittsburgh PA
+PizzaBurguer	d	1	Orlando FL
+The Pizza Butcher	d	1	Gilbert AZ
+Pizza Buzz	d	1	Watauga TX
+Pizza By Alberto	d	1	York PA
+Pizzabyangelo	d	1	Lawrence Twp NJ
+Pizza By Biaggio	d	1	Henderson NV
+Pizza by Certe	d	1	New York NY
+Pizza By Dominick	d	1	Slingerlands NY
+Pizza by Elizabeths	d	1	Wilmington DE
+Pizza By Evan	d	1	Buzzards Bay MA
+Pizza by Evans of Yarmouthport	d	1	Yarmouth Port MA
+Pizza By Fuscos	d	1	Acworth GA
+Pizza by Geneo's	d	1	Chicago IL
+Pizza By George	d	1	Raymond NH
+Pizza By Georgios	d	1	South Gate CA
+Pizza By La Grolla	d	1	New York NY
+Pizza by Lucille's	d	1	New York NY
+Pizza By Luigi	d	1	Grapevine TX
+Pizza by Maggiolino's	d	1	Rome NY
+Pizza by Manooch	d	1	Tahlequah OK
+Pizza By Marchelloni	d	1	Pontiac IL
+Pizza by Michael	d	1	Saco ME
+Pizza By Molino's	d	1	Buffalo NY
+Pizza by Mr. Scrib's	d	1	Muskegon MI
+Pizza By Napoli	d	1	Phoenix AZ
+Pizza by Ozzie	d	1	Lawrence MA
+PIZZA BY Ozzies	d	1	Lawrence MA
+Pizza By Pappas	d	1	Scranton PA
+Pizza by Piece of The Pie	d	1	Reno NV
+Pizza By P J Inc	d	1	Methuen MA
+Pizza By Rocco	d	1	Natick MA
+Pizza by Rocco Manchester	d	1	Manchester NH
+Pizza By Romano	d	1	Shelby Township MI
+Pizza By Romano's‎	d	1	New Haven CT
+Pizza Byronz	d	1	Baton Rouge LA
+Pizza By Ruffin	d	1	Seattle WA
+pizzabysabatinosrapidcity	d	1	Rapid City SD
+Pizza By Sal	d	1	Wilmette IL
+Pizza by Stout	d	1	Joplin MO
+Pizza by the Foot	d	1	Palmetto FL
+Pizza By The Harbour	d	1	Noblesville IN
+Pizza by the Park	d	1	Brooklyn NY
+Pizza by the Sea at Market Shops of Miramar Beach	o	1	Destin FL
+Pizza by Tony	d	1	Middlefield OH
+Pizza By Vito's	d	1	Fort Wayne IN
+Pizza by Yandys	d	1	Atlanta GA
+The Pizza Cabin	d	1	Lewis Center OH
+Pizza Caboose	d	1	Tigard OR
+Pizza Cachapas Y Mas	d	1	Bronx NY
+Pizza Cache	d	1	Hazelton ID
+Pizza cafe 550 av nyc	d	1	New York NY
+Pizza Cafe Denison	d	1	Denison TX
+Pizza Cafe LA	d	1	Los Angeles CA
+Pizza Cafe West	d	1	Little Rock AR
+Pizza Cafe Zazza	d	1	Tomball TX
+Pizza & Caffe	d	1	Houston TX
+PizzaCake by Buddy Valastro	d	1	Las Vegas NV
+Pizza & Cake Cafe	d	1	Fontana CA
+Pizza Caliente	d	1	Wichita Falls TX
+Pizza California	d	1	San Jose CA
+Pizza Camillo, Inc	d	1	Tulare CA
+Pizza Campania	d	1	Bozeman MT
+Pizza Canopy	d	1	Vista CA
+Pizza Capital Llc	d	1	Rensselaer NY
+Pizza Capo	d	1	McMinnville OR
+Pizza Capri Delivery	d	1	Chicago IL
+Pizza Capri's	d	1	Denton TX
+Pizza Captain Llc	d	1	San Antonio TX
+Pizza Cardo	d	1	Brooklyn NY
+Pizza Care	d	1	Pittsburgh PA
+Pizza Carousel	d	1	Coral Springs FL
+Pizza Carrello	d	1	Gillette WY
+Pizza Cartel	d	1	Odessa TX
+Pizza Casa Bianca	d	1	Eau Claire WI
+Pizza Casa, Inc	d	1	Lakewood WA
+Pizza Casamia	d	1	San Jose CA
+Pizza Casbah	d	1	Fort Collins CO
+Pizza Cassette	d	1	San Diego CA
+Pizza Castello	d	1	Mission Viejo CA
+Pizza Castle Restaurant	d	1	Waterbury CT
+Pizza Cat Max	d	1	Detroit MI
+Pizza Cave on Main	d	1	Cave Springs AR
+Pizza Cento - Morristown	d	1	Morristown NJ
+Pizza Central Of Brooklyn	d	1	Brooklyn NY
+Pizza Central USA	d	1	Evans GA
+Pizza Centre	d	1	New Rochelle NY
+Pizza Centro	d	1	Santa Fe NM
+Pizza Chalet & Johnnie's Broasted Chicken	d	1	Yucaipa CA
+Pizza Champions	d	1	New Brighton MN
+Pizza Chapel	d	1	Virginia Beach VA
+Pizza Chapel Theatre Co	d	1	Dallas TX
+Pizza Charlies	d	1	Toms River NJ
+Pizza Chateau	d	1	Columbus OH
+Pizza Cheeks	d	1	Sioux Falls SD
+Pizza Chef Gourmet Myrtle Beach	d	1	Myrtle Beach SC
+Pizza Chef Italian Bistro	d	1	Boca Raton FL
+Pizza Chef Milford	d	1	Milford MA
+Pizza Chef of Andover	d	1	Andover NH
+Pizza Chef of Boonville	d	1	Boonville IN
+Pizza Chef of Franklin	d	1	Franklin NH
+Pizza Chef of Guyton	d	1	Guyton GA
+Pizza Chef of Newburgh LLC	d	1	Newburgh IN
+Pizza Chef of New London	d	1	New London NH
+Pizza Chef of Quechee	d	1	White River Junction VT
+Pizza Chef of Warner LLC	d	1	Warner NH
+Pizza Chef Restaurant & Sports Bar	d	1	Norfolk VA
+Pizza Chefs	d	1	Franklin Lakes NJ
+Pizza Chef Windsor	d	1	Windsor VT
+Pizza Chelas	d	1	Lilburn GA
+&pizza - Cherry Hill	d	1	Cherry Hill NJ
+Pizza Chicago di Italia	d	1	Los Gatos CA
+Pizza Chicken	d	1	Greensboro NC
+Pizza & Chicken Delights (100% Halal )	d	1	Buffalo NY
+Pizza & Chicken Express	d	1	Brooklyn NY
+Pizza Chicken Gyro	d	1	Centereach NY
+Pizza Church at Bristolwood	d	1	Flint MI
+Pizza C. Inc	d	1	Terre Haute IN
+Pizzacini	d	1	Miami FL
+Pizzacini Xpress	d	1	Miami FL
+Pizza City 2	d	1	Sicklerville NJ
+Pizza City and Restaurant	d	1	Orange CT
+Pizza City Bar & Grill	d	1	Lock Haven PA
+Pizza City Cafe	d	1	Buffalo NY
+Pizza City New York Style	d	1	Greenville SC
+Pizza City USA	d	1	Midway Park NC
+Pizza Classic	d	1	Utica NY
+Pizza Clip	d	1	Keene NH
+Pizza Club II	d	1	Wantagh NY
+Pizza CO 850	d	1	Freeport FL
+Pizza Co. Duarte	d	1	Duarte CA
+Pizza Co Illinois	d	1	Worth IL
+Pizza Coin	d	1	Providence RI
+Pizza Colin	d	1	Ellensburg WA
+Pizza College	d	1	Gulfport MS
+Pizza Colore	d	1	Boulder CO
+Pizza Como and 50 Yard Line Sports Bar	d	1	Bethlehem PA
+Pizza Como North	d	1	Cherryville PA
+Pizza Como & PC Pub	d	1	Pennsburg PA
+Pizza Company Bosco's	d	1	Troy MI
+The Pizza Company Lawrenceville	d	1	Pittsburgh PA
+Pizza Concepts	d	1	Sioux Falls SD
+Pizza Cones	d	1	Safety Harbor FL
+Pizza conex	d	1	Thornton CO
+Pizza Connect & Grill	d	1	Lincoln Park MI
+Pizza Connection Inc	d	1	Boynton Beach FL
+The Pizza Connection Takeaway	d	1	Palm Beach Gardens FL
+Pizza Cono	d	1	Pittsburgh PA
+Pizza Consegna	d	1	New Orleans LA
+Pizza Con Vitaminas	d	1	Flushing NY
+The Pizza Cookery	d	1	Granada Hills CA
+The Pizza Coop	d	1	Phelps NY
+The Pizza Coop and Ale House	d	1	Woodinville WA
+Pizza Co Pizza Moo	d	1	Chino CA
+Pizza Corner & Curry House	d	1	Ludlow MA
+Pizza Corner Inc	d	1	Valley City ND
+Pizza Corner Restaurant	d	1	Valley City ND
+Pizza Corners, Llc Dba Jet's Pizza At 23 And Card	d	1	Sterling Heights MI
+Pizza Corner To Go	d	1	New York NY
+Pizza Cornicione	d	1	Hillsborough NC
+Pizza Corporation	d	1	Pleasant Hill CA
+Pizzaco’s	d	1	Chicago IL
+Pizza Cotta Bene	d	1	Brooklyn NY
+Pizza Cottage - Athens	d	1	Athens OH
+Pizza Cottage Radio Center	d	1	Morristown TN
+Pizza Cottage & Tipton Tavern	d	1	Powell OH
+Pizza Counter	d	1	Council Bluffs IA
+The Pizza Craft	d	1	Seal Beach CA
+Pizza Crafters	d	1	Menomonee Falls WI
+Pizza Craft Italian Specialties & Cocktail Bar	d	1	Fort Lauderdale FL
+Pizza Craft Pizzeria & Italian Specialities	d	1	Fort Lauderdale FL
+Pizza Crave	d	1	Colonia NJ
+Pizza Crazy, Inc	d	1	Horicon WI
+The Pizza Creator	d	1	Land O' Lakes FL
+Pizza Creators, Inc	d	1	Cortland NY
+Pizza Creature	d	1	Portland OR
+Pizza Crek - Los Angeles	d	1	Los Angeles CA
+Pizza Crek USA _ Florida Mall	d	1	Orlando FL
+The Pizza & Crepe Co	d	1	Pewaukee WI
+Pizza Crew	d	1	Jerseyville IL
+Pizza Crime	d	1	Haddonfield NJ
+Pizza Crisp	d	1	Deerfield IL
+Pizza Crossing	d	1	Logan OH
+Pizza Crossing Lancaster	d	1	Lancaster OH
+Pizza Crossing Llc	d	1	Cridersville OH
+Pizza Crown	d	1	Curtis Bay MD
+Pizza Crush	d	1	Finleyville PA
+Pizza Crust Inc	d	1	North Babylon NY
+Pizza Crust Investments, Llc	d	1	Brandon FL
+Pizza CT	d	1	Lisbon CT
+Pizza Cubana 24 Horas	d	1	Miami FL
+Pizza Cubana Arminia	d	1	Tampa FL
+Pizza Cubana La Camagueyana	d	1	Tampa FL
+Pizza Cubana- Los Principes	d	1	Tampa FL
+Pizza cubanas	d	1	Tampa FL
+Pizza cubana Trebol Pizzeria	d	1	Hialeah FL
+Pizza Cube	d	1	Burlington VT
+Pizza Cucina Farmingdale	d	1	Oyster Bay NY
+Pizza Cucina Food Corp	d	1	Dobbs Ferry NY
+Pizza Cucina of North Merrick	d	1	Merrick NY
+Pizza-Cue	d	1	Springfield OR
+Pizza Cult	d	1	Sacramento CA
+Pizza Culture	d	1	Apopka FL
+Pizza & Curry	d	1	Fremont CA
+Pizza & Curry (American - Indian Fusion)	d	1	Cockeysville MD
+The Pizza Cutters 2	d	1	Syracuse NY
+Pizza Cycle	d	1	Fresno CA
+Pizza Czar, Inc	d	1	West Plains MO
+Pizza Czar - PC/DC	d	1	Baileys Harbor WI
+Pizza Da'action	d	1	Philadelphia PA
+Pizza Daa Napoli	d	1	New York NY
+Pizza Dada	d	1	Chicago IL
+Pizza Daddies	d	1	Gibsonia PA
+Pizza Dadi	d	1	Honolulu HI
+Pizza Dads	d	1	Philadelphia PA
+Pizza Dal Mare	d	1	Hilton Head Island SC
+Pizza D’Amore Anaheim	d	1	Anaheim CA
+Pizza D’Amore Buena Park	d	1	Buena Park CA
+Pizza D'amore Inc	d	1	Inwood NY
+Pizza D’Amore Long Beach	d	1	Long Beach CA
+Pizza Da Napoli	d	1	Basking Ridge NJ
+Pizza Dancer III	d	1	Novi MI
+Pizza Dan's	d	1	Rutland OH
+Pizza Da Solo	d	1	New York NY
+Pizza Dave's, Inc	d	1	Bartonville IL
+Pizza Davito Italia	d	1	Brooklyn NY
+Pizza D' Carlo Take and Bake Pizza	d	1	Tampa FL
+Pizza De Action	d	1	Nekoosa WI
+Pizza Deal	d	1	Baltimore MD
+Pizza Debit	d	1	New Haven CT
+Pizza Decasa	d	1	Coraopolis PA
+Pizza Dee's	d	1	Braddock PA
+Pizza Del Aureo's	d	1	East Aurora NY
+Pizza Del Forno	d	1	Dothan AL
+Pizza Delice	d	1	Miami FL
+Pizza Deliciosa	d	1	St Paul MN
+Pizza Delicious	d	1	New Orleans LA
+Pizza Deli & Company	d	1	Miami FL
+Pizza Delight Harrisburg	d	1	Swatara Twp PA
+Pizzadeli Llc	d	1	South Orange NJ
+Pizza-Deli Six Pack	d	1	Johnstown PA
+Pizza Delite	d	1	Windsor Locks CT
+Pizza Delivery Pick Up	d	1	Canton OH
+Pizza Delizia Italian Classics	d	1	Elma NY
+Pizza Delizia Restaurant	d	1	Monmouth Junction NJ
+Pizza Della Nonna	d	1	Los Angeles CA
+Pizza Del Re	d	1	Eau Claire WI
+Pizza del Sardo Authentic Italian Food	d	1	Valencia CA
+Pizza De Luna	d	1	Coral Springs FL
+Pizza Deluxe	d	1	Great Meadows NJ
+Pizza Del Valle	d	1	New York NY
+Pizza De Miami	d	1	Miami Beach FL
+Pizza De Miami 2	d	1	Miami Beach FL
+Pizza de Milan	d	1	Orlando FL
+Pizza Den and Pasta	d	1	Alamosa CO
+The Pizza Den Of The Forest	d	1	Silver Springs FL
+Pizza Depot, Inc	d	1	Lakewood CA
+Pizza Depot, LLC	d	1	Millersburg IN
+Pizza Dept	d	1	Havana IL
+Pizza de Resistance	d	1	Lawrenceville GA
+Pizzadero Slice House	d	1	San Francisco CA
+Pizz 'A Detroit Co	d	1	Binghamton NY
+Pizza Diet	d	1	Sherman Oaks CA
+Pizza Di Famiglia	d	1	Milwaukee WI
+Pizza Di Farfalla	d	1	New Lenox IL
+Pizza Di Folco	d	1	Buford GA
+Pizza di Joey	d	1	Baltimore MD
+Pizza di Joey, Pizza on the Boulevard	d	1	Hanover MD
+Pizza Di Lago	d	1	Hot Springs National Park AR
+Pizzadili Delicatessen	d	1	Dover DE
+Pizzadili Vineyard and Winery	d	1	Felton DE
+Pizzadilla Tex Mex	d	1	Indianapolis IN
+Pizzadilla & Wings	d	1	Brooklyn NY
+PizzaDilly	d	1	Colton CA
+Pizza Di Mamma	d	1	Los Angeles CA
+Pizza DiMano	d	1	San Francisco CA
+Pizza Di Marco	d	1	Santa Clarita CA
+Pizza Di Mario	d	1	Dobbs Ferry NY
+Pizza DiMeglio	d	1	Robbinsville NJ
+Pizza Di Molise	d	1	Staten Island NY
+Pizza Di Mucci	d	1	Latrobe PA
+Pizza Dina	d	1	St Augustine FL
+Pizza Di Palermo	d	1	Egg Harbor Township NJ
+Pizza Di Paolo	d	1	Sioux Falls SD
+Pizza Direct Llc	d	1	Oklahoma City OK
+Pizza Di Rock	d	1	Merritt Island FL
+Pizza Di Roma Greenwood Inc	d	1	Greenwood IN
+Pizza Di Roma Management	d	1	Greenwood IN
+Pizza Di Roma & Pasta	d	1	Martin TN
+Pizza Di Roma Restaurant	d	1	Las Vegas NV
+Pizza Dispatch	d	1	Houston TX
+Pizza District	d	1	Boca Raton FL
+Pizza D'Italia	d	1	Las Vegas NV
+Pizza di Tito	d	1	Indianapolis IN
+Pizza di Tony's	d	1	Muncie IN
+Pizza Diva	d	1	Lagrange IN
+Pizza Divas	d	1	Hayesville NC
+Pizza Dive	d	1	Beavercreek OH
+Pizza Divided Llc	d	1	Pawnee OK
+Pizza Divina	d	1	Lake Saint Louis MO
+Pizza Divino	d	1	Phoenix AZ
+Pizza Divita	d	1	Fairless Hills PA
+Pizza D-LUX	d	1	Fort Myers FL
+Pizza D Napoli	d	1	Rockville MD
+Pizza D.O.C	d	1	Chicago IL
+Pizza Dock	d	1	Fredericktown OH
+Pizza Doctor	d	1	Tupelo MS
+Pizza Doctor of Carrollton	d	1	Carrollton AL
+Pizza Doctors	d	1	La Crosse WI
+Pizza Dogs	d	1	Gatlinburg TN
+Pizza Dolce Inc	d	1	Pittsburgh PA
+Pizza Dom and Carol	d	1	Westborough MA
+PIZZA domenica	d	1	New Orleans LA
+Pizza Domenica Llc	d	1	New Orleans LA
+Pizza dominicana	d	1	Perth Amboy NJ
+Pizza Domo	d	1	Hartsdale NY
+Pizza Don	d	1	Jackson Heights NY
+Pizza Don CÉSar	d	1	Providence RI
+Pizza Don-De Theo	d	1	West Jordan UT
+Pizza Donini	d	1	Peabody MA
+Pizza Donisi	d	1	Louisville KY
+Pizza Doodle	d	1	Centennial CO
+Pizza Door	d	1	Endicott NY
+Pizza D'oro Italian Restaurant	d	1	Easton PA
+Pizzadoro's	d	1	Dedham MA
+Pizza Dot Com	d	1	Philadelphia PA
+Pizza Doughmain	d	1	Indianapolis IN
+Pizza Doughnais	d	1	Portland OR
+Pizza Dough Partners, Inc	d	1	Chicago IL
+Pizza Down Under	d	1	Keene NH
+Pizza Dragon Pizz	d	1	Sellersburg IN
+Pizza Dreams Inc	d	1	Orange Park FL
+Pizza Dream Team Inc	d	1	Birmingham MI
+Pizza D's	d	1	Mendon NY
+Pizza D's - Victor	d	1	Victor NY
+Pizza Du Chef	d	1	Glendale CA
+Pizza Dude Pinconning	d	1	Pinconning MI
+Pizza Due	d	1	San Francisco CA
+Pizza Dynamo	d	1	Jacksonville FL
+Pizza e Basta	d	1	Orlando FL
+Pizza Edge - Chinle	d	1	Chinle AZ
+Pizza Edge - Gallup	d	1	Gallup NM
+Pizza Edge - Sanders	d	1	Sanders AZ
+Pizza Effect	d	1	Reseda CA
+Pizza Effect, Inc	d	1	Mokena IL
+Pizza Ella	d	1	Dallas TX
+Pizza Emergency	d	1	Espanola NM
+Pizza Empire - Denton	d	1	Denton MD
+Pizza Empire - Henderson	d	1	Henderson MD
+Pizza Empire Restaurant	d	1	Denton MD
+Pizza Emporium	d	1	Brooklyn NY
+Pizza en Fuego	d	1	Miami FL
+Pizza Engineers	d	1	Philadelphia PA
+Pizza Enterprises Iii Inc	d	1	Ramona CA
+Pizza Ephesus	d	1	Bellevue PA
+Pizzaeria Forte-edgewater Llc	d	1	Denver CO
+Pizza Etalia	d	1	New York NY
+Pizza Etc, Take and Bake	d	1	Redwood Valley CA
+Pizza Etz Inc	d	1	San Diego CA
+Pizza Exclusive Llc	d	1	Naperville IL
+The Pizza Experience	d	1	Palmdale CA
+Pizza Express 1	d	1	Beachwood OH
+Pizza Express 2	d	1	Manchester NH
+Pizza Express 5 Cities	d	1	Grover Beach CA
+PizzaExpress, Al Reem	d	1	St Louis MO
+Pizza Express Bar and Grille	d	1	Manchester NH
+Pizza Express - Birmingham, Alabama	d	1	Birmingham AL
+Pizza Express Center Street	d	1	Castro Valley CA
+Pizza Express Chester	d	1	Chester VA
+Pizza Express Delivery	d	1	Seattle WA
+Pizza Express Florida New York	d	1	Florida NY
+Pizza Express Inc	d	1	Bloomington IN
+Pizza Express Italian Eatery	d	1	Pottsville PA
+Pizza Express - Long Island	d	1	Valley Stream NY
+Pizza Express Maidu	d	1	Auburn CA
+Pizza Express (Mt. Arlington)	d	1	Mt Arlington NJ
+Pizza Express NYC	d	1	Brooklyn NY
+Pizza Express OC	d	1	Anaheim CA
+Pizza Express Ocala	d	1	Ocala FL
+Pizza Express of Gilford	d	1	Gilford NH
+Pizza Express Paso Robles	d	1	Paso Robles CA
+Pizza Express, Pizza	d	1	Springfield MA
+Pizza Express Placentia	d	1	Placentia CA
+Pizza Express Rocklin	d	1	Rocklin CA
+Pizza Express Spring St	d	1	Paso Robles CA
+Pizza Express Sub Station	d	1	Otterville MO
+Pizza Express Take and Bake	d	1	La Mesa CA
+Pizza Fab!	d	1	Hicksville NY
+Pizza Factory Amesbury	d	1	Amesbury MA
+Pizza Factory Anza	d	1	Anza CA
+Pizza Factory Express	d	1	St George UT
+Pizza Factory-Fernley	d	1	Fernley NV
+Pizza Factory Franchise Sales	d	1	Oakhurst CA
+Pizza Factory Jerome	d	1	Jerome ID
+Pizza Factory | Long Pond	d	1	Plymouth MA
+Pizza Factory Monterey	d	1	Monterey CA
+The Pizza Factory & More	d	1	Lovell WY
+Pizza Factory Ocean Shores	d	1	Ocean Shores WA
+Pizza Factory Port Townsend	d	1	Port Townsend WA
+Pizza Factory - Rancho Cucamonga	d	1	Rancho Cucamonga CA
+Pizza Factory Restaurant	d	1	Los Angeles CA
+Pizza Factory, Vista	d	1	Vista CA
+Pizza Fair	d	1	Crns RI
+Pizza Famiglia	d	1	Tampa FL
+Pizza Family Llc	d	1	Hoover AL
+Pizza Fan	d	1	Cleveland OH
+Pizza Fanatic	d	1	Philadelphia PA
+Pizza Fantasy Inc	d	1	St Petersburg FL
+Pizza Fanzz (Home of the flying saucer)	d	1	Norco CA
+Pizzafari	d	1	Lake Buena Vista FL
+Pizza Farm Restaurant - Rockmart	d	1	Rockmart GA
+Pizza Fellas	d	1	Wilkes Barre PA
+Pizza Fenice	d	1	Pelham NY
+Pizza Fest Apizzeria	d	1	West Monroe LA
+Pizza Fest at Children's Museum Of NH	e	1	Dover NH
+Pizza Fiesta (downtown)	d	1	Pittsburgh PA
+Pizza Fiesta (moon Twp)	d	1	Coraopolis PA
+Pizza Fina	d	1	Concord NH
+Pizza Fina 1	d	1	Philadelphia PA
+Pizza Finta	d	1	Asheville NC
+Pizza Fiore Miami Shores	d	1	Miami Shores FL
+Pizza Fire - Cuyahoga Falls	d	1	Cuyahoga Falls OH
+The Pizza Firm	d	1	Lancaster NY
+Pizza Fizza	d	1	Liberty NY
+Pizza Flame	d	1	Coon Rapids MN
+Pizza & Flames	o	1	Casper WY
+Pizza Fling	d	1	Santa Monica CA
+Pizza Floga	d	1	Agawam MA
+Pizza Flora	d	1	San Jose CA
+Pizza Florence	d	1	Metairie LA
+Pizza Food Fiesta	d	1	North Las Vegas NV
+Pizza Food Mart	d	1	Indianapolis IN
+Pizza Foods, Inc	d	1	San Francisco CA
+Pizza Forever	d	1	Pittsburgh PA
+Pizza Forge	d	1	Winnemucca NV
+Pizza For Life, Inc	d	1	Allison Park PA
+Pizza Forno RGV	d	1	McAllen TX
+Pizza for Pyros	d	1	Lugoff SC
+Pizza Fort	d	1	Devens MA
+Pizza Forte Ballpark Llc	d	1	Las Vegas NV
+Pizza For You	d	1	Lockport IL
+Pizza Foto	d	1	New York NY
+Pizza Foto Cafe	d	1	New York NY
+Pizza Foundation	d	1	Marfa TX
+Pizza Four, Llc	d	1	Lebanon PA
+Pizza Fratelli Ltd	d	1	Alexandria VA
+Pizza Freek	d	1	San Diego CA
+Pizza Fresce	d	1	Mechanicsburg PA
+Pizza & Fried Chicken	d	1	New York NY
+Pizza fried chicken gero burger halal	d	1	Jackson Heights NY
+Pizza Fried Chicken Ice Cream	d	1	Chicago IL
+Pizza Fritta	d	1	Dallas TX
+Pizza From Brothers Iii, Inc	d	1	Burlington NJ
+Pizza From Paradize	d	1	Auburn WA
+Pizza Fundraising	d	1	Henry TN
+Pizza Funhouse	d	1	New York NY
+Pizza Fun Inc	d	1	Flushing NY
+Pizza Fusion Holdings	d	1	Fort Lauderdale FL
+Pizza Fusion of Westchase	d	1	Tampa FL
+Pizza Gaetano and Ristorante	d	1	Davie FL
+Pizza Gaga	d	1	New York NY
+Pizza Gallery and Grill	d	1	Melbourne FL
+Pizza Gallery The	d	1	Ephraim UT
+Pizza Galore	d	1	Austin TX
+Pizza Gals Llc	d	1	Hastings MI
+The Pizza Garage Llc	d	1	Hollis Center ME
+Pizza Garden Corp	d	1	Flushing NY
+Pizza Garden Italian Restaurant	d	1	New Oxford PA
+The Pizza Gene	d	1	Stuart FL
+The Pizza Genie Wood Fired Pizza	d	1	Burlington Flats NY
+Pizza George	d	1	Randallstown MD
+Pizza George, Llc	d	1	Bridgeport CT
+Pizza Ghor	d	1	New York NY
+Pizza Gig Inc	d	1	Silverdale WA
+Pizza Girl, Inc	d	1	Franklin TN
+Pizza Girl on Wheels	d	1	Plano TX
+Pizza Girls	d	1	Mount Kisco NY
+Pizza Girls Eatery, Palm Beach Gardens	d	1	Palm Beach Gardens FL
+Pizza Go Go	d	1	Elizabeth NJ
+Pizzagoni's Towing	o	1	Brentwood CA
+Pizzagoodfellow	d	1	Glendale CA
+Pizza Go-Olympic	d	1	Los Angeles CA
+Pizza Gorda	d	1	Punta Gorda FL
+Pizza Gourmet Co	d	1	Omaha NE
+Pizza Gourmet Express	d	1	San Diego CA
+Pizza Gourmet Restaurant	d	1	Mamaroneck NY
+Pizza Grace	d	1	Birmingham AL
+Pizza Gram Plus	d	1	Guilderland NY
+Pizza Grand	d	1	Forney TX
+Pizza Grande Inc	d	1	Orland Hills IL
+Pizza Greco	d	1	Winston-Salem NC
+Pizza Gria	d	1	Pomona CA
+Pizza Grill at Barnes Brook Golf Course	d	1	Enfield ME
+The Pizza Grille Llc	d	1	Lemoyne PA
+Pizza & Grill on the Rocks	d	1	Point Of Rocks MD
+Pizza Grocery	d	1	Corinth MS
+Pizza Grotto	d	1	Pacific Grove CA
+Pizza Group Enterprises, Inc	d	1	San Antonio TX
+The Pizza Group, Ltd	d	1	Sterling Heights MI
+Pizza Grove	d	1	Groveland MA
+Pizza Guerrin	d	1	Cypress TX
+Pizza Guiseppe's	d	1	Pittsburgh PA
+Pizza Guru	d	1	Santa Barbara CA
+Pizza Guru's LLC	d	1	Brocton NY
+Pizza Gusta	d	1	Bronx NY
+Pizza Gusto	d	1	New Orleans LA
+Pizza Gutt	d	1	Philadelphia PA
+The Pizza Guy - Allen	d	1	Allen TX
+Pizza guy Delhi NY	d	1	Delhi NY
+The Pizza Guy Inc	d	1	New Castle IN
+Pizza Guy Johnny	d	1	Dalton PA
+Pizza Guys Chico	d	1	Chico CA
+The Pizza Guys Express	d	1	Davie FL
+Pizza Guys Franchise	d	1	South Gate CA
+Pizza Guys Inc	d	1	Barre MA
+Pizza Guys Lincoln	d	1	Lincoln CA
+Pizza Guys Of Carbondale	d	1	Carbondale PA
+Pizza Guys Of Lighthouse Point Inc	d	1	Lighthouse Point FL
+Pizza Guys Of Southeast Florida Inc	d	1	Royal Palm Beach FL
+Pizza Guyz	d	1	Mashpee MA
+Pizza & Gyro	d	1	Springfield VA
+Pizza Gyro Curry Express	d	1	Huntington NY
+Pizza Gyro Grill	d	1	Brooklyn NY
+Pizza & Gyro Party	d	1	La Vergne TN
+Pizza & Gyro Spot	d	1	Villa Park IL
+Pizza Habit	d	1	Springfield MO
+PizzaHacker	d	1	San Francisco CA
+Pizzahacker TJ	d	1	Mill Valley CA
+PizzaHacker - Vinyl Pop-Up	d	1	San Francisco CA
+Pizza Hangout	d	1	Brooklyn NY
+Pizza Haus - Jefferson City	d	1	Jefferson City MO
+Pizza Haus - St. Martins	d	1	Jefferson City MO
+Pizza Haus - Wardsville	d	1	Jefferson City MO
+Pizza Haven ( Brandon)	d	1	Brandon FL
+Pizza Haven Inc	d	1	Rhinelander WI
+PIZZA Haven- NY Style	d	1	Sun City Center FL
+Pizza Haven, Rhinelander, Wi	d	1	Rhinelander WI
+Pizza Haven Too	d	1	New Ipswich NH
+Pizza Hawaii and Deli	d	1	Hilo HI
+Pizza Hazel	d	1	Lowell MA
+Pizza Head	d	1	St Louis MO
+Pizza Hearth Express	d	1	Roxboro NC
+Pizza Heaven Bistro	d	1	Phoenix AZ
+Pizza Heaven Ii	d	1	New Haven CT
+Pizza Heaven Inc	d	1	Rindge NH
+Pizza Heaven Llc	d	1	Fredericksburg VA
+Pizza Heaven Stratford	d	1	Stratford CT
+Pizza Heights	d	1	New York NY
+Pizza Heights On Albany	d	1	Brooklyn NY
+The Pizza Heist	d	1	Lancaster NY
+Pizza Here	d	1	Kemah TX
+Pizza Hero	d	1	Newport NH
+Pizza Hero Bus	d	1	Newport NH
+Pizza Heroes	d	1	Henderson NV
+Pizzahhh!	d	1	Berkeley CA
+Pizza Hill	d	1	Fairfield CA
+Pizza Hog	d	1	Shelburn IN
+Pizza Hole	d	1	Little Rock AR
+Pizza Hollywood	d	1	Middletown RI
+Pizza Hoss Emory	d	1	Knoxville TN
+Pizza Hoss in Powell	d	1	Powell TN
+Pizza Hoss Karns	d	1	Knoxville TN
+Pizza & Hot Dog Brazil	d	1	Cypress TX
+Pizza Hot Pizza	d	1	Dumfries VA
+The Pizza House & Co	d	1	Sarasota FL
+Pizza House Columbus Av	d	1	Sandusky OH
+Pizza House East	d	1	Sandusky OH
+Pizza House Express	d	1	Philadelphia PA
+Pizza House Greek and Italian Restaurant	d	1	Piedmont SC
+Pizza House Irving	d	1	Irving TX
+Pizza House No. 1647	d	1	Chicago IL
+Pizza House of Amherst	d	1	Amherst MA
+Pizza House Of Burlington Inc	d	1	Colchester VT
+Pizza House of Chesnee	d	1	Chesnee SC
+Pizza House of Powdersville	d	1	Piedmont SC
+Pizza House of West / Gerik’s Ole’ Czech Bakery	d	1	West TX
+Pizza House-Pine Knot	d	1	Pine Knot KY
+pizza hoÙse road	d	1	San Francisco CA
+Pizza House West Ext	d	1	Bellevue OH
+Pizzahq	d	1	Woodland Park NJ
+Pizza Hudl	d	1	Moore OK
+Pizza Hunt	d	1	Dawson Springs KY
+Pizza Hunter, Inc	d	1	Richfield MN
+The Pizza Hunters	d	1	Sunny Isles Beach FL
+Pizza Hut Compton Rd '60's & '70's	d	1	Cincinnati OH
+Pizza Hut- DigiKey	d	1	Thief River Falls MN
+Pizza Hut Exress	d	1	San Diego CA
+pizza hut/ Mayport	d	1	Jacksonville FL
+Pizza Hut North Inc	d	1	Eau Claire WI
+Pizza Hut Of Arizona, Inc	d	1	Tucson AZ
+Pizza Hut Of Clovis, Inc	d	1	Lubbock TX
+Pizza Hut Of Durant, Inc	d	1	Norman OK
+Pizza Hut Of East Texas, Inc	d	1	Longview TX
+Pizza Hut Of Grove Oklahoma Inc	d	1	Miami OK
+Pizza Hut Of Kokomo, Inc	d	1	Kokomo IN
+Pizza Hut Of Levelland, Inc	d	1	Lubbock TX
+Pizza Hut Of Maryland, Inc	d	1	Columbia MD
+Pizza Hut Of Miami Inc	d	1	Miami OK
+Pizza Hut Of Muleshoe, Inc	d	1	Lubbock TX
+Pizza Hut Of Noblesville Inc	d	1	Fort Wayne IN
+Pizza Hut Of Southern Wi	d	1	Madison WI
+Pizza Hut Of Southern Wisconsin, Inc	d	1	Madison WI
+Pizza Hut Of Uniontown, Inc	d	1	Wichita KS
+pizza hut On Biggs	d	1	El Paso TX
+Pizza Hutt 103rd	d	1	Jacksonville FL
+Pizza Hut-trigo Hospitality	d	1	Saint Joseph MI
+Pizza Hut West Inc	d	1	Eau Claire WI
+Pizza huy	d	1	Fergus Falls MN
+Pizza Hyena	d	1	Surfside Beach SC
+Pizza Hyena MYR	d	1	Myrtle Beach SC
+Pizzaias Pizza	d	1	Toppenish WA
+Pizza IL Villaggio Magnolia	d	1	Seattle WA
+Pizza Imperio	d	1	Chicago IL
+Pizza Inferno Restaurant & Bar	h	1	San Francisco CA
+Pizza In & Go	d	1	Nashville TN
+Pizza Inn Buffet	d	1	Fayetteville TN
+Pizza In New Hampshire	d	1	Concord NH
+Pizza Inn Express	d	1	Mooreville MS
+Pizza Inn, Inc	d	1	The Colony TX
+Pizza Inn | Italian	d	1	Mountain View AR
+Pizza Inn Of Ahoskie Inc	d	1	Ahoskie NC
+Pizza Inn of Morehead City	d	1	Morehead City NC
+Pizza Inn Of Tazewell	d	1	Tazewell TN
+Pizza Inn Of Washington Inc	d	1	Washington NC
+Pizza Inn - Warner Robins, GA	d	1	Warner Robins GA
+Pizza in Paradise	d	1	Hillsboro OR
+Pizza in Paris	d	1	Paris MI
+Pizza In Style	d	1	Philadelphia PA
+Pizza In The City	d	1	New York NY
+Pizza In The Hood Llc	d	1	Alachua FL
+Pizza In The Neighbor Hood	d	1	Alachua FL
+Pizza In The Park	d	1	New York NY
+Pizza In The Raw	d	1	Honolulu HI
+Pizzaiola (LITTLE HAVANA)	d	1	Miami FL
+Pizzaiola Pizzeria	d	1	Huntsville AR
+Pizzaiola Primo	d	1	Murrysville PA
+Pizzaiolee	d	1	Naples FL
+Pizzaioli Pizzamaker Group	d	1	Minneapolis MN
+Pizzaioli's	d	1	Trinity TX
+Pizzaiolli Italian cuisine	d	1	Pensacola FL
+Pizzaiolo Bar and Grille	d	1	Portland ME
+Pizzaiolo by Brothers	d	1	Midland Park NJ
+Pizzaiolo Encinitas	d	1	Encinitas CA
+Pizzaiolo Express	d	1	East Rockaway NY
+Pizzaiolo Italian Cafe	d	1	Fort Lauderdale FL
+Pizzaiolo Italian Eatery	d	1	Raynham MA
+Pizzaiolo Pizzeria	d	1	Osceola WI
+Pizzaiolo Primo Market Square	d	1	Pittsburgh PA
+Pizzaiolo Primo Murrysville	d	1	Murrysville PA
+Pizzaiolo Primo South Fayette	d	1	Bridgeville PA
+Pizzaiolo's Express	d	1	Cypress TX
+Pizzaiolos Gourmet Pizza 1 Inc	d	1	Magnolia TX
+Pizzaiolo's Pizza and Pasta	d	1	Grand Prairie TX
+Pizzaiolos-Scotia	d	1	Scotia NY
+Pizzaiolo's Spring Cypress (gleannloch Farms)	d	1	Spring TX
+Pizzaiolo Wood Fired Pizza	d	1	Kirkland WA
+Pizza iQ	d	1	Cranberry Township PA
+Pizza Is Believing Inc	d	1	Pittsburgh PA
+Pizza Island	d	1	Dexter MI
+Pizzaissimo	d	1	Brandon FL
+Pizza Italia Grill	d	1	North Hollywood CA
+Pizza Italia Llc	d	1	Sewell NJ
+Pizza Italia Miami	d	1	Miami FL
+Pizza Italiana	d	1	Vancouver WA
+Pizza Italia NYC	d	1	Seaford NY
+Pizza Italia of Mundelein	d	1	Mundelein IL
+Pizza Italia USA	d	1	Miami FL
+Pizza Jack's	d	1	San Jose CA
+Pizza Jarden	d	1	Richmond Hill NY
+Pizza Jawn	d	1	Philadelphia PA
+Pizza Jeans	d	1	Atlanta GA
+Pizza Jerk	d	1	Portland OR
+Pizza Jerk - Southeast	d	1	Portland OR
+Pizza Jim's	d	1	Adams MA
+Pizza Job	d	1	Seaside Park NJ
+Pizza Joe	d	1	Everett MA
+Pizza Joe Express	d	1	Arlington TX
+Pizza Joe's Cornersburg	d	1	Youngstown OH
+Pizza Joe's & Deli	d	1	Cleveland OH
+Pizza Joe's, Inc	d	1	New Castle PA
+Pizza Joe's in Vineland	d	1	Vineland NJ
+Pizza Joe's Italian Restaurant	d	1	Nazareth PA
+Pizza Joe's Meridian	d	1	Butler PA
+Pizza Joe's Mill Creek Inc	d	1	Youngstown OH
+Pizza Joes Mohawk	d	1	Bessemer PA
+Pizza Joe’s New Brighton	d	1	New Brighton PA
+Pizza Joe's Taste of Buffalo	d	1	Palm Harbor FL
+Pizza Johny's	d	1	Miami FL
+The Pizza Joint - Downtown Augusta	d	1	Augusta GA
+Pizza Joint Evans	d	1	Evans GA
+Pizza Joint & Grill	d	1	San Francisco CA
+Pizza Joint Headquarters	d	1	South Padre Island TX
+The Pizza Joint, Horizon	d	1	El Paso TX
+The Pizza Joint - Lubbock	d	1	Lubbock TX
+The Pizza Joint & More	d	1	Antioch IL
+The Pizza Joint On Sunset Harbor	d	1	Summerfield FL
+Pizza Joints Inc	d	1	Minneapolis MN
+PizzaJones! Naples	d	1	Naples FL
+Pizza Joven	d	1	Oakland CA
+Pizza Joynt	d	1	Milan IL
+Pizza Jr. Llc	d	1	Durham NC
+Pizza Jukebox	d	1	Frisco TX
+Pizza Junction of West	d	1	West TX
+Pizza Junction of Whitney	d	1	Whitney TX
+Pizza Junkie	d	1	New York NY
+PizzaJunkiez	d	1	Kokomo IN
+Pizza Kabin	d	1	Zumbrota MN
+Pizza Karma | Food Truck Catering - Apple Valley	d	1	Apple Valley MN
+Pizza Karma | Food Truck Catering - Maple Grove	d	1	Maple Grove MN
+Pizza Kat	d	1	Portland OR
+Pizza Katerina	d	1	Kalamazoo MI
+Pizza Kathleen RN	d	1	Mineola NY
+Pizza K Brookhaven	d	1	Brookhaven GA
+Pizza Kiddos	d	1	Roswell GA
+Pizza king and beer market	o	1	Murfreesboro TN
+Pizza King Bainbridge	d	1	Bainbridge IN
+Pizza King | Battle Ground, IN	d	1	Battle Ground IN
+Pizza King & BBQ	d	1	Houston TX
+Pizza King & Boomtown Donuts of Gas City, IN	d	1	Gas City IN
+Pizza King Carmel	d	1	Carmel IN
+Pizza King Chatsworth	d	1	Chatsworth GA
+Pizza King | Clayton, IN	d	1	Clayton IN
+Pizza King | Converse, IN	d	1	Converse IN
+Pizza King | Crawfordsville, IN	d	1	Crawfordsville IN
+Pizza King | DeMotte, IN	d	1	De Motte IN
+Pizza King/ Drunken King	d	1	Sylvan Beach NY
+Pizza King Fresh Pizza	d	1	Oshkosh WI
+Pizza King- Galesburg	d	1	Galesburg MI
+Pizza King Greensburg	d	1	Greensburg IN
+Pizza King Hookah Lounge	d	1	Fredericksburg VA
+Pizza King Inc	d	1	Lafayette IN
+Pizza King Incorporated	d	1	New Lenox IL
+Pizza King | Jamestown	d	1	Jamestown IN
+Pizza King | Jeffersonville, IN	d	1	Jeffersonville IN
+Pizza King Joe	d	1	Ironwood MI
+Pizza King & Kebab	d	1	West Haven CT
+Pizza King Kemah	d	1	Kemah TX
+Pizza King Kentland	d	1	Kentland IN
+Pizza King Killingly	d	1	Danielson CT
+Pizza King Kokomo - South	d	1	Kokomo IN
+Pizza King Kokomo - West	d	1	Kokomo IN
+Pizza King La Crosse	d	1	La Crosse WI
+Pizza King Lakeview	d	1	North Webster IN
+Pizza King Las Cruces	d	1	Las Cruces NM
+Pizza King League City	d	1	League City TX
+Pizza King Marion - South	d	1	Marion IN
+Pizza King Memories	d	1	Lawrence MA
+Pizza King Newburgh	d	1	Newburgh IN
+Pizza King of Alexandria	d	1	Alexandria IN
+Pizza King of Dansville NY	d	1	Dansville NY
+Pizza King of Danville	d	1	Danville IN
+Pizza King of Decatur	d	1	Decatur IN
+Pizza King of Flora	d	1	Flora IN
+Pizza King of Geneva	d	1	Geneva IN
+Pizza King of Irving	d	1	Irving TX
+Pizza King of Lebanon	d	1	Lebanon OR
+Pizza King of Liberty	d	1	Liberty IN
+Pizza King Of Mooresville	d	1	Mooresville IN
+Pizza King of North Webster	d	1	North Webster IN
+Pizza King of Portage	d	1	Portage MI
+Pizza King of Rushville	d	1	Rushville IN
+Pizza King & Pasta	d	1	Houston TX
+Pizza King-Rossville	d	1	Rossville IN
+Pizza King Schenectady	d	1	Schenectady NY
+Pizza King Shelburn	d	1	Shelburn IN
+Pizza Kings, Ltd	d	1	Madison Heights MI
+Pizza Kings & Ribs	d	1	Cleveland OH
+Pizza King Station	d	1	Plainfield IN
+Pizza King Station - Bluff Road	d	1	Indianapolis IN
+Pizza King & Subs	d	1	Pennington Gap VA
+Pizza King | Wabash, IN	d	1	Wabash IN
+Pizza King | ( Wabash) Terre Haute, IN	d	1	Terre Haute IN
+Pizza King-WEIDMAN	d	1	Weidman MI
+Pizza King West	d	1	West Lafayette IN
+Pizza King Whiteland	d	1	Whiteland IN
+Pizza Kitchen and Grill	d	1	Berlin CT
+The Pizza Kitchen at Della's	d	1	Shepherd TX
+Pizza Kitchen at Fantasy Springs	d	1	Indio CA
+The Pizza Kitchen/Hungry Herb's	d	1	Merrimack NH
+The Pizza Kitchen LLC	d	1	Wood Dale IL
+Pizza Knight Altoona	d	1	Altoona PA
+Pizza Kovachi	d	1	Lexington SC
+&pizza - K Street	d	1	Washington DC
+Pizza Kwik	d	1	Jefferson City MO
+Pizza Kwik Food Truck	d	1	Jefferson City MO
+Pizza Kwik Jefferson City	d	1	Jefferson City MO
+Pizza La	d	1	Los Angeles CA
+PizzaLab Albany	d	1	Albany NY
+Pizza Lab by Pain d’Avignon	d	1	Hyannis MA
+Pizza Lab Delray Beach	d	1	Delray Beach FL
+Pizza La Boca	d	1	New York NY
+Pizza La Campeona	d	1	Irving TX
+The Pizza Lady	d	1	Pawcatuck CT
+PizzaLady Pawcatuck Ct	d	1	Pawcatuck CT
+Pizza La Italiana	d	1	West Covina CA
+Pizza Land and Sandwiches	d	1	New Cumberland PA
+Pizzaland Fiesta	d	1	Kissimmee FL
+Pizzaland Inc	d	1	Monroe CT
+Pizzaland Wynwood	d	1	Miami FL
+Pizza Lane	d	1	Sumter SC
+Pizzalano	d	1	Fonda NY
+Pizza Large	d	1	Dallas TX
+Pizza La Roma	d	1	Gaithersburg MD
+Pizza Las Americas	d	1	Jersey City NJ
+Pizza La Stella	d	1	Raleigh NC
+Pizza La Vista	d	1	Minneapolis MN
+Pizza Lavita	d	1	Weymouth MA
+Pizzale	d	1	Mountain View CA
+Pizzaleah	d	1	Windsor CA
+Pizza Leega	d	1	Philadelphia PA
+Pizza Legacy Llc Franchising	d	1	Mishawaka IN
+Pizza Legion Spqr Llc	d	1	Kennesaw GA
+Pizzaleh	d	1	Lakewood NJ
+Pizza Leila	d	1	Dallas TX
+Pizza Leila - Downtown	d	1	Dallas TX
+Pizza Leo	d	1	Rockville MD
+Pizza Leona	d	1	White Salmon WA
+Pizza Leone LLC	d	1	Fairfield PA
+Pizza'le Pizzeria	d	1	Cedarhurst NY
+Pizza Lidos	d	1	Rye NH
+Pizza Life Inc	d	1	Naples FL
+Pizzalina - San Anselmo	d	1	San Anselmo CA
+Pizza Linda	d	1	Denver CO
+Pizzalino's	d	1	Bayonne NJ
+Pizza Lisa	d	1	Windham NH
+Pizza Lisa Inc	d	1	San Francisco CA
+Pizza Lite	d	1	Miami FL
+Pizza Little Tokyo	d	1	Los Angeles CA
+Pizza Llama	d	1	Frederick MD
+Pizzalley - 70125	d	1	New Orleans LA
+Pizzalley's	d	1	St Augustine FL
+Pizzalley's Chianti Room	d	1	St Augustine FL
+Pizzallissimo & Grill	d	1	Philadelphia PA
+The Pizzaloaf	d	1	Pinconning MI
+Pizza Lobo	d	1	Chicago IL
+Pizza Locale	d	1	West Palm Beach FL
+Pizza Local Venice	d	1	Venice CA
+Pizza Loft	d	1	Davie FL
+Pizza Logic	d	1	Voorhees Township NJ
+Pizza Loko	d	1	Washington DC
+Pizza Lolo	d	1	Nashville TN
+Pizza los Gios	d	1	Baltimore MD
+Pizza Lot	d	1	Houston TX
+Pizza Lottie’s	d	1	Bentonville AR
+Pizza Louie’s Connellsville	d	1	Connellsville PA
+Pizza Louie's Uniontown	d	1	Uniontown PA
+Pizza Lounge - OKC	d	1	Oklahoma City OK
+pizza love oakland ca	d	1	Oakland CA
+Pizza Lover	d	1	South San Francisco CA
+Pizza Loves Emily Holdings Llc	d	1	Nashville TN
+Pizza Loves Emily Llc	d	1	Nashville TN
+Pizza Loves Sauce	d	1	New York NY
+Pizza Lucca	d	1	New York NY
+Pizza Lucé Downtown	d	1	Minneapolis MN
+Pizza Lucé Uptown	d	1	Minneapolis MN
+Pizzaluté	d	1	Pensacola FL
+Pizza L'Vino	d	1	Houston TX
+Pizza Lyfe	d	1	Milford CT
+Pizza Lyfe Westport	d	1	Westport CT
+Pizza M	d	1	Urbana IL
+the pizza mac	d	1	Los Angeles CA
+The pizza machine 3	d	1	Cookeville TN
+Pizza Machine Black Mountain	d	1	Black Mountain NC
+The Pizza Machine & Co	d	1	Gallatin TN
+pizza machine, new location	d	1	Gallatin TN
+Pizza Madness	d	1	Canon City CO
+Pizza Madness Maui	d	1	Kihei HI
+Pizza Mafia	d	1	Wilton Manors FL
+The Pizza Mafia Grill	d	1	Fairport NY
+Pizza Maker Ii Lp	d	1	Santee CA
+Pizza Maker I Lp	d	1	Poway CA
+Pizza Mama Max	d	1	St Louis MO
+Pizza Mamba	d	1	St Louis Park MN
+Pizza Mamo	d	1	Honolulu HI
+Pizza Man 21	d	1	Van Nuys CA
+Pizza Management Enterprises	d	1	Allen TX
+Pizza Man And Food Zone	d	1	Baltimore MD
+Pizza Man and Pasta Buffet	d	1	Stacy MN
+The Pizza Man Bar & Grill	d	1	Manchester NH
+Pizza Man, Downey	d	1	Downey CA
+Pizzaman Frank	d	1	Dayton OH
+Pizza Mania Italia	d	1	Columbia MD
+Pizzamania LA	d	1	Los Angeles CA
+Pizza Mania, Otisville NY	d	1	Otisville NY
+Pizza Mania - Student's Biryani House	d	1	Norcross GA
+Pizza Man & Ice Cream Man	d	1	Litchfield IL
+Pizzamanina	d	1	Hialeah FL
+Pizza Man Milwaukee	d	1	Milwaukee WI
+Pizza Manna	d	1	Saint Albans NY
+Pizza Man Oak Creek	d	1	Oak Creek WI
+Pizza Man of Beverly Hills	d	1	Los Angeles CA
+The Pizza Man of Covington	d	1	Covington LA
+Pizza Man of Cumberland	d	1	Cumberland RI
+Pizza Man Of Effingham, Inc	d	1	Effingham IL
+The Pizza Man of Hooksett	d	1	Hooksett NH
+Pizza Man of Hudson	d	1	Hudson NH
+Pizza Man of Litchfield	d	1	Staunton IL
+Pizza Man of Pana	d	1	Pana IL
+Pizza Man Of South Dakota Llc	d	1	Sioux Falls SD
+Pizza Manor	d	1	Ridge Manor FL
+Pizza Man Pizzeria & Grill	d	1	Superior WI
+Pizza Man- Placentia	d	1	Placentia CA
+Pizzaman Redondo Beach	d	1	Redondo Beach CA
+Pizza Mans	d	1	Coleman MI
+Pizza Man's Gourmet Delivery	d	1	Renton WA
+Pizza Mansion	d	1	Miami FL
+Pizza Man's Pizzeria	d	1	Hammond IN
+Pizza Man Trattoria Italiano	d	1	Pompton Plains NJ
+Pizza Mar	d	1	Los Angeles CA
+Pizza Marcello	g	1	Brunswick OH
+Pizza Mare	d	1	Paterson NJ
+Pizza Mare & Delicatessen, Inc	d	1	Albany NY
+Pizza Margarita	d	1	Portland OR
+Pizza Margherita	d	1	Poughkeepsie NY
+Pizza Margherita Salt Point	d	1	Salt Point NY
+Pizza Maria Bar and Grill	d	1	Braintree MA
+Pizza Marie	d	1	Stanton TX
+Pizza Marisco Los Primos	d	1	Sacramento CA
+Pizza Mark	d	1	Moran TX
+Pizza Market & Arepas	d	1	Elizabeth NJ
+Pizza Market - Lowell, MA	d	1	Lowell MA
+Pizza Market Wells	d	1	Wells ME
+Pizza Mark kosher	d	1	Los Angeles CA
+Pizza Mart Kent	d	1	Kent WA
+Pizza Marvin	d	1	Providence RI
+Pizzamasala	d	1	Colmar Manor MD
+Pizza Masala and Wings	d	1	Colmar Manor MD
+Pizza Mason	d	1	Oakland CA
+Pizza Master Llc	d	1	Albuquerque NM
+Pizza Masters Inc	d	1	Aliquippa PA
+Pizza Matador	d	1	Oakland CA
+Pizza Matta	d	1	Chicago IL
+The Pizza Max and Deli	d	1	Fort Lauderdale FL
+Pizza Maya - MN	d	1	St Paul MN
+Pizza Mayven	d	1	Los Angeles CA
+Pizza Maze	d	1	Pittsburgh PA
+Pizza Md	d	1	Russellville KY
+Pizza Md2 Llc	d	1	Frederick MD
+Pizza Mediterranean	d	1	Fairfield CT
+Pizza Me Happy	d	1	Sherwood AR
+Pizza Meister and Cafe	d	1	Atkins AR
+Pizza Mellow Inc	d	1	Marietta GA
+Pizza Melt	d	1	Cleveland OH
+Pizza Meltdown ™️	d	1	Port Orchard WA
+Pizza Men, Inc	d	1	Saint Clair Shores MI
+Pizza Men Mediterranean	d	1	Fairfield CA
+Pizza Me Pizza You Llc	d	1	El Dorado Hills CA
+Pizza Mercato	d	1	New York NY
+Pizza Metro	d	1	Chicago IL
+Pizza Metro 2	d	1	Chicago IL
+Pizzametry Llc	g	1	Webster NY
+Pizza Mexicana	g	1	Mission TX
+Pizza Mezzaluna	d	1	New York NY
+Pizza Mia Bar and Grill	d	1	Billerica MA
+Pizza Mia Cafe	d	1	Peoria AZ
+Pizza Mia Creedmoor NC	d	1	Creedmoor NC
+Pizza Mia Family Restaurant	d	1	Harleysville PA
+Pizza Mia Hanscom	d	1	Hanscom AFB MA
+Pizza Mia Italian Grill	d	1	Durham NC
+Pizza Mia Llc	d	1	Delran NJ
+Pizza Mia & More	d	1	Las Vegas NV
+Pizza Mia On The Square	d	1	Ozona TX
+Pizza Mia Pasta	d	1	Pomona NY
+Pizza Mia Pizzeria	d	1	East Rutherford NJ
+Pizza Mia Restaurant	d	1	Tinton Falls NJ
+Pizza Mia Restaurant, Bar & Breakfast	d	1	Manchester CT
+Pizza Mia & Spaghetti House	d	1	Shoreline WA
+Pizza Mia Stoneham	d	1	Stoneham MA
+Pizza Mia & Trattoria	d	1	Wood Ridge NJ
+Pizza Mia - Uptown Deli	d	1	Wilmington MA
+Pizz'amici	d	1	Chicago IL
+Pizza Mike's	d	1	West Frankfort IL
+Pizza Milan	d	1	Forney TX
+Pizza Milan Forney	d	1	Forney TX
+Pizza Mile 7	d	1	Mission TX
+Pizza Mind	d	1	Asheville NC
+Pizza Mine	d	1	Ashland MA
+Pizzamingo	d	1	Brenton WV
+Pizza Mio	d	1	Florence SC
+Pizza Mishpacha Llc	d	1	Miami Beach FL
+Pizza Mix	d	1	East Chicago IN
+Pizza Mixta	d	1	Philadelphia PA
+Pizza Moena	d	1	Lower Burrell PA
+Pizza Mona	d	1	Lake Forest CA
+Pizza Mondo	d	1	Bend OR
+Pizza Moni	d	1	Plant City FL
+Pizza Monkey	d	1	Rockville MD
+Pizza Monster	d	1	Sterling Heights MI
+Pizza Mood	d	1	Vine Grove KY
+Pizza & More Catering	d	1	Rolling Meadows IL
+Pizza Moto	d	1	Brooklyn NY
+Pizza Motus	d	1	West University Place TX
+Pizza Mouth	d	1	Tallahassee FL
+Pizza Movers 2	d	1	Takoma Park MD
+Pizza Movers and Steak Express	d	1	Rockville MD
+Pizza Movers & Calzones	d	1	Washington DC
+Pizza Movers of Arlington	d	1	Arlington VA
+Pizza & Movies On The Go	d	1	Conroe TX
+Pizza My Cart	d	1	Eugene OR
+Pizza My Heart charlotte	d	1	Charlotte NC
+Pizza My Love	d	1	East Greenbush NY
+Pizza My Way - Pleasant Hill	d	1	Pleasant Hill CA
+Pizzanada	d	1	Bloomfield NJ
+Pizza Nanda Shoppe	d	1	Wheaton IL
+Pizza Napoli & Restaurant	d	1	Bradford PA
+Pizza Napolita	d	1	Los Angeles CA
+pizza napolitana	d	1	San Francisco CA
+Pizza N'At	d	1	Bethel Park PA
+Pizza Natali	d	1	Las Vegas NV
+Pizza Nation Wide	d	1	Waterloo IL
+Pizza Navona	d	1	Tampa FL
+Pizza N Beyond	d	1	Kennesaw GA
+Pizza N' Bites	d	1	Eastchester NY
+Pizza N' Brew	d	1	Siesta Key FL
+Pizza N' Brew Downtown Sarasota	d	1	Sarasota FL
+Pizza N' Brew Downtown St. Petersburg	d	1	Saint Petersburg FL
+Pizza-N-Brews	d	1	Whittier CA
+Pizza N' Brew Siesta Key	d	1	Siesta Key FL
+Pizza N Cream	d	1	Point Arena CA
+Pizza N Curry	d	1	Shorewood WI
+PizZando	d	1	Healdsburg CA
+Pizza N E 1, Inc	d	1	Fishers IN
+Pizza Nea	d	1	Minneapolis MN
+Pizza Near DMV	d	1	Colmar Manor MD
+Pizza Nerd	d	1	Elizabeth NJ
+Pizza Nerds/cookie Nerds	d	1	Newark OH
+Pizza Nerds - Gahanna Take Out/Delivery Only	d	1	Gahanna OH
+Pizzanese	d	1	Herndon VA
+Pizzaness	d	1	Glenn Dale MD
+Pizzanetto	d	1	Fox Point WI
+Pizza Next Door	d	1	Los Angeles CA
+Pizza Nexton Dals Llc	d	1	Summerville SC
+Pizza 'N Green	d	1	Peoria AZ
+Pizza 'N Greens	d	1	Tempe AZ
+Pizza n Gyro	d	1	Johnson City TN
+Pizza N Gyro Place	d	1	Youngstown OH
+Pizza Nico	d	1	Moorhead MN
+Pizza Night	d	1	Winnetka CA
+Pizza Nine	d	1	Albuquerque NM
+Pizza Ninjas	d	1	Littlefield TX
+Pizzani Pizza	d	1	Mc Kees Rocks PA
+Pizzanista! San Marino	d	1	San Marino CA
+Pizzaniste	d	1	Bronx NY
+Pizza Nite	d	1	Shirley IN
+Pizza NJ	d	1	South River NJ
+Pizza No. 17	d	1	Washington DC
+Pizza No 90, Llc	d	1	Cincinnati OH
+Pizza Noci	d	1	Las Vegas NV
+Pizza Nomadz	d	1	Clymer PA
+Pizzanometry	d	1	San Diego CA
+Pizza Nona	d	1	Santa Rosa Beach FL
+Pizza Nono	d	1	Salt Lake City UT
+Pizzano Pizza	d	1	North Lauderdale FL
+Pizza Nora	d	1	Eastvale CA
+Pizza Norcia	d	1	El Dorado CA
+Pizza North Llc	d	1	North Olmsted OH
+Pizzano's Buffet	d	1	Sterling Heights MI
+Pizzanos Express	d	1	Columbus OH
+Pizzano's Italian Restaurant	d	1	Newark NY
+Pizzano's Pizza and Grinderz	d	1	Sebring FL
+Pizzano's Pizza and Stromboli	d	1	Powell OH
+Pizzano's Pizza & Grinders Haines City	d	1	Haines City FL
+Pizzanos Pizza Haines City	d	1	Haines City FL
+Pizzano's Pizza (Lake Wales)	d	1	Lake Wales FL
+Pizzano's Station	d	1	Davenport FL
+Pizza Nostalgia	d	1	Washington MI
+Pizza Nostra Chicago	d	1	Chicago IL
+Pizza Nostra Fremont st	d	1	Portland OR
+Pizza Nostra RVA	d	1	Richmond VA
+Pizza Nostra St John's	d	1	Portland OR
+Pizza Notions, Inc	d	1	Fremont MI
+Pizzano Tire and Automotive Center	o	1	Hialeah FL
+Pizza Notte	d	1	Bayonne NJ
+Pizza Nova Express	d	1	Chicago IL
+Pizza Novara	d	1	Bloomington MN
+Pizza Nova - W 18th St	d	1	Chicago IL
+Pizza Nova - W 26th St	d	1	Chicago IL
+Pizza N Pasta at Canterbury Park	d	1	Shakopee MN
+Pizza N Pizza	d	1	Las Vegas NV
+pizzanshake	d	1	Miami Beach FL
+Pizza 'n Stuff Restaurant	d	1	Shippensburg PA
+Pizza N Such	d	1	Claremont CA
+PizzAntica	d	1	Albemarle NC
+Pizzantica Italian Restaurant	d	1	Albemarle NC
+Pizza Nuova	g	1	Cincinnati OH
+Pizza N Wing Stop	d	1	Ontario CA
+Pizza NY Margherita	d	1	Gainesville VA
+Pizzany’s Pizzeria	d	1	Orlando FL
+Pizza Of Arnold Inc	d	1	Arnold MD
+Pizza Of Citrus Park, Inc	d	1	Tampa FL
+Pizza Of Cos Cob Inc	d	1	Cos Cob CT
+Pizza Of Davie	d	1	Davie FL
+Pizza Of Florida, Inc	d	1	Dade City FL
+Pizza Of Milford Llc	d	1	Milford CT
+Pizza Of Scotland Inc	d	1	Laurinburg NC
+Pizza Of Stratford, Llc	d	1	Stratford CT
+Pizza Of The Desert Llc	d	1	Las Vegas NV
+Pizza Of Venice	d	1	Altadena CA
+Pizza Oggi	d	1	Boston MA
+Pizzaoki - Mar Vista	d	1	Los Angeles CA
+Pizzaoki - W Washington Boulevard	d	1	Los Angeles CA
+Pizza Ola	d	1	Chatsworth CA
+Pizza Old Roma	d	1	Glendale AZ
+Pizza Ole Inc	d	1	Baltimore MD
+Pizzaoli	d	1	Fort Lauderdale FL
+Pizza Oliva	d	1	Walnut Creek CA
+Pizzaolo at BG Station	d	1	Battle Ground WA
+Pizzaology	d	1	Woodinville WA
+Pizza Olympia	d	1	Anchorage AK
+Pizza Olympic	d	1	Los Angeles CA
+Pizza On 23rd	d	1	New York NY
+Pizza on 40th	d	1	Phoenix AZ
+Pizza On 50th & France Inc	d	1	Hastings MN
+Pizza On Broaway	d	1	Manhattan MT
+Pizza On Bus	d	1	Sherman Oaks CA
+Pizza On Dubuque	d	1	Iowa City IA
+Pizza On Earth Inc	d	1	San Francisco CA
+Pizza One Stop	d	1	Hayward CA
+Pizza On First	d	1	New York NY
+Pizza Online Company	d	1	Goleta CA
+Pizza Onne	d	1	Miami FL
+Pizza Onne West Flagler	d	1	Miami FL
+Pizza On Park & Wings Master	d	1	Union City NJ
+Pizza On Pearl	d	1	San Diego CA
+Pizza On Pearl - North Park	d	1	San Diego CA
+Pizza On Point	d	1	Austin TX
+Pizza On Tap	d	1	Vista CA
+Pizza on the Beach	d	1	Lauderdale-by-the-Sea FL
+Pizza on the Farm	d	1	East Troy WI
+Pizza On the Hill	d	1	Truckee CA
+Pizza On The Plaza	d	1	Johnson City NY
+Pizza on the Point	d	1	New York NY
+Pizza On The Square	d	1	Jasper AR
+Pizza On The Street	d	1	Rockland ME
+Pizza On The Way	d	1	Los Angeles CA
+Pizza Operators Inc	d	1	Minneapolis MN
+PizzaOPizza	d	1	Frisco TX
+Pizza Orgasmica	d	1	San Francisco CA
+Pizza Orgasmica Fillmore	d	1	San Francisco CA
+Pizza Orleans	d	1	Santa Clara CA
+Pizza Out	d	1	Dallas TX
+The Pizza Outpost	d	1	Brackettville TX
+Pizza Oven- Canton	d	1	Canton OH
+Pizza Oven & More	d	1	Davidsville PA
+Pizza Oven Pizza	d	1	Lewiston NY
+Pizza Oven The Catering Office	d	1	Canton OH
+Pizza Over Yonder	d	1	Astor FL
+Pizza OZA	d	1	Peoria AZ
+Pizzapaddleco	d	1	Jacksonville FL
+Pizza Pad Restaurant	d	1	Utica NY
+Pizza Pagaia	d	1	San Francisco CA
+Pizza Paisa	d	1	Lawrence MA
+Pizza Paisan	d	1	Kaufman TX
+Pizza & Pajamas	d	1	Collingswood NJ
+Pizza Palace Ashkum	d	1	Ashkum IL
+Pizza Palace - Halal pizzas and Gyro	d	1	Indianapolis IN
+Pizza Palace III	d	1	Selbyville DE
+The Pizza Palace Llc	d	1	Kellogg ID
+Pizza Palace Middletown	d	1	Middletown CT
+Pizza Palace Of Cropsy Avenue Corp	d	1	Brooklyn NY
+Pizza Palace of Granby	d	1	Granby MA
+Pizza Palace Of Scott	d	1	Scott LA
+Pizza Palace Pizza & Grill	d	1	East Stroudsburg PA
+Pizza Palace Plus	d	1	Emporium PA
+Pizza Palace Torrington	d	1	Torrington CT
+Pizza Palace Towson	d	1	Towson MD
+Pizza Palermo (Crafton)	d	1	Crafton PA
+Pizza Palermo (Shadyside)	d	1	Pittsburgh PA
+Pizza Pal Restaurant	d	1	New Britain CT
+Pizza Pals, Inc	d	1	Saint Paul MN
+Pizza Pan-Cuyahoga Falls	d	1	Cuyahoga Falls OH
+Pizza Pan Downtown	d	1	Akron OH
+Pizza Paninos Inc	d	1	Chicago IL
+Pizza Pan Pizza	d	1	Sandusky OH
+Pizza Panther	d	1	Center TX
+Pizza Pantry Carry Out	d	1	Arlington VA
+Pizza Panz Pizza House	d	1	Lake Worth Beach FL
+Pizzapapalis Farmington Hills	d	1	Farmington Hills MI
+PizzaPapalis of Southfield	d	1	Southfield MI
+Pizzapapalis Of Toledo Llc	d	1	Troy MI
+Pizza Papalis & Rio Wraps	d	1	Detroit MI
+PizzaPapalis & Rio Wraps of Troy	d	1	Troy MI
+PizzaPapalis (Taylor, MI)	d	1	Taylor MI
+Pizza Papi	d	1	San Antonio TX
+Pizza paradise & deli	d	1	Danbury CT
+Pizza Paramus Inc	d	1	Paramus NJ
+pizzaparcheggio	d	1	Greenville SC
+Pizza Parliament	d	1	Wyoming MI
+Pizza Parliament - Food Truck	d	1	Zeeland MI
+Pizza Parlor LB	d	1	Long Beach CA
+Pizza Parlor ll - Killbuck	d	1	Killbuck OH
+Pizza Parlor V	d	1	Sugarcreek OH
+Pizza Parlour - Alma	d	1	Alma AR
+Pizza Parlour - Van Buren	d	1	Van Buren AR
+Pizza Parm	d	1	Islip NY
+Pizza Parma	d	1	Pittsburgh PA
+Pizza Parma Cape Coral	d	1	Cape Coral FL
+Pizza Partner Rh Llc	d	1	Yonkers NY
+Pizza Party 3, LLC	d	1	Atlantic City NJ
+Pizza Party Brooklyn	d	1	Brooklyn NY
+Pizza Party n Wings & Union Eats	d	1	Seattle WA
+Pizza Party Plus	d	1	Point Pleasant WV
+Pizza Party SA	d	1	San Antonio TX
+Pizza Party Time	d	1	Ridgefield NJ
+&pizza - Pasadena	d	1	Pasadena MD
+Pizza Pasha	d	1	Glendale CA
+Pizzapass	d	1	Bethesda MD
+Pizza Passeggio	d	1	Massapequa NY
+Pizza Passion	d	1	Seattle WA
+Pizza Passion Chicken & Fish	d	1	Birmingham AL
+Pizza Passion Llc	d	1	Broomfield CO
+Pizza & Pasta 22	d	1	Brewster NY
+Pizza, Pasta, Amore	d	1	Mineola TX
+Pizza, Pasta and More	d	1	Milltown IN
+Pizza & Pasta At SFSU	d	1	San Francisco CA
+Pizza Pasta & Brew	d	1	Darien CT
+Pizza & Pasta by Hudson	g	1	New York NY
+Pizza Pasta City	d	1	Forest Hills NY
+Pizza, Pasta & Co. by Gino's	d	1	Federal Way WA
+Pizza & Pasta Delight	d	1	New York NY
+Pizza Pasta Dilla	d	1	Los Angeles CA
+Pizza & Pasta Etc Corporation	d	1	New York NY
+The Pizza Pasta House II	d	1	Dresher PA
+Pizza Pasta Lovers Restaurants	d	1	Beaumont CA
+Pizza Pasta Paradise	d	1	Naples FL
+Pizza Pasta Pit	d	1	Salem VA
+Pizza & Pasta Place	d	1	Dobbs Ferry NY
+Pizza & Pasta Place Inc	d	1	Alturas CA
+Pizza Pasta Plus	d	1	Annandale VA
+Pizza Pasta Salads	d	1	Los Angeles CA
+Pizza Pasta Stop	d	1	Rockville MD
+Pizza Patio Curry Village Yosemite National Park	d	1	Yosemite National Park CA
+Pizza Patriots Llc	d	1	Ormond Beach FL
+Pizza Patrol	d	1	Moorhead MN
+Pizza Patrón 75th Ave	d	1	Glendale AZ
+Pizza Patrón Avondale	d	1	Avondale AZ
+Pizza Patrón Bellaire Blvd	d	1	Houston TX
+Pizza Patrón Bob Bullock Loop	d	1	Laredo TX
+Pizza Patrón Cedar Hill	d	1	Cedar Hill TX
+Pizza Patrón Dysart Road	d	1	Avondale AZ
+Pizza Patrón Hwy 161	d	1	Grand Prairie TX
+Pizza Patrón Maple Ave	d	1	Dallas TX
+Pizza Patrón Matlock Road	d	1	Arlington TX
+Pizza Patrón North 13th Street	d	1	Harlingen TX
+Pizza Patrón North Lamar	d	1	Austin TX
+Pizza Patrón Paredes Line	d	1	Brownsville TX
+Pizza Patrón Sheldon Road	d	1	Channelview TX
+Pizza Patrón South 75th Street	d	1	Houston TX
+Pizza Patrón South Freeway	d	1	Fort Worth TX
+Pizza Patrón Spencer Highway	d	1	South Houston TX
+Pizza Patrón Telephone Road	d	1	Houston TX
+Pizza Patrón West Jefferson Blvd	d	1	Dallas TX
+Pizza Patt's Slice House - Cafe - Creamery	d	1	New Vienna OH
+Pizza Paul	d	1	Pittsburgh PA
+Pizza Paul's Fireworks	o	1	Dallas PA
+Pizza Pause	d	1	South Charleston OH
+Pizza Pavia	d	1	Prospect Heights IL
+Pizza Payaa	d	1	Normal IL
+Pizza Payaa Truck	d	1	Bloomington IL
+Pizza Pazza American Italian Pizzeria	d	1	Port Orange FL
+PizzaPazza Food Truck	d	1	San Diego CA
+Pizza Pazza Wood Fired Pizza	d	1	Burbank CA
+Pizza Pazzo Of Asheville Inc	d	1	Arden NC
+Pizza Peak	d	1	Scottsdale AZ
+Pizza Peak North	d	1	Point Roberts WA
+Pizza Pedal'r	d	1	Winter Park CO
+Pizza Pedal'r Denver	d	1	Denver CO
+Pizza Peddler & Mini Mart Peterborough	d	1	Peterborough NH
+The Pizza Peel & Tap Room	d	1	Charlotte NC
+Pizza Peel & Tap Room - Matthews	d	1	Matthews NC
+Pizza Pelon	d	1	Nashville TN
+Pizza People, Inc	d	1	Whitewater WI
+Pizza People Pub	d	1	Phoenix AZ
+Pizza per-bellini	d	1	Ocala FL
+Pizza Perfect Nails	o	1	Oakland CA
+Pizza Perfecto	d	1	Taunton MA
+Pizza Perfect Pizza	d	1	Inman SC
+Pizza Perfectta	d	1	Pittsburgh PA
+Pizza Permare	d	1	Northport ME
+Pizza Perron	d	1	New York NY
+Pizza Persona	d	1	Chicago IL
+Pizza Per Tutti	d	1	North Hollywood CA
+Pizza Pescara	d	1	Pittsburgh PA
+Pizza Pesto	d	1	New Britain CT
+Pizza Pete- Frankfort	d	1	Frankfort IL
+Pizza Pete's Italian Kitchen	d	1	Eugene OR
+Pizza Pete's Pizzeria	d	1	Erie PA
+Pizza Phi	d	1	Lewisburg PA
+Pizza Phil of Fishkill	d	1	Fishkill NY
+Pizza Piazza	d	1	Taos NM
+The Pizza Pi Cafe	d	1	Lyons IN
+Pizza Picazzo	d	1	Gilbert AZ
+Pizza Picazzo North Scottsdale Llc	d	1	Scottsdale AZ
+Pizza Pick Up	d	1	Horseheads NY
+Pizza & Pide	d	1	Denver CO
+The Pizza Pie and I	d	1	Minneapolis MN
+Pizza Pie and kitchen	d	1	Marlborough MA
+Pizza Pie and Wing Company	d	1	Sebastian FL
+Pizza Pie Cafe Layton	d	1	Layton UT
+Pizza Pie Cafe of Tooele	d	1	Tooele UT
+Pizza Pie Cafe | Twin Falls	d	1	Twin Falls ID
+Pizza Pie Co	d	1	Jarrell TX
+Pizza Pie & Co/Annapolis Cafe & Grill	d	1	Annapolis MD
+PizzaPie Cromwell Delivery	d	1	Cromwell CT
+Pizza Pie Factory	d	1	Tempe AZ
+The Pizza Pie Guys	d	1	Omaha NE
+Pizza Pie Hole	d	1	Phoenix NY
+Pizza Pie II	d	1	Langhorne PA
+Pizza Pie In The Sky Inc	d	1	Tulare CA
+Pizza Pie La Cantina Italiana	d	1	Jersey City NJ
+Pizza Pie Me	d	1	Arlington VA
+Pizza Pie of Keene and Rindge	d	1	Keene NH
+Pizza Pieology	d	1	South Plainfield NJ
+Pizza Pie-O-Near	d	1	Drums PA
+Pizza Pie Pizzeria	d	1	Rochester NY
+Pizzapie Southington Delivery	d	1	Southington CT
+Pizza Pie Wagon	d	1	Monroe CT
+Pizza Piez	d	1	Deerfield Beach FL
+Pizza Pig	d	1	Lewistown PA
+Pizza Pi’ L.A	d	1	Los Angeles CA
+Pizza Pilot	d	1	Woodstock GA
+Pizza Pilots Inc	d	1	Portland OR
+Pizza Pino Edys	d	1	Washington DC
+Pizza Pino. Halal	d	1	Tampa FL
+Pizza & Pint	d	1	Sylacauga AL
+Pizza & Pints Pizzeria	d	1	Manteca CA
+Pizza Pinwheels	d	1	Concord CA
+PIZZA PIONEER- in KINNIKINNICK	d	1	Chillicothe OH
+Pizza Piou	d	1	Boise ID
+Pizza Pious	d	1	Hempstead NY
+Pizza Pipeline Eugene	g	1	Eugene OR
+Pizza Pirate Wagon	d	1	Lodi CA
+Pizza & Pita	d	1	New York NY
+Pizza Pita 24	d	1	Chantilly VA
+Pizza & Pita Zone	d	1	Phoenix AZ
+Pizza Pit - Cambridge / Deerfield	d	1	Cambridge WI
+Pizza Pit Cambridge, WI	d	1	Cambridge WI
+Pizza Pit Extreme	d	1	Iowa City IA
+Pizza Pit Franchising	d	1	Mc Farland WI
+Pizza Pit & Grille	d	1	Troy TX
+Pizza Pit Jefferson	d	1	Jefferson WI
+Pizza Pit Llc	d	1	Garner NC
+Pizza Pit - Madison West	d	1	Madison WI
+Pizza Pit Milwaukee	d	1	West Allis WI
+Pizza Pitt Stop	d	1	Orange Park FL
+Pizza Pizazz - University Place	d	1	University Place WA
+Pizza Pizza 007	d	1	Columbus OH
+Pizza Pizza Inc	d	1	Miami FL
+Pizza Pizzazz Inc	d	1	York PA
+Pizza Pizzeria Plus	d	1	Capitola CA
+Pizza Place 123	d	1	Vernon CA
+The Pizza Place #1b, Llc	d	1	Stephenville TX
+Pizza Place 2	d	1	Middleport NY
+The Pizza Place and More	d	1	Crystal Lake IL
+Pizza Place and Trattoria II	d	1	Brewster NY
+The Pizza Place And Video Zone	d	1	Clayton OK
+Pizza Place & Arcade	d	1	Canby MN
+The Pizza Place by Doughboys	d	1	Moultrie GA
+Pizza Place cafe	d	1	San Diego CA
+Pizza Place California	d	1	San Gabriel CA
+Pizza Place in Boyd	d	1	Boyd TX
+The Pizza Place Inc	d	1	Mulvane KS
+Pizza Place Italian Restaurant	d	1	Stafford VA
+The Pizza Place, Lake Delhi	d	1	Delhi IA
+Pizza Place Llc	d	1	San Francisco CA
+The Pizza Place MLB	d	1	Melbourne FL
+The Pizza Place (North Blue Springs)	d	1	Blue Springs MO
+The Pizza Place of Cabot	d	1	Cabot AR
+The Pizza Place Of Hayesville- Romas	d	1	Hayesville NC
+The Pizza Place on Main	d	1	Decatur IL
+The Pizza Place on Noriega	d	1	San Francisco CA
+Pizza Place Plus	d	1	Kodak TN
+Pizza Place & Restaurant	d	1	New Lexington OH
+Pizza Planet, Disneyland	d	1	Anaheim CA
+Pizza Planet SCF	d	1	St Croix Falls WI
+Pizza Plant Italian Pub - Canalside	d	1	Buffalo NY
+Pizza Plant Italian Pub - Williamsville	d	1	Williamsville NY
+Pizza Plant Walker Center, Inc	d	1	Buffalo NY
+Pizza Plate	d	1	Brooklyn NY
+Pizza Platoon	d	1	Slidell LA
+Pizza Play	d	1	Columbus OH
+Pizza Playa	d	1	Bellflower CA
+Pizza Plaza Inc	d	1	Warminster PA
+Pizza Plaza of Warminster	d	1	Warminster PA
+Pizza Pleasers	d	1	Baltimore MD
+Pizza Plena Utah Southtown Llc	d	1	Sandy UT
+Pizzaplex	d	1	Detroit MI
+The Pizza Plug	d	1	Brownsville PA
+Pizza Plugg	d	1	Riverside CA
+Pizza Plus # 3	d	1	New Haven CT
+Pizza Plus and Deli	d	1	Utica NY
+Pizza Plus Bistro	d	1	Bronx NY
+Pizza Plus Escalon	d	1	Escalon CA
+Pizza Plus Express	d	1	Foreman AR
+Pizza Plus Fried Chicken	d	1	Asbury Park NJ
+Pizza Plus Hazel Green Llc	d	1	Madison AL
+Pizza Plus HK	d	1	New York NY
+Pizza Plus in Natick	d	1	Natick MA
+Pizza Plus - Linden	d	1	Linden CA
+Pizza Plus Logan	d	1	Logan UT
+Pizza Plus & Longhorn Saloon with the Game Room	d	1	Lewiston MI
+Pizza Plus North	d	1	Clifton Park NY
+Pizza Plus North Liberty	d	1	North Liberty IA
+Pizza Plus Of Belcher	d	1	Elkhorn City KY
+Pizza Plus of Morristown	d	1	Morristown TN
+Pizza Plus Rural Retreat, VA	d	1	Rural Retreat VA
+Pizza Plus - Saltville VA	d	1	Saltville VA
+Pizza Plus South	d	1	Philadelphia PA
+Pizza Plus Sparta	d	1	Sparta GA
+Pizza Plus Tremonton	d	1	Tremonton UT
+Pizza Plus West	d	1	Philadelphia PA
+Pizza Pluz	d	1	Reading MI
+Pizza PM	d	1	Cave City AR
+Pizzapocalypse	d	1	Granite Shoals TX
+Pizza Pod	d	1	New York NY
+Pizza poet	d	1	Lindenhurst NY
+Pizza Poggio	d	1	Redmond WA
+Pizza & Poke by Big and Little’s	d	1	Chicago IL
+Pizza Policy DC	d	1	Washington DC
+Pizza Politana	d	1	Oakland CA
+Pizzapollis	d	1	Nogales AZ
+Pizza Polo	d	1	Los Angeles CA
+Pizza Pomodoro Nsb Llc	d	1	New Smyrna Beach FL
+Pizza Por Favor	d	1	Harrisburg PA
+Pizzaporium	d	1	Brush CO
+Pizza Portal	d	1	Richmond KY
+Pizza Port Bressi Ranch	d	1	Carlsbad CA
+Pizza Port Brewing Company	d	1	San Diego CA
+Pizza Port Carlsbad	d	1	Carlsbad CA
+Pizza Porteria	d	1	Melrose Park IL
+Pizza Port I	d	1	New York NY
+Pizza Port Imperial Beach	d	1	Imperial Beach CA
+Pizza Port Ocean Beach	d	1	San Diego CA
+Pizza Port Petco Park	d	1	San Diego CA
+Pizza Port San Clemente	d	1	San Clemente CA
+Pizza Port Solana Beach	d	1	Solana Beach CA
+Pizza Port Tasting Room	d	1	San Marcos CA
+Pizza Posh	d	1	Pine Bluff AR
+Pizza Post Family Restaurant	d	1	Norwalk OH
+Pizza Post Llc	d	1	Matawan NJ
+Pizza Pot Pie	d	1	Chicago IL
+Pizza Power	d	1	Philadelphia PA
+Pizza Power Four Ltd	d	1	Mount Orab OH
+Pizza Power Two Ltd	d	1	Waverly OH
+Pizza Prantha	d	1	Jersey City NJ
+Pizza Predattoria	d	1	Orlando FL
+Pizza Presidente	d	1	San Jose CA
+The Pizza Press Chapel Hill	d	1	Chapel Hill NC
+The Pizza Press Colony	d	1	Los Angeles CA
+The Pizza Press (natomas)	d	1	Sacramento CA
+The Pizza Press Whittier	d	1	Whittier CA
+Pizza Prima/Sub Express	d	1	Gassaway WV
+Pizza Prime	d	1	Charlotte NC
+Pizza Primetime	d	1	Laurel MD
+Pizza Primo Pasta	d	1	Baltimore MD
+Pizza Pro At Bass Hollow	d	1	Graham TX
+Pizza Pro Clarksville	d	1	Clarksville AR
+Pizza Products	d	1	Fishers IN
+Pizza Pro Express	d	1	Lamar AR
+Pizza Professional of Scott City	d	1	Jackson MO
+The Pizza Professor	d	1	Ridgewood NY
+Pizza Professor Franchise	d	1	Forest Hills NY
+Pizza Professor Of Midtown	d	1	New York NY
+Pizza Professor Queens	d	1	Flushing NY
+Pizza Profits, Inc	d	1	Bentonville AR
+Pizza Pro-Havre	d	1	Havre MT
+Pizza Project USA	d	1	Orange CA
+Pizza Pro Lake Palestine	d	1	Chandler TX
+Pizza Pro Llc	d	1	Canton GA
+Pizza Pronto Nc Inc	d	1	Winston Salem NC
+Pizza Pronto Oakland	d	1	Pittsburgh PA
+Pizza Pro Of Bearden	d	1	Bearden AR
+Pizza Pro of Benton	d	1	Benton MO
+Pizza Pro of Cave City	d	1	Cave City AR
+Pizza Pro Of Centralia	d	1	Centralia IL
+Pizza Pro Of Columbia	d	1	Columbia SC
+Pizza Pro of Comanche	d	1	Comanche TX
+Pizza Pro Of Diboll Inc	d	1	Cabot AR
+Pizza Pro of Dublin	d	1	Dublin TX
+Pizza Pro of Lonoke	d	1	Lonoke AR
+Pizza Pro Of Marion	d	1	Marion AR
+Pizza Pro of Mauriceville	d	1	Orange TX
+Pizza Pro of Rison	d	1	Rison AR
+Pizza Pro of Scott City	d	1	Scott City MO
+Pizza Pro Of Vanburen	d	1	Van Buren AR
+Pizza Pro Of Vilonia	d	1	Vilonia AR
+Pizza Pro / Partner's Grill	d	1	Comanche TX
+Pizza Properties	d	1	El Paso TX
+Pizza Properties, Inc	d	1	El Paso TX
+Pizza Properties Of North Carolina, Inc	d	1	Malvern PA
+Pizza Property Llc	d	1	Minot ND
+Pizza Pros and More	d	1	Kingston PA
+Pizza Pros Inc	d	1	West Warwick RI
+Pizza Pro Smackover	d	1	Smackover AR
+Pizza Prospero	d	1	Mt. Pleasant SC
+Pizza Pro-Sub City	d	1	Mora NM
+Pizza Prot Super Strong Fest-O-Beer	d	1	Carlsbad CA
+Pizza Provisions	d	1	Lillington NC
+Pizza Pro XL	d	1	Marks MS
+Pizza Pub And Restaurant Corporation	d	1	Wilbraham MA
+Pizza Pub Italian Restaurant And Pizzeria	d	1	Fort Myers FL
+Pizza Public	d	1	Denver CO
+Pizza Pub of Center City	d	1	Center City MN
+Pizza Pub of Inver Grove Heights	d	1	Inver Grove Heights MN
+Pizza Pub On Main	d	1	Evansville IN
+Pizza Pub & Patio	d	1	Wellston OH
+Pizza Pub Prime	d	1	Blaine MN
+Pizza Pucks	d	1	Vacaville CA
+Pizza Pura	d	1	Asheville NC
+Pizza Purists	d	1	Greenville SC
+Pizza Pushers	d	1	Algonquin IL
+Pizza Q's	d	1	Dunnellon FL
+Pizza Quadrata Romana	d	1	New York NY
+Pizza Queen 2	d	1	Indianapolis IN
+Pizza Queen Bellingham	d	1	Bellingham MA
+Pizza Queen Smith	d	1	Providence RI
+Pizza Quik	d	1	Peru IN
+Pizza Quik of Rochester	d	1	Rochester IN
+Pizza Rack	d	1	Uhrichsville OH
+Pizza Ragazza	d	1	Woodland Park CO
+Pizza Ragazzi	d	1	Seattle WA
+Pizza Rail	d	1	Boston MA
+Pizza Ram	d	1	Clinton Township MI
+Pizzarama Drive-In	d	1	New London CT
+Pizza-Rama, Green Springs, OH	d	1	Green Springs OH
+PizzaRami	d	1	Tehachapi CA
+Pizza Ranch Deli & Nightlife	d	1	New York NY
+Pizza Ranch - Emmetsburg, Ia	d	1	Appleton WI
+Pizza Ranch Of Chadron	d	1	Chadron NE
+Pizza Ranch Of Dl, Inc	d	1	Devils Lake ND
+Pizza Ranch Of Minnesota Inc	d	1	Alexandria MN
+Pizza Randa Corporation	d	1	Quakertown PA
+pizza ravenna	d	1	Bridgeville PA
+Pizza Rays	d	1	Port Orange FL
+Pizza Ray's & Suzy's, Inc	d	1	Reedsport OR
+Pizzardos	d	1	Laredo TX
+Pizzardo’s pizza catering	d	1	Santa Ana CA
+Pizza Re	d	1	Scottsdale AZ
+Pizza Ready	d	1	Rolling Meadows IL
+Pizza Records	o	1	Jacksonville IL
+Pizza Reel Inc	d	1	Denmark WI
+Pizza Rehea's	d	1	Burns KS
+Pizzareina	d	1	Pawtucket RI
+Pizzarella Grille	d	1	Bryn Mawr PA
+Pizzarellas	d	1	Orlando FL
+Pizzarella's Family Style Restaurant	d	1	Fairfax VA
+Pizzarelli Restaurant	d	1	Perth Amboy NJ
+Pizzarelli's Pizza & Pasta	d	1	Scarsdale NY
+Pizzarello Miami	d	1	Miami FL
+Pizzareno's	d	1	Chicago IL
+Pizza Republica Glendale/Cherry Creek	d	1	Denver CO
+Pizza Republica Ii, Llc	d	1	Denver CO
+Pizza Republica Llc	d	1	Greenwood Village CO
+Pizza Rescue	d	1	Battle Creek MI
+Pizza Research Institute	d	1	Eugene OR
+Pizza Restaurant	d	1	Brooklyn NY
+Pizza restaurant by	d	1	Lincoln NE
+Pizza & Restaurant Jaziel, Inc	d	1	Floral Park NY
+Pizzarev - Bakersfield Gosford Village	d	1	Bakersfield CA
+Pizzarev Santa Barbara	d	1	Santa Barbara CA
+Pizza Rex	d	1	Wathena KS
+Pizzaria 101 & Family Restaurant	d	1	Pomfret Center CT
+Pizzaria And Restaurant Angelo's	d	1	Gorham ME
+Pizza Ria At Canobie	d	1	Salem NH
+Pizzaria Brasil	d	1	Deerfield Beach FL
+Pizzaria Da Vinci	d	1	Old Lyme CT
+Pizzaria Delphi	d	1	Palmer AK
+Pizzaria Gina	d	1	East Missoula MT
+The Pizzaria Little River	d	1	Little River SC
+Pizzaria Napolitana	d	1	Jefferson City MO
+Pizzaria Poetica	d	1	Reno NV
+Pizzaria Roma	d	1	Seabrook TX
+Pizza "Ria's" Too	d	1	Baltimore OH
+Pizzaria Terra Brasil	d	1	Jacksonville FL
+Pizzaria Uno	d	1	Charleston WV
+Pizzaria Video	d	1	Stroud OK
+Pizza Ricca	d	1	Davie FL
+Pizza Ricca - Boca Raton	d	1	Boca Raton FL
+Pizza Ricca Tustin	d	1	Tustin CA
+Pizza Ricco	d	1	Laredo TX
+Pizza Richmond	d	1	Philadelphia PA
+Pizzarific	d	1	North Fort Myers FL
+Pizzarino	d	1	Portland ME
+Pizza-Rio Brazilian Pizzaria	d	1	Pigeon Forge TN
+Pizzario Phoenix	d	1	Phoenix AZ
+Pizza Rios	d	1	Commack NY
+Pizza Riot	d	1	Chico CA
+Pizza-Rio The Brazilian Way - Gatlinburg	d	1	Gatlinburg TN
+Pizza-Rio - The Brazilian Way Pigeon Forge	d	1	Pigeon Forge TN
+Pizzarita's	d	1	San Antonio TX
+Pizzarito	d	1	Huntington Beach CA
+Pizzarito NY Pizza By The Slice	d	1	Marina Del Rey CA
+Pizza ritta	d	1	Los Angeles CA
+Pizza Ritual	d	1	Seattle WA
+Pizzarium	d	1	Granada Hills CA
+Pizzarium A Slice of Rome	d	1	Miami FL
+Pizza Riverview	d	1	Riverview MI
+Pizzaro	d	1	San Francisco CA
+Pizza Roama	d	1	Rome GA
+Pizza Rock by Tony Gemignani	d	1	Las Vegas NV
+Pizza Rock Ii Lv Llc	d	1	Los Gatos CA
+Pizza Rock Inc	d	1	Auburn AL
+Pizza Rocks	d	1	Kenmore NY
+Pizza Rock Sacramento	d	1	Sacramento CA
+Pizza Rococo Inc	d	1	Oconomowoc WI
+Pizzaro Flamed Baked Pizza	d	1	Glen Allen VA
+Pizzaro Italian Cuisine	d	1	Jacksonville FL
+Pizza Roll	d	1	Warren MI
+Pizza Rollio	d	1	New York NY
+Pizza Roma Aventura, Llc	d	1	Aventura FL
+Pizza Roma Cafe	d	1	Los Angeles CA
+Pizza Roma Decatur	d	1	Decatur AL
+Pizza Romagna	d	1	Bergenfield NJ
+Pizza Roma Italian Cafe	d	1	Mesa AZ
+Pizza Roma Northshore	d	1	Pittsburgh PA
+Pizza Roma Of Pine	d	1	Gibsonia PA
+Pizza Roma & Pasta House	d	1	Beaver Falls PA
+Pizza Roma Quakertown	d	1	Quakertown PA
+Pizza Roma - Somerville	d	1	Somerville AL
+Pizza Romo	d	1	Altadena CA
+Pizzaroni Pizza	d	1	Huntington Park CA
+Pizzaroni Pizza - Hawthorne	d	1	Hawthorne CA
+Pizzaroni Pizza - Lynwood	d	1	Lynwood CA
+Pizzaroni Pizza - South Gate, Ca	d	1	South Gate CA
+Pizzaroni's	d	1	Cleveland OH
+Pizzaroni's Pizza	d	1	Etna OH
+Pizzaroni Subs and Grill	d	1	Allen TX
+Pizza Rosa	d	1	Gaithersburg MD
+Pizza Rosalie	d	1	Portland OR
+Pizzaro's Pizza	d	1	Daytona Beach FL
+Pizzaro's Ristorante & Pizzaria	d	1	Bonita Springs FL
+Pizza Rossa	d	1	Los Angeles CA
+Pizza Rossi	d	1	New York NY
+Pizza Round-up Biggs	d	1	Biggs CA
+Pizza Round-Up Loma Rica	d	1	Loma Rica CA
+Pizza Rovers	d	1	Kailua-Kona HI
+Pizza Row Records	d	1	Los Angeles CA
+Pizza Rox	d	1	Boynton Beach FL
+Pizza Roxx	d	1	Great Neck NY
+Pizzarra's	d	1	Union City NJ
+Pizzarrelli's Pizzeria	d	1	Ellisville MO
+Pizzarriba Restaurant	d	1	Los Angeles CA
+Pizzarro	d	1	Washington DC
+Pizza Ruhls	d	1	Kreamer PA
+Pizza Runner	d	1	Ogden UT
+Pizza Rustica Delray	d	1	Delray Beach FL
+Pizza Rustica Sunny Isles	d	1	Sunny Isles Beach FL
+Pizzasalad	d	1	Thousand Oaks CA
+Pizza Salad Pointe & Self-Pour Beer	d	1	Davie FL
+Pizza Sam	d	1	Jackson Heights NY
+Pizza Sam 757	d	1	Newport News VA
+Pizza Sam Restaurant	d	1	Alma MI
+Pizza & Sandwich Barn	d	1	Caldwell NJ
+Pizza Sangiorgi	d	1	Canandaigua NY
+Pizza Santa Maria	d	1	Grand Terrace CA
+Pizza Sauce	d	1	Parkville MD
+Pizza Sauce Rosedale	d	1	Rosedale MD
+Pizza Sauce Timonium	d	1	Lutherville Timonium MD
+Pizzas&Beer San Luis AZ	d	1	San Luis AZ
+Pizza's Beverage	d	1	Penfield PA
+Pizzas By Marchelloni - New Castle	d	1	New Castle PA
+Pizzas By Marchelloni - W Middlesex	d	1	West Middlesex PA
+The Pizza's Champ	d	1	Howell MI
+Pizza Schmizza Cda	d	1	Coeur d'Alene ID
+Pizza Schmizza-Cedar Hills	d	1	Beaverton OR
+Pizza Schmizza - Scholls Ferry	d	1	Portland OR
+Pizza Schmizza - Sherwood	d	1	Sherwood OR
+Pizza Schmizza - Westlake	d	1	Lake Oswego OR
+Pizza Sciliana	d	1	Pittsburgh PA
+Pizzas Cubanas Pinarenas	d	1	Naples FL
+Pizza's Delicious	d	1	Winchester VA
+Pizzas De Montecristo	d	1	Chelsea MA
+Pizzas do Ze	d	1	Coral Springs FL
+Pizza Secret	d	1	New York NY
+Pizzas El Mariachi	d	1	Mesa AZ
+Pizza Sensation	d	1	Fort Wayne IN
+Pizza Serena Four	d	1	Akron OH
+The Pizza Series	d	1	Scotts Valley CA
+Pizza Service Inc	d	1	Santa Ana CA
+Pizza Services Inc	d	1	Belleville MI
+Pizza Seven	d	1	Houston TX
+PIZZA Shackamaxon	d	1	Philadelphia PA
+Pizza Shack Arcadia Oklahoma	d	1	Arcadia OK
+The Pizza Shack at Neighbors Food Hall	d	1	Chambersburg PA
+Pizza Shack at The Ranch	d	1	Thayne WY
+Pizza Shack & Cheesesteaks	d	1	Woodhaven MI
+Pizza Shack, Cobleskill	d	1	Cobleskill NY
+Pizza Shack I	d	1	Spencerport NY
+Pizza Shack Italian Grille	d	1	Largo FL
+Pizza Shack KENTWOOD, LA	d	1	Kentwood LA
+Pizza Shack of Kismet	d	1	Kismet NY
+Pizza Shack of Marion	d	1	Marion OH
+Pizza Shack Restaurants	d	1	Egg Harbor City NJ
+Pizza Shack Slice House	d	1	Mesa AZ
+Pizza Shack Sub & Ribs	d	1	Ft. Pierce FL
+Pizza Shack Usa, Inc	d	1	Tustin CA
+Pizza Shop At South Natick	d	1	Natick MA
+Pizza Shop By Country Mart	d	1	Mount Hope OH
+The Pizza Shop & Dry County Brewing Company	d	1	Spruce Pine NC
+The Pizza Shop Enola	d	1	Enola PA
+Pizza Shop Fishkill	d	1	Fishkill NY
+The Pizza Shop Llc	d	1	Warrensburg NY
+The Pizza Shop of Etters	d	1	Etters PA
+The Pizza Shop of Lowell	d	1	Lowell MI
+The Pizza Shop On 21	d	1	Uniontown PA
+Pizza Shoppe Collective	d	1	Omaha NE
+Pizza Shoppe - Smithville	d	1	Smithville MO
+Pizzashop Sioux Falls	d	1	Sioux Falls SD
+The Pizza Shop West St Paul	d	1	West St Paul MN
+Pizza Show	d	1	Hawthorne CA
+Pizza Shuttle and Subs	d	1	Carlsbad CA
+Pizza Side	d	1	Cliffside Park NJ
+Pizza Siena	d	1	Unity Twp PA
+Pizza Siena Greensburg	d	1	Greensburg PA
+Pizza Sisters	d	1	Los Angeles CA
+Pizza Sisters HTX	d	1	Houston TX
+Pizza Slidders	d	1	Winter Garden FL
+Pizza Slingers Inc	d	1	San Jose CA
+Pizza Slob	d	1	North Hollywood CA
+Pizzas Locas	d	1	DesMoines WA
+Pizzas Locas NY Style	d	1	Federal Way WA
+PizzaSlut	d	1	Portland OR
+Pizza's Marcie	d	1	Lynwood CA
+Pizza Snack	d	1	Hammond IN
+Pizza Snobz	d	1	Easton PA
+Pizza Sociale	d	1	Los Angeles CA
+Pizza Sola	d	1	Pittsburgh PA
+Pizza Solo	d	1	San Luis Obispo CA
+Pizza Solutions Llc	d	1	Dickinson TX
+Pizza Sonora	d	1	Tucson AZ
+Pizzas On The Road	d	1	Los Angeles CA
+The Pizza Source	d	1	Seattle WA
+Pizza SPace	d	1	Victorville CA
+Pizza's Palace	d	1	Los Angeles CA
+Pizza Spanos	d	1	Babylon NY
+The Pizza Specialist Inc	d	1	Olympia WA
+Pizza Spezia	d	1	Bridgeville PA
+Pizza Spiga	d	1	Matthews NC
+Pizza Spinello	d	1	Wellfleet MA
+Pizza Spinners	d	1	Lee NH
+Pizzas & Pints	d	1	Bluffton SC
+Pizza-Sports	d	1	La Jolla CA
+Pizzaspothellskitchen	d	1	New York NY
+Pizza Squad	d	1	Bronx NY
+Pizza Square Allen Park, Llc	d	1	Sterling Heights MI
+pizza squared	d	1	Tampa FL
+Pizza Squared Detroit Style Pizza	d	1	Tampa FL
+Pizza Squared Ii Llc	d	1	North Olmsted OH
+Pizza Squared Llc	d	1	Elyria OH
+Pizza Square & Italian Market	d	1	Henrico VA
+Pizza Square Lincoln Park, Llc	d	1	Lincoln Park MI
+Pizza Square Taylor, Llc	d	1	Taylor MI
+Pizza's Ready	d	1	Little Elm TX
+Pizza's R'nt US	d	1	Texarkana TX
+Pizza SRQ	d	1	Sarasota FL
+Pizza's San Miguel	d	1	Brooklyn NY
+Pizza Stadium	d	1	Millbury MA
+The Pizza Standard	d	1	San Diego CA
+Pizza Star and Restaurant	d	1	Orbisonia PA
+Pizza Star III	d	1	Willow Hill PA
+Pizza Star II & Restaurant	d	1	Three Springs PA
+Pizza Star (Middletown)	d	1	Middletown NY
+Pizza startup	d	1	Glenside PA
+Pizza State	d	1	Corpus Christi TX
+Pizza Station 826	d	1	Hialeah FL
+Pizza Station Co	d	1	Tensed ID
+Pizza Station Inc	d	1	Laredo TX
+Pizza Station Oak Ridge	d	1	Oak Ridge NJ
+The Pizza Station on 3rd	d	1	Parkersburg WV
+Pizza & Steak Master	d	1	Philadelphia PA
+Pizza & Steak Stop	d	1	Germantown MD
+Pizzas Terry + De todo	d	1	Farmers Branch TX
+Pizza Steve's	d	1	Naples FL
+Pizza Steve's, Inc	d	1	Marco Island FL
+Pizza Stew	d	1	Passaic NJ
+Pizza Stillwater	d	1	Stillwater MN
+Pizza Stone Express	d	1	Momence IL
+Pizza Stone VT	d	1	Chester VT
+Pizza Stop Malad	d	1	Malad City ID
+Pizza Stop - Nelsonville	d	1	Nelsonville OH
+The Pizza Stop Penfield	d	1	Webster NY
+The Pizza Stop Pittsford	d	1	Rochester NY
+Pizza Stop Preston	d	1	Preston ID
+The Pizza Stop Pub and Bistro	d	1	Williamson NY
+Pizza Stop & Restaurant	d	1	Tamarac FL
+Pizza Stop Smithfield	d	1	Smithfield UT
+Pizza Stop & Subs	d	1	Pierceton IN
+Pizza Stop Thru	d	1	Albany OH
+Pizza Stop Wylie	d	1	Wylie TX
+The Pizza Store by OC Local	d	1	Laguna Hills CA
+The Pizza Store (Est. 1976)	d	1	Orange CA
+PizzAstoria	d	1	Astoria NY
+Pizza Storm	d	1	Durant OK
+Pizza Street Cafe	d	1	Sugar Land TX
+Pizza Street Enterprises Inc	d	1	McKinney TX
+Pizza Street Enterprizes	d	1	McKinney TX
+Pizza Street Kitchen	d	1	Fernandina Beach FL
+Pizza Studio Anchorage 1254 Muldoon Road, Anchorage, AK	d	1	Anchorage AK
+Pizza Studio Burbank	d	1	Burbank CA
+Pizza Studio Charles Village	d	1	Baltimore MD
+Pizza Studio - Mall of America	d	1	Bloomington MN
+Pizza Studio Tamaki	d	1	New York NY
+Pizza Studio Thanksgiving Point	d	1	Lehi UT
+Pizza & Stuff	d	1	Fishkill NY
+Pizza & Sub King	d	1	Reisterstown MD
+Pizza Subline	d	1	Wilmington DE
+Pizza & Subs	d	1	Rock Island IL
+Pizza & Subs 2 Delivery	d	1	Falmouth MA
+Pizza Subs and BBQ	d	1	Saint Joe IN
+Pizza Sub Shop	d	1	San Antonio TX
+Pizza & Sub Shop Muskegon	d	1	Norton Shores MI
+Pizza & Sub Station	d	1	Toledo OH
+Pizza Subs Wings And More Dunlap	d	1	Dunlap IL
+Pizza Success Llc Crispy Basil Artisan Pizza	d	1	Latham NY
+Pizza Supply	d	1	Warsaw IN
+Pizza Supreme Being	d	1	Sacramento CA
+Pizza Supreme, Inc	d	1	Savage MN
+Pizza Supreme Subs & Salads	d	1	Irwin PA
+Pizza Supremo Restaurant	d	1	Brooklyn NY
+Pizza Swede, Inc	d	1	Chicago IL
+Pizza T	d	1	Lino Lakes MN
+Pizza & Taco Express	d	1	Annapolis MD
+Pizza Tacos D'Amore	d	1	Anaheim CA
+Pizza & Tacos Las Nieves	d	1	Philadelphia PA
+PiZZA TACOS Restaurante mexicano	d	1	North Bergen NJ
+Pizza Taglio	d	1	Pittsburgh PA
+PiZza Takeout	d	1	New York NY
+The Pizza & Tamales Factory	d	1	San Diego CA
+Pizza Tango	d	1	Chicago IL
+Pizza Tanya	d	1	Huntington Beach CA
+Pizzata Pizzeria	d	1	Philadelphia PA
+Pizzata Pizzeria & Birreria	d	1	Philadelphia PA
+The Pizza Taproom	d	1	La Jolla CA
+Pizza Tascio - 39th Street	d	1	Kansas City MO
+Pizza Tascio - Barry Road	d	1	Kansas City MO
+Pizza Tascio Belton	d	1	Belton MO
+Pizza Tascio Lawrence	d	1	Lawrence KS
+Pizza Tascio - Lee's Summit	d	1	Lees Summit MO
+Pizza Tascio - NKC	d	1	North Kansas City MO
+Pizza Tascio - Overland Park	d	1	Overland Park KS
+Pizza Tascio St Joseph	d	1	St Joseph MO
+Pizza Tascio - Waldo	d	1	Kansas City MO
+Pizza Taxi	d	1	North Chesterfield VA
+Pizzatella	d	1	Windsor Mill MD
+&pizza - Tenleytown	d	1	Washington DC
+The Pizza Terminal & Restaurant	d	1	Verona NJ
+Pizza The Italian Way	d	1	Longwood FL
+Pizza & Then Some	d	1	Greenville SC
+Pizza Theory	d	1	Garden Grove CA
+Pizza The Pie Llc	d	1	Saint Paul MN
+Pizza the Rock	d	1	Thompson NY
+Pizza Thief	d	1	Portland OR
+Pizza Tiger Llc	d	1	Springfield TN
+The PIZZA Tiki	d	1	Stuart FL
+Pizza Tikka	d	1	Austin TX
+Pizza Time Caffé	d	1	Parkland FL
+Pizza Time Charcoaled Plus	d	1	Niagara Falls NY
+Pizza Time Colorado	d	1	Colorado Springs CO
+Pizza Time Dover	d	1	Dover DE
+Pizza Time | Fallriver	d	1	Fall River MA
+Pizza Time Foxboro	d	1	Foxborough MA
+Pizza Time Happy Time	d	1	Passaic NJ
+Pizza Time Italian Restaurant	d	1	Coral Springs FL
+Pizza Time-Marysville	d	1	Marysville WA
+Pizza Time Mill Creek Thomas Lake Center	d	1	Mill Creek WA
+Pizza Time Olympia	d	1	Olympia WA
+Pizza Time Pizza And Sub Shop Llc	d	1	Springfield OH
+The Pizza Times	d	1	Raleigh NC
+Pizza Times, Inc	d	1	Omaha NE
+Pizza Time Westbrook	d	1	Westbrook ME
+Pizzatini	d	1	Hempstead NY
+Pizzati - Pizza And Wings	d	1	Dallas TX
+Pizza Titans Inc	d	1	Brentwood TN
+Pizza Today	d	1	Groton CT
+Pizza To Go Go	d	1	San Antonio TX
+Pizza To Go Inc	d	1	Sacramento CA
+Pizzaton	d	1	Doral FL
+Pizzaton Palmetto Bay	d	1	Palmetto Bay FL
+Pizza Top	d	1	Milford NH
+Pizzato Pizza	d	1	Arlington VA
+Pizzato Pizza - Alexandria	d	1	Alexandria VA
+Pizza Torino	d	1	Carnegie PA
+Pizza Toro Ny Style Pizza	d	1	Temple Terrace FL
+Pizzatory & Italian Catering	d	1	Largo FL
+Pizza Toscana	d	1	Bridgeton NC
+Pizza Toss	d	1	Pittsburgh PA
+Pizza To The Rescue	d	1	Phoenix AZ
+Pizza Totó	d	1	Miami FL
+Pizza Tour Of Beverly Hills	v	1	Beverly Hills CA
+Pizza Tov	d	1	Davie FL
+Pizza Tova	d	1	Cedar Park TX
+Pizza Tower II	d	1	Rising Sun MD
+Pizza Towers Llc	d	1	Indian Trail NC
+Pizza Town Conway	d	1	Conway SC
+Pizza Towne	d	1	Westfield MA
+Pizza Town & Grill	d	1	Bristol PA
+Pizza Town II	d	1	Union Twp PA
+Pizza Town & Italian Restaurant	d	1	Pottsville PA
+Pizza Town Pizzeria	d	1	Thompsontown PA
+PizzaTown Pizzeria and Restaurant	d	1	Newark NJ
+Pizza Town Quincy	d	1	Quincy MA
+Pizza Town USA Greenwood	d	1	Greenwood IN
+Pizza To You 2, L.l.c	d	1	Beavercreek OH
+Pizza Traders International Ltd	d	1	Toledo OH
+Pizza Transit Authority	d	1	Wake Forest NC
+Pizza Tree	d	1	Columbia MO
+Pizza Trio	d	1	Santa Ana CA
+Pizza Trolley	d	1	San Diego CA
+Pizza Tropical	d	1	Miami FL
+Pizza Tropical - MiMo	d	1	Miami FL
+The Pizza Trust	d	1	Baltimore MD
+Pizza Tua	d	1	Miami Beach FL
+Pizza Tugos	d	1	Ocean City MD
+Pizza Twenty Four	d	1	Dorchester MA
+Pizza Twenty One	d	1	Brighton MA
+Pizza Twins	d	1	Dalton GA
+Pizza Twist - Ashburn, VA	d	1	Ashburn VA
+Pizza Twist - Chesapeake, VA	d	1	Chesapeake VA
+Pizza Twist - Concord, NC	d	1	Concord NC
+Pizza Twist Delta Shores	d	1	Sacramento CA
+Pizza Twist - El Dorado Hills, CA	d	1	El Dorado Hills CA
+Pizza Twist El-Sobrante	d	1	El Sobrante CA
+Pizza Twist Lewisville - Halal	d	1	Lewisville TX
+Pizza Twist - Livermore	d	1	Livermore CA
+Pizza Twist - Murphy, TX	d	1	Murphy TX
+Pizza Twist - Naperville, IL	d	1	Naperville IL
+Pizza Twist Pittsburgh, PA	d	1	Pittsburgh PA
+Pizza Twist - Plano	d	1	Plano TX
+Pizza Twist - Powell, OH	d	1	Powell OH
+Pizza Twist - Saint Louis	d	1	St Louis MO
+Pizza Tyrone Square	d	1	St Petersburg FL
+The Pizza U	d	1	Lake Bluff IL
+Pizza U Design	d	1	Cedar Rapids IA
+Pizza Ultimania	d	1	Portland OR
+Pizza Uncommom	d	1	West Lafayette IN
+Pizza Underground	d	1	Jefferson City MO
+Pizza Union Llc	d	1	Baltimore MD
+Pizza Unlimited	d	1	Rushville IL
+Pizza Uno Inc	d	1	Southold NY
+Pizza Uno's	d	1	Newark NJ
+Pizza Up	d	1	Charlotte NC
+Pizza Usa, Inc	d	1	North Reading MA
+Pizza Valla	d	1	Baltimore MD
+Pizza Veloce	d	1	Queens NY
+Pizza Veloz	d	1	Huntington Park CA
+Pizzaven	d	1	St Cloud FL
+Pizza Vendor	d	1	Scappoose OR
+Pizza Venice	d	1	Orlando FL
+Pizza Venise	d	1	Houston TX
+Pizza Ventures Iii, Llc	d	1	Madison WI
+Pizza Ventures, Inc	d	1	Sterling Heights MI
+Pizza Ventures Llc	d	1	Shreveport LA
+Pizza Vera	d	1	Chesapeake VA
+Pizza Verde	d	1	Fort Worth TX
+Pizza Verdura Sincera	d	1	Atlanta GA
+Pizza Verona Ristorante Italiano	d	1	Miami FL
+Pizza Vespucci	d	1	Pittsburgh PA
+Pizza Vesuvio	d	1	Pittsburgh PA
+Pizza Vibez	d	1	Mecosta MI
+Pizza Vida	d	1	North Kingstown RI
+Pizza Vienna	d	1	Vienna VA
+Pizza Villa and Cafe	d	1	Chicago IL
+Pizza Villa Delivery	d	1	Merced CA
+Pizza Village 2	d	1	North Brunswick NJ
+Pizza Village Cafe III	d	1	Linden NJ
+Pizza Village Espresso Bar	d	1	Brooklyn NY
+Pizza Village IV	d	1	Bethlehem PA
+Pizza Village Lahaska	d	1	Lahaska PA
+Pizza Village of Beulaville	d	1	Beulaville NC
+Pizza Village Restaurant	d	1	Lahaska PA
+Pizza Village V	d	1	Coplay PA
+Pizza Villagio Cafe	d	1	New York NY
+Pizza Villa II	d	1	Jasonville IN
+Pizza Villa Inc	d	1	Oil City PA
+Pizza Villa & More	d	1	Baltimore MD
+Pizza Villa Of Liverpool	g	1	Liverpool NY
+Pizza Villa Pizzeria and Grill	d	1	Skippack Twp PA
+Pizza Villa Waterman	d	1	Waterman IL
+Pizzaville Italian Eatery	d	1	Bath PA
+Pizzaville Noblesville	d	1	Noblesville IN
+Pizzaville of Nashville	d	1	Nashville TN
+Pizzaville Sports Bar	d	1	Meadow Vale KY
+Pizzaville USA Carencro	d	1	Carencro LA
+PizzaVino Fort Collins	d	1	Fort Collins CO
+PizzaVino NoCo Italiano	d	1	Windsor CO
+Pizza Vita Greenwood Llc	d	1	Seattle WA
+Pizza Vitale Truck	d	1	Mamaroneck NY
+Pizza Vitale Wood Fired Truck	d	1	Mamaroneck NY
+Pizza Vita Llc	d	1	Seattle WA
+Pizza Vita Qa Llc	d	1	Seattle WA
+Pizzavito Real NY Pizza	d	1	Ocala FL
+Pizza Vitto	d	1	Clemmons NC
+Pizza Viva	d	1	Springfield MA
+Pizza Volterra	d	1	Boerne TX
+Pizza "V" On The Boardwalk	d	1	Keansburg NJ
+Pizzavore	d	1	Berkeley CA
+Pizza vs burrito	d	1	Vallejo CA
+Pizza vs Tacos	d	1	Tupelo MS
+Pizzawala's Social	d	1	East Lansing MI
+Pizza Walay	d	1	Falls Church VA
+Pizza Wali	d	1	Forest Park GA
+Pizza Wave	d	1	Barnstable MA
+Pizza Werx	d	1	Lampasas TX
+Pizza West Chester	d	1	West Chester PA
+Pizza Wheel	d	1	Jenkintown PA
+Pizza Wheel - Bellevue	d	1	Bellevue OH
+Pizza Wheel Brick Oven ~ Italian Kitchen	d	1	Jenkintown PA
+Pizza Whirl	d	1	Cleveland OH
+Pizza Wholesale	d	1	Marion VA
+Pizza Wholesale Inc	d	1	Cedarhurst NY
+Pizza Wholesale of Lexington	d	1	Manning SC
+Pizza & Wing	d	1	Statesville NC
+Pizza & Wing Factory	d	1	Acworth GA
+Pizza Wing King	d	1	High Point NC
+Pizza & Wings 2 Go	d	1	Glendale AZ
+Pizza Wings and More	d	1	Reisterstown MD
+Pizza Wings El Buen Sabor	d	1	San Jose CA
+Pizza Wings N' Things	d	1	Mocksville NC
+Pizza & Wings-River Market	d	1	Bakersfield CA
+Pizza Wings & Rock n Roll	d	1	Portland OR
+Pizza. Wings. Steaks	d	1	Philadelphia PA
+Pizza With A New York Attitude, Inc	d	1	Kingwood TX
+Pizza With A Purpose Management, Llc	d	1	Katy TX
+Pizza with Jay we have been hacked don’t like this page	d	1	Stroudsburg PA
+Pizzawithpizzazz Inc	d	1	Eureka CA
+Pizza With Wings	d	1	San Francisco CA
+Pizza Wizard	d	1	Rochester NY
+Pizza Wizzard	d	1	Meriden CT
+Pizza-Wok	d	1	Miami FL
+Pizza Wonderful	d	1	Hudsonville MI
+Pizza Works and Deli II	d	1	Watkins MN
+Pizza Works Etc	d	1	Buffalo NY
+Pizza Works- Houghton	d	1	Houghton MI
+Pizza Works - Howland	d	1	Warren OH
+Pizza Works Sandwich & Deli	d	1	Grand Rapids MN
+Pizza Works Take N Bake	d	1	Westminster CO
+Pizza Works - Warren	d	1	Warren OH
+Pizza World At Cape Fair Marina	d	1	Cape Fair MO
+Pizza World Express	d	1	Branson MO
+Pizza World Hideaway Marina	d	1	Galena MO
+Pizza World Indian Point	d	1	Branson MO
+Pizza World USA Corp	d	1	Branson MO
+Pizza World USA Franchise	d	1	Collinsville IL
+Pizza Worx	d	1	Philadelphia PA
+Pizza X Cafe	d	1	Palisades Park NJ
+Pizza X Downtown	d	1	Bloomington IN
+Pizza X East	d	1	Bloomington IN
+Pizza X Ellettsville	d	1	Bloomington IN
+Pizza Xpress DFW	d	1	Dallas TX
+Pizza Xpress San Juan Tx	d	1	San Juan TX
+Pizza Xpress Weslaco	d	1	Weslaco TX
+Pizza X South	d	1	Bloomington IN
+Pizza Xtreme	d	1	Orlando FL
+Pizza X Two Inc	d	1	Long Beach CA
+Pizza X West	d	1	Bloomington IN
+Pizza Yaki	d	1	Portland OR
+The Pizza Yard	d	1	Midway UT
+Pizza Yeah	d	1	Langhorne PA
+Pizza y Pan Pa' Ya	d	1	Chicago IL
+Pizzaz	o	1	Gulf Breeze FL
+Pizza Zazza	d	1	Las Vegas NV
+Pizza Zeppi and Carusso	d	1	Miami Shores FL
+Pizzazeppole	d	1	Croydon PA
+Pizza Zeppoli	d	1	Deptford Twp NJ
+Pizza Zero	d	1	Bethesda MD
+Pizzaz Hair Designs	o	1	Ann Arbor MI
+Pizzaz Hair Nail & Skin Salon	o	1	Little Neck NY
+Pizzaz Hair Salon	o	1	Chaffee NY
+Pizza Zing	d	1	Phoenix AZ
+Pizzaz Italian Restaurant	d	1	Canonsburg PA
+Pizza Ziya	d	1	Cambridge MD
+Pizzaz Jewelry And Gifts	o	1	Greenville NC
+Pizzaz Lingerie and Adult Toy Store	o	1	Casper WY
+Pizzaz Nails	o	1	Capitol Heights MD
+Pizza Zombie - San Ramon	d	1	San Ramon CA
+Pizza Zone N Grill	d	1	San Francisco CA
+Pizza Zone Of Chevy Chase Inc	d	1	Chevy Chase MD
+Pizza Zone Of College Park, Llc	d	1	College Park MD
+Pizza Zone & Oriental Zone	d	1	McAllen TX
+Pizzaz Unlimited LLC	o	1	Moncks Corner SC
+Pizzaz Y Mass Corona, Ca	g	1	Corona CA
+Pizza'zza	d	1	Bellingham WA
+Pizzazz Antiques	o	1	Lebanon IN
+Pizzazz At Mirasol Walk Inc	o	1	Palm Beach Gardens FL
+Pizzazz Barber Shop	o	1	Tampa FL
+Pizzazz by the Bay	o	1	Fenwick Island DE
+Pizzazz By The Sea	o	1	Fenwick Island DE
+Pizzazz Chair Covers	o	1	Skandia MI
+Pizzazz Craft & Social Bar	d	1	Memphis TN
+Pizzazz Dance Company	o	1	Lake in the Hills IL
+Pizzazz Dancewear & Supplies	o	1	Newfield NJ
+Pizzazz Day Spa	o	1	Dunlap TN
+Pizzazze Hair Salon	o	1	Haverhill MA
+Pizzazz Floral and Garden Centre	o	1	Cheyenne WY
+Pizzazz Hair and Nails	o	1	Brookfield IL
+Pizzazz Hair Bar in nob hill	o	1	Albuquerque NM
+Pizzazz Hair & Massage	o	1	Jacksonville IL
+Pizzazz Inc	o	1	Knoxville TN
+Pizzazz Interiors	o	1	Newport KY
+Pizzazz Italian Bistro	d	1	Sacramento CA
+Pizzazzone Brick Oven Pizzeria	d	1	Tampa FL
+Pizzazz on the Circle	d	1	University Heights OH
+Pizzazz Party and Event Rental	o	1	Gold Beach OR
+Pizzazz Pizza & More	d	1	Pensacola FL
+Pizzazz Pizza of Grandy	d	1	Grandy NC
+Pizzazz Pizza & Taphouse	d	1	Nags Head NC
+Pizzazz Pom Dance & Baton	o	1	Avon OH
+Pizzazz Pottery	o	1	Fair Haven VT
+Pizzazz Salon	o	1	West Palm Beach FL
+Pizzazz Salon Hair Design And Massage	o	1	Jacksonville IL
+Pizzazz Styles by Tiff	o	1	Dallas TX
+Pizzazz Tuscan Grille	d	1	Baltimore MD
+Pizzazzz Pizzeria	d	1	Bronx NY
+Pizzazzz Toyz	o	1	Brooklyn NY
+Pizza Authentica	d	1	
+Pizza Bella - Pittston/Jenkins TWP	d	1	
+Pizza Bistro Med	d	1	
+&pizza Broccoli Bar	d	1	
+Pizzaiole	d	1	
+Pizza Parts & Service	d	1	
+Pizza Pavilion	d	1	
+Pizza Serata	d	1	
+Pizza Takeout & Delivery	d	1	
+Pizza with a View	d	1	

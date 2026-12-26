@@ -1,0 +1,41 @@
+N1	o	2	Morgantown WV;Los Angeles CA
+N1	t	1	Birmingham AL
+N101	o	1	Los Angeles CA
+N101 - West Hollywood	o	1	West Hollywood CA
+N10 Dance Studios	o	1	Tustin CA
+N10LosAngeles	d	1	Los Angeles CA
+N10 Reed/Payne Lot	t	1	Athens GA
+N10 Restaurant	d	1	Los Angeles CA
+N10 Services Llc	d	1	Brooklyn NY
+N10Sive Boot Camp	o	1	Lincoln NE
+N 10th and Fern H-E-B	g	1	Mcallen TX
+N 11th Street Cookout	d	1	Brooklyn NY
+N 12th St & N Walnut St	d	1	Breese IL
+N13	d	1	Hamilton NY
+N 13th St	d	1	Decatur IN
+N 147th St	o	1	Omaha NE
+N 168th Street	d	1	Omaha NE
+N16 Cellar	d	1	Arcadia CA
+N17 The Lane	d	1	Culver City CA
+N1 Auto Sales	o	1	Nicholasville KY
+N+1 Bikes	o	1	Louisville KY
+N1 Body Lab - Auto Body Shop	o	1	Reseda CA
+N+1 Brewing Company	d	1	Normal IL
+N1 Caviar	d	1	New York NY
+N + 1 Coffee And Beer Bar Llc	d	1	Verona WI
+N+1 cyclery, LLC	o	1	Framingham MA
+N1 Esports	d	1	Chicago IL
+N1 Foot Spa	o	1	Deer Park TX
+N1 Health	o	1	San Francisco CA
+N1 Healthy Spa	o	1	Buffalo NY
+N1 International Flooring	o	1	Marietta GA
+N1 Motion	o	1	Brooklyn Park MN
+N1 Motorsports	o	1	Denver CO
+N1 Nail Salon	o	1	Wilson NC
+N1 New Hair Salon	o	1	New York NY
+N1O1 Nitric Oxide	o	1	Austin TX
+n1o1 - Pneuma Nitric Oxide	o	1	Richland Hills TX
+N+1 Powersports	o	1	Delavan WI
+N1 Quick Shop	o	1	New York NY
+N1 Studio	o	1	Bonita CA
+N1 Title Loans	o	1	Woodland CA

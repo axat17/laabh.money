@@ -1,0 +1,403 @@
+Campus Store	o	10	Berkeley CA;Tulsa OK;Washington PA
+Campus Cafe	d	11	Carlsbad CA;Shelby NC;Alamosa CO
+Campus Bookstore	o	10	Denton TX;Newark OH;Siloam Springs AR
+Campus Corner	o	5	Greensboro NC;Greenville NC;East Lansing MI
+Campus Corner	d	5	Villanova PA;Port Saint Joe FL;Okeene OK
+Campus Barber Shop	o	7	Fairbanks AK;Great Falls MT;Palo Alto CA
+Campus Pizza	d	7	Bethlehem PA;Columbus OH;Hartford CT
+Campus Grounds	d	6	Buckner MO;Ankeny IA;Deland FL
+Campus Market	o	5	San Jose CA;Chicago IL;Pittsburgh PA
+Campus Pharmacy	p	6	Philadelphia PA;Marquette MI;Las Vegas NV
+Campus Spirit	o	6	Norman OK;Oxford AL;Birmingham AL
+Campus Cuts	o	5	Wellesley MA;Columbus OH;Morgantown WV
+Campus Liquor	o	5	Charleston IL;Riverside CA;San Diego CA
+Campus Cookies	d	4	Greenville NC;Richmond VA;Harrisonburg VA
+Campus Deli	d	4	Pittsburgh PA;Bronx NY;Clinton Township MI
+Campus Grill	d	4	Chadbourn NC;Canby MN;Tulsa OK
+Campus Liquors	o	4	Norman OK;Grand Forks ND;Bel Air MD
+Campus Outfitters	o	4	Dallas TX;Gainesville FL;Richmond KY
+Campus Automotive	o	3	Waynesboro VA;Merced CA;Blacksburg VA
+The Campus Grind	d	3	Columbus OH;Raleigh NC;St. Petersburg FL
+Campus Inn	h	2	Union NJ;West Lafayette IN
+Campus Inn	d	1	Whittier CA
+Campus Plaza	o	3	Vestal NY;Irvine CA;Hadley MA
+Campus Pub	d	3	Denton TX;Wausau WI;Lexington KY
+Campus Shop	o	3	Grosse Pointe MI;Williamsburg VA;West Lafayette IN
+Camp Union Pizzeria	d	2	Seabeck WA;San Ramon CA
+Campus	d	2	Philadelphia PA;San Francisco CA
+The Campus at Playa Vista	d	1	Los Angeles CA
+The Campus at Playa Vista	t	1	Los Angeles CA
+Campus Auto	o	2	Ankeny IA;Monroe LA
+Campus Auto Repair	o	2	Fort Collins CO;Detroit MI
+Campus Auto & Tire	o	2	Cape Girardeau MO;Gambier OH
+Campus Barber	o	2	Albuquerque NM;Albany NY
+Campus Bistro	d	1	Detroit MI
+Campus Bistro	h	1	Kentfield CA
+Campus Book Mart	o	2	Starkville MS;Hattiesburg MS
+Campus Book & Supply	o	2	Cold Spring KY;Wilder KY
+Campus Burger	d	2	Berkeley CA;East Lansing MI
+Campus Candy	d	2	Madison WI;Bloomington IN
+Campus Cards and Games	o	2	Orlando FL;Winter Park FL
+Campus Carwash	o	2	Conway SC;San Diego CA
+Campus Computer Store	o	2	Mankato MN;Austin TX
+Campus Court	h	2	Chico CA;Stillwater OK
+Campus Crossroads	o	1	San Bernardino CA
+Campus Crossroads	d	1	Chattanooga TN
+Campus Diner	d	2	New York NY;Detroit MI
+Campus Donuts And Kolaches	d	2	San Angelo TX;Sweetwater TX
+Campus Drive-In	d	2	Gate City VA;Coalinga CA
+Campus East Apartments	h	2	Greensboro NC;Manhattan KS
+Campus Express	d	1	Lowell MA
+Campus Express	o	1	Tallahassee FL
+Campus Flowers	o	2	Tempe AZ;Berkeley CA
+Campus Gear	o	2	San Antonio FL;Evanston IL
+Campus Mart	o	2	Goodman MS;Wilmington NC
+Campus Mini Mart	f	1	Berkeley CA
+Campus Mini Mart	o	1	Medford MA
+Campus Opticians	o	2	Lancaster PA;Springfield MA
+Campus Party Store	o	2	Tuscaloosa AL;Allendale MI
+Campus Pollyeyes	d	2	Bowling Green OH;Findlay OH
+Campus Recreation Center	o	2	Tampa FL;Cullowhee NC
+Campus Salon	o	2	Mt Pleasant MI;Charlotte NC
+Campus Shoe Repair	o	2	Los Angeles CA;Canoga Park CA
+Campus Smoke Shop	o	2	Upland CA;Tallahassee FL
+Campus Square	e	1	Carbondale IL
+Campus Square	o	1	Federal Way WA
+Campus Town Grill	d	2	Ewing Twp NJ;Ewing NJ
+Campus View Student Housing	h	2	Des Moines WA;Ankeny IA
+Campuzano Mexican Food	d	2	Cedar Hill TX;Dallas TX
+Cam & Pucci’s	d	1	Cape May NJ
+Camp Umpy's Bagels & Stuff	d	1	Honesdale PA
+Camp UNC	h	1	Tunkhannock PA
+Camp Underbite Doggy Day Camp and Boarding	o	1	Highfill AR
+Camp Union	h	1	Richwood OH
+Camp Union Cookhouse	d	1	Seabeck WA
+Camp Union Grocery	o	1	Seabeck WA
+Camp Union Saloon	d	1	Seabeck WA
+Campusano Tire Shop Inc	o	1	Bronx NY
+Campus Apartments	h	1	Indianapolis IN
+Campus at Auburn and Crooks	d	1	Rochester Hills MI
+The Campus at Marlborough	d	1	Marlborough MA
+Campus Auto Brokers	o	1	Gainesville FL
+Campus Auto Glass	o	1	Austin TX
+Campus Auto Mart	o	1	Vestal NY
+Campus Auto Service	o	1	Columbus OH
+Campus Barber & Beauty Salon	o	1	Ann Arbor MI
+Campus Barber's	o	1	Topeka KS
+Campus Barbers inc	o	1	East Lansing MI
+Campus Barber & Styling Shop	o	1	Columbia MO
+Campus Bar & Grill	d	1	Columbia MO
+Campus Beach and Recreation Center at Clemson University	e	1	Seneca SC
+Campus Beer Distributor	o	1	Bloomsburg PA
+Campus Bicycles	o	1	Chico CA
+Campus Bike Shop	o	1	Stanford CA
+Campus Bike Station	o	1	Tucson AZ
+Campus Billiards | Craft Beer & Sports Bar	d	1	Cypress CA
+Campus Biryani & Gyros	d	1	Madison WI
+Campus Body Salon	o	1	Tempe AZ
+Campus Book Mart MSU	o	1	Starkville MS
+Campus Book Rentals	o	1	Ogden UT
+Campus Books	o	1	Ashland OH
+Campus Bookshop	o	1	Sarasota FL
+Campus Bookstore - Arlington	o	1	Arlington TX
+Campus Bookstore at Rhodes/OSU Lima	o	1	Lima OH
+Campus Bookstore (CGCC)	o	1	Chandler AZ
+Campus Bookstore- Tahlequah	o	1	Tahlequah OK
+Campus Bottle Shoppe	o	1	San Luis Obispo CA
+Campus Brew	d	1	Ames IA
+Campus Bridal Shop	o	1	Salinas CA
+Campus Burgers	d	1	Gilroy CA
+Campus Cab	t	1	Tempe AZ
+Campus Cache	d	1	College AK
+Campus Cafe - Turkish Grill	d	1	Minneapolis MN
+Campus Calzones	d	1	Greenville NC
+Campus Camera & Imaging	o	1	Kent OH
+Campus Candy & Yogurt	d	1	Tucson AZ
+Campus Canteen	d	1	Morgantown WV
+Campus Cards & Games	o	1	Casselberry FL
+Campus Cargo	o	1	Dandridge TN
+Campus Cars	o	1	Madison WI
+Campus Cars Inc	o	1	Lansing MI
+Campus Center	h	1	Santa Clara CA
+Campus Center Ballroom	e	1	Albany NY
+Campus Center Cafe - Smith College	d	1	Northampton MA
+Campus Center (C) Lot	t	1	Kent OH
+Campus Center Dining Hall	d	1	Albany NY
+Campus Center Dining Room	d	1	Hilo HI
+Campus Center Fitness Center	o	1	Indianapolis IN
+Campus Center Food Court	d	1	Honolulu HI
+Campus Center Game Room	e	1	Newark NJ
+Campus Center Parking Garage	t	1	Amherst MA
+Campus Center Public Parking	t	1	Champaign IL
+Campus Center, SUNYIT	d	1	Utica NY
+Campus Chalet Embroidery	o	1	Johnson City TN
+Campus Chicken	d	1	Providence RI
+Campus Circle Gainesville	h	1	Gainesville FL
+Campus Cleaners	o	1	Denver CO
+Campus Clipper	o	1	Bloomsburg PA
+Campus Club	d	1	Austin TX
+Campus Club School Uniforms	o	1	Las Vegas NV
+Campus Coffee Bean	d	1	Flagstaff AZ
+Campus Coiffures Salon	o	1	Mankato MN
+Campus Collision	o	1	Detroit MI
+Campus Colors	o	1	Chicago IL
+Campus Colors Boutique	o	1	St Petersburg FL
+Campus Comics	o	1	Carbondale IL
+Campus Commons	h	1	Johnstown PA
+Campus Commons Deli Inc	d	1	Reston VA
+Campus Commons Food Court	d	1	Las Vegas NV
+Campus Commons Golf Course	o	1	Sacramento CA
+Campus Commons Pet Hospital	o	1	Sacramento CA
+Campus Coney	d	1	Detroit MI
+Campus Connect	o	1	Lexington KY
+Campus Connection	o	1	New Orleans LA
+Campus Convenience	o	1	Durham NH
+Campus Convenience Store	o	1	Austin TX
+Campus Convenient	o	1	Albany NY
+Campus Cooler Beer and Wine	o	1	Los Angeles CA
+Campuscornerel	o	1	East Lansing MI
+Campus Corner Gettysburg	o	1	Gettysburg PA
+Campus Corner Grocery & Deli LLC	o	1	Chickasha OK
+Campus Corner Party Store	o	1	Ann Arbor MI
+Campus Corner Pizzeria	d	1	Easton PA
+Campus Corner Wavaho	f	1	Huntsville AL
+Campus Corner WWT	o	1	Warren MI
+Campus Costume	o	1	Bloomington IN
+Campus Courtyard Apartments	h	1	Rexburg ID
+Campus Coworking Space	o	1	Jefferson City MO
+Campus Crate	o	1	Plaistow NH
+Campus Creamery	d	1	Saint Louis MO
+Campus Crossings at Abbey West	h	1	Athens GA
+Campus Crossings at Lafayette	h	1	Lafayette LA
+Campus Crossings at Raleigh	h	1	Raleigh NC
+Campus Crossings at Ram's Pointe	h	1	Fort Collins CO
+Campus Crossings at Star Pass	h	1	Tucson AZ
+Campus Crossings Briarcliff	h	1	Atlanta GA
+Campus Crossings on 8th Street	h	1	Tucson AZ
+Campus Crossings on Brightside	h	1	Baton Rouge LA
+Campus Cruisers	o	1	Boulder CO
+Campus Crumbs	d	1	West College Corner IN
+Campus Cuisine	d	1	Venice CA
+Campus Customs Branford	o	1	Branford CT
+Campus Cuts 315	o	1	Syracuse NY
+Campus Cuts by Monica	o	1	Knoxville TN
+Campus Cuts Hair Salon	o	1	Goleta CA
+Campus Cutters	o	1	Lewiston ME
+Campus Cutz	o	1	Normal IL
+Campus Cycle	o	1	Stevens Point WI
+Campus Cyclery	o	1	Cincinnati OH
+Campus Cycles	o	1	Denver CO
+Campus Dance	d	1	Providence RI
+Campus Deli and Food Store	d	1	New Brunswick NJ
+Campus Deli And Grill Inc	g	1	New York NY
+Campus Deli Corp	d	1	New York NY
+Campus Deli & Grill	d	1	New York NY
+Campus Den	o	1	Okemos MI
+Campus Den - Bay City Town Center	o	1	Bay City MI
+Campus Den - Crossroads Mall	o	1	Portage MI
+Campus Den - Fairlane Town Center	o	1	Dearborn MI
+Campus Den - Fashion Square Mall	o	1	Saginaw MI
+Campus Den - Genesee Valley Mall	o	1	Flint MI
+Campus Den - Great Lakes Crossing	o	1	Auburn Hills MI
+Campus Den - I-75 Store	o	1	Mount Morris Township MI
+Campus Den - Lakeside Mall	o	1	Sterling Heights MI
+Campus Den - Lansing Mall	o	1	Lansing MI
+Campus Den - Midland Mall	o	1	Midland MI
+Campus Den - Oakland Mall	o	1	Madison Heights MI
+Campus Den - Rivertown Crossings	o	1	Grandville MI
+Campus Den - Southland Mall	o	1	Taylor MI
+Campus Den - Tanger Outlets	o	1	Byron Center MI
+Campus Den - The Lakes Mall	o	1	Muskegon MI
+Campus Den - The Mall at Partridge Creek	o	1	Clinton Township MI
+Campus Den - Westwood Mall	o	1	Jackson MI
+Campus Den - Woodland Mall	o	1	Grand Rapids MI
+Campus Dogs & Deli	d	1	Chicago IL
+Campus Donut and Kolaches	d	1	San Angelo TX
+Campus Donuts	d	1	Arlington TX
+Campus Donuts, 2303 north bryant	d	1	San Angelo TX
+Campus Donuts & Kolaches	d	1	San Angelo TX
+Campus Doorman	o	1	Boston MA
+Campus Drive Parking Deck	t	1	Tuscaloosa AL
+Campus Duo Designs	o	1	Klamath Falls OR
+Campus Eatz	d	1	Los Angeles CA
+Campus Edge	h	1	Provo UT
+Campus Embroidery	o	1	Huntsville AL
+Campus Emporium	o	1	Blacksburg VA
+Campus Field	e	1	Fairfield CT
+Campus Fine Wines	o	1	Providence RI
+Campusfit	o	1	Plano TX
+Campus Floral	o	1	Provo UT
+Campus Florist	o	1	Champaign IL
+Campus Foods	g	1	City of Industry CA
+Campus Food Services	d	1	Pasadena CA
+Campus Fuel Mart	f	1	Klamath OR
+Campus Garage	o	1	Ames IA
+Campus Garden	d	1	Athens OH
+Campus Gas	d	1	Winston Salem NC
+Campus Gas And Wash	f	1	East Lansing MI
+Campus Gas Scooter & Small Engine Service	o	1	Madison WI
+Campus Gate at Finger Lakes	h	1	Canandaigua NY
+Campus Giovanni's of West Georgia	d	1	Carrollton GA
+Campus Gourmet Deli	d	1	Brooklyn NY
+Campus Greek	o	1	Tallahassee FL
+Campus Green Garage	t	1	Cincinnati OH
+Campus Green Parking Garage	t	1	Cincinnati OH
+The Campus Grille	d	1	Berea OH
+campus grounds-building 6	d	1	Ankeny IA
+Campus Group Llc	d	1	New Brunswick NJ
+Campus Growers	o	1	Upland CA
+Campus Gyro & Ice Cream	d	1	Cedar Rapids IA
+Campus Habitat	h	1	Greensboro NC
+Campus Hair	o	1	Brookings SD
+Campus Hair Design	o	1	Cheney WA
+Campus Hair Salon	o	1	Burlington VT
+Campus Heroes	d	1	Rocky Point NY
+Campus Heroes Deli II	d	1	Smithtown NY
+Campus Heros	d	1	Selden NY
+Campus Hill Shopping Center	o	1	Bel Air MD
+Campus Hills Service, Inc	o	1	Towson MD
+Campus Hookah Lounge	d	1	Austin TX
+Campus Hospitality Managers Association Inc (chma)	h	1	Mountain View CA
+Campus III	e	1	Iowa City IA
+Campus Images	o	1	Atlanta GA
+Campus Inn Baraboo	h	1	Baraboo WI
+Campus Inn (CI)	d	1	Whittier CA
+Campus Inn Missoula	h	1	Missoula MT
+Campus Inn Pizza	d	1	Utica NY
+Campus Inn & Suites	h	1	Eugene OR
+Campus Jack's Llc	d	1	Newport Beach CA
+Campus Jewelers	o	1	Wilton CT
+Campus Kabob	d	1	Saint Cloud MN
+Camp Uskichitto	h	1	Reeves LA
+Campus King, Inc	d	1	Tempe AZ
+The Campus Kitchen	d	1	Napa CA
+Campus Kitchen - SMC	d	1	Santa Monica CA
+Campus Krew	t	1	Baton Rouge LA
+Campus Kuts	o	1	Glendora CA
+Campus Liquor Mini Mart	o	1	San Marcos CA
+Campus Lounge	d	1	Denver CO
+Campus Lunch	d	1	Cherry Hill NJ
+Campus Market and Liquor	o	1	Santa Rosa CA
+Campus Marketplace	o	1	San Marcos CA
+Campus Mart & Deli	o	1	Raleigh NC
+Campus Martius	d	1	Detroit MI
+Campus Martius Museum	e	1	Marietta OH
+Campus Minit Mart	o	1	Ada OK
+Campus Mobil	f	1	Albany NY
+Campus Mobile Phone and Tablet Repairs	o	1	Keene NH
+Campus Mobile Solutions	o	1	Champaign IL
+Campus Motors Inc	o	1	Elizabeth NJ
+Campus Music	o	1	Norman OK
+Campus No. 124	o	1	Pelham AL
+Campus North Residential Commons	h	1	Chicago IL
+Campus Nutrition	d	1	Bowling Green OH
+Campus Oil Auto Maintenance	o	1	Lansing MI
+The Campus on Villa La Jolla	t	1	San Diego CA
+Campus Optical	o	1	Edmond OK
+Campus Package Store	o	1	Bridgeport CT
+Campus Pack N Store	o	1	Miami FL
+Campus Pantry	o	1	Champaign IL
+CampusParc	t	1	Columbus OH
+Campus Party Store 1 L	o	1	Kalamazoo MI
+Campus Party Store Starkville	o	1	Starkville MS
+Campus Perk	d	1	Burlington VT
+Campus Phone Repair	o	1	Gainesville FL
+Campus Pizza Amherst	d	1	Amherst MA
+Campus Pizza Gyro	d	1	Hempstead NY
+Campus Pizza Restaurant	d	1	Philadelphia PA
+Campus Pizza Solutions Llc	d	1	Fredericksburg VA
+Campus Pizza & Variety	d	1	Fitchburg MA
+Campus Pizza & Wings	d	1	Austin TX
+Campus Pizzeria	d	1	Shelby NC
+Campus Plaza Shopping Center	o	1	San Diego CA
+Campus Point Coffee	d	1	Isla Vista CA
+Campus Pointe	h	1	Macomb IL
+Campus Point Parking Structure	t	1	San Diego CA
+Campus Polleyes Express	d	1	Cleveland OH
+Campus Quarters	d	1	Bowling Green OH
+Campus Quick Shop	o	1	Whitewater WI
+Campus Quick Stop	f	1	Chickasha OK
+Campus Rec	o	1	Duluth MN
+Campus Recreation	o	1	Turlock CA
+Campus Recreation at Harper College	o	1	Palatine IL
+Campus Recreation & Wellness (CRW)	o	1	Baltimore MD
+Campus Repair	o	1	Columbus OH
+Campus Ridge	h	1	Johnson City TN
+Campus Ridge Farm Market	g	1	Elizabethtown PA
+Campus RV Park	h	1	Independence MO
+Campus Scoop Ice Cream Shop, LLC	d	1	Cullowhee NC
+Campus Scooter	o	1	Lansing MI
+Campus Scooters	o	1	Gainesville FL
+Campus Security	o	1	Laie HI
+Campus Slice (R) Pizzeria	d	1	Tuskegee AL
+Campus Sophisticate	o	1	Minneapolis MN
+Campus Spa	o	1	Pigeon Forge TN
+Campus Spaces at UT Austin	h	1	Austin TX
+Campus Specialties	o	1	Albuquerque NM
+Campus Spirit at the shops of Grandriver	o	1	Hoover AL
+Campus Sports	o	1	Marietta GA
+Campus Sportswear	o	1	Champaign IL
+Campus Station	f	1	Saint Cloud MN
+Campus Stop	o	1	Tallahassee FL
+The Campus Store Arcata	o	1	Arcata CA
+Campus Store at UCR	o	1	Riverside CA
+The Campus Store Eureka	o	1	Eureka CA
+Campus Student Bike Shop	o	1	Ann Arbor MI
+The Campus Studio	o	1	La Crosse WI
+Campus Styles and Scoops	d	1	Pikeville KY
+Campus Styling	o	1	Aptos CA
+Campus Sub Shop	d	1	Eugene OR
+Campus Sub Shop II	d	1	Springfield NJ
+Campus Subs Lunchroom	d	1	Murfreesboro TN
+Campus Subs & Pizza	d	1	Lowell MA
+Campus Supply Pod	o	1	Anaheim CA
+Campus Sweet	d	1	San Diego CA
+Campus Tan	o	1	Boston MA
+Campus Tan llc	o	1	Murray KY
+Campus Tech Store at UTSA	o	1	San Antonio TX
+Campus Text	o	1	Narberth PA
+Campus Theatre	e	1	Lewisburg PA
+Campus Tires of Lexington	o	1	Lexington KY
+Campus Towing	o	1	Coralville IA
+Campustown	o	1	Bloomington IL
+Campustown Cuts	o	1	Ames IA
+Campustown Liquor	o	1	Peoria IL
+Campus Town Pizza Corp	d	1	Ithaca NY
+Campus Town Retail Shops	o	1	Ewing Twp NJ
+Campustown Shopping Center	o	1	Peoria IL
+Campustown Supply Inc	o	1	Normal IL
+Campus Trolley	d	1	Boston MA
+Campus T-Shirt Quilts	o	1	Clive IA
+Campus Uniform Co	o	1	Torrance CA
+Campus U-Tote-Em	d	1	Ellensburg WA
+Campus Veterinary Clinic	o	1	Berkeley CA
+Campus View Apartments	h	1	Richland Center WI
+Campus Villa Apartments	h	1	Murfreesboro TN
+Campus Village at Michigan State	h	1	East Lansing MI
+Campus Village Dining	d	1	Denver CO
+Campus Village-Siena Heights	h	1	Adrian MI
+Campus Warehouse	o	1	Louisville KY
+Campus Wearhouse	o	1	Simpsonville KY
+Campus Wearhouse Richmond	o	1	Richmond KY
+Campus West	h	1	Allendale MI
+Campus West Car Wash	o	1	Fort Collins CO
+Campus West Liquors	o	1	Fort Collins CO
+Campus West Vets	o	1	Fort Collins CO
+Campus Wheelworks	o	1	Buffalo NY
+Campus Wine and Spirits	o	1	Newington CT
+Campus Wine Cellar	o	1	Kent OH
+Campus Wines and Spirits	o	1	Oxford MS
+Campus Wings Usa Inc	d	1	New Rochelle NY
+Campus Wok	d	1	Kalamazoo MI
+Campuswood Cafe	d	1	East Syracuse NY
+Campus Yogurt	d	1	Moorpark CA
+Camp Utaba	h	1	Eden UT
+Camputaro Collectables Museum	e	1	Plainfield CT
+Camputaros Pizza	d	1	Wallingford CT
+Camp Utmost	h	1	Greenough MT
+Camp Utopia	h	1	Springville AL
+Campuzano Flowers & Plants	o	1	Las Vegas NV
+Campuzano's Fine Mexican Food	d	1	Waxahachie TX
+Camp UniStar	h	1	
+Campus by the Sea	h	1	
+Campus Den - Birchwood Mall	o	1	

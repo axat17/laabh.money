@@ -1,0 +1,641 @@
+The Body Shoppe	o	15	Globe AZ;Bay City MI;Lovington NM
+Body Shop Fitness	o	13	Warsaw IN;Mount Juliet TN;Colusa CA
+Body & Soul	o	11	Brooklyn NY;Lighthouse Point FL;Quincy CA
+The Body Shop Gym	o	12	Pennington Gap VA;Willard UT;West Columbia TX
+Body & Soul Massage	o	9	Salem MA;Des Moines IA;Tampa FL
+Body Spa	o	9	Hadley MA;Modesto CA;Newark DE
+Body Shop Fitness Center	o	8	Newcastle OK;Ellendale ND;Fort Belvoir VA
+Body Sugar Boutique	o	8	Nashville TN;Murfreesboro TN;Mt Juliet TN
+Body Shop Inc	o	6	Ocoee FL;Osage City KS;Denison IA
+Body & Sole Massage	o	6	Wellington FL;Tampa FL;Daytona Beach FL
+The Body Spot	o	6	Tewksbury MA;Los Angeles CA;Pompano Beach FL
+Body Sense	o	5	Vineyard Haven MA;Roanoke VA;Hiawassee GA
+The Body Shop Collision Repair	o	5	Garland TX;McKinney TX;Hawthorne CA
+The Body Shop LLC	o	5	Phoenix AZ;Taos NM;Atmore AL
+Body Shop Supply	o	5	Corinth MS;Modesto CA;Madison WI
+The Bodysmith	o	5	Springfield MO;Omaha NE;Knoxville TN
+Body & Sole	o	5	Huntington Beach CA;Oklahoma City OK;Richmond IN
+Body & Sol Tanning	o	5	Wolcott CT;Aquebogue NY;Riverhead NY
+Body Solutions	o	5	Bluffton IN;Las Vegas NV;Beulah ND
+Body & Soul Spa	o	5	Scottsdale AZ;Jacksonville FL;Charlotte NC
+Body & Soul Massage Therapy	o	4	Statesville NC;Long Beach NY;Gruver TX
+Body & Soul Wellness	o	4	Wapakoneta OH;Sheridan WY;Dunwoody GA
+Body Spa Salons	o	4	Las Vegas NV;Newport Beach CA;Woodland Hills CA
+The Body Sattva	o	3	Northport NY;Thousand Oaks CA;Sedona AZ
+Body Sculpt Barre Studio	o	3	Central LA;Brusly LA;Prairieville LA
+Body Sculpting Inc	o	3	Chesterland OH;Munster IN;Hampton VA
+Body Sculptors	o	3	Broussard LA;Greenville NC;North Arlington NJ
+The Body Shop At Home	o	3	Denver CO;San Diego CA;Chicago IL
+The Body Shop Massage Therapy	o	3	Minot ND;Lynchburg VA;Warwick RI
+Body & Sole Spa	o	3	Fremont OH;Portsmouth VA;Richardson TX
+Body & Sol Salon	o	3	Lovington NM;Lewisburg WV;Barrington IL
+The Body Spa & Salon	o	3	Long Beach CA;Henderson NV;Morehead City NC
+The Body Studio	o	3	Jacksonville AR;Springfield MO;Chicago IL
+Body Symmetry MD	o	3	Palm Desert CA;Peachtree Corners GA;Sandy Springs GA
+Body Synergy	o	3	Flat Rock NC;Mammoth Lakes CA;Las Cruces NM
+The Body Sanctuary	o	2	Greenwood IN;Charlotte NC
+Bodyscapes	o	2	Boston MA;Lubbock TX
+BodyScapes Fitness	o	2	Cambridge MA;Brookline MA
+Body Science of the Treasure Coast	o	2	Stuart FL;Port St Lucie FL
+Body Scientific Aesthetics	o	2	Lutherville Timonium MD;Timonium MD
+Body Sculpting Boutique	o	2	Spring TX;Palmdale CA
+Body Sculpting By Design	o	2	Raleigh NC;Surprise AZ
+Body Sculpting by TeTee LLC	o	2	West Des Moines IA;Clive IA
+Body sculpting & fitness studio	o	2	Maggie Valley NC;Orlando FL
+The Body Sculpt LA	o	2	Burbank CA;Los Angeles CA
+BodySculpt Labs By Sakoon	o	2	Fremont NE;Omaha NE
+Body Sense Massage Therapy	o	2	Tucson AZ;Duluth MN
+Bodyshock Fitness	o	2	Reading PA;Santa Fe Springs CA
+The Body Shop Boot Camp	o	2	San Bernardino CA;Aurora IL
+The Body Shop Collision Center	o	2	Charlotte NC;Kansas City MO
+Body Shop Guys	o	2	Louisville KY;Northridge CA
+Body Shop Gym LLC	o	2	San Antonio TX;Snow Hill NC
+Body Shop Gymnasium	o	2	Palatine IL;Peabody MA
+The Body Shop Therapeutic Massage	o	2	Pekin IL;Norwood MA
+The Body Shop Therapeutic Massage LLC	o	2	Ashland OH;Winston-Salem NC
+Body Shop Total Fitness	o	2	Youngstown OH;Sutherlin OR
+The Body Shop Training Center	o	2	Brodheadsville PA;Bedford TX
+Body&Skincare	o	2	New York NY;Sunrise FL
+BodySmart	o	2	Southold NY;Ventura CA
+BodySmart Fitness	o	2	La Mesa CA;Redmond OR
+Body & Sol	o	2	Endicott NY;Geneseo IL
+Body Solutions Therapeutic Massage	o	2	Puyallup WA;Longview TX
+Body & Soul Pilates	o	2	Puyallup WA;Gluckstadt MS
+Body & Soul Therapy	o	2	Miami FL;Bettendorf IA
+Body & Soul Yoga	o	2	Wayland MA;Liberty NC
+Body Source Therapeutic Massage	o	2	Laramie WY;Barrington NH
+BodySpecs Inc	o	2	Ypsilanti MI;Ann Arbor MI
+BodySquad	o	2	Boca Raton FL;Delray Beach FL
+The Body Suite	o	2	District Heights MD;Monterey CA
+Body Suite Spa	o	2	Redondo Beach CA;Manhattan Beach CA
+Bodysure Aesthetics	o	1	New York NY
+Bodysure Aesthetics	d	1	New York NY
+The Body Sacred Massage	o	1	Watkins Glen NY
+Body Sage Massage Therapies	o	1	Tigard OR
+Body Sage Therapies	o	1	Beaverton OR
+Body Sage Wellness	o	1	Northborough MA
+Body Salon	o	1	Hillsboro OR
+Body Salon & Spa	o	1	Hillsboro OR
+The Body Sanctuary Spa And Wellness Center	o	1	Westlake Village CA
+Body Sattva Therapies	o	1	Columbus OH
+Bodysava	o	1	Moorhead MN
+Bodysavy	o	1	Atlanta GA
+Body's Bistro	d	1	Austin TX
+Bodys By Bert Performance and Fitness	o	1	Douglasville GA
+Body's By Boyd	o	1	Oakhurst CA
+Body's By Brown Inc	o	1	Englewood CO
+Bodys' By Dan - Seasonal Tire Sales & Service Palmer, Alaska	o	1	Palmer AK
+Bodys by Doug	o	1	West Melbourne FL
+Body's By Dubs	o	1	Dallas TX
+Body's By Kevin	o	1	Brentwood NH
+BodyScape Body Sculpting Spa	o	1	Philadelphia PA
+Bodyscape Fitness & Wellness	o	1	Highland Park IL
+Bodyscape Integrative Physical Therapy	o	1	Pasadena CA
+Body Scape Massage Therapy	o	1	Greensboro NC
+Bodyscape Pilates	o	1	Northport NY
+Body Scapers	o	1	Durham NC
+BodyScapes Fitness Longwood	o	1	Boston MA
+Body Scapes Massage Studio	o	1	Memphis TN
+Bodyscapes Med Spa	o	1	Melbourne FL
+Bodyscapes Salon & Beauty Spa	o	1	Sun Prairie WI
+BodyScapes Unlimited	o	1	Cape Coral FL
+Body Scapes Unlimited Cape Coral	o	1	Cape Coral FL
+Bodyscapes Yoga	o	1	Steger IL
+Bodyscape Therapeutic Massage	o	1	Bartlesville OK
+Bodyscaping	o	1	Denton TX
+Bodyscaping By Staci	o	1	Mishawaka IN
+Bodyscaping LLC	o	1	West Palm Beach FL
+Body Scentsations Soap Company	o	1	Ventura CA
+BodySchock Fitness	o	1	Bellevue WA
+The Body School	o	1	Fairbanks AK
+The Body School, Movement Medicine	o	1	Fairbanks AK
+Bodyscience.nyc	o	1	New York NY
+Body Science Supplements	o	1	Lebanon PA
+Body Scribe Aesthetics and Wellness	o	1	Carrollton TX
+The Body Scrubbery	o	1	Fort Worth TX
+Body Scrub Massage and Spa	o	1	Los Angeles CA
+Body Sculpt 360 Aesthetics and Holistic Health	o	1	Costa Mesa CA
+Body Sculpt 360° Aesthetics & Holistic Health	o	1	Garden Grove CA
+Body Sculpt Barre	o	1	Central LA
+Body Sculpt Better Body Bar & Spa	o	1	Kentwood MI
+Body Sculpt By Ashley	o	1	Peoria AZ
+Body Sculpt By Laser	o	1	Los Gatos CA
+BodySculpt By Tess	o	1	Scottsdale AZ
+Bodysculpt Columbus	o	1	Columbus OH
+Body Sculpting Aesthetic	o	1	San Jose CA
+Body Sculpting and Aesthetics	o	1	Cypress TX
+Body Sculpting and Beauty Too	o	1	Fayetteville NC
+Body Sculpting Bar by Sandra	o	1	Bakersfield CA
+Body Sculpting & Beauty	o	1	Cary NC
+Body Sculpting & Beauty Academy Llc	o	1	San Bernardino CA
+Bodysculptingbeautybar	o	1	Houston TX
+Body Sculpting By Ayala	o	1	Bell CA
+Body Sculpting By Christine, Llc	o	1	Chesterton IN
+Body Sculpting by Cris	o	1	New York NY
+Body Sculpting By Ericka Ray	o	1	Plantation FL
+Bodysculpting by gloriela	o	1	Baytown TX
+Body Sculpting By Ira	o	1	Laguna Niguel CA
+Body Sculpting By Jess	o	1	Clovis CA
+Body Sculpting by JoJo	o	1	Laredo TX
+Body Sculpting By Julia Llc	o	1	San Antonio TX
+Body Sculpting by Landry	o	1	Tulsa OK
+Body Sculpting by Leandra Baca	o	1	Albuquerque NM
+Body Sculpting By Lisa J	o	1	San Pedro CA
+Body Sculpting by Lynn	o	1	Kingman AZ
+Body Sculpting By Mely	o	1	Killeen TX
+Body Sculpting By Mykah	o	1	Southfield MI
+Body Sculpting by Nelly	o	1	West Springfield MA
+Bodysculpting by Nivia	o	1	Wichita KS
+Body Sculpting by Sal	o	1	Costa Mesa CA
+Body Sculpting By Stephany Llc	o	1	Moreno Valley CA
+Body Sculpting By Stephy	o	1	San Antonio TX
+Body Sculpting by Syn	o	1	Bellflower CA
+Body Sculpting by Tawnya	o	1	Spokane WA
+Body Sculpting by Tiff	o	1	Reno NV
+Body Sculpting By Vicki	o	1	Indianapolis IN
+Body sculpting by Yani	o	1	Lancaster PA
+Bodysculpting Cda	o	1	Coeur D Alene ID
+Body Sculpting Center	o	1	Pittsburgh PA
+Body Sculpting Center of Nashville	o	1	Franklin TN
+Body Sculpting Gym	o	1	Kissimmee FL
+The Body Sculpting Institute	o	1	Austin TX
+The Body Sculpting Lounge	o	1	Matthews NC
+Body sculpting Luxury room	o	1	Royal City WA
+Body Sculpting Marin	o	1	San Rafael CA
+Body Sculpting & More by J	o	1	Dunellen NJ
+Body Sculpting of Montecito	o	1	Santa Barbara CA
+Body Sculpting & Performance	o	1	Charlotte NC
+Bodysculpting Personal Fitness	o	1	Ormond Beach FL
+Body Sculpting Room	o	1	McAllen TX
+Body Sculpting Santa Barbara	o	1	Santa Barbara CA
+Body Sculpting & Skin Tightening Brooklyn Ny	o	1	Brooklyn NY
+Body Sculpting Spa	o	1	Oakdale CA
+Body Sculpting Spa LLC	o	1	St Clair Shores MI
+The Body Sculpting Studio	o	1	Valley Village CA
+Bodysculptingvalley	o	1	Lake Worth Beach FL
+Body Sculpting Visuals Llc	o	1	Oak Park IL
+BodySculpt Massage Clinic	o	1	Simsbury CT
+BodySculptMD™	o	1	Brandon FL
+Body Sculpt Med Spa	o	1	Bronx NY
+Bodysculpt Med Spa of Lincoln	o	1	Lincoln NE
+Body Sculpt Mobile	o	1	Nashville TN
+Body Sculpt NJ	o	1	Elmwood Park NJ
+Bodysculptnm	o	1	Albuquerque NM
+Body Sculpt of Tennessee	o	1	Brentwood TN
+Body Sculptor	o	1	Atlanta GA
+Body Sculptor Fitness	o	1	Eden Prairie MN
+Body Sculptors Fitness	o	1	Campbellsville KY
+Body Sculptors Gym & Wellness Center	o	1	Rutherford NJ
+Body Sculpt Pilates	o	1	Encino CA
+Body Sculptress	o	1	Temecula CA
+Body Sculpt Revolution	o	1	Danville CA
+Body Sculpt Skin Laser	o	1	Vienna VA
+The Body Sculpt Spa	o	1	Decatur AL
+The Body Sculpt Studio	o	1	Frisco TX
+Body Sculpt Studios	o	1	New York NY
+Body Sculpt Therapy	o	1	Madison AL
+Body Sculpture By Jody	o	1	Indianapolis IN
+Bodysculpture Fitness & Pilates	o	1	Landrum SC
+Body Sculpture of Little Rock	o	1	Little Rock AR
+Body Sculpture Spa	o	1	San Jose CA
+Body Sculpt Wraps	o	1	Burbank CA
+Body’s Drinks	d	1	Stockton CA
+Body Secrets Day Spa And Hair Salon	o	1	South Windsor CT
+Body Secrets Day Spa & Hair Salon	o	1	Vernon Rockville CT
+Body Secrets Llc	o	1	Lockport NY
+The Body Section Cosmetics & Spa	o	1	Seffner FL
+Body Semester	o	1	Cedar City UT
+Body Sensation Medspa	o	1	Miramar FL
+Body Sensations	o	1	Fort Worth TX
+Body Sensations by MAM	o	1	Chesapeake VA
+Body Sensation Spa	o	1	Hialeah FL
+Bodysense Aesthetic & Wellness Center	o	1	Houston TX
+Body Sense By Tiffany	o	1	Rock Springs WY
+Body Sense Day Spa	o	1	Hyannis MA
+Body Sense Day Spa and Clinic	o	1	Roanoke VA
+Body Senses Chicago	o	1	Chicago IL
+Body Sense Spa	o	1	Palm Springs CA
+Body Sense Therapeutic Massage	o	1	Lancaster NY
+Body Sense Therapeutic Massage & Bodywork	o	1	New Hampton NH
+Body Sense Therapy Center	o	1	Phoenix AZ
+Body Sense Unlimited	o	1	Bluffton SC
+Body Sense Wellness Center, Inc	o	1	Wheaton IL
+Body Serene Day Spa	o	1	Skippack Twp PA
+Body Serene Nails and Spa	o	1	Montgomery AL
+Bodyset Physical Therapy, Austell Office	t	1	Austell GA
+Body Shack & Sunny Shades	o	1	Columbia MO
+The Body Shak	o	1	Merced CA
+Bodyshape	o	1	Los Angeles CA
+Body Shape Express	o	1	Rio Grande City TX
+Body Shape Fajas Colombianas	o	1	Houston TX
+Body Shape Fitness Center	o	1	Idabel OK
+Body Shapers	o	1	Silver Spring MD
+Body Shapers Club	o	1	Deale MD
+Body Shapers Fitness Center	o	1	Clewiston FL
+Bodyshapers Fitness, Inc	o	1	Tampa FL
+Body Shapers Gym and Fitness Center	o	1	Whiteville NC
+Body Shapers Of Houston	o	1	Houston TX
+Body Shape Studio Chicago	o	1	Palos Hills IL
+Body Shape Studio - Fat Loss & Non-surgical Body Shaping	o	1	Carpentersville IL
+Bodyshaping by Sandy	o	1	West Seneca NY
+Body Shaping Center Usa & Flex Body Contour	o	1	Scottsdale AZ
+Body Shaping Company	o	1	Denver CO
+Body Shaping Fitness	o	1	Englewood FL
+Body Shaping LLC	o	1	Howell MI
+Body Sharp Collision &glass	o	1	Tucker GA
+Bodyshifters	o	1	Wayzata MN
+Bodyshift Fitness & Nutrition	o	1	Midland TX
+Body Shifts LLC	o	1	Concord NH
+BodyShock	o	1	Westport CT
+Bodyshock by Gina. Paramus nj	o	1	Paramus NJ
+Body Shock Studios	o	1	Newport News VA
+The Body Shop 110	o	1	Shelton CT
+The Body Shop 24/7 Fitness	o	1	Colville WA
+Body Shop 24-7 Fitness Center	o	1	Shell Lake WI
+The Body Shop 678	o	1	East Palestine OH
+The Body Shop Aerobics & Fitness	o	1	Cortland OH
+The Body Shop Aesthetics and Wellness	o	1	Murray UT
+Body Shop and Paint	o	1	Syracuse NY
+Body Shop and Spa	o	1	Athens OH
+The Body Shop-Athlete Recovery Center	o	1	Goldsboro NC
+Body Shop Athletic Club	o	1	Spring Hill TN
+Bodyshop Athletics	o	1	Lexington SC
+The Body Shop at Home with Charlotte	o	1	Moreno Valley CA
+The Body Shop At Kings Automall	o	1	Cincinnati OH
+The Body Shop At Long	o	1	Chattanooga TN
+The Body Shop Autobody Works LLC	o	1	Salt Lake City UT
+The Body Shop Auto & Heavy Truck Repair, Llc	o	1	Bono AR
+Body Shop Auto Storage	o	1	Houston TX
+The Body Shop Avl	o	1	Asheville NC
+Body Shop Bar	d	1	New Lisbon WI
+The Body Shop Bradley, SD	o	1	Bradley SD
+Body Shop by Daniel	o	1	Midland MI
+The Body Shop by Di Eva	o	1	Cherry Hill NJ
+The Body Shop By Fitqween Llc	o	1	New Orleans LA
+Body Shop by Gene Cochetti	o	1	Salinas CA
+The Body Shop by Kelli	o	1	Shell Rock IA
+Body Shop By Mike & Joe	o	1	Delray Beach FL
+Body Shop by Ron	o	1	Trevose PA
+Body Shop By The Lake	o	1	Whitney TX
+The Body Shop by Timmy V	o	1	Frankfort IL
+The Body Shop Campos	o	1	Castroville CA
+The Body Shop Car Wash	o	1	Fairbury IL
+BodyShop Castillo’S	o	1	Grand Prairie TX
+Body Shop Center of Millersburg	o	1	Fulton MO
+The Body Shop Company	o	1	Laurel DE
+The Body Shop C.R.S	o	1	El Paso TX
+Body shop Cusar automotive	o	1	Acworth GA
+The Body Shop Day Spa	o	1	Jacksonville IL
+The Body Shop Day Spa and Boutique	o	1	Deridder LA
+The Body Shop Day Spa & Boutique	o	1	Deridder LA
+Body Shop Digtial	o	1	Seattle WA
+The Body Shop Edge	o	1	Brookhaven MS
+Body Shop Enrique's Sand Blasting	o	1	Hendersonville NC
+Body Shop Equipment Warehouse	o	1	Houston TX
+BodyShop Esthetics and Massage Therapy	o	1	Cedar Rapids IA
+Bodyshop Evolution	o	1	Northville MI
+The Bodyshop Experience	e	1	Miami FL
+Body Shop Experts	o	1	Van Nuys CA
+Body Shop Express LLC	o	1	San Diego CA
+The Body Shop Face & Body Restoration Medical Spa	o	1	Crossville TN
+The Body Shop Facial Spa	o	1	Grand Junction CO
+Body Shop - Ferrari of Newport Beach	o	1	Costa Mesa CA
+The BodyShop FitCamp/BootCamp	o	1	Desoto TX
+Body Shop Fitness and Salons	o	1	Potsdam NY
+Body Shop Fitness By Design	o	1	Alexandria VA
+Body Shop Fitness Centers	o	1	Payette ID
+Body Shop Fitness LLC	o	1	Monroe IA
+Bodyshop Fitness + Martial Arts	o	1	Pittsfield IL
+The Body Shop Fitness Studio	o	1	Soquel CA
+The Body Shop Fit With Ryan	o	1	Trotwood OH
+Body Shop For Guys & Gals	o	1	Missoula MT
+The Body Shop for Health and Wellness	o	1	Sheridan Twp MI
+The Body Shop for Women	o	1	Newton KS
+The Body Shop FTL	o	1	Oakland Park FL
+The Body Shop Garage	o	1	Woodward OK
+The Body Shop Gilbert	o	1	Gilbert AZ
+Body Shop Glass	o	1	Apache Junction AZ
+BodyShop Group Fitness	o	1	Ellwood City PA
+Body Shop Gym - 24hrs	o	1	Overland Park KS
+The Body Shop Gym and Spa	o	1	Traer IA
+The Body Shop Gym & Fitness	o	1	Santa Anna TX
+Body Shop Gym & Personal Training	o	1	Lee's Summit MO
+The Body Shop Hair Salon	o	1	Spring Hill FL
+The Body Shop Health And Wellness Studio	o	1	Winchester TN
+The Body Shop Health Club, Inc	o	1	Lemoore CA
+The Body Shop Htx	o	1	Houston TX
+Body Shop JP.4	o	1	Austin TX
+The Body Shop KC	o	1	Kansas City MO
+The Body Shop kitchen	d	1	Socorro TX
+Body Shop Las Vegas	o	1	Las Vegas NV
+Body Shop Loftons	o	1	Brookhaven MS
+The Body Shop Massage And Salon	o	1	Berryville AR
+The Body Shop Massage & Day Spa	o	1	Chandler AZ
+The Body Shop Massage Therapy/Sonia Wallis, LMT	o	1	Ankeny IA
+The Body Shop Massage & Wellness	o	1	Woodland CA
+The Body Shop Medi-Spa	o	1	Davie FL
+The Body Shop Med Spa	o	1	Tulsa OK
+Body shop monroys	o	1	Huntington Beach CA
+Body shop M&R	o	1	Houston TX
+Body Shop NJ Inc	o	1	Linden NJ
+The Body Shop OC	o	1	Costa Mesa CA
+The Body Shop Of Americus	o	1	Americus GA
+The Body Shop Of Athens	o	1	Athens GA
+The Body Shop of Barrington	o	1	Lake Barrington IL
+The Body Shop of Blue Ash	o	1	Blue Ash OH
+Body Shop of Green Bay (Lime Kiln Rd)	o	1	Green Bay WI
+The Body Shop of Mentor	o	1	Mentor OH
+The Body Shop Of Morris	o	1	Morris MN
+The Body Shop of Nacogdoches	o	1	Nacogdoches TX
+body shop of naples	o	1	Naples FL
+The Body Shop Of Niles	o	1	Niles OH
+The Body Shop of Poplarville	o	1	Poplarville MS
+The Body Shop of Reno Sparks	o	1	Sparks NV
+The Body Shop of Sauk Prairie LLC	o	1	Sauk City WI
+The Body Shop of Trenton	o	1	Trenton KY
+The Body Shop of Waycross	o	1	Waycross GA
+The Body Shop Of Yuba City	o	1	Yuba City CA
+Body Shop - Okoboji Motor Company	o	1	Spirit Lake IA
+Bodyshop On Wheels	o	1	Oakland Park FL
+Body Shop Orthopedic Massage	o	1	Sunrise Beach Village TX
+Body Shop Paint and Supply	o	1	Humboldt TN
+Body Shop & Paint Company LLC	o	1	Riverside CA
+The Body Shoppe at LH, LLC	o	1	Warner Robins GA
+Body Shoppe Cafe	d	1	Sunrise FL
+The Body Shoppe Fitness St. Pete	o	1	Saint Petersburg FL
+The Body Shoppe Gym	o	1	Centralia IL
+The Body Shoppe Health & Wellness Inc	o	1	Ripley TN
+The Body Shoppe LLC	o	1	Lincoln NE
+The Body Shoppe Massage	o	1	New Haven IN
+The Body Shoppe Massage and Day Spa	o	1	Little Rock AR
+Body Shoppe Massage & Body Treatment	o	1	Little Rock AR
+The Body Shoppe Massage & Energetics	o	1	Newsoms VA
+The Body Shoppe NJ	o	1	Boonton NJ
+The Body Shop Personal Training	o	1	West Chester OH
+Body Shoppe Salon	o	1	Seymour CT
+Body Shoppe Spa & Salon	o	1	Yorktown VA
+Body Shoppe The	o	1	Kenton OH
+The Body Shoppe Therapeutic Massage & Wellness	o	1	Chelsea OK
+The Body Shoppe Training Facility	o	1	Ada OK
+The Body Shop Physical Fitness	o	1	Reedsport OR
+Body Shop Piñon	o	1	Ogden UT
+Body Shop Plus	o	1	Santa Maria CA
+Body Shop Pole Fitness	o	1	Jonesborough TN
+Body Shop Price	o	1	Meriden CT
+The BodyShop Professional Massage Therapy	o	1	Crystal Lake IL
+Body Shop Pros Collision Center	o	1	Hialeah FL
+Bodyshop R1auto	o	1	Houston TX
+Body Shop Salon-Fitness	o	1	Harlan IA
+The Body Shop Salon & Spa - Grand Rapids	o	1	Grand Rapids MI
+The Body Shop Sears	o	1	Bethpage NY
+Bodyshop Solutions	o	1	Taylor MI
+The Body Shop Spa	o	1	Hutchinson KS
+Body Shop Speed	o	1	El Paso TX
+Body Shop Studio	o	1	Harvest AL
+Bodyshop Studio Pilates & Fitness	o	1	Los Angeles CA
+Body Shop Supplies	o	1	Lemon Grove CA
+Bodyshop Supplies For Less	o	1	Carson CA
+Body Shop Supplies Fort Smith, AR	o	1	Fort Smith AR
+The Body Shop Supply Co Inc	o	1	Madison WI
+Body Shop Supply Of Janesville	o	1	Janesville WI
+The BodyShop Tampa	o	1	Apollo Beach FL
+Bodyshop Tans	o	1	Fruitland ID
+The Body Shop Therapeutic Massage and Spa	o	1	Delta CO
+Body Shop the Tan & Tone	o	1	Sheridan WY
+Body Shop Total Car Care	o	1	Deland FL
+The Body Shop Towing and Recovery	o	1	Jonesboro AR
+The Body Shop Training and Fitness Studio	o	1	Lagrange GA
+The Body Shop Training and Nutritiom	o	1	Calhoun GA
+The Body Shop Training & K2 Performance	o	1	Summit NJ
+The Body Shop Training Studio	o	1	Evansville WI
+Body Shop Truck and Trailer Repair	o	1	Parkin AR
+The Body Shop Wellness Center	o	1	Friend NE
+Body Shop Wellness TN	o	1	Rockwood TN
+The Body Shop West Chester Ohio	o	1	West Chester OH
+The Body Shop WNY	o	1	North Tonawanda NY
+Bodyshop X Barbell Club	o	1	Irmo SC
+Body Shop Yoga	o	1	Leeds AL
+Bodysiac	o	1	Brooklyn NY
+Body Siense	o	1	Little Falls NY
+BodySight holistic massage	o	1	Apple Valley CA
+Body's In Rhythm	o	1	Chula Vista CA
+Body & Skin Care by Patty	o	1	Ventura CA
+Body & Skin care by Tamara Spa and Wellness	o	1	Hewlett NY
+Body. Skin. Nails	o	1	Tucson AZ
+The Body & Skin Refinery	o	1	Hill Country Village TX
+Body-Skins	o	1	South Elgin IL
+Body Skin Spa	o	1	Schenectady NY
+Body's Kneaded	o	1	Jamestown NC
+Body Slayerz Wellness & Selfcare Llc	o	1	Rock Hill SC
+Body Slender Laser Center	o	1	Watertown NY
+Body Slim	g	1	La Jolla CA
+Bodyslim Fajas Colombianas	o	1	San Jose CA
+Body Slimplicity	o	1	Lancaster TX
+Body Smart Health & Nutrition	g	1	Caledonia MI
+Bodysmart Medical Massage Solutions	o	1	Ventura CA
+Body Smile Massage	o	1	Costa Mesa CA
+Body Smile Thai Massage and Spa	o	1	Torrance CA
+Body Smirks	o	1	San Antonio TX
+The Bodysmith Fitness & Massage	o	1	Wantagh NY
+Bodysmith Fitness Training	o	1	Columbia SC
+Bodysmith Gym	o	1	Portland OR
+Bodysmithing Massage	o	1	Oldtown ID
+Bodysmith Massage Therapy	o	1	Alexandria MN
+The Body Smith Shop	o	1	Quincy MA
+Body Smooth Esthetics	o	1	Bentonville AR
+Body Snatched	o	1	Houston TX
+Bodysnatcher Hof Fitness Transformation Center	o	1	Conyers GA
+Body Snatchers By Tammy Beauty Bar	o	1	Clarkston GA
+Body Snatchers Collision Center	o	1	Shreveport LA
+The body Snatchers lv	o	1	Las Vegas NV
+Body Snatchers of Houston	o	1	Houston TX
+The Body Snobs Spa	o	1	Houston TX
+Body Solace Llc	o	1	Merrimack NH
+Body & Sol Aveda	o	1	Lakeville MN
+Body & Sol Bronzing	o	1	Nanuet NY
+Body & Sole Augusta	o	1	Martinez GA
+Body & Sole Day Spa	o	1	Carlisle PA
+Body & Sole Day Spa Salon	o	1	Westminster CO
+Body & Sole Massage & Reflexology	o	1	Fargo ND
+Body & Sole Massage & Spa Services	o	1	Farmington MO
+Body & Sole Massage Therapy	o	1	Columbus GA
+Body & Sole Massage Therapy and Reflexology Center	o	1	Perrysburg OH
+Body & Sole Reflexology and Spa	o	1	Lancaster PA
+Body & Sole Retreat Inc	d	1	Houston TX
+Body + Sole Spa Therapies	o	1	West Hartford CT
+Body & Sole Therapeudic Message	o	1	Cherryville NC
+Body & Sole Therapy	o	1	Boone NC
+Body & Sole Therapy Moneta	o	1	Moneta VA
+Body & Sole Therapy Salon and Spa	o	1	Roanoke VA
+Body & Sole Wellness	o	1	Chester VT
+Body & Sole Wellness - Cedar Bluff	o	1	Cedar Bluff VA
+Body & Sol Fitness	o	1	Lovington NM
+Body & Sol Gift Shop & Tanning Salon	o	1	Westlake LA
+Body-solid, Inc	o	1	Forest Park IL
+Body Solle	o	1	Atlanta GA
+Body & Sol Spa and Wellness	o	1	Anna Maria FL
+Body & Sol Spray Tanning	o	1	Salisbury MD
+Body & Sol Sunless Tanning	o	1	Colleyville TX
+Body & Sol Swimwear	o	1	Tarzana CA
+Body & Sol - Tan, Massage & BodySculpt	o	1	Onalaska WI
+Body & Sol Tanning Boutique	o	1	Williamsburg VA
+Body & Sol Tanning Center	o	1	Huntington Beach CA
+Body Solution Fitness	o	1	Manchester IA
+Body Solutions 101	o	1	Encinitas CA
+Body Solutions Electrolysis & Laser	o	1	Rochester MN
+Body Solutions Fitness Center	o	1	Bedford IA
+Body Solutionz Gym	o	1	St Matthews KY
+Body & Sol Yoga	o	1	Breckenridge MN
+The BodySong Massage Center and School	o	1	Novato CA
+Body Song Massage Therapy	o	1	Peterborough NH
+BodySong Spa	o	1	Tucson AZ
+Bodysoothe Wellness Massage	o	1	Reno NV
+Body So Perfect	o	1	Warren NJ
+Body So Perfect NY	o	1	Astoria NY
+Bodysosnatched	o	1	Hyattsville MD
+Body So Tight Spa l Body Sculpting	o	1	Clayton NC
+Body Soul And Spirit	d	1	Ruidoso NM
+Body, Soul, and Spirit Salon	o	1	San Francisco CA
+Body & Soul Bakeshop	d	1	New York NY
+Body Soul Bliss	o	1	Panama City FL
+Body & Soul Boutique	o	1	Lighthouse Point FL
+Body soul By.Airam	o	1	Harrisburg PA
+Body & Soul Creative Dance	o	1	Portland OR
+Body + Soul Day Spa	o	1	Hays KS
+Body & Soul Day Spa Palos Hills	o	1	Palos Hills IL
+Body & Soul Day Spa Salon and Wellness Center	o	1	Gresham OR
+Body & Soul Day Spa Santa Paula	o	1	Santa Paula CA
+Body & Soul Downtown Spa Salon	o	1	Dubuque IA
+Body & Soule Esthetics	o	1	Liverpool NY
+Body Soul Elite	o	1	Beverly Hills CA
+Body Soul Emporium	o	1	Malden MA
+Body Soul Energy	o	1	San Antonio TX
+Body & soul fitness	o	1	Ceres CA
+Body & Soul Fitness-Cameron Park	o	1	Shingle Springs CA
+Body & Soul Fitness - Capital Baptist Church, Annandale, VA	o	1	Annandale VA
+Body & Soul Fitness Classes at FLC	o	1	Huntingtown MD
+Body & Soul Fitness - North Charleston	o	1	North Charleston SC
+Body & Soul Fitness Studio	o	1	Lancaster PA
+Body & Soul Fitness & Yoga Center	o	1	Huntington NY
+Body & Soul Hair Salon,llc	o	1	Brooklyn NY
+Body & Soul Hair Studio	o	1	Brooklyn NY
+Body Soul Healing	o	1	Mount Vernon WA
+Bodysoulhealing Llc, Verena Giebels, Lmt, Ccsp, M.ed	o	1	Mount Vernon WA
+Body & Soul Healing Sedona	o	1	Sedona AZ
+Body & Soul Health Club	o	1	Houghton Lake MI
+Body & Soul Health Solutions	o	1	Portland ME
+Body & Soul KC	o	1	Kansas City MO
+Body & Soul Massage of Goodhue	o	1	Goodhue MN
+Body-Soul-Massage & Skincare	o	1	San Francisco CA
+Body & Soul Massage Studio	o	1	Goldsboro NC
+Body & Soul Massotherapy	o	1	Berea OH
+Body Soul & Mind	o	1	Pleasant Valley NY
+Body & Soul Nutrition	d	1	Leavenworth KS
+Body & Soul Retreat	o	1	Coral Springs FL
+Body & Soul Salon	o	1	Sioux City IA
+Body & Soul Salon and Day Spa	o	1	Denver CO
+Body & Soul Salon & Day Spa	o	1	Denver CO
+Body & Soul Salon & Med Spa	o	1	Miami FL
+Body & Soul Senior Fitness	o	1	Charlotte NC
+Body Soul Spa & Nail Salon	o	1	Hollywood FL
+Body + Soul Spa Retreat	o	1	Elmhurst IL
+Body & Soul Thai Massage	o	1	Farmington Hills MI
+Body & Soul Therapeutic Massage	o	1	Wichita KS
+Body & Soul Therapeutics LLC	o	1	Montpelier VT
+Body & Soul Transformation	o	1	Webb City MO
+Body & Soul Wellness Center and Spa	o	1	Dubuque IA
+Body & Soul Yoga Studio	o	1	Shreveport LA
+BodySound Massage Therapy	o	1	Morton IL
+Bodysoundspirit	o	1	Apalachicola FL
+Body Sound Therapeutics	o	1	Bigfork MT
+Body Source	o	1	Miller Place NY
+Body Spa 2490 Paseo Verde Pkwy	o	1	Henderson NV
+The Body Spa and Cryotherapy	o	1	Rapid City SD
+Body Spa Banquet	o	1	Canton OH
+BodySpa, body and skin therapy	o	1	Panama City FL
+Body Spa Boutique	o	1	North Myrtle Beach SC
+Body Spa by Irina	o	1	Forest Hills NY
+Body Spa Campus	o	1	Henderson NV
+The Body Space	o	1	Galveston TX
+Body Space Beauty	o	1	Atlanta GA
+Body Space Fitness	o	1	New York NY
+Body Space Fitness Upper East Side	o	1	New York NY
+The Body Spa & Cryotherapy	o	1	Rapid City SD
+Body Spa Green Valley Ranch	o	1	Henderson NV
+Body Spa Lounge	o	1	Redford MI
+Body Spa & Massage	o	1	Portland OR
+Body Spa North	o	1	Las Vegas NV
+BodySpan Studio	o	1	Arvada CO
+BodySparkle Body Jewelry	o	1	Wauconda IL
+Body Spa Salon - Henderson	o	1	Henderson NV
+Body Spa Salons -Red Rock	o	1	Las Vegas NV
+Body Spa West	o	1	Las Vegas NV
+Bodyspeake	o	1	Orange CT
+Body Speak Llc	o	1	Keller TX
+BodySpec	o	1	Culver City CA
+Body Specific	o	1	Lawrence KS
+Body Specs Sports Eyewear	o	1	Grass Valley CA
+Body & Spirit Fitness	o	1	Johnston IA
+Body & Spirit Massage By Erin	o	1	Saint Charles IL
+Body & Spirit Therapeutics	o	1	Brighton CO
+Bodysport FItness Center	o	1	Las Vegas NV
+Body Sport Performance Training	o	1	Las Vegas NV
+Body Sports Therapy Clinic Inc	o	1	New Bedford MA
+Body Springs Studio	o	1	Austin TX
+BodySpyce Candle Studio	o	1	Oklahoma City OK
+Bodyspyce Luxe & Candle Co	o	1	Oklahoma City OK
+Body's Source	o	1	Houston TX
+Body Stage	e	1	Pittsburgh PA
+Bodystar Fitness, Inc	o	1	Wilmette IL
+BODY Statement Online	o	1	Denver CO
+The Body Station	o	1	Sumner IA
+Body Station Park	o	1	Farmington UT
+Bodysthetics	o	1	New York NY
+Body, Stone and Soul	o	1	Boston MA
+Body Stop Li	o	1	Hauppauge NY
+Body Street Jupiter	o	1	Jupiter FL
+Bodystreet Mount Dora	o	1	Mt Dora FL
+Bodystreet Winter Garden	o	1	Winter Garden FL
+Bodystreet Winter Park	o	1	Winter Park FL
+Bodystrength Fitness	o	1	New York NY
+The Body Strength Training Shed	o	1	Kimball MN
+The Body Strength Training Studio	o	1	Annandale MN
+Bodystrong	o	1	Burien WA
+BodyStrong Boot Camp	o	1	Longview TX
+BodyStrong Fitness	o	1	Chatham MA
+Body Strong Group Exercise & Nutrition	o	1	Heber Springs AR
+Body Strong Massage	o	1	Walnut Creek CA
+Bodys Truck and Auto Repair	o	1	Diamond MO
+Body Structure Fitness	o	1	New Castle PA
+Body Structure Medical Fitness	o	1	Lexington KY
+The Body Studio For Fitness	o	1	San Mateo CA
+Body Studio Massage Therapy	o	1	Marshfield MA
+Body Stuff	o	1	Brooklyn NY
+BodyStyle Beauty	o	1	Fort Worth TX
+Bodystyle Personal Fitness	o	1	Baton Rouge LA
+Body Sue-Lutions	o	1	Providence RI
+Body Sugaring and Wellness Spa	o	1	Columbia SC
+Body Sugaring Charleston	o	1	Charleston SC
+Body Sugaring Okc	o	1	Oklahoma City OK
+Body Sugaring Tulsa	o	1	Tulsa OK
+Body Suite Massage Therapy	o	1	Seaside CA
+Body's Unlimited Auto Body	o	1	Long Branch NJ
+Body's Unlimited II	o	1	Long Branch NJ
+Body Supplies	o	1	Atlanta GA
+Body Support Center	o	1	South Pasadena CA
+Body Swap Fitness	o	1	Phoenix AZ
+The Body Sweet	o	1	Essex MD
+Body Swells Craniosacral & Massage	o	1	Bellingham WA
+The Body's Wisdom	o	1	Saint Charles IL
+Body-Symmetric	o	1	Sebastopol CA
+Body Symmetrics Massage Therapy	o	1	New Iberia LA
+Body Symmetry Massage Therapy	o	1	Whitehall MT
+Body Symmetry Md Roswell	o	1	Roswell GA
+Body Symphony LLC	g	1	Sarasota FL
+The Body Syndicate Training	o	1	Palm Desert CA
+Body Synergie	o	1	Rockwall TX
+Body Synergy Center	o	1	Murrieta CA
+Body Synthesis Wellness Massage	o	1	Palo Alto CA
+Body Systems Fitness	o	1	McDonald PA
+Body Sculpting By Emmanuel	o	1	
+Body Shoppe Fitness + AllCore 360	o	1	

@@ -1,0 +1,706 @@
+Lake City Auto Sales	o	5	Lake Charles LA;Murray UT;Seattle WA
+Lake Champlain Chocolates	d	4	Stowe VT;Waterbury VT;Burlington VT
+Lake City Auto Care	o	4	Coeur D'Alene ID;Seattle WA;Hayden ID
+Lake Country Inn	h	4	Center TX;Trinity TX;Oconomowoc WI
+Lake Cafe	d	3	Big Lake MN;Kingsland TX;Alexandria MN
+Lake City Auto Repair	o	3	Lake City SC;Guntersville AL;Lewisville TX
+Lake City Truck Repair	o	3	Bedford OH;Brook Park OH;Cleveland OH
+Lake Country Auto	o	3	Clarksville VA;Cheboygan MI;Staples MN
+Lake County Historical Society	e	3	Two Harbors MN;Painesville OH;Mentor OH
+Lake Carmel Pharmacy	p	2	Kent NY;Carmel NY
+Lake Chelan Building Supply	o	2	Manson WA;Chelan WA
+Lake Chelan Cheese	g	1	Chelan WA
+Lake Chelan Cheese	d	1	Manson WA
+Lake Chevrolet	o	2	Devils Lake ND;Milwaukee WI
+Lake City Animal Hospital	o	2	Acworth GA;Lake City FL
+Lake City Auto	o	2	Syracuse IN;Monticello KY
+Lake City Auto LLC	o	2	Verona WI;Sun Prairie WI
+Lake City Books	o	2	Madison WI;Plattsburgh NY
+Lake City Center	o	1	Seattle WA
+Lake City Center	e	1	Coeur D'Alene ID
+Lake City Country Club	o	2	Lake City SC;Lake City IA
+Lake City Farmers Market	g	2	Seattle WA;Lake City FL
+Lake City Florist	o	2	Lake City FL;Seattle WA
+Lake City Lumber Co	o	2	Lake City SC;Lake City MI
+Lake City Motors	o	2	Paris TN;Guntersville AL
+Lake City Motors LLC	o	2	West Jordan UT;Murray UT
+Lake City Nutrition	d	2	Lake City AR;Lake City FL
+Lake City Paint & Body Shop	o	2	Lewisville TX;Denton TX
+Lake City Smoke Shop	o	2	Seattle WA;Lake City FL
+Lake City Tavern	d	2	Lake City FL;Berea OH
+Lake City Towing	o	2	Superior WI;Redding CA
+Lake City Veterinary Clinic	o	2	Lake City IA;Salt Lake City UT
+Lake Coeur d'Alene Cruises	v	2	Coeur d'Alene ID;Coeur D Alene ID
+Lake Country Animal Hospital	o	2	Roanoke Rapids NC;Montgomery TX
+Lake Country Market	d	1	Lenoir City TN
+Lake Country Market	o	1	Pewaukee WI
+Lake Country Motel	h	2	West Tawakoni TX;Marietta OK
+Lake Country Power	o	2	Grand Rapids MN;Mountain Iron MN
+Lake Country RV	o	2	Rogers AR;Akeley MN
+Lake Country Store	f	1	Ardmore OK
+Lake Country Store	o	1	Ardmore OK
+Lake Country Veterinary Care	o	2	Hartland WI;Marcellus NY
+Lake County Auto Brokers	o	2	Cleveland OH;Euclid OH
+Lake County Auto Sales	o	2	North Chicago IL;Painesville OH
+Lake County Auto Service	o	2	Perry OH;Mt Dora FL
+Lake County Historical Museum	e	2	Tavares FL;Crown Point IN
+Lake County Museum	e	2	Madison SD;Lakeview OR
+Lake Creek Lodge	h	2	Camp Sherman OR;Sisters OR
+Lake Cumberland	h	1	Burnside KY
+Lake Cumberland	o	1	Somerset KY
+Lake Cumberland Campground	h	2	Jamestown KY;Burkesville KY
+Lake Cycle	o	2	Grand Haven MI;Merrillville IN
+Lake Cabin Meat and Deli	g	1	Fergus Falls MN
+Lake Cable Animal Hospital	o	1	Canton OH
+Lake Cable Restaurant Inc	d	1	Canton OH
+Lake Cachuma General Store	g	1	Lake Cachuma CA
+Lake Cachuma Recreation Area	h	1	Solvang CA
+Lake Cadillac EZ Mart	o	1	Cadillac MI
+Lake Cadillac Hospitality, Inc	h	1	Cadillac MI
+Lake Cadillac Party Store	o	1	Cadillac MI
+Lake Cadillac Resort	h	1	Cadillac MI
+Lake Cafeteria	d	1	Melrose FL
+Lake Cahuilla Veterans Regional Park	h	1	La Quinta CA
+Lake Calhoun Flats	h	1	Minneapolis MN
+Lake Calhoun Golf Course	o	1	Galva IL
+Lake California Cafe	d	1	Cottonwood CA
+Lake California Campground & Storage	h	1	Cottonwood CA
+Lake California Property Owners Associates	h	1	Cottonwood CA
+Lake Camanche	h	1	Valley Springs CA
+Lake Camanche Cafe	d	1	Ione CA
+Lake Camanche North Shore	h	1	Ione CA
+Lake Campalot	h	1	Percy IL
+Lake Camp A Way	h	1	Wiggins MS
+Lake Campbell Lodging	h	1	Anacortes WA
+The Lake Campground	h	1	Norton OH
+Lake Canal Resorts	h	1	Cross SC
+Lake Candlewood Power Squadron	d	1	Danbury CT
+Lake Canyada Mobile Home Community	h	1	Davenport IA
+Lake Capote Southern Ute Campground	h	1	Pagosa Springs CO
+Lake Car Care & Tire Center	o	1	Minneola FL
+Lake Car Care & Transmission	o	1	Lake MI
+Lake Car Connection	o	1	Port Charlotte FL
+Lake Car Connection, Inc	o	1	Sarasota FL
+Lake Carlsbad Golf Course	o	1	Carlsbad NM
+Lake Carmel General Store	o	1	Kent NY
+Lake Carmi Campground	h	1	Enosburg Falls VT
+Lake Caroline Golf Club	o	1	Madison MS
+Lake Carpet	o	1	Westlake OH
+Lake Carpet And Mattress	o	1	Madison OH
+Lake Carroll Auto Sales	o	1	Carrollton GA
+Lake Carroll Clubhouse Restaurant	d	1	Lanark IL
+Lake Carroll Il	h	1	Lanark IL
+Lake Carroll Lawn Equipment	o	1	Carrollton GA
+LakeCars Auto Sales	o	1	Orlando FL
+Lake Car Wash	o	1	Highland Park IL
+Lake Casitas	h	1	Ventura CA
+Lake Casitas Campground	h	1	Ventura CA
+Lake Casitas Park Store	g	1	Ventura CA
+Lake Casitas Snack Bar	d	1	Ventura CA
+Lake Castaic Campground	h	1	Castaic CA
+Lake Catherine Footwear	o	1	Hot Springs National Park AR
+Lake Cave Resort	h	1	Whittington IL
+Lake Cecile Inn and Suites	h	1	Kissimmee FL
+Lake Center Drive	e	1	Mt Dora FL
+Lake Center Fuel	f	1	Potts Camp MS
+Lake Center General Store	o	1	Holly Springs MS
+Lake Center Spa	o	1	Sterling VA
+Lake Center Yoga	o	1	Longwood FL
+Lake Central Theatre Company	e	1	St John IN
+Lake Chabot Golf Course	o	1	Oakland CA
+Lake Chabot Mobil Auto Repair & Smog	o	1	Castro Valley CA
+Lake Chabot Public Market	o	1	Castro Valley CA
+Lake Chad Cafe, Llc	d	1	Seattle WA
+Lake Chalet	d	1	Oakland CA
+Lake Chalet Motel & Campground	h	1	Bridgewater NY
+Lake Chalet Seafood Bar & Grill	d	1	Oakland CA
+Lake Champagne Campground	h	1	Randolph Center VT
+Lake Champion Fisher Park	h	1	Colorado City TX
+Lake Champlain Camping	h	1	Keeseville NY
+Lake Champlain Chamber Music Festival	e	1	Winooski VT
+Lake Champlain Chocolates Flagship Store	d	1	Burlington VT
+Lake Champlain Fish Company & Breakwater Sports	o	1	Rouses Point NY
+The Lake Champlain Inn	h	1	Putnam NY
+Lake Champlain Inn Bed & Breakfast	h	1	Putnam Station NY
+Lake Champlain Maritime Museum	e	1	Vergennes VT
+Lake Champlain RV Resort	h	1	Peru NY
+Lake Champlains Pools, Spas And Stoves	o	1	Plattsburgh NY
+Lake Champlain Yoga & Wellness	o	1	Essex NY
+Lake Chapman Market	g	1	Lutz FL
+Lake Charles	t	1	Lake Charles LA
+Lake Charles 2 Tires and Wheels	o	1	Lake Charles LA
+Lake Charles 704	h	1	Lake Charles LA
+Lake Charles Alignment & Brake Service	o	1	Lake Charles LA
+Lake Charles Auto Auction	o	1	Lake Charles LA
+Lake Charles Auto Plaza	o	1	Lake Charles LA
+Lake Charles Auto Salvage	o	1	Lake Charles LA
+Lake Charles Auto Truck & Air	o	1	Lake Charles LA
+Lake Charles Cheer Training	o	1	Lake Charles LA
+Lake Charles Collision Center, LLC (Owner Mike Fournerat)	o	1	Lake Charles LA
+Lake Charles Crawfish	d	1	Lake Charles LA
+Lake Charles Cryotherapy	o	1	Lake Charles LA
+Lake Charles Customs	o	1	O'Fallon MO
+Lake Charles Dance Academy	o	1	Lake Charles LA
+Lake Charles Demolition Services	o	1	Lake Charles LA
+Lake Charles Elite Cryotherapy	o	1	Lake Charles LA
+Lake Charles Farm & Table Market	g	1	Lake Charles LA
+Lake Charles Furniture	o	1	Lake Charles LA
+Lake Charles Grill	d	1	Vernon Hills IL
+Lake Charles Joint Ventures Llc	h	1	Lake Charles LA
+Lake Charles, LA	o	1	Lake Charles LA
+Lake Charles Latin Market	g	1	Lake Charles LA
+Lake Charles Limo	t	1	Lake Charles LA
+Lake Charles Little Theatre	e	1	Lake Charles LA
+Lake Charles LNG Company	o	1	Lake Charles LA
+Lake Charles Lodging Llc	h	1	Wichita KS
+Lake Charles,Lousiana	d	1	Winnie TX
+Lake Charles Mall	o	1	Lake Charles LA
+Lake Charles Mitsubishi	o	1	Lake Charles LA
+Lake Charles Office Supply	o	1	Lake Charles LA
+Lake Charles Poultry Inc	g	1	Lake Charles LA
+Lake Charles Power Center	o	1	Lake Charles LA
+Lake Charles RV Resort	h	1	Iowa LA
+Lake Charles Sand Gravel Dirt Pit	o	1	Lake Charles LA
+Lake Charles Specialty Rentals	o	1	Longville LA
+Lake Charles Symphony	e	1	Lake Charles LA
+Lake Charles Tackle	o	1	Lake Charles LA
+Lake Charles Tires and Wheels	o	1	Lake Charles LA
+Lake Charles Toyota	o	1	Lake Charles LA
+Lake Charles Ward 3 Wildcat Stadium	o	1	Lake Charles LA
+Lake Charles West Prien	o	1	Lake Charles LA
+Lake Charlevoix Brewing	d	1	Charlevoix MI
+Lake Charlevoix Coffee Company	d	1	Boyne City MI
+Lake Chase Front Gate	h	1	Westchase FL
+Lake Chatuge Animal Hospital	o	1	Young Harris GA
+Lake Chatuge Lodge	h	1	Hiawassee GA
+Lake Chatuge Marine	o	1	Hiawassee GA
+Lake Chatuge Pizza & Beer	d	1	Young Harris GA
+Lake Chelan Artisan Bakery	d	1	Chelan WA
+Lake Chelan Brewery	d	1	Manson WA
+Lake Chelan Building Supply - Chelan	o	1	Chelan WA
+Lake Chelan Building Supply - Manson	o	1	Manson WA
+Lake Chelan Eagles 2218	d	1	Chelan WA
+Lake Chelan Head Spa and Massage	o	1	Chelan WA
+Lake Chelan Helicopters	h	1	Manson WA
+Lake Chelan Jerky Co	g	1	Manson WA
+Lake Chelan Lighting Center	o	1	Chelan WA
+Lake Chelan Marina Coffee	d	1	Chelan WA
+Lake Chelan Mini Golf	e	1	Chelan WA
+Lake Chelan Motel	h	1	Chelan WA
+Lake Chelan Municipal Golf Course	o	1	Chelan WA
+Lake Chelan Museum	e	1	Chelan WA
+Lake Chelan Sports	o	1	Chelan WA
+Lake Chelan Winery	d	1	Chelan WA
+Lake Chemung Market & Tubby’s Grilled Subs	o	1	Howell MI
+Lake Chemung Outdoor Resort	h	1	Howell MI
+Lake Chesdin Golf Club	o	1	Chesterfield VA
+Lake Chevorlet Auto Center	o	1	Devils Lake ND
+Lake Chevrolet GMC	o	1	Lewistown PA
+Lake Chickamauga	v	1	Chattanooga TN
+Lake Chickamauga Rentals-The Back Porch & The Lunker Lodge	h	1	Dayton TN
+Lake Chickamauga Tackle & Outdoors	o	1	Harrison TN
+Lake Children's Pharmacy	p	1	Baton Rouge LA
+Lake Chinese Food	d	1	Rochester NY
+Lake Chippewa Campground	h	1	Hayward WI
+Lake Chippewa Flowage Resort Association	v	1	Hayward WI
+Lake Chrysler Dodge Jeep Ram	o	1	Lewistown PA
+Lake Church Inn	h	1	Belgium WI
+Lake Church Pub And Grill	d	1	Belgium WI
+Lake Cicott bait and tackle LLC	o	1	Logansport IN
+Lake Cicott Shores	d	1	Logansport IN
+Lake Cinema	e	1	Morgan City LA
+Lake circle pizza House	d	1	Elk Grove Village IL
+Lake Cisco Campground	h	1	Cisco TX
+Lake Cisco Christian Camp	h	1	Cisco TX
+Lake Cisco Country Club	o	1	Cisco TX
+Lake Cities Animal Clinic	o	1	Southlake TX
+Lake Cities Trade Days and Farmers Market	g	1	Lake Dallas TX
+Lake City	d	1	Warsaw IN
+Lake City Ace Hardware	o	1	Lake City MI
+Lake City Amusement & Boats	o	1	Lake City SC
+Lake City Animal Clinic	o	1	Warsaw IN
+Lake City Animal Health & Wellness Center	o	1	Warsaw IN
+Lake City Appliance and Video	o	1	Lake City MN
+Lake City athletic track and field	e	1	Lake City MI
+Lake City Auto and Sports Center	o	1	Lake City CO
+Lake City Autobody	o	1	Gilford NH
+Lake City Auto Care and Tire	o	1	Lake City GA
+Lake City Auto Electric	o	1	Morrow GA
+Lake City Automotive	o	1	Medical Lake WA
+Lake City Automotive WI	o	1	Milwaukee WI
+Lake City Auto Repair Llc	o	1	Lake City FL
+Lake City Auto Source	o	1	Lake City FL
+Lake City Autoworks	o	1	Seattle WA
+Lake City Bagels	d	1	Warsaw IN
+Lake City Bakery	d	1	Lake City CO
+Lake City Bakery & Eatery	d	1	Polson MT
+Lake City Barks and Recreation	o	1	Grenada MS
+Lake City Beauty Supply	o	1	Lake City FL
+Lake City Beverage	o	1	Plattsburgh NY
+Lake City Bistro	d	1	Lake City SC
+Lake City Bounce	o	1	Warsaw IN
+Lake City Brewing	d	1	Plattsburgh NY
+Lake City Brewing Company	d	1	Lake City CO
+Lake City Buick GMC	o	1	Lake City FL
+Lake City Cakes	d	1	Coeur D Alene ID
+Lake City Campground	h	1	Lake City FL
+Lake City Capri Theatre	e	1	Lake City IA
+Lake City Car Wash	o	1	Lake City MI
+Lake City Car Wash "The Stables"	o	1	Lake City MN
+Lake City CDJR	o	1	Lake City FL
+Lake City Cellular	o	1	Lake City FL
+Lake City Choppers	o	1	Plattsburgh NY
+Lake City Chrysler Dodge Jeep Ram Parts Store	o	1	Lake City FL
+Lake City Classics	o	1	Watertown SD
+Lake City-Columbia County Historical Museum	e	1	Lake City FL
+Lake City Commons Shopping Center	o	1	Morrow GA
+Lake City Creamery and Coffee	d	1	Celina OH
+Lake City Cycle	o	1	Warsaw IN
+Lake City Dance Vibe	o	1	Lake City FL
+Lake City Deli Mart	d	1	Lakewood WA
+Lake City Deluxe Barbershop and Shave Company	o	1	Coeur D'Alene ID
+Lake City Dining	d	1	Winchester ID
+Lake City Downtown EZ Mart	o	1	Lake City MI
+Lake City Drive In	d	1	Lake City IA
+Lake City Drug	o	1	Lake City AR
+Lake City Emporium	o	1	Lake City SC
+The Lake City Enterprises	d	1	Lake City MI
+Lake City Exports	o	1	Auburn ME
+Lake City Exports Lewiston	o	1	Lewiston ME
+Lake City Extended Care Center	h	1	Lake City FL
+Lake City E-Z	f	1	Lake City MI
+Lake City E-Z Mart	o	1	Lake City MI
+Lake City Fashions	o	1	Grenada MS
+Lake City Fitness	o	1	Keeseville NY
+Lake City Fitness Center	o	1	Lake City SC
+Lake City, FL	d	1	Lake City FL
+Lake City Flea Market	o	1	Lake City FL
+Lake City Floor Covering	o	1	Lake City MI
+Lake City Floral	o	1	Lake City MN
+Lake City Flowers	o	1	Lake City IA
+Lake City FL Truss	o	1	Lake City FL
+Lake City Food Mart	o	1	Morrow GA
+Lake City Ford	o	1	Lake City MN
+Lake City Fresh Fish Market	g	1	Grand Rivers KY
+Lake City Fresh Market	g	1	Lake City MN
+Lake City Glass	o	1	Lake Providence LA
+Lake City Golf Club	o	1	Lake City MN
+Lake City Golf Course	o	1	Lake City MN
+Lake City Grill & Cafe	d	1	Hendersonville TN
+Lake City Grille	d	1	Lake Villa IL
+Lake City Gymnastics	o	1	Warsaw IN
+Lake City Hair Salon	o	1	Seattle WA
+Lake City Hardware & Gifts	o	1	Lake City IA
+Lake City Highland Dance	o	1	Coeur d'Alene ID
+Lake City Hobbies	o	1	Geneva NY
+Lake City Hospitalilty Llc	h	1	Warsaw IN
+Lake City Hospitality. Inc	h	1	Watertown SD
+Lake City Humane Society Thrift Store	o	1	Lake City FL
+Lake City IGA Plus #2442	g	1	Lake City SC
+Lake City Industries	o	1	Lake City FL
+Lake City International Farmers Market	g	1	Lake City GA
+Lake City Investments - Denton	o	1	Denton TX
+Lake City Juice Bar	d	1	Coeur d'Alene ID
+Lake City Lanes	e	1	Lake City PA
+Lake City Limo	t	1	Middleton WI
+Lake city Lions Flea Market	o	1	Seattle WA
+Lake City Liquors	o	1	Lake City CO
+Lake city liquor store	o	1	Lake City FL
+Lake City Lodge	h	1	Lake City CO
+Lake City Lodge No. 127	h	1	Oswego NY
+Lake City Mall	o	1	Lake City FL
+Lake City Marathon 89	f	1	Rocky Top TN
+Lake City Market and Meats	g	1	Lake City IA
+Lake City Market By the Lake	g	1	Lake City MN
+LakeCity Mart - Settlers Trace	f	1	Taylorsville KY
+Lake City Massage	o	1	Lake City FL
+Lake City Miniature Golf	e	1	Lake City MI
+Lake City Mobile Detailing	o	1	Lake City FL
+Lake City Motel	h	1	Lake City MI
+Lake City Motors & Rental	o	1	Watertown SD
+Lake City Movie Theatre	e	1	Lake City FL
+Lake City Municipal Bar	d	1	Lake City SD
+Lake City Municipal Liquor	o	1	Lake City SD
+Lake City Nails	o	1	Lake City FL
+Lake City Paint	o	1	Lake City PA
+Lake City Perk Espresso	d	1	Tacoma WA
+Lake City Pets & Supplies	o	1	Lake City FL
+Lake City Picture Framing	o	1	Seattle WA
+Lake City Plumbing	o	1	Guntersville AL
+Lake City Powersports	o	1	Warsaw IN
+Lake City Pre-Owned	o	1	Hayden ID
+Lake City Pub	d	1	Lakewood WA
+Lake City Radiator & Auto Air Conditioning	o	1	Coeur d'Alene ID
+Lake City Restaurant & Lounge	d	1	Milwaukee WI
+Lake City Rod and Custom	o	1	Watertown SD
+Lake City RV Park	h	1	Lake City FL
+Lake City RV Resort	h	1	Lake City FL
+Lake City Sandwiches	d	1	Minneapolis MN
+Lake City Shirt Company	o	1	Lake City CO
+Lake City Shoe Repair	o	1	Coeur D'Alene ID
+Lakecity small engine and cycle repair	o	1	Lake City PA
+Lake City Social	d	1	Lake Geneva WI
+Lake City Social Grill & Bar Wisconsin Dells	d	1	Wisconsin Dells WI
+Lake City Softball Complex	e	1	Lake City FL
+Lake City Square	o	1	Seattle WA
+Lake City Taphouse	d	1	Caldwell Twp MI
+Lake City Therapeutic LLC	o	1	Lake City FL
+Lake city thrift and Harvest of kindness inc	o	1	Lake City MI
+Lake City Tire Co	o	1	Lake City FL
+Lake City Tires	o	1	Seattle WA
+Lake City Tire Shop	o	1	Rocky Top TN
+Lake City Tire shop LLC	o	1	Lake City FL
+Lake City Towing and Recovery	o	1	Redding CA
+Lake City Towing & Recovery	o	1	Redding CA
+Lake City Town of, Swimming Pool	o	1	Lake City IA
+Lake City Toyota	o	1	Lake City FL
+Lake City Toys	o	1	Lake City CO
+Lake City Transmission of Locust Grove	o	1	Locust Grove GA
+Lake City Transmission Services	o	1	Morrow GA
+Lake City Twisters Gymnastics	o	1	Madison WI
+Lake City Used Furniture	o	1	Lake City FL
+Lake City Way NE	o	1	Seattle WA
+Lake Claiborne Mobile Home & RV Park	h	1	Homer LA
+Lake Clark Resort	h	1	Port Alsworth AK
+Lake Clear Improvement Association	o	1	Milton WI
+Lake Clear Lodge & Retreat	h	1	Lake Clear NY
+Lake Clear Pets	o	1	Houston TX
+Lakecliff Golf Club	o	1	Spicewood TX
+Lake Clinch Resort	h	1	Frostproof FL
+The Lake Club	o	1	Youngstown OH
+The Lake Club at Black Lake	h	1	Hammond NY
+Lake Club at Polaris by Champion	h	1	Lewis Center OH
+The Lake Club, Dublin NH	d	1	Dublin NH
+Lake Club, Reynolds Lake Oconee	o	1	Greensboro GA
+Lake Cody	h	1	Elida OH
+Lake Coeur d'Alene Camping Resort	h	1	Coeur D'Alene ID
+Lake Coffee House	d	1	Minneapolis MN
+Lake Coffee & Ice Cream	d	1	Clear Lake IA
+Lake Colby School	d	1	Saranac Lake NY
+Lake Collision Repair LLC	o	1	Osage Beach MO
+Lake Colony	d	1	Missouri City TX
+Lake Colony H-E-B	g	1	Missouri City TX
+Lake Colony, West Palm Beach, Florida	h	1	West Palm Beach FL
+Lake Columbia RV Park	h	1	Waldo AR
+Lake Community Pet Clinic	o	1	Leesburg FL
+Lake Community Stadium	e	1	Millbury OH
+Lake Como	h	1	Lutz FL
+Lake Como Craft	d	1	Lake Como NJ
+Lake como eats	g	1	Lake Como PA
+Lake Como La Quinta	d	1	La Quinta CA
+Lake Como Pizza	d	1	New York NY
+Lake Como Resort	h	1	Lutz FL
+Lake Como Wine Shop	o	1	Belmar NJ
+Lake Company Crystals And Gems Llc	o	1	Fillmore CA
+Lake Compounce Amusement & Water Park	e	1	Bristol CT
+Lake Compounce Campground	h	1	Bristol CT
+Lake Compounce Parking	t	1	Bristol CT
+Lake Conasauga Campground	h	1	Chatsworth GA
+Lake Concow Campground	h	1	Oroville CA
+Lake Connor Grocery	f	1	Lake Stevens WA
+Lake Conroe Automotive Repair Services	o	1	Conroe TX
+Lake Conroe Barber Shop	o	1	Willis TX
+Lake Conroe Boat Tours	v	1	Willis TX
+Lake Conroe Car Wash	o	1	Conroe TX
+Lake Conroe Fishing Guide - Bradley's Guide Service	o	1	Montgomery TX
+Lake Conroe Food Mart	f	1	Willis TX
+Lake Conroe / Houston North KOA Holiday	h	1	Montgomery TX
+Lake Conroe Karaoke	e	1	Montgomery TX
+Lake Conroe Motors	o	1	Montgomery TX
+Lake Conroe Overhead Door	o	1	Conroe TX
+Lake Conroe Pet Services	o	1	Willis TX
+Lake Conroe RV Campground	h	1	Willis TX
+Lake Conroe RV Park	h	1	Conroe TX
+Lake Conroe RV Resort	h	1	Montgomery TX
+Lake Conroe Thousand Trails	h	1	Willis TX
+Lake Conroe Tire Pros	o	1	Conroe TX
+Lake Conroe Veterinarians	o	1	Montgomery TX
+Lake Convenience Store	o	1	Nashua NH
+Lake Conway Woods Shopping Center	o	1	Belle Isle FL
+Lake Cook Auto Wash & Detail	o	1	Palatine IL
+Lake Cook Smoke Shop	o	1	Palatine IL
+Lake Cook Waukegan Amoco	f	1	Deerfield IL
+Lake Cooley Farm and Garden	o	1	Wellford SC
+Lake Cora Hills Golf Club	o	1	Paw Paw MI
+Lake Cornelia Park Campground	h	1	Clarion IA
+Lake Corner Convenience Store	o	1	Cherryville NC
+Lake Corner Grocery	g	1	Columbia LA
+Lake Corpus Christi Rv Park and Marina	d	1	Sandia TX
+The Lake & Co. Shop	o	1	Grand Rapids MN
+The Lake Co. - Smith Lake T-Shirts	o	1	Crane Hill AL
+The Lake Cottage	e	1	Andalusia AL
+Lake Country Alignment	o	1	Oconomowoc WI
+Lake Country Animal Clinic	o	1	Mineola TX
+Lake Country Antique Shoppe	o	1	Annandale MN
+Lake Country Archery	o	1	Yantis TX
+Lake Country Auction Barn	o	1	Watertown WI
+Lake Country Auto Care	o	1	Pewaukee WI
+Lake Country Automotive	o	1	Clarksville VA
+Lake Country Automotive Sales	o	1	Pewaukee WI
+Lake Country Auto Sales	o	1	Heber Springs AR
+Lake Country Auto Spa	o	1	Pewaukee WI
+Lake Country Barber Shop	o	1	Clarksville VA
+Lake Country Barge	o	1	Pewaukee WI
+Lake Country Beauty	o	1	Oconomowoc WI
+Lake Country Bed Barn	o	1	Hartland WI
+Lake Country Beverage	g	1	McAlester OK
+Lake Country Bikes	o	1	North East PA
+Lake Country Boat Works	o	1	Buffalo Junction VA
+Lake Country Booksellers	o	1	White Bear Lake MN
+Lake Country Books & Gifts	o	1	Eatonton GA
+Lake Country Builders Inc	o	1	Seeley Lake MT
+Lake Country Cadillac of Muskogee	o	1	Muskogee OK
+Lake Country Cafe	d	1	Oconomowoc WI
+Lake Country Cakes	d	1	Lannon WI
+Lake Country Campground	h	1	Waubay SD
+Lake Country Cards	o	1	Oconomowoc WI
+Lake Country Catering	d	1	Geneva NY
+Lake Country CBD	o	1	Oconomowoc WI
+Lake Country Chevrolet	o	1	Warroad MN
+Lake Country Chevrolet Service	o	1	Jasper TX
+Lake Country Cigars	d	1	Delafield WI
+Lake Country Cigar & Wine	d	1	Clarksville VA
+Lake Country Coffee Co	d	1	Mound MN
+Lake Country Collision	o	1	Burnet TX
+Lake Country Compounding & Wellness	p	1	Eatonton GA
+Lake Country Concrete Specialists	o	1	Hartland WI
+Lake Country Convenience and Bait	f	1	Faribault MN
+Lake Country CookHouse	d	1	Mountain Home AR
+Lake Country Crafts and Cones	d	1	Crosslake MN
+Lake Country Customs	o	1	Brookfield WI
+Lake Country Dance	o	1	Hartland WI
+Lake Country Detail Specialists Llc	o	1	Delafield WI
+L.A.K.e Country Diner	d	1	Eufaula OK
+Lake Country Discovery Museum	e	1	Greensboro GA
+Lake Country Distributing	g	1	Wolcott NY
+Lake Country Drug	p	1	Isle MN
+Lake Country Egg	g	1	Saint Joseph MN
+Lake Country Fireplace & Exteriors	o	1	Willmar MN
+Lake Country Fitness & Nutrition, and Wellness Lounge	o	1	Eufaula OK
+Lake Country Flea Market	o	1	South Hill VA
+Lake Country Florists	o	1	Geneva NY
+Lake Country Foods	g	1	Menahga MN
+Lake Country Foods & Gas	g	1	Emily MN
+Lake Country Furniture	o	1	Grand Rapids MN
+Lake Country Furniture And Mattress Headquarters	o	1	Granbury TX
+Lake Country Furniture Outlet	o	1	Grand Rapids MN
+Lake Country Gallery & Frame	o	1	Mooresville NC
+Lake Country Gardens - Ottertail	o	1	Battle Lake MN
+Lake Country Grocery And Liquor	o	1	Outing MN
+Lake Country Grocery & Deli	g	1	Sandy Lake PA
+Lake Country Grooming and Kennel	o	1	Wirtz VA
+Lake Country Gymnastics	o	1	Milledgeville GA
+Lake Country Hair Design	o	1	Hartland WI
+Lake Country Hair Design West	o	1	Oconomowoc WI
+Lake Country Hardwood Flooring	o	1	Buffalo MN
+Lake Country Hearth & Leisure	o	1	Auburn NY
+Lake Country Hearth & Patio	o	1	Grand Rapids MN
+Lake Country Home Center	o	1	Bracey VA
+Lake Country Home Services	o	1	Pewaukee WI
+Lake Country House Concerts	e	1	Hartland WI
+Lake Country Jewelers Ltd	o	1	Pewaukee WI
+Lake Country Jewelry & Coins	o	1	Bath NY
+Lake Country Lanes	e	1	Milledgeville GA
+Lake country liquor store	o	1	Russell Springs KY
+Lake Country Lumber	o	1	Minong WI
+Lake Country Marine	o	1	Mineral VA
+Lake Country Marine and Motorsports	o	1	Oconomowoc WI
+Lake Country Meats	g	1	Alexandria MN
+Lake Country Mercantile	o	1	Pottsboro TX
+Lake Country Motors	o	1	Perry MO
+Lake Country Motorsports	o	1	Mansfield PA
+Lake Country Nutrition	o	1	Oconomowoc WI
+Lake Country Outdoors	o	1	Russell Springs KY
+Lake Country Outfitters	o	1	Eatonton GA
+Lake Country Outlet	o	1	Chetek WI
+Lake Country Paint & Body	o	1	Fort Worth TX
+Lake Country Pizza	d	1	Turtle Lake WI
+Lake Country Playhouse	e	1	Mineola TX
+Lake Country Portering	o	1	Hartland WI
+Lake Country Racquet & Athletic Club	o	1	Hartland WI
+Lake Country Repair	o	1	Pewaukee WI
+Lake Country Repair Co	o	1	Milwaukee WI
+Lake Country Retrievers	o	1	Warrenton NC
+Lake Country Rods 'n Customs	o	1	Dousman WI
+Lake Country Rotary Splash Pad	e	1	Hartland WI
+Lake Country RV Sales & Service	o	1	Wisconsin Rapids WI
+Lake Country Sales	o	1	Bagley MN
+Lake Country Sales and Rentals	o	1	Hayward WI
+Lake Country Seafood Market	d	1	Milledgeville GA
+Lake Country Seamless Gutters	o	1	Brainerd MN
+Lake Country Service Center	o	1	Fort Worth TX
+The Lake Country Shopper	d	1	Sandia TX
+Lake Country Skin Spa	o	1	Hartland WI
+Lake Country Small Engine Repair	o	1	Rice Lake WI
+Lake Country Solutions	o	1	Wauwatosa WI
+Lake Country Specialty Milling	o	1	Madison GA
+Lake Country Sports	o	1	Waubay SD
+Lake Country Tavern	d	1	Clarksville VA
+Lake & Country Tire	o	1	Oconomowoc WI
+Lake Country Toyota	o	1	Baxter MN
+Lake Country Travel	v	1	Pewaukee WI
+Lake Country Travel Mart	o	1	Madison WI
+Lake Country Truck & Equipment	o	1	Lockport NY
+Lake Country Veterinary Services	o	1	Albany MN
+Lake Country Window Tinting	o	1	Eatonton GA
+Lake Country Wine and Liquor	o	1	Bath NY
+Lake Country Winery	o	1	Okauchee WI
+Lake Country Wines	d	1	Brandon MN
+Lake County Aikikai	o	1	Kenosha WI
+Lake County All Star Cab	t	1	Gurnee IL
+Lake County Animal Control	o	1	Lakeport CA
+Lake County Appliance Solutions	o	1	Elgin IL
+Lake County Arms	o	1	Mt Dora FL
+Lake County Automotive	o	1	Hainesville IL
+Lake County Barbell	o	1	Lake Zurich IL
+Lake County Brake & Front End Tire Pros	o	1	Willowick OH
+Lake County Choppers	o	1	Painesville OH
+Lake County Coffees Inc	d	1	Mentor OH
+Lake County Concrete	o	1	Leadville CO
+Lake County Concrete & Basement Drainage Inc	o	1	Barrett MN
+Lake County Dairy	d	1	Bemus Point NY
+Lake County Dogs	o	1	Beach Park IL
+Lake County Dog Sitting	o	1	Vernon Hills IL
+Lake County Dog Training	o	1	Lakeport CA
+Lake County Duplicate Bridge	d	1	Eustis FL
+Lake County Electric Supply	o	1	Lakeport CA
+Lake County Euros	o	1	Tavares FL
+Lake County Exposition Center & Fairground	e	1	Eustis FL
+Lake County Farmers' Finest	g	1	Lakeport CA
+Lake County Flooring	o	1	Third Lake IL
+Lake County FL Truss	o	1	Groveland FL
+The Lake County Folk Club	e	1	Grayslake IL
+Lake County Food Share	g	1	Lakeview OR
+Lake County General Store	o	1	Dublin VA
+Lake County Gold and Coin	o	1	Ashtabula OH
+Lake County Guns	o	1	Lakeport CA
+Lake County Historical Museum & Research Library	e	1	Baldwin MI
+Lake County Historic Courthouse and Museum	e	1	Tavares FL
+Lake County Home Improvements Inc	o	1	Eustis FL
+Lake County Honda	o	1	Leesburg FL
+Lake County Hospitality Llc	h	1	Skokie IL
+Lake County Hospitality Llc.c/o	h	1	Schaumburg IL
+Lake County Hwy Department District 3	o	1	Lowell IN
+Lake County Indoor Winter Farmer's Market	g	1	Lake Zurich IL
+Lake County Jazzercise	o	1	Middletown CA
+Lake County Lumber	o	1	Cobb CA
+Lake County Market	g	1	Elkhorn WI
+Lake County Mechanic on Duty	o	1	Round Lake Beach IL
+Lake County Missions Thrift Store	o	1	Eustis FL
+Lake County Motors, Llc	o	1	Mentor OH
+Lake County Motorsports Inc	o	1	Eustis FL
+Lake County Museum of Art	e	1	Tavares FL
+Lake County Nursery	o	1	Perry OH
+Lake County Oasis	o	1	Gurnee IL
+Lake County Of, Fair Board	d	1	Ronan MT
+Lake County Office	v	1	Mentor OH
+Lake County Off Road	o	1	Upper Lake CA
+Lake County Palms	o	1	Lakeport CA
+Lake County Party Props Rental	o	1	Zion IL
+Lake County Pipe and Supply Co	o	1	Pleasant Prairie WI
+Lake County Power Sports	o	1	Waukegan IL
+Lake County Radiator And Exhaust	o	1	Painesville OH
+Lake County Radiator & Exhaust	o	1	Perry OH
+Lake County Roadside	o	1	Round Lake Beach IL
+Lake County Rugby Club	e	1	Gurnee IL
+Lake County Sewer Co. Inc	o	1	Eastlake OH
+Lake County Sports Center	e	1	Waukegan IL
+Lake County Stars Training Center (STC)	o	1	Lake Zurich IL
+Lake County Strength & Conditioning	o	1	Vernon Hills IL
+Lake County Symphony Orchestra	e	1	Lake Forest IL
+Lake County Tow	o	1	Groveland FL
+Lake County Towing	o	1	Gurnee IL
+Lake County Tow Northeast	o	1	Hudson NH
+Lake County Trailers	o	1	Island Lake IL
+Lake County Truck Sales & Service	o	1	Park City IL
+Lake County Truck Sales & Service Inc	o	1	Park City IL
+Lake County Ventures Inc Dba Molinari's Food & Wine	d	1	Mentor OH
+Lake County Veterinary Clinics	o	1	Two Harbors MN
+Lake County Waste Solutions	o	1	Ukiah CA
+Lake County Watersports	o	1	Wauconda IL
+Lake County Wine Alliance	o	1	Kelseyville CA
+Lake County Yacht Club	o	1	Eastlake OH
+Lake County YMCA	o	1	Willoughby OH
+Lake County YMCA Central Branch	o	1	Painesville OH
+Lake Court Medical Supplies	o	1	Roseville MI
+Lake Cove Grill	d	1	Lake Waccamaw NC
+Lake Cove Recreation Center	o	1	Seabrook TX
+Lake Cove Resort & Marina	h	1	Westwood CA
+Lake Cove Resort & Realty	h	1	Dandridge TN
+Lake Cozy-Dale Campground & Restaurant	h	1	Goshen OH
+Lake Creek	d	1	Austin TX
+Lake Creek Festival	o	1	Austin TX
+Lake Creek Food Park	d	1	Austin TX
+Lake Creek Inn	h	1	Troy MT
+Lake Creek Longhorns	o	1	St Paul NE
+Lake Creek Masonic Lodge #729	h	1	Johnston City IL
+Lake Creek Square	o	1	Austin TX
+Lake Creek Village	o	1	Austin TX
+Lake Creek Winery	d	1	Marthasville MO
+LakeCreek WoodWorks	o	1	Bartlett KS
+Lake Crescent Lodge	h	1	Port Angeles WA
+Lake Crescent Lodge Olympic National Park Restaurant	d	1	Port Angeles WA
+Lake Crest Animal Clinic	o	1	Hoover AL
+Lake Crest Apartments	o	1	Milwaukee WI
+Lake Crest Chevron	o	1	Hoover AL
+Lakecrest Condominium	h	1	Honolulu HI
+Lakecrest Estate Bed & Breakfast	h	1	Hamburg NY
+Lake Crest Inn	h	1	Lake George NY
+Lakecrest Marine Sales	o	1	New Baltimore MI
+Lakecrest Motel	h	1	Ira Twp MI
+Lake Crest Pharmacy	p	1	Adams NE
+Lake Crest Village Shopping Center	o	1	Sacramento CA
+Lake Crest Winery	o	1	Oroville WA
+Lakecrew	o	1	Lake Ozark MO
+LakeCross Veterinary Hospital	o	1	Huntersville NC
+Lake Cruises	d	1	Mooresville NC
+Lake Crystal Grace	o	1	Lake Crystal MN
+Lake Crystal Troublemakers Tobacco	o	1	Lake Crystal MN
+Lake Cumberland 4-H Camping Center	h	1	Nancy KY
+Lake Cumberland Animal Hospital	o	1	Somerset KY
+Lake Cumberland Boot Company	o	1	Somerset KY
+Lake Cumberland Camping	h	1	Monticello KY
+Lake Cumberland Car Wash	o	1	Somerset KY
+Lake Cumberland Collective	o	1	Russell Springs KY
+Lake Cumberland Community Fitness	o	1	Somerset KY
+Lake Cumberland Computers	o	1	Russell Springs KY
+Lake Cumberland Country Store	g	1	Jamestown KY
+Lake Cumberland Discount	o	1	Russell Springs KY
+Lake Cumberland Farmers Market	g	1	Somerset KY
+Lake Cumberland Feed & Farm Supply	o	1	Russell Springs KY
+Lake Cumberland Fish Market	d	1	Burnside KY
+Lake Cumberland Flea Market	o	1	Somerset KY
+Lake Cumberland Glamping	h	1	Burnside KY
+Lake Cumberland Golf Club	o	1	Jamestown KY
+Lake Cumberland Hawaiian Shaved Ice	d	1	Russell Springs KY
+Lake Cumberland Livestock Market	o	1	Somerset KY
+Lake Cumberland Marine	o	1	Somerset KY
+Lake Cumberland Motorsports	o	1	Somerset KY
+Lake Cumberland Performing Art	e	1	Somerset KY
+Lake Cumberland Pharmacy	p	1	Russell Springs KY
+Lake Cumberland Rental Properties	h	1	Nancy KY
+Lake Cumberland Resort	h	1	Burnside KY
+Lake Cumberland RV Park	h	1	Bronston KY
+Lake Cumberland RV Park & Farmhouse	h	1	Albany KY
+Lake Cumberland State Resort Park	h	1	Jamestown KY
+Lake Cumberland Surplus Pallets	o	1	Russell Springs KY
+Lake Cumberland Wholesale	o	1	Russell Springs KY
+Lake Cumberland Winery	d	1	Monticello KY
+Lake Cunningham Campground	h	1	Omaha NE
+Lake Cushman Golf Course	o	1	Hoodsport WA
+Lake Cushman Resort	h	1	Hoodsport WA
+Lake Cushman rv	h	1	Hoodsport WA
+Lake Cushman Store	o	1	Hoodsport WA
+Lake Cuyamaca Campground	h	1	Descanso CA
+Lake Cuyamaca Recreation & Park	h	1	Julian CA
+Lake Cuyamaca Restaurant & Store	d	1	Julian CA
+Lake Cypress Springs RV Park	h	1	Mt Vernon TX
+Lake Canyon Ranch	d	1	
+Lake Carl Blackwell	h	1	
+Lake Carroll Campground	h	1	
+Lake Carroll Golf Course	o	1	
+Lake Chesdin Campground	h	1	
+Lake City, GA	d	1	
+Lake Claude Bennett	h	1	
+Lake Corpus Christi RV Resort	h	1	
+Lake Cunningham Camp Site	h	1	

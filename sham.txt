@@ -1,0 +1,800 @@
+Shamrock Motel	h	11	Mount Carmel IL;Zion IL;Texarkana TX
+Shamrock Pub	d	12	Dixon IL;St Louis MO;Boston MA
+Shampooch	o	10	Chula Vista CA;Austin TX;Scranton PA
+Shamrock Inn	d	5	Floral City FL;Mentor OH;Bronx NY
+Shamrock Inn	h	4	Peru NY;Hutchinson MN;Spirit Lake IA
+Shammy Shine Car Wash	o	9	Flemington NJ;Allentown PA;Woodbury NJ
+Shamrock Tavern	d	9	Freeport MI;Springfield IL;Oil City PA
+Shampoochies	o	8	West Long Branch NJ;Clear Lake IA;Fairfield CA
+Shampoodles	o	8	Brazil IN;Columbus OH;Colorado Springs CO
+Shampooches	o	7	San Ramon CA;New Hartford NY;Plant City FL
+Shamrock Cafe	d	7	Dublin VA;Dillonvale OH;Suffield CT
+Shampoo	o	6	Augusta ME;Irvine CA;New York NY
+Shampoo Salon	o	6	Shrewsbury MA;Miami FL;Palm Beach FL
+Shamrock Club	d	5	Chicago IL;Niagara Falls NY;Huntington Park CA
+Shamrock Gas Station	f	5	Houston TX;Farmingdale NY;Detroit MI
+Shamrock Liquors	o	5	Kansas City MO;Ashland KY;Haverhill MA
+Shamrock Motors	o	5	Erin TN;East Windsor CT;Joaquin TX
+Shammy Shine	o	4	Antigo WI;Clinton NJ;Bethlehem PA
+Shamrock Bar	d	4	Passaic NJ;Manton MI;Miami AZ
+Shamrock Building Materials	o	4	Cotati CA;San Rafael CA;Beaverton OR
+Shamrock Foods	g	4	Commerce City CO;Denver CO;Eastvale CA
+Shamrock Towing	o	3	Descanso CA;Columbus OH;West Valley City UT
+Shamrock Towing	f	1	Phoenix AZ
+Shamari Hair Salon	o	3	Lithonia GA;Fayetteville GA;Decatur GA
+The Shameless Chocoholic	d	3	Moline IL;Le Claire IA;Bettendorf IA
+Shammy's Car Wash	o	3	Fort Worth TX;Dallas TX;North Richland Hills TX
+Shampoo Bar	o	3	North Wildwood NJ;Peoria IL;Snellville GA
+Shampoo Bowl	o	3	Rushville IN;Lumberton NC;Huntington WV
+Shampooches Pet Grooming	o	3	Murrells Inlet SC;El Dorado KS;Greensboro NC
+Shampooch Pet Salon	o	3	Middlesboro KY;Urbana MO;Bonita Springs FL
+Shampoo Hair Salon	o	3	Jacksonville FL;Los Angeles CA;Laplace LA
+Shamrock Automotive	o	3	Elkton MD;Opelika AL;Cross City FL
+Shamrock Bar & Grille	d	3	Lexington KY;Nicholasville KY;Madison WI
+Shamrock Food Mart	f	2	Cedartown GA;Thomaston GA
+Shamrock Food Mart	o	1	Mays Lick KY
+Shamrock Golf Course	o	3	Burlington NC;St Anne IL;Corcoran MN
+Shamrock Hills Golf Club	o	3	Gobles MI;Colden NY;Lee's Summit MO
+Shamrock Irish Pub	d	3	Fort Myers Beach FL;Logan OH;Alameda CA
+Shamrock Liquor Store	o	3	Sweetwater TX;Baltimore MD;Saginaw MI
+Shamrock Office Solutions	o	3	San Ramon CA;Milpitas CA;Monterey CA
+Shamrock's	d	3	St Paul MN;Mayfield KY;Mansfield OH
+Shamrock's Irish Pub	d	3	Palm Springs CA;Fort Bliss TX;Bakersfield CA
+Shamrocks Pub & Grill	d	3	St Peters MO;Humble TX;Omaha NE
+Shamrock Tire and Auto Repair	o	3	Wichita KS;Broken Arrow OK;Tulsa OK
+Shamus's Sandwich Shoppe	d	3	Spokane Valley WA;Airway Heights WA;Spokane WA
+Shama Jewelers	o	2	Spartanburg SC;Durham NC
+Shama's Collection	o	2	Norcross GA;Chicago IL
+Shambaugh Towing LLC	o	2	Corry PA;Titusville PA
+Shamblin Stone	o	2	Dunbar WV;Saint Albans WV
+Shameless Grounds	d	2	St. Louis MO;St Louis MO
+Shameless Snacks	g	1	Burkburnett TX
+Shameless Snacks	d	1	Plainview TX
+Sham grill	d	2	Columbus OH;Rocky Mount NC
+Sham Inc	d	2	Logan UT;Madison WI
+Shamin Ric Hospitality Llc	h	2	Chester VA;Sandston VA
+Shami Restaurant	d	2	Brooklyn NY;Hayward CA
+Shammy's Auto Wash	o	2	Lexington KY;Owensboro KY
+Shampoobowlhairsalon	o	2	Stafford TX;Missouri City TX
+Shampooch Dog Spa	o	2	Catoosa OK;Arley AL
+Shampooch Dog Wash & Grooming	o	2	Canton MI;Fort Lauderdale FL
+Shampooches Dog Grooming	o	2	Lonoke AR;Alton IL
+Shampooches Grooming	o	2	Boise ID;Columbia MO
+Shampooches Pet Spa LLC	o	2	Buffalo NY;Kenilworth NJ
+Shampoochie's Pet Grooming	o	2	North Providence RI;Hampton GA
+Shampoochie's Pet Salon	o	2	Ironton OH;Pleasant View TN
+Shampooch Palace	o	2	Loganville GA;Lawrenceville GA
+Shampooch Pet Grooming	o	2	Ottawa IL;Higganum CT
+Shampoodle	o	2	Wichita KS;Van Nuys CA
+Shampoodled LLC	o	2	Bettendorf IA;Davenport IA
+Shampoodle's Pet Grooming	o	2	Stonewall LA;Coconut Creek FL
+Shampoodles Pet Salon	o	2	Washington Twp NJ;Blackwood NJ
+Shampoo Dolls	o	2	Cottage Grove OR;San Jose CA
+Shampoo Ink	o	2	Phoenix AZ;Belmar NJ
+The Shampoo Lounge	o	2	Clarksville TN;Santa Monica CA
+Shampu	o	2	Houston TX;Long Beach CA
+Shamra Auto Sales	o	2	New Port Richey FL;Holiday FL
+Shamrock Animal Hospital	o	2	Mt Dora FL;Rosemount MN
+Shamrock Auto Repair	o	2	North Hollywood CA;Exeter PA
+Shamrock Auto Sales	o	2	Dearborn MI;Georgetown KY
+The Shamrock Bar and Grill	d	2	Saranac Lake NY;Portland OR
+Shamrock Barber Shop	o	2	Moreno Valley CA;Shippensburg PA
+Shamrock Bar & Grill	d	2	Longview WA;Newport Beach CA
+Shamrock Finance	o	2	Wichita Falls TX;Gallup NM
+Shamrock Foods Co	g	2	Tucson AZ;Farmington NM
+Shamrock Foods Company	g	2	Phoenix AZ;Verona VA
+Shamrock Garden Florist	o	2	Winfield IL;Lombard IL
+Shamrock Gas	f	2	Hempstead NY;Kansas City KS
+Shamrock Grill	d	2	Hyde Park MA;Schenectady NY
+Shamrock Grooming	o	2	Belton TX;Farmington NM
+Shamrock Hotel	d	2	Suffern NY;Houston TX
+Shamrock, Inc	d	1	Hinsdale IL
+Shamrock, Inc	h	1	Carrington ND
+Shamrock Institutional Foods	g	1	Show Low AZ
+Shamrock Institutional Foods	d	1	Kingman AZ
+Shamrock Limousine	t	2	Aliquippa PA;Council Bluffs IA
+Shamrock Liquor	o	2	Florence KY;Lancaster CA
+Shamrock Lounge	d	2	Brighton MI;Wichita KS
+Shamrock Materials	o	2	Trenton OH;Petaluma CA
+Shamrock Mini Mart	o	2	Riddle OR;Garland TX
+Shamrock Nursery	o	2	Norfolk NE;ONeill NE
+Shamrock Pub & Grill	d	2	White Cloud MI;Caledonia WI
+The Shamrock Restaurant And Pub	d	2	Dalton MA;Beaver Island MI
+Shamrock RV Park	h	2	Reno NV;Biddeford ME
+Shamrock Service Center	o	2	Honeoye Falls NY;Saint Cloud FL
+Shamrock Smoke Shop	o	2	Huntington Beach CA;Costa Mesa CA
+Shamrock Spirits	o	1	Erin TN
+Shamrock Spirits	g	1	Alden IA
+Shamrocks Pub & Grub	d	2	Anderson IN;Marion IN
+Shamrocks Sports Bar	d	2	South Bend IN;Hollywood FL
+Shamrocks Video Slots	o	1	Stone Park IL
+Shamrocks Video Slots	e	1	Lyons IL
+Shamrock Tire & Auto Repair	o	2	Wichita KS;Tulsa OK
+Shamrock Trailer Park	h	2	Encinitas CA;Pueblo CO
+Shamshiry	d	2	Vienna VA;Tysons VA
+Shamu Stadium	e	2	Orlando FL;San Diego CA
+Sham	d	1	Santa Monica CA
+Shama	d	1	Seattle WA
+Shama african hair braiding and accessories LLC	o	1	Philadelphia PA
+Shama Coffee Shop	d	1	San Francisco CA
+Shamacs Barbeque	d	1	Saint Petersburg FL
+Shama Cycles	o	1	Houston TX
+Shama Gems	o	1	New York NY
+Shama Halal Pizza & Restaurant	d	1	Hayward CA
+Shamala	o	1	Bay Shore NY
+Shamaley Auto Group	o	1	El Paso TX
+Shamaley Collision Center	o	1	El Paso TX
+Shamaley Ford El Paso	o	1	El Paso TX
+Shama Lou Hairstylist	o	1	Austin TX
+Shamamama's	o	1	Arvada CO
+Shama Management Inc	d	1	Palatine IL
+Shamama Restaurant	d	1	Margate FL
+Shama Massage And Healing	o	1	Andover MA
+Shaman By Chilam Balam	d	1	Chicago IL
+Shaman Cannabis	o	1	Portland OR
+Shamane's Bakery	d	1	Boulder CO
+Shamangelic Healing With Anahata	o	1	Sedona AZ
+Shamanic Empowerment Center	o	1	Greenbelt MD
+Shamanic Twist Wellness Center & Studio	o	1	Kamas UT
+The Shaman Mechanic, Llc	o	1	Kapaa HI
+Shaman Medicinal	o	1	Basom NY
+The Shaman NYC	o	1	New York NY
+Shaman's Closet Vintage Gift Shop	o	1	North Brookfield MA
+Shamans Corner	o	1	Gunnison CO
+Shaman Shack Herbs Inc	o	1	Seattle WA
+The Shaman Shoppe	g	1	Burlington CO
+Shaman's Reach Inc	g	1	Brookland AR
+Shaman's Way Dog Training	o	1	Colorado Springs CO
+Sha'mar	o	1	Hampton VA
+Shama Restaurant	d	1	Brooklyn NY
+Shamarie Hair Company Pllc	o	1	Chicago IL
+Sha Mari Hair Salon - Atlanta	o	1	Atlanta GA
+Shamarr Barquet	o	1	Camp Hill PA
+Shamas Deli	d	1	New York NY
+Shamas Jewelry Display	o	1	Brooklyn NY
+Shamas Luxe	o	1	Perrysburg OH
+Shamat Enterprises Inc Dba Paul's Pizza Roma &amp Pub Or Su	d	1	San Antonio TX
+Shama Thai Massage	o	1	Burlingame CA
+Shamba Fit	o	1	Costa Mesa CA
+Shambala Ancient Grain Bakery	d	1	Seattle WA
+Shambala Ancient Grain Bakery Inc	d	1	Mount Vernon WA
+Shambala Day Spa	o	1	Palm Harbor FL
+Shambala Natural Spa	o	1	West Palm Beach FL
+Shambala Yoga	o	1	Watertown NY
+Shamballa Cafe and Coffee Roasters	d	1	Baldwinsville NY
+Shamballah Supreme Deli and Lounge	d	1	Vineland NJ
+Shamballa Jewels	o	1	New York NY
+Shamba Market	o	1	Nashville TN
+Shamba Nutrition, Llc	d	1	Costa Mesa CA
+Sham Barbershop	o	1	Garden City MI
+Shamba Safari	e	1	Neshkoro WI
+Shamba Tribe	o	1	Laguna Niguel CA
+Shambaugh RV	o	1	Las Vegas NV
+Shamba Vibe	o	1	Costa Mesa CA
+The Shamba Way	o	1	Costa Mesa CA
+Shambhala Center and Crystals Store	o	1	Mount Shasta CA
+Shambhala Farm Yoga	o	1	Woodstock VT
+Shambhala Hair Design	o	1	Saint Augustine FL
+Shambhala Ranch Eco Lodge Inn and Retreat Center	h	1	Ukiah CA
+Shambhala VIP Massage	o	1	Beaumont TX
+Shambhala Wellness	o	1	Denton TX
+Shambhala Wellness Center	o	1	Brooklyn NY
+Shambhala West	o	1	Lynden WA
+Shambhala Yoga	o	1	Rexburg ID
+Shambhala Yoga & Dance Center	o	1	Brooklyn NY
+Shambhavi Hospitality Llc	h	1	San Antonio TX
+Shambhu Coffee & Gelato	d	1	Jersey City NJ
+Shambhu Deli Grocery Inc	g	1	Flushing NY
+Shambhu Inc	h	1	Athens GA
+Shambie's Sugar Shack	d	1	Park Rapids MN
+Shamble	d	1	Jersey City NJ
+The Shambles	d	1	Seattle WA
+Shambles Furniture Restoration	o	1	Indianapolis IN
+Shambles In Paradise	d	1	Nags Head NC
+Shambley Veterinary Clinic	o	1	Summerville SC
+Shamblin Stone Inc	o	1	Saint Albans WV
+Shamblin Veterinary Clinic	o	1	Northport AL
+Shambolee Golf Course	o	1	Petersburg IL
+ShambroLa Bookstore	o	1	Lexington KY
+shamburg	d	1	Schaumburg IL
+Shamburg Auto Sales	o	1	Kernersville NC
+Shamburger German Motor Service	o	1	Englewood CO
+Shamburger-Graham Building Center	o	1	Graham TX
+Shamburg Oil Co	f	1	Beloit KS
+shamburg's sporting goods	o	1	Clinton OK
+Shambu’s	d	1	Newark DE
+Sham Candy and Groceries	d	1	Albany NY
+Sham Crowned U	o	1	Endicott NY
+Sham Deli	d	1	Staten Island NY
+Shameca Sweet Thangs	o	1	Radcliff KY
+Shamee in Maine	d	1	Veazie ME
+Shameeka's Kitchen	d	1	Milwaukee WI
+Shameez Car Detailing New Orleans	o	1	New Orleans LA
+Shamei Skin Care	o	1	San Ramon CA
+Shameka Styles	o	1	Carrollton TX
+Shamekia's Cafe	d	1	Midway FL
+Shamel Auto Parts	o	1	Detroit MI
+Shameless Addictions	o	1	Clarkson KY
+Shameless Aesthetics	o	1	Cumming GA
+Shameless Alibi	d	1	Standish ME
+Shameless Artistry	o	1	Spokane WA
+Shameless Beauty Salon	o	1	Alma AR
+Shameless Body Salon	o	1	Dunedin FL
+Shameless Expressions Spa	o	1	Spokane WA
+Shamelessly Glamorous	o	1	Keystone Heights FL
+Shameless Oasis Lodging and Camping	h	1	Troy MT
+Shameless O'leery's	d	1	Redding CA
+Shameless Sets	o	1	Chanhassen MN
+Shameless Waxing LLC	o	1	Colorado Springs CO
+Shame Lingerie	o	1	Dallas TX
+Sham Enterprises Inc	o	1	New York NY
+Shame On The Moon Restaurant	d	1	Rancho Mirage CA
+Shame & Regret	d	1	Colorado Springs CO
+Shamerrific Shine Auto Detailing & Car Wash	o	1	Overland Park KS
+Shamerrific Shine Auto Detailing Kansas City	o	1	Overland Park KS
+Shamerrific Shine Pro Ceramic Coating	o	1	Overland Park KS
+Shamesh Shteeble	g	1	Monsey NY
+Shameus Kitchen	d	1	Bedford Heights OH
+Shamey's Gas Station	f	1	New Kensington PA
+Sham Falafel & Shawarma	d	1	Oakland CA
+Sham Farms	g	1	Oviedo FL
+Sham Food &Gril	d	1	Oakland CA
+Sham Halal Layton Truck	d	1	Milwaukee WI
+Sham Hookah	o	1	Kissimmee FL
+SHAM Hookah Cafe	d	1	Kissimmee FL
+Sham Hospitality Wayland Inc	h	1	Wayland MI
+Shamial Services Inc	o	1	Woodstock MD
+Shamiana	d	1	Kirkland WA
+Shamiana Halal	d	1	Baytown TX
+Shamiana Restaurant	d	1	Orlando FL
+Shamiat Restaurant	d	1	Detroit MI
+Shami Auto Sales & Repair Llc	o	1	Tullahoma TN
+Shami Café	d	1	Portland OR
+Sham Ice Cream & Coffee	d	1	Farmington Hills MI
+Shamieh Bakery & Deli	d	1	San Dimas CA
+Shamieram Meat Market	g	1	Niles IL
+Shamie Shack Timashamie Family Campgrounds	d	1	Salem OH
+Shamie's Hair Salon	o	1	Chicago IL
+Shami Falafel	d	1	Hackensack NJ
+Shami Fine Watchmaking	o	1	Fairfield NJ
+Shamika Collins CDL	o	1	Calhoun Falls SC
+Shamika Tranay	o	1	Birmingham AL
+Shamikh Enterprise Llc	d	1	Sugar Land TX
+Shami Kitchen	d	1	Atlanta GA
+Shamilah's Beauty Supply	o	1	Los Angeles CA
+Shamim Beauty Parlor	o	1	Cary NC
+shamina's Modern nail studio, inc	o	1	Baldwin NY
+Sham India's Oven	d	1	Los Angeles CA
+Shamin Hotels	h	1	Richmond VA
+Shamin Hotels Inc	h	1	Chester VA
+Shamin Management Inc	d	1	Santa Ana CA
+Shamin Mechanicsville Hospitality Llc	h	1	Chester VA
+Shamin's Esthetics	o	1	Duluth GA
+Shamion Brothers	o	1	Iron River MI
+Shami Restuarant & Hookah Lounge	d	1	San Leandro CA
+Shamir Motel Incorporated	h	1	Deer Park NY
+Shamir Styles	o	1	Atlanta GA
+Shamir USA	o	1	Agoura Hills CA
+Shamisen	d	1	Brooklyn NY
+Shami’s Restaurant & Grill	d	1	Plano TX
+Shamis Talib Holdings	o	1	Lexington KY
+Shami’s Wraps	d	1	Providence RI
+Shamiyana	d	1	Plano TX
+Shamla Llc	g	1	Saint Louis MO
+Shamla's Beauty Salon	o	1	Milltown NJ
+ShaMLick Fashion Jewelry	o	1	Bronx NY
+The Shamlot	d	1	Westerly RI
+sham luxury furniture	o	1	Pat NJ
+Shammah Auto Group	o	1	Arlington TX
+Shammah Auto Groups	o	1	Arlington TX
+Shammah Barbershop	o	1	Gretna LA
+Shammah Nail & Spa	o	1	Commack NY
+Shammah Salon	o	1	Apopka FL
+Sham Market	g	1	Erie PA
+Sham Mashawi	d	1	Quincy MA
+Shammas Jewelry Displays	o	1	New York NY
+Shammi’s hair studio	o	1	Troy MI
+Shammrock Mill Co-Aztec	o	1	Yucca Valley CA
+Shammy Car Wash	o	1	Bryan TX
+Shammy Man Car Wash	o	1	Mesa AZ
+Shammy's Auto Detailing	o	1	Rockwood PA
+Shammy's Carwash By Dtb Auto Spa	o	1	Baton Rouge LA
+Shammy's Car Wash (Forest Ln. Central) - Dallas, TX	o	1	Dallas TX
+Shammy's Cool Spot	d	1	Vienna WV
+Shammy Shack	o	1	Tooele UT
+Shammy's Hair Studio	o	1	Brooklyn MI
+Shammy Shine Bethlehem	o	1	Bethlehem PA
+Shammy Shine Palmer Heights	o	1	Easton PA
+Shammys Pub & Grill	d	1	Omaha NE
+Shamo Haven Spa	o	1	Washington UT
+Shamokin Barrels LLC	o	1	Shamokin PA
+Shamokin Bed and Breakfast	h	1	Shamokin PA
+Shamokin Dam Health Center	o	1	Shamokin Dam PA
+Shamokin Equipment Co	o	1	Shamokin PA
+Shamokin Siberians	o	1	Punxsutawney PA
+Shamon Argentine Quik Stop	o	1	Linden MI
+Shamona's House of Styles	o	1	Houston TX
+Shamondra's Barber and Beauty	o	1	El Dorado AR
+Shamone	d	1	Cape May NJ
+Shamone BYOB	d	1	Cape May NJ
+Shamong Diner & Restaurant	d	1	Shamong NJ
+Shamoos Shampoos	o	1	Elizabeth NJ
+ShaMor Skin	o	1	Cullman AL
+Shamoshamo Coffee	d	1	Columbus OH
+Shamous'es Rocks	o	1	Seaside OR
+The Shampagne Room	o	1	St Clair MI
+Shampaige Island Cuisine	d	1	Riverhead NY
+Shampa's Pies	d	1	Pacifica CA
+Sham-Paws Self Serve Dog Wash	o	1	Placentia CA
+Shample Arms & Outdoors	o	1	Youngstown OH
+Shampoo 2	o	1	Plain Twp OH
+Shampoo 202	o	1	Mooresville NC
+Shampoo Alley	o	1	Albuquerque NM
+Shampoo and Doggie-Doo	o	1	Berlin PA
+Shampoo Avenue B	o	1	New York NY
+Shampoo avenue spa	o	1	Chattanooga TN
+The Shampoo Bar Barbershop & Salon	o	1	Colorado Springs CO
+The Shampoo Bar By King J	o	1	Lafayette LA
+The Shampoo Bar NLR	o	1	North Little Rock AR
+Shampoo Bar Organic Salon	o	1	Seattle WA
+Shampoo Bar Salon & Conditioning Studio	o	1	Philadelphia PA
+Shampoo Beauticians	o	1	Pulaski NY
+Shampoo Beauty & Barber Salon	o	1	Gary IN
+Shampoo Beauty Salon	o	1	Oxnard CA
+The Shampoo Bowl Hair and Nail Salon	o	1	Detroit MI
+Shampoo by Salon LaRon	o	1	Kansas City MO
+Shampooch 2	o	1	Phoenix AZ
+Shampooch and Kitty	o	1	Huntley IL
+Shampooch Dartmouth	o	1	Dartmouth MA
+Shampooch’d Grooming	o	1	Kilgore TX
+Shampooch Doggie Boutique	o	1	Westwego LA
+Shampooch Dog Grooming	o	1	Shenango Twp PA
+Shampooch Dog Grooming Studio	o	1	Nutley NJ
+Shampooch Dog Salon	o	1	Mamaroneck NY
+Shampooch Dog Spaw	o	1	Phoenix AZ
+Shampooch Dog Wash	o	1	Clackamas OR
+Shampooches Bath N Brush	o	1	Upper Sandusky OH
+Shampooches Doggie Day Spa	o	1	Poughkeepsie NY
+Shampooches Groomery	o	1	Denver NC
+Shampooches Grooming Parlour	o	1	Painesville OH
+Shampooches Self Service Dog Wash and Boutique	o	1	Morehead City NC
+Shampooches Topeka	o	1	Topeka KS
+Shampoochez Dog Wash	o	1	Santa Cruz CA
+Shampooch Grooming	o	1	West Henrietta NY
+Shampooch Grooming and Boarding	o	1	Bryan TX
+Shampooch Grooming LLC	o	1	Brighton CO
+Shampooch Grooming Salon	o	1	Dickson City PA
+Shampoochi Day Spa Mobile Grooming	o	1	Port St Lucie FL
+Shampoochie Dog Salon	o	1	Niles MI
+Shampoochie K-9 Professional Grooming	o	1	Whitehall MI
+Shampoochie Pet Salon	o	1	Bailey NC
+Shampoochie Pet Spa	d	1	Aurora IL
+Shampoochie Professional Pet Grooming	o	1	Goshen OH
+Shampoochie Salon	o	1	Washingtonville NY
+Shampoochies dog grooming	o	1	Burley ID
+Shampoochies Grooming	o	1	Hammond LA
+Shampoochies Grooming for Smalll Dogs	o	1	Elk Mound WI
+ShamPoochies Grooming Spa	o	1	Youngstown OH
+ShamPoochies of Pensacola	o	1	Pensacola FL
+Shampoochies Pet Grooming & Boarding	o	1	Woodlawn IL
+Sham-Poochie's Pet Spa	o	1	Wilmington NC
+Shampoochies Tinton Falls	o	1	Tinton Falls NJ
+Shampooch Inc	o	1	Staten Island NY
+Shampooch & Kitty Too	o	1	Phoenix AZ
+Shampooch Mobile Grooming	o	1	Medford OR
+Shampooch NY	o	1	New York NY
+Shampooch Paw Spa	o	1	Middletown CT
+Shampooch Pet Salon of Houston County	o	1	Dover TN
+Shampooch Pet Styles	o	1	Temecula CA
+Sham-Pooch Professional Pet Grooming	o	1	Hempfield Twp PA
+Sham-Pooch Pro Pet Groom	o	1	Hermitage PA
+Sham-Pooch Pro Pet Groom & Pet	o	1	Greenville PA
+Shampooch Salon	o	1	Pontiac IL
+Shampooch Self Services Dog Wash	o	1	Tacoma WA
+Shampooch Shop	o	1	North Lima OH
+Shampoo Cocktails Beauty Salon	o	1	Aliso Viejo CA
+Shampoo & Color Too	o	1	Estero FL
+Shampoo Conspiracy	o	1	Glendale CA
+Shampoo Cuts and Nails	o	1	Leominster MA
+Shampoodle Dog Wash	o	1	Albany NY
+Shampoodle LLC	o	1	Delmar NY
+ShamPoodles by Ashley	o	1	St Petersburg FL
+Shampoodles Classic Pet Salon	o	1	Wilkes-Barre PA
+Shampoodles Doggie Day Spa	o	1	Millcreek UT
+Shampoodles Doggie Salon	o	1	Southampton Twp NJ
+Shampoodles Dog Grooming and Spa	o	1	Edmond OK
+Shampoodles Dog Grooming Salon	o	1	Chicago IL
+Shampoodles Dog Spa and Mobile Dog Spa	o	1	Archdale NC
+Shampoodles Grooming	o	1	Anderson CA
+Shampoodles Grooming Salon	o	1	Bethel CT
+Shampoodles Grooming Salon and Spa	o	1	Winchester KY
+Shampoodles Pet Grooming of Toledo	o	1	Toledo OH
+Shampoodles Pet Parlor	o	1	Westminster SC
+Shampoodles Pet Spa	o	1	Pittsburgh PA
+Shampoodles Pet Spa 423-314-4749	o	1	East Ridge TN
+Shampoodles Salon	o	1	Woodfin NC
+Shampoodles Salon, Biltmore	o	1	Asheville NC
+Shampoo-Do	o	1	San Antonio TX
+Shampoo Durango	o	1	Durango CO
+Shampoo Etc	o	1	Anchorage AK
+Shampoo Exchange	o	1	New York NY
+Shampoo Haircutters	o	1	Brookhaven NY
+Shampoo Hair & Day Spa	o	1	Chelmsford MA
+Shampoo Hair Design	o	1	Laguna Beach CA
+Shampoo Hair Designers	o	1	Findlay OH
+Shampoo Hair Designs	o	1	East Haven CT
+Shampoo Hair Lounge	o	1	Southington CT
+Shampoo Hair & Nail Salon	o	1	Cincinnati OH
+Shampoo Hair Salon and Spa	o	1	Greenville SC
+Shampoo Hair Studio	o	1	Chicago IL
+Shampooh's	o	1	Novato CA
+Shampoo JC	o	1	Jersey City NJ
+Shampoo & Kaviar	o	1	Portland TX
+Shampoo Lady / Natures C	o	1	Vancouver WA
+Shampoolio	o	1	Los Angeles CA
+Shampoo Lounge & Spa	o	1	Chandler AZ
+Shampoo Me Salon	o	1	Tampa FL
+Shampoo No 1	o	1	Wheat Ridge CO
+Shampoooches	o	1	Anderson SC
+Shampoo One Salon and Day Spa	o	1	East Hartford CT
+Shampoo Perry Hair Center	o	1	Nashville TN
+Shampoo Planet	o	1	Indianapolis IN
+ShampooSalone	o	1	Miami FL
+Shampoo Salon & Spa	o	1	Greenville SC
+Shampoo's Salon	o	1	Chula Vista CA
+Shampoo the Salon	o	1	Tampa FL
+ShampooTime	o	1	Dallas TX
+Shampoo-U & Spa Too	o	1	Makawao HI
+Shampoo Village	o	1	Jacksonville NC
+The Shamp Room	o	1	Libertyville IL
+Shamps	d	1	Whitehall WI
+Shamp's Meat Market	g	1	Pine River MN
+Shampsnooze, Llc	o	1	Wyandotte MI
+Shamps Outdoors The Trolling Motor Shop	o	1	Gulfport MS
+Shamrat Indian Restaurant	d	1	New York NY
+Shamrea Marquell	o	1	Bee Cave TX
+Shamreeds Body Oils	o	1	Temple Hills MD
+Sham restaurant	d	1	Worcester MA
+Shamrock 4 Cinemas	e	1	Houston TX
+Shamrock Academy of Irish Dance	o	1	Champaign IL
+Shamrock Acre Greenhouses	o	1	Gilbert IA
+Shamrock Acres Country Kennels	o	1	Louisville KY
+Shamrock Acres Farm	g	1	Rexville NY
+Shamrock Allen's Good Old Country Store	o	1	Kilgore TX
+Shamrock Antiques	o	1	Johnston City IL
+Shamrock Archery	o	1	Allenton WI
+Shamrock Asian Market	g	1	Storm Lake IA
+Shamrock At Miramar	h	1	Miramar FL
+Shamrock Auction and Marketing	o	1	Huntington AR
+Shamrock Auction Service	o	1	Athens OH
+Shamrock Auction Services LLC	o	1	Braintrim Twp PA
+Shamrock Auto	o	1	Calumet City IL
+Shamrock Auto Brokers	o	1	Belmont NH
+Shamrock Auto Care	o	1	Monroe NC
+Shamrock Auto Detailing	o	1	Dalton PA
+Shamrock Auto Group	o	1	Pleasant Grove UT
+Shamrock Auto Inc	o	1	Albertson NY
+Shamrock Automotive Group, Llc	d	1	Matthews NC
+Shamrock Automotive Inc	o	1	Wilmington DE
+Shamrock Auto Sales, Inc	o	1	Rapid City SD
+Shamrock Auto Sales, Llc	o	1	Graniteville SC
+Shamrock Auto Salvage	o	1	Ridgecrest CA
+Shamrock Auto Services	o	1	Wilmington DE
+Shamrock auto shops	o	1	Exeter Twp PA
+Shamrock Auto shops llc	o	1	Exeter Twp PA
+Shamrock Auto Supply	o	1	Shamrock TX
+Shamrock Auto Trim	o	1	North Miami Beach FL
+Shamrock Awards & Engraving	o	1	Glen Burnie MD
+Shamrock Bar and Restaurant	d	1	Beaver Island MI
+Shamrock Barber Studio	o	1	Hickory NC
+Shamrock Bar & Grill, Llc	d	1	Bonne Terre MO
+Shamrock Beef & Ale	d	1	Wildwood NJ
+Shamrock Beer And Tobacco	o	1	Highland NY
+Shamrock Beverage	o	1	Folsom PA
+Shamrock Beverage and Tobacco	o	1	Johnson City TN
+Shamrock Beverage & Liquors	o	1	Orlando FL
+Shamrock Beverage Mart	o	1	Dublin GA
+Shamrock Beverage & Smoke Shop	o	1	Lloyd NY
+Shamrock Bingo	e	1	Lancaster SC
+Shamrock Bingo - Livonia, MI	e	1	Livonia MI
+Shamrock Bingo North Augusta	e	1	North Augusta SC
+Shamrock Boat Sales	o	1	Lake View IA
+Shamrock Bowl	e	1	Dublin GA
+Shamrock Bowling Center	e	1	Dublin GA
+Shamrock Brewing Company	d	1	Pueblo CO
+Shamrock Building Materials, Inc	o	1	Eugene OR
+Shamrock Cab	t	1	Roseville MI
+Shamrock Caino	o	1	Kalispell MT
+Shamrock Campground	h	1	St. Augustine FL
+Shamrock Campgrounds	h	1	St Augustine FL
+Shamrock Carpets	o	1	Uniontown PA
+Shamrock Car Wash	o	1	Newton KS
+Shamrock Car Wash - Woodlawn	o	1	Wichita KS
+Shamrock Christmas Tree Shop	o	1	Cutchogue NY
+Shamrock Club, Llc	d	1	Chicago IL
+Shamrock Coffee Co	h	1	Bel Air MD
+Shamrock Coffee Company	d	1	Boise ID
+Shamrock Comedy Club	e	1	Fort Lauderdale FL
+Shamrock Computer Inc	o	1	Brooklyn NY
+Shamrock Corner	o	1	Columbia SC
+Shamrock Corner Store	f	1	Clewiston FL
+Shamrock Country Club	o	1	Shamrock TX
+Shamrock Country Inn	h	1	Shamrock TX
+Shamrock Court Motel	h	1	Sullivan MO
+Shamrock Cove Inn	h	1	Ocala FL
+Shamrock Custom Cycles & Auto Collision	o	1	Carbondale PA
+Shamrock Customs	o	1	Cincinnati OH
+Shamrock Cycles	o	1	Fort Mohave AZ
+Shamrock Cycles And Performance	o	1	Round Rock TX
+Shamrock Dairy	g	1	Phoenix AZ
+Shamrock Dairy Bar	d	1	Bay City MI
+Shamrock Dairy Div of Shamrock Foods Co	d	1	Flagstaff AZ
+Shamrock Day Spa	o	1	San Mateo CA
+Shamrock Deli	d	1	Audubon NJ
+Shamrock Dental Co	o	1	Portland OR
+Shamrock Detailing	o	1	Plain City OH
+Shamrock Detailing & Ceramic Coating Columbus Ohio	o	1	Columbus OH
+Shamrock Development	o	1	Minneapolis MN
+Shamrock Development Of Cape Girardeau, Llc	d	1	Cape Girardeau MO
+Shamrock Diesel	o	1	Langdon NH
+Shamrock Dog Grooming	o	1	Pittsfield MA
+Shamrock Donuts	d	1	Arnold MO
+Shamrock Downtown	d	1	San Diego CA
+Shamrock Electronic Sales Inc	o	1	Dayton OH
+Shamrock Enterprises	o	1	Franklinville NJ
+Shamrock Enterprises, Inc	h	1	Jacksonville AR
+Shamrock Express	o	1	Jacksonville FL
+Shamrock Family Salon	o	1	Venice FL
+Shamrock Farm Equine Center	e	1	Polo MO
+The Shamrock Farmers and Artisans Market	g	1	Roper NC
+Shamrock Farm Inn	h	1	Portsmouth RI
+Shamrock Farms Bed and Breakfast	h	1	Columbiaville MI
+Shamrock Farm Stand	g	1	Orange CT
+Shamrock Farms Warehouse	d	1	Phoenix AZ
+Shamrock Fasteners	o	1	Greeneville TN
+Shamrock Film Inc	o	1	Orange CA
+Shamrock Floorcovering	o	1	Ann Arbor MI
+Shamrock Flooring Contractors Llc	o	1	West Palm Beach FL
+Shamrock Florist	o	1	Fairburn GA
+Shamrock Flowers	o	1	Apple Valley CA
+Shamrock Flowers & Gifts	o	1	Eugene OR
+Shamrock Food Services	g	1	Aurora CO
+Shamrock Foodservice Warehouse	o	1	Mesa AZ
+Shamrock Food Store	o	1	Columbia SC
+Shamrock Gardens Nursery	o	1	Roseburg OR
+Shamrock Gift	o	1	Mt Vernon NY
+Shamrock Gifts & Flowers Store	o	1	Lombard IL
+Shamrock Golf & Country Club	o	1	Oriskany NY
+Shamrock Golf Tours	v	1	Cary NC
+Shamrock Grove	h	1	Thornton NH
+Shamrock Heights Golf & Supper	o	1	New London WI
+Shamrock Hills Vineyard & Winery	d	1	Excelsior Springs MO
+Shamrock Historic Inn	h	1	Ocala FL
+Shamrock Honda Kawasaki	o	1	East Dublin GA
+The Shamrock House	h	1	Durham NY
+Shamrock Imports	o	1	Dubuque IA
+Shamrock Industries	o	1	Fort Worth TX
+The Shamrock Irish Pub & Eatery	d	1	Murrieta CA
+Shamrock Irons	e	1	Asheville NC
+Shamrock IV	o	1	Norman OK
+Shamrock Jack's Irish Pub	d	1	Rochester NY
+Shamrock Jewelers	o	1	Dubuque IA
+Shamrock Kennels	o	1	American Canyon CA
+Shamrock Kings Inn By OYO Marked Tree I-555	h	1	Marked Tree AR
+Shamrock Kitchen	d	1	Newnan GA
+Shamrock Lanes Flannigan's Pub	e	1	Emmetsburg IA
+Shamrock Leathers	o	1	St Cloud MN
+Shamrock Lighting	o	1	Kearneysville WV
+Shamrock Lighting Sales	o	1	Orange CA
+Shamrock Liquor Number 2	o	1	Palmdale CA
+Shamrock Liquor Warehouse	o	1	Fort Smith AR
+Shamrock Locker	g	1	ONeill NE
+Shamrock Lounge & Package	d	1	Leesburg FL
+Shamrock Marine Service	o	1	Pasadena MD
+Shamrock Market	g	1	Portland OR
+Shamrock Marketing	o	1	Jeffersontown KY
+Shamrock Materials Inc	o	1	Santa Rosa CA
+Shamrock Meats	d	1	Shamrock TX
+Shamrock Mechanics	o	1	Juneau AK
+Shamrock Medical, LLC	o	1	Huntington Beach CA
+Shamrock Medical Supply	o	1	Milwaukie OR
+Shamrock Mining LLC	o	1	Hanna UT
+Shamrock Mobile Home Park	h	1	Glendale AZ
+Shamrock Mobile Tires	o	1	Sugar Land TX
+Shamrock Money Maker Inc	d	1	Palm Springs CA
+Shamrock Motel and Cottages	h	1	Long Lake NY
+Shamrock Motel Hot Springs	h	1	Hot Springs AR
+Shamrock Motor Cars	o	1	West Allis WI
+Shamrock Motor Co	o	1	New London CT
+Shamrock Motors Inc	o	1	Linden NJ
+Shamrock Music Shoppe	o	1	Purcellville VA
+Shamrock Nutrition	d	1	Graham NC
+Shamrock Nutrition Herbalife	d	1	Dublin GA
+Shamrock Office Solutions Inc	o	1	Dublin CA
+Shamrock Office Supply	o	1	Lafayette LA
+Shamrock of Sunrise	h	1	Sunrise FL
+Shamrock onda oil company	f	1	Roswell NM
+Shamrock Paints	o	1	Staten Island NY
+Shamrock Park	h	1	Berrien Springs MI
+Shamrock Patch Gift Shop	o	1	Clare MI
+Shamrock Pet Lodge	o	1	Charleston WV
+Shamrock Pet Services, LLC	o	1	Wickenburg AZ
+Shamrock Pharmacy	p	1	Lake Placid FL
+Shamrock Pines Campground	h	1	Franklinville NY
+Shamrock Pizza	d	1	Superior WI
+Shamrock Plaza Liquors	o	1	St Paul MN
+Shamrock Power Systems	o	1	Salt Lake City UT
+Shamrock Prosthetics, Inc	o	1	Atlanta GA
+The Shamrock Pub Co	d	1	Williston VT
+The Shamrock Pub Company	d	1	Williston VT
+Shamrock Pub Deli	d	1	Caliente NV
+Shamrock Public Safety Supply	o	1	San Antonio TX
+Shamrock Pub N' Eatery	d	1	Lake Tomahawk WI
+Shamrock Ranch	g	1	Albany GA
+Shamrock Restaurant	d	1	Williamston NC
+The Shamrock Restaurant & Bar	d	1	Huntington NY
+Shamrock Restaurants Inc	d	1	Roseville CA
+Shamrock Restaurants, Llc	d	1	Kingsport TN
+Shamrock Rose and Thistle - The Tea Room	d	1	Mobile AL
+Shamrock Safes Gun Shop	o	1	Litchfield MN
+Shamrock Sailing Adventures	v	1	Wilmington NC
+Shamrock's Ale House	d	1	Tampa FL
+Shamrock Sales	o	1	Denver CO
+Shamrock Salon	o	1	Crystal Lake IL
+Shamrock Saloon	d	1	Wheatland WY
+Shamrock Saloon I Llc	d	1	Spring Lake NJ
+Shamrock Salvage	o	1	Paradise Twp MI
+Shamrocks And Edelweiss Corp	d	1	Watertown SD
+Shamrock's Bar and Gaming	d	1	Midlothian IL
+Shamrocks Bar & Casino	d	1	Havre MT
+Shamrocks Bar & Grill	d	1	Merrick NY
+Shamrock's Buzzy Bee	g	1	Four Oaks NC
+Shamrocks Chino Hills	e	1	Chino Hills CA
+The Shamrock School of Irish Dance	o	1	Plainville CT
+Shamrocks Cocktail Bar	d	1	Riddle OR
+Shamrock's Discount Janitor Supply	o	1	Albuquerque NM
+Shamrock Seed Company, Inc	o	1	Salinas CA
+Shamrock's Grille & Pub	d	1	Corona CA
+Shamrock's Grill & Pub	d	1	Chino Hills CA
+Shamrock Shack	d	1	Clay NY
+Shamrock Shapes	o	1	Huntington Beach CA
+Shamrock Shears	o	1	Clarksville TN
+Shamrock Shoe Repair	o	1	Phoenix AZ
+The Shamrock Shop	o	1	Toledo OH
+Shamrock’s House Ice Cream	d	1	Greensburg IN
+Shamrock Show	e	1	Denver CO
+Shamrock Shutters and Blinds	o	1	Mesa AZ
+Shamrock's Irish Pub & Grill	d	1	Lawton OK
+Shamrock Skills	e	1	Findlay OH
+Shamrock's Nursery & Landscaping	o	1	Tallahassee FL
+Shamrock Soil Products	o	1	Allen TX
+Shamrock Specialties Inc	f	1	Palestine TX
+Shamrock Specialty Rx	p	1	Elburn IL
+Shamrock Sports Lounge & Liquor	d	1	Fort Myers FL
+Shamrock Springs Ranch	o	1	Colbert WA
+Shamrocks Pub	d	1	Houston TX
+Shamrocks Pub n Grill	d	1	St Peters MO
+Shamrock's Subs	d	1	Kansas City MO
+Shamrock Stadium	e	1	Barnesville OH
+Shamrock's Tavern	d	1	Flint MI
+Shamrock st. Louis Street west plains mo	f	1	West Plains MO
+Shamrock Strength and Fitness	o	1	Benton KY
+Shamrock Style Center	o	1	Anderson SC
+Shamrock Subs	d	1	McHenry IL
+Shamrock Subs and Smoothies	d	1	McHenry IL
+Shamrock Supply Co., Carson	o	1	Carson CA
+Shamrock Surfaces	o	1	Fort Wayne IN
+Shamrock Tacos	d	1	Wimberley TX
+Shamrock Taxi	t	1	Columbus OH
+Shamrock Tbc	d	1	Markham IL
+Shamrock the Block 2010	d	1	Richmond VA
+Sham-rock The Block with Celtic Cross	e	1	Lake George NY
+Shamrock Therapeutics Massage	o	1	Plano TX
+Shamrock Thistle & Crown Bed & Breakfast	h	1	Weirsdale FL
+Shamrock Timber Products	o	1	St Joseph MO
+Shamrock Tire	o	1	Laurinburg NC
+Shamrock Tire And Wheel	o	1	Centralia IL
+Shamrock Tire & Auto	o	1	Waynesboro VA
+Shamrock Tire Service	o	1	Porter TX
+Shamrock Tobacco & Vape	o	1	Charlotte NC
+Shamrock Towing Inc	o	1	Westerville OH
+Shamrock Trading	o	1	Santa Rosa CA
+Shamrock Trading Bend	o	1	Bend OR
+Shamrock Transportation Services	o	1	Blounts Creek NC
+Shamrock Travel	v	1	Rochester MI
+Shamrock Tropical Sno	d	1	Barnesville OH
+Shamrock Truck Care	o	1	Jacksonville FL
+Shamrock Truck Sales and Fleet Services	o	1	South Bend IN
+Shamrock Truck & Trailer Service	o	1	Charles City IA
+Shamrock Tube and Hose	o	1	Cleburne TX
+Shamrock Utility Trailers Inc	o	1	New Stanton PA
+Shamrock Vending Services	o	1	Riddle OR
+Shamrock Veterinary Clinic	o	1	ONeill NE
+Shamrock Video Gaming	d	1	Loves Park IL
+Shamrock Village	o	1	Dublin CA
+Shamrock Village Inn	h	1	Dalton MA
+Shamrock Village RV Park	h	1	Eugene OR
+Shamrock Vineyard	d	1	Waldo OH
+Shamrock Vitamin	g	1	Dublin OH
+Shamrock Wellness	o	1	Carmel IN
+Shamrock Whiskey & Cigar Bar, LLC	d	1	Rockwood PA
+Shamrock Wholesale Florist	o	1	Memphis TN
+Shamrock Wine and Liquor	o	1	Lloyd NY
+Shamrock Wines & Liquors	o	1	Bronx NY
+Shamrock Wine & Spirits LLC	o	1	Fort Edward NY
+Shamrock Wood Industries	o	1	Horn Lake MS
+Shamrock Woods Lodge	h	1	Farmington Twp PA
+Shamrock World Dance & Movement Center	o	1	Rolla MO
+Shamrock Yoga Studio and Personal Training	o	1	Hopedale MA
+Shamron Mills	o	1	New York NY
+Shamros Tire and Auto Services	o	1	Fleischmanns NY
+Shamroukh & Sons #200 Inc	g	1	Downey CA
+Shamroukh Sons, Inc	g	1	Canoga Park CA
+Shamrox	d	1	West Allis WI
+Shamrys Hair & Nails	o	1	Socorro NM
+Shamsaldeen Food Market	g	1	Brooklyn NY
+Shams Al Yemen Restaurant	d	1	Albany NY
+Shamsan Plus	f	1	Houma LA
+Shams Auto Fix	o	1	Alexandria VA
+Shams Beauty Studio	o	1	Mishawaka IN
+Shams Cafe	d	1	Los Angeles CA
+Shams' Coffee Cart on NE Bway and Houston	d	1	New York NY
+Shamse Liquor & Grocery	g	1	Santa Clara CA
+Shams Food Box	d	1	Cleveland OH
+Shams Gyro	d	1	Portland OR
+Sham's Halal Food	d	1	Jamaica NY
+Shams Halal Market	g	1	Indianapolis IN
+Shamshiri Grill	d	1	Los Angeles CA
+Shamshiri Persian Grill Glendale	d	1	Glendale CA
+Shamshiri Persian Restaurant	d	1	Atlanta GA
+Shamshiri Restaurant	d	1	Los Angeles CA
+Shamshiry Xpress Inc	d	1	Vienna VA
+Shams Hot Chicken	d	1	Kingston PA
+Shamsi Beauty & Hair Salon	o	1	San Diego CA
+Shamsie's Crawfish	d	1	Texarkana TX
+Shams International	o	1	Sacramento CA
+Shamsi Salon	o	1	Greenwood Village CO
+Shams Island Restaurant	d	1	West Palm Beach FL
+Shamsi’s Simply Greek	d	1	Richmond TX
+Sham Skin Care and Spa	o	1	Bethlehem PA
+Shams Market and Restaurant	d	1	Sacramento CA
+Shamso Sushi	d	1	Rome NY
+Shamso Sushi Canastota	d	1	Canastota NY
+Shamso Sushi New Hartford NY	d	1	New Hartford NY
+Shamso Sushi Oneida	d	1	Oneida NY
+Sham Soup	d	1	Cambria Heights NY
+Shams Skyn + Esthetics	o	1	Hinesville GA
+Sham Sweets	d	1	Sacramento CA
+Sham's West Indian Market	g	1	Orlando FL
+Sham the Car Man	o	1	Fairfield OH
+Sham Tseng BBQ	d	1	Monterey Park CA
+Sham Tseng BBQ Shop	d	1	Alhambra CA
+Shamu	e	1	Los Angeles CA
+Shamuels Sports Wear	o	1	Los Angeles CA
+Shamuel Window Treatments	o	1	Harrison NY
+Shamu Express	e	1	San Antonio TX
+Shamu Rocks	e	1	Orlando FL
+Shamus & Co	o	1	Nashville TN
+Shamu's Emporium	o	1	Orlando FL
+Shamu's Happy Harbor	e	1	Orlando FL
+Shamus Johnson Mobile Lawn	o	1	Ocala FL
+Shamus Johnson's Mobile Lawn Mower Repair	o	1	Ocala FL
+Shamus O'leary's Tropical Fruit Trees	o	1	Phoenix AZ
+Shamus O'Tooles Roadhouse Saloon	d	1	Breckenridge CO
+Shamus Restaurant	d	1	Lockport NY
+Shamuss Cinemas	e	1	Yadkinville NC
+Shamu's Smokehouse	d	1	San Antonio TX
+Shamus T Bones	d	1	Eureka CA
+Shamu Theater	e	1	San Antonio TX
+Shamu Theater, Seaworld	e	1	Orlando FL
+Sha Muu Sushi & Burmese Asian Fusion	d	1	Salt Lake City UT
+Sham-wari Cafe	d	1	Plymouth MA
+Shamyat Restaurant Inc	d	1	El Cajon CA
+Sha’Myc	e	1	Spartanburg SC
+Shamy Market & Bakery	d	1	Mesa AZ
+Shamy's Country Cottage Retirement	h	1	Edison NJ
+Shamys Mart	o	1	Lawton OK
+Shamy Smoothies, Llc Dba Smoothie King	d	1	Flemington NJ
+Shamy'z Teez	o	1	Chicago IL
+The Shaman Mechanic	o	1	
+Sham Shawarma	d	1	

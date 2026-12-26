@@ -1,0 +1,575 @@
+The White House	d	11	Sigourney IA;Lancaster CA;Houston TX
+The White House	h	5	Albany OR;Westmoreland TN;St Louis MO
+White Horse Tavern	d	17	New York NY;Waxahachie TX;Arlington WA
+White Horse	d	10	Molalla OR;San Francisco CA;Rock Hill SC
+White House Inn	h	10	Wilmington VT;Paragould AR;Nauvoo IL
+White House Salon	o	11	Murphysboro IL;Springtown TX;Iowa City IA
+White Horse Auto Wash	o	10	Alexandria VA;Mt Pleasant SC;Woodbridge VA
+White House Restaurant	d	10	Wickes AR;Logansport IN;Troy TN
+White Horse Inn	d	7	Champaign IL;Oakland CA;Gap PA
+White House Chicken	d	9	Akron OH;Twinsburg OH;Stow OH
+The White Horse Pub	d	5	Oaklyn NJ;Sarasota FL;Eastsound WA
+White House of Music	o	5	Watertown WI;Brookfield WI;Waukesha WI
+White Hall	h	3	Kingston RI;Camden ME;Laramie WY
+White Hall	e	1	Palm Beach FL
+Whitehead Motors	o	4	Truth or Consequences NM;Petersburg IN;Trenton NJ
+White Horse Saloon	d	4	Ridgway CO;Fitzgerald GA;Grove City OH
+White House Cafe	d	4	Yakima WA;Devils Lake ND;Camden AR
+Whitehouse Motel	h	4	Stockton CA;White House Station NJ;Whitehouse NJ
+White Hut	d	4	Pasadena CA;Amherst MA;Holyoke MA
+The White Hart	d	2	Lynchburg VA;Lake Forest IL
+The White Hart	h	1	Salisbury CT
+White Horse Bar	d	3	Oakland CA;Idaho Falls ID;Denver CO
+White Horse Bar & Grill	d	3	Beaumont TX;Johnson NE;Tukwila WA
+White Horse Cafe	d	3	Elgin OR;Woodland Hills CA;Rockville IN
+White Horse Lounge	d	3	Del Rio TX;Pasadena CA;Southgate MI
+White Horse Vapor	o	3	North Providence RI;Arlington TX;Cranston RI
+White House Florist	o	3	White House TN;Lexington SC;Bellflower CA
+The White House Hotel	h	3	Belmar NJ;Biloxi MS;Hermann MO
+White House Pilates	o	3	Marina del Rey CA;Redondo Beach CA;Torrance CA
+White House Tavern	d	3	Aspen CO;Du Bois IL;Ravenna OH
+Whitehall Antiques	o	2	Navasota TX;Chapel Hill NC
+Whitehall Farmers Market	g	2	Whitehall MT;Brooklyn NY
+Whitehall Hotel	h	2	Chicago IL;Washington DC
+Whitehall Lane Winery	d	2	St Helena CA;Oakland CA
+Whitehall Mall	o	2	Jena LA;Whitehall PA
+Whitehall Pharmacy	p	2	Whitehall PA;Fairmont WV
+White Hall Spirits	o	2	White Hall WV;Fairmont WV
+Whitehall Store	o	2	Whitehall PA;Navasota TX
+White Hall Tavern	e	1	Harpers Ferry WV
+White Hall Tavern	d	1	Atlanta GA
+Whitehead Auto	o	2	Alcoa TN;Truth Or Consequences NM
+Whitehead's Barber Shop	o	2	Waukegan IL;Flowery Branch GA
+White Hen	o	1	Worcester MA
+White Hen	g	1	West Roxbury MA
+White Heron Cellars	d	2	Seattle WA;Quincy WA
+White Hill Pottery	o	2	Stuarts Draft VA;Baltimore MD
+White Horse Auto	o	2	Hammonton NJ;Warrenton VA
+Whitehorse Brewing	d	2	Berlin PA;Washington PA
+White Horse Lodge	h	2	Waitsfield VT;Fredericksburg TX
+White Horse RV Center	o	2	Galloway Twp NJ;Williamstown NJ
+White Horse Wine and Spirits	o	2	Augusta GA;Absecon NJ
+White Horse Winery	d	2	Wilmington DE;Winslow Twp NJ
+White Hot Dragons	o	2	Tacoma WA;Pinellas Park FL
+Whitehouse Animal Hospital	o	2	Whitehouse OH;White House TN
+The White House Bar	d	2	Fishkill NY;Goodman WI
+White House Barber Shop	o	2	Waxahachie TX;Sapulpa OK
+White House Bar & Grill	d	2	Centreville IL;Omaha NE
+White House Beauty Salon	o	2	Peoria AZ;Los Angeles CA
+White House Bride	o	2	Whitehouse Station NJ;Readington Twp NJ
+White House Farmers Market	g	2	White House TN;Whitehouse TX
+Whitehouse Garage	o	1	Whitehouse TX
+Whitehouse Garage	t	1	San Francisco CA
+White House Gardens	o	2	Denver NC;Cornelius NC
+White House General Store	o	1	Glenville NC
+White House General Store	d	1	Whitehouse Station NJ
+White House Gifts	o	2	Washington DC;Wiggins MS
+White House Hair Salon	o	2	Glasgow KY;Jefferson GA
+The White House Interiors	o	2	Birmingham AL;Hoover AL
+Whitehouse Meat Market	g	1	Odessa TX
+Whitehouse Meat Market	d	1	Odessa TX
+White House Pharmacy	p	2	White House TN;Whitehouse TX
+White House Pilates Redondo Beach	o	2	Redondo Beach CA;Manhattan Beach CA
+White House Subs	d	2	Atlantic City NJ;Dallas TX
+Whitehouse Veterinary Hospital	o	2	Whitehouse TX;Whitehouse Station NJ
+White Hall Animal Clinic	o	1	Fairmont WV
+Whitehall Animal Country Club	o	1	Bloomington IN
+Whitehall Animal Hospital Inc	o	1	Columbus OH
+Whitehall Apartments	h	1	Haverford PA
+Whitehall Athletic Club	o	1	Whitehall NY
+White Hall at Northeastern	h	1	Boston MA
+Whitehall Automotive LLC	o	1	Whitehall MT
+Whitehall Auto Sales	o	1	Hopkinton MA
+Whitehall Auto Sales LLC	o	1	Whitehall PA
+Whitehall Barber Shop	o	1	Columbus OH
+Whitehall Body Shop & Auto	o	1	Whitehall MT
+Whitehall Cafe	d	1	Navasota TX
+Whitehall Camp & Conference Center	h	1	Emlenton PA
+Whitehall Car Wash	o	1	Whitehall MI
+Whitehall Center	g	1	Whitehall PA
+White Hall City Hall	e	1	White Hall AR
+Whitehall Co	o	1	Middletown NY
+Whitehall Coffee Co	d	1	Whitehall MT
+Whitehall Coin & Jewelry	o	1	Whitehall PA
+Whitehall Commons	t	1	Charlotte NC
+White Hall Community Center	o	1	White Hall AR
+Whitehall Cooperative	h	1	Austin TX
+Whitehall Cottages	h	1	Whitehall MI
+Whitehall Country Store	o	1	Whitehall MT
+Whitehall Crispy Greens Inc	d	1	Whitehall PA
+Whitehall Crossing Store	o	1	Bloomington IN
+Whitehall Custom Carwash	o	1	Whitehall OH
+Whitehall Deli & Grocery	g	1	Whitehall PA
+Whitehall Diner	d	1	Whitehall Township PA
+White Hall Driving Range	o	1	Fairmont WV
+Whitehall Drug	p	1	Whitehall MT
+Whitehall Eats	d	1	Charlotte NC
+Whitehall Express Mart	o	1	Anderson SC
+White Hall Farmers & Artisans Market	g	1	White Hall WV
+Whitehall Farms LLC	g	1	Fairfax VA
+Whitehall Farm & Vineyard	d	1	Scottsville VA
+White Hall Fitness Center	o	1	White Hall AR
+Whitehall Fitness Kickboxing Studio - MacArthur Towne Center	o	1	Whitehall PA
+Whitehall Fit Spot	d	1	Whitehall OH
+Whitehall Food Bank Inc	g	1	Whitehall WI
+White Hall Food Express	f	1	White Hall AR
+Whitehall Food Mart	f	1	Atlanta GA
+White Hall Fresh Market	g	1	Pine Bluff AR
+Whitehall Furniture	o	1	Owensboro KY
+Whitehall Golf and Pub	o	1	Whitehall WI
+White Hall Groceries	o	1	Navasota TX
+Whitehall Grocery and Catering	g	1	Maurepas LA
+Whitehall Grocery & Bait Shop	o	1	Trenton TN
+Whitehall Hair Salon	o	1	Whitehall PA
+Whitehall Hotel Llc	h	1	Charlotte NC
+Whitehall House of Pizza	d	1	Whitehall NY
+The Whitehall Houston	h	1	Houston TX
+Whitehall Icehouse & Cafe	d	1	Navasota TX
+Whitehall Inn	h	1	Camden ME
+Whitehall Lodge 1491	h	1	Whitehall NY
+White Hall Manor Bed & Breakfast	h	1	Greencastle PA
+Whitehall Mansion inn	h	1	Stonington CT
+Whitehall Market	d	1	Baltimore MD
+Whitehall Meats Llc	d	1	Whitehall PA
+Whitehall Medical Supply	o	1	Princeton IL
+Whitehall Moose Lodge 1245	d	1	Groveport OH
+White Hall Motorsports	o	1	White Hall AR
+Whitehall, MT	g	1	Whitehall MT
+White Hall Museum	e	1	White Hall AR
+Whitehall Museum House	e	1	Middletown RI
+White Hall Nails Salon	o	1	White Hall AR
+Whitehall Nutrition Lounge	d	1	Whitehall OH
+Whitehall, NY	t	1	Whitehall NY
+Whitehall PA MacArthur Road	t	1	Whitehall PA
+Whitehall Parc Apartment Homes	h	1	Charlotte NC
+Whitehall Pet Practice	o	1	Whitehall MI
+White Hall Pharmacy, FGH	p	1	Fairmont WV
+Whitehall Place Apartments	h	1	Pittsburgh PA
+White Hall Plantation Stable	e	1	Yemassee SC
+Whitehall Plaza	o	1	Whitehall PA
+Whitehall Produce	g	1	Anderson SC
+Whitehall Products	o	1	Montague MI
+Whitehall Public Theater	e	1	Whitehall NY
+Whitehall Recreation Center	o	1	Whitehall NY
+Whitehall Red Panda	d	1	Whitehall NY
+White Hall Restaurant	d	1	Williamsburg VA
+Whitehall Seafood Inc	d	1	White Hall AR
+Whitehall Shopping Center	o	1	Bowie MD
+Whitehall Skateaway	e	1	Whitehall PA
+White Hall Smoke Shop	o	1	Fairmont WV
+Whitehall Soul Food	d	1	Jackson TN
+Whitehall Square	o	1	Whitehall PA
+Whitehall Square Apartments	h	1	Suitland MD
+White Hall State Historic Site	e	1	Richmond KY
+White Hall State Shrine	o	1	Richmond KY
+Whitehall station	t	1	Whitehall NY
+Whitehall Store and Mercantile	d	1	Belleville PA
+Whitehall Subdivision	h	1	Columbia SC
+Whitehall Towing and Recovery	o	1	Whitehall MT
+Whitehall Triple Spot	d	1	Hayneville AL
+Whitehall Truck & Trailer Repair	o	1	Whitehall MT
+Whitehall Turf Equipment	o	1	Whitehall PA
+White Hall Veterinary Clinic	o	1	White Hall AR
+Whitehall Veterinary Services Inc	o	1	Whitehall WI
+White Hall Vineyards	d	1	Crozet VA
+White Hall Wood Shoppe	o	1	Littlestown PA
+White Hardware	o	1	Laurelville OH
+The White Hare	o	1	Cottleville MO
+The White Hare Home and Holiday	o	1	Provincetown MA
+The White Hare llc	o	1	Gainesville VA
+White Harte Public House	d	1	Woodland Hills CA
+White H.A.R.T. Massage	o	1	Herndon VA
+White Hart Pub	d	1	Lake Forest IL
+The White Hart Salon	o	1	New York NY
+White Hart Tavern	d	1	Annapolis MD
+White Harvest Farms	g	1	Jacksonville FL
+White Harvest Living	o	1	Highlands NC
+White Harvest Seed Company	o	1	Hartville MO
+White Hat Auto	o	1	Eastman GA
+White Hat Collision Repair	o	1	Horseheads NY
+White Hat Holsters	o	1	Arlington TX
+White Haven	h	1	Dent MN
+White Haven Auto Mart	o	1	Memphis TN
+Whitehaven B&B	h	1	Minocqua WI
+Whitehaven Campground	h	1	Jamestown PA
+White Haven Campsite	h	1	White Haven PA
+Whitehaven Car Care Center	o	1	Memphis TN
+White Haven Celebration Complex	d	1	Memphis TN
+Whitehaven Discount Market	o	1	Memphis TN
+White Haven Family Diner	d	1	White Haven PA
+White Haven Farm	o	1	Mendon MA
+Whitehaven Farm at Oak Ridge	e	1	Kernersville NC
+Whitehaven food mart	o	1	Memphis TN
+White Haven Golf Inc	e	1	Lexington KY
+Whitehaven Hotel	h	1	Quantico MD
+Whitehaven Liquors	o	1	Memphis TN
+Whitehaven Liquor Store	o	1	Grenada MS
+White Haven Market	g	1	White Haven PA
+White Haven Market, Inc	g	1	Hazle Township PA
+White Haven Motor Lodge	h	1	Overland Park KS
+Whitehaven Plaza	o	1	Memphis TN
+White Haven Salon	o	1	Fargo ND
+Whitehaven’s Finest Restaurant	d	1	Memphis TN
+Whitehaven Studio	o	1	Arlington TX
+Whitehaven Vet Center	o	1	Davenport IA
+White Haven Veterinary Hospital	o	1	White Haven PA
+Whitehaven Yoga Retreat	o	1	Amity AR
+Whitehawk Advisory	o	1	West Lake Hills TX
+Whitehawk Arms	o	1	Clark SD
+White Hawk Cafe	d	1	Penn Hills PA
+White Hawk Center	o	1	Rogers AR
+White Hawk Golf Club	o	1	Bixby OK
+Whitehawk Golf Course	o	1	Plumas CA
+White Hawk Llc	d	1	Sartell MN
+White Hawk Lounge	d	1	Modesto CA
+Whitehawk Ranch Golf Club	o	1	Clio CA
+White Hawk Vineyard and Ranch	d	1	Santa Maria CA
+Whitehead Auto Sales	o	1	Alcoa TN
+Whitehead Body Shop Stge Lot	o	1	Houston TX
+Whitehead Chevrolet	o	1	Truth Or Consequences NM
+Whitehead Cutlery	o	1	Butte MT
+Whitehead Enterprises, Llc	h	1	Gwynn Oak MD
+Whitehead Family Meat Market	g	1	Allen OK
+Whitehead Industrial Hardware	o	1	Valdosta GA
+Whitehead Lodge	e	1	Charlotte NC
+Whitehead Memorial Museum	e	1	Del Rio TX
+Whitehead-muzzall Post 7392 Veterans Of Foreign Wars	d	1	Oak Harbor WA
+Whitehead Oil Company	f	1	Lincoln NE
+Whitehead Performance	o	1	Griffin GA
+Whitehead's Auto Repair	o	1	Virginia Beach VA
+Whitehead's Florist and Gifts	o	1	Rockmart GA
+Whitehead's Genoa Grocery	o	1	Texarkana AR
+Whitehead's Restaurant	d	1	Houghton Lake MI
+Whitehead Truck Service	o	1	Rolla MO
+Whitehead Wholesale Electric Inc	o	1	Ogden UT
+White Hearing Care	o	1	Conroe TX
+Whiteheart and Sons Automotive Service Center	o	1	Winston-Salem NC
+White heart pharmacy	p	1	Houston TX
+White Heart Studio	e	1	Harrisburg IL
+White Heat Boutique	o	1	Decatur TX
+White Heat Yoga	o	1	Los Angeles CA
+White Heaven Nail Spa	o	1	Castro Valley CA
+White Hen Pantry	d	1	Lawrence MA
+White Hen Pantry Offices	o	1	Oak Brook IL
+White Heron	d	1	Portsmouth NH
+White Heron Golf Club	o	1	Davenport FL
+White Heron Grill	d	1	Stone Harbor NJ
+The White Heron Lodge	h	1	Cannon Beach OR
+The White Heron - Port St. Joe	h	1	Port St Joe FL
+White Heron Tea and Coffee	d	1	Portsmouth NH
+The White Heron Tea and Gifts	d	1	New Port Richey FL
+White Heron Theatre Company	e	1	Nantucket MA
+White Hill Cafe	d	1	Camp Hill PA
+White Hill Catering & BBQ	d	1	Stuarts Draft VA
+White Hill Cheese Co Llc	g	1	Shullsburg WI
+White Hill Farms Strawberries & Produce	g	1	Cameron NC
+White Hill Manor	h	1	Warsaw IN
+White Hill Mansion	e	1	Fieldsboro NJ
+White Hill Market	g	1	Hartford CT
+White Hill Restoration	o	1	New York NY
+White Hills Coffee and Deli	d	1	Shelton CT
+White Hills Coffee & Deli LLC	d	1	Shelton CT
+White Hills Distillery	d	1	Shelton CT
+Whitehills Estates	h	1	East Lansing MI
+Whitehill's Garage	o	1	Titusville PA
+White Hills Iga Shelton Ct	g	1	Shelton CT
+White Hills Mining Co	d	1	White Hills AZ
+White Hills Ranchettes Greenhouse Farms	d	1	White Hills AZ
+White Hills Smoke Eaters	d	1	Shelton CT
+White Hills the Market	g	1	Shelton CT
+White Hills Vineyard Rancho San Antonio	d	1	Santa Maria CA
+White Hills Wine & Spirits	o	1	Shelton CT
+White Hole Resort	h	1	Flippin AR
+White Home Collections	o	1	Wilton NH
+White Honeymoons & Vacations, Llc	v	1	Westminster CO
+Whitehope Burger	d	1	Buffalo NY
+White Horizon	g	1	Clackamas OR
+Whitehorn Cove Marina Lounge	d	1	Wagoner OK
+White Horse Antiques	o	1	Paradise PA
+Whitehorse Antique Shop	o	1	Petersburg IN
+White Horse Auto Auction Inc	o	1	Greenville SC
+White horse Auto Mart	o	1	Travelers Rest SC
+White Horse Auto Repair	o	1	Egg Harbor City NJ
+WhiteHorse Auto Sales & Service Inc	o	1	Avon NY
+Whitehorse Auto Services	o	1	Phoenixville PA
+White Horse Bar and Grill	d	1	Green Spring WV
+White Horse Black Mountain	e	1	Black Mountain NC
+White Horse Cafe -Ellensburg	d	1	Ellensburg WA
+White Horse Car Wash and Pet Wash	o	1	Voorhees NJ
+White Horse Christian Retreat	h	1	Sandy Hook MS
+White Horse Christian Retreat Camp	h	1	Foxworth MS
+Whitehorse Clipper	o	1	Plymouth MA
+White Horse Coffee & Creamery	d	1	Jenkintown PA
+White Horse Coffee Shop	d	1	Raymond MS
+White Horse Coffee & Tea Co	d	1	Sutherlin OR
+Whitehorse Country Store	d	1	Grants Pass OR
+Whitehorse County Park	h	1	Grants Pass OR
+White Horse CrossFit	o	1	Conroe TX
+White Horse Custom Hm & Design	o	1	Meridian TX
+White Horse Diner	d	1	Thomasville PA
+White Horse Dry Goods	o	1	Gap PA
+White Horse Electronic Cigarettes	o	1	North Providence RI
+White Horse Enterprises	o	1	Butler IN
+White Horse Esthetics	o	1	Manhattan MT
+White Horse Fashion Cuisine	d	1	Wellington FL
+White Horse Fitness	o	1	Mantachie MS
+White Horse Flea Market	o	1	Greenville SC
+White Horse Garden City	d	1	Greeley CO
+White Horse General Store	d	1	Plymouth MA
+Whitehorse Getty	f	1	Hamilton NJ
+White Horse Golf Club	o	1	Kingston WA
+White Horse Guest House	h	1	Rocheport MO
+Whitehorse Inn Cocktail Lounge	d	1	Los Angeles CA
+White Horse Kitchen	d	1	Lexington VA
+White Horse Kitchens	o	1	Danvers MA
+White Horse Lake	h	1	Williams AZ
+White Horse Lawn and Tree	o	1	Plymouth MA
+White Horse liquor	o	1	Fort Worth TX
+White Horse Liquors	o	1	Greenville SC
+White Horse Liquors and Krispy Krunchy Chicken	o	1	Oakland CA
+White Horse Luncheonette	d	1	Gap PA
+White Horse Machine	o	1	Salisbury Twp PA
+The White Horse Mall LLC	o	1	Beebe AR
+White Horse Market Cafe & Creamery	d	1	Raymond MS
+White Horse Mercantile	o	1	Arlington WA
+White Horse Mill	o	1	Gap PA
+White Horse Motel	h	1	Lake Worth Beach FL
+White Horse Motors	o	1	Warrenton VA
+Whitehorse Mountain Amphitheater	e	1	Arlington WA
+White Horse Museum	e	1	Stuart NE
+White Horse Party Shop	d	1	Greenville SC
+White Horse Pharmacy	p	1	Stratford NJ
+White Horse Plaza	o	1	Greenville SC
+White Horse Pubs	d	1	Eastsound WA
+White Horse Ranch and Camping	h	1	Flatonia TX
+Whitehorse Ranch & Feed	o	1	Brownsville CA
+White Horse Rapid Lube	o	1	Lindenwold NJ
+White Horse Redlands	o	1	Redlands CA
+White Horse Restaurant	d	1	Rock Hill SC
+The White Horse Restaurant and Bar	d	1	St Cloud MN
+Whitehorse RV Village	h	1	Grants Pass OR
+White Horse Salon	o	1	Grand Forks ND
+White Horse Spirits	o	1	North Babylon NY
+White Horse Spirits & Kitchen	d	1	Salt Lake City UT
+White Horse Sports Bar and Grille	d	1	Orlando FL
+Whitehorse Steakhouse & Oak Meadow Rank Wedding Venue	d	1	Valley View TX
+Whitehorse Tack	o	1	Paso Robles CA
+White Horse Tactical	o	1	Bakersfield CA
+White Horse Tavern & Restaurant	d	1	San Francisco CA
+White Horse Tavern & Wine Bar	d	1	Frazer PA
+White Horse Tea House	d	1	Cudahy WI
+White Horse Trading	o	1	Williams AZ
+Whitehorse Trading Company	d	1	Lynnville TN
+White Horse Trading Post	o	1	Versailles MO
+White Horse Treasures	o	1	Salem NJ
+White Horse Tree Care LLC	o	1	Somerdale NJ
+Whitehorse Truck & Trailer Service & Sales	o	1	Northbridge MA
+WhiteHorse Tuning and Dyno	o	1	Terrell TX
+White Horse Vapor Columbus	o	1	Columbus OH
+White Horse Vapor Denver	o	1	Littleton CO
+White Horse Vapor Redlands California	o	1	Redlands CA
+The White Horse Wood Fired Grill	d	1	Cottonwood AZ
+The WhiteHorse Woolgatherer	o	1	Rocheport MO
+White Horse Yoga And Fitness	o	1	Carbondale CO
+WHITE & HOT Halal Food Truck	d	1	New York NY
+White House 220 Cupcakery	d	1	Alta IA
+Whitehouse #61	g	1	Whitehouse TX
+White House and Coffee Co	d	1	Somerville TN
+White House Antique, Boutique & More	o	1	Carlsbad NM
+White House Antiques	o	1	Mobile AL
+The White House Antiques & Collectibles	o	1	Holland Patent NY
+White House Arcade	e	1	Charlotte NC
+White House Artistry Llc	o	1	Fairfield AL
+The White House at Badin	e	1	New London NC
+The White House at BBC	d	1	Springfield MO
+White House Atelier	o	1	Fort Lauderdale FL
+White House At No 1 Church St B & B	h	1	Belfast ME
+Whitehouse Auto	o	1	Whitehouse TX
+Whitehouse Automall	o	1	Whitehouse Station NJ
+Whitehouse Auto Service	o	1	Whitehouse NJ
+Whitehouse Baking Co	d	1	Whitehouse TX
+White house bar and grille	d	1	Monroeville OH
+White House Barber And Beauty	o	1	Killeen TX
+Whitehouse Barber and Style	o	1	Birmingham AL
+White House Barber and Styling Salon	o	1	Pottstown PA
+White House Bar & Restaurant	d	1	Newburg MD
+The White House Bay View	d	1	Milwaukee WI
+White House B&B	h	1	Bethel AK
+White House BBQ & Catering	d	1	San Bernardino CA
+White House Beauty & Barber	o	1	White Hall AR
+White House Beauty & Spa	o	1	Phoenix OR
+The White House Bed and Breakfast	h	1	Medford OR
+The White House Bed and Breakfast Inn	h	1	Genoa NV
+The White House Bed & Bourbon	d	1	Ashland City TN
+The White House Boutique	o	1	Frankenmuth MI
+White House Boutique & Custom Tees	o	1	Walhalla SC
+The White House - Breese	d	1	Breese IL
+Whitehouse Brothers	o	1	Blue Ash OH
+The White House by Anchor Valley	d	1	Phoenix OR
+White House Cafe & Saloon	d	1	Floresville TX
+White House Cafeteria	d	1	Bismarck ND
+White House Campground	h	1	Belvidere IL
+White House Candy Co	d	1	Corydon IN
+White House Card Shop	o	1	Spring Hill FL
+White House Car Wash	o	1	Whitehouse OH
+WhiteHouse Center	o	1	Lincolnton NC
+The White House, Charlotte, NC	h	1	Charlotte NC
+White House Chicken Systems	d	1	Barberton OH
+White House Chocolates Ltd	d	1	Middlefield OH
+Whitehouse Christmas Tree Farm	o	1	Whitehouse OH
+The White House Cigar & Bar Club	d	1	Lafayette LA
+White House Classics	o	1	Midlothian VA
+White House Club	d	1	Mcchesneytown-Loyalhanna PA
+The White House Co	o	1	Fargo ND
+White House Coffee	d	1	Lacombe LA
+The Whitehouse Community Center	o	1	Union Mills NC
+White House Compound	e	1	Williston VT
+White House Corner Store	o	1	Huddleston VA
+Whitehouse Creations	o	1	Bernie MO
+White House Custom Apparel & Graphics	o	1	St Petersburg FL
+White House Custom Colour	o	1	Eagan MN
+White House Dairy Freeze	d	1	Clarksville TN
+White House Dapper Barbershop	o	1	White House TN
+Whitehouse Design	o	1	Oceanside CA
+White House Designs	o	1	Seymour TN
+White House Designs for Life	o	1	Fairfield NJ
+White House Designs For Life Home - Hunter Douglas Gallery	o	1	Chester NJ
+White House Designs for Life-Hunter Douglas Design Gallery	o	1	Paramus NJ
+White House Designs for Life Living	o	1	Wayne NJ
+Whitehouse Diner	d	1	Forty Fort PA
+White House Dog Grooming	o	1	White House TN
+Whitehouse Donuts	d	1	Whitehouse TX
+White House Donut Shop	d	1	Westfield IN
+Whitehouse Drive-In	d	1	Marsing ID
+Whitehouse Drop Box # 11	o	1	Whitehouse OH
+Whitehouse Electrolysis	o	1	Houston TX
+White House Equipment Rental	o	1	White House TN
+White House Family Restaurant	d	1	Dixon IL
+White House Farm & Gardens	o	1	Lebanon OH
+Whitehouse Fashion Design	o	1	Chicago IL
+Whitehouse Fitness	o	1	Whitehouse TX
+Whitehouse Floors	o	1	Whitehouse Station NJ
+Whitehouse Florists	o	1	Santa Barbara CA
+White House Flowers	o	1	Midlothian VA
+White House Flowers + Experiences	o	1	Phoenix AZ
+Whitehouse Flowers & Gifts	o	1	Whitehouse TX
+Whitehouse Food Mart	f	1	Woodbury GA
+White House Fruit Farm	g	1	Canfield OH
+Whitehouse Fuel Inc	f	1	Whitehouse Station NJ
+White House Garage & Tire Center	o	1	White House TN
+White House Gear	o	1	Tampa FL
+White House Gifts & Antiques	o	1	Luray VA
+White House Gifts & Apparel	o	1	Sweetwater TN
+White House Gold & Diamond	o	1	White House TN
+The White House Grill	d	1	Post Falls ID
+White House Hair	o	1	Sheridan AR
+White House Hair Designs	o	1	Sheridan AR
+Whitehouse Hall	h	1	Albion MI
+White House Hamburgers	d	1	Palm Harbor FL
+White House High Football Field	e	1	White House TN
+White House Historical Associates	e	1	Glen Burnie MD
+White House Historical Association	e	1	Washington DC
+White House Home	o	1	Malverne NY
+White House Inn Dilley	h	1	Dilley TX
+White House Inn Genoa	h	1	Genoa NV
+White House Inn Museum	e	1	White House TN
+White House Inn on the Waterfront	h	1	Homer AK
+White House Kennel	o	1	Arnold MO
+Whitehouse Kennels	o	1	Lebanon NJ
+Whitehouse Latin Bar & Grill	d	1	Moore Haven FL
+White House Liquors	d	1	Bellflower CA
+Whitehouse Liquor & Wine	o	1	Rochester NY
+White House Lodge	h	1	Webster NY
+White House Lodging	h	1	Mohawk MI
+White House Lounge	d	1	Poplar Bluff MO
+White House Lumber	o	1	Waldoboro ME
+Whitehouse Mall	o	1	Whitehouse Station NJ
+The White House Market, Inc	d	1	Lititz PA
+Whitehouse Meals On Wheels	g	1	Whitehouse TX
+White House Motors	o	1	Portland OR
+Whitehouse Motors Inc	o	1	Whitehouse OH
+White House Mulch and More	o	1	White House TN
+White House Nail and Spa	o	1	Williams Bay WI
+White House Nail School	o	1	Cleveland OH
+White House Napa	h	1	Napa CA
+White House Nursery - retail outlet	o	1	Upperco MD
+White House Nutrition	g	1	White House TN
+The White House of Eldora B&B	h	1	Eldora IA
+White House of Hair	o	1	Grissom Air Force Base IN
+White House Of Speed	o	1	Fort Worth TX
+White House of the Confederacy	e	1	Richmond VA
+The White House on Freedom Way	h	1	Hubert NC
+The White House on Main Boutique	o	1	Romney WV
+White House On Park Avenue	h	1	Rensselaer IN
+The White House on the Hill	h	1	Burton TX
+The White House on the River	d	1	Jacksonville FL
+White House on the Rock	h	1	Edgerton WI
+The White House on the Square	o	1	Shrewsbury PA
+Whitehouse Opticians Llc	o	1	Dover NH
+Whitehouse Package Store	o	1	Ashford CT
+Whitehouse Parker	d	1	Brownfield TX
+Whitehouse Parks Legado, Llc	d	1	Odessa TX
+Whitehouse Party Store	o	1	Whitehouse OH
+White House Performance Parts	o	1	White House TN
+The White House Pet Hotel	o	1	Shreveport LA
+White House Pilates Hermosa Beach	o	1	Hermosa Beach CA
+White House Pilates Sarasota	o	1	Sarasota FL
+White House Pizza	d	1	Carbondale CO
+White House Pizza Joint	d	1	Marcus Hook PA
+White House Pizza & Pub	d	1	White House TN
+White House Pizzeria	d	1	Ocean City MD
+White House Press	o	1	Mt Carmel PA
+White House Recording Studios	e	1	Shelton CT
+White House Residence	h	1	Washington DC
+The White House Restaurant Llc	d	1	Milwaukee WI
+White House Room & Board	h	1	Flint MI
+White House Salon and Tanning	o	1	Central City NE
+White House Salon & Boutique	o	1	Central City NE
+White House Salon Boutiques	o	1	Scottsdale AZ
+The White House Salon & Spa	o	1	Dallas NC
+White House Saloon	d	1	Randsburg CA
+WhiteHouse SC Vintage Quilts, Chenille & Linens	o	1	Heath Springs SC
+White House Seafood	g	1	Woodbine GA
+Whitehouse Shady Hollow Farm	d	1	Whitehouse Station NJ
+White House Small Engine	o	1	White House TN
+White House Sports and Apparel	o	1	Aynor SC
+Whitehouse Steak & Deli	d	1	Scranton PA
+White House Steaks and Hoagies	d	1	Scranton PA
+White House Suites Plainfield	h	1	Plainfield IN
+White House Tajine	d	1	Bryn Mawr PA
+White House Tasting Ro	o	1	Sparks GA
+The White House Tavern & Grill	d	1	Iron Mountain MI
+White House Thai/American	d	1	Susanville CA
+White House Theater	e	1	Branson MO
+White House The Restaurant Clb	d	1	Shorter AL
+Whitehouse Thrift Shop	o	1	Littlerock CA
+White House Thrift Shoppe	o	1	White Plains NY
+Whitehouse Tire	o	1	Greenfield TN
+White House Tobacco and More	o	1	White House TN
+White House Turf & Outdoor Power	o	1	White House TN
+Whitehouse Valero	f	1	Whitehouse NJ
+White House Vapor	o	1	White House TN
+White House Visitor Center	e	1	Washington DC
+White House Walkabout	o	1	Omak WA
+White House Wedding Photography	o	1	Miami FL
+The White House Weddings	o	1	Drakes Branch VA
+The White House-West Coast	d	1	Stanwood WA
+Whitehouse Wildcat Athletic Complex	e	1	Whitehouse TX
+White House Winery and Biergarten	d	1	Hye TX
+The White House, Wrightsville PA	h	1	Wrightsville PA
+White-Huff Towing	o	1	Brooklyn MD
+White Hummingbird & Company	o	1	Bremen GA
+Whitehurst-Buffington House	e	1	Virginia Beach VA
+Whitehurst Co	o	1	Rochester NY
+Whitehurst Exhaust Shop	o	1	Tarboro NC
+Whitehurst Fish Market	d	1	Inglewood CA
+Whitehurst Hall	h	1	Norfolk VA
+Whitehurst performance and off-road	o	1	Westville FL
+White Hut Downtown	d	1	Springfield MA
+White Hut Kitchen	d	1	Longmeadow MA
+White Horse Lake Campground	h	1	
+White House Deli	d	1	
+White House Executive Gym	o	1	
+White House History Shop	o	1	
+Whitehouse Station	o	1	
+White House Trailhead and Campground	h	1	

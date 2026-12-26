@@ -1,0 +1,250 @@
+Studio 66	o	6	McLean TX;Orange Park FL;Archbold OH
+Studio 64	o	5	Brocton NY;Jasper AL;Islip NY
+Studio 6 Salon	o	6	Wesley Chapel FL;Hesperia CA;Batavia NY
+Studio 60	o	4	Kenosha WI;Calhoun GA;Lakeview Heights KY
+Studio 607	o	4	Homer NY;Bertrand NE;New Haven CT
+Studio 618	e	3	Los Angeles CA;East Saint Louis IL;East St Louis IL
+Studio 618	o	1	Herrin IL
+Studio 64 Salon	o	4	Savannah TN;Brevard NC;Bradenton FL
+Studio 601	o	3	Midland NC;Fairmont WV;Jersey Shore PA
+Studio 61 Hair Design	o	3	Grand Marais MN;Fairfax VA;Fort Madison IA
+Studio 62	o	3	Palatine IL;Ash Flat AR;Farmington AR
+Studio 636	o	3	O'Fallon MO;Saint Charles MO;Crystal City MO
+Studio 68	o	3	Murfreesboro TN;Onaway MI;Spring City TN
+Studio 603	o	2	Petersburg IN;Concord NH
+Studio 606	o	2	Richmond KY;Harlan KY
+Studio 61	o	2	Pensacola FL;Coral Gables FL
+Studio 613	o	2	Melbourne FL;North Richland Hills TX
+Studio 620	e	1	St Petersburg FL
+Studio 620	o	1	Burlington MA
+Studio 623	o	2	Watertown WI;Jasper AL
+Studio 624	o	2	Smyrna GA;Topping VA
+Studio 624 Salon	o	2	Corpus Christi TX;Houston TX
+Studio 65	o	2	Mansfield OH;Searchlight NV
+Studio 67	o	2	Abilene TX;Union Grove WI
+Studio 67 Salon	o	2	Benton AR;Lewiston ID
+Studio 6 Extended Stay	h	2	Lenexa KS;Houston TX
+Studio 6f	o	2	Vallejo CA;Valencia CA
+Studio 6 Fitness	o	2	Dallas TX;Plano TX
+Studio 6 Hair Design	o	2	Stratford CT;Vero Beach FL
+Studio 6 Hair Salon	o	2	Springfield IL;Ocean City MD
+Studio 6 Suites	h	2	Richland MS;Memphis TN
+Studio 600	o	1	Coeur D'Alene ID
+Studio 601 BarberShop	o	1	Biloxi MS
+Studio 601 Dance Academy	o	1	Hattiesburg MS
+Studio 601 Salon	o	1	Norfolk NE
+Studio 602	o	1	Fircrest WA
+Studio 602 Salon	o	1	Phoenix AZ
+Studio 603 Hair Salon	o	1	Ruskin FL
+Studio 604 Salon	o	1	Appleton WI
+Studio 605 Hair Design	o	1	Mobridge SD
+Studio 606 Boutique	o	1	Asheville NC
+Studio 606 Salon	o	1	Harrisburg AR
+Studio 608	o	1	Waunakee WI
+Studio 608 Janesville	o	1	Janesville WI
+Studio 609	o	1	Felton DE
+Studio 60 & CO Barber and Beauty	o	1	Youngstown OH
+Studio 60 Hair & Nails	o	1	Bellbrook OH
+Studio 60 Hot Yoga & Pilates	o	1	Farmingdale NY
+Studio 60 On Main	o	1	Oswego IL
+Studio 60 Pilates	o	1	Cranston RI
+Studio 60 Professional Hair Team	o	1	Grafton WI
+Studio610	d	1	Marion SC
+Studio 614	o	1	Fresno CA
+Studio 6:14 Dance	o	1	Stephenville TX
+Studio 614 Fitness	o	1	Powell OH
+Studio615	o	1	Kernersville NC
+Studio 615 Mt Juliet	o	1	Mt Juliet TN
+Studio 616	o	1	McCall ID
+Studio 617	o	1	Boston MA
+Studio617salon	o	1	Richmond VA
+Studio 618 Salon	o	1	Midlothian TX
+Studio 618 Salon and Beauty Spa	o	1	Collinsville IL
+studio 619	d	1	Fort Lauderdale FL
+Studio 61 Dance Company	o	1	Cooper City FL
+Studio 61 Hair / Boutique	o	1	Coral Gables FL
+Studio 61 Hair, Skincare and Nail Salon	o	1	Waterville ME
+Studio 61st	o	1	Bend OR
+Studio 622 Salon & Spa	o	1	Yuba City CA
+Studio625	o	1	Del Norte CO
+Studio 626	o	1	South Haven MI
+Studio 627	o	1	Murfreesboro TN
+Studio 62 Appointment required	o	1	Harrison AR
+Studio 62 Nails by Doreen	o	1	Coon Rapids MN
+Studio 63	d	1	Summit IL
+Studio 636 Creative	o	1	Camdenton MO
+Studio 63 Hair	o	1	Livingston LA
+Studio 63 Hair Salon Barber Shop	o	1	South Elgin IL
+Studio 63 Salon	o	1	Norton MA
+Studio 63 Salon and Body Works	o	1	Leicester NC
+Studio 649	o	1	Warsaw IN
+Studio 64 Fitness	o	1	South Elgin IL
+Studio 64 Hair Design	o	1	Hendersonville NC
+Studio650	o	1	Palo Alto CA
+Studio 6507	o	1	Pineville LA
+Studio 655 Salon	o	1	Tallmadge OH
+Studio 656 salon	o	1	Lewisburg TN
+Studio 65704	o	1	Mansfield MO
+Studio 65 Beauty & Wellness Suites	o	1	Hopkins MN
+Studio 65 Brandon/ Faith and Fitness Kathy King	o	1	Brandon MS
+Studio 65 Dance Company	o	1	Rocklin CA
+Studio 660	o	1	Marshall MO
+Studio 663	o	1	Syracuse NY
+Studio 6631	o	1	Banks AL
+Studio 66 Cafe	d	1	Holbrook AZ
+Studio 66 Pilates	o	1	Glendora CA
+Studio 66 Salon	o	1	Kernersville NC
+Studio 670	o	1	Framingham MA
+Studio 67 Hair and Color	o	1	San Diego CA
+Studio 67 Hair Salon	o	1	Prescott AR
+Studio 67 Salon and Spa	o	1	Miami FL
+Studio 67 Theater Company	e	1	Pocahontas AR
+Studio 683	o	1	Ava MO
+Studio 68 Fitness	o	1	Fort Collins CO
+Studio 68 For Dance	o	1	Wilkesboro NC
+Studio 68 Salon	o	1	Woodstock GA
+Studio 69	o	1	Dodge City KS
+Studio 69 Salon and Day Spa	o	1	La Mesa CA
+Studio 6 Aberdeen, MD	h	1	Aberdeen MD
+Studio 6 Academy Of Dance	o	1	Lake Wales FL
+Studio 6a Dance Academy	o	1	Plano TX
+Studio 6 Alexandria- La	h	1	Alexandria LA
+Studio 6 Amherst, NY - Niagara Falls	h	1	Buffalo NY NY
+Studio 6 Anaheim, CA	h	1	Anaheim CA
+Studio 6 Apparel	o	1	Bristol VA
+Studio 6a Salon & Spa	o	1	Westlake OH
+Studio 6 Austin- Tx - Midtown	h	1	Austin TX
+Studio 6 Barber Lounge	o	1	Atlanta GA
+Studio 6 Barber Shop	o	1	Stone Park IL
+Studio 6 Bay Minette- Al	h	1	Bay Minette AL
+Studio 6 Beaumont- Tx	h	1	Beaumont TX
+Studio 6 Beauty & Barber	o	1	Galesville WI
+Studio 6 Beeville, TX	h	1	Beeville TX
+Studio 6 Bistro	d	1	Cozad NE
+studio 6 boutique	o	1	Chattanooga TN
+Studio 6 Branson West, MO – Silver Dollar City	h	1	Branson West MO
+Studio 6 Buda, TX	h	1	Buda TX
+Studio 6 Carlsbad, CA	h	1	Carlsbad CA
+Studio 6 Chamblee	h	1	Chamblee GA
+Studio 6 Channelview, TX – Baytown West	h	1	Channelview TX
+Studio 6 Charlotte Airport	h	1	Charlotte NC
+Studio 6 Colorado City	h	1	Colorado City TX
+Studio 6 Columbus, OH	h	1	Columbus OH
+Studio 6 Corporate Extended Stay Rochester Henrietta NY	h	1	Rochester NY NY
+Studio 6 Dallas, TX - North - Richardson	h	1	Dallas TX
+Studio 6 Dance Co	o	1	Brooklyn IA
+Studio 6 Dublin, GA	h	1	Dublin GA
+Studio 6 Duchesne	h	1	Duchesne UT
+Studio 6 Duluth, GA - Near Gas South District	h	1	Duluth GA
+Studio 6 El Paso East	h	1	El Paso TX
+Studio 6 Extended Stay - Atlanta, GA - Chamblee	h	1	Chamblee GA
+Studio 6 Extended Stay Chicago Vernon Hills Lincolnshire IL	h	1	Chicago IL
+Studio 6 Extended Stay El Paso East TX	h	1	El Paso TX TX
+Studio 6 Extended stay Fairfield, OH - Cincinnati	h	1	Fairfield OH
+Studio 6 Extended stay Florence, KY - Meijer Dr./Cincinnati	h	1	Florence KY
+Studio 6 Extended Stay Little Rock Southwest AR	h	1	Little Rock AR AR
+Studio 6 Extended Stay Memphis Airport TN	h	1	Memphis TN
+Studio 6 Extended Stay Minneapolis Airport Eagan MN	h	1	Eagan MN
+Studio 6 Extended Stay - Ocean Springs, MS	h	1	Ocean Springs MS
+Studio 6 Extended Stay - Pascagoula, MS	h	1	Pascagoula MS
+Studio 6 Extended Stay Sacramento Arden Way CA	h	1	Sacramento CA CA
+Studio 6 Extended Stay - Summerville, SC - Charleston	h	1	Summerville SC
+Studio 6 Extended Stay Wichita South KS	h	1	Wichita KS KS
+Studio 6 Flagstaff- Az	h	1	Flagstaff AZ
+Studio 6 Floral and Boutique	o	1	Genoa NE
+Studio 6 Fort Worth, Tx -stockyards East	h	1	Fort Worth TX
+Studio 6 Fort Worth West Medical Center	h	1	Fort Worth TX
+Studio 6 Fresno, CA - Extended Stay	h	1	Fresno CA CA
+Studio 6 Gainesville, FL	h	1	Gainesville FL
+Studio 6 Gallery	o	1	Long Valley NJ
+Studio 6 Galveston, TX	h	1	Galveston TX
+Studio 6 Gonzales- Tx	h	1	Gonzales TX
+Studio 6 Gorman CA	h	1	Gorman CA
+Studio 6 Greenville, SC	h	1	Greenville SC
+Studio 6 Greenville, SC I-85 Near Downtown	h	1	Greenville SC
+Studio 6 Hampton	h	1	Hampton VA
+Studio 6 Health Club	o	1	Hagerstown MD
+Studio 6 Hobbs Nm Event Center	h	1	Hobbs NM
+Studio 6 Hotel	h	1	Topeka KS
+Studio 6 Hotel Lake Havasu	h	1	Lake Havasu City AZ
+Studio 6 Houston- Tx - Clear Lake	h	1	Houston TX
+Studio 6 Houston, TX - East	h	1	Houston TX
+Studio 6 Houston, TX - Hobby South	h	1	Houston TX
+Studio 6 Houston- Tx - Northwest Hwy 290	h	1	Houston TX
+Studio 6 Houston, TX - Westchase	h	1	Houston TX
+Studio 6 Houston- Tx - West - Katy - Energy Corridor	h	1	Houston TX
+Studio 6 Irving, TX - Irving DFW Airport East	h	1	Irving TX
+Studio 6 Lake George, NY - Adirondacks	h	1	Albany NY NY
+Studio 6 Lake Jackson- Tx	h	1	Lake Jackson TX
+Studio 6 Lancaster, TX – Desoto - Lancaster	h	1	Lancaster TX
+Studio 6 LaPlace, LA	h	1	LaPlace LA
+Studio 6 Leesville, LA	h	1	Leesville LA
+Studio 6 Lenexa	h	1	Lenexa KS
+Studio 6 Lincoln NE Airport	h	1	Lincoln NE
+Studio 6 Little Rock - Northwest	h	1	Little Rock AR
+Studio 6 Longview, TX	h	1	Longview TX
+Studio 6 Lubbock, TX	h	1	Lubbock TX
+Studio 6 Luling, LA	h	1	Luling LA
+Studio 6 Marietta- Ga - Atlanta	h	1	Marietta GA
+Studio 6 Mentor, OH - Mentor North	h	1	Mentor OH
+Studio 6 Merced- Ca	h	1	Merced CA
+Studio 6 Mesa, AZ	h	1	Mesa AZ
+Studio 6 Mesa- Az – Near Downtown & Sloan Park	h	1	Mesa AZ
+Studio 6 Miamisburg	h	1	Miamisburg OH
+Studio 6 Midwest City	h	1	Midwest City OK
+Studio 6 Monroe, LA - Hwy 165	h	1	Monroe LA
+Studio 6 Mount Jackson- Va - Shenandoah	h	1	Mount Jackson VA
+Studio 6 Murray	h	1	Murray UT
+Studio6 Muskogee Oklahoma	h	1	Muskogee OK
+Studio 6 Narrow Leaf Ct	o	1	Greensboro NC
+Studio 6 New Orleans, LA	h	1	New Orleans LA
+Studio 6 - North Houston, TX	h	1	Houston TX
+Studio 6 Oklahoma City- Ok - South	h	1	Oklahoma City OK
+Studio 6 Orange, TX	h	1	Orange TX
+Studio 6 Pensacola, FL	h	1	Pensacola FL
+Studio 6 Phoenix, AZ - Deer Valley	h	1	Phoenix AZ
+Studio 6 Phoenix - Scottsdale West	h	1	Phoenix AZ
+Studio 6 Pilates and Wellness	o	1	Billings MT
+Studio 6 Pinetop, AZ - Show Low	h	1	Pinetop AZ
+Studio 6 Pocatello, ID	h	1	Pocatello ID
+Studio 6 Port Arthur, TX - SE	h	1	Port Arthur TX
+Studio 6 Richmond, VA - I-64 West	h	1	Henrico VA
+Studio 6S	o	1	Gahanna OH
+Studio 6 Saint George- Ut	h	1	Saint George UT
+Studio 6 Salon and Spa	o	1	Nashua NH
+Studio 6 Salon LLC	o	1	Jackson KY
+Studio 6 Salon & Spa	o	1	Florissant MO
+Studio 6 San Antonio Medical Center	h	1	San Antonio TX
+Studio 6 San Antonio, TX	h	1	San Antonio TX
+Studio 6 San Antonio- Tx - Airport	h	1	San Antonio TX
+Studio 6 San Diego, CA - Hotel Circle - Mission Valley	h	1	San Diego CA
+Studio 6 San Marcos, TX	h	1	San Marcos TX
+Studio 6 San Pedro	h	1	San Pedro CA
+Studio 6 Springdale, OH - Cincinnati	h	1	Springdale OH
+Studio 6 Stafford, VA - Quantico	h	1	Stafford VA
+Studio 6 STG	o	1	St George UT
+Studio 6 Suites Amarillo, TX – West Medical Center	h	1	Amarillo TX
+Studio 6 Suites Brenham, TX	h	1	Brenham TX
+Studio 6 Suites Catonsville, MD - Baltimore West	h	1	Catonsville MD
+Studio 6 Suites East Syracuse, NY – Airport	h	1	East Syracuse NY
+Studio 6 Suites Euless, TX - DFW West	h	1	Euless TX
+Studio 6 Suites Las Vegas, NV - Tropicana	h	1	Las Vegas NV
+Studio 6 Suites Midland, TX - South	h	1	Midland TX TX
+Studio 6 Suites North Richland Hills, TX	h	1	North Richland Hills TX
+Studio 6 Suites Pearsall- Tx	h	1	Pearsall TX
+Studio 6 Suites Shepherdsville, KY – Louisville South	h	1	Shepherdsville KY
+Studio 6 Suites Shreveport, LA – Industrial Loop	h	1	Shreveport LA
+Studio 6 Suites Stockton Waterfront	h	1	Stockton CA
+Studio 6 Suites Warsaw, IN	h	1	Warsaw IN
+Studio 6 Suites Willcox, AZ	h	1	Willcox AZ
+Studio 6 Suites - Yreka, CA	h	1	Yreka CA CA
+Studio 6 Sulphur, LA	h	1	Sulphur LA
+Studio 6 Tacoma, WA - South	h	1	Tacoma WA
+Studio 6 Texarkana, AR	h	1	Texarkana AR
+Studio 6 Texas City- Tx	h	1	Texas City TX
+Studio 6 Tucker	h	1	Tucker GA
+Studio 6 Tulsa, OK	h	1	Tulsa OK
+Studio6twenty5	o	1	Destin FL
+Studio 6 Vernal Ut	h	1	Vernal UT
+Studio 6 Willows	h	1	Willows CA
+Studio 6 Bessemer, AL - Birmingham	h	1	

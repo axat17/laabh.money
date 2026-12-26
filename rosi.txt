@@ -1,0 +1,638 @@
+Rosie's Cafe	d	20	La Crosse WI;San Antonio TX;Carrollton GA
+Rosita's Mexican Restaurant	d	20	Indianapolis IN;Spring TX;Westminster CO
+Rosie's	d	15	Miami FL;Yucaipa CA;Hudson FL
+Rosie's Diner	d	15	Monument CO;Kyle TX;Enfield NH
+Rosita's	d	12	Scottsbluff NE;Lake Charles LA;Walla Walla WA
+Rosie's Restaurant	d	11	Middlebury VT;Newark Valley NY;Spokane WA
+Rosie O'Grady's	d	9	Clinton Township MI;Charleston SC;San Diego CA
+Rosie's Beauty Salon	o	10	Lynwood CA;Watsonville CA;Oelwein IA
+Rosita's Restaurant	d	9	Batesville AR;Oakland CA;Dalton GA
+Rosie's Place	d	8	Carmel IN;Wellington NV;St. Louis MO
+Rosie's Hair Salon	o	7	Houston TX;Lawndale CA;San Benito TX
+Rosie's Pizzeria	d	7	Chanute KS;Marshall IL;Beacon NY
+Rosie Nails	o	6	Pacific Palisades CA;Montgomery AL;Baton Rouge LA
+Rosie's Posies	o	6	Baltimore MD;Skiatook OK;Campbell CA
+Rosie's Tavern	d	6	Fulton NY;Germantown TN;Danville IL
+Rosie's Bakery	d	5	Boston MA;Cambridge MA;Lexington MA
+Rosie's Kitchen	d	4	Oriskany NY;Woodland Hills CA;Decatur GA
+Rosie's Cantina	d	4	Portal ND;Ocean Springs MS;Millbrae CA
+Rosie's Market	g	2	Rehoboth MA;Los Angeles CA
+Rosie's Market	o	2	West Milford NJ;Nashville TN
+Rosie's Nails	o	4	North Bend OR;Winter Garden FL;Haines City FL
+Rosin Eyecare	o	4	Chicago IL;Downers Grove IL;Naperville IL
+Rosita Bakery	d	4	Kensington MD;Coraopolis PA;Victoria TX
+Rosita's Barbacoa	d	4	Pleasanton TX;Dilley TX;Pearsall TX
+Rosita's Beauty Salon	o	4	Fremont CA;San Jose CA;Long Beach CA
+Rosita's Kitchen	d	4	Encinal TX;Lovington NM;Los Angeles CA
+Rosita's Taqueria	d	4	Vidor TX;Sparta MI;Cottage Grove OR
+Rosie Nails Spa	o	3	Redmond OR;Rochester Hills MI;San Jose CA
+Rosie's Beauty Shop	o	3	Lucasville OH;Colwich KS;Shawsville VA
+Rosie's Country Kitchen	d	3	Sacramento CA;Citrus Heights CA;Rancho Cordova CA
+Rosie's Deli	d	3	Fairhaven MA;Ord NE;New Bedford MA
+Rosie's Frozen Yogurt	d	3	Cos Cob CT;Old Greenwich CT;Oak Bluffs MA
+Rosie's Hair Design	o	3	Seattle WA;Cambridge MA;Pinellas Park FL
+Rosie's Pierogies	d	3	Bellefonte PA;Tarentum PA;Pittsburgh PA
+Rosie's Pizza	d	3	South Sioux City NE;Palm Coast FL;Louisville KY
+Rosie's Tamales	d	3	Corpus Christi TX;Los Angeles CA;Robstown TX
+Rosie's Wine Bar	d	3	Peoria Heights IL;Austin TX;Maplewood NJ
+Rosita's Bakery	d	3	Los Angeles CA;Huntington Park CA;Fort Morgan CO
+Rosita's Flower Shop	o	3	San Diego CA;South Gate CA;Long Branch NJ
+Rositas Mexican Grill	d	3	York PA;York SC;Mankato MN
+Rosita's Taco Shop	d	3	Richmond VA;Rockport TX;El Cajon CA
+Rosie Jo's	d	2	Alexandria LA;Hamilton TX
+Rosie Mac Boutique	o	2	Mount Washington KY;Mt Washington KY
+Rosie's Antique Emporium	o	2	Augusta KY;Pensacola FL
+Rosie's Bar	d	2	Durand WI;Diamondville WY
+Rosie’s Bar & Grill	d	2	Wakeeney KS;Clyde KS
+Rosie’s Coffee Shop	d	2	Worden MT;Sac City IA
+Rosie’s Corner	d	2	Ithaca NY;Brewerton NY
+Rosie's Dance Center	o	2	Kinder LA;Welsh LA
+Rosie's Family Restaurant	d	2	Elyria OH;Kannapolis NC
+Rosie's Hair Studio	o	2	Alamo TN;Reno NV
+Rosie's Handcrafted Ice Cream	d	2	East Aurora NY;Buffalo NY
+Rosie's Italian	d	1	Cincinnati OH
+Rosie's Italian	g	1	Port Jervis NY
+Rosie's Italian Cafe	g	1	Sun City West AZ
+Rosie's Italian Cafe	d	1	Gainesville GA
+Rosie's Lounge	d	2	San Antonio TX;Portland OR
+Rosie's Market & Deli	o	1	Rosemount MN
+Rosie's Market & Deli	d	1	Sanibel FL
+Rosie's Mexican Cantina	d	2	Huntsville AL;Florence AL
+Rosie's Pizza & Restaurant	d	2	Wellington FL;Quarryville PA
+Rosie's Pizza To Go	d	2	San Marcos TX;Seguin TX
+Rosie’s Taco Shop	d	2	Gilbert AZ;Buckeye AZ
+Rosie's Thrift Shop	o	2	Elmendorf TX;Bradenton FL
+Rosie's Wholesale	o	2	Paramount CA;Tampa FL
+Rosie True	o	2	Jacksonville Beach FL;Jacksonville FL
+Rosina Food Products	g	2	West Seneca NY;Buffalo NY
+Rosina's Italian Restaurant	d	2	San Diego CA;Oceanside CA
+Rosinas Pizza & Italian Bistro	d	2	Jacksonville FL;Orange Park FL
+ROSI Office Systems	o	2	Houston TX;Stafford TX
+Rosita Beauty Salon	o	2	Charlotte NC;New York NY
+Rosita's Cafe	d	2	San Antonio TX;Dell City TX
+Rosita's Fine Mexican Food	d	2	Tempe AZ;Mesa AZ
+Rositas Food Truck	d	2	Gibsonton FL;Asheville NC
+Rositas Mexican Food	d	2	Libby MT;Killeen TX
+Rosita's Place	d	2	Phoenix AZ;Portland OR
+Rosita's Tacos	d	2	Norfolk VA;Muskegon MI
+Rosita’s Tacos & More	d	2	Cedar Park TX;Austin TX
+Rosita's Tamale Factory	d	2	Austin TX;San Antonio TX
+Rosita's Thrift Store	o	2	Dallas TX;Sacramento CA
+Rosibel Beauty Salon	o	1	Union Twp NJ
+Rosibel's Enchanted Flowers	o	1	Selden NY
+Rosi B Studio	o	1	Newark NJ
+Rosica Pharmacy	p	1	Philadelphia PA
+Rosicell Restaurant	d	1	Marydel DE
+Rosiche	o	1	Tampa FL
+Rosi Contreras Beauty Llc	o	1	Denver CO
+Rosi C Ranch	e	1	Mansfield OH
+Rosicrucian Egyptian Museum	e	1	San Jose CA
+Rosicrucian Order AMORC Nefertiti Lodge	h	1	Chicago IL
+RosiCurls	o	1	Wildwood FL
+Rosie	d	1	New Canaan CT
+Rosie and Joes Grill and Cantina	d	1	San Diego CA
+Rosie and Rad Boutique	o	1	Southern Pines NC
+Rosie And Sons Speed Shop	o	1	Buffalo NY
+Rosie Bakery	d	1	Bellevue WA
+Rosie Bare Wax VA	o	1	Manassas VA
+Rosie Beach	o	1	Provo UT
+Rosie Beauty Salon	o	1	Titusville FL
+Rosie Bella Salon	o	1	Wyoming MI
+Rosie Bella's Italian Kitchen	d	1	Dobbs Ferry NY
+Rosie B's Swim Center/ Indoor swimming for Dogs	o	1	Holland MA
+Rosie Bubbles Car Wash	o	1	Buffalo NY
+Rosie Bunny Bean Urban Pet Provisions	o	1	Los Angeles CA
+Rosie Cakes Dog Bakery	o	1	Derry NH
+Rosie Cannonball	d	1	Houston TX
+Rosie Caribbean Cuisine	d	1	Kissimmee FL
+Rosie Cheeks	o	1	Poway CA
+Rosie Cheeks Distillery	d	1	Walkersville MD
+Rosie-Cheeks-Esthetics	o	1	Kingsville TX
+Rosie Cheeks Hair Boutique	o	1	Janesville WI
+Rosie Cheeks Lashes & Esthetics	o	1	Downers Grove IL
+Rosie Cheeks LLC	o	1	Kiel WI
+RosieCheeksPDX	o	1	Portland OR
+Rosie Cheeks Skin Studio	o	1	El Paso TX
+Rosie Connolly's	d	1	Richmond VA
+Rosie Crow Hair Studio	o	1	Dyersburg TN
+Rosie Dane Dog Training	o	1	Louisville KY
+Rosie Day Floral	o	1	Wheeling WV
+Rosie Day Spa	o	1	Sacramento CA
+Rosie Dominican Beauty Salon	o	1	Philadelphia PA
+Rosie D's Pizza	d	1	Dearborn Heights MI
+Rosie Dunns	d	1	New York NY
+Rosie Ellyn's Playhouse	e	1	Belvidere IL
+Rosiee's Rosé	d	1	San Diego CA
+Rosie Fashion	o	1	Los Angeles CA
+Rosie Fishing	o	1	Center Moriches NY
+Rosie Food & Wine	d	1	Hendersonville TN
+Rosie General	d	1	Kingston NY
+Rosie Glow Beauty	o	1	Bloomingdale IL
+Rosie Glow Skincare	o	1	Westlake Village CA
+Rosieglow Skin Studio	o	1	Chapel Hill NC
+RosieGowns	o	1	Fort Collins CO
+Rosie Grace Boutique	o	1	Frankfort IN
+Rosie hair & nails	o	1	Benton IL
+Rosie Hair Studio	o	1	Palm Harbor FL
+Rosie Hot Dog	d	1	Greer SC
+Rosie House Grill & Fry	d	1	Azusa CA
+Rosie & IrL's Smokehouse Saloon	d	1	Findlay IL
+Rosie Island Kuisine	d	1	Pleasantville NJ
+Rosie Jane	o	1	Omaha NE
+Rosie Jo's Cafe	d	1	Ozark MO
+Rosie Klauk,lmt- Essential Massage Therapy	o	1	Tonawanda NY
+Rosieks Vacuum	o	1	Blasdell NY
+Rosiek's Vacuums	o	1	Buffalo NY
+Rosie La Fashion Cali	o	1	Denver CO
+Rosie Lee Imports	o	1	Ventura CA
+Rosie Lemons Boutique	o	1	Grove OK
+Rosie & Luis Deli	d	1	Hackensack NJ
+Rosie Lynn's Ice Cream Shop	d	1	New Braunfels TX
+Rosie Mae’s	d	1	Jackson MS
+Rosie Malloy’s Pub	d	1	Vero Beach FL
+Rosie Mane Salon	o	1	St Joseph MO
+Rosie McCaffrey's Irish Pub & Restaurant	d	1	Phoenix AZ
+Rosie McCann's Irish Pub & Restaurant	d	1	Santa Cruz CA
+Rosie Medill Beauty Salon	o	1	San Antonio TX
+Rosie Mill Boutique	o	1	Madisonville KY
+Rosie Nails And Spa	o	1	Cumming GA
+Rosie Nails lounge and spa	o	1	Hendersonville TN
+Rosie N Bows	o	1	Olympia WA
+Rosie Nepalese & Indian Cuisine	d	1	Pittsford NY
+Rosie O'Grady's Ferndale	d	1	Ferndale MI
+Rosie O'grady's Inc	d	1	Pensacola FL
+Rosie O'Grady's Pub	d	1	New York NY
+Rosie O'Grady's - Southgate	d	1	Southgate MI
+Rosie O'Hare's Public House	d	1	East Dundee IL
+the Rosie Orchard	o	1	Midlothian TX
+Rosie O Reilly's	d	1	Wheaton IL
+Rosie O'Shea's	d	1	Newburyport MA
+Rosie Phillips LLC	o	1	Millcreek UT
+Rosie Pizza Bar	d	1	New York NY
+Rosie Pope Maternity and Baby-Downtown	o	1	New York NY
+Rosie Posie	o	1	Nashville TN
+Rosie Posie Mercantile	o	1	Goldsboro NC
+Rosie Posies	o	1	Manalapan NJ
+Rosie Rat	o	1	Manlius NY
+Rosie Ray Salon	o	1	North Baltimore OH
+Rosie Revolution	o	1	Wilmington NC
+Rosier, Inc	g	1	Chicago IL
+Rosie & Rocco's	d	1	Cleveland OH
+Rosie Rootz	o	1	Castorland NY
+Rosie Rose	o	1	North Brunswick NJ
+Rosie Rose Fashion Boutique	o	1	Corona CA
+Rosier's Deli Mart	g	1	Tiffin OH
+Rosiers Family Thrift Store	o	1	Northumberland PA
+Rosie Rue Floral Co. | Utah Wedding & Funeral Florists	o	1	Provo UT
+Rosierz Beauty	o	1	Lewisville TX
+Rosie's 1901	o	1	Mobile AL
+Rosie's 34th Street Stage	e	1	San Diego CA
+Rosie's Abarrotes	g	1	Posen IL
+Rosie's African Braiding	o	1	Toledo OH
+Rosie's All-American Café	d	1	Lake Buena Vista FL
+Rosie's Amagansett	d	1	Amagansett NY
+Rosie’s american	d	1	Farmer City IL
+Rosie’s Americana Cafe	d	1	Buffalo WY
+Rosies And Phils Place	g	1	Lempster NH
+Rosies and Posies Downtown Florist & Flower Delivery	o	1	San Jose CA
+Rosies And Rockers	o	1	Washington DC
+Rosies Art Carnival	o	1	Florence OR
+Rosie's Artistry	o	1	Grapevine TX
+Rosie's Attic Room	o	1	Zimmerman MN
+Rosie's Authentic Mexican Restaurant	d	1	Calhoun GA
+Rosie's Auto Center	o	1	San Antonio TX
+Rosie's Auto Repair	o	1	Turner ME
+Rosie's Bagel Cafe	d	1	Ridgewood NJ
+Rosie's Bakery & Cafe	d	1	Cambridge MA
+Rosie's Bakery & Catering	d	1	Long Beach CA
+Rosie's Bakery In Wellesley	d	1	Wellesley MA
+Rosie's Bakery LLC	d	1	Williamstown NJ
+Rosie's Bakeshop	d	1	Loveland CO
+Rosie's Bar and Grill	d	1	Wilton Manors FL
+Rosies Bar And Grille	d	1	Sheldon IL
+Rosie's Barber and Beauty Shop	o	1	Portland OR
+Rosie's Barber Beauty Salon	o	1	Rock Falls IL
+Rosies bargain barn	o	1	Rayne LA
+Rosie's Bar & Grille	d	1	New Madrid MO
+Rosie's Barket	o	1	Oro Valley AZ
+Rosie’s B&B	o	1	Harrison MI
+Rosie's BBQ	d	1	Northridge CA
+Rosie's Bbq And Grillery	d	1	Northridge CA
+Rosie's BBQ & Deli	d	1	Colfax CA
+Rosies BBQ Kitchen	d	1	Chatsworth CA
+Rosie's Beauty and Brows	o	1	San Diego CA
+Rosie's Beauty Bar	o	1	Palm Beach Gardens FL
+Rosies Beauty Lounge	o	1	Austin TX
+Rosie's Beauty Operators	o	1	Shreveport LA
+Rosie’s Beauty Parlor	o	1	Wakefield MA
+Rosie's Beauty Salon Milwaukee	o	1	Milwaukee WI
+Rosie's Beauty Spa	o	1	Arlington TX
+Rosie's Beauty Studio	o	1	Fort Payne AL
+Rosie's Beauty Supply	o	1	Arlington TX
+Rosie's Bistro Italiano	d	1	Bronxville NY
+Rosie's Botanicals	o	1	Highland NY
+Rosie's Bottoms Up	d	1	Sebastian FL
+Rosies Boutique	o	1	Rock Rapids IA
+Rosie's Bread N' Butter	d	1	Cloverdale CA
+Rosies Breakfast Cafe	d	1	North Fort Myers FL
+Rosie's Bridal Llc	o	1	Miami FL
+Rosie's Broadway kids	o	1	New York NY
+Rosie's Brooklyn NY	d	1	Brooklyn NY
+Rosie's Cafe and Grill	d	1	Sanibel FL
+Rosie’s Cafe & Blues	d	1	Port Gibson MS
+Rosie'S Cafe & Cantina	d	1	Stanford KY
+Rosie's Cafe & Catering	d	1	Chicago IL
+Rosie's Cafe Downtown Tahoe City	d	1	Incline Village NV
+Rosie's Cafe & Grill	d	1	Dallas TX
+Rosie's Cafe LLC	d	1	Grants NM
+Rosie's Cafe Mesilla	d	1	Mesilla NM
+Rosie's Cafe / Peak Coffee Roasters	d	1	Lowell MA
+Rosies Cakes	d	1	Wasco CA
+Rosie's Cakes 4 U	d	1	Knightdale NC
+Rosie's Calico Cupboard Quilt Shop	o	1	San Diego CA
+Rosie’s Cantina & Mexican Grill	d	1	Glenrock WY
+Rosie's Clam Shack	d	1	Pinellas Park FL
+Rosies classes and farmstand	d	1	Auburn CA
+Rosies Cocina	d	1	Northmoor MO
+Rosie’s Cocktails & Pies	d	1	Cincinnati OH
+Rosie's Coffee at Villanova Station	d	1	Villanova PA
+Rosie's Coffee Bar and Bakery	d	1	Madison WI
+Rosie's Coffee Cafe	d	1	Atlanta GA
+Rosie’s Coffee Company	d	1	Pecatonica IL
+Rosie's Coffee Haus Cafe	d	1	Necedah WI
+Rosie's Coffee House	d	1	Epworth IA
+Rosie's Coffee & Wine Garden	d	1	Charlotte NC
+Rosie's Collection	o	1	Gettysburg PA
+Rosie’s Color Studio	o	1	St Charles IL
+Rosie's Corner Bar	d	1	Baltimore MD
+Rosie's Corner Pub	d	1	Panama City FL
+Rosie's Corner Stop	o	1	Alice TX
+Rosies Country Blessings	o	1	Blackwell OK
+Rosie's Country Cafe	d	1	Thompsonville MI
+Rosie's Cozy Kitchen	d	1	Gladys VA
+Rosie's Cracker Barrel	d	1	Carmel Valley CA
+Rosie's Creative Cakes	d	1	Manheim PA
+Rosie´s Cuts	o	1	Portales NM
+Rosie's Cutting Corners	o	1	Jersey Shore PA
+Rosie's Dance Academy	o	1	Kansas City KS
+Rosie's Day Salon	o	1	Encinitas CA
+Rosie's DeJa Vu Salon	o	1	Gasport NY
+Rosie's Deli and Sandwich Shop	d	1	Glendora NJ
+Rosie's Delicatessen	d	1	Glenwood MD
+Rosie's Desert Roots	o	1	Big Rapids MI
+Rosies Dhaba Indian Food Truck	d	1	El Paso TX
+Rosie's Discount Store	o	1	Los Angeles CA
+Rosie's D'Lites	d	1	Altamonte Springs FL
+Rosie's Dog Grooming	o	1	Yacolt WA
+Rosie's Donut Palace	d	1	Leonard TX
+Rosie's Donuts	d	1	Dallas TX
+Rosie's Dream Salon & Spa	o	1	Marion NC
+Rosie's Drive-In	d	1	Oak Lawn IL
+Rosie's Eatery	d	1	Monroe Township NJ
+Rosie's Emporium	o	1	Louisa VA
+Rosie's Everest Kitchen	d	1	Niagara Falls NY
+Rosie's Family Gifts	o	1	Luling TX
+Rosie's Farm Cart	d	1	Webster NY
+Rosie’s Farmhouse Kitchen	d	1	Tracy City TN
+Rosie's Farm Market	g	1	Mullica Hill NJ
+Rosie's Farmstand	g	1	Winchester NH
+Rosies Fitness boot camp Hacienda Heights	o	1	Hacienda Heights CA
+Rosie's Flavor Tamales & More	d	1	Albion MI
+Rosie's Floral Designs	o	1	Jefferson GA
+Rosie's Floral Expression	o	1	North Miami FL
+Rosie's Florist	o	1	Bronx NY
+Rosie's Flowers	o	1	Saint Paul MN
+Rosie's Flower Shop	o	1	Fresno CA
+Rosie's Food	g	1	Chicago IL
+Rosie's Food & Gas	o	1	Dickinson ND
+Rosie's Food Mart	o	1	Cicero IL
+Rosie's foods	o	1	Cicero IL
+Rosie's Food Truck	d	1	Brooklyn NY
+Rosie's (formerly Mema's)	d	1	Tioga PA
+Rosie's Fruit & Veggie Stand	o	1	Sugar Grove IL
+Rosie's Gaming Cafe	d	1	Riverdale IL
+Rosie's Gardens	o	1	Indianapolis IN
+Rosie's Gas and Grill	f	1	Southport NC
+Rosie's General Store	d	1	Lovell ME
+Rosie's Gleeka	d	1	Canonsburg PA
+Rosie's Gluten Free Sweets	d	1	Woodstock IL
+Rosie's Gluten Free Sweets, Inc	d	1	Crystal Lake IL
+Rosie's Gourmet 2 Go	d	1	Anniston AL
+Rosie's Gourmet Italian Ices	d	1	Pembroke Pines FL
+Rosie's Gourmet Popcorn	d	1	Baton Rouge LA
+Rosie's Great Cuts	o	1	Cotulla TX
+Rosie's Grill	d	1	Daphne AL
+Rosie's Grocery Store	g	1	San Benito TX
+Rosies Grooming	o	1	Amenia NY
+Rosie's Hair	o	1	San Diego CA
+Rosie's Hair and Barber	o	1	Los Angeles CA
+Rosie's Hair Biz - Inside Salon Studios	o	1	Winfield IL
+Rosie's Hair & Body Gallery	o	1	Lumberton NC
+Rosie's Hair Boutique	o	1	Miami Beach FL
+Rosie's Hair Center	o	1	Ontario CA
+Rosie's Hair Fashions	o	1	Wichita KS
+Rosie's Hair Supply	o	1	Perry FL
+Rosie's Halal Food Deli and Convenience Store	d	1	Ansonia CT
+Rosie's Hallmark Shop	o	1	Winston-Salem NC
+Rosie's Handmade Ice Cream	d	1	Dublin GA
+Rosie's Hawg Dogs	d	1	Potsdam NY
+Rosie’s Healing Massage	o	1	Billings MT
+Rosie's Healthy Massage	o	1	Whittier CA
+Rosie's Hideaway	d	1	Moulton TX
+Rosie's Hillcountry Beauty Salon & Barbers	o	1	Helotes TX
+Rosies Holistic Lifestyle	g	1	Evansville IN
+Rosies Home Cookin	d	1	Naperville IL
+Rosie's Home Spa	o	1	Rochester Hills MI
+Rosie's Hometown Meats	g	1	Watkinsville GA
+Rosie's Hostas	o	1	Esko MN
+Rosie's Hot Dogs	d	1	Eastport ME
+Rosie's House of Beauty	o	1	Portland OR
+Rosie’s Ice Cream	d	1	Denver CO
+Rosie's Ice Cream and More	d	1	Sand Lake MI
+Rosie's Ice Cream Shop	d	1	Ithaca NY
+Rosie's Inferno Wood Fired Pizza	d	1	Cave Junction OR
+Rosie's Irish Shop	o	1	Orlando FL
+Rosie's Island Market and Deli	g	1	Sanibel FL
+Rosie's Italian Bakery and Cafe	d	1	Daytona Beach FL
+Rosie's Italian Eatery	d	1	Antioch IL
+Rosie's Italian Grille	d	1	Toledo OH
+Rosies Italian Pizzeria	d	1	Pawleys Island SC
+Rosie's Italian Restaurant & Pizzeria	d	1	Deltona FL
+Rosie's Jewelry	o	1	Del Rio TX
+Rosie's Kids Cuts	o	1	New York NY
+Rosie's Kitchen Mexican Restaurant	d	1	Tualatin OR
+Rosie's Lilies	o	1	Angier NC
+Rosie’s Liquidation	o	1	Niles OH
+Rosie's Liquor	o	1	Abington MA
+Rosie's Little Italy Inc	d	1	Marion IN
+Rosie's Little Posies	o	1	Sparta MI
+Rosie's Lunch Truck	d	1	Philadelphia PA
+Rosie's Market Y Mas	o	1	Burns OR
+Rosie's Mexican Food	d	1	Bay Point CA
+Rosie's Mexican Restaurant	d	1	Cuero TX
+Rosie's Mini Mart and Liquor	o	1	Colton CA
+Rosie's Mobile Foods	d	1	Bonita Springs FL
+Rosie's Mountain Coffee House	d	1	Mill City OR
+Rosie's Mug	d	1	Villanova PA
+Rosie's Mystical Touch	o	1	Brooklyn NY
+Rosie's Nail & Spa	o	1	Roseland NJ
+Rosie's Natural Foods	g	1	Yellow Springs OH
+Rosie's New Port Richey	d	1	New Port Richey FL
+Rosie's New York Pizza	d	1	San Jose CA
+Rosie's Northtown Cafe	d	1	Kirksville MO
+Rosie's Ocean Gate	d	1	Ocean Gate NJ
+Rosie's On Glover	d	1	Yonkers NY
+Rosie’s on Main	d	1	Chiefland FL
+Rosie’s On Mars	d	1	Mars PA
+Rosies On The River	d	1	Port Chester CT
+Rosie's On The Roof	d	1	New Orleans LA
+Rosie's Oriskany Diner	d	1	Oriskany NY
+Rosie's Paletas	d	1	Franklin TN
+Rosie's Pampered Puppies Grooming	o	1	Mantorville MN
+Rosie's Paradise Massage Therapy	o	1	West Liberty IA
+Rosie's Pasta Bar and Catering	d	1	College Station TX
+Rosie's Pebbles	o	1	St Cloud FL
+Rosie's Pet and Garden Supply	o	1	Portland OR
+Rosie's Pet Boutique	o	1	Fort Worth TX
+Rosie's Pet Connection	o	1	Lake Havasu City AZ
+Rosie's Pet Supply	o	1	Frankenmuth MI
+Rosie's Pho	d	1	Austin TX
+Rosie's Pies and Bakery	d	1	Kawkawlin MI
+Rosie’s Pizza and Pastries	d	1	Roseboro NC
+Rosie's Pizza And Subs	d	1	Saluda SC
+Rosie's Pizza Lancaster	d	1	Lancaster PA
+Rosie's Pizza Llc	d	1	Point Pleasant Beach NJ
+Rosie's Pizza Palace	d	1	Lorain OH
+Rosie's Pizzeria - Quincy	d	1	Quincy MA
+Rosie's Place - Hall Rental	e	1	Jefferson WI
+Rosie's Place Pet Grooming	o	1	Aiken SC
+Rosie’s Place Pet Spa	o	1	South Shore KY
+Rosie's Posies Floral Designs & Events	o	1	Skiatook OK
+Rosies & Posies Florist	o	1	Gilroy CA
+Rosie’s Pot and Kettle Cafe	d	1	Little Rock AR
+Rosie's Pot & Kettle Cafe	d	1	Little Rock AR
+Rosie's Produce Market	g	1	Terra Ceia FL
+Rosie's Pub	d	1	Bloomington IL
+Rosie’s Rebellion Salon	o	1	Clearwater FL
+Rosie's Reception Hall	e	1	Fort Worth TX
+Rosie's Records	e	1	Pittsburgh PA
+Rosie's Restaurant & Bar	d	1	Lomira WI
+Rosies Restaurant, Inc	d	1	New Oxford PA
+Rosie's Restaurant Island Food	d	1	Orlando FL
+Rosie's Restaurant & Pub	d	1	Portland ME
+Rosie’s Rest Stop	d	1	Centerburg OH
+Rosie's Retreat	o	1	Pasadena TX
+Rosie's Revival	o	1	Pawtucket RI
+Rosie's Rivers Edge Tavern	d	1	Rosemont IL
+Rosie's Roadside Café	d	1	Blountstown FL
+Rosie's Room Bake Shoppe & Cafe	d	1	Massapequa NY
+Rosie's Rooms	h	1	Newell SD
+Rosie's Royal Chocolates	d	1	Southington CT
+Rosie’s Salon	o	1	Rayville LA
+Rosie's Salon of Beauty	o	1	Las Vegas NV
+Rosie's Salon Services	o	1	Bradford IL
+Rosies Saloon and Cafe	d	1	Willow Beach AZ
+Rosie’s Sandwich Shop Deli & Grill	d	1	Astoria NY
+Rosie's Self Serve Yogurt	d	1	Heath OH
+Rosie’s Shaved Ice	d	1	Fulton MS
+Rosie's shine and wax	o	1	Fort Worth TX
+Rosie's Sidekick Sandwich Shop	d	1	Chicago IL
+Rosies Sidekick Sandwich Shop & Catering	d	1	Schaumburg IL
+Rosie's Smokehouse	d	1	Questa NM
+Rosie's Snacks Inc	g	1	Swanton VT
+Rosie's Sno Biz	d	1	Yuba City CA
+Rosie's Soul Food	d	1	Beaumont TX
+Rosie's Soup 'N Such	d	1	Tiffin OH
+Rosies Sport Bar	d	1	Newark NJ
+Rosie's Sports Bar & Grill	d	1	Lincoln NE
+Rosie's Sports Pub & Grille	d	1	Syracuse NY
+Rosie's Styling Salon	o	1	Greenup KY
+Rosie's Sub Shop	d	1	Princeton WV
+Rosie’s Table	d	1	Fairhaven MA
+Rosie's Tacos	d	1	Cleveland OK
+Rosie’s Taco Shop #3	d	1	Avondale AZ
+Rosies Taco Truck	d	1	Dallas TX
+Rosie's Take A Break Restaurant	d	1	Brockway PA
+Rosie's Tamale House ( Mexican Restaurant )	d	1	Austin TX
+Rosie's Taqueria	d	1	Carson City NV
+Rosie's "tasty" kitchen	d	1	Plymouth NC
+Rosie's Tavern & Grill	d	1	Middleport PA
+Rosie's Tavern of Dunedin	d	1	Dunedin FL
+Rosie's Tavola	d	1	Mt Joy PA
+Rosie's Tea House	d	1	Seguin TX
+Rosie's Tecumseh Cafe	d	1	Tecumseh MI
+Rosies Theater Kids Inc	e	1	New York NY
+Rosie's This & That Shop	o	1	Dallas TX
+Rosie's Threading Salon	o	1	Escondido CA
+Rosies Tiki Pool & Bar	d	1	Roselle NJ
+Rosies Toesies	o	1	Plantation FL
+Rosie's Tonsorial Parlor	o	1	Wyckoff NJ
+Rosie's Trackside Diner	d	1	Liverpool NY
+Rosie's Trattoria	d	1	Randolph NJ
+Rosies Treasure Trove	o	1	Perkasie PA
+Rosie's T-shirts and Gifts	o	1	Loogootee IN
+Rosie's Twin Kegs	d	1	Nashville TN
+Rosie's Valley Inn	d	1	Plymouth WI
+Rosie's Video Gaming	e	1	Murphysboro IL
+Rosie's Video Gaming Lounge	e	1	Gilberts IL
+Rosie's Vintage	o	1	Huntington NY
+Rosie's Vintage Kitchen	o	1	Dupo IL
+Rosie's Waterworks	d	1	Milwaukee WI
+Rosie's West Town Deli	d	1	Chicago IL
+Rosie's Window Tint LLC	o	1	Medford OR
+Rosie's Workshop	o	1	Westfield NY
+Rosie's Workshop PGH	o	1	Pittsburgh PA
+Rosies Workwear	o	1	San Luis Obispo CA
+Rosie's Yarn Cellar	o	1	Philadelphia PA
+Rosie's Yukis	d	1	Fort Worth TX
+Rosie Taxi Cab	t	1	Ventura CA
+Rosie Thai Kitchen	d	1	Culver City CA
+Rosie Thai Restaurant	d	1	Covina CA
+Rosie Waxing	o	1	Pineville NC
+Rosie Wells Permanent Cosmetics - Clinic of Cosmetic Surgery	o	1	Milwaukee WI
+Rosie Write-Craft	o	1	Minersville PA
+Rosie'z Body Wax Boutique	o	1	Greencastle PA
+Rosi Food Market	g	1	Miami Beach FL
+Rosik Salon	o	1	Tarzana CA
+Rosima Unisex Corporation	o	1	New York NY
+Rosimex Uniforms & Marketing Solutions	o	1	Beltsville MD
+Rosina Beauty Salon	o	1	Brooklyn NY
+Rosina Bistro	d	1	Boca Raton FL
+Rosina Cocktail Lounge	d	1	Las Vegas NV
+Rosina Food Outlet	g	1	Cheektowaga NY
+Rosina Foods	g	1	Verona NJ
+Rosina Gourmet	d	1	Baltimore MD
+Rosina Italian Gourmet Catering and Deli	d	1	Sayreville NJ
+Rosina Jewelers	o	1	Chicopee MA
+Rosina Luca Beauty Studio	o	1	Cincinnati OH
+Rosina Luca Beauty Studio - Hair + Makeup	o	1	Cincinnati OH
+Rosina: Modern Italian Food	d	1	New York NY
+Rosina's African Fashion	o	1	Newark NJ
+Rosina's Beauty and Wellness Center	o	1	Redlands CA
+Rosina’s Coffee Shop	d	1	Yonkers NY
+Rosina's European Medical Spa	o	1	Redlands CA
+Rosinas Party Supply	o	1	Los Angeles CA
+Rosina's Restaurant	d	1	Bound Brook NJ
+Rosina's ristorante	d	1	Shrewsbury NJ
+The Rosin Box	o	1	Philadelphia PA
+Rosine Auto Sales LLC	o	1	Peachtree Corners GA
+The Rosine Barn	e	1	Rosine KY
+Rosinella Italian Trattoria	d	1	Miami Beach FL
+Rosinella Market	g	1	Miami FL
+Rosine's	d	1	Anaheim CA
+Rosine's Mediterranean Cafe	d	1	Anaheim CA
+Rosine's Mediterranean Rotisserie & Grill	d	1	Corona CA
+Rosine's Restaurant	d	1	Monterey CA
+Rosin Eyecare - Buffalo Grove	o	1	Buffalo Grove IL
+Rosin Eyecare - Chicago South Loop	o	1	Chicago IL
+Rosing Paint Center ~ A Benjamin Moore Dealer	o	1	Atlanta GA
+Rosin Hill Automotive	o	1	Newton Grove NC
+Rosin Inn At Pointe Orlanda, Orlando,Fl	h	1	Orlando FL
+Rosin Investments, Inc	d	1	Soldotna AK
+Rosini Residence	h	1	Niagara Falls NY
+Rosini Vineyards	d	1	Rockwall TX
+Rosinka	o	1	Brooklyn NY
+Rosin Shingle Creek Hotel	h	1	Orlando FL
+Rosin Technologies	o	1	Monrovia CA
+Rosio's & Saugatuck Jars	o	1	Saugatuck MI
+Rosio Unisex	o	1	Haverstraw NY
+Rosis	d	1	Mesquite TX
+Rosi's Beauty Salon	o	1	Rio Grande City TX
+Rosi's Bridal Studio	o	1	Ho-Ho-Kus NJ
+Rosi's Cafe	d	1	Garland TX
+Rosi's Chinese Express	d	1	Scottsbluff NE
+Rosi's Ferguson Cafe	d	1	Dallas TX
+Rosi's Food	d	1	Topeka KS
+Rosi's Full Beauty Salon	o	1	East Pikeland Twp PA
+Rosi's German Restaurant	d	1	Houston MN
+Rosi Sheer Beauty Salon	o	1	Hialeah Gardens FL
+Rosi’s Lash Room / Eye lashes extensions by Rosi	o	1	San Lorenzo CA
+Rosi's Little Bavarian Restaurant	d	1	Glenwood Springs CO
+Rosi's Pupuseria	d	1	Garland TX
+Rosi's Salvadoran Fusion Cuisine	d	1	Dallas TX
+Rosita Bakery Nica	d	1	Hyattsville MD
+Rosita Barber & Beauty, Barberia y Belleza	o	1	Collinsville VA
+Rosita Deli & Grocery	d	1	Brookhaven NY
+Rosita De Olivo Minimarket	g	1	Passaic NJ
+Rosita Fresita Postre-Ice Cream	d	1	La Grange KY
+Rosita Grocery	d	1	Philadelphia PA
+Rosita Kitchen	d	1	Austin TX
+Rosita Mexicana Corp	g	1	Woodside NY
+Rosita Mexican Food Truck	d	1	Lakewood CO
+Rosita Mexican Restaurant	d	1	Los Angeles CA
+Rosita Nica	d	1	Springfield VA
+Rosita Panaderia y Mas	d	1	Houston TX
+Rosita Pet Store	o	1	Palmdale CA
+Rosita Ranch	g	1	Stonyford CA
+Rositas 2	d	1	Lakeland FL
+Rosita’s 2 Mexican Restaurant	d	1	Indianapolis IN
+Rosita's Al Pastor	d	1	Austin TX
+Rosita's Armory Café	d	1	Salinas CA
+Rosita's Authentic Mexican Food	d	1	Asheville NC
+Rosita’s Bakery & Coffee	d	1	Atlantic City NJ
+Rosita's Bakery, LLC	d	1	San Francisco CA
+Rositas Bar	d	1	Oklahoma City OK
+Rositas Barber Shop and Beauty Salon Spa	o	1	Pharr TX
+Rosita's Beauty Salon y La Moda Academia	o	1	Orland CA
+Rosita's Boutique	o	1	Fort Worth TX
+Rosita's Christian Taqueria	d	1	Dallas TX
+Rosita's Cocina	d	1	Newburyport MA
+Rositas Cocina Original Mexican Food	d	1	Reno NV
+Rosita's De Basilio Deli & Market	d	1	San Jose CA
+rositas delicias mexican food	d	1	Poughkeepsie NY
+Rosita's Djembe Fly-Away	e	1	Tampa FL
+Rosita's Family Pancake House	d	1	Greenwood IN
+Rosita's Family Restaurant	d	1	Woodside NY
+Rositas Flautas	d	1	Horizon City TX
+Rosita’s Food Trailer	d	1	Wimberley TX
+Rosita's Furniture	o	1	Chicago IL
+Rosita's Grill	d	1	Willmar MN
+Rositas Grocery	g	1	Flushing NY
+Rositas grocey	g	1	Spring Valley NY
+Rosita's Hair & Nails	o	1	San Jose CA
+Rositas Hair Salon	o	1	Bonita Springs FL
+Rosita’s Honduran Restaurant	d	1	Waco TX
+Rosita Shop	o	1	Manassas VA
+Rosita’s Kitchen and Snacks	d	1	El Paso TX
+Rositas Latín Flavor	d	1	Jacksonville FL
+Rosita's L.L.C Foods	d	1	Arkansas City KS
+Rosita's Luxury Tours	v	1	University Park IL
+Rositas Mexican	d	1	Santaquin UT
+Rosita's Mexican Cuisine	d	1	Joplin MO
+Rositas Mexican Restaurant & Oyster Bar	d	1	Houston TX
+Rositas Mexican Store	g	1	Taos NM
+Rosita's Nutrition Center	o	1	Compton CA
+Rosita's Pancake House	d	1	Rushville IN
+Rosita's Party Supplies	o	1	Los Angeles CA
+Rosita's Pet Store	o	1	Lancaster CA
+Rosita's Pizza	d	1	Powhatan VA
+Rositas Pizza & Restaurant	d	1	Hatboro PA
+Rosita's Produce	o	1	Los Angeles CA
+Rositas Pure Water	g	1	Palmdale CA
+Rosita's Restaurant Bakery	d	1	Newark NJ
+Rositas Restaurante	d	1	Lockhart TX
+Rosita's Restaurante Hondureño	d	1	Hot Springs AR
+Rosita's Restaurant, Laredo	d	1	Laredo TX
+Rositas Restaurant Llc	d	1	Manchester CT
+Rosita’s Restaurant - Springfield	d	1	Springfield VA
+Rosita's Santa Fe Kitchen	d	1	Springdale UT
+Rosita's Snacks	d	1	Erwin NC
+Rositas South	d	1	Osage Beach MO
+Rosita's Tacos & Cocina	d	1	Chicago IL
+Rosita's Taqueria and Cafe	d	1	Nevada TX
+Rosita's Taqueria y Pupuseria	d	1	Lilburn GA
+Rosita's Taqueria y Restaurant	d	1	Salisbury MD
+Rosita's Taqueria Y Restaurant 2	d	1	Princess Anne MD
+Rosita’s Tex-Mex And Cantina	d	1	Frisco TX
+Rositas Tex Mex & Cantina, Llc	d	1	Frisco TX
+Rosita's Tienda y Pupuseria	d	1	Colonial Heights VA
+Rosita’s Treats	d	1	Utica MI
+Rosita Sun-days Corp	g	1	Brooklyn NY
+Rosita Supermarket	d	1	Guttenberg NJ
+Rosita's Western Wear	o	1	Fort Worth TX
+Rosita’s Yah	d	1	Jersey City NJ
+Rosita Tamales	d	1	Denver CO
+Rosita taqueria	d	1	Ames IA
+Rosita Tortilleria	d	1	Joliet IL
+Rosito Bisani	g	1	Upper Merion Twp PA
+Rosito's Bakery	d	1	Amsterdam NY

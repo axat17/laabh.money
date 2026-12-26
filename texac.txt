@@ -1,0 +1,728 @@
+Texaco Food Mart	f	13	Atlanta GA;Jonesboro GA;Houston TX
+Texaco Food Mart	o	5	Tucker GA;England AR;Montgomery AL
+Texaco Xpress Lube	o	15	Jacksonville FL;Paducah KY;Pearland TX
+Texaco Gas Station	f	13	Fort Worth TX;Lahaina HI;St Petersburg FL
+Texaco Express Lube	o	4	Manistee MI;Orange Park FL;Saint Augustine FL
+Texaco Station Decatur	f	3	Decatur GA;Decatur AL;Decatur TN
+Texaco Station Decatur	o	1	Decatur GA
+Texaco Station Gainesville	f	3	Gainesville GA;Gainesville FL;Gainesville TX
+Texaco Station Gainesville	o	1	Gainesville GA
+Texaco Station Houston	f	3	Houston TX;South Houston TX;Cypress TX
+Texaco Station Austin	f	1	Austin TX
+Texaco Station Longview	o	2	Longview TX;Longview WA
+Texaco Station Longview	f	1	Longview WA
+Texaco Station Meridian	f	2	Meridian MS;Meridian ID
+Texaco Station Meridian	o	1	Meridian MS
+Texaco Austin	f	2	Austin TX;Lakeway TX
+Texaco Dallas	f	2	Dallas TX;Cockrell Hill TX
+Texaco Gas	f	1	Austin TX
+Texaco Gas	o	1	Norcross GA
+Texaco Huntsville	f	2	Huntsville AL;Huntsville TX
+Texaco Station Arlington	f	1	Arlington TX
+Texaco Station Atlanta	o	1	Atlanta GA
+Texaco Station Atlanta	f	1	Atlanta GA
+Texaco Station Bakersfield	o	1	Bakersfield CA
+Texaco Station Bakersfield	f	1	Bakersfield CA
+Texaco Station Baton Rouge	f	1	Baton Rouge LA
+Texaco Station Beaumont	o	1	Beaumont TX
+Texaco Station Beaumont	f	1	Beaumont TX
+Texaco Station Bremen	f	1	Bremen GA
+Texaco Station Bremen	o	1	Bremen GA
+Texaco Station Buford	o	1	Buford GA
+Texaco Station Buford	f	1	Buford GA
+Texaco Station Callaway	o	1	Callaway FL
+Texaco Station Callaway	f	1	Callaway FL
+Texaco Station Carrollton	f	2	Carrollton GA;Carrollton TX
+Texaco Station Cullman	f	1	Cullman AL
+Texaco Station Dallas	f	1	Dallas TX
+Texaco Station Duluth	f	1	Duluth GA
+Texaco Station Duluth	o	1	Duluth GA
+Texaco Station Euless	f	1	Euless TX
+Texaco Station Euless	o	1	Euless TX
+Texaco Station Florence	f	2	Florence AL;Florence OR
+Texaco Station Fort Worth	f	1	Fort Worth TX
+Texaco Station Garland	f	1	Garland TX
+Texaco Station Garland	o	1	Garland TX
+Texaco Station Georgetown	f	1	Georgetown TX
+Texaco Station Georgetown	o	1	Georgetown TX
+Texaco Station Greenville	f	2	Greenville AL;Greenville GA
+Texaco Station Hanceville	f	1	Hanceville AL
+Texaco Station Hanceville	o	1	Hanceville AL
+Texaco Station Jacksonville	f	1	Jacksonville FL
+Texaco Station Lake Worth	f	2	Lake Worth TX;Lake Worth FL
+Texaco Station Mansfield	f	2	Mansfield LA;Mansfield TX
+Texaco Station Memphis	f	1	Memphis TN
+Texaco Station Monroe	o	1	Monroe GA
+Texaco Station Monroe	f	1	Monroe UT
+Texaco Station North Bend	o	1	North Bend OR
+Texaco Station North Bend	f	1	North Bend OR
+Texaco Station Northport	f	2	Northport WA;Northport AL
+Texaco Station Orem	o	1	Orem UT
+Texaco Station Orem	f	1	Orem UT
+Texaco Station Plano	f	1	Plano TX
+Texaco Station Plano	o	1	Plano TX
+Texaco Station Rosenberg	o	1	Rosenberg TX
+Texaco Station Rosenberg	f	1	Rosenberg TX
+Texaco Station Stevenson	f	2	Stevenson AL;Stevenson WA
+Texaco Station Tuscaloosa	f	1	Tuscaloosa AL
+Texaco Station Tuscaloosa	o	1	Tuscaloosa AL
+Texaco Station Tyler	f	1	Tyler TX
+Texaco Station Tyler	o	1	Tyler TX
+Texaco Station West Palm Beach	o	1	West Palm Beach FL
+Texaco Station West Palm Beach	f	1	West Palm Beach FL
+Texaco Station Woodstock	f	1	Woodstock GA
+Texaco Station Woodstock	o	1	Woodstock AL
+Texaco Tomball	f	1	Tomball TX
+Texaco Tomball	o	1	Tomball TX
+Texaco Truck Stop	f	1	Fort Worth TX
+Texaco Truck Stop	o	1	Natchitoches LA
+Texaco Tupelo	f	2	Tupelo MS;Verona MS
+Tex A Cajun	d	1	Kilgore TX
+Texacano	d	1	Ann Arbor MI
+Texacars	o	1	Lewisville TX
+Texacate International, Llc	d	1	Bastrop TX
+Texaco 134 & Subway	d	1	Houston TX
+Texaco Aberdeen	f	1	Aberdeen MS
+Texaco Aberdeen Gas And Go	f	1	Aberdeen MS
+Texaco Abita Springs	f	1	Abita Springs LA
+Texaco Addison	f	1	Addison AL
+Texaco Alamogordo	f	1	Alamogordo NM
+Texaco Alexandria	f	1	Alexandria LA
+Texaco Alvarado	f	1	Alvarado TX
+Texaco Arlington	f	1	Arlington TX
+Texaco Attalla	f	1	Attalla AL
+Texaco Balch Springs	f	1	Balch Springs TX
+Texaco Baton Rouge	f	1	Baton Rouge LA
+Texaco Bay Springs	f	1	Bay Springs MS
+Texaco Baytown	f	1	Baytown TX
+Texaco Bedford	f	1	Bedford TX
+Texaco Benbrook	f	1	Fort Worth TX
+Texaco Billingsley	f	1	Billingsley AL
+Texaco Biloxi	f	1	Biloxi MS
+Texaco Birmingham	f	1	Vestavia Hills AL
+Texaco black warrior	f	1	Northport AL
+Texaco Bogalusa	f	1	Bogalusa LA
+Texaco Boise	f	1	Boise ID
+Texaco Brandon	f	1	Brandon MS
+Texaco Breaux Bridge	f	1	Breaux Bridge LA
+Texaco Broussard	f	1	Broussard LA
+Texaco Brusly	f	1	Port Allen LA
+Texaco Buhl	f	1	Buhl ID
+Texaco Bullard	f	1	Bullard TX
+Texaco Burnet	f	1	Burnet TX
+Texaco Bush	f	1	Bush LA
+Texaco Caldwell	f	1	Caldwell TX
+Texaco Caledonia	f	1	Caledonia MS
+Texaco Canton	f	1	Canton MS
+Texaco Carbon Hill	f	1	Carbon Hill AL
+Texaco Carencro	f	1	Carencro LA
+Texaco Carriere	f	1	Carriere MS
+Texaco Carrollton	f	1	Carrollton TX
+Texaco Cedar Creek	f	1	Cedar Creek TX
+Texaco Cedar Hill	f	1	Cedar Hill TX
+Texaco Cedar Park	f	1	Cedar Park TX
+Texaco Channelview	f	1	Channelview TX
+Texaco Chelan	f	1	Chelan WA
+Texaco Chewelah	f	1	Chewelah WA
+Texaco Church Point	f	1	Church Point LA
+Texaco Cibolo	f	1	Cibolo TX
+Texaco Clanton	f	1	Clanton AL
+Texaco Cleveland	f	1	Cleveland TX
+Texaco College Station	f	1	College Station TX
+Texaco Colleyville	f	1	Colleyville TX
+Texaco Collinsville	f	1	Collinsville MS
+Texaco Columbia	f	1	Columbia MS
+Texaco Columbus	f	1	Columbus MS
+Texaco Conroe	f	1	Conroe TX
+Texaco convenience store and smoke shop	o	1	Stone Mountain GA
+Texaco Copperas Cove	f	1	Copperas Cove TX
+Texaco Country Club	o	1	Houston TX
+Texaco Crowley	f	1	Crowley TX
+Texaco Cullman	f	1	Cullman AL
+Texaco-c V Express	f	1	Valley AL
+Texaco Danville	f	1	Danville AL
+Texaco Decatur	f	1	Decatur AL
+Texaco Delcambre	f	1	Delcambre LA
+Texaco Deming	f	1	Deming WA
+Texaco Demopolis	f	1	Demopolis AL
+Texaco De Quincy	f	1	Dequincy LA
+Texaco Destin	f	1	Destin FL
+Texaco Double Springs	f	1	Double Springs AL
+Texaco Douglasville Market	f	1	Douglasville GA
+Texaco Duncanville	f	1	Duncanville TX
+Texaco D & V	o	1	Arlington VA
+Texaco (dynasty deli)	f	1	Booneville MS
+Texaco Eastpoint	f	1	Eastpoint FL
+Texaco Elgin	f	1	Elgin TX
+Texaco Elma	f	1	Elma WA
+Texaco Elrod	f	1	Elrod AL
+Texaco Ennis	f	1	Ennis TX
+Texaco Erath	f	1	Erath LA
+Texaco Eufaula	f	1	Eufaula AL
+Texaco Express Lube and Soft Cloth Car Wash	o	1	Kissimmee FL
+Texaco Express Lube & Car Wash	o	1	Douglasville GA
+Texaco Extra mile	f	1	West Valley City UT
+Texaco Flowood	f	1	Flowood MS
+Texaco Food	f	1	Sebring FL
+Texaco Food Mart Austin	f	1	Austin TX
+Texaco Food Shop	f	1	Gainesville GA
+Texaco Forest	f	1	Forest MS
+Texaco Fort Worth	f	1	Fort Worth TX
+Texaco Frisco	f	1	Frisco TX
+Texaco Fulton	f	1	Fulton MS
+Texaco- Gallup	f	1	Gallup NM
+Texaco Galveston	f	1	Galveston TX
+Texaco Garland	f	1	Garland TX
+Texaco Gas-Food Mart	o	1	Euless TX
+Texaco Gas Station And Mart	f	1	Dallas TX
+Texaco Gas Station & Food Mart	f	1	Houston TX
+Texaco Gatesville	f	1	Gatesville TX
+Texaco G & C	f	1	Roma TX
+Texaco Giddings	f	1	Giddings TX
+Texaco Grand Prairie	f	1	Grand Prairie TX
+Texaco Grapevine	f	1	Grapevine TX
+Texaco Greensboro	f	1	Greensboro AL
+Texaco Groesbeck	f	1	Groesbeck TX
+Texaco Gulfport	f	1	Gulfport MS
+Texaco Haltom City	f	1	Haltom City TX
+Texaco Hamilton	f	1	Hamilton AL
+Texaco Hammond	f	1	Hammond LA
+Texaco Harker Heights	f	1	Harker Heights TX
+Texaco Hartselle	f	1	Hartselle AL
+Texaco Hattiesburg	f	1	Hattiesburg MS
+Texaco Heflin	f	1	Heflin AL
+Texaco Hill	f	1	Emporia KS
+Texaco Hooks	f	1	Hooks TX
+Texaco Houma	f	1	Houma LA
+Texaco Houston	f	1	Houston TX
+Texaco Humble	f	1	Humble TX
+Texaco & Hunt Brothers Pizza	f	1	Montgomery AL
+Texaco Hutto	f	1	Hutto TX
+Texaco Icebox	o	1	Grapevine TX
+Texaco Inlet Beach	f	1	Inlet Beach FL
+Texaco Irving	f	1	Irving TX
+Texaco Jackson	f	1	Jackson MS
+Texaco Jasp	f	1	Jasper AL
+Texaco Kentwood	f	1	Kentwood LA
+Texaco Kingman	f	1	Kingman AZ
+Texaco Kwik Pik Beer and Wine	o	1	Dallas TX
+Texaco Kyle	f	1	Kyle TX
+Texaco Lacombe	f	1	Lacombe LA
+Texaco Lafayette	f	1	Lafayette LA
+Texaco Lakewood European Auto Repair	o	1	Dallas TX
+Texaco Lewisville	f	1	Lewisville TX
+Texaco Lockhart	f	1	Lockhart TX
+Texaco Lockport	f	1	Lockport LA
+Texaco Lufkin	f	1	Lufkin TX
+Texaco Lyons	f	1	Somerville TX
+Texaco Madison	f	1	Madison AL
+Texaco Major & Minor Repairs	o	1	Gatlinburg TN
+Texaco Manor	f	1	Manor TX
+Texaco Mansfield	f	1	Mansfield LA
+Texaco Many	f	1	Many LA
+Texaco Martindale	f	1	Martindale TX
+Texaco Mathiston	f	1	Mathiston MS
+Texaco Mccomb	f	1	McComb MS
+Texaco Mead	f	1	Mead WA
+Texaco Meridian	f	1	Meridian MS
+Texaco Mesquite	f	1	Mesquite TX
+Texaco Metairie	f	1	Metairie LA
+Texaco Mineral Wells	f	1	Mineral Wells TX
+Texaco Moab	f	1	Moab UT
+Texaco Mobile	f	1	Mobile AL
+Texaco Monroeville	f	1	Monroeville AL
+Texaco Montevallo	f	1	Montevallo AL
+Texaco Montgomery	f	1	Montgomery TX
+Texaco Moody	f	1	Moody TX
+Texaco Morton	f	1	Morton MS
+Texaco Moses Lake	f	1	Moses Lake WA
+Texaco Moss Point	f	1	Moss Point MS
+Texaco Nacogdoches	f	1	Nacogdoches TX
+Texaco Natchitoches	f	1	Natchitoches LA
+Texacone	f	1	Mesquite TX
+Texaco Nephi	f	1	Nephi UT
+Texacone Snowcones and Ice Cream	d	1	La Porte TX
+Texaco Nettleton	f	1	Nettleton MS
+Texaco New Harmony	f	1	New Harmony UT
+Texaco New Iberia	f	1	New Iberia LA
+Texaco New Orleans	f	1	New Orleans LA
+Texaco Newton Al	f	1	Newton AL
+Texaco Northport	f	1	Northport AL
+Texaco North Richland Hills	f	1	North Richland Hills TX
+Texaco Ocala	f	1	Ocala FL
+Texaco of Baytown	f	1	Baytown TX
+Texaco of Gordon	f	1	Gordon TX
+Texaco Owner	f	1	Atlanta GA
+Texaco Ozark	f	1	Ozark AL
+Texaco Panama City Beach	f	1	Panama City Beach FL
+Texaco Paradis	f	1	Paradis LA
+Texaco Pascagoula	f	1	Pascagoula MS
+Texaco Pearl	f	1	Pearl MS
+Texaco Pell City	f	1	Pell City AL
+Texaco Petrified Wood Station	f	1	Decatur TX
+Texaco Pflugerville	f	1	Pflugerville TX
+Texaco Picayune	f	1	Picayune MS
+Texaco Pineville	f	1	Ball LA
+Texaco Pipe Line Inc	f	1	New Iberia LA
+Texaco Plano	f	1	Plano TX
+Texaco Plantation	f	1	Plantation FL
+Texaco Plaquemine	f	1	Plaquemine LA
+Texaco Pleasant Grove	f	1	Pleasant Grove AL
+Texaco Ponchatoula	f	1	Ponchatoula LA
+Texaco Porter	f	1	Porter TX
+Texaco Prattville	f	1	Prattville AL
+Texaco Purvis	f	1	Purvis MS
+Texaco Quitman	f	1	Quitman TX
+Texaco Ramah	f	1	Palmetto GA
+Texaco Raymond	f	1	Raymond MS
+Texaco Reform	f	1	Reform AL
+Texaco Richardson	f	1	Richardson TX
+Texaco Richland	f	1	Richland MS
+Texaco R & M	f	1	Lockport IL
+Texaco Robert	f	1	Robert LA
+Texaco Round Rock	f	1	Round Rock TX
+Texaco Saint Martinville	f	1	St Martinville LA
+Texaco SAMCO	f	1	Jacksonville AL
+Texaco San Antonio	f	1	San Antonio TX
+Texaco Scooters	o	1	Royse City TX
+Texaco Seaview	f	1	Seaview WA
+Texaco Service Center	f	1	Albuquerque NM
+Texaco Service Center of Mableton	f	1	Mableton GA
+Texaco Shannon	f	1	Shannon MS
+Texaco Shell Star Mart Eleven	f	1	Huron CA
+Texaco Simsboro	f	1	Simsboro LA
+Texaco Slaughter	f	1	Slaughter LA
+Texaco Slidell	f	1	Slidell LA
+Texaco Sorrento	f	1	Sorrento LA
+Texaco South Mesquite	f	1	Mesquite TX
+Texaco Southside	f	1	Southside AL
+Texaco Spring	f	1	Spring TX
+Texaco Starkville	f	1	Starkville MS
+Texaco Star Mart	f	1	Springfield OR
+Texaco Star Mart 8	g	1	Riverdale CA
+Texaco Station Abbeville	f	1	Abbeville LA
+Texaco Station Aberdeen	f	1	Aberdeen MS
+Texaco Station Adamsville	f	1	Adamsville AL
+Texaco Station Alamo	o	1	Alamo GA
+Texaco Station Alamogordo	f	1	Alamogordo NM
+Texaco Station Albuquerque	f	1	Albuquerque NM
+Texaco Station Alexandria	o	1	Alexandria LA
+Texaco Station Allen	f	1	Allen TX
+Texaco Station Alpine	f	1	Alpine WY
+Texaco Station Anacoco	f	1	Anacoco LA
+Texaco Station Anaheim	f	1	Anaheim CA
+Texaco Station Angels Camp (Angels)	f	1	Angels Camp CA
+Texaco Station Angleton	f	1	Angleton TX
+Texaco Station Astoria	f	1	Astoria OR
+Texaco Station Athens	f	1	Athens AL
+Texaco Station Austell	o	1	Austell GA
+Texaco Station Bassfield	o	1	Bassfield MS
+Texaco Station Bastrop	f	1	Bastrop TX
+Texaco Station Bay Saint Louis	f	1	Bay Saint Louis MS
+Texaco Station Bay Springs	f	1	Bay Springs MS
+Texaco Station Baytown	f	1	Baytown TX
+Texaco Station Bedford	o	1	Bedford TX
+Texaco Station Belle Chasse	f	1	Belle Chasse LA
+Texaco Station Belleview	o	1	Belleview FL
+Texaco Station Bellevue	f	1	Bellevue ID
+Texaco Station Bellmead	o	1	Bellmead TX
+Texaco Station Bend	f	1	Bend OR
+Texaco Station Benicia	f	1	Benicia CA
+Texaco Station Ben Wheeler	f	1	Ben Wheeler TX
+Texaco Station Bessemer	f	1	Bessemer AL
+Texaco Station Bingen	f	1	Bingen WA
+Texaco Station Birmingham	f	1	Birmingham AL
+Texaco Station Blackfoot	f	1	Blackfoot ID
+Texaco Station Blaine	f	1	Blaine WA
+Texaco Station Blairsville	o	1	Blairsville GA
+Texaco Station Blanchard	f	1	Blanchard LA
+Texaco Station Bogalusa	f	1	Bogalusa LA
+Texaco Station Bogart	f	1	Bogart GA
+Texaco Station Boise	f	1	Boise ID
+Texaco Station Boynton Beach	f	1	Boynton Beach FL
+Texaco Station Brandon	o	1	Brandon MS
+Texaco Station Brawley	f	1	Brawley CA
+Texaco Station Bremerton	f	1	Bremerton WA
+Texaco Station Brooksville	f	1	Brooksville MS
+Texaco Station Bryan	f	1	Bryan TX
+Texaco Station Burleson	o	1	Burleson TX
+Texaco Station Butler	f	1	Butler AL
+Texaco Station Byron	f	1	Byron GA
+Texaco Station Cairo	f	1	Cairo GA
+Texaco Station Caldwell	f	1	Caldwell TX
+Texaco Station Cartersville	f	1	Cartersville GA
+Texaco Station Castle Rock	f	1	Castle Rock WA
+Texaco Station Catheys Valley	f	1	Catheys Valley CA
+Texaco Station Cedar City	f	1	Cedar City UT
+Texaco Station Cedar Creek	f	1	Cedar Creek TX
+Texaco Station Cedar Park	f	1	Cedar Park TX
+Texaco Station Center	o	1	Center TX
+Texaco Station Center Point	o	1	Center Point AL
+Texaco Station Centralia	o	1	Centralia WA
+Texaco Station Chalmette	f	1	Chalmette LA
+Texaco Station Channelview	f	1	Channelview TX
+Texaco Station Charleston	o	1	Charleston TN
+Texaco Station Chattanooga	f	1	Chattanooga TN
+Texaco Station Chehalis	o	1	Chehalis WA
+Texaco Station Chewelah	f	1	Chewelah WA
+Texaco Station Clanton	f	1	Clanton AL
+Texaco Station Clayton	f	1	Clayton AL
+Texaco Station Cleburne	f	1	Cleburne TX
+Texaco Station Cleveland	f	1	Cleveland TN
+Texaco Station Cobb	o	1	Cobb CA
+Texaco Station Coeur D'Alene	f	1	Coeur D Alene ID
+Texaco Station Conroe	f	1	Conroe TX
+Texaco Station Conyers	f	1	Conyers GA
+Texaco Station Copperas Cove	f	1	Copperas Cove TX
+Texaco Station Cordova	f	1	Cordova AL
+Texaco Station Corsicana	f	1	Corsicana TX
+Texaco Station Corvallis	f	1	Corvallis OR
+Texaco Station Cottonwood	f	1	Cottonwood AZ
+Texaco Station Covington	f	1	Covington GA
+Texaco Station Cresson	f	1	Cresson TX
+Texaco Station Crockett	f	1	Crockett TX
+Texaco Station Cross City	f	1	Cross City FL
+Texaco Station Crystal Springs	o	1	Crystal Springs MS
+Texaco Station Cypress	f	1	Cypress TX
+Texaco Station Dacula	o	1	Dacula GA
+Texaco Station De Kalb	f	1	De Kalb MS
+Texaco Station Delhi	f	1	Delhi LA
+Texaco Station Denham Springs	o	1	Denham Springs LA
+Texaco Station Denton	f	1	Denton TX
+Texaco Station Desoto	f	1	Desoto TX
+Texaco Station Doraville	f	1	Doraville GA
+Texaco Station Dothan	f	1	Dothan AL
+Texaco Station Dunwoody	f	1	Dunwoody GA
+Texaco Station Duvall	f	1	Duvall WA
+Texaco Station East Ridge	f	1	East Ridge TN
+Texaco Station Edmonds	o	1	Edmonds WA
+Texaco Station Ehrenberg	f	1	Ehrenberg AZ
+Texaco Station Ellensburg	f	1	Ellensburg WA
+Texaco Station Ellenwood	f	1	Ellenwood GA
+Texaco Station Elma	f	1	Elma WA
+Texaco Station Ely	f	1	Ely NV
+Texaco Station Empire	f	1	Empire AL
+Texaco Station Ethel	f	1	Ethel LA
+Texaco Station Eufaula	f	1	Eufaula AL
+Texaco Station Eutaw	f	1	Eutaw AL
+Texaco Station Everett	f	1	Everett WA
+Texaco Station Fairfield	f	1	Fairfield AL
+Texaco Station Fayetteville	f	1	Fayetteville GA
+Texaco Station Fillmore	f	1	Fillmore UT
+Texaco Station Flagstaff	o	1	Flagstaff AZ
+Texaco Station Flat Rock	f	1	Flat Rock AL
+Texaco Station Flowood	f	1	Flowood MS
+Texaco Station Foley	f	1	Foley AL
+Texaco Station Forest Park	o	1	Forest Park GA
+Texaco Station Fort Walton Beach	f	1	Fort Walton Beach FL
+Texaco Station Franklin	f	1	Franklin TX
+Texaco Station Fredericksburg	f	1	Fredericksburg TX
+Texaco Station Fresno	f	1	Fresno TX
+Texaco Station Gadsden	f	1	Gadsden AL
+Texaco Station Glencoe	f	1	Glencoe AL
+Texaco Station Glen Rose	f	1	Glen Rose TX
+Texaco Station Goldthwaite	f	1	Goldthwaite TX
+Texaco Station Gonzales	f	1	Gonzales TX
+Texaco Station Gordon	f	1	Gordon TX
+Texaco Station Grand Bay	f	1	Grand Bay AL
+Texaco Station Grants Pass	o	1	Grants Pass OR
+Texaco Station Green Pond	f	1	Green Pond AL
+Texaco Station Grenada	f	1	Grenada CA
+Texaco Station Gulf Breeze	f	1	Gulf Breeze FL
+Texaco Station Guntersville	f	1	Guntersville AL
+Texaco Station Guntown	f	1	Guntown MS
+Texaco Station Hammond	f	1	Hammond LA
+Texaco Station Hampton	f	1	Hampton FL
+Texaco Station Hanford	f	1	Hanford CA
+Texaco Station Hansen	f	1	Hansen ID
+Texaco Station Hartselle	o	1	Hartselle AL
+Texaco Station Haughton	f	1	Haughton LA
+Texaco Station Hernando	f	1	Hernando FL
+Texaco Station Highlands	f	1	Highlands TX
+Texaco Station Hokes Bluff	f	1	Hokes Bluff AL
+Texaco Station Hollywood	f	1	Hollywood FL
+Texaco Station Hoschton	f	1	Hoschton GA
+Texaco Station Houma	f	1	Houma LA
+Texaco Station Hubbard	f	1	Hubbard OR
+Texaco Station Humble	f	1	Humble TX
+Texaco Station Huntsville	f	1	Huntsville AL
+Texaco Station Hurst	f	1	Hurst TX
+Texaco Station Independence	f	1	Independence OR
+Texaco Station Jack	f	1	Jack AL
+Texaco Station Jackson	f	1	Jackson MS
+Texaco Station Jacksonville Beach	f	1	Jacksonville Beach FL
+Texaco Station Jasper	f	1	Jasper AL
+Texaco Station Jonesboro	f	1	Jonesboro GA
+Texaco Station Kamiah	f	1	Kamiah ID
+Texaco Station Katy	f	1	Katy TX
+Texaco Station Kennesaw	f	1	Kennesaw GA
+Texaco Station Kermit	f	1	Kermit TX
+Texaco Station Ketchum	f	1	Ketchum ID
+Texaco Station Killeen	f	1	Killeen TX
+Texaco Station Kingman	f	1	Kingman AZ
+Texaco Station Kingston	f	1	Kingston WA
+Texaco Station Kirkland	f	1	Kirkland WA
+Texaco Station Lacey	f	1	Lacey WA
+Texaco Station Lafayette	f	1	Lafayette LA
+Texaco Station La Grange	f	1	Lagrange GA
+Texaco Station Lake Jackson	f	1	Lake Jackson TX
+Texaco Station Lake Park	f	1	Lake Park FL
+Texaco Station Lake Point	f	1	Lake Point UT
+Texaco Station Lampasas	f	1	Lampasas TX
+Texaco Station La Porte	f	1	La Porte TX
+Texaco Station Las Vegas	f	1	Las Vegas NV
+Texaco Station Lauderdale	o	1	Lauderdale MS
+Texaco Station Lawrenceburg	f	1	Lawrenceburg TN
+Texaco Station Lawrenceville	f	1	Lawrenceville GA
+Texaco Station League City	f	1	League City TX
+Texaco Station Lebanon	o	1	Lebanon OR
+Texaco Station Levan	f	1	Levan UT
+Texaco Station Lewisville	o	1	Lewisville TX
+Texaco Station Liberty Hill	o	1	Liberty Hill TX
+Texaco Station Lilburn	f	1	Lilburn GA
+Texaco Station Lithia Springs	f	1	Lithia Springs GA
+Texaco Station Lithonia	f	1	Lithonia GA
+Texaco Station Livingston	f	1	Livingston AL
+Texaco Station Loa	o	1	Loa UT
+Texaco Station Lockhart	f	1	Lockhart TX
+Texaco Station Mableton	f	1	Mableton GA
+Texaco Station Mabton	f	1	Mabton WA
+Texaco Station Macon	f	1	Macon GA
+Texaco Station Madras	f	1	Madras OR
+Texaco Station Marietta	o	1	Marietta GA
+Texaco Station Mariposa	f	1	Mariposa CA
+Texaco Station Marksville	f	1	Marksville LA
+Texaco Station Marysvale	f	1	Marysvale UT
+Texaco Station Mathiston	f	1	Mathiston MS
+Texaco Station Mccalla	f	1	Mc Calla AL
+Texaco Station Mcdermitt	f	1	Mc Dermitt NV
+Texaco Station Mcdonough	f	1	McDonough GA
+Texaco Station Mckinney	f	1	McKinney TX
+Texaco Station Medford	f	1	Medford OR
+Texaco Station Melissa	f	1	Melissa TX
+Texaco Station Mendenhall	f	1	Mendenhall MS
+Texaco Station Mesquite	f	1	Mesquite TX
+Texaco Station Metairie	f	1	Metairie LA
+Texaco Station Miami	f	1	Miami FL
+Texaco Station Miami Beach	f	1	Miami Beach FL
+Texaco Station Middleburg	f	1	Middleburg FL
+Texaco Station Midfield	o	1	Midfield AL
+Texaco Station Midland	f	1	Midland TX
+Texaco Station Minden	f	1	Minden LA
+Texaco Station Mineral Wells	o	1	Mineral Wells TX
+Texaco Station Missouri City	f	1	Missouri City TX
+Texaco Station Montevallo	f	1	Montevallo AL
+Texaco Station Monticello	f	1	Monticello UT
+Texaco Station Moody	f	1	Moody TX
+Texaco Station Mountain Home	f	1	Mountain Home ID
+Texaco Station Mount Vernon	f	1	Mount Vernon WA
+Texaco Station Murray	f	1	Murray UT
+Texaco Station Muscle Shoals	f	1	Muscle Shoals AL
+Texaco Station Naples	o	1	Naples FL
+Texaco Station Natchitoches	f	1	Natchitoches LA
+Texaco Station Nederland	f	1	Nederland TX
+Texaco Station New Fairview	f	1	Rhome TX
+Texaco Station Newnan	f	1	Newnan GA
+Texaco Station New Orleans	f	1	New Orleans LA
+Texaco Station Niceville	f	1	Niceville FL
+Texaco Station No. 1	f	1	Paragould AR
+Texaco Station Nome	f	1	Nome TX
+Texaco Station Norcross	f	1	Norcross GA
+Texaco Station North Lauderdale	f	1	North Lauderdale FL
+Texaco Station North Salt Lake	f	1	North Salt Lake UT
+Texaco Station Oak Harbor	f	1	Oak Harbor WA
+Texaco Station Ocean Springs	f	1	Ocean Springs MS
+Texaco Station Odessa	f	1	Odessa TX
+Texaco Station Old Town	f	1	Old Town FL
+Texaco Station Olla	f	1	Olla LA
+Texaco Station Olympia	f	1	Olympia WA
+Texaco Station Omak	f	1	Omak WA
+Texaco Station Opelousas	o	1	Opelousas LA
+Texaco Station Oregon City	f	1	Oregon City OR
+Texaco Station Orlando	f	1	Orlando FL
+Texaco Station Ormond Beach	f	1	Ormond Beach FL
+Texaco Station Oroville	f	1	Oroville WA
+Texaco Station Osteen	f	1	Osteen FL
+Texaco Station Oxford	f	1	Oxford MS
+Texaco Station Palm City	f	1	Palm City FL
+Texaco Station Panama City	f	1	Panama City FL
+Texaco Station Panama City Beach	f	1	Panama City Beach FL
+Texaco Station Paris	f	1	Paris TX
+Texaco Station Park City	f	1	Park City UT
+Texaco Station Pasco	f	1	Pasco WA
+Texaco Station Pass Christian	f	1	Pass Christian MS
+Texaco Station Paul	t	1	Paul ID
+Texaco Station Payson	f	1	Payson UT
+Texaco Station Pe Ell	f	1	Pe Ell WA
+Texaco Station Pflugerville	f	1	Pflugerville TX
+Texaco Station Piedmont	f	1	Piedmont AL
+Texaco Station Pilot Point	f	1	Pilot Point TX
+Texaco Station Pine	f	1	Pine AZ
+Texaco Station Pineville	f	1	Pineville LA
+Texaco Station Pleasant Hill	f	1	Pleasant Hill OR
+Texaco Station Polk City	f	1	Polk City FL
+Texaco Station Pompano Beach	f	1	Pompano Beach FL
+Texaco Station Ponchatoula	f	1	Ponchatoula LA
+Texaco Station Pooler	o	1	Pooler GA
+Texaco Station Port Angeles	f	1	Port Angeles WA
+Texaco Station Port Arthur	f	1	Port Arthur TX
+Texaco Station Portland	f	1	Portland OR
+Texaco Station Port Orchard	f	1	Port Orchard WA
+Texaco Station Poulsbo	f	1	Poulsbo WA
+Texaco Station Prairieville	f	1	Prairieville LA
+Texaco Station Prescott	f	1	Prescott AZ
+Texaco Station Prescott Valley	f	1	Prescott Valley AZ
+Texaco Station Prichard	f	1	Prichard AL
+Texaco Station Rainier	f	1	Rainier WA
+Texaco Station Raymond	f	1	Raymond MS
+Texaco Station Redding	f	1	Redding CA
+Texaco Station Reedsport	f	1	Reedsport OR
+Texaco Station Renton	f	1	Renton WA
+Texaco Station Riceboro	f	1	Riceboro GA
+Texaco Station Richardson	f	1	Richardson TX
+Texaco Station Rio Vista	o	1	Rio Vista TX
+Texaco Station Riverside	f	1	Riverside AL
+Texaco Station Riviera Beach	f	1	Riviera Beach FL
+Texaco Station Roosevelt	o	1	Roosevelt UT
+Texaco Station Roseburg	o	1	Roseburg OR
+Texaco Station Round Rock	o	1	Round Rock TX
+Texaco Station Russellville	f	1	Russellville AL
+Texaco Station Ruston	f	1	Ruston LA
+Texaco Station Saint Anthony	f	1	Saint Anthony ID
+Texaco Station Saint Martinville	f	1	Saint Martinville LA
+Texaco Station Salem	o	1	Salem OR
+Texaco Station Saltillo	f	1	Saltillo MS
+Texaco Station San Antonio	f	1	San Antonio TX
+Texaco Station San Augustine	f	1	San Augustine TX
+Texaco Station Sandy (Sandy City)	o	1	Sandy UT
+Texaco Station San Marcos	f	1	San Marcos TX
+Texaco Station Santo	f	1	Santo TX
+Texaco Station Savannah	f	1	Savannah GA
+Texaco Station Scappoose	f	1	Scappoose OR
+Texaco Station Scottsboro	f	1	Scottsboro AL
+Texaco Station Seabeck	f	1	Seabeck WA
+Texaco Station Seabrook	f	1	Seabrook TX
+Texaco Station Sealy	o	1	Sealy TX
+Texaco Station Sharpsburg (Sharpsbo	f	1	Sharpsburg GA
+Texaco Station Shelton	f	1	Shelton WA
+Texaco Station Shenandoah	f	1	Shenandoah TX
+Texaco Station Shreveport	f	1	Shreveport LA
+Texaco Station Silverton	o	1	Silverton OR
+Texaco Station Simmesport	f	1	Simmesport LA
+Texaco Station Slaughter	f	1	Slaughter LA
+Texaco Station Smithville	f	1	Smithville TX
+Texaco Station Snellville	o	1	Snellville GA
+Texaco Station Somerville	f	1	Somerville TX
+Texaco Station South Daytona	f	1	South Daytona FL
+Texaco Station Southlake	o	1	Southlake TX
+Texaco Station Spanish Fork (Spanis	f	1	Spanish Fork UT
+Texaco Station Spokane	f	1	Spokane WA
+Texaco Station Spring	f	1	Spring TX
+Texaco Station Springfield	f	1	Springfield LA
+Texaco Station Springtown	f	1	Springtown TX
+Texaco Station Stafford	f	1	Stafford TX
+Texaco Station St. Amant	f	1	Saint Amant LA
+Texaco Station S Tamiami	f	1	Sarasota FL
+Texaco Station Stayton	f	1	Stayton OR
+Texaco Station St. George	f	1	Saint George UT
+Texaco Station Stone Mountain	f	1	Stone Mountain GA
+Texaco Station Sublimity	f	1	Sublimity OR
+Texaco Station Sunnyside	f	1	Sunnyside WA
+Texaco Station Sunrise	f	1	Sunrise FL
+Texaco Station Suwanee	o	1	Suwanee GA
+Texaco Station Talladega	f	1	Talladega AL
+Texaco Station Tallahassee	f	1	Tallahassee FL
+Texaco Station Tampa	f	1	Tampa FL
+Texaco Station Taylor	f	1	Taylor TX
+Texaco Station Taylorsville	f	1	Salt Lake City UT
+Texaco Station Terry	f	1	Terry MS
+Texaco Station Texas City	o	1	Texas City TX
+Texaco Station Theodore	f	1	Theodore AL
+Texaco Station The Woodlands	f	1	The Woodlands TX
+Texaco Station Thomasville	f	1	Thomasville AL
+Texaco Station Tillamook	f	1	Tillamook OR
+Texaco Station Tomball	f	1	Tomball TX
+Texaco Station Tonopah	f	1	Tonopah NV
+Texaco Station Toppenish	f	1	Toppenish WA
+Texaco Station Trenton	f	1	Trenton FL
+Texaco Station Trinidad	f	1	Trinidad TX
+Texaco Station Trion	f	1	Trion GA
+Texaco Station Tunica	f	1	Tunica MS
+Texaco Station Tupelo	f	1	Tupelo MS
+Texaco Station Tuscumbia	f	1	Tuscumbia AL
+Texaco Station Vantage	f	1	Vantage WA
+Texaco Station Vero Beach	f	1	Vero Beach FL
+Texaco Station Vestavia Hills	f	1	Vestavia Hills AL
+Texaco Station Vicksburg	f	1	Vicksburg MS
+Texaco Station Vidor	o	1	Vidor TX
+Texaco Station Villa Rica	f	1	Villa Rica GA
+Texaco Station Visalia	f	1	Visalia CA
+Texaco Station Waco	f	1	Waco TX
+Texaco Station Walker	f	1	Walker LA
+Texaco Station Walla Walla	o	1	Walla Walla WA
+Texaco Station Watkinsville	f	1	Watkinsville GA
+Texaco Station Weatherford	f	1	Weatherford TX
+Texaco Station Wellpinit	f	1	Wellpinit WA
+Texaco Station Wells	f	1	Wells TX
+Texaco Station Wendover	f	1	West Wendover NV
+Texaco Station West Lake Hills	f	1	West Lake Hills TX
+Texaco Station West Monroe	f	1	West Monroe LA
+Texaco Station Wetumpka	f	1	Wetumpka AL
+Texaco Station White	f	1	White GA
+Texaco Station White Swan	f	1	White Swan WA
+Texaco Station Wickett	f	1	Wickett TX
+Texaco Station Williams	f	1	Williams AZ
+Texaco Station Wilmer	f	1	Wilmer TX
+Texaco Station Winfield	f	1	Winfield AL
+Texaco Station Winnemucca	f	1	Winnemucca NV
+Texaco Station Winnie	f	1	Winnie TX
+Texaco Station Winnsboro	f	1	Winnsboro TX
+Texaco Station Winter Garden	f	1	Winter Garden FL
+Texaco Station Winthrop	f	1	Winthrop WA
+Texaco Station Wolf Creek	f	1	Wolf Creek OR
+Texaco Station Woodburn	f	1	Woodburn OR
+Texaco Station Woodville	f	1	Woodville MS
+Texaco Station Yakima	o	1	Yakima WA
+Texaco Station Yelm	f	1	Yelm WA
+Texaco Station Youngstown	f	1	Youngstown FL
+Texaco Station Yulee	o	1	Yulee FL
+Texaco St. George	f	1	St George UT
+Texaco Stonewall	f	1	Stonewall MS
+Texaco Sugar Land	f	1	Sugar Land TX
+Texaco Sulligent	f	1	Sulligent AL
+Texaco Sulphur	f	1	Sulphur LA
+Texaco Superstation	o	1	Mena AR
+Texaco Super Stop	f	1	Bountiful UT
+Texaco Sylacauga	f	1	Sylacauga AL
+Texaco Talladega	f	1	Talladega AL
+Texaco Tallahassee	f	1	Tallahassee FL
+Texaco Taylor	f	1	Taylor TX
+Texaco Tequesta	f	1	Tequesta FL
+Texaco Terrell	f	1	Terrell TX
+Texaco Terry	f	1	Terry MS
+Texaco Thibodaux	f	1	Thibodaux LA
+Texaco Towne Truck Stop	o	1	Jonesville LA
+Texaco Travel & Truck Plaza	f	1	Alvarado TX
+Texaco Trinidad	f	1	Trinidad TX
+Texaco Truck Stop at Tom Wells Rd	f	1	Ehrenberg AZ
+Texaco Tuscaloosa	f	1	Tuscaloosa AL
+Texaco Tyler	f	1	Tyler TX
+Texaco Varnado at Little Village	f	1	Varnado LA
+Texaco Verbena	f	1	Verbena AL
+Texaco Vernon	f	1	Vernon AL
+Texaco Vicksburg	f	1	Vicksburg MS
+Texaco Vinton	f	1	Vinton LA
+Texaco Visalia	f	1	Visalia CA
+Texaco Vivian	f	1	Vivian LA
+Texaco Wallisville	f	1	Wallisville TX
+Texaco Watauga	f	1	Watauga TX
+Texaco West Jordan	f	1	West Jordan UT
+Texaco White Settlement	f	1	White Settlement TX
+Texaco Wiggins	f	1	Wiggins MS
+Texaco Wills Point	f	1	Wills Point TX
+Texaco Winnie	f	1	Winnie TX
+Texaco Xpress Lube Center	o	1	Houston TX
+Texaco Youngsville	f	1	Youngsville LA
+Texaco Zachary	f	1	Zachary LA
+Texaco Zillah	f	1	Zillah WA
+Texacraft	o	1	Ocala FL

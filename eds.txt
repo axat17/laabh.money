@@ -1,0 +1,604 @@
+Ed's Barber Shop	o	27	Norway ME;North Judson IN;Gardena CA
+Ed's Auto Repair	o	21	Ossipee NH;Bisbee AZ;Mount Vernon NY
+Ed's Garage	o	10	Compton CA;South Gate CA;Ormond Beach FL
+Ed's Place	d	8	Iota LA;Glendora CA;Taylor TX
+Ed's Auto	o	9	Tiverton RI;Hollidaysburg PA;Tonawanda NY
+Ed's Automotive	o	9	Waskom TX;Woodstock IL;Neosho WI
+Ed's Auto Body	o	7	Bellevue NE;Cedar Rapids IA;Medford WI
+Ed's Auto Sales	o	7	Port Jervis NY;Bryan TX;Pen Argyl PA
+Ed's Body Shop	o	6	Lynwood CA;Spillville IA;Coolidge AZ
+Ed's Repair Service	o	5	Buckeye AZ;Monroeville NJ;Owatonna MN
+Ed's Service Center	o	5	Paterson NJ;Pacific MO;Waldron AR
+ED Supply	o	5	Cambridge MD;Ocean City MD;Salisbury MD
+Ed's Auto Service	o	4	Vineland NJ;Wichita KS;Centerville PA
+Ed's Cafe	d	4	Window Rock AZ;Shattuck OK;De Pere WI
+Ed's Food Store	d	4	Greenacres FL;Lake Worth FL;Palm Springs FL
+Ed's Repair	o	4	Tyngsboro MA;Lecanto FL;Springfield MN
+Ed's Supply	o	4	Memphis TN;Dalton GA;Canton GA
+Eds	f	1	Rutledge GA
+Eds	o	1	El Paso TX
+Eds	d	1	West Monroe LA
+Ed's 24 Hour Service	o	3	Marion OH;Bluffton OH;Upper Sandusky OH
+Ed's Auto Center	o	3	Seaford DE;Chicago IL;Somerset KY
+Ed's Auto Parts	o	3	Carleton MI;Covina CA;Stilwell OK
+Ed's BBQ	d	3	Austin TX;Fall River MA;Woodland Hills CA
+Ed's Car Care	o	3	Weimar TX;Houston TX;Philadelphia PA
+Ed's Deli	d	3	Goodwater AL;Portland OR;Lake Havasu City AZ
+Ed's Electric	o	3	Shreveport LA;Chicago IL;Anchorage AK
+Ed's Grill	d	3	Whiteville NC;Helena AR;Waynesboro VA
+Ed's Kitchen	d	3	St Louis Park MN;Shreveport LA;Woodridge IL
+EDS Landscape Supply	o	3	Kemah TX;Katy TX;Houston TX
+Ed's Market	g	3	Williamsport PA;Portland OR;San Fernando CA
+Ed's Pizza	d	3	Bristol TN;Gulf Shores AL;Pomona NY
+Ed's Small Engine Repair	o	3	Conway Springs KS;Wise VA;West Seneca NY
+Ed's Tire Service	o	3	Prairieville LA;Bloomington IL;Beebe AR
+Ed's Truck Stop	f	3	Sallisaw OK;Elm Mott TX;Poulan GA
+Ed's Upholstery	o	3	Ashland OR;Canton IL;Ormond Beach FL
+Ed's Antiques	o	2	Sebastopol CA;Glendive MT
+Ed's Auto Collision	o	2	Pittsboro NC;Sayville NY
+Ed's Auto Electric	o	2	Bellflower CA;Lancaster CA
+Ed's Automotive Repair	o	2	Buffalo WY;Orem UT
+Ed's Automotive Services	o	2	Sacramento CA;Downey CA
+Ed's Auto Salvage	o	2	Houghton MI;Leland MS
+Ed's Auto Services	o	2	Milford NH;Murrysville PA
+Ed's Auto Works	o	2	Westminster MD;Warren OH
+Ed's Bait Shop	o	2	Holly Grove AR;Devils Lake ND
+Ed's Bike Shop	o	2	Vineland NJ;Maywood CA
+Ed's Dairy Bar	d	2	Charlotte NC;Grove Hill AL
+Ed's Diner	d	2	Connellsville PA;South San Francisco CA
+Ed’s Dogs	d	2	Oracle AZ;Goodyear AZ
+Ed's Family Restaurant	d	2	Howard City MI;Angier NC
+Ed's Fish & Chips	d	2	Avondale AZ;Charlottesville VA
+Ed's Fish House	d	2	Nashville TN;Antioch TN
+Ed's Flooring America	o	2	Salem NH;Hooksett NH
+Ed's Food Mart	g	1	Chicago IL
+Ed's Food Mart	f	1	Florence MS
+Eds Funcade	e	2	Wildwood NJ;North Wildwood NJ
+Ed's Gun Shop	o	2	New Albany MS;Vass NC
+Ed's Hobby Shop	o	2	Conway SC;Myrtle Beach SC
+Eds Hot Dogs	d	2	Newark DE;New Castle DE
+Ed's Kasilof Seafoods	g	2	Kasilof AK;Soldotna AK
+Ed's Liquor	o	2	Panhandle TX;Oakland CA
+Ed's Liquor Store	o	2	Santa Monica CA;Monroe Twp NJ
+Ed's Marine Service	o	2	Fresno CA;Sarasota FL
+Ed's Motel	h	2	Port Allen LA;Maggie Valley NC
+Ed's Paint & Body	o	2	Oakland Park FL;San Antonio TX
+Ed's Pet World	o	2	Mitchell SD;Homewood AL
+Ed's Pizza House	d	2	Philadelphia PA;Jeannette PA
+Ed's RC	o	2	Cross Lanes WV;Charleston WV
+Ed's Rental	o	2	Big Rapids MI;Sicklerville NJ
+Eds School Of Dance	o	2	Sherwood AR;Benton AR
+Ed's Sleds Car Lot	o	2	Heath OH;Newark OH
+Ed's Supply Company	o	2	Memphis TN;Nashville TN
+Ed Staub and Sons Petroleum and Fuel Commander Cardlock	f	2	Alturas CA;Fall River Mills CA
+Ed's Tavern	d	2	Bradenton FL;Conrad MT
+Ed's Tire	o	2	Sylvester GA;Montebello CA
+Ed's Tire & Auto Service	o	2	Fayetteville NC;Vandergrift PA
+Ed's Tires	o	2	Birmingham AL;Chillicothe OH
+Ed's Wheel Alignment	o	2	Bismarck ND;Murray KY
+Ed's Woodworks	o	2	Plymouth IN;Escondido CA
+Ed's Wrecker Service	o	2	Concord NC;Rockford IL
+Ed's 1859 Cafe	d	1	Georgetown CO
+Ed's 500 Club	d	1	Winona MN
+Ed's 50's Cafe	d	1	Meridian ID
+Ed's Action Lube	o	1	Zanesville OH
+Eds Advisors Inc	o	1	Fort Lauderdale FL
+Ed's Affordable Automotive Repair	o	1	Palatine IL
+Ed's Affordable Auto Repair	o	1	Dodge Center MN
+Edsall Auto Service	o	1	Alexandria VA
+Ed's All Star Pizza	d	1	Upland CA
+Ed Sanders Gun Shop	o	1	West Point MS
+Ed Sanders Gunsmith	o	1	West Point MS
+Edsan Renovations LLC	o	1	Perry Hall MD
+Ed Sapp Floral Co	o	1	Waycross GA
+Ed's Appliance Repair	o	1	Mohnton PA
+Ed's Appliance Service	o	1	Manchester NH
+Ed's Appliance Store	o	1	Elkhart IN
+Eds Arbor Care	o	1	Gresham OR
+Ed's Attic	o	1	Dover TN
+Ed's Auction House	o	1	Linden TX
+Ed Saugstad Rink	e	1	Minneapolis MN
+Ed's Auto Accessories	o	1	Baltimore MD
+Ed's Auto Body, an Aureus Company	o	1	Brookhaven PA
+E & D's Auto Body and Paint	o	1	Chico CA
+Ed's Autobody and Restoration	o	1	Black Eagle MT
+Ed’s Auto Body & Repair Inc	o	1	Easthampton MA
+Ed's AutoCare	f	1	St Albans WV
+Ed's Auto Care and Alignment	o	1	North Highlands CA
+Ed's Auto Care Services	o	1	Kingsville TX
+Ed's Auto Clinic	o	1	Arcadia CA
+Ed's Auto Detail	o	1	Terre Haute IN
+Ed's Auto Disposal	o	1	Raleigh NC
+Eds Auto Glass	o	1	Philadelphia PA
+Ed's Auto Glass Repair	o	1	Spartanburg SC
+Ed's Auto Glass & Trim	o	1	Waco TX
+Ed's Autohaus	o	1	San Francisco CA
+Ed's Auto Import and Diesel Repair	o	1	Tulsa OK
+Ed's Auto Inc	o	1	Leland MS
+Ed's Auto Interiors & Marine Canvas	o	1	Villa Park IL
+Ed's Auto Machine	o	1	Naugatuck CT
+Ed's Automatic Transmission	o	1	Beaumont TX
+Ed's Automatic Transmission Service	o	1	Grand Prairie TX
+Ed's Automotive AC Repair	o	1	Denham Springs LA
+Ed's Automotive and Machine Shop	o	1	Mukilteo WA
+Ed's Automotive and Services	o	1	Annville PA
+Ed's Automotive Center	o	1	North Hollywood CA
+Ed's Automotive & Fabrication	o	1	West Melbourne FL
+Ed's Automotive & Light Truck Repair Inc	o	1	Pleasanton CA
+Ed's Automotive, Llc	o	1	Ellington CT
+Ed's Automotive On East Yadkin - A Main Street Auto Shop	o	1	Fayetteville NC
+Ed's Automotive on Hope Mills - a Main Street Auto shop	o	1	Fayetteville NC
+Ed's Automotive On Owen - A Main Street Auto Shop	o	1	Fayetteville NC
+Ed's Automotive on Raeford	o	1	Fayetteville NC
+Ed's Automotive On West Yadkin - A Main Street Auto Shop	o	1	Fayetteville NC
+Ed's Auto Paint Shop	o	1	Springfield TN
+Ed's Auto Paint & Supply Inc	o	1	Loveland CO
+Ed's Auto Parts & Supply	o	1	Knox IN
+Ed's Auto Radiator Repair	o	1	Kansas City MO
+EDS Auto Repair, Inc	o	1	Geneva IL
+Ed's Auto Repair & Towing	o	1	Lebanon TN
+Ed's Auto Sales and Service	o	1	Indianapolis IN
+Eds Auto Sales and Services	o	1	Oak Ridge MO
+Ed's Auto Sales Co	o	1	East Providence RI
+Ed's Auto Sales & Garage	o	1	Horseheads NY
+Eds Auto Sales Inc	o	1	Costa Mesa CA
+Ed’s Auto Sales LLC	o	1	Waterloo IA
+Ed’s Auto Salvage & Junk Yard	o	1	Williston FL
+Ed's Auto Service & Salvage	o	1	Fayetteville NC
+Ed's Auto Services & Sales	o	1	Wichita KS
+Ed's Auto Services & Salvage	o	1	Fayetteville NC
+Ed's Auto Service & Transmission	o	1	McMinnville OR
+Ed's Auto & Towing Inc	o	1	Inverness FL
+Ed's Auto Truck Repair	o	1	Waianae HI
+Ed's Auto Wrecking	o	1	Casper WY
+Ed's Back-9	o	1	San Antonio TX
+Ed's Bait & AMP Tackle	o	1	Ilwaco WA
+Ed’s bait and tackle	o	1	Broxton GA
+Ed's Bait and Tackle Shop	o	1	Bensalem PA
+Ed's Bait & Tackle	o	1	Smyrna TN
+The EDS Baker	d	1	Olathe KS
+Ed's Bar	d	1	Worth IL
+Ed's Bar and Grill	d	1	Bedford VA
+Eds Bar Belle Chasse	d	1	Belle Chasse LA
+Ed's Bar-Be-Que	d	1	Phenix City AL
+Ed's Barbeque and Catering Service	d	1	Russellville KY
+Ed's Barber and Beauty Salon	o	1	St Clair Shores MI
+Ed's Barber Service	o	1	Roanoke VA
+Eds Bargain Barn	o	1	Vincennes IN
+Ed's Bar & Grill Partio	d	1	Broomfield CO
+Ed's Batteries	o	1	Westbrook ME
+Ed's Bbq & Brews	d	1	Royal Oak MI
+Ed's BBQ Sauces	o	1	Birchwood WI
+Ed’s Beans Inc Roasters Of Kiva Han Coffee	d	1	Cranberry Township PA
+Ed's Beds	o	1	Savannah GA
+Ed's Beds - Preferred Matress	o	1	St Louis MO
+Ed's Beer Emporium	d	1	Stow OH
+Ed's Belly Bustin BBQ	d	1	Lake City FL
+Ed's Bicycle Shop (Sports Plus Bikes)	o	1	Cedar Lake IN
+Ed's Bistro	d	1	La Porte TX
+Eds Bluff Springs Auto	o	1	Austin TX
+Ed's Bnb Auto Repair	o	1	Mesa AZ
+Ed's Body & Paint	o	1	Baltimore MD
+Ed's Body Shop LLC	o	1	Bridgeton NJ
+Ed's Bookshop	o	1	Bryan TX
+Ed's Bookstore & Law Center	o	1	Flushing NY
+Ed’s Boot & Shoe Repair	o	1	Fort Stockton TX
+Ed's Border Lot	t	1	Nogales AZ
+Ed's Bread Inc	d	1	Saline MI
+Eds Breads	g	1	Portage MI
+Ed's British 4x4 Service	o	1	Brentwood TN
+Ed's Broadway Gift & Costume	o	1	Lake Orion MI
+Ed's Buffalo Wings and Pizza	d	1	Philadelphia PA
+Ed's Burger Joint	d	1	Hattiesburg MS
+Ed's Canoe & Boat Parts	o	1	Newport VT
+Ed's Cantina & Grill	d	1	Estes Park CO
+EDscapade Games	e	1	San Jose CA
+Ed's Carburetor & Ignition Service	o	1	Griffin GA
+Ed's Car Care Center	o	1	Fort Wayne IN
+Ed's Car Care portland maine	o	1	Portland ME
+Ed's & Car Custom Body Shop	o	1	Port Deposit MD
+Ed's Card Den	o	1	Oakdale NY
+Ed's Cards & Comics	o	1	Colorado Springs CO
+Ed’s Card Shop	o	1	Nevada MO
+EDS Caribbean African Market	d	1	Teaneck NJ
+Ed's Car Page	o	1	Fresno CA
+Ed's Car Parts	o	1	Clovis NM
+Ed's Carpet & Flooring	o	1	Muncie IN
+Ed's Carpet Shop	o	1	Bellmawr NJ
+Ed's Carryout	g	1	New Straitsville OH
+Ed's Cars	o	1	Vidalia GA
+Eds Car Sale	o	1	Lansing MI
+Ed's Car Wash and Detail	o	1	Tyler TX
+Ed's Catfish	d	1	Jonesboro AR
+Ed's Catfish & BBQ	d	1	Jonesboro AR
+Ed’s Cheesesteak	d	1	Oakland CA
+Ed's Chicken Shack	d	1	Springhill LA
+Ed Schmelzle & Sons	o	1	Chicago IL
+Ed Schmid Ford	o	1	Ferndale MI
+Ed Schmidt Volkswagen	o	1	Perrysburg OH
+Ed's Chop Shop	o	1	New Ulm MN
+Ed's Chowder House	d	1	New York NY
+Ed Schroeder Carburetion Complete Auto Inc	o	1	Westminster CA
+Ed Schutz, Inc. Dba Jubilee	g	1	Sleepy Eye MN
+Ed's Cocktail Lounge	d	1	Twain Harte CA
+EDSCO Fastners Inc	o	1	Elba AL
+Ed's Coffee Shop	d	1	West Hollywood CA
+Ed's Coffee & Trading Company	d	1	Birchwood WI
+Ed's Coins	o	1	Lebanon TN
+Eds Collectibles	o	1	Mishawaka IN
+Ed's Collision 1	o	1	Maple Grove MN
+Ed's Collision Center	o	1	Sanford NC
+Ed's Complete Auto Repair	o	1	Lorain OH
+Ed's Computer	o	1	Sandwich MA
+Ed's Construction LLC	o	1	Omaha NE
+Ed's Contender	o	1	Bethany OK
+Ed's Corner Service Llc	o	1	Norwalk CT
+Ed's Corner Station	d	1	Latrobe PA
+Ed's Corner Store	o	1	Richland MS
+Ed's Country Bakery	d	1	Frederick MD
+Ed's Country Cafe	d	1	Oceanside CA
+Ed's Country Catfish	d	1	Blytheville AR
+Ed's Country Sales	o	1	Montville CT
+Ed's Country Store	o	1	Van Vleck TX
+E&D's Creative Grain	o	1	Mukwonago WI
+ED'S Cushman Shop	o	1	Dalton City IL
+Ed's Custom Auto and 4 Wheel Drive Repair	o	1	Eureka CA
+Ed's Custom Bakery	d	1	Conway AR
+Ed's Custom Bar B Que Grills and Smokers	d	1	Miami FL
+Ed's Custom Cabinets	o	1	Tucson AZ
+Ed's Custom Collision Center	o	1	Dinuba CA
+Eds Custom Muffler Shop	o	1	Springfield MA
+Ed's Custom Upholstery	o	1	Grants Pass OR
+Ed's Cycles	o	1	Cleveland TN
+EDS Dancewear Boutique	o	1	Plymouth IN
+Ed's Deal	o	1	Lafayette IN
+Ed's Decatur Am Pm	o	1	Las Vegas NV
+E&D's Deli and Grocery Store	o	1	Danbury CT
+Eds Deli Breakfast, Hoagies & More	d	1	West Deptford Twp NJ
+Ed's Delicatessen	d	1	Edwardsville IL
+Ed's Deli Market	d	1	Sacramento CA
+Ed's Detail	o	1	Costa Mesa CA
+Eds Diecast Shed	o	1	North Haven CT
+Ed's Diesel Performance	o	1	China Grove NC
+Ed's Discount Furniture	o	1	Hartford CT
+Ed's Discount Mattress	o	1	Bullhead City AZ
+Ed's Discount Shoes	o	1	Dalton GA
+Ed's Dog House	d	1	Carson City NV
+Ed's Dog Walking	o	1	Homer NY
+Ed’s Donuts And Asian Food	d	1	Flagler Beach FL
+Ed's Donuts and More	d	1	Palatka FL
+ED's Donuts & Etc	d	1	Baton Rouge LA
+Ed's Drive-In	d	1	Jackson AL
+Ed's Dry Dock Seafood	d	1	Laredo TX
+Ed's Dynamic Motors	o	1	Lockport NY
+Ed Sears and Son Auto Repair	o	1	Ballston NY
+Ed Sears Auto Repair	o	1	Ballston Lake NY
+Ed's Editions Bookstore	o	1	West Columbia SC
+Ed's Elbow Room	d	1	New York NY
+Ed Selden Carpet One Floor and Home	o	1	Lakewood WA
+Edsel Ford Estate	o	1	Grosse Pointe Shores MI
+Edsel Ford Fongs	d	1	San Francisco CA
+Edsel Ford Mansion	o	1	Grosse Pointe Shores MI
+Edsell's Greenhouse	o	1	Wyalusing PA
+Edsel's	d	1	Oklahoma City OK
+Edsel World-Showcars & Parts	o	1	North Fort Myers FL
+Ed's Emporium	d	1	Baltimore MD
+Ed Senez Aluminum Specialists Inc	o	1	Orange City FL
+Ed's Enterprises	o	1	Newark Valley NY
+Ed's Equipment & Tires	o	1	Houston TX
+ED's Executive Detailing & Automotive Services	o	1	Wadsworth OH
+Ed's Exhaust & Automotive	o	1	Beaverton OR
+Ed's Exhaust & Automotive - Gresham	o	1	Gresham OR
+Ed's Express Lube	o	1	Albertville AL
+Ed's Family Foods	g	1	Richland Center WI
+Ed's Fastbreak Grill	d	1	Hines OR
+Ed's Feed & Seed	o	1	Cincinnati OH
+Ed's Feed Services Inc	o	1	Bloomer WI
+Ed's Fine Wine	o	1	Clearwater FL
+Ed's Firearms	o	1	Denver CO
+Ed's Fish Truck Great Eats Made With Quality Foods	d	1	Memphis TN
+Ed's Fix-It Shop	o	1	Junction TX
+Eds flea market	o	1	Purdy MO
+Ed's Fledz	o	1	Indianola IA
+Ed's Flooring America Plaistow	o	1	Plaistow NH
+Ed's Flooring Clearance Center	o	1	Plaistow NH
+Ed's Floral & Gifts	o	1	Le Roy MN
+Ed's Fly Shop	o	1	Montrose CO
+Eds Footwear	o	1	Doral FL
+Ed's Foreign Car Parts	o	1	Gadsden AL
+Ed's Frame Gallery	o	1	Montgomery AL
+Ed’s Fusion Pizza & Tacos	d	1	Westport CT
+Ed's Garage and Breezeway Lounge	d	1	Whitman MA
+EDS Garage Door Repair Experts LLC	o	1	Weston MA
+Ed's Garage, Inc	o	1	Ypsilanti MI
+Ed's Glass & More	o	1	Muncie IN
+Ed's Golf Carts	o	1	Seymour IN
+Ed's Golf Garage	o	1	Glenmoore PA
+Ed's Goody Mart	o	1	Owingsville KY
+Ed's Gourmet	d	1	San Jose CA
+Ed's Grab N Go	d	1	Cottageville SC
+Ed's Greenhouse and Produce	o	1	Waseca MN
+Ed's Grocery	o	1	Chickamauga GA
+Ed's Grove Discount Store	o	1	Lyman ME
+Ed's GTS Express Mart	o	1	Greenville SC
+Ed's Guitar and Instrument Repair	o	1	Aiken SC
+Ed's Hair Designers	o	1	Portland TX
+Ed's Hair Salon	o	1	Austin TX
+Ed's Hair Shop	o	1	Vermilion OH
+Ed's Handyman Service	o	1	Boulder CO
+Ed's Hardware	o	1	Naugatuck CT
+Ed & Sharon's Restaurant and Catering	d	1	Merrill WI
+Ed Shaws	d	1	Shiloh TN
+Ed's Heads	o	1	Stephens City VA
+Ed's Health Foods	p	1	Hackettstown NJ
+Ed Sherling Ford	o	1	Enterprise AL
+Ed's Hideaway	d	1	Bluffton IN
+Ed Shive Tire & Battery	o	1	Elberton GA
+E & D Shoe & Workware Co	o	1	Claremont NH
+Ed's Hometown Cafe	d	1	Roaring River NC
+Ed's Hometown Fireworks & Concessions, LLC	o	1	Lebanon TN
+Ed's Hometown Pharmacy	p	1	Bloomer WI
+Ed's Hometown Quickie	f	1	Richland MS
+Ed's Honda Service	o	1	Hooksett NH
+Ed Shults Chevrolet	o	1	Jamestown NY
+Ed Shults Ford	o	1	Jamestown NY
+Ed Shults of Westfield	o	1	Westfield NY
+Ed Shults Subaru of Warren	o	1	Conewango Twp PA
+Ed's Hurricane Lounge	d	1	Tulsa OK
+Eds IGA	g	1	Rib Lake WI
+Edsim Leather Co	o	1	New York NY
+Ed Simpson Auto Sales Llc	o	1	Groveland FL
+Ed's Independent Bmw Service	o	1	Covina CA
+Ed's Jewelers	o	1	Montgomery AL
+Ed's Jewelry LLC	o	1	Waterbury CT
+Ed's Joy O' Antiques Shop	o	1	Kimberly WI
+Ed's Kitchen & Creamery	d	1	Uncasville CT
+Eds Kitchen Norfolk Va	d	1	Norfolk VA
+Ed's Kwik Stop	o	1	Raymondville TX
+Ed's La Casita East	d	1	Globe AZ
+Ed's Landscaping	o	1	Elizabethtown PA
+Ed's Landscaping and Garden Center	o	1	Mechanicsville VA
+Ed's Landscaping & Sprinklers	o	1	Bauxite AR
+Ed's Last Resort	h	1	Surrency GA
+Ed's Lawn Equipment	o	1	Addison TX
+Ed's Lawn Equipment LLC	o	1	Atlantic IA
+Ed's Lawn Mower	o	1	Jenks OK
+Edslink Llc	o	1	New York NY
+Ed's Liquor & Wine	o	1	Jackson MS
+Ed's Little Brown Jug - Biwabik, MN	o	1	Biwabik MN
+Ed's Lobster Bar	d	1	New York NY
+Ed's Lobster Bar Annex	d	1	New York NY
+Ed's Lobster Bar Llc	d	1	New York NY
+Ed's Lobster Cart	d	1	New York NY
+Ed's Lock & Security	o	1	Phoenix AZ
+Ed's Lounge	d	1	Milwaukee WI
+Ed's Lucky Line	d	1	Union City NJ
+Ed's Luggage	o	1	Ann Arbor MI
+Ed's Magazines	o	1	Berlin NJ
+Ed's Man Cave. Cottageville S C	d	1	Cottageville SC
+EDS Manufacturing	o	1	Nogales AZ
+Ed's Maple Syrup	g	1	Fairview MI
+Ed's Marine Canvas	o	1	Orchard Park NY
+Ed's Marine Superstore	o	1	Ashland VA
+Ed's Market of Newberry	g	1	Williamsport PA
+Ed's Market Place	o	1	Jefferson City TN
+Ed's Massages	o	1	Phoenix AZ
+Ed's MB Medics	o	1	Smyrna GA
+Ed's Mercedes Specialist	o	1	Glendale CA
+Ed's Midview Services	o	1	Grafton OH
+Ed's Midwest Classics	o	1	Mazon IL
+Ed's Mini Mart	o	1	Gloucester MA
+Ed’s mini mart and gas	f	1	Ridgecrest CA
+Ed Smith Books	o	1	Seattle WA
+Ed Smith Flowers & Gifts	o	1	Dayton OH
+Ed Smith Lumber	o	1	Batesburg-Leesville SC
+Ed Smith Office Machines	o	1	Decatur AL
+Ed Smith Stadium	e	1	Sarasota FL
+Ed's Mobile Homes	o	1	Alexandria LA
+Ed's Mobile Maintenance Service, Inc	o	1	Chicago Ridge IL
+Ed's Mobile RV Service & Repair LLC	o	1	Brooksville FL
+Ed Smoke Shop	o	1	Blythe CA
+Ed's Motorcycle Service And Supply	o	1	Spokane Valley WA
+Ed's Mower & Saw Shoppe Inc	o	1	Oak Grove OR
+Ed's Mower Shop	o	1	Charleston Twp PA
+Ed's Mudville Breakfast Bar And Grill	d	1	Brewster WA
+Ed's Mudville Grill	d	1	Clayton CA
+Ed's Muffler	o	1	Chesapeake VA
+Ed's Muffler & Brake Services	o	1	Nacogdoches TX
+Ed's Mufflers	o	1	Phoenix AZ
+Ed's Muffler Service	o	1	Eddyville KY
+Ed's Muffler Shop	o	1	Shreveport LA
+Ed's Museum	e	1	Wykoff MN
+Ed's Neighborhood Market	o	1	St James MO
+Ed's New And Used Work Clothes	o	1	Lynchburg VA
+Ed’s Nizza Pizza Colleyville	d	1	Colleyville TX
+Ed's Oasis	d	1	Eagle Point OR
+Ed's Office Products	o	1	Burley ID
+Edso handyman	o	1	Los Angeles CA
+Ed's Oil Burner Sales & Service	o	1	Peabody MA
+Edson Aesthetics	o	1	Christiansburg VA
+Edson Farms Natural Foods	g	1	Traverse City MI
+Edson Grocery & Deli	d	1	New Haven CT
+Edson Hill	h	1	Stowe VT
+Edson hotel	h	1	Beaumont TX
+Edson House	h	1	Vashon WA
+Edson House Bed and Breakfast	h	1	Le Roy NY
+Edson Incident Haunted Attraction	e	1	Bay City MI
+Ed's On Main	d	1	Goodwater AL
+Edson Minimart	o	1	West Seneca NY
+Edson Painting Inc	o	1	Barnstable MA
+Edson's Barber Shop	o	1	Tampa FL
+Edson's Engines	o	1	Canaan NH
+Ed & Sons Glass	o	1	Maple Shade NJ
+Edsons II	o	1	Joliet IL
+Edsons Meat Processing	g	1	Stanberry MO
+Edson's Meat Shop	d	1	Stanberry MO
+Edsons Pavers	o	1	Perris CA
+Ed's Orchard Market	g	1	Hesperia MI
+Ed's O's	d	1	Windber PA
+Ed's Outlet	o	1	Lawrenceburg TN
+Ed's Package Store	o	1	North Adams MA
+E.d.'s Paint & Decorating	o	1	Lexington SC
+E.D.S Paintless Dent Removal - Auto Hail Repair	o	1	Norman OK
+Ed Spangler Piano Shop	o	1	Shelby NC
+Ed's Parking	t	1	Nogales AZ
+Ed's Parking & Storage	t	1	Nogales AZ
+Eds Parts	o	1	Ipswich MA
+Ed's Patio Bar And Grill	d	1	Bloomfield Hills MI
+Ed's Payless Furniture	o	1	Selma TX
+Ed Spencer Auto	o	1	Berwick PA
+Ed's Pens	o	1	King George VA
+E & D's Performance	o	1	Plainwell MI
+Ed's Pet Motel & Grooming Parlor	o	1	Winter Haven FL
+Ed's Pet Sitting Service	o	1	Avondale Estates GA
+Ed's Pharmacy	p	1	Missouri City TX
+Ed's Philipino Takeout	d	1	San Diego CA
+E & D Spirit Shop	o	1	Arkville NY
+Ed's Pit Stop	f	1	Birchwood WI
+Ed's Pizza House III	d	1	Cheltenham PA
+Ed's Pizza House Ogontz	d	1	Philadelphia PA
+Ed's Pizza & More	d	1	Lawrenceburg TN
+Ed's Pizza Place	d	1	Little Falls NY
+Ed's Pizza Works, Inc	d	1	Ballston Spa NY
+Ed's Place Appliances Springfield & Greenbrier	o	1	Springfield TN
+Ed’s Place West	d	1	Glendale AZ
+Ed's Plants	o	1	Riegelwood NC
+Ed's Plant Shop	o	1	Brooklyn NY
+Ed's Plant World	o	1	Brandywine MD
+Ed S Plumbing And Hard	o	1	Los Angeles CA
+Ed’s Poolside Paradise Bar & Grill	d	1	Edinburg TX
+Ed's Portola Arco	o	1	Santa Cruz CA
+Eds Prairie Liquor	o	1	South Bend IN
+Ed's Precision Hardwood Floors	o	1	Grafton WV
+Ed's Premier Auto Body	o	1	Spokane WA
+Ed's Pub at PPMS	d	1	Imperial PA
+Ed's Public Safety	o	1	Stockbridge GA
+Ed's Quality Cars	o	1	Carlisle PA
+Ed's Quality Flooring	o	1	Cincinnati OH
+Ed's Quality Transmissions	o	1	Bridgeton NJ
+Ed's Quickie	o	1	Florence MS
+E&d’s Quik Stop Llc	o	1	Milwaukee WI
+Ed's Radiator Shop	o	1	Anderson SC
+Ed's Rapid Sticker	o	1	Humble TX
+Eds RC & Hobby	o	1	Parkersburg WV
+Ed's Red	d	1	Sonoma CA
+Ed's Reliable Appliance Repair LLC	o	1	North Branch MI
+Ed's Repair Shop	o	1	Burlington Flats NY
+Ed's Restaurant	d	1	Defuniak Springs FL
+Ed's Rexall Drug	p	1	Omaha NE
+Ed's Riverside	g	1	Martinsburg PA
+Ed's Rockery	o	1	Manteca CA
+Ed's Rods & Recks	o	1	Norfolk VA
+Ed’s Rods & Rides Llc	o	1	Lancaster WI
+Eds Roost Restaurant	d	1	East Greenwich RI
+Ed's R V Repair	o	1	Mound House NV
+Ed's Salvage Inc	o	1	Ronkonkoma NY
+Ed's Satellite Llc	o	1	Ozark MO
+Ed's Scientific Auto Body Inc	o	1	San Jose CA
+Ed's Seafood Shed	d	1	Daphne AL
+Ed’s Self Haul Concrete & Landscape Supplies	o	1	Tulare CA
+Ed's Service Center and Towing	o	1	Willmar MN
+Ed's Service Center Inc	o	1	Massapequa NY
+Ed's Service Inc	o	1	Peabody MA
+Ed's Service Station	o	1	Algona IA
+Ed's Shade Tree Auto Repair	o	1	St Albans VT
+Ed's Shenandoah Hardware	o	1	Baton Rouge LA
+Ed's Shoe Service	o	1	Grand Rapids MI
+Ed's Shop	o	1	Aurora NE
+Ed's Show Time Auto Body	o	1	Bakersfield CA
+Ed's Signs	o	1	Chicago IL
+Ed's Smog Auto Repair	o	1	Bell Gardens CA
+Ed's Smog Check	o	1	Reedley CA
+Ed's Smog Check Santa Clarita	o	1	Santa Clarita CA
+Ed's Smog Shop Test & Repair	o	1	San Pedro CA
+Ed's Smoked Out BBQ	d	1	Hollister CA
+Ed's Smokehouse	d	1	Round Rock TX
+Ed’s Smoke Shop	o	1	Ontario CA
+Ed's Smokin' BBQ	d	1	Seneca PA
+Ed's Smok-N-Q	d	1	San Antonio TX
+Ed's Sno-Cones	d	1	Angleton TX
+Ed's Soft Ice Cream	d	1	Larksville PA
+Eds & Sons Connection	o	1	Long Beach CA
+Ed's Southern Cooking	d	1	Columbus GA
+Ed's Southern Style BBQ	d	1	Fort Lauderdale FL
+Ed's Speakeasy	d	1	Ecorse MI
+Ed's Specialties Auto Repair Inc	o	1	Redding CA
+Ed's Speed Shop, LLC	o	1	Downey CA
+Ed's Sporting Clays Range	o	1	Kaplan LA
+Ed's Sporting Goods	o	1	Kaplan LA
+Ed's Sports Center Designs	o	1	Marshall TX
+Ed's Sport Shop	o	1	Tamaqua PA
+Ed's Standard Service	f	1	Durand MI
+Ed's Stuff	o	1	Woolwich ME
+Ed's Stumble Inn	d	1	Fountain Valley CA
+Ed's Stump Grinding	o	1	Thomasville NC
+Ed's Super Stop	f	1	Mendenhall MS
+EDS Supplements	o	1	El Paso TX
+Ed's Tackle Shop	o	1	Crystal River FL
+ED's Taco Bodega - 10th Ave	d	1	Lake Worth FL
+Ed Stallings Auction Service	o	1	Strawberry Plains TN
+E & D Stamp Auction	o	1	North Kansas City MO
+Ed Starrs Window Cleaning	o	1	Molalla OR
+Ed's Taste of Soul Seafood and Chicken	d	1	Racine WI
+Ed Staub and Sons Petroleum	f	1	Canyon City OR
+Ed Staub & Sons Petroleum	f	1	Susanville CA
+Ed's Taunton Lawn and Garden Equipment	o	1	Taunton MA
+Ed's Tavern 64	d	1	Bradenton FL
+Ed's Tavern Dilworth	d	1	Charlotte NC
+Ed's Tavern LKN	d	1	Cornelius NC
+Ed's Tavern Manatee	d	1	Bradenton FL
+Ed's Tavern Parrish	d	1	Palmetto FL
+Ed Stearns Dressed Meats	g	1	Charlton MA
+Ed Steibel Imports	o	1	Shelby NC
+Eds Therapeutic Massage	o	1	Monahans TX
+E.d.s The Sauce Guys Bbq Mount Gilead	d	1	Mount Gilead OH
+Ed's Threads	o	1	Sacramento CA
+Ed's Tick Tock Jewelers	o	1	Hanford CA
+Edstin Motors Llc	o	1	Stockbridge GA
+Ed's Tire and Alignment	o	1	Fort Smith AR
+Ed's Tire and Auto Service	o	1	Fayetteville NC
+Ed's Tire & Auto Center	o	1	Marble Falls TX
+Ed's Tire & Automotive	o	1	Laurinburg NC
+Ed's Tire & Auto Services	o	1	Fayetteville NC
+ED's Tire Shop	o	1	Taylor MI
+Ed Stokes Llc	h	1	Atlantic City NJ
+EdStone Inc	o	1	Orlando FL
+Ed's Total Auto Solutions	o	1	Brockton MA
+Ed's Total Car Care	o	1	St Petersburg FL
+Ed's Towing & Auto Service	o	1	Mt Pocono PA
+Ed's Towing Garage and U-Haul	o	1	Mountain Grove MO
+Ed's Towing Service	o	1	Moorhead MN
+Ed's Toys & Collectibles	o	1	Running Springs CA
+Ed's Trading Post	o	1	Nineveh IN
+Ed's Transmission & Auto Repair	o	1	West Grove PA
+Ed's Transmission & Auto Services	o	1	Erie PA
+Ed's Transmission-Northgate & Auto Repair Specialist	o	1	Seattle WA
+Ed's Transmission Service	o	1	Everett WA
+Ed's Transmissions Marysville	o	1	Marysville WA
+Edstrom Construction Co LLC	o	1	North Pole AK
+Edstrom Elite Fitness	o	1	O Fallon MO
+Edstrom Fitness	o	1	Lake St Louis MO
+Edstrom's Neighborhood Garage	o	1	Reed City MI
+Ed's Trophies	o	1	Normandy MO
+Ed's Truck & Auto Repair	o	1	Emporium PA
+Ed's Truck Repair	o	1	Martin MI
+Edstudio Cake & Dessert	d	1	Gaithersburg MD
+Eds Tv	o	1	Colmar PA
+Ed's TV & Appliances	o	1	Lehighton PA
+Ed's Tv & Electric Llc	o	1	Kenton OH
+Ed Sullivan Theater	e	1	New York NY
+Ed's Unique Cabinetry & Furniture	o	1	San Antonio TX
+E&D Supermarket	g	1	Elizabeth NJ
+Ed's Upholstering	o	1	New Brunswick NJ
+Ed's Used Tires	o	1	Kenosha WI
+ED'S V-Twin alignment	o	1	Valencia PA
+Ed's Weenies	d	1	Littleton MA
+Ed's Welding & Manufacturing Co	o	1	Los Angeles CA
+Ed's Wholesale	o	1	Rainsville AL
+Ed's Wicked Detail & Auto	o	1	Mason City IA
+Ed's Window Screen Repair	o	1	New Market MD
+Ed's Window Tinting	o	1	Reseda CA
+Ed's Wire Rope & Rigging	o	1	Omaha NE
+Ed's Work Clothes	o	1	Lake Village IN
+Eds Wrap & Roll Foods	g	1	Hayward CA
+Ed's Bar & BBQ	d	1	

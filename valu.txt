@@ -1,0 +1,519 @@
+Valu Home Centers	o	30	Erie PA;Syracuse NY;Cheektowaga NY
+Value Place	h	21	Alpharetta GA;Macon GA;Akron OH
+Value World	o	17	Indianapolis IN;Dallas TX;Ann Arbor MI
+Value Pawn & Jewelery	o	15	San Antonio TX;Las Vegas NV;Oklahoma City OK
+Value Inn	h	13	Etters PA;Hernando FL;Tucumcari NM
+Value Mart	o	6	Coushatta LA;Sanford NC;McKinney TX
+Value Mart	f	3	Charlotte NC;Sanford NC;Winder GA
+Value Drugs	p	5	Huntington NY;New York NY;Brooklyn NY
+Value Drugs	o	3	Bronxville NY;Briarcliff Manor NY;Eastchester NY
+Value Place Hotel	h	8	Duncan SC;Simpsonville SC;Bethlehem PA
+Value Vet	o	8	Urbandale IA;Bellevue TN;Falls Church VA
+Value Motors	o	7	Watertown SD;Garden City KS;Marrero LA
+Value Village Thrift Store	o	7	Baltimore MD;St Louis MO;Del City OK
+Value Rx Pharmacy	p	6	Middletown CT;Warsaw NC;Philadelphia PA
+Value Auto Sales	o	5	Jacksonville FL;Aberdeen NC;Cumming GA
+Valu Land	g	3	Lansing MI;Roseville MI;Warren MI
+Valu Land	o	2	Lansing MI;Leslie MI
+Valu-Med Pharmacy	p	5	Midwest City OK;Coralville IA;Fort Gibson OK
+Value Lodge	h	4	Bowling Green KY;Tampa FL;Alpine TX
+Value Market	g	3	Cloverdale IN;Mooresville IN;Las Vegas NV
+Value Market	o	1	Tampa FL
+Valuetina's Pizza	d	4	Westminster CA;Cypress CA;Garden Grove CA
+Value Auto Repair	o	3	Portland OR;Washington NC;National City CA
+Value Auto Service	o	3	North Las Vegas NV;Yorba Linda CA;McKeesport PA
+Value City	o	3	Fairfield NJ;Altamonte Springs FL;Bayonne NJ
+Value Dollar	o	1	Houston TX
+Value Dollar	e	1	Cleveland OH
+Value Dollar	d	1	Hyattsville MD
+Value Foods	g	3	Benton AR;Little Rock AR;North Little Rock AR
+Value Inn and Suites	h	3	Salina KS;El Centro CA;Redding CA
+Value Medical Supplies	o	3	Passaic NJ;Fair Lawn NJ;Newark NJ
+Value Plants	o	3	Eureka MO;St Louis MO;Ballwin MO
+Value Plus Pharmacy	p	3	Wauconda IL;Yonkers NY;Newark NJ
+Value Rx	p	3	Tazewell TN;Sneedville TN;Warsaw NC
+Value Zone Department Store	o	3	Irvington NJ;Bloomfield NJ;Newark NJ
+Val-U-Blinds	o	2	Oronoco MN;Rochester MN
+Value Auto	o	2	Indiana PA;Owego NY
+Value Auto Clinic	o	2	Lee's Summit MO;Kansas City MO
+Value Automart	o	2	Cumming GA;Leesburg FL
+Value Automotive	o	2	Lisbon Falls ME;Lake Elsinore CA
+Value Auto Services	o	2	Costa Mesa CA;Washington DC
+Value Beauty Supply	o	2	Milwaukee WI;Detroit MI
+ValueCare Veterinary Clinic	o	2	Richfield MN;Chaska MN
+Value Carpet And More	o	2	Ferndale MI;Lincoln Park MI
+Value Center Market	g	2	Livonia MI;Clinton Twp MI
+Value City Department Store	o	2	Chicago IL;Indianapolis IN
+Value City Furniture NJ	o	2	Toms River NJ;Stafford Twp NJ
+Value Dollar Store	o	2	Detroit MI;Port Arthur TX
+The Value Finds	o	2	Indianapolis IN;Mishawaka IN
+Value Furniture	o	2	Bradenton FL;Elkridge MD
+Value Hearing Care	o	2	Boca Raton FL;Boynton Beach FL
+Value Home Center	o	2	Columbus OH;Syracuse NY
+Value King	o	2	Bronx NY;Jersey City NJ
+Valuemax	o	2	Charlotte NC;Orlando FL
+Value Pharmacy	p	2	Smyrna TN;North Las Vegas NV
+Value Pizza	d	2	Detroit MI;Garden Grove CA
+Value Suites Extended Stay	h	2	Arlington TX;Sacramento CA
+Value Thrift	o	2	Mount Holly NJ;Nashville TN
+Value Tires	o	2	Tampa FL;Albemarle NC
+Value Transmission	o	2	Tampa FL;Skokie IL
+Value Truck	o	1	Texarkana TX
+Value Truck	t	1	San Diego CA
+Value Valley	o	1	La Puente CA
+Value Valley	g	1	Durant OK
+Value & Variety	o	2	Clarksville TN;Gallatin TN
+Value World Thrift	o	2	Houston TX;Taylor MI
+Value Zone	o	2	East Orange NJ;Irvington NJ
+Valu Home Center	o	2	Delevan NY;Fredonia NY
+Valu Inn	h	2	Albany OR;Winnemucca NV
+Valu Liquors	o	2	Minneapolis MN;Owensboro KY
+ValuMarket Supermarket	g	2	Louisville KY;Mt Washington KY
+ValuMart	o	1	Greensboro NC
+ValuMart	g	1	Marietta GA
+Valumax	o	2	Kent OH;Wilson NC
+Valu Muffler Brake Auto Care Center	o	2	Buffalo NY;Kenmore NY
+Valu Plus	g	1	San Fernando CA
+Valu Plus	o	1	Philadelphia PA
+Valu Stay Inn	h	2	Minneapolis MN;Shakopee MN
+Val- U Towing	o	2	Owego NY;Binghamton NY
+Valuable Experience Corp	d	1	Kissimmee FL
+The Valuable Woman Cheesecakery	d	1	Kelso WA
+Val-U Auto	o	1	Owego NY
+Valu Auto Care Center	o	1	Sarasota FL
+Valu Auto Care Service & Sales Center	o	1	Buffalo NY
+Valu Auto Center	o	1	West Seneca NY
+Val-u Auto of PA	o	1	Stroudsburg PA
+ValU Auto Parts	o	1	Hammonton NJ
+Valu Auto Sales	o	1	Tonawanda NY
+Valu Auto Sales and Service	o	1	Harlingen TX
+Valuboxes	o	1	Plymouth MN
+Valucar	o	1	Harvey LA
+Val-U-Car Auto Mart	o	1	South Chicago Heights IL
+Val U Care	o	1	New York NY
+ValuCare Center	p	1	Marinette WI
+ValuCare Pharmacy	p	1	Waukesha WI
+Val-u Car Of Gainesville Inc	o	1	Gainesville FL
+ValuCheck	g	1	Pekin IL
+Valucycle Inc	o	1	Conyers GA
+Valudental Francisco Lee, Pllc	d	1	Las Vegas NV
+Valu Discount, Inc	g	1	Mt Washington KY
+Valu Discount Liquor	o	1	Houston TX
+Valu Drug	p	1	Montesano WA
+Value	t	1	New York NY
+Value 1 Auto Sales Inc	o	1	Grand Rapids MI
+Value 87	g	1	Corbin KY
+Value Added Business Services	o	1	Columbus OH
+Value Added Distributors, Llc	o	1	Neenah WI
+Value Added Packaging	o	1	Englewood OH
+Value Added Resources	o	1	Indianapolis IN
+Value Appliance	o	1	Roseville CA
+Value Appliance and more	o	1	Ocala FL
+Value AQ	d	1	North Kingstown RI
+Value Arts Co	d	1	Norcross GA
+Value Auction Barn	o	1	Columbia MO
+Value Auto Auction	o	1	Crooksville OH
+Value Auto Body LLC	o	1	Fredericksburg VA
+Value Auto Center	o	1	Topeka KS
+Value Auto LLC	o	1	Wichita KS
+Value Auto Mart Inc	o	1	Chicago IL
+Value Automotive Center	o	1	Tampa FL
+Value Auto Sales & Leasing	o	1	Hamden CT
+Value Auto Sales, Llc	o	1	Albuquerque NM
+Value Auto Salvage	o	1	Huntingdon PA
+Value Balloon Party & Gifts	o	1	Davison MI
+Value Battery	o	1	Inkster MI
+Value Bazaar Food & Grocery	g	1	King Of Prussia PA
+Value Beauty	o	1	Milwaukee WI
+Value Beer & Drinks	o	1	Staten Island NY
+Valuebel Auto Sales	o	1	Willow Springs MO
+Value Beverage	o	1	Philadelphia PA
+Value Bins	o	1	Green Cove Springs FL
+Valuebiz	o	1	Charlotte NC
+Value Blind & Heirloom Draperies	o	1	Ashburn VA
+Value Blinds And Shutters	o	1	Castle Rock CO
+Value Builders Group	o	1	Hayward CA
+Value Building Materials	o	1	Dallas TX
+Value Bull	o	1	Mandeville LA
+Value Business Interiors	o	1	Greenville SC
+Value Business Products	o	1	Morgan Hill CA
+Value Buy Automotive	o	1	Princeton MN
+Value Car	o	1	Colorado Springs CO
+Valuecare Pharmacy	p	1	Conyers GA
+Value Cargo Vans	o	1	White House TN
+Value Car Mart	o	1	Dayton OH
+Value Carpet	o	1	Freehold NJ
+Value Carpet One Floor & Home	o	1	Salisbury MD
+Value Carpet Sales & Services	o	1	Bridgeport CT
+Value Carpet Shoppe	o	1	Port Neches TX
+Value Cars	o	1	National City CA
+Value Car Sales	o	1	San Mateo CA
+Value Cars Inc	o	1	National City CA
+Value Cash Pawn	o	1	Altamonte Springs FL
+Value center	o	1	Detroit MI
+Value Center Auto	o	1	Roanoke Rapids NC
+Value Center Pharmacy I	p	1	Clinton Twp MI
+Value Center Pharmacy II	p	1	Madison Heights MI
+Value Center Thrift Store	o	1	Los Angeles CA
+Value Central Mobile Homes	h	1	Woodward OK
+Value Centric Hardware Inc	o	1	New York NY
+Value Chauffeured Car Service	t	1	Darien CT
+Value City Arena	e	1	Columbus OH
+Value City Furniture Corporate Headquarters	o	1	Columbus OH
+Value City Furniture Dc	o	1	Ruther Glen VA
+Value City Furniture New Jersey	o	1	Dayton NJ
+Value City Pharmacy	p	1	New York NY
+Value Collision	o	1	Dallas TX
+Value Convenience	d	1	Exeter CA
+Value-Crete	o	1	Casa Grande AZ
+Value Cuts	o	1	El Paso TX
+Value Cuts Haircutters	o	1	Mesa AZ
+Valuedations	o	1	Atlanta GA
+Valued Beautiful Art	o	1	Houston TX
+Valued Choice Pharmacy	p	1	Tampa FL
+Value Deli & Grocery	d	1	New York NY
+Value Depot	g	1	Harlan KY
+Value Depot Auto Sales	o	1	South Amboy NJ
+Value Discount Flooring	o	1	Richmond IL
+Value Discount Liquor	o	1	Houston TX
+Value Distributor	o	1	Commerce CA
+Valued Naturals Snacks	g	1	Dover NJ
+Value Dollar Alvin, TX	o	1	Alvin TX
+Value Driven Motors, LLC	o	1	Lakeside CA
+Value Drug Ltd	p	1	Honolulu HI
+Value Drugstore -524	p	1	Baltimore MD
+Value Drugstore Harford Rd	p	1	Baltimore MD
+Value Drug Warehouse	o	1	Duncansville PA
+Valued Stay Aloha	h	1	Madison WI
+Valued Stay Capitol	h	1	Madison WI
+Valued Stay Madison	h	1	Madison WI
+Valued Stay Sun Prairie	h	1	Sun Prairie WI
+Valued Vehicle Sales	o	1	Williamson NY
+Value Electronics	o	1	Scarsdale NY
+Value Equipment	o	1	Nottingham MD
+Value Eyewear	o	1	Loves Park IL
+Value Fabrics	o	1	Jackson Heights NY
+Value Fabrics Inc	o	1	Corona NY
+Value Fair	o	1	Philadelphia PA
+Value Fill	f	1	Magna UT
+Value Fireworks	o	1	Kansas City KS
+Value First Auto Sales Llc	o	1	St Petersburg FL
+Value Flooring	o	1	Valparaiso IN
+Value Flooring Co	o	1	Sandy Springs GA
+Value Floors & Cabinets	o	1	Lindenhurst IL
+Value Food And Liquor	o	1	Milwaukee WI
+Value Food, Inc	d	1	Pascagoula MS
+Value Foods African Market	d	1	Brooklyn Park MN
+Value Foods Little Rock	g	1	Little Rock AR
+Value Food Store	f	1	Plano TX
+Value Fresh Foods Llc	g	1	Birmingham AL
+Value Fresh Market	g	1	Jersey City NJ
+Value Fresh Market Place	g	1	Warren MI
+Value Furniture BK	o	1	New York NY
+Value Furniture Gallery - Nashville	o	1	Nashville TN
+Value Furniture-Nasa	o	1	Houston TX
+Value Furniture-Pasadena	o	1	Pasadena TX
+Value Furniture-pearland	o	1	Pearland TX
+Value Furniture Warehouse	o	1	Brooklyn NY
+Value Games	o	1	Riverview FL
+Value Garden Supply	o	1	Minneapolis MN
+Value Gas & Food Store	o	1	Montgomery AL
+Value Gas Inc	f	1	New Orleans LA
+valueGLASS	o	1	Bremerton WA
+Value Gold & Silver Exchange	o	1	Vacaville CA
+Value Golf	o	1	Girard PA
+Value Groceries Inc	d	1	Pilot Point TX
+Value Grocery	g	1	Rock Hill SC
+Value Halal Deli & Grill	d	1	Staten Island NY
+Value Health Pharmacy	p	1	Harrisburg PA
+Value Hearing	o	1	Fort Pierce FL
+Value Holidays, Inc	v	1	Mequon WI
+Value Home Center - Calhoun, La	o	1	Calhoun LA
+Value Home Decor	o	1	Leawood KS
+Value Home Furnishing	o	1	Marysville CA
+Value Home Furnishings	o	1	North Wales PA
+Value Home Furniture	o	1	Chicago IL
+Value Homes of New England Corporation	o	1	Manchester NH
+Value Host Motor Inn	h	1	Marquette MI
+Value Host Of Marquette Inc	h	1	Marquette MI
+Value Housing Nevada	h	1	Las Vegas NV
+Value Implement	o	1	Menomonie WI
+Value Imports Plus	o	1	Lakeland FL
+Value Imports Usa, Inc	o	1	Jacksonville FL
+Value, Inc	o	1	Hamden CT
+Value Inn Bellflower	h	1	Bellflower CA
+Value Inn Eugene Airport	h	1	Eugene OR
+Value Inn Hollywood	h	1	Los Angeles CA
+Value Inn Llc	h	1	Longview TX
+Value Inn McKenzie	h	1	Mc Kenzie TN
+Value Inn Motel	h	1	Los Angeles CA
+Value Inn Motel Sandusky	h	1	Sandusky OH
+Value Innocent	d	1	Mt Vernon IN
+Value Inn of Livonia	h	1	Livonia LA
+Value Inn & RV Park	h	1	Mont Belvieu TX
+Value Inn Shree Raj Inc	h	1	Beaverton OR
+Value Inn Van Horn Hotel	h	1	Van Horn TX
+Value Inn Worldwide	h	1	Inglewood CA
+Value Investments	o	1	Falling Waters WV
+Value Janitorial Supply	o	1	Hawthorn Woods IL
+Value Junction	o	1	Loveland CO
+Value Kia	o	1	Philadelphia PA
+Value Land Furniture & Carpet	o	1	Peru IN
+Value Leader Drug	p	1	Wintersville OH
+Value Lighting	o	1	Carrollton TX
+Value Liquidation Bin	o	1	Aurora IL
+Value Liquor	o	1	Anchorage AK
+Value Liquors	o	1	Indianapolis IN
+Value Liquor Store and Wines	o	1	Houston TX
+Value Lodge Brownwood	h	1	Brownwood TX
+Value Lodge Inn	h	1	Delta CO
+The Value Lot	o	1	Boise ID
+Value Lumber Yards	o	1	Eugene OR
+Valueluxe	o	1	Commerce CA
+Valuemags - Free Magazines	o	1	Chicago IL
+Value Mall	o	1	Stone Mountain GA
+Valuemander	o	1	Huntington Beach CA
+Value Mart Gas Station	f	1	Holland MI
+Value Mart Pharmacy	p	1	Orange NJ
+Value Mart Surplus	o	1	Woodward OK
+Value Max Apparel	o	1	San Antonio TX
+Valuemax Car Care Inc	o	1	Butler WI
+Value Max Car Wash	o	1	Oregon OH
+Value Max Used Cars	o	1	Greenville NC
+Value Maxx	o	1	Anaheim CA
+Valuemaxx Mattress	o	1	Monticello IA
+Value Medical Pharmacy	o	1	Piedmont SC
+Value-Med Pharmacy	p	1	Paintsville KY
+Value Med Pharmacy Inc	p	1	Prestonsburg KY
+Value Merchandisers	o	1	Memphis TN
+Value Most Liquor	o	1	Chicago IL
+Value Motel	h	1	Vancouver WA
+Value Motion Rentals	o	1	Oakland CA
+Value Motors, Inc	o	1	Las Vegas NV
+Value Motors LLC	o	1	Imperial MO
+Value Motors NC Inc	o	1	Monroe NC
+Value Motors Rva	o	1	Richmond VA
+Value My Vehicle Auto Leasing	o	1	Islip NY
+Value My Vehicles	o	1	Saint James NY
+Value Nails	o	1	Annapolis MD
+Value N Care Pharmacy	p	1	Deltona FL
+Value of Touch	o	1	Warrenton OR
+Value Optical	o	1	Plant City FL
+Value Outlet Furniture Zone	o	1	North Hollywood CA
+Value Parking	t	1	Newark NJ
+Value Penny	o	1	Memphis TN
+Value Pet Center	o	1	Pennsauken Twp NJ
+Value Pet Clinic	o	1	Tacoma WA
+Value Pet Clinic - Shoreline	o	1	Shoreline WA
+Value Pet Supplies	o	1	Livingston TN
+Valuepetvet - Dayville	o	1	Dayville CT
+ValuePetVet - Monroe	o	1	Monroe CT
+Valuepetvet - Norwalk	o	1	Norwalk CT
+Value Pizza 4	d	1	Detroit MI
+Value Place, Albuquerque	h	1	Albuquerque NM
+Value Place, Alexandria	h	1	Alexandria LA
+Value Place, Augusta (North)	h	1	Augusta GA
+Value Place Aurora	h	1	Aurora CO
+Value Place Baytown	h	1	Baytown TX
+Value Place Brookridge	h	1	Louisville KY
+Value Place Chesapeake - Kempsville	h	1	Chesapeake VA
+Value Place, Columbus (Northland)	h	1	Columbus OH
+Value Place, Dallas/Ft. Worth (Rockwall)	h	1	Rockwall TX
+Value Place, Dallas/Ft. Worth (Trophy Club)	h	1	Trophy Club TX
+Value Place, Des Moines (Pleasant Hill)	h	1	Pleasant Hill IA
+Value Place Extended Stay Hotel	h	1	Sioux Falls SD
+Value Place, Fayetteville	h	1	Fayetteville AR
+Value Place-Gateway West	h	1	El Paso TX
+Value Place Holland	h	1	Holland MI
+Value Place Hotel Amarillo	h	1	Amarillo TX
+Value Place Hotel Clermont	h	1	Clermont FL
+Value Place Hotel Columbus	h	1	Columbus GA
+Value Place Hotel Corpus Christi	h	1	Corpus Christi TX
+Value Place Hotel-del City	h	1	Del City OK
+Value Place Hotel Knoxville Alcoa	h	1	Alcoa TN
+Value Place Houston Airtex	h	1	Houston TX
+Value Place, Houston (Westchase)	h	1	Houston TX
+Value Place Huntsville University Drive	h	1	Huntsville AL
+Value Place, Indianapolis (Plainfield)	h	1	Plainfield IN
+Value Place Kalamazoo	h	1	Kalamazoo MI
+Value Place Mission	h	1	Mission KS
+Value Place Murfreesboro	h	1	Murfreesboro TN
+Value Place Panama City	h	1	Callaway FL
+Value Place Sacramento	h	1	Sacramento CA
+Value Place Sanford	h	1	Sanford FL
+Value Place Shelby Oaks	h	1	Memphis TN
+Value Place, Springdale	h	1	Springdale AR
+Value Place Waco	h	1	Waco TX
+Value Place, Wilmington	h	1	Wilmington NC
+Value Plus Automotive	o	1	Bryant AR
+Value Plus Auto Parts	o	1	Detroit MI
+Value Plus Auto Parts Wholesale	o	1	Westland MI
+Value Plus Exhaust and Brake	o	1	Markham IL
+Value Plus Flooring	o	1	Eagan MN
+Value Plus Muffler Shop	o	1	Melrose Park IL
+Value Plus Mufflers Inc	o	1	Chicago IL
+ValuePlus Roadside Assistance	o	1	Avon MA
+Valuepoint Cars	o	1	Oklahoma City OK
+Value Polygon! Inc	d	1	Cedar Park TX
+value pound store	o	1	Green Cove Springs FL
+Value Price Auto	o	1	Phoenix AZ
+Value Price Pharmacy	p	1	New York NY
+Value Printing	o	1	Idaho Falls ID
+ValuePro Remodeling & Maintenance	o	1	Lakeland FL
+Value Pros LLC Auto Sales	o	1	Orange Park FL
+Value-Ride	o	1	Flint TX
+Value Ride Car Sales	o	1	Auburn AL
+Value Ride, Inc	o	1	Jasper IN
+Value Ride of Valley	o	1	Valley AL
+Value Rooter Corp	o	1	San Jose CA
+Value Rugs Inc	o	1	San Marcos CA
+Value Rx Optical	o	1	Sunrise FL
+Value Rx Pharmacy (formerly Big Value Discount Drug)	p	1	Richlands NC
+values2UAppliances	o	1	Henderson NC
+Value Safes	o	1	Port Charlotte FL
+Value Scripts Pharmacy	p	1	Westminster CA
+Value Seekers	o	1	Thayer MO
+Value Service Center	o	1	Springfield VT
+Value Services	o	1	Chicago IL
+Value Sheds	o	1	Saint Joseph MI
+Values Home Services	o	1	Fort Myers FL
+Value Shop	o	1	Detroit MI
+Value Smart Retail Consignment	o	1	Bemidji MN
+Value Smog	o	1	Cathedral City CA
+Value Source International	o	1	Pittsfield MA
+Value Specialty Pharmacy	p	1	Altoona PA
+Value Sports	o	1	Bishop CA
+Value Spot	f	1	Simpsonville SC
+Valuestar Pharmacy	p	1	Houston TX
+Value Store It MAC	o	1	Miami FL
+Value Taxi	t	1	Cincinnati OH
+Value Technologies	o	1	Mooresville NC
+Value Tech Supply	o	1	Boca Raton FL
+Value Thrift Shop	o	1	Aldan PA
+Value Thrift Store	o	1	Rialto CA
+Value Tire & Alignment	o	1	Royal Palm Beach FL
+Value Tire and Alignment	o	1	Hollywood FL
+Value Tire Center	o	1	Okemos MI
+Value Tire LLC	o	1	Smiths Station AL
+Value Tires & Brakes	o	1	Los Angeles CA
+Value Tools	o	1	Elk Grove CA
+Value Tours International	v	1	Arlington TX
+Value Towing	o	1	Bridgewater NJ
+Value Town	o	1	Haltom City TX
+Value Trade	o	1	Gardena CA
+Value Trade Pawn and Gun	o	1	Hinton WV
+Value Transmissions And Auto Repair	o	1	Murfreesboro TN
+Value Travel Inn	h	1	Slidell LA
+Value Trucking	d	1	Farmingville NY
+Value Valley Auto Glass	o	1	Edinburg TX
+Value vapes full set up smoke shop	o	1	Dallas TX
+Value Vaporizer	o	1	Tempe AZ
+Value & Variety #101	f	1	Gallatin TN
+Value & Variety + Pizza Hut	f	1	Gallatin TN
+The Value Vault Avon Indiana	o	1	Avon IN
+Value Veggies	g	1	Tucson AZ
+Value Vendor	o	1	Plano TX
+Value Vet Affordable Pet Care	o	1	Nashville TN
+Value Vet Canoga Park	o	1	Canoga Park CA
+Value Veterinary Clinic	o	1	New York NY
+Value Vet Hermitage	o	1	Hermitage TN
+Value Vet Inc	o	1	Los Angeles CA
+Value Vet Lawrenceville	o	1	Lawrenceville GA
+Value Vet Main St	o	1	Nashville TN
+Value Video Games	o	1	Oldsmar FL
+Value Village Hawthorne	o	1	Hawthorne NJ
+Value Village Market	o	1	Archbald PA
+Value Village, Moreland Ave	o	1	Atlanta GA
+Value Village | National Park	o	1	Milwaukee WI
+Value Village | Racine	o	1	Racine WI
+Value Village | St. Francis	o	1	St Francis WI
+Value Village Texas	o	1	Houston TX
+Value Village Thrift Department Store	o	1	Greensboro NC
+Value Village Thrift Stores	o	1	Glendale AZ
+Value Village Thrift Stores, Inc	o	1	Glendale AZ
+Value Village True Value	o	1	Brewster NY
+Value Village Wine & Liquor	o	1	Middleburgh NY
+Valueville	o	1	Newark OH
+Value Vision Express	o	1	Clive IA
+Value-Vivid Eyewear	o	1	Clifton NJ
+Value Warehouse	o	1	Fort Wayne IN
+Value Way Grocery Store	g	1	Gilbertsville NY
+Value Wholesale	g	1	Oak Park MI
+Value Wine & Spirits	o	1	Pleasant Hill CA
+Value World of Indiana	o	1	Indianapolis IN
+Value World Thrift Store	o	1	Dallas TX
+Value Wrecker & Transport Services	o	1	Rock Hill SC
+Value Xpress Auto Repair	o	1	Blue Island IL
+Valueyes	o	1	Prairieville LA
+Value Your Trade	o	1	South Berwick ME
+Value Your Watch	o	1	Honolulu HI
+Value Zone Orange	o	1	Orange NJ
+Value Zone Passaic	o	1	Passaic NJ
+Valu Foods 1205	g	1	Norman OK
+Valu Ford and Chrysler	o	1	Morris MN
+Valu Ford & Chrysler	o	1	Morris MN
+Valugard Auto Processing	o	1	Blue Ash OH
+ValuGas	f	1	Worcester MA
+Valu Gas Services Inc	f	1	Hawaiian Gardens CA
+Valu Gas Station	f	1	Worcester MA
+Valu Hearing	o	1	Westfield NY
+Valu Hearing Aid Service	o	1	Jamestown NY
+Valu Hearing Services	o	1	Boston NY
+Valu Home Centers - Cortland	o	1	Cortland NY
+Valu Home Centers Plaza	o	1	Buffalo NY
+Valu Home Centers - Warsaw	o	1	Warsaw NY
+Valu Home Centers - West 38th, Erie	o	1	Erie PA
+Valu Inn Llc	h	1	Bay City MI
+Val-u Inn Shree Raj Llc	h	1	Beaverton OR
+Valu King Discount	g	1	Houston TX
+Val-u-king Group, Inc	o	1	Gastonia NC
+Val-u-king Inc	g	1	Fort Meade FL
+ValuLand Grocery	g	1	Marion MI
+Val-U-Line	o	1	Houston TX
+Valu Liquor and Wine	o	1	Stafford TX
+Valu-lodge Of Greenville Inc	h	1	Tucker GA
+Valu Market	g	1	Louisville KY
+Valumarket Pharmacy Outer Loop	p	1	Louisville KY
+Valu Mart Furniture & Appliance	o	1	Helenwood TN
+Valumart Pharmacy	p	1	Cuero TX
+Valu Mattress	o	1	Orlando FL
+ValuMaxx Mattress - A Factory Direct Mattress Company	o	1	Cedar Rapids IA
+VA Lumber & Supply	o	1	Roanoke VA
+Valumoment 高光时刻	o	1	Irvine CA
+Val-U Motel	h	1	Winnemucca NV
+Valu Muffler & Brake	o	1	Depew NY
+Valu Muffler & Brake Auto Centers	o	1	Tonawanda NY
+Valu Muffler Brake Auto Repair Centers / Wny	o	1	West Seneca NY
+Valu Muffler & Brakes	o	1	Buffalo NY
+Valu Muzik	o	1	Brooklyn NY
+Valuna	d	1	Saunderstown RI
+Val-U-Office Products	o	1	Newburgh NY
+Valu On Demand	g	1	Miami FL
+ValuPark (Long Term Parking)	t	1	Hebron KY
+Valu+ Pawn	o	1	Hixson TN
+Val-U-Pharmacy	p	1	Johnson City TN
+Valu Plaza	o	1	Erie PA
+Valu Plus Food Warehouse	d	1	Oxnard CA
+Valu Plus Liquors	o	1	Coon Rapids MN
+Valuplus Medical Supply	o	1	Wenatchee WA
+Valure Knight and Co	o	1	Las Vegas NV
+Valure Spa & Laser	o	1	Vernon Hills IL
+Valurite Discount Pharmacy	p	1	Dalton GA
+Valu-Rite Pharmacy	p	1	Bridgeport TX
+ValuRx Pharmacy	p	1	Wayne NJ
+Val-USA Autos	o	1	Jacksonville FL
+Valu's Salon	o	1	Los Angeles CA
+Val U Stay Inn and Suites	h	1	Pueblo CO
+Valu Stay Inn Le Sueur	h	1	Le Sueur MN
+Valu Stay Inn & Suites River Falls	h	1	River Falls WI
+Val U Time True Value	o	1	Pine Bush NY
+ValuU Massage & Wellness	o	1	North Richland Hills TX
+Valu Vacs	o	1	Marietta OH
+ValuVet Wellness Newark	o	1	Newark OH
+Val-U West Side	o	1	Owensboro KY
+Valuwin LLC	o	1	Lorton VA
+Valu Wise Grocery	g	1	Colby WI
+Valuxe Beauty, L.l.c	o	1	Farmington Hills MI
+Valux Luxury Inc	o	1	New York NY
+Valuxo Med Spa	o	1	Miami FL
+Value Furniture of Flatbush	o	1	

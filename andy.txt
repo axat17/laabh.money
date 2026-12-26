@@ -1,0 +1,972 @@
+Andy's	d	23	Camden AR;Little Rock AR;New Paltz NY
+Andy's Barber Shop	o	30	Valley Stream NY;Champaign IL;Independence IA
+Andy's Auto Repair	o	24	Apopka FL;Wilson NC;Butterfield MN
+Andy's Pizza	d	23	Jackson MI;Bethesda MD;Ranson WV
+Andy's Restaurant	d	14	Houston TX;Newport TN;Krum TX
+Andy's Market	g	6	College Place WA;Rialto CA;Bristol VA
+Andy's Market	o	4	Abingdon VA;Detroit MI;South Pittsburg TN
+Andy's Place	d	8	Bridgeport PA;Des Moines IA;Salisbury MD
+Andy's Food Mart	o	6	Baltimore MD;Monticello MS;Cordele GA
+Andy's Nails	o	9	Bluefield VA;Des Moines IA;Germantown MD
+Andy's Cafe	d	8	Roanoke IN;Lee FL;Kailua-Kona HI
+Andy's Towing	o	8	Fargo ND;Franklin TN;Denver CO
+Andy Nails	o	7	Indianapolis IN;Memphis TN;Baltimore MD
+Andy's Automotive	o	7	Soddy-Daisy TN;Moorpark CA;Westminster CO
+Andy's Auto Sales	o	7	Booneville MS;Ennis TX;Southaven MS
+Andy's Auto Service	o	6	Commerce City CO;Dracut MA;Bridgeville PA
+Andy's Car Wash	o	7	Eagle Pass TX;North Plainfield NJ;Bluffton IN
+Andy's Deli	d	7	New York NY;Chicago IL;Brooklyn NY
+Andy's Diner	d	7	Holly Springs NC;Bensalem PA;Minneapolis MN
+Andy's Liquor	o	6	Rochester MN;Inglewood CA;Shepherd TX
+Andy's Auto Body	o	6	Richmond CA;Uniontown PA;Virgilina VA
+Andy's Bar and Grill	d	6	Belle Plaine MN;Taunton MA;Merrifield MN
+Andy's Cheesesteaks and Cheeseburgers	d	6	Benson NC;Williamston NC;Havelock NC
+Andy's Garage	o	5	Williams MN;Falls PA;Whittier CA
+Andy's Kitchen	d	6	Corpus Christi TX;Lake Zurich IL;Denver CO
+Andy's Auto	o	5	Colorado Springs CO;Fort Kent ME;Grinnell IA
+Andy's Body Shop	o	5	Nokomis IL;Cainsville MO;Napoleon ND
+Andy's Cheesesteaks & Cheeseburgers	d	5	Greenville NC;Pikeville NC;Pittsboro NC
+Andy's Produce	g	5	McAllen TX;Washington MO;House Springs MO
+Andy's Quick Stop	o	4	Spring Valley NY;Niagara Falls NY;Cuero TX
+Andy's Shoe Repair	o	5	Colorado Springs CO;Joliet IL;Omaha NE
+Andy's Smoke Shop	o	5	Merrillville IN;Pulaski TN;Springdale AR
+Andy's Auto Glass	o	4	Vincennes IN;Camden AR;Kalispell MT
+Andy's Auto Services	o	4	Charlottesville VA;St Cloud FL;Orange Beach AL
+Andy's Bar & Grill	d	4	Spokane WA;Perrysburg OH;Wisconsin Rapids WI
+Andy's BBQ	d	4	Soddy-Daisy TN;Ashland KY;Floresville TX
+Andy's Burgers	d	4	Chino CA;Vernon CA;Goldsboro NC
+Andy's Candies	d	4	Rochester NY;Bulger PA;Webster NY
+Andy's Grocery	d	2	Ozone Park NY;Astoria NY
+Andy's Grocery	o	1	Gonzales LA
+Andy's Grocery	g	1	Wendell MN
+Andy's Pizzeria	d	4	Los Angeles CA;Sea Girt NJ;Miami FL
+Andy's Pub	d	4	Grants Pass OR;Erie PA;Punta Gorda FL
+Andy Boy	g	1	Salinas CA
+Andy Boy	o	1	Salinas CA
+Andy Boy	d	1	Jackson Heights NY
+Andy Liquor	o	3	Mukwonago WI;Houston TX;El Monte CA
+Andy Nails Spa	o	3	Northfield NJ;California MD;New York NY
+Andy's 5 Star Flooring	o	3	Seattle WA;Bothell WA;Mt Vernon WA
+Andy's Appliance	o	3	Spartanburg SC;Prescott Valley AZ;Longview WA
+Andy's Appliance Service	o	3	Chamberlain SD;Eastpointe MI;El Paso TX
+Andy's Auto Care	o	3	Jennings MO;Akron OH;Appomattox VA
+Andy's Automotive Repair	o	3	Du Bois PA;Marshall MO;Rockford IL
+Andy's Auto Parts	o	3	Palmdale CA;Madison OH;Woodland AL
+Andy's Burgers Shakes & Fries	d	3	Tarboro NC;Bayboro NC;Faison NC
+Andy's Carry Out	o	2	Toledo OH;Columbus OH
+Andy's Carry Out	d	1	Arlington VA
+Andy's Collision Center	o	3	Phoenix AZ;Glendale AZ;Chicago IL
+Andy's Corner	f	1	Tunnel Hill GA
+Andy's Corner	d	1	Sheboygan WI
+Andy's Corner	o	1	Orlando FL
+Andy's Donuts	d	3	Los Angeles CA;Huntington Park CA;Plano TX
+Andy's Food Market	o	3	Wrightsville PA;Philadelphia PA;Loves Park IL
+Andy's Grill	d	3	Logan NM;Portland ME;South Holland IL
+Andy's Hot Dogs	d	3	Calumet City IL;Riverdale IL;South Holland IL
+Andy's Ice Cream	d	3	Union MO;Kingsport TN;Parkland FL
+Andy's Liquors	o	3	Austin TX;Ojai CA;Sonoma CA
+Andy's Liquor Store	o	3	Decatur GA;Montezuma GA;Oglethorpe GA
+Andy's Lock & Key Locksmith	o	3	Magnolia NJ;Boonton NJ;River-Oaks TX
+Andy's Music	o	2	Mobile AL;Chicago IL
+Andy's Music	e	1	Southside AL
+Andy's Restaurant Inc	d	3	Albany OR;Little Rock AR;Kenosha WI
+Andy's Tacos	d	3	Sapulpa OK;Sand Springs OK;Houston TX
+Andy's Tire Shop	o	3	San Diego CA;Chicago IL;Corinth MS
+Andy's Xpress Wash	o	3	Chino CA;Menifee CA;Lakewood CA
+Andy B's	e	2	Springfield MO;Bartlett TN
+Andy Griffith Museum	e	2	Mt Airy NC;Mount Airy NC
+Andy Market	o	1	Oklahoma City OK
+Andy Market	g	1	Lowell MA
+Andy Mast Greenhouses	o	2	Laketown Twp MI;Muskegon MI
+Andy Mohr Truck Center	o	1	Indianapolis IN
+Andy Mohr Truck Center	v	1	Indianapolis IN
+Andy Nail Spa	o	2	San Francisco CA;Bellevue WA
+Andy's Ace Hardware	o	2	Menominee MI;Allegan MI
+Andy's Appliances	o	2	Fresno CA;Philadelphia PA
+Andy's Auto Center	o	2	Glendale CA;Auburn WA
+Andy's Automotive Group	o	2	Wood River IL;Alton IL
+Andy's Auto Wrecking	o	2	Bakersfield CA;Eagle Pass TX
+Andy's Bar-B-Que	d	2	Campbell CA;San Jose CA
+Andys Bowling Pro Shop	o	1	Chicago IL
+Andys Bowling Pro Shop	e	1	Naperville IL
+Andy's Burgers Shakes And Fries	d	2	Lumberton NC;Surf City NC
+Andy's Chicken	d	2	Philadelphia PA;Jenkintown PA
+Andy's Coffee Break	d	2	Pasco WA;Kennewick WA
+Andy's Coffee Shop	d	2	New City NY;Pasadena CA
+Andy's Convenience Store	o	2	Muskogee OK;Tewksbury MA
+Andy's Country Store	f	1	West Blocton AL
+Andy's Country Store	d	1	Bourne MA
+Andy's Food Store	f	2	Fort Worth TX;Friendswood TX
+Andy's Furniture	o	2	New Carlisle IN;Mishawaka IN
+Andy's Garden	o	2	San Jose CA;Troy OH
+Andy's Grille	d	2	Fredericksburg TX;Falcon Heights MN
+Andy's Hair Design	o	2	La Grange Park IL;Pinole CA
+Andy's Hair Studio	o	2	Chicago IL;Bristol CT
+Andy's Hardware	o	2	Houston TX;Los Angeles CA
+Andy's House	d	2	Waukegan IL;Rindge NH
+Andy's Italian Kitchen	d	2	Simsbury CT;Farmington CT
+Andy's Liquor Mart	o	2	Macon GA;Grand Junction CO
+Andy's Local Market	g	2	San Rafael CA;Corte Madera CA
+Andy's Marine	o	2	Pharr TX;McAllen TX
+Andy's Meat Market	g	2	Colorado Springs CO;Freeland PA
+Andy's Mexican Restaurant	d	2	Slocomb AL;Corvallis OR
+Andy's Nail	o	2	Shirley NY;Charleston WV
+Andy's Pastry Shop	d	2	North Liberty IA;Tiffin IA
+Andy's Pet Grooming	o	2	Los Angeles CA;North Hollywood CA
+Andy's Pet Shop	o	2	Peru IL;San Jose CA
+Andy's Pharmacy	p	2	Clarksville TN;Detroit MI
+Andy's Pizza Restaurant	d	2	Wethersfield CT;New Haven CT
+Andy's Pizza & Subs	d	2	Leesburg VA;Woodhaven MI
+Andy's Restaurants	d	2	Crossett AR;Little Rock AR
+Andy's Roadside Dive	d	2	Mt Arlington NJ;Mount Arlington NJ
+Andy's Salon	o	2	Arlington TX;Sacramento CA
+Andy's Service Center	o	2	Malden MA;Fort Madison IA
+Andy's Small Engine Repair	o	2	Durham NC;Clarksville TN
+Andy's Speed Shop	o	2	Johnstown NY;Gainesville FL
+Andy's Sub Shop	d	2	Hornell NY;Los Angeles CA
+Andy Stern's Office Furniture	o	2	Rockville MD;Washington DC
+Andy's Tire Service	o	2	Stephenville TX;Arlington TX
+Andy's Toys	o	2	Wytheville VA;St. Louis MO
+Andy's Wholesale	o	2	Douglasville GA;Virginia Beach VA
+Andy's Window Tinting	o	2	Lubbock TX;McMinnville OR
+Andys Wine Bar	d	2	Pittsburgh PA;Port Huron MI
+Andytown Coffee Roasters	d	2	San Francisco CA;Menlo Park CA
+Andy Williams Moon River Theatre	e	2	Branson MO;Galena MO
+The Andy	o	1	San Antonio TX
+Andy Alligator's Fun Park & Water Park	e	1	Norman OK
+Andy Anand Chocolates	d	1	Chino CA
+Andy and Anji's Brow Art	o	1	Reisterstown MD
+Andy and Barney's Sports Bar	d	1	Sylvania OH
+Andy And Bax Outdoor Store	o	1	Portland OR
+Andy and George's Auto Service Center	o	1	Bloomington MN
+Andy And Miles Inc	d	1	Durham NC
+Andy & Andrew Hotel Investment Llc	h	1	North Little Rock AR
+Andy Andrews | Wisdom Harbour Studios	o	1	Orange Beach AL
+Andy and Snow Hair Salon	o	1	Ocoee FL
+Andy Arnold LMT	o	1	Hilton NY
+Andy at Hardin County Honda	o	1	Elizabethtown KY
+Andy Auto Body	o	1	Worcester MA
+Andy Auto Broker Llc	o	1	Lawrenceville GA
+Andy Auto Care	o	1	Dallas TX
+Andy Auto Glass	o	1	Salinas CA
+Andy Auto Repair Shop	o	1	Palmdale CA
+Andy Auto Sales	o	1	Warren MI
+Andy Auto-truck Rustproofing, Inc	o	1	Miami FL
+Andy Babiuk's Fab Gear	o	1	Fairport NY
+Andy Bakery	d	1	Odessa TX
+Andy Barber	o	1	Fountain Valley CA
+Andy Barber & Beauty Salon	o	1	Houston TX
+Andy & Barney's	d	1	Sylvania OH
+Andy Beauty Salon & Barber	o	1	Santa Ana CA
+Andyber Auto Repair Inc	o	1	Ridgewood NY
+Andy Bernbaum Auto Parts	o	1	Newton MA
+Andy&betty Wong Inc	d	1	Selma CA
+Andy Black Auction Service	o	1	Oakley IL
+Andy Black Auction Service Llc	o	1	La Place IL
+Andy Blum Massage & Bodywork	o	1	San Francisco CA
+Andy B. Offthetop.barbershop	o	1	New York NY
+Andy Boss Thrust Stage	e	1	Saint Paul MN
+Andy Bowie County Park	h	1	South Padre Island TX
+Andy Boyd's In-Home Medical	o	1	Parkersburg WV
+Andy Boy Restaurant Llc Dba-sba Small 7a Term	d	1	Florham Park NJ
+Andy Boy's	d	1	Chesapeake VA
+Andy Breeden Floors Inc	o	1	Columbia MD
+Andybrock Inc	d	1	New Haven IN
+Andy Brooke Properties Llc	h	1	West Orange NJ
+Andy Brown's Tire	o	1	Gulfport MS
+Andy B's - Branson, MO	e	1	Branson MO
+Andy B's Denton	e	1	Denton TX
+Andy B's - OKC	e	1	Oklahoma City OK
+Andy B's Tiki Bar	d	1	Branson MO
+Andy B's - Tulsa, OK	e	1	Tulsa OK
+Andy Cars	o	1	Houston TX
+Andy Cellular	o	1	Lauderhill FL
+Andy Chang China Grill	d	1	Forest VA
+Andy Chea Sales	o	1	Mt Juliet TN
+Andy Clark Ford	o	1	Princeton WV
+Andy Clark Pro Shop	o	1	Tucson AZ
+Andy Collision Center Inc	o	1	Woodside NY
+Andy Colna's Barber Shop	o	1	Schuylkill Haven PA
+Andy Complete Car Care	o	1	Baton Rouge LA
+Andy Construction	o	1	Gainesville GA
+Andy Convenience	o	1	Staten Island NY
+Andy Cooper wood & metal furnishings	o	1	Asheville NC
+Andy Cothern Auto Sales	o	1	Alma GA
+Andy & Damon Sales	o	1	Portage MI
+Andy & Dave's Garage	o	1	Marathon FL
+Andy Deli &grocery	d	1	Brooklyn NY
+Andy Deronette Barber Shop	o	1	New York NY
+Andy Devine Moble	f	1	Kingman AZ
+AndyDiane Deli Grocery	d	1	Brooklyn NY
+Andy Discount Store	o	1	Long Beach CA
+Andy D. Nails	o	1	Marysville OH
+Andy Dreese Personal Training	o	1	San Francisco CA
+Andy D's Pizza on Navarre Beach	d	1	Navarre FL
+Andy D's Roadhouse Restaurant & Bar	d	1	Milton FL
+Andy Dupuis Towing & Salvage	o	1	Mexico ME
+Andy & Edie	o	1	Albuquerque NM
+Andy Electronics	o	1	Fort Pierce FL
+Andy Esthetics	o	1	Chicago IL
+Andy Fischer & Sons Jewelers	o	1	Homestead FL
+Andy Flowers	o	1	Oxnard CA
+Andy Food	g	1	Scottsdale AZ
+Andy Food Mart	o	1	Augusta GA
+Andy For Dogs: Dog Hikes	o	1	Mill Valley CA
+Andy For Hair	o	1	San Francisco CA
+Andy & Frank Auto Repair	o	1	New York NY
+Andy & Frank's Barber Shop	o	1	Hicksville NY
+Andy & Friends Coney Bar	d	1	Decatur IN
+Andy Furniture	o	1	Newark NJ
+Andy Gavin's Eatery & Pub	d	1	Scranton PA
+Andy Gavins Outdoor Deck	d	1	Scranton PA
+Andy General Mechanic	o	1	Miami Gardens FL
+Andy Gifts Shop	o	1	Los Angeles CA
+Andy Glass	o	1	Atlanta GA
+Andy Gourmet Bakery	d	1	Davie FL
+Andy Graham's Lawncare & Landscape	o	1	North Canton OH
+Andy Greene Sports & Vintage	o	1	Savannah GA
+Andy Griffith Playhouse	e	1	Mt Airy NC
+Andy Griffith's Homeplace	h	1	Mt Airy NC
+Andy Grocery and Services	g	1	Advance NC
+Andy Grocery Inc	g	1	Brooklyn NY
+Andy Grocery Inc Dba-sba Small 7a Term	g	1	Brooklyn NY
+Andy Grocery Store	g	1	Newark NJ
+Andy Hair Salon	o	1	Houston TX
+Andy Hampton	o	1	Chichester NH
+Andy home market	o	1	Garden Grove CA
+Andy Ice Cream	d	1	Houston TX
+Andy James Deli Inc	d	1	New York NY
+Andy Jewelers	o	1	San Francisco CA
+Andy & Joe's	d	1	San Leandro CA
+Andy Johnston Nursery	o	1	Penfield PA
+Andy Jordan's Bicycle Warehouse	o	1	Augusta GA
+Andy Jos Beauty Salon	o	1	Union City NJ
+Andy Joseph Llc	g	1	Baton Rouge LA
+Andy Kannon Piano Service	o	1	Jacksonville FL
+Andy Keil Greenhouse	o	1	Swanton OH
+Andy Kerr Stadium	e	1	Hamilton NY
+Andy Kim Hair Salon	o	1	Franklin TN
+Andy Kitchen	d	1	North Bellmore NY
+Andy Klodakis Car Store	o	1	Tampa FL
+Andy K's Dairy & Deli Inc	d	1	Sea Bright NJ
+Andy K's Monmouth Beach Mart	g	1	Monmouth Beach NJ
+Andy Kuzneski Field	e	1	Indiana PA
+Andy Lam Hair Studio	o	1	Tustin CA
+Andyland	d	1	Spring Grove IL
+Andy Lecompte Salon	o	1	West Hollywood CA
+Andy Lee's Tai Chi Chuan Center	o	1	East Brunswick NJ
+Andy Le Hair Design	o	1	Alpharetta GA
+Andy Le Hardwood Floor	o	1	Roanoke VA
+Andy & Leo Auto Repair	o	1	Jonesboro GA
+Andy Leong Sushi Bar	d	1	Weehawken NJ
+Andy Levine Creative	o	1	Woburn MA
+Andyliz boutique	o	1	Long Beach CA
+Andy Lominick Repair Service	o	1	Newberry SC
+Andy Lowry Auto & Collision	o	1	Dunbar PA
+Andy Lynch Auctions	o	1	Madison IN
+Andy macedo	o	1	Miami FL
+Andy Mac's	d	1	Pueblo CO
+Andyman Dessert and Baking Company	d	1	Amesbury MA
+Andy Man's Car Care	o	1	Reynoldsville PA
+Andy Mast Greenhouse	o	1	Grand Rapids MI
+Andy Mayle's New & Pre-Owned Vehicles	o	1	Alliance OH
+Andy McArthur Tree Service	o	1	Asheboro NC
+Andy McCoy Race Cars	o	1	Washington MO
+Andy Mobile Bike Shop	o	1	Cedar Falls IA
+Andy Mohr Avon Nissan	o	1	Avon IN
+Andy Mohr Buick GMC	o	1	Fishers IN
+Andy Mohr Chevrolet	o	1	Plainfield IN
+Andy Mohr Chevrolet Service	o	1	Plainfield IN
+Andy Mohr Chrysler Dodge Jeep Ram Service Department	o	1	Indianapolis IN
+Andy Mohr Collision Center	o	1	Bloomington IN
+Andy Mohr Collision Center - Bloomington	o	1	Bloomington IN
+Andy Mohr Collision Center - Fishers	o	1	Fishers IN
+Andy Mohr Collision Center - Plainfield	o	1	Plainfield IN
+Andy Mohr Ford	o	1	Plainfield IN
+Andy Mohr Ford Commercial Vehicles	o	1	Plainfield IN
+Andy Mohr Honda	o	1	Bloomington IN
+Andy Mohr Hyundai	o	1	Bloomington IN
+Andy Mohr Kia	o	1	Avon IN
+Andy Mohr Kia Parts	o	1	Avon IN
+Andy Mohr Mitsubishi	o	1	Fishers IN
+Andy Mohr Nissan	o	1	Indianapolis IN
+Andy Mohr Nissan - Service	o	1	Indianapolis IN
+Andy Mohr Speedway Chevrolet	o	1	Indianapolis IN
+Andy Mohr Toyota	o	1	Avon IN
+Andy Mohr Volkswagen	o	1	Avon IN
+Andy Mohr Volkswagen - Service	o	1	Avon IN
+Andy Montoya Auto Repair & Painting	o	1	Espanola NM
+Andy Moore Appliance Llc	o	1	Petal MS
+Andy Mueller Farm	o	1	Belgrade MN
+Andy Nail	o	1	Charlotte NC
+Andy’Nails salón	o	1	Irvington NJ
+Andy & Nate’s Frame and Collision	o	1	Lucasville OH
+Andyne Corp	d	1	Schaumburg IL
+Andy Nelson's Barbecue	d	1	Cockeysville MD
+Andy Nguyen's	d	1	Rancho Cordova CA
+Andy Nguyen's Vegetarian Restaurant	d	1	Sacramento CA
+Andyn's Snowcones	d	1	Evanston IL
+And Yoga	o	1	Morgantown WV
+And Yoga Studios	o	1	Brooklyn NY
+Andy Oncall	o	1	Sarasota FL
+Andy OnCall Handyman Service of Bergen County	o	1	Hackensack NJ
+And You Creations	v	1	Honolulu HI
+Andy Owings Music Center	o	1	Myrtle Beach SC
+Andy Oxy Co Inc	o	1	Asheville NC
+Andy Palmer / Palmer Coachworks LLC	o	1	Sun Valley CA
+Andy Parks Deer Processing	g	1	Hanoverton OH
+Andy Pedretti	o	1	La Crescent MN
+Andy Pepper's	d	1	Limekiln PA
+Andy Perugino's	d	1	Luzerne PA
+Andy Pharmacy	p	1	New York NY
+Andy Pharmacy II	o	1	New York NY
+Andy P Import And Domestic Auto Service And Repair	o	1	Corydon IN
+AndyPoyser.barber	o	1	Logansport IN
+Andy Professional Barber Shop	o	1	Wahiawa HI
+Andy Pro-Image Salon	o	1	Hialeah FL
+Andy Ramos AutoNation Sales	o	1	Miami FL
+Andy Randy Llc	d	1	Ventura CA
+Andy Reddick Co	o	1	Hurst TX
+Andy Repair Shop	o	1	Romeoville IL
+Andy & Ron's Body Shop	o	1	Toledo OH
+Andy Roos Cajun	g	1	Walker LA
+Andyroos Snack Shack/Chicago Ron's	d	1	Laurie MO
+Andy Rouse Massage Therapy and Stillness Touch	o	1	St Augustine FL
+Andy Ryan Photographer	o	1	Brooklyn NY
+Andy's 19th Hole	d	1	Portsmouth RI
+Andy's 417	d	1	Lebanon MO
+Andy's 5 Star Flooring Inc	o	1	Bothell WA
+Andy's 5 Star Flooring Puyallup	o	1	Puyallup WA
+Andy's 5th Avenue QuickStop	o	1	Cleveland MS
+Andy's Adirondack Grille	d	1	Ballston Spa NY
+Andy's Affiliated Foods	g	1	Sioux Falls SD
+Andy's Affordable Auto Repair	o	1	Caro MI
+Andy's Agway	o	1	Dayton ME
+Andy's Alignment	o	1	Glendale CA
+Andy's Alignment & Brake Service	o	1	Pocomoke City MD
+Andy's All About Fruits	d	1	Hollister CA
+Andy's All Repair	f	1	Beech Creek PA
+Andy's Allstar	o	1	Elmsford NY
+Andy's All Van	o	1	Brooklyn NY
+Andy Salon and Haircut	o	1	Staunton VA
+Andy's American Glass	o	1	Tucson AZ
+Andy Samsung Repair Service	o	1	Burbank CA
+Andy Sanchez Furniture	o	1	Algodones NM
+Andys Anchor Bar	d	1	San Rafael CA
+Andy's and Pennewell's Flower Shop	o	1	Hellertown PA
+Andy's And Pennewell's Flower Shop , Patti’s Petals	o	1	Hellertown PA
+Andy's and The Oak Shoppe	o	1	Greenfield MA
+Andy's Animal Hospital	o	1	Salmon ID
+Andy's Antique Refrigerators	o	1	Portersville PA
+Andys Antiques	o	1	East Quogue NY
+Andy's Antiques & Collectibles	o	1	Fulton NY
+Andy’s Antiques, Junk & Vintage Finds	o	1	Harlan IA
+Andy's Appliance Repair	o	1	Lincoln NE
+Andy's Appliance Services	o	1	Kahoka MO
+Andy's Appliance Works	o	1	Dassel MN
+Andy's Armory and Adventure	o	1	Nevada IA
+Andy's Art Antiques & Oddities	o	1	Chicago IL
+Andy's Artisan Bread	d	1	Frankfort KY
+Andy's ATC Parts and Service	o	1	Lafayette LA
+Andy's Athletics	o	1	Jerseyville IL
+Andy's At the Light	o	1	Barnegat Light NJ
+Andy's Attic LLC	o	1	Winsted CT
+Andys Attic thrift store	o	1	Jacksonville FL
+Andy's Audio & Auto Electric	o	1	Warwick RI
+Andy's Auto Air	o	1	Pascagoula MS
+Andy's Auto Air and Supply	o	1	Laredo TX
+Andy's Auto Air & Supply	o	1	Laredo TX
+Andy's Auto Alarm	o	1	South Gate CA
+Andy's Auto & Alignment	o	1	Middleburgh NY
+Andy's Auto and Diesel	o	1	Waynesboro GA
+Andy's Auto And Truck	o	1	Rockingham NC
+Andy's Auto and Truck Accessories	o	1	Lexington KY
+Andy's Auto and Truck Repair	o	1	Plaistow NH
+Andy's Auto Body and Paint LLC	o	1	West Palm Beach FL
+Andy's Auto Body and Towing	o	1	Madison IL
+Andy's Auto Body Collision Repair	o	1	Vandalia IL
+Andy's Auto Body & Paint Inc	o	1	Baltimore MD
+Andy's Auto Care and Repair	o	1	Omaha NE
+Andy's Auto Care Plus	o	1	Albany OR
+Andy's Auto Centers Llc	o	1	Pacific WA
+Andy's Auto Clinic	o	1	Dickson TN
+Andy's Auto Coach Works	o	1	New Milford CT
+Andy's Auto Collision	o	1	Rancho Cucamonga CA
+Andy's Auto Collision Wks	o	1	Freeport NY
+Andy's Auto Detailing	o	1	Haverhill IA
+Andy's Auto Detailing And Ceramic Coatings	o	1	Albany OR
+Andy's Auto Electric	o	1	Chesapeake VA
+Andy's Auto Electronics	o	1	Justice IL
+Andy's Auto Electronic Services	o	1	Oak Lawn IL
+Andys Auto Group	o	1	Idaho Falls ID
+Andy's Auto Loans of Toledo	o	1	Toledo OH
+Andy's Auto Mech and Body Repair	o	1	South Gate CA
+Andy's Automotive & Alignment Center Llc	o	1	Lancaster SC
+Andys Automotive and Off Road	o	1	Olympia WA
+Andy's Automotive and Towing	o	1	Watertown WI
+Andy's Automotive and Transmission	o	1	Manquin VA
+Andy's Automotive and Truck Services	o	1	Jacksonville FL
+Andy's Automotive & Body Shop	o	1	Taylorsville NC
+Andy’s Automotive Center	o	1	Glendale CA
+Andy's Automotive Enhancements	o	1	Rochester NY
+Andy's Automotive & Offroad	o	1	Olympia WA
+Andy's Automotive Paint & Supply	o	1	Visalia CA
+Andy's Automotive Repair Inc	o	1	Fort Myers FL
+Andys Automotive Repair Mn	o	1	Forest Lake MN
+Andy's Automotive Service	o	1	Red Lion PA
+Andy's Auto & Mustang Repair	o	1	Hazel Green AL
+Andy's Auto Parts and Repair Center	o	1	Elma WA
+Andy's Auto Plaza	o	1	Wichita KS
+Andy's Auto Rebuilt Exchange	o	1	Las Vegas NV
+Andy's Auto Repair Center	o	1	Franklin Twp NJ
+Andy's Auto Repair, Inc	o	1	Lynnwood WA
+Andy's Auto Repair Services	o	1	Antioch CA
+Andys Auto Repair & Tires	o	1	Yuba City CA
+Andys Auto Repr Brake Special	o	1	Oxnard CA
+Andys Auto Restoration	o	1	Wellston OH
+Andy's Auto & Rv sales Inc	o	1	Justin TX
+Andy's Auto Sale & Body Shop	o	1	Round Rock TX
+Andy's Auto Sales and Service	o	1	Millville MA
+Andy's Auto Sales & Service	o	1	Buffalo NY
+Andys Auto Service And Sales	o	1	Tacoma WA
+Andy's Auto Service, Inc	o	1	Nashville TN
+Andy's Auto Service & Sales	o	1	Baldwin NY
+Andy's Auto Supply	o	1	Santa Cruz CA
+Andy's Auto Supply & Repair	o	1	Portland OR
+Andy's Autotech	o	1	New Garden Twp PA
+Andy's Auto Tint	o	1	Fort Pierce FL
+Andy's Auto Tints and Dent Repairs	o	1	Tuscaloosa AL
+Andy's Auto & Truck Service	o	1	Sherwood OR
+Andy's Autowash & Detailing Center	o	1	North Olmsted OH
+Andy's Auto Wrench	o	1	Denver CO
+Andy's Awards	o	1	Akron OH
+Andy's Awesome Arcade	e	1	Atascadero CA
+Andy's Bakery	d	1	Raleigh NC
+Andy's Bar	d	1	Denton TX
+Andy's Bar and Lounge	d	1	Billings MT
+Andy's Barbecue	d	1	Lexington NC
+Andys Barbeque and Ribs	d	1	Richmond VA
+Andy's Barber and Beauty Salon	o	1	Missouri City TX
+Andy's Barber Beauty Salon	o	1	Norfolk VA
+Andy's Barber Shop and Salon	o	1	Belvidere NJ
+AndysBarber Shop Tyson Location	o	1	Vienna VA
+Andy's Barber Studio	o	1	Plantation FL
+Andy's Barber & Style Shop LLC	o	1	Memphis TN
+Andy's Bay State Auto Body Ltd	o	1	Attleboro MA
+Andy's BBQ Pit	d	1	Willcox AZ
+Andy's BBQ Shack	d	1	Penn Yan NY
+Andy's Beauty's	o	1	Cassville MO
+Andy's Beauty Supply	o	1	Tucson AZ
+Andy's Beeline Roofrop	d	1	Healdsburg CA
+Andys Beeline Rooftop	d	1	Healdsburg CA
+Andy's Big Diesel Truck Shop	o	1	Berlin Center OH
+Andy’s Bike Shop	o	1	Cedar Falls IA
+Andy's Bistro, Llc	d	1	Lacey WA
+Andys BM Room #2	d	1	San Jose CA
+Andy's Boarding Place	o	1	San Carlos CA
+Andys Body Works	o	1	Wheelersburg OH
+Andy's Boot Shop	o	1	Los Lunas NM
+Andy's Bowling Pro Shop - Chicago	e	1	Chicago IL
+Andy's Bp	f	1	Auburn CA
+Andy's Breakfast & Lunch	d	1	Lynn MA
+Andy's Brew Pub	d	1	Lincolnville ME
+Andy's Brick Oven Pizza	d	1	Little River SC
+Andy's Brick Shop	o	1	Middletown Twp PA
+Andy's Builders & Restoration	o	1	Hampton NJ
+Andy’s Burgers Hwy 55	d	1	Wake Forest NC
+Andy's Burrito Express	d	1	Crystal Lake IL
+Andy's Butcher Block	g	1	Orland CA
+Andy's Cabana	d	1	Key West FL
+Andys Cafe and Catering	d	1	Albany MN
+Andy's Candies & Confections	d	1	Willmar MN
+Andy’s Candy Apothecary	d	1	Sacramento CA
+Andy's Candy Land of Cars	o	1	Florissant MO
+Andy's Car Care Service	o	1	Honolulu HI
+Andy'S Car Co Inc	o	1	Raleigh NC
+Andy's Car Repair	o	1	Orlando FL
+Andy's Car Wash 3	o	1	Eagle Pass TX
+Andy's Cast Iron Cabin	o	1	Kinston NC
+Andy's Catering	d	1	Shiner TX
+Andys Center St Auto Repair	o	1	Bellevue OH
+Andy's Century Outlet	o	1	Inglewood CA
+Andy's Certified Auto Repair	o	1	Lexington KY
+Andy's Certified Auto Repair, Llc	o	1	Lexington KY
+Andy's Champion Auto Body	o	1	Bethlehem PA
+Andy's Cheesesteak & Cheeseburgers	d	1	Dunn NC
+Andy's Cheesesteaks	d	1	Sanford NC
+Andy's Cheesesteaks and Cheeseburgers of Wake Forest	d	1	Wake Forest NC
+Andy’s Chicken and Beer	d	1	Pfafftown NC
+Andy's China Dragon Express	d	1	Sandusky OH
+Andy's Chinese Cuisine	d	1	San Francisco CA
+Andy's Chinese Cuisine - Russian Hill	d	1	San Francisco CA
+Andy's Chinese Restaurant	d	1	St Louis MO
+Andy's Chinese Truck	d	1	Philadelphia PA
+Andy's Chop Shop	o	1	Coeur D'Alene ID
+Andy's Citgo	f	1	Hoover AL
+Andy's City Taxi	t	1	Anniston AL
+Andy's Classic Mustangs	o	1	Spokane Valley WA
+Andy's Club	d	1	Harrisville UT
+Andy's Coffee Shack	d	1	Barnegat Light NJ
+Andy's Coffee Shop & Ice Cream Parlor	d	1	Delphi IN
+Andy's Collision Repair Inc	o	1	Terre Haute IN
+Andy's Coney Island	d	1	Woodhaven MI
+Andy's Convenience	o	1	Haverhill MA
+Andy's Convience Corp	g	1	Stoughton MA
+Andy's Corner Bar	d	1	Bogota NJ
+Andy´s Corner Coffee	d	1	Fort Lauderdale FL
+Andys Country Chef	d	1	Clio MI
+Andys Country Kitchen	d	1	Harker Heights TX
+Andy's Country Market	o	1	Farmington Hills MI
+Andy's Countryside Farm	g	1	Millville NJ
+Andy's Countryside Farm Market and Greenhouse	g	1	Woodbine NJ
+Andy's Crafthouse	d	1	Bigfork MT
+Andy's Creations	o	1	Kennett MO
+Andys Creekside Nursery	o	1	Vestavia Hills AL
+Andys Cuban Pizza	d	1	Punta Gorda FL
+Andy's Cuban Restaurant	d	1	Lehigh Acres FL
+Andy’s Cuisine Restaurant	d	1	Bronx NY
+Andy's Custom Body Work	o	1	Mapleton ND
+Andy's Custom Cuts	o	1	Elizabethtown KY
+Andy's Custom Guns	o	1	Golden CO
+Andy's Custom Gutters, Inc	o	1	Skokie IL
+Andy's Custom Picture Framing	o	1	Deerwood MN
+Andy's Custom Upholstery	o	1	San Marcos CA
+Andy's Cuts	o	1	Fountain Valley CA
+Andy's Cuts Barbershop	o	1	Huntington Beach CA
+Andy's Cycle Center Llc	o	1	Linden NJ
+Andy's Cycle Shop	o	1	Keene NH
+AndysD3 grill and bar	d	1	Wellington KS
+Andy's Dalton Flooring	o	1	Cincinnati OH
+Andy's Dance & Art Center	o	1	Brooklyn NY
+Andy's Dandies	o	1	Mechanicsville MD
+Andy's Deli and Mikolajczyk Sausage Shop	d	1	Chicago IL
+Andy's Deli Butcher Shop	g	1	Chicago IL
+Andy's Delicatessen	d	1	Middle Village NY
+Andy's Deli European Mart	d	1	Phoenix AZ
+Andy's Deli II	d	1	New York NY
+Andy's Deli & Market	d	1	Old Lyme CT
+Andy's Deli Mexican Food	d	1	Bryan TX
+Andy's Diesel Solutions	o	1	Avondale PA
+Andy's Diesel & Tire	o	1	Saint George UT
+Andy's Diner & Pub	d	1	Conshohocken PA
+Andy's Discount Home Store (Liquidation Store)	o	1	St Cloud FL
+Andy's Discount Tobacco	o	1	Sevierville TN
+Andy's Distribution	g	1	Bell Gardens CA
+Andy's Donuts & Bagels	d	1	Santa Rosa CA
+Andy's Donut Stop	d	1	Richmond CA
+Andy’s Dune Stop	g	1	St Ignace MI
+Andy's East Coast Speed	o	1	Cranston RI
+Andy Sells Infinity	o	1	Indianapolis IN
+Andy's Embroidery	o	1	Chico CA
+Andy Seminick Baseball Field	e	1	Melbourne FL
+Andys Emissions	o	1	Midvale UT
+Andy's Encore	d	1	Woodruff WI
+Andyseous Odyssey	o	1	Dallas TX
+Andy's Excavating & Sewer	o	1	Holland OH
+Andys Exhaust & Undercar	o	1	Salem MA
+Andy's Express	f	1	Lincoln NE
+Andy's Express Grocery	g	1	Oklahoma City OK
+Andy's Express Service	o	1	Uvalde TX
+Andy's Exterior Solutions	o	1	Tonganoxie KS
+Andy's Family Auto Repair	o	1	Fremont CA
+Andy's Family Restaurant	d	1	Jefferson WI
+Andy’s Farmers Market Grill	d	1	Jacksonville FL
+Andy's Farm Market	g	1	Vestavia Hills AL
+Andy's Farm Market & Garden Center Hoover	o	1	Hoover AL
+Andy's Fast Wash Vans & Trucks	o	1	Clinton MD
+Andy's Feed & Pet Store	o	1	Pharr TX
+Andys Feeds & Pets - Donna	o	1	Donna TX
+Andy's Fine Jewelry	o	1	Los Angeles CA
+Andy's Fine Woodworking	o	1	Bonny Doon CA
+Andy's Fish House	d	1	Snohomish WA
+Andy's Fishing Tackle Company	o	1	Carson CA
+Andy's Fitness Center	o	1	Columbia SC
+Andy's Floral Events	o	1	Lewisville TX
+Andy's Flour Power	d	1	Panama City FL
+Andys Flowers	o	1	Los Angeles CA
+Andy's Flower Shop	o	1	Devine TX
+Andy's Flower Shoppe	o	1	Oneida TN
+Andy’s Flower Studio Greenville	o	1	Greenville TX
+Andy's Food Center	g	1	Durand MI
+Andy's Food Truck	d	1	Newark NJ
+Andy's Foot Spa	o	1	Las Vegas NV
+Andy's Foreign Cars	o	1	Platte City MO
+Andy's Frame Setting, Llc	o	1	Westerville OH
+Andy's Frameshop	o	1	Des Moines IA
+Andy's French Bulldogs	o	1	San Francisco CA
+Andy's Fresh Produce	g	1	Oneida WI
+Andy's Fresno RV	o	1	Fresno CA
+Andy’s Fridge	d	1	Tulsa OK
+Andys Fruit Stand	g	1	Philadelphia PA
+Andy's Fruteria y Snacks	g	1	Harlingen TX
+Andy's Furniture Of Keene	o	1	Keene NH
+Andy's Garage and Auto Sales	o	1	Greenville NC
+Andy's Garage-Authorized Dealer for Tri-State Carports	o	1	Park Hills MO
+Andy's Garage Auto Service and Repair	o	1	Rome GA
+Andy's Garden Center	o	1	Wilkesboro NC
+Andy's Garden Spot	o	1	Carlton MN
+Andy's Gas and Foodmart	o	1	Los Angeles CA
+Andy's Glass Shop	o	1	Valentine NE
+Andy's Golden Hall	e	1	Houston TX
+Andy's Gourmet Bistro	d	1	New Haven CT
+Andys Greenhouse	o	1	Pembine WI
+Andy's Grill & Recreation / Ayden Pool Hall	d	1	Ayden NC
+Andys Groceries	g	1	Chicago IL
+Andy's Grocery & Deli	o	1	Houston TX
+Andy's Gymnastics Studio	o	1	Irvine KY
+Andy's Hair and Beauty Supplies	o	1	Cleveland OH
+Andy's Hairport Barber Shop	o	1	Morton IL
+Andy's Hair Salon	o	1	Nederland TX
+Andys Hair Spot	o	1	Denton TX
+Andy's Halal Cart	d	1	Brooklyn NY
+Andy's Handy Car Wash	o	1	Allentown PA
+Andy's Handy Mart	f	1	Burien WA
+Andy's Handy Store	o	1	Yarmouth ME
+Andy's Hardware & Supply	o	1	Cleveland OH
+Andy's Harley-Davidson	o	1	Grand Forks ND
+Andy Shaw Ford	o	1	Sylva NC
+Andy Shaw Ford, Lincoln	o	1	Sylva NC
+Andy's Hawg Wild Bar B-Que	d	1	Pasadena TX
+Andy's Hawg Wild BBQ	d	1	Pasadena TX
+Andy’s Health & Wellness	o	1	Nashville TN
+Andy's Heating & Cooling	o	1	Asheville NC
+Andys Hickory Pit BBQ	d	1	Eldon MO
+Andy's High Caliber Auto Body	o	1	Lindenhurst NY
+Andy's High Caliber Collision	o	1	Lindenhurst NY
+Andy's Hi-Tech 2X	o	1	Woodinville WA
+Andy's Hobby Headquarters	o	1	Glendale AZ
+Andy's Home Café	d	1	Houston TX
+Andy's Home Center	o	1	Lyons GA
+Andys Home Furnishings	o	1	Schenectady NY
+Andy's Hometowne Pizza	d	1	Albertville MN
+Andy's Hong Kong Restaurant	d	1	South San Francisco CA
+Andy's Hot Rod Shop	o	1	Mulkeytown IL
+Andy's Hotrods & Restoration	o	1	Tulsa OK
+Andy's Hot Spot	d	1	Cleveland OH
+Andy's House of Cars	o	1	Buffalo Twp PA
+Andy's House of Pain-t	o	1	Hoyleton IL
+Andy's House Of Pizza Llc	d	1	Belton SC
+Andy's Ice Cream Parlor & Grill	d	1	Orange Beach AL
+Andy's Ice House	o	1	San Antonio TX
+Andy’s Ice Snocones and More	d	1	Katy TX
+Andy's IGA	g	1	Bayfield WI
+Andy's IGA Foodliner	g	1	Houlton ME
+Andy's Igloo	d	1	Winter Haven FL
+Andy's Import Garage	o	1	Durango CO
+Andy's Inn	d	1	Portland OR
+Andy's In The Park	d	1	Akron OH
+Andy’s Italian Cafe	d	1	Shell Knob MO
+Andy's Italian Ice Nyc	d	1	Flat Rock MI
+Andy's Italian Ices Llc	d	1	Farmingdale NY
+Andy's Italian Ices NYC	d	1	New York NY
+Andy’s Jalisco Tacos	d	1	San Mateo CA
+Andy's Jamaican Oasis	d	1	Horicon WI
+Andy’s Japanese Cuisine	d	1	Odessa TX
+Andy's Jazz Club and Restaurant	e	1	Chicago IL
+Andy's Jewelery	o	1	Elizabeth NJ
+Andy's Jewelry	o	1	Lafayette LA
+Andy’s Jewelry & Accessories	o	1	Terre Haute IN
+Andy's Jewelry Co Inc	o	1	San Francisco CA
+Andy's Jewelry Design	o	1	Plainfield IL
+Andy's Juice Joint	d	1	Fairfield IA
+Andy's Kahuku Shrimp	d	1	Honolulu HI
+Andy's KC Diesel Repair	o	1	Kansas City KS
+Andy’s Kitchen Chinese Restaurant	d	1	Port Arthur TX
+Andy's Kitchen & Sushi Bar	d	1	Petaluma CA
+Andy's Knockout Chicken	d	1	New Haven IN
+Andy's Landscape Construction	o	1	Warwick RI
+Andy´s Latin Food	d	1	Delray Beach FL
+Andy's Lawn Machinery	o	1	Savannah GA
+Andy’s Limousine Service of Champaign	t	1	Champaign IL
+Andy's Live Fire Grill & Bar	d	1	Fort Lauderdale FL
+Andy's Lounge	d	1	Luling TX
+Andy's Lube And Service	o	1	Bountiful UT
+Andy's Luggage and Leathergoods	o	1	Wantagh NY
+Andy's Machine Shop	o	1	Lihue HI
+Andy's Made 2 Fade	o	1	Dinuba CA
+Andy's Main Street Auto	o	1	Holmen WI
+Andys Marine Services	o	1	Fort Myers FL
+Andy's Market and Liquor	o	1	Huntington Beach CA
+Andy's Market And Liquors	o	1	Taunton MA
+Andy's Mart	g	1	Baltimore MD
+Andy's Mart, Richfield NC	f	1	Richfield NC
+Andy's Meats, Inc	d	1	Endeavor WI
+Andy's Mechanic Shop	o	1	Hialeah FL
+Andy's Mediterranean Grill	d	1	Cincinnati OH
+Andy's Mediterranean Grille	d	1	Cincinnati OH
+Andys Mercedes	o	1	Houston TX
+Andy's Mexican and American Deli	d	1	Holt MI
+Andy's Military	o	1	Almont MI
+Andy's Mini Market and Grocery	o	1	Fort Myers FL
+Andy's Mini Mart	o	1	Riceville IA
+Andy's Mini Mart & Smoke Shop	o	1	North Mankato MN
+Andy Smith Christmas Trees	o	1	Seattle WA
+Andys Mobile Auto Care	o	1	Hanford CA
+Andy's Mobile Auto Repair	o	1	Lodi CA
+Andy’s Mobile Kitchen	d	1	Cypress TX
+Andy's Mobile Mechanic-ase Certified	o	1	Brooklyn NY
+Andys Mobile Repair	o	1	Weatherford OK
+Andy's Mobile Tune Up	o	1	Glendale CA
+Andy Smog Center	o	1	Los Angeles CA
+Andy's Motel	h	1	Edmonds WA
+Andys Motorcycle Repair	o	1	Saint Louis MO
+Andy's Motorcycle Shop	o	1	Honolulu HI
+Andy's Mower	o	1	Haltom City TX
+Andy's Mower & Saw	o	1	Stockton CA
+Andy's Muffler and Brake	o	1	Shelby NC
+Andy's Muffler & Lube	o	1	Snellville GA
+Andy's Muffler Service	o	1	San Diego CA
+Andy's Muffler Shop	o	1	Guntown MS
+Andy Snack Shop	d	1	Chicago IL
+Andy's Nail and Spa	o	1	Santa Rosa Beach FL
+Andys Nail and Tan	o	1	Muscle Shoals AL
+Andy's NailBar	o	1	West Des Moines IA
+Andy's Nails and Spa	o	1	Harwood Heights IL
+Andy's Nails Exklusive	o	1	Southaven MS
+Andy's Nails Salon	o	1	Irvington NJ
+Andy’s Nails & Spa LLC	o	1	Eldon MO
+Andy's Nails & Sunsanity	o	1	West Des Moines IA
+Andy's Nail Studio	o	1	Tulsa OK
+Andy's Native Plants	o	1	Steelville MO
+Andy's NCT Diesel	o	1	Forest Lake MN
+Andys Neighborhood Canteen	d	1	Webster MA
+Andy's Neighborhood Pub	d	1	Reston VA
+Andy's New Hyde Park Meats Inc	g	1	New Hyde Park NY
+Andy's Nice House Chinese Restaurant	d	1	Orlando FL
+Andy's No 4 Burgers	d	1	Indio CA
+Andy's North	d	1	Pasco WA
+Andy's North Country Truck	o	1	Forest Lake MN
+Andy's Number 2	o	1	Opelousas LA
+Andy's Number 5	d	1	Coachella CA
+Andy's Nursery	o	1	Arleta CA
+Andy's Nursery & Landscape Supply	o	1	Salem OR
+Andy’s Nutrition	d	1	Ashland MO
+Andy's of Beulaville	d	1	Beulaville NC
+Andy's Of Buffalo	d	1	Buffalo SC
+Andys of Burgaw	d	1	Burgaw NC
+Andy's Of Central Texas, Llc	d	1	Springfield MO
+Andy's of Central Texas Treat Truck	d	1	Hutto TX
+Andy's of Clayton	d	1	Clayton NC
+Andy's of Clinton	d	1	Clinton NC
+Andy's Of Elizabeth City	d	1	Elizabeth City NC
+Andy's Of Hempstead	d	1	Hampstead NC
+Andy's of Lake Gaston	d	1	Littleton NC
+Andy's Of Lyons	o	1	Lyons GA
+Andy's of Malvern	d	1	Malvern AR
+Andy's of Otter Creek	d	1	Wheeler WI
+Andy's Oil	o	1	Zimmerman MN
+Andy's Old Port Pub	d	1	Portland ME
+Andy's on 1st	d	1	Fremont NE
+Andy's On Brown Deer	f	1	Milwaukee WI
+Andy's on River Road	h	1	Concan TX
+Andy's Open Air Market	g	1	Columbia SC
+Andy & Sophies Tavern	o	1	Joliet IL
+Andy's Orchids	o	1	Encinitas CA
+Andy's Package Store	o	1	Moultrie GA
+Andy's Paint and Body	o	1	Iowa Park TX
+Andy's Paint & Body	o	1	Eidson TN
+Andy's Paint & Body Repair	o	1	Walker LA
+Andy's Pancake And Grill	d	1	Manteo NC
+Andy's Pancake and Steak House	d	1	Elizabeth City NC
+Andy's Party Center	o	1	Lagrange OH
+Andy's Party Mart	d	1	Port Clinton OH
+Andy's Party Shop	o	1	Spartanburg SC
+Andy's Party Store	o	1	Charlevoix MI
+Andys Paws Grooming 6050	o	1	Chicago IL
+Andys Paws Llc	o	1	Chicago IL
+Andy's Pet Grooming and Daycare	o	1	Los Angeles CA
+Andy's Pet Grooming & Supplies	o	1	Glendale CA
+Andy's Pet Grooming & Supplies Burbank	o	1	Burbank CA
+Andy's Petro	f	1	Milwaukee WI
+Andy's Petro Pantry	f	1	Milwaukee WI
+Andy's Pet Salon	o	1	La Mesa CA
+Andy's Pizza Adams Morgan	d	1	Washington DC
+Andy's Pizza And Cafe Inc	d	1	Greenwood DE
+Andy's Pizza and Subs	d	1	Southgate MI
+Andy's Pizza - Atlas Carlyle Crossing	d	1	Alexandria VA
+Andy's Pizza, Beer n More	d	1	North Grafton MA
+Andy's Pizza Camdenton	d	1	Camdenton MO
+Andy's Pizza & Grill	d	1	Newport News VA
+Andy's Pizza House	d	1	Norfolk VA
+Andy's Pizza & Mexican Food	d	1	Bridgeport CT
+Andys Pizza & More	d	1	Williamson WV
+Andy's Pizza Navy Yard at Atlas Brew Works	d	1	Washington DC
+Andy's Pizza Noma	d	1	Washington DC
+Andy's Pizza Old Town	d	1	Alexandria VA
+Andy’s Pizza Saint Robert	d	1	St Robert MO
+Andy's Pizza Shop	d	1	Indianapolis IN
+Andy's Pizzeria & Restaurant	d	1	Port Washington NY
+Andy's Plastering	o	1	Danvers MA
+Andy's Plumbing	o	1	Schererville IN
+Andy's Pontoon Saloon	d	1	Eagle River WI
+Andy Sport Bar	o	1	Bridgeport CT
+Andy's Precision Seal & Stripe	o	1	Castaic CA
+Andy's Pro Auto Repair	o	1	Browns Mills NJ
+Andy's Produce Market	g	1	Sebastopol CA
+Andy's Produce Too, LLC	g	1	Union MO
+Andy's Pro Shop	o	1	Jackson MI
+Andy’s Pro Shop of Kokomo	o	1	Kokomo IN
+andy's pro tire and auto body	o	1	Annandale MN
+Andy's Pro Tire & Auto	o	1	Annandale MN
+Andy's Pub & Grub	d	1	Oshkosh WI
+Andys Pure Food	d	1	Larchmont NY
+Andy’s Pure Water & Ice	o	1	Alhambra CA
+Andy's Quality Market	g	1	Metamora MI
+Andy's Quick Mart	f	1	Haleyville AL
+Andy's Quik Stop and Godfather's Express	o	1	Oakland NE
+Andy's Radical Radials	o	1	Centralia WA
+Andy's Rebuilders	o	1	Milton WV
+Andy's Reconditioning	o	1	Chazy NY
+Andy's Records	o	1	Grayslake IL
+Andy’s Record Shop	o	1	Grayslake IL
+Andy's Red Hill Market, Inc	g	1	Tustin CA
+Andy's Red Hots	d	1	Portage IN
+Andy's Redline BBQ	d	1	Orland Park IL
+Andys Repair Center	o	1	Brooksville KY
+Andy's Repairs	o	1	New Braunfels TX
+Andy's Restoration	o	1	Elizabeth Twp PA
+Andy's Revamp	o	1	Los Angeles CA
+Andy's Rib, Chicken Wing, & Crawfish Emporium	d	1	Hattiesburg MS
+Andy’s Room	d	1	East Point GA
+Andy’s RV Park	h	1	Odessa TX
+Andy's Salon & Barber Shop	o	1	Chicago IL
+Andy's Sandwiches & Smoothies	d	1	Honolulu HI
+Andy's Sandwich Shoppe	d	1	Jacksonville FL
+Andy's Seafood	d	1	Philadelphia PA
+Andy's Seafood and Grill	d	1	Rego Park NY
+Andy's Seafood Co	g	1	Saugus MA
+Andy's Seafood Crawfish, Crabs, Shrimp, Fish	d	1	Lithonia GA
+Andy's Seafood Market	d	1	Huntsville AL
+Andy's Secret And Alteration LLC	o	1	Beaufort SC
+Andy's Secrets and Alterations	o	1	Beaufort SC
+Andy's Seney Bar	d	1	Seney MI
+Andy's Service	o	1	Anoka MN
+Andy's Service Center Transmission	o	1	Alpena MI
+Andy's Services	o	1	Woodward OK
+Andy's Shed Bar	d	1	Davenport IA
+Andy's Shell Rapid Lube	o	1	Kernersville NC
+Andy's Shoe Service	o	1	Azusa CA
+Andy's Shop & Lounge	o	1	Hesperia CA
+Andy's Shore Bar	d	1	Highlands NJ
+Andy's Small Engine Repairs	o	1	Duffield VA
+Andy's Smog	o	1	Los Angeles CA
+Andy's Smog Check Star Station	o	1	Los Angeles CA
+Andy’s Smoke and Cigar	o	1	Honesdale PA
+Andy's smokehouse	d	1	Springfield IL
+Andy's Smokehouse Barbecue	d	1	Pueblo CO
+Andy's Smokin BBQ	d	1	Attalla AL
+Andy's Smoking	o	1	Fairbanks AK
+Andy's Snack Bar	d	1	Springfield IL
+Andy's Snack, Shaved Ice & More	d	1	San Antonio TX
+Andy's Snak Shak	d	1	Myrtle Beach SC
+Andy's & Sons Importing Co	d	1	Albany NY
+Andy's Sports and Tackle Supply	o	1	Lynwood CA
+Andy's Sports Bar	d	1	Fort Lauderdale FL
+Andy's Sports Bar & Grill	d	1	Red Wing MN
+Andy's Sprinkler, Drainage & Lighting	o	1	Lubbock TX
+Andy's Starters & Alternator	o	1	Hialeah FL
+Andys State Inspection	o	1	Fort Worth TX
+Andys Steakhouse	d	1	Oxford MS
+Andy's Sub	d	1	North Chesterfield VA
+Andy's Sunrise Diner	d	1	Williamsville NY
+Andy's Sun Valley Market	g	1	San Rafael CA
+Andy's Supermarket	g	1	Jersey City NJ
+Andy's Supper Club	d	1	Havre MT
+Andy's Surf N Turf Tacos	d	1	Granada Hills CA
+Andy's Sushi Bar	d	1	Pittsburgh PA
+Andy's Susie's Too & AJ's Ice Cream	d	1	Naples FL
+Andy's Sylvan Kennel Night/Day	o	1	Beverly MA
+Andy's Tackle Box	o	1	Dickson Twp MI
+ANDY’S Taco Japanese & Mexican Food	d	1	Bronx NY
+Andy’s Taco Truck	d	1	Westminster CA
+ANDYS Taqueria	d	1	Yerington NV
+Andy's Taxi	t	1	Tulsa OK
+Andy's Tech Supply	o	1	Hendersonville NC
+Andy's Tee Shirts	o	1	Concord CA
+Andy's Thai Kitchen	d	1	Chicago IL
+Andy's Theatre	e	1	Willows CA
+Andy's Tire and Auto	o	1	East Liverpool OH
+Andy's Tire & Auto Center	o	1	Smithton PA
+Andy's Tire & Auto Service	o	1	Alton IL
+Andy's Tires	o	1	St Cloud FL
+Andy's Tire Store	o	1	Lewisburg TN
+Andy's Tires & Wheels	o	1	Pomona CA
+Andy's Tobacco Shop	o	1	Pompano Beach FL
+Andy's Tobacco Warehouse	o	1	Palestine TX
+Andy's Tokyo Sushi	d	1	Folsom CA
+Andy's Tool Repair	o	1	Chicago IL
+Andy's Topsoil Service Inc	o	1	Hummelstown PA
+Andy's Towing - Oakland	o	1	Oakland CA
+Andy's Towing & Recovery	o	1	Fort Myers FL
+Andy's Town & Country Motor Sales	o	1	Omaha NE
+Andy's Tow Service	o	1	Oneida NY
+Andy's Transmission	o	1	Weed CA
+Andy's Transmissions	o	1	Madera CA
+Andy's Transmissions & Auto	o	1	Caldwell ID
+Andy's Transmission Service	o	1	Charlotte NC
+Andy's Transmission Services	o	1	Goldsboro NC
+Andy's Transportation Llc	t	1	Roselle Park NJ
+Andy's Travel Trailer Park	h	1	Zephyrhills FL
+Andy's Treasure Chest	o	1	San Antonio TX
+Andy's Treat Truck	d	1	Dallas TX
+Andy's Tree Service	o	1	Fruitport MI
+Andy Street	o	1	Long Beach CA
+Andy's Truck & Auto Repair	o	1	Hickman NE
+Andy’s Truck & Marine Service LLC	o	1	Gloucester VA
+Andy's Truck Parts	o	1	Greybull WY
+Andy’s Truck Service Llc	o	1	Walkerton VA
+Andy's Truck & Trailer	o	1	Justice IL
+Andy's TV Sales And Service	o	1	Louisville KY
+Andy Style Barber Shop	o	1	Jackson Heights NY
+Andy style of beauty	o	1	Jacksonville FL
+Andy's Ukes	o	1	Corrales NM
+Andy's- Ukes at Renaissance	o	1	Albuquerque NM
+Andy & Sunday's Wedding Barn	o	1	Saint Johns MI
+AndySunflower Café	d	1	Chicago IL
+Andy Supermarket	g	1	New York NY
+Andy's U Pullit	o	1	Longview TX
+Andy's Used Auto Parts	o	1	Bladensburg MD
+Andy's Used Cars	o	1	Essex MD
+Andy Sushi & Roll	d	1	Orange CA
+Andys Videos	e	1	Charleston MO
+Andys VIP Barbershop	o	1	Winter Garden FL
+Andy Swartzwelder Fine Furniture Llc	o	1	Brunswick GA
+Andy's Watch & Jewelry Repair	o	1	Bellevue WA
+Andy's Westside Discount Appliances	o	1	Bradenton FL
+Andy's Wheel Alignment	o	1	Sioux Falls SD
+Andy's Wheel Repair	o	1	Freeport NY
+Andy's Wheels & Tires	o	1	South San Francisco CA
+Andy's Window Tint	o	1	Clifton NJ
+Andy's Wine and Beer Cave	f	1	Dallas TX
+Andy's Wine and Liquor	o	1	Brooklyn NY
+Andy's Wine & Liquor Inc	o	1	Bronx NY
+Andy's Wine & Spirits	o	1	Round Rock TX
+Andy's Wings and Fish	d	1	Flint MI
+Andy's Wings and Things	d	1	Valdosta GA
+Andy's Wok	d	1	Overland Park KS
+Andy's Woodfield Service	o	1	West Hempstead NY
+Andy's Wood Lake Resort	h	1	Westfield WI
+Andy's World	o	1	Woodstock IL
+Andy's Wrecker and Repair	o	1	Ottawa KS
+Andy & Terry Automotive Specialists	o	1	Valley Stream NY
+Andy Test Only Center	o	1	Garden Grove CA
+Andy the Auto Specialist	o	1	San Antonio TX
+Andy The Barber Fort Lauderdale	o	1	Fort Lauderdale FL
+Andy Thornal Company	o	1	Winter Haven FL
+Andy & T Nail Spa	o	1	Bridgeport CT
+Andy & Tony's Yard Service	o	1	Jerome ID
+Andytown	d	1	San Francisco CA
+Andytown Roastery	d	1	San Francisco CA
+Andy Truck Tires	o	1	West Palm Beach FL
+Andy T's Farm Market	o	1	St Johns MI
+Andy Valley Gymnastics	o	1	Lewiston ME
+Andy Vander Wiele	o	1	North Haledon NJ
+Andy Villalba	o	1	Sidney TX
+Andy Wall Consulting Services Inc	h	1	Big Indian NY
+The Andy Warhol Museum	e	1	Pittsburgh PA
+Andy Williams Birthplace	e	1	Wall Lake IA
+Andy Wurm Tire & Wheel Co	o	1	Ferguson MO
+Andy Yeager Motors	o	1	Harrison AR
+Andyy Nails	o	1	San Antonio TX
+Andy Yosinoff's Cheer and Dance Camps	o	1	Boston MA
+Andy & Yu's	d	1	Pleasanton CA

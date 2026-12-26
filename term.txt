@@ -1,0 +1,163 @@
+Terminix	o	4	Yuma AZ;Grenada MS;Houston TX
+Terminal B	o	1	New York NY
+Terminal B	d	1	Linden NJ
+Terminal B	e	1	Cary NC
+Terminus	d	2	Corvallis OR;Mandan ND
+Terminus	t	1	Atlanta GA
+Terminal 3 Parking Garage	t	2	Las Vegas NV;Phoenix AZ
+Terminal 5	d	1	Chicago IL
+Terminal 5	e	1	New York NY
+Terminal A Parking	t	2	New York NY;DFW Airport TX
+Terminal Bar	d	2	Denver CO;Minneapolis MN
+Terminal C Parking	t	2	Queens NY;Grapevine TX
+Terminal Market	d	1	Atlantic City NJ
+Terminal Market	g	1	Mount Rainier MD
+The Terminal Restaurant	d	2	Willow Grove PA;Upper Moreland Twp PA
+Terma Goods	o	1	Dedham MA
+Termah Textiles	o	1	Los Angeles CA
+TerMarsch Groves	g	1	Juno Beach FL
+Term Automotive	o	1	Brooklawn NJ
+Term-City Furniture & Mattress Store	o	1	Memphis TN
+Termecasa	o	1	Staten Island NY
+Terme Di Saturnia	o	1	New York NY
+Tèrme Holistic Esthetics	o	1	Dunedin FL
+Terme Line	o	1	Flushing NY
+The Terminal	e	1	Billings MT
+Terminal 1	d	1	Staten Island NY
+Terminal 110	d	1	New Haven CT
+Terminal 1 Baggage Claim	d	1	Chicago IL
+Terminal 1 Economy Parking	t	1	Las Vegas NV
+Terminal 1 Kids’ Spot	e	1	San Francisco CA
+Terminal 1 - Lindbergh LRT Station	t	1	St Paul MN
+Terminal 1 Off Airport Parking Shuttle Stop	t	1	San Francisco CA
+Terminal 1 Parking Garage	t	1	St Louis MO
+Terminal 1 Passenger Pickup	t	1	St Louis MO
+Terminal 1 Waiting Area	t	1	Queens NY
+Terminal 26	d	1	Atlanta GA
+Terminal 27	o	1	Los Angeles CA
+Terminal 2 Garage	t	1	St Louis MO
+Terminal 2 Kids' Spot	e	1	San Francisco CA
+Terminal 2 Parking	t	1	St Louis MO
+Terminal 2 Parking Garage	t	1	Phoenix AZ
+Terminal 2 Pickup Area	t	1	San Francisco CA
+Terminal 2 Smoking Area	o	1	St Louis MO
+Terminal 3	d	1	Scotland GA
+Terminal 30	t	1	Seattle WA
+Terminal 318	d	1	Casa Grande AZ
+Terminal 3 Economy Parking	t	1	Las Vegas NV
+Terminal 3 Food Court	d	1	Fort Lauderdale FL
+Terminal 3 North Breezeway	e	1	Phoenix AZ
+Terminal 3 Pickup Area	t	1	San Francisco CA
+Terminal 3 Shopping Mall	o	1	San Francisco CA
+Terminal 420 Dispensary	o	1	Rosedale NY
+Terminal 4 Bar	d	1	Henderson NV
+Terminal 4 Employee Parking	t	1	Phoenix AZ
+Terminal 4 Food Court	d	1	Phoenix AZ
+Terminal 4 Parking Garage	t	1	Phoenix AZ
+Terminal 4 Waiting Area	d	1	Fort Lauderdale FL
+Terminal 5 Food Court	d	1	Queens NY
+Terminal 5 Parking Garage	t	1	Chicago IL
+Terminal 6	d	1	Austin TX
+Terminal 6 Candy Kiosk	d	1	Los Angeles CA
+Terminal 7 Garage	t	1	Los Angeles CA
+Terminal 8 - Bar & Lounge	d	1	Raleigh NC
+Terminal 9 Grill	d	1	Old Bridge NJ
+Terminal A&B Parking Garage	t	1	Houston TX
+Terminal A Employee Parking	t	1	San Jose CA
+Terminal A Food Court North	d	1	Houston TX
+Terminal A Food Court South	d	1	Houston TX
+Terminal A Parking Structure	t	1	Santa Ana CA
+Terminal A Short Term Parking	t	1	San Jose CA
+Terminal A Short Term Parking Garage	t	1	Orlando FL
+Terminal Auto Repair	o	1	Chicago IL
+Terminal Bakery	d	1	Fall River MA
+Terminal Barbershop	o	1	Tempe AZ
+Terminal B Food Court North	d	1	Houston TX
+Terminal B Marketplace	d	1	East Elmhurst NY
+Terminal B Parking	t	1	Grapevine TX
+Terminal B Parking Structure	t	1	Santa Ana CA
+The Terminal Brewhouse	d	1	Chattanooga TN
+Terminal B Short Term Parking	t	1	San Jose CA
+Terminal B Short Term Parking Garage	t	1	Orlando FL
+Terminal B Station	t	1	Philadelphia PA
+Terminal B Top Parking	t	1	Orlando FL
+Terminal C	t	1	Orlando FL
+Terminal Caffeine & Hot Dogs	d	1	Edmonds WA
+Terminal C Food Court	d	1	Newark NJ
+Terminal C Food Court North	d	1	Houston TX
+Terminal C Food Court South	d	1	Houston TX
+Terminal Collision	o	1	Jamestown NY
+Terminal C Parking Garage	t	1	Houston TX
+Terminal C Parking Structure	t	1	Newport Beach CA
+Terminal C Shopping Plaza	o	1	Houston TX
+Terminal D1	d	1	Kenner LA
+Terminal D Boutique	o	1	New York NY
+Terminal D/E Subway Station	t	1	Houston TX
+Terminal Diner	d	1	Keansburg NJ
+Terminal Discount	o	1	Upper Darby PA
+Terminal D Parking	t	1	Grapevine TX
+Terminal Drug Store	p	1	Wilson NC
+Terminal E Food Court West	d	1	Houston TX
+Terminal E Parking	t	1	Grapevine TX
+Terminal E Parking Garage	t	1	Houston TX
+Terminal E Station	t	1	Philadelphia PA
+Terminal Food Center Inc	g	1	Butte MT
+Terminal F Outdoor Lounge	d	1	Tampa FL
+Terminal Frame and Collision	o	1	West Sacramento CA
+Terminal Garage	t	1	Denver CO
+Terminal Garage 2	t	1	Nashville TN
+Terminal Gateway Spa O'hare	o	1	Chicago IL
+Terminal Getaway Spa	o	1	Chicago IL
+Terminal Gravity Brewing	d	1	Enterprise OR
+Terminal Hardware	o	1	Los Angeles CA
+Terminal Hardware Co Inc	o	1	Vernon CA
+Terminal Hotel Business Suites	h	1	Meridian MS
+Terminal Hotel Of Sayre Inc	d	1	Sayre PA
+Terminal Lance Arms	o	1	Monticello IA
+Terminal Nails Supply	o	1	Avondale AZ
+Terminal One Sports Bar	d	1	Elizabeth NJ
+Terminal Operations, Inc	o	1	Hardwick MA
+Terminal Parking - Flint Bishop International Airport	t	1	Flint MI
+The Terminal Public House	d	1	Terre Haute IN
+Terminal Railway of Buffalo	v	1	Depew NY
+Terminal Ready-Mix - Huron	o	1	Huron OH
+Terminal Road Deli	d	1	Lorton VA
+Terminals 2/3 (AirTrain JFK station)	d	1	New York NY
+Terminal Skate Shop	o	1	New York NY
+Terminal Snack Bar	d	1	Mount Rainier MD
+Terminal South	d	1	Tifton GA
+Terminal Studio	o	1	Cincinnati OH
+Terminal Supply Company	o	1	Troy MI
+Terminal Tap	d	1	Greensboro NC
+Terminal Tire Company	o	1	Georgetown SC
+Terminal Tobacco Outlet	o	1	Upper Darby PA
+Terminal Transport, Inc	o	1	Plover WI
+Terminal Velocity Cycles	o	1	Pinellas Park FL
+Terminal Velocity LLC	o	1	Hudson NH
+Terminal West	e	1	Atlanta GA
+Terminator Exit Store	o	1	Orlando FL
+The Terminator Exterminator Corp	o	1	Manalapan NJ
+Termine Ravioli Mfg. Corp. Dba Mimis	d	1	Hollywood FL
+Termine Specialty Supply	o	1	Melbourne FL
+Termine's Pipe & Plumbing Supply	o	1	Melbourne FL
+Termini Bros Bakery	d	1	Philadelphia PA
+Termini Brothers Bakery	d	1	Philadelphia PA
+Termini Nutrition Bayville	o	1	Bayville NJ
+Termini Nutrition Center	o	1	Lacey Twp NJ
+Termini Pizza	d	1	Union City NJ
+Terminous Market	o	1	Lodi CA
+Terminue Brake & Muffler	o	1	Bay City MI
+Terminus 72	d	1	Marietta GA
+Terminus City Barbeque Llc	d	1	Decatur GA
+Terminus Club	o	1	Atlanta GA
+Terminus Coffee ATL	d	1	Scottdale GA
+Terminus Distilling Company	d	1	Dillon MT
+Terminus Escape VR	e	1	Anaheim CA
+Terminus Games	o	1	Allison Park PA
+Terminus Modern Ballet Theatre	o	1	Atlanta GA
+Terminus Restaurant Assoc Llc	d	1	New York NY
+Terminus Strength & Conditioning Services Llc	d	1	Atlanta GA
+Terminus Underground	e	1	Nashua NH
+Termosaludmv3 masajes con calor infrarojo	o	1	Los Angeles CA
+Terms Of Endearment	d	1	Brooklyn NY
+Term Tem Thai To Go	d	1	Woodside NY

@@ -1,0 +1,946 @@
+La Michoacana Plus	d	44	San Jose CA;Fresno CA;Los Angeles CA
+La Michoacana Premium	d	38	Santa Ana CA;Chicago IL;Elgin IL
+La Michoacana Ice Cream	d	33	Riverside CA;Corona CA;Anaheim CA
+La Mixteca	d	16	Bradford PA;Lebanon PA;Vista CA
+La Michoacana Ice Cream Shop	d	12	Elgin IL;Maricopa AZ;Cumming GA
+La Michoacana Paleteria	d	12	Odessa TX;South El Monte CA;Indianapolis IN
+La Michoacana Supermarket	g	10	Houston TX;Greenville TX;Eagle Pass TX
+La Michoacana Market	g	6	Long Beach CA;Columbus OH;Compton CA
+La Michoacana Market	d	3	Nashua NH;Riverside CA;Columbus OH
+La Michoacana Premier	d	10	Westmont IL;San Pedro CA;Los Angeles CA
+La Michoacana Ice Cream Parlor	d	8	Los Angeles CA;Cathedral City CA;North Hills CA
+La Michoacana Paleteria y Neveria	d	8	Mission TX;Concord NC;Baldwin Park CA
+La Michoacana Vip	d	8	Sterling IL;Panorama City CA;Hawaiian Gardens CA
+La Michoacanita	d	7	Yuba City CA;Denver CO;Commerce City CO
+La Michoacana Azteca	d	7	Oxnard CA;Orland Park IL;Chicago IL
+La Michoacana Bakery	d	7	Baldwin Park CA;Pico Rivera CA;Cary NC
+La Michoacana Purepecha	d	7	Minneapolis MN;Eagan MN;Willmar MN
+La Milpa	d	6	Las Cruces NM;Houston TX;Milpitas CA
+La Michoacana Classic	d	6	Federal Way WA;South Gate CA;Bolingbrook IL
+La Michoacana Es Natural	d	6	Denver CO;Hull GA;Arcadia FL
+La Michoacana Express	d	6	Urbana IL;Decatur AL;Santa Ana CA
+La Michoacana Monarca	d	6	Victorville CA;Eloy AZ;Freeport IL
+La Michocana	d	4	Ennis TX;Laredo TX;Houston TX
+La Michocana	g	2	Houston TX;Richardson TX
+La Mirage	o	5	Wilmington NC;New Smyrna Beach FL;Franklin NJ
+La Michoacana Elite	d	5	Escondido CA;Ottumwa IA;El Cajon CA
+La Michoacana Natural	d	5	West Palm Beach FL;Fort Myers FL;Palm Springs FL
+La Michoacana Prime	d	5	Chicago IL;Los Angeles CA;Hanover MD
+La Michoacana Restaurant	d	5	Harlingen TX;San Mateo CA;Panama City FL
+La Michoacana USA	d	5	Fort Myers FL;Naples FL;Chicago IL
+La Michuacana	d	4	Nogales AZ;Phoenix AZ;Chilhowie VA
+La Mission	d	4	San Francisco CA;Berkeley CA;Sacramento CA
+L'ami Bakery & Cafe	d	4	Great Neck NY;Burke VA;Long Island City NY
+La Michoacana Antojitos	d	4	Bakersfield CA;Santa Maria CA;Hopkinsville KY
+La Michoacana Deluxe	d	4	Anaheim CA;South Gate CA;Nashville TN
+La Michoacana Homemade Ice Cream	d	4	Holland MI;Norton shores MI;Rockford IL
+La Michoacana Mexican Market	d	2	Hilliard OH;Columbus OH
+La Michoacana Mexican Market	g	2	Whitehall OH;Springfield OH
+La Michoacana Tradicion Natural	d	4	Plant City FL;Ocoee FL;Zephyrhills FL
+La Migueleña	d	4	Charlotte NC;Dundalk MD;Silver Spring MD
+La Milagrosa	o	3	Reno NV;Hialeah FL;Greensboro NC
+La Milagrosa	d	1	Grand Island NE
+La Mixteca Poblana	d	4	Wilmington DE;Chicago IL;Newark DE
+La Mia Cucina	d	3	Alton IL;Pacific Grove CA;Secaucus NJ
+La Mia Pizzeria	d	3	Chadds Ford PA;Little Falls NJ;Kennett Twp PA
+La Mia Restaurant	d	3	Medley FL;Clinton Twp MI;Ridgewood NY
+La Michoacana All Natural	d	3	Bloomingdale IL;Cathedral City CA;Casa Grande AZ
+La Michoacana All Natural Fruit	d	3	Tempe AZ;Corona CA;Victorville CA
+La Michoacana Crepes	d	3	Des Plaines IL;Windsor Mill MD;Baltimore MD
+La Michoacana Delights	d	3	Knoxville TN;Orange CA;Monticello MN
+La Michoacana Factory	d	3	Thousand Palms CA;Ocala FL;Moreno Valley CA
+La Michoacana Fresa	d	3	Anaheim CA;Stockton CA;Las Vegas NV
+La Michoacana Gourmet	d	3	Phoenix AZ;Chicago IL;Anaheim CA
+La Michoacana Ice Cream Bar	d	3	Albuquerque NM;DeKalb IL;Skokie IL
+La Michoacana Loca	d	2	Tujunga CA;Lilburn GA
+La Michoacana Loca	o	1	Brownsville TX
+La Michoacana Mexican Food	d	3	Battle Ground WA;Dardanelle AR;Downey CA
+La Michoacana Original	d	2	Cicero IL;Moreno Valley CA
+La Michoacana Original	g	1	Mission TX
+La Michoacana Taqueria	d	3	Jacksonville FL;Akron OH;Vancouver WA
+La Mini Market	o	2	Los Angeles CA;Rochester NY
+La Mini Market	g	1	Margate FL
+La Mision Thrift Store	o	3	Port Arthur TX;Reedley CA;Beaumont TX
+La Mixtequita	g	2	Hummelstown PA;Salisbury MD
+La Mixtequita	d	1	Bridgeton NJ
+La Mia Bella West	o	2	Ventura CA;Oak View CA
+La Mia Pizza and Wings	d	2	Miami FL;Miami Gardens FL
+La Mia Pizza & Wings	d	2	Hialeah FL;Miami FL
+La Michoacana 100% Natural	d	2	Perris CA;Hemet CA
+La Michoacana Al Natural	d	2	Phoenix AZ;Glendale AZ
+La Michoacana Autentica	d	2	Houston TX;Watsonville CA
+La Michoacana Bella	d	2	Fontana CA;Highland Park IL
+La Michoacana Costa	d	2	Conroe TX;Oak Ridge North TX
+La Michoacana Delicias Autenticas	d	2	Claremont CA;Victorville CA
+La Michoacana Delight	d	2	Aurora IL;Garden Grove CA
+La Michoacana de Tocumbo	d	2	Jacksonville FL;Santa Fe Springs CA
+La Michoacana Emerita Ice Cream Parlor	d	2	Palmdale CA;Sylmar CA
+La Michoacana Estrella	d	2	San Diego CA;Escondido CA
+La Michoacana Fresh Ice	d	2	Montclair CA;Ontario CA
+La Michoacana Frozen Delights	d	2	Pleasanton CA;Lancaster CA
+La Michoacana Golden	d	2	Nashville TN;San Antonio TX
+La Michoacana Grill	d	2	Puyallup WA;Temple TX
+La Michoacana Grocery	g	1	Point Pleasant Beach NJ
+La Michoacana Grocery	d	1	New Rochelle NY
+La Michoacana Ice Cream And More	d	2	North Charleston SC;Los Angeles CA
+La Michoacana Ice Cream Factory	d	2	Greenville SC;Fontana CA
+La Michoacana Ice Cream Palace	d	2	Idaho Falls ID;Jackson WY
+La Michoacana Iconic Ice Cream	d	2	Marietta GA;Mableton GA
+La Michoacana Los Primos	d	2	Houston TX;Chicago IL
+La Michoacana - Meat Market - Taqueria	g	1	Wichita Falls TX
+La Michoacana - Meat Market - Taqueria	d	1	Houston TX
+La Michoacana Mexican Ice Cream	d	2	Nashville TN;Reseda CA
+La Michoacana Moderna	d	2	Riverside CA;Glenview IL
+La Michoacana MX	d	2	Berwyn IL;Phoenix AZ
+La Michoacana Natural Fruit	d	2	Pico Rivera CA;Norwalk CA
+La Michoacana Natural Ice Cream	d	2	Charlotte NC;Houston TX
+La Michoacana Neveria Y Paleteria	d	2	Omaha NE;Aurora IL
+La Michoacana on Broadway	d	2	Los Angeles CA;Rockford IL
+La Michoacana pedir de boca	d	2	Los Angeles CA;Wilmington NC
+La Michoacana Plus Ice Cream Parlor	d	2	Simi Valley CA;Glendale AZ
+La Michoacana Pops	d	2	Jurupa Valley CA;Perris CA
+La Michoacana Retro	d	2	Los Angeles CA;Granada Hills CA
+La Michoacana Ricas Nieves	d	2	Inglewood CA;Hawthorne CA
+La Michoacana Sabrosa	d	2	Riverside CA;Carpentersville IL
+La Michoacana snack bar	d	2	Fort Collins CO;Los Angeles CA
+La Michoacana Supermercado	g	2	Charlotte NC;Tucker GA
+La Michoacana Supreme	d	2	Wood Dale IL;Los Angeles CA
+La Michoacana Top's	d	2	Santa Ana CA;San Bernardino CA
+La Michoacana Ultra	d	2	San Bernardino CA;Fort Worth TX
+La Michoacana Y Mas	d	2	Chicago IL;Wildomar CA
+La Michoacanita Ice Cream	d	2	Cullman AL;Detroit MI
+La Michoacán Premium	d	2	Anaheim CA;Tempe AZ
+L'Amico	d	1	New York NY
+L'Amico	t	1	Oshkosh WI
+La Migliore	o	1	Menlo Park CA
+La Migliore	d	1	Elizabeth NJ
+La Migueleña Market	g	2	Sterling VA;Reston VA
+La Milpa Tortilla Factory	g	2	El Paso TX;Grand Junction CO
+La Mina	d	2	Aurora IL;Superior AZ
+Lami Nail Lounge	o	2	Florence TX;Georgetown TX
+Lamination Depot	o	2	Santa Ana CA;Irvine CA
+L.A. Mint	o	2	Houma LA;Chicago IL
+La Mirage Hair Design	o	2	Laguna Hills CA;San Diego CA
+La Mirage Motor Inn	h	2	Monmouth Junction NJ;Avenel NJ
+La Mision	d	2	Midland TX;Huntsville TX
+La Mission Restaurant	d	2	Santa Cruz CA;Peyton CO
+La Mixteca Restaurant	d	2	Los Angeles CA;Urbana IL
+La Mixteca Tamale House	d	2	Atlanta GA;Lawrenceville GA
+L'ami	o	1	Pasadena CA
+La Mia	o	1	Florissant MO
+Lamiaa Botanicals	o	1	St Louis MO
+La mia arepa & burger	d	1	Miami FL
+La Mia Bakery Cafe	d	1	Los Angeles CA
+La Mia Bakery Tony Robe	d	1	Miami FL
+La MÍA Barbershop	o	1	Raleigh NC
+Lamia Beauty Lounge LLP	o	1	Roy UT
+La Mia Bella	o	1	Salem OR
+La Mia Bella Pet Salon	o	1	Round Rock TX
+La Mia Bella Sicilia	d	1	Geneva NY
+La Mia Cafe	d	1	High Springs FL
+La mia casa sicura	d	1	Auburn WA
+La Mia Casa Window Treatments & Upholstery	o	1	North Bergen NJ
+La Mia Couture	o	1	Hammonton NJ
+La Mia Cucina Café & Bakery Mexi-Italian Cuisine	d	1	Choteau MT
+La Mia Day Spa	o	1	Yonkers NY
+Lamia Enterprises Dba Kingston Market	g	1	Fort Lauderdale FL
+La Mia Famiglia Foodtruck	d	1	San Pablo CA
+La Mia Famiglia Llc	d	1	Baltimore MD
+La Mia Fashion	o	1	Hialeah FL
+La Mia Focaccia	d	1	Fort Lauderdale FL
+Lami African Market	g	1	Lynbrook NY
+La Mia Gioia Llc Dba Angelinas	d	1	Woodbury MN
+La Mia Gioia, Llc.dba Angelina's Kitchen	d	1	Woodbury MN
+La Mia Grocery	g	1	Jersey City NJ
+La Mia Italia	d	1	Washington DC
+La Mia Jewels	o	1	Miami FL
+Lamia + Lamia Salon	o	1	Grosse Pointe Woods MI
+La Mia Lounge Bar	d	1	Freeport NY
+La Mia Meat Market	g	1	New York NY
+La Mia Meats Market	g	1	Passaic NJ
+La Mia Moda Boutique	o	1	Wellesley MA
+La Mi Amore	d	1	Baltimore MD
+Lamia Nail Bar	o	1	Alsip IL
+Lamia Nail Lounge	o	1	Bastrop TX
+Lamia Nail Lounge Bastrop	o	1	Bastrop TX
+Lamia Nails Plantation	o	1	Sunrise FL
+Lamia Nails Spa	o	1	Hallandale Beach FL
+La Mian Lounge	d	1	Astoria NY
+La Mia Pasta	d	1	Santa Ana CA
+La Mia Pizza	d	1	New York NY
+La Mía Pizza & Burgers	d	1	Miami FL
+La Mia Pizza II	d	1	Ridgewood NY
+La Mia Pizza & Wings Miramar	d	1	Miramar FL
+Lamia's Crepes	d	1	Norfolk VA
+La Mia Sedia	o	1	American Falls ID
+Lamia's Fish Market	d	1	New York NY
+La Mia Stella	d	1	New Iberia LA
+Lamia Supermarket	g	1	Miami FL
+Lami Automotive	o	1	Jupiter FL
+La Mia Vita Pizzeria	d	1	Summit IL
+L'ami Bakery	d	1	Pearl City HI
+L'AMI Bakery and Cafe	d	1	Oyster Bay NY
+Lami Beauty Studio	o	1	Houston TX
+Lami body repair LLC	o	1	Portland OR
+La Mich	d	1	Waterloo IA
+Lamicha Travel Agency	v	1	Baton Rouge LA
+La Miche Cafe & French Bakery	d	1	Sunnyvale CA
+La Michelada Drive Thru	d	1	Alamo TX
+La Michelada Grill	d	1	San Antonio TX
+La Michelada Market	g	1	Winston Salem NC
+La Michelada Y Mas	d	1	Baytown TX
+La Michelada Y Mas Houston	d	1	Pasadena TX
+La Michelle Houston	h	1	Houston TX
+La Michioacana	d	1	Addison IL
+La Michiocana Osteoneria	d	1	Houston TX
+La Michis	d	1	Kailua-Kona HI
+La Michoacan	d	1	Albertville AL
+La Michoacan #2 Melgoza	d	1	Bakersfield CA
+La Michoacana 1	d	1	Chicago IL
+La Michoacana 100% Artesanal	d	1	San Antonio TX
+La Michoacana 100% Tradicional	d	1	Pomona CA
+La Michoacana #12	g	1	Seguin TX
+La Michoacana 16	d	1	Cicero IL
+La Michoacana 2	o	1	Houma LA
+La Michoacana 2020 Antojitos	d	1	Gardena CA
+La Michoacana #26	d	1	Houston TX
+La Michoacana #3	d	1	Chicago IL
+La michoacana 3443 W. Lawrence	d	1	Chicago IL
+La Michoacana 3 Reyes	d	1	Wyoming MI
+La Michoacana 412	g	1	Springdale AR
+La Michoacana 47 & Damen	d	1	Chicago IL
+La Michoacana, +506	d	1	Greenville SC
+La Michoacana 5 Estrellas	d	1	La Salle IL
+La Michoacana 5 Stars	d	1	Aurora IL
+La Michoacana 915	d	1	El Paso TX
+La Michoacana ABB	d	1	Fresno CA
+La Michoacana All Natural Fruit Surprise	d	1	Surprise AZ
+La Michoacana All Natural Fruit Tolleson	d	1	Tolleson AZ
+La Michoacana All Natural Upland	d	1	Upland CA
+La Michoacana All Real Fruit	d	1	Murrieta CA
+La Michoacana and Chicken Palace	d	1	Appleton WI
+La Michoacana Annapolis	d	1	Annapolis MD
+La Michoacana Antojitos Los Niños	d	1	Clarksville TN
+La Michoacana Antojitos Mexicanos	d	1	Athens GA
+La michoacana antojitos winder	d	1	Winder GA
+La Michoacana Ari's	d	1	Nashville TN
+La Michoacana Artesanal	d	1	Peoria AZ
+La Michoacana Artisan	d	1	Moab UT
+La Michoacana-ashland	d	1	Aurora IL
+La Michoacana at Redlands Farmers Market	o	1	Homestead FL
+La Michoacana Auténtica Ice Cream Parlor & Fruits	d	1	Watsonville CA
+La Michoacána Authentic mexican food	d	1	West Columbia SC
+La Michoacana Authentic Treats	d	1	Compton CA
+La Michoacana Azteca-Bakersfield	d	1	Bakersfield CA
+La Michoacana Azteca - Santa Maria	d	1	Santa Maria CA
+La Michoacana Azteca, Santa Paula	d	1	Santa Paula CA
+La Michoacana Bakery and Restaurant	d	1	Corpus Christi TX
+La Michoacana Bakery and Taco Shop	d	1	Delhi CA
+La Michoacana Bakery Tropicana	g	1	Coalinga CA
+La Michoacana Belen	d	1	Hixson TN
+La Michoacána Bensenville	d	1	Bensenville IL
+La Michoacana Bonita	d	1	Riverside CA
+La Michoacana Bonita # 4	d	1	Murfreesboro TN
+La Michoacana bonita 9	d	1	Bowling Green KY
+La Michoacana Boyle Heights	d	1	Los Angeles CA
+La Michoacana Boynton	d	1	Boynton Beach FL
+La Michoacána Burgos	d	1	Elkhart IN
+La Michoacana By Signature	d	1	Berthoud CO
+La Michoacana Cafe	d	1	Montgomery IL
+La Michoacana California	d	1	Los Angeles CA
+La Michoacana Chapa's Family Ice Cream	d	1	Moreno Valley CA
+La Michoacana Chascahelados Inc	d	1	Chicago IL
+La Michoacana Chicago	d	1	Chicago IL
+La Michoacana Choice Clearwater	d	1	Clearwater FL
+La Michoacana Cicero	d	1	Cicero IL
+La Michoacana Cielo Vista	d	1	El Paso TX
+La Michoacana Clasica	d	1	Berwyn IL
+La Michoacana Clearing	d	1	Chicago IL
+La Michoacana Co	d	1	Lakewood CO
+La Michoacana Coco	d	1	Anderson IN
+La Michoacana Cold Delights	d	1	Los Angeles CA
+La Michoacana Colibri	d	1	Garden Grove CA
+La Michoacana Colton	d	1	Colton CA
+La Michoacana Compi	d	1	Lansing IL
+La Michoacana Cookeville	d	1	Cookeville TN
+La Michoacana Cool a Frozen Paradise	d	1	San Bernardino CA
+La Michoacana Costa Azul Willis Tx	d	1	Willis TX
+La Michoacana Craft Ice Cream	d	1	North Hollywood CA
+La Michoacana Crave & Munchies	d	1	Henrico VA
+La Michoacana Cream and Crunch	d	1	Wilmington CA
+la michoacana creamery	d	1	Anaheim CA
+La Michoacana Crema Rosa	d	1	Rockford IL
+La Michoacana Crossville	d	1	Crossville TN
+La Michoacana Cuatro Hermanos	d	1	Commerce GA
+La Michoacana Daily Grocery	g	1	Riverside CA
+La Michoacana De Alvarez	d	1	Hanover Park IL
+La Michoacana De Bella	d	1	Plano IL
+La Michoacana de Brookfield	d	1	Brookfield IL
+La Michoacana de Daniel	d	1	Evergreen Park IL
+La Michoacana De Dena	d	1	Pasadena CA
+La Michoacana de El Paso	d	1	El Paso TX
+La Michoacana De Jackson Hole	d	1	Jackson WY
+La Michoacana Del Centro	d	1	Albuquerque NM
+La Michoacana Deli	d	1	Chicago IL
+La Michoacana Delicias	d	1	Clarksville TN
+La Michoacana Deliciosa	d	1	Santa Ana CA
+La Michoacana Delicious	d	1	Gallatin TN
+La Michoacana Delicious Ice Cream	d	1	San Bernardino CA
+La Michoacana Del Obispo	d	1	San Juan Capistrano CA
+La Michoacana De Los Lunas	d	1	Los Lunas NM
+La Michoacana Del Pueblo	d	1	Summit IL
+La Michoacana del Sur	d	1	Albuquerque NM
+La Michoacana Del Sur 2	d	1	Albuquerque NM
+La Michoacana del Tio Tino	d	1	Athens GA
+La Michoacana Deluxe Antojitos	d	1	Kingston NY
+La Michoacana Deluxe Ice Cream	d	1	Naperville IL
+La Michoacana Del Valle	d	1	Lockport IL
+La Michoacana de Maria	d	1	El Paso TX
+La Michoacana De Monarca	d	1	Romeoville IL
+La Michoacana Denisse	d	1	Rockford IL
+La Michoacana de Owensboro	d	1	Owensboro KY
+La Michoacana De Paquime	d	1	Albuquerque NM
+La Michoacana de Poncitlan	d	1	Chicago IL
+La Michoacana De Rifle	d	1	Rifle CO
+La Michoacana de Ruidoso	d	1	Ruidoso NM
+La Michoacana de San Juan	d	1	San Juan Capistrano CA
+La Michoacana de Utah	d	1	West Valley City UT
+La Michoacana Diana's Tacos	d	1	Melbourne FL
+La Michoacana Diversey	d	1	Chicago IL
+La Michoacana Don Chuy	d	1	Chicago IL
+La Michoacana Downtown lake worth	d	1	Lake Worth Beach FL
+La Michoacana Drive Thru	d	1	San Bernardino CA
+La Michoacana DTX #2	d	1	Farmers Branch TX
+La Michoacana Dulce	d	1	Portland OR
+La Michoacana Dulce Capricho	d	1	Burnham IL
+La Michoacana Dulce Passion	d	1	Sedona AZ
+La michoacana D valverde	d	1	DeLand FL
+La Michoacana Eagan	d	1	Eagan MN
+La Michoacana Elgin	d	1	Elgin IL
+La Michoacana Elkhart	d	1	Elkhart IN
+La Michoacana Elmwood Park	d	1	Elmwood Park IL
+La Michoacana El Primo	d	1	Ontario CA
+La Michoacana Emerita MexUsa	d	1	Panorama City CA
+La Michoacana Eskites	d	1	Highland CA
+La Michoacana es Natural Temple Tx	d	1	Temple TX
+La Michoacana Especial	d	1	Bensenville IL
+La Michoacana Estilo Chicago	d	1	Dallas TX
+La Michoacana Es Tocumbo	d	1	Whitehall OH
+La Michoacana Exclusive	d	1	North Aurora IL
+La Michoacana Extreme	d	1	South Elgin IL
+La Michoacana Fallbrook	d	1	Fallbrook CA
+La Michoacana Familiar INC	d	1	Bensenville IL
+La Michoacana Famous Ice Cream Parlor	d	1	Riverside CA
+La Michoacana Favorita	d	1	Chicago IL
+La Michoacana Fiesta	d	1	Kent WA
+La Michoacana Fire	d	1	Bridgeview IL
+La Michoacana Flavors	d	1	Othello WA
+La Michoacana Flor De Mexico	d	1	Belvidere IL
+La Michoacana Fortaleza	d	1	Grand Terrace CA
+La Michoacana Fresca Ice Cream	d	1	Naples FL
+La Michoacana Fresh	d	1	Jurupa Valley CA
+La Michoacana Fresh Ice Cream & Smoothies	d	1	Chino CA
+La Michoacana Fresh Llc	g	1	Anaheim CA
+La Michoacana Frozen	d	1	Plainfield IL
+La Michoacana Frozen Creations	d	1	Los Angeles CA
+La Michoacana Frozen Mix	d	1	Manassas VA
+La Michoacana & Fruits	d	1	Murrieta CA
+La Michoacana Fruits and Ice Cream	d	1	Newark CA
+La Michoacana Fruity Lush	d	1	Santa Ana CA
+La Michoacana Fruta Loca	d	1	Nashville TN
+La Michoacana Fruteria	d	1	Chula Vista CA
+La Michoacana Frutiland	d	1	Foley AL
+La Michoacana Frutimas	d	1	Annapolis MD
+La Michoacana Frutsi	d	1	Lake Havasu City AZ
+La Michoacana GJ	d	1	Grand Junction CO
+La Michoacana Golden California Ice Cream	d	1	Murrieta CA
+La Michoacana Gourmet y Panaderia La Frontera	d	1	Smyrna TN
+La Michoacana Grocery and Catering	g	1	West Des Moines IA
+La Michoacana Grocery Store	g	1	The Dalles OR
+La Michoacana Guadalupana	d	1	Oxnard CA
+La Michoacana Gudino Oxnard	g	1	Oxnard CA
+La Michoacana Gudino Paleteria Y Neveria	d	1	Oxnard CA
+La Michoacana Gws	d	1	Glenwood Springs CO
+La Michoacana Hand Made	d	1	Hesperia CA
+La Michoacana Heladeria Tradicional	d	1	Long Beach CA
+La Michoacana Helados	d	1	Marietta GA
+La Michoacana Helados,Paletas y Jugos	d	1	Naranja FL
+La Michoacana Helados Y Paletas	d	1	Homestead FL
+La Michoacana Hobart	d	1	Hobart IN
+La Michoacana-Homemade	d	1	Elmsford NY
+La michoacana homemade ice cream & snacks	d	1	Oxford AL
+LaMichoacana Houma	d	1	Houma LA
+La Michoacana House of Sabor	d	1	Coldwater MI
+La Michoacana Ice Crea	d	1	Panorama City CA
+La Michoacana Ice Cream #6	d	1	Chino Hills CA
+La Michoacana Ice Cream And Antojitos	d	1	Lynwood CA
+La Michoacana Ice Cream and Delights	d	1	Los Banos CA
+La Michoacana Ice Cream and Fruit	d	1	Compton CA
+La Michoacana Icecream and Natural Fruit	d	1	Palm Desert CA
+La Michoacana ice cream bar Paleteria	d	1	Garden City KS
+La Michoacana Ice Cream Bars & More	d	1	Rancho Cucamonga CA
+La Michoacana Ice Cream Co	d	1	Los Angeles CA
+La Michoacana Ice Cream Delicius	d	1	Yucca Valley CA
+La Michoacana Ice Cream Delight	d	1	Placentia CA
+La Michoacana Ice Creamery- Lynwood	d	1	Lynwood CA
+La Michoacana Ice Cream Est.2013	d	1	Riverside CA
+La Michoacana Ice Cream & Fruits	d	1	Downers Grove IL
+La Michoacana Ice Cream & More	d	1	Ottawa IL
+La Michoacana Ice Cream Natural	d	1	Los Angeles CA
+La Michoacana Ice Cream Number 2	d	1	Madera CA
+La Michoacana Ice Cream Of Orange Iii	d	1	Fairfield CA
+La Michoacana Ice Cream Paleteria	d	1	Riverside CA
+La Michoacana Ice Cream Parlor Hemet West	d	1	Hemet CA
+La michoacana Ice cream plus	d	1	Covington GA
+La Michoacana - Ice Cream Shop AZ	d	1	Tucson AZ
+La Michoacana Ice Cream Shop Llc	d	1	Lynwood CA
+La Michoacana Ice Cream & Snacks	d	1	Fitzgerald GA
+La Michoacána Ice Cream & Sweets	d	1	Cleveland TX
+La Michoacana Ice Cream & Tacos Don Mane	d	1	Newberry SC
+La Michoacana Ice Cream Tallahassee	d	1	Tallahassee FL
+La Michoacana Ice Cream University	d	1	Azusa CA
+La Michoacana Ice Cream VIP	d	1	Lynwood CA
+La Michoacana Ice Water	d	1	South Gate CA
+La Michoacana Ilusion	d	1	Carpentersville IL
+La Michoacana Imperial	d	1	La Mirada CA
+La Michoacana In	d	1	Whiting IN
+La Michoacana Inc	g	1	Springdale AR
+La Michoacana Irmanaju	d	1	Galena IL
+La Michoacana Irresistible	d	1	Anaheim CA
+La Michoacana Irresistible Visalia CA	d	1	Visalia CA
+La Michoacana Janesville	d	1	Janesville WI
+La Michoacana Jares	d	1	Torrance CA
+La Michoacana Jax - Mexican Snacks and Ice Cream	d	1	Jacksonville FL
+La Michoacana Jesup	d	1	Jesup GA
+La Michoacana Joankale	d	1	Miami FL
+La Michoacana Joelton	d	1	Joelton TN
+La Michoacana Kali	d	1	Dinuba CA
+La Michoacana Kali Visalia	d	1	Visalia CA
+La Michoacana Key West Mexican Ice Cream	d	1	Key West FL
+La Michoacana King Ice Cream Parlor	d	1	Van Nuys CA
+La Michoacana King's	d	1	La Puente CA
+La Michoacana Kiosk	d	1	Moreno Valley CA
+La Michoacana Knoxville	d	1	Knoxville TN
+La Michoacana krazy Delights	d	1	Denison IA
+La Michoacana Lab Downey	d	1	Downey CA
+La Michoacana La Fresh	g	1	Columbus OH
+La Michoacana-La Patrona	d	1	Tetonia ID
+La Michoacana la Reyna	d	1	Azusa CA
+La Michoacana Las Delicias	d	1	San Jose CA
+La Michoacana L.C	d	1	Lenoir City TN
+La Michoacana Linda	d	1	Santa Ana CA
+La Michoacana LMP " Con todo el sabor"	d	1	Fort Worth TX
+La Michoacana Logan Square	d	1	Chicago IL
+La Michoacana Los Primos · La Michoacana Los Primos	d	1	Chicago IL
+La Michoacana Los Reyes	d	1	Alsip IL
+La Michoacana Love Queens	d	1	Faribault MN
+La Michoacana Lyons	d	1	Lyons IL
+La Michoacana Magna	d	1	Oswego IL
+La Michoacana manasquan	g	1	Manasquan NJ
+La Michoacana Maravatio	d	1	Bensenville IL
+La Michoacana Market Inc	g	1	Willmar MN
+La Michoacana Marys	d	1	McHenry IL
+La Michoacana Maryville	d	1	Maryville TN
+La Michoacana Mas Delicious	d	1	Colton CA
+La Michoacana Max	d	1	Provo UT
+La Michoacana - Mexican Carnicería & Neighborhood Market	d	1	Wichita KS
+La Michoacana Mexican Creamery	d	1	Loves Park IL
+La Michoacana Mexican Grill	d	1	Clarksville AR
+La Michoacana Mexican Grocery	g	1	Union City TN
+La Michoacana Mexican Ice Cream & Juice Bar	d	1	Northridge CA
+La Michoacana Mexican Market #10	d	1	Dayton OH
+La Michoacana Mexican Market #5	d	1	Dayton OH
+La Michoacána - Mexican Restaurant	d	1	Caldwell ID
+La Michoacana Mexican Restaurant & Bar	d	1	Charlottesville VA
+La Michoacána Mexican Snacks	d	1	Bismarck ND
+La Michoacana Mexican Store	g	1	Chambersburg PA
+La Michoacana México	d	1	Vista CA
+La Michoacana MHKD ice cream	d	1	Burlington WI
+La Michoacana Mia SDSU	d	1	San Diego CA
+La Michoacana Midway Ice Cream Parlor	d	1	Chicago IL
+La Michoacana Mil Amores	d	1	Azusa CA
+La Michoacana Mil Sabores	d	1	Hawthorne CA
+La Michoacana Mi Lupita	d	1	El Paso TX
+La Michoacana Minnesota	d	1	Owatonna MN
+La Michoacana Mobil	d	1	Aurora IL
+La Michoacana Mobile Castel	d	1	Altadena CA
+La Michoacana Monarca Helados y Paletas 575	d	1	Deming NM
+La Michoacana Monarca Ice Cream Parlor	d	1	La Puente CA
+La Michoacana Morena	d	1	Covina CA
+La Michoacana Morena Ice Cream	d	1	Covina CA
+La Michoacana Moreno Valley	d	1	Moreno Valley CA
+La Michoacana Movil	d	1	Knoxville TN
+La Michoacana Munchies & more	d	1	Tucson AZ
+La Michoacana Natural Ice Cream Shop	d	1	San Antonio TX
+La Michoacana NC	d	1	Burlington NC
+La Michoacana Neveria y Restaurante	d	1	Des Plaines IL
+La Michoacana Nieve Deliciosa	d	1	Stanton CA
+La Michoacana Nieves Autenticas	d	1	Los Angeles CA
+La Michoacana Nieves Y Mas	d	1	Norwalk CA
+La Michoacana North River	g	1	North Riverside IL
+La Michoacana & NutriFruti	d	1	Federal Way WA
+La Michoacana NW 2	d	1	Hillsboro OR
+La Michoacana Nyc	d	1	Brooklyn NY
+La Michoacana Oc	d	1	Anaheim CA
+La Michoacana Of Countryside	d	1	Countryside IL
+La Michoacana Of The High Desert	d	1	Hesperia CA
+La Michoacana O&J	d	1	Young Harris GA
+La Michoacana Orlando	d	1	Orlando FL
+La Michoacana Pacoima "The Ice Cream Factory"	d	1	Pacoima CA
+La Michoacana paleta bar	d	1	Huntington Park CA
+La Michoacana Paletas y Postres	d	1	Burlington NC
+La Michoacana Paleteria (La Original)	d	1	Lake Placid FL
+La Michoacana Paleteria & Tortilleria	d	1	Schaumburg IL
+La Michoacana - Paleteria Y Neveria De La Placita Tropicana	d	1	San Jose CA
+La Michoacana Paleteria y Neveria Edinburg	d	1	Edinburg TX
+La Michoacana Paleteria y Restaurante	g	1	Blytheville AR
+La Michoacana Palmera Ice Cream Store	g	1	Gilroy CA
+La Michoacana Panderia Meat Market	g	1	Bryan TX
+La Michoacana Paradise	d	1	Elgin IL
+La Michoacana Patzcuaro	d	1	Montclair CA
+La Michoacana Pedir a Boca	d	1	Chicago Ridge IL
+La Michoacana Phoenix	d	1	Phoenix AZ
+La Michoacana Phoenix Water and Ice	d	1	Phoenix AZ
+La Michoacana Pink	d	1	Santa Ana CA
+La Michoacana Pink Ice Cream	d	1	Saint Paul MN
+La Michoacana Plainfield	d	1	Plainfield IL
+La Michoacana Platinum	d	1	Joliet IL
+La Michoacana Plus- 16Th St	d	1	Milwaukee WI
+La Michoacana Plus Antioch,ca	d	1	Antioch CA
+La michoacana Plus Bakersfield, CA	d	1	Bakersfield CA
+La Michoacana Plus Clinton	d	1	Fresno CA
+La Michoacana Plus Corportate Office	d	1	Porterville CA
+La Michoacana Plus El Centro CA. Oficial	d	1	El Centro CA
+La michoacana Plus El Monte,CA	d	1	South El Monte CA
+La Michoacana Plus Fairfield,CA	d	1	Fairfield CA
+La Michoacana Plus Fruteria	d	1	Austin TX
+La Michoacana Plus Garland Tx	d	1	Garland TX
+La Michoacana Plus Hayward,ca	d	1	Hayward CA
+La Michoacana Plus Ice Cream & Pizza	d	1	Watsonville CA
+La Michoacana plus -inland empire	d	1	San Bernardino CA
+La Michoacana Plus Kerman	d	1	Kerman CA
+La Michoacana Plus Kings Canyon Fresno	d	1	Fresno CA
+La Michoacana Plus La Habra,ca	d	1	La Habra CA
+La Michoacana Plus Lindsay	d	1	Lindsay CA
+La Michoacana Plus Melrose Park	d	1	Melrose Park IL
+La michoacana plus Modesto	d	1	Modesto CA
+La Michoacana Plus Napa Ca	d	1	Napa CA
+La Michoacana Plus Nebraska	d	1	Omaha NE
+La Michoacana Plus - Phoenix	d	1	Phoenix AZ
+La Michoacana Plus Sacramento #2	d	1	Sacramento CA
+La Michoacana Plus San Fernando	d	1	San Fernando CA
+La Michoacana Plus - Santa Rosa	d	1	Santa Rosa CA
+La Michoacana Plus SD	d	1	Chula Vista CA
+La Michoacana Plus Sparks	d	1	Sparks NV
+La Michoacana Plus - Tolleson	d	1	Tolleson AZ
+La michoacana plus Tulare,CA	d	1	Tulare CA
+La Michoacana Plus Tulsa,ok	d	1	Tulsa OK
+La Michoacana Plus Victoria,TX	d	1	Victoria TX
+La Michoacana Plus Visalia	d	1	Visalia CA
+La Michoacana Plus Vista,ca	d	1	Vista CA
+La Michoacana Plus Woodland,ca	d	1	Woodland CA
+La Michoacana Plus X 2	d	1	Murrieta CA
+La Michoacana Pomona	d	1	Pomona CA
+La Michoacana Popsicle World	d	1	Blaine MN
+La Michoacana Preferida	d	1	Chicago IL
+La Michoacana Premier Cincinnati	d	1	Cincinnati OH
+La Michoacana Premier Ice Cream	d	1	Dallas TX
+La Michoacana Premier Ice Cream and Crepes	d	1	Las Vegas NV
+La Michoacana Premium De Arlington	d	1	Arlington TX
+La Michoacana Premium de Newhall	d	1	Santa Clarita CA
+La Michoacana Premium de Paramount	d	1	Paramount CA
+La Michoacana Premium Houston	d	1	South Houston TX
+La Michoacana Premium Ice Cream	d	1	Twin Falls ID
+La Michoacana Premium Joliet	d	1	Joliet IL
+La Michoacana Premium - Mundelein	d	1	Mundelein IL
+La Michoacana Premium Number 1	d	1	Nashville TN
+La Michoacana Premium VP	d	1	Crest Hill IL
+La Michoacana Priemere	d	1	Harbor City CA
+La Michoacana Products Wholesale	d	1	Fort Worth TX
+La Michoacana Pueblo Magico	d	1	Elgin IL
+La Michoacana Purepecha - Saint Paul	d	1	Saint Paul MN
+La Michoacana Puro Sabor	d	1	Perris CA
+La Michoacana Queen	d	1	Compton CA
+La Michoacana Que Rico	d	1	Menifee CA
+La Michoacana Raspados	d	1	Tucson AZ
+La Michoacana Real	d	1	Norco CA
+La Michoacana Redd Rock	d	1	El Paso TX
+La Michoacana Redlands	d	1	Redlands CA
+La Michoacana Regia	d	1	Maplewood MN
+La Michoacana Renton Llc	d	1	Renton WA
+La Michoacana Restaurante & Supermercado	d	1	South Sioux City NE
+La Michoacana Restaurante y Paleteria	d	1	Fort Wayne IN
+La Michoacana Restaurant in East Los Angeles	d	1	Los Angeles CA
+La Michoacana Ricas Nieves Y Mas	d	1	Lake Elsinore CA
+La Michoacana Riverview	d	1	Riverview FL
+La Michoacana R Llc	d	1	Hawthorne CA
+La Michoacana - Roanoke	d	1	Roanoke VA
+La Michoacana Rodela	d	1	El Paso TX
+La Michoacana Rose	d	1	Crystal MN
+La Michoacana Russellville	g	1	Bowling Green KY
+La Michoacana Rústica	d	1	Arcola IL
+La Michoacana Rustica Ice Cream Cafe	d	1	La Puente CA
+La Michoacana RV	g	1	Hanover Park IL
+La Michoacana Sabor Latino	d	1	Riverside CA
+La Michoacana Sabor Mexico	d	1	Santa Ana CA
+La Michoacana Sabor Tradicional	d	1	Sevierville TN
+La Michoacana San Diego	d	1	Spring Valley CA
+La Michoacana San Jacinto	d	1	San Jacinto CA
+La Michoacana San Miguel	d	1	Merced CA
+La Michoacana Savage	d	1	Savage MN
+La Michoacana Scoopreme	d	1	Los Angeles CA
+La Michoacana Scoops	d	1	Whittier CA
+la michoacana scoopys #8	d	1	Nashville TN
+La Michoacana Sea Food	d	1	McAllen TX
+La Michoacana Select	d	1	Kearns UT
+la michoacana se me antojo	d	1	Conroe TX
+La Michoacana Shorewood	d	1	Shorewood IL
+La Michoacana Signature Treats	d	1	San Bernardino CA
+La Michoacana Silver Lake	d	1	Los Angeles CA
+La Michoacana Sitty	d	1	California City CA
+La Michoacana Snacks and Ice Cream	d	1	El Paso TX
+La Michoacana Snacks and More	d	1	Gainesville TX
+La MIchoacana Snack Shop	d	1	Homestead FL
+La Michoacana Sonmex	d	1	Ramona CA
+Lamichoacana sonmex 2	d	1	Ramona CA
+La Michoacana Son Mex Of Poway	d	1	Poway CA
+La Michoacana & Sons 2	d	1	Waukegan IL
+La Michoacana Special	d	1	Round Lake Beach IL
+La Michoacana Spring Hill	d	1	Spring Hill TN
+La Michoacana's Ricos in Ellenton	o	1	Ellenton FL
+La Michoacana Station Ice Cream	d	1	Tustin CA
+La Michoacana Stone Park	d	1	Stone Park IL
+La michoacana “summer “	d	1	Memphis TN
+La Michoacana Super	d	1	Lancaster CA
+La Michoacana Superior	d	1	Duarte CA
+La Michoacana Superior / Helados Michoacan	d	1	Monrovia CA
+La Michoacana Superior Paleteria Y Nieves	d	1	Lennox CA
+La Michoacana Supermarket #10	g	1	Oklahoma City OK
+La Michoacana Supermarket No 6	g	1	Richmond TX
+La Michoacana Sweet Bliss	d	1	Yorkville IL
+La Michoacana Sweet Ice Cream	d	1	Aurora IL
+La Michoacana Tacos Janet/Ice- Cream Janet	d	1	Pueblo CO
+La Michoacana Taco Truck	d	1	Ione CA
+La Michoacana Taos	d	1	Taos NM
+La Michoacana Taqueria & Restaurant	d	1	Charlottesville VA
+La Michoacana Taqueria & Tortilleria	d	1	Mooresville NC
+La Michoacana Taqueria y Tortilleria	d	1	Charlotte NC
+La Michoacana The Green Party	d	1	Chicago IL
+La Michoacana The Ice Cream Spot Mesa	d	1	Mesa AZ
+La Michoacana The Ice Cream Spot - South Gate	d	1	South Gate CA
+La Michoacana The Last Frontier	d	1	Anchorage AK
+La Michoacana Tienda Mexicana	d	1	Columbus MS
+La michoacana/torresfreshmarquet	d	1	Berwyn IL
+La Michoacana Tortilla Factory	d	1	Detroit MI
+La Michoacana Tortillaria	d	1	Quincy FL
+La Michoacana Traditional 2	d	1	Azusa CA
+La Michoacana Tres Hermanos	d	1	Lombard IL
+La Michoacana Tropical	d	1	Nashville TN
+La Michoacana Tropical Ice Cream	d	1	Romeoville IL
+La Michoacana Tropical Oasis	d	1	South Beloit IL
+La Michoacana - Tu Favorita	d	1	Kent WA
+La Michoacana Twister	d	1	Cary IL
+La Michoacana Ultra Yummy	d	1	Fresno CA
+La Michoacana Unique Delight	d	1	Princeton TX
+La Michoacana Universal	d	1	Santa Ana CA
+La Michoacana Universal 100% Mex	d	1	Santa Ana CA
+La Michoacana Usa And Rolling Ice Cream	d	1	El Paso TX
+La Michoacan Auto Repair	o	1	Fontana CA
+La Michoacana | Vallejo CA	d	1	Vallejo CA
+La Michoacana Victoria Tx	g	1	Victoria TX
+La Michoacana Villa Park	d	1	Villa Park IL
+La Michoacana Vista	d	1	Vista CA
+La Michoacana West Chicago 560 Main St	d	1	West Chicago IL
+La Michoacana West Covina	d	1	West Covina CA
+La Michoacana Wisconsin	d	1	Milwaukee WI
+La Michoacana Woodlake Ice Cream	d	1	Woodlake CA
+La Michoacana Xclusive	d	1	Brownsville TX
+LA Michoacana XTRA	d	1	Marshalltown IA
+La Michoacana Yamis	d	1	Los Angeles CA
+La Michoacana Y Antojitos	d	1	Montgomery IL
+La Michoacana Yaya LLC	d	1	El Paso TX
+La Michoacana Y Sus Antojitos	d	1	Cincinnati OH
+La Michoacana y sus Delicias!!!	d	1	Cincinnati OH
+La Michoacana yucca valley	d	1	Yucca Valley CA
+La Michoacana YUMMY!	d	1	El Paso TX
+La Michoacan Deluxe	d	1	Kingston NY
+La Michoacan Ice Cream	d	1	Lake Worth FL
+La Michoacanita Fresa	d	1	Brownsville TX
+La Michoacanita Grill	d	1	East Palo Alto CA
+La Michoacanita Paleteria Y Neveria	d	1	San Bruno CA
+La Michoacanita Paleteria y neveria Antioch	d	1	Antioch CA
+La Michoacanita Picoso Snack Bar	d	1	Brownsville TX
+La Michoacan Premium Fresno 2	d	1	Fresno CA
+La Michoacan Supermarket Since 1986	g	1	Laredo TX
+La Michoacna	d	1	Highland CA
+La Michoakana	d	1	El Paso TX
+La Michoakana Golden Paleteria y Nieveria	d	1	Chicago IL
+La Michoakanita	d	1	Sioux Falls SD
+La Michoakna	d	1	Logan UT
+La Michoakna on wheels	d	1	Logan UT
+La Michoana Hacienda	d	1	Hacienda Heights CA
+La Michoana Ice Cream	d	1	Alexandria LA
+La MichoAuténtica	d	1	Houston TX
+La MichoAzteca Natural Ice Cream	d	1	Charlotte NC
+La Michocana Artinsanal Ice	d	1	Katy TX
+La Michocana Market	g	1	Oxnard CA
+La Michocana Meat Market	o	1	Dallas TX
+La Michocana Premier	d	1	Madison TN
+La Michocana WASCO	d	1	Wasco CA
+La Micho Gourmet	d	1	Woodstock IL
+La Micho Ice Cream & Snacks	d	1	Madison WI
+La Michorcana Frescaleta	d	1	Galt CA
+La Mich Paleteria	d	1	Duarte CA
+La Michuacana Paleteria Y Nieveria	d	1	Mission TX
+La Michuacan Tire	o	1	Las Vegas NV
+Lamici	d	1	Jamaica NY
+L'amici Pizza & Pasta	d	1	Jamaica NY
+La Micoacana Plus	d	1	Tulare CA
+LA Microbeauty	o	1	Los Angeles CA
+La Microbrow	o	1	Pasadena CA
+La Mie Bakery	d	1	Des Moines IA
+La Mie Elevate	d	1	Des Moines IA
+La Mie Emilie	d	1	Carmel IN
+La Mie Express	d	1	Des Moines IA
+La Miel Aesthetics	o	1	Raleigh NC
+La Miere Salon Unlimited	o	1	Raytown MO
+Lamier Nail Bar	o	1	Woodstock GA
+La Mies Foodtruck	d	1	Laredo TX
+Lamies Inn & The Old Salt Tavern	h	1	Hampton NH
+Lamies Tavern	d	1	Hampton NH
+La Miette La Mai Thai Bistro	d	1	Northborough MA
+La Migaja Mexican Bakery	d	1	Miami FL
+Lamiglas	o	1	Woodland WA
+La Migliore Italian Bakery	d	1	Paso Robles CA
+La Migliore Pizza	d	1	Tampa FL
+Lami Golden House	o	1	Portland OR
+La Migueleña Food Truck	d	1	Rosedale MD
+La Miguelena Grocery Corp	g	1	Mamaroneck NY
+La Migueleña Panaderia Pasteleria & Pupuseria	d	1	La Vergne TN
+Lami Jets	o	1	Orlando FL
+Lamik	o	1	Atlanta GA
+LAMIK Beauty	o	1	Houston TX
+LaMila Cafe	d	1	Lee's Summit MO
+La Milagra	d	1	Grass Valley CA
+La Milagrosa Bakery	d	1	Tamarac FL
+La Milagrosa Cocina	d	1	Denison TX
+La Milagrosa Fruit Market	g	1	Brooklyn NY
+La Milagrosa Grocery Corp	g	1	Bronx NY
+La Milagrosa Inc	g	1	Los Angeles CA
+La Milagrosa Pharmacy & Discount	p	1	Miami FL
+Lamilagroza Supermarket	g	1	Grand Island NE
+Lamila Nail Spa	o	1	Williston Park NY
+La Milanesa Restaurant & Grill	d	1	San Antonio TX
+La milatisima mini market	g	1	Odessa TX
+La Milestone Llc	g	1	College Park GA
+La Milk Depot	o	1	Scottsdale AZ
+Lami Llc	f	1	Milan IL
+Lamill Café	d	1	Honolulu HI
+Lamill Coffee	d	1	Los Angeles CA
+LAMILL Coffee - Anaheim	d	1	Anaheim CA
+Lamill Coffee Hq	d	1	Alhambra CA
+LAMILL Coffee - Silverlake	d	1	Los Angeles CA
+LA Miller Boutique	o	1	Rockford MI
+La Miller Deli	d	1	Saint Anthony ID
+La Mills	d	1	Alhambra CA
+L.a. Millworks Sash & Doors Inc	o	1	Sylmar CA
+La Milonga Restaurant & Bar	d	1	Central Falls RI
+La Milpa Denver	d	1	Denver CO
+La Milpa De Rosa	d	1	Hopewell Junction NY
+La Milpa Fresh Market Inc	g	1	Hammond IN
+La Milpa Fruteria	g	1	Hammond IN
+La milpa liquor	o	1	Brewster WA
+La milpa Lonchera y salón la barda	e	1	Commerce City CO
+La Milpa Market	g	1	Yakima WA
+La Milpa Mex. Foods	d	1	Sandy OR
+La Milpa Mexican Food	d	1	Henderson CO
+La Milpa Mexican Restaurant	d	1	Denton TX
+La Milpa Restaurant	d	1	Riverside CA
+La Milpa Taqueria	d	1	Jersey City NJ
+La Milpa Tortilleria	d	1	Amarillo TX
+La Milpa,Tortilleria y Taquería	d	1	San Antonio TX
+La Milpita	d	1	Stephenville TX
+La milpita Restaurante	g	1	Burlington NC
+La mimbre	o	1	Austin TX
+La Mimosa	d	1	Pompano Beach FL
+La Mimosa Panaderia	d	1	Irving TX
+La Mimosa Panaderia #2	d	1	Grand Prairie TX
+Lamin-8 Services	o	1	Chicago IL
+La Mina Auto Wreckers	o	1	Turlock CA
+La Mina Cantina	d	1	Bakersfield CA
+La Mina Cantina Bar	d	1	Laredo TX
+La Mina Caters	d	1	Lamont CA
+Laminack Tire Service	o	1	Garland TX
+Laminack Tire Services	o	1	Dallas TX
+La Mina Dallas	d	1	Dallas TX
+La Mina De Oro Ontario	o	1	Ontario CA
+La Mina De Oro Perfumes	o	1	Norco CA
+La Mina De Oro Perfumes - Fontana	o	1	Bloomington CA
+La Mina De Oro Perfumes - Riverside	o	1	Riverside CA
+La Mina De Oro Perfumes - Santa Ana	o	1	Santa Ana CA
+Lami Nails Spa	o	1	Henderson NV
+Lamina Jewelry Store	o	1	Vail CO
+La Mina Mexican Food	d	1	Addison IL
+La Mina Mexican Restaurant	d	1	Bakersfield CA
+La Mina Mini Market Corp	g	1	Bronx NY
+La Mina Restaurant	d	1	Joliet IL
+La Mina Restaurant Bar	d	1	Laredo TX
+La Mina Restaurante	d	1	Hialeah Gardens FL
+Laminart	o	1	Schaumburg IL
+Lamina Spa	o	1	Tracy CA
+La Mina Tacos & Mariscos	d	1	Leadville CO
+La Mina Tango Boutique	o	1	New York NY
+La Mina Taqueria Lamont	d	1	Lamont CA
+Laminate and Supplies	o	1	Hialeah FL
+Laminate and Wood King	o	1	Dalton GA
+Laminate City	o	1	Tampa FL
+Laminate City Inc	o	1	Tampa FL
+Laminate Detailing	o	1	Wooster OH
+Laminated Glass	o	1	Brooklyn NY
+Laminated Tops of Terre Haute	o	1	Terre Haute IN
+Laminated Wood Design	o	1	North Yarmouth ME
+Laminated Wood Systems	o	1	Seward NE
+The Laminate Factory	o	1	Altamonte Springs FL
+Laminate Flooring	o	1	Miami FL
+Laminate Flooring and More	o	1	Orange City FL
+Laminate General Hardware	o	1	Hialeah FL
+Laminate, INC	o	1	Rancho Cucamonga CA
+Laminates & Things	o	1	Hialeah FL
+Laminate Vinyl Floor	o	1	Hollywood FL
+Laminate Vinyl Flooring	o	1	Hollywood FL
+Laminate Works	o	1	North Ridgeville OH
+Laminate Works Inc	o	1	Dallas TX
+Lamination Depot Inc	o	1	Oceanside CA
+Lamination House	o	1	Aiea HI
+Lamination Station Inc	o	1	Cape Coral FL
+Laminati South	o	1	Miami FL
+Lamine River Homestead	h	1	Sedalia MO
+La Minerva Cocina & Tequila	d	1	North Charleston SC
+La Minerva Food Truck	d	1	Colorado Springs CO
+La Minerva Restaurante	d	1	Pico Rivera CA
+La Minervha, Restaurant + Bar	d	1	Chicago IL
+Lamine’s Le Bon Lieu Cafe	d	1	Fraser MI
+La Minestra aka Mancuso’s	d	1	Pierre SD
+Laming Group Inc. Dba Stanley Steemer	d	1	Canal Winchester OH
+Lamington General Store	o	1	Bedminster NJ
+La miniatura abarrotes	d	1	Wray CO
+La Mini Birrieria	d	1	Sacramento CA
+LA Mini Market & Smoke Shop	o	1	Las Vegas NV
+La Mini Michoacana Paleteria & Fruteria	d	1	Killeen TX
+Laminin Aesthetics	o	1	Frisco TX
+La Mini Placita LLC	o	1	Wolcott CT
+La Mini Super	o	1	Tuscaloosa AL
+La Mini Supermarket Of Tampa Llc	g	1	Tampa FL
+La Mini Super Tienda	o	1	Porter TX
+La Minita De Oro	d	1	South Houston TX
+La Minita De Oro Grocery	o	1	Long Island City NY
+La Minita Restaurant	d	1	New York NY
+Lam Inn	d	1	Clear Lake IA
+LaminStep	o	1	Doral FL
+Lam Institute for Hair Restoration	o	1	Plano TX
+Lamint Beauty Studio	o	1	Fairburn GA
+La Mint - Vietnamese Kitchen	d	1	Reno NV
+La Minuta	d	1	Miami FL
+La Minuta Y Mas	d	1	Miami FL
+La Minutera De Krome	d	1	Miami FL
+La Minutera Restaurant	d	1	Miami FL
+La Minutera Seafood Restaurant	d	1	Hialeah FL
+L'AMI Permanent Makeup	o	1	Santa Clara CA
+L'Ami Pierre	d	1	New York NY
+Lami Plast	o	1	Bristol IN
+La Mirabelle	d	1	New York NY
+울타리몰 La Mirada 직매장	g	1	La Mirada CA
+La Mirada Animal Health Center	o	1	La Mirada CA
+La Mirada Appliance Repair Solutions	o	1	La Mirada CA
+La Mirada Buccaneer Bay Waterpark	e	1	La Mirada CA
+La Mirada Center	o	1	Scottsdale AZ
+La Mirada Centers	o	1	La Mirada CA
+La Mirada Esthetics	o	1	Pleasant Hill CA
+La Mirada Farmers Market	g	1	La Mirada CA
+La Mirada Flowers for Less	o	1	La Mirada CA
+lamirada garden florist	o	1	La Mirada CA
+La Mirada Golf Course	o	1	La Mirada CA
+La Mirada Liquor	o	1	La Mirada CA
+La Mirada Nails & Spa	o	1	La Mirada CA
+La Mirada Paint and Body	o	1	San Marcos CA
+La Mirada Smoke Shop	o	1	La Mirada CA
+La Mirada Tennis Shop	o	1	La Mirada CA
+La Mirada Theater Center	o	1	La Mirada CA
+La Mirada Theatre for the Performing Arts	e	1	La Mirada CA
+La Mirada Towne Center	o	1	La Mirada CA
+Lamira Food Corp	d	1	Jersey City NJ
+La Mirage Barbershop	o	1	Quartzsite AZ
+La Mirage Cafe	d	1	Hartford CT
+La Mirage Coiffure	o	1	Los Angeles CA
+La Mirage Hair & Day Spa	o	1	Bensalem PA
+La Mirage Hair Designers	o	1	Albertson NY
+La Mirage Hair Salon	o	1	Lockport IL
+La Mirage Hair Skin and Nail Salon	o	1	Arlington MA
+La Mirage Inn	h	1	Los Angeles CA
+La Mirage Inn LAX Airport	h	1	Los Angeles CA
+La Mirage Inn - Long Beach	h	1	Long Beach CA
+La Mirage Jewelers	o	1	Park Ridge NJ
+La Mirage Motel	h	1	Houston TX
+La Mirage Pastry	d	1	Anaheim CA
+la mirage restaurant	d	1	San Diego CA
+La Mirage Restaurant and Catering	d	1	Ulster Park NY
+La Mirage RV Park	h	1	Quartzsite AZ
+La Mirage Salon	o	1	Lansdale PA
+La Mirage Salon spa	o	1	Palm Harbor FL
+La Mirage Tanning	o	1	Paducah KY
+La Mirage Unisex Beaute	o	1	Union Springs AL
+La Mirage Unisex Hair & Nail Salon	o	1	Oakland Gardens NY
+La Mirage Unisex Salon	o	1	Warren MI
+La Miranda Nails and Spa	o	1	Marco Island FL
+La Mirange Skin	o	1	Glenview IL
+La Miravilla	d	1	Bronx NY
+Lamire cosmetics	o	1	Sparks NY
+L'Ami Restaurant	d	1	Santa Monica CA
+La Mirizzi Dolce	o	1	Brentwood CA
+Lamirs Market	o	1	Las Vegas NV
+Lami's Barber Shop	o	1	Darien WI
+La Miscelanea	o	1	Emory TX
+La Miscelanea Party Store	o	1	Athens AL
+La Misericordia Famous Tortas Locas	d	1	Los Angeles CA
+Lami Services	d	1	Albany CA
+Lamisha D Hollingsworth	o	1	Whiteville TN
+Lami's Hair and Nail	o	1	Norwalk CA
+La Misionera Taqueria y Pupuseria	d	1	Dallas TX
+La Mision Market	g	1	Corcoran CA
+La Mision Restaurant	d	1	Midland TX
+La Mision Restaurante	d	1	Hudson NY
+La Misma Taqueria	d	1	Watsonville CA
+LA-Mi Spa	o	1	Los Angeles CA
+Lami's Pizza & Subs	d	1	Bel Air MD
+Lamis Resturant Llc	d	1	Clifton NJ
+La-Miss Golf Course Superintendents Association	o	1	Starkville MS
+La Miss Hair and Body	o	1	Houston TX
+La Mission Fleamarket	g	1	San Antonio TX
+La Mission Market Y Taqueria	d	1	Lompoc CA
+La Mission Villanueva	d	1	Lamar CO
+La Mistinguette	o	1	North Hollywood CA
+Lamisu LLC	o	1	Lancaster PA
+La Mitad del Mundo Bar-Restaurant	d	1	Danbury CT
+Lamitad Del Mundo Deli Grocery	d	1	Woodside NY
+La Mitad Del Mundo Multiservices Grocery	g	1	Meriden CT
+L'Amitie	d	1	Denton TX
+L'amitie Bakery & Cafe	d	1	Orlando FL
+L'amitie Nails and Spa	o	1	Flemington NJ
+L'Amitie Nail Spa	o	1	Prosper TX
+La Mixteca Del Norte	d	1	Everett WA
+La Mixteca Dulceria	d	1	Waukegan IL
+La Mixte-ca Hidalguese	d	1	Middletown CA
+La Mixteca Market & Taquería	g	1	Canby OR
+La Mixteca Market y Carniceria	g	1	Oakley CA
+La Mixteca Mexican Kitchen	d	1	Goose Creek SC
+La Mixte-ca Napa Food truck	d	1	Napa CA
+La Mixteca Oaxaca	d	1	Hillsboro OR
+La Mixteca Oaxaca Downtown	d	1	Hillsboro OR
+La Mixte-ca Oaxaca Food Truck	d	1	Napa CA
+La Mixteca Poblana Deli Grocery	g	1	Yonkers NY
+La Mixteca Restaurante Oaxaqueno	d	1	Oxnard CA
+La Mixteca Restaurant Y Carniceria	d	1	Salem OR
+La Mixteca Tienda Mexicana	g	1	Norwalk OH
+La Mixtega	d	1	Kalamazoo MI
+La Mixtequita Poblana	d	1	Philadelphia PA
+La Miyita Boutique Artesanal Chicago	o	1	Chicago IL

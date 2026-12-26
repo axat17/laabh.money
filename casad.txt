@@ -1,0 +1,841 @@
+Casa Del Sol	d	23	Nashville IN;Portland OR;Fitchburg WI
+Casa De Oro	d	9	Spokane WA;Coeur d'Alene ID;Jefferson IA
+Casa Del Mar	d	5	Santa Rosa CA;Charleston IL;Little Elm TX
+Casa Del Mar	h	4	Key Biscayne FL;Point Pleasant Beach NJ;Panama City Beach FL
+Casa Del Taco	d	9	Chillicothe OH;Marietta GA;Glendale AZ
+Casa D'Angelo	d	8	Fort Wayne IN;Aventura FL;Boca Raton FL
+Casa Del Rey	d	8	Sioux Falls SD;Sierra Madre CA;Santa Ana CA
+Casa De Flores	o	7	Alpine TX;Patterson CA;San Bernardino CA
+Casa de Hilo	o	7	McAllen TX;San Juan TX;Brownsville TX
+Casa Decor	o	6	Weatherford TX;New Braunfels TX;El Paso TX
+Casa D'Amici	d	5	Morgantown WV;Fairmont WV;Bridgeport WV
+Casa de Montecristo Cigar Lounge	d	3	New York NY;Austin TX;Washington DC
+Casa de Montecristo Cigar Lounge	o	2	Houston TX;Southfield MI
+Casa De Pizza	d	5	West Hills CA;Los Lunas NM;Los Angeles CA
+Casa Di Pizza	d	5	Laurel DE;Columbus OH;Bradenton FL
+Casa D'Italia	d	5	Fort Myers FL;Waltham MA;Clarksville TN
+Casa De Fruta	g	2	Hollister CA;Perth Amboy NJ
+Casa De Fruta	d	1	Hollister CA
+Casa Del Rio	d	4	Ventura CA;Tucson AZ;Wadsworth OH
+Casa De Luz	d	3	Seaside CA;Hammond IN;Austin TX
+Casa De Luz	o	1	Atlanta GA
+Casa de Montecristo Cigar Lounge and Bar	d	4	Tampa FL;Paramus NJ;Mooresville NC
+Casa De Pasta	d	4	Bethlehem PA;Canandaigua NY;Randolph NJ
+Casa Di Amici	d	4	Venice FL;Manitowoc WI;Kalamazoo MI
+Casa do Brasil	d	4	Austin TX;Houston TX;Waco TX
+Casa De Cafe	d	3	Yonkers NY;Huntington Park CA;Whittier CA
+Casa de Carnes	g	2	Milford MA;Granbury TX
+Casa de Carnes	d	1	Framingham MA
+Casa de Lago	d	2	Ojai CA;Oak View CA
+Casa de Lago	o	1	San Diego CA
+Casa Del Mare	d	3	Paris TX;Centerport NY;Nyack NY
+Casa Del Mofongo	d	3	Bethlehem PA;Philadelphia PA;Worcester MA
+Casa Del Pueblo	d	2	Liberty TX;Cleveland TX
+Casa Del Pueblo	g	1	Lodi CA
+Casa del Tabaco	o	3	Newark NJ;Miami FL;Sparta NJ
+Casa Del Toro	d	3	Perth Amboy NJ;New York NY;Hayward CA
+Casa Del Vino	o	2	Trenton MI;Villa Park IL
+Casa Del Vino	d	1	Hobe Sound FL
+Casa De Montecristo	o	2	Countryside IL;Whippany NJ
+Casa De Montecristo	d	1	Boynton Beach FL
+Casa de Montecristo Cigar Lounge & Bar	o	2	Boca Raton FL;Whippany NJ
+Casa de Montecristo Cigar Lounge & Bar	d	1	Dallas TX
+Casa de Reyes	d	3	San Diego CA;Sweet Home OR;Irving TX
+Casa De Tacos	d	3	Robstown TX;Boardman Twp OH;Kingsville TX
+Casa Don Pedro	d	3	Bridgeton MO;Maryland Heights MO;Clinton TN
+Casa Durango	d	3	Hereford TX;Renton WA;Burien WA
+Casa Dani	d	2	Los Angeles CA;New York NY
+Casa De Adobe	d	1	Rio Grande City TX
+Casa De Adobe	e	1	Los Angeles CA
+Casa de Campo	d	2	Annandale VA;Los Angeles CA
+Casa de Campo Restaurant	d	2	Ossining NY;Bethlehem PA
+Casa De Chocolates	d	2	Oakland CA;Berkeley CA
+Casa Decor Plus	o	2	Cave Creek AZ;Tempe AZ
+Casa De Decor	o	2	West Bloomfield MI;Perkins OK
+Casa de Esperanza	d	1	Rio Grande City TX
+Casa de Esperanza	h	1	Seattle WA
+Casa De Estilos	o	2	Lancaster CA;Elgin IL
+Casa De Fiesta	d	2	East Palestine OH;Balch Springs TX
+Casa De Hibachi	d	2	Mercedes TX;Weslaco TX
+Casa dei Fiori	o	2	West Hollywood CA;Beverly Hills CA
+Casa De La Playa	h	1	La Jolla CA
+Casa De La Playa	e	1	Sugar Land TX
+Casa Del Barco	d	2	Henrico VA;Richmond VA
+Casa Del Dolce	d	2	Philadelphia PA;Ocean City NJ
+Casa Del Lago Mexican Restaurant	d	2	Akron OH;Granite Bay CA
+Casa del Mariachi	d	2	Titusville PA;Seattle WA
+Casa Del Mar Mexican Bar & Grill	d	2	Valparaiso IN;Munster IN
+Casa Del Matador	d	2	Portland OR;Las Vegas NV
+Casa Del Mexicano	d	2	Santa Paula CA;Los Angeles CA
+Casa De Lopez	d	2	Belen NM;Ansonia CT
+Casa de los Remedios	o	2	Chula Vista CA;San Antonio TX
+Casa Del Pollo	d	2	Lake Oswego OR;Salinas CA
+Casa Del Pueblo Meat Market	g	2	Liberty TX;Webster TX
+Casa Del Ranchero	d	2	Barberton OH;Hammonton NJ
+Casa Del Sabor	d	2	Brooklyn NY;Springfield OH
+Casa del Tequila	d	2	Rockledge FL;Tulsa OK
+Casa De Lucy	d	1	Temecula CA
+Casa De Lucy	o	1	Stockton CA
+Casa De Luna	d	2	Chicago IL;Hilo HI
+Casa de Maria	d	2	Newark NJ;Kennewick WA
+Casa de Montecristo Cigar Lounge - West Loop	o	1	Houston TX
+Casa de Montecristo Cigar Lounge - West Loop	d	1	Houston TX
+Casa De Musica	o	2	Las Vegas NM;Santa Ana CA
+Casa De Paco	o	2	Palm Desert CA;Indio CA
+Casa De Pico	d	2	La Mesa CA;San Diego CA
+Casa de Puros	o	1	Forest Park IL
+Casa de Puros	d	1	Maywood IL
+Casa De Regalos	o	2	Ventura CA;Socorro NM
+Casa de Sanchez	d	1	Denver CO
+Casa de Sanchez	e	1	La Puente CA
+Casa Design Furniture	o	2	Miami FL;Tampa FL
+Casa De Soria	d	2	Ventura CA;Canoga Park CA
+Casa de Tres Reyes	d	2	Des Peres MO;Saint Louis MO
+Casa Di Italia	d	2	Finleyville PA;Allentown PA
+Casa di Lashes	o	2	Miami FL;Hollywood FL
+Casa Diris Floral Designs	o	2	Miami FL;Hialeah FL
+Casa Di Vino	o	1	Wheeling WV
+Casa Di Vino	d	1	Massapequa NY
+Casa Dominguez	d	2	Dallas TX;Bellaire TX
+Casa Don Juan	d	2	Las Vegas NV;Garland TX
+Casa do Pastel	d	2	Pompano Beach FL;Margate FL
+Casa D' Pasta	d	2	West Monroe LA;Arlington VA
+Casa Drift	o	2	Greenfield WI;Waukesha WI
+Casa Duarte	d	1	Flagstaff AZ
+Casa Duarte	o	1	Phoenix AZ
+Casady Nails	o	2	The Village OK;Oklahoma City OK
+Casa D	d	1	Miami FL
+Casa Da Acqua Blu Fitness Center	o	1	Centerport NY
+Casa Da Carne	g	1	Peabody MA
+Casa DaCosta	h	1	Mercer PA
+Casa da Mar	o	1	Nashua NH
+CasaDamí	d	1	Newport Beach CA
+Casa Damici-Tridi-Jos	d	1	Stone Harbor NJ
+Casa D'Amico Italian Restaurant	d	1	Stratford NJ
+Casa D'Amore	d	1	Rome NY
+Casa Dance Studio	o	1	Woodbury Heights NJ
+CasaDangeloku	d	1	Bellflower CA
+Casa D'Angelo Ristorante	d	1	Aspen CO
+Casa Dante	d	1	Princeton NJ
+Casada's Auto and Racing	o	1	Petal MS
+Casa Das Natas	d	1	Millburn NJ
+Casaday Bee-Line	o	1	Pasco WA
+Casaday Costume Company	o	1	South Bend IN
+Casa de Abuela	o	1	San Juan Bautista CA
+Casa De Ada	o	1	Inglewood CA
+Casa De Agave	d	1	Downey CA
+Casa de Aguas Dulces	d	1	Houston TX
+Casa De Aguirre	o	1	San Diego CA
+Casa de Alta Costura. Aidee	o	1	Coachella CA
+Casa De Amici Unique Furniture	o	1	Highland MI
+Casa De Amigos	d	1	Springdale UT
+Casadeamigosrest	d	1	Bronx NY
+Casa De Amore	d	1	Lauderhill FL
+Casa De Angelina	d	1	Surprise AZ
+Casa De Antojitos	d	1	Baldwin Park CA
+Casa De Arte	d	1	Peoria IL
+Casa de Artist	h	1	Santa Fe NM
+Casa De Autos, Inc	o	1	Las Cruces NM
+Casa De Avila Tacos	d	1	Leesburg VA
+Casa de Azul	d	1	Laredo TX
+Casa De Bandini	d	1	Carlsbad CA
+Casa De Barberos	o	1	San Antonio TX
+Casa De Barcelona	o	1	Miami FL
+Casa De Bargains	o	1	Phoenix AZ
+Casa De Barro	d	1	Odessa TX
+Casa De Beauty	o	1	Georgetown DE
+Casa de Beauty Lash & Brow Supplies	o	1	San Diego CA
+Casa De Bella LLC	o	1	Howell MI
+Casa De Bella Salon And Spa	o	1	Howell MI
+Casa de Bellazza Salon and Spa	o	1	Cary NC
+Casa De Belleza	o	1	Grand Junction CO
+Casa De Belleza Salon	o	1	Garfield NJ
+Casa De Bellini Salon	o	1	Whittier CA
+Casa de Belmar	h	1	Jackson MO
+Casa de Benavidez	d	1	Albuquerque NM
+Casa de Bendición & Antojitos CA Restaurant	d	1	Waco TX
+Casa De Bernardo	d	1	Los Angeles CA
+Casa de Bert Brewhouse	g	1	El Paso TX
+Casa De Blackwell	d	1	Port St Lucie FL
+Casa de' Blair	h	1	Ooltewah TN
+Casa De Blanca Mexican Food-Steakhouse and Cantina	d	1	Ellensburg WA
+Casa De Bling	o	1	Casa Grande AZ
+Casa De Bonilla	d	1	Denver CO
+Casa De Bosque Escondido	h	1	Arlington TX
+Casa De Bravos, 4514 Highway 6, Sugarland, Tx	d	1	Sugar Land TX
+Casa de Bravos Mexican Restaurant	d	1	Sugar Land TX
+Casa de Breck Bar & Grill	d	1	Yorkville IL
+Casa de Brenes Bar	d	1	Hayward CA
+Casa De Brides	o	1	San Fernando CA
+Casa de Burger	d	1	Davenport IA
+Casa de Burnett	d	1	Mesa AZ
+Casa De Burrito	d	1	Hollister CA
+Casa DE Burritos	d	1	Placerville CA
+Casa De Burritos | Mexican	d	1	Pueblo CO
+Casa De Butler	d	1	Bumpass VA
+Casa De Cabo	d	1	Perth Amboy NJ
+Casa de Cabras	d	1	El Cajon CA
+Casa de caddie grill	d	1	Tipton IN
+Casa De Cadillac	o	1	Sherman Oaks CA
+Casa de cafe bakery	d	1	Inglewood CA
+Casa De Cafés Guateque Colombia / Eatonville Wa	d	1	Eatonville WA
+Casa de cake	d	1	Lodi CA
+Casa de Cakes	d	1	Montrose CA
+Casa de Cal	o	1	Santa Fe NM
+Casa De Caldos	d	1	Woodburn OR
+Casa De Caldos & Wingman	d	1	Molalla OR
+Casa de Calidad	d	1	Los Angeles CA
+Casa de Campo Argentinian Food	d	1	Sarasota FL
+Casa de Cantaritos	d	1	Las Vegas NV
+Casa de Cantú	h	1	Ganado TX
+Casa De Carlos En Weaverville	d	1	Weaverville NC
+Casa De Carlos Restaurant	d	1	Woodland Hills CA
+Casa De Carmel	h	1	Carmel CA
+Casa De Carnes Carijo	d	1	Bridgeport CT
+Casa De Carnes Soluçao	d	1	Worcester MA
+Casa de Carrasco & Cantina	d	1	Roswell NM
+Casa De Carros	o	1	Houston TX
+Casa De Case	g	1	San Francisco CA
+Casa de Case Italian Food Importer	g	1	San Francisco CA
+Casa De Castellanos	d	1	Hayfork CA
+Casa De Castillo	d	1	Waco TX
+Casa De Catalano	d	1	Palm Harbor FL
+Casa De Catrina	d	1	Carle Place NY
+Casa de C.C. Salon	o	1	Carmichael CA
+Casa De Ceramica	o	1	Bloomington CA
+Casa de Chilaquilws	d	1	Soledad CA
+Casa de China	d	1	Huntington Park CA
+Casa De Chingonas	d	1	San Diego CA
+Casa de Chrysalis	o	1	Downey CA
+Casa De Cielo	d	1	Le Roy IL
+Casa De Cigars	o	1	Conyers GA
+Casa De Cinco, Inc	d	1	Sherwood AR
+Casa De Cobre	d	1	Saratoga CA
+Casa De Collo	d	1	Noblesville IN
+Casa de Comida	d	1	Freedom PA
+Casa de Cortes Rivera	o	1	Corona CA
+Casa De Crepes	d	1	Villa Park IL
+Casa de Crespillo	e	1	Lincoln CA
+Casa de Cristii	d	1	Kyle TX
+Casa de Crypto - Port Aransas	h	1	Port Aransas TX
+Casa De Cuddles	d	1	Acushnet MA
+Casa De Cultura Navarrete	e	1	New York NY
+Casa De 'cuse	o	1	Syracuse NY
+Casa De Deportes Mundo Soccer	o	1	Winston-Salem NC
+Casa De Dillbux	d	1	Dillingham AK
+Casa De Don Juan	d	1	Ruskin FL
+Casa de Don Lorenzo	d	1	San Marcos TX
+Casa De Don Pancho	d	1	Phoenix AZ
+Casa de Dos Osos	d	1	Cathedral City CA
+Casa De El Lago Restaurant	d	1	Lake Elsinore CA
+Casa De Emanuel	d	1	East Liverpool OH
+Casa de Empanada	d	1	Las Vegas NV
+Casa De Empanadas	d	1	Kutztown PA
+Casa De Empenos Morales Llc	o	1	Richmond VA
+Casa de Falafel (inside Shell)	d	1	Peoria AZ
+Casa De Falafel Restaurant	d	1	Phoenix AZ
+Casa De Fiesta Mexican Grille	d	1	Albuquerque NM
+Casa De Fiestas Dina	o	1	Woodbridge VA
+Casa De Fitz	d	1	Scottsdale AZ
+Casa de Flor	h	1	Phoenix AZ
+Casa De Flora Bar	d	1	Bloomfield NJ
+Casa de Flores boutique & vintage shop	o	1	San Angelo TX
+Casa De Flores Floral Design	o	1	Brookshire TX
+Casa De Fogo	d	1	York PA
+Casa De Fossan	d	1	Concord CA
+Casa de Fresco	d	1	Fort Lauderdale FL
+Casa De Frida	d	1	Palm Springs CA
+Casa De Fruta Campground	h	1	Hollister CA
+Casa De Fuego	d	1	Seattle WA
+Casa De Fuego Convenience/smoke Shop	o	1	Waterbury CT
+Casa De Furme	d	1	Muldrow OK
+Casa De Futbol Mesican Restaurant	d	1	New Brunswick NJ
+Casa de Gardenias Studio & Boutique	o	1	Aransas Pass TX
+Casa De Gloria Y Restauracion	d	1	Union City NJ
+Casa de Goodman	h	1	Jacksonville FL
+Casa De Greek	d	1	Billerica MA
+Casa De Guarniero	d	1	Warwick RI
+Casa De Habibi	d	1	Los Angeles CA
+Casa de Ham (aka The Hamstead)	d	1	Dunlap IL
+Casa de Hammer	d	1	Arlington TN
+Casa De Heebs	h	1	Bayville NJ
+Casa de Hernandez	d	1	Kansas City KS
+Casa DE Hernandez II	d	1	Shawnee KS
+Casa De Hernandez STA	h	1	St Augustine FL
+Casa De Hilo Beauty Salon- Eyebrow Threading- In Palmhurst	o	1	Palmhurst TX
+Casa de Hilo Beauty Studio	o	1	McAllen TX
+Casa de Hilo Beauty Studio Inside La Plaza Mall	o	1	McAllen TX
+Casa de Hilo Beauty Studios	o	1	McAllen TX
+Casa De Hilo Beauty Suites	o	1	Edinburg TX
+Casa de Hilo Boca Chica – Eyebrow Threading in Brownsville	o	1	Brownsville TX
+Casa de Hilo Elsa, eyebrow threading in Elsa, tx	o	1	Elsa TX
+Casa de Hilo – Eyebrow Threading – in Peñitas, TX	o	1	Penitas TX
+Casa de Hilo – Eyebrow threading - McPherson in Laredo	o	1	Laredo TX
+Casa de hospedaje en Miami	h	1	Miami FL
+Casa Dei Panini	d	1	Yonkers NY
+Casa de Isaías	h	1	San Antonio TX
+Casa de Isla- Padre Island	h	1	Corpus Christi TX
+Casadei Tree Service	o	1	Litchfield CT
+Casa De Jacinthe Bridal & Formal	o	1	Eagle Pass TX
+Casa de Jane at Lake Travis	h	1	Leander TX
+Casa de Java	d	1	Norwalk CT
+Casa De Jay Jay	d	1	Patton PA
+Casa de Johanna	h	1	Philadelphia PA
+Casa De Joseph Hair Salon & Barbershop	o	1	Hull MA
+Casa de Jubílo - House of Jubilee	d	1	East Hartford CT
+Casa de Julia Restaurant Bar	d	1	Phoenix AZ
+Casa De Justo Por Gusto!	d	1	Miami FL
+Casa De Kathy Thrift Store	o	1	San Juan Capistrano CA
+Casa De Kava Bar	d	1	Fort Lauderdale FL
+Casa de Kava - Roots & Leaves	d	1	Santa Fe NM
+Casa de Koss	o	1	Gladewater TX
+Casa De Kreeft Pet Services	o	1	Portland OR
+Casa Del 17	o	1	Los Gatos CA
+Casa De La Abuela	d	1	Holly Hill FL
+Casa De La Arte	o	1	Glennallen AK
+Casa de la Birria Spokane	d	1	Spokane WA
+Casa De La Condesa Restaurant	d	1	San Francisco CA
+Casa de la Cultura de Navarrete USA Inc	e	1	Bronx NY
+Casa Del Adorno	o	1	Scottsdale AZ
+Casa Del Agave Bar & Grill	d	1	Rock Hill SC
+Casa de la Guerra	e	1	Santa Barbara CA
+Casa De Lala	d	1	Walpole MA
+Casa De La Lees	d	1	Greenwood Lake NY
+Casa Del Alfajor	d	1	Concord CA
+Casa del Alfarero	d	1	Houston TX
+Casa De La Luz Hospice	o	1	Tucson AZ
+Casa de la Mujer Bonita	o	1	Everett WA
+Casa Delaney	d	1	Boca Raton FL
+Casa De La Novia	o	1	Indio CA
+Casa de la Piñata	o	1	San Diego CA
+Casa De La Pitts	d	1	Columbus Grove OH
+Casa de la Pradera	h	1	Fiddletown CA
+Casa De La Renee	d	1	Milford CT
+Casa De La Riva Cigar Lounge	d	1	Ontario CA
+Casa de la Rosa	d	1	Lebanon NH
+Casa De Larrabee	d	1	Danville VA
+Casa del Artesano	o	1	Kissimmee FL
+Casa De La Salud	g	1	Pico Rivera CA
+Casa De Las Banderas	d	1	Arlington TX
+Casa De las Carteras	o	1	Union City NJ
+Casa De Las Chimeneas Bed & Breakfast Inn	h	1	Taos NM
+Casa De Las Empanadas	d	1	Orlando FL
+Casa de las Flores	o	1	Paramount CA
+Casa de las Flores #2	o	1	South Gate CA
+Casa De Lashes	o	1	Nashville TN
+Casa de las Orquideas	o	1	Solana Beach CA
+Casa de la Talavera	o	1	Riverside CA
+Casa de la Tostada San Luis AZ	d	1	San Luis AZ
+Casa De Laya	d	1	San Jose CA
+Casa del Barco - Chesterfield Towne Center	d	1	Richmond VA
+Casa Del Bianco Fine Linens	o	1	New York NY
+Casa Del Blumpkin	d	1	Algona IA
+Casa del Brew at Skiatook Lake	d	1	Skiatook OK
+Casa Del Bro	d	1	Frisco TX
+Casa Del Buen Sabor	d	1	Trenton NJ
+Casa Del Burrito	d	1	New York NY
+Casa del Cabo	d	1	Eastham MA
+Casa Del Caciocavallo	g	1	Gardiner NY
+Casa Del Cafe	d	1	Dalton GA
+Casa Del Caffe	d	1	Rapid City SD
+Casa del Campo	d	1	North Babylon NY
+Casa del Campo Guest House	h	1	Grass Valley CA
+Casa Del Charro Mexican Grill & Bar	d	1	San Saba TX
+Casa Del Chef Bistro	d	1	Woodside NY
+Casa Del Cocinero	h	1	Alto NM
+Casa Del Corredo e del Tendaggio	o	1	Houston TX
+Casa Del Desierto Harvey Hotel	h	1	Barstow CA
+Casa de Legarto	h	1	Santa Cruz CA
+Casa del Encanto	o	1	Reedley CA
+Casa De Leon	d	1	Houston TX
+Casa De Leones Mexican Grill	d	1	Covington VA
+Casa De Leon Tx	d	1	Leona TX
+Casa de Lewis	h	1	Dallas TX
+Casa de Leyva	d	1	Buckeye AZ
+Casa Del Flavors	d	1	Poughkeepsie NY
+Casa Del Fuego	d	1	Houston TX
+Casa Del Fuoco Pizza & Mexican Grill	d	1	Norristown PA
+Casa Del Gavilan Historic Inn	h	1	Cimarron NM
+Casa Del Gelato	d	1	Santa Cruz CA
+Casa Del Greco	h	1	New Smyrna Beach FL
+Casa Del Gringos	d	1	Fort Benton MT
+Casa del Harrington	d	1	Boca Raton FL
+Casa del Herrero	e	1	Santa Barbara CA
+Casa De Liberte	e	1	Alexandria VA
+Casa Deli Bloomington	d	1	Bloomington MN
+Casa Delicia	d	1	Fargo ND
+Casa Delicias	d	1	Hesperia CA
+Casa Delicias Bakery	d	1	Victorville CA
+Casa Delicioso	d	1	Ava MO
+Casa de Linares	d	1	Temperance MI
+Casa de Lindquist	d	1	Grand Forks ND
+Casa De Liquor	o	1	Rosemead CA
+Casa Deli Restaurant	d	1	Savage MN
+Casa Deli Taqueria	d	1	Hopkins MN
+Casa Del Kabob	d	1	San Antonio TX
+Casa del kipper son	d	1	Schenectady NY
+Casa Della Bella Italia	o	1	San Diego CA
+Casa Del Lago	d	1	Dallas TX
+Casa Della Luce	d	1	Westerly RI
+Casa Della Mozzarella	d	1	New York NY
+Casa Della Nonna	d	1	Severn MD
+Casa Della Pizza	d	1	Beltsville MD
+Casa Della Tire	o	1	Livingston TX
+Casa Del Lindsey Cape	d	1	Cape Coral FL
+Casa Del Lockyer	h	1	Winter Springs FL
+Casa dello Scoiattolo	d	1	Scotrun PA
+Casa Del Maiz	d	1	St Peters MO
+Casa del Mar Beach Apartments	h	1	Hollywood FL
+Casa Del Mar Beachfront Suites	h	1	Galveston TX
+Casa Del Mar Beach Resort	h	1	Ormond Beach FL
+Casa Del Mar Cevicheria Ecuatoriana	d	1	Kissimmee FL
+Casa Del Mare Italian Kitchen	d	1	Ardmore OK
+Casa del Marek Pool & Lounge	d	1	Southington CT
+Casa Del Mare Ristorante	d	1	Fort Lauderdale FL
+Casa Del Mar Hotel	h	1	Norfolk VA
+Casa Del Mar II	d	1	Charleston IL
+Casa Del Marina	h	1	Orange Beach AL
+Casa Del Mar Inn	h	1	Santa Barbara CA
+Casa Del Marisco	d	1	Orlando FL
+Casa Del Marisco Rafaelas	d	1	Vista CA
+Casa Del Mar, Llc	h	1	Santa Rosa CA
+Casa Del Mar Mexican Restaurant	d	1	Norton OH
+Casa Del Mar Seafood and Grill	d	1	Little Elm TX
+Casa del Mar Seafood Restaurant	d	1	Bronx NY
+Casa Del Mar | Seafood Restaurant & Bar	d	1	Bronx NY
+Casa del Mar Summerland Key FL	h	1	Summerland Key FL
+Casa Del Mastro Cafe'espresso	d	1	Hackensack NJ
+Casa del McHenry West	h	1	San Francisco CA
+Casa del Merman at Gaystpete House	h	1	St Petersburg FL
+Casa Del Mofongo 2	d	1	Philadelphia PA
+Casa del Mole	d	1	Healdsburg CA
+Casa Del Monte Mhp	d	1	West Palm Beach FL
+Casa del Mulberry	e	1	Lenoir NC
+Casa De Lobo	d	1	Jersey City NJ
+Casa De Lojacono	d	1	New Port Richey FL
+Casa de Lola Resort and Spa!!!	h	1	Spring TX
+Casa De Loma	d	1	San Diego CA
+Casa Delorenzo	o	1	Cincinnati OH
+Casa del Oro	e	1	Monterey CA
+Casa Del Oro Motel	h	1	Myrtle Beach SC
+Casa De Los Abuelos	d	1	Grand Rapids MI
+Casa de Los Amigos	d	1	Fort Collins CO
+Casa De Los Angeles	o	1	Frisco TX
+Casa de los Chilaquiles	d	1	University Place WA
+Casa de los Chilaquiles Pasco	d	1	Pasco WA
+Casa de los Desperados	h	1	Whitewater CA
+Casa De Los Milagros Mexican Restaurant and Cantina	d	1	Oklahoma City OK
+Casa de los Niños Thrift Store	o	1	Tucson AZ
+Casa De Los Remedios Vista	g	1	Vista CA
+Casa de los Shingles	o	1	Raleigh NC
+Casa de Louque	h	1	Hattiesburg MS
+Casa del Owens	d	1	Kinston NC
+Casa Del Padrino Restaurant	d	1	Capitol Heights MD
+Casa Del Palmar	g	1	Novato CA
+Casa del Pan Bakery	d	1	Woodland CA
+Casa Del Pane Italian Bakery	d	1	Syracuse NY
+Casa Del Pan Orlando	d	1	Casselberry FL
+Casa Del Pollo #1	d	1	Los Angeles CA
+Casa Del Pollo 3	d	1	Soledad CA
+Casa del Prado Theatre	e	1	San Diego CA
+Casa Del Pueblo Carniceria y Fruteria	d	1	Humble TX
+Casa Del Pueblo Meat Market #5	g	1	Spring TX
+Casa Del Pueblo Meat Market 7	g	1	Conroe TX
+Casa del Q’ero	d	1	Cardiff CA
+Casa Del Rey Banquet Room	d	1	Commerce City CO
+Casa Del Rey Mexican Grill	d	1	Montpelier OH
+Casa del Rey Mexican Restaurant and Cantina	d	1	San Dimas CA
+Casa Del Rey Moro African Latin Museum	e	1	San Diego CA
+Casa Del Rio Assoc	h	1	Boca Raton FL
+Casa Del Rio Bed and Breakfast	h	1	Bastrop TX
+Casa Del Rio Express	d	1	Fairlawn OH
+Casa del Rio Mexican Restaurant San Antonio Picudo	d	1	San Antonio TX
+Casa Del Rio Mobile Estates	h	1	Santa Maria CA
+Casa Del Rio Resort	h	1	Parker AZ
+Casa del Rio Riverhouse	h	1	Hunt TX
+Casa del Sabor2	d	1	Las Vegas NV
+Casa del Sabor Restaurant	d	1	Horsham PA
+Casa Del San-Gwich	d	1	Bethlehem PA
+Casa Del Sazon	d	1	Elizabeth NJ
+Casa Del Shea	h	1	Lacey WA
+Casa del Sol at Lake Travis	h	1	Austin TX
+Casa Del Sol Azteca	d	1	Louisville NE
+Casa del Sol B&B	h	1	Ann Arbor MI
+Casa del Sol Beach Studios	h	1	Hollywood FL
+Casa del Sol Bed & Breakfast	h	1	Austin TX
+Casa Del Sol Boutique	o	1	Sarasota FL
+Casa Del Sole	d	1	Woodcliff Lake NJ
+Casa Del Sole Motel	h	1	Wildwood NJ
+Casa Del Sole Pizza	d	1	Aspinwall PA
+Casa del Sol Massage	o	1	Marco Island FL
+Casa Del Sol Mexican Restaurant & Bar	d	1	Clackamas OR
+Casa Del Sol Mobile Home	h	1	Desert Hot Springs CA
+Casa Del Sol Mobile Home Community	h	1	Las Vegas NV
+Casa Del Sol Motel	h	1	Carpinteria CA
+Casa Del Sol Motel Llc	h	1	Santa Barbara CA
+Casa Del Sol Night Club	d	1	Concord CA
+Casa del Sol Resort West	h	1	Peoria AZ
+Casa Del Sol Tanning Spa	o	1	Pompano Beach FL
+Casa Del Sueno	h	1	Spicewood TX
+Casa del Tabaco Park Ridge	o	1	Park Ridge NJ
+Casa Del Taco Restaurants	d	1	Weslaco TX
+Casa Del Tamal	d	1	Salem OR
+Casa del tarascó	d	1	Los Angeles CA
+Casa del T-Bone	d	1	Parkville MD
+Casa Del Tequila Bar & Grill	d	1	Fond du Lac WI
+Casa del Tequila Fine Eatery	d	1	Pittsburgh PA
+Casa del Tequila of Ballantyne	d	1	Charlotte NC
+Casa del Tlacoyo	d	1	Los Angeles CA
+Casa Del Toro Santa Fe Bed And Breakfast	h	1	Santa Fe NM
+Casa del Toro Steak House Bar and Grill	d	1	Perth Amboy NJ
+Casa De Lucca	d	1	Beverly MA
+Casa de Lucy | Mexican Restaurant	d	1	Temecula CA
+Casa De Luigi Inc	d	1	Pittsburgh PA
+Casa De Luis	d	1	Cleveland TN
+Casa De Luna Coffee House	d	1	Bellflower CA
+Casa De Luna - Vtx	o	1	Victoria TX
+Casa de Luz East	d	1	Austin TX
+Casa Del Vegano	d	1	Dallas TX
+Casa Del Verde Latin Fusion Kitchen	d	1	Kissimmee FL
+Casa del Vestido	o	1	Thornton CO
+Casa Del Villar	d	1	Anaheim CA
+Casa Del Vino Liquor	o	1	Chula Vista CA
+Casa Del Wright	h	1	Midlothian VA
+Casa De Madera Mexican Food Truck	d	1	Boise ID
+Casa De Mainha	d	1	Hillside NJ
+Casa De Mamá	d	1	New York NY
+Casa de Mambo	d	1	Mesa AZ
+Casa De Margarita	d	1	Monroe MI
+Casa de Maria Restaurant	d	1	San Diego CA
+Casa De Marisco	d	1	Weslaco TX
+Casa de Market Liquor	o	1	Cerritos CA
+Casa de Marko	d	1	Champaign IL
+Casa De Martinez	d	1	Golden CO
+Casa de Mary B&B	h	1	Los Angeles CA
+Casa De Masseau	d	1	Rockaway NJ
+Casa de Meacham	d	1	Neenah WI
+Casa De Meacham Southern Plantation	d	1	St Johns FL
+Casa De Mercado	o	1	Sacramento CA
+Casa De Meza Mexican Restaurant	d	1	Fremont CA
+Casa De Miguel	d	1	Slaton TX
+Casa De Milagros	d	1	Dallas TX
+Casa De Mina	d	1	Queen Creek AZ
+Casa De Moble Rv Park	h	1	Lake Elsinore CA
+Casa De Modas Aleman	o	1	Kansas City KS
+Casa de Modas Boutique and Salon	o	1	Fort Stockton TX
+Casa de modas hair salon and boutique	o	1	Fort Stockton TX
+Casa de Modas Marlenis Collection's	o	1	Tucson AZ
+Casa de Modaz	o	1	South Chicago Heights IL
+Casa de Moneda de Filadelfia	d	1	Philadelphia PA
+Casa De Monica	d	1	Jacksonville FL
+Casa De Montecristo by Prime Cigar & Whiskey Bar	o	1	Miami FL
+Casa de Montecristo Cigar Lounge by Serious Cigars	d	1	Houston TX
+Casa de Montecristo Cigar Lounge by Serious Cigars - Webster	d	1	Webster TX
+Casa de Monte Vista	h	1	Palm Springs CA
+Casa De Moose (aka Giannabella's)	d	1	Oviedo FL
+Casa De Mota	o	1	San Antonio TX
+Casa de Munecas Spa	o	1	New York NY
+Casa de Murf	d	1	San Diego CA
+Casa de Murillo	h	1	Avondale AZ
+Casa De Nails	o	1	Tucson AZ
+Casa De Nana	d	1	Springfield MA
+Casa de Nati	d	1	Los Angeles CA
+Casa de Nena	d	1	Ogden UT
+Casa De Nieve	d	1	Muleshoe TX
+Casa Denogean	d	1	Superior AZ
+Casa de Novak Resort and Spa	o	1	Winter Garden FL
+Casa de Novia	o	1	Houston TX
+Casa De Novias	o	1	New York NY
+Casa de novias Francos bridal shop	o	1	Norcross GA
+Casa de novias palmira	o	1	Madera CA
+Casa De Novias Sanchez Latigo	o	1	Brownsville TX
+Casa Dental	d	1	Dallas TX
+Casa de Nuez	h	1	Brookshire TX
+CASA Denver Dance Studio	o	1	Denver CO
+Casa De Ocho	d	1	Los Angeles CA
+Casa De Ochoa	d	1	Rexburg ID
+Casa de Ole'	d	1	Monticello UT
+Casa de Onda	d	1	Costa Mesa CA
+Casa de Opela	d	1	Austin TX
+Casa De Oracion	d	1	Pacoima CA
+Casa De Oro Boutique	o	1	Reno NV
+Casa De Oro Car Wash & Auto	o	1	Spring Valley CA
+Casa De Oro Haircutter	o	1	Spring Valley CA
+Casa De Oro Italiano	o	1	Laredo TX
+Casa de Oro Jewelers	o	1	Corpus Christi TX
+Casa De Oro Jewelry	o	1	Sacramento CA
+Casa De Oro Liquor	o	1	Spring Valley CA
+Casa De Oro | Mexican	d	1	Perry IA
+Casa De Oro | Mexican Family Restaurant	d	1	St Maries ID
+Casa De Oro Mexican Restaurant	d	1	Red Oak IA
+Casa de Oro Restaurant	d	1	Chariton IA
+Casa De Oro Studios	o	1	Novato CA
+Casa De Oro Y Novia	o	1	Sacramento CA
+Casa De Orula Botanica	o	1	Northglenn CO
+Casa De Otay	d	1	Chula Vista CA
+Casa De Palmas	h	1	McAllen TX
+Casa De Pancho Mexican Grill	d	1	Walnut CA
+Casa de Pancho Mexican Grill and Cantina	d	1	Anaheim CA
+Casa De Papa Gourmet Tacos	d	1	Surprise AZ
+Casa De Papi Mexican Grill	d	1	Canoga Park CA
+Casa de Paradiso	d	1	Paradise CA
+Casa De Park Street	o	1	Jacksonville FL
+Casa de Paz	h	1	North Miami Beach FL
+Casa De Pelo	o	1	Hudson WI
+Casa de Pepe	d	1	San Diego CA
+Casa de Perry patio & bar	d	1	Warner Robins GA
+Casa De Pets	o	1	Grand Junction CO
+Casa De Pho & Tacos	d	1	Los Angeles CA
+Casa De Piedra Ranch Furniture	o	1	Pearsall TX
+Casa de Pilates	o	1	Huntington Beach CA
+Casa De Piñata	o	1	Albuquerque NM
+Casa de Pizza Wings	d	1	Las Vegas NV
+Casa De Plata	d	1	Avondale AZ
+Casa de Playa Condominiums	h	1	Indian Rocks Beach FL
+Casa Deportiva y Multiservicios	o	1	Mastic NY
+Casa de Pretzel	g	1	Fort Myers FL
+Casa De Privado Cigar Lounge, Llc	d	1	Weatherford TX
+Casa De Promociones Hernandez	h	1	Amarillo TX
+Casa De QuesaBirria	d	1	Addison IL
+Casa De Quesadilla	d	1	Sandy Springs GA
+Casa de Raku	d	1	Las Vegas NV
+Casa De Ramos	d	1	Glendale CA
+Casa De Rancho Cucamonga	e	1	Rancho Cucamonga CA
+Casa de Ray	d	1	Ambridge PA
+Casa De Regalo E Acosta	o	1	Los Angeles CA
+Casa de Restauracion	d	1	Georgetown KY
+Casa de Restauración a las Naciones	d	1	Waterbury CT
+Casa de Restaurant	d	1	Hollister CA
+Casa De Reyes Mexican Kitchen	d	1	Broken Arrow OK
+Casa De Reyna's	o	1	Seattle WA
+Casa de Richards	h	1	St Petersburg FL
+Casa de Robinel	e	1	Portland TN
+Casa de Rojo	d	1	Mesa AZ
+Casa De Rosa Cafe	d	1	San Antonio TX
+Casa de Rosa Dominican Restaurant	d	1	Miami FL
+Casa de Rosas Sports Bar & Grill	d	1	Houston TX
+Casa De Roy	d	1	Corpus Christi TX
+Casa de Roz	d	1	Audubon PA
+Casa De Rufugio Y Restauracion	d	1	Yonkers NY
+Casa de Sab	d	1	Aspen CO
+Casa De Sabor	d	1	Las Vegas NV
+Casa De Salud Familiar	o	1	Los Angeles CA
+Casa de Samuel	e	1	Corpus Christi TX
+Casa De Sandy	d	1	Brownsville TX
+Casa de San Miguel	h	1	San Antonio TX
+Casa de San Pedro B&B	h	1	Hereford AZ
+Casa De Santoya	d	1	Michigan City IN
+Casa De Sanz Fruits-Vegetables	g	1	Lauderhill FL
+Casa De Sapore‎	d	1	Woodland CA
+Casa De Schnabel	h	1	Glendale AZ
+Casa De Scott Ceresco	d	1	Ceresco NE
+Casa Design Contract	o	1	Boston MA
+Casa Design Group	o	1	Boston MA
+Casa Design Napa Valley	o	1	Calistoga CA
+Casa de Silvia	d	1	Indio CA
+Casa de Slipitinski	e	1	Knoxville TN
+Casa De Smudgie	d	1	Halifax MA
+Casa De Solana	h	1	St Augustine FL
+Casa De Sol Furniture	o	1	Indio CA
+Casa De Soto Restaurant	d	1	Garden Grove CA
+Casa De Soto's	d	1	High Point NC
+Casa De Soul	o	1	Chicago IL
+Casa De Sousa	d	1	Los Angeles CA
+Casa de Stela	o	1	Bend OR
+Casa De Stella	o	1	Bend OR
+Casa De Stone	h	1	Las Vegas NV
+Casa De Sucio	o	1	Fort Lauderdale FL
+Casa De Suenos	d	1	Tularosa NM
+Casa de Suenos Bed and Breakfast	h	1	St Augustine FL
+Casa de Suenos Country Inn	h	1	Anthony NM
+Casa De Sue Winery	d	1	Clinton LA
+Casa de Surfveza	h	1	Surf City NC
+Casadesus Hall	e	1	Vestal NY
+Casa De Sushi	d	1	Stevenson Ranch CA
+Casadesús Miami	o	1	Miami FL
+Casa de Sweets	d	1	Hollister CA
+Casa De Tacos Neza	d	1	Madera CA
+Casa De Tacos Sabor y Gracias INC	d	1	Los Angeles CA
+Casa De Tacos Tequila Bar	d	1	Matteson IL
+CASA de TAMALES	d	1	Fresno CA
+Casa De Tamez	d	1	Houston TX
+Casa de Tapas Cocktail Bar	d	1	San Antonio TX
+Casa De Telas	o	1	Salinas CA
+Casa De Tellez	d	1	Pottsville PA
+Casa de Tequila	d	1	Rochester MN
+Casa De Tobacco & Cigar Lounge	o	1	Las Cruces NM
+Casa de Tony	h	1	McAllen TX
+Casa de Toro	h	1	Taos Ski Valley NM
+Casa De Torres	o	1	Salinas CA
+Casa De Torta	d	1	El Paso TX
+Casa de Tras os Montes e Alto Douro	d	1	Newark NJ
+Casa De Tres Lunas	h	1	Santa Fe NM
+Casa de Tumbleweed	d	1	Las Vegas NV
+Casa de Ultima	o	1	Santa Rosa NM
+Casa De Uno Mas	o	1	North Wildwood NJ
+Casa de Uruguay Food Truck and Bakery	d	1	North Port FL
+Casa De Valdez	d	1	Taos NM
+Casa De Vape	o	1	South Gate CA
+Casa De Venezuela	d	1	Philadelphia PA
+Casa De Veracruz	d	1	Meeker OK
+Casa de Vice	d	1	Muskego WI
+CasaDeVida Pharmacy	p	1	Bronx NY
+Casa De Vino 57	d	1	St Augustine FL
+Casa de vinos Bajo la Ceiba	o	1	San Jose CA
+Casa De Vino Wines & Spirits	o	1	Fairfield CT
+Casa De Vogel	d	1	Keller TX
+Casa de Walnut	d	1	Plains Twp PA
+Casa de Wine	o	1	Hollister CA
+Casa de Wine and Deli	d	1	Hollister CA
+Casa De Wooster	h	1	Los Angeles CA
+Casa De Wrightington	o	1	San Diego CA
+Casadey Llc	o	1	Long Island City NY
+Casa de Yoga	o	1	El Paso TX
+Casa De Yoga East	o	1	El Paso TX
+Casa De Yogurt	d	1	Buckeye AZ
+Casa De Yolis Mexican Restaurant	d	1	Homeland CA
+Casa De Zeus Vine Shed	d	1	Millville NJ
+Casa D Hot Yoga	o	1	Cooper City FL
+Casa Diamante	o	1	El Paso TX
+Casa Di Amore	d	1	Las Vegas NV
+Casa Diaron Miami	o	1	Miami FL
+Casa Diaz	d	1	Bernalillo NM
+Casa Diaz Mexican Kitchen	d	1	Mira Loma CA
+Casa Diaz Mk ,llc	d	1	Jurupa Valley CA
+Casa Diaz Sabor a México	d	1	Chino CA
+Casa Di Beauty	o	1	Miami FL
+Casa Di Bella	o	1	Wstwd NJ
+Casa Di Bella Bridal Boutique	o	1	Celebration FL
+Casa Di Bella Salon	o	1	Endicott NY
+Casa Di Calabria	d	1	Haledon NJ
+Casa Di Campagna	o	1	Carmel CA
+Casa di Canzonetta	d	1	Youngstown OH
+Casa Di Capelli Salon	o	1	San Jose CA
+Casa Di Cass	h	1	Ephrata WA
+Casa d'Ice	d	1	North Versailles PA
+Casa Di Costanzo Pizza	d	1	Chesapeake VA
+Casa Diegos	d	1	Monument CO
+Casa di Fiori	h	1	Cape Coral FL
+Casa Di Francesca's	d	1	Buffalo NY
+Casa di Franco Pizzeria	d	1	Easton PA
+Casa di Fratelli	d	1	Westbury NY
+Casa Di Giorgio	d	1	Franklin WI
+Casa Di Giovanni	h	1	Fairfield NJ
+Casa Di Isacco	d	1	New York NY
+Casa Dijanna	d	1	Watertown CT
+Casa Di Lavalle	o	1	Seattle WA
+Casa di Legno Wood Oven Pizzeria	d	1	Cranston RI
+Casa DiLeo	d	1	Rehoboth Beach DE
+CASA di LINO	o	1	Dallas TX
+Casa Di Lisa	d	1	Feeding Hills MA
+Casadilla	d	1	St Louis MO
+Casa Di Longobardi	d	1	Swan Lake NY
+Casa di Lucento	d	1	Alpharetta GA
+Casa Di Luigi	d	1	Rolling Meadows IL
+Casa Di Lusso Jewelry	o	1	Winder GA
+Casa DiLuzio	d	1	Oaklyn NJ
+Casa Di Mario	o	1	Patchogue NY
+Casa di Mazzaro	o	1	St Petersburg FL
+Casa Di Nallo	d	1	North Branford CT
+Casa di Napoli	d	1	Union City NJ
+Casa Dio	o	1	Miami FL
+Casa di Palma	d	1	Bellport NY
+Casa Di Pasta	d	1	Eustis FL
+Casa Di Pepe	d	1	Delray Beach FL
+Casa Di Pietro	d	1	Kenilworth NJ
+Casa Di Pilates	o	1	St Louis MO
+Casa Di Pizza and Italian Restaurant	d	1	North Augusta SC
+Casa Di Pizza Galloway	d	1	Galloway OH
+Casa di Roma	d	1	Meriden CT
+Casa Di Roma Furniture & Mattresses	o	1	Brooklyn NY
+Casa di Salvatore	d	1	Patterson CA
+Casa Di Scalise	d	1	Brick NJ
+Casa DiSpigna	e	1	Sag Harbor NY
+Casa D'Italia Sandwich Shoppe	d	1	Harrison NY
+Casa Di Trevi	g	1	Roselle Park NJ
+Casa Divani Furniture - Fine Home Furnishings	o	1	Chula Vista CA
+Casa Divine	o	1	San Mateo CA
+Casa Di Vino Wine and Liquor	o	1	Rotterdam NY
+Casa Di Vino Winery And Restaurant Llc	d	1	Wickliffe OH
+Casa Di Vita Staging	o	1	Alameda CA
+Casa Di VIte International Wine CafÃ© & Cuisine	d	1	Excelsior Springs MO
+Casa D'Luna	d	1	Midland TX
+Casa D&M	d	1	Tucson AZ
+Casa D' Mama Pizzeria	d	1	Annandale VA
+Casa do Allan e do Bruno	g	1	Glen Allen VA
+Casa Do Benfica Danbury	d	1	Danbury CT
+Casa Do Bife Market	g	1	Quincy MA
+Casa do Brasil Brazilian Steakhouse	d	1	College Station TX
+Casa Do Fogo Grill Llc	d	1	Newark NJ
+Casa Dolce Bakery	d	1	Mayfield Heights OH
+Casa Dolce Spa	o	1	Sewickley PA
+Casa Dollar	o	1	Allentown PA
+Casa Dolores	e	1	Santa Barbara CA
+Casa Dolores Gallery	o	1	Carmel-by-the-Sea CA
+Casa Do Mario	g	1	Newark NJ
+Casa Dominguez Bellaire	d	1	Bellaire TX
+Casa Dominicana Restaurant	d	1	Philadelphia PA
+Casa Dominick's	d	1	Ann Arbor MI
+Casa Domino Furnishings	o	1	Hialeah FL
+Casa Don Alfonso	d	1	Clayton MO
+Casa Dona Maria	d	1	St George UT
+Casa Don Boni	d	1	Liberty TX
+Casa Don Diego Restaurant	d	1	Chula Vista CA
+Casa Doner	d	1	Bentonville AR
+Casa Don Gallo	d	1	Knoxville TN
+Casa Don Jose	d	1	Colonial Heights VA
+Casa Don Juan Buffalo	d	1	Las Vegas NV
+Casa don julio	d	1	Marion IA
+Casa Don Lupe	d	1	Greensboro NC
+Casa Don Manuel	d	1	Wayne NJ
+Casadonna	d	1	Miami FL
+Casadonnas Master Suite	h	1	Hollywood FL
+Casa Don Quixote Tapas & Mediterranean Flavors	d	1	Boulder City NV
+Casa don Roge	d	1	Carpinteria CA
+Casa Donuts, Inc	d	1	Salem MA
+Casa do Pão	d	1	Boca Raton FL
+Casa Do Pao De Queijo	d	1	Newark NJ
+Casa Do Pão Express	d	1	Deerfield Beach FL
+Casa Do Pastel Newark	d	1	Newark NJ
+Casa do Petisco	d	1	Berkeley CA
+Casa Dora	d	1	Bladensburg MD
+Casa Dorado	d	1	Riverhead NY
+Casa Dorado Restaurant	d	1	Palmeto Bay FL
+Casa Dora II	d	1	Hyattsville MD
+Casa Dora Italian Cafe	d	1	Jacksonville FL
+Casa Dora Restaurant 1	d	1	Hyattsville MD
+Casadores Mexican Grill	d	1	Ellisville MS
+Casa' Doria Pizza	d	1	Wrightsville PA
+Casa D'oro	d	1	Santa Ana CA
+Casa Doro Deli	d	1	Bronx NY
+Casa D'Oro Diamond and Fine Jewelry	o	1	Mars PA
+Casa D'oro Italian Restaurant	d	1	Tustin CA
+Casa D'Oro Restaurant	d	1	New York NY
+Casadoro Ristorante & Bar	d	1	Newington CT
+Casa dos Arcos de Valdevez	d	1	Newark NJ
+Casa Dos Frangos	d	1	Williston Park NY
+Casa Dos Laredos	d	1	San Antonio TX
+Casa Dos Madeira's	h	1	Schnecksville PA
+Casa Dōson Massage	o	1	San Antonio TX
+Casa Dos Pedros	d	1	San Antonio TX
+Casa dos Sabores - House of Flavors	d	1	Malden MA
+Casados Trading Post	o	1	Grants NM
+Casa d'Paco	d	1	Newark NJ
+Casa D Pizza	d	1	Denville NJ
+Casa D's	d	1	Bellevue WA
+Casa D'Siluette	o	1	Midland TX
+Casa D's Taqueria	d	1	Renton WA
+Casa Dulce Coffee	d	1	Riverside CA
+Casa Dulce Desserts	d	1	Fairfield CA
+Casa Dulce Dulcería	d	1	San Antonio TX
+Casa Dulce RI	d	1	Johnston RI
+CASA DUMETZ WINES at BABI's TASTING ROOM	d	1	Los Alamos CA
+Casa Durany’s Tacos Y Mariscos	d	1	Frisco TX
+Casa Durham	d	1	Kannapolis NC
+Casa Duro	h	1	Dallas TX
+Casady Brothers Implement	o	1	Clear Lake IA
+Casady Coffee	d	1	Eatonville WA
+Casady Square	o	1	Oklahoma City OK
+Casady Style Shop	o	1	Oklahoma City OK
+Casa del Gavilan	h	1	
+Casa dos Remendos	h	1	

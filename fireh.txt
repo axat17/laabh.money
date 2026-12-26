@@ -1,0 +1,582 @@
+Firehouse Pizza	d	32	Clearlake Oaks CA;Andover NJ;Heath OH
+Firehouse	d	20	Chicago IL;Whittier CA;Westfield IN
+Firehouse Grill	d	20	Fort Mill SC;Chicago IL;Ennis TX
+Firehouse Cafe	d	14	Twelve Mile IN;Simi Valley CA;New Orleans LA
+Firehouse Pub	d	11	Martinsville IN;Pasadena MD;Roscoe IL
+Firehouse Restaurant	d	9	New London WI;Harrisburg PA;Portland OR
+Firehouse Deli	d	8	New York NY;Greenwich CT;Blue Point NY
+Firehouse Pizzeria	d	8	San Francisco CA;Brushton NY;Rapid City SD
+Firehouse Fitness	o	7	Chicago IL;Amarillo TX;Jersey City NJ
+Firehouse Lounge	d	7	Pittsburgh PA;Anderson CA;Coarsegold CA
+Firehouse Sub	d	7	Jacksonville FL;San Antonio TX;Stockbridge GA
+Firehouse Bar	d	6	Longview TX;Washburn WI;McGrann PA
+Firehouse Bar & Grill	d	6	Milaca MN;St Helen MI;Egg Harbor City NJ
+Firehouse Gym	o	6	Big Timber MT;Dothan AL;North Platte NE
+Firehouse BBQ	d	5	Glendale CA;Wesson MS;Lansing MI
+Firehouse Coffee	d	5	Maxatawny PA;Candor NY;Seattle WA
+Firehouse Grill & Pub	d	5	Temple Terrace FL;Zoar OH;Massillon OH
+Firehouse Tavern	d	5	Wildwood NJ;Quincy IL;Sunbury OH
+Firehouse Bar and Grill	d	4	Bedford TX;Myrtle Beach SC;Davenport IA
+Firehouse Fireworks	o	4	Jacksonville TX;Summit MS;Haskell OK
+Firehouse Inn	h	4	Barre VT;Rutherfordton NC;St Ignace MI
+Firehook Bakery	d	3	Alexandria VA;Washington DC;Chantilly VA
+Firehouse Animal Health Center	o	3	Kyle TX;Leander TX;Austin TX
+Firehouse Bistro	d	3	Dixon CA;Woodside CA;Destrehan LA
+Fire House Car Wash	o	3	Saginaw MI;West Salem WI;Mount Pleasant MI
+The Fire House Casual Living Store	o	3	Charlotte NC;Greenville SC;Raleigh NC
+Firehouse Dogs	d	3	Schaumburg IL;Middleburg PA;Grafton MA
+FireHouse Grill & Brewery	d	3	Blue Ash OH;East Palo Alto CA;Sunnyvale CA
+Firehouse Grille	d	3	Elko New Market MN;Murray NE;Wilmington NC
+Firehouse Grille & Pub	d	3	Navarre OH;Akron OH;Alliance OH
+Firehouse Hot Dogs	d	3	Midlothian IL;Oneida NY;Johnston RI
+Firehouse Pizza & Pub	d	3	Oswego IL;East Peoria IL;Normal IL
+Firehouse Pub & Grill	d	3	Meridian ID;Windcrest TX;Wyandotte MI
+The Firehaus	d	2	Baton Rouge LA;Champaign IL
+Fire Hen	d	2	Kapaa HI;Atlanta GA
+Firehorse	o	1	San Francisco CA
+Firehorse	d	1	San Diego CA
+Fire Horse Yoga	o	2	Whiteville NC;Jasper IN
+Firehose Carwash	o	2	Van Wert OH;Idaho Falls ID
+Firehouse Antiques	o	2	Cotter AR;Zionsville IN
+Firehouse Auto Sales	o	2	Haltom City TX;Springville UT
+Firehouse Bar & Lounge	d	2	Hinckley MN;Chester WV
+Firehouse BBQ and Blues	d	2	Dunkirk IN;Richmond IN
+Firehouse Chicago Style	d	2	Fort Worth TX;Plano TX
+Firehouse Coffee Shop	d	2	Bullhead City AZ;St James MO
+Firehouse Crawfish	d	2	Sacramento CA;Rancho Cordova CA
+Firehouse Creamery	d	2	Virginia City NV;Sykesville MD
+Firehouse Diner	d	2	North Providence RI;Canton TX
+Firehouse Donuts	d	2	Cottonwood AZ;Springfield PA
+Firehouse Family Restaurant	d	2	Garfield NJ;Canton OH
+Firehouse Grill and Pub	d	2	Wellston OH;Hiram OH
+Firehouse Grille and Pub	d	2	Tallmadge OH;Willoughby Hills OH
+Firehouse Guitars and Music	o	2	Decatur GA;Conyers GA
+Firehouse Ice	d	2	Bonneau SC;Saginaw TX
+Firehouse Ice Cream	d	2	Winter Haven FL;Perry IA
+Firehouse Kitchen	d	2	Prescott AZ;San Angelo TX
+Firehouse Liquor	o	2	Dundas MN;Owatonna MN
+Firehouse Music	o	2	Pinehurst TX;Spring TX
+Firehouse Organics	o	2	Denver CO;Addison MI
+Firehouse Pet Shop	o	2	Puyallup WA;Wenatchee WA
+Fire House Restaurant & Bar	d	2	Clinton Township MI;Sound Beach NY
+The Firehouse Restaurant & Lounge	d	2	Florence OR;Melbourne FL
+Firehouse Sports Bar & Grill	d	2	North Royalton OH;West Seneca NY
+Firehall 4 Animal Hospital	o	1	Athens GA
+Fire Hall Field	e	1	Prescott WI
+Firehall Fitness Center	o	1	Livingston MT
+The Firehall Kitchen & Taphouse	d	1	La Conner WA
+Firehall Liquors	o	1	Barnesville MN
+Fire Hall Theatre	e	1	Grand Forks ND
+Firehaus auto repair	o	1	Colwich KS
+Firehaus BBQ	d	1	Markesan WI
+Firehaus BR	d	1	Baton Rouge LA
+FireHaus Marijuana Dispensary	o	1	Los Angeles CA
+Firehaus Pilates	o	1	Denver CO
+Firehaus Salon	o	1	Denver CO
+Firehawk1	o	1	Loves Park IL
+Fire Hawk Adventures	o	1	Redding CA
+Firehawk Auto & Diesel Repair	o	1	Rockford IL
+Firehawk Automotive	o	1	Cleveland OH
+Firehawk Brewpub	d	1	Mt Holly NC
+Firehawk Fitness CF	o	1	Champaign IL
+Firehawk Smokehouse	d	1	Wichita Falls TX
+Firehawk Yoga	o	1	Atlanta GA
+Fireheart Bodywork & Transformational Services	o	1	Bloomington IL
+Fire Hibachi	d	1	Redwood City CA
+Fire Hill Pub	d	1	Toughkenamon PA
+Firehog Creations	o	1	Tulia TX
+Firehole Bar	d	1	Yellowstone National Park WY
+Firehole Bar-B-Que Company	d	1	West Yellowstone MT
+Firehole Fill Up	o	1	West Yellowstone MT
+Fire Hole Pottery	o	1	Bozeman MT
+Firehole Ranch	h	1	West Yellowstone MT
+Firehole Ranch, Llc	h	1	Bozeman MT
+Firehole Trading Co	o	1	West Yellowstone MT
+Fire Hookah Lounge	d	1	Los Angeles CA
+Firehook Bakeries	d	1	Chantilly VA
+Fire Hook Taco Truck	d	1	Los Angeles CA
+Fire & Hops Taphouse	d	1	Lynchburg VA
+Fire Horse Deli	d	1	Newberry SC
+Fire Horse Pottery	o	1	Tuscaloosa AL
+Firehorse Ranch	e	1	Tryon OK
+Firehorse Trading Co	o	1	Eugene OR
+Fire Hot Chicken	d	1	Dayton OH
+Fire Hot Pot & BBQ	d	1	Lakeland FL
+Fire Hot Yoga	o	1	Los Angeles CA
+Fire House #1	e	1	Los Angeles CA
+Firehouse 115	d	1	Cadillac MI
+Firehouse 12	e	1	New Haven CT
+FireHouse 13 Historical Museum	e	1	Chesterton IN
+Firehouse 15 Restaurant	d	1	Richmond VA
+Firehouse 178 Fish & Steak	d	1	Fulton MS
+Firehouse 282	d	1	St Louis MO
+Firehouse 28 Cafe	d	1	Momence IL
+Firehouse 3 Museum	e	1	Racine WI
+Firehouse 4	d	1	Miami FL
+Firehouse 401-Airbnb	h	1	Lorain OH
+Firehouse 47 Food & Spirits	d	1	Ottawa Lake MI
+The Firehouse 5	o	1	Sacramento CA
+Firehouse 52 Bar And Grill	d	1	Aubrey TX
+Firehouse 54 Pizza	d	1	Eagleville MO
+Firehouse 64	o	1	Perris CA
+Firehouse 92	d	1	Plant City FL
+Firehouse Alley	e	1	Morgantown KY
+Firehouse American Eatery and Lounge	d	1	San Diego CA
+Firehouse and Captain Hooks	d	1	Chicago IL
+Firehouse Animal Health Center - 183	o	1	Austin TX
+Firehouse Animal Health Center Belterra	o	1	Austin TX
+Firehouse Animal Health Center - Cedar Park	o	1	Cedar Park TX
+Firehouse Animal Health Center Round Rock	o	1	Round Rock TX
+Firehouse Antiques and Collectibles Station	o	1	Decatur AL
+Firehouse Antiques Center	o	1	Galena MD
+Firehouse Antiques & Collectibles	o	1	Huntsville AL
+Firehouse Antiques & Oddities	o	1	New Harmony IN
+Firehouse Apparatus Inc	o	1	Locke NY
+Fire House Aquatics	o	1	Gilman IA
+Firehouse Archery	o	1	Corvallis MT
+Fire House Auto	o	1	Selinsgrove PA
+Firehouse Auto Care & Tire	o	1	Mooresville NC
+Firehouse Auto LLC	o	1	Canal Winchester OH
+Firehouse Automotive	o	1	Cannelton IN
+Firehouse Automotive Performance	o	1	Fayette Twp PA
+Firehouse Auto Repair	o	1	Cary NC
+Firehouse Auto Sales & Trade	o	1	Norfolk VA
+Firehouse Auto Spa	o	1	Jacksonville FL
+Firehouse Auto Spa & Detail Supply, Arlington	o	1	Jacksonville FL
+Firehouse Autoworks	o	1	San Angelo TX
+Firehouse Axes	d	1	Vancouver WA
+Firehouse Bagel (Branchville)	d	1	Branchville NJ
+Firehouse Bagels	d	1	Holtsville NY
+Firehouse Bagels Co	d	1	Franklin NJ
+Firehouse Bakery and Cafe	d	1	Butte NE
+Firehouse Bakery and Deli	d	1	Hayward WI
+Firehouse Bakery and Grill	d	1	Chicago IL
+Firehouse bar and grill food truck	d	1	Okanogan WA
+Fire House Bar And Lounge	d	1	Charlotte NC
+Firehouse Bar And Restaurant	g	1	Saint Louis MO
+Firehouse Barbecue	d	1	Augusta GA
+The Firehouse Barber Shop	o	1	Bedford IN
+Firehouse Bar-B-Que	d	1	Philadelphia MS
+Firehouse Bar & Grill St. Louis	d	1	St. Louis MO
+Firehouse B & Bistro	h	1	Floresville TX
+Firehouse BBQ & Catering Co	d	1	Virginia City NV
+Firehouse BBQ LLC	d	1	Princeton MN
+Firehouse BBQ & Smoking Co	d	1	Miami FL
+Firehouse BBQ & Smoking Company	d	1	Hollywood FL
+Firehouse BBQ-Soldotna	d	1	Soldotna AK
+Firehouse BBQ & Wings	d	1	Memphis TN
+Firehouse Beer Wine & Liquor	o	1	Plainview MN
+Firehouse Bicycles	o	1	Philadelphia PA
+Firehouse Biscuits And Burgers	d	1	Warrenton NC
+Firehouse Blazing Pizza	d	1	Jersey City NJ
+Firehouse Books & Movies	o	1	Ames IA
+The Firehouse Boutique	o	1	Folsom CA
+Firehouse Branding, L.L.C	o	1	Pella IA
+Firehouse Brew and Grill	d	1	Martinez CA
+Firehouse Brewery & Restaurant	d	1	Rapid City SD
+Firehouse Brewing Company	d	1	Indiana PA
+Firehouse Broiler	d	1	Fallbrook CA
+Firehouse Brothers Auto Sales	o	1	Myrtle Beach SC
+Fire House Burgers	d	1	Metairie LA
+Fire House Burgers & Barbeque	d	1	Buckholts TX
+Firehouse Cafe & Pizzeria	d	1	Trinity TX
+Firehouse Campground & Cabins	h	1	Hill City SD
+The Fire House Cannabis Co	o	1	Las Cruces NM
+Firehouse Car & Pet Wash	o	1	Paris KY
+Firehouse Catering	h	1	Providence RI
+The Firehouse Catering & More Inc	o	1	Hudson MA
+Firehouse Cheer Athletics	o	1	Brunswick GA
+Firehouse Chefs	d	1	Bellflower CA
+Firehouse Chefs Food Truck	d	1	Los Angeles CA
+Firehouse Chicago Style 6 LLC	d	1	Plano TX
+Firehouse chicago style champaign	d	1	Champaign IL
+Firehouse Chicago style westmont	d	1	Westmont IL
+Firehouse Chicken	d	1	Granada Hills CA
+Firehouse Cinema	e	1	New York NY
+Fire House Clothing	o	1	Waxahachie TX
+Firehouse Coffee 1881	d	1	Hampton VA
+The Firehouse Coffee Bar & Cafe	d	1	Long Beach CA
+Firehouse Coffee Company & Salon 227	o	1	Paynesville MN
+Firehouse Coffeehouse	h	1	Littleton MA
+Firehouse Coffee Prescott	d	1	Prescott AZ
+Firehouse Coffee Roastery	d	1	Prescott AZ
+Firehouse Coffee & Tea	d	1	Sausalito CA
+Firehouse Comedy Club	e	1	Sturgeon Bay WI
+Firehouse Community Theater	e	1	LaBelle FL
+Firehouse Community Theatre	e	1	LaBelle FL
+Firehouse Cooperative	h	1	Athens OH
+Firehouse Corner Deli & Market	d	1	Albany OR
+FireHouse CrossFit	o	1	Monmouth OR
+Firehouse Customs	o	1	Lisco NE
+Firehouse Cycle	o	1	Pella IA
+Firehouse Cycles	o	1	Yardley PA
+Firehouse Dawgs	d	1	Buckhannon WV
+Fire House Deli And Grill	g	1	Brooklyn NY
+Firehouse Deli & Bagels	d	1	Patchogue NY
+Fire House Deli Greenville Ny	d	1	Port Jervis NY
+Fire House Deli & Grill	d	1	Brooklyn NY
+Fire House Deli & Grill 2	d	1	Brooklyn NY
+Firehouse Deli & Pizzeria	d	1	New Gretna NJ
+Firehouse Depot	d	1	Harvard IL
+Firehouse Discount Liquors	o	1	Nashville TN
+Firehouse Dog Grooming	o	1	Decatur TX
+Firehouse Drive	d	1	Gettysburg SD
+Firehouse Drive Thru	o	1	Wheeling WV
+The Firehouse Eastover's Studio Of Performing Arts	o	1	Eastover NC
+Firehouse Eatery and Pub	d	1	Rahway NJ
+Firehouse E-Cigs & Vapors	o	1	Woodbury NJ
+Firehouse E-Cigs & Vapors LLC	o	1	Cherry Hill NJ
+Firehouse Elite Cheer	o	1	Oregon City OR
+Fire House Energy & Nutrition (Herbalife)	g	1	Chickasha OK
+Firehouse Escape Lodge and RV Station	h	1	Afton OK
+Firehouse Exhaust Specialist	o	1	Sacramento CA
+Firehouse Express Car Wash	o	1	Mexico ME
+Firehouse Farm	g	1	Woolwich ME
+Firehouse Farms	g	1	Willis VA
+Firehouse Fast Llc	g	1	Cardington OH
+Firehouse Feeds	o	1	Briggs TX
+Firehouse Feeds Briggs Llc	o	1	Briggs TX
+Firehouse Feed & Supply	o	1	Eutawville SC
+Firehouse Fire Museum	e	1	Rock Falls IL
+Firehouse Fireplaces & Gas Grills	o	1	Rockwall TX
+Firehouse Fireworks 351	o	1	Abilene TX
+Firehouse Fish Chicken & Grill	d	1	Danville IL
+Firehouse Fish N Fixings	d	1	Gastonia NC
+Firehouse Fitness Club	o	1	Ottawa OH
+Firehouse Fitness LLC	o	1	Rossville IN
+Firehouse Fitness & Nutrition	o	1	Kingman AZ
+Firehouse Fitness Studio	o	1	El Paso TX
+Firehouse Fitness Training	o	1	Elgin SC
+Firehouse Fitness Wylie	o	1	Abilene TX
+Firehouse-five, Llc	d	1	Jacksonville FL
+Firehouse Flavors	g	1	Brookville OH
+Firehouse Flea Market	o	1	Decatur IL
+Firehouse Flooring	o	1	Nixa MO
+Firehouse Floral & Gifts	o	1	Salt Lake City UT
+Firehouse Flowers & Event Design	o	1	Plymouth MA
+Firehouse Foods	d	1	Rolesville NC
+Firehouse Food Truck Series	d	1	Deerfield NY
+Firehouse Frozen Custard	d	1	Orange Park FL
+Firehouse Gaming Lounge Llc	d	1	Crestwood IL
+Firehouse Garage	o	1	Indian Harbour Beach FL
+Firehouse Gas	f	1	Pembroke MA
+FireHouse Gastro Park	d	1	Grand Prairie TX
+Firehouse General Store	o	1	Leadville CO
+Firehouse Grill and Cali Q Sauce	d	1	San Ramon CA
+Firehouse Grill & Bar	d	1	Lubbock TX
+Fire House Grill & Bbq	d	1	Pikeville TN
+Firehouse Grill Burgers and Fries Take-Out	d	1	Port Angeles WA
+Firehouse Grill Food Trucks	d	1	Newtown CT
+Firehouse Grill Uptown Whittier	d	1	Whittier CA
+Firehouse Grocery	g	1	Greensboro NC
+Firehouse Guitars	o	1	Grandville MI
+Firehouse Guns 112	o	1	Eastland TX
+Firehouse Gym Calhoun	o	1	Calhoun GA
+Firehouse Home Services	o	1	Kennett Square PA
+Firehouse hookah lounge	d	1	El Cajon CA
+Firehouse Hostel	h	1	Austin TX
+Firehouse Hotel, Llc	h	1	Los Angeles CA
+Firehouse Hot Yoga	o	1	Kirkland WA
+Firehouse Hot Yoga- Ventura	o	1	Ventura CA
+Firehouse House Chicago Style	d	1	Melrose Park IL
+Firehouse Ice Cream and Coffee Cafe	d	1	Elkhart TX
+Firehouse Ice & Water	d	1	Syracuse KS
+Firehouse II	d	1	Mt Carmel PA
+Firehouse II Bar & Grille	d	1	Mount Carmel PA
+Firehouse iPhone iPod Repair	o	1	Miami FL
+Firehouse Italian Restaurant & Pizzeria	d	1	Madison NJ
+Firehouse Lanes	e	1	Watertown WI
+Firehouse Liquors	o	1	Hannibal NY
+Firehouse Liquor Store	o	1	Newark NJ
+Firehouse Maple Syrup	o	1	Arpin WI
+The Firehouse Marketplace	o	1	Selinsgrove PA
+Firehouse Mexican Bar and Grill	d	1	Red Oak IA
+Fire House Mobile Lube LLC	o	1	Estherville IA
+Firehouse Motors Llc	o	1	Bristol TN
+Firehouse Motorsports LLC	o	1	Hertford NC
+Firehouse Museum San Antonio Tx	e	1	San Antonio TX
+Fire House Nac	e	1	Nacogdoches TX
+Fire House Neon Signs	o	1	Gregory MI
+Firehouse No.1	d	1	San Jose CA
+Firehouse No 13	e	1	Providence RI
+Firehouse No. 37	d	1	San Ramon CA
+Firehouse No. 5 Cafe	d	1	Adair Village OR
+Fire House Number 1 Museum	e	1	Nevada City CA
+Firehouse Nursery	o	1	Cincinnati OH
+Firehouse Nursery & Stone Supply	o	1	Weatherford TX
+Firehouse One	h	1	Traverse City MI
+Firehouse on the Run BBQ	d	1	Colorado Springs CO
+Firehouse Pantry	d	1	Englewood OH
+Firehouse Parts & Autocare	o	1	Pawnee OK
+Firehouse Party Services	o	1	Waco TX
+Firehouse Performance	o	1	Kenosha WI
+Firehouse Pet Resort Kyle	o	1	Kyle TX
+Firehouse Pipes	e	1	Union City IN
+Firehouse Pizza and Grill	d	1	Geneva IL
+Firehouse Pizza and Subs	d	1	Zanesfield OH
+Firehouse Pizza Company	d	1	Sanford FL
+Firehouse Pizza Ft Jesse	d	1	Normal IL
+Firehouse Pizza & Grill	d	1	Shelbyville MI
+firehouse pizza kitchen	d	1	Napa CA
+Firehouse Pizza of Lovelady	d	1	Lovelady TX
+Firehouse Pizza Restaurant	d	1	Red Bluff CA
+FireHouse Pizzas and Wings	d	1	Denver IA
+FireHouse Pizzas and Wings by AllyCatz	d	1	Denver IA
+Firehouse Pizza Shop II	d	1	North Smithfield RI
+Firehouse Pizza Wood Fired	d	1	Casper WY
+Firehouse Pizzeria & Grill	d	1	Minden City MI
+Firehouse Plumbing	o	1	Riverton UT
+Firehouse Pottery	o	1	Springfield MO
+Firehouse Pottery Co	o	1	Mt Airy MD
+Firehouse Pottery Joplin	o	1	Joplin MO
+Firehouse Pressure Washing LLC	o	1	Peachtree City GA
+Firehouse Products	o	1	Cumberland WI
+Firehouse Que & Brew	d	1	Fallbrook CA
+Firehouse Quick Stop LLC	d	1	Wheelersburg OH
+Firehouse Ranch BBQ	d	1	Killeen TX
+Firehouse Reception Hall	e	1	Fort Wayne IN
+Firehouse Repair	o	1	Palmer NE
+Firehouse Restaurant & Bar Inc	d	1	San Ramon CA
+Firehouse Restaurant Group, Inc	d	1	Jacksonville FL
+Firehouse Ribs	d	1	Medina ND
+Firehouse Ribs & More	d	1	San Clemente CA
+Firehouse Roasters	d	1	Modesto CA
+Firehouse Rosedale Station	d	1	Bakersfield CA
+Firehouse RV Campgrounds	h	1	Jefferson PA
+Firehouse Salon	o	1	Gillespie IL
+Firehouse Saloon	d	1	Rochester NY
+Firehouse saloon bar and venue	d	1	Kearny AZ
+Firehouse Saloon & Grill	d	1	Eldora IA
+Firehouse Sandwich Stop	d	1	Frankfort KY
+Firehouse Self-Service Touchless Car Wash	o	1	Pemberton Twp NJ
+firehouse shaved ice	d	1	Gainesville TX
+Firehouse Shaved Ice Prosper Station	d	1	Prosper TX
+Firehouse Shirt Club	o	1	Celina TX
+Firehouse Silk Screen	o	1	Fort Worth TX
+Firehouse Skate 'N Play	e	1	Vinton VA
+Firehouse Small Engine Repair LLC	o	1	Alden NY
+Firehouse Smash Co	d	1	Lewistown PA
+Fire House Smog	o	1	Antioch CA
+The Firehouse Smoker	d	1	New Hartford CT
+FireHouse Smoke Shop	o	1	White Bear Lake MN
+Firehouse Snow Cones 2	d	1	Irving TX
+Firehouse Soulfood and Grillin'	d	1	Ruston LA
+Firehouse Southwest Station	d	1	Bakersfield CA
+The Firehouse Space	e	1	Brooklyn NY
+Firehouse Sports	e	1	Allendale NJ
+Firehouse Sports Bar	d	1	Springfield TN
+Firehouse Sportsplex	e	1	Crockett CA
+Firehouse Sports Pub	d	1	Nampa ID
+Firehouse Station 2	d	1	Somers Point NJ
+Firehouse Steak and Lemonade	d	1	Chicago IL
+Firehouse Steak & Lemonade	d	1	Chicago IL
+The Fire House Stove Shoppe II	o	1	Ipswich MA
+Firehouse Studio	d	1	New York NY
+Firehouse Subs 16 and Van Dyke	d	1	Sterling Heights MI
+Firehouse Subs 29Th Street Mall	d	1	Boulder CO
+Firehouse Subs 72 Crossing	d	1	Omaha NE
+Firehouse Subs Abercorn	d	1	Savannah GA
+Firehouse Subs Acworth	d	1	Acworth GA
+Firehouse Subs Albertville	d	1	Albertville AL
+Firehouse Subs Alpine	d	1	Comstock Park MI
+Firehouse Subs Beaumont Marketplace	d	1	Beaumont CA
+Firehouse Subs Belgate	d	1	Charlotte NC
+Firehouse Subs Beloit - Milwaukee Rd	d	1	Beloit WI
+Firehouse Subs Big A Road	d	1	Toccoa GA
+Firehouse Subs Bloomingdale Square	d	1	Bloomingdale IL
+Firehouse Subs Bradley	d	1	Bourbonnais IL
+Firehouse Subs Brown Deer Marketplace	d	1	Brown Deer WI
+Firehouse Subs Brunswick	d	1	Brunswick GA
+Firehouse Subs Buchanan Crossing	d	1	Clovis CA
+Firehouse Subs Buffalo Creek Plaza	d	1	Clinton TN
+Firehouse Subs Cairo Crossing	d	1	Cairo GA
+Firehouse Subs Camarillo Village Square	d	1	Camarillo CA
+Firehouse Subs Camden	d	1	Camden SC
+Firehouse Subs Camillus	d	1	Camillus NY
+Firehouse Subs Carson Hwy 50	d	1	Carson City NV
+Firehouse Subs Casselberry	d	1	Casselberry FL
+Firehouse Subs Castleton	d	1	Indianapolis IN
+Firehouse Subs Cedar Grove	d	1	North Charleston SC
+Firehouse Subs Cedar Hill	d	1	Cedar Hill TX
+Firehouse Subs Cenla	d	1	Pineville LA
+Firehouse Subs Centennial Plaza	d	1	Addison IL
+Firehouse Subs Central Avenue	d	1	Dover NH
+Firehouse Subs College Street Beaumont	d	1	Beaumont TX
+Firehouse Subs Collierville	d	1	Collierville TN
+Firehouse Subs Columbus Park	d	1	Columbus GA
+Firehouse Subs Conway	d	1	Conway AR
+Firehouse Subs Cottonwood	d	1	Albuquerque NM
+Firehouse Subs - Covington, LA	d	1	Covington LA
+Firehouse Subs Crossways Center	d	1	Chesapeake VA
+Firehouse Subs Delivery Restaurant (DFL)	d	1	Los Angeles CA
+Firehouse Subs East Gate Square at Moorestown Mall	d	1	Moorestown NJ
+Firehouse Subs Eau Claire	d	1	Eau Claire WI
+Firehouse Subs Elm Springs Road	d	1	Springdale AR
+Firehouse Subs Evangeline Carencro	d	1	Carencro LA
+Firehouse Subs Evans	d	1	Evans GA
+Firehouse Subs - Falcon, CO	d	1	Peyton CO
+Firehouse Subs FIT Melbourne	d	1	Melbourne FL
+Firehouse Subs Fredonia	d	1	Fredonia NY
+Firehouse Subs Frenchtown Mall	d	1	Monroe MI
+Firehouse Subs Ft. Smith	d	1	Fort Smith AR
+Firehouse Subs Fultondale	d	1	Fultondale AL
+Firehouse Subs Gainesville UF	d	1	Gainesville FL
+Firehouse Subs Gateway Mall	d	1	Springfield OR
+Firehouse Subs Greenwood	d	1	Greenwood SC
+Firehouse Subs Haines City	d	1	Haines City FL
+Firehouse Subs High Point Crossing	d	1	Dallas TX
+Firehouse Subs Highway 92	d	1	Dandridge TN
+Firehouse Subs Hoffner	d	1	Orlando FL
+Firehouse Subs Holland	d	1	Holland MI
+Firehouse Subs Hoover Village	d	1	Hoover AL
+Firehouse Subs Hudson Plaza	d	1	Fayetteville GA
+Firehouse Subs I-30 & Wesley	d	1	Greenville TX
+Firehouse Subs Indigo Village	d	1	Durham NC
+Firehouse Subs Inman Station	d	1	Inman SC
+Firehouse Subs Irmo	d	1	Irmo SC
+Firehouse Subs - Joliet	d	1	Shorewood IL
+Firehouse Subs Julington Creek	d	1	St Johns FL
+Firehouse Subs Kimball Crossing	d	1	Southlake TX
+Firehouse Subs Lake in the Hills	d	1	Lake in the Hills IL
+Firehouse Subs Lake Jackson Commons	d	1	Lake Jackson TX
+Firehouse Subs Largo Mall	d	1	Largo FL
+Firehouse Subs Ledge Rock	d	1	Berthoud CO
+Firehouse Subs Lewisville	d	1	Lewisville TX
+Firehouse Subs Lilburn	d	1	Lilburn GA
+Firehouse Subs Lincoln Plaza	d	1	Santa Monica CA
+Firehouse Subs Llc	d	1	Jacksonville FL
+Firehouse Subs Long Shoals	d	1	Arden NC
+Firehouse Subs Low Country Village	d	1	Bluffton SC
+Firehouse Subs Lynn Haven	d	1	Lynn Haven FL
+Firehouse Subs Madison	d	1	Madison AL
+Firehouse Subs Madison Forum	d	1	Madison MS
+Firehouse Subs Marketplace at the Mill	d	1	Myrtle Beach SC
+Firehouse Subs Market Street	d	1	Gilbert AZ
+Firehouse Subs Mccalla	d	1	Bessemer AL
+Firehouse Subs Meadowbrook Commons	d	1	Springfield IL
+Firehouse Subs Menifee Lakes	d	1	Menifee CA
+Firehouse Subs Meridiana Marketplace	d	1	Manvel TX
+Firehouse Subs Merritt Island	d	1	Merritt Island FL
+Firehouse Subs Meyerland	d	1	Houston TX
+Firehouse Subs Midtown	d	1	Detroit MI
+Firehouse Subs Mill Towne Center	d	1	Tempe AZ
+Firehouse Subs Milton Wilson	d	1	Arlington TN
+Firehouse Subs Montana State University	d	1	Bozeman MT
+Firehouse Subs Montgomery Plaza	d	1	Albuquerque NM
+Firehouse Subs Morganton	d	1	Morganton NC
+Firehouse Subs Mount Vernon	d	1	Mount Vernon WA
+Firehouse Subs N. Augusta	d	1	North Augusta SC
+Firehouse Subs Newark Liberty Airport	d	1	Newark NJ
+Firehouse Subs Nexcom	d	1	Norfolk VA
+Firehouse Subs North Central Expressway	d	1	Plano TX
+Firehouse Subs Northgate Center	d	1	Spokane WA
+Firehouse Subs North Heights Plaza	d	1	Huber Heights OH
+Firehouse Subs North Miami	d	1	North Miami FL
+Firehouse Subs Northwoods Crossing	d	1	Baxter MN
+Firehouse Subs Nut Tree Plaza	d	1	Vacaville CA
+Firehouse Subs Oak Lawn	d	1	Oak Lawn IL
+Firehouse Subs Oak Ridge	d	1	Oak Ridge TN
+Firehouse Subs Oakwood	d	1	Oakwood GA
+Firehouse Subs Of Bossier, Llc	d	1	Bossier City LA
+Firehouse Subs Okatie Village	d	1	Okatie SC
+Firehouse Subs One Loudoun	d	1	Ashburn VA
+Firehouse Subs Orlando International Airport	d	1	Orlando FL
+Firehouse Subs Owasso	d	1	Owasso OK
+Firehouse Subs Park Place on France	d	1	Bloomington MN
+Firehouse Subs Paul Huff	d	1	Cleveland TN
+Firehouse Subs Peach Street	d	1	Erie PA
+Firehouse Subs Phenix City	d	1	Phenix City AL
+Firehouse Subs Pigeon Forge	d	1	Pigeon Forge TN
+Firehouse Subs Pin Oak	d	1	Katy TX
+Firehouse Subs Plant City	d	1	Plant City FL
+Firehouse Subs Pleasant Grove	d	1	Roseville CA
+Firehouse Subs Pooler	d	1	Pooler GA
+Firehouse Subs Port Arthur	d	1	Port Arthur TX
+Firehouse Subs Powdersville	d	1	Piedmont SC
+Firehouse Subs Priest & Elliot	d	1	Tempe AZ
+Firehouse Subs Quail Creek Crossing	d	1	Wichita Falls TX
+Firehouse Subs Red Bug Lake Road	d	1	Neptune Beach FL
+Firehouse Subs River Oaks	d	1	Bossier City LA
+Firehouse Subs Roper Hospital	d	1	Charleston SC
+Firehouse Subs Roseville Har Mar Mall	d	1	Roseville MN
+Firehouse Subs Sandy Plains	d	1	Marietta GA
+Firehouse Subs Shoppes at West Berlin	d	1	West Berlin NJ
+Firehouse Subs Simpsonville	d	1	Simpsonville SC
+Firehouse Subs South Beach	d	1	Miami Beach FL
+Firehouse Subs South C Street	d	1	Anchorage AK
+Firehouse Subs South Randall Rd-South Elgin Illinois	d	1	South Elgin IL
+Firehouse Subs South Sawgrass Mills	d	1	Sunrise FL
+Firehouse Subs Southtowne Square	d	1	Grand Forks ND
+Firehouse Subs Springfield Plaza	d	1	Springfield VA
+Firehouse Subs Staples Mill	d	1	Richmond VA
+Firehouse Subs Sterling Commons	d	1	Peoria IL
+Firehouse Subs Stonewall Square	d	1	Mechanicsville VA
+Firehouse Subs Sugar Hill Rd	d	1	Marion NC
+Firehouse Subs SunMarket Jantz	d	1	Burbank WA
+Firehouse Subs Tarpon Springs	d	1	Tarpon Springs FL
+Firehouse Subs Temple Crossroads	d	1	Temple TX
+Firehouse Subs Terra Bella	d	1	Lutz FL
+Firehouse Subs The Brickyard	d	1	Riverside CA
+Firehouse Subs The Heights	d	1	Houston TX
+Firehouse Subs The Villages	d	1	Lady Lake FL
+Firehouse Subs Tollgate Marketplace	d	1	Bel Air MD
+Firehouse Subs Treasure Coast Square	d	1	Jensen Beach FL
+Firehouse Subs Triangle Crossing	d	1	Liberty MO
+Firehouse Subs Tunnel Rd	d	1	Asheville NC
+Firehouse Subs Twin Creeks	d	1	Kansas City MO
+Firehouse Subs Twin Oaks Plaza	d	1	Seminole FL
+Firehouse Subs University CF	d	1	Cedar Falls IA
+Firehouse Subs University of Idaho	d	1	Moscow ID
+Firehouse Subs Valparaiso Walk	d	1	Valparaiso IN
+Firehouse Subs Van De Water	d	1	Loveland CO
+Firehouse Subs Victory	d	1	Savannah GA
+Firehouse Subs Villa Park North	d	1	Villa Park IL
+Firehouse Subs Wayne Hills	d	1	Wayne NJ
+Firehouse Subs Westdale Mall	d	1	Cedar Rapids IA
+Firehouse Subs ​Willow Lawn	d	1	Richmond VA
+Firehouse Subs Wolfin Square	d	1	Amarillo TX
+Firehouse Subs Wolftever Crossing	d	1	Ooltewah TN
+Firehouse Subs Woodmore Town Center Drive	d	1	Lanham MD
+The Firehouse Suite at 5th & Castle	h	1	Wilmington NC
+Firehouse Sushi Bar	d	1	Longview TX
+Firehouse Swing Dance	o	1	San Diego CA
+Firehouse Tacos	d	1	Houston TX
+Firehouse Take & Bake Pizza	d	1	Visalia CA
+Firehouse Tap	d	1	Walkerton IN
+Firehouse Tap & Grille	d	1	Meadville PA
+FireHouse TapRoom	d	1	Archdale NC
+Firehouse Taverna	d	1	Reseda CA
+Firehouse Tavern and Smokehouse	d	1	Blackstone MA
+Firehouse Tavern & Grill	d	1	Thornton CO
+Firehouse Tempe Llc	d	1	Tempe AZ
+Firehouse Theater	e	1	Newport RI
+The Firehouse Theatre	e	1	Farmers Branch TX
+Firehouse Towing And Recovery Llc Summerville	o	1	Summerville SC
+Firehouse Towing & Recovery	o	1	Moncks Corner SC
+Firehouse Towing & Recovery, Inc	o	1	Pisgah Forest NC
+Firehouse Treasures Thrift Shop	o	1	Washington VA
+Firehouse Treats	d	1	Lancaster CA
+Firehouse Tumbling	o	1	Topsham ME
+Firehouse Tumbling & Cheer	o	1	Topsham ME
+Firehouse Vapes	o	1	Fayetteville GA
+Firehouse Vapes Llc	o	1	Fayetteville GA
+Firehouse Vapors	o	1	Kemah TX
+Firehouse Veterinary Clinic	o	1	Plymouth MA
+Fire House Vine & Hops	d	1	Bonners Ferry ID
+Firehouse Wags-n-Whiskers	o	1	Porter TX
+Firehouse Window Tint	o	1	Jacksonville FL
+Firehouse Window Tinting	o	1	Jacksonville FL
+Firehouse Window Treatments	o	1	Royse City TX
+Firehouse Wine Bar	d	1	Mobile AL
+Firehouse Wine Cellars	d	1	Rapid City SD
+Firehouse Winery	d	1	Shamokin PA
+Firehouse Wings	d	1	San Antonio TX
+Firehouse Wok	d	1	Delta PA
+Firehouse Woodworks	o	1	Fairport NY
+FireHouse Xpress Car Wash at North College	o	1	Fort Collins CO
+Firehouse Yoga	o	1	Lakewood OH
+Fireh Use Discount Thrift Store	o	1	Plummer ID
+Fire Hut	d	1	San Antonio TX
+Fire Hut Grill	d	1	Helotes TX
+Firehook Bakery and Coffee House	d	1	
+Firehook Bakery & Coffee House	d	1	

@@ -1,0 +1,459 @@
+Cafe Blue	d	20	Savanna IL;Boulder CO;Key West FL
+Cafe Bella	d	17	El Cajon CA;Saltsburg PA;Columbus OH
+Cafe Bistro	d	12	Lynnwood WA;Tacoma WA;Peabody MA
+Cafe Brazil	d	10	Dallas TX;McKinney TX;Fort Worth TX
+Cafe Beignet	d	9	New Orleans LA;Seattle WA;Bakersfield CA
+Cafe Bravo	d	8	Oakdale CA;New York NY;Glendale CA
+Cafe Berlin	d	7	Columbia MO;Huntsville AL;Washington DC
+Cafe Belo	d	6	Somerville MA;Framingham MA;Allston MA
+Cafe Bliss	d	6	Fountain Hills AZ;Washington DC;Waxhaw NC
+Cafe Bonjour	d	6	Milwaukie OR;South Miami FL;Garden Grove CA
+Cafe Brasil	d	6	St Louis MO;Culver City CA;Santa Cruz CA
+Cafe Bahar	d	5	Glendale CA;Irving TX;Plano TX
+Cafe Bistro at Nordstrom	d	5	Cincinnati OH;Durham NC;Irvine CA
+Cafe Bleu	d	5	Delray Beach FL;Dorchester MA;South Miami FL
+Cafe Botanica	d	5	Tucson AZ;New York NY;Omaha NE
+Cafe By The Bay	d	5	Richmond CA;Wayzata MN;Burlingame CA
+Cafe Bombay	d	4	Norcross GA;Atlanta GA;Bristol PA
+Cafe B	d	3	New York NY;Burlington WI;Metairie LA
+Cafe Baci	d	3	New York NY;Sarasota FL;Westbury NY
+Cafe Bakery	d	3	New York NY;La Habra CA;Palm Coast FL
+Cafe & Bar	d	3	South Haven MI;New York NY;Denver CO
+Cafe Barista	d	3	Town of East Windsor CT;Suffield CT;Orlando FL
+Cafe Bellini	d	3	San Francisco CA;Petaluma CA;Sparks NV
+Cafe Bien	d	3	Westminster CA;Albuquerque NM;San Diego CA
+Cafe Bizou	d	3	Pasadena CA;Agoura Hills CA;Sherman Oaks CA
+Cafe Bloom	d	3	New York NY;Benton IL;Villa Rica GA
+Cafe Blu	d	3	Naples FL;Falls Church VA;Winter Haven FL
+Cafe Boba	d	3	Hilo HI;Kentwood MI;San Jose CA
+Cafe Boheme	d	3	Los Angeles CA;Jackson WY;Hattiesburg MS
+Cafe Bom Dia	d	3	Miami FL;Woodstock GA;Coral Gables FL
+Cafe Bon Appetit	d	3	Colorado Springs CO;Lehi UT;Cleveland OH
+Cafe Bora	d	3	Buena Park CA;Los Angeles CA;Milton GA
+Cafe Breve	d	3	St Louis MO;Clayton MO;Fort Walton Beach FL
+Cafe Brio	d	3	Hillsborough NJ;Arcata CA;Los Angeles CA
+Cafe Buenos Aires	d	3	Santa Barbara CA;Huntington NY;Spokane WA
+Cafe Buon Giorno	d	3	San Francisco CA;Cape May NJ;Winnetka IL
+Cafe by Country Kitchen	d	3	Marion IA;Dodgeville WI;Ottumwa IA
+Cafe Ba Ba Reeba	d	2	Las Vegas NV;Chicago IL
+Cafe Bachi's	d	2	Center Valley PA;Emmaus PA
+Cafe Bagel	d	2	Elkridge MD;Venice FL
+Café Baires	d	2	Hackensack NJ;East Rutherford NJ
+Cafe Baklava	d	2	Fort Hood TX;Killeen TX
+Cafe Bambini	d	2	North Miami Beach FL;Miami FL
+Cafe Bambino's	d	2	Pasadena CA;Van Nuys CA
+Café Barcelona	d	2	Naples FL;Philadelphia PA
+Cafe Basil	d	2	New York NY;Houston TX
+Cafe BellaVita	d	2	Merchantville NJ;New York NY
+Cafe Bello	d	2	Bayonne NJ;Chamblee GA
+Cafe Bench	d	2	St James NY;New York NY
+Café Bergson	d	2	Evanston IL;St Louis MO
+Cafe Bernard	d	2	Chicago IL;Basalt CO
+Cafe Bernardo	d	2	Sacramento CA;Davis CA
+Cafe Betty	d	2	Atlanta GA;Lutz FL
+Cafe Birdie	d	2	Edwardsville IL;Los Angeles CA
+Cafe Blackbird	d	2	Denison TX;Quanah TX
+Café Blanc	d	2	Haviland KS;Parma Heights OH
+Cafe Blessing	d	2	Mineola NY;Schaumburg IL
+Cafe Blossom	d	2	New York NY;Barnegat NJ
+Cafe Blvd	h	1	Columbus OH
+Cafe Blvd	d	1	Los Angeles CA
+Café BODEGA	d	2	Marquette MI;Sandpoint ID
+Cafe Bohemia	e	1	New York NY
+Cafe Bohemia	d	1	Plano TX
+Cafe Bolero	d	2	Chicago IL;Miami FL
+Cafe Bollywood	d	2	Bellevue WA;North Brunswick NJ
+Cafe bolo	d	2	Santa Rosa Beach FL;Boca Raton FL
+Cafe Bonaparte	d	2	Hermosa Beach CA;Washington DC
+Cafe Bon Homme	d	2	Plymouth MI;Chicago IL
+Cafe Boulevard	d	2	Arlington TX;Columbus OH
+Café Boulud	d	2	Sarasota FL;Palm Beach FL
+Cafe Bourbon St	d	2	Atlanta GA;Marietta GA
+Café Brioche Dorée	d	2	Miami FL;Tampa FL
+Cafe Broadway	d	2	Boston MA;Walnut Creek CA
+Café Brûlée	d	2	Englewood FL;Swartz Creek MI
+Cafe Budapest	d	2	Fitzgerald GA;Boston MA
+Cafe Bueno	d	2	Frederick MD;Brooklyn NY
+Cafe Bunn Mi	d	2	San Francisco CA;South San Francisco CA
+Cafe Burrito	d	2	Belmont MA;Bremerton WA
+Cafe Bustelo	d	2	Orlando FL;Doral FL
+Cafe Busy Bean	d	2	New Britain CT;Berlin CT
+Cafe by the Girls	d	2	New York NY;Brooklyn NY
+Cafe By The River	d	2	Chicago IL;White Castle LA
+Cafe B-29	d	1	Ozark MO
+Cafe Baba Creperie & Patisserie	d	1	Huntsville AL
+Cafe Baba Mediterranean Gourmet	d	1	San Diego CA
+Cafe Babbo	d	1	Miami FL
+Cafe Babbo Llc	d	1	Plantation FL
+Café Babette	d	1	Indianapolis IN
+cafe babu	d	1	Nashville TN
+Cafe Babylon	d	1	San Jose CA
+Café Bacaro Bar	d	1	Cambridge MA
+Cafe Bachis Too	d	1	Allentown PA
+Cafe Bacio	d	1	San Mateo CA
+Cafe Bagel Barn	d	1	Nanuet NY
+Cafe Bagel Croissants	d	1	Santa Rosa CA
+Cafe Bagelicious	d	1	Aurora CO
+Cafe Bagelry	d	1	San Dimas CA
+Cafe Bagel Street	d	1	Brighton MI
+Cafe Bagutta	d	1	New York NY
+Cafe Bahar Biryani and Grill	d	1	Suwanee GA
+Cafe Bahia &amp Bakery Corp	d	1	Tampa FL
+Cafe Bahia & Bakery Corp	d	1	Tampa FL
+Cafe Bahnhof German Restaurant & Biergarten	d	1	Waynoka OK
+Cafe Bait	d	1	Cooper City FL
+Cafe & Bake	d	1	Memphis TN
+Cafe & Bakery 2000	d	1	Deerfield Beach FL
+Cafe & Bakery Group Llc	d	1	Salt Lake City UT
+Cafe & Bakery: League City	d	1	League City TX
+Cafe & Bakery Mucho Mexico	d	1	Houston TX
+Cafe Bakery & Restaurant	d	1	San Francisco CA
+Cafe Baklava Medeterrainian Grill	d	1	Mountain View CA
+Cafe Bala	d	1	Bala Cynwyd PA
+Cafe Baladi	d	1	East Whiteland Twp PA
+Cafe Balagan	d	1	Northampton MA
+Cafe Balboa Inc	d	1	Newport Beach CA
+Cafe Balcony	d	1	Los Angeles CA
+Cafe Balearica	d	1	Brooklyn NY
+Cafe Bali	d	1	Bloomington IN
+Cafe Balkan	d	1	Phoenix AZ
+Cafe Balkan Bar & Lounge	d	1	Houston TX
+Cafe Ballou	d	1	Chicago IL
+Cafe Baltazar	d	1	Astoria NY
+Cafe Balzac	d	1	Los Angeles CA
+Cafe Balzac Des Arts	d	1	Los Angeles CA
+Cafebamba	d	1	Miami FL
+Cafe Bambino	d	1	Seattle WA
+Cafe Bamboo	d	1	New Orleans LA
+Cafe Banana	d	1	Lakewood WA
+Cafe Bananas	d	1	Norcross GA
+Cafe Banc	d	1	Saratoga CA
+Cafe Bandal	d	1	Los Angeles CA
+Cafe Bangkok	d	1	Novato CA
+Cafe Bangla Fried Chicken Grill	d	1	Bronx NY
+Cafe Banh	d	1	Quantico VA
+Cafe Banh Mee	d	1	Thornton CO
+Cafe Banquette	d	1	New Orleans LA
+Cafe Bara	d	1	Columbia SC
+Cafe Barada	d	1	Cambridge MA
+Cafe Baratta's	d	1	Des Moines IA
+Cafe Barb	d	1	Gibbon MN
+Cafe & Barbeque	d	1	Campton KY
+Café Barbera	d	1	San Diego CA
+Cafe Barbosso	d	1	Sarasota FL
+Cafe Barcel	d	1	Nyack NY
+Cafe & Bar, Coffee by La Colombe	d	1	Tannersville PA
+Cafe Bargoos	d	1	Oklahoma City OK
+Cafe Bar & Grill	d	1	Houston TX
+Cafe Bari	d	1	New York NY
+Cafe Bariloche Restaurants	d	1	Ventura CA
+Cafe Bari Soho	d	1	New York NY
+Cafe Barista, Inc	d	1	Boynton Beach FL
+Café Barista - Kissimmee	d	1	Kissimmee FL
+Café Barista - NeoCity Way	d	1	Kissimmee FL
+Cafe Baristo	d	1	Rogers AR
+Café Bar J.F	d	1	Brooklyn NY
+Cafe Barjot	d	1	Seattle WA
+Cafe Bark	d	1	New York NY
+Café bar la terraza turon	d	1	Turon KS
+Cafe Barley	d	1	San Francisco CA
+Cafe Bar Mahala	d	1	Kentwood MI
+Cafe Barnabas	d	1	Topeka KS
+Cafe Baron	d	1	Hoboken NJ
+Cafe Barra & Le French Rooster	d	1	Burbank CA
+Cafe Barrister	d	1	Bradenton FL
+Cafe Barron's	d	1	Longview TX
+Cafe Bars	d	1	Metairie LA
+CafÉ Bar Tibet	d	1	Almeria NE
+Cafe Bartique	d	1	Atlanta GA
+Cafe Basia	d	1	Houston TX
+Cafe Basilico	d	1	Hillsborough NJ
+Café Basque	d	1	Los Angeles CA
+Cafe Bassam	d	1	San Diego CA
+Café Bastille Downtown Miami	d	1	Miami FL
+Café Bastille Fort Lauderdale	d	1	Fort Lauderdale FL
+Café Bastille Miami Beach	d	1	Miami Beach FL
+Café Bastille Sf	d	1	San Francisco CA
+Café Bastille Weston	d	1	Weston FL
+Cafe Batata	d	1	Jersey City NJ
+Cafe Batchi	d	1	Miami FL
+Café Bauli	d	1	New York NY
+Cafe Bautista	d	1	Bethpage NY
+Café Bavaria	d	1	Wauwatosa WI
+Cafe Bayon	d	1	Lynn MA
+Cafe Bazaar	d	1	Brooklyn NY
+Cafe B&B	d	1	Glenolden PA
+Café Bea	d	1	Miami FL
+Cafe & Beach Bar	d	1	Treasure Island FL
+Cafe Beach Club	d	1	Ocean City NJ
+Cafe Beach Restaurant	d	1	Monterey CA
+Cafe Bean	d	1	San Francisco CA
+Cafe Bean LLC	d	1	Eads CO
+Cafe Bean Street	d	1	Lake Oswego OR
+Cafe Bea Pinecrest	d	1	Miami FL
+Cafe Beatrice	d	1	Cambridge MA
+Cafe Beaudelaire	d	1	Ames IA
+Cafe Beaujolais	d	1	Mendocino CA
+Cafe Beauregard	d	1	New Britain CT
+Cafe Beau Soleil	d	1	Newport Beach CA
+Cafe Beautiful	d	1	Lawrence KS
+Cafe BeaUty	o	1	East St Louis IL
+Cafe Beauville	d	1	Marblehead MA
+Cafe Beber	d	1	Los Angeles CA
+Cafe Bebida	d	1	Goodyear AZ
+Cafe Bee	d	1	Seattle WA
+Cafe Beethoven	d	1	Chatham NJ
+cafe_bee_u	d	1	Houston TX
+Cafe Beignet, Royal Street	d	1	New Orleans LA
+Cafe Beignets	d	1	Cedar Rapids IA
+Cafe Beignets of Alabama GS	d	1	Gulf Shores AL
+Cafe Beirut	d	1	Jamaica Plain MA
+Cafe Beit	d	1	Brooklyn NY
+Cafe Belen	d	1	Los Angeles CA
+Cafe Bella - Century Square	d	1	Seattle WA
+Cafe Bella Coffee	d	1	Rio Rancho NM
+Cafe Bella Coffee Drive Thru	d	1	Albuquerque NM
+Cafe Bella Espresso Tea Bar & Bistro	d	1	Oklahoma City OK
+Cafe Bellagio	d	1	Belmont CA
+cafe BellaLuca	d	1	Truth Or Consequences NM
+The Cafe Bella Luna	d	1	Brewerton NY
+Cafe Bella Mia	d	1	Utica NY
+Cafe Bella Rhue	d	1	Grove Hill AL
+Cafe Bella Roma	d	1	Los Angeles CA
+Cafe Bella Rose	d	1	New Cumberland PA
+Cafe Bella Sera	d	1	Parkland FL
+Cafe Bellatrix	d	1	San Francisco CA
+Cafe Belle	d	1	New York NY
+Cafe Belle Epoque	d	1	St Joseph MO
+Café Belle Madeleine	d	1	Las Vegas NV
+Café Belle Rue & Market	d	1	Neenah WI
+Café Belli	d	1	Hapeville GA
+Cafe Bellino	h	1	Boca Raton FL
+Cafe Bellissimo Restaurant	d	1	Woodland Hills CA
+Cafe Belo Restaurant	d	1	Everett MA
+Cafe Belvedere	d	1	Dallas TX
+Cafe Belwah	h	1	Beloit WI
+Cafe Benally	d	1	San Francisco CA
+Cafe Bene	d	1	Tampa FL
+Cafe Benedicte	d	1	Houston TX
+Café Benelux	d	1	Milwaukee WI
+Cafe Bengodi	g	1	Seattle WA
+Cafe Bento	d	1	Quil Ceda Village WA
+Cafe Beograd	d	1	Chicago IL
+Café Berge De Rivière	d	1	Brogue PA
+Cafe Berlina	d	1	Santa Monica CA
+Cafe Berlin International	d	1	Columbia MO
+Cafe Berlottes	d	1	Waltham MA
+Cafe Bernardo at Pavilions	d	1	Sacramento CA
+Café Bernardo Midtown	d	1	Sacramento CA
+Cafe Bernie	d	1	Miami Beach FL
+Cafe Besalu	d	1	Seattle WA
+Cafe Bet	d	1	Westminster CA
+Cafe Beta Google	d	1	Mountain View CA
+Cafe Bethak	d	1	Lombard IL
+Cafe Bethel	d	1	Freeport NY
+Cafe Between	d	1	Nashville TN
+Cafe Bewilderment	d	1	Buffalo NY
+Cafe Beyond	d	1	New York NY
+Cafe Bhojana Java	d	1	Tyler TX
+Cafe Biaani'	d	1	Anaheim CA
+Cafe Biarritz	d	1	Dallas TX
+Café Biba	d	1	Brooklyn NY
+Café Bibliotech	d	1	Athens OH
+Cafe Bich Nga	d	1	Pinellas Park FL
+Cafe Bienville	d	1	Niceville FL
+Cafe Big Mug	d	1	Santa Clara CA
+Cafe Bijoux	d	1	Hayward CA
+Cafe Billar 1	d	1	New York NY
+Cafe Billiards	d	1	Lincoln IL
+Cafe Bill's	d	1	Jasper AL
+Cafe Biltmore	d	1	Crystal Bay NV
+Cafe Bing	d	1	Cicero NY
+Cafe Binh Minh	d	1	Rosemead CA
+Café Bink	d	1	Carefree AZ
+Café Biola	d	1	La Mirada CA
+Cafe Bionda	d	1	Chicago IL
+Cafe BIQ/Gano Excel	d	1	Inglewood CA
+Cafe Biscotti at Doubletree Anaheim	d	1	Anaheim CA
+Cafe-Bistro of The Boulevard	d	1	Miami FL
+Cafe Bixby And Pizza	d	1	Long Beach CA
+CafeBizZ	h	1	Flagler Beach FL
+Cafe Blackadder	d	1	Warrensburg MO
+Cafe Bladerunner	d	1	San Jose CA
+Cafe Blake	d	1	Woodbridge CT
+Cafe Blameless	d	1	Seattle WA
+Cafe Blang	d	1	Riverside CA
+Cafe Blase	d	1	Provincetown MA
+Cafe BlendIn	d	1	Tarzana CA
+Café Blériot XI	d	1	New York NY
+Cafeblessing Little Neck	d	1	New York NY
+Cafe Blessing - Little Neck, Ny	d	1	New York NY
+Cafe Bleu Bakery	d	1	Buena Park CA
+Cafe' Bleu Culinary Academy at Winter Haven High School	d	1	Winter Haven FL
+Cafe' Bleu LLC	d	1	Newark DE
+Cafe bliss and organic juice bar	d	1	Woodside NY
+Cafe Bliss Catering Llc	d	1	Wellington FL
+Cafe Bloomm	d	1	Roy UT
+Cafe Bluebird	d	1	Fort Collins CO
+Café Blue Door	d	1	Berkeley CA
+Cafe Blue Downtown	d	1	St Louis MO
+Cafe Blue Dream	d	1	Amesbury MA
+Cafe Bluefish	d	1	Ft Lauderdale FL
+Cafe Blue Ginger Inc Rstrnt	g	1	Brooklyn NY
+Cafe Blue In Buford	d	1	Buford GA
+Cafe Blue Kapolei	d	1	Kapolei HI
+Cafe Blue Marlin	d	1	New York NY
+Cafe Blue Moon	d	1	Artesia CA
+Café Blue Moose	d	1	New Hope PA
+Cafe Blue Poolside	h	1	Key West FL
+Cafe Blue Roastery	d	1	Duluth GA
+Cafe Blvd & Bar	d	1	Amarillo TX
+Cafe Blvd Restaurant	d	1	Amarillo TX
+Café BMA by Kathy G	d	1	Birmingham AL
+Cafe Boa	d	1	Scottsdale AZ
+Cafe Bobalina	d	1	St Robert MO
+Cafe Boba Tea	d	1	Shreveport LA
+Cafe Bobby	d	1	Los Angeles CA
+Cafe Boca Ciega	d	1	New York NY
+Cafe Bocado	d	1	Pinetop AZ
+Cafe Bocage	d	1	Newark NJ
+Cafe Boccelli's	d	1	East Meadow NY
+Cafe Bocelli's	d	1	Bradley Beach NJ
+Café Bōku	d	1	Ojai CA
+Cafe Boku Coffee and Crepes	d	1	Spokane WA
+Cafe Bolivar	d	1	Santa Monica CA
+Cafe Bollywood Bothell	d	1	Bothell WA
+Café Bomba	d	1	Asheville NC
+Cafe Bombom & Xo Corndog	d	1	Haltom City TX
+Cafe bombon	d	1	West Covina CA
+Cafe Bon	d	1	New Bedford MA
+Cafe Bon Ami	d	1	New Orleans LA
+Cafe Bon Appetit - University of Portland	h	1	Portland OR
+Cafe BoneJour	o	1	Bay St Louis MS
+Cafe Bonita	d	1	Dodge City KS
+Cafe Bonito	d	1	Peoria AZ
+Cafe Bonne Sante	d	1	Chicago IL
+Cafe Bon Vie	d	1	Lake Charles LA
+Cafe Bon Vivant	d	1	Medford MA
+Cafe Bonxai	d	1	Saint Paul MN
+Cafe Boogaloo	d	1	Hermosa Beach CA
+Cafe Book	d	1	Antioch IL
+The Cafe & Bookstore at Granger Community Church	d	1	Granger IN
+The Café & Bookstore At Sbc	d	1	Scottsdale AZ
+Cafe Boonma Thai Cuisine	d	1	Sewall's Point FL
+Cafe Booqoo	d	1	New York NY
+Cafe Bora Bora	d	1	Rego Park NY
+Cafe Bordeaux	d	1	Fayetteville NC
+Cafe Borgia	d	1	Munster IN
+Cafe Borgia II	d	1	New York NY
+Cafe Borodino	d	1	New York NY
+Cafe Borrone	d	1	Menlo Park CA
+Cafe Bosna	d	1	Hermitage TN
+Cafe Bossa	d	1	Brooklyn NY
+Cafe Bossa Nova	d	1	Little Rock AR
+Cafe Bostwick	d	1	Tacoma WA
+Cafe Botani	d	1	Brooklyn NY
+Cafe Bottega	d	1	Riverside CA
+Cafe Botticelli	d	1	Houston TX
+Cafe Bouchee	d	1	Franklinton LA
+Cafe Boulud New York	d	1	New York NY
+Cafe Bouquet	o	1	Port Charlotte FL
+Cafe Bourbon Street	d	1	Columbus OH
+Café Bourrée	d	1	Ruston LA
+Cafe-Boutique Piano	d	1	Winter Park FL
+The Cafe Bowl	d	1	Prattville AL
+Cafe Brama	d	1	New York NY
+Cafe Brasilero	d	1	Nashua NH
+Cafe Brass Monkey	d	1	Los Angeles CA
+Cafe Brava	d	1	Wilmington NC
+Cafe Bravado Venue & Catering	d	1	Oakville CT
+Cafe Bravo NY	d	1	New York NY
+Cafe Brazil Bakery	d	1	Allston MA
+Cafe Brazil - Bishop Arts	d	1	Dallas TX
+Cafe Brazil By LOLA	d	1	Lenexa KS
+Cafe Brazil - Carrollton	d	1	Carrollton TX
+Cafe Brazil - Deep Ellum	d	1	Dallas TX
+Cafe Brazil, Llc	d	1	McKinney TX
+Cafe Brazil Management Co	d	1	Dallas TX
+Cafe Brazil Ph	d	1	Philadelphia PA
+Cafe Brazil Restaurant	d	1	Pompano Beach FL
+Cafe Brazil Restaurant Fort Myers	d	1	Fort Myers FL
+Cafe Brazil - Richardson	d	1	Richardson TX
+Cafe Brazil - University Park	d	1	University Park TX
+Cafe Brazil USA	d	1	Port Chester NY
+Cafe Breezes	d	1	Philadelphia PA
+Cafe Breizh	d	1	Las Vegas NV
+Cafe Breizh Henderson	d	1	Las Vegas NV
+Cafe Brenda	d	1	Minneapolis MN
+Cafe Brentwood	d	1	Los Angeles CA
+Cafe Bresimo	d	1	Tampa FL
+Cafe Bresler's	d	1	Schaumburg IL
+Cafe Bretton	d	1	Severna Park MD
+Cafe Brew	d	1	Honolulu HI
+Cafe Bricco	d	1	Fairlawn OH
+Cafe Brie	d	1	Pompano Beach FL
+Cafe Brio Bar	e	1	Decatur IL
+Cafe Brioso	d	1	Columbus OH
+Cafe Britt Gourmet Coffee	d	1	Miami FL
+Cafe Brittoli	d	1	Madison WI
+Cafe Brix Restaurant	d	1	Napa CA
+Cafe br Jose Leonel	d	1	Los Angeles CA
+Cafe Broadway & Deli	d	1	Glendale CA
+Cafe Brodard	d	1	Houston TX
+Cafe Brooks By Paradox	d	1	Memphis TN
+Cafe Brothers	d	1	Bonham TX
+Cafe Brown	d	1	Lakewood WA
+Cafe Brown Sugar	d	1	Carrollton TX
+Cafe Bru	d	1	Northfield NJ
+Cafe Brücke	d	1	Milwaukee WI
+Cafe Bruges	d	1	Carlisle PA
+Café Brulé	d	1	Vermillion SD
+Cafe Brûlée & Dessert Bar	d	1	Lagrange GA
+Café Brume	d	1	Brooklyn NY
+Cafe Brunchy	d	1	Missouri City TX
+Cafe Brundavan	d	1	Charlotte NC
+Café Brunelle	d	1	Little Rock AR
+Cafe Brunet	d	1	Diamondhead MS
+Cafe Brusco	d	1	Berkeley CA
+Cafe Brussels	d	1	Houston TX
+Cafe Brysi	d	1	Philadelphia PA
+Cafe Bt	d	1	Walnut CA
+Cafe Bua	d	1	Piscataway NJ
+Cafe Bubamara	d	1	Clifton NJ
+Cafe Bubbalini	d	1	Marco Island FL
+Cafe Bubble Up	d	1	Honolulu HI
+Cafe Bubbly	d	1	Hicksville NY
+Cafe Buenos Aires Berkeley	d	1	Berkeley CA
+Cafe Buenos Aires - Emeryville	d	1	Emeryville CA
+Cafe Buenos Aires On Polk	d	1	San Francisco CA
+Cafe Buenos Aires SF	d	1	San Francisco CA
+Cafe Buffalo Wings	d	1	Atlanta GA
+Cafe Bulba	d	1	Anaheim CA
+Cafe Buna	d	1	Marina del Rey CA
+Café Bun Appétit	d	1	Palo Alto CA
+cafe bungalow	d	1	Azusa CA
+Cafe Buonarroti	d	1	Rocklin CA
+Cafe Buongiornos	d	1	Raleigh NC
+Cafe Buon Gusto	h	1	New York NY
+Cafe Bureau	d	1	Brooklyn NY
+Cafe Burlington	g	1	Burlington WA
+Cafe Burress Restaurant	d	1	Wheeling WV
+Café Butter Chicken	d	1	Sturgis MI
+Cafe BUZZZ	d	1	Wales WI
+Café BVR and Catering & The Lounge at Cafe BVR	d	1	Lauderdale-by-the-Sea FL
+Cafe B'way 46	d	1	New York NY
+The Cafe By Cinnabon And AA	d	1	Novi MI
+Café by CK	d	1	Benton Harbor MI
+Cafe By Design Llc	d	1	Amesbury MA
+Cafe By Encore	d	1	Deland FL
+The Cafe by Mise en Place	d	1	Tampa FL
+Cafe By Murphy’s	d	1	Irving TX
+The Café by Mychal's Bakery & Coffee	d	1	Torrance CA
+Cafe+ by Pagu	d	1	Cambridge MA
+The Cafe By Simply Catered	d	1	Butler PA
+Cafe by the Pier	d	1	Brooklyn NY
+Cafe By The Spa	d	1	Stockton CA
+Cafe By Us	d	1	East Orange NJ
+Cafe by ZIVA	d	1	Miami FL
+Cafe Belay Coffee Roasters	d	1	
+Cafe Bella Joe	d	1	

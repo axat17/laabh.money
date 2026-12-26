@@ -1,0 +1,436 @@
+The Pizzeria	d	36	Las Vegas NV;Ottawa OH;Leipsic OH
+Pizzeria Venti	d	11	Atlanta GA;Midland TX;Dallas TX
+Pizzeria Regina	d	8	Boston MA;Temple Hills MD;Providence RI
+Pizzeria Da Vinci	d	7	Moodus CT;Ellington CT;Killingworth CT
+Pizzeria Limone	d	7	Salt Lake City UT;Cottonwood Heights UT;South Jordan UT
+Pizzeria Locale	d	6	Denver CO;Boulder CO;Greenwood Village CO
+Pizzeria Roma	d	4	West Chester PA;Durham NC;Milford NH
+Pizzeria Vetri	d	4	King of Prussia PA;Philadelphia PA;Austin TX
+Pizzetta	d	4	Livingston NJ;Mystic CT;Koloa HI
+Pizzeria 88	d	3	Mount Pleasant PA;New Stanton PA;Seattle WA
+Pizzeria Bianco	d	3	Phoenix AZ;Los Angeles CA;Tucson AZ
+Pizzeria Delfina	d	3	San Francisco CA;Burlingame CA;Palo Alto CA
+Pizzeria Grande	d	3	Walpole MA;Rockford MI;New York NY
+Pizzeria Italia	d	3	Utica NY;Morgantown WV;Kissimmee FL
+Pizzeria Mozza	d	3	Newport Beach CA;Los Angeles CA;San Diego CA
+Pizzeria Napoli	d	3	Panama City FL;Asheville NC;Los Angeles CA
+Pizzeria New York	d	3	Reynoldsburg OH;Pickerington OH;Winston-Salem NC
+Pizzeria Pezzo	d	3	Woodbury MN;Edina MN;White Bear Lake MN
+Pizzeria Valdiano	d	3	Orlando FL;Winter Park FL;Lakeland FL
+Pizzeria Vesuvio	d	3	North Charleston SC;Delray Beach FL;San Antonio TX
+Pizzette	d	3	Brooklyn NY;Conyngham PA;Ramsey NJ
+Pizzeli's Italian Oven	d	2	North Myrtle Beach SC;Little River SC
+Pizzeria Antica	d	2	Bloomingdale IL;Champaign IL
+Pizzeria At the Point	d	2	Lockport IL;Lowell IN
+Pizzeria da Lupo	d	2	Boulder CO;Denver CO
+Pizzeria Deville	d	2	Libertyville IL;Evanston IL
+Pizzeria Dolce	d	2	Waterford MI;Orchard Lake MI
+Pizzeria Gusto	d	2	Oklahoma City OK;Providence RI
+Pizzeria Halt	d	2	Cherry Hill NJ;Modesto CA
+Pizzeria Lucca	d	2	Roswell GA;St Louis Park MN
+Pizzeria Luigi	d	2	San Diego CA;Imperial Beach CA
+Pizzeria Maria	d	2	Sparta MI;Nashua NH
+Pizzeria Mercato	d	2	Emeryville CA;Carrboro NC
+Pizzeria & More	d	2	Mountain View CA;Oklahoma City OK
+Pizzeria SFO Bar & Grill	d	2	Oakland CA;Fremont CA
+Pizzeria Stella	d	2	Parkesburg PA;Philadelphia PA
+Pizzeria Testa	d	2	Dallas TX;Frisco TX
+Pizzetta’s	d	2	Macungie PA;Leland NC
+Pizzelii	d	1	Cincinnati OH
+Pizzeli's	d	1	North Bellmore NY
+Pizzella	d	1	Miami FL
+Pizzella - Food Truck	d	1	Miami Beach FL
+Pizzelle	d	1	Lowell MA
+Pizzelle Di North Beach	d	1	San Francisco CA
+Pizzelle's Confections	d	1	Huntsville AL
+Pizzelli's Italian Restaurant	d	1	Selbyville DE
+Pizzeoli Wood Fired Pizza	d	1	St Louis MO
+Pizzera	h	1	Edmonds WA
+Pizzera Bella Napoli	d	1	Largo FL
+PizzeReal	d	1	Nashville TN
+Pizzeria 081	d	1	Perry Hall MD
+Pizzeria 1081	d	1	Akron OH
+Pizzería 11 de julio	d	1	Miami FL
+Pizzeria 123	d	1	New York NY
+Pizzeria 131	d	1	Bar Harbor ME
+Pizzeria 1868	d	1	Berkeley CA
+Pizzeria 201	d	1	Montgomery MN
+Pizzeria 203	d	1	Vineland NJ
+Pizzeria 211	d	1	Lancaster PA
+Pizzeria 22	d	1	Seattle WA
+Pizzeria 24 - Downtown	d	1	Salt Lake City UT
+Pizzeria 260	d	1	Boston MA
+Pizzeria 312	d	1	Simi Valley CA
+Pizzeria32	d	1	Downers Grove IL
+Pizzeria 339	d	1	Hampton NH
+Pizzeria 5	d	1	Rochester NY
+Pizzeria 515	d	1	Irving TX
+Pizzeria 54	d	1	Albany NY
+Pizzeria 77	d	1	Olmito TX
+Pizzeria 8852'	d	1	Creede CO
+Pizzeria 90	d	1	Longs SC
+Pizzeria Alba	d	1	Frisco TX
+Pizzeria Alberico	d	1	Boulder CO
+Pizzeria Alessandro & Grilled	d	1	Huddleston VA
+Pizzeria Al Forno	d	1	Kenner LA
+Pizzeria Alfreda	d	1	Washington DC
+Pizzeria Alpino	d	1	Driggs ID
+Pizzeria Americana	d	1	Rochester NY
+Pizzeria Amore	d	1	Laguna Woods CA
+Pizzeria and Cafe Evangelica	d	1	Newark NJ
+Pizzeria and Restaurant Vanessa	d	1	New York NY
+Pizzeria And Taqueria	d	1	Jackson Heights NY
+Pizzeria and Taqueria Porto Bella	d	1	Dover DE
+Pizzeria Antico	d	1	Twin Falls ID
+Pizzeria Aroma	d	1	Chicago IL
+Pizzeria “Asere Que Bola “	d	1	West Palm Beach FL
+The Pizzeria at Hamilton's	d	1	Dalton GA
+Pizzeria Avanti	d	1	Santa Cruz CA
+Pizzeria Avellino	d	1	San Francisco CA
+Pizzeria Azzurri	d	1	Cumming GA
+Pizzeria Baccano	d	1	Greenport NY
+Pizzeria Baci	d	1	Cortlandt NY
+Pizzeria Bacio	d	1	Poughkeepsie NY
+Pizzeria Bambinos and Bar	d	1	Cathedral City CA
+Pizzeria Bardea	d	1	Wilmington DE
+Pizzeria Baylor	d	1	Pewaukee WI
+Pizzeria Bebu	d	1	Chicago IL
+Pizzeria Beddia	d	1	Philadelphia PA
+Pizzeria Bel Giardino	d	1	Cranford NJ
+Pizzeria Bella Napoli PCB	d	1	Panama City Beach FL
+Pizzeria Bella Vista by Signorelli	d	1	Chesapeake VA
+Pizzeria Bello	d	1	Brookfield CT
+Pizzeria Bello Forno	d	1	Santa Maria CA
+Pizzeria Bocce	d	1	Cottonwood AZ
+Pizzeria Boema	d	1	Lenox MA
+Pizzeria Bombola Burgers and Brews	d	1	Lisle IL
+Pizzeria Boungiorno	d	1	Carrollton TX
+Pizzeria Brandi	d	1	Chicago IL
+Pizzeria Brandolino	d	1	Niles OH
+Pizzeria Brasil	d	1	Houston TX
+Pizzeria Bravo	d	1	Lawrence MA
+Pizzeria Bruno	d	1	Sutton MA
+Pizzeria Bruno Napoletano	d	1	San Diego CA
+Pizzeria Bruno's	d	1	Norwood MA
+Pizzeria Buonizzimo	d	1	San Antonio TX
+The Pizzeria by Johnny Jo	d	1	Kansas City MO
+Pizzeria Cafeteria Romana	d	1	Bergenfield NJ
+Pizzeria Calzone	d	1	Chicago IL
+Pizzeria Canova	d	1	Attleboro MA
+Pizzeria / Cantina	d	1	Crystal Lake IL
+Pizzeria Cappelli	d	1	Philadelphia PA
+Pizzeria Capri	d	1	Sayreville NJ
+Pizzeria Capri Ristorante	d	1	Sonoma CA
+Pizzeria Cardamomo	d	1	Redwood City CA
+Pizzeria Carina	d	1	Dallas TX
+Pizzeria Carpediem	d	1	Takoma Park MD
+Pizzeria Carretto Siciliano	d	1	Dewey AZ
+Pizzeria Casa Nostra	d	1	Spicewood TX
+Pizzeria Circus Circus	d	1	Las Vegas NV
+Pizzeria Classico	d	1	Folsom CA
+Pizzería Cocoluah	d	1	Jamaica NY
+Pizzeria Colore	d	1	Denver CO
+Pizzeria Colore Express	d	1	Denver CO
+Pizzeria Coperta	d	1	Denver CO
+Pizzeria Corinna	d	1	Essex Junction VT
+Pizzeria Cortile	d	1	Red Bank TN
+Pizzeria Couleur Kafé	d	1	Boykins VA
+Pizzeria Credo	d	1	Seattle WA
+Pizzeria Cubana El Palón Divino	d	1	Corpus Christi TX
+Pizzeria Daenzo	d	1	Las Vegas NV
+Pizzeria da Gloria	d	1	St. Louis MO
+Pizzeria da Laura	d	1	Berkeley CA
+Pizzeria Da Marco	d	1	Bethesda MD
+Pizzeria Da Nawaey	d	1	Poway CA
+Pizzeria Da Nella	d	1	Chicago IL
+Pizzeria da Nella Cucina Napoletana	d	1	Carol Stream IL
+Pizzeria Dante	d	1	Brookline MA
+Pizzeria Da Tonino	d	1	Springdale OH
+Pizzeria Davide	d	1	Pittsburgh PA
+Pizzeria Da Vinci Avon	d	1	Avon CT
+Pizzeria DaVinci Cobalt	d	1	Cobalt CT
+Pizzeria Da Vinci Higganum	d	1	Higganum CT
+Pizzeria Davlo	d	1	Omaha NE
+Pizzeria Deepo	d	1	Chicago IL
+Pizzeria Del-dio Italian Restaurant	d	1	Orlando FL
+Pizzeria De Leonardo	d	1	Leonardo NJ
+Pizzeria del Gallo	d	1	Cape Coral FL
+Pizzeria Delight	d	1	Worcester MA
+Pizzeria Della Nonna	d	1	Sarasota FL
+Pizzeria Della Piazza	d	1	Saint Louis MO
+Pizzeria Dell'Orto	d	1	New York NY
+Pizzeria Del Mercato	d	1	Chicago IL
+Pizzeria Delphina	d	1	Mobile AL
+Pizzeria Del Sol	d	1	Tolleson AZ
+Pizzeria Del Sole	d	1	Melrose Park IL
+Pizzeria de' Milano	d	1	Temecula CA
+Pizzeria De Santo	d	1	New York NY
+Pizzeria Di Biscardi	d	1	Fort Myers FL
+Pizzeria Di Cicco	d	1	Waxhaw NC
+Pizzeria Diezmeros	d	1	Hialeah FL
+Pizzeria Di Giovanni	d	1	Charleston SC
+Pizzeria DiLauro	d	1	Chagrin Falls OH
+Pizzeria Di Maria	d	1	Carol Stream IL
+Pizzeria DiMeo	d	1	Smyrna DE
+Pizzeria Di Mola	d	1	Brooklyn NY
+Pizzeria Di Soria	d	1	McAllen TX
+Pizzeria Divine	d	1	Peoria AZ
+Pizzeria Dolores	d	1	Richmond VA
+Pizzeria Dolorosa	d	1	La Crosse WI
+Pizzeria Don Luca	d	1	Wilmington NC
+Pizzeria DOP	d	1	Eugene OR
+Pizzeria Dos Patrias	d	1	Homestead FL
+Pizzeria Draga	d	1	New York NY
+Pizzeria Due	d	1	Chicago IL
+Pizzeria Due, Llc	d	1	San Francisco CA
+Pizzeria el Chocolate	d	1	North Fort Myers FL
+Pizzeria El Duente Americano	d	1	Concord CA
+Pizzeria El Jefe	d	1	Chula Vista CA
+Pizzeria El Jefe Mexican Pizzeria	d	1	Chula Vista CA
+Pizzería El Lido	d	1	Miami FL
+Pizzeria El Portal Llc	d	1	Omaha NE
+Pizzeria en Breckenridge colorado	d	1	Breckenridge CO
+Pizzeria Enzina	d	1	Waltham MA
+Pizzeria Enzo Restaurant	d	1	Las Vegas NV
+Pizzeria Eros	d	1	Haverhill MA
+Pizzeria Excelente	d	1	El Cajon CA
+Pizzeria Express	d	1	Glenshaw PA
+Pizzeria Express by Gabriellas	d	1	South Padre Island TX
+The Pizzeria Factory	d	1	Winnetka CA
+Pizzeria Fantastica	d	1	Brooklyn NY
+Pizzeria Ferrante	d	1	St Cloud FL
+Pizzeria Fiamma	d	1	Snellville GA
+Pizzeria Flora	d	1	Chicago IL
+Pizzeria Florian	d	1	East Aurora NY
+Pizzeria Fondi	d	1	Seattle WA
+Pizzeria Formaggio	d	1	Wakefield MA
+Pizzeria Forte	d	1	Lakewood CO
+Pizzeria Francesco's	d	1	Las Vegas NV
+Pizzeria G	d	1	Garden City NY
+Pizzeria Gabbiano	d	1	Seattle WA
+Pizzeria Gabbo	d	1	Chicago IL
+Pizzeria Gemelle	d	1	Nantucket MA
+Pizzeria Gina	d	1	Missoula MT
+Pizzeria GM	d	1	Homewood AL
+Pizzeria Grata	d	1	Austin TX
+Pizzeria Grazia	d	1	Aberdeen NC
+Pizzeria Guido & Wine Bar	d	1	Bellevue WA
+Pizzeria Habana	d	1	Fort Myers FL
+Pizzeria Hoboken	d	1	Hoboken NJ
+Pizzeria Hot Stuff	d	1	Kingfisher OK
+Pizzeria Ida	d	1	Burlington VT
+Pizzeria il Fico	d	1	Los Angeles CA
+Pizzeria Il Forno	d	1	Wilmington NC
+Pizzeria In MIAMI FL	d	1	Sunny Isles Beach FL
+Pizzeria Irene	d	1	Orange CA
+Pizzeria Italiano	d	1	Old Orchard Beach ME
+Pizzeria K	d	1	Darien IL
+Pizzeria Kitchen	d	1	Costa Mesa CA
+Pizzeria La Boca	d	1	Austin TX
+Pizzeria La Bufala	d	1	Santa Cruz CA
+Pizzeria LaCava	d	1	Plum PA
+Pizzeria La Collina	d	1	Fort Collins CO
+Pizzeria la Florencia	d	1	Myrtle Beach SC
+Pizzeria La Gitana- Olympia	d	1	Olympia WA
+Pizzeria La Gitana-Yelm	d	1	Yelm WA
+Pizzeria La Grande	d	1	Bronx NY
+Pizzeria La Guacamaya /italian Food and Trattoria	d	1	Miami FL
+Pizzería la isabella	d	1	Miami FL
+Pizzería la Isabella Hialeah	d	1	Hialeah FL
+Pizzeria L'Angolo	d	1	Philadelphia PA
+Pizzeria L'antica	d	1	New York NY
+Pizzeria La Rocca	d	1	Seattle WA
+Pizzeria La Rosa	d	1	New Rochelle NY
+Pizzeria Las Americas	d	1	Jersey City NJ
+Pizzeria Las Brasas	d	1	Chicago IL
+Pizzeria La Sierra	d	1	Seminole TX
+Pizzeria Las Margaritas	d	1	Bronx NY
+Pizzeria La Sorrentina	d	1	Vancouver WA
+Pizzeria La Tizaa	g	1	Lansing MI
+Pizzeria La Toscanella	d	1	West Dover VT
+Pizzeria Lauretano	d	1	Bethel CT
+Pizzeria Leopold	d	1	Colorado Springs CO
+Pizzeria Leopoldo	d	1	Lakewood CO
+Pizzeria L'italiano	d	1	Greensboro NC
+Pizzeria Lola	d	1	Minneapolis MN
+Pizzeria Luba	d	1	Auburn CA
+Pizzeria Lubrense	d	1	Brooklyn NY
+Pizzeria Luca	d	1	Albuquerque NM
+Pizzeria ‘Lucci	d	1	Belmar NJ
+Pizzeria Lucero's Corp	d	1	Farmingdale NY
+Pizzeria Lui	d	1	Lakewood CO
+Pizzeria Luigi Portland	d	1	Portland OR
+Pizzeria Lupo	d	1	Reno NV
+Pizzeria Magaddino	d	1	Fort Lauderdale FL
+Pizzeria Maki	d	1	Wilmington DE
+Pizzeria Mamma Lucia	d	1	Saylorsburg PA
+Pizzeria Mamma Maria	d	1	Washington NJ
+Pizzeria Mandara	d	1	Wyckoff NJ
+Pizzeria Manninos	d	1	Pitman NJ
+Pizzería Mare Pal Mundo	d	1	Houston TX
+Pizzeria Mari	d	1	Troy NY
+Pizzeria Mariana	d	1	Newark DE
+Pizzeria Marzano	d	1	Torrington CT
+Pizzeria Mazzo	d	1	Danbury CT
+Pizzeria M & F	d	1	Brooklyn NY
+Pizzeria Michelina	d	1	Albany NY
+Pizzeria Milan	d	1	Chicago IL
+Pizzeria Mimosa	d	1	Hereford AZ
+Pizzeria Monaco	d	1	Hialeah FL
+Pizzeria Montagna	d	1	Mount Pocono PA
+Pizzeria Montevideo	d	1	Elizabeth NJ
+Pizzeria Mundo	d	1	Denver CO
+Pizzeria Mungo	d	1	Richmond VA
+Pizzeria Neo	d	1	Naperville IL
+Pizzeria Nobile	d	1	Brooklyn NY
+Pizzeria Nomad	d	1	Amarillo TX
+Pizzeria Nonna	d	1	Philadelphia PA
+Pizzeria Nora	d	1	Knoxville TN
+Pizzeria Northeast	d	1	Mt Wolf PA
+The Pizzeria of Babylon	d	1	Babylon NY
+The Pizzeria of Bayport	d	1	Bayport NY
+The Pizzeria of Bay Shore	d	1	Bay Shore NY
+Pizzeria of Gatlinburg	d	1	Gatlinburg TN
+The Pizzeria of Islip	d	1	Islip NY
+The Pizzeria of Lake Grove	d	1	Lake Grove NY
+The Pizzeria of Lindenhurst	d	1	Lindenhurst NY
+The Pizzeria of Smithtown	d	1	Smithtown NY
+The Pizzeria of Yaphank	d	1	Yaphank NY
+Pizzeria Omaggio	d	1	Charlotte NC
+Pizzeria On Ina	d	1	Tucson AZ
+The Pizzeria on Pine	d	1	Jersey City NJ
+Pizzeria On Wheels Llc	d	1	El Paso TX
+Pizzeria Opa	d	1	Columbia SC
+Pizzeria Ora Chicago	d	1	Chicago IL
+Pizzeria Orso	d	1	Falls Church VA
+Pizzeria Otto	d	1	Portland OR
+Pizzeria Otto - Lake Oswego	d	1	Lake Oswego OR
+Pizzeria Pacifico	d	1	Lemon Grove CA
+Pizzeria Padrino	d	1	Columbus OH
+Pizzeria Panina	d	1	New York NY
+Pizzeria Pappo	d	1	Alameda CA
+Pizzeria Paradiso	d	1	Washington DC
+Pizzeria Paradiso Dupont Circle	d	1	Washington DC
+Pizzeria Paradiso Georgetown	d	1	Washington DC
+Pizzeria Paradiso Hyattsville	d	1	Hyattsville MD
+Pizzeria Paradiso Pronto	d	1	Arlington VA
+Pizzeria Paradiso Spring Valley	d	1	Washington DC
+Pizzeria Perla Del Sur La Farandula	d	1	Tampa FL
+Pizzeria Pesto	d	1	Philadelphia PA
+Pizzeria Piana	d	1	Sunnyvale CA
+Pizzeria Piccola	d	1	Wauwatosa WI
+Pizzeria Piccola Ischia	d	1	Thousand Oaks CA
+Pizzeria Piccolo	d	1	Lynn MA
+Pizzeria Place Minayas	d	1	Hartford CT
+Pizzeria Pomodoro	d	1	Melbourne FL
+Pizzeria Portobella	d	1	Dover DE
+Pizzeria Portofino	d	1	Chicago IL
+Pizzeria Posto	d	1	Rhinebeck NY
+Pizzeria Posto at Eastdale	d	1	Poughkeepsie NY
+Pizzeria Presti	d	1	Westford MA
+Pizzeria Primos	d	1	Mc Kees Rocks PA
+Pizzeria Pronto!	d	1	Las Vegas NV
+Pizzeria Pub& Bar	d	1	Appleton WI
+Pizzeria Pulcinella	d	1	Seattle WA
+Pizzeria Regina Bu	d	1	Burlington MA
+Pizzeria Republica	d	1	Los Angeles CA
+Pizzeria Restaurant and Bar	d	1	Somerville NJ
+Pizzeria Restaurant Luipa	d	1	Bronx NY
+Pizzeria Restaurant Perez	d	1	Bronx NY
+Pi-zzeria Restuarant	d	1	Virginia Beach VA
+Pizzeria Rialto	d	1	Leander TX
+Pizzeria Rico	d	1	Boston MA
+Pizzeria Ritrovo	d	1	Asheville NC
+Pizzeria Romana	d	1	Miami Beach FL
+Pizzeria Romana Johnston	d	1	Johnston RI
+Pizzeria Romana Lincoln	d	1	Lincoln RI
+Pizzeria Romana North Attleboro	d	1	North Attleborough MA
+Pizzeria Rosita	d	1	Cambridge MD
+Pizzeria Rosso	d	1	Norwalk CT
+Pizzeria Ruby	d	1	Springdale AR
+Pizzeria Rustica	d	1	Colorado Springs CO
+Pizzeria Rustico	d	1	Boston MA
+Pizzerias	d	1	North Miami FL
+Pizzeria Salvy	d	1	Philadelphia PA
+The Pizzeria San Benito	d	1	San Benito TX
+Pizzeria San Diego	d	1	Bronx NY
+Pizzeria Santa Lucia	d	1	Jessup MD
+Pizzeria Sao Paulo	d	1	Newark NJ
+Pizzeria Sapienza	d	1	Albany NY
+Pizzeria Sapienza CLT	d	1	Charlotte NC
+Pizzeria Sapienza Dilworth	d	1	Charlotte NC
+Pizzeria Sassano	d	1	South Glastonbury CT
+Pizzeria Scotty	d	1	West Allis WI
+Pizzeria Sei	d	1	Los Angeles CA
+Pizzeria Serio	d	1	Chicago IL
+Pizzeria Seven Twelve	d	1	Orem UT
+Pizzeria Sirenetta	d	1	New York NY
+Pizzeria Social	d	1	Apple Valley MN
+Pizzeria Solario	d	1	Houston TX
+Pizzeria Sophia	d	1	Delray Beach FL
+Pizzeria Sorellina	d	1	Spicewood TX
+Pizzeria Speranza	d	1	Baltimore MD
+Pizzeria Sprezza	d	1	Euless TX
+Pizzeria Stellina	d	1	Portland OR
+Pizzeria sul Lago	d	1	Lake Oswego OR
+Pizzeria Suprema	d	1	Bridgeport CT
+Pizzeria Supremo	d	1	San Francisco CA
+Pizzeria Sussurri	d	1	Chicago IL
+Pizzeria Tasso	d	1	Holladay UT
+Pizzeria Ten	d	1	Mount Laurel NJ
+Pizzeria That's Amore	d	1	Lake Worth FL
+Pizzeria Tivoli	d	1	St Louis MO
+Pizzeria Tona	d	1	Las Vegas NV
+Pizzeria Toro	d	1	Durham NC
+Pizzeria Trasimeno	d	1	Memphis TN
+Pizzeria Tra Vigne	d	1	St Helena CA
+Pizzeria Tuscano	d	1	Palm Harbor FL
+Pizzeria Tutti Quanti	d	1	Orlando FL
+Pizzería Twin Tower	d	1	Hialeah Gardens FL
+Pizzeria Undici	d	1	Massapequa NY
+Pizzeria Uno Chicago Bar and Grill	d	1	Paoli PA
+Pizzeria Uno Georgetown	d	1	Washington DC
+Pizzeria Uno Highland	d	1	Highland IN
+Pizzeria Uno - Lakeview	d	1	Chicago IL
+Pizzeria Uno O'Hare Area	d	1	Schiller Park IL
+Pizzeria Uno Restaurant and Bar	d	1	Cincinnati OH
+Pizzeria UNO Winter Park	d	1	Winter Park FL
+Pizzeria Urbano	d	1	Sacramento CA
+Pizzeria Veloce	d	1	White Plains NY
+Pizzeria Verita	d	1	Burlington VT
+Pizzeria Villafranca	d	1	Burlington MA
+Pizzeria Viola	d	1	Lombard IL
+Pizzeria Violetta	d	1	Oakland CA
+Pizzeria Violetta, Piedmont Ave	d	1	Oakland CA
+Pizzeria Virtu	d	1	Scottsdale AZ
+Pizzeria Visco	d	1	Chester Springs PA
+Pizzeria Vitale	d	1	Fairfield Township OH
+Pizzeria Vittoria	d	1	Los Gatos CA
+Pizzeria Vittoria Napoletana	d	1	Savannah GA
+Pizzeria Vivace	d	1	Tucson AZ
+Pizzeria Vivo	d	1	Big Rapids MI
+Pizzeria Vivoli	d	1	Los Angeles CA
+Pizzeria y Panaderia El Rinconcito	d	1	Los Angeles CA
+Pizzeria Y Taqueria Arellano	d	1	Cicero IL
+Pizzeria Zacharia Bar & Grill	d	1	Hollis NH
+Pizzeria Zia	d	1	Aurora IL
+Pizzerino	d	1	Peabody MA
+PizzeRizzo	d	1	Lake Buena Vista FL
+Pizzero Grill	d	1	Lemon Grove CA
+Pizze Rustica	d	1	Gainesville FL
+Pizzeta Cafe Fresh To Order	d	1	Millburn NJ
+Pizzeta Livingston, Llc	d	1	Livingston NJ
+Pizzeti	d	1	Encino CA
+Pizzetiello	d	1	Pearl River NY
+Pizzetta 211	d	1	San Francisco CA
+Pizzetta 408	d	1	San Jose CA
+Pizzetta Geraldine	d	1	Oakland CA
+Pizzetta Napoletana	d	1	San Francisco CA
+Pizzetta Pizza, Inc	d	1	Quakertown PA
+Piz-zetta Pizzeria	d	1	Brooklyn NY
+Pizzetta's Pizza	d	1	Wilmington NC
+Pizzette by Leonardo	d	1	Miami Beach FL
+Pizzette Cucina Siciliana	d	1	Tresckow PA
+Pizzetteria Brunetti	d	1	Westhampton Beach NY
+Pizzeria Trattoria	d	1	
+Pizzeria Uno Chicago Bar and Grill - Connecticut Ave, NW	d	1	

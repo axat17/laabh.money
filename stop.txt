@@ -1,0 +1,787 @@
+Stop N Go	o	85	Madison WI;Toledo OH;Cottage Grove WI
+Stop N Shop	o	52	Lincoln NE;Miami FL;Milford NE
+Stop N Shop	f	25	Fort Wayne IN;Greensboro NC;Houston TX
+Stop N Save	o	44	Salem OR;Tulsa OK;Clifton CO
+Stop and Shop	o	13	Albany GA;Carlsbad NM;Murfreesboro TN
+Stop and Shop	g	11	Houston TX;Winchester VA;Mounds IL
+Stop & Shop Pharmacy	p	22	Ridgefield CT;West Islip NY;Norwalk CT
+Stop and Go	o	13	Toledo OH;Kendall Park NJ;Manchester KY
+Stop and Go	f	6	Cordele GA;Chattanooga TN;Holland OH
+Stop & Save	o	18	Williamsburg KY;Middleboro MA;Salida CO
+Stop & Go	o	17	Toledo OH;Richmond VA;Charlotte NC
+Stop In Food Stores	o	14	Charlottesville VA;Natural Bridge VA;Lexington VA
+Stop-A-Minit	f	8	Anderson SC;Greenwood SC;Greenville SC
+Stop-A-Minit	o	11	Anderson SC;Liberty SC;Westminster SC
+Stop & Shop Gas	f	16	New Haven CT;New Milford CT;Providence RI
+Stop and Save	o	7	Tulsa OK;Fall River MA;Beach Park IL
+Stop and Save	f	4	Rock Island IL;Baton Rouge LA;Somerville MA
+Stop-N-Go Gyros	d	10	San Antonio TX;North Richland Hills TX;Fort Worth TX
+Stop One Deli	d	5	Corona NY;New York NY;Ozone Park NY
+Stop & Shop Gas Station	f	7	Mashpee MA;Whitman MA;Belchertown MA
+Stop 1 Supermarket	d	3	Brooklyn NY;Hackensack NJ;Plainfield NJ
+Stop 1 Supermarket	g	2	New York NY;Staten Island NY
+Stop Buy	o	5	Keyser WV;Chicago IL;Los Angeles CA
+Stop In Food Store	g	3	Lynchburg VA;Roanoke VA;San Mateo CA
+Stop In Food Store	f	2	Clifton Forge VA;Danville VA
+Stop One	o	4	Baltimore MD;Jackson MI;Newark NJ
+Stop & Shop Supermarket	g	4	Moultrie GA;Nantucket MA;Toledo OH
+Stop In	f	2	Covington VA;Farmville VA
+Stop In	o	2	Roanoke VA;Martinsville VA
+Stop N Drive	o	4	Conroe TX;Porter TX;Zebulon NC
+Stop N Go Food Mart	o	4	Fitzgerald GA;Jeffersonville IN;Mayfield KY
+Stop N Save Liquors	o	3	Modesto CA;Dallas TX;Turlock CA
+Stop N Shop Market	o	3	Smyrna TN;Beaumont CA;Eugene OR
+Stop & Shop Convenience Store	o	4	Greenville NC;Fort Lauderdale FL;Dover DE
+Stop 2 Shop	o	4	Wilson KS;Alma KS;Lucan MN
+Stop and Shop Food Mart	f	2	Salem VA;Roanoke VA
+Stop and Shop Food Mart	g	1	Wampum PA
+Stop and Shop Food Mart	o	1	Venice FL
+Stop and Shop Pharmacy	p	4	Hamden CT;Greenfield MA;Westport CT
+Stop & Gas	f	3	West Seneca NY;Buffalo NY;Yorkshire NY
+Stop Inn	d	3	Woodside NY;Huntingburg IN;Buffalo NY
+Stop Inn	o	1	Tulsa OK
+Stop N Joy	o	2	Houston TX;Missouri City TX
+Stop n' Save Market	o	3	Rickreall OR;Sacramento CA;Salem OR
+Stop n' Save Market	g	1	Dallas TX
+Stop N Shop Food Mart	o	3	DeKalb IL;Portland OR;Albany GA
+Stop N Shop Food Mart	g	1	Gresham OR
+The Stop	d	2	Seattle WA;Wichita KS
+The Stop	f	1	Provo UT
+Stop 1	g	1	New York NY
+Stop 1	o	1	San Antonio TX
+Stop 1	d	1	New York NY
+Stop 1 Grocery	o	1	East Elmhurst NY
+Stop 1 Grocery	d	1	Brooklyn NY
+Stop 1 Grocery	g	1	Winter Garden FL
+Stop 4 Nails	o	3	Bellevue WA;West Valley City UT;Renton WA
+Stop And Go Market	o	2	Richmond CA;San Francisco CA
+Stop And Go Market	g	1	Central Point OR
+Stop and Shop Gas Station	f	3	New Bedford MA;Greenfield MA;Glastonbury CT
+Stop and Shop Market	o	3	San Francisco CA;Davis CA;Richmond CA
+Stop-A-Sec	o	2	Gordon WI;Osceola WI
+Stop-A-Sec	f	1	Cornell WI
+Stop By Market	o	2	Houston TX;Hayward CA
+Stop By Market	g	1	Salinas CA
+Stop & Go Market	o	2	Albany OR;Lynn MA
+Stop & Go Market	f	1	Chuckey TN
+The Stop Market	o	2	Los Angeles CA;Hamilton AL
+The Stop Market	f	1	Hamilton AL
+Stop N Buy	o	2	Houston TX;Bainbridge GA
+Stop N Buy	g	1	Sycamore GA
+Stop N Go Market	o	3	White City OR;Damascus OR;Tampa FL
+Stop N Save Food Market	o	2	Dallas TX;Duluth GA
+Stop N Save Food Market	g	1	Miami FL
+Stop-N-Shop Liquor	o	2	Bell CA;Fresno CA
+Stop-N-Shop Liquor	g	1	Fresno CA
+Stop & Shop Food Mart	o	3	Marietta GA;Dublin GA;Houston TX
+Stop Shop Market	g	2	Partlow VA;Bakersfield CA
+Stop Shop Market	o	1	Los Angeles CA
+Stop Staring!	o	3	Tehachapi CA;Paramount CA;Los Angeles CA
+Stop 1 Deli	d	2	New York NY;Brooklyn NY
+Stop 1 Deli Grocery	d	2	Hempstead NY;New York NY
+Stop 1 Food Mart	o	2	Fayetteville NC;Durham NC
+Stop 24 Liquors	o	2	Bolingbrook IL;Downers Grove IL
+Stop and Compare Market	g	2	Lynn MA;Chelsea MA
+Stop and Go Deli	d	2	Detroit MI;Bronx NY
+Stop and Go Food Mart	o	2	Louisville KY;Albert Lea MN
+Stop and Save Food Mart	o	2	Shively KY;Atlanta GA
+Stop And Shop Gas	f	2	Fall river MA;Bourne MA
+Stop Barber Shop	o	2	Orlando FL;New York NY
+Stop Brake Shop	o	2	Gilbert AZ;Arcadia CA
+Stop Brake Shops	o	2	Diamond Bar CA;Bellflower CA
+StopBye Cafe	d	2	Lawndale CA;Los Angeles CA
+Stop By Mart	o	2	San Antonio TX;Swanton OH
+Stop & Chill	d	2	Lebanon PA;Brooklyn NY
+Stop & Deli	d	2	Woodside NY;Brooklyn NY
+Stop & Fuel	f	2	Bay Shore NY;Babylon NY
+Stop & Go Deli	o	2	Woonsocket RI;Ferndale MI
+Stop & Go Food Mart	o	2	East Ridge TN;Picayune MS
+Stop In Grocery	g	2	Federal Way WA;Tacoma WA
+Stop Mart	f	1	Exeter PA
+Stop Mart	o	1	Newark OH
+Stop N Gas	f	2	Houston TX;Vestal NY
+Stop-N-Go #2	f	1	Cary NC
+Stop-N-Go #2	o	1	Lake City FL
+Stop N Go #5	o	1	Andalusia AL
+Stop N Go #5	f	1	Apex NC
+Stop N Go Cafe	d	2	Kenai AK;Salem OR
+Stop-N-Go Chicken	d	2	Long Island City NY;Kew Gardens NY
+StopNGo Convenience & Smoke Shop	o	2	West Hempstead NY;New York NY
+Stop N' Go Espresso	d	2	Mount Vernon WA;Bellingham WA
+Stop N Go Food Store	o	1	Lake City FL
+Stop N Go Food Store	f	1	Lake City FL
+Stop N Go Mart	g	1	Las Vegas NV
+Stop N Go Mart	f	1	Chaplin CT
+Stop N Go Mini Mart	o	2	Aldan PA;Portland OR
+Stop N Go Taco	d	2	Bethany Beach DE;Rehoboth Beach DE
+Stop N In	o	1	Houston TX
+Stop N In	f	1	Houston TX
+Stop N Save Food Mart	o	1	Doraville GA
+Stop N Save Food Mart	g	1	Cleveland OH
+Stop N Save Foods Inc	o	1	Oakland MD
+Stop N Save Foods Inc	g	1	Dayton OH
+Stop N Shine Detailing	o	2	Lake Charles LA;Chester VA
+Stop N Shop 1	f	2	Roxboro NC;Weeping Water NE
+Stop N Shop 2	f	2	Jesup GA;Tampa FL
+Stop 'N Shop Thrift Store	o	2	Seattle WA;Indianapolis IN
+Stop N Smoke	o	2	Little Rock AR;Madera CA
+Stop n Sock	o	1	New Brighton PA
+Stop n Sock	e	1	New Brighton PA
+Stop One Deli & Grill	d	2	Brooklyn NY;Bronx NY
+Stop One Market	o	2	Springfield TN;Raleigh NC
+Stop One Supermarket	g	2	Brooklyn NY;Westbury NY
+Stop Over Store	o	2	Stillwater MN;Houston TX
+Stop & Pick	o	2	Bradenton FL;Tampa FL
+Stop & Save Food Mart	o	2	Enfield CT;Dallas TX
+Stop & Shop Deli	o	1	Tampa FL
+Stop & Shop Deli	g	1	Hempstead NY
+Stop & Shop Food Store	o	2	Canal Point FL;Clewiston FL
+Stop & Shop Grocery	g	2	Carlsbad NM;Orlando FL
+Stop & Shop Mart	o	1	French Camp CA
+Stop & Shop Mart	g	1	Madison GA
+Stop & Style	d	1	Ashby MA
+Stop & Style	o	1	Ashby MA
+Stop to Save	g	2	Scottsboro AL;Rainsville AL
+Stop Zone	o	1	Baltimore MD
+Stop Zone	f	1	Hanford CA
+Stop 11 Smoke Shop	o	1	Indianapolis IN
+Stop 1884	d	1	Centre Hall PA
+Stop19	d	1	San Carlos CA
+Stop 1 Almonte's Food Market	d	1	Jamaica NY
+Stop 1 Bagel & Deli	d	1	Rockaway Beach NY
+Stop 1 Barber Shop	o	1	Garfield NJ
+Stop 1 Cafe	d	1	Cambridge City IN
+STOP 1 convenience	o	1	Rome NY
+Stop 1 Deli Gourmet	d	1	Brooklyn NY
+Stop 1 Deli Market	d	1	Bronx NY
+Stop 1 Express	f	1	Nashville TN
+Stop 1 Gourmet	d	1	New York NY
+Stop 1, Inc	f	1	Franklinton LA
+Stop 1 King Gourmet Deli	g	1	New York NY
+Stop 1 Shop Inc	g	1	Philadelphia PA
+Stop 1 Smoke Shop	o	1	Mountain Home AR
+Stop 1 Tobacco	o	1	Canton MS
+Stop 20 Diner	d	1	Elmont NY
+Stop 22	o	1	Murrysville PA
+Stop 235 Diner	d	1	De Graff OH
+Stop 24 Gas station & Car Wash	o	1	Tremont IL
+Stop 24 Grocery	g	1	Mineola NY
+Stop 2 Deli	d	1	Corona NY
+Stop 2 Organic Deli	g	1	Brooklyn NY
+Stop 2 Save	o	1	Merced CA
+Stop 2 Save Liquor and Discount	d	1	Turlock CA
+Stop-2-Shop Roadhouse	o	1	Webbers Falls OK
+Stop 2 Tobacco And Vape	o	1	Salisbury MD
+Stop 30	o	1	Crest Hill IL
+Stop 345	o	1	Memphis TN
+Stop 35	d	1	Mifflintown PA
+Stop 3, Long Term A	t	1	Linthicum Heights MD
+Stop 3 Organic Food	o	1	Brooklyn NY
+Stop 40	d	1	Whitehall OH
+Stop 41	d	1	Green Bay WI
+Stop 4 All Food Store	o	1	Houston TX
+Stop 4 Auto Parts	o	1	Corona NY
+Stop 4 Gas	f	1	Morrison CO
+Stop 4 Shawarma	d	1	Burbank CA
+Stop 4 Tires	o	1	Marrero LA
+Stop 4U	o	1	Houston TX
+Stop 50 Wood Fired Pizzeria	d	1	Michigan City IN
+Stop 77 Deli	g	1	Brooklyn NY
+Stop 8	o	1	Stuart VA
+Stop 809	d	1	New York NY
+Stop-A-Crack Windshield Repair	o	1	West Monroe LA
+Stop-A-Crack Windshield Repair & Replacement	o	1	Oklahoma City OK
+The StopAlong	d	1	Chicago IL
+The StopAlong Logan Square	d	1	Chicago IL
+Stop A Lot Food Mart	d	1	Harmony NC
+Stop amd shop	g	1	Quincy MA
+Stop Amigo Convenient Store	o	1	San Antonio TX
+Stop A Minit Diana	f	1	Diana TX
+Stop A Minit IV	o	1	Honea Path SC
+Stop A Minit West	f	1	Gilmer TX
+Stop &amp Save Inc	d	1	Deer Park NY
+Stop &amp Shop	g	1	Sacramento CA
+Stop and Buy	o	1	San Jose CA
+Stop And Buy 2	f	1	Hendersonville TN
+Stop And Buy Deli Grocery	g	1	Brooklyn NY
+Stop and Buy Deli Market	d	1	Newburgh NY
+Stop and Buy Hampton	o	1	Hampton VA
+Stop and Buy Seafood	g	1	Lafayette LA
+Stopandcarry Con,inc	d	1	Jackson Heights NY
+Stop and Carry Grocery	o	1	New Orleans LA
+Stop and Compare Supermarket	g	1	Lynn MA
+Stop and Deli	d	1	Yonkers NY
+Stop and Drive	f	1	Shepherd TX
+Stop and Drive Autos	o	1	East Windsor CT
+Stop and Fix iphone Repair	o	1	Cherry Hill NJ
+Stop and Go #20	o	1	Toledo OH
+Stop and Go 31	d	1	Holland OH
+Stop and Go Auto Performance	o	1	Azusa CA
+Stop and Go Beer and Wine	o	1	Terrell TX
+Stop And Go Convenience Grocery Store	o	1	East Orange NJ
+Stop and Go Convenience Store	o	1	East Haven CT
+Stop and Go Corner	o	1	Columbia SC
+Stop and Go Deli Mart	d	1	Klamath Falls OR
+Stop and Go Drive Inn	d	1	Yakima WA
+Stop And Go Emissions	o	1	Boise ID
+Stop And Go Food and Liquor	o	1	Chicago IL
+Stop and Go Liquor	o	1	Bloomfield CT
+Stop and Go Liquors Pensacola	o	1	Pensacola FL
+Stop And Go Llc	f	1	Manchester KY
+Stop and go market springfield ma	o	1	Springfield MA
+Stop and Go Neighborhood Store	o	1	North Lauderdale FL
+Stop And Go Pizza	d	1	Superior WI
+Stop and Go Repairs	o	1	Chicago IL
+Stop and Go Tire	o	1	Hillsboro OH
+Stop and Go Tires and Auto Service	o	1	Bell Gardens CA
+Stop and Go Transmission	o	1	West Haven CT
+Stop and Go Transmissions	o	1	Groton CT
+Stop And Go Tullahoma	f	1	Tullahoma TN
+Stop and Go Vacations	v	1	Hampton GA
+Stop and Ride	o	1	Jefferson GA
+Stop And Save Food Store	o	1	Deerfield Beach FL
+Stop and save market	g	1	Berkeley CA
+Stop and Save Mart	f	1	Clemmons NC
+Stop and Sea	d	1	Bellefontaine OH
+Stop and Serve Car Wash	o	1	Humble TX
+Stop And Shine	o	1	Mountain City TN
+Stop and Shine Express Car Wash	o	1	East Meadow NY
+Stop and shop 1111	g	1	Plymouth PA
+Stop and Shop Africa and Caribbean Market	o	1	Los Angeles CA
+Stop And Shop Deli	g	1	Troy NY
+Stop and Shop Discount Liquor and Wine	g	1	Murfreesboro TN
+Stop and Shop Flea Market & Antiques	o	1	Sedalia MO
+Stop and Shop Florist Saugus	o	1	Saugus MA
+Stop and Shop Food Store	g	1	Riverside CA
+Stop and Shop Food Stores	g	1	Hollywood FL
+Stop and Shop Gasoline	g	1	Branford CT
+Stop and Shop Grocery	o	1	Fort Worth TX
+Stop And Shop Keep It Simple	o	1	Mabank TX
+Stop And Shop Liquor Store	o	1	Ankeny IA
+Stop And Shop Llc	o	1	Kansas City KS
+Stop and Shop Mini Mart	o	1	Fort Worth TX
+Stop and Shop Plaza of New Paltz	g	1	New Paltz NY
+Stop and Shop Square	d	1	Birmingham AL
+Stop And Smell The Lotus	o	1	Boston MA
+Stop and Stare Hair	o	1	Salt Lake City UT
+Stop and Stare Hair Studio	o	1	Cleveland OH
+Stop And Start	o	1	Hoover AL
+Stop And Start Automotive Center	o	1	Birmingham AL
+Stop and Taco	d	1	Las Vegas NV
+Stop and Wash	o	1	Haskell NJ
+Stop and Wash - Car Wash & Coin Laundry	o	1	Brandenburg KY
+Stop an Shop Wine & Beverage LLC	o	1	Aiken SC
+Stop ans Save Convenience Store	g	1	Atlanta-Decatur GA
+Stop-A-Sec Convenience Store	f	1	Webster WI
+Stop At Joe's Food Store	o	1	Houston TX
+Stopatthestop	d	1	Bronx NY
+Stop Auto Body Shop	o	1	Phoenix AZ
+The Stop Auto Repair	o	1	Chicago IL
+Stop Auto Sales	o	1	Hialeah FL
+The Stop Auto Service	o	1	Bell CA
+Stop Auto Service & Muffler Center	o	1	Opa Locka FL
+Stop A While Vintiques	o	1	Salisbury MO
+Stop Barber Shop 2	o	1	Richmond Hill NY
+Stop Beauty Salon	o	1	Bronx NY
+Stop Bop Go	d	1	Alpharetta GA
+Stop Button Bar	e	1	Hope Mills NC
+Stop & Buy Cellular	o	1	Grover Beach CA
+Stop & Buy Citgo	f	1	Liberty TN
+Stop Buy Corner	g	1	Tukwila WA
+Stop & Buy Food	o	1	Houston TX
+Stop & Buy Food and Convenience Store	o	1	Bristol CT
+Stop Buy Food Mart	f	1	San Antonio TX
+Stop Buy 'N See	o	1	Hagerstown MD
+Stop & Buy Number 2	o	1	San Jose CA
+Stop Buy Preowned Auto and Service Center	o	1	Charleston WV
+Stop&Buy Supermarket	g	1	West New York NJ
+Stop Buy Tobacco & Beer	o	1	La Vergne TN
+Stop by	o	1	Casa Grande AZ
+StopBy Bakery & Deli-ستوب باي بيكري	d	1	Beaverton OR
+Stop By Café	d	1	New York NY
+Stop By Michoacana	d	1	Houston TX
+Stopby nails	o	1	Spring Hill TN
+Stopbyus	o	1	Ormond Beach FL
+STOP Cafe Pizza & Grille	d	1	Worcester MA
+Stop Car Garage	o	1	Hartford CT
+Stop Chippin	o	1	Camden NJ
+Stop Chop and Roll Lake Como	d	1	Lake Como PA
+Stop, Chop & Roll	d	1	Cedarhurst NY
+Stop & Create Studios	o	1	McKinney TX
+Stop Creating Dupes Of This, Idiot	o	1	New york NY
+Stop Crying	o	1	Summit NJ
+Stop Deli Llc	d	1	Meriden CT
+Stop & Drive	o	1	Port Arthur TX
+The Stop Drive-In	d	1	Glenns Ferry ID
+Stop & Drive Superette No 4	o	1	Kingwood TX
+Stop Drop and Play Arcade	e	1	Wayland MI
+Stop, Drop & Glow Christmas Lights LLC	o	1	Tyler TX
+Stop & Eat Drive-in	d	1	Espanola NM
+Stop & Enjoy Restaurant Deli	d	1	Astoria NY
+STOP Equipment	o	1	Conroe TX
+Stop Everyday	o	1	Chicago IL
+Stop Falling Productions	o	1	Eureka MO
+Stop Fast Go	o	1	Phoenix AZ
+Stop Fast Marina	f	1	Payne Springs TX
+Stop & Fix	o	1	Culver City CA
+Stop & Fly	o	1	Houston TX
+Stop Food Mart	o	1	Dallas TX
+Stop food truck	d	1	Noblesville IN
+Stop for Breakfast	d	1	Alexander City AL
+Stop For Ice Cream Llc	d	1	Reidsville NC
+Stop For Shop	d	1	Bronx NY
+Stop Four Deli	d	1	Brooklyn NY
+Stop Furniture	o	1	Paterson NJ
+Stop & Get	f	1	Shreveport LA
+Stop & Get One	o	1	Richland Hills TX
+Stop & Go #32	o	1	Toledo OH
+Stop & Go A	g	1	Ozark AL
+Stop & Go Airport Shuttle Service Inc	t	1	Plainfield IL
+Stop & Go at Leonardo's	d	1	Kingston PA
+Stop & Go Auto Center	o	1	Miami FL
+Stop & Go Auto Glass	o	1	North Augusta SC
+Stop & Go Auto Repair	o	1	Winchester VA
+Stop & Go Bar BQ	d	1	Byhalia MS
+Stop & Go Convenience	o	1	Branford CT
+Stop & Go Convenience & Smoke Shop	o	1	Maspeth NY
+Stop & Go Convenience Store	o	1	Fort Lauderdale FL
+Stop & Go Convenient Store	o	1	Leesburg VA
+Stop & Go Deli #2	o	1	Detroit MI
+Stop & Go Deli & Convenience	d	1	Forest Hills NY
+Stop & Go Discount Tobacco	o	1	Versailles KY
+Stopgodoggroomingpetcare	o	1	Milwaukee WI
+Stop & Go Espresso Co	d	1	Granite Falls WA
+Stop & Go Food Mart & Laundromat	o	1	Rosholt WI
+Stop & Go Food & Video	o	1	Bridgewater NJ
+Stop & Go Gourmet Deli	d	1	Bronx NY
+Stop&go Inc	d	1	Laguna Beach CA
+Stop & Go Instant Oil Change	o	1	Brattleboro VT
+Stop & Go Liquor	o	1	Rocklin CA
+Stop Go Liquor Market	o	1	Azusa CA
+Stop & Go Market and Deli	o	1	Kingsport TN
+Stop & Go Mini Mart	o	1	Sacramento CA
+Stop & Go Mini Mart Ny	o	1	Flushing NY
+Stop & Go Mkt	o	1	Crosby TX
+Stop & Go Motorsports	o	1	Bell Gardens CA
+Stop & Gone	o	1	Houston TX
+Stop & Go Smoke Shop	o	1	Versailles KY
+Stop & Go Tacos	d	1	Apple Valley CA
+Stop & Go Tire	o	1	Newark NJ
+Stop & Go Tire Shop	o	1	Kissimmee FL
+Stop & Go Tobacco & Vape	o	1	Jacksonville NC
+Stop & Go Transmissions & Auto Center	o	1	Bridgeport CT
+Stop Hair Wars Boutique	o	1	Waldorf MD
+Stop Heart Attack	o	1	Birmingham AL
+Stop Here Right Quick	o	1	St Louis MO
+Stopher Hall	h	1	Kent OH
+Stop Hop & Roll	e	1	Port Jervis NY
+STOP Ice cream & Snacks LLC	d	1	Dickinson ND
+Stop I Food Mart	g	1	New York NY
+Stop In 770	o	1	Rich Creek VA
+Stop In Bbq	d	1	Glendale CA
+Stop In Donuts	d	1	Los Angeles CA
+Stop In Food Stores #154	f	1	Verona VA
+Stop In Food Stores #157	f	1	Weyers Cave VA
+Stop In Food Stores Inc	o	1	Verona VA
+Stop-In Liquor	o	1	Crothersville IN
+Stop In Market	o	1	Glendale AZ
+Stop-Inn Liquor & Food Mart	o	1	David City NE
+Stop Inn Stay Hostel	h	1	Houston TX
+Stop-Inn Tavern & Restaurant	d	1	Elkhart Lake WI
+Stopioca	d	1	San Marcos TX
+Stop It Goaltending	e	1	Woburn MA
+S.T.O. Pizza, Wings, and Hoagies	d	1	Sharpsburg GA
+Stop J J Deli	d	1	Brooklyn NY
+Stop Jockin BarberShop	o	1	New Orleans LA
+Stop Jockin Sno-Ball Stand	d	1	New Orleans LA
+Stop & Joy	f	1	Houston TX
+STOP LEAK Radiator Shop	o	1	Houston TX
+Stop Leaks Roofing and Repair	o	1	Hesperia CA
+Stoplight	g	1	Hartsville SC
+Stoplight Antiques And Things	o	1	Jefferson PA
+Stoplight Art	d	1	Anaconda MT
+Stop Light Bait	o	1	St Cloud MN
+the Stop Light Bar	d	1	Harmony MN
+Stoplight Cafe	d	1	Puryear TN
+Stop Light City Blues Society	e	1	Kokomo IN
+Stoplight Fruit Mkt	d	1	Crystal City MO
+Stop Light Grill	d	1	Paxville SC
+Stoplight Ice Cream & Deli	d	1	Chester SC
+Stoplight Liquor	o	1	Scottsburg IN
+Stoplight Lounge Inc	d	1	Hartley IA
+Stoplight Market	o	1	Butler MO
+Stoplight Pizza	d	1	Idaho Falls ID
+Stop Light Pizza & Subs & Deli	d	1	Macedon NY
+Stoplight Tire And Auto Repair	o	1	Hollywood FL
+Stop-lite	o	1	Chicago IL
+Stop Lite Hair Designs	o	1	Reedsburg WI
+Stop-Lite Service	o	1	Clinton IN
+Stop & Look	o	1	Brooklyn NY
+Stop, Look and Learn	o	1	West Palm Beach FL
+Stop & Look Consignment	o	1	Anderson SC
+Stop Look & Learn Inc	o	1	Greenacres FL
+Stop manatee harassment	h	1	Cape May NJ
+Stop Mini Market	g	1	Yeadon PA
+Stop Mini Mart	o	1	Houston TX
+Stop-N-Buy #1	o	1	Hendersonville TN
+Stop N Buy Food Mart	o	1	San Antonio TX
+Stop N Buy Liquor Home Delivery	o	1	Nipomo CA
+Stop-N-By	f	1	Osceola AR
+Stop N' Bye	o	1	Rosenberg TX
+Stopnbye Texaco	f	1	Brenham TX
+Stop n chill	o	1	New Freedom PA
+Stop-N-Cop Drive Thru	o	1	Athens OH
+Stop N Custom	o	1	Fort Gratiot Township MI
+Stop N Cuts	o	1	Monrovia CA
+Stop n dip	d	1	Elgin IL
+Stop N Dress Thrift Store	o	1	Texas City TX
+Stop N drive #22	o	1	Orange TX
+Stop N Drive Auto Sales	o	1	Louisville KY
+Stop-N-Drive Groves	o	1	Groves TX
+Stop N Drive Motors	o	1	San Antonio TX
+Stop N Drive Super Market	o	1	Houston TX
+Stop-N-Express Food Mart	o	1	Austin TX
+Stop N Express (valero)	o	1	Austin TX
+Stop N Fix iPhone Repair	o	1	New York NY
+Stop N Fly	f	1	Shreveport LA
+Stop N Foodway	o	1	Sugar Land TX
+Stop N Gas Inc	f	1	Boston MA
+Stop N Geaux	f	1	Longview TX
+Stop N Get	o	1	San Antonio TX
+Stop N Glow Tanning	o	1	Yucaipa CA
+Stop N Go 1	o	1	Miramar FL
+Stop-n-go #1519	o	1	Janesville WI
+Stop N Go #2745	f	1	Dothan AL
+Stop-n-go Astoria, Inc	o	1	Astoria NY
+Stop N Go Auto Center | Auto Repair	o	1	Las Vegas NV
+Stop’N Go Auto Glass & Tint	o	1	Laredo TX
+Stop N Go Automotive	o	1	New Castle DE
+Stop N' Go Auto Repair	o	1	Copiague NY
+Stop N Go Auto Sales	o	1	Virginia Beach VA
+Stop N Go Auto Sales LLC	o	1	Las Vegas NV
+StopNGo Auto Service	o	1	Erie PA
+Stop N Go Auto Services	o	1	Chicago IL
+StopnGo Baitshop	e	1	Chico TX
+Stop N Go Brew Thru	o	1	Parma Heights OH
+Stop N Go Car Wash	o	1	Larksville PA
+Stop N Go Citgo	f	1	Seminole FL
+Stop N Go Convenience and Smoke Shop	o	1	New York NY
+Stop N Go Convenience Store and Liquor	o	1	Cliffside Park NJ
+Stop N Go Corner Store	o	1	Walterboro SC
+Stop n go Deli	o	1	Point Pleasant NJ
+Stop N Go Deli Convenience	d	1	Flushing NY
+Stop N Go Discount Pharmacy	p	1	East Ridge TN
+Stopngo Electronics Recycling	o	1	Erie PA
+Stop-N-Go el pareja	d	1	Lakeland LA
+Stop N Go Express	f	1	Walterboro SC
+Stop N Go Express Mart	o	1	Homestead PA
+Stop-n-Go Express-o	d	1	Union Gap WA
+Stop N Go Family Drive In	d	1	Spokane WA
+Stop N Go Food & Gas	o	1	Poughkeepsie NY
+Stop n Go Food Mart Newnan GA	o	1	Newnan GA
+Stop-N-Go Foods	o	1	Medina OH
+Stop N Go Freeway	o	1	Graceville FL
+Stop N Go Gas Station	f	1	Oakland CA
+Stop -N- Go Grill	d	1	Arkville NY
+Stop-N-Go Gyro	d	1	Wylie TX
+Stop-n-go Gyros—Drive Thru	d	1	Mansfield TX
+Stop-N-Go Gyros - Eldorado	d	1	McKinney TX
+Stop-N-Go Gyros Lewisville	d	1	Lewisville TX
+Stop N Go Gyros - Preston	d	1	Dallas TX
+Stop-n-go Gyros _Richardson	d	1	Richardson TX
+Stop N Go Gyros - The Colony	d	1	The Colony TX
+Stop N Go Gyros - Wylie	d	1	Wylie TX
+Stop N Go Hallandale	o	1	Hallandale Beach FL
+Stop-n-go HWY Us 81	o	1	Kingfisher OK
+Stop N Go Inc	o	1	Williamston SC
+Stop N Go | Liquor | Beer | Tobacco | Convenience Store	o	1	Rushville MO
+Stop N Go Liquors	o	1	Boynton Beach FL
+Stop N Go Liquor & Vape	o	1	Oak Forest IL
+Stop N Go Livingston	f	1	Livingston LA
+Stop N Go LLC	f	1	Holly Springs NC
+Stop N Go Market & Deli	o	1	Knoxville TN
+Stop N Go Marts	o	1	Medford OR
+Stop N Go Marts Number 3	o	1	Medford OR
+Stop N Go Muffler Center Inc	o	1	Ellettsville IN
+Stop N Good Food Market	g	1	Baytown TX
+Stop-n-go Oil Change Inc	o	1	Mount Joy PA
+Stop-n-go Rent-a-car	h	1	Irvine CA
+Stop-N-Go Self Service Car Wash	o	1	Clanton AL
+Stop N Go Smog	o	1	Moreno Valley CA
+Stop N Go Smog Test	o	1	Perris CA
+Stop N Go Smokeshop & Grocery Store	o	1	South River NJ
+Stop N Go Smokes & Liquor	o	1	Louisville KY
+StopNGo Smoothies	g	1	Second Mesa AZ
+Stop N Go Snacks & more	d	1	San Antonio TX
+Stop N Go Supermart	o	1	Blue Mountain MS
+Stop N Go Tacores	d	1	San Antonio TX
+Stop N Go Taqueria	d	1	Imperial MO
+Stop 'N Go - Taste of Chicago	o	1	Milwaukee WI
+Stop N Go the Brake Shop	o	1	New Castle DE
+Stop N Go Tire and Auto Repair	o	1	Hayward CA
+Stop N Go Tire Shop LLC	o	1	Kenner LA
+Stop N Go Tire Shop LLC#2	o	1	Kenner LA
+Stop N Go Tobacco	o	1	Bethel Park PA
+Stop n Go Tobacco & Beer	o	1	Murfreesboro TN
+Stop N Go Wings & Deli	d	1	Greenville SC
+Stop N Go Wireless and Eatery	o	1	Erie PA
+Stop N Grab Convenience	o	1	Rochester NY
+Stop-n-grow Feed & Seed Inc	o	1	Mishawaka IN
+Stop N Grow Hydroponics	o	1	Ventura CA
+StopN’Grubb	d	1	Fresno TX
+Stop N Joe	d	1	Ischua NY
+Stop N Joy #2	o	1	Houston TX
+Stop N Karry	f	1	Largo FL
+Stop N Krunch	d	1	Industry CA
+Stop N Look Food & Deli	d	1	Chicago IL
+Stop-n-lube	o	1	Kingsville TX
+Stop N Market	g	1	Portland OR
+Stop n Nyamm	d	1	Shirley NY
+Stop N Pick	o	1	Tampa FL
+Stop N Play	e	1	Port Richey FL
+Stop N Play Recreational Center	e	1	Leesburg FL
+Stop N Pop	d	1	Orangeburg SC
+Stop N Pull Auto Parts & Salvage	o	1	Dallas TX
+Stop N Ride Automotive	o	1	Spring Lake NC
+Stop N Rob Too	f	1	Olivehurst CA
+Stop n rock ice cream	o	1	Pine Grove PA
+Stop N Save 11	f	1	Grand Junction CO
+Stop N Save 1222 Inc	g	1	Miami FL
+Stop N Save 15	f	1	Vail CO
+Stop N Save 17	f	1	Leadville CO
+Stop N Save 21	f	1	Winter Park CO
+Stop N Save 23	f	1	Divide CO
+Stop N'save #26	f	1	Buena Vista CO
+Stop N Save #28	f	1	Woodland Park CO
+Stop N Save 5	o	1	Salem OR
+Stop-n-Save 6	o	1	Mill City OR
+Stop -N- Save 7	o	1	Aumsville OR
+Stop N Save Beverage	o	1	Islip NY
+Stop N Save Conv. Store	o	1	Medinah IL
+Stop N Save Discount Tobbacco	o	1	Fall River MA
+Stop N Save Food & Beverage	o	1	Daytona Beach FL
+Stop N Save Inc	o	1	Columbia SC
+Stop N Save Liquor	o	1	Fresno CA
+Stop N Save Liquor and Food	o	1	Sacramento CA
+Stop N Save Liquors Corporate Office	o	1	Modesto CA
+Stop n' Save Liquors & Groceries	o	1	Modesto CA
+Stop-N-Save Number 14	f	1	Stayton OR
+Stop N Save (The Beer Shop)	o	1	Oakland Park FL
+Stop N Serv	f	1	Porter TX
+Stop N Serve No 03	o	1	Porter TX
+Stop n Shine	o	1	Los Angeles CA
+Stop N Shop 10	o	1	Creola AL
+Stop N Shop #12	f	1	Richland MO
+Stop N Shop 15	d	1	Slidell LA
+Stop N Shop 3	f	1	Lincoln NE
+Stop N Shop 4, Inc	d	1	Las Vegas NV
+Stop N Shop 6	f	1	Las Vegas NV
+Stop N Shop ABC Liquor	o	1	Florence SC
+Stop N Shop Albany	f	1	Albany GA
+Stop N' Shop Asian Market	g	1	Anchorage AK
+Stop-N-Shop Auto Sales	o	1	Sylacauga AL
+Stop N Shop Auto Sales Llc	o	1	Macon GA
+Stop N Shop Bishop TX	o	1	Bishop TX
+Stop N Shop Citgo	f	1	Port Arthur TX
+Stop 'n Shop Convenience Store	g	1	Mc Kees Rocks PA
+Stop N Shop Deli 1	d	1	Binghamton NY
+Stop N Shop Easley	o	1	Easley SC
+Stop N Shop Food	d	1	Las Vegas NV
+Stop N Shop Food Market	o	1	Homestead FL
+Stop N Shop Food Store	o	1	Fort Lauderdale FL
+Stop N Shop Funko Pop	o	1	Lincoln NE
+Stop N Shop Grocery	o	1	Baton Rouge LA
+Stop n Shop grocery and halal meat	g	1	Florence NJ
+Stop N Shop Kendall Cafe & Food Store	d	1	Miami FL
+Stop N Shop Liquor & Food	g	1	Modesto CA
+Stop N Shop Liquor Market	o	1	Riverside CA
+Stop N' Shop Liquors	o	1	Hagerstown MD
+Stop N Shop Little Rock	o	1	Little Rock AR
+Stop N Shop Llc	g	1	Anchorage AK
+Stop N Shop Market And Smoke Shop	o	1	Phoenix AZ
+Stop N Shop Mini Mart	f	1	South Whitehall Township PA
+Stop N Shop Oakdale	d	1	Oakdale LA
+Stop N Shop Package Store	o	1	Rogersville AL
+Stop N Shop Petro Mart	f	1	Detroit MI
+Stop N Shop Resale	o	1	Benbrook TX
+Stop N Shop Riviera	f	1	Riviera Beach FL
+Stop-N-Shop, Rolling Fork, MS	g	1	Rolling Fork MS
+Stop N Shop Super Market	o	1	Detroit MI
+Stop N SHOP TXK	g	1	Texarkana AR
+Stop 'N Sip	d	1	Parker City IN
+The Stop NSL	f	1	North Salt Lake UT
+Stop N Smog Test Only	o	1	Temecula CA
+Stop'n Spot	o	1	Summersville MO
+Stop N Stare Hand Car Wash	o	1	Bronx NY
+Stop N Stare Styles By Gwen	o	1	O'Fallon IL
+Stop 'N Start	o	1	Itasca TX
+Stop N Start Express #4	f	1	Groesbeck TX
+Stop N Stay	e	1	Columbus OH
+Stop N Stock Food Store	f	1	Haltom City TX
+Stop-N-Stop	f	1	Huntsville TX
+Stop "N" Stop Food Mart	o	1	Decatur GA
+Stop N Tote	o	1	Austin TX
+Stop N Wash	o	1	San Diego CA
+Stop N Wrap	d	1	San Francisco CA
+Stop N Zip	o	1	Houston TX
+The Stopoff Liquor Store	o	1	Attica IN
+Stop On A Dime, Llc	o	1	Rowlett TX
+Stop On By BBQ	d	1	Abbeville LA
+Stop One 1 Grocery	g	1	Jamaica NY
+Stop One 66 Grocery	g	1	Glendale NY
+Stop One Citgo Corporation	g	1	Paterson NJ
+Stop One Deli Grill Grocery Corporation	d	1	Laurelton NY
+Stop One Deli & Grocery Inc Ii	d	1	Brooklyn NY
+Stop One Deli Mart	d	1	Bronx NY
+Stop One Exotics	o	1	Bronx NY
+Stop One Food Market	d	1	Brooklyn NY
+Stop One Food Market & Deli	d	1	Philadelphia PA
+Stop One Food Market, Inc	g	1	New York NY
+Stop One Grocery	o	1	Waterbury CT
+Stop One Grocery & Deli, Inc	g	1	Bronx NY
+Stop One Grocery Store	o	1	East Orange NJ
+Stop One Hair Supplies	o	1	Cleveland OH
+Stop One Kitchen	d	1	Rochester NY
+Stop One Liquor	o	1	Sacramento CA
+Stop One Mart Llc	f	1	Naugatuck CT
+Stop One Plus	o	1	Baltimore MD
+Stop One Salon	o	1	Crawfordsville IN
+Stop One Supermarket 4023	g	1	Brooklyn NY
+Stop One Tanning	o	1	Crawfordsville IN
+Stop One Woodland Supermarket	g	1	Philadelphia PA
+Stop On Inn	d	1	North Olmsted OH
+Stop On Inn Motel and Campground	h	1	Barron WI
+Stop on the rock	d	1	Rockaway Park NY
+Stop On The Way 10	f	1	Fort Wayne IN
+Stop On The Way 17	f	1	Fort Wayne IN
+Stop On The Way 2	f	1	Fort Wayne IN
+Stop On The Way 28	f	1	Fort Wayne IN
+Stop On The Way 29	f	1	Ft Wayne IN
+Stop On The Way 3	f	1	Fort Wayne IN
+The Stoppe	d	1	Beaumont CA
+Stoppel Supply Co	o	1	Russell KS
+Stoppenhagen Eggs	g	1	Decatur IN
+Stopper Collision Center	o	1	Los Angeles CA
+Stopper Group	e	1	San Diego CA
+Stopper's Great Food & Spirits	d	1	Birdsboro PA
+Stopper's Steak and Seafood	d	1	Birdsboro PA
+Stoppkotte's Super Skate	e	1	Granite City IL
+Stop & Play	o	1	Universal City CA
+Stop Playin Barber Shop & Shoe Store in Laredo Texas	o	1	Laredo TX
+Stop Plus Auto	o	1	West Palm Beach FL
+Stoppoint, Inc	d	1	Moore OK
+Stop Polluting Smog Station	o	1	Harbor City CA
+Stop & Pull Auto Parts & Salvage	o	1	Dallas TX
+Stop & Quick	f	1	Raleigh NC
+Stop Quick Market	o	1	Temecula CA
+Stop Quick Mart Beer & Wine	o	1	Methuen MA
+Stop Quick Mini Mart	o	1	Temecula CA
+Stop Quik Citgo	f	1	Nags Head NC
+Stop Relax Listen Massage	o	1	Strum WI
+STOP Restoration, Las Vegas	o	1	North Las Vegas NV
+STOP Restoration of Fullerton	o	1	Fullerton CA
+STOP Restoration of Philadelphia Northeast	o	1	Langhorne PA
+STOP Restoration Wichita	o	1	Wichita KS
+Stop & Rest RV Park	h	1	Theodore AL
+Stop Right Brake Service	o	1	Walnut Creek CA
+Stop Rite Liquor Market	o	1	Huntington Park CA
+Stop & Run	f	1	Chicopee MA
+Stop & Run Convenience Store	o	1	Dover PA
+Stops	d	1	Tustin CA
+Stop & Save 5	o	1	Jamestown KY
+Stop & Save Auto Repair	o	1	Tampa FL
+Stop & Save Consignment	o	1	Flemingsburg KY
+Stop & Save Deli	o	1	Brooklyn NY
+Stop & Save Food Market	f	1	Richmond CA
+Stop & Save Food Store	o	1	Tampa FL
+Stop & Save Gas Market Inc	f	1	Lynwood CA
+Stop & Save Liquor	o	1	San Francisco CA
+Stops Colic	o	1	Seguin TX
+Stop & Sea	d	1	Montgomery IN
+Stop Shaving	o	1	Beverly Hills CA
+Stop & Shine Express Car Wash	o	1	South Hackensack NJ
+Stop & Shine Handwash and Mobile Detail	o	1	Lake Charles LA
+Stop & Shop 3, Llc	g	1	West Palm Beach FL
+Stop & Shop #6	o	1	Del Norte CO
+Stop, Shop, and Roll	o	1	Hopkins MI
+Stop & Shop Beer & Tobacco	o	1	Manning SC
+Stop & Shop Beer Wine Gas	o	1	Modesto CA
+Stop & Shop Centertown	o	1	Centertown KY
+Stop shop Columbia tobacco Plus	o	1	Columbia NC
+Stop Shop Convenience	o	1	Edenton NC
+Stop & Shop Deli & Grocery Corporation	d	1	Brooklyn NY
+Stop & Shop Distribution Center	o	1	Assonet MA
+Stop & Shop European Deli	d	1	Bellevue WA
+Stop & Shop Family Bargain Center	g	1	Watsonville CA
+Stop & Shop Fast Mart	o	1	Williamston NC
+Stop & Shop Florist	g	1	Miller Place NY
+Stop & Shop Food & Deli Stores	o	1	Miami FL
+Stop & Shop Food Stores	o	1	Mangonia Park FL
+Stop & Shop Fostoria	f	1	Cleveland TX
+Stop & Shop Fuel	g	1	Medford MA
+Stop & Shop Gas 2	f	1	Santa Barbara CA
+Stop & Shop Gas Station (North Dartmouth)	f	1	North Dartmouth MA
+Stop & Shop Grambling Junction	g	1	Ruston LA
+Stop Shop Grocery Inc	o	1	Philadelphia PA
+Stop & Shop, Inc	g	1	Hialeah FL
+Stop & Shop Liquors	o	1	Washington DC
+Stop & Shop Market & Beauty Supply	o	1	Pittsburgh PA
+Stop & Shop Market (Family-Owned)	o	1	Rio Linda CA
+Stopshop Mini Market	o	1	Philadelphia PA
+Stop & Shop Mini Mart	o	1	Humboldt TN
+Stop & Shop MIRC	g	1	Weymouth MA
+Stop & Shop Not Your Mama's Tea	d	1	Ruleville MS
+Stop & Shop Of Edison	g	1	Edison NJ
+Stop & Shop Offices	o	1	International Falls MN
+Stop Shop Pharma	p	1	Bloomfield CT
+Stop & Shop Plaza	o	1	South Yarmouth MA
+Stop Shop - Port Authority	g	1	New York NY
+Stop & Shop Shop	g	1	Fairchance PA
+Stop & Shop Smoke shop	o	1	Bedford TX
+Stop & Shop Store	o	1	Dayton NJ
+Stop & Shop Superette	g	1	Castlewood VA
+The Stop & Shop Supermarket Company	p	1	Quincy MA
+Stop & Shop Thrift Store	o	1	Craig CO
+Stop Shop Tobacco Plus	o	1	Windsor NC
+Stop & Shop/Valero	g	1	Houston TX
+Stop & Shop Wheels & Accessories	o	1	Macon GA
+Stop & Shots Liquor & Deli	d	1	Boston MA
+Stop Sign Coffee	d	1	Jersey City NJ
+Stopsky's Deli	d	1	Mercer Island WA
+Stop Smack’N	d	1	Upper Marlboro MD
+Stop Smart	o	1	Maypearl TX
+Stop Smoke Shop	o	1	Los Angeles CA
+Stop & Smoke Tobacco	o	1	Diamond IL
+Stops & Pops Inc	d	1	Tintn Fls NJ
+Stop Spot	f	1	Summerton SC
+Stop & Stance	o	1	Pembroke MA
+Stop & Stay	d	1	Houston TX
+Stop Style & Go	o	1	Charlotte NC
+Stop & Taste	d	1	Randolph MA
+Stop & Taste Pizza	d	1	Roxbury MA
+Stoptech Brakes	o	1	Compton CA
+Stop The Car Trading Post	o	1	Cooke City MT
+Stopthefrisk Llc	o	1	Philadelphia PA
+Stop The Hypocrisy	d	1	Colorado Springs CO
+Stop Then Buy	o	1	Houston TX
+Stop the Overpopulation of Pets	o	1	Mansfield OH
+Stop Toenail Fungus LLC	o	1	Crocker MO
+Stop Top	d	1	Palm Desert CA
+Stop to Save Supermarket	g	1	Henagar AL
+Stop-To-Shop-Conoco	o	1	Oklahoma City OK
+Stop To Shop Grocery-deli	d	1	Roosevelt NY
+Stop U Gas Summit	f	1	Gray Summit MO
+Stop Venezuela	d	1	Gainesville FL
+Stop Wagon Cafe and Play	d	1	Broussard LA
+Stop & Wash	o	1	Sanborn NY
+Stop & Wash Car Wash	o	1	Riverside CA
+Stop Wash Go	o	1	Clifton CO
+Stop Wash Go 74th Ave Westminster	o	1	Westminster CO
+Stop Wash Go North Avenue	o	1	Grand Junction CO
+Stop Wash Go Orchard Mesa	o	1	Grand Junction CO
+Stop, Wash, & Roll	o	1	Spring Hill TN
+Stopwatch Espresso, Inc	d	1	Lynnwood WA
+Stopwatch Sportsbar & Grill	d	1	Makawao HI
+Stop, Wok and Roll	d	1	Cedarhurst NY
+Stop y Go Diesel y Gas Repair	o	1	Muleshoe TX
+Stop & Go Smoke	o	1	

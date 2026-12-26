@@ -1,0 +1,798 @@
+Palermo Pizza	d	17	Grand Rapids MI;New York NY;Kentwood MI
+Palermo's Pizza	d	16	Phoenix AZ;Milwaukee WI;Overland Park KS
+Palen Music Center	o	10	Liberty MO;Wichita KS;Columbia MO
+The Paleta Bar	d	10	Albuquerque NM;Houston TX;Las Vegas NV
+Paleteria La Mexicana	d	8	Phoenix AZ;Dallas TX;Lake Worth Beach FL
+Paleteria Michoacana	d	8	Arlington TX;Peekskill NY;Marietta GA
+Palermo's	d	7	Benicia CA;Bartonville TX;Derry NH
+Palermo	d	6	Johnston RI;South Beloit IL;North Bergen NJ
+Palermo Pizzeria	d	5	Forks Township PA;Jupiter FL;Utica NY
+Paleteria Chihuahua	d	6	Kansas City KS;Denver CO;Lawrence KS
+Paleteria La Flor De Michoacan	d	6	Baytown TX;Lynden WA;Fort Worth TX
+Paleteria Y Neveria La Michoacana	d	6	Tucson AZ;Huntington Park CA;Norcross GA
+Paletalandia	d	5	Turlock CA;Modesto CA;Fresno CA
+Paleteria	d	5	Alvin TX;McAllen TX;Texas City TX
+Paleteria Y Neveria	d	4	West Palm Beach FL;Houston TX;San Antonio TX
+Paleteria y Neveria Las Michoacanas	d	5	Delano CA;Paso Robles CA;Corcoran CA
+The Palette Cafe	d	5	Columbia Falls MT;San Francisco CA;North Tonawanda NY
+Palenque	d	4	Chicago IL;Rockaway Beach NY;Grangeville ID
+Palermo Bakery	d	4	Norridge IL;Flushing NY;San Dimas CA
+Palermos Italian Restaurant	d	4	Emporia KS;Dayton OH;Louisville KY
+Paleteria La Super	d	4	Dallas TX;Fort Worth TX;Vancouver WA
+Palette	d	2	Springfield MA;Dallas TX
+Palette	o	2	La Porte IN;North Las Vegas NV
+Palenque Grill	d	3	San Antonio TX;McAllen TX;Edinburg TX
+Paleo Cafe	d	3	Knoxville TN;Corona CA;Martinsville VA
+Palermo Italian Restaurant	d	3	Springdale AR;Los Angeles CA;San Jose CA
+Palermos Pizza Express	d	3	Skippack Twp PA;Flourtown PA;Cedarburg WI
+Palermo's Pizzeria	d	3	Ludlow MA;Mascoutah IL;Freeport NY
+The Palestra	o	2	Rochester NY;Dana Point CA
+The Palestra	e	1	Philadelphia PA
+Paleteria Arco Iris	d	3	Chicago IL;Houston TX;Colorado Springs CO
+Paleteria Azteca	d	3	Chicago IL;South El Monte CA;Tustin CA
+Paleteria Delicias	d	3	Kermit TX;Dallas TX;Philadelphia PA
+Paleteria El Sabor De Michoacan	d	3	Chicago IL;New Rochelle NY;Bolingbrook IL
+Paleteria Fernandez	d	3	Port Chester NY;Mamaroneck NY;Chester NY
+Paleteria La Monarca Michoacana	d	3	Raleigh NC;Tulsa OK;Chicago IL
+Paleteria La Reina	d	3	Rio Rancho NM;Spring TX;New Braunfels TX
+Paleteria Los Reyes	d	2	Woodburn OR;Columbus GA
+Paleteria Los Reyes	o	1	Marietta GA
+Paleteria Oasis	d	3	Santa Fe NM;Schuyler NE;Arlington TX
+Paleteria Y Neveria El Arco De Michoacan	d	3	Riverside CA;Fresno CA;Moreno Valley CA
+Paleteria Y Neveria La Mexicana	d	3	Dallas TX;Cleburne TX;Sarasota FL
+Paleteria Y Neveria La Nueva Michoacana	d	3	Bakersfield CA;Lompoc CA;Delano CA
+Paleteria Y Neveria Tocumbo	d	3	Stockton CA;Wilmington DE;Hanover PA
+Pale Fire Brewing Co	d	2	Harrisonburg VA;Basye VA
+The Pale Horse	d	2	Toledo OH;West Chester PA
+Palencia Wine Company	d	2	Benton City WA;Kennewick WA
+Palengke	o	1	Dallas TX
+Palengke	g	1	Jamaica NY
+Palenque Colombian Food	d	2	Brooklyn NY;New York NY
+Palenque Mexican Grill	d	2	Kernersville NC;Camden AR
+Palenque Mexican Restaurant	d	2	Liberty Lake WA;Kamiah ID
+Palenzuela Feed Pet Store	o	2	Palm Springs FL;Lake Worth FL
+Paleo To-Go	g	1	Newport News VA
+Paleo To-Go	d	1	Lake Havasu City AZ
+Palermo Brick Oven Pizza	d	2	Lake Park FL;North Palm Beach FL
+Palermo Pizza and Pasta	d	2	Bellerose NY;Brooklyn NY
+Palermo Pizza & Pasta	d	2	Seattle WA;Westland MI
+Palermos Italian Grill	d	2	Northampton PA;Gadsden AL
+Palermo's Pizzeria & Restaurant	d	2	Hummelstown PA;Williamstown NJ
+Paleta Factory	d	2	Chicago IL;Midvale UT
+Paleta Mia Ice Cream	d	2	Dallas TX;Fort Worth TX
+Paletas	d	2	Roeland Park KS;New york NY
+Paletas Y Mas	d	2	Laredo TX;Modesto CA
+Paletería Alex	d	2	Nashville TN;Chicago IL
+Paleteria Cuauhtemoc	d	2	Denver CO;Albuquerque NM
+Paleteria Delicias De Michoacan	d	2	Ontario CA;Joliet IL
+Paleteria Deya	d	2	Selma NC;Greenville NC
+Paleteria Dulce Tentacion	d	2	Odessa TX;McGregor TX
+Paleteria El Chavo	d	2	Independence MO;Grandview MO
+Paleteria El Tropico	d	2	Santa Fe NM;Albuquerque NM
+Paleteria Garcia	d	2	Salinas CA;Abilene TX
+Paleteria Jalisco	d	2	Woodstock GA;Ocoee FL
+Paleteria La Azteca	d	2	Dallas TX;Haltom City TX
+Paleteria La Cachanilla	d	2	El Centro CA;Oceanside CA
+Paleteria La Chilindrina	d	2	Kansas City KS;Colorado Springs CO
+Paleteria La Fresita	d	2	Wilmington DE;Alamo TX
+Paleteria La Michoacana #2	d	2	Sparks NV;Marion IN
+Paleteria la Michoacanita	d	2	Albuquerque NM;New York NY
+Paleteria La Monarca	d	2	Chicago IL;Hanford CA
+Paleteria Las Delicias	d	2	Deland FL;Texline TX
+Paleteria Las Delicias De Michoacan	d	2	Cicero IL;Chicago IL
+Paleteria Limon	d	2	Norwalk CA;Santa Fe NM
+Paleteria Mi Lindo Michoacan	d	2	Paducah KY;Chicago IL
+Paleteria Original	d	2	Winter Garden FL;Kissimmee FL
+Paleteria Polar	d	2	Tyler TX;Firebaugh CA
+Paleteria San Marcos	d	2	Dallas TX;Farmers Branch TX
+Paleteria y Neveria Delicias Michoacan	d	2	San Jacinto CA;Hemet CA
+Paleteria y Neveria Durango	d	2	Jasper TX;Pueblo CO
+Paleteria y Neveria El Arcoiris	d	2	Perryton TX;Spearman TX
+Paleteria y Neveria La Monarca	d	2	Bellflower CA;Ceres CA
+Paleteria Y Neveria Litzy's	d	2	Jarrell TX;Georgetown TX
+Paleteria y neveria monarca	d	2	Memphis TN;Dalton GA
+Palette Bistro	d	2	Petoskey MI;Chicago IL
+Palette Cakes	d	2	Carmichael CA;Roseville CA
+Palette Collective	o	2	Chandler AZ;Queen Creek AZ
+Palette Of Threads Boutique	o	2	Brookville OH;Englewood OH
+Palette's	d	2	Cleveland OH;Denver CO
+Paletti	d	1	Melbourne FL
+Paletti	o	1	Salt Lake City UT
+PA Leadership Charter School - CPFA	e	1	West Goshen Twp PA
+The Pale and Bucket Pub	d	1	Syracuse NY
+Pale Blue Earth | Rechargable Battery Manufacturer	o	1	Park City UT
+PALECEK Atlanta Showroom	o	1	Atlanta GA
+Palecek Imports	o	1	Richmond CA
+Palecek Los Angeles Showroom	o	1	West Hollywood CA
+Palecek Motors	o	1	Painesville OH
+Palecek New York Showroom	o	1	New York NY
+Palecek Terry Shop	o	1	Park Falls WI
+Pale Eddies Pour House	d	1	Birmingham AL
+Paleewong Trading Co	d	1	New York NY
+Pale Face	o	1	Victoria TX
+Paleface Grocery	g	1	Spicewood TX
+Paleface services inc	o	1	Cotton MN
+Paleface Veterinary Clinic	o	1	Spicewood TX
+Palé Gelato Coffee and more	d	1	Evansville IN
+Pale Girls Palace	o	1	Newport Beach CA
+Pale Horse Barbell	o	1	Brattleboro VT
+Pale Horse Coffee - Great Bridge	d	1	Chesapeake VA
+Pale Horse Coffee - Summit Pointe (Greenbrier)	d	1	Chesapeake VA
+Pale Horse CrossFit	o	1	Charleston SC
+Pale Horse Drinkery	d	1	New Braunfels TX
+Pale Horse Fishing Charters	o	1	Bonita Springs FL
+Pale Horse Guitar Works	o	1	Phoenix AZ
+Pale Horse Industries Inc	d	1	Meadville PA
+Pale Horse Kustoms	o	1	Circleville OH
+Pale Horse Ranch/Noah’s Ark Road Show	e	1	Big Sandy TX
+The Pale Horse Salon	o	1	Castle Rock CO
+Palehorse Strength and Conditioning	o	1	Boiling Springs SC
+Palehorse Zero LLC Custom Firearms & Coatings	o	1	Forest Lake MN
+Paleio Bar & Grill	d	1	Newark NJ
+Palej	f	1	Bay Shore NY
+Pal Electronics	o	1	San Francisco CA
+The Palella Hangout & Wildlife Habitat	d	1	North Brunswick Township NJ
+Palella's Auto Body Inc	o	1	Rolling Meadows IL
+Pale Moon	d	1	Centerville IA
+Pale Moon Brewing Company	d	1	Arcata CA
+Pale Moon Cocktail Lounge	d	1	Centerville IA
+Pale Morning Coffee	d	1	South Fork CO
+Palenaka's	d	1	Beaverton OR
+Palenchar Brewing co. homebrews	d	1	Highland IL
+Palencia Apartments	h	1	Tampa FL
+Palencia Filipino Cuisine	d	1	San Francisco CA
+Palencia Fitness center	o	1	St Augustine FL
+Palencia MGA	o	1	St Augustine FL
+Palencia Nail & Spa	o	1	St Augustine FL
+Palencianita Restaurant Number 2	d	1	Pawtucket RI
+Palencia Pet Clinic	o	1	St Augustine FL
+Palencia's Mechanic Shop	o	1	Harlingen TX
+Palencia Village	f	1	St. Augustine FL
+Palencia Winery	d	1	Walla Walla WA
+Palengke Oriental Market	g	1	Las Vegas NV
+PALENGKE “Philippines Best”	g	1	Lebanon NH
+Palenke Bar and Grill	d	1	Richmond VA
+Palen Music	o	1	Broken Arrow OK
+Palenon Performance	o	1	Platteville CO
+Palenque Auto Sales	o	1	Fort Worth TX
+Palenque Azteca Bar & Grill	d	1	San Antonio TX
+Palenque barbershop	o	1	Mesa AZ
+Palenque Bar & Grill Llc	d	1	Laredo TX
+Palenque Chicken	d	1	McAllen TX
+Palenque Cocina Mexicana	d	1	Sacramento CA
+Palenque Cocina Y Agaveria	d	1	Littleton CO
+Palenque Coffee House And Doomsday Donuts	d	1	Ripon WI
+Palenque El Bar	d	1	South Gate CA
+Palenque Gourmet Mexican Grill	d	1	American Fork UT
+Palenque Grill Brownsville	d	1	Brownsville TX
+Palenque Grill Cielo Vista Mall	d	1	El Paso TX
+Palenque Grill Corpus Christi	d	1	Corpus Christi TX
+Palenque Grill Edinburg	d	1	Edinburg TX
+Palenque Grill Highway 35	d	1	Laredo TX
+Palenque Grill La Plaza Mall	d	1	McAllen TX
+Palenque Grill Loop 20	d	1	Laredo TX
+Palenque Grill Nolana	d	1	McAllen TX
+Palenque Group	d	1	Laredo TX
+Palenque Hall NY	e	1	Bronx NY
+Palenque King	d	1	Austin TX
+Palenque kitchen by Mezcal	d	1	Riverside CA
+Palenque Kitchen by Mezcal, Costa Mesa	d	1	Costa Mesa CA
+Palenque Lounge Fridays	d	1	Miami FL
+Palenque Mario"s	d	1	Marietta GA
+Palenque Mexican Bar and Grill	d	1	Beaver Dam WI
+Palenque Mexican Resta	d	1	Sherwood WI
+Palenque Mexican restaurant Mound, MN	d	1	Mound MN
+Palenque Mini-Market	o	1	Philadelphia PA
+Palenque Pollo Asado A La Parrilla	d	1	Chicago IL
+Palenque Restaurant	d	1	Chicago IL
+Palenque Restaurante	d	1	Philadelphia PA
+Palenque Restaurant McFarland	d	1	McFarland WI
+Palenque Restaurants	d	1	Philadelphia PA
+Palenques Restaurant	d	1	Honea Path SC
+Palenque Super Market Inc	g	1	Philadelphia PA
+Palenque Troy	d	1	Troy IL
+Palenville Auto	o	1	Catskill NY
+Palenville Market	f	1	Palenville NY
+Paleo	d	1	Oceanside CA
+Paleo Baking Company, Llc	g	1	Seattle WA
+Paleo Brio Healthy Kitchen-Flagstaff	d	1	Flagstaff AZ
+Paleo Brio Healthy Kitchen Sedona	d	1	Sedona AZ
+Paleo Diner Healthy Kitchen	d	1	North Hollywood CA
+Paleo Enterprises	o	1	Orlando FL
+paleo foods & more	d	1	Knoxville TN
+PaleoGainz	g	1	Metropolis IL
+Paleo Garage Works	o	1	San Antonio TX
+Paleo Kitchen	d	1	Ann Arbor MI
+Paleolicious Cincy	d	1	Cincinnati OH
+Paleolife	o	1	Weston FL
+Paleo Mama Bakery	d	1	Madison WI
+Paleo Pet Goods	o	1	Houston TX
+Paleo Pet Sitting	o	1	Houston TX
+Paleo Power Meals	g	1	Saugus MA
+Paleo Puffin	d	1	Mc Dade TX
+Paleos	d	1	Lino Lakes MN
+Paleo Safari	e	1	Moab UT
+Paleo Soul	d	1	Indianapolis IN
+Paleo Tiger	g	1	Decatur GA
+Paleo Treats	d	1	San Diego CA
+Palepops	d	1	Marion AR
+Palepop’s Mexican ice cream shop	d	1	Marion AR
+Palermi's Collection	o	1	Wilmington NC
+Palermitana Bakery	d	1	Brooklyn NY
+Palermo Aesthetic	o	1	Lakeland FL
+Palermo and Associates Builders	o	1	Toms River NJ
+Palermo Argentinian Bistro	d	1	New York NY
+Palermo Argentinian Bistro - Gramercy	d	1	New York NY
+Palermo Argentinian Gourmet Market	d	1	Pinecrest FL
+Palermo & Associates Inc	d	1	Charlotte NC
+Palermo Auto Body	o	1	Wexford PA
+Palermo-Ballard	d	1	Seattle WA
+Palermo Bar & Grill	d	1	Palermo ND
+Palermo Beauty Salon	o	1	Lakeland FL
+Palermo Cafe & Bakery	d	1	Little Ferry NJ
+Palermo Cuban Pizzeria	d	1	Downey CA
+Palermo Custom Cakes and Bakery	d	1	Little Ferry NJ
+Palermo Deli	d	1	Durham NC
+Palermo Deli Bayonne	d	1	Bayonne NJ
+Palermo Driving Range	o	1	Fulton NY
+Palermo Enterprises Inc	d	1	Little Ferry NJ
+Palermo Flooring | Hardwood Floors	o	1	Oakdale NY
+Palermo Flooring inc	o	1	Medford NY
+Palermo II Delicatessen	d	1	San Francisco CA
+Palermo Italian Cuisine	d	1	South Gate CA
+Palermo Italian Cuisine and Bar	d	1	Jackson NE
+PalerMo jersey city llc	d	1	J Cy NJ
+Palermo Liquors & Wines	o	1	Bronx NY
+Palermo Motors	o	1	Hollywood FL
+Palermo No. 2 Italian Restaurant	d	1	Covina CA
+Palermo Pasta House	d	1	Round Rock TX
+Palermo Pastry Shop	d	1	Brooklyn NY
+Palermo pasty shop	d	1	Brooklyn NY
+Palermo Pizza and Grill	d	1	Edison NJ
+Palermo Pizza And Italian Restaurant	d	1	Paisley FL
+Palermo Pizza and Restaurant	d	1	Minersville PA
+Palermo Pizza & Italian	d	1	La Mesa CA
+Palermo Pizza & Italian Restaurant	d	1	New Holland PA
+Palermo Pizza Kitchen	d	1	Las Vegas NV
+Palermo Pizza & Philly's	d	1	Anchorage AK
+Palermo Pizza Place	d	1	Jenison MI
+Palermo Pizza & Restaurant	d	1	New Holland PA
+Palermo Pizzaria	d	1	Ventura CA
+Palermo Pizza & Sandwiches	d	1	San Francisco CA
+Palermo Pizza Sparta	d	1	Sparta MI
+Palermo Pizza & Subs	d	1	Hannibal MO
+Palermo Pizzeria & Catering	d	1	Groton CT
+Palermo Pizzeria & Trattoria	d	1	North Massapequa NY
+Palermo Puerto Rican Kitchen	d	1	Orange Park FL
+Palermo Ranch Kennels	o	1	Oroville CA
+Palermo Restaurant	d	1	New York NY
+Palermo Restaurant And Wine Bar	d	1	Miami FL
+Palermo Restaurant & Bar	d	1	New York NY
+Palermo Restaurante y Wine Bar	d	1	Miami FL
+Palermo Restaurant Italian Cucina	d	1	Modesto CA
+Palermo Ristorante	d	1	Baton Rouge LA
+Palermo Ristorante Italiano	d	1	Elk Grove CA
+Palermo Rotisserie	d	1	Palo Alto CA
+Palermo's 95th Italian Cuisine	d	1	Oak Lawn IL
+Palermo Salumeria	g	1	Flushing NY
+Palermo's Auto Works	o	1	Chili NY
+Palermo's Bakery	d	1	Fair Lawn NJ
+Palermo's Cafe	d	1	Glenside PA
+Palermo's Courtside Club	d	1	Milwaukee WI
+Palermo's Cuts	o	1	Overland Park KS
+Palermo's Family Italian and Greek Restaurant	d	1	Conover NC
+Palermo's Foods	d	1	Rochester NY
+Palermo's II	d	1	Roebling NJ
+Palermo's III	d	1	Ewing NJ
+Palermo's Italian Bakery	d	1	Boynton Beach FL
+Palermo's Italian Eatery	d	1	Rock Hill SC
+Palermo's Market	d	1	Rochester NY
+Palermo's Midnight Pizza	d	1	Moorpark CA
+Palermo Smoke Shop	o	1	Palermo CA
+Palermo's New York Pizza	d	1	Palm Springs CA
+Palermo's of 63rd	d	1	Frankfort IL
+Palermo's of 63rd Frankfort Pizza and Restaurant	d	1	Frankfort IL
+Palermo's of 63rd - Merrillville, IN	d	1	Merrillville IN
+Palermo's of 63rd Pizza and Restaurant	d	1	Chicago IL
+Palermo's of Hamilton	d	1	Hamilton Township NJ
+Palermo's Pizza #2	d	1	Avondale AZ
+Palermo's Pizza and Italian Kitchen	d	1	West Palm Beach FL
+Palermo's Pizza And Subs	d	1	Macomb IL
+Palermo’s Pizza of Hershey	d	1	Hershey PA
+Palermos Pizza & Restaurant	d	1	Avondale AZ
+Palermo's Pizza Restaurant & Bar	d	1	Lake Ariel PA
+Palermos Pizza & SportsGrill	d	1	Glendale AZ
+Palermo's Pizza Trappe	d	1	Trappe PA
+Palermo's Pizzeria and Family Restaurant	d	1	Parsippany NJ
+Palermo's Pizzeria & Family Restaurant	d	1	Whippany NJ
+Palermo's Restaurant West Chester	d	1	West Chester OH
+Palermo's Sub Station	d	1	Rochester NY
+Palermo Trattoria	d	1	Midlothian VA
+Palermo Viejo	d	1	Louisville KY
+Palermo Villa	d	1	Milwaukee WI
+Palermo Villa Restaurant	d	1	Milwaukee WI
+Palero Food Corp	g	1	Bronx NY
+The Pale Shrimp	d	1	Avenel NJ
+Paleska	d	1	Anchorage AK
+Palestina Pizzeria	d	1	Chicago IL
+Palestine #30	g	1	Palestine TX
+Palestine Auto Repair	o	1	Palestine TX
+Palestine Auto & Tractor Parts	o	1	Palestine AR
+Palestine Ave Barber	o	1	Palestine TX
+Palestine Bakery	d	1	Palos Hills IL
+Palestine Bowling Center	e	1	Palestine TX
+Palestine Chamber of Commerce	h	1	Palestine IL
+Palestine Club	d	1	Chicago IL
+Palestine Community Store	g	1	Palestine OH
+Palestine Donuts	d	1	Palestine TX
+Palestine Farmers Market	g	1	Palestine TX
+Palestine Food Truck Park	d	1	Palestine TX
+Palestine Fuel Injection	o	1	Palestine TX
+Palestine Furniture	o	1	Palestine TX
+Palestine Hair Salon	o	1	Paterson NJ
+Palestine Home & Hardware Co	o	1	Palestine IL
+Palestine International Barber Shop	o	1	Tampa FL
+Palestine Kawasaki	o	1	Palestine TX
+Palestine Lodge	h	1	Catonsville MD
+Palestine Lodge 486	h	1	Atlanta GA
+Palestine Mall	o	1	Palestine TX
+Palestine Museum	e	1	Woodbridge CT
+Palestine Nails and Spa	o	1	Palestine TX
+Palestine Nails & Spa	o	1	Palestine TX
+Palestine Online Store	o	1	Austin TX
+Palestine Paradise	d	1	Bridgeview IL
+Palestine Park	h	1	Palestine IL
+Palestine Pines RV park, campground & marina	h	1	Flint TX
+Palestine Pitt Grill	d	1	Palestine TX
+Palestine Plaza	o	1	Palestine TX
+Palestine RV Park	h	1	Palestine TX
+Palestine Schools	o	1	Palestine AR
+Palestine Shrine Club	d	1	Cranston RI
+Palestine supermarket	g	1	Paterson NJ
+Palestine Tire Center	o	1	Palestine TX
+Palestine Toyota	o	1	Palestine TX
+Palestine Trade Days	o	1	Palestine TX
+Palestine Transmission Services	o	1	Palestine TX
+Palestine Tx	h	1	Palestine TX
+Palestine Veterinary Hospital	o	1	Palestine TX
+Palestine Wash Master Llc	o	1	Palestine TX
+Palestine Welding Supply	o	1	Palestine TX
+Palestine YMCA Alex Patel Soccer Complex	e	1	Palestine TX
+Palestinian cuisine	d	1	Rochester NY
+Palestinian Elegance	o	1	Richardson TX
+Palestra Spa & Studio	o	1	Charlotte NC
+Palestrina- Emerald Nail Studio	o	1	Strongsville OH
+Paleta Bar 98th	d	1	Albuquerque NM
+The Paleta Bar Academy	d	1	Colorado Springs CO
+The Paleta Bar Bernalillo	d	1	Bernalillo NM
+Paleta Bar Cafe	d	1	Albuquerque NM
+The Paleta Bar Chandler	d	1	Chandler AZ
+The Paleta Bar Chandler-Ocotillo	d	1	Chandler AZ
+Paleta Bar Cottonwood Llc	d	1	Albuquerque NM
+The Paleta Bar El Paso tx	d	1	El Paso TX
+The Paleta Bar El Paso West	d	1	El Paso TX
+The Paleta Bar Farmington	d	1	Farmington NM
+The Paleta Bar Glendale	d	1	Glendale AZ
+The Paleta Bar Hobbs	d	1	Hobbs NM
+The Paleta Bar Lake Conroe	d	1	Montgomery TX
+The Paleta Bar Las Cruces	d	1	Las Cruces NM
+The Paleta Bar Los Lunas	d	1	Los Lunas NM
+The Paleta Bar Lubbock	d	1	Lubbock TX
+The Paleta Bar Midland	d	1	Midland TX
+The Paleta Bar | On Mill	d	1	Tempe AZ
+The Paleta Bar Rainbow	d	1	Las Vegas NV
+The Paleta Bar Rio Rancho	d	1	Rio Rancho NM
+The Paleta Bar Riverside	d	1	Albuquerque NM
+The Paleta Bar Roswell	d	1	Roswell NM
+The Paleta Bar Tempe	d	1	Tempe AZ
+The Paleta Bar Tramway	d	1	Albuquerque NM
+The Paleta Bar West	d	1	Albuquerque NM
+Paleta Belly	d	1	Chicago IL
+Paletabrand	d	1	Miami FL
+Paleta California	d	1	Santa Fe Springs CA
+Paleta Company	d	1	Bakersfield CA
+Paleta La Michoacana Supreme	d	1	Covington LA
+Paletalandia Taqueria	d	1	Gilroy CA
+Paletalogia	d	1	Miami FL
+Paleta Mania	d	1	Miami FL
+Paleta Mia Treats	d	1	Wesley Chapel FL
+Paleta Paleteria El Paraiso	d	1	Los Angeles CA
+Paleta Planeta	d	1	San Jose CA
+Paleta Plus	d	1	Balch Springs TX
+Paletas Betty	d	1	Chandler AZ
+Paletas Del Valle	d	1	McAllen TX
+Paletas Del Valle - Paleteria Y Neveria	d	1	Pharr TX
+Paletas Dinos	d	1	San Antonio TX
+Paletas gourmet creamsicles	d	1	St. George UT
+The Paleta Shop Ice Cream & Antojitos	d	1	Dayton TX
+Paletas Ice Cream	d	1	Mesa AZ
+Paletas La Desi	d	1	Murfreesboro TN
+Paletas La Desi Knoxville TN	d	1	Knoxville TN
+Paletas La Michoakana	d	1	Avondale AZ
+Paletas Lichita	d	1	Nashville TN
+PaletasLokas	d	1	San Juan TX
+Paletas Los Primos	d	1	Houston TX
+Paletas Lupillos	d	1	Searcy AR
+Paletas Michoacan	d	1	Moreno Valley CA
+Paletas Pacoima Inc	d	1	Pacoima CA
+Paletas Pinguino	d	1	Dallas TX
+Paletas Smile	d	1	Miami FL
+Paletas Social Club	o	1	Tucson AZ
+Paletas Tocumbo	d	1	Nashville TN
+Paletas Tocumbo Antioch	d	1	Nashville TN
+Paletas Tocumbo Gourmet	d	1	Columbia TN
+Paletas Tocumbo Ice Cream Bar	d	1	Franklin TN
+Paletas Y Aguas	d	1	Las Vegas NV
+Paletas Y Antojitos Santi	d	1	Roswell NM
+Paletas Y Helados Bambino	d	1	Philadelphia PA
+Paletas Y Helados De Michoacan	d	1	North Las Vegas NV
+Paletas Y Nieves De Micho	d	1	San Bernardino CA
+Paletas y Nieves El Valle de Michoacan	d	1	Cicero IL
+Paletas Y Nieves "La Michoacana Fuente Del Sabor"	d	1	Bryan TX
+Paletas Y Nieves Limon	d	1	Maywood CA
+Paletearía Lindo Michoacan #3	d	1	Chicago IL
+Paletederia Ice Cream Shop	d	1	Ulysses KS
+PaleterÃ­a La Michoacana	d	1	Garland TX
+Paleteraia Michoacana	d	1	Chicago IL
+Paleteras la michoacana Irving & grand prairie	d	1	Grand Prairie TX
+Paleteria 100% Michoacana	d	1	Blue Island IL
+paleteria 5 de mayo la michoacana, ice cream	d	1	Conover NC
+Paleteria Alegria Michoacana	d	1	Albuquerque NM
+Paleteria Amaya	d	1	Hearne TX
+Paleteria Anais	d	1	El Mirage AZ
+Paleteria artesanal. Paletas nievesby mucho mas	d	1	Petaluma CA
+Paleteria ashley ubicada dentro del amigo supermarket	g	1	Fairburn GA
+Paleteria Ayutla	d	1	Chicago IL
+Paleteria Azteca Ice Cream Shop	d	1	Farragut TN
+Paleteria Bambi	d	1	Chicago IL
+Paleteria Bartolito de Jalisco	d	1	Universal City TX
+Paleteria Betty's	d	1	Los Angeles CA
+Paleteria Brenduchis	d	1	Artesia NM
+Paleteria Brianna La Michoacana	d	1	Guymon OK
+Paleteria Calderon	d	1	Port St Lucie FL
+Paleteria Calderon (Calderon Ice Cream)	d	1	Fort Pierce FL
+Paleteria Chambon	d	1	Fort Worth TX
+Paleteria Chavalois	d	1	Marietta GA
+Paleteria Chihuahua No 3	d	1	Olathe KS
+Paleteria Chilangos	d	1	Henderson TX
+Paleteria chilangos 2	d	1	Jacksonville TX
+Paleteria Cinthya	d	1	Palmdale CA
+Paleteria Cockteles Tropicales	d	1	Chicago IL
+Paleteria Coco Bongo #3	d	1	Dallas TX
+Paleteria coco bongo # 4 Irving	d	1	Irving TX
+Paleteria Colima	d	1	Paso Robles CA
+Paleteria Corazón Purépecha	d	1	Ukiah CA
+Paleteria Crystal	d	1	DeLand FL
+Paleteria Del Angel	d	1	Sparks NV
+Paleteria Del Barrio	d	1	Princeton TX
+Paleteria Deli Deli	d	1	Atlanta GA
+Paleteria Deya of Farmville	d	1	Farmville NC
+Paleteria Don Beto	d	1	El Paso TX
+Paleteria Dulce Vida	d	1	Columbus OH
+Paleteria El Buen Sabor	d	1	Princeton TX
+Paleteria El Eskimal	d	1	Pasadena TX
+Paleteria El Gallito Feliz Snack and More	d	1	Kingfisher OK
+Paleteria el Globo y Panaderia	d	1	Springfield TN
+Paleteria Elizabeth	g	1	Pratt KS
+Paletería El Jarocho	d	1	Chamblee GA
+Paleteria El Kiosko	d	1	Grand Prairie TX
+Paleteria El Michoacano #1	d	1	Houston TX
+Paleteria El Molino Rojo	g	1	Suffern NY
+Paleteria El Nochistlense	d	1	Kennedale TX
+Paleteria El Paisano	d	1	Oklahoma City OK
+Paleteria El Paleton	d	1	Passaic NJ
+Paleteria El Paraiso	d	1	Los Angeles CA
+Paleteria El pastor Michoacano	d	1	Stockton CA
+Paleteria El Pibe	d	1	Houston TX
+Paletería El Pinguino	d	1	Laredo TX
+Paleteria El Plebe	d	1	San Lorenzo CA
+Paleteria el Progreso	d	1	Orlando FL
+Paleteria El Rey	d	1	Dallas TX
+Paleteria El Tajín	d	1	Columbia MO
+Paleteria El Zirahuen	d	1	Fort Collins CO
+Paleteria Estrella Michoacana	d	1	Chicago IL
+Paleteria Flamingos	d	1	Chicago IL
+Paleteria Flor De Michoacan	d	1	Arcadia FL
+Paleteria Flores	d	1	Blue Mound TX
+Paleteria Frutifresca phx	d	1	Phoenix AZ
+Paleteria Guadalupana	d	1	Las Cruces NM
+Paleteria Guanajuto	d	1	Jacksonville TX
+Paleteria Guerrero	d	1	Dodge City KS
+Paleteria Guerrero #2	d	1	Fort Worth TX
+Paleteria Hidalgo	d	1	Fontana CA
+Paleteria Home Made Ice Cream	d	1	Webster TX
+The Paleteria Ice Cream & Coffee Shop	d	1	Middletown NY
+Paleteria Ice Cream & Fruit Cups	d	1	San Antonio TX
+Paleteria Ideal	d	1	Chicago IL
+Paleteria Isla Tropical	d	1	Milwaukee WI
+Paleteria Jamay	d	1	Chicago IL
+Paleteria Janitzio	d	1	Forest Park GA
+Paleteria Jiquilpan	d	1	Coachella CA
+Paleteria JIRAH ice cream	d	1	Lake Worth Beach FL
+Paleteria Johnson City TN	d	1	Johnson City TN
+Paleteria Juanitas	d	1	Pueblo CO
+Paleteria Juarez	d	1	Chicago IL
+Paletería Juaritos	d	1	Dodge City KS
+Paleteria La Altena	d	1	Las Vegas NV
+Paleteria La Bonita	d	1	West Valley City UT
+Paleteria La Ceiba	d	1	Chicago IL
+Paleteria La Central	d	1	Houston TX
+Paleteria La Chiquita	d	1	Irving TX
+Paleteria La Costenita	g	1	Houston TX
+Paleteria La Delicia Michoacana	d	1	Webster TX
+Paleteria La Deliciosa	g	1	Statesville NC
+Paleteria La Flor De Mexico	d	1	Lake Worth Beach FL
+Paleteria La Flor Llc	d	1	Arlington TX
+Paleteria La Fuente	d	1	Wichita KS
+Paleteria La Gloria	d	1	Bridgeton MO
+Paleteria La Guadalajara	d	1	Concord CA
+Paleteria La Guadalajara 2	d	1	Vacaville CA
+Paleteria La Huerta	d	1	Dalton GA
+Paleteria La Industria	d	1	Dodge City KS
+Paleteria La Jalpita	d	1	Jerome ID
+Paleteria La Korita & Ice Cream Shop	d	1	Rifle CO
+Paleteria La Loteria	d	1	Northglenn CO
+Paleteria La Mexicana Inc	d	1	Long Beach CA
+Paleteria la Michoacan	d	1	Jurupa Valley CA
+Paleteria La Michoacana #3	d	1	Carson City NV
+Paleteria La Michoacana 4	d	1	Brighton CO
+Paleteria La Michoacana Exclusiva	d	1	Cicero IL
+Paleteria La Michocana	d	1	Labelle FL
+Paleteria La Michoucana Trdcnl	d	1	Berwyn IL
+Paleteria La Michuacana	d	1	Modesto CA
+Paletería La Monarca | Mexican	d	1	Gladstone MO
+Paleteria La Monarca Michoacana Chapel Hill	d	1	Durham NC
+Paleteria La Monarca Michoacana Durham	d	1	Durham NC
+Paleteria La Monarka	d	1	East Chicago IN
+(Paleteria) La Natural Ice Cream	d	1	Port St. Lucie FL
+Paleteria La Nena	d	1	Salina KS
+Paleteria La Nortena	d	1	Sunnyside WA
+Paleteria La Nueva Michoacana	d	1	Irving TX
+Paleteria La PAZ	d	1	Reno NV
+Paleteria La Pina Loca	d	1	Hesperia CA
+Paleteria La Pingüica	d	1	Midlothian TX
+Paleteria La Placita	d	1	Lemoore CA
+Paleteria La Plaza	d	1	Chicago IL
+Paleteria La Poblanita	d	1	Denver CO
+Paleteria la Potosiha	d	1	Oakboro NC
+Paleteria La Princesa	d	1	Winston-Salem NC
+Paleteria La Real Michoacana	d	1	Lewisville TX
+Paleteria La Real Michoacana Garland	d	1	Garland TX
+Paleteria La Reina de Michoacana	d	1	Albuquerque NM
+Paleteria La Reyna	d	1	Wichita KS
+Paleteria La Reyna De Michoacan	d	1	El Monte CA
+Paleteria La Reyna Michoacana	d	1	Las Cruces NM
+Paleteria Las Cruces	d	1	Las Cruces NM
+Paleteria Las Delicias de Michoacana	d	1	Chicago IL
+Paleteria La Selva of Round Rock	d	1	Round Rock TX
+Paleteria La Sirenita	d	1	Thomasville NC
+Paleteria La Sirenita II - Greensboro	d	1	Greensboro NC
+Paleteria Las Michoacanas	d	1	Ennis TX
+Paleteria las Redes	d	1	Dallas TX
+Paleteria la Tarahumara	d	1	Yuma CO
+Paleteria La Tocumba Michoacana	d	1	Conyers GA
+Paleteria La Toluquena	d	1	Marietta GA
+Paleteria La Villa	d	1	Smyrna GA
+Paleteria La Zacatecana	d	1	Temple Hills MD
+Paletería León y Nevería	d	1	Milwaukee WI
+Paleteria Limon #2	d	1	Santa Fe NM
+Paleteria Lindo Michoacan	d	1	Chicago IL
+Paleteria Lizbeth	d	1	Longview TX
+Paleteria Los Magos	d	1	Chicago IL
+Paleteria Los Manguitos	d	1	Redwood City CA
+Paleteria Los Michoacanos	d	1	New York NY
+Paleteria Lucas Ice Cream and Snack Shop	d	1	Grants NM
+Paleteria Magia Fresca	d	1	Jacksonville FL
+Paleteria Mary	d	1	Woodstock GA
+Paleteria Maya	d	1	Joliet IL
+Paleteria MEGA	d	1	Snyder TX
+Paleteria Melanie	d	1	Winchester VA
+Paleteria Mexico Lindo	g	1	Chicago IL
+Paleteria Mexty	d	1	Dallas TX
+Paleteria Michoacan	d	1	Los Angeles CA
+Paleteria Michoacan 1	d	1	Dalton GA
+Paleteria Michoacana El Paraiso	d	1	Albuquerque NM
+Paleteria Michoacana Nel	d	1	Cleveland TN
+Paleteria Michoacan El Calentano	d	1	Pompano Beach FL
+Paleteria Michoacan El Calentano Inc	d	1	West Palm Beach FL
+Paleteria Michuacana	d	1	Phoenix AZ
+Paleteria Monarca	d	1	Grand Prairie TX
+Paleteria Monarca Michoacana	d	1	Houston TX
+Paleteria Montealban	d	1	Milwaukee WI
+Paletería Neblinas	d	1	College Point NY
+Paleteria Neveria La Flor de Michoacan	d	1	Riverbank CA
+Paleteria Neveria La Mixteca	d	1	Madera CA
+Paleteria & Neveria La Monarca Michoacana	d	1	Houston TX
+Paleteria Neveria Linda Michoa	d	1	Santa Maria CA
+Paleteria Niko	d	1	Rowlett TX
+Paleteria Nivera	d	1	Elizabeth City NC
+Paleteria Nuevo León	d	1	Richardson TX
+Paleteria Oasis y Botanas Mexicanas	d	1	Pampa TX
+Paleteria Oso Polar	o	1	Chicago IL
+Paleteria Papis	d	1	Fort Worth TX
+Paleteria Pelachos	d	1	Escondido CA
+Paleteria Pelayo	d	1	Chicago IL
+Paleteria Penjamo	d	1	Dinuba CA
+Paleteria Perez	d	1	Middleton TN
+Paleteria piña la coco	d	1	Grand Prairie TX
+Paleteria Poncho Inc	d	1	Chicago IL
+Paleteria Princess	g	1	Knoxville TN
+Paleteria Puebla	d	1	Durham NC
+Paleteria Reina de Sabores	d	1	Chicago IL
+Paleteria Reyes	d	1	Dunn NC
+Paleteria Rio Grande	d	1	Dodge City KS
+Paleteria Rosa	d	1	Panorama City CA
+Paleteria Sabroso	d	1	Garland TX
+Paleteria San Antonio	d	1	San Antonio TX
+Paleteria San Juditas	d	1	Troy AL
+Paleteria San Luis	d	1	Joliet IL
+Paleteria Santa Cruz	d	1	Largo FL
+Paleteria Santiago	d	1	Los Angeles CA
+Paleterias La Michoacana	d	1	North Las Vegas NV
+Paleterias Monarka	d	1	Waukegan IL
+Paleteria Standard De Penjamo	d	1	Springdale AR
+Paleterias Tropicana	d	1	Kansas City KS
+Paleterias Tropicana at KU	d	1	Kansas City KS
+Paleteria Superior	d	1	Smyrna GA
+Paleteria Super Smash Ice Cream and Shaved Ice	d	1	Garland TX
+Paleteria Tarahumara	d	1	Garden City KS
+Paleteria Tierra Caliente	d	1	Stuart FL
+Paleteria Tocumbo	d	1	Houston TX
+Paleteria Tropical	d	1	Abilene TX
+Paleteria Tropicana	d	1	Bernalillo NM
+Paleteria Tropicana Shawnee	d	1	Shawnee KS
+Paleteria Vallarta	g	1	Indianapolis IN
+Paleteria Villarreal	d	1	Princeton TX
+Paleteria Vip	d	1	Clovis NM
+Paleteria xalisco	d	1	Santa Ana CA
+Paleteria y antojitos el texano	d	1	Platteville CO
+Paleteria Y Antojitos Michoacanos	d	1	Yonkers NY
+Paleteria y artesanias mi mexico	d	1	Indianapolis IN
+Paleteria Yayo	d	1	Milwaukee WI
+Paleteria y Dulcería	d	1	Angier NC
+Paleteria Y Dulceria Jessie	d	1	Palmdale CA
+Paleteria Y Dulceria Muñoz	d	1	Pecos TX
+Paleteria Y Dulceria San Jose	d	1	Moline IL
+Paleteria y Dulceria Teresa	d	1	Lakeside AZ
+Paleteria Y Elotes Ramoncitos	d	1	Marshall TX
+Paleteria y Fruteria La Regia	d	1	Dallas TX
+Paleteria y Fruteria Moctezuma	d	1	Decherd TN
+Paletería y Heladería Mexicana	d	1	Palmetto FL
+Paleteria y helados magic	d	1	Lemoore CA
+Paleteria y Jugos Pueblo	d	1	Yonkers NY
+Paleteria Y Neveria Alaska	d	1	Pueblo CO
+Paleteria y neveria angeles	d	1	Carrollton TX
+Paleteria Y Neveria Artesanal	d	1	Petaluma CA
+Paleteria y Neveria Chilangos	d	1	Palestine TX
+Paleteria y neveria Chilangos 4	d	1	Buffalo TX
+Paleteria y Neveria Cielito Lindo	d	1	Little Rock AR
+Paleteria Y Neveria Coco Bongo	d	1	Dallas TX
+Paleteria y Neveria El Bajio	d	1	Oklahoma City OK
+Paleteria Y Neveria El Buen Gusto Michoacano	d	1	Oklahoma City OK
+Paleteria Y Neveria El Encanto (Bascom)	d	1	San Jose CA
+Paleteria Y Neveria El Huracan	d	1	Hobbs NM
+Paleteria Y Neveria El Huracán 2	d	1	Hobbs NM
+Paleteria Y Neveria El Manantial	d	1	Lovington NM
+Paleteria Y Neveria El Oasis De Manzanillo	d	1	Los Angeles CA
+Paleteria Y Neveria El Paisanito	d	1	Woodburn OR
+Paleteria Y Neveria El Primo	d	1	Mundelein IL
+Paleteria y Neveria El Rey	d	1	Lake Worth Beach FL
+Paleteria Y Neveria El Rincon Tropical	d	1	Modesto CA
+Paleteria Y Neveria El Sabor Real	d	1	Wichita KS
+Paleteria Y Neveria Encanto	d	1	Tomball TX
+Paleteria Y Neveria Express	d	1	Carlsbad NM
+Paleteria Y Neveria Fruta Loca	d	1	Chicago IL
+Paleteria y neveria Guerrero	d	1	Fort Worth TX
+Paleteria Y Neveria Kairos	d	1	Chicago IL
+Paleteria Y Neveria La	d	1	Dallas TX
+Paleteria y Neveria La Costeña	d	1	Chicago IL
+Paleteria y neveria la estrella de Michoacan	d	1	Forest Park GA
+Paleteria y Neveria La Feria de Michoacan	d	1	Jonesboro GA
+Paletería y Nevería La Flor de Michuacan	d	1	Oklahoma City OK
+Paleteria y Neveria La Flor Michoacana	d	1	Panorama City CA
+Paleteria y Neveria La Heladita	d	1	Edinburg TX
+Paleteria y Neveria La Heladita 2	d	1	Edinburg TX
+Paleteria y Neveria La Michoacana DTX	d	1	Dallas TX
+Paleteria y Neveria La Michoacana Fresa	d	1	Chicago IL
+Paleteria Y Neveria La Michuacana	d	1	Stone Park IL
+Paleteria y Neveria La Monarca Michoacana	d	1	Sebring FL
+Paleteria Y Neveria La Monita	d	1	Shelbyville TN
+Paleteria Y Neveria La Morena	d	1	Fabens TX
+Paleteria Y Neveria La Nueva Michoacana #1	d	1	Bakersfield CA
+Paleteria Y Neveria La Original De Michoacan	d	1	Calumet City IL
+Paleteria y neveria La Real Mich	d	1	Balch Springs TX
+Paleteria y Neveria La Rosita	d	1	South Bend IN
+Paleteria Y Neveria Las Fresas	d	1	Longview TX
+Paleteria Y Neveria La Sorpresa	d	1	Norristown PA
+Paleteria y neveria las primas	d	1	Chicago IL
+Paleteria y Neveria la sultana	d	1	Lincoln Park MI
+Paleteria Y Neveria La Super 2	d	1	Salem OR
+Paleteria Y Neveria La Tropicana	d	1	Chicago IL
+Paleteria y Neveria La Vecindad	d	1	Indio CA
+Paleteria y Neveria Liz	d	1	Stratford TX
+Paleteria Y Neveria Manantial	d	1	Avondale PA
+Paleteria Y Neveria Mary	d	1	Alabaster AL
+Paleteria y Neveria Mexicana	d	1	Las Vegas NV
+Paleteria Y Neveria Mexico	d	1	Dallas TX
+Paleteria y Neveria Mi Lindo Michoacán	d	1	Livermore CA
+Paleteria Y Neveria Nayarit	d	1	South Gate CA
+Paleteria y Neveria POLO'S	d	1	Riverdale GA
+Paleteria Y Neveria Satevó	d	1	Andrews TX
+Paleteria Y Neveria The Michoacanas	d	1	Myrtle Beach SC
+Paleteria Y Neveria To	d	1	Eagle Pass TX
+Paleteria Y Neveria Tocumbo New Castle	d	1	New Castle DE
+Paleteria Y Neveria Vianney	d	1	Brownsboro TX
+Paleteria y Neveria Wichos	d	1	McAllen TX
+Paleteria Y Neveria Yusma	d	1	Mission TX
+Paleteria Y Nieveria La Reyna de Michoacan	d	1	Port Arthur TX
+Paleteria y Panaderia Santa Fe	d	1	Casper WY
+Paleteria y Panadria LAs Delicias	d	1	Lawrenceville GA
+Paleteria y Pasteleria Guerrerense	d	1	Lakeland FL
+Paleteria Y Torteria Autentica Michoacana	d	1	Bakersfield CA
+Paleteria Y Tortilleria Jalisco	d	1	Groveland FL
+Paleteria zacatecas	d	1	Denver CO
+Paletetria Y Neveria La Michoacana	d	1	King City CA
+Paleti's Kitchen	d	1	Elkridge MD
+Paletitas La Michoacana	d	1	Kissimmee FL
+PALETOT - Coats and Jackets	o	1	Charlotte NC
+Paletown Plumbing	o	1	Sellersville PA
+Palettas USA	d	1	Miami FL
+Palette 21	o	1	Irving TX
+Palette 21 Perfumes	o	1	Irving TX
+Palette 22	d	1	Arlington VA
+Palette 2 Palate Paint Studio & Gift Shop	o	1	Hixson TN
+The Palette And Brush Hair Works By Kristyn Ryan	o	1	Canton CT
+Palette and Pub Ashwaubenon	d	1	Green Bay WI
+The Palette and Purl	o	1	Robbinsdale MN
+Palette at Phoenix Art Museum	d	1	Phoenix AZ
+The Palette Bakery	d	1	Enoch UT
+Palette Bar & Grill	d	1	Madison WI
+The Palette Beauty Bar	o	1	Marshall TX
+Palette Bistro & Bar	d	1	Snow Hill MD
+Palette BK by Okaigo, Fashion Boutique and Print Shop	o	1	Brooklyn NY
+The Palette Café by Viking	d	1	Jackson MS
+Palette Coffee	d	1	Tempe AZ
+Palette Creperie	d	1	Bristol ME
+Palette Dim Sum 彩碟	d	1	Tustin CA
+Palette Dim Sum & Lounge 彩點	d	1	Folsom CA
+Palette Dining Studio	d	1	Detroit MI
+Palette Food and Juice	g	1	Los Angeles CA
+Palette Fragrances And Cosmetics	o	1	Chicago IL
+Palette & Fringe Salon	o	1	Brookfield WI
+Palette Grill	d	1	Norwalk CT
+Palette Hair Salon	o	1	Seattle WA
+Palette Home	o	1	Richmond VA
+Palette Indian Kitchen	d	1	Spring TX
+Palette, Masque and Lyre, Inc	e	1	Antioch IL
+Palette Nail And Lash Bar	o	1	Pittsburgh PA
+Palette Nails	o	1	New York NY
+Palette Nails & Spa	o	1	Middletown NJ
+Palette natural fruit	d	1	West Allis WI
+Palette of Paintings	o	1	Orrville OH
+Palette Of Petals	o	1	Virginia Beach VA
+Palette & Paper	o	1	Indianapolis IN
+Palette & Parlor	o	1	Chapel Hill NC
+Palette Play & Arcade	e	1	Oneonta NY
+Palette & Pour	d	1	Bethlehem PA
+Palette Resort Myrtle Beach by OYO	h	1	Myrtle Beach SC
+The Palette Restaurant	d	1	Topeka KS
+Palette Restaurant and Wine Bar	d	1	New York NY
+Palette Salon Studios	o	1	South Pasadena CA
+Palettes and Pairings	o	1	Issaquah WA
+Palettes Gallery And Bistro	d	1	Las Vegas NV
+Palettes Restaurant and Lounge	d	1	Wilmington DE
+Palette Studios	o	1	Cincinnati OH
+Palette Tea Garden & Dim Sum	d	1	San Mateo CA
+Palette Tea House	d	1	San Francisco CA
+Palette Tea Lounge & Dim Sum	d	1	Las Vegas NV
+Palette to Table	o	1	Lansing MI
+Pa' Lety	d	1	Dallas TX
+Pale Violet	o	1	Los Angeles CA
+Pal Express Gas station	f	1	Lagrange GA
+Paley	d	1	Los Angeles CA
+Paley Auto Group	o	1	Columbus OH
+The Paley Center For Media	e	1	Beverly Hills CA
+The Paley Center For Media NYC	e	1	New York NY
+Pal Eyebrows	o	1	Las Vegas NV
+Paley Products Llc	o	1	West Haven CT
+Paley's Farm Market	o	1	Sharon CT

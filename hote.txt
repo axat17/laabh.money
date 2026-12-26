@@ -1,0 +1,1944 @@
+Hotel	h	17	New York NY;Arlington WA;Hendersonville NC
+Hotel California	h	8	San Jose CA;San Francisco CA;Palo Alto CA
+Hotel Furniture Liquidators	o	4	South St Paul MN;Philadelphia PA;Sioux Falls SD
+Hotel Liquidation	o	3	Ennis TX;Waxahachie TX;Biloxi MS
+Hotel Royal	h	4	New Orleans LA;Toledo OH;Long Beach CA
+Hotel Whiskey	h	3	Goodlettsville TN;Pascagoula MS;Pass Christian MS
+Hotel Whiskey	d	1	Pascagoula MS
+Hotel Bar	d	3	Hollywood FL;Colorado Springs CO;Tampa FL
+Hotel Blue	h	3	Myrtle Beach SC;Lewes DE;DeLand FL
+Hotel Chocolat	d	3	Chicago IL;Winnetka IL;New York NY
+Hotel Columbia	h	2	Telluride CO;Columbia SC
+Hotel Columbia	e	1	Ward CO
+Hotel Diamond	h	3	Chico CA;Houston TX;Diamond OR
+Hotel Indigo Fitness Center	o	3	San Diego CA;Minneapolis MN;Denver CO
+Hotel Liquidation Warehouse	o	3	New Port Richey FL;Largo FL;St Petersburg FL
+Hotel Miami	h	3	Miami Beach FL;North Miami FL;Miami FL
+Hotel Tavern	d	2	Springport MI;West Jefferson NC
+Hotel Tavern	h	1	Mt Holly NJ
+Hotel Vue	h	3	Natchez MS;Houston TX;Mountain View CA
+Hotel 1883	h	2	Talking Rock GA;Medora ND
+Hotel 31	h	2	Houston TX;New York NY
+Hotel 44 North	h	2	Freeport ME;Winona MN
+Hotel Albatross	d	1	Seattle WA
+Hotel Albatross	h	1	Ocean Grove NJ
+Hotel Alice	h	2	Ellisville MS;Pine Knoll Shores NC
+Hotel Bel Air	h	2	Orlando FL;Houston TX
+The Hotel Belvidere	h	2	Hawley PA;Belvidere NJ
+Hotel Breakers	h	2	Sandusky OH;Gualala CA
+Hotel Cafe	d	1	Honesdale PA
+Hotel Cafe	e	1	Los Angeles CA
+Hotel Carmel	h	2	Santa Monica CA;Carmel-by-the-Sea CA
+The Hotel Chelsea	h	2	New York NY;Miami Beach FL
+Hotel Del Coronado	h	2	Del Mar CA;Coronado CA
+Hotel Del Sol	h	2	Tucson AZ;San Francisco CA
+Hotel De Ville	h	2	Corpus Christi TX;Alma WI
+Hotel Eastin Atchison	h	2	Atchison KS;Kansas City KS
+The Hotel Edison	h	2	Sunbury PA;New York NY
+Hotel Executive Suites	h	2	Carteret NJ;San Francisco CA
+Hotel Florence	h	2	Florence SC;Chicago IL
+Hotel Furniture Outlet	o	2	Atlanta GA;Jackson MS
+Hotel Harrington	h	2	Dushore PA;Washington DC
+Hotel Haya	h	2	Golden CO;Tampa FL
+Hotel Healdsburg	h	2	Larkspur CA;Healdsburg CA
+Hotel Indigo Fitness Room	o	2	Los Angeles CA;Atlanta GA
+Hotel Ivanhoe	d	2	Fortuna CA;Ferndale CA
+Hotel Jackson	h	1	Jackson WY
+Hotel Jackson	d	1	Jackson Hole WY
+Hotel Jefferson	h	2	St Louis MO;San Francisco CA
+Hotel Lincoln	h	2	Chicago IL;Lincoln MT
+Hotel Lobby Bar	d	2	Long Beach CA;Overland Park KS
+Hotel Lulu	h	2	Round Top TX;Anaheim CA
+Hotel Management Services, Llc	h	2	Honolulu HI;Boise ID
+Hotel McCoy	h	2	Tucson AZ;Pullman WA
+Hotel Mdr Marina Del Rey - A Doubletree By Hilton	h	2	Marina del Rey CA;Los Angeles CA
+Hotel MTK Mount Kisco	h	2	Mt Kisco NY;Mount Kisco NY
+Hotel of Horror	e	2	Saylorsburg PA;Oakland Park FL
+Hotel Paisano	h	2	Marfa TX;Reedley CA
+Hotel Paseo	h	2	Corona CA;Palm Desert CA
+Hotel Pierre	h	2	Miami Beach FL;San Francisco CA
+Hotel Revel	h	2	Fort Worth TX;Minot ND
+Hotel Roanoke	h	2	Roanoke VA;Rocky Mount VA
+Hotel Rose	h	2	Portland OR;Rockford MI
+Hotel San Carlos	h	2	Phoenix AZ;San Carlos CA
+Hotels Etc	v	1	Loganville GA
+Hotels Etc	h	1	Loganville GA
+Hotel Seville	h	2	Harrison AR;Ontario CA
+Hotel Solutions Llc	h	2	Warner Robins GA;College Station TX
+Hotel Sterling	h	2	Monroe MI;Jamaica NY
+Hotel Stratford	h	2	San Francisco CA;Santa Clara CA
+Hotel Texas	h	2	Fort Worth TX;Schulenburg TX
+Hotel Vernon	d	1	Worcester MA
+Hotel Vernon	h	1	Vernon TX
+Hotel Wayne	h	1	Honesdale PA
+Hotel Wayne	d	1	Mcveytown PA
+Hot Eastern	d	1	Boston MA
+HotEdge	o	1	Boise ID
+Hot Edge LLC	o	1	Incline Village NV
+Hotei Motors	o	1	Santa Rosa CA
+Hotei Restaurant	d	1	San Francisco CA
+Hotel 1000	h	1	Seattle WA
+Hotel 100 Inc	d	1	Phoenixville PA
+Hotel 1110	h	1	Monterey CA
+Hotel 111 Permeter Center Opco, Lp	h	1	Atlanta GA
+Hotel 114	h	1	Yankton SD
+Hotel 116, a Coast Hotel	h	1	Bellevue WA
+Hotel 1171 Gateworth Opco, Lp	h	1	Louisville KY
+Hotel 1200	h	1	Brooklyn NY
+Hotel 1333	h	1	Tempe AZ
+Hotel 140	h	1	Boston MA
+Hotel 1550 - SFO Airport West	h	1	San Bruno CA
+Hotel 1620 Plymouth Harbor	h	1	Plymouth MA
+Hotel 17 - Extended Stay	h	1	New York NY
+Hotel 1868	h	1	Cambridge MA
+Hotel 1883 Breakfast Room	d	1	Medora ND
+Hotel 1888	h	1	Glenwood Springs CO
+Hotel 1928	h	1	Waco TX
+Hotel 2	h	1	Orlando FL
+Hotel 2007	h	1	Craig CO
+Hotel 207, a Tribute Portfolio Hotel, Portland	h	1	Portland ME
+Hotel 214 Inc	h	1	Brooklyn NY
+Hotel 21 & Co	h	1	Gering NE
+Hotel 21 NYC	h	1	New York NY
+Hotel 221	h	1	St Peter MN
+Hotel 232 Llc	h	1	Minneapolis MN
+Hotel 2345 Llc	h	1	New York NY
+Hotel 242 Lp	h	1	San Francisco CA
+Hotel 24 South	h	1	Staunton VA
+Hotel 2650, Llc	h	1	Florence SC
+Hotel 27	h	1	Greenville MS
+Hotel 27 by LuxUrban	h	1	New York NY
+Hotel 28 Boise Airport	h	1	Boise ID
+Hotel 2 Twenty One	h	1	El Segundo CA
+Hotel 309	h	1	New York NY
+Hotel 315 Nashville (Tennessee)	h	1	Nashville TN
+Hotel 32|32	h	1	New York NY
+Hotel 32One	h	1	San Francisco CA
+Hotel 340	h	1	Saint Paul MN
+Hôtel 34B - Astotel	h	1	San Antonio TX
+Hotel360 Technologies	h	1	New York NY
+Hotel 365 Bronx	h	1	Bronx NY
+Hotel 369 Brooklyn	h	1	Brooklyn NY
+Hotel 38 New York City, Tapestry Collection by Hilton	h	1	New York NY
+Hotel 38 - Tapestry Collection By Hilton	h	1	New York NY
+Hotel 39 Westminster	h	1	Westminster CA
+Hotel 400	h	1	Roswell GA
+Hotel 4013	h	1	Houston TX
+Hotel 414	h	1	Anaheim CA
+Hotel 43	h	1	Boise ID
+Hotel 441	h	1	Qualla NC
+Hotel 45 Inc	h	1	Watertown NY
+Hotel 46 Times Square	h	1	New York NY
+Hotel 48LEX Lounge	d	1	New York NY
+Hotel 48LEX New York	h	1	New York NY
+The Hotel 4 Cats	o	1	Mooresville NC
+Hotel 4 Hounds	o	1	Janesville WI
+Hotel 502	h	1	Phoenix AZ
+Hotel 505	h	1	Albuquerque NM
+Hotel 50 Bowery	h	1	New York NY
+Hotel 50 S Front Opco, Lp	h	1	Columbus OH
+Hotel 55 Chicago Downtown	h	1	Chicago IL
+Hotel 57	h	1	New York NY
+Hotel 71	h	1	Chicago IL
+Hotel 7180 W Hampden Opco, Lp	h	1	Lakewood CO
+Hotel 7 Inn	h	1	Anna IL
+Hotel 7 Vienna	h	1	Vienna IL
+Hotel 837	h	1	New York NY
+Hotel 850 SVB	h	1	West Hollywood CA
+Hotel 91	h	1	New York NY
+Hotel 921 sw 6th Ave 97204	h	1	Vancouver WA
+Hotel 964	h	1	San Francisco CA
+Hotel 99	h	1	New York NY
+Hotel Abacus	h	1	Athens GA
+Hotel Abrego	h	1	Monterey CA
+Hotel Abri	h	1	San Francisco CA
+Hotel Acquisitions 2 Hs Llc	h	1	Rochester NY
+Hotel Acquisitions I Llc	h	1	Lynchburg VA
+Hotel Adagio, Autograph Collection	h	1	San Francisco CA
+Hotel Adamex Deming	h	1	Deming NM
+Hotel Adeline, Scottsdale, a Tribute Portfolio Hotel	h	1	Scottsdale AZ
+Hotel Adventures Llc	h	1	Montebello CA
+Hotel Agumar	h	1	Beaverton OR
+Hotel Aiken	h	1	Aiken SC
+Hotel Aka Alexandria	h	1	Alexandria VA
+Hotel AKA Back Bay	h	1	Boston MA
+Hotel Aka Boston Common	h	1	Boston MA
+Hotel AKA Brickell	h	1	Miami FL
+Hotel AKA NoMad	h	1	New York NY
+Hotel AKA West Palm	h	1	West Palm Beach FL
+Hotel Alameda	h	1	New York NY
+Hotel Alameda, High Line	h	1	New York NY
+Hotel Alba Tampa, Tapestry Collection by Hilton	h	1	Tampa FL
+Hotel Albert	h	1	Fairview MT
+Hotel Albuquerque at Old Town	h	1	Albuquerque NM
+Hotel Alcalde Inc	h	1	Gonzales TX
+Hotel Alcazar	e	1	St Augustine FL
+Hotel Alcott	h	1	Cape May NJ
+Hotel Alderwood, Llc	h	1	Vancouver WA
+Hotel Alessandra Management, Llc	h	1	Houston TX
+Hotel Alexander Mankato	h	1	Mankato MN
+Hotel Alexandria LA - Hwy 71	h	1	Alexandria LA
+Hotel Alex Johnson Rapid City, Curio Collection by Hilton	h	1	Rapid City SD
+Hotel Allandale	h	1	Austin TX
+Hotel Allegan	h	1	Allegan MI
+Hotel Almont	d	1	Nicholson PA
+Hotel Aloft Doral Miami	h	1	Doral FL
+Hotel Alpenrock Breckenridge, Curio Collection by Hilton	h	1	Breckenridge CO
+Hotel Alsace	h	1	Castroville TX
+Hotel Alum	h	1	Walhalla SC
+Hotel Amalga, St. Augustine, A Tribute Portfolio Hotel	h	1	St. Augustine FL
+Hotel Amarano	h	1	Burbank CA
+Hotel Amenities	o	1	Evansville IN
+Hotel Amenities Resource Llc	h	1	San Francisco CA
+Hotel Andalucia	h	1	Carmel Valley CA
+Hotel Andaluz	h	1	Albuquerque NM
+Hotel Andaz Self Park - LAZ Parking	t	1	West Hollywood CA
+Hotel Andra	h	1	Seattle WA
+The Hotel and Rosa's Cantina	d	1	Sewickley PA
+The Hotel And Shops	o	1	Chama NM
+Hotel and the City	h	1	New York NY
+Hotel And Transit Center	h	1	Denver CO
+Hôtel à New York	h	1	New York NY
+Hotel Angeleno	h	1	Los Angeles CA
+Hotel Angelina (Flats)	h	1	Lufkin TX
+Hotel Angelino	h	1	Los Angeles CA
+Hotel Annapolis	h	1	Annapolis MD
+Hotel Anthracite	h	1	Carbondale PA
+Hotel Antigua Comayagua	h	1	Orlando FL
+Hotel Apache	h	1	Las Vegas NV
+Hotel Aqua Mar	h	1	San Diego CA
+Hotel Aqua Mar SureStay Collection by Best Western	h	1	Rancho Palos Verdes CA
+Hotel Aransas Pass/Corpus Christi TX-35	h	1	Aransas Pass TX
+Hotel Arcata	h	1	Arcata CA
+Hotel Ardent Dayton Downtown, Tapestry Collection by Hilton	h	1	Dayton OH
+Hotel Aria Mountain View	h	1	Mountain View CA
+Hotel Arista	h	1	Naperville IL
+Hotel Arizona	h	1	Tucson AZ
+Hotel Arlo SOHO Rooftop	h	1	New York NY
+Hotel Artesia	h	1	Artesia NM
+Hôtel Art Palace Suites & Spa	h	1	Cape May NJ
+Hotel Arvon	h	1	Great Falls MT
+Hotel Arya Coconut Grove	h	1	Miami FL
+Hotel Aspen	h	1	Aspen CO
+Hotel Aspen Inn Suites	h	1	Flagstaff AZ
+Hotel Assetco	h	1	Santa Barbara CA
+Hotel Asset Management Group Llc	h	1	Graham TX
+Hotel Asset Value Enhancement	h	1	Larchmont NY
+Hotel Association Of Nyc, Inc	h	1	New York NY
+Hotel Astor	h	1	Miami Beach FL
+Hôtel Astoria - Astotel	h	1	Columbia MD
+The Hotel At 308 Llc	h	1	Pigeon Forge TN
+Hotel At 45 Llc	h	1	Ocean City MD
+The Hotel at Arundel Preserve	h	1	Hanover MD
+The Hotel At Auburn University	h	1	Auburn AL
+The Hotel at Avalon, Autograph Collection	h	1	Alpharetta GA
+Hotel at Batavia Downs	h	1	Batavia NY
+Hotel At Home Illinois	h	1	Skokie IL
+The Hotel at Kirkwood Center	h	1	Cedar Rapids IA
+The Hotel ATL, MOD Collection by Sonesta	h	1	Atlanta GA
+Hotel At Marina Bay Llc	h	1	Pembroke Pines FL
+Hotel At Medical Center Llc	h	1	High Point NC
+The Hotel at Midtown	h	1	Chicago IL
+The Hotel At Mirror Lake, Llc	h	1	Rochester NY
+The Hotel at Oberlin	h	1	Oberlin OH
+Hotel At Old Town	h	1	Wichita KS
+Hotel at Old Town Fitness Center	o	1	Wichita KS
+The Hotel At Old Town Inc	h	1	Wichita KS
+Hotel at Shooting Star	h	1	Mahnomen MN
+The Hotel at Sunland Park Racetrack & Casino	h	1	Sunland Park NM
+Hotel at The Detroit Club	h	1	Detroit MI
+Hotel at the Lafayette	h	1	Buffalo NY
+The Hotel At The Los Angeles Athletic Club	h	1	Los Angeles CA
+The Hotel at The University of Maryland	h	1	College Park MD
+Hotel At The University Of MD	h	1	Hyattsville MD
+Hotel Attica	h	1	Attica IN
+Hotel Atwater	h	1	Avalon CA
+Hotel At Waterwalk	h	1	Wichita KS
+the hotel at wichita falls	h	1	Wichita Falls TX
+Hôtel Augustin - Astotel	h	1	Cincinnati OH
+Hotel Au Pacific	h	1	Grantsville MD
+Hotel Aura	h	1	San Bruno CA
+Hotel Aurora	h	1	Aurora IL
+Hotel Austin	d	1	Central Bridge NY
+Hotel Ava	h	1	Laredo TX
+Hotel Avail Rogers, Tapestry Collection by Hilton	h	1	Rogers AR
+Hotel Avanti	h	1	Santa Maria CA
+Hotel Avenida Victorville I 15	h	1	Victorville CA CA
+Hotel Avery	h	1	Nashville TN
+Hotel Avisa	h	1	Morro Bay CA
+Hotel Avyan St. Louis, Llc	h	1	Saint Louis MO
+Hotel Azul and Suites	h	1	Commerce TX
+Hotel Azura	h	1	Santa Rosa CA
+Hotel Azure	h	1	New York NY
+Hotel Azure Llc	h	1	South Lake Tahoe CA
+Hotel Azure Tahoe	h	1	South Lake Tahoe CA
+Hotel Baja San Diego	h	1	San Diego CA
+Hotel Baker	h	1	St Charles IL
+Hotel Ballard	h	1	Seattle WA
+Hotel Ballast Wilmington, Tapestry Collection by Hilton	h	1	Wilmington NC
+Hotel Bancroft	h	1	New York NY
+Hotel bar and grill	d	1	Humbird WI
+Hotel Bar At Courtyard Mariott	d	1	Cromwell CT
+Hotel Bardo Savannah	h	1	Savannah GA
+Hotel Bar & Grill	d	1	Turtle Lake WI
+Hotel Bark Ave	o	1	New York NY
+Hotel Barons Jla, Llc	h	1	West Jordan UT
+Hotel Barons Stg, Llc	h	1	Saint George UT
+Hotel Barrière Fouquet's New York	h	1	New York NY
+Hotel Bartlette	h	1	Lynnwood WA
+Hotel Bartow FL Hwy 98	h	1	Bartow FL
+Hotel Basilica	h	1	San Juan TX
+Hotel Baton Rouge I-10 Trident	h	1	Baton-Rouge LA
+Hotel Baxter	h	1	Bozeman MT
+Hotel Bayit	h	1	Salida CA
+Hotel Beacon	h	1	New York NY
+Hotel Beauden	h	1	Orlando FL
+Hotel Beaumont	h	1	Beaumont TX
+Hotel Beaumount	h	1	Beaumont TX
+Hotel Beaux Arts Miami	h	1	Miami FL
+Hotel Bebe Round Top	h	1	Round Top TX
+Hotel Becker Bed & Breakfast	h	1	Hardin MT
+Hotel Becket	h	1	South Lake Tahoe CA
+The Hotel Bed & Breakfast	h	1	Davenport FL
+Hotel Bedford	h	1	New York NY
+Hotel Behjou	h	1	Los Angeles CA
+Hotel Bel-Air Spa	o	1	Los Angeles CA
+Hotel Bella	h	1	Houston TX
+Hotel Bellagio Penthouse Suite	h	1	Las Vegas NV
+Hotel Bella Grace	h	1	Charleston SC
+Hotel Belleclaire	h	1	New York NY
+Hotel Bellevue	h	1	Boston MA
+Hotel Belleza	h	1	Miami Beach FL
+Hotel Bell Housing	h	1	Oceanside CA
+The Hotel Bellview Antiques Vintage & More	o	1	Cole Camp MO
+Hotel Bellwether	h	1	Bellingham WA
+Hotel Belmont	h	1	Belmont CA
+Hotel Belvoir Springfield	h	1	Springfield VA
+Hotel Bemidji	h	1	Bemidji MN
+Hotel Bennett	h	1	Charleston SC
+The Hotel Bentley	h	1	Alexandria LA
+Hotel Bently Miami, Florida	h	1	Miami Beach FL
+Hotel Benton	h	1	Corvallis OR
+Hotel Berkeley	h	1	Berkeley CA
+Hotel Berndog	h	1	Bradenton FL
+Hotel Berry	h	1	Sacramento CA
+Hotel Best Western Tacoma	h	1	Tacoma WA
+Hotel Bethany Beach	h	1	Bethany Beach DE
+Hotel Beverly Terrace - Beverly Hills / West Hollywood	h	1	Beverly Hills CA
+Hotel B Ice Cream Parlor	d	1	Bethlehem PA
+Hotel Bien Venido	h	1	Pearsall TX
+Hotel Bigfork	h	1	Bigfork MT
+Hotel Bijou	h	1	San Francisco CA
+Hôtel Biron	d	1	San Francisco CA
+Hotel Biz Com	h	1	New York NY
+Hotel Blackhawk, Autograph Collection	h	1	Davenport IA
+Hotel Blackhawk Llc	h	1	Saint Louis MO
+Hotel Blake, a Hilton Vacation Club	h	1	Chicago IL
+Hotel Blessing	h	1	Blessing TX
+Hotel Bliss	h	1	New York NY
+Hotel Bliss Kemah Boardwalk	h	1	Kemah TX
+Hotel Bloomington 3200 E 81st Llc	h	1	Bloomington MN
+Hotelblox	v	1	Oak Park IL
+Hotel Blu	h	1	Columbia MO
+Hotel Blue 66, BW Signature Collection	h	1	Santa Rosa NM
+Hotel Blue Fairfield	h	1	Fairfield TX
+Hotel Blue Operations Llc	h	1	Chicago IL
+Hotel Bluestone	h	1	Eloy AZ
+Hotel Blue Top Inn	h	1	Stevens Point WI
+Hotel Blue Woodlands	h	1	Spring TX
+Hotel Bnb	h	1	Chicago IL
+hotel/bnb kima	h	1	Madeira Beach FL
+Hotel Bob	d	1	Jamaica Beach TX
+Hotel Bogota 100	h	1	Interlachen FL
+Hotel Boheme	h	1	San Francisco CA
+Hotel Bond	h	1	Hartford CT
+Hotel Bossert	h	1	Brooklyn NY
+The Hotel Boston	h	1	Boston MA
+Hotel Bothwell	h	1	Sedalia MO
+Hotel Bottom Family Restaurant	d	1	Webster Springs WV
+Hotel Boulderado	h	1	Boulder CO
+Hotel Bourre Bonne Louisville, Curio Collection by Hilton	h	1	Louisville KY
+Hotel Boutique at Grand Central	h	1	New York NY
+Hotel Boutique La Casa de Marita Galápagos	h	1	Sarasota FL
+Hotel Bpm Brooklyn	h	1	Brooklyn NY
+Hotel Bradford	h	1	Bradford PA
+Hotel Bradford Brew House and Beer Garden	d	1	Sayre PA
+Hotel Brannen	h	1	Santa Rosa CA
+Hotel Branson Llc	h	1	Lenexa KS
+Hotel Breakwater	h	1	Miami Beach FL
+Hotel Breck Llc	h	1	Bethesda MD
+Hotel Brendle	h	1	Robstown TX
+Hotel Brewster	h	1	New York NY
+Hotel Brewton	h	1	Brewton AL
+Hotel Brexton	h	1	Baltimore MD
+The Hotel Bristol- Steamboat Springs	h	1	Steamboat Springs CO
+Hotel Broad Ripple	h	1	Indianapolis IN
+The Hotel Brookes	h	1	New York NY
+Hotel Brownsville TN I-40	h	1	Brownsville TN
+Hotel Broz	h	1	New Prague MN
+Hotel Brummell	h	1	Ogden UT
+Hotel Brunswick Suites	h	1	Kingman AZ
+Hotel Buena Vista	h	1	San Luis Obispo CA
+Hotel Bugambilias	h	1	Mexico MO
+Hotel Burbank	h	1	Burbank CA
+Hotel Burg	h	1	Leesburg VA
+Hotel Burgess	h	1	Reedley CA
+Hotel Burke Mtn Vac Rentals	h	1	East Burke VT
+Hotel Business	h	1	Islandia NY
+Hotel Business Design	h	1	Islandia NY
+Hotel Butler Inn	h	1	Butler PA
+The Hotel by Gold Dust	h	1	Deadwood SD
+Hotel Cabana	h	1	North Wildwood NJ
+Hotel Cabana Clearwater Beach	h	1	Clearwater FL
+Hotel Cadiz Management Inc	h	1	Cadiz OH
+Hotel California-Bar/Eatery	d	1	Junction City KS
+Hotel California C.C.D.O.C	h	1	Chicago IL
+The Hotel California Dunsmuir	h	1	Dunsmuir CA
+Hotel Californian	h	1	Santa Barbara CA
+Hotel Calle Joaquin	h	1	San Luis Obispo CA
+Hotel Callista	h	1	Norwich CT
+Hotel Calyfornia	h	1	Ruffin SC
+Hotel Canandaigua, Tapestry Collection by Hilton	h	1	Canandaigua NY
+Hotel Cape Charles	h	1	Cape Charles VA
+Hotel Capitol Park Atlanta	h	1	Atlanta GA
+Hotel Capone	h	1	Spillville IA
+Hotel Capri	d	1	Dallas TX
+Hotel Capstone	h	1	Tuscaloosa AL
+Hotel Captain Cook	h	1	Anchorage AK
+Hotel Caravana	h	1	Amenia NY
+Hotel Caribe	h	1	New York NY
+Hotel Carlisle & Embers Convention Center	h	1	Carlisle PA
+Hotel Carrillo, Lp	h	1	Beverly Hills CA
+Hotel Carter	h	1	New York NY
+Hotel Carter & Wine Cellar Inc	h	1	Eureka CA
+Hotel casa	h	1	Columbus OH
+Hotel Casa 425 + Lounge	h	1	Claremont CA
+Hotel Casa by Arya	h	1	Carrollton GA
+Hotel Casa Cañita	h	1	Miami Beach FL
+Hotel Casa Coloretta	h	1	Miami Beach FL
+Hotel Casa del Mar	h	1	Santa Monica CA
+Hotel Cascade, Llc	h	1	Cascade ID
+Hotel Cashiers	h	1	Cashiers NC
+Hotel Casino Las Vegas Cesar Palas	h	1	Las Vegas NV
+Hotel Casino & Resort Rivera	h	1	Tyler TX
+Hotel & Casino Shuttle Pickup	t	1	Reno NV
+Hotel Cass	h	1	Chicago IL
+Hotel Cassadaga	h	1	Lake Helen FL
+The Hotel Castro	h	1	San Francisco CA
+Hotel Catalina	h	1	Avalon CA
+Hotel Cathlamet	h	1	Cathlamet WA
+Hotel Catoosa	h	1	Catoosa OK
+Hotel Caza	h	1	San Francisco CA
+Hotel Cazan	h	1	Mamou LA
+Hotel Celare, Cincinnati Midtown, a Tribute Portfolio Hotel	h	1	Cincinnati OH
+Hotel Central	h	1	Las Vegas NV
+Hotel Centro Sonoma Wine Country, Tapestry by Hilton	h	1	Rohnert Park CA
+Hotel Cerro	h	1	San Luis Obispo CA
+Hotel Cesar Palace de Las Vegas	h	1	Las Vegas NV
+Hotel Chaco	h	1	Albuquerque NM
+Hotel Chaco Fitness Center	o	1	Albuquerque NM
+The Hotel Chalet	h	1	Chattanooga TN
+Hotel Champlain Burlington, Curio Collection by Hilton	h	1	Burlington VT
+Hotel Chandler	h	1	New York NY
+Hotel Chandler, Llc	h	1	New York NY
+Hotel Charitone	h	1	Chariton IA
+Hotel Charlee Palm Villas - Beach Hotel	h	1	Seaside Heights NJ
+Hotel Charlee Sea Breeze - Beach Hotel	h	1	Seaside Heights NJ
+Hotel Charlee - Seaside Heights	h	1	Seaside Heights NJ
+Hotel Charles Llc	d	1	Hughesville MD
+Hotel Charlotte	h	1	Groveland CA
+Hotel Chataura	h	1	Dearborn MI
+Hotel Chateau	h	1	Chicago IL
+Hotel Chateau Chamonix	h	1	Georgetown CO
+Hotel Chattanooga East Ridge	h	1	Chattanooga TN
+Hotel Chauncey Iowa City, Tapestry Collection by Hilton	h	1	Iowa City IA
+Hotel check in	h	1	Lincoln City OR
+Hotel Chelsea Spa	o	1	New York NY
+Hotel Cheval	h	1	Paso Robles CA
+Hotel Cheyenne Wells - US 40	h	1	Cheyenne Wells CO
+Hotel Chicago Downtown, Autograph Collection	h	1	Chicago IL
+Hotel Chicago Gym	o	1	Chicago IL
+Hotel Chicago West Loop	h	1	Chicago IL
+Hotel Chico, Llc	h	1	Los Angeles CA
+Hotel Childress Lofts	h	1	Childress TX
+Hotel Chimayo	h	1	Santa Fe NM
+Hotel Chino Hills	h	1	Chino Hills CA
+Hotel Chisca	h	1	Memphis TN
+Hotel Chocolat Cafe	d	1	Oak Brook IL
+Hotel Circle Mission Valley	h	1	San Diego CA
+Hotel Circle Tree	h	1	Lakeside OR
+Hotel Circulo	h	1	North Charleston SC
+Hotel Citrine	h	1	Palo Alto CA
+hotel citrine fitness center	o	1	Palo Alto CA
+Hotel Clair	d	1	Youngsville NY
+Hotel Claremont & Tennis Club	h	1	Claremont CA
+Hotel Clariana	h	1	San Jose CA
+Hotel Clark	h	1	Los Angeles CA
+Hotel Classique	h	1	Edison NJ
+Hotel Clemens	h	1	Hannibal MO
+Hotel Clemons	h	1	Chattanooga TN
+Hotel Cleo	h	1	Knoxville TN
+Hotel Cleopatra	h	1	Shaker Heights OH
+Hotel Clermont	h	1	Atlanta GA
+Hotel Cleveland, Autograph Collection	h	1	Cleveland OH
+Hotel Cleveland Fitness Center	o	1	Cleveland OH
+Hotel Cliff	h	1	New York NY
+Hotel Clio, a Luxury Collection Hotel, Denver Cherry Creek	h	1	Denver CO
+Hotel Cloudcroft	h	1	Cloudcroft NM
+Hôtel Club Al Moggar	h	1	Clermont FL
+Hotel Cluster Shuttle	h	1	Chicago IL
+Hotel Colee, Atlanta Buckhead, Autograph Collection	h	1	Atlanta GA
+Hotel Collection	o	1	Miami FL
+Hotel Colorado	h	1	Glenwood Springs CO
+Hotel Colorado Restaurant & Bar	d	1	Glenwood Springs CO
+Hotel Comfort Stay by OYO Texarkana East, AR I-30	h	1	Texarkana AR
+Hotel Common Operator Llc	h	1	South Lake Tahoe CA
+Hotel Commonwealth	h	1	Boston MA
+Hotel Community Forum	h	1	Smithtown NY
+Hotel Complete Management Inc	h	1	Romulus MI
+The Hotel Concord	h	1	Concord NH
+Hotel Concord Syracuse, an Ascend Collection Hotel	h	1	East Syracuse NY
+Hotel Condon	h	1	Condon OR
+Hotel Condor Llc	h	1	Brooklyn NY
+Hotel Conneaut at Conneaut Lake Park	h	1	Conneaut Lake PA
+Hotel Connections	v	1	Scottsdale AZ
+Hotel Consultants for the Australian Hospitality Market	o	1	New York NY
+Hotel Contessa	h	1	San Antonio TX
+Hotel Continental Miami Beach, Tapestry Collection by Hilton	h	1	Miami Beach FL
+Hotel Coolidge	h	1	White River Junction VT
+Hotel Coral Reef	h	1	Kapaa HI
+Hotel Corduroy	h	1	Montauk NY
+Hotel Cornelia	h	1	Ajo AZ
+Hotel Corporation Of Europe	h	1	New York NY
+Hotel Corque	h	1	Solvang CA
+Hotel Cortez	h	1	Los Angeles CA
+Hotel Cortez AHS	h	1	Long Beach CA
+Hotel Corvallis	h	1	Corvallis OR
+Hotel Cotulla	h	1	Cotulla TX
+Hotel Court And Siesta Inn	h	1	Houston TX
+Hotel Covell	h	1	Los Angeles CA
+Hotel Covington	h	1	Covington KY
+Hotel Crandon Restaurant and Bar	d	1	Crandon WI
+Hotel Crescent Court	h	1	Dallas TX
+Hotel Crittenden	d	1	Coudersport PA
+Hotel Crosby	h	1	Stillwater MN
+Hotel Crossroads	h	1	West Deer Twp PA
+Hotel Crown Cp-atl Llc	h	1	Atlanta GA
+Hotel Croydon	h	1	Miami Beach FL
+Hotel Cuello de Luna - Cotopaxi	h	1	Wasco CA
+Hotel Cumbres Lastarria	h	1	Greenbush ME
+Hotel CURRENT	h	1	Long Beach CA
+Hotel Dakota	h	1	Killdeer ND
+Hotel Dallas Mockingbird	h	1	Dallas TX
+Hotel d'Amici	h	1	Calistoga CA
+Hotel Dann Carlton Bogotá	h	1	Tampa FL
+Hotel Dann Carlton Medellin	h	1	Benbrook TX
+Hotel Daphne	h	1	Houston TX
+Hotel Darby	h	1	Beach Lake PA
+Hotel Davenport	d	1	Copenhagen NY
+Hotel Davis	h	1	Davis CA
+Hotel Dax	h	1	Addison TX
+Hotel Daylin	h	1	Miami Beach FL
+Hotel De Anza	h	1	San Jose CA
+The Hotel Deauville	h	1	Fort Lauderdale FL
+Hotel de Baca	d	1	Blairsville PA
+Hotel de Barn	h	1	Wantage Twp NJ
+Hotel Deca	h	1	Seattle WA
+Hotel Deco Omaha, Tapestry Collection by Hilton	h	1	Omaha NE
+Hotel Deerfield Inn & Suites Acworth Atlanta	h	1	Acworth GA
+Hotel Deer Lodge	h	1	Deer Lodge MT
+The Hotel De Fraudulent Union	h	1	Irvine CA
+Hotel Defuniak	h	1	Defuniak Springs FL
+Hotel Dega	h	1	Bodega Bay CA
+Hotel de Haro	h	1	Friday Harbor WA
+Hotel de la Monnaie	h	1	New Orleans LA
+Hotel de la Poste – French Quarter, A Renaissance Hotel	h	1	New Orleans LA
+Hotel Del Cornoado	h	1	Coronado CA
+Hotel del Coronado Beach	h	1	San Diego CA
+Hotel del Coronado, Curio Collection by Hilton	h	1	Coronado CA
+Hotel De L'eau Vive	h	1	New Orleans LA
+Hotel Del-Fino	h	1	Treasure Island FL
+Hotel del Flores	h	1	Beverly Hills CA
+Hotel Delirium - Escape Game	e	1	El Paso TX
+Hotel Dello Fitness Center	o	1	Dania Beach FL
+Hotel Delmano	d	1	Brooklyn NY
+Hotel Del Mar	h	1	Rockaway Beach NY
+Hotel Del Monte	h	1	Monterey CA
+Hotel Del Norte Restaurant	d	1	Rio Hondo TX
+Hotel Del Rio	d	1	Isleton CA
+Hotel Del Rue	h	1	St George UT
+Hotel Del Sol, Phoenix Airport	h	1	Phoenix AZ
+Hotel deLuxe	h	1	Portland OR
+Hotel Dena Pasadena	h	1	Pasadena CA
+Hotel Denham Springs I-12	h	1	Denham Springs LA
+Hotel Denim	h	1	Greensboro NC
+The Hotel Denison	h	1	Denison TX
+Hotel De Novo Springdale, Tapestry Collection by Hilton	h	1	Springdale UT
+Hotel De Panache, Llc	h	1	Shreveport LA
+Hotel de Paris, A Museum	e	1	Georgetown CO
+Hotel Depot	h	1	Port Orange FL
+Hotel Derek	h	1	Houston TX
+Hotel Des Artistes	h	1	New York NY
+Hotel Des Arts	h	1	San Francisco CA
+Hotel des Deux Continents	h	1	Miami Beach FL
+Hotel Design Service	h	1	South Plainfield NJ
+Hotel DeSoto	h	1	Olive Branch MS
+Hotel Detroit	h	1	St Petersburg FL
+Hotel Developer Ammon, Llc	h	1	Ammon ID
+Hotel Developer - Idaho Falls No. 2, Llc	h	1	Idaho Falls ID
+Hotel Developers - Ammon Llc	h	1	Shelley ID
+Hotel Developers - Boise Llc	h	1	Shelley ID
+Hotel Developers - Butte, Llc	h	1	Butte MT
+Hotel Developers - Eagle Rock Llc	h	1	Shelley ID
+Hotel Developers - Idaho Falls, No.1, Llc	h	1	Idaho Falls ID
+Hotel Developers - - Idaho Falls No. 2 Llc	h	1	Shelley ID
+Hotel Developers - Jerome, Llc	h	1	Jerome ID
+Hotel Developers - Snake River, Llc	h	1	Idaho Falls ID
+Hotel Developers - St. George, Llc	h	1	St George UT
+Hotel Development And Management Group, Llc	h	1	Ocala FL
+Hotel Development Llc	h	1	Bloomington MN
+Hotel De Ville Eyewear	o	1	Los Angeles CA
+Hotel Dewey	h	1	Dewey Beach DE
+Hotel Dieu 265 S. Lake St	h	1	Los Angeles CA
+Hotel Dilley Grand	h	1	Dilley TX
+Hotel Discounts, L.p	h	1	Dallas TX
+Hotel District GR	h	1	Grand Rapids MI
+Hotel Diva	h	1	San Francisco CA
+Hotel d'Lins	h	1	Ontario CA
+Hotel Dolce Villa	h	1	Providence RI
+Hotel Domestique	h	1	Travelers Rest SC
+Hotel Domus	h	1	Houston TX
+Hotel Donaldson	h	1	Fargo ND
+Hotel donde me quedo	h	1	Port Arthur TX
+Hotel Don Fernando de Taos	h	1	Taos NM
+Hotel Don Quixote Ltd	h	1	El Paso TX
+Hotel Dos Mundos	h	1	Monterrico TX
+Hotel Douglas	h	1	Douglas GA
+Hotel Downstreet, an Ascend Collection Hotel	h	1	North Adams MA
+Hotel Downtown	h	1	Tampa FL
+Hotel Downunder Tiki Bar	d	1	Conneaut Lake Park PA
+Hotel Drapery & Bedding	h	1	Chula Vista CA
+Hotel Drifter	h	1	Mason TX
+Hotel D'Rike	h	1	Fairfax VA
+Hotel Drisco Pacific Heights	h	1	San Francisco CA
+Hotel Drover, Autograph Collection	h	1	Fort Worth TX
+Hotel Dryce	h	1	Fort Worth TX
+Hôtel Du Continent	h	1	Fremont CA
+Hotel Dunsmuir	h	1	Dunsmuir CA
+Hotel DuPont	h	1	Wilmington DE
+Hotel Dupont F And B	d	1	Wilmington DE
+Hotel Durant LLC	h	1	Aspen CO
+Hotel Dushore	h	1	Dushore PA
+Hotel Duval, Autograph Collection	h	1	Tallahassee FL
+Hotel Du Village	h	1	New Hope PA
+Hotel Dylan	h	1	Woodstock NY
+Hotel Dylan, Llc	h	1	Woodstock NY
+Hotel E	h	1	Santa Rosa CA
+Hotel Earl of Charlevoix	h	1	Charlevoix MI
+Hotel East Ayers	h	1	Edmond OK
+Hotel East Houston	h	1	New York NY
+Hotel Eastin	h	1	Kremmling CO
+Hotel Eastlund	h	1	Portland OR
+Hotel Eastport	h	1	Wildwood FL
+HotelEDC	h	1	Las Vegas NV
+Hotel Edgewater	h	1	Seward AK
+Hotel Effie Sandestin, Autograph Collection	h	1	Miramar Beach FL
+Hotel Eklund	h	1	Clayton NM
+Hotel Elan San Jose	h	1	San Jose CA
+Hotel El Campin	h	1	Damascus MD
+Hotel El Capitan	h	1	Van Horn TX
+Hotel El Cid Palm Springs	h	1	Palm Springs CA
+Hotel El Convento	h	1	Old San Juan PR
+Hotel Elegante	h	1	Colorado Springs CO
+Hotel Elegantè Conference & Event Center	h	1	Colorado Springs CO
+Hotel Eleo At The University Of Florida	h	1	Gainesville FL
+Hotel elev8	h	1	Conroe TX
+Hotel Elev8 Flagstaff	h	1	Flagstaff AZ
+Hotel Elevation	h	1	South Lake Tahoe CA
+Hotel Eleven	h	1	Austin TX
+Hotel Elinor	h	1	Chicago IL
+Hotel El Jardín	h	1	Brownsville TX
+Hotel Elkhart, Tapestry Collection by Hilton	h	1	Elkhart IN
+Hotel Elkton	h	1	Quincy IL
+Hotel Ella	h	1	Austin TX
+Hotel Elliott Astoria	h	1	Astoria OR
+Hotel Elmhurst	h	1	Jackson Heights NY
+Hotel El Paso	h	1	El Paso TX
+Hotel El Roblar	h	1	Ojai CA
+Hotel Embarque, part of Unscripted by Hyatt	h	1	Phoenix AZ
+Hotel Emblem	h	1	San Francisco CA
+Hotelements	h	1	San Clemente CA
+Hotel Emery	h	1	Minneapolis MN
+Hotel Emma	h	1	San Antonio TX
+Hotel Em Nova Iorque ( New York )	h	1	New York NY
+Hotel Employees & Restaurant Employees Union Local 804	d	1	Columbus GA
+Hotel Encanto de Las Cruces	h	1	Las Cruces NM
+Hotel Enchanted	h	1	Hochatown OK
+Hotel En El Corazon De Oaxaca Anua	h	1	Los Angeles CA
+Hotel Engelhard	h	1	Engelhard NC
+hotel enzito	h	1	New York NY
+Hotel Epik	h	1	San Francisco CA
+Hotel Equities	h	1	Atlanta GA
+Hotel Equity Partners Llc	h	1	Springfield OH
+Hotel E Real	h	1	Santa Clara CA
+Hotel Erwin	h	1	Venice CA
+Hotel Espor ca	h	1	Palm Bay FL
+Hotel Estelar Miraflores	h	1	Pinckney MI
+Hotel Estes	h	1	Estes Park CO
+Hotel Estrella	h	1	La Mesa CA
+Hotel Eurobuilding	h	1	Orlando FL
+Hotel Europa	h	1	Huntington Beach CA
+Hotel Eutaw	h	1	Orangeburg SC
+Hot Elevation Studios	o	1	Capitola CA
+Hotel Eve Jazz & Cocktail Lounge	e	1	Asheville NC
+Hotel Everett	h	1	Winnsboro SC
+Hotel Evernia	h	1	West Palm Beach FL
+Hotel Eville	h	1	Edwardsville IL
+Hotel Evolution	h	1	Peachtree Corners GA
+Hotel Excelsior	h	1	Excelsior MN
+Hotel Exchange	d	1	Geneva NY
+Hotel Expedition	h	1	Red Lodge MT
+Hotel Express	h	1	Anniston AL
+Hotel Fair	h	1	Stockton CA
+Hotel Fairmont	h	1	Fairmont NE
+Hotel Fairmont Kea Lani - Maui Golf Course	o	1	Kihei HI
+Hotel Fairmont San Francisco Golf Course	o	1	San Francisco CA
+Hotel Fauchère	h	1	Milford PA
+Hotel Felix	h	1	Chicago IL
+Hotel Fera	h	1	Orange CA
+Hotel Figueroa	h	1	Los Angeles CA
+Hotel Finance Partners Inc	h	1	Salida CO
+Hotel Finial	h	1	Anniston AL
+Hotel Fiona	h	1	San Francisco CA
+Hotel Fish	h	1	New Berlin WI
+Hotel Fitness Center	o	1	St Louis MO
+Hotel Five44	h	1	New York NY
+Hotel FIVE - A Staypineapple Hotel	h	1	Seattle WA
+Hotel Flora	h	1	Santa Fe NM
+Hotel Flora and Fauna	h	1	Wimberley TX
+Hotel Flora IL North	h	1	Flora IL
+Hotel Floridian Express International Drive	h	1	Orlando FL
+Hotel Florinda	h	1	Brighton MI
+Hotel Flor Tampa Downtown, Tapestry Collection by Hilton	h	1	Tampa FL
+The Hotel Flower Corner	o	1	Davenport FL
+Hotel Floyd	h	1	Floyd VA
+Hotel Focus SFO	h	1	South San Francisco CA
+Hotel Folly	h	1	Folly Beach SC
+Hotel For Dogs And Cats Of Northwest Florida Inc	h	1	Pensacola FL
+Hotel Fort Des Moines	h	1	Des Moines IA
+Hotel Fortney	h	1	Viroqua WI
+Hotel Fort Onderdonk	h	1	Ridgewood NY
+Hotel Fort Wayne	h	1	Fort Wayne IN
+Hotel Forty Five	h	1	Macon GA
+Hotel Four Llc	h	1	Miami Springs FL
+Hotel Francis	h	1	St Francisville LA
+Hotel Francis Llc	h	1	Des Moines IA
+The Hotel Frankfort	d	1	Frankfort MI
+Hotel Frankfort & Restaurant	h	1	Frankfort MI
+Hotel Fraye Nashville, Curio Collection by Hilton	h	1	Nashville TN
+Hotel Frederick	h	1	Boonville MO
+Hotel Frederick Restaurant & Lounge	d	1	Boonville MO
+The Hotel Fremont	h	1	Fremont WI
+Hotel Frisco Colorado	h	1	Frisco CO
+Hotel Fuego	h	1	Bronx NY
+The Hotel Fullerton	h	1	Fullerton CA
+Hotel Furniture Liquidation	o	1	San Antonio TX
+Hotel & Furniture Liquidators LLC	o	1	El Paso TX
+Hotel Furniture Liquidators of Philadelphia, Inc	o	1	Philadelphia PA
+Hotel Furniture Sellout Inc	o	1	Bethesda MD
+Hotel Furniture Warehouse	o	1	Vicksburg MS
+Hotel Fusion	h	1	San Francisco CA
+Hotel G	h	1	San Francisco CA
+Hotel Galaxy	h	1	Las Vegas NV
+Hotel Galena	h	1	Galena IL
+The Hotel Gallery	o	1	Tipp City OH
+Hotel Galvez Sunday Brunch	d	1	Galveston TX
+Hotel Garber	h	1	Red Cloud NE
+The Hotel Garibaldi	h	1	Garibaldi OR
+Hotel Garnett Inc	h	1	Garnett KS
+Hotel Garrett	h	1	San Francisco CA
+Hotel Garza Bed & Breakfast	h	1	Post TX
+Hotel Gasthof Gramshammer	h	1	Vail CO
+Hôtel Gaythering	h	1	Miami Beach FL
+Hotel Geneva	h	1	Geneva NE
+Hotel Genevieve - JDV by Hyatt	h	1	Louisville KY
+Hotel Genpar Dba Intercontinenta	h	1	Doral FL
+Hotel Genpar, Ltd	h	1	Miami FL
+Hotel Gettysburg	h	1	Gettysburg PA
+Hotel Gibbs	h	1	San Antonio TX
+Hotel Giles	h	1	Comfort TX
+Hotel Giraffe	h	1	New York NY
+Hotel Glenpool	h	1	Glenpool OK
+Hotel Glenwood Springs	h	1	Glenwood Springs CO
+Hotel Glorieta	h	1	Santa Fe NM
+Hotel Gold Crown	h	1	Englewood CO
+Hotel Gold Star Branson	h	1	Branson MO MO
+Hotel Goodwin	h	1	Beloit WI
+Hotel Granada, a Member of Design Hotels	h	1	Atlanta GA
+Hotel Grand	d	1	Allentown PA
+Hotel Grande	d	1	Norfolk NY
+Hotel Grande Sexton	h	1	Las Vegas NV
+Hotel Grand Stark	h	1	Portland OR
+Hotel Granduca	h	1	Houston TX
+Hotel Granduca Austin	h	1	West Lake Hills TX
+Hotel Grand Union	h	1	New York NY
+Hotel Grand Victorian	h	1	Branson MO
+Hotel Green	h	1	Nantucket MA
+Hotel Greene	e	1	Richmond VA
+Hotel Greenfield	h	1	Greenfield IA
+Hotel Greystone	h	1	Miami Beach FL
+Hotel Griffon	h	1	San Francisco CA
+Hotel Grinnell	h	1	Grinnell IA
+Hotel Groton	h	1	Groton NY
+Hotel G San Francisco	h	1	San Francisco CA
+Hotel Guest Exclusive: Sea Level	d	1	Myrtle Beach SC
+Hotel Guesthouse Amice	h	1	Cleveland OH
+Hotel Guests Only: Coral Bean Café	d	1	Myrtle Beach SC
+Hotel Guests US	h	1	Princeton NJ
+Hotel Habana	h	1	Oklahoma City OK
+Hotel Hacienda at Ontario Ranch	h	1	Ontario CA
+Hotel Halbrook	e	1	Dickson TN
+Hotel Hale	h	1	Hot Springs AR
+Hotel Hale Inc	d	1	Millersburg PA
+Hotel Hall	h	1	Memphis TN
+Hotel Hallock	h	1	Hallock MN
+Hotel Halloran	h	1	Ingleside IL
+Hotel Halsingland	h	1	Haines AK
+Hotel Hamilton Retreats	h	1	Hamilton MO
+Hotel Hammock	h	1	Walterboro SC
+Hotel Hampton	h	1	Easton PA
+Hotel Hana Maui	h	1	Hana HI
+The Hotel Hanford	h	1	Costa Mesa CA
+Hotel Hanna	h	1	Harrisburg PA
+Hotel Hanover	d	1	Hanover PA
+Hotel Hardware	h	1	Dayton WA
+Hotel Hartington	h	1	Hartington NE
+Hotel Hartness	d	1	Greenville SC
+Hotel Havana	h	1	San Antonio TX
+Hotel Havana Llc	h	1	Austin TX
+Hotel Hayden	h	1	New York NY
+Hotel Helios Benidorm	h	1	Salina KS
+Hotel Hendricks	h	1	New York NY
+Hotel Henrietta	h	1	New Orleans LA
+Hotel Henri NY	h	1	New York NY
+Hotel Henry	h	1	Blanco TX
+Hotel Henry Urban Resort Conference Center	h	1	Buffalo NY
+Hotel Heritage El Monte Los Angeles	h	1	El Monte CA
+Hotel Heritage House	h	1	Prescott AZ
+Hotel Hermosa	h	1	Hermosa Beach CA
+Hotel Heron Alexandria Old Town, Curio Collection by Hilton	h	1	Alexandria VA
+Hotel Herringbone	h	1	Waco TX
+Hotel Hershey	h	1	Hershey PA
+Hotel Hickman	d	1	Pinckney MI
+Hotel Hickman Chuckwagon Bbq	d	1	Dexter MI
+Hotel Highland At Biltmore	h	1	Phoenix AZ
+Hotel Hightrails	h	1	Eureka MO
+Hotel Hi-Ho	h	1	Fairfield CT
+Hotel Hillsboro	h	1	Hillsboro WI
+Hotel HillVue	h	1	El Paso TX
+Hotel Hilton	h	1	Waltham MA
+Hotel Hilton Garden Inn 10543 Sierra Ave Fontana 92337	h	1	Fontana CA
+Hotel Hilton Miami International Airport	h	1	Miami Springs FL
+Hotel Hilton Orlando	h	1	Orlando FL
+Hotel Hive	d	1	Washington DC
+Hotel Hive Dc, Llc	h	1	Washington DC
+Hotel Hogan Llc	h	1	New York NY
+Hotel Holdings Llc	h	1	Cincinnati OH
+Hotel Holly ATX	h	1	Austin TX
+The Hotel Hollywood	h	1	Los Angeles CA
+Hotel & Home	o	1	Raleigh NC
+Hotel Homes	h	1	Houston TX
+Hotel Honokaa Club	h	1	Honokaa HI
+Hotel Hotel	h	1	Seattle WA
+The Hotel Hot Springs	h	1	Hot Springs AR
+Hotel Houston/Humble - IAH Airport / HWY 59	h	1	Humble TX
+Hotel Houze Detroit Downtown	h	1	Detroit MI
+Hotel Hugo	h	1	New York NY
+Hotel Human Resources Association Of Central Florida Inc	h	1	Orlando FL
+Hotel Huntington	h	1	Duarte CA
+The Hotel Huntington Beach	h	1	Huntington Beach CA
+Hotel Hwood	h	1	Los Angeles CA
+Hotel Hygge	h	1	Buellton CA
+Hotel I-64	h	1	Richmond VA
+Hotel ICON, Autograph Collection	h	1	Houston TX
+Hotel Icon Gym	o	1	Houston TX
+Hotel Iconica	h	1	White Salmon WA
+Hotelier Management Services, Llc	h	1	Orlando FL
+Hotel Ignacio	h	1	Saint Louis MO
+Hotel Ikon	h	1	San Francisco CA
+Hotel In Atlanta	h	1	Decatur GA
+Hotel Indigo, Albany Ny	h	1	Loudonville NY
+Hotel Indigo Asheville Downtown by IHG	h	1	Asheville NC
+Hotel Indigo Atlanta Airport - College Park	h	1	College Park GA
+Hotel Indigo Atlanta Downtown	h	1	Atlanta GA
+Hotel Indigo Austin Downtown - University	h	1	Austin TX
+Hotel Indigo Baltimore Downtown	h	1	Baltimore MD
+Hotel Indigo Baton Rouge Downtown	h	1	Baton Rouge LA
+Hotel Indigo Birmingham Five Points South UAB	h	1	Birmingham AL
+Hotel Indigo Boston Garden	h	1	Boston MA
+Hotel Indigo Chattanooga - Downtown by IHG	h	1	Chattanooga TN
+Hotel Indigo Cleveland Beachwood	h	1	Beachwood OH
+Hotel Indigo Cleveland Downtown	h	1	Cleveland OH
+Hotel Indigo Coachella	h	1	Coachella CA
+Hotel Indigo Columbus Architectural Center by IHG	h	1	Columbus IN
+Hotel Indigo Columbus at Riverfront Place by IHG	h	1	Columbus GA
+Hotel Indigo Dallas Downtown	h	1	Dallas TX
+Hotel Indigo Denver Downtown-Union Station	h	1	Denver CO
+Hotel Indigo Detroit Downtown	h	1	Detroit MI
+Hotel Indigo Detroit North - Troy	h	1	Troy MI
+Hotel Indigo El Paso Downtown by IHG	h	1	El Paso TX
+Hotel Indigo Flushing	h	1	New York NY
+Hotel Indigo Frisco	h	1	Frisco TX
+Hotel Indigo Ft Myers Dtwn River District, An Ihg Hotel	h	1	Fort Myers FL
+Hotel Indigo Gainesville Celebration Pointe	h	1	Gainesville FL
+Hotel Indigo Gatlinburg by IHG	h	1	Gatlinburg TN
+Hotel Indigo Harrisburg Hershey	h	1	Harrisburg PA
+Hotel Indigo Hattiesburg	h	1	Hattiesburg MS
+Hotel Indigo Houston At The Galleria, An Ihg Hotel	h	1	Houston TX
+Hotel Indigo Huntsville - Midcity by IHG	h	1	Huntsville AL
+Hotel Indigo Irving Las Colinas, an IHG Hotel	h	1	Irving TX
+Hotel Indigo Jacksonville-Deerwood Park	h	1	Jacksonville FL
+Hotel Indigo Knoxville - University Area	h	1	Knoxville TN
+Hotel Indigo Long Island - East End	h	1	Riverhead NY
+Hotel Indigo Los Angeles Downtown	h	1	Los Angeles CA
+Hotel Indigo Lower East Side	h	1	New York NY
+Hotel Indigo Madison Downtown by IHG	h	1	Madison WI
+Hotel Indigo Memphis Downtown	h	1	Memphis TN
+Hotel Indigo Miami Beach	h	1	Miami Beach FL
+Hotel Indigo Miami Brickell	h	1	Miami FL
+Hotel Indigo Minneapolis Downtown	h	1	Minneapolis MN
+Hotel Indigo Minneapolis Downtown by IHG	h	1	Minneapolis MN
+Hotel Indigo Napa Valley	h	1	Napa CA
+Hotel Indigo Naperville Riverwalk	h	1	Naperville IL
+Hotel Indigo North Conway by IHG	h	1	North Conway NH
+Hotel Indigo Nyc Downtown - Wall Street by IHG	h	1	New York NY
+Hotel Indigo NYC Financial District	h	1	New York NY
+Hotel Indigo Old Town Alexandria	h	1	Alexandria VA
+Hotel Indigo Omaha Downtown	h	1	Omaha NE
+Hotel Indigo Orange Beach - Gulf Shores	h	1	Orange Beach AL
+Hotel Indigo Panama City Marina, an IHG Hotel	h	1	Panama City FL
+Hotel Indigo Pittsburgh East Liberty	h	1	Pittsburgh PA
+Hotel Indigo Raleigh Durham Airport At Rtp	h	1	Durham NC
+Hotel Indigo Rochester	h	1	Rochester MN
+Hotel Indigo San Antonio-Riverwalk by IHG	h	1	San Antonio TX
+Hotel Indigo San Diego Del Mar	h	1	Del Mar CA
+Hotel Indigo San Diego-Gaslamp Quarter by IHG	h	1	San Diego CA
+Hotel Indigo Santa Barbara	h	1	Santa Barbara CA
+Hotel Indigo Savannah Historic District by IHG	h	1	Savannah GA
+Hotel Indigo Seattle Everett Waterfront	h	1	Everett WA
+Hotel Indigo Silverthorne	h	1	Silverthorne CO
+Hotel Indigo Spokane Downtown	h	1	Spokane WA
+Hotel Indigo Spring	h	1	Spring TX
+Hotel Indigo St Louis - Central West End	h	1	St. Louis MO
+Hotel Indigo St. Louis - Downtown by IHG	h	1	St. Louis MO
+Hotel Indigo Tallahassee Collegetown	h	1	Tallahassee FL
+Hotel Indigo Traverse City by IHG	h	1	Traverse City MI
+Hotel Indigo Tulsa Downtown-Entertainment Area	h	1	Tulsa OK
+Hotel Indigo Vancouver Dwtn – Portland Area by IHG	h	1	Vancouver WA
+Hotel Indigo Virginia Beach Oceanfront	h	1	Virginia Beach VA
+Hotel Indigo Waco - Baylor	h	1	Waco TX
+Hotel Indigo West Chester - Downtown by IHG	h	1	West Chester PA
+Hotel Indigo Williamsburg - Brooklyn	h	1	Brooklyn NY
+Hotel Indigo Winston-Salem Downtown	h	1	Winston-Salem NC
+Hotel Indy	h	1	Indianapolis IN
+Hotel in Hudson New York | St Charles Hotel	h	1	Hudson NY
+Hotel in Humble Texas	h	1	Humble TX
+Hotel Inn Company	h	1	Boise ID
+Hotel Inn Milwaukee	h	1	Milwaukee WI
+Hotel Inn Pendleton I-84	h	1	Pendleton OR OR
+Hotel Inn Sante Fe	h	1	Santa Fe NM
+Hotel Innvestor	h	1	Newport Beach CA
+Hotel Inter-Continental Veranda Restaurant	d	1	New Orleans LA
+Hotel International	h	1	Lynnwood WA
+Hotel Internet Strategies	h	1	New York NY
+Hotel Interurban	h	1	Tukwila WA
+Hotel In The Home	h	1	San Diego CA
+Hotel Investment Property One Llc	h	1	Springfield OR
+Hotel Investment Services Inc	h	1	North Miami Beach FL
+Hotel Investments Llc	h	1	Batesville AR
+Hotel Investors, L.l.c	h	1	New Orleans LA
+Hotel Investors Richland Llc	h	1	Spokane WA
+Hotel Iris	h	1	San Diego CA
+Hotel Iroquois	h	1	San Francisco CA
+Hotel Irvine	h	1	Irvine CA
+Hotel Isabel	h	1	San Francisco CA
+The Hotel Ithaca	h	1	Ithaca NY
+Hotel Ithaca Llc	h	1	Long Beach CA
+Hotel It Pros	h	1	Laguna Hills CA
+Hotel Ivy, a Luxury Collection Hotel, Minneapolis	h	1	Minneapolis MN
+Hotel Ivy Boston Common	h	1	Boston MA
+Hotel Jacksonia Resort and Marina	h	1	North Palm Beach FL
+Hotel Jackson Southwest	h	1	Jackson MS
+Hotel jairo	h	1	Holland MI
+Hotel James	h	1	Chico CA
+Hotel Jamestown Building Office	h	1	Jamestown NY
+Hotel Jardines de Uyuni	h	1	San Diego CA
+Hotel Jc2, Llc	h	1	Charles Town WV
+Hotel Jefferson Crossing, Llc	h	1	Charles Town WV
+Hotel Jeffrey	h	1	Coulterville CA
+Hotel Jerome	h	1	Aspen CO
+Hotel J Green Bay	h	1	Ashwaubenon WI
+Hotel Joaquin	h	1	Laguna Beach CA
+Hotel John Marshall Ballroom	h	1	Richmond VA
+Hotel Jonas	h	1	Kunkletown PA
+Hotel Josephine	h	1	Holton KS
+Hotel Julian	h	1	Chicago IL
+Hotel Julien Dubuque	h	1	Dubuque IA
+Hotel June Malibu	h	1	Malibu CA
+Hotel June West LA	h	1	Los Angeles CA
+Hotel Kabuki	h	1	San Francisco CA
+Hotel Kaimana, Inc	h	1	Honolulu HI
+Hotel Kansas City	h	1	Kansas City MO
+Hotel Karaoke	e	1	Kansas City MO
+Hotel Karlan San Diego - A Doubletree By Hilton	h	1	San Diego CA
+Hotel Kaskaskia	h	1	La Salle IL
+Hotel Kast	h	1	Williamsport PA
+Hotel Káterina	h	1	Chico CA
+Hotel Keen	h	1	Palo Alto CA
+Hotel Ketchum	h	1	Ketchum ID
+Hotel Key Flushing	h	1	New York NY
+Hotel Kilbourne	h	1	Sandusky OH
+hotel kilo	h	1	Los Angeles CA
+Hotel Kimberly Manila	h	1	Medford OR
+Hotel King George	h	1	San Francisco CA
+Hotel Kinsley	h	1	Kingston NY
+Hotel Kissimee	h	1	Kissimmee FL
+Hotel Kitsmiller on Main	h	1	Fredericksburg TX
+Hotel Klaus	h	1	Washington LA
+Hotel Koxie	h	1	Los Angeles CA
+Hotel K Pet Sitting	o	1	Madison WI
+Hotel Lab Consultants Inc	d	1	Miami Beach FL
+Hotel Labonte	h	1	Douglas WY
+Hôtel La Comtesse Tour Eiffel	h	1	Grand Blanc MI
+Hotel La Croix	h	1	Honolulu HI
+Hotel Ladies	h	1	Fort Lauderdale FL
+Hotel Lafayette	h	1	Easton PA
+Hotel La Flora	h	1	Miami Beach FL
+Hotel La Fonda De Taos	h	1	Taos NM
+Hotel Laguna	h	1	Laguna Beach CA
+Hotel Lahaina	h	1	Lahaina HI
+Hotel La Jolla	h	1	La Jolla CA
+Hotel Lake Anna	h	1	Spotsylvania VA
+Hotel Lake Placid Llc	h	1	Lake Placid FL
+Hotel Lakeside	h	1	Lakeside Marblehead OH
+Hotel Lakeside Dining Room	d	1	Lakeside-Marblehead OH
+Hotel La Kuka	h	1	St Augustine FL
+Hotel Lamar	h	1	Lamar MO
+Hotel La Mission	h	1	Lakewood CA
+Hotel Lamoille	h	1	Lamoille NV
+Hotel Lanai	h	1	Lanai City HI
+Hotel Lancaster	h	1	Lancaster OH
+The Hotel Landing	h	1	Wayzata MN
+Hotel Lanesboro	h	1	Lanesboro MN
+Hotel Lanzo	h	1	Hazleton PA
+Hotel La Perla 1858	h	1	La Marque TX
+Hotel La Rose	h	1	Santa Rosa CA
+Hotel Las Cruces I-10 West	h	1	Las Cruces NM
+Hotel Laurance	h	1	Luray VA
+The Hotel Laurel at Seneca Lake	h	1	Watkins Glen NY
+Hotel Lawrence	h	1	Dallas TX
+Hotel Lazy T	h	1	Throckmorton TX
+Hotel LBI	h	1	Ship Bottom NJ
+Hotel Leavenworth	h	1	Leavenworth WA
+Hotel Lebanon Corporation	h	1	Lebanon PA
+Hotel Leblanc Bw Signature Collection	h	1	Pigeon Forge TN
+Hotel Le Bleu	h	1	Brooklyn NY
+Hotel Legends	h	1	Biloxi MS
+Hotel Léger	h	1	Mokelumne Hill CA
+Hotel Lehon	h	1	East Northport NY
+Hotel Le Jolie	h	1	Brooklyn NY
+Hotel Lela	h	1	Wilmington NC
+Hotel Le Marais	h	1	New Orleans LA
+Hotel Lenado	h	1	Aspen CO
+Hotel Le Nain	h	1	San Francisco CA
+Hotel Lenhart	h	1	Bemus Point NY
+Hotel Leo	h	1	Bellingham WA
+Hotel Leo 99 Llc	h	1	Leominster MA
+Hotel Leon	h	1	Spokane WA
+Hotel Leon Miami Beach	h	1	Miami Beach FL
+Hotel Le Reve Pasadena	h	1	Pasadena CA
+Hotel Les Mars	h	1	Healdsburg CA
+Hotel Les Mars Llc	h	1	Las Vegas NV
+Hotel LeVeque, Autograph Collection	h	1	Columbus OH
+Hotel Lex	h	1	Lexington KY
+Hotel Lexen	h	1	Santa Clarita CA
+Hotel Lexi Hill	h	1	Lexington MO
+Hotel liberty inn & suites	h	1	Jamaica NY
+The Hôtel Lili	h	1	Beverly Hills CA
+Hotel Lilien	h	1	Hunter NY
+Hotel Limpia	h	1	Fort Davis TX
+Hotel Limpia Dining Room	d	1	Fort Davis TX
+Hotel Linens - Atlantic Hospitality	o	1	Miami FL
+Hotel Liquidation Store	o	1	Burlington NC
+Hotel Liquidation Warehouse - Casselberry	o	1	Casselberry FL
+Hotel Liquidation Warehouse - Hudson	o	1	Hudson FL
+Hotel Liquidators	o	1	Dayton OH
+Hotel Living Llc	h	1	Bonita Springs FL
+Hotel Lobby	d	1	Boston MA
+The Hotel Lobby - Dallas	d	1	Dallas TX
+Hotel&Lodging	h	1	Petersburg VA
+Hotel Lodi	h	1	Lodi CA
+Hotel Lombardy	h	1	Washington DC
+Hotel Lombardy Inc	h	1	Washington DC
+Hotel Longmont	h	1	Longmont CO
+Hotel Los Gatos	h	1	Los Gatos CA
+Hotel Lotus	h	1	Kansas City MO
+Hotel Lotus Merriam	h	1	Merriam KS
+Hotel Loudonville	h	1	Loudonville OH
+Hotel Louisville	h	1	Louisville KY
+Hotel Loyal Inc	d	1	Latrobe PA
+Hotel Loyal Pizza	d	1	Latrobe PA
+Hotel Lucent	h	1	Menlo Park CA
+Hotel Lucia	h	1	Portland OR
+Hotel Lucile	h	1	Los Angeles CA
+Hotel Lucine	h	1	Galveston TX
+Hotel Lucy	h	1	Granbury TX
+Hotel Lumberjack	h	1	Sonora CA
+Hotel Luna Mystica	h	1	El Prado NM
+Hotel Lush Royale	h	1	Fort Lauderdale FL
+Hotel Lusso Opco Llc	h	1	Spokane WA
+Hotel Luxe	h	1	Brooklyn NY
+Hotel Luxor Las Vegas Nevada	h	1	Las Vegas NV
+Hotel Lynwood	h	1	Lynwood CA
+Hotel Lyric	h	1	San Francisco CA
+Hotel Macomber	h	1	Cape May NJ
+Hotel Mac Rae	h	1	Avalon CA
+Hotel Mac Restaurant	h	1	Richmond CA
+Hotel Madeira - A JDV by Hyatt	h	1	Madeira Beach FL
+Hotel Madeline Telluride	h	1	Colorado Springs CO
+Hotel Madera	h	1	Washington DC
+Hotel Madison	h	1	Harrisonburg VA
+Hotel Madison, Llc	h	1	Gaithersburg MD
+Hotel Madison & Shenandoah Valley Conference Center	h	1	Harrisonburg VA
+Hotel Madrid	d	1	Milwaukee WI
+Hotel Magdalena	h	1	Austin TX
+The Hotel Magnolia LLC	h	1	Foley AL
+The Hotel Magnolia of Jonesboro	h	1	Jonesboro GA
+Hotel Mahwah Llc	h	1	Mahwah NJ
+Hotel Mai	h	1	Long Beach CA
+Hotel Maison De Ville	h	1	New Orleans LA
+Hotel Maison Pierre Lafitte	h	1	New Orleans LA
+Hotel Maison Yakima Tapestry Collection by Hilton	h	1	Yakima WA
+The Hotel Majestic	h	1	San Francisco CA
+Hotel Malad	h	1	Malad City ID
+Hotel Management Group	h	1	Surprise AZ
+Hotel Management Group I	h	1	Avondale AZ
+Hotel Management Group Llc	h	1	Perry FL
+Hotel Management Magazine	h	1	New York NY
+Hotel Management Online	h	1	Scottsdale AZ
+Hotel Management Partners	h	1	New York NY
+Hotel Management Personnel, Llc	h	1	Secaucus NJ
+Hotel Management Services, Inc	h	1	Johnson City TN
+Hotel Managers Group, Llc	h	1	San Diego CA
+Hotel Manisses	h	1	Block Island RI
+Hotel Mannheim Chicago, Llc	h	1	Rosemont IL
+Hotel Manning	h	1	Keosauqua IA
+Hotel Manor	h	1	Slate Run PA
+Hotel Manteo, Trademark Collection by Wyndham	h	1	Manteo NC
+The Hotel Marblehead	h	1	Marblehead MA
+Hotel Marceline	h	1	Marceline MO
+Hotel Marcel New Haven	h	1	New Haven CT
+Hotel Marguerite, Trademark Collection by Wyndham	h	1	Garden Grove CA
+The Hotel Maria	h	1	Westerly RI
+Hotel Marina Copan, Copan Ruinas	h	1	El Centro CA
+Hotel Mariposa Los Angeles	h	1	Los Angeles CA
+Hotel Marisol Coronado	h	1	Coronado CA
+Hotel Markell	h	1	Plymouth MN
+Hotel Marketing Concepts	h	1	Palm Desert CA
+Hotel Market Solutions	h	1	Spokane WA
+Hotel Marqués House	h	1	Portland OR
+Hotel Marriot Miami	h	1	Aventura FL
+Hotel Marsh	d	1	Van Wert OH
+Hotel Marshfield	h	1	Marshfield WI
+Hotel Marty	d	1	Louisville KY
+Hotel Mar Vista	h	1	Ocean Shores WA
+Hotel Matador	h	1	Matador TX
+Hotelmaven	v	1	Chandler AZ
+Hotel Maverick	h	1	Grand Junction CO
+Hotel Max	h	1	Seattle WA
+Hotel Maxwell Anderson	h	1	Glenwood Springs CO
+Hotel Maya - A Doubletree By Hilton	h	1	Long Beach CA
+Hotel Mazarin	h	1	New Orleans LA
+Hotel MC	h	1	Aventura FL
+Hotel Mcarthur	h	1	Mc Arthur OH
+Hotel McCall	h	1	McCall ID
+Hotel McCoy College Station - Art, Libations, Pool Society	h	1	College Station TX
+Hotel Mccoy Pullman - Art, Coffee, Beer, Wine	h	1	Pullman WA
+Hotel Mcinnis Marin Llc	h	1	San Rafael CA
+The Hotel Mckinley Building	h	1	Imlay City MI
+Hotel M & Conference Center	h	1	Morgantown WV
+Hotel MdR Marina del Rey	h	1	Marina del Rey CA
+Hotel Mead and Conference Center	h	1	Wisconsin Rapids WI
+Hotel Mediterranean	h	1	San Diego CA
+Hotel Medium Valencia	h	1	Tyler TX
+Hotel Med Park, an Ascend Collection Hotel	h	1	Sacramento CA
+Hotel Megan	h	1	Hoboken NJ
+Hotel Memorial Union	h	1	Ames IA
+Hotel Menage	h	1	Anaheim AZ
+Hotel Metlen Bar & Cafe	d	1	Dillon MT
+Hotel Metro	h	1	New York NY
+Hotel Metro, Autograph Collection	h	1	Milwaukee WI
+Hotel Metro Operator Llc	h	1	Milwaukee WI
+Hotel Metropole	h	1	Avalon CA
+Hotel Metropolis	h	1	San Francisco CA
+Hotel Metropolitan	e	1	Paducah KY
+Hotel Metropolitan Long Beach	h	1	Long Beach CA
+Hotel Metro St. Paul 3M Area	h	1	Saint Paul MN
+Hotel Miami OK I-44	h	1	Miami OK
+Hotel Michele	h	1	Traverse City MI
+Hotel Middleburger	d	1	Middleburg PA
+Hotel Midtown	h	1	Atlanta GA
+Hotel Milagro	h	1	Chula Vista CA
+Hotel Millersburg	h	1	Millersburg OH
+Hotel Millwright	h	1	Amana IA
+Hotel Milo Santa Barbara	h	1	Santa Barbara CA
+Hotel Mimo	h	1	Miami FL
+Hotel Mimosa	h	1	New York NY
+Hotel Minneapolis	h	1	Minneapolis MN
+Hotel Minneapolis Fitness Center	o	1	Minneapolis MN
+Hotel Mint JFK Airport	h	1	Far Rockaway NY
+Hotel Minturn	h	1	Minturn CO
+Hotel Mirage Brooklyn	h	1	New York NY
+Hotel Miramar	h	1	San Clemente CA
+Hotel Miramar Llc	h	1	Dallas TX
+Hotel Mira Vista	h	1	El Cerrito CA
+Hotel Misión Express McAllen	h	1	McAllen TX
+Hotel Mission De Oro	h	1	Gustine CA
+The Hotel ML	h	1	Mt Laurel NJ
+Hotel M, Mt Pocono	h	1	Mt Pocono PA
+Hotel Moab Downtown	h	1	Moab UT
+Hotel Moab Llc	h	1	Layton UT
+Hotel Mobi	h	1	Las Vegas NV
+Hotel Moca NYC	h	1	New York NY
+Hotel Mockingbird	h	1	North Easton MA
+Hotel Mockingbird, Dallas, a Tribute Portfolio Hotel	h	1	Dallas TX
+Hotel Mojo	h	1	Ocean Springs MS
+Hotel Moline Downtown IL I-74 North	h	1	Moline IL IL
+Hotel Molokai	h	1	Kaunakakai HI
+Hotel Monaco	h	1	San Francisco CA
+Hotel Monaco Chicago	h	1	Chicago IL
+Hotel Monaco Pgh Pre Open	h	1	Pittsburgh PA
+Hotel Monaco Portland, A Kimpton Hotel	h	1	Portland OR
+Hotel Monona	h	1	Madison WI
+Hotel Monreale Express I-Drive Orlando	h	1	Orlando FL
+Hotel Monreale Inn & Studios I-Drive Icon Park Orlando	h	1	Orlando FL
+The Hotel Monroe, Tapestry Collection by Hilton	h	1	Monroe LA
+Hotel Montcalm Antiques	o	1	Stanton MI
+Hotel Monte Carlo	h	1	Ocean City MD
+Hotel Monte Cristo	h	1	Everett WA
+Hotel Monteleone	h	1	New Orleans LA
+Hotel Monte Vista	h	1	Flagstaff AZ
+Hotel Montgomery	h	1	San Jose CA
+Hotel Moore	d	1	Barneveld NY
+Hotel Moraine	h	1	Greenport NY
+Hotel Morgan	h	1	Morgantown WV
+Hotel/motel	h	1	Kansas City MO
+Hotel Motel Holiday Inn	h	1	Sturbridge MA
+Hotel Motel Inc	h	1	Fort Lauderdale FL
+Hotel Motel Lauderdale Inn	h	1	Fort Lauderdale FL
+Hotel Motel Trades Council	h	1	New York NY
+Hotel Mountain Brook	h	1	Tannersville NY
+Hotel Mulberry	h	1	New York NY
+Hotel Murano	h	1	Tacoma WA
+Hotel Mustang of Jasper	h	1	Jasper FL
+Hotel Mykonos	h	1	Lancaster CA
+The Hotel Nahunta	h	1	Nahunta GA
+Hotel Napa Valley, an Ascend Collection Hotel	h	1	Napa CA
+Hotel Naples	h	1	Naples FL
+Hotel Narcissus	h	1	San Diego CA
+Hotel Nashville	h	1	Nashville IN
+Hotel Nauvoo Historic Inn & Restaurant	h	1	Nauvoo IL
+Hotel nC	h	1	High Point NC
+Hotel Neabsco Llc	h	1	Woodbridge VA
+Hotel Nefeli	h	1	Dearborn Heights MI
+Hotel Nell - Union Market	h	1	Washington DC
+Hotel Neptune NJ Route 66	h	1	Neptune City NJ
+Hotel Network	h	1	Boca Raton FL
+Hotel Nevada and Gambling Hall	h	1	Ely NV
+Hotel Nevada Cafe & Diner	d	1	Ely NV
+Hotel New Saphir Yogyakarta	h	1	Houston TX
+The Hotel Newton	h	1	New York NY
+Hotel Nexus	h	1	Seattle WA
+Hotel Nexus, BW Signature Collection	h	1	Seattle WA
+Hotel Nexus Seattle	h	1	Seattle WA
+Hotel NH Bogotá Urban 26 Royal	h	1	Santa Monica CA
+Hotel Nia	e	1	Menlo Park CA
+Hotel Nickel Plate Fishers, Tapestry Collection by Hilton	h	1	Fishers IN
+Hotel Nikko (usa), Inc	h	1	San Francisco CA
+Hotel Ninety-Five	h	1	New York NY
+Hotel Ninety Five Fordham / St Barnabas Hospital	h	1	Bronx NY
+Hotel Ninety Five Parkchester	h	1	New York NY
+Hotel Nipton	h	1	Nipton CA
+Hotel Nirvana	h	1	New York NY
+Hotel NoBo Cascade, Tapestry Collection by Hilton	h	1	Cascade ID
+Hotel NoMa	h	1	New Rochelle NY
+Hotel Noma Management Llc	h	1	Calistoga CA
+Hotel Norman	h	1	Miami Beach FL
+Hotel Normandie	h	1	Los Angeles CA
+Hotel Northampton	h	1	Northampton MA
+Hotel North Beach	h	1	San Francisco CA
+Hotel Northland, Autograph Collection	h	1	Green Bay WI
+Hotel North Pole	h	1	North Pole AK
+Hotel Northwood	h	1	Northwood IA
+Hotel Norton	h	1	Norton VA
+Hotel Norwood	h	1	Norwood CO
+Hotel Nova SFO	h	1	South San Francisco CA
+Hotel NUBU	h	1	Las Vegas NV
+Hotel Nuvison	h	1	Ogden UT
+Hotel NY	h	1	New York NY
+Hotel Nyack - Jdv By Hyatt	h	1	Nyack NY
+Hotel NYC	h	1	New York NY
+Hotel Oakleigh	h	1	Dundalk MD
+Hotel Oaks	h	1	Gainesville FL
+Hotel O Atlanta Airport Jonesboro/Morrow I-75	h	1	Jonesboro GA
+Hotel O Bay City, Tx-35	h	1	Bay City TX
+Hotel O Bien Venido Pearsall I-35	h	1	Pearsall TX TX
+The Hotel Oceanside	h	1	Oceanside CA
+Hotel Ocean South Beach	h	1	Miami Beach FL
+Hotel O Colonial Inn Brownsville Tx	h	1	Brownsville TX
+Hotel O Columbia Downtown near I-65	h	1	Columbia TN
+Hotel O Deluxe Inn Kingstree SC HWY 52	h	1	Kingstree SC SC
+Hotel O Dilley Main St Tx	h	1	Dilley TX
+Hotel O Englewood-South Denver CO	h	1	Englewood CO CO
+Hotel O Eureka Springs - Christ of Ozark Area	h	1	Eureka Springs AR
+Hotel Of Terror	e	1	Springfield MO
+Hotel Of The Hills Llc	h	1	Wichita KS
+Hotel O Grand Inn Channelview I-10	h	1	Channelview TX
+Hotel O Haven Inn Huntsville AL US 72	h	1	Huntsville AL AL
+Hotel Ohio	h	1	Cold Brook NY
+Hotel O Houston East Channelview I-10	h	1	Channelview TX
+The Hotel Ojibway	h	1	Sault Ste Marie MI
+Hotel Olean	h	1	Olean NY
+Hotel Olimpus	h	1	Wisconsin Dells WI
+Hotel O Luxury Inn Channelview Baytown I-10	h	1	Channelview TX TX
+The Hotel Olympic	h	1	Los Angeles CA
+Hotel Olympus Apartments	h	1	Tacoma WA
+Hotel Olyver	h	1	Los Angeles CA
+Hotel O Markham IL near Harvey/Tinley Park	h	1	Markham IL
+Hotel Om Sai Ram Llc	h	1	San Antonio TX
+Hotel On Call	h	1	Towson MD
+Hotel one 12	h	1	Monroe LA
+Hotel One75	h	1	Hamilton NY
+Hotel One Incorporated	h	1	Forest City NC
+Hotel One Miami beach	h	1	Miami Beach FL
+Hotel on Magnolia East	h	1	Wildwood NJ
+The Hotel On Main	h	1	Ballinger TX
+Hotel on Market	h	1	Charleston SC
+Hotel on Monroe	h	1	Rochester NY
+Hotel on North	h	1	Pittsfield MA
+Hotel On Phillips	h	1	Sioux Falls SD
+Hotel on Rivington	h	1	New York NY
+Hotel on the Falls	h	1	Idaho Falls ID
+Hotel O Orlando Airport near Florida Mall	h	1	Orlando FL
+Hotel O Oskaloosa - Hwy 63/92	h	1	Des Moines IA IA
+Hotel Opelika	h	1	Opelika AL
+Hotel Operations, Llc	h	1	Carlisle PA
+Hotel OPUS Bronx	h	1	Bronx NY
+The Hotel Orange	h	1	Orange TX
+Hotel Ordway	h	1	Ordway CO
+Hotel O Regency Suites Houston - IAH Beltway 8	h	1	Houston TX
+Hotel Orielle	h	1	Savannah GA
+Hotel O San Antonio Near Medical Center	h	1	San-Antonio TX
+Hotel Osmond	h	1	Lynn MA
+Hotel Otto	h	1	Fort Worth TX
+Hotel Ottumwa	h	1	Ottumwa IA
+Hotel Ouray	h	1	Ouray CO
+Hotel Oxford, a Travelodge by Wyndham	h	1	Oxford MS
+Hotel Pacific	h	1	Monterey CA
+Hotel Pacific Garden	h	1	Gardena CA
+Hotel Pacific Manhattan Beach	h	1	Manhattan Beach CA
+Hotel Packwood	h	1	Packwood WA
+Hotel Pajarito	h	1	Miami Beach FL
+Hotel Palmeras Chula Vista	h	1	Chula Vista CA
+Hotel Palms	h	1	Atlantic Beach FL
+Hotel Palomar Dallas , a Kimpton Hotel	h	1	Dallas TX
+Hotel Palomino	h	1	Ridgway CO
+Hotel Paradox, Autograph Collection	h	1	Santa Cruz CA
+Hotel Parisi	h	1	La Jolla CA
+Hotel Parisi - Cosmopolitan Srl	h	1	Columbia MD
+Hotel Park Ave NYC	h	1	New York NY
+Hotel Park City	h	1	Park City UT
+Hotel Park City Spa	o	1	Park City UT
+Hotel Park East	h	1	Elizabeth NJ
+Hotel Parker at Quarter Circle 7	h	1	Alpine TX
+Hotel Parmani	h	1	Palo Alto CA
+Hotel Parq Central	h	1	Albuquerque NM
+Hotel Parq Management Co., Llc	h	1	Santa Fe NM
+Hotel Parsippany Llc	h	1	Edison NJ
+The Hotel Partners	h	1	Coral Gables FL
+Hotel Partners Llc	v	1	Wayne NJ
+Hotel Paso del Norte	h	1	El Paso TX
+Hotel Paso Del Norte, Autograph Collection	h	1	El Paso TX
+Hotel Paso Del Norte, Inc	h	1	El Paso TX
+Hotel Passaic	h	1	Passaic NJ
+Hotel Pass Christian	h	1	Pass Christian MS
+Hotel Patrie	h	1	Roberts ID
+Hotel Pattee	h	1	Perry IA
+Hotel Pearl	h	1	San Antonio TX
+Hotel Pearland	h	1	Pearland TX
+Hotel Pemaquid and Cottages	h	1	Bristol ME
+The Hotel Pendleton, Trademark Collection by Wyndham	h	1	Pendleton OR
+Hotel Pennsylvania	h	1	New York NY
+Hotel Pensacola	h	1	Pensacola FL
+Hotel Pension Anna	h	1	Leavenworth WA
+Hotel Pentagon	h	1	Arlington VA
+Hotel Pepper Tree	h	1	Anaheim CA
+Hotel Peppertree Bend	h	1	Bend OR
+Hotel Pere Marquette Ballroom	h	1	Peoria IL
+Hotel Pergola JFK Airport	h	1	Jamaica NY
+Hotel Per La, Autograph Collection	h	1	Los Angeles CA
+Hotel Perle	h	1	New Orleans LA
+Hotel Petaluma	h	1	Petaluma CA
+Hotel Peter and Paul	h	1	New Orleans LA
+Hotel Petersburg, Tapestry Collection by Hilton	h	1	Petersburg VA
+Hotel Petersburg VA I-95 South	h	1	Petersburg VA
+The Hotel Pharmacy	p	1	Brattleboro VT
+Hotel Phillips Bartlesville	h	1	Bartlesville OK
+Hotel Phillips Kansas City, Curio Collection by Hilton	h	1	Kansas City MO
+Hotel Philly	h	1	Philadelphia PA
+Hotel Phoenix Atlanta	h	1	Atlanta GA
+Hotel Piccadilly & Events Center	h	1	Fresno CA
+Hotel Pigeon Forge inn & Suites	h	1	Pigeon Forge TN
+Hotel Piggy	h	1	Chicago IL
+Hotel Pikesville Llc	h	1	Pikesville MD
+Hotel Pillows	h	1	Denver CO
+Hotel Pineville & Conference Center Alexandria I-49	h	1	Pineville LA LA
+Hotel Piney Woods	h	1	Huntsville TX
+Hotel Pippa	h	1	Nantucket MA
+Hotel Planter	h	1	La Conner WA
+Hotel Plaza	h	1	Joliet IL
+Hôtel Plaza Athénée	h	1	New York NY
+Hotel Plaza Laredo Inc	h	1	Laredo TX
+Hotel Plus	h	1	Orlando FL
+Hotel Plus Llc	h	1	Wilmington NC
+Hotel Poba	h	1	New York NY
+Hotel Point Loma	h	1	San Diego CA
+Hotel Polaris	h	1	Colorado Springs CO
+Hotel Pommier	h	1	Indianola IA
+Hotel Pompadour	h	1	New Orleans LA
+Hotel Pontotoc	h	1	Memphis TN
+Hotel Poppy	h	1	Savannah GA
+Hotel Portlight	h	1	Wilmington CA
+The Hotel Portsmouth	h	1	Portsmouth NH
+Hotel Posey	h	1	Spring TX
+Hotel Power	h	1	Maitland FL
+Hotel Powers Inc	h	1	Colorado Springs CO
+Hotel Poydras	h	1	New Orleans LA
+Hotel Prairie	h	1	Prairie City OR
+Hotel Preet	h	1	Houston TX
+Hotel President	h	1	San Francisco CA
+Hotel Preston Nashville Airport	h	1	Nashville TN
+Hotel Príncipe Pío	h	1	Denver CO
+Hotel Project Sonoma	h	1	Sonoma CA
+Hotel Providence	h	1	Providence RI
+Hotel Provincial	h	1	New Orleans LA
+Hotel Pryor	h	1	Pryor OK
+Hotel Puerto la Cruz	h	1	Vallejo CA
+Hotel Pure	h	1	Doral FL
+Hotel Pure Avalon Erie	h	1	Erie PA
+Hotel Q	h	1	Point Pleasant NJ
+Hotel Q New York	h	1	Elmhurst NY
+Hotel Quinta do Lago	h	1	Portland OR
+Hotel Quinta Ladera	h	1	Dunwoody GA
+Hotel Ramada	h	1	East Hanover NJ
+Hotel Ramada Burbank - Los Angeles	h	1	Burbank CA
+The Hotel Rambler Montgomery, Tapestry Collection by Hilton	h	1	Cincinnati OH
+Hotel Ramos	h	1	Pico Rivera CA
+Hotel Ranola	h	1	Sarasota FL
+Hotel Rapids	h	1	Grand Rapids MN
+Hotel Rea	h	1	Corydon IA
+HotelRED	h	1	Madison WI
+Hotel Red Bay	h	1	Red Bay AL
+Hotel Redding Senior Housing	h	1	Redding CA
+Hotel Reddington	h	1	Wilkes-Barre PA
+Hotel Redland	h	1	Homestead FL
+Hotel Rehoboth	h	1	Rehoboth Beach DE
+Hotel Rendale Miami Beach	h	1	Miami Beach FL
+Hotel Rendale Washington DC	h	1	Washington DC
+Hotel Renegade	h	1	Boise ID
+Hotel Renew	h	1	Honolulu HI
+Hotel Renovation Experts	o	1	Fort Lauderdale FL
+Hotel Renovation Solutions	h	1	Santa Maria CA
+Hotel Renovators	h	1	Mesquite TX
+Hotel Renovo Des Moines Urbandale Tapestry by Hilton	h	1	Urbandale IA
+Hotel Republic San Diego, Autograph Collection	h	1	San Diego CA
+Hotel Reservations Gro	h	1	Rohnert Park CA
+Hotel Residential of Denver	h	1	Denver CO
+Hotel & Resort Interiors Inc	h	1	Plano TX
+Hotel Resort Miami Beach	h	1	Miami Beach FL
+Hotel / Resort Off Airport Parking Prearranged Lot	t	1	Phoenix AZ
+Hotel Resort & Spa Miramonti	h	1	New York NY
+Hotel Resources Inc	h	1	Jacksonville FL
+Hotel Restaurant	d	1	Concord CA
+Hotel & Restaurant Employees Local 25 & Hotel Association	h	1	Sparks MD
+Hotel Restaurant Llc	d	1	Saint Louis MO
+Hotel & Restaurant Supply	o	1	Meridian MS
+Hotel Restautant Employees	h	1	Phoenix AZ
+Hotel Retlaw	h	1	Fond du Lac WI
+Hotel Revival Baltimore	h	1	Baltimore MD
+Hotel Revup Llc	h	1	Irving TX
+The Hotel Rex	h	1	San Francisco CA
+Hotel Reynard	h	1	Troutdale OR
+The Hotel Rhea	h	1	Walnut Ridge AR
+Hotel Rich	h	1	Canton GA
+Hotel Richelson	h	1	Freehold NJ
+Hotel Richemont	h	1	Charleston SC
+Hotel Richland LES	h	1	New York NY
+Hotel Richmond	h	1	Staten Island NY
+Hotel Ridgecrest An Extended Stay Studio	h	1	Ridgecrest CA CA
+Hotel Ridgecrest, Llc	h	1	San Diego CA
+Hotel Rio Vista	h	1	Winthrop WA
+Hotel Ritual and Wellness Center	h	1	Jacksonville TX
+Hotel Riu Plaza Chicago	h	1	Chicago IL
+Hotel Riu Plaza Fisherman's Wharf	h	1	San Francisco CA
+Hotel Riu Plaza Miami Beach	h	1	Miami Beach FL
+The Hotel Riviera	h	1	Santa Barbara CA
+Hotel RL Brooklyn	h	1	Brooklyn NY
+Hotel Rl Brooklyn, Inc	h	1	Great Neck NY
+Hotel RL by Red Lion Spokane at the Park	h	1	Spokane WA
+Hotel Rl Salt Lake City	h	1	Salt Lake City UT
+The Hotel Roanoke & Conference Center	h	1	Roanoke VA
+Hotel Roanoke, Llc	h	1	Blacksburg VA
+Hotel Rock Lititz	h	1	Warwick Twp PA
+Hotel Rodney	h	1	Lewes DE
+Hotel Rogers	h	1	Aberdeen SD
+Hotel Roma	h	1	Miami FL
+Hotel Romanov	h	1	New Port Richey FL
+Hotel Ronda Lesseps	h	1	Santa Barbara CA
+Hotel Ronita	h	1	Vero Beach FL
+Hotel Room	h	1	Washington UT
+Hotel Rosario Lago Titicaca	h	1	Delray Beach FL
+Hotel Rose Garden	h	1	San Jose CA
+Hotel Rose Inn em Orlando Florida	h	1	Orlando FL
+Hotel Roslyn	h	1	Roslyn WA
+Hotel Rossville	h	1	Rossville IN
+Hotel Roxy Lofts	h	1	Atlanta GA
+Hotel Royale IAH Airport North Houston I-45	h	1	Houston TX
+Hotel Royal Kuala Lumpur	h	1	Chattanooga TN
+Hotel Royal Oak	h	1	Royal Oak MI
+Hotel Royalton	h	1	New York NY
+Hotel Royan	h	1	San Francisco CA
+Hotel Royer Urbana Champaign, Tapestry Collection by Hilton	h	1	Urbana IL
+Hotel Ruby Marie	h	1	Madison WI
+Hotel Ruby Sandpoint Ponderay	h	1	Ponderay ID
+Hotel Ruby | Spokane	h	1	Spokane WA
+Hotel Rudra - Hollywood	h	1	Los Angeles CA
+Hotel rui	h	1	New York NY
+Hotel Ruidoso	h	1	Ruidoso NM
+Hotel Rumford	h	1	Rumford ME
+Hotel Rush Chicago Downtown	h	1	Chicago IL
+Hotel Ruxton	h	1	New York NY
+Hotel RV	h	1	West Alexander PA
+Hotel Ryland	h	1	Red River NM
+Hotels	h	1	Atlanta GA
+Hotels4Teams	v	1	Flemington NJ
+Hotels A1 Llc	h	1	Kennewick WA
+Hotel Saddleback	h	1	Norwalk CA
+Hotel Sagarnaga	h	1	McKinney TX
+Hotel Saint Augustine	h	1	Houston TX
+Hotel Saint Cecilia	h	1	Austin TX
+Hotel Saint Clair - Magnificent Mile	h	1	Chicago IL
+Hotel Sainte Genevieve	h	1	St. Genevieve MO
+Hotel Saint George	h	1	Marfa TX
+Hotel Saint Joseph	h	1	Port St Joe FL
+Hotel Saint Louis	h	1	St Louis MO
+Hotel Saint Regis Detroit	h	1	Detroit MI
+Hotel Saint Vincent	h	1	New Orleans LA
+Hotel salama	h	1	Columbus OH
+The Hotel Salem	h	1	Salem MA
+Hotel Salem Opco, Llc	h	1	Amesbury MA
+The Hotel Salem, Oregon	h	1	Salem OR
+Hotel Sales & Surplus	o	1	Memphis TN
+Hotel Salina	h	1	Beaumont CA
+Hotel Salina Ks I-70	h	1	Salina KS
+Hotel Salina Long Beach	h	1	Long Beach CA
+Hotel San Ayre	h	1	Colorado Springs CO
+Hotel San Buena	h	1	Ventura CA
+Hotel San Carlos Apartments	h	1	Yuma AZ
+Hotel Sancho Panza Llc	h	1	El Paso TX
+Hotel San Clemente	h	1	San Clemente CA
+Hotel San Clemente Apartments	h	1	San Clemente CA
+Hotel San Francisco	d	1	San Francisco CA
+Hotel San Francisco Elite	h	1	San Francisco CA
+Hotel San Joaquin	h	1	San Francisco CA
+Hotel San Jose	h	1	Austin TX
+Hotel San Luis Obispo	h	1	San Luis Obispo CA
+Hotel San Ramon	h	1	Bisbee AZ
+Hotel Santa Barbara	h	1	Santa Barbara CA
+Hotel Santa Fe	h	1	Santa Fe NM
+Hotel Santarosa	h	1	Santa Rosa CA
+Hotel Saranac	h	1	Saranac Lake NY
+The Hotel Saratoga, an Ascend Collection Hotel	h	1	Saratoga Springs NY
+Hotel Satyug	h	1	Columbia TN
+Hotel Saucon Llc	h	1	Allentown PA
+The Hotel Saugatuck	h	1	Saugatuck MI
+Hotel Sausalito and Suites	h	1	Sausalito CA
+Hotel Savoy	h	1	Tulsa OK
+Hotel Savoy Kansas City, Tapestry Collection by Hilton	h	1	Kansas City MO
+Hotel Sax Chicago	h	1	Chicago IL
+Hotel Scandi	h	1	Poulsbo WA
+Hotel Scents	g	1	Miami FL
+Hotel Scheibel	h	1	Millstadt IL
+Hotel Scherman	h	1	New York NY
+HotelsCorp	v	1	Orlando FL
+Hotel Seacrest	h	1	Lauderdale-by-the-Sea FL
+Hotel Seahorse Beach Bungalows	h	1	Fort Pierce FL
+Hotel September	h	1	Atlanta GA
+The Hotel Serene Glendale Peoria, Surestay Collection by BW	h	1	Glendale AZ
+Hotel Services	o	1	Anaheim CA
+Hotel Services Group LLC	h	1	Mount Vernon WA
+HotelsEscape	v	1	Orlando FL
+Hotels Etcetera	h	1	Odenton MD
+Hotels Etc Of Virginia	h	1	Henrico VA
+Hotel Settles	h	1	Big Spring TX
+Hotel Seville Ascend Hotel Collection	h	1	Harrison AR
+Hotel Seville Nomad - The Unbound Collection By Hyatt	h	1	New York NY
+Hotel Seward	h	1	Seward AK
+Hotel Seymour Supperclub	d	1	Seymour WI
+Hotels For Hope	h	1	Austin TX
+Hotels For Humanity	o	1	Scottsdale AZ
+Hotel Shattuck Plaza	h	1	Berkeley CA
+Hotel Sheldon	h	1	Hollywood FL
+Hotel Shelley	h	1	Miami Beach FL
+Hotel Shell's	h	1	Brunswick OH
+Hotel Sheraton Times Square NYC	h	1	New York NY
+Hotel Shilla Resort & Spa	h	1	Desert Hot Springs CA
+Hotel Shirley	h	1	Sierra Madre CA
+Hotel Shiv Hari Llc	h	1	Kingsland GA
+Hotel Shocard	h	1	New York NY
+Hotel Shoreham	d	1	Detroit Lakes MN
+Hotel Shree Mahaveer	h	1	New York NY
+Hotel Shree Tara	h	1	Kathmandu KS
+Hotel Sierra Shelton	h	1	Shelton CT
+Hotel Sigiriya	h	1	St Petersburg FL
+Hotel Silver Lake Los Angeles	h	1	Los Angeles CA
+Hotel Silver Spring	h	1	Silver Spring MD
+Hotel Simone	h	1	St Simons Island GA
+Hotels in Sault Ste Marie	h	1	Sault Ste Marie MI
+Hotels International, Llc	h	1	Chippewa Falls WI
+Hotel Siri Downtown - Paso Robles	h	1	Paso Robles CA
+Hotel Sisal Llc - Cat Boarding	o	1	Madison WI
+Hotel Skye	h	1	San Bruno CA
+Hotel Skyler	h	1	Syracuse NY
+Hotel SLC	h	1	Salt Lake City UT
+Hotel Slo, Llc	h	1	Oakland CA
+Hotels Made Simple, Llc	h	1	New York NY
+Hotels Mag	h	1	Irvine CA
+Hotels Murfreesboro Llc	h	1	Murfreesboro TN
+HotelsOBX - North Oceanfront	h	1	Kill Devil Hills NC
+Hotels Of America Llc	h	1	Stevens Point WI
+Hotels Of Brandon Llc	h	1	Tampa FL
+Hotels Of Deerfield Llc	h	1	Deerfield Beach FL
+Hotels Off-Airport Parking	t	1	Fort Lauderdale FL
+Hotels Of Monterey Peninsula Llc	h	1	Monterey CA
+Hotels Of Switzerland	h	1	Chicago IL
+Hotel Sol	h	1	Redington Shores FL
+Hotel Solaire Los Angeles	h	1	Los Angeles CA
+Hotel Solamar Valet Garage	t	1	San Diego CA
+Hotel Solara Hobby	d	1	Houston TX
+Hotel Solarena	h	1	Newport Beach CA
+Hotel Solares	h	1	Santa Cruz CA
+Hotel Solaya	h	1	Scottsdale AZ
+Hotel Solea, Autograph Collection	h	1	Carlsbad CA
+Hotel Solsville	d	1	Madison NY
+Hotel Solutions, Inc	h	1	College Station TX
+Hotel SOMA	h	1	Fort Worth TX
+Hotel Sorella	h	1	Houston TX
+Hotel Sorella Citycentre	h	1	Houston TX
+Hotel Sorella Country Club Plaza	h	1	Kansas City MO
+Hotel Sorrento	h	1	Seattle WA
+Hotel South Tampa and Suites	h	1	Tampa FL
+Hotel Space Coast	h	1	Hollywood FL
+Hotel Spero, Vignette Collection by IHG	h	1	San Francisco CA
+Hotel Sportiva Stowe Llc	h	1	Stowe VT
+Hotel springs hills marriots Texas USA	h	1	Laredo TX
+Hotel Squared Llc	h	1	Martinsburg WV
+Hotel Squared Management Llc	h	1	Winchester VA
+Hotel Squared Pa Llc	h	1	Wilkes Barre PA
+Hotels-Reservations	h	1	Tampa FL
+Hotels & Resorts Of Halekulani	h	1	Honolulu HI
+Hotels Southern California Llc	h	1	Rosemead CA
+Hotel Stanley	h	1	Milan MO
+Hotel Star Inn Lisbon Airport	h	1	National City CA
+Hotel State College	h	1	State College PA
+Hotel St. Bernard	h	1	Taos Ski Valley NM
+Hotel St. Claire	h	1	San Jose CA
+Hotel St. Cloud	h	1	Canon City CO
+Hotel Stebbins	h	1	Algoma WI
+Hotel Stevenson	h	1	Stevenson WA
+Hotel St. Francis	h	1	Santa Fe NM
+Hotel St. George	h	1	New York NY
+Hotel St Germain	d	1	Dallas TX
+Hotel St. Helena	h	1	Saint Helena CA
+Hotel St. Helene	h	1	New Orleans LA
+Hotel St. James	h	1	New York NY
+Hotel St. Lauren	h	1	Avalon CA
+Hotel St. Louis Downtown City Center MO	h	1	St. Louis MO
+Hotel St. Marie	h	1	New Orleans LA
+Hotel St Michael	h	1	Prescott AZ
+Hotel St. Michael, BW Premier Collection	h	1	Prescott AZ
+Hotel St. Michel	h	1	Coral Gables FL
+The Hotel St. Nicholas	h	1	Cripple Creek CO
+Hotel Stockbridge GA Hwy 138	h	1	Stockbridge GA
+Hotel Storyville	h	1	New Orleans LA
+Hotel Stowell	h	1	Los Angeles CA
+Hotel St. Pierre	h	1	New Orleans LA
+Hotel Strasburg	h	1	Strasburg VA
+Hotel Strata	h	1	Mountain View CA
+Hotel Stuart	h	1	Stuart IA
+The Hotel Sturgis	h	1	Sturgis SD
+Hotel & Suites	h	1	Lubbock TX
+Hotel Suites Of America	h	1	Las Vegas NV
+Hotel Suites of The Market Common	h	1	Myrtle Beach SC
+Hotel Sulphur Bed and Breakfast	h	1	Sulphur OK
+Hotel Sun	h	1	Scranton PA
+Hotels Unlimited Inc	h	1	East Windsor NJ
+Hotel Sunrise	h	1	San Francisco CA
+Hotel Supplies	o	1	Orlando FL
+Hotel Supplies USA	o	1	Birmingham AL
+Hotel Supply & Design By Cagi	h	1	Orlando FL
+Hotel Surplus Outlet	o	1	Van Nuys CA
+Hotels Usa Inc	h	1	Glen Burnie MD
+Hotels Usa Of Manassas, Llc	h	1	Manassas VA
+Hotel Sutter	h	1	Sutter Creek CA
+Hotel Swagat Highway	o	1	Deer Lodge MT
+Hôtel Swexan	h	1	Dallas TX
+Hotel Swisher	h	1	Somerset OH
+Hotel Switzerland	h	1	Jim Thorpe PA
+Hotel Sylva	h	1	Sylva NC
+Hotel Sylvia	h	1	Newport OR
+The Hotel SYNC	h	1	Bowling Green KY
+Hotel Syracuse	h	1	Syracuse NY
+Hotel Syracuse Holdings Ii Llc	h	1	Bowmansville NY
+Hotel Talisa, Vail	h	1	Vail CO
+Hotel Tampa Riverwalk	h	1	Tampa FL
+Hotel Tango	d	1	Indianapolis IN
+Hotel Tango Distillery	d	1	Indianapolis IN
+Hotel Tango Distillery Zionsville Tasting Room	d	1	Zionsville IN
+The Hotel Tango Farmhouse	h	1	Indianapolis IN
+Hotel Tango Fort Wayne	d	1	Fort Wayne IN
+Hotel Tarde	h	1	Castroville TX
+Hotel Tarrymore	h	1	Wilmington NC
+Hotel Team	v	1	Broomfield CO
+The Hotel Tea Room	d	1	Davenport FL
+Hotel Teatro	h	1	Denver CO
+Hotel Teatro Denver	h	1	Denver CO
+The Hotel Telluride	h	1	Telluride CO
+The Hotel Temecula	h	1	Temecula CA
+Hotel Terminus	h	1	Atlanta GA
+Hotel Terrace	h	1	Millinocket ME
+Hotel Terrace Hall	h	1	Pittsburgh PA
+Hotel Terra Jackson Hole	h	1	Teton Village WY
+Hotel Terra Teton Village WY	h	1	Jackson WY
+The Hotel Texan	h	1	Seagraves TX
+Hotel Texas Cuero	h	1	Cuero TX
+Hotel Texas Hallettsville	h	1	Hallettsville TX
+Hotel Thaxter	h	1	Portsmouth NH
+Hotel - The Inn On 5Th	h	1	Naples FL
+Hotel Theodore	h	1	Seattle WA
+Hotel Theo New Orleans	h	1	New Orleans LA
+Hotel The Villa	h	1	Queens NY
+Hotel Thomas	h	1	Rockland MA
+Hotel Thoroughbred	h	1	Paris KY
+Hotel Thrillist	d	1	Chicago IL
+Hotel Tidioute	h	1	Tidioute PA
+Hotel Tillman	h	1	Clemson SC
+Hotel Tivoli	h	1	Tivoli NY
+Hotel to Home	o	1	Memphis TN
+Hotel Toledo	h	1	Toledo IA
+Hotel Tombstone	h	1	Tombstone AZ
+Hotel Topeka at City Center	h	1	Topeka KS
+Hotel Tortuga	d	1	New York NY
+Hotel trabajo	h	1	Houston TX
+Hotel Trader Llc	h	1	Irving TX
+Hotel Trail Llc	h	1	Orlando FL
+Hotel Travelers	h	1	Oakland CA
+Hotel Trilogy Albany Airport	h	1	Latham NY
+Hotel Trilogy Albany Airport, Tapestry Collection by Hilton	h	1	Latham NY
+Hotel Trinidad Colorado	h	1	Trinidad CO
+Hotel Trinity, Autograph Collection	h	1	Austin TX
+Hotel Trio Healdsburg	h	1	Healdsburg CA
+Hotel Trio Healdsburg Gym	o	1	Healdsburg CA
+Hotel Triton	h	1	San Francisco CA
+Hotel Tropica - San Francisco	h	1	San Francisco CA
+Hotel Trouvail	d	1	Miami Beach FL
+Hotel Trundle	h	1	Columbia SC
+Hotel Tucson City Center	h	1	Tucson AZ
+Hotel Tupelo	h	1	Tupelo MS
+Hotel Turkey Restaurant	d	1	Turkey TX
+Hotel Twin Dolphin	h	1	Los Angeles CA
+Hotel Tybee	h	1	Tybee Island GA
+Hotel Ultimate Vision Llc	h	1	Irving TX
+Hotel Ulysses, a Member of Design Hotels™	h	1	Baltimore MD
+Hotel Ulysses KS West	h	1	Ulysses KS
+Hotel UMass	h	1	Amherst MA
+HoteLumière at The Arch	h	1	St Louis MO
+Hotel Union	h	1	San Francisco CA
+Hotel Union Square	h	1	San Francisco CA
+Hotel Urbano At Brickell	h	1	Miami FL
+Hotel Ursa	h	1	Orono ME
+Hotel Usa Partners Llc	h	1	Dallas TX
+The Hotel Utah Saloon	d	1	San Francisco CA
+Hotel V	h	1	South San Francisco CA
+Hotel V1501	h	1	Encinitas CA
+Hotel Valdosta GA Downtown	h	1	Valdosta GA
+Hotel Valdosta GA I-75 & St Augustine Rd	h	1	Valdosta GA
+Hotel Valdosta GA - University	h	1	Valdosta GA GA
+Hotel Valencia Corporation	h	1	Houston TX
+Hotel Valencia Riverwalk	h	1	San Antonio TX
+Hotel Valencia Santana Row, Valencia Collection	h	1	San Jose CA
+Hotel Valley Ho	h	1	Scottsdale AZ
+Hotel Vance	h	1	Portland OR
+Hotel Vance, Portland, a Tribute Portfolio Hotel	h	1	Portland OR
+Hotel Vandivort	h	1	Springfield MO
+Hotel Vanities International	o	1	Mooresville IN
+Hotel Variety	h	1	Miami Beach FL
+Hotel Vecina - Suite 8 - Pacifica	h	1	Saint Augustine Beach FL
+Hotel Vegas	d	1	Austin TX
+Hotel Vela	h	1	Gulfport MS
+Hotel Vena	h	1	Lackawaxen PA
+Hotel Vendome	h	1	Prescott AZ
+Hotel Venetia La Vegas Nevada	h	1	Las Vegas NV
+Hotel Venezia	h	1	Venice FL
+Hotel Ventures, Llc	h	1	Minot ND
+Hotel Ventures Of Manning Inc	h	1	Manning SC
+Hotel Ventures Of Pineville, Inc	h	1	Winston Salem NC
+Hotel Ventures Of Smithfield, Inc	h	1	Smithfield NC
+Hotel Ventures Of Wilson Inc	h	1	Wilson NC
+Hotel Verdant	h	1	Racine WI
+Hotel Veritas	h	1	Cambridge MA
+Hotel Verite	h	1	New York NY
+Hotel Vermont	h	1	Burlington VT
+Hotel Vermont Fitness Center	o	1	Burlington VT
+Hotel Vernal Haunt	e	1	Vernal UT
+Hotel Verona	h	1	Denver CO
+Hotel Versailles	h	1	Versailles OH
+Hotel Versey Chicago Lincoln Park	h	1	Chicago IL
+Hotel Vertigo	h	1	San Francisco CA
+The Hotel Vervana at Bennington	h	1	Bennington VT
+Hotel Vetiver	h	1	Long Island City NY
+Hotelvetro Iowa City, Tapestry Collection By Hilton	h	1	Iowa City IA
+Hotel VIA	h	1	San Francisco CA
+Hotel Viata	h	1	Austin TX
+Hotel Vicenza	h	1	Monmouth Junction NJ
+Hotel Victoria	h	1	Victoria TX
+Hotel Victoria Llc	h	1	Sonora CA
+Hotel Victor South Beach	h	1	Miami Beach FL
+Hotel Vienna	h	1	Windham NY
+Hotel Viking	h	1	Newport RI
+Hotel Vila Galé Ericeira	h	1	Margate FL
+Hotel Vila Galé Sintra	h	1	Chula Vista CA
+Hotel Villa Convento	h	1	New Orleans LA
+Hotel Villagio	h	1	Yountville CA
+Hotel Villa Portofino	h	1	Avalon CA
+Hotel Vinache	h	1	New Orleans LA
+Hotel Vinea	h	1	Healdsburg CA
+Hotel Vin, Grapevine, Autograph Collection	h	1	Grapevine TX
+Hotel Vinita	h	1	Vinita OK
+Hotel Vin, Rogers-Bentonville, Autograph Collection	h	1	Rogers AR
+Hotel Virginia	h	1	Santa Barbara CA
+Hotel Vista Del Mar	h	1	Avalon CA
+Hotel Vista Sierra	h	1	Auburn CA
+Hotel Vitale	h	1	San Francisco CA
+Hotel Vyvant	h	1	San Diego CA
+Hotel W	t	1	San Francisco CA
+Hotel Wailea	h	1	Kihei HI
+Hotel Walloon	h	1	Walloon Lake MI
+Hotel Walloon, Llc	h	1	Grand Rapids MI
+Hotel Walterboro Southwest	h	1	Walterboro SC
+Hotel Walton	h	1	Carthage TN
+Hotel Wapello	h	1	Wapello IA
+Hotel Warehouse	o	1	Charlotte NC
+Hotel Warm Springs Bed & Breakfast Inn	h	1	Warm Springs GA
+Hotel Warner	h	1	West Chester PA
+Hotel warner Breakfast Room	d	1	West Chester PA
+Hotel Warren	d	1	South Deerfield MA
+Hotel Washington	h	1	Alexandria VA
+Hotel Washington & Garden	h	1	Oakdale CA
+Hotel Washington Restaurant	d	1	Washington WI
+Hotel Wave Rehoboth Beach	h	1	Rehoboth Beach DE
+Hotel Waves	h	1	Rehoboth Beach DE
+Hotel Way	o	1	Evergreen CO
+Hotelwaze	h	1	San Diego CA
+The Hotel Wealthwood	h	1	Aitkin MN
+Hotel Web Design Studio, Llc	h	1	Weston FL
+Hotel Western	h	1	Victoria TX
+Hotel Westgate	h	1	Salamanca NY
+Hotel West Inn Hollywood	h	1	Los Angeles CA
+Hotel Weston	h	1	Marietta GA
+Hotel Westport Kansas City, Tapestry Collection by Hilton	h	1	Kansas City MO
+Hotel Wetumpka Al Llc	h	1	Wetumpka AL
+Hotel Weyanoke	h	1	Farmville VA
+Hotel Wilber	h	1	Wilber NE
+Hotel Willa	h	1	Taos NM
+Hotel Williamsburg	h	1	Brooklyn NY
+Hotel Williamston NC Route 17 & Hwy 64	h	1	Williamston NC
+Hotel Williamstown WV South	h	1	Williamstown WV WV
+Hotel Windrow	h	1	Ellensburg WA
+The Hotel Windsor	h	1	Philadelphia PA
+Hotelwings	h	1	Miami FL
+The Hotel Winifred	h	1	Winifred MT
+Hotel Winneshiek	h	1	Decorah IA
+Hotel Winters	h	1	Winters CA
+Hotel Wolcott	h	1	New York NY
+Hotel Wolf	h	1	Saratoga WY
+Hotel Woodbridge Llc	h	1	Edison NJ
+Hotel Woodland	h	1	Woodland CA
+Hotel Wooten Apartments	h	1	Abilene TX
+Hotel Wren	h	1	Twentynine Palms CA
+Hotel Wyndham Orlando Resort	h	1	Orlando FL
+Hotel Xilo Glendale	h	1	Glendale CA
+Hotel XOLA	h	1	Moreno Valley CA
+The Hotel Y	h	1	Yakima WA
+Hotel Yakti	h	1	Walla Walla WA
+Hotel Yellowstone at Jackson Hole	h	1	Jackson WY
+Hotel Ylem	h	1	Houston TX
+Hotel Ynez	h	1	Solvang CA
+Hotel Yountville	o	1	Yountville CA
+Hotel Yountville Gym	o	1	Yountville CA
+Hotel Yuma	h	1	Yuma CO
+Hotel Z	h	1	San Diego CA
+Hotel Zachary, Chicago, a Tribute Portfolio Hotel	h	1	Chicago IL
+The Hotel Zags Portland	h	1	Portland OR
+The Hotel Zamora	h	1	St Pete Beach FL
+Hotel Zapata	h	1	Zapata TX
+Hotel ZaZa Austin Downtown	h	1	Austin TX
+Hotel ZaZa Dallas Uptown	h	1	Dallas TX
+Hotel ZaZa Fitness Center	o	1	Austin TX
+Hotel ZaZa Houston Memorial City	h	1	Houston TX
+Hotel ZaZa Museum District	h	1	Houston TX
+Hotel Zaza Social Gallety & Art House	h	1	Dallas TX
+Hotel Zazz	h	1	Albuquerque NM
+Hotel Ze	h	1	Southampton NY
+Hotel Zelos San Francisco	h	1	San Francisco CA
+Hotel Zena	h	1	Washington DC
+Hotel Zephyr	h	1	San Francisco CA
+Hotel Zeppelin	h	1	San Francisco CA
+Hotel Zeppelin Coffee Bar	d	1	San Francisco CA
+Hotel Zero Degrees	h	1	Stamford CT
+Hotel Zero Degrees Danbury	h	1	Danbury CT
+Hotel Zero Degrees Danbury Llc	h	1	Stamford CT
+Hotel Zero Degrees Norwalk	h	1	Norwalk CT
+Hotel Zero Degrees Norwalk Llc	h	1	Stamford CT
+Hotel Zessa	h	1	Santa Ana CA
+Hotel Zetta San Francisco	h	1	San Francisco CA
+Hotel Zico	h	1	Mountain View CA
+Hotel Ziggy	h	1	West Hollywood CA
+Hotel Zimalcrest	h	1	Columbia SC
+Hotel Zindel	h	1	San Diego CA
+Hotel Zion	h	1	La Verkin UT
+Hotel Zoe	h	1	San Francisco CA
+Hotel Zoso	h	1	Palm Springs CA
+Hotel Zyva	h	1	Beaver UT
+Hot Escape Tanning	o	1	Milton VT
+Hotex Hospitality	h	1	Catonsville MD
+Hot Expectations Balloon Co	v	1	Olathe KS
+Hotel and Restaurant Employees	d	1	
+Hotel Arboretum	h	1	
+Hotel Avenida, San Clemente Beach	h	1	
+Hotel Clim Oriental	h	1	
+Hotel Lydia	h	1	
+Hotel McGrath	h	1	
+Hotel Palomar Wine Social	d	1	
+Hotel RL Washington DC	h	1	
+Hotevilla Store and Hotevilla Cafe	d	1	

@@ -1,0 +1,802 @@
+Cajun Cafe	d	23	Eutaw AL;Duluth GA;Grandville MI
+Cajun Cafe Grill	d	14	Kennesaw GA;Manchester CT;Franklin TN
+Cajun Corner	d	14	Oklahoma City OK;Houston TX;Mobile AL
+Cajun Grill	d	12	Houston TX;Huntsville AL;Cleveland OH
+Cajun Crab	d	11	Claremont CA;Long Beach CA;Fort Worth TX
+Cajun Express	d	11	Fort Worth TX;Griffith IN;Asheville NC
+Cajun Kitchen	d	10	Houston TX;Wister OK;Louisville KY
+Cajun Crawfish	d	9	Long Beach MS;Dallas TX;Santa Ana CA
+Cajun Seafood	d	8	New Orleans LA;Norfolk VA;Marrero LA
+Cajun Cafe and Grill	d	7	Chicago IL;Pineville NC;Poughkeepsie NY
+Cajun House	d	6	San Francisco CA;Summerville SC;Houston TX
+Cajun Shack	d	6	Weatherford OK;Killeen TX;Batesville AR
+Cajun Big Easy	d	5	Garden City NY;Brookfield WI;Orange Park FL
+Cajun Crab House	d	5	Atlanta GA;Columbia MO;San Jose CA
+Cajun Daiquiris	d	5	Shreveport LA;St Amant LA;Marrero LA
+Cajun Fitness	o	5	Rayne LA;Opelousas LA;Eunice LA
+Cajun Boil Bar	d	4	Orland Park IL;Reynoldsburg OH;Columbus OH
+Cajun Connection	d	4	Cypress TX;Winfield AL;North Utica IL
+Cajun Cove	d	3	Antioch TN;Pipe Creek TX;Vero Beach FL
+Cajun Cove	h	1	Buras LA
+Cajun Crab Shack	d	3	Malden MA;Northridge CA;Thousand Oaks CA
+Cajun Crab Shack	h	1	Lakeland FL
+Cajun Kitchen Cafe	d	4	Goleta CA;Ventura CA;Lompoc CA
+Cajun Sno	d	4	Wilmington DE;Little Rock AR;Lafayette LA
+CAJÉ	d	3	Santa Barbara CA;Ventura CA;Carpinteria CA
+Cajun Boil	d	3	Salt Lake City UT;White Plains NY;Miami FL
+Cajun Bowl	d	2	San Mateo CA;San Bruno CA
+Cajun Bowl	e	1	New Iberia LA
+Cajun Catch	d	3	Collingdale PA;Oakland CA;Zachary LA
+Cajun Corner Cafe	d	3	St Martinville LA;Saint Martinville LA;Napoleonville LA
+Cajun Country Cafe	d	3	Plaquemine LA;Seminole AL;Oxnard CA
+Cajun Crack'n	d	3	Stockton CA;Vacaville CA;San Jose CA
+Cajun Gourmet	d	3	Waynesboro GA;Long Beach MS;St. Louis MO
+Cajun Joe's	d	3	Chicago IL;Cleveland OH;Brighton MI
+Cajun Seafood House	d	3	Salina NY;Vestavia Hills AL;Los Angeles CA
+The Cajun Spot	d	3	Manteca CA;Houston TX;Tracy CA
+Cajun Station	d	3	Eunice LA;Friendswood TX;Carlsbad NM
+Cajun Steamer Bar and Grill	d	3	Murfreesboro TN;Franklin TN;Huntsville AL
+Cajun Steamer Bar & Grill	d	3	Hoover AL;Hendersonville TN;Trussville AL
+Caja Caliente	d	2	Coral Gables FL;Miami FL
+Cajé Coffee Roasters	d	2	Santa Barbara CA;Goleta CA
+Cajun 2 Geaux	d	2	Keller TX;Jasper TN
+Cajun Belle	g	1	Granbury TX
+Cajun Belle	d	1	Johnston IA
+Cajun Blenders	d	2	Abbeville LA;Kaplan LA
+Cajun Boilers	d	2	Baton Rouge LA;Hot Springs National Park AR
+cajunbreakfastjoint	d	2	Charlotte NC;Phoenix AZ
+Cajun Cafe On The Bayou	d	2	Labadieville LA;Pinellas Park FL
+Cajun Caleb	d	2	Lomita CA;Carson CA
+Cajun Claws	d	2	Abbeville LA;Patchogue NY
+Cajun Claws Seafood Boilers	d	2	Rayne LA;Breaux Bridge LA
+Cajun Claws Seafood Boil House	d	2	Springfield OR;Oakland CA
+Cajun Cookery	d	2	New Orleans LA;Sulphur LA
+Cajun Country	d	2	Vidor TX;Church Point LA
+Cajun Cowboy	d	2	Dublin TX;Lake Wales FL
+Cajun Cowboys	d	2	Pearland TX;Vinton LA
+Cajun Crab Juicy Seafood & Bar	d	2	Tamarac FL;Jacksonville FL
+Cajun Crackin	d	2	Fresno CA;Las Vegas NV
+Cajun Cuisine	d	2	Chicago IL;Port Arthur TX
+Cajun Customs and Fabrications	o	2	Harvey LA;Harahan LA
+Cajun Deli	d	2	New Orleans LA;Brooklyn Park MN
+Cajun Diner	d	2	Abbeville LA;West Monroe LA
+Cajun Food Mart	d	2	Gonzales LA;Gulfport MS
+Cajun Fried Chicken	d	2	Los Angeles CA;Simmesport LA
+Cajun Grille	d	2	Wetumpka AL;Brandon MS
+Cajun King	d	2	Kaneohe HI;Warr Acres OK
+Cajunland Seafood	g	1	Eunice LA
+Cajunland Seafood	d	1	Gretna LA
+Cajun Life	d	2	Saint Paul MN;Maplewood MN
+Cajun Queen	o	1	Bossier City LA
+Cajun Queen	d	1	Charlotte NC
+Cajun restaurant	d	2	Dongola IL;Kinder LA
+Cajun's	d	2	Douglas GA;Pulaski TN
+Cajun Seafood and Wings	d	2	Orangeburg SC;Virginia Beach VA
+Cajun Seafood Boil	d	2	Laurel MD;Appleton WI
+Cajun Seafood Express	d	2	Tifton GA;Baton Rouge LA
+Cajun's Fabulous Fried Chicken	d	2	Gulfport MS;Diberville MS
+Cajun Smoke	o	2	Lafayette LA;Broussard LA
+Cajun Sno-Balls, LLC	d	2	Hardin KY;Benton KY
+Cajun Swamp	d	1	Fullerton CA
+Cajun Swamp	o	1	New Orleans LA
+Cajun's Wharf	d	2	Little Rock AR;Lake Charles LA
+Cajun Village	h	1	Lafayette LA
+Cajun Village	d	1	Sorrento LA
+Caj	o	1	Seattle WA
+Cajabe Salon	o	1	Raymore MO
+Caja Caliente Catering Food Truck	d	1	Miami FL
+Caja Fried Chicken	d	1	Minneapolis MN
+Cajah Mountain Discount Drugs	p	1	Lenoir NC
+Cajah Mountain Kwik Mart	o	1	Hudson NC
+Cajah Mtn Quick Lube	o	1	Lenoir NC
+CaJah Salon	o	1	Saint Paul MN
+CaJah Salon Spa MedSpa	o	1	St Paul MN
+Cajah's Mountain Archery	o	1	Lenoir NC
+Cajah's Mountain Quick Lube	o	1	Lenoir NC
+cajalco Shopping Center	o	1	Corona CA
+Caja Madera	d	1	Hardwick VT
+Cajan Experience	d	1	Lancaster OH
+Cajan's Eatery	d	1	Scott LA
+CA Japanese Nail	o	1	San Diego CA
+Cajay Foods Corp	d	1	Vineland NJ
+Caje Coffee	d	1	Goleta CA
+Cajeme Birrieria y Taqueria	d	1	Phoenix AZ
+Cajeme Llc	g	1	Houston TX
+Caj Ent, Llc	d	1	Saint Peters MO
+Cajeta churro cafe	d	1	Phoenix AZ
+Cajeta Coffee	d	1	White Bear Lake MN
+Cajeta’s House Of Fades	o	1	West Covina CA
+CA Jewel	o	1	Center TX
+CA Jewelers	o	1	Chicago IL
+C A Jewelry	o	1	San Gabriel CA
+Caj Guest House Worcester Street	h	1	Boston MA
+Cajian	d	1	Winslow AZ
+Cajio's Cuban Cuisine	d	1	Miami FL
+Cajju Seafood and Grill	d	1	Katy TX
+Cajoli	o	1	Glenshaw PA
+Cajon	d	1	El Cajon CA
+Cajon Auto Glass Replacement	o	1	San Diego CA
+Cajon High School Athletic Stadium	e	1	San Bernardino CA
+Cajon Market	g	1	San Bernardino CA
+Cajon Pass 15 Frwy NB	d	1	San Bernardino CA
+Cajon Pass Inn	h	1	Phelan CA
+Cajon Pharmacy	p	1	Redlands CA
+C A Joseph Co	o	1	East Liverpool OH
+Cajou - A Plant-Based Creamery & Cafe	d	1	Baltimore MD
+Cajou Roadside Assistance	o	1	Kissimmee FL
+Cajumbo Seafood & Wings Mania	d	1	Stone Mountain GA
+Cajumbo Wings & Chinese Food	d	1	Scranton PA
+Cajun 88	d	1	Orange TX
+Cajun AC Repair	o	1	Crowley LA
+Cajun Addis	f	1	Addis LA
+Cajun Al’s	d	1	Madisonville LA
+Cajun and Grill	d	1	Pembroke Pines FL
+Cajun and Grill Of Bayside	d	1	Miami FL
+Cajun and Grill of Northbrook Court	d	1	Northbrook IL
+Cajun and Grill of North Point	d	1	Alpharetta GA
+Cajun and Grill of West Oaks Mall	d	1	Ocoee FL
+Cajun and Grill Restaurant	d	1	Portland OR
+Cajun and More Cafe	d	1	Buna TX
+Cajun Animal Aide	o	1	Breaux Bridge LA
+The Cajun Asian Restaruant Llc	d	1	Bossier City LA
+Cajun Auto Resales, Llc	o	1	Lafayette LA
+Cajun Aves	d	1	Danville AR
+Cajun Bait	o	1	Chauvin LA
+Cajun Ballroom at the Louisiana Swamp Exhibit	e	1	New Orleans LA
+Cajun Bandit	o	1	Huntsville AL
+Cajun Bangkok	d	1	Alexandria VA
+Cajun Bar	d	1	Shreveport LA
+Cajun Bar and Grill	d	1	Ruston LA
+Cajun Barber	o	1	Huntsville TX
+The Cajun Bayou	d	1	Traverse City MI
+Cajun Bay Seafood & Bar	d	1	Forney TX
+Cajun BBQ Shack	d	1	Las Vegas NV
+The Cajun Beach — Saint Augustine	d	1	St. Augustine FL
+Cajun Bead Crafts	o	1	Baton Rouge LA
+Cajun Beignet & Bar	d	1	New Orleans LA
+Cajun Belle Boutique & Gifts	o	1	Lafayette LA
+Cajun Belly	d	1	Matteson IL
+Cajun Ben's Crawfish and Catering	d	1	Kilgore TX
+Cajun Bento	d	1	Turlock CA
+Cajun Bins HTX	o	1	Pearland TX
+The Cajun Birdcage	d	1	Pflugerville TX
+Cajun Bistro	d	1	Birmingham AL
+Cajun Bistro 7	d	1	San Jose CA
+Cajun Bistro Cafe and Market	d	1	Colleyville TX
+Cajun Bistro Express	d	1	Birmingham AL
+Cajun Blast	g	1	Crowley LA
+Cajun Blazin Wingz	d	1	Slidell LA
+Cajun Blends Coffee	d	1	New Iberia LA
+Cajun Bleu Cafe	d	1	Marrero LA
+Cajun Block	d	1	Quinlan TX
+Cajun Blues	d	1	Chamblee GA
+Cajun Blu Restaurant	d	1	Baltimore MD
+Cajun Boil and Bar	d	1	Oak Park IL
+Cajun Boil and Shake	d	1	Chicago IL
+Cajun Boil & Bar - Joliet	d	1	Joliet IL
+Cajun Boil & Bar - Oakbrook Terrace	d	1	Oakbrook Terrace IL
+Cajun Boil Catering	g	1	Tulsa OK
+Cajunboil Catering Food Truck	d	1	Tulsa OK
+Cajun Boiled Seafood CT	d	1	New Haven CT
+Cajun Boil Express	d	1	Jacksonville FL
+Cajun Boil Hollywood	d	1	Hollywood FL
+Cajun Boil House	d	1	New Orleans LA
+Cajun Boiling Crab	d	1	Detroit MI
+Cajun Boiling Seafood Sushi & Bar	d	1	Fremont CA
+The Cajun Boiling Spot LLC	d	1	Atmore AL
+Cajun Boil Minneapolis	d	1	Minneapolis MN
+Cajun Boil & Pho	d	1	Falls Church VA
+Cajun Boil Plantation	d	1	Plantation FL
+Cajun Boil Seafood Restaurant Brickell	d	1	Miami FL
+The Cajun Boil Shack	d	1	Pocahontas AR
+Cajun Boil Stop	d	1	Plano TX
+Cajun Bones	d	1	College Park GA
+Cajun Boudin Cracklins	d	1	New Iberia LA
+Cajun Boudin Stop	d	1	Opelousas LA
+Cajun Box	d	1	Winnsboro TX
+Cajun Boys & Our Poboys	d	1	Pelham AL
+Cajunboyz Brewery	d	1	Reserve LA
+Cajun Breakers	o	1	Morgan City LA
+Cajun Breaker Sports Cards & Collectibles	o	1	Youngsville LA
+Cajun Bros	d	1	Waxahachie TX
+Cajun Brothers Furniture	o	1	Conway AR
+Cajun Bucket	d	1	Carle Place NY
+The Cajun Bucket of Oceanside	d	1	Oceanside NY
+The Cajun Bucket of West Hempstead	d	1	West Hempstead NY
+Cajun Building Specialties Inc	o	1	New Iberia LA
+Cajun Burgers	d	1	Crowley LA
+Cajun Butcher - Specialty Meats	g	1	Glenmora LA
+The Cajun Cabin Guest Cottage	h	1	Arnaudville LA
+Cajun Cafe and Grille	d	1	Meriden CT
+Cajun Cafe and Seafood	d	1	Baton Rouge LA
+The Cajun Cafe Delta Crawfish	d	1	Jonesboro AR
+Cajun Cafe Fast Food Inc	d	1	Albany NY
+Cajun Cafe Grille	d	1	Woodbridge VA
+Cajun Cafe Incorporated	d	1	Fargo ND
+Cajun Cafe Market	d	1	New Orleans LA
+Cajun Cafe - New	d	1	New York NY
+Cajun Cafe Of Countryside Mall, Llc	d	1	Clearwater FL
+Cajun Cafe On Bayou	d	1	Pinellas Park FL
+Cajun Cafe Pembroke Pines Inc	d	1	Pembroke Pines FL
+Cajun Cages	e	1	Pearland TX
+Cajun Cajun	d	1	Boston MA
+Cajun Cakes	d	1	Zachary LA
+Cajun Cakes N Creations	d	1	Sulphur LA
+Cajun Callers	d	1	Cottonport LA
+Cajun Campground	h	1	Eunice LA
+Cajun Canine Pet Grooming & Boarding	o	1	Houma LA
+Cajun Canine Training	o	1	Central LA
+Cajun Cannas LLC	o	1	Katy TX
+Cajun Car Car	o	1	Iota LA
+Cajun Cardigans	o	1	Pineville LA
+Cajun Cargo Trailers	o	1	Monroe LA
+The Cajun Cartel	d	1	Carthage TX
+Cajun Carts	o	1	Lafayette LA
+Cajun Car Wash	o	1	Youngsville LA
+Cajun Cast Iron Seafood Distribution	g	1	Nederland TX
+Cajun Catch Seafood Market & Deli	d	1	Gonzales LA
+Cajun Catch Seafood Take Out	d	1	Decatur GA
+Cajun Catering	d	1	Albany NY
+Cajun Catfish Buffet	d	1	Ville Platte LA
+Cajun Catfish Company	d	1	Collierville TN
+Cajun Catfish House	d	1	Jefferson City MO
+Cajun Catfish House - Food Truck	d	1	Jefferson City MO
+The Cajun Catfish House LLC	d	1	Pineville LA
+Cajun Catfish Restaurant	d	1	New Orleans LA
+Cajun Cat's Grill and Cones	d	1	Youngsville LA
+The Cajun Cave (food Truck)	d	1	Channelview TX
+Cajun Cayenne Restaurant and Lounge	d	1	New Iberia LA
+Cajun Champions	o	1	Denham Springs LA
+Cajun Charlie's	d	1	Sulphur LA
+Cajun Chef Products	g	1	Saint Martinville LA
+The Cajun Chefs Too	d	1	Donaldsonville LA
+Cajun Chevrolet	o	1	Jennings LA
+Cajun Chicken Express	d	1	Crowley LA
+Cajun Chicken & Wings	d	1	Castaic CA
+Cajun Choice	d	1	Winnie TX
+Cajun Chow	d	1	Ocoee FL
+Cajun Cinema	e	1	Denham Springs LA
+Cajun Circus Port Allen	t	1	Port Allen LA
+Cajun City Drive Thru Restaurant	d	1	Greenville MS
+Cajun Classic Cookware	o	1	Mamou LA
+Cajun classic rocks and minerals	o	1	Raceland LA
+Cajun Claws and Wing	d	1	Sumter SC
+Cajun Claws Seafood Dock & Market	o	1	Lafayette LA
+Cajun Claws & Wing	d	1	Hartsville SC
+Cajun Clean Car Wash Of Gautier	o	1	Gautier MS
+Cajun Clean Express Car Wash	o	1	Pascagoula MS
+Cajun Clean Express Wash	o	1	Lafayette LA
+Cajun Cleaver	g	1	Hoover AL
+Cajun Clothing Co	o	1	New Orleans LA
+Cajun Cloudz Smoke Shop	o	1	Lafayette LA
+Cajun & Clover	o	1	Hood River OR
+The Cajun Clucker	d	1	Athens OH
+Cajun Coast RV Park & Event Venue	h	1	Morgan City LA
+Cajun Cocina	d	1	Stockbridge GA
+The Cajun Coffee Shack	d	1	San Antonio TX
+Cajun Coil Exotics LLC	o	1	Larose LA
+Cajun Collision, Llc	o	1	Baton Rouge LA
+Cajun Color Supply Inc	o	1	Broussard LA
+Cajun Combat Armory	o	1	Hammond LA
+Cajun Comfort	d	1	New Orleans LA
+Cajun Comforts	d	1	Katy TX
+Cajun Comforts Crawfish & Seafood	d	1	Katy TX
+Cajun Cone	d	1	Commerce TX
+Cajun Cones	d	1	Abilene TX
+Cajun Confections	d	1	Houma LA
+Cajun Confidence Dog Training	o	1	Lafayette LA
+Cajun Connection Cafe	d	1	Franklin NC
+Cajun Connections	d	1	Harrisburg AR
+Cajun Connections LLC	d	1	Waldenburg AR
+The Cajun Connoisseur	d	1	Chicago IL
+Cajun Cookers	d	1	Jackson TN
+Cajun Cookers BBQ	d	1	Jackson TN
+Cajun Cooking	d	1	Chunky MS
+Cajun Cookout	d	1	Hernando MS
+Cajun Cooks (4731)	d	1	Union City GA
+Cajun Cooks (5231)	d	1	Stone Mountain GA
+Cajun Corals	o	1	Metairie LA
+Cajun Corner-Nac	d	1	Nacogdoches TX
+Cajun Corner Seafood	d	1	Gretna LA
+Cajun Corner - Southside OKC	d	1	Oklahoma City OK
+Cajun Corner Sports Bar and Grill	d	1	Santa Rosa Beach FL
+Cajun Corner Used Cars	o	1	Opelousas LA
+Cajun Cottage	h	1	Williams AZ
+Cajun Country Ceramics	o	1	Duson LA
+Cajun Country Computers	o	1	Opelousas LA
+Cajun Country Cottages Bed and Breakfast	h	1	Breaux Bridge LA
+Cajun Country Crawfish	d	1	Hockley TX
+Cajun Country Inn	h	1	Gonzales LA
+Cajun Country Lounge	d	1	Morgan City LA
+Cajun Country RV Center	o	1	Lafayette LA
+Cajun Country RV Park of Port Allen Louisiana	h	1	Port Allen LA
+Cajun Country Seafood & Poboys Liberty, MS	d	1	Liberty MS
+Cajun Country Snowballs	d	1	Bourg LA
+Cajun Country Swamp Tours	v	1	Breaux Bridge LA
+Cajun Country Waterfowl	o	1	Gueydan LA
+Cajun Cousins Sausage Co	d	1	Greenwell Springs LA
+Cajun Coutures	o	1	New Iberia LA
+Cajun Cove RV Park	h	1	Pierre Part LA
+Cajun Cowboy LLC	d	1	Lake Wales FL
+Cajun Cowboy RV Park	h	1	Omaha TX
+Cajun Cowboy Steakhouse	d	1	Omaha TX
+Cajun Cowboy Steakhouse/Club/Motel	d	1	Omaha TX
+Cajun Crab Connection	g	1	Des Allemands LA
+Cajun Crab Daddy	d	1	Jonesboro GA
+Cajuncrab_elpaso	d	1	El Paso TX
+Cajun Crab Hut	d	1	St Augustine FL
+Cajun Crab Inc	d	1	Grandview MO
+Cajun Crab Juicy Seafood and Bar	d	1	Pembroke Pines FL
+Cajun Crab & Pho	d	1	Omaha NE
+Cajun Crab Pub & Grill	d	1	Irving TX
+The Cajun Crab Restaurant	d	1	Frederick MD
+Cajun Crabs and Shrimp Number 3	d	1	Killeen TX
+Cajun Crab Seafood	d	1	Rosenberg TX
+Cajun Crab Seafood and Bar	d	1	Shalimar FL
+Cajun Crab & Seafood Co	d	1	Uvalde TX
+Cajun Crab Shack Roslindale Location	d	1	Boston MA
+Cajun Crab & Sharks Fish & Chicken	d	1	Decatur IL
+Cajun Crabs & Shrimp	d	1	Harker Heights TX
+Cajun Crabs & Shrimp Bar & Grill	d	1	Harker Heights TX
+Cajun Crabs Shrimp Round Rock Tx	d	1	Round Rock TX
+Cajun Crab Waikiki	d	1	Honolulu HI
+Cajun Crackin Henderson(boiling seafood)	d	1	Las Vegas NV
+Cajun Crackn Concord	d	1	Concord CA
+Cajun Crack'n Long Beach	d	1	Long Beach CA
+Cajun Crack'n Milpitas	d	1	Milpitas CA
+Cajun Crack'n Pittsburg	d	1	Pittsburg CA
+Cajun Crack'n San Jose	d	1	San Jose CA
+Cajun Craft	d	1	Waco TX
+Cajun Crave	d	1	Oakdale MN
+Cajun Craven	d	1	Houston TX
+Cajun Craving	d	1	Glendale CA
+Cajun Cravins	d	1	Madison AL
+Cajun CRAWDAD'S inc	d	1	Byhalia MS
+Cajun Crawfish #2	d	1	Humble TX
+Cajun Crawfish and Oyster Bar	d	1	Houston TX
+The Cajun Crawfish Company	d	1	The Colony TX
+Cajun Crawfish House	d	1	New Orleans LA
+Cajun Crawfish Hut	d	1	Ville Platte LA
+Cajun Crawfish Restaurant & Seafood Bar	d	1	Killeen TX
+Cajun Crawfish & Seafood	d	1	Marietta GA
+Cajun Crawfish Stop	d	1	Covina CA
+Cajun Crawfish Tails LLC	g	1	Ville Platte LA
+Cajun Crawler	d	1	Sulphur LA
+Cajun Crawlers Crawfish	d	1	Alvarado TX
+Cajun Crawlers of Stonewall	d	1	Stonewall LA
+Cajun Craze	d	1	Northport AL
+Cajun Crazy	d	1	Oxford OH
+Cajun Creations	o	1	Metairie LA
+Cajun Creations Auto Collision	o	1	Gretna LA
+Cajun Creations Seafood Restaurant	d	1	San Angelo TX
+Cajun Creations Specialty Foods	d	1	Jennings LA
+Cajun Creations T-shirt Printer	o	1	Monroeville AL
+Cajun Creek Fish House	d	1	Conway AR
+Cajun/Creole Cafe	d	1	Plano TX
+Cajun Creole New Orleans	d	1	Fredericksburg VA
+Cajun Creole Seafood & Poboys	d	1	Kenner LA
+Cajun Critters	d	1	Houma LA
+Cajun Critters Seafood	d	1	Houma LA
+Cajun Critters Swamp Tour	v	1	Westwego LA
+Cajun Critters to Geaux	d	1	Jasper TX
+Cajuncro Creations	o	1	Carencro LA
+Cajun CrossFit	o	1	Prairieville LA
+Cajun Cruisers	o	1	New Iberia LA
+Cajun Cruisin	v	1	Lake Ozark MO
+Cajun Crush	d	1	Las Vegas NV
+Cajun Cryogenics	o	1	Baton Rouge LA
+Cajun C's Restaurant & Seafood	d	1	Bogalusa LA
+Cajun Cuisine By Us	d	1	Muskegon MI
+Cajun Customized Excursions	v	1	Arnaudville LA
+Cajun Custom Rods®	o	1	Jacksonville FL
+Cajun Customs Auto Refinishing	o	1	Lafayette LA
+Cajun Cuties Children’s Boutique	o	1	Denham Springs LA
+Cajun Cutters Custom Stained	o	1	Simmesport LA
+Cajun Cycle	o	1	Walker LA
+Cajun Cypress	o	1	Baker LA
+Cajun Daiquiri	d	1	Donaldsonville LA
+Cajun Daiquiri and Cafe	d	1	Marrero LA
+Cajun Daiquiris at The Villa	d	1	Plaquemine LA
+Cajun Daiquiris Gretna	d	1	Gretna LA
+Cajun Dave’s	d	1	Pecos TX
+Cajun Dave's Catering	d	1	Vancleave MS
+Cajun Deli Shakopee	d	1	Shakopee MN
+Cajun Deli USA	d	1	Sulphur LA
+Cajun Depot Grill	d	1	Ellijay GA
+Cajun Distribution Services	o	1	Elmwood LA
+Cajun Donuts	d	1	Wylie TX
+Cajun Donuts and Kolaches	d	1	Broussard LA
+Cajun Donuts II	d	1	Garland TX
+Cajun Dragon	d	1	New Orleans LA
+Cajun Dragon Grill	d	1	New Orleans LA
+Cajun Duck Supply Co	o	1	Lafayette LA
+The Cajun Dugout Sports Bar & Grill	d	1	Youngsville LA
+Cajun Eatery	d	1	Atlanta GA
+Cajun Eats Catering	d	1	Donaldsonville LA
+Cajune Boatbuilding	o	1	Livingston MT
+Cajun Ed's	d	1	Tulsa OK
+Cajun Electrical Supply Inc	o	1	Laplace LA
+Cajun Electrical SVC	o	1	Church Point LA
+Cajun Electric and Lighting	o	1	Baton Rouge LA
+Cajun Electric Motors	o	1	Lancaster TX
+Cajun Electronics	o	1	Sulphur LA
+Cajun Encounters	v	1	New Orleans LA
+Cajun Encounters Tour Company	v	1	Slidell LA
+Cajun Encounters Tours	v	1	New Orleans LA
+Cajun Enterprises of Houma	o	1	Houma LA
+The Cajun Experience	d	1	Winchester VA
+Cajun Express II	d	1	Centre Hall PA
+Cajun Family Kitchen	d	1	Lake Charles LA
+The Cajun Family Restaurant	d	1	Houston TX
+Cajun Family Traditions	g	1	Church Point LA
+Cajun Fast Mart	o	1	Sulphur LA
+Cajun Field	e	1	Lafayette LA
+Cajun Firearms	o	1	Amarillo TX
+Cajun Fire Brewing Company	d	1	New Orleans LA
+Cajun Fish & Chicken	d	1	Milwaukee WI
+Cajun Fisherman	d	1	Boca Raton FL
+Cajun Fish Grill	d	1	McKinney TX
+Cajun Fishing Adventures	h	1	Buras LA
+Cajun Fishing and Hunting Charters	o	1	Houma LA
+Cajun Fit Meals, Llc	g	1	Breaux Bridge LA
+Cajun Flames	d	1	New Orleans LA
+Cajun Flatbush Inc	d	1	Brooklyn NY
+Cajun Flavors	d	1	Houston TX
+cajunfleamarket	o	1	St Bernard LA
+Cajun Flea Market and Auction	o	1	Eunice LA
+Cajun Florist & Gifts	o	1	Labadieville LA
+Cajun Flowers and Things	o	1	Youngsville LA
+Cajun Food Coma	d	1	Troy KS
+Cajun Food Tours	v	1	Lafayette LA
+The Cajun Freeze	d	1	Houma LA
+Cajun French Music Association of la	o	1	Orange TX
+Cajun Fresh Market	g	1	Raceland LA
+Cajun Fried	d	1	Lafayette LA
+Cajun Fried Chicken and Seafood	d	1	St Martinville LA
+The Cajun Fried House	d	1	Pine Bluff AR
+Cajun Friendly Fleamarket	o	1	Rayne LA
+Cajun Funding Corp	d	1	Atlanta GA
+Cajun Fuze	d	1	Houston TX
+Cajun Gamer LLC	o	1	Lafayette LA
+Cajun Gas & Diesel Repairs	o	1	Franklin LA
+The Cajun Gator	d	1	Trinity AL
+CAJUN GATOR Boy Kennels	o	1	Ward AR
+Cajun Geaux Sport Bar	d	1	Lafayette LA
+Cajun Gifts	o	1	New Orleans LA
+Cajun Gifts 4 U	o	1	League City TX
+Cajun Girl Creations By Kita	d	1	Missouri City TX
+CajunGirl Rosaries and Things by andi	o	1	Mamou LA
+Cajun Girls Cookin'	d	1	Lake Charles LA
+Cajun Gloss Llc	o	1	Covington LA
+Cajun Glove Doctor	o	1	Abbeville LA
+Cajun Glow Bar, LLC	o	1	Lafayette LA
+Cajun Gold Body Shop	o	1	Branch LA
+Cajun Golf Balls	o	1	Lafayette LA
+Cajun Greek	d	1	Galveston TX
+Cajun Grill At Galleria Mall	d	1	Birmingham AL
+Cajun Grill & Bar	d	1	Metairie LA
+Cajun Grill Kitsap	d	1	Silverdale WA
+Cajun Grill Memphis	d	1	Memphis TN
+Cajun & Grill of Cutler Ridge	d	1	Miami FL
+Cajun & Grill of Great Mall	d	1	Milpitas CA
+Cajun & Grill of Gurnee Mills	d	1	Gurnee IL
+Cajun & Grill of Sawgrass	d	1	Sunrise FL
+Cajun & Grill Of Underground	d	1	Atlanta GA
+Cajun Grocer	g	1	Metairie LA
+Cajun Grocery	o	1	Hayes LA
+Cajun Grocery Store	g	1	Mamou LA
+Cajun Gulf Seafood	d	1	Marietta GA
+Cajun Gun and Gear	o	1	Katy TX
+Cajun Gunsmith	o	1	Plano TX
+Cajun Guns & Tackle	o	1	New Iberia LA
+Cajun Gun Works	o	1	West Monroe LA
+CajunGypsy Catering	d	1	Springhill LA
+Cajun Hairstyles	o	1	Vinton LA
+Cajun Harbor	d	1	Texarkana AR
+Cajun Hardware	o	1	Kaplan LA
+Cajun Harley-Davidson	o	1	Scott LA
+Cajun Haus	d	1	Denver CO
+Cajun Haven RV Park	h	1	Egan LA
+Cajun Hearing Centers, Llc	o	1	Lafayette LA
+Cajun Heat & Bakery Sweet	d	1	Houston TX
+Cajun Heaven Art & More Llc	o	1	Lafayette LA
+Cajun Heights RV Sites	h	1	Lake Charles LA
+Cajun Heritage RV Park	h	1	Breaux Bridge LA
+Cajun Heroes Seafood Boil & Po'Boys	d	1	Philadelphia PA
+Cajun - Hibachi Bowl	d	1	Atlanta GA
+Cajun Hibachi seafood bowl	d	1	Riverdale GA
+The Cajun Hillbilly Wagon	d	1	Harrison AR
+The Cajun Honeybee	d	1	Greensboro NC
+Cajun Hospitality Lodge & Restaurant	d	1	Asherton TX
+Cajun Hostel	h	1	Lafayette LA
+Cajun Hostel Downtown	h	1	Lafayette LA
+Cajun Hot Rod & Collision	o	1	Baldwin LA
+Cajun Hot Seafood	d	1	Oakland CA
+Cajun Hotspot	d	1	Kinder LA
+Cajun Hotspot Seafood and Sportsbar	d	1	Orlando FL
+Cajun House 2	d	1	San Mateo CA
+Cajun House Seafood & Wings	d	1	Augusta GA
+The Cajun Hut	d	1	Vallejo CA
+Cajun Ice Daiquiris	d	1	Boutte LA
+Cajun In a Truck	d	1	Brooksville FL
+Cajun Inn	h	1	Shreveport LA
+Cajun Inn Motel	h	1	Galliano LA
+Cajun Installation Inc	o	1	Apopka FL
+Cajun Invasion	d	1	Temple TX
+Cajunironman Washboards	o	1	Opelousas LA
+Cajun Island	d	1	Reynoldsburg OH
+Cajun Island at The Bridge	d	1	Nelsonville OH
+Cajun Islands	d	1	Westminster CA
+Cajun Jack's Bar & Grill	d	1	Elizabeth IL
+Cajun Jack's Swamp Tours	v	1	Patterson LA
+Cajun Jay's	d	1	Navarre OH
+Cajun Jeaux's	d	1	Lake Charles LA
+The Cajun Jerk	d	1	Memphis TN
+Cajun Jesters	o	1	Lafayette LA
+Cajun Jimmy's Seafood Seller & Cafe	d	1	Crystal River FL
+Cajun Joe's Cafe	d	1	Newton TX
+Cajun Joe's Premium Seafood	d	1	La Marque TX
+Cajun Joe's Seafood	d	1	New Orleans LA
+Cajun J’s	d	1	Sealy TX
+Cajun Kate's	d	1	Garnet Valley PA
+Cajun Kate's Philly Pike	d	1	Wilmington DE
+The Cajun Kid	d	1	Paradise TX
+Cajun kids	d	1	Nashville TN
+Cajun Kids Llc	d	1	Nashville TN
+Cajun King Aiea	d	1	Aiea HI
+Cajun King Buffet	d	1	New Orleans LA
+Cajun King - Elvis Presley	d	1	Memphis TN
+Cajun King Kaimuki	d	1	Honolulu HI
+Cajun King Kaneohe	d	1	Kaneohe HI
+Cajun King / Lucky Chow - Frayser TN	d	1	Memphis TN
+Cajun King / Lucky Chow - Greenwood MS	d	1	Greenwood MS
+Cajun King / Lucky Chow - Jackson TN	d	1	Jackson TN
+Cajun King / Lucky Chow (winchester)	d	1	Memphis TN
+Cajun King Seafood and Grill (High way US-64)	d	1	Lakeland TN
+Cajun King Seafood & Grill - Hacks Cross	d	1	Memphis TN
+Cajun King Seafood - Winchester	d	1	Memphis TN
+Cajun Kitchen at The Hitchin' Poste	d	1	Laurel MS
+Cajun Kitchen Cafe Inc	d	1	Santa Barbara CA
+Cajun Kitchen Seafood & Poboys	d	1	Boutte LA
+Cajun Kitty Seafood & More	d	1	Longview TX
+Cajun Kooling LA, LLC	o	1	Broussard LA
+Cajun Kountry Kitchen Cafe	d	1	North Charleston SC
+Cajun Krab	d	1	Saginaw MI
+Cajun Kraken Cajun Style Seafood	d	1	Sacramento CA
+Cajun Krawstation Inc	d	1	Springfield MO
+Cajun Krunch	d	1	Houston TX
+Cajun K's Boutique	o	1	Aransas Pass TX
+Cajun Kwik Mart	o	1	Iowa LA
+Cajun Lady Food Truck	d	1	Etowah TN
+Cajun Land Hotel Llc	h	1	Cave Creek AZ
+Cajun Lash & Esthetics	o	1	Ridgeland MS
+Cajun Leather Works	o	1	New Roads LA
+Cajun LEDs	o	1	Thibodaux LA
+Cajun Liquor	d	1	Shreveport LA
+Cajun Lodging	h	1	La Place LA
+Cajun Louis	d	1	Wilson NC
+Cajun Lube Cafe	d	1	Church Point LA
+Cajun Lunch Box	o	1	Welsh LA
+Cajun Made	d	1	Prosper TX
+Cajun Made Golf Products	o	1	Monroe LA
+Cajun Maggie's Bourbon Chicken	d	1	New York NY
+Cajun Magic Truck Stop	f	1	Houma LA
+Cajun man	d	1	New Orleans LA
+Cajun Man Catering & Pies	g	1	Houma LA
+Cajun Man's Swamp Tours And Adventures Llc	v	1	Gibson LA
+Cajun Market	d	1	New Orleans LA
+Cajun Market Donut Company	d	1	Lafayette LA
+Cajun Market Donut Company – Carencro	d	1	Carencro LA
+Cajun Market Meats, Llc	g	1	Youngsville LA
+Cajun Mart	o	1	Crowley LA
+Cajun Mat, LLC	o	1	Gonzales LA
+Cajun Meat Company	g	1	Marietta GA
+Cajun Meat Market	g	1	Houma LA
+Cajun Mechanical Arts	o	1	Lake Charles LA
+The Cajun Menu	d	1	Canton GA
+Cajun Me Up	d	1	Santa Ana CA
+Cajun Mex	d	1	North Wales PA
+Cajunmike kitchen	d	1	Metairie LA
+Cajun Mike's	d	1	Pearl River LA
+Cajun Mikes Pub & Grub	d	1	New Orleans LA
+Cajun Minis	o	1	Abbeville LA
+Cajun Moon	d	1	Houston TX
+Cajunmoon Seasonings, Inc	g	1	Gretna LA
+Cajun Motors	o	1	Visalia CA
+Cajun Mouth	d	1	Las Vegas NV
+Cajun Muffler	o	1	Thibodaux LA
+Cajun Music Hall of Fame	e	1	Eunice LA
+Cajun Nation Nutrition	d	1	Lafayette LA
+Cajun Ni Kuya	d	1	Los Angeles CA
+Cajun-N-Tails	d	1	Salem AR
+Cajun Oasis	d	1	Chattanooga TN
+Cajun Oasis RV Resort	h	1	Vinton LA
+Cajun Office	d	1	Moreauville LA
+Cajun Off-Road	o	1	Scott LA
+Cajun on da Geaux, LLC	d	1	New Braunfels TX
+Cajun On the Go! Food Truck & Catering	d	1	Dallas TX
+Cajun Operating Company	d	1	Atlanta GA
+Cajun Original Foods	g	1	New Iberia LA
+Cajun Outboards	o	1	Addis LA
+Cajun Outdoor and Firearms	o	1	New Iberia LA
+Cajun Outdoor Paradise Products Llc	o	1	Lake Charles LA
+Cajun Outdoors	o	1	Hertford NC
+Cajun Overhead Door, LLC	o	1	Sulphur LA
+Cajun Pacific	d	1	San Francisco CA
+Cajun Palms RV Resort	h	1	Breaux Bridge LA
+Cajun Pantry	d	1	Abbeville LA
+Cajun Pantry Food Truck	d	1	Abbeville LA
+The Cajun Peach	d	1	Dry Prong LA
+Cajun Pecan House	d	1	Galliano LA
+Cajun Pecan House Inc	d	1	Cut Off LA
+The Cajun Peddler	g	1	Lawton OK
+Cajun Persuasion Seafood Market & Poboys	d	1	Metairie LA
+Cajun Phatty's	d	1	Billings MT
+Cajun Pine Golf Club	o	1	Branch LA
+Cajun Pizza Place	d	1	Austin TX
+Cajun Place	d	1	San Antonio TX
+Cajun Play, Llc	d	1	Lake Charles LA
+Cajun PoBoys - River Ranch	d	1	Lafayette LA
+Cajun Potato Audubon	d	1	Thibodaux LA
+Cajun Potato Kitchen	d	1	Houma LA
+Cajun Potato Kitchen 3	d	1	Thibodaux LA
+Cajun Power Washing, LLC	o	1	Youngsville LA
+Cajun Prairie	d	1	Callaway NE
+Cajun Pride RV	h	1	Schriever LA
+Cajun Pride Swamp Tours Cafe	v	1	Laplace LA
+Cajun Printing & Copy	o	1	Houma LA
+Cajun Pro Automotive Repair	o	1	Abbeville LA
+Cajun Promotions & Specialties	o	1	Maurice LA
+The Cajun Puerto Rican	d	1	New Orleans LA
+Cajun Queen Shaved Ice	g	1	Montgomery TX
+Cajun Queen Tours	v	1	New Orleans LA
+Cajun Quik Wash	o	1	Lafayette LA
+Cajun Reaux's	d	1	Shreveport LA
+Cajun Red Claws	d	1	Sugar Land TX
+Cajun Red's	d	1	Eau Claire WI
+Cajun Reef	d	1	Bossier City LA
+Cajun Resort of Louisiana	h	1	Golden Meadow LA
+Cajun Resorts	o	1	Galliano LA
+Cajun Restaurant Coral Springs Llc	d	1	Coral Springs FL
+Cajun Restaurant Durham Llc	d	1	Durham NC
+Cajun Restaurant Eldridge Llc	d	1	Houston TX
+Cajun Restaurant Greenville Llc	d	1	Greenville NC
+Cajun Restaurant Hills Llc	d	1	Country Club Hills IL
+Cajun Restaurant Kearny Llc	d	1	Kearny NJ
+Cajun Restaurant Mills Llc	d	1	Philadelphia PA
+Cajun Restaurant Park Llc	d	1	Floral Park NY
+Cajun Restaurant Slc Llc	d	1	West Valley City UT
+Cajun Restaurant Taylor Llc	d	1	Taylor MI
+Cajun Restaurant Twin City Llc	d	1	Bayonne NJ
+Cajun Rice House	d	1	Natchez MS
+Cajun Riviera Vacation Rental	h	1	Port Bolivar TX
+Cajun Rolls Tiêu Geux	d	1	Farmers Branch TX
+Cajun Roots Crawfish	d	1	Dothan AL
+Cajun Rose Cafe	d	1	Bastrop TX
+Cajun Roux Bar & Grill	d	1	Hoover AL
+Cajun Roux Bar & Grill Huntsville	d	1	Huntsville AL
+Cajun R Us	d	1	West Palm Beach FL
+Cajun RVera	h	1	New Iberia LA
+Cajun RV Park	h	1	Biloxi MS
+Cajun Saucer	d	1	Arnaudville LA
+Cajuns Cafe	d	1	Avon IN
+Cajuns Canteen	h	1	Elkhart IN
+Cajun's City	d	1	Houston TX
+Cajun's City Seafood and Wings Atlanta	d	1	Mableton GA
+Cajun Seafood Co	d	1	Gainesville GA
+Cajun Seafood Corner	d	1	Mesa AZ
+Cajun Seafood & Grill	d	1	Greensboro NC
+Cajun Seafood Market	g	1	Atlanta GA
+Cajun Seafood - New Orleans Style	d	1	Lawrenceville GA
+Cajun Seafood Port Richey Fl	d	1	Port Richey FL
+Cajun Seafood Sanford	d	1	Sanford FL
+Cajun Seafood & Specialty Meats	d	1	Jena LA
+Cajun Seafood Virginia Beach	d	1	Virginia Beach VA
+Cajun Seafood & Wings	d	1	Houston TX
+Cajun Seafood Wings & Fish - Marietta	d	1	Marietta GA
+Cajun Seafood & Wings II	d	1	Virginia Beach VA
+Cajun Seafood Xpress	d	1	Marietta GA
+Cajunsea & Oyster Bar	d	1	New York NY
+Cajun Seduction	d	1	St Louis MO
+Cajunsf	d	1	San Francisco CA
+Cajuns Fabulous Fried Chicken Franchise Office	d	1	Gulfport MS
+Cajun Shack NOLA	d	1	New Orleans LA
+The Cajun Shack of Milan	d	1	Milan TN
+Cajuns Heads or Tails	d	1	Lake Jackson TX
+Cajun Shine All	o	1	Baton Rouge LA
+The Cajun Shop	o	1	Sorrento LA
+Cajun Shrimp & Gumbo	d	1	Chicago IL
+Cajun Shrimp Inn (tyler Market And Kitchen)	d	1	El Monte CA
+Cajun Shrimp & Louisiana Fried Chicken	d	1	Compton CA
+Cajun Shrimp San Jose	d	1	San Jose CA
+The Cajun Shrimp Shack	d	1	Mobile AL
+Cajun Skillet	d	1	Cedar Park TX
+Cajun's Mechanic Shop,LLC	o	1	Hensley AR
+Cajun Smoke Creole Soul	g	1	Humble TX
+Cajun Smoked Meats	g	1	Chataignier LA
+The Cajun Smokehouse	d	1	Ville Platte LA
+Cajun Smoque	d	1	Orlando FL
+Cajun Sneaux on the Geaux	d	1	Cut Off LA
+Cajun Sneaux Snoballs	d	1	Morgan City LA
+Cajun Snow	d	1	Caddo Valley AR
+Cajun Soul	d	1	Matteson IL
+Cajun Soul Bistro & Bar	d	1	Cocoa FL
+Cajun Soul Foods	d	1	New Iberia LA
+Cajun's Patio and Grill	d	1	Houston TX
+Cajun Specialty Meats & Seafood, Llc	g	1	Vidalia LA
+Cajun Spice	d	1	Lafayette LA
+Cajun Spice Screen Printers	o	1	Lafayette LA
+Cajun Sporting Goods Bait	o	1	North Utica IL
+Cajun's Seafood Restaurant	d	1	Sheffield AL
+Cajun's Snack Bar	d	1	Lowell VT
+Cajun Stays Cajun Hostel Cedar Crest	h	1	Lafayette LA
+Cajun Steamer - Cahaba Heights	d	1	Vestavia AL
+Cajun's Tire & Service - Groceries	o	1	Bronaugh MO
+Cajun Stitches	o	1	Thibodaux LA
+Cajun Stitch, LLC	o	1	Rayne LA
+The Cajun Stop	d	1	Houston TX
+Cajun Street	d	1	Tomball TX
+Cajun Stuff	d	1	Missouri City TX
+Cajun Style Fast Food Inc	d	1	Blue Island IL
+Cajun Suds Auto Detailing, LLC	o	1	Broussard LA
+Cajun Sugar Co-Op	d	1	New Iberia LA
+Cajun Supermarket	g	1	Baton Rouge LA
+Cajun Super Sports	o	1	Broussard LA
+Cajun Supreme	d	1	Atlanta GA
+Cajun & Sushi House	d	1	Antelope CA
+Cajun Sweets Bakery	d	1	Houma LA
+The Cajun Table	d	1	Lafayette LA
+The Cajun Table Boil & Geaux	d	1	Lafayette LA
+Cajun Tackle	o	1	Lake Charles LA
+Cajun Tackle House	o	1	Morgan City LA
+Cajun Tailgators	d	1	Dallas TX
+Cajun Tails & Shellfish	d	1	Lewisville TX
+Cajun Tales Seafood	d	1	Welsh LA
+Cajun Taste 504	d	1	Houston TX
+Cajun Terre Nursery and Landscaping LLC	o	1	Houma LA
+Cajun Tex Marshall	d	1	Marshall TX
+Cajun Thunder Motorsports Sales page	o	1	Ponchatoula LA
+Cajun Tint And Customs	o	1	Covington LA
+Cajun Tire-Car Care & Mufflers	o	1	Baton Rouge LA
+Cajun Tony's Cafe	d	1	Liberty MO
+Cajun Tours & Cruises	v	1	Houma LA
+Cajun town	d	1	Houston TX
+Cajun Town Cafe	d	1	Houston TX
+Cajun Traditions Catering	d	1	Houston TX
+Cajun Transfers	o	1	Mandeville LA
+Cajun Transmission Shop	o	1	Patterson LA
+Cajun Travel	h	1	New Iberia LA
+Cajun Treasures flea Market	o	1	Pineville LA
+Cajun Truck Service	o	1	Grosse Tete LA
+Cajuntruxx	o	1	Panama City FL
+The Cajun Turkey Co	g	1	Lewisville TX
+Cajun Twist	d	1	Golden Valley MN
+Cajun Twisters Gymnastics	o	1	Napoleonville LA
+The Cajun Two Step	o	1	Kentwood LA
+Cajun Two Step, LLC	o	1	Kentwood LA
+Cajun Union Llc	d	1	Union NJ
+Cajun Venture	d	1	Phoenix AZ
+Cajun Ventures	d	1	Bridge City TX
+Cajun Village Bar & Grill	d	1	Bay Springs MS
+The Cajun Village Cottages	h	1	Sorrento LA
+Cajun Village Thrift Store	o	1	Luling LA
+Cajunville	d	1	Lake Creek TX
+Cajun Waves Detailing	o	1	Prairieville LA
+Cajun Way Restaurant	d	1	Crowley LA
+Cajun Wholesale Dist	g	1	Maurice LA
+Cajun Wicks And Sticks	o	1	Thibodaux LA
+Cajun Wild	d	1	Moreno Valley CA
+Cajun Wild Crab	d	1	Valdosta GA
+Cajun Wills	o	1	New Orleans LA
+Cajun Window	d	1	Dorchester MA
+Cajun Wireless	o	1	Baton Rouge LA
+Cajun Wood Crafts	o	1	New Iberia LA
+Cajun Works	d	1	Vidor TX
+Cajun Works: The Real Cajun Deal	d	1	Breaux Bridge LA
+Cajun Worx	o	1	Abbeville LA
+Cajunxion	d	1	Beaumont TX
+Cajun Yard Dog	d	1	Charlotte NC
+Cajun Yard Dog Fort Mill	d	1	Fort Mill SC
+Cajun Yum Yum	d	1	Lafayette LA
+Cajun Zen	o	1	Mandeville LA
+Caj Wines & Liquors	o	1	Bronx NY

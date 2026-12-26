@@ -1,0 +1,745 @@
+Pat's Place	d	22	Sapulpa OK;Statesville NC;Spring Green WI
+Pat's Pizza	d	28	Bar Harbor ME;Point Pleasant NJ;Portland ME
+Pat's Pizzeria	d	27	Angola NY;Wilmington DE;Swedesboro NJ
+Pat's Barber Shop	o	18	Central Falls RI;Wiscasset ME;Santa Rosa NM
+Patsy's Pizzeria	d	14	New York NY;Queens NY;Brooklyn NY
+Pat's Auto Repair	o	13	Indianapolis IN;Norristown PA;Monmouth ME
+Patsco Windshield Repair	o	11	Houston TX;San Antonio TX;Port Arthur TX
+Pat's Cafe	d	10	Lawrenceburg TN;Philadelphia PA;Selmer TN
+Pat's Pub	d	9	The Colony TX;Sayreville NJ;Longview TX
+Pat's Garage	o	8	Burnsville NC;Hillsborough NC;Charlestown NH
+Pat's Hallmark Shop	o	8	Glen Burnie MD;Laurel MD;Blairsville GA
+Pat's Automotive	o	7	Whitney TX;Moncks Corner SC;Santa Maria CA
+Pat's Foods	g	5	Sault Ste Marie MI;Hancock MI;Norway MI
+Pat's Foods	o	2	Hurley WI;Cable WI
+Pat's Pizza & Pasta	d	7	New Castle DE;Gwynn Oak MD;Salisbury MD
+Patsy's Place	d	6	Chicago IL;San Antonio TX;Bethel Park PA
+Pat's Auto Service	o	6	Mayville MI;Murphysboro IL;Lillington NC
+Pat's Kitchen	d	6	Laredo TX;Boston MA;Marietta GA
+Pats Select Pizza | Grill	d	6	Gloucester NJ;Gloucester City NJ;Marlton NJ
+Pat's	d	3	Seattle WA;Denver CO;Kingsland TX
+Pat's	o	2	Chautauqua NY;Elephant Butte NM
+Pat's Bar	d	5	Mt Arlington NJ;Hawley PA;Marquette MI
+Pat's Body Shop	o	5	Laramie WY;Fort Myers FL;Mount Airy NC
+Pat's Market	g	5	Gillett WI;Eureka CA;Tallahassee FL
+Pat's Service Station	o	4	Newburgh NY;New York NY;Harrisville RI
+Pat's Towing	o	5	Norristown PA;West Warwick RI;Moore OK
+Patsy's	d	4	Providence Forge VA;McKinney TX;Asbury Park NJ
+Pat's Beauty Shop	o	4	Rogersville AL;Lake City MI;Carmi IL
+Pat's Florist	o	4	Gray GA;Richmond VA;Gassaway WV
+Pat's Foods IGA	g	4	Calumet MI;Ontonagon MI;Gladstone MI
+Pat's Liquor	o	4	Delray Beach FL;Sanford FL;Ojai CA
+Pat's Liquors	o	4	Porter IN;Pasadena CA;Atlantic City NJ
+Pat's Liquor Store	o	3	Rosamond CA;Eufaula OK;San Diego CA
+Pat's Liquor Store	d	1	Riverside CA
+Pat's Tap	d	4	Minneapolis MN;Independence IA;Havana IL
+Patsy's Country Kitchen	d	4	San Jacinto CA;Temecula CA;Banning CA
+Patsy's Pizza	d	4	Morristown IN;Syracuse NY;Wheeling WV
+Pat's Auto	o	3	Denton TX;St Louis MI;Bellefonte PA
+Pat's Auto Body	o	3	Somerville MA;New Haven CT;East Windsor CT
+Pat's Auto Sales	o	3	Pilot Point TX;Dublin TX;Bradenton FL
+Pat's Bar and Grill	d	3	Hattiesburg MS;Spring City TN;Hotchkiss CO
+Pat's Bar & Grill	d	3	Clay WV;Syracuse NY;Marble Rock IA
+Pat's BBQ	d	3	South Salt Lake UT;Big Rock IL;San Antonio TX
+Pat's Beauty Salon	o	3	Manchester KY;El Paso TX;Abita Springs LA
+Pat's Diner	d	3	Iowa City IA;Salisbury MA;Whitney TX
+Pat's Family Restaurant	d	3	Wilmington DE;Pennsville NJ;High Point NC
+Pat's Hair Care	o	3	Seattle WA;Union MO;Lumberton NC
+Pat's Hair Design	o	3	Baton Rouge LA;Hinckley MN;Hancock MD
+Pat's Hair Salon	o	3	Eldorado TX;Pelham NY;Dallas TX
+Pat's Hallmark	o	3	Severna Park MD;Aliquippa PA;Olney MD
+Pat's Home Center	o	3	Baton Rouge LA;Clinton LA;St Francisville LA
+Pat Snow's Dance Academy	o	3	East Bridgewater MA;Bridgewater MA;Whitman MA
+Pat's Restaurant	d	3	Trezevant TN;Los Angeles CA;Michie TN
+Pat's Service Center	o	3	Sayville NY;Wichita KS;Geneva NY
+Pat's Tavern	d	3	Lakeland FL;Bayonne NJ;Ypsilanti MI
+Pat's Archery & Outdoors	o	2	Jasper AL;Okmulgee OK
+Pat's Automotive Center	o	2	New Port Richey FL;Caribou ME
+Pat's Auto Salvage	o	2	Waterloo IA;Johnston RI
+Pat's Auto & Tire Service	o	2	Seabrook NH;Oxford IA
+Pat's Beauty Parlour	o	2	New Church VA;Nixon TX
+Pat's Beef Jerky	g	1	Liebenthal KS
+Pat's Beef Jerky	o	1	Hays KS
+Patsco Windshield	o	2	Humble TX;Houston TX
+Pat's Deli	d	2	Philadelphia PA;Burlington NJ
+Pat's Delicatessen	d	2	Cleveland OH;Colorado Springs CO
+Pat's Donuts	d	2	Conroe TX;Porter TX
+Pat's Donuts & Kreme	d	2	Lima OH;Delphos OH
+Pat's Express Car Wash	o	2	Glenpool OK;Orlando FL
+Patsey's	o	1	De Witt AR
+Patsey's	d	1	Jersey City NJ
+Pat's Hair Styling	o	2	Whitpain Twp PA;West Liberty IA
+Pat's In Lapaz	o	1	Walkerton IN
+Pat's In Lapaz	d	1	Lapaz IN
+Pat's Italian Restaurant	d	2	Johnston RI;Warwick RI
+Pat's King of Steaks	d	2	Brigantine NJ;Philadelphia PA
+Pat's Kountry Kitchen	d	2	McCaysville GA;Lebanon VA
+Pat's Liquor Leaf & Wine	o	2	Oviedo FL;Sanford FL
+Pats Lounge	d	2	Jacksonville FL;Grants NM
+Pat's Marketplace	g	2	East Northport NY;Islip NY
+Pat's Personal Touch	o	2	Gordonsville VA;Ruckersville VA
+Pat's Pet Grooming	o	2	Plano TX;Willow Street PA
+Pat's Philly Steaks & Subs	d	2	Greenwood Village CO;Denver CO
+Pat's Pizza & Bistro	d	2	Wilmington DE;Bethlehem PA
+Pats Pizza & Family Restaurant	d	2	Lansdale PA;Holmes PA
+Pats Pizza Rosedale	d	2	Rosedale MD;Dundalk MD
+Pat’s Plants	o	2	Orleans IN;Grand Prairie TX
+Pat's Power Equipment	o	2	Charlestown RI;Tolland CT
+Pat's Select Pizza	d	2	Cherry Hill NJ;Aberdeen MD
+Pat's Select Pizza and Grill	d	2	Pasadena MD;North East MD
+Pat's Snack Bar	d	2	Manchester KY;Morganton NC
+Pat's Sporting Goods	o	2	Chester VA;Colonial Heights VA
+Pat's Steak House	d	2	Louisville KY;Rushville MO
+Pats Store Number 2	o	1	Inman SC
+Pats Store Number 2	f	1	Inman SC
+Pat's Sub Shop	d	2	Aiken SC;Stillwater NY
+Pat's Tire	o	2	Northern Cambria PA;Azusa CA
+Pat's Transmissions	o	2	Chatham NJ;Folsom PA
+Pat's Transmission Service	o	2	Ravenel SC;Campbellsville KY
+Pat's Truck Sales	o	2	Kingston NH;Hampstead NH
+Patsy James	o	2	Bellevue WA;Benoit MS
+Patsy's Barber Shop	o	2	Wethersfield CT;Albany NY
+Patsy's Cafe	d	2	Pottsboro TX;Pearl MS
+Patsy’s Italian Restaurant	d	2	Atlantic City NJ;New York NY
+Patsy's Restaurant	d	2	Chama NM;Bethany Beach DE
+Patsy's Sun Room	o	2	Fountain Inn SC;Simpsonville SC
+Pat's #1	f	1	Wellford SC
+Pat's 2nd Chance	o	1	Shallotte NC
+Pat's #3	f	1	Duncan SC
+Pats 605 Cyclery	o	1	Norwalk CA
+Pat’s ABC Liquor STORE	o	1	Union SC
+Pat's AG & Truck Service Center LLC	o	1	Dawson AL
+Patsaliga Creek-Taylor County	e	1	Butler GA
+Patsaliga Oil Express and Luverne Auto Parts	o	1	Luverne AL
+Pat's All Breed Grooming	o	1	St Louis MO
+Pat Salmon & Sons of Florida Inc W	d	1	Jacksonville FL
+Pats Aluminum Restoration	o	1	Warren IL
+Patsal Unlimited	o	1	Laredo TX
+Pat Salvitti, DC	o	1	Media PA
+Pat's American Butcher Shop	g	1	Scotch Plains NJ
+Pat Samoun French Country Antiques	o	1	Calistoga CA
+Pats Animal Removal	o	1	Wyandotte MI
+Pat's Antiques & Collectibles	o	1	Richfield MN
+Pats Apartment	h	1	Wichita KS
+Pat's Apizza	d	1	North Haven CT
+Pat's Apparel	o	1	Hiram GA
+Pat's Appliance	o	1	Warrenton MO
+Pat's Appliance & Lawn Care Center	o	1	Bardstown KY
+Pat's Appliance Repair	o	1	Sterling Heights MI
+Pat's Appliances	o	1	Clarksburg WV
+Pat's Archery	o	1	Okmulgee OK
+Pat's Army & Sporting Goods	o	1	Lexington MO
+Pat's At Home Styles	o	1	Elberta AL
+Pat's Auction House	o	1	Hillsdale IL
+Pat's Auto Care	o	1	Pompano Beach FL
+Pat's Auto Center	o	1	Westerly RI
+Pat's Auto Clinic	o	1	Los Angeles CA
+Pat's Auto Detailing & Body Paint	o	1	Honolulu HI
+Pat's Auto Interiors	o	1	St Petersburg FL
+Pat's Automotive and Tire LLC	o	1	Circleville OH
+Pat's Automotive,LLC	o	1	Goose Creek SC
+Pat's Automotive Repair	o	1	Salem OR
+Pats Automotive Service	o	1	Pinellas Park FL
+PATS Automotive & TIRE	o	1	Vinton VA
+Pat's Auto Nation	o	1	Pensacola FL
+Pat's Auto Repair and Towing	o	1	Hastings NE
+Pats Auto Repair Inc	o	1	Port Huron MI
+Pat's Auto Repair & Transmissions	o	1	Raleigh NC
+Pat's Auto Sales, Auto Body, Inc	o	1	Johnston RI
+Pat's Auto Sales, Inc	o	1	West Springfield MA
+Pats Auto Sales, Sorrento, Florida	o	1	Sorrento FL
+Pat's Auto Service Center	o	1	Wilmington NC
+Pat's Auto Services	o	1	Dunedin FL
+Pat's Auto & Speed Shop	o	1	Lexington Park MD
+Pats Auto Sport	o	1	Auburn WA
+Pat's Auto Tags	o	1	Philadelphia PA
+Pats Auto & Truck Recyclers	o	1	Philadelphia PA
+Pat's Backwaters	d	1	Fortson GA
+Pat's Bait and More	o	1	Johnsonburg PA
+Pat's Barbecue	d	1	South Salt Lake UT
+Pat's Barber and Styling	o	1	Columbus OH
+Pat's Barber Shop and Hairstyling	o	1	Cohasset MA
+Pats Barber Shop Inc	o	1	Sarasota FL
+Pat's Barber & Style Shop	o	1	Marrero LA
+Pat's Bargain Bins in Oxford junction Iowa	o	1	Oxford Junction IA
+Pat's Bar & Grill Llc	d	1	Saint Louis MO
+Pat's BBQ and Catering	d	1	Murphysboro IL
+Pat's Bearded Clam Shack	d	1	West Seneca NY
+Pat's Beauty Bar	o	1	Hood River OR
+Pat's Beauty Boutique	o	1	Hollandale MS
+Pat's Beauty Palace	o	1	Laredo TX
+Pat's Belle Pepper Cafe	d	1	Longview TX
+Pat's Beverages and Liquors	o	1	Delray Beach FL
+Pat's Beverage Shop	o	1	North Little Rock AR
+Pat's Big Deck	d	1	Marietta GA
+Pat's Bike Shop	o	1	Brewer ME
+Pat's Bingo	e	1	Gretna LA
+Pat's Blue Rib'n Barbeque	d	1	Manhattan KS
+Pat's Boarding Place for Cats	o	1	Sacramento CA
+Pat's Body Shop & Towing	o	1	Winston-Salem NC
+Pat's Body Work	o	1	Saint Petersburg FL
+Pat's Brake Service and Lynn's Garage	o	1	Easton PA
+Pats Brew and Que	d	1	Sharon WI
+Pat's Brew House	d	1	Cody WY
+Pat's Bridal Boutique	o	1	Connellsville PA
+Pat's Bridal & Formalwear	o	1	Jesup GA
+Pat's Bulk Food	g	1	Versailles IN
+Pats Burger Plus	d	1	Saratoga AR
+Pat's Cakes Catering and Gifts	d	1	Milan TN
+Pat's California Concept	o	1	Fort Myers FL
+Pat's Camera Cottage	o	1	Volant PA
+Pats Camp	d	1	Vienna GA
+Pat's Caribbean Market	g	1	Philadelphia PA
+Pat's Carnival Eats and Treats	d	1	San Marcos TX
+Pats Carpet Outlet Inc	o	1	Bay Shore NY
+Pat's Carry Out	d	1	Baltimore MD
+Pat's Cash & Carry	d	1	Salem SC
+Pat's Catering	d	1	Kannapolis NC
+Pat's Catering At Sephardic	d	1	Los Angeles CA
+Pat's Catfish Kitchen	d	1	Center TX
+Pat's Chalet	o	1	Athens MI
+Pat's Cheese Steak Hoagies & Pizza	d	1	Dania Beach FL
+Pat's Chicago Dogs	d	1	Syracuse IN
+Pat's Chili Dogs	d	1	Tucson AZ
+Pat's Chinese Food & Mini Mart	d	1	Las Vegas NV
+Patschorkes Pampered Pup LLC	o	1	Manheim PA
+Pat's Christmas Tree Farm	o	1	New Carlisle OH
+Pat's Cigs	o	1	Keizer OR
+Pat's Classic Cut	o	1	Bethpage TN
+Pats Classic Cuts	o	1	Wind Gap PA
+Pats Clip Joint	o	1	Beverly Hills TX
+Pat's Clogging Studios	o	1	Springfield MO
+Pat's Cocktail Lounge	d	1	Valley Village CA
+Pat's Coffee Mug	d	1	Rochester NY
+Pat's Coffee Shop & Cafe	d	1	Crystal Beach TX
+Pat's Collectibles & Consignment	o	1	Greenfield MO
+Pat's Collision Center	o	1	Great Falls MT
+Pat's Collision Repair	o	1	Wautoma WI
+Pat's Colonial Kitchen	d	1	Newtown PA
+Pat's Concession	d	1	Crystal Beach TX
+Pat’s Cones	d	1	Fort Worth TX
+Pat's Convenience	o	1	Richmond ME
+Pat's Corner Antiques and Accents	o	1	Ridge Spring SC
+Pats Corner Bar	d	1	Readstown WI
+Pat's Corner Cafe & Deli	d	1	Kenilworth NJ
+Pat Scott Jewelers	o	1	Grosse Pointe Woods MI
+Pats Country Bakery	d	1	Churchton MD
+Pat's Country Kitchen	d	1	Fort Drum FL
+Pats Country Market	g	1	Whitehall WI
+Pat's Country Pride Market	o	1	Georgetown PA
+Pat'S Country Primitives	o	1	Mosheim TN
+Pat's Country Salon	o	1	Newport TN
+Pat's Country Store and Deer Processing	o	1	Lyons GA
+Pat's Court	o	1	Fort Worth TX
+Pat's Courtyard Bar	d	1	Pahrump NV
+Pat's Craft & Accessories - Boutique Veteran Owned Business	o	1	Carthage TX
+Pat's Creations	o	1	Valley AL
+Pat's Creative	o	1	Hemingford NE
+Pat's Creative Stitches Custom Embroidery	o	1	Boerne TX
+Pat's Critter Sitters	o	1	Albuquerque NM
+Pats Custom Cabinetry	o	1	Temecula CA
+Pats custom covers	o	1	St Louis MO
+Pat's Cuts Hair Salon	o	1	Albuquerque NM
+Pat's Cuttin' Up Hair	o	1	Pine Bluffs WY
+Pat's Cycle Works	o	1	Monrovia MD
+Pat's Dance Studio	o	1	Baldwin NY
+Pat's Dancewear	o	1	Bountiful UT
+Pat's Decorator Service	o	1	Vernon CA
+Pat's Deli and Grocery	d	1	Philadelphia PA
+Pat's Deli & Catering	d	1	Valhalla NY
+Pat's Delicious African Restaurant	d	1	Columbus OH
+Pat's Deli & Yogurt	d	1	Mobile AL
+Pat's Detailing	o	1	West Salem WI
+Pat's Detailing and Mobile Detailing	o	1	Philadelphia PA
+Pat's Dine In	d	1	Waco TX
+Pat's Discount Carpet & Flooring	o	1	Brea CA
+Pat's Discount Fireworks	o	1	Calhoun Falls SC
+Pat's Discount Liquor	o	1	Little Elm TX
+Pat's Donuts 1314	d	1	Porter TX
+Pat's Donuts and Kreme	d	1	Cridersville OH
+Pat's Donut Shop	d	1	Carrollton TX
+Pat's Downtown	d	1	Lafayette LA
+Pat's Downtown Grill	d	1	Mobile AL
+Pat's Drive In	d	1	Cherryville NC
+Pat's Drive Inn	d	1	Wichita Falls TX
+Pats Drive Thru	o	1	Devine TX
+Pat's Eatery	d	1	Braselton GA
+Pat's Eats	d	1	La Porte TX
+Pat's Edgewater Inn	h	1	Henderson LA
+Patsel's	d	1	Clarks Summit PA
+Pat's Emissions	o	1	Woodstock GA
+Pat's Endangered Species	o	1	Delaware OH
+Pat's European Fresh Flower Market	o	1	Holland MI
+Pat's Exotic Beverages	d	1	Bronx NY
+Pat's express lube	o	1	Lockport NY
+Pat's Family Barber Shop	o	1	Nashville TN
+Pat's Family Hair Care	o	1	Murfreesboro TN
+Pat's Family Hair Design	o	1	Parkers Prairie MN
+Pat's Family Pizza	d	1	Uniondale NY
+Pat's Farm Market	g	1	Staunton VA
+Pat's Farms	g	1	Merrick NY
+Pat's Farms Garden Center	o	1	Merrick NY
+Pat's Fashions	o	1	Pineville WV
+Pat's Fiberglass & Gelcoat Repair	o	1	Upland CA
+Pat's Field of Flowers	o	1	South Lyon MI
+Pat's Fireside Pizza	d	1	Conneaut OH
+Pat's Fireworks	o	1	Winnie TX
+Pat's Fisherman's Wharf Restaurant	d	1	Henderson LA
+Pat's Fishing Store	o	1	Clearwater FL
+Pat's Flavors Kruss Restaurant	d	1	Brooklyn NY
+Pat's Fleet Repair and Tire Center	o	1	Oklahoma City OK
+Pat's Floral Design	o	1	Okeechobee FL
+Pat's Florist and Gifts	o	1	Brandenburg KY
+Pat's Florist and Gourmet Baskets	o	1	Tuscaloosa AL
+Pat's Florist & Gifts	o	1	Laurel MS
+Pat's Flowers	o	1	Sand Rock AL
+Pat's Food Center	g	1	Freeland MI
+Pat's Food Mart	o	1	Zephyrhills FL
+Pat's Foods - Gladstone #18-0188	g	1	Gladstone MI
+Pats Food Shop	o	1	Ridgely TN
+Pat's Foods IGA- #8286	g	1	Norway MI
+Pats Foods IGA-Florence	g	1	Florence WI
+Pat's Foods IGA-Houghton	g	1	Houghton MI
+Pat's Foods IGA -Ontonagon	g	1	Ontonagon MI
+Pat's Food Store	o	1	Spartanburg SC
+Pats Food Store & Party Shop	g	1	Spartanburg SC
+Pat’s Food Truck	d	1	Burlington NC
+Pat's For Hair	o	1	Jeanerette LA
+Pat's Frame & Axle	o	1	Griffith IN
+Pat's Front Porch Flowers & Gifts	o	1	Mesquite NV
+Pat's Furniture Inc	o	1	Mableton GA
+Pat's Games	o	1	Austin TX
+Pat's Garage Inc	o	1	Oakhurst NJ
+Pat's Garden Center	o	1	Stanford KY
+Pat's Gas & Grill	o	1	Benson NC
+Pat's Gift Shoppe	o	1	Woodsfield OH
+Pat's Glass	o	1	El Dorado AR
+Pats Golden Comb	o	1	Celina TN
+Pat's Gold Gems & Gifts	o	1	New Salem PA
+Pats Good Guys	o	1	Clackamas OR
+Pat's Gourmet Coffee Shop	d	1	Mooresville NC
+Pat's Gourmet Deli	d	1	Philadelphia PA
+Pat's Gowns	o	1	Robinson TX
+Pat's Gradall Service	o	1	Midland MI
+Pat's Greenhouse	o	1	Granville MA
+Pat's Grill	d	1	Tacoma WA
+Pats Grill and Chill	d	1	Kensington MD
+Pat's Groceries	g	1	Scranton SC
+Pat's Grocery	g	1	Quincy FL
+Pat's Grocery and Market	g	1	Baton Rouge LA
+Pat's Grooming and Boarding Kennel	o	1	Siler City NC
+Pat's Grove Auto Repairs	o	1	South Hackensack NJ
+Pat's Gun Repair	o	1	Wells MN
+Pat's Gym	o	1	Madison WI
+Pat's Hair Boutique	o	1	Rankin IL
+Pat's Hair Care Studio	o	1	Beltsville MD
+Pat's H-Air Conditioning	o	1	San Antonio TX
+Pat's Hair Designers	o	1	Hendersonville NC
+Pat's Hair Designs	o	1	Merrill MI
+Pats hair design Salon	o	1	Nashville TN
+Pat's Hair Fashions	o	1	Montesano WA
+Pat's Hair Gallery	o	1	Houston TX
+Pat's Hair & Nail Place	o	1	Latrobe PA
+Pat's Hair Palace	o	1	Winter Haven FL
+Pat's Hair Shop	o	1	Asheboro NC
+Pat's Hair Styling & Barber	o	1	Belen NM
+Pat's Hair We Are Beauty Salon	o	1	El Paso TX
+Pat's Hair Weaving & Beauty	o	1	Kennedale TX
+Pat's Hair World	o	1	Willowick OH
+Pat's Hand Car Wash	o	1	Chicago IL
+Pat's Handyman Service	o	1	San Diego CA
+Pat's Hardwood Customs	o	1	Genoa NE
+Pat Sheehans Pub	d	1	Quincy MA
+Pat Sherman Wholesales Inc	o	1	Tampa FL
+Pat's Hideway	d	1	Anderson IN
+Pat's Hobbies & Crafts	o	1	Oak Lawn IL
+Pat's Home Consignment	o	1	Largo FL
+Pats Home Improvement	o	1	Greendale WI
+Pat's Hot Tubs & Pools	o	1	Oxford ME
+Pat's House	d	1	Garden Grove CA
+Pat's House of Beauty	o	1	Gustine CA
+Pat's House of Originals	o	1	Holbrook AZ
+Pat's Hubba Hubba	d	1	Stamford CT
+Pat's Ice Cream Parlor	d	1	Valparaiso IN
+Pat's Ice House	d	1	Randleman NC
+Patsie Dugan's	d	1	Worcester MA
+Pat's IGA	g	1	Wolcott CT
+Pat's IGA-L'Anse	g	1	L'Anse MI
+Pat's II Cocktail Lounge	d	1	Redondo Beach CA
+Pat's Industrial & Auto Supply	o	1	Mobile AL
+Pat's International	d	1	Guerneville CA
+Pat's in the Flats	e	1	Cleveland OH
+Patsio's Diner	d	1	Casselberry FL
+Pat's Irish Pub	d	1	Granger IN
+Pat’s Italian - Coventry	d	1	Coventry RI
+Pat's Italian Cumberland	d	1	Cumberland RI
+Pats Italian Warwick	d	1	Warwick RI
+Pat's Jewelry Centre	o	1	Sioux Center IA
+Pat's King Of Shakes	d	1	Philadelphia PA
+Pat's Kitchen - Norco	d	1	Norco CA
+Pat's Korner	d	1	Seaford NY
+Pat's Korner Kitchen	d	1	Moweaqua IL
+Pat's Kountry Diner	d	1	Lebanon VA
+Pat's Kozy Kitchen	d	1	Sutherlin OR
+Pat’s Kuntry Kitchen	d	1	Waynesboro GA
+Pat's Landing Resort	h	1	Hayward WI
+Pat's Liberty Barn Antiques	o	1	Alexandria OH
+Pat's Lien Service	o	1	Livermore CA
+Pat's Liquor and Junior Market	o	1	Los Angeles CA
+Pat's Liquor Mart	o	1	Garden Grove CA
+Pats Liquor Sanford/Lake Mary	o	1	Sanford FL
+Pat’s Little Deli	d	1	Brielle NJ
+Pat's Little Shop of Wrenches	o	1	Sacramento CA
+Pats Liverpool Tire	o	1	Liverpool NY
+Pats Llc	o	1	Avon MN
+Pat's Local Tavern	d	1	Fountain CO
+Pats Lounge Inc	d	1	Mattoon IL
+Pat's Machine	o	1	Oklahoma City OK
+Pat's Main Street Ice Cream	d	1	Southington CT
+Pat's Main Street Market	o	1	Verden OK
+Pat's Main Street Service	o	1	Saint Helena CA
+Pat's Marine Engine	o	1	Seattle WA
+Pats Massage	o	1	Humble TX
+Pat's Meat Discounter	g	1	Mills WY
+Pat's Meat Mart	g	1	Portland ME
+Pat's Mechanicing Service	o	1	Penrose NC
+Pat’s Media	o	1	Whitehall MI
+Pat's Media Market	o	1	Whitehall MI
+Pat's Men's Shop Formal Wear	o	1	Rotterdam NY
+Pat's Mini Mart	o	1	Stoneville NC
+Pat Smith Delicatessen of Saratoga	d	1	Saratoga CA
+Pat Smith School of Dance	o	1	Scottsdale AZ
+Pat Smith's Flooring	o	1	Louisville KY
+Pat's Mobile Auto Repair Mechanic	o	1	Orlando FL
+Pat's Mobile Auto Salon	o	1	Saint Petersburg FL
+Pat's Monograms	o	1	Southaven MS
+Pat's Motel	h	1	Great Falls MT
+Pat's Motorsports	o	1	Greenland MI
+Pat's Music Cafe	e	1	Mount Juliet TN
+Pat's Music Center	o	1	Philadelphia PA
+Pat's New Image Beauty Salon	o	1	Starkville MS
+Pat's Newstand	o	1	Bethlehem PA
+Pat's New York Hot Dogs	d	1	Reno NV
+Pat's New York Pizza	d	1	Shamokin PA
+Pat's Niche Pub and Grub	d	1	Milwaukee WI
+Pat's Nursery	o	1	Fleming Island FL
+Pats Nustar Car Wash	o	1	Winter Haven FL
+Pat's Oak Manor	d	1	South Milwaukee WI
+Pat's Oakridge Grill	d	1	Eastchester NY
+Pat's of Chauvin	o	1	Chauvin LA
+Pat's of Course	o	1	Oklahoma City OK
+Pat's of Henderson	d	1	Lake Charles LA
+Pat's Old House Of Antiques	o	1	Minneapolis MN
+Pat's Old Tymes Eatery	d	1	Saint Cloud FL
+Pat Solo Llc	o	1	North Miami FL
+Patson bagels Deli	d	1	Queens NY
+Patson Discount Tobacco And Smoke Shop	o	1	Labelle FL
+Pat’s On Second	o	1	Encinitas CA
+Pat & Son Service Center	o	1	Annville PA
+Pat & Sons Italian Deli	d	1	South Richmond Hill NY
+Pat's On the Heights	d	1	Hazleton PA
+Pat & Son & Towing & Recovery, Llc	o	1	Perrysburg OH
+Patson Trading, Inc	g	1	Pahokee FL
+Pat's Original Diner	d	1	Trenton NJ
+Pats &Oscars	d	1	San Diego CA
+Pat's Outdoor Equipment	o	1	Burtonsville MD
+Pat's Package Store	o	1	Williamsburg MA
+Pat's Paint and Body Shop	o	1	Morgan City LA
+Pat's Paint & Body	o	1	Lake Charles LA
+Pat's Painting & Drywall	o	1	Port Charlotte FL
+Pat's Pantry	g	1	Astoria OR
+Pat's Parlor & Barber Co	o	1	Cincinnati OH
+Pats Parts And Auto Llc	o	1	Fort Worth TX
+Pat's Party Mart	o	1	Port Clinton OH
+Pat’s Pastries	d	1	Ste Genevieve MO
+Pat's Patchwork	o	1	Sparta WI
+Pats Patty's Las Vegas	d	1	Las Vegas NV
+Pat's Pawn	o	1	Mount Carmel IL
+Pat's Pawn & Gun Shop	o	1	Leesburg FL
+Pats Peak	h	1	Bedford NH
+Pats Peak Ski Area	h	1	Henniker NH
+Pat's Pedigree & Pet Grooming	o	1	Sunrise FL
+Pat's Penthouse Suite	d	1	Seattle WA
+Pat's Perennial Plants	o	1	Poughkeepsie NY
+Pat's Perfect Fit	o	1	Gainesville FL
+Pat's Perfections	d	1	Centre AL
+Pat's Performance and Repair	o	1	Fayetteville NC
+Pats Performance and Tuning Services	o	1	Groves TX
+Pat's Performance & Repair Inc	o	1	Fayetteville NC
+Pat's Petals Garden Center	o	1	Ozark AL
+Pat's Pet Clinic	o	1	New Castle IN
+Pat's Pets	o	1	Mishawaka IN
+Pat's Pet Salon	o	1	Prairie Grove AR
+Pat's Pet Sitting	o	1	Houston TX
+Pat's Pharmacy	p	1	Lebanon KY
+pat's phase 2 salon	o	1	Oklahoma City OK
+Pat’s Philly Pretzels	d	1	Fishers IN
+Pat's Philly Steaks & Subs Arapahoe	d	1	Greenwood Village CO
+Pat's Pig	d	1	Topeka KS
+Pat's Pigs	d	1	Mendon NY
+Pat's Pilates Studio	o	1	Bellport NY
+Pat's Pit BBQ	d	1	Ben Lomond CA
+Pat's Pit Stop	o	1	Hamilton IL
+Pat's Pizza and Bistro	d	1	Upper Chichester Twp PA
+Pat's Pizza and Bistro Philadelphia Pike	d	1	Wilmington DE
+Pat's Pizza And Hoagies	d	1	Carbondale PA
+Pat's Pizza and Ristorante	d	1	Chicago IL
+Pats Pizza-Augusta	d	1	Augusta ME
+Pats Pizza & Bistro Phoenixville	d	1	Phoenixville PA
+Pat's Pizza in Hampden, ME	d	1	Hampden ME
+Pat's Pizza Kennett Square	d	1	Kennett Square PA
+Pat's Pizza Machias	d	1	Machias ME
+Pat's Pizza Milo	d	1	Milo ME
+Pats Pizza Of Oxford Llc	d	1	Oxford PA
+Pat's Pizza of Presque Isle	d	1	Presque Isle ME
+Pat's Pizza Plus	d	1	Phoenix AZ
+Pat's Pizza & Pub	d	1	West Jefferson OH
+Pats Pizza & Steaks	d	1	Philadelphia PA
+Pat's Pizzazz Furniture	o	1	Torrington CT
+Pat's Pizzazz Furniture and Mattresses	o	1	Torrington CT
+Pats Pizzeria and Grill	d	1	Havre de Grace MD
+Pats Pizzeria Hockessin/ Kennett Square/ Lancaster	d	1	Lancaster PA
+Pats Pizzeria-Lewes	d	1	Lewes DE
+Pats Pizzeria Marlton, Llc	d	1	Marlton NJ
+Pats Pizzeria Of Np, Llc	d	1	National Park NJ
+Pat's Pizzeria Of Pompton Lakes Llc	d	1	Pompton Lakes NJ
+Pat's Place Antiques and Collectibles	o	1	Galion OH
+Pat's Place Automotive Repair	o	1	Bryant AR
+Pats Place Barbershop	o	1	Stoneham MA
+Pats Place Family Hair Salon	o	1	Harrodsburg KY
+Pat's Place Hair Company	o	1	St Louis Park MN
+Pat's Place Louisiana Soul Food Cuisine Homestyle Cookin'	d	1	San Bernardino CA
+Pat's Place Recording & Mastering Studio	f	1	Charlotte NC
+Pat's Place Sports Bar-Rstrnt	d	1	Pompano Beach FL
+Pat’s Playhouse Erin	d	1	Hartford WI
+Pat's Plumbing Inc	o	1	La Mesa CA
+Pats Plus	d	1	Calais ME
+Pat's Plus Dairy Cafe	d	1	Calais ME
+Pat's Polish Deli	d	1	Feasterville-Trevose PA
+Pat's Pooch Parlor	o	1	Aliquippa PA
+Pat's Poodle Grooming	o	1	Waipahu HI
+Pats Poodle Parlor	o	1	Hartselle AL
+Pat's Porch	o	1	Catonsville MD
+Pat's Pork Skins	o	1	Huffman TX
+Pat's Posey Patch	o	1	Cheboygan MI
+Pat’s Poutine	d	1	Atlanta GA
+Pats_Preowned	o	1	Freehold NJ
+Pat's Pressing Plus Beauty Salon	o	1	Hollywood FL
+Pat's Prints & Framing	o	1	Bartlett TN
+Pat's Pro Car Wash & T.R. Emissions	o	1	Brookhaven GA
+Pat's Produce	g	1	Columbia IL
+Pat's Produce and Gourds	g	1	Delmar MD
+Pat's Public Parking	t	1	Del Valle TX
+Pat's pub n grub	d	1	Wabeno WI
+Pat's Pub & Restaurant	d	1	Carmichaels PA
+Pat's Pumpkin Patch	d	1	Sioux Falls SD
+Patspups	o	1	Rock Rapids IA
+Pats Quality Products	o	1	Eureka CA
+Pat's Ranch Mart	o	1	Goldendale WA
+Pat's Records	o	1	Delaware OH
+PATS Restaurant and Catering	d	1	Los Angeles CA
+Pat's Restaurant & Bakery	d	1	Bremerton WA
+Pat's Rest Awhile	d	1	Mandeville LA
+Pat's Rib Place At Milwaukee Public Market	d	1	Milwaukee WI
+Pat's Rib Place, Waukesha	d	1	Waukesha WI
+Pat's Riverfront Cafe	d	1	Port Orange FL
+Pat's Roadhouse	d	1	Muskegon MI
+Pats Rum Shop on the Speed	e	1	Milaca MN
+Pat's RV Park	h	1	Mesick MI
+Pat's Sales	o	1	Leesburg FL
+Pat's Sales & Service	o	1	Fairfield IA
+Pat's Salon	o	1	Townsend DE
+Pat's Salon & Day Spa	o	1	Springfield OH
+Pat's Salon & Spa	o	1	Pinetops NC
+Pat's School of Dance	o	1	Hendersonville NC
+Pat's Seafood and Pizzaria	d	1	Bristol NH
+Pat's Seafood Market and Cajun Deli	d	1	Covington LA
+Pat's Secret Closet	o	1	Temple Hills MD
+Pats Select	d	1	Oxford PA
+Pats Select Cinnaminson	d	1	Cinnaminson Twp NJ
+Pat's Select Marlton	d	1	Marlton NJ
+Pats Select Maryland	d	1	Elkton MD
+Pat's Service	o	1	Swedesboro NJ
+Pat's Sew n'Stuff	o	1	Ferron UT
+Pat's Shoe Repair	o	1	Bridgeport CT
+Pat's Shoe Service	o	1	Philadelphia PA
+Pat's Shop	o	1	Portland OR
+Pat's Sinclair	o	1	Lead SD
+Pat's Skin Care	o	1	Hamburg NY
+Pats Small Engine Plus	o	1	East Bethel MN
+Pats Small Engine Repair	o	1	Rochester NY
+Pats Small Engine Repair LLC	o	1	East-Bethel MN
+Pat's Small Engine Services	o	1	St Cloud MN
+Pat’s Soft Serve Strong of Central Florida	d	1	Clermont FL
+Pat's Speed Shop, European Auto Parts & Service	o	1	Buckhannon WV
+Pat's Spirits and Wines	d	1	Silsbee TX
+Pat's Sports Bar	d	1	Philadelphia PA
+Pat’s Sports Bar & Grill	d	1	North Chicago IL
+Pat's Steamed Crabs	g	1	New Smyrna Beach FL
+Pat's Style Shop & Tanning Spa	o	1	Williamsport IN
+Pat's Submarines	d	1	Lackawanna NY
+Pat's Superette	o	1	Florence SC
+Pats Superior Auto Repair	o	1	Bala Cynwyd PA
+Pat's Tackle	o	1	Long Beach CA
+Pat's Tack Shack	o	1	Melbourne FL
+Pat's Taps at Catfish Johnny's	d	1	Lake Panasoffkee FL
+Pat's Taqueria	d	1	Hanalei HI
+Pat's Tavern & Grill	d	1	Rhinelander WI
+Pat's Thai	d	1	Boise ID
+Pat's Thai Shabu	d	1	Stanwood WA
+Pat’s This and That	o	1	Churchville NY
+Pat's Ticket Center	o	1	Waltham MA
+Pat's Timeless Treasures	o	1	Berlin NJ
+Pat's Tire and Auto Service	o	1	Oklahoma City OK
+Pat's Tire and Auto Shop	o	1	Fayetteville NC
+Pat's Tire and Road Services	o	1	Fort Myers FL
+Pat’s Tire & Auto Repair	o	1	Midwest City OK
+Pat’s Tire & Auto Repair – Quail Creek	o	1	Oklahoma City OK
+Pats Tire Crystal Beach	o	1	Port Bolivar TX
+Pat's Tires	o	1	West Palm Beach FL
+Pat's Tire Sales & Service	o	1	Chilton WI
+Pat's Tire Sales & Service Inc	o	1	Chilton WI
+Pat's Tire Service	o	1	Rome NY
+Pat's Topanga Grill	d	1	Topanga CA
+Pat's Top Gun Cuts	o	1	Biloxi MS
+Pat's Towing & Body Shop	o	1	Lugoff SC
+Pat's Towing Inc	o	1	Somerville MA
+Pat's Trailer Court	h	1	Dearborn Heights MI
+Pat's Travel & Tours	v	1	New York NY
+Pat’s Treasure Barn	o	1	Orange VA
+Pat's Tree Service, LLC	o	1	Comstock WI
+Pat's Tresses	o	1	Newport News VA
+Pat's Trim and Style	o	1	Aberdeen WA
+Pat's Truck and Equipment Repair	o	1	Baltimore MD
+Pat's Twice Baked	d	1	Rochester NY
+Pat's Twin Cronnie	d	1	Portales NM
+Pat's U & I	d	1	Sinton TX
+Pats Unfinished Business	o	1	Newark NY
+Pat's Unique Boutique	o	1	Mill Hall PA
+Pats U Pak It	f	1	Covington LA
+Pats Upholstery	o	1	Windsor SC
+Pat's Used Cars	o	1	Vernon TX
+Pat's Vacation Cleaning	o	1	Twentynine Palms CA
+Pat's Vee W-Unlimited	o	1	Loveland CO
+Pat's Vietamese Cuisine	d	1	Glendale AZ
+Pat's Village Deli	d	1	Belleville NJ
+Pat's Wash	o	1	Oxford MI
+Pat's Wash Tub	o	1	Lawton OK
+Pat's Wholesales Meat & Pizza Supply	g	1	Blue Island IL
+Pat's Wildflour Cakes	d	1	Gilman WI
+Pat's Windshield Magic	o	1	Torrington WY
+Pat's Wine Bar And Grill, L.l.c	d	1	Boca Raton FL
+Pat's Wing Queen's	d	1	Maple Heights OH
+Pat's Wings on Wheels	d	1	Houston TX
+Pat's Wow Wings	d	1	Humble TX
+Pat's Wreaths & Crafts	o	1	Farmington WV
+Patsy Anderton	o	1	Grant AL
+Patsy Ann Jacobs	o	1	Council NC
+Patsy Blu Gifts & Accessories	o	1	Pascagoula MS
+Patsy Cakes and More	d	1	Park City KS
+Patsy Caribbean Delight	d	1	Port Charlotte FL
+Patsy Cline Historic House	e	1	Winchester VA
+Patsy Cline Museum	e	1	Nashville TN
+Patsy Cline Theatre	e	1	Winchester VA
+Patsy & Company Salon	o	1	Dunnellon FL
+Patsy D'Amore's Pizza	d	1	Los Angeles CA
+PATSY DAVIS Massage Therapy	o	1	Marshall VA
+Patsy Flowers	o	1	Memphis TN
+Patsy G Meacham	o	1	Newell AL
+Patsy Hartigan's Irish Pub	d	1	Evansville IN
+Patsy Inc. Renzos	d	1	Revere MA
+Patsy James Exclusive Nail Spa	o	1	Scottsdale AZ
+Patsy Kay’s	d	1	Harrisonville MO
+Patsy & Lee Hairdressers	o	1	Wayne NJ
+Patsy Lou Chevrolet	o	1	Flint MI
+Patsy Mae's Cafe	d	1	Hemet CA
+Patsy Mar Coffee Shop	d	1	Hialeah FL
+Patsy Metzger Dancers	o	1	North Hollywood CA
+Patsy Nail Spa	o	1	Los Angeles CA
+Patsy Nails Spa	o	1	Inglewood CA
+Patsy's American	d	1	Vienna VA
+Patsy’s American Grill	d	1	Tomball TX
+Patsy's A New Orleans Cookery	d	1	Panama City FL
+Patsy's at Hill Hall	d	1	Fayetteville WV
+Patsy's Attraction's on Main	o	1	Fountain Inn SC
+Patsy's Auto Body and Alignment	o	1	Concord NH
+Patsys Auto Gas and Propane	f	1	Concord NH
+Patsy's Bakery & Deli	d	1	Church Hill TN
+Patsy's Bake Shop	d	1	West TX
+Patsy's Bar	d	1	Campbell OH
+Patsys Bar and Grill	d	1	Washburn WI
+Patsy's Barber Shop at the Concourse	o	1	Albany NY
+Patsy’s Barber Shoppe	o	1	Glastonbury CT
+Patsy's Bar & Bowl	e	1	Rudolph WI
+Patsy's Bar & Grill	d	1	New Castle PA
+Patsy’s Beauty Hut and Gifts	o	1	Collinwood TN
+Patsy's Big Top Restaurant	d	1	West Monroe LA
+Patsy's Bridal	o	1	Salisbury MD
+Patsy's Bridal Boutique	o	1	Dallas TX
+Patsy's Bus Sales & Services	o	1	Concord NH
+Patsy's Cafe 2.0	d	1	Herreid SD
+Patsy's Candies	d	1	Colorado Springs CO
+Patsy's Candy & Gift Shop	d	1	Manitou Springs CO
+Patsy's Car Service	t	1	Matawan NJ
+Patsy's Chicken & Donuts	d	1	Fort Worth TX
+Patsy's Country Creations	o	1	Rose Hill VA
+Patsy's Cowgirl Cafe	d	1	Austin TX
+Patsy's Custom Glass Engraving	o	1	Lowville NY
+Patsy's Cut-N-Curl	o	1	Jacksonville FL
+Patsy's Cutting Edge	o	1	Delmar DE
+Patsy’s Daily Convenience & Diner	f	1	Fairdealing MO
+Patsy's Dance Studio	o	1	Covington VA
+Patsy's Diner	d	1	Bernhards Bay NY
+Patsy's Downtown Market	o	1	Vicksburg MS
+Patsy's Fine Italian Dining	d	1	Norman OK
+Patsy's Flowers	o	1	Perkins OK
+Patsy's Flowers and Gifts	o	1	Cross Plains TX
+Patsy's Food	d	1	Wailuku HI
+Patsy's Furniture Inc	o	1	Park Hills MO
+Patsy’s Gaming and Golf	o	1	Palos Heights IL
+Patsy's Grinder Shop	d	1	New London CT
+Patsy's Hair Design	o	1	Mountain Home ID
+Patsy's Hair Fashions	o	1	Allen TX
+Patsy's Hair Place	o	1	Sand Lake MI
+Patsy's Hair Salon	o	1	Saucier MS
+Patsy's Inn Italian Restaurant	d	1	Denver CO
+Patsy's Inn Restaurant	d	1	Portsmouth OH
+Patsy's Irish Pub Mission Viejo	d	1	Mission Viejo CA
+Patsy's Italian Bakery	d	1	Lindenhurst NY
+Patsy's Journeyman Restaurant	d	1	Doniphan MO
+Patsy Skipper Permanent Makeup	o	1	Melbourne FL
+Patsy's Kwik Stop	d	1	Colliers WV
+Patsy's Liquors	o	1	Lyndhurst NJ
+Patsy's Lunchbox	d	1	Bear Creek Township PA
+Patsys Market	d	1	Verona PA
+Patsy's McKenzie Stage Stop	d	1	Springfield OR
+Patsy's on the Square	d	1	Divernon IL
+Patsy's Package Store	o	1	Wakefield RI
+Patsy's Pampered Pooches	o	1	Central SC
+Patsy's Parlor	o	1	Jerome AZ
+Patsy's Pastry Pizzas	d	1	Winchester VA
+Patsy's Pastry Shop	d	1	Somerville MA
+Patsy's PastTimes	o	1	Glasgow KY
+Patsy's Pet Grooming	o	1	Philadelphia PA
+Patsy's Pet Market	o	1	Katy TX
+Patsy's Pies	d	1	Chicago IL
+Patsy's Pin Ups	o	1	Albany NY
+Patsy’s Pizza Elm Grove	d	1	Wheeling WV
+Patsy's Pizzeria & Bar	d	1	New York NY
+Patsy's Pizzeria Flatiron	d	1	New York NY
+Patsy’s Pizzeria Of New Rochelle	d	1	New Rochelle NY
+Patsy's Potpourri of Gifts	o	1	Boyertown PA
+Patsy's Pour House	d	1	Chattaroy WA
+Patsy's Pub	d	1	Westfield IN
+PatsysPups- Shorkie Tzu & YorkChon Puppies for Adoption	o	1	Lafayette AL
+Patsy's Resale Shop	o	1	Hermitage AR
+Patsy's Ristorante	d	1	East Longmeadow MA
+Patsy's Roadhouse	d	1	East Fishkill NY
+Patsy's Rum Cake	d	1	New York NY
+Patsy's Salon	o	1	Riverview FL
+Patsy’s Seafood & Pizza House	d	1	West Orange NJ
+Patsy's Styling Salon	o	1	Woodruff SC
+Patsy's Tavern & Restaurant	d	1	Paterson NJ
+Patsy Thompson Designs Ltd	o	1	Holland OH
+Patsy Watson School of Dance	o	1	Lansing MI
+Patsy's Nail Bar	o	1	

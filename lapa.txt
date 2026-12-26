@@ -1,0 +1,823 @@
+La Pasadita	d	42	Largo FL;Socorro NM;Frankfort IN
+La Parrilla	d	34	Farragut TN;Sharpsburg GA;Lawrence KS
+La Patrona	d	34	Valdosta GA;Chula Vista CA;Colorado Springs CO
+La Paloma	d	26	Dallas TX;Garland TX;Bastrop TX
+La Parrilla Mexican Restaurant	d	26	Marietta GA;San Antonio TX;Alpharetta GA
+La Palapa	d	20	Houston TX;Chicago IL;Odessa TX
+La Paletera	d	20	Laredo TX;Corpus Christi TX;Irving TX
+La Palma	d	9	Millersville MD;St Paul MN;Greensboro NC
+La Paz	d	12	Kennesaw GA;Louisville KY;Van Nuys CA
+La Pachanga	d	11	Denver CO;Beaverton OR;Chattanooga TN
+La Palma Mexican Restaurant	d	10	Corpus Christi TX;Aurora IL;Palmdale CA
+La Parisienne	d	9	New Orleans LA;Seattle WA;New York NY
+La Parada	d	7	Brooklyn NY;Bronx NY;Indianapolis IN
+La Patisserie	d	9	Austin TX;Cudahy CA;Saint Paul MN
+La Papa Loca	d	8	Lafayette LA;Los Angeles CA;Kennewick WA
+La Palma Restaurant	d	7	Florence AZ;Freeport NY;Indio CA
+La Palmera	d	6	Arlington TX;Edmonds WA;Mill Creek WA
+La Palmita	d	5	Miami FL;Berkeley CA;Billings MT
+La Paloma Restaurant	d	6	Heath OH;Solomon AZ;La Verne CA
+La Paloma Taqueria	d	6	Edinburg TX;Medford OR;Bryan TX
+La Parrillada	d	6	Pearsall TX;Fresno CA;Elgin TX
+La Pasadita Mexican Restaurant	d	6	Rockford IL;Morristown TN;Canutillo TX
+La Pasadita Taqueria	d	6	Mableton GA;Hartselle AL;Stuart FL
+La Pasta	d	5	Park Rapids MN;Culver City CA;Cerritos CA
+La Pasta	g	1	Seattle WA
+La Patrona Food Truck	d	6	Los Lunas NM;Amarillo TX;New Haven CT
+La Patrona Taqueria	d	6	Avon CO;Amarillo TX;Atwater CA
+La Paisanita Taqueria	d	5	Dallas TX;Eugene OR;Garland TX
+La Parrilla Grill	d	5	San Francisco CA;Mission TX;East Palo Alto CA
+La Parrilla Mexican Grill	d	5	Suffolk VA;Middletown CA;Hampton VA
+La Patrona Mexican Restaurant	d	5	Avondale AZ;Jefferson City MO;Columbus OH
+La Palapa Mexican Restaurant	d	4	West Valley City UT;Santa Rosa CA;Cathedral City CA
+La Palma Mexican Grill	d	4	Millersburg OH;Johnstown NY;Hazard KY
+La Paloma Market	g	3	Los Angeles CA;Bakersfield CA;Rancho Cucamonga CA
+La Paloma Market	d	1	San Gabriel CA
+La Panadería	d	4	San Antonio TX;Louisville KY;Champaign IL
+La Parilla	d	4	Austin TX;Los Angeles CA;Atlanta GA
+La Parilla Mexican Restaurant	d	4	Atlanta GA;Los Angeles CA;Delavan WI
+La Parrilla Restaurant	d	4	Boston MA;Albuquerque NM;Los Angeles CA
+La Pasadita Market	g	4	Bosque Farms NM;Salem OR;Huntington Park CA
+La Patrona Restaurant	d	4	Roberta GA;Paterson NJ;Somerset TX
+La Paz Mexican Restaurant	d	4	Frederick MD;El Segundo CA;Goldsboro NC
+La Pachanga Mexican Restaurant	d	3	Festus MO;Clayton GA;Herculaneum MO
+La Paella	d	3	Los Angeles CA;New York NY;Lockhart FL
+La Palma Grill	d	3	Natalia TX;Winnetka CA;Central Islip NY
+La Palma Market	g	2	Pasco WA;Omaha NE
+La Palma Market	d	1	Las Vegas NV
+La Paloma Mexican Food	d	3	Blythe CA;Phoenix AZ;Indio CA
+La Paloma Mexican Restaurant	d	3	Hobbs NM;Mt Vernon OH;Kingston MA
+La para barbershop	o	3	Pascagoula MS;Newark NJ;New York NY
+La Parrilla Rotisserie & Grill	d	3	Margate FL;Coral Springs FL;Fort Lauderdale FL
+La Parrilla Suiza	d	3	Tucson AZ;Phoenix AZ;Mesa AZ
+La Parrilla Taqueria	d	3	Arroyo Grande CA;Atascadero CA;Paso Robles CA
+La Patisserie Francaise	d	3	Hayward CA;Louisville KY;Arvada CO
+La Patrona Mexican Grill	d	3	Westwood MA;San Diego CA;Lincoln Park MI
+La Paz Restaurant	d	3	Falls Church VA;El Segundo CA;Los Angeles CA
+Lapachanga Bar & Grill	d	1	Festus MO
+Lapachanga Bar & Grill	e	1	Lexington KY
+La Pachanga Party Supplies	o	2	Oklahoma City OK;Oakland CA
+LaPaella Restaurants	d	2	Palm Beach FL;West Palm Beach FL
+La Paisana	d	2	Laredo TX;Troy NY
+La Paisanita	d	1	Dallas TX
+La Paisanita	o	1	Vancouver WA
+Lapala	d	2	Fontana CA;Glen Cove NY
+La Palapa Juice Bar	d	2	Oxnard CA;Sparks NV
+La Palapa Restaurant	d	2	Indio CA;Saint Paul MN
+La Pale Frozen Fruit Bar	d	2	Brownsville TX;Los Fresnos TX
+La Paleta	d	2	Las Vegas NV;Spring Branch TX
+La Paleta Michoacana	d	2	Port Isabel TX;Brownsville TX
+La Palette	d	1	New York NY
+La Palette	o	1	Philadelphia PA
+La Palma Mexican Cuisine	d	2	Algonquin IL;Stockton CA
+La Palma Supermercado	g	2	Chicago IL;St Paul MN
+La Palma Taqueria	d	2	Conroe TX;Yuba City CA
+La Palmera Family Mexican Restaurant	d	2	Mill Creek WA;Everett WA
+La Palmita Mexican Store	g	2	Chipley FL;Dudley NC
+La Paloma Meat Market	d	1	Stockton CA
+La Paloma Meat Market	g	1	Las Vegas NV
+La Palomita	h	1	Madison WI
+La Palomita	o	1	West Valley City UT
+La Pampa	d	2	Brownsville TX;Mcallen TX
+La Panache	o	2	St Pete Beach FL;Culver City CA
+La Panaderia Bakery	d	2	Colton CA;Los Angeles CA
+La Paneria	d	2	Midvale UT;Salt Lake City UT
+La Panza es Primero	d	2	Perris CA;San Jose CA
+La Panzanella	d	2	Seattle WA;Tukwila WA
+La Papa Loca Food Truck	d	2	Harlingen TX;Los Angeles CA
+La Parada del Sabor	d	2	Orlando FL;Allentown PA
+La Parada Grocery	d	1	New York NY
+La Parada Grocery	g	1	Paterson NJ
+La Parada Market	g	2	Bridgeport CT;Hartford CT
+La Paradita Peru	g	2	Burlingame CA;Redwood City CA
+La Parfumerie	o	2	Milford CT;Raleigh NC
+La Parilla Mexican Grill	d	2	Richardson TX;Carrollton VA
+La Parisienne French Bistro	d	2	Frisco TX;Dallas TX
+La Paris Salon	o	2	Longview WA;Folsom CA
+La Parissina	o	2	Lynwood CA;Santa Ana CA
+La Parranda	d	2	Houston TX;Las Vegas NV
+La Parranda Mexican Bar & Grill	d	2	Roswell GA;Norcross GA
+La Parrilla Azteca	d	2	San Antonio TX;Longs SC
+La Parrilla de Manila	d	2	New Brunswick NJ;Colonia NJ
+La Parrilla Llanera	d	2	Port St Lucie FL;West Palm Beach FL
+La Parrilla Loca	d	2	Oakland CA;Norfolk NE
+La Parrilla Meat Market	g	1	McAllen TX
+La Parrilla Meat Market	o	1	Progreso Lakes TX
+La Pasada	d	2	Hidalgo TX;Americus GA
+La Pasadita BAR	d	2	Milwaukee WI;Westley CA
+La Pasadita Food Truck	d	2	Harlingen TX;Cleveland TN
+La Pasadita Grocery	o	1	El Paso TX
+La Pasadita Grocery	g	1	Houston TX
+La Pasadita Hot Dogs	d	2	Phoenix AZ;Avondale AZ
+La Pasadita Mexican Food	d	2	Dalhart TX;Fontana CA
+La pasadita snacks	g	1	San Antonio TX
+La pasadita snacks	d	1	Poteet TX
+La Pasadita Sports bar	d	2	El Paso TX;Gainesville FL
+La Pasadita Super Market	g	2	Edcouch TX;Temple TX
+La Pastaria	d	2	Summit NJ;Red Bank NJ
+La Patisserie Bakery	d	2	Williamsburg VA;Cupertino CA
+La Patrona Authentic Mexican Food	d	2	Patterson CA;Tampa FL
+La Patrona Birria Tx	d	2	San Marcos TX;Austin TX
+La Patrona Cocina Mexicana	d	2	Havelock NC;Ashdown AR
+La Patrona Mexican Food	d	2	Deming NM;Carlsbad NM
+La Patrona Restaurant & Bar	d	2	Fort Worth TX;Columbus OH
+La Patrona Supermarket	g	1	Grand Rapids MI
+La Patrona Supermarket	d	1	Baton Rouge LA
+La Patrona Tacos & Birria House	d	2	Orlando FL;Winter Park FL
+La Paz Bakery	d	2	Van Nuys CA;Los Angeles CA
+La Paz Market	g	2	Burnsville MN;Canoga Park CA
+Lapaba	d	1	Los Angeles CA
+Lapacadiamante	o	1	Whittier CA
+La paca inc	o	1	Whittier CA
+La Pace	o	1	Lenox MA
+La Pachanga Cantina & Grill	d	1	Santa Ana CA
+La Pachanga De Jelipe	d	1	Mission TX
+La Pachanga Discos	o	1	New York NY
+La Pachanga Market. FOOD MART	o	1	Houston TX
+La Pachanga Mexican Food	d	1	Beaverton OR
+La Pachanga Party Place	o	1	Phoenix AZ
+La Pachanga Party Services	d	1	El Paso TX
+La Pachanga Restaurant 2	d	1	Arnold MO
+La Pachangas Mexican Restaurant	d	1	Bonne Terre MO
+La Pachanga Wireless	o	1	Van Nuys CA
+La Pachuca	o	1	Fullerton CA
+La pachuqueña	d	1	Lakewood CO
+La Pacifica RV Resort	h	1	San Diego CA
+L.A. Pacific Coast Auto Sales	o	1	Inglewood CA
+L.A. Pacific Travel	o	1	Huntington Park CA
+L A Packaging Inc	o	1	Monroe Twp NJ
+LAPAC - Los Angeles Performing Arts Conservatory	e	1	Santa Monica CA
+la Padella	d	1	Media PA
+La Padella Latina	d	1	Coconut Creek FL
+La Padrinos	d	1	Archbald PA
+La Padrona Boston	d	1	Boston MA
+La Paesana	d	1	Dallas TX
+LaPage Hair Design	o	1	Enid OK
+LA Page Makeup	o	1	Middletown CT
+La Pagoda	d	1	Port Arthur TX
+LaPa Grill	d	1	Helena MT
+Lapagua Mexican Restaurant	d	1	Lafayette LA
+La Pagua | Mexican • Salvadoran	d	1	Lafayette LA
+La Pain Care Center	o	1	Kissimmee FL
+Lapa Industries Inc	o	1	McKinney TX
+L A Paint & Bodyworks	o	1	Gardena CA
+La Paisana auténtica comida hondureña	d	1	Fort Myers FL
+La Paisana Meat Market	d	1	The Colony TX
+La Paisana Mexican Grill	d	1	Upper Darby Twp PA
+La Paisanilla	d	1	Dallas TX
+La Paisanita Deli	d	1	Dallas TX
+La Paisanita taqueria deli	d	1	Fort Worth TX
+La Paisa Restaurant & Bakery	d	1	Tamarac FL
+La Paisa Sports and Grill	d	1	Tamarac FL
+La Paisita Colombian Restaurant and Bakery	d	1	Port St Lucie FL
+La Paisita Market Inc	g	1	New Port Richey FL
+La Paisita Mexican Food	d	1	Denver CO
+La Paix Bakery	d	1	Miramar FL
+La Paix Barber Shop	o	1	Boston MA
+Lapaiza Tire and Services	o	1	Denver CO
+La palabra del señor	o	1	Rock Hill SC
+La Paladar 48 Llc	d	1	Union City NJ
+La Palapa Authentic Mexican Food	d	1	San Diego CA
+La Palapa Bar & Grill	d	1	Colorado Springs CO
+La Palapa Botanera	d	1	Easley SC
+La Palapa Coastal Cantina	d	1	Spring TX
+La Palapa Delicias	d	1	Salem OR
+La Palapa del Sabor	d	1	Dallas TX
+La Palapa El Huarache AZTECA	d	1	San Bernardino CA
+La Palapa Grill & Cantina	d	1	Ellicott City MD
+La Palapa Hondureña	d	1	Miami FL
+La Palapa Hondureña #2	d	1	Miami FL
+La Palapa K-Tracha	d	1	San Antonio TX
+La palapa k-tracha #2	d	1	San Antonio TX
+La Palapa Market	g	1	Midvale UT
+La Palapa Mexican Cafe	d	1	Houston TX
+La Palapa Mexican Food and Juice Bar	d	1	San Diego CA
+La Palapa Mexican Grill	d	1	Port Orchard WA
+La Palapa Mexican Grill Food Truck	d	1	Lampasas TX
+La Palapa Mexican Restaurant & Cocktails	d	1	Lakeside CA
+La Palapa Mexican & Seafood	d	1	Visalia CA
+La Palapa, Mezcal & Cocina	d	1	Pittsburgh PA
+La Palapa Michuacas	d	1	Oklahoma City OK
+La Palapa Nayarit Mexican & Seafood Restaurant	d	1	San Diego CA
+La palapa pool	o	1	Edinburg TX
+La palapa ranch	d	1	Perris CA
+La Palapa Restaurante y Taqueria	d	1	Mattawa WA
+LA PALAPA RESTAURANT Seafood & Grill	d	1	Miami FL
+La Palapa Seafood	d	1	Houston TX
+Lapa Lapa Seafood and Drinks	d	1	El Paso TX
+Lapa Lapa Seafood & Drinks	d	1	El Paso TX
+La Palapa Sinaloense	d	1	Los Angeles CA
+La Palapa Tacos Gotham	d	1	New York NY
+La Palapa Too	d	1	Laurel MD
+La Palapita	d	1	Chicago IL
+La Palazza Gym	o	1	Orlando FL
+Lapalco Drugs	p	1	Gretna LA
+Lapalco Fantastic Sams	o	1	Harvey LA
+Lapalco Hardware	o	1	Harvey LA
+Lapalco Motors II	o	1	Harvey LA
+Lapalco Seafood	d	1	Gretna LA
+Lapalco Shoes Inc	d	1	Harvey LA
+Lapalco Village Shopping Center	o	1	Marrero LA
+La Pale -International Blvd	d	1	Brownsville TX
+La Palencianita Bakery and Restaurant	d	1	Central Falls RI
+La Pale Paleteria y Botanas	d	1	Anthony TX
+La Palestra	o	1	New York NY
+La Palestra at the Aldyn	o	1	New York NY
+La Palestra at The Orion	o	1	New York NY
+La Paleta Bar	d	1	Columbia SC
+La Paleta Michoacana 2	d	1	Brownsville TX
+La Paleta Restaurant y Pupuseria	d	1	Irving TX
+La Paletera Ice Cream and Fruit Cups	d	1	San Antonio TX
+La Paletera Ice Cream & Fruit Cups	d	1	Laredo TX
+La Paletera - Retail Operations	d	1	San Antonio TX
+La Paleteria	d	1	Dallas TX
+La Paleteria Ice Cream Shop	d	1	Franklin TN
+La Paletería Mexicana Tu Media Naranja	d	1	Norcross GA
+La Paleteria Michoacana	d	1	Dallas TX
+La Paleteria Tocumbo LLC	d	1	Port Arthur TX
+La Paleteria Y Neveria La Mejor	d	1	Dallas TX
+LA Paleteria Y Nieveria Garcia	d	1	Corpus Christi TX
+La Paletota	d	1	Kansas City KS
+La Palette Artisan Ice Pops	d	1	Orlando FL
+La Palina Cigars	o	1	Paradise NV
+La Palina Restaurant	d	1	Brooklyn NY
+La Palita Ice Cream	d	1	Haltom City TX
+La Palle's Boutique	o	1	Picayune MS
+La Palma Automotive	o	1	Tacoma WA
+La Palma Azul	d	1	Mission TX
+La Palma Azul Drive Thru and Carwash	o	1	Edinburg TX
+La Palma Bakery	d	1	San Fernando CA
+La Palma Bakery & Latino Market	d	1	Richmond VA
+La Palma Bar	d	1	San Jose CA
+La Palma Car Wash	o	1	La Palma CA
+La Palma-Central	o	1	Troy MI
+La Palma Chicken Pie Shop	d	1	Anaheim CA
+La Palma Cockteleria	d	1	Brownsville TX
+La Palma Cuban Restaurant and Bakery	d	1	Louisville KY
+La Palma Deli & Grocery	d	1	Lakewood NJ
+La Palma De Oro	d	1	Knoxville TN
+La Palma Electronics	o	1	Santa Ana CA
+La Palm Aesthetics Houston	o	1	Houston TX
+La Palma Express Market and Liquor	o	1	Yorba Linda CA
+La Palma Express Restaurant	d	1	Chicago IL
+La Palma Family Restaurant	d	1	Brookfield OH
+La Palma Food and Icecream	d	1	Sturgis MI
+La Palma Foods	g	1	San Bernardino CA
+La Palma Foods Inc	g	1	San Francisco CA
+La Palma Groceries Beer and Wine	o	1	Anaheim CA
+La Palma Grocery	g	1	Rio Grande City TX
+Lapalma Grocery II	g	1	Toms River NJ
+La Palma Ice Cream & Candy	d	1	Los Angeles CA
+La Palma III	d	1	Forked River NJ
+La Palma Inc	d	1	Lakewood WA
+La Palma Latina	d	1	Logansport IN
+La Palma Latin Market	g	1	Houston TX
+La Palma Liquor	o	1	La Palma CA
+La Palma Mariscos	d	1	Chicago IL
+La Palma Massage	o	1	Mesa AZ
+La Palma Mexicana	d	1	Conroe TX
+La Palma Mexican Grill & Cantina	d	1	Palmdale CA
+La Palma Mexican Grocery	g	1	Freehold NJ
+La Palma Mexican Store	g	1	Winona MN
+La Palma Mexicatessen	d	1	San Francisco CA
+La Palma Middle Eastern Restaurant	d	1	Detroit MI
+La Palma Motel	h	1	Anaheim CA
+La Palma Motel, South Gate - Los Angeles area	h	1	South Gate CA
+La Palma Nails & Spa	o	1	La Palma CA
+La Palma Norte'	d	1	North Palm Beach FL
+La Palma Nutrition	g	1	Anaheim CA
+La Palma PDX	d	1	Portland OR
+La Palma Plaza	o	1	Buena Park CA
+La Palma Puerto Rican Restaurant	d	1	Chicago IL
+La Palma Restaurant,Coralgables	d	1	Coral Gables FL
+La Palma Restaurant & Pizzeria Inc	d	1	New York NY
+La Palma Salon	o	1	Fresno CA
+La Palma Salvadorean & Mexican	d	1	Azusa CA
+La Palma Seafood	d	1	Auburn AL
+La Palma Shoe Repair	o	1	La Palma CA
+La Palmas Mexican Restaurant	d	1	Soperton GA
+La Palma store Grocery	g	1	Whiting IN
+La Palma Tienda Mexicana	d	1	Zolfo Springs FL
+La PALMA TIRE SHOP	o	1	Rosenberg TX
+La Palma Tortilla Factory	d	1	Tucson AZ
+LA Palm Auto	o	1	Pacoima CA
+La Palma Veterinary Hospital	o	1	Anaheim CA
+La Palma Villa Bakery and Fresh Market	d	1	Toms River NJ
+La Palma Vita Salon	o	1	Merritt Island FL
+La Palme d'Or Patisserie	d	1	Honolulu HI
+La Palmera Ice Cream Shop	d	1	Statesville NC
+La Palmera Mall	t	1	Corpus Christi TX
+La Palmera Mall In Corpus Christi	o	1	Corpus Christi TX
+La Palmera Spa	o	1	Abbeville LA
+La Palmerita	d	1	Jacksonville FL
+La Palmerita Hondureña	d	1	Eugene OR
+La Palmilla Texas	h	1	Glen Rose TX
+La Palmireña Pizzeria	d	1	Hudson FL
+La Palmita Antojitos Mexicanos	d	1	Placerville CA
+La Palmita Bakery	d	1	Elizabeth NJ
+La Palmita Market LLC	d	1	Marshall VA
+La Palmita Mexican Restaurant Billings	d	1	Billings MT
+La Palmita Of Leland	o	1	Leland NC
+La Palmita Restaurant	d	1	Hasbrouck Heights NJ
+La Palm Motel	h	1	Las Vegas NV
+La Palm Nails and Spa	o	1	Houston TX
+La Palm Nails Spa Galleria	o	1	Houston TX
+La Paloma Bakery	d	1	Rosemead CA
+La Paloma Bakery & Restaurant	d	1	Hialeah FL
+La Paloma Bar & Cafe	d	1	San Francisco CA
+La Paloma Beauty Studio	o	1	El Paso TX
+La Paloma Blanca	d	1	San Antonio TX
+La Paloma Blanca Corner Store	o	1	Rosharon TX
+La Paloma Blanca Floral Designs	o	1	Scottsdale AZ
+La Paloma Blanca Paleteria y Neveria	d	1	Midlothian IL
+La Paloma Café	d	1	San Francisco CA
+La Paloma Cash & Loans	o	1	Sacramento CA
+La Paloma Catina & Ranch	d	1	Uvalde TX
+La Paloma Club	d	1	Victoria TX
+La Paloma Community Gift Shop & Beauty Bar	o	1	Tacoma WA
+La Paloma Design	o	1	Los Angeles CA
+La Paloma Diesel Truck and Reefer Services	o	1	Pharr TX
+La Paloma Family Restaurant	d	1	Eloy AZ
+La Paloma Fashions	o	1	Santa Ana CA
+La Paloma Flower Shop	o	1	Phoenix AZ
+La Paloma Food Market	o	1	Newark NJ
+La Paloma Food Truck	d	1	Champaign IL
+La Paloma Gardens	o	1	Rockford IL
+La Paloma Greenhouse	o	1	Corrales NM
+La Paloma Grill	d	1	Montebello CA
+La Paloma Holistic Studio	o	1	Missouri City TX
+La Paloma Las Flores	h	1	Avalon CA
+La Paloma Lounge	d	1	McAllen TX
+La Paloma | Mexican	d	1	Springfield MO
+La Paloma Mexican Food & Catering	d	1	Floydada TX
+La Paloma Mexican Restaurante	d	1	Lincoln NE
+La Paloma Mexican Supermarket	g	1	Fairmont MN
+La Paloma Michoacana Inc	d	1	Warrenville IL
+La Paloma Motel	h	1	Fort Lupton CO
+La Paloma Old Town	o	1	San Diego CA
+La Paloma Paloma Mexican Buffet	d	1	Huntsville TX
+La Paloma Panaderia	d	1	Irving TX
+LaPaloma Pizzeria	d	1	Alden NY
+La Paloma Produce	g	1	Chowchilla CA
+La Paloma Riverwalk	d	1	San Antonio TX
+La Paloma Sabanera Coffeehouse	d	1	Hartford CT
+La Paloma Small Animal Hospital	o	1	Granbury TX
+La Paloma Spa & Salon	o	1	Tucson AZ
+La Paloma Supermercado	g	1	Chicago IL
+La Paloma Taco Truck	d	1	Stockton CA
+La Paloma Taqueria-Conway	d	1	Conway AR
+La Paloma Theatre	e	1	Encinitas CA
+La Paloma To Go	d	1	Newark OH
+La Paloma To Go on Cedar St	d	1	Newark OH
+La Paloma - Toledo Ltd	d	1	Toledo OH
+La Palomilla Restaurant	d	1	Miami Beach FL
+La Palomita Mi Styles	o	1	Lompoc CA
+La Palomita Restaurant	d	1	Clayton NM
+Lapa Lounge	d	1	Las Vegas NV
+Lapa Medical Group-US	o	1	Larimore ND
+La Pa Mexican Bar and Grill	d	1	Kirksville MO
+La Pampa Argentinean Steak House	d	1	Brownsville TX
+La Pampa Mobile	d	1	Yellow Springs OH
+La pampara	d	1	Waterbury CT
+La Pampara De Sabor	d	1	Bethlehem PA
+La Pampara Restaurant	d	1	Paterson NJ
+LaPana Asian Cuisine	d	1	Cooper TX
+La Pana Bakery y Cafe	d	1	Louisville KY
+La Panadera	d	1	Forest Grove OR
+La Panaderia At Fiesta de Reyes	d	1	San Diego CA
+La Panadería Bakery Café	d	1	San Antonio TX
+La Panadería - Colombian Bread Shop	d	1	Matthews NC
+La Panaderia Cubana	d	1	Fairbanks AK
+La Panaderia de Paris	d	1	Falls Church VA
+La Panaderia El Buen Gusto	d	1	Fresno CA
+La Panaderia LAS Sonadoras	d	1	San Joaquin CA
+La Panaderia Mexican Bakery	d	1	Modesto CA
+La Panaderia Michaocana	d	1	Fort Payne AL
+La Panaderia Michoacana	d	1	Los Angeles CA
+La Panaderia Potosina	d	1	Dumas TX
+La panamericana llc	o	1	Phoenix AZ
+La Panamericana Tienda Cubana	g	1	Phoenix AZ
+La Panarda	d	1	Atlanta GA
+LA Pan Asian Cuisine	d	1	Bremerton WA
+La Panchita	d	1	Smithtown NY
+La Panchita Restaurant	d	1	Levittown NY
+La Panciata	d	1	Northfield VT
+La Pancita Feliz	d	1	Whittier CA
+La Panda by Christopher	d	1	San Lorenzo CA
+La Panda Mexican Restaurant	d	1	Longmont CO
+LaPaneem	o	1	Chicago IL
+La Pane Halal Pizza	d	1	Chicago IL
+La Paneria Utah	d	1	Midvale UT
+La Panetteria	d	1	New York NY
+La Panetteria Restaurant	d	1	Bethesda MD
+La Panga De Mejj	d	1	Houston TX
+La Panineria - Manhattan West	d	1	New York NY
+La Paninoteca	d	1	Grand Junction CO
+La Panotiq Bakery Café Burlingame	d	1	Burlingame CA
+La Panotiq - Berkeley	d	1	Berkeley CA
+La Pansa	d	1	Las Animas CO
+LaPans Antique Stoves	o	1	Cornish NH
+La Pantera Cafe	d	1	San Francisco CA
+La Pantera Micheladas	d	1	Houston TX
+La Pantera Negra	d	1	Miami FL
+La Pantera Rosa	d	1	Atlanta GA
+La Pantera Truck Parts Llc	o	1	Mesquite TX
+La Panza	d	1	Darien IL
+La Panza Cafe	d	1	Portland OR
+La Panza Campground	h	1	Guadalupe CA
+La Panza Feliz	g	1	Porter TX
+La Panza Feliz Meat Market #1	g	1	Porter TX
+La Panza Latin Bistro	d	1	Deerfield Beach FL
+La Panza Llc	d	1	Portland OR
+La Panzano Gourmet	d	1	Santa Ana CA
+La Panza Olive Oil	g	1	Santa Margarita CA
+La Papa	d	1	Astoria NY
+La Papa Baked Potatoes & Roasted Corn	d	1	Salinas CA
+La Papa Cabaña	d	1	Sparks NV
+La Papa Cuisine	d	1	Modesto CA
+La Papa Escondida	d	1	Brownsville TX
+La Papa Hot Potato & Corn House	d	1	Peachtree City GA
+La Papa Restaurant	d	1	Laredo TX
+La Papatia Market	d	1	Wailuku HI
+La Papaya Deli	d	1	Las Vegas NV
+LaPapayadeli#2	d	1	Las Vegas NV
+La Papel Express	o	1	Long Beach CA
+La Papillon	d	1	Lancaster CA
+La Papillon Spa	o	1	Timonium MD
+La Papillon Spa and Gift Boutique	o	1	Cockeysville MD
+La Papita	d	1	Harlingen TX
+La Papusa Loca Grill	d	1	Framingham MA
+La paquita de oro	o	1	El Paso TX
+La Parada 24/7	d	1	Bronx NY
+La Parada Cafe	d	1	Reno NV
+La Parada del Borinqueño y Algo Mas	d	1	Atlantic City NJ
+La Parada Del Buen Sabor	d	1	Yonkers NY
+Laparadadelcoqui	d	1	Max Meadows VA
+La Parada Del El Coqui	d	1	Max Meadows VA
+La Parada del Mofongo	d	1	Bronx NY
+La Parada De Los Mellos	d	1	Bronx NY
+La parada del Sabor latino Cafeteria	d	1	Orlando FL
+La Parada de Tacos LLC	d	1	Sanford FL
+La Parada Diez	d	1	Harker Heights TX
+La Parada Dominicana	d	1	Newark NJ
+La Parada Dominicana Nola	d	1	Harvey LA
+La Parada Dominican Kitchen	d	1	Boston MA
+La Parada Ecuatoriana | Grocery Store	g	1	Union City NJ
+La Parada en Pilsen	d	1	Chicago IL
+La Parada Express	d	1	New York NY
+La Parada Food Discount Llc	g	1	Allentown PA
+La Parada II Restaurant	d	1	Philadelphia PA
+La Parada Latina	d	1	Pocono Twp PA
+La Parada Latina Food Corp	g	1	Bronx NY
+La Parada Mexican Food Llc	g	1	Apopka FL
+La Parada Perfecta On Wheels Inc	d	1	Kissimmee FL
+La Parada Restaurant	d	1	New York NY
+La Parada / The Corner / Cha Cha Cha	d	1	San Francisco CA
+La Paradita Ricos antojitos Mexicanos	d	1	Stockton CA
+La Paradou	d	1	Washington DC
+La Paraguanerita Boutique	o	1	Whittier CA
+La Paraiso	d	1	Strafford MO
+La Parcela Market Bakery	d	1	Burley ID
+La Parcela Produce	g	1	Bloomington MN
+La Parcela Taqueria	d	1	Haines City FL
+La Parde Fitness	o	1	Baltimore MD
+La Parea Wellness	o	1	Ramsey NJ
+La Paree Hair Fashion	o	1	Virginia Beach VA
+La Pareja	d	1	Waverly Hall GA
+La Pareja Mexican Restaurant	d	1	Carrollton GA
+La Parejita Flowers	o	1	Miami FL
+LA Pares	d	1	Carson CA
+La Parfumerie USA	o	1	Raleigh NC
+La Parilla Caliente	d	1	Bremen IN
+La Parilla International	d	1	Bronx NY
+La Parilla Liberty	d	1	Miami CA
+La Parilla Mexican	d	1	Plano TX
+La Parilla Mexicana	d	1	Deming NM
+La Paris Cafe	d	1	Miami FL
+La Paris Haircuts	o	1	Montebello CA
+LA Parisien Design Company Inc	o	1	Los Angeles CA
+La Parisienne Bakery	d	1	Los Angeles CA
+La Parisienne Bakery LLC	d	1	North Miami Beach FL
+La Parisienne Coffee House	d	1	New York NY
+La Parisienne Delicatessen	d	1	New York NY
+La Parisienne French Bakery	d	1	Larchmont NY
+La Parisienne Hair & Nail Salon	o	1	Morgan Hill CA
+La Parisienne II Uniform Shop	o	1	Calhoun GA
+La Parisienne Salon and Spa	o	1	Radnor Twp PA
+La Parisienne Uniform Shop	o	1	Dalton GA
+La Parisina Fajas Colombianas	o	1	Downey CA
+La PARIS MIAMI	o	1	Lake Worth Beach FL
+La Paris Nails	o	1	Los Angeles CA
+Laparkan Shipping	d	1	Newport VT
+La Parking Lifts	t	1	Los Angeles CA
+LA Parking, Robertson 703	t	1	Los Angeles CA
+LA Parking, Studio City 690	t	1	Studio City CA
+La Parlor Beauty Salon	o	1	Aberdeen NC
+LaParlour Hampton Salon	o	1	Amagansett NY
+La Parma	d	1	Huntington NY
+La Parma III Italian Restaurant	d	1	Oceanside NY
+La Parma II Italian Restaurant	d	1	Huntington NY
+La Parma On the Bay	d	1	Port Washington NY
+La Parma Restaurant	d	1	Williston Park NY
+La Parmigiana	d	1	Southampton NY
+La Parmigiana Italian Oven	d	1	Cypress TX
+La Parmigiana Italian Restaurant	d	1	Southampton NY
+La Parolaccia	d	1	Claremont CA
+La Parolaccia Osteria	d	1	Long Beach CA
+Laparoscopic Surgeons Of Nj	h	1	Denville NJ
+La Parota	d	1	Houston TX
+La Parota Grill	d	1	Farmville VA
+Laparota Grill Inc	d	1	Farmville VA
+La Parota Mexican Restaurant	d	1	Farmville VA
+La Parranda bar restaurant	d	1	Bridgeport CT
+La Parranda Bar Rest Inc	d	1	Bronx NY
+La Parranda del Sabor	d	1	San Jose CA
+La Parranda Night Club	d	1	Edinburg TX
+La Parra Restaurant	d	1	Paterson NJ
+La Parra Restaurant & Bar	d	1	Berwyn IL
+La Parrilla Ajua	d	1	Aurora CO
+La Parrilla Azteca #2	d	1	San Antonio TX
+La Parrilla Boricua	d	1	Fort Myers FL
+La Parrilla Cafe	d	1	Hailey ID
+La parrillada colombiana . 🇨🇴	d	1	New York NY
+La Parrillada de Covina	d	1	Covina CA
+La Parrillada Feliz food truck Mexicana	d	1	Berkeley CA
+La Parrillada | Mexican Grill	d	1	New Castle DE
+La Parrillada Mexican Restaurant	d	1	Albuquerque NM
+La Parrillada Tacos	d	1	Dallas TX
+La Parrilla Del Gordo	d	1	Phoenix AZ
+La Parrilla de Pancho	d	1	Margate FL
+laparrilla_deri	d	1	Perth Amboy NJ
+La Parrilla Dominicana	d	1	Brooklyn NY
+La Parrilla Express y Taqueria	d	1	Foley AL
+La Parrilla Food Stand	d	1	Sublette KS
+La Parrilla Fresh	d	1	Los Angeles CA
+La Parrilla Fresh Mexican Bar & Grill	d	1	Nashville TN
+La Parrilla Fritanga	d	1	Plantation FL
+La Parrilla Grill and Tacos	d	1	June Lake CA
+La Parrilla Guacamole Grill	d	1	Stanton CA
+La Parrilla Hart RD	d	1	Beaverton OR
+La Parrilla, Inc	d	1	Modesto CA
+La Parrilla Iraan Tx	d	1	Iraan TX
+La Parrilla Kitchen	d	1	Beaverton OR
+La Parrilla Kitchen Tigard	d	1	Tigard OR
+La Parrilla Knoxville	d	1	Farragut TN
+La parrilla L.Ac	d	1	Hutto TX
+La parrilla LAC , Latin Cuisine	d	1	Hutto TX
+La Parrilla Latina	d	1	Homestead FL
+La Parrilla Latin Food	d	1	Chicago IL
+La Parrilla Liberty	d	1	Miami Beach FL
+La Parrilla llanera (carne llanera)	d	1	Loxahatchee FL
+La Parrilla | Mexican	d	1	Lake Charles LA
+La Parrilla Mexicana	d	1	Alhambra CA
+La Parrilla Mexican Grill 2	d	1	Suffolk VA
+La Parrilla Mexican Grill and Taqueria	d	1	Lemoore CA
+La Parrilla Mexican Grill - Godwin Boulevard	d	1	Suffolk VA
+La Parrilla Mexican Restaurant and Bakery	d	1	Mesquite TX
+La Parrilla Mexican Restaurant and Bar	d	1	Riverbank CA
+La Parrilla Mexican Restaurant & Bar	d	1	Modesto CA
+La Parrilla Michoacana Mexican Resturant	d	1	Pontotoc MS
+La Parrilla Mission	d	1	Riverside CA
+La Parrilla Mixe	d	1	Milwaukee WI
+La Parrilla of east windsor	d	1	East Windsor Twp NJ
+La Parrilla Regia	d	1	Katy TX
+La Parrilla Restaurant - DTLA	d	1	Los Angeles CA
+La Parrilla restaurant & Tacoshop	d	1	San Diego CA
+La Parrilla Steakhouse	d	1	Trenton NJ
+La Parrilla Tacos & Mas	d	1	Dallas TX
+La Parrilla Y Mas	d	1	Tatum NM
+La Parrilla Yucatan	d	1	Ventura CA
+La Parrillita	d	1	Manor TX
+La Parrillita Mexican Grill	d	1	Brownsville TX
+La Parrita 504	o	1	Memphis TN
+La Parroquia	d	1	San Antonio TX
+La Parroquia Brunch and Grill	d	1	Laredo TX
+La Parroquia Mexican Pancake House And Cuisine	d	1	Lake Zurich IL
+La parroquia on wells	g	1	Lake Zurich IL
+LA Party Bus Now	o	1	Los Angeles CA
+L.A.PartyPlace	e	1	Los Angeles CA
+La Pasada Mexican Restaurant	d	1	Castroville TX
+La Pasada Mexican Restaurant and Bar	d	1	Sheldon IA
+La Pasadida	d	1	Charlestown IN
+La Pasadita 2	d	1	Edinburg TX
+La Pasadita 3	g	1	Edinburg TX
+La Pasadita 59	d	1	Wright WY
+La Pasadita Bayville Taqueria	d	1	Bayville NY
+La Pasadita cafe	d	1	Forsyth GA
+La pasadita Carlsbad	d	1	Carlsbad NM
+La Pasadita Carnicería - Traditional Mexican Meat Market	g	1	Great Bend KS
+La Pasadita Carnicería Y Taqueria #2	d	1	Parachute CO
+La Pasadita Cocina Mexicana	d	1	Canyon Lake TX
+La Pasadita Convenience Store & Deli	o	1	Ramsey NJ
+La Pasadita de Anita	d	1	Charlotte NC
+La Pasadita del Rincon	d	1	Breckenridge CO
+La Pasadita del West	o	1	Odessa TX
+La Pasadita De Westwood	o	1	Denver CO
+L A Pasadita Drive Thru & Meat	o	1	Edcouch TX
+La Pasadita- Edinburg	g	1	Edinburg TX
+La Pasadita Express	d	1	Chicago IL
+La Pasadita Flea Market	o	1	La Pryor TX
+La Pasadita Food Trailer	d	1	Uvalde TX
+La Pasadita Food truck park	d	1	Brownwood TX
+La Pasadita Inc	g	1	Athens GA
+La Pasadita Inn	d	1	Denver CO
+La pasadita JM	d	1	Seattle WA
+La Pasadita Meat Market and Restaurant	g	1	Inglewood CA
+La Pasadita-mexican Delicias	d	1	Spartanburg SC
+La Pasadita Mexican Food Cafe	d	1	Poolville TX
+La Pasadita Mexican Grill	d	1	Omaha NE
+La Pasadita Mexican Restautant	d	1	Orange Beach AL
+La Pasadita Mini Market	o	1	Huntsville AR
+La Pasadita Mini Mart	o	1	Arvin CA
+La Pasadita Oaxaqueña	d	1	Guadalupe CA
+La Pasadita Panaderia & Taqueria	d	1	Red Oak TX
+La Pasadita Preparadas	d	1	Houston TX
+La Pasadita Restaoran	d	1	Hanceville AL
+La Pasadita Restaurant	d	1	Little Rock AR
+La Pasadita Restaurant and Bakery	d	1	Southland TX
+La Pasadita Restaurante	d	1	Holly CO
+La Pasadita restaurante mexicano	d	1	Sudan TX
+La Pasadita - Salem, OR	d	1	Salem OR
+La pasadita snacks and drinks to go	d	1	Los Fresnos TX
+La Pasadita Supermarket Llc	o	1	Clifton CO
+La Pasadita Tacos and Burritos	d	1	Roanoke Rapids NC
+La Pasadita Taco Shop	d	1	Murrieta CA
+La Pasadita Taco Truck Taqueria	d	1	Mechanicsville MD
+La Pasadita Taqueria y Antojitos	d	1	Houston TX
+Lapas Barber Shop	o	1	Grove City PA
+La Pascana Authentic Peruvian Food	d	1	Los Angeles CA
+Lapa's Costa Rican Bistro	d	1	Bonita Springs FL
+Lapasdita	d	1	Oklahoma City OK
+LaPasha Lounge and Grill	d	1	Addison TX
+La Pasha Lounge & Grill	d	1	Houston TX
+La Pasion Music	e	1	Seattle WA
+La Pasion Panaderia Y Restaurante	d	1	Silver Spring MD
+La Passion Artisan Chocolates	d	1	Gulfport MS
+La Passionate Design	o	1	Los Angeles CA
+La Passion Beauty Salon	o	1	Lemont IL
+La Pasta Boutique	d	1	Miami FL
+La Pasta Grill	d	1	Anchorage AK
+La Pastaia	d	1	San Jose CA
+La Pastaia Italian	d	1	San Diego CA
+La Pastaiola	d	1	Basalt CO
+La Pasta Meridiano	d	1	Algonquin IL
+La Pasta Mia	d	1	Leominster MA
+La Pasta Presto	d	1	New York NY
+Lapasta Restaurant	d	1	Agoura Hills CA
+La Pasticceria	d	1	New York NY
+La Pasticceria Aldo	d	1	Baltimore MD
+La Pastorcita	d	1	Brookhaven GA
+La Pastorella Bistro	d	1	Mammoth Spring AR
+La Pastta	d	1	Harbor City CA
+La Patagonia	d	1	Eastpointe MI
+La Patagonia Argentina	d	1	Miami FL
+La Pata Gorda	d	1	Coral Gables FL
+La Pâte	d	1	Washington DC
+La Pateau LLC	o	1	New York NY
+La Patel Llc	o	1	Cromwell CT
+Lapatisserie Cafe Inc	g	1	Royal Oak MI
+La Pâtisserie Chouquette	d	1	St. Louis MO
+La Patisserie Normande	d	1	Windham NY
+La Patisserie P	d	1	Chicago IL
+La Pâtisserie Paris	d	1	St Charles MO
+La Pâtisserie STL	d	1	Florissant MO
+La Patisserie Wedding Bakery Blue Tortue Boutique	d	1	Conifer CO
+La Patissiere Bakery	d	1	North Miami FL
+La Pâtissière By Anissa	d	1	Pullman WA
+La Patria Cafe	d	1	Syracuse NY
+LaPatrice House of Hair and Styling Salon	o	1	Bryant AL
+La Patricia Fashion	o	1	Patterson NY
+La Patrona 2	d	1	Glassboro NJ
+La Patrona Antojitos Mexicanos	d	1	Long Beach CA
+La Patrona Antro & Bar San Jose	d	1	San Jose CA
+LA Patrona Asian Sushi Buffet	d	1	Little Rock AR
+La Patrona Authentic Mexican Restaurant	d	1	Grand Prairie TX
+La Patrona Auto Body	o	1	Phoenix AZ
+La Patrona Auto Body llc	o	1	Phoenix AZ
+La Patrona Bakery	d	1	Homestead FL
+La Patrona Bar & Grill	d	1	Hope Mills NC
+La Patrona Cafe #2	g	1	San Antonio TX
+La Patrona Cantina and Grill	d	1	Columbus IN
+La Patrona Cocina Latina	d	1	Spring TX
+La Patrona Comida 100% Casera	d	1	Brighton CO
+La Patrona, Comidas Caseras	d	1	Eagle Pass TX
+La Patrona Creperia y Churrería	d	1	Salem OR
+La patrona deli	d	1	Staten Island NY
+La Patrona del Sabor	d	1	Jacksonville FL
+La Patrona De Mishawaka	d	1	Mishawaka IN
+La Patrona Exclusive Cuisine	d	1	Hollister CA
+La Patrona Family Restaurant	d	1	Kaukauna WI
+La Patrona Fashion	o	1	Phoenix AZ
+La Patrona Food	d	1	Houston TX
+La Patrona Food Truck NM	d	1	Los Lunas NM
+La Patrona Hair Design	o	1	Bridgeport CT
+La Patrona LLC	d	1	Bloomfield NM
+La Patrona Market	g	1	Milliken CO
+La Patrona Market and Carry Out	d	1	Temple Hills MD
+La Patrona Mexican Bar & Grill	d	1	Acworth GA
+La Patrona Mexican Cantina	d	1	Las Vegas NV
+La Patrona Mexican Cantina & Grill	d	1	Freeport IL
+La Patrona Mexican Cuisine	d	1	Mesa AZ
+La Patrona mexican food llc	d	1	Odessa TX
+La Patrona Mexican Food Truck	d	1	Tulsa OK
+La Patrona Mexican Kitchen	d	1	Murrieta CA
+La Patrona Mexican Kitchen & Cantina	d	1	Tumwater WA
+La patrona Mexican market	g	1	Oshkosh WI
+La Patrona Mexican Restaurant & Bar	d	1	Brewster NY
+La Patrona Mexican Restaurant Taqueria	d	1	Greenwood IN
+La Patrona Mexican Restaurant & Tequila Bar	d	1	Phoenixville PA
+La Patrona Mexican Store	g	1	Hobbs NM
+La Patrona Mexican Store Llc	g	1	Hobbs NM
+La Patrona Mexican Tienda	g	1	Schofield WI
+La Patrona Night Club & Lounge	d	1	Margate FL
+La Patrona Ostioneria	d	1	Tomball TX
+La Patrona Picoso Snack Bar	d	1	Gulfport MS
+La Patrona Restaurant Bar & Grill	d	1	Erie PA
+La Patrona Restaurante	d	1	Salisbury NC
+La Patrona Restaurant Inc	d	1	Monahans TX
+LA PATRONA Restaurant mariscos y sushi	d	1	Soledad CA
+La Patrona Restaurant Patio Bar	d	1	San Antonio TX
+La Patrona Restaurant Y Cafe	d	1	King City CA
+La Patrona RestoBar	d	1	New York NY
+La Patrona Seafood	d	1	Round Rock TX
+La Patrona SLO County	d	1	Paso Robles CA
+La Patrona Sports Bar & Grill	d	1	Harrison NJ
+La Patrona Steak House and Grill	d	1	Brownsville TX
+La Patrona Tacos and Birria House Downtown	d	1	Orlando FL
+La Patrona Tacos & Tequila	d	1	Overland Park KS
+La Patrona tacos, tequila, & beer	d	1	Biloxi MS
+La patrona tacos y más	d	1	Bryan TX
+La Patrona Taqueria 2	d	1	Midland TX
+La Patrona Taqueria Carniceria y Tienda	d	1	Jacksonville FL
+La Patrona Taqueria (Edwards)	d	1	Edwards CO
+La Patrona Taqueria LLC	d	1	Midland TX
+La Patrona Taqueria & Pupuseria	d	1	Spotsylvania VA
+La Patrona Taquería y Más	d	1	Laredo TX
+La Patrona Tienda Mexicana	g	1	Manning SC
+La Patrona Y El Oaxaco	d	1	Bessemer AL
+La Patroncita	d	1	Portland OR
+La Patroncita Mexicana	d	1	Austin TX
+Lapats Thai Noodles Bar	d	1	San Francisco CA
+Lapat Upholstery & Interiors	o	1	Olathe KS
+Lapaul’s Exquisite Spa	o	1	Columbia SC
+La Pausa Coffee	d	1	West Hartford CT
+La Pausa Coffee Brunch & lunch	d	1	Brooklyn NY
+La Pausa Restaurant	d	1	Miami FL
+La Pause Head and Body Spa	o	1	New York NY
+La Pause Parisienne	d	1	Cary NC
+La Pav Miami	d	1	Miami FL
+LaPaw Animal Hospital	o	1	Bend OR
+La Pawnaderia	d	1	Downey CA
+La Paw Spa	o	1	Sequim WA
+La Paws Restaurant	d	1	Big Bear City CA
+La Pawta Spa Day Camp & Resort	o	1	Rio Rancho NM
+LA Pawz Cat Grooming	o	1	Cedar Creek TX
+La Pawz Dog Care	o	1	Plano TX
+La Pay E Bas	h	1	Eunice LA
+La Paypa Tacos	d	1	Rio Grande City TX
+La Paz # 2 Mexican Restaurant	d	1	Hermosa Beach CA
+La Pazadita	d	1	Morrill NE
+Lapaz African Cuisine	d	1	Manassas VA
+La Paz Animal Clinic	o	1	Laguna Hills CA
+La Paz Automotive	o	1	Miami FL
+La Paz Auto Wrecking	o	1	San Diego CA
+La Paz Bar & Restaurant	d	1	Port Jefferson NY
+La Paz Beauty Salon Unisex	o	1	Santa Ana CA
+La Paz Bed & Breakfast	h	1	Jasper TX
+La Paz Cantina	d	1	Greensburg PA
+La Paz Catering	d	1	Woodstock GA
+La Paz County Park	h	1	Parker AZ
+La Paz Day Spa & Salon	o	1	Houston TX
+La Paz Deli and Restaurant	d	1	Hempstead NY
+La Paz Diner	d	1	Plymouth IN
+La Paz Grocery and Restaurant	d	1	Marshall MO
+La Paz Grocery Store	g	1	New York NY
+La Paz Incorporated	d	1	Milwaukee WI
+La Paz in Desert Springs B&B	h	1	Scottsdale AZ
+La Paz International	o	1	Cincinnati OH
+La Paz Jewelery	o	1	Fresh Meadows NY
+La Paz Jr	d	1	El Segundo CA
+La Paz Laguna Bp Llc	d	1	Laguna Niguel CA
+La Paz Liquor	o	1	Burbank CA
+La Paz Market y Más	d	1	Eagan MN
+La Paz Mexican Bar & Grill	d	1	Canton GA
+La Paz Mexican Restaurant and Cantina	d	1	Atlanta GA
+La Paz Mexican Restaurant & Grill	d	1	Boiling Springs SC
+La Paz Nursery	o	1	Miami FL
+La Paz Pharmacy	p	1	Oxnard CA
+La Paz Products Inc	o	1	Brea CA
+Lapaz Quick Mart	o	1	La Paz IN
+La Paz Rd	o	1	Mission Viejo CA
+La Paz Restaurante & Cantina	d	1	Charlotte NC
+La Paz Ross Bridge	d	1	Hoover AL
+La Paz Salon	o	1	Lansdale PA
+La Paz Seafood	d	1	Wilmington CA
+La Paz Service Center	o	1	Aliso Viejo CA
+La Paz Spa	o	1	Laguna Hills CA
+La Paz Supermercado	g	1	Savage MN
+La Paz Taqueria	d	1	Edmond OK
+La Paz Tortilla Factory	d	1	Odessa TX
+La Paz Used and New Tires	o	1	Houston TX
+La Paz Valley RV Park	h	1	Quartzsite AZ
+La Paz Village	o	1	Laguna Hills CA
+La Paz Wellness	o	1	Roswell GA

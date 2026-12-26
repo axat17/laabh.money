@@ -1,0 +1,124 @@
+HQ	o	5	Albany NY;Atlanta GA;Robbinsville NC
+HQ	d	3	New York NY;Stateline NV;Daly City CA
+HQ Barbershop	o	4	Clarksville TN;Lake Mary FL;Greensboro NC
+HQ Lounge	d	3	Cleveland OH;Maricopa AZ;Brooklyn NY
+HQ Lounge	e	1	Philadelphia PA
+HQ Salon	o	4	Lakewood CO;Kenilworth NJ;Jefferson NC
+H Q Automotive	o	2	North Pole AK;Northridge CA
+H&Q Beauty Salon	o	2	San Francisco CA;New York NY
+HQ Korean BBQ & Hot Pot	d	2	Pensacola FL;Norfolk VA
+HQ Nails	o	2	Rockaway NJ;Las Vegas NV
+hqSalon and Spa	o	2	Tulsa OK;Portage MI
+HQ23	e	1	Morrow GA
+Hq4sports	o	1	Lincoln City OR
+HQ605	o	1	Pierre SD
+HQ Aesthetics	o	1	Sandy UT
+HQ Appliance Repair	o	1	Houston TX
+THE HQ Army-Navy Store	o	1	Montebello CA
+H.Q. Asphalt	o	1	Omaha NE
+HQ Autobody	o	1	Hempstead NY
+Hq Auto Body And Paint	o	1	Phoenix AZ
+HQ Autocare	o	1	Lubbock TX
+HQ Auto Center	o	1	Sarasota FL
+H Q Auto Painting Body Repair	o	1	Deerfield Beach FL
+H Q Auto Sales	o	1	Omaha NE
+HQ Auto Services	o	1	Apopka FL
+Hq Auto Spa	o	1	Albuquerque NM
+HQ Autosport	o	1	Escondido CA
+Hq Barbecue	d	1	Huron OH
+HQ Barbershop and Salon	o	1	Stone Mountain GA
+HQ Barbershop NFM	o	1	North Fort Myers FL
+HQ Bar & Gentlemens Club	d	1	Sacramento CA
+HQ Bar & Grill	d	1	Oshkosh WI
+HQ BBQ & Hotpot Hoover	d	1	Birmingham AL
+H Q Beauty Supply	o	1	Brooklyn NY
+HQ Beauty & Threading	o	1	Lawndale CA
+H Q Building Supplies	o	1	Seattle WA
+HQ Bully Kennels	o	1	La Puente CA
+HQ Burgers	d	1	Woodland Hills CA
+HQ by Megan	o	1	Flint MI
+HQ by Miranda	o	1	Flint MI
+HQ by Trapline	o	1	Milford MA
+HQC DLA Fitness Center	o	1	Fort Belvoir VA
+HQC Jewelry & Accessories	o	1	New York NY
+HQ Coffee	d	1	Oklahoma City OK
+HQ Collectibles	o	1	Laredo TX
+Hq Collision Center	o	1	Los Angeles CA
+HQ Collision Repair Center	o	1	Orlando FL
+Hq Company	o	1	Colorado Springs CO
+HQ & Company Salon & Spa Suites	o	1	Marion IL
+HQ Creations	d	1	Tuscola TX
+HQ Dallas Rooftop	d	1	Dallas TX
+HQ DC House	e	1	Washington DC
+HQD Florist	o	1	Palm Coast FL
+Hq-direct	g	1	Kansas City MO
+Hq Discount Flooring	o	1	Otsego MI
+Hqd Smoke Shop - North Miami - Miami Gardens	o	1	Miami FL
+Hqd Tech Usa	o	1	Doral FL
+Hq Dyt	e	1	Dayton OH
+HQ E-Bike Repair (Sale & Service)	o	1	New York NY
+Hq Enterprises Inc	d	1	Salina KS
+HQ Fitness	o	1	Hernando MS
+HQ Foot Massage	o	1	Hinckley OH
+HQ Games	e	1	Ellicott City MD
+HQ Garden Center	o	1	Plantsville CT
+HQ Gastropub	d	1	Huntington Beach CA
+HQ Gastropub - Woodland Hills	d	1	Woodland Hills CA
+HQ Graphics and Wraps	o	1	New Berlin WI
+HQ Hair Clinic	o	1	Marietta GA
+HQ Hair Salon	o	1	Turlock CA
+HQ Headquarters	d	1	Horace ND
+HQ Headquarters Barber Shop	o	1	Paterson NJ
+HQ Hobbies	o	1	Milford CT
+HQ Home & Office Furnishings	o	1	Rochester NY
+鸿运海味参茸行 Hq Hongyun Trading Inc	g	1	Douglaston NY
+H&Q Jewelers	o	1	Orlando FL
+HQ Jewelers Corner P	o	1	Orlando FL
+HQ Korean BBQ	d	1	Duluth GA
+HQ Korean BBQ & Hot Pot and The Juicy Crab	d	1	Memphis TN
+HQ|LA	o	1	West Hollywood CA
+Hq Lash	o	1	Norco CA
+HQ Live Barber Shop	o	1	Oak Forest IL
+The HQ Madison	o	1	Madison WI
+HQ Meat & Sausage	g	1	Bay City MI
+HQ Men's Haircuts	o	1	Fort Myers FL
+Hq Milton	o	1	San Francisco CA
+HQ Mobile IV Med Spa	o	1	Flushing NY
+H & Q Nail Spa	o	1	New York NY
+HQ Nails & Spa	o	1	Tucson AZ
+HQ Nutrition	o	1	Doral FL
+HQNYC - HeadQuarters	d	1	New York NY
+Hq Office Installers Llc	o	1	Sterling VA
+HQ Packaging	o	1	Los Angeles CA
+HQ Paint Company	o	1	Wyoming MI
+Hq Paint Company Llc	o	1	Walker MI
+HQ Parking Deck	t	1	Montgomery AL
+HQ Pastry	d	1	Honolulu HI
+HQ Pet Food Experts Inc	o	1	Pawtucket RI
+HQ Plaza	o	1	Columbus OH
+HQ Prime Beer Garden	d	1	Dallas TX
+HQ Public House	d	1	Santa Clara CA
+HQ Red Light Lounge	o	1	Pittsburgh PA
+HQ Residences Miami	h	1	Miami FL
+hq Salon Aveda	o	1	Wesley Chapel FL
+HQ Santa Fe	d	1	Santa Fe NM
+HQ Screen Solutions	o	1	San Antonio TX
+HQsing Karaoke Solutions	e	1	Garden Grove CA
+HQ Solution LLC	o	1	Myrtle Beach SC
+HQ Southern BBQ - Hickory-Smoked Meats & Comfort Food	d	1	Evansville WY
+HQ Spa	o	1	Chicago IL
+HQ Spa Suites	o	1	Dallas TX
+HQ-Sports	o	1	Queen Creek AZ
+H&Q Studio	o	1	Mountain Home AR
+HQ Supplies	o	1	Panorama City CA
+HQT Bridal Tailoring	o	1	Kingwood TX
+HQ - The Headquarters of Self Made	o	1	Islip NY
+H Q Trophies	o	1	Houston TX
+HQue	d	1	Albuquerque NM
+Hq Usa	o	1	New York NY
+HQ Vape & Smoke	o	1	Tempe AZ
+HQ Vape & Smokeshop	o	1	Cincinnati OH
+HQ Victoria Wellness Center Massage	o	1	Columbus OH
+hqwashanddetail	o	1	West Sacramento CA
+HQ Wigs Too	o	1	Escondido CA
+HQ Workspaces	o	1	Oakland Park FL

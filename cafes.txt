@@ -1,0 +1,408 @@
+Cafe Soleil	d	14	St Pete Beach FL;Wareham MA;Washington DC
+Cafe Sol	d	13	Niantic CT;Santa Monica CA;Rochester NY
+Cafe Sabor	d	9	St George UT;Garden City UT;Layton UT
+Cafe Society	d	8	Loma Linda CA;Half Moon Bay CA;Napa CA
+Cafe Siena	d	8	Boulder CO;Berkeley CA;Seattle WA
+Cafe Saigon	d	7	Corpus Christi TX;Arlington VA;Phoenix AZ
+Cafe Sicilia	d	5	Watauga TX;Arlington TX;Keller TX
+Cafe Sole	d	5	Jupiter FL;Jersey City NJ;La Canada Flintridge CA
+Cafe Sushi	d	5	Troy MI;Los Alamos NM;Chicago IL
+Cafe Salsa	d	4	Countryside IL;Oakland CA;Cotati CA
+Cafe Silvestre	d	4	Midvale UT;Gunnison CO;West Valley City UT
+Cafe Sophia	d	4	Kansas City MO;Hoboken NJ;Palo Alto CA
+Cafe Spice	d	4	New York NY;New Windsor NY;Garden City NY
+Cafe Spot	d	4	Federal Way WA;Los Angeles CA;Alhambra CA
+Cafe Stella	d	4	Mount Dora FL;Norfolk VA;Los Angeles CA
+Cafe Sweets	d	4	Woodhaven MI;Arcadia CA;West Palm Beach FL
+Cafe San Juan	d	3	Chicago IL;Pacoima CA;Miami FL
+Cafesano	d	3	Reston VA;Dulles VA;Sterling VA
+Cafe Santa Rosa	d	3	Tucson AZ;Peoria IL;Peoria Heights IL
+Cafe Sapori	d	3	Morristown NJ;Gladstone NJ;West Palm Beach FL
+Cafe Select	d	3	Fort Lee NJ;Binghamton NY;New York NY
+Cafe Sierra	d	3	Reno NV;Universal City CA;Fontana CA
+Cafe Soul	d	3	Memphis TN;Cleveland OH;Skippers VA
+Cafe Sado	d	2	Chestertown MD;Chester MD
+Cafe Sage	d	2	New York NY;Cary NC
+Cafe Sandalwood	d	2	Glen Burnie MD;Baltimore MD
+Cafe San Marco	d	2	Calistoga CA;Jacksonville FL
+Cafe Santa Fe	d	2	Chandler AZ;Earleton FL
+Cafe Santorini	d	2	Pasadena CA;Jacksonville Beach FL
+Cafe Sauvage	d	2	Lahaina HI;Boston MA
+Cafe Savoy	d	2	West Palm Beach FL;Tenafly NJ
+Cafe Sazon	d	2	Miami Beach FL;Arlington VA
+Cafe Seoul	d	2	Salt Lake City UT;Federal Way WA
+Cafe Shop	d	2	Hopatcong NJ;Lakeland FL
+Cafe Sicily	d	2	Brooklyn NY;Los Angeles CA
+Cafe Siete	d	2	Boston MA;Burlingame CA
+Cafe Social	d	2	Madison WI;San Ramon CA
+Cafe Soho	d	2	Allendale MI;Philadelphia PA
+Café Solaz	d	2	La Quinta CA;Peoria AZ
+Cafe Sonder	d	2	Minocqua WI;Santa Fe NM
+Café Sophie	d	2	Chicago IL;Gaithersburg MD
+Cafe South	d	2	Charlotte NC;Jacksonville FL
+Cafe Sparrow	d	2	Roswell GA;Aptos CA
+Cafe Spice Express	d	2	Cambridge MA;Philadelphia PA
+Cafe Sportivo	d	2	Orange NJ;Pompano Beach FL
+Cafe Standard	d	2	Miami Beach FL;New York NY
+Cafe Steam	d	2	Rochester MN;East Hanover NJ
+Cafe Succo	d	2	Birmingham MI;Royal Oak MI
+Cafe Sunflower	d	2	Sandy Springs GA;Rockville MD
+Cafe Sunrise	d	2	Rancho Cordova CA;Costa Mesa CA
+Cafe Supreme	d	2	Jamaica NY;Clearwater FL
+Cafe Suzette	d	2	Dallas TX;Franklin TN
+Cafe Sababa	d	1	Champaign IL
+Cafe Sababa - Mediterranean Grill	d	1	Dunwoody GA
+Cafe Sabah	d	1	Renton WA
+Cafe Sabah Kirkland	d	1	Kirkland WA
+Café Sabarsky	d	1	New York NY
+Cafe Sabina	d	1	Brooklyn NY
+Café & Sabor Bakery and Restaurant	d	1	Henrico VA
+Cafe & Sabor Bakery & Restaurant	d	1	Richmond VA
+Cafe & Sabor Restaurant & Bakery	d	1	North Chesterfield VA
+Cafe Sabroso Restaurant	d	1	Miami FL
+Cafe Sadko	d	1	San Francisco CA
+Cafe Saffron	d	1	Norman OK
+Cafe Sagrado	d	1	Taos NM
+Cafe Sahara Mediterranean Cuisine	d	1	Largo FL
+Cafe Saigon Nho	d	1	Santa Ana CA
+Cafe Saint Denis	d	1	Natchitoches LA
+Cafe Saint-Ex	d	1	Washington DC
+Café Saint-Germain	d	1	Somerville MA
+Café Saint Paul	d	1	Burlington VT
+Café Saint Pio	d	1	Cedar Rapids IA
+Cafe Saint Rose	d	1	Sebastopol CA
+Cafe Sakana	d	1	Newport Beach CA
+Cafe Sakura	d	1	Abilene TX
+Cafe Salamanca	d	1	Jackson Heights NY
+Cafe Salamandra	d	1	Brooklyn NY
+Cafe Sala Thai	d	1	Vallejo CA
+Cafe Salerno	d	1	Beverly MA
+Cafe Salina	d	1	Millbrae CA
+Café Salmagundi	d	1	New York NY
+Cafe Salon	o	1	Oxford MS
+Cafe Salsera	d	1	Dallas TX
+Cafe Salsita	d	1	San Antonio TX
+Cafe Salute	d	1	Elma WA
+Cafe Salvadoreno	d	1	West Palm Beach FL
+Cafe Salzburg	d	1	Middletown CT
+Cafe Sam	d	1	Pittsburgh PA
+Cafe SAMA	d	1	Oakland CA
+Cafe Samana	d	1	Tulsa OK
+Cafe Sam Apollo	d	1	Brooklyn NY
+Cafe Samarkand	d	1	Pittsburgh PA
+Cafe Sama Sama	d	1	Chamblee GA
+Cafe Samaya	d	1	Warwick NY
+Café Samovar	d	1	Memphis TN
+Cafe San Blas	d	1	Odessa TX
+Cafe Sanchez	d	1	Riverdale GA
+Cafes and Customs	d	1	Marble Hill MO
+Cafe Sandra	d	1	New York NY
+Cafe San Estevan - Santa Fe, NM	d	1	Santa Fe NM
+Café San Francesco	d	1	Chicago IL
+Cafe San Fransisco	d	1	Lufkin TX
+Cafe San Giacomo	d	1	East Rutherford NJ
+Cafe Sanjang (산장)	d	1	Los Angeles CA
+Cafe San Jose	d	1	San Jose CA
+Cafe Sankofa Cooperative	d	1	Syracuse NY
+Café San Lorenzo	d	1	Davenport IA
+Cafe San Luis	d	1	San Antonio TX
+Cafe San Marcoss	d	1	San Marcos CA
+Cafe San Martin	d	1	Lompoc CA
+Cafe San Miguel	d	1	Dallas TX
+Café San Paulo	d	1	New Bedford MA
+Cafe San Pietro	d	1	Ardmore PA
+Cafe Santa Lucia	d	1	Las Vegas NV
+Cafe Santana	d	1	Oakland CA
+Cafe Santana Roasting Company	d	1	Oakland CA
+Cafe Santa Rosa II	d	1	Tucson AZ
+Cafe Sante	d	1	Boyne City MI
+Cafe Santo	d	1	Montebello CA
+Cafe Santosha	d	1	Trexlertown PA
+Cafe Sanuki	d	1	Las Vegas NV
+Cafe Sao	d	1	Garden Grove CA
+Cafe Sao Dem	d	1	Clarkston GA
+Cafe Sapientia	d	1	Oak Park CA
+Cafe Sapori Restuarant Corp	d	1	West Palm Beach FL
+Cafe Sapphire	d	1	Slidell LA
+Café Sarafornia	d	1	Calistoga CA
+Cafe Sarah	d	1	North Creek NY
+Cafe Sari	d	1	Durango CO
+Cafe Sarina	d	1	Georgetown MA
+Cafe Sasso	d	1	Rochester NY
+Cafe Sassy's	d	1	Mishawaka IN
+Cafe Satora	d	1	Metairie LA
+Cafes at the National Museum of American History	d	1	Washington DC
+Cafe Sausalito Inc	d	1	Sausalito CA
+Cafe Savannah	d	1	Anchorage AK
+Cafe Savannah's at Forest Ridge	d	1	Broken Arrow OK
+Cafe Saving Grace	d	1	Comer GA
+Cafe Savini	d	1	Foster City CA
+Cafe Sbarro	d	1	Columbus OH
+Cafe Sbisa	d	1	New Orleans LA
+Cafe SBN	d	1	South Bend IN
+Cafe Scala	d	1	Freehold NJ
+Cafe Scalessa	d	1	Wilmington DE
+Cafe Scalessa's	d	1	Wilmington DE
+Cafe Scandia	d	1	Karlstad MN
+Cafe Scaramouche	g	1	Brooklyn NY
+Cafe's Carry Out	d	1	Crisfield MD
+Cafe Scent	d	1	Los Angeles CA
+Cafe Scientifique	d	1	Aiken SC
+Cafe Scooteria	d	1	Sonoma CA
+Cafe Scopo	d	1	Augusta GA
+Cafe Scuba	d	1	Long Beach CA
+Cafe's Custom Cycles	o	1	Reading Twp PA
+Cafes Customs LLC	o	1	Temecula CA
+Cafe Seabreeze	d	1	Naples FL
+Cafe Seasons	d	1	New York NY
+Cafe Sebago	d	1	Raymond ME
+Cafe Sebastian	d	1	San Francisco CA
+Cafe Secret	d	1	Escondido CA
+Cafe SeeSaw	d	1	Suwanee GA
+Cafe Seiche	d	1	La Pointe WI
+Cafe Selah	d	1	Boston MA
+Cafe Selam	d	1	Seattle WA
+Cafe Selmarie	d	1	Chicago IL
+Cafe Semolino	d	1	Hays KS
+Cafe Seoul Korean Restaurant	d	1	Eugene OR
+Cafe Serafina	d	1	New York NY
+Café Serai	d	1	New York NY
+Cafe Serendipity	d	1	Newton NJ
+Cafe Serene	d	1	Livingston NJ
+Cafe Serrano	d	1	Cabazon CA
+Cafe Serranos South	d	1	Austin TX
+Cafe Services	d	1	Quincy MA
+Cafe Services 830 Wint	d	1	Waltham MA
+Cafe Services, Inc	o	1	Rockville MD
+Cafe Seulanga	d	1	Philadelphia PA
+Cafe Sevda	d	1	Scranton PA
+Cafe Seventy8	d	1	San Francisco CA
+Cafe Seventy Seven	d	1	Giddings TX
+Cafe Seventy Two	d	1	Ewing Twp NJ
+Cafe Sevilla	d	1	Riverside CA
+Cafe Sevilla Inc	d	1	Poway CA
+Cafe Sevilla Of Costa Mesa	d	1	Costa Mesa CA
+Cafe Sevilla of Long Beach	d	1	Long Beach CA
+Cafe Sevilla of San Diego	d	1	San Diego CA
+Cafe seville	d	1	Fort Lauderdale FL
+Cafe SF	d	1	San Francisco CA
+Cafe Sfa	d	1	New York NY
+Cafe Shalimar & Crown Fried Chicken	d	1	Woodbridge NJ
+Cafe Shalom, Israeli Folkdancing in Portland, Oregon	d	1	Portland OR
+Cafe Shalva	d	1	Brooklyn NY
+Cafe Shambala	d	1	Salt Lake City UT
+Cafe Shane Anthony	d	1	Toms River NJ
+Café Sharaku	d	1	Fort Lauderdale FL
+Cafe Sharky	d	1	Austin TX
+Cafe Shauntae	d	1	Oklahoma City OK
+Cafe Shaw	d	1	Waxhaw NC
+Cafe Shawn	d	1	Northfield MN
+Cafe Sheera	d	1	Beverly Hills CA
+Cafe Sheeta	d	1	San Antonio TX
+Cafe Sheilagh	d	1	Cottage Grove OR
+Cafe Shekel	d	1	Atlanta GA
+Cafe Shelburne Francais	d	1	Shelburne VT
+Cafe Shell	d	1	Santa Barbara CA
+Cafe Shi	d	1	Ames IA
+Cafe Shiloh	d	1	Geneseo NY
+Cafe Shine	d	1	Salem OR
+Cafe Shino	d	1	Chicago IL
+Cafe Shinok	d	1	Staten Island NY
+Cafe Shira	d	1	Bala Cynwyd PA
+Cafe shiraz	d	1	Louisville KY
+Cafe Shiraz Bar And Grill	d	1	Alexandria VA
+Cafe Shirim - Chicago	d	1	Skokie IL
+Cafe Shisha	d	1	Tallahassee FL
+Cafe Shishco	d	1	Hamilton MA
+Cafe Shishkebab	d	1	Columbus OH
+Cafe Shop Miramar	d	1	Miramar FL
+Cafe Shoppe	d	1	Houston TX
+Cafe Shreve	d	1	Shreveport LA
+Café Sicilia Vietalian Restaurant	d	1	Tewksbury MA
+Cafe Side Dish	d	1	Newark NJ
+Café Sienna	d	1	Orlando FL
+Cafe Sienna South	d	1	Boulder CO
+Cafè Sierra Negra - NM. 20968 US Hwy 84, Abiquiu	d	1	Abiquiu NM
+Cafe Sign	o	1	Lenox IA
+Cafe Sign Floral And Gift - Bedford	o	1	Bedford IA
+Cafe Silan	d	1	New York NY
+Cafe Silo	d	1	Lavonia GA
+Cafe Silute	d	1	San Rafael CA
+Café Silva Bella	d	1	Pine Mountain Club CA
+Cafe Silvia	d	1	Cold Spring NY
+Cafe Silvium	d	1	Stamford CT
+Cafe Simcha	o	1	Berkeley CA
+Cafe Single Fin	d	1	Pensacola FL
+CAFE (Sin Nombre Aún)	d	1	Miami FL
+Cafe Sinopoli Imports formerly Daniele Imports	d	1	Utica NY
+Cafe Sintra	d	1	Sunriver OR
+Cafe Sintra Sunriver	d	1	Sunriver OR
+Cafe Sip N Play	d	1	Vancouver WA
+Café Sipping On Sunshine	d	1	Glendale AZ
+CafeSIS	d	1	Pittsfield MA
+Cafe Sitaly	d	1	Wilmington DE
+Cafesito Boutique	o	1	Eloy AZ
+Cafesito Comida Mexicana	d	1	Katy TX
+Cafesito Express	d	1	Hallandale Beach FL
+Cafe Six	d	1	New York NY
+Cafe Sixteen Fifty	d	1	Waterbury CT
+Cafe Sixty Four	d	1	Town and Country MO
+Cafe Sj7	d	1	Saint James NY
+Cafesjian Art Trust Museum	e	1	Shoreview MN
+Cafe Skai	d	1	Los Angeles CA
+Cafe Sky	d	1	Mooresville NC
+Cafe Skye LES	d	1	New York NY
+Cafe Skyline Inc	d	1	Daly City CA
+Cafe Skylines	d	1	Jersey City NJ
+Cafe Slovenka	d	1	Poynette WI
+Cafe Slush	d	1	Atlanta GA
+Cafe Smilga	d	1	Darien IL
+Cafe Smitten	d	1	Bakersfield CA
+Cafe Smok N Pi	d	1	De Soto MO
+Café–smood	d	1	Miami FL
+Cafe Smoothie	d	1	Duluth GA
+Cafe & Smoothie Express	d	1	Anaheim CA
+Café Snack	d	1	Jersey City NJ
+Cafe Snow	d	1	Rexburg ID
+Cafe Social 68	d	1	New York NY
+Cafe Social House	d	1	Mableton GA
+Cafe Social Latinoamericano	d	1	Cleveland OH
+Cafe Sociedad Latina	d	1	Huntington Park CA
+Cafe Société	d	1	Los Angeles CA
+Cafe Society Of New Mexico Llc	d	1	Santa Fe NM
+Cafe Socrates	d	1	San Diego CA
+Cafe Sodo	d	1	Houston TX
+Cafe Soeurette	d	1	West Bend WI
+Cafes Of America Llc	d	1	Duluth GA
+Cafe Sofia	d	1	West Hartford CT
+Cafe Sofrito	d	1	Kansas City MO
+Cafe Solace	d	1	Grand Rapids MI
+Cafe Solange	d	1	La Jolla CA
+Cafe Solar	d	1	Upton MA
+Cafe Sol Azteca	d	1	Newton Center MA
+Cafe Sol Coffee & Bakery	d	1	Del Rio TX
+Café Soleil at Eskenazi Health	d	1	Indianapolis IN
+Cafe Soleil Tanning, Hair & Espresso	o	1	Port Orchard WA
+Café Solene	d	1	Denver CO
+Cafe Solera	d	1	Chicago IL
+Cafe Solstice	d	1	Seattle WA
+Cafe Somore	d	1	Harrison City PA
+Café Sonata	d	1	Houston TX
+Cafe sonata restaurant salvadoreno	d	1	Houston TX
+Cafe Sone	d	1	Huntington Beach CA
+Cafe Songhai	d	1	Peachtree Corners GA
+Cafe Song Ngoc	d	1	Philadelphia PA
+Cafe Sonrisa	d	1	Oklahoma City OK
+Café Soon	d	1	Duluth GA
+Cafe Sorabol	d	1	Newark CA
+Cafe Sorelli, Inc	d	1	Woburn MA
+Cafe Soriah	d	1	Eugene OR
+Cafe Soriano	d	1	Blakely PA
+Cafe Sorpreso	d	1	Presque Isle ME
+Cafe Sorrento	d	1	Glenside PA
+Cafe Sorriso	d	1	San Leandro CA
+Cafe Soul Cups	d	1	Cary NC
+Café Soul II Soul	d	1	Saint Petersburg FL
+Cafe Soul Jamaican Resturant	d	1	Brooklyn NY
+Cafe Sous Terre	d	1	Detroit MI
+Cafe SouthSide	d	1	Minneapolis MN
+Cafe Sozo	d	1	Gonzales TX
+Cafe Spaghetti	d	1	Brooklyn NY
+Cafe Spence	d	1	Big Spring TX
+Cafe Speranza	d	1	Hardwick VT
+Cafe Sperry's	d	1	Nashville TN
+Cafe Spezia	d	1	Manalapan NJ
+Cafesphere	d	1	Media PA
+Cafe Spice Dosateria	d	1	New York NY
+Café Spice - Indian Cuisine	d	1	Cockeysville MD
+Cafe Spice MIT	d	1	Cambridge MA
+Cafe Spice Newport	d	1	Jersey City NJ
+Cafe Spiga	d	1	Mt Sinai NY
+Cafe Sport Restaurant	d	1	Williston Park NY
+Cafe Sports	d	1	Perry MI
+Cafe Spot Restaurant	d	1	Plano TX
+Cafe Sprout	d	1	Los Angeles CA
+Cafes Quan	d	1	San Jose CA
+Cafe Square	d	1	Cleveland TX
+Café Square One	d	1	Philadelphia PA
+Cafe Ssing Ssing Inc	d	1	Anaheim CA
+Cafe SSUM and Karaoke	e	1	Palisades Park NJ
+Cafe - St Agnes Hospital	d	1	Baltimore MD
+Café Stai Manso	d	1	Columbus OH
+Cafe Star	d	1	Denver CO
+Cafe St Barts	h	1	Long Island City NY
+Cafe Stefano	d	1	San Francisco CA
+Cafe Steinhof	d	1	Brooklyn NY
+Cafe Stelios	d	1	Merrillville IN
+Cafe Stella Modern Italian Cuisine & Bar	d	1	Flagstaff AZ
+Cafe Stems	d	1	San Diego CA
+Cafe Stephanie	d	1	Newport OR
+Cafe St Honore	d	1	Nutley NJ
+Cafe St Jorge	d	1	San Francisco CA
+Cafe St. Louis By Pure	d	1	Saint Louis MO
+Cafe St. Mark's	d	1	Staten Island NY
+Cafe St Michel	d	1	Los Angeles CA
+Cafe Stoa	d	1	Chicago IL
+Cafe Stone	d	1	Maysville KY
+Cafe Stop	d	1	Sunnyvale CA
+Cafe Store	d	1	New York NY
+Café Storygarden	d	1	Los Angeles CA
+Cafe St Paul	d	1	Indianapolis IN
+Cafe St. Petersburg	d	1	Newton MA
+Cafe Strada	d	1	Dallas TX
+Cafe Stratos	d	1	North Olmsted OH
+Cafe Stravaganza	d	1	Carmel-by-the-Sea CA
+The Cafe Stream	d	1	Lubbock TX
+Cafe Strega	d	1	Plymouth MA
+Cafe St. Regis	d	1	Lake Worth Beach FL
+Cafe Stritch	d	1	San Jose CA
+Cafe Stroudwater	d	1	Portland ME
+Cafe Strudel	d	1	Columbia SC
+Cafe Strudel Lexington	d	1	Lexington SC
+Cafe Strudel West Columbia	d	1	West Columbia SC
+Cafe St. Tropez	d	1	Carmel IN
+Café Studio	d	1	Yonkers NY
+Cafe Studio NYC	d	1	New York NY
+Cafe Stuttgart	d	1	Radcliff KY
+Cafe Succotash	d	1	Vinton VA
+Cafe Such-A-Bagel	d	1	Smithfield RI
+Cafe Sud and Sud Fine Pastry	d	1	Philadelphia PA
+Cafe Sueno	d	1	Bronx NY
+Cafe Suerte	d	1	Roanoke VA
+Cafe Sugar and Spice	d	1	Woodhaven NY
+Café Suisse	d	1	Seattle WA
+Cafe Suliman	d	1	Seattle WA
+Cafe Sultan	d	1	Montclair NJ
+Cafe Summer	d	1	Las Vegas NV
+Cafe Sundae Inc	d	1	Cartersville GA
+Cafe Sunflower Buckhead	d	1	Atlanta GA
+Cafe Sun Fung	d	1	Miami FL
+Cafes Unlimited, Llc	d	1	Holly MI
+Cafe Sunoco	d	1	Davie FL
+Cafe Su on 5th	d	1	West Des Moines IA
+Café & Suplementos Jireh	d	1	Kenner LA
+Cafe supremo	d	1	Berkeley CA
+Café Sur	d	1	Elkhart IN
+Cafe Surfinista	d	1	Cocoa Beach FL
+Cafe Suron	d	1	Chicago IL
+Cafe Susana	d	1	Wyncote PA
+Cafe Susanne	d	1	Brooklyn NY
+Cafe Sushi Garden	d	1	Arlington VA
+Cafe Suspiro	d	1	San Francisco CA
+Cafe Susu	d	1	Boston MA
+Cafe Sutra	d	1	Brooklyn NY
+Cafe Suzanna	d	1	Carrizo Springs TX
+Cafe Suzanne	d	1	Aspen CO
+Cafe Sway	d	1	Shelbyville IN
+Cafe Sweet Bites	d	1	Indianapolis IN
+Café Sweet Hour	d	1	Little Neck NY
+Cafe Sweets Bakery	d	1	West Palm Beach FL
+Cafe Sweet Spot	d	1	Poughkeepsie NY
+Cafe Sweet Street	d	1	Reading PA
+Café Swope	d	1	Woods Hole MA
+Cafe Sydnie Mae	d	1	Breaux Bridge LA
+Cafe Syl	d	1	Gulfport MS
+Cafe Symposio	d	1	Bellmore NY
+Cafe Synai	d	1	Richmond VA
+Cafe Synapse	d	1	Los Angeles CA
+Cafe Spoken	d	1	

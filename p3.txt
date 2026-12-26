@@ -1,0 +1,76 @@
+P3	d	1	Wichita Falls TX
+P3	t	1	Chicago IL
+P31 Beauty Haven	o	2	Pikesville MD;Rosedale MD
+P3 Autokrafte	o	2	Dayton OH;Centerville OH
+P3 Automotive	o	2	Tallahassee FL;Bradenton FL
+P3 Hair Design	o	2	Santa Barbara CA;Minnetonka MN
+P3 Specialized Performance	o	2	Long Lake MN;Houston TX
+P30 Llc	d	1	Mechanicsburg PA
+P.31 Beauty Salon	o	1	Franklin Park IL
+P.31 Beauty Salons	o	1	Aberdeen MD
+P31 Clothing, Beauty Supply and Hair Design	o	1	Nanticoke PA
+P31 Fitness Grand Saline	o	1	Grand Saline TX
+P31 Fitness-Mt. Pleasant	o	1	Mt Pleasant TX
+P31 Lash & Glow,llc	o	1	Whiteville NC
+P31 Pilates	o	1	Kansas City MO
+P31 Studio	o	1	Grand Bay AL
+P31 Studios	o	1	Lake Park FL
+P31:Twenty-Five	o	1	Weatherford TX
+P360: Bay Park	e	1	San Diego CA
+P360 Performance Sports Mobile	e	1	Mobile AL
+P365 Fitness	o	1	Paxton IL
+P36 Bakery	d	1	Concord NC
+P37	d	1	Miami FL
+P38 Pizza	d	1	Colorado Springs CO
+P39 Cbd	g	1	Fountain Hills AZ
+P3 Artisan Pasta	d	1	Long Beach CA
+P3 Barber shop	o	1	New York NY
+P3 Billet	o	1	Wilmer AL
+P3 Biosystems	o	1	Louisville KY
+P3BW	o	1	Heber City UT
+P3 Cajun Seafood Boil	d	1	Stuart FL
+P3 Compounding Pharmacy	p	1	Knoxville TN
+P3 Computers	o	1	Huber Heights OH
+P3 Consignments	o	1	Landrum SC
+P3 CrossFit	o	1	Houston TX
+P3 Cuisines	d	1	Baltimore MD
+P3 Custom Meats	g	1	Dunlap TN
+P3Detail	o	1	Houma LA
+P3D Polishing and Detail	o	1	Canton OH
+P3 Eats&Sweets	d	1	Houston TX
+P3 Elite	o	1	Fullerton CA
+P3 Gauges	o	1	New Albany OH
+P3 Grooming and Bathing	o	1	Springfield OH
+P3 Guns & Ammo	o	1	Baldwin City KS
+P3 Houston	o	1	Houston TX
+P3 Import Autowerks	o	1	Wasilla AK
+P3K Lodge and More	h	1	Humphrey AR
+P3 Lash and Glam	o	1	Humble TX
+P3 Leadership Development, Inc	d	1	Normal IL
+P3 magic theater	e	1	Columbus OH
+P3 Mammoth	o	1	Mammoth Lakes CA
+P3massage	o	1	Lafayette LA
+P3 Materials and Supplies LLC	o	1	Everson WA
+P3 Mgmt Inc	d	1	Raleigh NC
+P3 Nails	o	1	Fayetteville NC
+P3: Paint, Pallets, Patterns	o	1	Hoopeston IL
+P3 - Peak Performance Professionals	o	1	Brookfield WI
+P3 Pinch Peel Pull	d	1	Stuart FL
+P3 Pinnacle Paint Protection	o	1	New Orleans LA
+P3 - Precious Pizza Project	d	1	Salem OR
+P3 Printing And Graphics	o	1	Rio Rancho NM
+P3 Retail for Rescue	o	1	Landrum SC
+P3rsonal	o	1	Miami FL
+P3 Salon	o	1	Hope Mills NC
+P3's Auto Salvage	o	1	Belmont NH
+P 3 Smoke Shop	o	1	Kissimmee FL
+P3Style	o	1	McDonough GA
+P3 Theatre Company	e	1	Placentia CA
+P3, The best golf simulator/analyzer guaranteed	o	1	Bethel ME
+P3 The Yards	o	1	Hialeah FL
+P3T Lif3	o	1	Bronx NY
+P3 Towing	o	1	Darlington SC
+P3 Training	o	1	Findlay OH
+P3 Vapors & Lounge	o	1	Amarillo TX
+P3 Window Tinting	o	1	Lake-Villa IL
+P3X Performance	o	1	Temple City CA

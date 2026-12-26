@@ -1,0 +1,1017 @@
+Bill's Barber Shop	o	36	Norman OK;Hesston KS;Saginaw MI
+Bill's Auto Repair	o	33	Fort Worth TX;Deer Lodge MT;Hartwick NY
+Bill's Place	d	19	San Francisco CA;Maquoketa IA;Austintown OH
+Bill's Place	o	8	Canyon Country CA;Augusta GA;Fontana CA
+Bill's Automotive	o	21	Quinlan TX;Forest Park IL;Odessa MO
+Bill's Auto Glass	o	20	Fort Worth TX;Tustin CA;Peoria IL
+Bill's Garage	o	18	Glencoe KY;Dauphin PA;West Bath ME
+Bill's Body Shop	o	17	Cincinnati OH;Greenville MI;Columbus OH
+Bill's Cafe	d	15	San Jose CA;Magna UT;Pleasanton CA
+Bill's Auto Service	o	13	Clovis NM;Wellston OH;Manassas Park VA
+Bill's Grill	d	11	Wilson NC;Fremont NC;La Grange NC
+Bill's Market	o	5	Lafayette OR;Coldwater MI;Los Angeles CA
+Bill's Market	g	5	Santa Ana CA;Tempe AZ;Bartow FL
+Bill's Auto	o	10	Peckville PA;Kingsburg CA;Rigby ID
+Bill's Service Center	o	9	Nassau NY;Millbrook NY;Washington Twp NJ
+Bill's Superette	o	5	Nowthen MN;Champlin MN;Ramsey MN
+Bill's Superette	g	3	Royalton MN;Oak Grove MN;Lynchburg VA
+Bill's Auto Body	o	8	Pound WI;Springfield IL;Delaware OH
+Bill's BBQ	d	9	Fort Worth TX;Upper Marlboro MD;Kennett MO
+Bill's Auto Sales	o	8	El Dorado AR;Marmaduke AR;Roanoke VA
+Bill's Bar	d	8	Las Vegas NV;Wilkes-Barre PA;Sioux City IA
+Bill's Bar & Burger	d	7	New York NY;Pittsburgh PA;Kemah TX
+Bill's Liquor Store	o	7	Fort Smith AR;Garrett IN;Santa Monica CA
+Bill's Pizza	d	7	North Attleboro MA;Old Orchard Beach ME;Pawtucket RI
+Bill's Transmission	o	7	Panama City FL;Charlotte NC;Winston-Salem NC
+Bill's Auto Services	o	6	Oklahoma City OK;Munfordville KY;Lake Milton OH
+Bill's Drive-In	d	6	Los Angeles CA;Evanston IL;Monroe CT
+Bill's Restaurant	d	6	Rostraver Twp PA;Green Bay WI;Kensington MD
+Bill's Towing	o	6	Mountain View CA;Canyonville OR;Trenton NJ
+Bill's Ace Hardware	o	5	Concord CA;Pleasant Hill CA;Osceola WI
+Bill's Car Wash	o	5	Weatherford OK;Round Lake IL;Naperville IL
+Bill's Diner	d	5	Rochester NY;Springfield MA;Norwich NY
+Bills Dollar Store	o	5	Hennessey OK;Campbell MO;Rosedale MS
+Bill's Gun Shop	o	5	Orrington ME;Rothville MO;Preston MN
+Bill's Liquor	o	5	Los Angeles CA;Perry FL;South Bend IN
+Bill's Produce	g	5	Amsterdam NY;Warner Robins GA;North Manheim Twp PA
+Bill's Service	o	5	Blissfield MI;McCook NE;Wellsville OH
+Bill's	d	4	Bloomfield Hills MI;Owego NY;New York NY
+Bill's Auto Clinic	o	4	Salem MA;Pineville LA;Winston-Salem NC
+Bill's Barbeque	d	4	Richmond VA;Vineland NJ;Avenel NJ
+Bill's Cash Saver	g	4	Searcy AR;Marked Tree AR;Atkins AR
+Bill's Fireworks	o	4	Ionia MI;Greenville MI;Luther OK
+Bills Liquors	o	4	Tavernier FL;Coventry RI;Pinole CA
+Bill's Marine	o	4	Monett MO;Littleton NC;Kill Devil Hills NC
+Bill's Pizza Pub	d	4	Greensboro NC;Oak Ridge NC;Streamwood IL
+Bill's Shoe Repair	o	4	Phoenix AZ;Midland Park NJ;Huntingburg IN
+Bill's Small Engine Repair	o	4	Evergreen CO;North Oxford MA;Gilmanton NH
+Bill's Tavern	d	4	Chester PA;Rockdale IL;Shamokin PA
+Bill's Trading Post	o	4	Rochelle IL;Berkeley CA;Prescott AZ
+Bill's Transmissions	o	4	Dover FL;Reading PA;Nelson NE
+Bill's Used Cars	o	4	Hillsboro MO;Baldwinville MA;Sellersburg IN
+Bill's Appliances	o	3	Ballwin MO;Niles MI;Walnut MS
+Bill's Automotive Repair	o	3	Windsor MA;Jacksonville AR;Sandy OR
+Bill's Auto Parts	o	3	Philadelphia PA;Sioux City IA;Spokane WA
+Bill's Burgers	d	3	Santa Ana CA;Van Nuys CA;Fullerton CA
+Bill's Collision Center	o	3	Moses Lake WA;Washburn WI;Metairie LA
+Bill's Detailing	o	3	Crestview FL;Euharlee GA;Lawrenceburg KY
+Bill's Diesel Repair	o	3	Butte MT;Dardanelle AR;Superior WI
+Bill's Family Restaurant	d	3	Augusta GA;Grand Rapids MI;Wapato WA
+Bill's Food Mart	g	2	Hawthorne NV;Buffalo NY
+Bill's Food Mart	f	1	Elberton GA
+Bill's Hot Dogs	d	3	Providence Forge VA;San Jose CA;Chesapeake VA
+Bill's Hot Dog Stand	d	3	Washington NC;Ypsilanti MI;New York NY
+Bill's Kitchen	d	3	Leavenworth KS;San Francisco CA;Riverdale MI
+Bill's Liquors & Fine Wine	o	3	Summerville SC;Bluffton SC;Beaufort SC
+Bill's Mini Mart	o	3	Jackson TN;Garden City GA;Okeechobee FL
+Bill's Repair	o	3	Fairmont NE;Columbus NE;Pawnee OK
+Bill's Seafood	d	2	Nottingham MD;Jacksonville FL
+Bill's Seafood	g	1	Sunset Beach NC
+Bill's Shop	o	3	Fairfield CA;Airville PA;Marysville CA
+Bill's Sporting Goods	o	3	North Adams MA;Claremore OK;Lomira WI
+Bill's Tire Center	o	3	Knoxville MD;Pelzer SC;Ogdensburg NY
+Bill's Transmission Service	o	3	Taylor MI;Port Orange FL;Detroit MI
+Bill's Wrecker Service	o	3	St Louis MO;Wewoka OK;Saint Louis MO
+Bill's Appliance Repair	o	2	Hurley NY;Bartlett IL
+Bill's Appliance Service	o	2	Amelia Court House VA;Spanish Fork UT
+Bill’s Auto Care	o	2	Tewksbury MA;Whittier CA
+Bill's Auto Detailing	o	2	Paducah KY;Port Angeles WA
+Bill's Auto Electric	o	2	Fayetteville NC;Savannah MO
+Bill's Automatic Transmission	o	2	Lockland OH;Anaheim CA
+Bill's Automotive Center	o	2	Wrentham MA;Wheatfield IN
+Bill's Auto Repair & Towing	o	2	Madison VA;Warren RI
+Bill's Auto Salvage	o	2	Denison TX;Conesville IA
+Bill's Auto Supply	o	2	Chandler OK;Ingleside TX
+Bill's Auto & Truck Repair	o	2	Mendon MA;Friedens PA
+Bill's Auto Upholstery	o	2	Burlingame CA;Kissimmee FL
+Bill's Bakery	d	2	Lorain OH;Erie PA
+Bill's Barber and Styling	o	2	Springfield Twp OH;Silverton OH
+Bill's Barber & Style Shop	o	2	Vernon AL;Chattanooga TN
+Bill's Bar-b-que	d	2	Elkhart IN;Kerrville TX
+Bill's Beverage	o	2	Brunswick OH;Amsterdam NY
+Billsboro Winery	d	2	Hall NY;Geneva NY
+Bill's Carpet Fair	o	2	Dundalk MD;Windsor Mill MD
+Bill's Chicken	d	2	Altadena CA;Golden CO
+Bill's Country Market	g	2	Sealy TX;Jamestown PA
+Bill's Cycle	o	2	Pittsburg KS;Arma KS
+Bill's Distributing	d	1	Omak WA
+Bill's Distributing	g	1	Anchorage AK
+Bill's Donut Shop	d	2	Vidalia GA;Centerville OH
+Bill Seidle's Nissan	o	2	Doral FL;Miami FL
+Bill Selig Jewelers	o	2	Simsbury CT;New Britain CT
+Bill's Fish House	d	2	Lone Grove OK;Waurika OK
+Bill's Flowers & Gifts	o	2	Bolivar TN;Huntingdon TN
+Bill's Fresh Market	g	2	Jonesboro AR;Tuckerman AR
+Bills Glass Company	o	2	Oceanside CA;San Diego CA
+Bills Golfland	e	1	Belle Vernon PA
+Bills Golfland	d	1	Rostraver Township PA
+Bills Good Humor	d	2	Yonkers NY;Mount Vernon NY
+Bill's Hardware	o	2	Houma LA;London KY
+Bill's House of Pizza	d	2	Easton MA;North Easton MA
+Bill's IGA	g	2	Staunton IL;Hawesville KY
+Bill's Jewelers	o	2	Thomasville GA;Tryon NC
+Bill's Jumbo Burger	d	2	Clovis NM;Plainview TX
+Bill's Lemonade	d	1	Pigeon Forge TN
+Bill's Lemonade	o	1	Peoria IL
+Bills Liquor & Deli	o	2	Whittier CA;Sacramento CA
+Bill's Locker Room	o	2	Montpelier OH;Bryan OH
+Bill's Lock Safe & Security	o	2	Linden NJ;Oak Ridge NJ
+Bills Market and Deli	d	1	Knoxville TN
+Bills Market and Deli	o	1	Santa Rosa CA
+Bill's Meat Market	d	1	Carthage TX
+Bill's Meat Market	g	1	Peru IN
+Bill's Men's Hair Styling	o	2	Penndel PA;Orlando FL
+Bill Smith Appliances & Electronics	o	2	Port Charlotte FL;Naples FL
+Bill Smith Auto Parts	o	2	Danville IL;Bloomington IL
+Bill Smith Electronics & Appliances	o	2	Marco Island FL;Cape Coral FL
+Bill Smith's Cafe	d	2	McKinney TX;Van Alstyne TX
+Bill Smith Used Cars	o	2	Cullman AL;Muskegon MI
+Bill's Muffler Shop	o	2	Killeen TX;Kinsley KS
+Bill's New and Used Tires	o	2	Sallisaw OK;Tunkhannock PA
+Bill's Outdoor Sports	o	2	McPherson KS;Enid OK
+Bill's Package Store	o	2	Clarksville TN;Southborough MA
+Bill's Party Store	g	1	Saginaw MI
+Bill's Party Store	o	1	Portland MI
+Bill's Pet Shop	o	2	New Bern NC;Havelock NC
+Bill's Pipes	o	2	Corona CA;Jurupa Valley CA
+Bill's Pizzeria	d	2	Natick MA;Newton MA
+Bills Precision Powersports	o	2	Buckley WA;Enumclaw WA
+Bill's Professional Towing & Repair	o	2	Angola IN;Fremont IN
+Bill's Pub	d	2	St Joseph MO;Golden CO
+Bills Quality Automotive	o	2	Portland OR;Tulsa OK
+Bill's Quick Stop	o	2	Tulsa OK;Madera CA
+Bill's Sales & Service	o	2	Youngstown OH;Town of Derby VT
+Bill's Seafood House	d	2	Newport News VA;Yorktown VA
+Bill's Speed Shop	o	2	Rockdale IL;Sanford NC
+Bill's Sport Shop	o	2	Spring Lake MI;Chippewa Falls WI
+Bill's Standard Service	o	2	Willmar MN;Little Falls MN
+Bill's Taco	d	2	Compton CA;Los Angeles CA
+Bill's Take Out	d	2	Santa Maria CA;Bristol PA
+Bill's Tire & Service	o	2	Colby WI;Ravenswood WV
+Bill's Tire Services	o	2	Dickson TN;Ludlow MA
+Bill's Tire Shop	o	2	Lawrenceburg TN;Williamstown NY
+Bill's Towing & Auto Repair	o	2	Delton WI;Fernandina Beach FL
+Bills Towing & Recovery	o	2	Saint Clairsville OH;Bridgeport OH
+Bill's Tree Service	o	2	Anderson CA;Sioux City IA
+Bill's Truck And Auto Service	o	2	Upland CA;Blairsville GA
+Bill's Truck Repair	o	2	Assonet MA;Azusa CA
+Bill's Used Auto Parts	o	2	New Orleans LA;Donalsonville GA
+Bill's Used Furniture	o	2	Walterboro SC;Homestead PA
+Bill's Variety	o	2	Everett MA;Rome NY
+Bill's 24 Hour Towing and Collision Specialist	o	1	Kalkaska MI
+Bill's 6th Street Auto Body	o	1	Anderson IN
+Bill S A-1 Used Appl	o	1	Roanoke Rapids NC
+Bill Saad	f	1	Woodhaven MI
+Bill's Ace Hardware Pleasant Hill	o	1	Pleasant Hill CA
+Bill's Affordable Gas	o	1	Cranberry Township PA
+Bill's Affordable Pizza	d	1	Asheville NC
+Bill's After Hours Heating & Cooling	o	1	Lansing MI
+Bill Sales and Services	o	1	Cairo NY
+Bill Sales & Service	o	1	Cairo NY
+Bills Alignment And Brake	o	1	Manteca CA
+Bill's Alignment & Auto Service Inc	o	1	Indianapolis IN
+Bill's Alpine Garage	o	1	Alpine AZ
+Bill Salyers Damage Appraisals	o	1	Geneva FL
+Bill's American Muffler Shops	o	1	Wichita KS
+Bill's American Pub	d	1	Salem IN
+Bill's Amoco II	f	1	Brunswick GA
+Bill & Sam's Diner	d	1	Wolcott CT
+Bills and Dimes	d	1	Camden AR
+Bills And Son Auto	o	1	Ravenna OH
+Bill's and Son Auto Truck	o	1	Mantua OH
+Bill's Apples Felices's Dolls	g	1	Camino CA
+Bill's Applewood Bar & Grill	d	1	Wilmington NC
+Bills Appliance & Air	o	1	Oak Park IL
+Bill's Appliance Center	o	1	Williamsport PA
+Bills Appliance Connection	o	1	Ballwin MO
+Bill's Appliance Service, Inc	o	1	Dothan AL
+Bills Archery	o	1	Paris TN
+Bill Sarette's Tire And Battery	o	1	Manchester NH
+Bills Atlantic	f	1	Erie PA
+Bill's Audio and Video Innovations	o	1	Vero Beach FL
+Bill's Auto and RV Service	o	1	Orlando FL
+bills auto and stereo	o	1	Muskegon MI
+Bill's Auto And Towing	o	1	Decorah IA
+Bill's Auto and Towing Service	o	1	Blue Ash OH
+Bill's Auto and Truck Sales	o	1	San Antonio TX
+Bill's Auto Body Clinic	o	1	Southington CT
+Bill's Auto Body Of Darien	o	1	Darien CT
+Bill's Auto Body Repair	o	1	Kewanee IL
+Bills Auto Care Roseville	o	1	Roseville MI
+Bill's Auto Center	o	1	Lombard IL
+Bills Auto Collision	o	1	Metairie LA
+Bills Auto Color	o	1	Bellefontaine OH
+Bill's Auto & Diesel Service	o	1	Chickasha OK
+Bill's Auto Electric & Repair	o	1	Santa Rosa CA
+Bill's Auto Garage	o	1	Queen Creek AZ
+Bill's Autoglass, Llc	o	1	Mountville PA
+Bills Auto Glass of Marion	o	1	Marion NC
+Bills Auto Glass Repair	o	1	Louisville KY
+Bill's Auto & Glass Service	o	1	Columbus OH
+Bill's Auto Glass Shop	o	1	Forest City NC
+Bill's Auto In AZ	o	1	Mesa AZ
+Bill's Auto Inc	o	1	Preston City CT
+Bill's Auto & Light Truck Service	o	1	Nacogdoches TX
+Bill's Automatic Transmission Serv	o	1	Cleveland OH
+Bill's Auto Mobile Mechanic	o	1	Floral City FL
+Bill's Automotive & More	o	1	Cadet MO
+Bill's Automotive & Muffl	o	1	Twin Falls ID
+Bill's Automotive Service	o	1	Knoxville IA
+Bills Auto Paint & Supply	o	1	Olathe KS
+Bill's Auto Parts Inc	o	1	Cumberland RI
+Bill's Auto Parts & Service	o	1	Allendale SC
+Bill's Auto Parts, / Your NAPA Dealer	o	1	Shuqualak MS
+Bill's Auto Place	o	1	Granby CO
+Bill's Auto Refinishing	o	1	Acme PA
+Bills Auto Repair and Body Shop	o	1	Halethorpe MD
+Bills Auto Repair and Body Work	o	1	Ruckersville VA
+Bills Auto Repair and Tire	o	1	Portland CT
+Bill's Auto Repairs	o	1	Colts Neck NJ
+Bill's Auto Repair & Service	o	1	Vero Beach FL
+Bill's Auto Repair & Smog	o	1	Santa Maria CA
+Bill's Auto Restoration Llc	o	1	St Petersburg FL
+Bill's Auto Sales and Custom	o	1	Manitowoc WI
+Bill's Auto Sales and Leasing	o	1	Columbus OH
+Bill's Auto Sales Inc	o	1	Fort Worth TX
+Bill's Auto Sales & Leasing	o	1	Columbus OH
+Bills Auto Sales & Service	o	1	Salisbury MA
+Bill's Auto Salon	o	1	Roanoke VA
+Bill's Auto Service and Sales	o	1	Shawnee KS
+Bills Auto & Small Engine Repair	o	1	Port Huron MI
+Bill's Auto Solutions	o	1	Dutton MI
+Bill's Auto Spring Service	o	1	Louisville KY
+Bill's Auto Supply & Warehouse	o	1	Ingleside TX
+Bill's Auto Tech, Inc	o	1	Greenfield WI
+Bill's Auto & Tire	o	1	Carbon Hill AL
+Bill's Auto & Towing, Llc	o	1	Blytheville AR
+Bill's Auto & Truck	o	1	Des Plaines IL
+Bills Auto Wrecking	o	1	Albion NY
+Bills Back	d	1	Williston ND
+Bills Backers of Central Maryland	d	1	Columbia MD
+Bill's Backyard	d	1	Tarrytown NY
+Bill's Backyard Bar & Grill	d	1	Milton NH
+Bill's Backyard Classics	e	1	Amarillo TX
+Bill's Bagels	d	1	Orono ME
+Bill's Bait Barn	o	1	Bacliff TX
+Bill's Bait House	o	1	Waverly OH
+Bill's Bait Shop	d	1	Minneapolis MN
+Bill's Bait & Tackle	o	1	Tampa FL
+Bill's Bake Shop	d	1	New Castle PA
+Bill's Balcony on Main	d	1	Nicholson PA
+Bill's Barbecue	d	1	Richmond VA
+Bill's Barber and Style Shop	o	1	Montgomery AL
+Bill’s Barber Lounge	o	1	Bellevue PA
+Bill's Barber Pole	o	1	Winter Haven FL
+Bill's Barber Shop & Beauty Salon	o	1	Green Bay WI
+Bill's Barber Shop of DeBary	o	1	DeBary FL
+Bill's Barber & Styling	o	1	Cincinnati OH
+Bill's Bar-B-Q	d	1	Metropolis IL
+Bill's Bar-B-Que & Fish Market	d	1	Elkhart IN
+Bill's Bar & Burger Chicago, Inc	d	1	Houston TX
+Bills Bargain Barn	o	1	Plainville GA
+Bill's Bargains	o	1	Mt Holly NJ
+Bill's Bar & Grill Inc	d	1	Youngwood PA
+Bill's Bar & Lounge	d	1	Boston MA
+Bill's Barn	e	1	Taunton MA
+Bill's Bars	d	1	Spring Valley WI
+Bill's Battery Company	o	1	Cincinnati OH
+Bill's BBQ & Deli	d	1	Santee SC
+Bills BBQ Dream	d	1	Hollywood FL
+Bill's BBQ & Liquor	d	1	Omaha NE
+Bill's BBQ Shack	d	1	Bayville NJ
+Bills Beans LLC	d	1	Pocatello ID
+Bill's Beauty Salon	o	1	Mountain Home ID
+Bill's Beauty Shop	o	1	Clinton NC
+Bills Bedding and Furniture and La-Z-Boy Comfort Studio	o	1	Danielson CT
+Bill's Bedding & Furniture Showroom	o	1	Danielson CT
+Bills Beds & Appliances	o	1	Colorado Springs CO
+Bill's Beer	o	1	Shillington PA
+Bills Beer And Bait Shop	d	1	Scottsdale AZ
+Bill's Beer Barn	o	1	Butler PA
+Bill's Beer Garden	d	1	Ann Arbor MI
+Bill's Beer & Wine	o	1	Albany GA
+Bill's Bel Ray Tavern & Restaurant	d	1	Beloit WI
+Bills Benstein Market	o	1	Commerce Township MI
+Bill's Best Brewery	d	1	Glenside PA
+Bills Best Choice Transmission	o	1	Philadelphia PA
+Bill's Best Coffee Service	d	1	Orlando FL
+Bill's Bicycle Shop	o	1	Irving TX
+Bill's Big Deck	d	1	Coatesville PA
+Bill's Bike and Run Rexburg	o	1	Rexburg ID
+Bill's Bike Repair	o	1	Santa Cruz CA
+Bill's Bikes	o	1	Victoria TX
+Bill's Bikes and Stuff	o	1	Cavalier ND
+Bill's Bike Shop	o	1	Camarillo CA
+Bill's bike shop of slab city	o	1	Niland CA
+Bill's Bikes & More	o	1	Noblesville IN
+Bill's Bike & Snow	o	1	Idaho Falls ID
+Bills Bike Works Inc	o	1	Boise ID
+Bill's Bimmers Bmw Service	o	1	Tempe AZ
+Bill's Birdhouses & More	o	1	San Antonio TX
+Bill's Birds & Pets	o	1	Davie FL
+Bills Bistro	d	1	South Bound Brook NJ
+Bill’s Bistro & Banquet Center	d	1	Flint MI
+Bill's Blue Lantern Auto	o	1	Hamilton MI
+Bill's Blue Ribbon Automotive	o	1	Oakwood OH
+Bill's Boat Landing	d	1	Clayton IA
+Bill's Body and Paint	o	1	Newbury OH
+Bill's Body & Paint	o	1	Bigfork MT
+Bill's Body & Paint Shop	o	1	Moses Lake WA
+Bills Body Shop & Action Auto Accessories	o	1	Plattsburgh NY
+Bill's Body Shop and Wrecker Service	o	1	Valley Mills TX
+Bill's Body Shop & Wrecker	o	1	Valley Mills TX
+Bill's Body Works	o	1	Fullerton CA
+Bill's Boiler House	d	1	Brevard NC
+Bill's Bonus Store	o	1	Springfield GA
+Bill's Books	o	1	Corry PA
+Bill's Books & More	o	1	Canton OH
+Bill's Bookstore	o	1	Tallahassee FL
+Bill's Bottled Water Service	g	1	Punta Gorda FL
+Bill's Bottle Shop	o	1	Midland TX
+Bill's Bounce	o	1	Effingham SC
+Bills Boxes & Electronics	o	1	New Iberia LA
+Bill's Bq	d	1	Kingston GA
+Bills Bread	d	1	Vashon WA
+Bill's Bread & Breakfast	d	1	Putnam CT
+Bill's Breakfast and Grill	d	1	Derry NH
+Bills Breakfast And Lunch	d	1	Newark NJ
+Bill's Breakfast Cafe	d	1	Sandoval IL
+Bill's Breakfast & Lunch	d	1	Philadelphia PA
+Bill's Brewing Company Taproom	d	1	Wilmington NC
+Bill's Brick Oven Pizza	d	1	Morris CT
+Bill's Broadway Truck Repair	o	1	Alliance OH
+Bills Brothers Furniture	o	1	Cedar Rapids IA
+Bill's Bug Clinic	o	1	Lake Charles LA
+Bill's Building	o	1	Florence AL
+Bills Built Race Cars	o	1	Park City KS
+Bills Bullpen	o	1	Big Flats NY
+Bill's Bullpen Baseball Cards & Comics	o	1	Hollister CA
+Billsburg Brewery	d	1	Williamsburg VA
+Bill's Burger	d	1	Abilene TX
+Bill's Burgers Dogs & More	d	1	Plainwell MI
+Bill's Burger Shack	d	1	Tucson AZ
+Bill's Burgers in Burnet	d	1	Burnet TX
+Bill's Burgers in Marble Falls	d	1	Marble Falls TX
+Bill’s Burgers & Swirls	d	1	Grafton OH
+Billsby Lumber	o	1	Harrison MI
+Bill’s By the Beach	d	1	Gulf Shores AL
+Bills Cafe & Bookstore	d	1	Waldoboro ME
+Bill's Camera	o	1	Huntington Beach CA
+Bill's Candle Outlet	o	1	Camp Hill PA
+Bill's Candy Shop	d	1	Los Angeles CA
+Bill's Canvas Marine & Upholstery	o	1	Mobile AL
+Bill's Canvas Shop	o	1	Woodbine NJ
+Bills Carousel Ice Cream &Yogurt	d	1	New Haven CT
+Bill's Carpet	o	1	Union KY
+Bills Carpet at Great Northern Mall	o	1	Clay NY
+Bill's Carpet Center	o	1	Rochester NY
+Bill's Carry Out	o	1	Winchester KY
+Bill's Cars and Trucks	o	1	Griffin GA
+Bill's Car Services	o	1	Pittsburgh PA
+Bill's Car & Truck Repair	o	1	Palmer TX
+Bill's Cart Sales	o	1	Houston TX
+Bill's Cart Service	o	1	Exeter CA
+Bill’s Car Wash - Durham Dr	o	1	West Melbourne FL
+Bills Cash Saver 10	g	1	Hardy AR
+Bills Cash Saver of Hardy	o	1	Hardy AR
+Bill's Catering & BBQ	d	1	Corydon IN
+Bill's Catfish Restaurant	d	1	Waurika OK
+Bill's Catfish & Steaks	d	1	Wiggins MS
+Bill Schaffer's Drum Shop	o	1	Flushing MI
+Bill Scharbrough Piano Services	o	1	Indianapolis IN
+Bill's Charcoal Grill	d	1	Wichita KS
+Bills Chicken & Bbq	d	1	Wilson NC
+Bill's Chicken & Burger	d	1	Houston TX
+Bill's Chicken & Steak House	d	1	Vancouver WA
+Bill Schicks Billard	d	1	Shreveport LA
+Bills Chop Shop	o	1	Ewa Beach HI
+Bill Schrlau	o	1	Southbury CT
+Bill Schultz Cabinet Shop	o	1	Tacoma WA
+Bill Schuster & Sons	o	1	Laguna Beach CA
+Bill Schwartz	o	1	McGehee AR
+Bill's City Appliance Repair	o	1	Poulsbo WA
+Bill's City Auto Parts	o	1	Toledo OH
+Bills Classic Auto Body & Towing	o	1	Malta MT
+Bills Classic Cars Ulman Mo	o	1	Ulman MO
+Bill's Cleanup Shop	o	1	Doniphan MO
+Bill's Clock & Watch Repair	o	1	Tacoma WA
+Bill's Clockworks	o	1	Flora IN
+Bill's Cobbler Shop	o	1	Canton OH
+Bill's Coffee Shop	d	1	Woodbury TN
+Bill's Coin Stamp & Jewelry	o	1	Jackson MS
+Bill's Collision & Auto Repair	o	1	Kingsville MO
+Bill's Collision & Radiator	o	1	Highland MI
+Bill's Collision Service	o	1	Middlebury IN
+Bills Commercial Hand Ir Repr	o	1	Chester VA
+Bill's Complete Auto Repair Services	o	1	Oceanside CA
+Bills Complete Repair	o	1	Joliet IL
+Bill's Convenience Store	o	1	Blue Ridge GA
+Bills Conv. Store	o	1	Omaha NE
+Bills Copier Service	o	1	Newtown PA
+Bill's Corner	o	1	Jarrell TX
+Bill's Corner Cafe	d	1	Sheboygan WI
+Bill's Corner Club	d	1	Kenosha WI
+Bill's Corner Deli	d	1	Wildwood NJ
+Billsco Sales	o	1	Cohutta GA
+Bill's Cost Plus	g	1	Jonesboro AR
+Bill's Cottonwood Collision Center	o	1	Cottonwood CA
+Bill Scott's Towing and Repair	o	1	Pittsburgh PA
+Bill's Counter Tops Inc	o	1	St Clairsville OH
+Bill's Country Anitques	o	1	Palmer AK
+Bill's Country Antiques	o	1	Palmer AK
+Bill's Country Auto Salvage	o	1	Bannister MI
+Bill's Courtyard Deli	d	1	Loudon TN
+Bill's Crane	o	1	El Centro CA
+Bill's Creations	o	1	Smithville TX
+Bill's Creative Carpentry Inc	o	1	Lindenhurst NY
+Bill's Creative Restorations	o	1	Cleburne TX
+Bill's Creek Hardware & Supply	o	1	Lake Lure NC
+Bill's Creole and Steak Depot	d	1	Flora MS
+Bill's Crestmoor Automotive	o	1	Denver CO
+Bill's Crib	e	1	Cleveland OH
+Bill's Crossroads Cafe	d	1	Fairfield CT
+Bills Curve in	d	1	Winchendon MA
+Bill's Custard Cafe	d	1	Zion IL
+Bill's Custom Auto and Truck	o	1	Arlington WA
+Bills Custom Automatics	o	1	Shelby MS
+Bill's Custom Automotive Inc	o	1	Islamorada FL
+Bill's Custom Auto Parts & Service	o	1	West Park FL
+Bill's Custom Boat Canvas	o	1	Clarkston MI
+Bill's Custom Body Shop	o	1	Tulsa OK
+Bill's Custom Campers	o	1	Pampa TX
+Bill's Custom Cycle	o	1	Jacksonville IL
+Bill's Custom Cycles	o	1	Bloomsburg PA
+Bill's Custom Engines	o	1	Lake Havasu City AZ
+Bill's Custom Frames	o	1	Tempe AZ
+Bill's Custom Framing	o	1	Alabaster AL
+Bill's Customizing & Fabrication	o	1	Poestenkill NY
+Bill's Customizing & Fabrication, Llc	o	1	Castleton on Hudson NY
+Bill's Custom Jewelry & Repair	o	1	Camarillo CA
+Bills Custom Rmdlg & Construction	o	1	Zion IL
+Bills Custom Turkey Calls	o	1	Grandview IN
+Bill's Custom Window Tinting	o	1	Chandler AZ
+Bill's Custom Woodworks	o	1	Port Orange FL
+Bill's Cutz & Fadez	o	1	Scottsdale AZ
+Bill's Cycle and ATV	o	1	Silsbee TX
+Bill's Cycle Parts	o	1	Zanesville OH
+Bill’s Cyclery Bike Shop	o	1	Woodside NY
+Bill's Cycles	o	1	Henderson TX
+Bill's Cycle Salvage	o	1	Jacksonville NC
+Bill's Cycle Shop	o	1	Idaho Falls ID
+Bills Cylinder Head Service	h	1	Phoenix AZ
+Bill's Datsun Shoppe Etc	o	1	Clackamas OR
+Bill’s Daylight Donuts	d	1	Jenks OK
+Bill's Deer and Game Processing	g	1	Middletown Twp PA
+Bill's Deli	d	1	Philadelphia PA
+Bill's Delicatessen & Grocery	g	1	Sebastopol CA
+Bill's Deli Market	g	1	Wilmington DE
+Bill's Detailing Service	o	1	Stoughton MA
+Bills detail shack	o	1	Crestview FL
+Bills Diesel	o	1	Yucca Valley CA
+Bills Diesel Performance and Auto Repair	o	1	Troy MO
+Bill's Diesel Performance LLC	o	1	Coopersville MI
+Bill's Digital	o	1	Chandler OK
+Bill's Dips	d	1	Austin TX
+Bill's Discount Carburetor & Tune-Up	o	1	Daytona Beach FL
+Bill's Discount Center	o	1	Bradenton FL
+Bill's Discount Furniture	o	1	Leesville LA
+Bills Discount Marine	o	1	Grant FL
+Bill's Discount Tire Services	o	1	Waco TX
+Bill's Discount Wheel & Tire	o	1	Hattiesburg MS
+Bills Dollar	o	1	Homer LA
+Bills Donuts	d	1	Granite Bay CA
+Bill's Donuts & Bake Shop	d	1	Vidalia GA
+Bill's Downtown Pizzeria Kitchen and Grille	d	1	Hopkinton MA
+Bill's Drapery Installation	o	1	Reno NV
+Bill's Drinking Establishment	d	1	Marion IA
+Bill's Drive-Thru	o	1	Lima OH
+Bill's Drywall	o	1	Ceres CA
+Bill's Dug Out	d	1	Galway NY
+Bill's Eastern Ave Barber Shop	o	1	Augusta ME
+Bill's Egger Meats	g	1	Deer Park WA
+Bill Seidle's Automotive Group	o	1	Miami FL
+Bill Seidle's Mitsubishi	o	1	Doral FL
+Bill Seidle's Mitsubishi-davie, Fl	o	1	Davie FL
+Bill Seif Chevrolet Buick & Geo	o	1	Hastings MI
+Bill's Electric	o	1	Bend OR
+Bill's Electric Automotive Repair	o	1	Marysville CA
+Bill's Electric Company	o	1	Fort Worth TX
+Bill's Electric Motor & Repair	o	1	Walterboro SC
+Bill's Electronics	o	1	Pennsauken NJ
+Bill Sell's Bold	d	1	Altoona PA
+Bill's Englewood Driveshaft	o	1	Englewood CO
+Bill's Enterprises	o	1	Ridgeville SC
+Bills Equipment & Rentals Ii Inc	o	1	Doral FL
+Bill's Equipment & Supply	o	1	Colorado Springs CO
+Bill's Etc Ice Cream and Gifts	o	1	Westbrook CT
+Bill's European Autoworks	o	1	Spring Hill FL
+Bill's Evergreen Tree Farm	o	1	McHenry IL
+Bill's Excavating, Inc	o	1	Jay NY
+Bill's Exhausts	o	1	Miami FL
+Bill's Expert Detail	o	1	Raleigh NC
+Bill's EZ Out	o	1	Cushing OK
+Bill's Family Barbecue	d	1	Mountain View CA
+Bill's Family Foods	g	1	Garner IA
+Bill's Family Pizza	d	1	Philadelphia PA
+Bill's Family Shoe Store	o	1	Lawton OK
+Bill's Famous Ribs & Wings	d	1	Yorkville OH
+Bill's Farm Basket	g	1	Sebastopol CA
+Bill's Farmers Market	g	1	Albany GA
+Bill's Farmington Ave Pizza	d	1	Berlin CT
+Bill's Farm Market	g	1	Petoskey MI
+Bills Fast Lube and Smog	o	1	Delano CA
+Bill's Feed & Garden Center	o	1	Charleroi PA
+Bill's Feed Services	o	1	Champion NY
+Bill's Fine Foods and Busy Bee	d	1	Pensacola FL
+Bills Fine Pens	o	1	Dallas TX
+Bills Fire Brix BBQ	d	1	Paragould AR
+Bill's Fireplace	o	1	Midland TX
+Bill's Fish Camp & Motel	h	1	Suwannee FL
+Bill's Fitness Store	o	1	Madison WI
+Bills Fix All Service	o	1	Renovo PA
+Bill's Flea Market	o	1	Lithia Springs GA
+Bill's Floor Covering	o	1	Pequot Lakes MN
+Bill's Floor Coverings	o	1	Lenexa KS
+Bills Floor Machine Service	o	1	Kansas City MO
+Bill's Flowers Arrangements	o	1	Pequannock NJ
+Bill's Flower Shop	o	1	Benton AR
+Bill's Food Market	g	1	Covington KY
+Bill's Food Mart Inc	o	1	Mantachie MS
+Bill's Food Store	o	1	Jacksonville FL
+Bills Foreign Auto	o	1	Waldorf MD
+Bills Foreign Automotive	o	1	Sebastopol CA
+Bills Foreign Car	o	1	Gerald MO
+Bills Forest City Supermarket	g	1	Forest City IA
+Bill's Fort Smith Automotive	o	1	Fort Smith AR
+Bill's Fried Chicken	d	1	Corsicana TX
+Bills Friendly Auto Services Inc	o	1	Albertson NY
+Bill's Friendly Market	g	1	Santa Rosa CA
+Bill's Frozen Custard	d	1	Kansas City MO
+Bill's Full Service	o	1	Bloomington IL
+Bill's Furniture	o	1	Washington PA
+Bill's Furniture Clinic	o	1	Columbus OH
+Bill's Furniture Repair Service	o	1	Kailua-Kona HI
+Bill's Garage and Towing	o	1	Springfield NY
+Bill's Garage & Hot Rod Parts	o	1	Lafayette IN
+Bill's Garage Of Boone, Llc	o	1	Boone NC
+Bill's Garage of Taylor	o	1	Taylor MI
+Bill's Garages	o	1	Hobart IN
+Bill's Garage & Sons	o	1	Boston MA
+Bill's Garden	g	1	Hortonville WI
+Bill's Garden Chinese Gourmet	d	1	Minneapolis MN
+Bill's Gas	f	1	Chelan WA
+Bill's Gasoline Engine Repair	o	1	Marion IN
+Bill's Gen Ace Batteries	o	1	Quincy IL
+Bill's General Repair	o	1	Anthony KS
+Bills Glass	o	1	San Diego CA
+Bills Golf Carts	o	1	Goldsboro NC
+Bill's Greenhouse	o	1	Holland MI
+Bill's Grill House	d	1	Coldwater MI
+Bill's Groovy Records	o	1	Easton MD
+Bill's Grove Florist Ltd	o	1	Palatine IL
+Bill's Grub Hub	d	1	Frostburg MD
+Bill's Gun Repair	o	1	Bedford IN
+Bill's Guns	o	1	Gretna VA
+Bill's Gun Shop and Range	o	1	Hudson WI
+Bill's Gun Shop & Range Brainerd	o	1	Baxter MN
+Bill's Gun Trader	o	1	Lufkin TX
+Bill's Gym	o	1	Ambler PA
+Bill's Gyro & Souvlaki	d	1	Atlantic City NJ
+Bill Shaheen Auto Body	o	1	Mayfield PA
+Bill's Hair Design	o	1	Indianapolis IN
+bills hair fashions	o	1	New Iberia LA
+Bill's Hairstylists	o	1	Marshall MI
+Bill's Half Price Auto Repair	o	1	Keller TX
+Bill's Half Price Bedding	o	1	Fort Myers FL
+Bill's Hamburgers	d	1	Amory MS
+Bills Handy Hardware	o	1	New Caney TX
+Bill's Happy Camper RV Sales & Services	o	1	Mill Hall PA
+Bill Sharman Gymnasium	o	1	Porterville CA
+Bill Sharp Jewelry	o	1	New York NY
+Bill Shea Appliance Center	o	1	Tulsa OK
+Bill's Heating & Cooling	o	1	Wood River IL
+Bill's Heavy Metal Garage	o	1	Hewitt NJ
+Bill Sheckles at Conway-Heaton Automotive	o	1	Bardstown KY
+Bill Sherer's We Tie It Fly Shop	o	1	Boulder Junction WI
+Bill Shields Roofing	o	1	Tampa FL
+Bill's Hilltop Inc	d	1	Susquehanna PA
+Bill & Shirleys Resturant	d	1	Prestonville KY
+Bill's Hobby Shop	o	1	Central City NE
+Bill's Hofbrau	d	1	San Mateo CA
+Bill's Home Furnishings	o	1	Price UT
+Bill's Home Furnishings Inc	o	1	Price UT
+Bill's Homestyle	d	1	Nottingham MD
+Bill's Hometown Grill	d	1	Courtland VA
+Bill's Hooks LLC	o	1	Dunkirk NY
+Bill's Hot Chicken	d	1	Nashville TN
+Bills Hotdog Cart	d	1	Nashville TN
+Bill's Hot Dog Factory	d	1	Kalamazoo MI
+Bill's Hotdog Shack	d	1	Lawrence MI
+Bills Hot Dogs, home of the Famous Billy Burger	d	1	Chesapeake VA
+Bill's Hot Dogs Of Greenville	d	1	Greenville NC
+Bill’s Hot Fish and Chicken	d	1	Nashville TN
+Bills House of Guns	o	1	Kitzmiller MD
+Bill's House of Munch	d	1	North Easton MA
+Bills House Of Styles	d	1	Florence AL
+Bill Shultz Chevrolet	o	1	Vero Beach FL
+Bills Hydraulic Jack Service	o	1	Sacramento CA
+Bills Hydroponics Plus	o	1	Sparta MI
+Bill's IGA Store	g	1	Fairview MI
+Bill's Implement Sales	o	1	Port Clinton OH
+Bill's Import Auto Repair	o	1	Spokane WA
+Bill's Imported Foods	g	1	Minneapolis MN
+Bill's Income Tax	o	1	Morrisdale PA
+Bill's Industrial Tools Inc	o	1	Ontario CA
+Bill's Ineffable Automotive Rehabilitation	o	1	Metuchen NJ
+Bill's Island Baby Tiki Bar	d	1	Eastpoint FL
+Bills Island Grill	d	1	Oklahoma City OK
+Bill Sites Tire & Brake	o	1	Finleyville PA
+Bill's Jewelry Shop	o	1	Grinnell IA
+Bills Juice Bar & Grill	d	1	Parlin NJ
+Bill's Jumbo Burgers	d	1	Tulsa OK
+Bill's Junk	o	1	Houston TX
+Bill's Junk Be Gone	o	1	Lake Katrine NY
+Bill Skeeter Moss Memorial Gym	o	1	Urbana OH
+Bill's Korner	d	1	Dillon SC
+Bill's Kustom Kut Barber Shop	o	1	Loveland OH
+Bill's Kwik Chek Market	o	1	Chambersburg PA
+Bill's Kwik Stop	g	1	Madera CA
+Bill's La Habana Cigar Club	o	1	South Pasadena FL
+Bill's Lakeshore Maples	o	1	Newport VT
+Bills Lakeside Grille	d	1	Plainwell MI
+Bill's Landing	h	1	Shelbyville TX
+Bill's Lawnmower & Small Engine Repair	o	1	Carmichaels PA
+Bills Limousine Service	t	1	Windsor CT
+Bill's Liquor & Bait	f	1	Modesto CA
+Bill's Liquor & Fine Wines	o	1	Bluffton SC
+Bill's Liquors Odenton	o	1	Odenton MD
+Bill's Liquor West	o	1	Kearney NE
+Bill's Live Bait	o	1	Denver CO
+Bills Llc	d	1	Wasilla AK
+Bill's Lok & Kee	o	1	Gaffney SC
+Bill's Long Pond Diner	d	1	Rochester NY
+Bill's Low Cost Transmissions	o	1	Gainesville FL
+Bill's Lubrication & Road Service	o	1	Baldwin Park CA
+Bill's Luncheonette	d	1	Plainfield NJ
+Bill's Machine	o	1	Schuyler NE
+Bills Mafia/Buffalo Bills	e	1	Buffalo NY
+Bill's Magic Moai Bar	d	1	Pearland TX
+Bills Mans Shop	o	1	San Angelo TX
+Bill's Marine & Auto	o	1	Fort Worth TX
+Bill's Marine Sales Inc at Fisher Bay	o	1	Bridgeport NY
+Bill's Marine Service	o	1	Oakland MD
+Bill's Marine Service - North Location	o	1	McHenry MD
+Bill's Marine Trading	o	1	Fort Lauderdale FL
+Bill's Market and Liquor	o	1	Barstow CA
+Bill's Market & Deli	g	1	Yuba City CA
+Bills market of basrstow	g	1	Los Angeles CA
+Bill's Mart	g	1	Gheens LA
+Bill's Mattress And Furniture	o	1	Layton UT
+Bill's Meat Center	g	1	Wilmington DE
+Bills Meats	g	1	Bethel AK
+Bill's Mechanic Shop	o	1	Detroit MI
+Bills Men's Shop	o	1	Parsons TN
+Bill's Metal Salvage	o	1	Marietta OH
+Bill's Metal Works	o	1	Baltimore MD
+Bills Minit Mart	o	1	Mantachie MS
+Bill's Miramar Bar	d	1	Gooding ID
+Bill Smith Auto	o	1	Urbana IL
+Bill Smith Automotive	o	1	Solana Beach CA
+Bill Smith Ballpark Softball	e	1	Chickasha OK
+Bill Smith Buick GMC Service & Parts	o	1	Cullman AL
+Bill Smith Electronics and Appliances	o	1	Bonita Springs FL
+Bill Smith Ford Inc	o	1	Southern Pines NC
+Bill Smith-ft Myers	o	1	Fort Myers FL
+Bill Smith, Inc	o	1	Fort Myers FL
+Bill Smith Music	o	1	Marietta GA
+Bill Smith's Auto & Air	o	1	Newport News VA
+Bill Smith's Body Shop	o	1	Brooklyn MD
+Bill Smith Stadium	e	1	Houston TX
+Bills Mobile	o	1	Georgetown CO
+Bills Mobile Auto Detailing	o	1	Portage IN
+Bill's Mobile Auto Glass	o	1	Caledonia WI
+Bill's Mobile Auto Repair	o	1	El Cajon CA
+Bill's Mobile Court	h	1	Manteno IL
+Bills Mobile Home Park	h	1	Yuma AZ
+Bill's Mobile Marine Repair	o	1	Naples FL
+Bill's Mobile RV Repair. Mobile Repair Only	o	1	The Dalles OR
+Bill's Mobile Rv Service	o	1	Midland TX
+Bill's Mobile Service & Repair	o	1	Tooele UT
+Bill's Mobile Truck Repair	o	1	Arleta CA
+Bill's Mobil & Mini Mart	o	1	Covina CA
+Bill's Monterey Custom Motorcycles Llc	o	1	Seaside CA
+bills motorcycle repair	o	1	Jefferson City MO
+Bill's Motorcycle Salvage	o	1	White City OR
+Bill's Motorcycle Shop	o	1	Riverside CA
+Bill's Motorcycles Plus	o	1	Salem OR
+Bill's Motor Works	o	1	Titusville FL
+Bill's Mower and More	o	1	Columbus KS
+Bill's Mower and Saw	o	1	Tracy CA
+Bill's Mower And Tractor Repair	o	1	Anthony FL
+Bill's Mower & Saw	o	1	Manteca CA
+Bill's Muffler	o	1	Harrisonburg VA
+Bill's Muffler & Brake Center	o	1	Duluth MN
+Bill's Muffler Shop Cove	o	1	Copperas Cove TX
+Bill's Music	o	1	Catonsville MD
+Bill's Music Center	o	1	Peabody MA
+Bill's Music On The Mile	o	1	Stockton CA
+Bill's Music Shop & Pickin' Parlor	o	1	West Columbia SC
+Bill's Mutt House	o	1	Queen Creek AZ
+BILL's NAILS	o	1	Laredo TX
+Bill Snethkamp Chrysler Dodge Jeep Ram	o	1	Highland Park MI
+Billsnewproject Llc	d	1	Saint Louis MO
+Bill Snyder Family Stadium	e	1	Manhattan KS
+Bill's Old Bike Barn	e	1	Bloomsburg PA
+Bill's Olde Tavern	d	1	Trenton NJ
+Bill's Old Fashion Service	o	1	Lake Oswego OR
+Bill's Old London Pizza	d	1	Philadelphia PA
+Bill's Old Tavern	d	1	Cream Ridge NJ
+Bill & Son	o	1	Violet LA
+Bill's on 4th	d	1	Leavenworth KS
+Bills On Broadway	o	1	Grove City OH
+Bill & Son Clarence Ave Service Station	f	1	Berwyn IL
+Bill's On Greenwood	d	1	Seattle WA
+Bill & Sons Automotive Service	o	1	Wood Dale IL
+Bill & Sons Service	o	1	Lincoln Park MI
+Bill & Son's Super Market	g	1	Carbon Hill AL
+Bills On The Spot Lawn Mower Repair	o	1	Tampa FL
+Bill's Open Door Cafe	d	1	Middletown OH
+Bill’s Original Burger Dog	d	1	Napa CA
+Bill's Original Kitchen	d	1	Kittery ME
+Bill's Other Place	d	1	Columbus OH
+Bill's Other Yard Sale	o	1	Hagerstown MD
+Bill's Outboard Motor Service	o	1	Hingham MA
+Bill's Outdoor Adventures	o	1	Vancouver WA
+Bill's Outdoor Beer Garden	d	1	Edna TX
+Bill's Outdoor Center	o	1	Oakland MD
+Bill's Outdoor Power	o	1	Red Lion PA
+Bills Outdoor Supply	o	1	Stephenville TX
+Bill Southern Diagnostic Center	o	1	Folsom PA
+Bill's Outpost	o	1	Maryville TN
+Bill Sowers Landscape, Tree Service & Gift Shop	o	1	Sycamore OH
+Bill Sowers Landscaping LLC	o	1	Sycamore OH
+Bill's Oyster	d	1	Austin TX
+Bill's Park Deli	d	1	Newark DE
+Bills Parking	t	1	Orchard Park NY
+Bill's Parts and Service	o	1	Concord IL
+Bills Pastry and Cake Shop	d	1	Lynchburg VA
+Bill's Patio Bar	d	1	Covington GA
+Bills Pavement Maintenance	o	1	Oklahoma City OK
+Bill's Paving LLC	o	1	Port Clinton OH
+Bill's Paylake	o	1	Georgetown KY
+Bill's Payless Tire	o	1	Powder Springs GA
+Bill Speidel's Underground Tour	v	1	Seattle WA
+Bills Performance	o	1	Ripley WV
+Bill's Performance and Restoration	o	1	Reading PA
+Bills Pet and Aquarium	o	1	Manchester NH
+Bill's Pet Cremations Service	o	1	Rockport TX
+Bill Speyer Greenhouse	o	1	Byron Center MI
+Bill's Pharmacy	p	1	Augusta AR
+Bills Piano Service	o	1	Dublin VA
+Bill Spinnraker's Family Barber Shop	o	1	Glenside PA
+Bill Spitzer & Associates	o	1	Houston TX
+Bill's Pizza No.1 Inc	d	1	Palm Springs CA
+Bill's Pizza Of Portland Inc	d	1	Portland ME
+Bills Pizza (Rochdale/Charlton)	d	1	Rochdale MA
+Bill's Pizza & Seafood	d	1	Milford MA
+Bill's Pizza Shop	d	1	Stevens Point WI
+Bill's Pizza & Smokehouse	d	1	Independence IA
+Bill's Place Bar & Grill	d	1	Wheatland CA
+Bill'S Place Express	d	1	Brookfield IL
+Bills Place, I Love This Bar	d	1	Nichols SC
+Bill's Place of Cold Beer	o	1	Philadelphia PA
+Bill's Place Pizza	d	1	West Warwick RI
+Bill's Place Restaurant	d	1	Chicago IL
+Bill's Plaza	o	1	Moscow PA
+Bill's Plumbing, Heating and Air	o	1	Glencoe MN
+Bill's Pluming & Mobile Home Repair	o	1	Cody WY
+Bills poke store	o	1	Akron OH
+Bills Post-Time Restaurant	d	1	Elmhurst NY
+Bills Power Cleaning	d	1	Murfreesboro NC
+Bill's Prescription Center	p	1	Brandon FL
+Bill's Prime Seafood & Steaks	d	1	Chincoteague VA
+Bills produce and more	o	1	Fort Plain NY
+Bill’s Produce Stand	g	1	Ramseur NC
+Bill's Professional Auto	o	1	Eugene OR
+Bills Professional Auto Detailing	o	1	Eugene OR
+Bill's Pro Shop	o	1	Baldwin PA
+Bill's Pub North	d	1	Grayslake IL
+Bill Spurlock Auto Sales & Service Inc	o	1	Huntington WV
+Bill's Quality Auto Care	o	1	Simi Valley CA
+Bill's Quality Autoglass	o	1	Lander WY
+Bill's Quick Mart	o	1	Rogersville MO
+Bill's Quik Stop	o	1	Supply NC
+Bill's Quik Stops	o	1	Picayune MS
+Bill's Radiator and Muffler	o	1	Plano TX
+Bill's Radiator & Automotive Service	o	1	De Witt IA
+Bill's Radiator Service	o	1	Mattoon IL
+Bills Ranch Market Inc	g	1	Bay Point CA
+Bill's Rathskeller	d	1	Roanoke VA
+Bill's RC Hobby Shop	o	1	Marion IN
+Bill's Real Pit BBQ	d	1	Nashport OH
+Bill's Records	o	1	Dallas TX
+Bill's Reloading Supplies	o	1	Gallup NM
+Bill's Repair and matinace	o	1	Yakima WA
+Bill's Repair Service	o	1	Millbury MA
+Bill's Repair Shop	o	1	Midway TN
+Bill's Restaurant and Dairy Freeze	d	1	Lancaster KY
+Bill's Resturant	d	1	Owensboro KY
+Bill's Riverview Market and Meats	g	1	Saint Louis MO
+Bill's Rock Shop	o	1	Delphi IN
+Bills Rt 66 Truck Repair	o	1	Hillsboro IL
+Bill's Rv	o	1	Cooper TX
+Bill's RV & Motor Home Sales	o	1	Harrison AR
+Bill's RV Service	o	1	Chichester NH
+Bill's Sales	o	1	Tiverton RI
+Bill's Salvage	o	1	Preston MD
+Bill's Sand & Gravel	o	1	Denison TX
+Bill's Sandwich Palace	d	1	Nashville TN
+Bill's Sandwich Shop	d	1	New Castle PA
+Bill's Scissorhands Salon	o	1	Keller TX
+Bill's Seafood, Llc	d	1	Washington DC
+Bill’s Seafood Market of Holden Beach	g	1	Supply NC
+Bill's Seafood Restaurant	d	1	Westbrook CT
+Bill's Seasoning	g	1	San Saba TX
+Bill's Seat Cover Drapery & Upholstery	o	1	Pauls Valley OK
+Bill's Self Service & Mini Mart	o	1	North Prairie WI
+Bill's Service and Supply	o	1	Sebeka MN
+Bill's Service Garage	o	1	Hopkins MN
+Bill's Service South of Stamford	o	1	Stamford CT
+Bill's Service Station	o	1	Dadeville AL
+Bill's Service Station & Auto Parts Inc	o	1	Tolland CT
+Bill's Sharpening	o	1	Kentwood MI
+Bills Shoe Repair and Sales	o	1	St Louis MO
+Bills Shoe Repair Lufkin, Texas	o	1	Lufkin TX
+Bill's Shoe Service	o	1	Broadview IL
+Bill's Shoes & Repair	o	1	North Palm Beach FL
+Bill's Shooting Sports Supply	o	1	Brookfield MO
+Bill's Shop N Save	g	1	Fremont MI
+Bill's Ski Rentals	o	1	Leadville CO
+Bills Small Engine & Auto Repair	o	1	Lehigh KS
+Bill's Small Engines	o	1	Meridian MS
+Bill's Small Engine Service	o	1	Apollo PA
+Bill's Smokehouse	d	1	Fort Wayne IN
+Bill's Smoke House and Catfish	d	1	Davis OK
+Bill's Smokehouse & Grill	d	1	El Segundo CA
+Bills Smokehouse Pub And Grill	d	1	Watertown WI
+Bill's Smoke Shop	o	1	Sylmar CA
+Bill's Snack Stand	d	1	Warren MI
+Bill's Son Auto Sales	o	1	Laurens SC
+Bills Southside Auto Repair	o	1	Chippewa Falls WI
+Bills Speakeasy	d	1	Prosser WA
+Bill's Specialty Sauces	g	1	Chanhassen MN
+Bills Speedometer Svc Bonne Terre, Mo	o	1	Bonne Terre MO
+Bill's Sports Bar and Bistro and Papa Safano's Pizza	d	1	Flint MI
+Bill's Sports Cards & Collectibles	o	1	Roanoke TX
+Bill's Sports Collectibles	o	1	Denver CO
+Bill's Sportsmans Service	o	1	Aitkin MN
+Bill's Sports Shop	o	1	Grand Isle VT
+Bill's Sportstop	o	1	Magnolia DE
+Bill's Standard Auto Repair	o	1	Petoskey MI
+Bill's Steak and Seafood	d	1	Naples FL
+Bill's Steak House	d	1	Bronson MI
+Bill's Steakhouse and Saloon South	d	1	Oklahoma City OK
+Bill's Steak House Lounge	d	1	Portland OR
+Bill's Storage	o	1	Merced CA
+The Bills Store	d	1	Orchard Park NY
+The Bills Store at Training Camp	o	1	Rochester NY
+Bill's Subs and Deli	d	1	Westfield NJ
+Bill's Sub Shop	d	1	Lyndonville NY
+Bills Sub Shop and More	d	1	Lyndonville NY
+Bill's Suburban Auto Repair & Starter/Alternator Specialists	o	1	Roseville MI
+Bill's Sunoco	f	1	Pompano Beach FL
+Bill's Super Burgers	d	1	Hemet CA
+Bill's Super Foods	g	1	Tuckerman AR
+Bill's Super Gas	f	1	Palm Harbor FL
+Bill's Supermarket	g	1	Montevideo MN
+Bill's Supper Club	d	1	New York NY
+Bill's Sweeper Shop	o	1	Germantown OH
+Bills Sweet Suite	h	1	Fort Wayne IN
+Bills Sydney	d	1	Honolulu HI
+Bill Staab Carpet Sales	o	1	Arvada CO
+Bill's Taco House	d	1	Los Angeles CA
+Bill Stade Auction & Realty Co	o	1	Jefferson WI
+Bill's Take Out Beer Inc	d	1	Bristol PA
+Bill Stanford Automotive	o	1	Talladega AL
+Bill's Tap	d	1	Lisbon IA
+Bill's Tap II Sports Bar & Grill	d	1	Farley IA
+Bill Stasek Chevrolet, Inc	o	1	Wheeling IL
+Bill's Tavern and Brewhouse	d	1	Cannon Beach OR
+Bill's Tech-Trans	o	1	Vancouver WA
+Bill Stegner Auto Electric	o	1	Phoenix AZ
+Bill Stenger Antiques	o	1	Clearwater FL
+Bill's Tennis Shoppe	e	1	Town of North Yarmouth ME
+Bill Stephens Automotive	o	1	Medford MA
+Bill Stevens	o	1	Monrovia MD
+Bill Stevens Auto Sales & Body	o	1	Lisbon Falls ME
+Bill Stevens Auto Sales Inc	o	1	Albuquerque NM
+Bill Stewart Antiques	o	1	Allison Park PA
+Bill's Tiki Bar	d	1	Shady Side MD
+Bill's Tire and Automotive	o	1	Poy Sippi WI
+Bill's Tire & Automotive Inc	o	1	Poy Sippi WI
+Bill's Tire Barn	o	1	West Bridgewater MA
+Bill's Tire Company	o	1	Waller TX
+Bill's Tire & Mufflers	o	1	Sherwood AR
+Bill's Tire Outlet	o	1	Columbus NE
+Bill's Tire Repair	o	1	Williston FL
+Bill's Tire Sales	o	1	Blackwood NJ
+Bill's Tires and Rims	o	1	Detroit MI
+Bill's Toasty Shop	d	1	Taylorville IL
+Bill's Toggery	o	1	Shakopee MN
+Bill's Top of the Hill	o	1	Pittsfield MA
+Bill's Top Shop	o	1	Long Beach CA
+Bill Store	o	1	Douglas WY
+Bill Stouffer	o	1	La Moille IL
+Bill Stout Sells Cars	o	1	Wichita KS
+Bill's Towing and Auto Body Repair	o	1	Salesville OH
+Bill's Towing and Auto Repair	o	1	Lodi WI
+Bill's Towing And Garage	t	1	Tacoma WA
+Bill's Towing And Road Service LLC	o	1	Hattiesburg MS
+Bill's Towing and Storage	o	1	Killeen TX
+Bills Towing & Auto Body	o	1	Warrington PA
+Bill's Towing Service of LaBelle	o	1	Labelle FL
+Bill's Towing & Services	o	1	Wellsville OH
+Bill's Towing Services Inc	o	1	Hicksville NY
+Bill's Town Lounge	d	1	Chico CA
+Bill's Toy Shop	o	1	Farmington NM
+Bill's Tractor and Equipment LTD	o	1	San Antonio TX
+Bill's Tractor & Auto Repair	o	1	Yuma AZ
+Bill's Tractor & Lawnmower	o	1	Santa Rosa CA
+Bill's Tractor & More LP	o	1	Hondo TX
+Bill's Tractor Service	o	1	Earling IA
+Bill's Trailer Hitch	o	1	Ventura CA
+Bill's Trailer Repair	o	1	Tifton GA
+Bill's Trailer Sales	o	1	Kearney NE
+Bills Transmission and Auto Repair	o	1	Woodstock VA
+Bill's Transmission and Auto Repair Service	o	1	Brooklyn MD
+Bill's Transmission and Complete Auto Care	o	1	Monroe MI
+Bills Transmission and Repair	o	1	Shively KY
+Bill's Transmission & Gears	o	1	Jacksonville FL
+Bill's Transmission Plus	o	1	Philadelphia PA
+Bill's Transmission Services	o	1	Rochester NH
+Bill's Transmissions Inc	o	1	Nelson NE
+Bill's Trapping Supplies	o	1	Walker MN
+Bill's Treasures	o	1	Brownwood TX
+Bill's Trophies & Signs	o	1	New Boston TX
+Bill's Tropical Fruit Trees	o	1	Davie FL
+Bill's Tropical Greenhouse Inc	o	1	Kansas City KS
+Bill's Truck Accessories	o	1	Rome GA
+Bill's Truck & Auto Repair	o	1	Salina KS
+Bill's Truck Body Shop	o	1	Hyde Park VT
+Bill's Truck Repair and Body Shop	o	1	Maryland Heights MO
+Bills Truck Repair, Inc	o	1	Assonet MA
+Bill's Truck Service	o	1	Riverside NJ
+Bill's Truck Stop	d	1	Linwood NC
+Bill's Truck Tire & Wrecker Service	o	1	Sarcoxie MO
+Bill's Truck & Trailer Repair	o	1	Dale TX
+Bills True Value	o	1	Arlington VA
+Bill's Tune-up	o	1	Oroville CA
+Bill's TV & VCR Repair	o	1	Boulder CO
+Bill’s U-Cut Christmas Trees	o	1	Sedro-Woolley WA
+Bill Suits Auto Sales	o	1	Homestead FL
+Bill Summers Ford	o	1	North Platte NE
+Bill Summers Nissan	o	1	North Platte NE
+Bill's Unclaimed Furniture	o	1	Tyler TX
+Bill's Uniform Shop & More	o	1	Chattanooga TN
+Bill's Unisex	o	1	Baltimore MD
+Bill's Unisex Hair Design	o	1	Linthicum Heights MD
+Bill's Upholstery	o	1	New Bern NC
+Bill's Used Appliances	o	1	Philadelphia PA
+Bill's Used Appliance Sales and Services	o	1	Walnut MS
+Bill's Used Appliances & Furniture	o	1	Hutchinson KS
+Bills Used Auto Parts Inc	o	1	New Orleans LA
+Bill's Used Car Depot	o	1	La Mesa CA
+Bill's Used Goods & Appliances	o	1	Gainesville FL
+Bill's Used Parts	o	1	Christiansburg VA
+Bills Used Tires	o	1	South Centre Twp PA
+Bill's Vacation Trailers	o	1	Lindenhurst NY
+Bill's Valhalla	d	1	Beaver Falls PA
+Bill's Village Auto Care	o	1	Hopkins MI
+Bill's Village Marathon	o	1	Elk Grove Village IL
+Bill's Villager Coffee Shop	d	1	Blue Jay CA
+Bill's Violin Shop	o	1	Kansas City MO
+Bill's Welder Repair	o	1	Oklahoma City OK
+Bill's Westside 66	o	1	Snyder TX
+Bill's West State Tavern	d	1	Jacksonville IL
+Bill's Wheels	o	1	Dayton TN
+Bills Wheels and Deals	o	1	Henderson TN
+Bill's Wheels & Deals	o	1	Henderson TN
+Bill's Wheels Skateshop	o	1	Santa Cruz CA
+Bills Whitewall And Tire Service	o	1	Des Moines IA
+Bill's Whitewall Tire Center	o	1	Des Moines IA
+Bill's Wholesale	o	1	Clarksville TN
+Bill's Wholesale & Retail Co	o	1	West Columbia SC
+Bill's Wind Instrument Repair	o	1	Heath OH
+Bill's Windshield Replacement	o	1	South Beloit IL
+Bill's Windshields	o	1	Laguna Niguel CA
+Bill's Wine & Liquor	o	1	Hyattsville MD
+Bill's Wines and Liquors	o	1	Sunnyside NY
+Bill's Wine & Spirit	o	1	Hawesville KY
+Bill's Wonderland of Pets	o	1	Magnolia NJ
+Bill's wood works	o	1	Union City TN
+Bill's Work Clothing	o	1	Manasquan NJ
+Bill's World Barbershop and Boutique	o	1	Sioux City IA
+Bill's Wrecker & Radiator Service	o	1	Williamston MI
+Bill's Wrecker Services	o	1	Jennings LA
+Bill's Yogurt & Ice Cream	d	1	Sacramento CA
+Bill's Beach Shack	h	1	

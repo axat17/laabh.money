@@ -1,0 +1,2066 @@
+Food Court	d	151	Las Vegas NV;Los Angeles CA;Grapevine TX
+Food Mart	o	87	Modesto CA;San Francisco CA;Yuma AZ
+Food Giant	g	64	Jonesboro AR;Sikeston MO;Jackson TN
+Food Depot	g	47	Carrollton GA;Mableton GA;Stone Mountain GA
+Food King	g	19	El Paso TX;Lubbock TX;Biscoe NC
+Food King	d	12	West Orange NJ;Smethport PA;Arcade NY
+Food City Pharmacy	p	26	Knoxville TN;Phoenix AZ;Newport TN
+Food For Thought	d	15	Chicago IL;Ogunquit ME;Missoula MT
+Food For Thought	g	7	Afton WY;Lincoln NE;Carnation WA
+Food City Gas 'N Go	f	17	Knoxville TN;Kimball TN;Etowah TN
+Food Truck	d	19	Philadelphia PA;Kansas City MO;Houston TX
+Food Trucks	d	17	Austin TX;Pensacola FL;Fort Lauderdale FL
+Food Universe Marketplace	g	17	New York NY;Brooklyn NY;Bronx NY
+Food Plus	o	9	Dallas TX;Clarksburg MD;Cleveland OH
+Food Plus	g	5	Cleveland OH;Decatur AL;Palmdale CA
+Food Basket	g	10	Bayville NY;Silver City NM;Clarksville TX
+Food Express	o	7	Nanticoke PA;Pittston PA;Tobyhanna PA
+Food Rite	g	15	Bells TN;Fulton KY;Jackson TN
+Food Factory	d	14	Oxnard CA;Lemon Grove CA;Miami Beach FL
+Food World	g	13	Statesboro GA;Pensacola FL;Tuscaloosa AL
+Food Emporium	g	12	New York NY;Brooklyn NY;Astoria NY
+Food	d	12	New York NY;Los Angeles CA;Fort Worth TX
+Food Fast	o	7	Longview TX;Tyler TX;Shreveport LA
+Food Works	g	5	Carbondale IL;Old Saybrook CT;Guilford CT
+Food Works	d	5	Chattanooga TN;Country Club Hills IL;Millbury MA
+Food Market	g	4	Orlando FL;Whittier CA;Panorama City CA
+Food Market	o	4	Bronx NY;Riviera Beach FL;Waco TX
+Food Market	d	3	Bethesda MD;Baltimore MD;Columbia MD
+Food Outlet	g	10	Pell City AL;Manchester GA;Selma AL
+The Food Shack	d	11	Point Pleasant Beach NJ;Brooklyn NY;Bossier City LA
+Food Zone	d	5	Charlestown IN;Montgomery AL;Porter TX
+Food Zone	o	4	Miami FL;Homestead FL;Jackson MS
+Foodies	d	7	Kennewick WA;Englishtown NJ;Omaha NE
+Food N Fuel	f	6	Joliet IL;Memphis TN;Detroit Lakes MN
+Food N Fuel	o	3	Joliet IL;Saint Paul MN;Worthington MN
+Food Stop	o	6	Gwynn Oak MD;Miami FL;Killeen TX
+Food Stop	g	3	Redwood City CA;Cedar Rapids IA;New York NY
+Food Truck Park	d	9	San Antonio TX;Russellville AR;Portland OR
+Food 4 Less Fuel Center	f	9	North Hills CA;Pomona CA;Los Angeles CA
+Food Bag	o	6	Meriden CT;Stamford CT;Old Saybrook CT
+Food Lion Grocery Store	g	9	Martinsburg WV;Edgewater MD;Fredericksburg VA
+Food Plaza	o	5	Brownwood TX;Bangs TX;Comanche TX
+Food Barn	g	4	Bronx NY;Washington DC;Ragland AL
+Food Barn	d	3	Lewistown IL;Wantage NJ;Powers Lake ND
+Food Center	g	3	Malvern AR;St Ansgar IA;Warrensburg MO
+Food Center	f	3	Shirley IN;Oxford IN;Morristown TN
+Food For The Soul	d	8	Milford CT;Abbeville SC;Nashville TN
+Food-N-Fun	o	7	New Iberia LA;Broussard LA;Metairie LA
+Food Box	d	3	Long Island City NY;San Diego CA;North Charleston SC
+Food Box	f	3	Niederwald TX;Austin TX;Kyle TX
+Food Hall	d	6	New York NY;Queens NY;Napa CA
+Food Junction	d	5	Fresno CA;Jackson Heights NY;Sacramento CA
+Food Junction	g	2	Sacramento CA;Marshall TX
+Food Spot	d	4	Oklahoma City OK;South Miami FL;Baytown TX
+Food Spot	o	2	Austin TX;Miami FL
+Food Truck Friday	d	7	Dayton TX;Ventura CA;Jupiter FL
+Food For Less	g	5	Mount Vernon AL;Dayton OH;Mobile AL
+Food Lab	d	6	Rochester MN;Jeffersonville IN;Ithaca NY
+Foodland - Hawaii	g	6	Hilo HI;Kahului HI;Kailua-Kona HI
+Food Lion Pharmacy	p	6	Clarksville VA;Raleigh NC;Sanford NC
+Food Pride	g	6	Chocowinity NC;Sac City IA;Ada MN
+Food Shop	d	3	Phoenix AZ;Venice CA;Los Angeles CA
+Food Shop	o	2	Oakland Park FL;Marietta SC
+Food Source	g	6	Sacramento CA;North Highlands CA;Buena Park CA
+Food Truck Alley	d	6	Washington DC;Brunswick OH;Springfield OH
+Food Universe	g	6	Brooklyn NY;Fresh Meadows NY;Long Island City NY
+Foodarama	g	4	Houston TX;Missouri City TX;Manteo NC
+Food Basics	g	5	Philadelphia PA;Paterson NJ;Belleville NJ
+Food Country USA	g	5	Max Meadows VA;Saltville VA;Mountain City TN
+Food Dynasty	g	5	Bronx NY;New York NY;Far Rockaway NY
+Food Fare	f	3	Hudson NC;Columbia SC;Ferguson NC
+Food Fare	g	1	Aliceville AL
+Food For Life	d	4	Fort Lee NJ;Edgewater NJ;Newark NJ
+Foodland Markets	g	5	Fort Worth TX;Pittsburgh PA;Dallas TX
+Food Pyramid	g	5	Tulsa OK;Cushing OK;Brooklyn NY
+Food Smart	g	4	Jonesboro AR;Chicago IL;Bethlehem CT
+Food Store	o	3	Lakewood CO;Los Alamitos CA;Fort Worth TX
+Food Street	d	5	Portage MI;Columbus OH;Downers Grove IL
+Food Town Supermarket	g	5	Cleveland OH;Oakland CA;Milwaukee WI
+Food Truck Thursday	d	5	Springfield VA;Nashville TN;Pomona CA
+Food 4 The Soul	d	3	Fayetteville NC;Pittsburgh PA;Paterson NJ
+Food 4 The Soul	g	1	Kansas City MO
+Food4Thought	d	3	Columbia SC;Las Vegas NV;Grinnell IA
+Food4Thought	o	1	Houston TX
+Food Avenue	d	4	Emory TX;Cordova TN;Bergenfield NJ
+Food Bar	d	4	Vestavia Hills AL;Pasadena CA;New York NY
+Foodbarz	d	4	Rosemont IL;Lisle IL;Downers Grove IL
+Food+Beer	d	4	Lutz FL;Port Clinton OH;Venice FL
+The Food Co-op	g	3	Cleveland OH;Fort Collins CO;Port Townsend WA
+The Food Co-op	d	1	Binghamton NY
+Food Country	g	4	Rural Retreat VA;Blountville TN;Rock Port MO
+Food Dudes	d	3	Paragould AR;Houston TX;Holmen WI
+Food Dudes	g	1	Sugar City ID
+Food Evolution	d	4	Franklin Park IL;Ridgefield CT;Dallas TX
+Food Fair	g	4	Appleton City MO;Madera CA;Rich Hill MO
+Food Fair Markets	g	4	Milton WV;Ceredo WV;Grayson KY
+Food For Life Supreme	d	4	Durham NC;Dayton OH;Atlanta GA
+Food For Thought Cafe	d	4	Joshua Tree CA;Westerville OH;Las Cruces NM
+The Food Hub	d	4	Athens TN;Miami FL;West Covina CA
+Food Hut	d	4	Beaumont TX;Forest MS;New York NY
+Foodies Cafe	d	3	Clifton NJ;Pasadena CA;Orlando FL
+Foodies Cafe	h	1	North Charleston SC
+The Food Mill	g	2	Oakland CA;Point Lookout NY
+The Food Mill	d	1	Napa CA
+The Food Mill	o	1	Conrath WI
+Food Pavilion	d	4	Dawsonville GA;Greensboro NC;Central Valley NY
+Food Star	d	2	Nappanee IN;Spring Valley NY
+Food Star	g	2	Falls Church VA;Alexandria VA
+The Food Station	d	4	Tooele UT;Toledo OH;Newark NJ
+Food and Beer	d	3	Bradenton FL;Lakeland FL;Sarasota FL
+Food Bank	g	2	Snellville GA;Toledo OH
+Food Bank	o	1	Statesboro GA
+Food + Beer - Florida Sports Bar	d	3	Sarasota FL;Bradenton FL;Tampa FL
+Food Castle	g	2	Holly MI;Vernon CA
+Food Castle	d	1	Dayton OH
+Food Connection	d	2	Riverside CA;Harvey LA
+Food Connection	g	1	Las Vegas NV
+The Food Dude	d	3	Pardeeville WI;Hickory Hills IL;Honaker VA
+The Foodery	g	2	Philadelphia PA;Phoenixville PA
+The Foodery	d	1	Philadelphia PA
+Food Fair Wholesale Fresh Market	g	3	Plantation FL;Spring Valley NY;Miramar FL
+Food & Friends	d	2	Perth Amboy NJ;Lewisburg WV
+Food & Friends	g	1	Philadelphia PA
+Food & Fuel	f	2	Fort Pierce FL;Brooklyn NY
+Food & Fuel	h	1	Cotton MN
+Food & Fuel Express	o	2	Overland Park KS;San Marcos TX
+Food & Fuel Express	f	1	San Antonio TX
+The Food Genie	d	3	Martin TN;Trezevant TN;Union City TN
+Foodhaul	d	3	Rockwall TX;Glenview IL;Chicago IL
+The Food House	d	3	Capitol Heights MD;Perris CA;Beverly Hills CA
+Foodie Spot	d	3	New York NY;Los Angeles CA;Sacramento CA
+Food King Chinese Restaurant	d	3	New York NY;Trenton NJ;Newfane NY
+Foodland Grocery Store	g	3	Gallipolis OH;Petersburg WV;Wellston OH
+foodland market	g	2	Santa Barbara CA;Grand Rapids MI
+foodland market	o	1	Philadelphia PA
+Foodland Supermarket	g	3	Dallas TX;Boston MA;San Diego CA
+Foodliner	g	2	Eddyville IA;Albany NY
+Foodliner	d	1	Midland City AL
+Food Lion Distribution Center	o	2	Dunn NC;Mauldin SC
+Food Lion Distribution Center	g	1	Greencastle PA
+Food Max	g	1	Houston TX
+Food Max	d	1	Palatine IL
+Food Max	o	1	Dade City FL
+Food Pantry	g	1	Honolulu HI
+Food Pantry	o	1	Stoughton WI
+Food Pantry	d	1	Bethany MO
+The Food Republic	d	3	Fort Lauderdale FL;Plano TX;Iowa City IA
+Food Shed	d	2	Gaffney SC;San Jose CA
+Food Shed	g	1	San Diego CA
+Food Stand	d	3	Jacksonville FL;Cloquet MN;Green Bay WI
+Food Star Supermarket	g	2	Arlington VA;Miami FL
+Food Star Supermarket	d	1	Miami FL
+Food Story Natural Market	g	3	Jersey City NJ;New York NY;Brooklyn NY
+Foodstuffs	g	2	Glenview IL;Glencoe IL
+Foodstuffs	d	1	Allentown PA
+Food Terminal	d	3	Atlanta GA;Chamblee GA;Sandy Springs GA
+Food To Go	d	2	Rowland Heights CA;Clarkston GA
+Food To Go	o	1	Alexandria VA
+Food Town Market	g	2	Atlanta GA;Polk City FL
+Food Town Market	d	1	Syracuse NY
+Food Truck Mafia	d	3	Fremont CA;San Lorenzo CA;San Ramon CA
+Food Village	d	2	New York NY;Garfield NJ
+Food Village	g	1	Brooklyn NY
+Foodway	o	2	Valdosta GA;Houston TX
+Foodway	g	1	New Carrollton MD
+Foodwise	g	3	Little Rock AR;Pine Bluff AR;San Francisco CA
+Food World Supermarket	g	3	New York NY;Belleville NJ;Roselle NJ
+Foody's	d	3	Watermill NY;Gary IN;Olathe KS
+Food 24 Hour Convenience Market	g	1	San Francisco CA
+Food 24 Hour Convenience Market	o	1	Oakland CA
+Food2go	d	2	Fort Sill OK;Suwanee GA
+Fooda	d	2	Chicago IL;Atlanta GA
+Food and Fire BBQ Taphouse	d	2	Moosic PA;Johnson City NY
+Food and Fuel	d	1	Sioux Falls SD
+Food and Fuel	f	1	Newman CA
+Food Basket 5	f	2	Canyon Lake TX;Beaumont TX
+Food Basket Market	g	2	Taylor MI;San Francisco CA
+The Food Bin	g	1	Santa Cruz CA
+The Food Bin	d	1	Belleville NJ
+The Food Boutique	d	2	Chicago IL;Dallas TX
+The FoodBowl	d	2	Rockwall TX;Hanford CA
+Food Cart	d	2	Philadelphia PA;Brooklyn NY
+Food Choice	g	2	Irvington NJ;New York NY
+Food Circus	g	2	Troy NY;Richmond VA
+Food City Express	g	1	Baltimore MD
+Food City Express	f	1	Coeburn VA
+Food City Market	o	1	San Diego CA
+Food City Market	g	1	El Paso TX
+Food Club	d	2	Traverse City MI;Austin TX
+Food Coma	d	2	San Diego CA;New Braunfels TX
+Food Concepts	o	1	Rutherford NJ
+Food Concepts	d	1	Lebanon TN
+Food Corner	d	2	Nashville TN;Hollywood FL
+Food Corner Kabob House	d	2	Centreville VA;Annandale VA
+Food Court Llc	d	2	Los Angeles CA;Enfield CT
+Foodcraft	d	2	Gulf Shores AL;Yorktown VA
+The Food Dood	d	2	Liberty Hill TX;Jackson MS
+Food Factory on Main	d	2	Rockwell NC;Cornelia GA
+Food Fair Fresh Market	g	2	New York NY;Newark NJ
+Food Fair Super Market	g	2	Drexel MO;Rich Hill MO
+Food Farm	d	1	Farmersville TX
+Food Farm	g	1	Wrenshall MN
+Food Farm Market	g	2	Detroit MI;Lakeside CA
+Food Fellas	d	2	Redmond OR;Trenton TX
+Food Fervor	d	2	Lauderhill FL;Plantation FL
+Food Fight Grocery	g	1	Portland OR
+Food Fight Grocery	d	1	Portland OR
+Foodfirst Global Restaurants	d	2	Columbus OH;Orlando FL
+The Food Florist	d	2	Fishers IN;Indianapolis IN
+Food Food	d	2	Washington DC;Austin TX
+Food For Pets	o	2	Manchester NH;Amherst NH
+Food Fort	d	2	Lima OH;Columbus OH
+The Food Foundry	d	2	Oakland CA;Danville VA
+Food Freaks Unique Burger Co	d	2	Salisbury NC;Mocksville NC
+Food Frenzy Concessions and More	d	2	Canal Winchester OH;Columbus OH
+Food Fresh	g	2	Claxton GA;Jackson NC
+Food From The Heart	d	2	Philadelphia PA;Little Rock AR
+Food Fusion	d	2	Riverside CA;Underhill VT
+Food Fusion Bar & Grill	d	2	Endicott NY;Johnson City NY
+Food Gallery	d	2	Columbia SC;Visalia CA
+Food Garden	d	2	San Gabriel CA;Minneapolis MN
+Food Giant Supermarket	g	2	Miami FL;Ashland MS
+Food Glorious Food	d	2	Tallahassee FL;Pittsburgh PA
+Foodgod Truffle Fries	d	2	Swampscott MA;Cincinnati OH
+Food Haus Cafe	d	2	Glendale CA;Los Angeles CA
+The Foodie Barr	d	2	Cypress TX;Houston TX
+The Foodie Cafe	d	2	Chico CA;Framingham MA
+Foodie Fit	d	1	Las Vegas NV
+Foodie Fit	g	1	Las Vegas NV
+Foodiehall	d	2	Cherry Hill NJ;Milpitas CA
+The Foodie Truck	d	1	Spokane WA
+The Foodie Truck	g	1	Post Falls ID
+Food Inc	d	2	Greensburg PA;San Francisco CA
+Foodio	d	2	Charlottesville VA;Ashland VA
+Foodistaan - Groceries, Halal Meat & Eatery	g	1	Aubrey TX
+Foodistaan - Groceries, Halal Meat & Eatery	d	1	Cedar Park TX
+Food King Market	g	1	Parsippany NJ
+Food King Market	o	1	Portland OR
+Food King Restaurant	d	2	Westfield NY;Attica NY
+Foodland Grocery	g	2	South Pittsburg TN;Joelton TN
+Foodland Liquor	o	1	Los Angeles CA
+Foodland Liquor	g	1	Santa Ana CA
+Foodland Mercado IGA	g	2	San Diego CA;El Cajon CA
+Foodland Plus	g	2	Albertville AL;Muscle Shoals AL
+Food Market La Chiquita	g	2	Cicero IL;Aurora IL
+Food Market La Chiquita and Taqueria La Chiquita	d	2	Montgomery IL;Chicago IL
+Food Mart & Deli	d	2	Milltown NJ;Pompton Lakes NJ
+Foodmart Express	g	1	Columbus OH
+Foodmart Express	o	1	Spring Lake NC
+Food & Mood	d	2	Kissimmee FL;New York NY
+The Food Nanny	o	2	Lindon UT;Salt Lake City UT
+Food Network Kitchen	d	2	Knoxville TN;Detroit GA
+Food On Wood	d	2	Phoenix AZ;Northville MI
+Food Place	g	1	Sparkman AR
+Food Place	o	1	Hollywood FL
+Food Plaza Supermarket	g	1	Huntington NY
+Food Plaza Supermarket	d	1	Newark NJ
+Food Plot	d	2	Fairfield IA;Cottonwood AL
+Food Point	o	1	Hallandale FL
+Food Point	g	1	Palm Springs FL
+Food Queen Mini Mart	f	1	Gulfport MS
+Food Queen Mini Mart	o	1	Jackson MS
+Food Services Inc	g	2	Mt Vernon WA;Opp AL
+Food Services of America	d	1	Loveland CO
+Food Services of America	g	1	Fargo ND
+Foods For Living	g	2	Defiance OH;East Lansing MI
+Food Shelf	d	1	Chetek WI
+Food Shelf	g	1	Perham MN
+The Food Shoppe	d	2	Atlanta GA;Pittsburgh PA
+Food Shuttle	d	2	Atlanta GA;Lawrenceville GA
+Food Sing	d	2	Brooklyn NY;Hudson NY
+Food Snacks Distribution	g	1	Burlingame CA
+Food Snacks Distribution	d	1	San Carlos CA
+Food Solutions	g	2	Denver CO;Greensboro NC
+Foods Plus	o	1	Plaistow NH
+Foods Plus	g	1	Seymour IN
+Food Stop Mini Mart	o	2	Rockville MD;Baltimore MD
+Foodstuffs Gourmet Foods & Catering	g	2	Evanston IL;Lake Forest IL
+Foodtopia	d	2	Albuquerque NM;San Jose CA
+Food Tours of America	v	2	Dallas TX;Las Vegas NV
+Food Town Fresh Market	g	2	Toledo OH;Temperance MI
+Food Town IGA	g	2	Casa Grande AZ;Arizona City AZ
+Food Town Texas	g	2	Sugar Land TX;Santa Fe TX
+The Foodtruck Company	d	2	Saint Petersburg FL;St Petersburg FL
+Food Truck De El Chefe	d	2	Rogers AR;Springdale AR
+Food Truck Festival	d	2	North Charleston SC;Little River SC
+Food Truck Fridays	d	2	Elkridge MD;Levittown NY
+Food Truck Garden	d	2	Clermont FL;Philadelphia PA
+Food Truck Heaven	d	1	Davie FL
+Food Truck Heaven	o	1	Fort Lauderdale FL
+Food Truck Invasion	d	2	Port St Lucie FL;Royal Palm Beach FL
+Food Truck Lane	d	2	Riverside CA;Dallas TX
+Food Truck Paradise	d	2	West Chester OH;New Haven CT
+Food Trucks El Buen Taco	d	2	Fairborn OH;New Carlisle OH
+Food Truck Spot	d	2	Rochester NY;Apex NC
+The Food Truck Store	d	2	North Miami FL;Wilton Manors FL
+Food Truck Thursdays	d	2	Odenton MD;Atlanta GA
+Food Truck Tuesdays	d	2	Severna Park MD;Duluth GA
+Food Truck Wednesday	d	2	Linthicum Heights MD;Tulsa OK
+Food Truck Wednesdays	d	2	Halethorpe MD;Jacksonville AR
+Food U Desire	d	2	New York NY;Brooklyn NY
+Food Villa	g	2	Collegeville PA;San Francisco CA
+Food Villa Market	g	1	Portland OR
+Food Villa Market	o	1	Portland OR
+Foodway Market	o	1	Phoenix AZ
+Foodway Market	g	1	Roanoke VA
+Foodway Supermarket	g	1	Bentonville VA
+Foodway Supermarket	o	1	Harpers Ferry WV
+Food with Hoy	d	2	Arcata CA;Eureka CA
+Foody Moody	d	2	Bellevue WA;Renton WA
+Foody Pizza & Grill	d	2	Hyattsville MD;Temple Hills MD
+Food 101	d	1	Atlanta GA
+Food 101 Bar & Bistro	d	1	South Hadley MA
+Food 1360 Llc	d	1	Hialeah FL
+Food2go Miami	d	1	Miami FL
+Food 2 Lex Llc	d	1	New York NY
+Food2Store	g	1	Meridian ID
+Food 2 U	d	1	Berwyn IL
+Food 305 Corp	d	1	Miami Beach FL
+Food31	d	1	San Mateo CA
+Food 3663	d	1	Hoboken NJ
+Food4All Cafe.teria	d	1	Reading PA
+Food4days Kitchen Jamaican Food	d	1	Philadelphia PA
+Food 4 Fitness	d	1	Austin TX
+Food4Fuel Kitchen	g	1	Garden Grove CA
+Food4Less North Florida Discount,LLC	g	1	Williston FL
+Food 4 Mart	o	1	Hillsboro OR
+Food 4 Paws	o	1	Cedar Rapids IA
+Food 4 soul	d	1	Philadelphia PA
+Food 4 Soule BBQ	d	1	Philadelphia PA
+Food4thasoul	d	1	Huntsville TX
+Food 4 Tha Soul Llc	d	1	Louisville KY
+Food 4 The Soul Diner & Bakery	d	1	Tampa FL
+Food 4 Thought Cafe	d	1	Boston MA
+Food4Thought HTX	o	1	Houston TX
+Food 4 Ur Soul	d	1	Louisville KY
+Food 4 Yo Soul	g	1	Killeen TX
+Food 99cents Discount	o	1	Forest Hills NY
+The Food Academy	d	1	Columbia SC
+The Food Academy Llc	d	1	Columbia SC
+Food Access at the Y	d	1	La Crosse WI
+Food Addiction and Chemical	g	1	Windham ME
+Food Addictz Grill	d	1	Jacksonville FL
+Food Addictz on the Run	d	1	Jacksonville FL
+Food Adventure Memories	d	1	Argyle TX
+Food A Fare	d	1	East Alton IL
+Food Affair	d	1	San Diego CA
+Food & Agricultural Org	g	1	New York NY
+Foodaholic Inc	d	1	Winnetka CA
+Food Alchemy Papua Coffee	d	1	Montrose CA
+Foodalityapp	d	1	Oklahoma City OK
+Foodall	d	1	San Jose CA
+Food Allergy Bakery	d	1	Chesapeake VA
+Food Allergy Consultants	d	1	San Jose CA
+FoodAMed	d	1	McAllen TX
+Food Among The Flowers	o	1	Charleston WV
+Foodance Italian Restaurant	d	1	New York NY
+Foodance the living Room	d	1	New York NY
+Food and Agricultural Products Center	h	1	Stillwater OK
+Food and Beverages	o	1	Mountain View CA
+Food and Bounty at Raleigh Studios	d	1	Los Angeles CA
+Food and Bounty Catering	d	1	Los Angeles CA
+Food And Deli By Neil	o	1	New York NY
+Food And Drink Inc	d	1	Fort Myers FL
+Food And Drug And The Bug	d	1	Portland ME
+Food and Fashion of India	d	1	Nashua NH
+Food and Ferments	g	1	Truxton NY
+Food And Fuel Express	o	1	Independence MO
+Food and Fuel Palace	f	1	Grand Blanc MI
+Food and Fun	d	1	Babylon NY
+Food and Gas Mart	f	1	North Lima OH
+Food and Gas Zone	o	1	Albuquerque NM
+Food And Liqueur Wellness Bar	d	1	Inglewood CA
+Food and Liquor World	o	1	San Francisco CA
+Food and More	o	1	Gary IN
+Food and Nutrition Department	d	1	Brooksville FL
+Food and Paper	g	1	Alsip IL
+Food and Soaps Car Wash and Details	o	1	Detroit MI
+Food and Stuff	d	1	San Ramon CA
+Food and Such	d	1	Eddyville IA
+Food and Table	d	1	Jacksonville TX
+Food and Things	o	1	Scottsdale AZ
+Food and Wine From France	d	1	New York NY
+Food Arabia	d	1	Garfield Twp MI
+Foodarama Market	g	1	Houston TX
+Food A Rama Of Baltimore Inc	g	1	Baltimore MD
+The Food Architects	d	1	Piscataway NJ
+Foodart Bakery	o	1	Bronx NY
+Food Arts Cafe	d	1	Fishers Island NY
+Food As Medicine Kitchen	d	1	Detroit MI
+Food At 5 Llc	d	1	Marblehead MA
+FOOD at Cortona	d	1	Seattle WA
+Foodateria	d	1	Columbus OH
+Food at Science	d	1	Miami FL
+Food at the 50	d	1	Lewisburg TN
+Food Authority	g	1	Westborough MA
+Food Authority Inc	g	1	Hempstead NY
+Food Ave	d	1	Apple Valley MN
+Food Avenue - Target	d	1	San Marcos TX
+Foodazon International Food	d	1	Houston TX
+Food Baby	d	1	North Charleston SC
+Food Babylon	d	1	Austin TX
+Food Bag #502	f	1	New Britain CT
+Food Bag #505	f	1	New Britain CT
+Food Bag #511	o	1	Southington CT
+Food Bag #512	f	1	Wallingford CT
+Food Bag #519	f	1	Suffield CT
+Food Bag #529	f	1	Danbury CT
+Food Bag Citgo Quik Mart 543	f	1	Bristol CT
+Food Bag Inc #506	o	1	East Hampton CT
+The Food Bank Eatery	d	1	Minneapolis MN
+Food Bank Of Greenwood County	g	1	Greenwood SC
+Food Bank of North Central Arkansas Thrift Store	o	1	Norfork AR
+Food Bank Of Northern Indiana	d	1	South Bend IN
+FoodBar Cafe and Market	d	1	Miami FL
+Food.Bar.Food	d	1	Harrisonburg VA
+Food Bargain Market	o	1	San Diego CA
+Food Barge	d	1	Brownsville MN
+The Food Bar Llc	d	1	Essex Junction VT
+Food Barn Store	f	1	Wichita Falls TX
+Food Barn Winnsboro	d	1	Winnsboro TX
+Food Bar Restaurant	d	1	Brownsville PA
+Food Bash	d	1	Winchester VA
+Food Basics Inc	g	1	Plymouth Meeting PA
+Food Basket # 12	f	1	Hutto TX
+Food Basket 6	f	1	Austin TX
+Food Basket #7	o	1	Austin TX
+Food Basket C-stores Inc	g	1	Beaumont TX
+Food Basket Grocery Store	g	1	Saginaw MI
+Food Basket International	g	1	Lowell MA
+Food Basket Partners, Lp	g	1	Carrollton TX
+Food Basket Store and Gas Station	f	1	Prairie MS
+Food Bayou	d	1	Dumas TX
+Food Bazaar Cafe	d	1	Brooklyn NY
+Food Bazaar Supermarkets	o	1	Brooklyn NY
+Foodbeat Mediterranean Grill	d	1	Worcester MA
+Food Belly	d	1	Corsicana TX
+Food & Beverage	o	1	Pleasanton CA
+Food & Beverage Association | Kansas City	g	1	Kansas City MO
+Food & Beverage - Los Angeles AFB	d	1	El Segundo CA
+Food Big Apple	d	1	Atlanta GA
+FOODbites	g	1	Union NJ
+FOODbites Asian Store	g	1	New Windsor NY
+FoodBiz Tech Consultants	d	1	Plano TX
+FoodBlasts	d	1	Dallas TX
+Food Bo Garden	d	1	Bronx NY
+Food & Bounty Pop-Up	d	1	Los Angeles CA
+Food Bowl 99	g	1	San Jose CA
+Food Bowl Chinese Fast Food	d	1	Palmdale CA
+Food Bowl Market & Deli	g	1	San Diego CA
+Food Box 10	f	1	Temple TX
+Food Box #12	f	1	Elgin TX
+Food Box 13	f	1	Pflugerville TX
+Food Box #14	f	1	San Marcos TX
+Food Box 15	f	1	Round Rock TX
+Food Box 17	f	1	Salado TX
+Food Box #2	f	1	Kyle TX
+Food Box 21	f	1	Bertram TX
+Food Box 22	f	1	Wimberley TX
+Food Box 24	f	1	New Braunfels TX
+Food Box 26	f	1	Von Ormy TX
+FoodBox4	o	1	Hutto TX
+Food Box 5	f	1	Belton TX
+Food Box 7	f	1	Pflugerville TX
+Food Box 8	f	1	Georgetown TX
+The foodbox waco	d	1	Waco TX
+Foodbrand	d	1	Katy TX
+Foodbrand-Katy Mills Food CRT	d	1	Katy TX
+Food & Brews Restaurant - Burgers.Wings. Beer	d	1	Levittown PA
+Foodbridge	g	1	Plymouth MN
+Foodbridge Llc	d	1	New York NY
+Food Bucket	f	1	Austin TX
+Food Bucket 2	f	1	Brenham TX
+The Food Buggy	d	1	Washougal WA
+The Food Business	d	1	Decatur GA
+Food Business Resource	h	1	Lenexa KS
+Foodbuy	g	1	Alpharetta GA
+Food Buying Shefa Chaim, Kosher Grocery	g	1	Union City NJ
+Food By Bonnie	d	1	Salina KS
+Food By Fabio	d	1	Phoenix AZ
+Food By Fire WV	d	1	Hedgesville WV
+Food By Flik	d	1	Stamford CT
+Food by Foot	d	1	Covington LA
+Food by Freado	d	1	Gary IN
+Food by Kris	d	1	Vaughn NM
+Food! by Marc	d	1	Avon CO
+Food Cache	d	1	Mammoth Lakes CA
+Food & Cafe	d	1	New York NY
+Foodcalc	g	1	San Francisco CA
+Food Care Market	g	1	Fresno CA
+Food Cart Food Court	d	1	Columbus OH
+Food Cart Garden	d	1	Sisters OR
+Food Cart Heaven	d	1	Portland OR
+Food Cart Pod	d	1	Portland OR
+Food Carts	d	1	Portland OR
+Food Carts - 3rd & Stark	d	1	Portland OR
+Food Carts at Powell and 82nd	d	1	Portland OR
+Food Carts At The Square	d	1	Tigard OR
+FOOD CARTS at the Vineyard	d	1	McMinnville OR
+Foodcarts Galore	o	1	Aurora OR
+Foodcart Usa Corp	g	1	Cutler Bay FL
+Food Cart - W 97Th & Amsterdam	d	1	New York NY
+Food Castle Cooley	g	1	Waterford MI
+Food Castle - Grand Blanc	d	1	Grand Blanc MI
+Food Castle Hill Road	d	1	Grand Blanc MI
+Food Castle Plaza	d	1	Grand Blanc MI
+Food Castle Supermarket	g	1	Groveland Twp MI
+Food Catering Inc	d	1	Dallas TX
+Food Catering Service,FCS	d	1	Washington DC
+Food Cave	d	1	Long Island City NY
+Foodcellar Market	g	1	New York NY
+Foodcellar Market Court Square	g	1	Long Island City NY
+Food Center 1	f	1	Macon GA
+Food Center Convenient	f	1	Caldwell OH
+Food Center Corp	o	1	College Point NY
+Food Center Express	o	1	Cleveland OH
+Food Center Inc	d	1	New York NY
+Food Central Inc	g	1	Warren MI
+Food Centre	g	1	New York NY
+Food Chain Express	g	1	Miami FL
+Foodchain Id	d	1	Fairfield IA
+The Food Chalet	g	1	Warwick RI
+Food Champs	g	1	Mobile AL
+Food Channel	g	1	Springfield MO
+Food Channel, Inc	g	1	Los Angeles CA
+Foodchasers' Kitchen	d	1	Elkins Park PA
+Food Choice Market	g	1	New York NY
+Food Chow City	d	1	Oswego NY
+Food Chow Kitchen	d	1	Brooklyn NY
+Food & Cigs Express	g	1	Portland OR
+Food Circle	g	1	La Habra CA
+Food Circus Supermarkets, Inc	g	1	Middletown NJ
+Food City #620	g	1	Vonore TN
+Food City Bakery & Deli	d	1	Johnson City TN
+Food City Cafe And Pizza	d	1	New York NY
+Food City Diner	d	1	Clute TX
+Food City Estrella	g	1	El Paso TX
+Food City Floral Dept - Elizabethton	o	1	Elizabethton TN
+Food City Gas & Go	f	1	Loudon TN
+Food City Gas 'N Go Convenience Store	f	1	Pikeville KY
+Food City Gas 'N Go Fuel Station in Middlesboro, Kentucky	g	1	Middlesboro KY
+Food City Gas Pump	f	1	Galax VA
+Food City Grill	d	1	Four Oaks NC
+Food City Laredo	d	1	Laredo TX
+Food City Markets, Inc	g	1	Pearl River NY
+Food City New Center	g	1	Sevierville TN
+Food City Ranchland	g	1	El Paso TX
+Food City Starbucks - Middlesboro, KY	d	1	Middlesboro KY
+Food City Supermarkets	g	1	El Paso TX
+Food+Coffee	d	1	Kingston PA
+Food Collage	d	1	Sterling VA
+Food Collection	d	1	Los Angeles CA
+Food Collective	g	1	Irvine CA
+Food Colony	d	1	Brooklyn NY
+Food Comm International	g	1	Swedesboro NJ
+The Food Company	d	1	Kailua HI
+The Food Company Restaurant & Catering	d	1	Kailua HI
+Food Concepts Inc	d	1	Scottsdale AZ
+Food Conspiracy Co-op	g	1	Tucson AZ
+Food Consulting Group Llc	d	1	Pasadena TX
+The Food Container	d	1	Deerfield Beach FL
+Food Control Solutions	g	1	Charlotte NC
+Food Co-op Initiative	g	1	Savage MN
+Food Corner & Deli	d	1	Queens Village NY
+Food Corner Kabob & Rotisserie	d	1	Washington DC
+foodcornerllc	d	1	Fort Mill SC
+Food Corner Market	o	1	Seaside CA
+Food Corner Restaurant	d	1	Hyattsville MD
+Food Corp I	g	1	Brooklyn NY
+Food Country of Glade Spring	g	1	Kingsport TN
+Food County Mini-Mart	d	1	Brooklyn NY
+Food County Sandwiches	g	1	Brooklyn NY
+Food Court at Boynton Beach Mall	d	1	Boynton Beach FL
+Food Court at CNN Center	d	1	Atlanta GA
+Food Court at Cook	d	1	Palm Desert CA
+Food Court At Delta Downs	d	1	Vinton LA
+Food Court at Grand River	d	1	Leeds AL
+Food Court at Great Northern Mall	d	1	Clay NY
+Food Court at Katy Mills	d	1	Katy TX
+Food Court at Legacy	d	1	Plano TX
+Food Court at Mall del Norte	d	1	Laredo TX
+Food Court At Meadows Casino	d	1	Washington PA
+Food Court At Memorial City Mall	d	1	Houston TX
+Food Court At Myrtle Beach Mall	d	1	Myrtle Beach SC
+The Food Court at Northgate Mall	d	1	Cincinnati OH
+Food Court at North Point Mall	o	1	Alpharetta GA
+Food Court at Ontario Mills	o	1	Ontario CA
+Food Court At Opry Mills	d	1	Nashville TN
+Food Court at Pembroke Lakes Mall	d	1	Pembroke Pines FL
+The Food Court at Plaza Sorrento	d	1	San Diego CA
+Food Court at Potomac Mills	o	1	Woodbridge VA
+Food Court At Queens College	d	1	Flushing NY
+Food Court at RiverGate Mall	o	1	Goodlettsville TN
+Food Court at Sunrise Mall	d	1	Brownsville TX
+Food Court At Texas Children's Hospital	d	1	Houston TX
+Food Court At The Bellevue	d	1	Philadelphia PA
+The Food Court At The Miro	d	1	Chicago IL
+Food Court at the Outlet Shoppes	d	1	Canutillo TX
+Food Court at Westfield Citrus Park	d	1	Tampa FL
+Food Court Bar	d	1	Jamaica NY
+Food Court Bayside Marketplace	d	1	Miami FL
+Food Court Chandler Fashion Mall	d	1	Chandler AZ
+The Food Court Deli	d	1	Wheeling WV
+Food Court | Dulles Town Center	d	1	Sterling VA
+Foodcourt - Everett Mall	d	1	Everett WA
+Food Court Fish Tank	e	1	Orlando FL
+Food Court - Golf Mill Shopping Center	d	1	Niles IL
+Food Court Hickam AFB	d	1	Honolulu HI
+food court in Coronado mall	o	1	Albuquerque NM
+Food Court In East Brunswick Mall	d	1	East Brunswick NJ
+Food Court Ingram Mall	d	1	San Antonio TX
+Foodcourt In The Camarillo Outlets	d	1	Camarillo CA
+Food Court J	d	1	Miami FL
+Food Court Korea	d	1	North Hempstead NY
+Food Court - Mall of Georgia	d	1	Buford GA
+Food Court - Mall of Victor Valley	d	1	Victorville CA
+The Food Court - Maplewood mall	d	1	Maplewood MN
+The Food Court Mart Inc	d	1	Binghamton NY
+Food Court - North Riverside Park Mall	d	1	North Riverside IL
+Food Court of City Center on 6th	d	1	Los Angeles CA
+Food Court On The Seventh	d	1	New York NY
+Food Court Orange Park Mall	d	1	Orange Park FL
+Food Court - Orland Square Mall	d	1	Orland Park IL
+food court outtlets castle rock	d	1	Castle Rock CO
+Food Court - Palisades Center	d	1	West Nyack NY
+Food Court Park Place Mall	d	1	Tucson AZ
+Food Court Plaza - 818 Wilshire	o	1	Los Angeles CA
+Food Court - Prime Outlets	d	1	San Marcos TX
+Food Court - River Oaks Center	d	1	Calumet City IL
+Food Court Seating Area	d	1	Arlington VA
+Food Courts Solutions	d	1	Stanton KY
+Food Court, Towne East	d	1	Wichita KS
+Food Court Westminster Mall	d	1	Westminster CA
+Foodco USA	d	1	Laurel MD
+Foodco Wholesale	g	1	Chicago IL
+Food Crew Llc	d	1	Englewood NJ
+Food / Crossroads Building	d	1	Saint Paul MN
+Food Cuisine Asian Bistro	d	1	Schenectady NY
+Food Culture LA	d	1	Downey CA
+Food Culture LA (The Pizza Spot)	d	1	Los Angeles CA
+Food & Culture Resources	d	1	Mesa AZ
+Food & Culture Resources Inc	d	1	Mesa AZ
+Food Cupboard	o	1	Grand Island NE
+Food Cupboard Discount Stores	o	1	Hastings NE
+Food Dance	d	1	Kalamazoo MI
+Food Deal	o	1	Maple Heights OH
+Food Deals Supply	g	1	Winston-Salem NC
+Food Delicious	d	1	Raleigh NC
+Food-deli-liquors	o	1	Alsip IL
+Food Deli Plaza	f	1	Gallatin TN
+Food Depot # 15	g	1	Fort Valley GA
+Food Depot #37	g	1	Newnan GA
+Food Depot #38	g	1	Fayetteville GA
+Food Depot Bar & Grill	d	1	Grimes IA
+Food Depot Cafe	d	1	Ukiah CA
+Food Depot villa rica	g	1	Villa Rica GA
+Food Designs By Axelrod & Bennett	d	1	Philadelphia PA
+Food Dimensions	g	1	Brooklyn NY
+Food Dish Llc	d	1	Phoenix AZ
+Food Distribution Systems-Fla	d	1	Miami FL
+Food Distributors Inc	g	1	Cambridge OH
+Food D' Lite	d	1	Houston TX
+The Food Doctor	d	1	Jacksonville FL
+Food Done Well, Inc	d	1	Virginia Beach VA
+Food + Drink	d	1	Blairsden CA
+Food & Drink Carts	d	1	Los Angeles CA
+Food + Drink Llc	d	1	Reno NV
+Food & Drinks on Lombard	d	1	Portland OR
+Food Drunk	d	1	New Orleans LA
+Food Drunk(Champion Square)	d	1	New Orleans LA
+Food Dude, Inc	d	1	Irvine CA
+Food Dude Llc	d	1	Norco CA
+The Food Dude's Burger Joint	d	1	Tulsa OK
+Food Dudes Delivery	g	1	Fargo ND
+Food Dudes Kitchen	d	1	Kill Devil Hills NC
+Food Dynasty Supermarkets	g	1	Bronx NY
+Fooddy's Kitchen	d	1	Somerville MA
+Foode	d	1	Fredericksburg VA
+Foodeaze	d	1	San Francisco CA
+Foode Cafe and Catering	d	1	Vancouver WA
+Foode Cafe & Catering	d	1	Vancouver WA
+Foodee Burger	d	1	San Francisco CA
+Foodee's Pizza	d	1	Essex Junction VT
+Foodeez	d	1	Middletown OH
+Foodelicious	d	1	Detroit MI
+Foodelicious Llc	d	1	Miami FL
+The Food Emporium and Amish Kitchen	g	1	New York NY
+Food Emporium at 1155	d	1	Miami FL
+Food Emporium At The University Of Illinois Springfield	d	1	Springfield IL
+Food Emporium International	g	1	Richmond VA
+The Food Emporium of Howard Beach Supermarket	g	1	New York NY
+Food Emporium Pharmacy	p	1	Fort Lee NJ
+Food Emporium Sushi Bar	d	1	Riverside CT
+Food Enterprises Inc	d	1	London KY
+Food Equipment Installations	g	1	Whitman MA
+Food Equipment Service	o	1	Wilmington DE
+Food Equipment Service, Inc	o	1	Middletown DE
+Food Equipment Specialist	d	1	Los Alamitos CA
+Food Equipment Warehouse	g	1	Brandywine MD
+Foodera	f	1	Kingsland TX
+Foode Rite Curb Market and Deli	g	1	Greensboro NC
+The Foodery Chestnut Hill	o	1	Philadelphia PA
+The Foodery Depot	d	1	Palisade CO
+Foodery Roxborough	d	1	Philadelphia PA
+Food Etc	g	1	Abbeville LA
+Food Etc	d	1	
+FOODEx	d	1	Abilene TX
+Food Exchange	d	1	New York NY
+Food Exchange (59th)	d	1	New York NY
+Food Exchange Restaurant	d	1	Detroit MI
+Food Experience	d	1	Collegeville PA
+Food Experience at Oak Farm	d	1	Lodi CA
+Food Explorers Sa Llc	d	1	San Antonio TX
+Food Expo	g	1	New York NY
+Food Expo Class A Deli	d	1	Ridgewood NY
+Food Expo Inc	d	1	Chino CA
+Food Express 26	f	1	Bowdon GA
+Food Express Beer and Chester Chicken	o	1	Berwick PA
+Food Express Beer & Deli	f	1	Throop PA
+Food Express Cafe	d	1	Gary IN
+Food Express Chinese Restaurant	d	1	Las Vegas NV
+Food Express Inc	d	1	New York NY
+Food Expressions Llc	g	1	North Brunswick NJ
+Food Express Supermarket	g	1	New York NY
+Food Express US	o	1	Groveport OH
+Foodex Supermarket	g	1	Lakewood NJ
+Food Extrovert	d	1	Westbrook CT
+Food Fabricators	d	1	Trenton GA
+Food Factors Inc	g	1	Monroe WA
+THE FOOD FACTORY - Commercial Kitchens & Culinary Incubator	d	1	Miami FL
+Food Factory craft Diner	d	1	Hickory NC
+The Food Factory Restaurant	d	1	Winder GA
+Food Fair by Diego	d	1	Los Angeles CA
+Food Fair Deli & Pizza	d	1	New York NY
+Food Fairies	d	1	Magnolia TX
+Food Fair Market	g	1	Birmingham AL
+Food Fair Market (A Bevbox Brand)	o	1	Fairfield CA
+Food Fair Market Liquors	g	1	San Francisco CA
+Food Fair of Mound City	g	1	Mound City KS
+Food Fair Pembroke Corp	g	1	Pembroke Pines FL
+Food Fanatics Catering	d	1	Richmond VA
+Food Fanatics Kitchen	d	1	Roanoke VA
+Food Fantasies	g	1	Springfield IL
+Food Fantasies Inc	g	1	Miami FL
+Food Fare #3	f	1	Newland NC
+Food Fare and Market	o	1	Milford CT
+Food Fare Deli	o	1	West Haven CT
+Food Fare Grocery Stores	g	1	Miami FL
+Food Fare LLC	o	1	Columbia SC
+Food Farm Exploration Center	e	1	Plover WI
+Food & Farm Tours	v	1	Point Reyes Station CA
+Food Fast Excon	o	1	Queen City TX
+Food Features	g	1	Geddes NY
+Food & Ferments	g	1	Cortland NY
+Food Festival	d	1	Santa Clara CA
+Food Festival Authentic Caribbean Food	d	1	Los Angeles CA
+Food Festival Deli & Mart	o	1	Clifton Forge VA
+Food Festival Inc	d	1	Fort Lee NJ
+FoodFest Market	d	1	Fort Worth TX
+Food Fien Food Truck	d	1	Houston TX
+Food Fiesta #1	d	1	Splendora TX
+Food Fight	d	1	Charleston SC
+Food Fight Restaurant Group	d	1	Monona WI
+Food & Fire BBQ Depot	d	1	Scranton PA
+Food & Fire BBQ-Taphouse	d	1	Middletown NY
+Food First Llc	d	1	Pulaski VA
+Food First Restaurant Group Llc	d	1	Park Ridge NJ
+Food Fitness You	d	1	Sterling IL
+Food Fix Butcher & Baker	g	1	Modesto CA
+Food Fix Truck	d	1	Modesto CA
+Food Flame	d	1	Alexandria VA
+Food Fling	d	1	Marietta GA
+The Food Focus	d	1	Staten Island NY
+Food Folk	g	1	San Francisco CA
+Food, Folks & Fun, Inc	d	1	Merrillville IN
+FoodFoolies	d	1	Pensacola FL
+Food For A Healthier Life	g	1	Woodward OK
+Food For All	g	1	City of Industry CA
+Food Forest Finds	o	1	Tampa FL
+Food Forest Golf	d	1	Papillion NE
+Food Forest Park	d	1	Porter TX
+Food For Family Food Seniors	d	1	Baton Rouge LA
+Food For Good Thought	d	1	Columbus OH
+Food for Health	o	1	Los Angeles CA
+Food For Health Inc	g	1	New York NY
+Food For Humans	g	1	Guerneville CA
+Food For Less Pc, Inc	g	1	Panama City FL
+Food For Life Baking Co., Inc	d	1	Corona CA
+Food For Life Cuisine	d	1	Suitland MD
+Food for Life Deli	d	1	Englewood Cliffs NJ
+Food For Life Supreme Bakery	d	1	Hamden CT
+Food For Love	d	1	Bethel NY
+Food For Negus	d	1	Brooklyn NY
+Food for the Cause	d	1	Tulsa OK
+Food For The Godz	d	1	Atlanta GA
+Food For The Soul 2	d	1	Kalispell MT
+Food For The Soul Bistro	d	1	Comfort TX
+Food For The Soul Mt	d	1	Kalispell MT
+Food For The Southern Soul	d	1	Charleston SC
+Food For Thought 5 South Main	d	1	Arlington MA
+Food For Thought Antiques	o	1	Sebastopol CA
+Food For Thought At Thunderhawk	g	1	Beach Park IL
+Food For Thought Catering Llc	d	1	Newnan GA
+Food For Thought Deli	d	1	Pittsburgh PA
+Food for Thought Health Food	g	1	Danville PA
+Food for Thought International Catering	d	1	New York NY
+Food for Thought Market & Cafe	d	1	Allen TX
+Food For Thought Of South Florida, Inc	g	1	Miami Beach FL
+Food for Thought Restaurant	d	1	Charlotte NC
+Food for Thought Restaurant and Catering	d	1	Falmouth MA
+Food For Thought Take Out	d	1	Pocatello ID
+Food For Tots Restaurant & Catering Services Inc	d	1	Brooklyn NY
+Food For Yo Soul Family Diner	d	1	Fort Worth TX
+Food For Your Mood	g	1	Opa Locka FL
+Food For Your Soul	d	1	Philadelphia PA
+Food For Your Soul Catering	g	1	Rolla MO
+Food For Your Soul Catering Food Truck	d	1	Rolla MO
+Food Foundry Building	d	1	Minneapolis MN
+Food Four Less	o	1	Atlantic City NJ
+Food Freaks Grilled Cheese	d	1	Brooklyn NY
+Food Freaks Hidden Gems	d	1	Salisbury NC
+Food Frenzy Brunch	d	1	Columbus OH
+Food Frenzy Cafe	d	1	Mobile AL
+Food Frenzy Cafe And Catering	d	1	Great Falls MT
+Food Friends Llc	h	1	Irving TX
+Food Friendz - Napa	d	1	Napa CA
+Food From Galilee	d	1	Dallas TX
+Food from On High by S and S Catering	d	1	Jackson OH
+Food From the Soul	d	1	Dayton TX
+Food Front Cooperarive	g	1	Darien CT
+Food Front Cooperative Grocery	g	1	Portland OR
+Food & Fuel #23	o	1	San Bernardino CA
+Food & Fuel # 24	f	1	San Bernardino CA
+Food & Fuel Inc	o	1	San Bernardino CA
+Food & Fuel Market	o	1	Westwego LA
+Food & Fuel Stop	f	1	Kilgore TX
+Food & Fun	o	1	New Iberia LA
+Food Fur Life	o	1	Blairstown NJ
+Food Fusion Cuisine	d	1	Philadelphia PA
+Food Fusion Restaurant	d	1	Springfield OH
+Food Fx Inc	d	1	Houston TX
+Food Galaxy 2 Llc	d	1	Morganville NJ
+Food Gallery 32	d	1	New York NY
+Food Gallery Inc	g	1	New York NY
+The Food Gang	d	1	Surfside FL
+The Food Garage	d	1	Lake Lillian MN
+Food Garden Market	g	1	Brooklyn NY
+Food Garrage	d	1	Lawrenceville GA
+Food-Gas-Go Food Mart	d	1	Clearlake Oaks CA
+Foodgasm Eatery	d	1	Detroit MI
+Foodgazms Llc	d	1	Morrow GA
+Food Geeks Eatery	d	1	Waxhaw NC
+Food Geek Taco Company	d	1	Heber Springs AR
+Food Geez Restaurant	d	1	Philadelphia PA
+Food Geez Restaurant And Lounge	d	1	Philadelphia PA
+Food Gems Ltd	d	1	Ozone Park NY
+Food Giant(638 N. Claxton Avenue)	g	1	Elba AL
+Food Giant Advance, MO	g	1	Advance MO
+Food Giant Bloomfield MO	g	1	Bloomfield MO
+Food Giant Chaffee, MO	g	1	Chaffee MO
+Food Giant Hueytown	g	1	Hueytown AL
+Food Giant Marion KY	g	1	Marion KY
+Food Giant Meat Depot	g	1	Birmingham AL
+Food Giant Parsons TN	g	1	Parsons TN
+Food Giant Pharmacy	p	1	Harrisburg AR
+Food Giant Pinson	g	1	Pinson AL
+Food Giants Corp	g	1	North Miami Beach FL
+Food Giant Supermarkets	g	1	Sikeston MO
+Food Giant Supermarkets Inc	g	1	Elba AL
+Food Giant True Value	o	1	Harrisburg AR
+Food Giant - Woodville, Fl	g	1	Tallahassee FL
+Food Girliez	d	1	Lincoln IL
+Food Grid Inc	g	1	Los Angeles CA
+Food & Grill Savory	d	1	New York NY
+Food Groove Mission	g	1	Dallas TX
+Food Group International LLC	o	1	Doral FL
+Food Group Investors Corporation	g	1	Miami FL
+Food Group Llc	d	1	Boulder CO
+Food Group Ventures	d	1	Bryan TX
+Food Gryyo.yo Wings Llc	d	1	Belle Glade FL
+Food Hai	d	1	Bronx NY
+Food Hall at Bottling Department	d	1	San Antonio TX
+Food Hall at Jefferson Street	d	1	Houston TX
+The Food Hall at Turning Stone	d	1	Verona NY
+The Food Hall Eatery	d	1	Atlantic City NJ
+The Food Hall- Food Court	d	1	Camarillo CA
+Food Hall Vietnamese Pho Japanese Hibachi Boba	d	1	Bradenton FL
+Food Hamati	d	1	Dublin OH
+Foodhandler	g	1	Ladson SC
+Food Harmonics	d	1	Ojai CA
+FoodHeads	d	1	Austin TX
+Food Headz LA	d	1	Los Angeles CA
+Food & Health Concepts	g	1	Sioux Falls SD
+Food Heaven	g	1	Blairsville GA
+Food Help Minnesota	o	1	Hopkins MN
+Food Herbs And More	g	1	Yorktown VA
+Food Hero Tempura Man	d	1	Schaumburg IL
+foodhing restaurant	d	1	Trenton NJ
+Foodhisattva	d	1	Cleveland Heights OH
+Foodholic & Ca-phe-in	d	1	Westminster CA
+Foodhorizon Inc	g	1	College Station TX
+Food House China Dish	d	1	Ridgewood NY
+Food House Party	d	1	Garland TX
+Food House Persian Cuisine	d	1	Yorba Linda CA
+foodhub_abq	d	1	Albuquerque NM
+Food Hub Mart	g	1	Fort Worth TX
+Food Hub Pee Dee	d	1	Marion SC
+Food Hut Restaurant & Bakery Inc	d	1	Bronx NY
+Food Hut RKE	d	1	Roanoke VA
+Food Hut West Indian Restaurant	d	1	Corona NY
+Food Idea	d	1	Brooklyn NY
+The Foodie	d	1	Rowland Heights CA
+Foodie Adda	d	1	Englishtown NJ
+Foodie and Sweetie D Market	d	1	Salt Lake City UT
+Foodie BBQ（小胖烧烤）	d	1	Missouri City TX
+Foodie BBQ & Bar 福地鲜货烧烤	d	1	Lower East Side NY
+Foodie Call	d	1	Charlotte NC
+Foodie Club	d	1	Grand Canyon Village AZ
+Foodie Commons Food Truck Park	d	1	Flint MI
+Foodie Consult, Llc	d	1	Lexington KY
+Foodie Crew	d	1	Antioch CA
+foodiee	d	1	Wabasso FL
+Foodie Euro Deli	g	1	Manassas VA
+Foodie Fanatics	d	1	Depere WI
+Foodie Field	d	1	Pottstown PA
+Foodie Field Trips	v	1	St George UT
+Foodie Fork Miami	d	1	Miami FL
+Foodie Friends Grocery & Restaurant (Halal store)	d	1	Portland ME
+Foodie Garage Eatery	d	1	Dubuque IA
+Foodie Goodie Inc	d	1	Baltimore MD
+Foodie Grill	d	1	Bullhead City AZ
+Foodieholic Chinese Noodle & Kitchen	d	1	Durham NC
+Foodie Kids	o	1	Lincoln NE
+Foodie Kitchen	d	1	Columbus OH
+Foodieland	o	1	Berkeley CA
+FoodieLand at Cow Palace	o	1	Daly City CA
+Foodieland LA	o	1	Pasadena CA
+FoodieLand - Los Angeles	d	1	Pasadena CA
+Foodie Lounge	d	1	New Windsor NY
+Foodie Mumbhaiya	d	1	Portland OR
+Foodie Panda	d	1	Missouri City TX
+Foodie Paradise	d	1	Rochester MN
+The Foodie Park	d	1	Miami FL
+The Foodiepreneur	g	1	Renton WA
+Foodies 365 AYAKO'S KITCHEN	d	1	San Francisco CA
+Foodies Asian Diner	d	1	Oklahoma City OK
+Foodies Cafe & Catering	d	1	Charleston SC
+Foodies Catering	d	1	Sheridan OR
+Foodies- Coeburn, VA	d	1	Coeburn VA
+Foodies Cookbook Shop	o	1	Stratford CT
+Foodie's Corner/Weikel's Bakery	o	1	Leander TX
+Foodies Country Cafe	d	1	Largo FL
+Foodies Den	d	1	Hurst TX
+Foodies Depot	d	1	Chicago IL
+Foodies Destination	d	1	Metairie LA
+Foodies Diner	d	1	South Hackensack NJ
+The Foodies Dinner Club	d	1	Ocean City NJ
+Foodies Downtown	d	1	Dubuque IA
+Foodies Drive Thru	d	1	Seattle WA
+Foodie Seafood and Desserts	d	1	La Porte TX
+Foodies Fixin Finder	g	1	Garner NC
+Foodies food	d	1	Baltimore MD
+Foodies Food Stores	o	1	Oak Lawn IL
+Foodies Food Truck and Ice Spot	d	1	Edgewater FL
+The Foodie Shack Eaterie	d	1	Bohemia NY
+Foodies Haven	d	1	Mesa AZ
+Foodies Kennewick	d	1	Kennewick WA
+Foodie's Kitchen	d	1	Oklahoma City OK
+Foodies Lab Kitchen	d	1	Sunnyvale TX
+Foodies Llc	d	1	Miami FL
+Foodie's Marketcafe	d	1	Dyer IN
+Foodies Market Inc	d	1	Flushing NY
+Foodie's Markets	g	1	Boston MA
+Foodies Mediterranean BBQ	d	1	Oshkosh WI
+Foodies Night Market	g	1	Taylor TX
+Foodies N. Redington beach	d	1	North Redington Beach FL
+Foodie's Pantry	g	1	Amherst NY
+Foodies Point A Taste of Philippine Cuisine	d	1	Horseheads NY
+Foodie’s Point Delicious Filipino Foods	d	1	Big Flats NY
+Foodie Spot SF	d	1	San Francisco CA
+Foodies Restaurant & Grill	d	1	Russellville AR
+Foodies Richland	d	1	Richland WA
+Foodies Shore The Local’s Market	d	1	Virginia Beach VA
+The Foodie's Spot	d	1	Chicago IL
+Foodies Taste Kitchen	d	1	Duluth GA
+Foodies - The Local's Market	d	1	Virginia Beach VA
+Foodie Stop 850	d	1	Destin FL
+Foodie Stop - Brickell	d	1	Miami FL
+Foodie Stop Miami	d	1	Miami FL
+Foodies Urban Market Llc	g	1	Boston MA
+Foodie Tasting Room	g	1	Jefferson TX
+Foodie Town Flushing	d	1	Flushing NY
+Foodie Trucks Park	d	1	Katy TX
+Foodieum	d	1	Norwalk CA
+Foodie-U Wine School	d	1	Washington VA
+Foodiez	d	1	Orlando FL
+Foodilicious	d	1	Bronx NY
+Food Imagineering	g	1	Healdsburg CA
+Food In Action Llc	d	1	Vancouver WA
+Food in Bloom	d	1	Portland OR
+Food Inc. Nyc	d	1	New York NY
+FoodIndia	d	1	Columbus OH
+Food Industries International Inc	g	1	Los Angeles CA
+Food Ingredient Sales Inc	g	1	Tucker GA
+Food Ingredient Solutions	g	1	Rohnert Park CA
+Foodini's	d	1	San Ramon CA
+foodink (Food Ink) Catering	g	1	Glendale CA
+Food In Motion	d	1	Fort Lauderdale FL
+Food Innovation Center	d	1	Lincoln NE
+Food Innovation Factory	d	1	Dallas TX
+Food In Rich Inc	d	1	Dana Point CA
+Food In Town	g	1	Charleston WV
+Foodirect	g	1	New York NY
+Food is Fun at Charlydias	d	1	Columbus OH
+Food Island Fresh	d	1	Amityville NY
+Food Island Market	g	1	Phoenix AZ
+Food is Love	d	1	Englewood FL
+Foodism	d	1	Studio City CA
+Food Is Med Farms	g	1	Westwood NJ
+Food Is Ready	d	1	Old Bridge NJ
+Foodistaan	d	1	Irving TX
+Foodistaan (Frisco)	d	1	Frisco TX
+Food-it-Landia	d	1	Thousand Palms CA
+Food Jawn - We The People	d	1	Philadelphia PA
+Food Jet Grocers	o	1	Carlsbad NM
+Food Jet Mi Tiendita San Juan De Los Lagos	d	1	Carlsbad NM
+Foodjin	d	1	Troy MI
+The food joint	d	1	Wallace ID
+Food Joy Catering	d	1	Northridge CA
+Food Joy Inc	d	1	Grass Valley CA
+Food Junction 2 (Indian Street Food)	d	1	Fresno CA
+Food Junction Indian Food Truck Denton	d	1	Denton TX
+Food Junction of Bradley	o	1	Bradley AR
+Food Junction Of Broussard	f	1	Broussard LA
+The Food Junkie	d	1	El Reno OK
+Food Junkies	d	1	Miami FL
+Food Junkiez	d	1	Tampa FL
+Food Kind Corporation	g	1	Texas City TX
+Food King 4	g	1	Ellerbe NC
+Food King China Buffet	d	1	Griffith IN
+Food King Chinese Kitchen	d	1	Bay Shore NY
+Food King Cost Plus | Littlefield	o	1	Littlefield TX
+Food King Express	d	1	Brentwood NY
+Food King, Inc	g	1	Baltimore MD
+Food King Kitchen	d	1	Jersey City NJ
+Food King No 2	g	1	League City TX
+Food King Pharmacy No. 8	p	1	Littlefield TX
+Food King Supermarket	g	1	Halethorpe MD
+Foodkits, Llc	g	1	Bradley Beach NJ
+Food Krave Delivery Service	g	1	Blue Ash OH
+Food Kwik	o	1	Greenacres FL
+Food Label Pro, Llc	d	1	Chicago IL
+Food Ladd	f	1	Frenchburg KY
+The Food Lady	d	1	Bradenton FL
+The Food Lady Hut & Catering Inc	d	1	Livingston TX
+Food La Fortun	d	1	Miami Shores FL
+Food Lakay	d	1	Riviera Beach FL
+Foodland Authentic Indian	d	1	Corona CA
+Foodland Bardstown	d	1	Bardstown KY
+Food Land Cafe	d	1	West Point MS
+Foodland Cambridge	g	1	Cambridge MA
+Foodland Darby Drive	g	1	Florence AL
+Food Land Deli	d	1	Pasadena CA
+Foodland Dillingham	g	1	Honolulu HI
+Foodland Discount Pharmacy	p	1	Albertville AL
+Foodland Express Spirits and More	g	1	Missouri Valley IA
+Foodland Farm International Halal Market	g	1	Providence RI
+Foodland Farms	g	1	Kapolei HI
+Foodland Farms Aina Haina	g	1	Honolulu HI
+Foodland Farms Ala Moana	g	1	Honolulu HI
+Foodland Farms Lahaina	g	1	Lahaina HI
+Foodland Farms Mauna Lani	g	1	Kamuela HI
+Foodland Farms Pearl City	g	1	Pearl City HI
+Foodland Gas Station	f	1	Wailuku HI
+Food Land Halal Market	g	1	Malden MA
+Foodland Halal Market Burlington	g	1	Burlington MA
+Foodland - Hawaii Kai	g	1	Honolulu HI
+Foodlandia	d	1	Hillsboro OR
+Foodland IGA	g	1	Juneau AK
+Foodland Kailua	g	1	Kailua HI
+Foodland Kapolei	g	1	Kapolei HI
+Foodland Keaau	g	1	Keaau HI
+Foodland Lahaina	g	1	Lahaina HI
+Foodland Laie	g	1	Laie HI
+Foodland - Lebanon Shops	g	1	Pittsburgh PA
+Foodland Liquor Store	o	1	Detroit MI
+Food Land Llc	g	1	Lynchburg VA
+Foodland Market Check Cashing Center	g	1	Lexington KY
+Foodland Market City	g	1	Honolulu HI
+Foodland Mercado	g	1	National City CA
+Foodland Mililani	g	1	Mililani Town HI
+Foodland Minimarket Inc	g	1	Brooklyn NY
+Food Land Minimart	o	1	Mansfield OH
+Foodland of Utica Inc	g	1	Utica NY
+Foodland Pharmacy	p	1	Scottsboro AL
+Foodland Plus 130	g	1	Sheffield AL
+Foodland Plus Fuel Center	f	1	Fort Payne AL
+Foodland Princeville	g	1	Princeville HI
+Foodland Pukalani	g	1	Makawao HI
+Foodland Pupukea	g	1	Haleiwa HI
+Food Land Restaurant & Market Boise Idaho	d	1	Boise ID
+Food Lands Bakery-Deli	d	1	Charleston WV
+Foodland Supermarket New Brighton	g	1	New Brighton PA
+Foodland Supermarkets	g	1	Milton WV
+Foodland Wahiawa	g	1	Wahiawa HI
+Foodland Waipio	g	1	Waipahu HI
+Foodle Asian Market 福多多	g	1	Dublin CA
+Food Lee	d	1	Bettendorf IA
+Food Lee Restaurant	d	1	Brooklyn NY
+Food Legacy	d	1	Charlotte NC
+Foodle Kitchen & Catering	d	1	New York NY
+Foodles	d	1	San Rafael CA
+The Food Liason	d	1	Carpinteria CA
+Food Liberation	g	1	New York NY
+Food Life	d	1	Dallas TX
+Food Lifeline	g	1	Seattle WA
+Food Lin	d	1	New York NY
+Food Line Distribution Center	g	1	Butner NC
+Foodliner Inc	g	1	Dayton OH
+Food Liner Transportation	g	1	Houston TX
+Foodline Services, Inc	d	1	Memphis TN
+Foodlink	d	1	Rochester NY
+Foodlink Community Café	d	1	Rochester NY
+Food Link Distribution Inc	g	1	Hilliard OH
+Food Lion 1497 Church Hill, Tennessee	g	1	Church Hill TN
+Food Lion CSC	g	1	Salisbury NC
+Food Lion Distribution Warehouse	g	1	Elloree SC
+Food Lion Distrubition Center DC10	g	1	Salisbury NC
+Food Lion Inc Store 577	g	1	Edenton NC
+Food Lion, Llc	g	1	Salisbury NC
+Food Lion Store	g	1	Oak Ridge NC
+Foodlion Warehouse Disputana, Va	g	1	Disputanta VA
+Food & Liquor Express Inc	o	1	Chicago IL
+Food Locker	d	1	Newtown MO
+FoodLogin	d	1	Bloomingdale IL
+Foodlosophy	d	1	Lowell MA
+The Food Lot of Paragould	d	1	Paragould AR
+Food Lotto	o	1	Orlando FL
+Food=Love	d	1	Newark NJ
+Foodlove Cafe	d	1	Kansas City MO
+Foodlove Market	d	1	Middletown RI
+Food Lovers Cafe	d	1	St. Augustine FL
+Food Lovers Delight Inc	d	1	New Haven CT
+Food Lovers Grill	d	1	E Saint Louis IL
+Food Lovers Llc	d	1	Chino CA
+Food Lovers Market, Llc, The	g	1	Manassas VA
+Food lovers the Nizams	d	1	Egg Harbor Twp NJ
+Food Lube	g	1	Asbury Park NJ
+Food Luck Kitchen	d	1	West Babylon NY
+Food Lucky Cat	d	1	Oak Brook IL
+Food m	d	1	Taylorville IL
+Food Made From Scratch, Llc	d	1	Austin TX
+Food Made With Love	d	1	Manchester NH
+Food Mafia	d	1	St Augustine FL
+The Food Mafia’s BBQ Restaurant & Rolled Ice Cream	d	1	Cadillac MI
+Food Maker Inc	h	1	Gilroy CA
+Food-Man-Do Nepal Cuisine	d	1	Oakland CA
+Foodmandu	d	1	Sunnyside NY
+Food Maniacs	d	1	Helotes TX
+Food Mania Tampico Style	d	1	San Benito TX
+The Food Marchand	d	1	Miami Beach FL
+Food Market and Grill	o	1	New York NY
+Food Market at Key Center	g	1	Lakebay WA
+Food Market at Lea Hill	o	1	Auburn WA
+Food Market Cost Plus 10	g	1	Leeds AL
+Food Market Deli	d	1	Pidgeon Meadow Rd NY
+Food Market & Flowers	o	1	Chicago IL
+Food Market Inc	o	1	New Haven CT
+Food Marketing Services	d	1	Urbandale IA
+Food Market International	g	1	Barnstable MA
+Food Market Juquilita LLC	d	1	As Pk NJ
+Food Market Kai Vista	d	1	Kyle TX
+Food Market La Bonne Semence LLC	g	1	Manchester NH
+Food Market La Chiquita & Taqueria	d	1	Rockford IL
+Food Market Santa Fe	g	1	Chicago IL
+Food Market Unlimited	g	1	West Palm Beach FL
+Food Market Vapes Market	o	1	Kennesaw GA
+Food Mart 1	o	1	Georgetown TN
+Food Mart 18	f	1	Tulsa OK
+Food Mart #215	f	1	Watkinsville GA
+Food Mart 218	g	1	Gallipolis OH
+Food Mart 3 Gas N Go	o	1	Ellaville GA
+Food Mart #492	f	1	Canton GA
+Food Mart 4 U	o	1	Wallington NJ
+Food Mart #7	f	1	San Angelo TX
+Food Mart 8 1	o	1	Early TX
+Food Mart 8763	o	1	Summerville GA
+Food Mart #901	f	1	Villa Rica GA
+Food Mart America	f	1	Davie FL
+Food Mart and Deli	d	1	Knoxville TN
+Food Mart And Gas Ky Inc	f	1	Seattle WA
+Food Mart and Smoke Shop	g	1	Blue Ash OH
+Food Mart B	f	1	Wichita KS
+Food Mart Cafe	o	1	Centralia IL
+Food Mart Campbellton Road	f	1	Atlanta GA
+Foodmart Citgo	f	1	Orlando FL
+Food Mart Clarkston	o	1	Clarkston GA
+Foodmart clinton	g	1	Clinton KY
+Food Mart (Conoco)	f	1	Salina KS
+Food Mart Convenience Store	o	1	Lithonia GA
+Food Mart Covington	f	1	Covington VA
+Food Mart Deli-Beer-Wine-Dvd	d	1	Graham WA
+Food Mart Deli Kitchen	o	1	Akron OH
+Food Mart Euless	f	1	Euless TX
+Food Mart & Gas	o	1	San Diego CA
+Foodmart Gasoline	f	1	Stockton CA
+Food Mart Gourmet Market	g	1	Brooklyn NY
+Food Mart & Grill	d	1	Dallas TX
+FoodMart Hwy 129	f	1	Winfield AL
+Foodmart Iii, Inc	g	1	Kearney NE
+Foodmart International	g	1	Spring Valley NY
+Food Mart Liquor	o	1	Artesia CA
+Food Mart Liquor & Convenience Store	o	1	Elmwood Park NJ
+Foodmart Liquors	o	1	Framingham MA
+Foodmart Llc	g	1	Sparks NV
+Food Mart LQR and Cnvnnc Store	d	1	Fort Lee NJ
+Food Mart - Mabelton GA	f	1	Mabelton GA
+Food Mart - Marathon	f	1	Durham NC
+Food Mart Martinsville	f	1	Martinsville IN
+Food Mart / Nino's Taco Shop	d	1	San Diego CA
+Food Mart No 4	o	1	Red Springs NC
+Food Mart One	o	1	Garland TX
+Food Mart (Phillips 66)	o	1	Ralston NE
+Food Mart Plus	g	1	Houston TX
+Food Mart Plus Inc	o	1	Maple Heights OH
+Food Mart & Restaurant 205	g	1	Hazel Green KY
+Food Mart Superior Grocery	g	1	New York NY
+Food Mart Thriftway	g	1	Belleville KS
+Food Mart U.S.A	o	1	Nanuet NY
+Foodmart U S A-3	o	1	Piermont NY
+Food Mart Valero	f	1	Red Bluff CA
+Food Mart Zts	o	1	Atlanta GA
+Food Master	o	1	Charlottesville VA
+Food Masters	d	1	Dunn NC
+Food Masters Inc	d	1	Raleigh NC
+Foodmasters Llc	g	1	Charleston WV
+Foodmaster Supermarkets	g	1	Whitman MA
+Foodmaster Super Markets, Inc	g	1	Chelsea MA
+Foodmatch	g	1	New York NY
+FoodMattas African Grocery Store	o	1	Houston TX
+Food Matters	d	1	Alexandria VA
+Food Matters Again	g	1	Brooklyn NY
+FOOD Matters LLC | Hobbs NM	d	1	Hobbs NM
+Food Matters Market & Cafe	g	1	Brevard NC
+Food Matters Market - Morganton	g	1	Morganton NC
+Food Max 110 Inc	o	1	Gainesville FL
+Food Max 1718	o	1	Hollywood FL
+Food Max Corporation	o	1	Fern Park FL
+Food Max Hollywood, Inc	g	1	Hollywood FL
+Foodmax Inc	g	1	Louisville KY
+Food Max Llc	g	1	Lexington KY
+Food Max Market	g	1	Inkster MI
+Food Max Mini Mart	o	1	Miami FL
+FoodMaxx Arena	g	1	Turlock CA
+Food Maxx Winchester	g	1	Winchester VA
+Food Meats and Produce	g	1	Lauderhill FL
+Food Mecca, Llc	d	1	Durham NC
+Food Mechanic Llc	d	1	Sebastopol CA
+Foodmen 2, Inc	g	1	Green Bay WI
+Foodmen 3, Inc	g	1	Green Bay WI
+Food merchants	d	1	New York NY
+Food Merchants Cafe	d	1	New York NY
+Food Mesto	g	1	Wilber NE
+Foodmetrx	d	1	Hollywood FL
+Foodmexa	d	1	Dayton TN
+FoodMex Supermarket	g	1	West New York NJ
+The Foodmill Restaurant	d	1	Saint Petersburg FL
+Food Minders Deli & Grocery	g	1	Bessemer AL
+Food Mood Truck	d	1	Norfolk VA
+The Food Mosaic	d	1	New Brunswick NJ
+Food Movers International	d	1	Benicia CA
+Foodmovers Limited	d	1	Chicago IL
+Food Movers Ltd	d	1	Northfield IL
+Food M Store	f	1	Dallas TX
+Food, Music, & Love	o	1	Everett WA
+Food Nation Cinco Cocinas Food Hall with Crooked Tree Bar	d	1	Dallas TX
+Food Nation Generation Food Truck	d	1	Melville NY
+Food Near Me Bistro & Bar	d	1	Branson MO
+Food Near Me Llc	o	1	Albany NY
+Food Net Holdings Llc	h	1	Glen Allen VA
+Foodnet Supermarket Inc	g	1	San Leandro CA
+Foodnet-the Greater Acadiana Food Bank	d	1	Lafayette LA
+Food Network Channel	d	1	Randolph MA
+Food Network South Beach Wine & Food Festival	d	1	Miami Beach FL
+Food 'n Fill	o	1	Crawfordville FL
+Food N Fuel Stop	f	1	South Searcy AR
+Food n Fun Daq's	d	1	Saint Martinville LA
+Food N Geaux	o	1	Baton Rouge LA
+Food N Go	o	1	Houston TX
+Food Nick Expo	d	1	Ridgewood NY
+Foodniks	d	1	Tiburon CA
+Food-N-Market Express	g	1	Martinsville VA
+Food N More	g	1	Pasadena TX
+Food Notes - Food Truck	d	1	Austin TX
+Food.nov	d	1	Corona NY
+food n stuff	d	1	Gaylord MI
+Food N Things	f	1	Plant City FL
+Food N' Wine Vacations	v	1	Atlanta GA
+The FOOD OASIS	d	1	Hardinsburg IN
+Food O’clock	d	1	Pocatello ID
+Food Of All Nations Chicago Llc	g	1	Skokie IL
+Food Of Dreams Llc	d	1	Whitesboro TX
+Food of Joy	g	1	San Diego CA
+Food of Life Bakeshop	d	1	League City TX
+Food Of Orient Inc	d	1	Chula Vista CA
+Food Of The Gods Inc	d	1	Spokane Valley WA
+Foo Dog Curry Traders	d	1	Jacksonville FL
+Foo Dog Motorcycles	o	1	Aurora CO
+Foodoko	d	1	Orlando FL
+Foodologie	d	1	Long Beach CA
+Foodology	d	1	Fort Myers FL
+Foodology Eatery	d	1	Sugar Land TX
+Foodology Food Truck	d	1	Rogers AR
+Food On Armenian BD	d	1	Glendale CA
+Food On Board, Restaurant Food Delivery Service	d	1	Elk Grove Village IL
+Food On Da Move Carry Out	d	1	Cleveland OH
+Food On Fifth Llc	d	1	Nashville TN
+Food On Foot	g	1	Lindsay CA
+Food on Fort	d	1	Detroit MI
+Foodonics Feed Division	o	1	Patterson GA
+Foodoni Grill	d	1	Astoria NY
+Food on Second	d	1	Hope AK
+Food On Spruill	d	1	North Charleston SC
+Food on the Fly	d	1	Minneapolis MN
+Food on the Go	g	1	Las Cruces NM
+Food on the go BP lee st	o	1	Alexandria LA
+Food On The Route	o	1	Baxter Springs KS
+Food On The Run	d	1	Chicago IL
+Foodonwheels 1	d	1	New York NY
+Foodoo Kosher Supermarket	g	1	New York NY
+Food Opera	d	1	Boston MA
+Food-O-Rama Macon	d	1	Macon GA
+Food Outlet 468	g	1	Anniston AL
+Food Outlet Jr	g	1	Alexandria AL
+Food Outlet-Prattville, Al	g	1	Prattville AL
+Food Outlet Tarrant	g	1	Birmingham AL
+Food Pack 3	o	1	Jemison AL
+Food Pak International Foods	g	1	Mobile AL
+Food Palace	g	1	Detroit MI
+The Food Palace Inc	d	1	Atlanta GA
+Food Pantry in Graettinger Iowa	d	1	Graettinger IA
+Food Pantry JFS	d	1	Delray Beach FL
+Food & Paper Supply	g	1	Chicago IL
+Food Parade Inc	g	1	Brooksville FL
+Food Paradise Grill	d	1	Medford OR
+Food Paradise International Market	g	1	Plano TX
+Food Paradise, Llc	d	1	Grandville MI
+Food Park	d	1	Arundel ME
+Food Park at Mathilda	d	1	Sunnyvale CA
+The Food Park Social Bar	d	1	Haines City FL
+Food Party	d	1	Atlanta GA
+Food Parx	g	1	Great Neck NY
+Foodpath Bangla Kitchen	d	1	Austin TX
+Food Patio	d	1	San Diego CA
+Food Pavilion Thing Near The Carousel	d	1	West Mifflin PA
+Food Pavillion	g	1	East Wenatchee WA
+Food Peddler Farm Market	o	1	Cleveland OH
+The Food Peddler, Test Kitchen Studio	o	1	Baldwin NY
+Foodpinup	d	1	Minneapolis MN
+Food Planet	g	1	Saint Paul MN
+Food Plant It	d	1	Wayne NJ
+The Food Plate	d	1	Austin TX
+Food Plaza 1	o	1	Union City TN
+Food Plaza 11	f	1	Fort Worth TX
+Food Plaza #8	f	1	Early TX
+Food Plaza El Maguey	d	1	Turlock CA
+Food Plaza Tacos	d	1	Fort Worth TX
+Food Plenty	d	1	Clarksville MD
+Food Plot Market	d	1	Bigelow AR
+The Food Plot Shop	o	1	Pontiac MI
+Food Plus 112	g	1	Miami FL
+Food Plus Beer Liquor Cigarettes	o	1	New Orleans LA
+Food Plus Food Stores	o	1	Fort Lauderdale FL
+Food Plus, Llc	g	1	Sacramento CA
+Food Plus Market	o	1	Buffalo NY
+Food Plus More Llc	d	1	Newport Beach CA
+Food Plus Party Store	g	1	Grand Blanc Twp MI
+Food Plus Supermarket	g	1	Flushing NY
+Food Pod	g	1	Newberg OR
+Food Point Deli	d	1	Philadelphia PA
+Food Port Enterprises	g	1	Buffalo NY
+Food Port International Market	g	1	Hyannis MA
+Food Portions	d	1	Portsmouth VA
+Food Pride Market	g	1	Detroit MI
+Food Pride / U-Haul	o	1	Camanche IA
+food processing plus	o	1	Stockton CA
+Foodpros	o	1	Middleton WI
+Food Pro Supermarket	g	1	Paterson NJ
+Food Protection System Inc	d	1	Staten Island NY
+Food Pump	d	1	La Junta CO
+Food Pyramid 60	g	1	Ponca City OK
+Food Quality Lab	g	1	Honolulu HI
+Food Raised Right - Furbee Family Farm	g	1	London OH
+Food Ranch	g	1	Orangeville UT
+Food Ranch Supermarket	g	1	Inglis FL
+The Food Ranger, Inc	d	1	San Mateo CA
+Food Related	g	1	Schertz TX
+Food Restaurant	d	1	San Diego CA
+Food Restaurant - Blazin' Hot Chicken	d	1	Lake Charles LA
+Food Reyes	d	1	Woodlynne NJ
+Food Riot	d	1	Dickinson ND
+Food Riot Café	d	1	Sheridan OR
+Food rite 101 broad st 21643	g	1	Hurlock MD
+Food Rite 210	f	1	Greensboro NC
+Food Rite Community Supermarket	g	1	Richmond VA
+Food Rite Express	d	1	New York NY
+Food Rite Market	g	1	Texas City TX
+Food Rite - Trenton 45 Bypass	o	1	Trenton TN
+The Food Rock Cafe	d	1	Miromar Lakes FL
+Food Rockett	d	1	Baldwin NY
+Food Roots	g	1	Los Angeles CA
+Food Roundup Supermarket	g	1	West Yellowstone MT
+Food Runner	d	1	Concord NC
+Food R Us	d	1	Newport News VA
+Foods 2000, Inc	d	1	Scottsdale AZ
+Foods 2.0, Llc. | Home Of Sugar 2.0	g	1	Riverside CA
+Foods 21st Century	g	1	San Antonio TX
+Foods 2 Go	d	1	Las Vegas NV
+Foods 4 Life Inc	g	1	Makawao HI
+Foods #746 Consun	o	1	Lorain OH
+Food Safety Essentials	d	1	El Cajon CA
+Food safety specialist	g	1	Elkhorn WI
+Food Sak Deli	d	1	Portland OR
+Food Sales	g	1	Wheaton IL
+Food Sales Systems	g	1	Irving TX
+Foods and Fudge	d	1	Dayville CT
+Food Saver	g	1	Fairview TN
+Food Saver Ny	g	1	Brooklyn NY
+Foodscape	g	1	Walla Walla WA
+Food Science On Call	d	1	Wilton CT
+Foods Co. Fuel Center	f	1	Sacramento CA
+Food Scope New York	d	1	New York NY
+Food Sensations	d	1	Tarzana CA
+The Food Sermon	d	1	Brooklyn NY
+Foodservice911	d	1	Dallas TX
+Foodservice Center	o	1	St Louis MO
+Food Service Consultants	d	1	St Louis MO
+Foodservice CO-OP of America	g	1	Miami Gardens FL
+Foodservice Design Professionals	g	1	Dallas TX
+Food Service Development, Inc	d	1	Decatur IL
+Food Service Director	g	1	Perryopolis PA
+Food Service District 564	g	1	Thief River Falls MN
+Food Service Empire Llc	d	1	Redwood City CA
+Foodservice Equipment Brokers	o	1	Hollister MO
+Foodservice Furnishings	o	1	Tyler TX
+Food Service Management	d	1	Roseville CA
+Foodservice Marketing Assoc	g	1	Huntingdon Valley PA
+Food Service Partners Incorporated	d	1	Grand Rapids MI
+Food Service Partners Of Ny	g	1	Brooklyn NY
+Food Service Parts	o	1	Monterey Park CA
+Food Services Management Assoc	h	1	Pittsburgh PA
+Food Services North Palm Beach	d	1	Norwalk CT
+Food Service Solution, Inc	d	1	Sarasota FL
+Foodservice Solutions Design Consultants	h	1	Virginia Beach VA
+Food Service Specialists Inc	d	1	Phoenix AZ
+Food Service Specialties	d	1	Red Wing MN
+Food Services S	g	1	Donna TX
+Foodservices Solutions	d	1	Lubbock TX
+Food Service Supply	o	1	Salt Lake City UT
+Foods Etc	g	1	Clearlake CA
+FoodSeum	d	1	Chicago IL
+Foods For Better Living	o	1	Aiken SC
+Foods For Health	g	1	Rolla MO
+Foods For Health Llc	g	1	Rolla MO
+Foods For Life	g	1	East St Louis IL
+Foods from Heaven	g	1	Philadelphia PA
+Foods from The Sea	d	1	Boston MA
+Foods Galore	g	1	Westampton Twp NJ
+Foods Great, Inc	d	1	Gainesville FL
+Food Shack LLC	d	1	Sevierville TN
+Foodshed Alliance	g	1	Salida CO
+Foodshed Cafe	d	1	Reno NV
+Food Shed Co-op	g	1	Woodstock IL
+Food Shed Idaho	g	1	Victor ID
+Foodshed Llc	d	1	Baltimore MD
+Foodshed Take Away	d	1	Napa CA
+Food Shines	d	1	Lowell MA
+Foodshion	d	1	Bellevue WA
+Foodshion Oriental	d	1	Pembroke GA
+Food Shop 2	f	1	Danville PA
+Food Shop of Benson	o	1	Benson MN
+Food Shop of Morris	f	1	Morris MN
+Foodshoppe - Conoco	f	1	Oklahoma City OK
+Food Showcase	g	1	Fair Lawn NJ
+Foodside	d	1	Woodside NY
+Foods, Inc	g	1	Des Moines IA
+Food sin fronteras	d	1	Belle Chasse LA
+Food Sing 88 Corp	d	1	New York NY
+Foods in Season	d	1	Washougal WA
+Foods Kettle	g	1	Long Beach CA
+Foodsleeve African Restaurant	d	1	Essex MD
+Food Sleeves	d	1	Essex MD
+Foods Made Good	d	1	Randallstown MD
+Food Smart Express	d	1	White Plains NY
+The Foodsmith	d	1	Duxbury MA
+FoodSmith Bistro Pub	d	1	West St Paul MN
+Foodsmith Harvey West	d	1	Santa Cruz CA
+Food Smiths	d	1	Cottage Grove OR
+Foods’n Fudge Gourmet Shop	g	1	Killingly CT
+Food Snob Inc	g	1	New York NY
+Foods of All Nations	g	1	Charlottesville VA
+Foods of all nations north	d	1	Charlottesville VA
+Foods Of Europe Inc	g	1	Lynn MA
+Foods Of India	g	1	Ann Arbor MI
+Foods Of Italia	d	1	Lindenhurst NY
+Foods of Liberty, Inc	d	1	Independence MO
+Foods of New York Tours	v	1	New York NY
+Foods of South Florida	o	1	Miami FL
+Foods of the Farm	d	1	Midway GA
+Foods Of The Mediterranean	d	1	Allentown PA
+Foods Of The Mediterrean	g	1	Reading PA
+Foods of Tuscany	d	1	Boca Raton FL
+Foods Of Vail	d	1	Avon CO
+Food Solutions Group, Inc	d	1	Cutler Bay FL
+Foods On First Diner	d	1	Philadelphia PA
+Foodsource LLC	g	1	Winchester VA
+Foodsource Plus	g	1	Seekonk MA
+Food & Spa	o	1	Philadelphia PA
+Foods Paradise	d	1	Brooklyn NY
+Food Specialties Co	g	1	Reading OH
+Food Spor	o	1	Groves TX
+Food Spot #1	o	1	Port Arthur TX
+Food Spot #3	f	1	Nederland TX
+Food Spot Llc	g	1	Poinciana FL
+Food Spot Market #2	o	1	Bakersfield CA
+Food Spot Market Liquor	o	1	Bakersfield CA
+Food Square	d	1	Atlanta GA
+Food Square Llc	d	1	Boston MA
+Foods R Us	o	1	West Palm Beach FL
+Food's South	d	1	Monroeville AL
+Foods Sun Rich	g	1	Reading PA
+Foodstaff Of Atlanta	h	1	Decatur GA
+Food Stall Cafe	d	1	Oakland CA
+Foodstands	d	1	Santa Ana CA
+Food Star Asia Market	g	1	Hamden CT
+Food Star Chinese Restaurant	d	1	Hamden CT
+Foodstar Food Mart Marathon	f	1	Lima OH
+Food Star Grocery Store	g	1	Spring Valley NY
+Food Star Market	o	1	Avondale AZ
+Food State Market	g	1	Phoenix AZ
+Food Station Inc	g	1	Lacey WA
+Food St. Food Truck Park	d	1	Houston TX
+The Food Stop Cafe	d	1	Kyle SD
+Food Stop Conoco	f	1	Blue Springs MO
+Food Stop Liquor and Asian Indian Grocery	g	1	El Sobrante CA
+Food Stop Market	g	1	Indianapolis IN
+Foodstop Of Blue Spg	f	1	Blue Springs MO
+Food Stop Pizza & Grill	d	1	Reisterstown MD
+Food Stop Supermarket	g	1	Burnside KY
+Food Storage Depot	g	1	South Jordan UT
+Food Storage Depot, Llc	d	1	Ephraim UT
+The Food Store at Sherrill	d	1	Sherrill AR
+Food Store Depot	g	1	Miami FL
+Food Store Discount Beverages	o	1	Jacksonville FL
+Food Store & Peruvian Corner	g	1	Hollywood FL
+Food Store USA	o	1	Miami Beach FL
+Food Story Natural Market Ii Inc	g	1	Brooklyn NY
+Foodstreet Plus	d	1	Saint Paul MN
+Food Strolls Guided Tours	v	1	Brooklyn NY
+Foodstruck	d	1	Astoria NY
+Food Studio	d	1	Atlanta GA
+Food Studio Athens	d	1	Athens NY
+Food & Stuff Co	d	1	Potomac Mills VA
+Foodstuff, Llc	d	1	Dayton TN
+Food Stuffs Gourmet Sausages	g	1	Chicago IL
+Foods Unlimited	o	1	Antioch IL
+Food Sunsun	d	1	New York NY
+Foodswings	d	1	Brooklyn NY
+Food Symphony Restaurant	d	1	Harvey LA
+Food Systems	d	1	Baytown TX
+Food Systems, Inc	g	1	Buena Park CA
+Food Talk	d	1	Davie FL
+Food Talk Cafe	d	1	Fremont CA
+Food Talk Santa Cruz	d	1	Santa Cruz CA
+Food Tasia Inc	d	1	Houston TX
+Food Team	d	1	Boston MA
+Food Technology AM	d	1	New York NY
+Food Tek II	d	1	Philadelphia PA
+Food Terminal (Alpharetta)	d	1	Alpharetta GA
+Food Terminal (Sandy Springs)	d	1	Sandy Springs GA
+Food Thai Thai	d	1	Barboursville WV
+The Food Theater	e	1	Tulsa OK
+Food Therapy	d	1	Atlanta GA
+Food Therapy Restaurant And Catering	d	1	New Castle PA
+Food & Thought	g	1	Naples FL
+Food & Thought 2	d	1	Naples FL
+Food Time	d	1	Monrovia CA
+Food Time Inc	d	1	Som MA
+Food Times 小食代	d	1	Bellevue WA
+FoodTizer	g	1	Miramar FL
+Food To Go And Eat	d	1	Rialto CA
+Food To Go Depot	g	1	Merrimack NH
+Food to Homes	d	1	Las Vegas NV
+Foodtok	d	1	West Palm Beach FL
+FoodTools	d	1	Santa Barbara CA
+Foodtools Central	g	1	South Haven MI
+Foodtopia Marketgarden	g	1	Johnson City TN
+Foodtopia Restaurant Llc	d	1	Albuquerque NM
+Food Topic	d	1	New York NY
+Food Tours In Miami	v	1	Miami Beach FL
+Food Tours of America - Las Vegas	v	1	Las Vegas NV
+Foodtower Gourmet Deli	d	1	New York NY
+FOOD TOWN Bodega	g	1	Chicago IL
+Food Town center	g	1	Opa-Locka FL
+Food Towne Eatery	d	1	Albany GA
+Food Towne of North Chili	g	1	North Chili NY
+Foodtown Grocery	g	1	Memphis TN
+Food Town IGA - Eloy AZ	g	1	Eloy AZ
+Foodtown mart	g	1	Milwaukee WI
+Food Town Meat Market	g	1	Tampa FL
+Foodtown of Atlantic Ave	o	1	Brooklyn NY
+Foodtown of Bainbridge	g	1	Bronx NY
+Foodtown of Bay Ridge	g	1	New York NY
+Foodtown of Brooklyn Heights	g	1	Brooklyn NY
+Foodtown of Clove Road	g	1	Staten Island NY
+Foodtown of Cold Spring	g	1	Cold Spring NY
+Foodtown of East Harlem	g	1	New York NY
+Foodtown of East Meadow	o	1	East Meadow NY
+Foodtown of Forest Hills	g	1	Forest Hills NY
+Foodtown of Grand Street	g	1	Brooklyn NY
+Foodtown of Hewlett	g	1	Hewlett NY
+Foodtown of Hollis	g	1	Hollis NY
+Foodtown of I street	g	1	Philadelphia PA
+Foodtown of Kensington	g	1	New York NY
+Foodtown of Lake Avenue	g	1	Yonkers NY
+Foodtown of Lake Hiawatha	g	1	Lake Hiawatha NJ
+Foodtown of Metropolitan Avenue	g	1	Brooklyn NY
+Foodtown of Morningside Heights	g	1	New York NY
+Foodtown of Mount Vernon	g	1	Mt Vernon NY
+Foodtown of Noll	g	1	New York NY
+Foodtown of Old Tappan	g	1	Old Tappan NJ
+Foodtown of Park Slope	g	1	Brooklyn NY
+Foodtown of Rego Park	g	1	New York NY
+Foodtown of Third Avenue	g	1	Bronx NY
+Foodtown of Valley Cottage	g	1	Valley Cottage NY
+Foodtown of Washington Township	g	1	Washington Township NJ
+Foodtown of West Palm Beach	g	1	West Palm Beach FL
+Foodtown of Williamsburg	g	1	Brooklyn NY
+Foodtown Pharmacy	p	1	New York NY
+Food Town Plus	g	1	Alexandria LA
+Foodtown South	d	1	East Bernard TX
+Food Town Store	g	1	Maumee OH
+Foodtown Supermarket (Freehold Boro)	o	1	Freehold NJ
+Food Town USA	f	1	Union Grove AL
+Food to You	d	1	Sacramento CA
+FoodTrace	g	1	Chicago IL
+Food Trail	d	1	Wilkes-Barre Township PA
+Food Trailer El Manito	d	1	San Antonio TX
+Food Trailer Pros	o	1	Ennis TX
+Food Trailers and Food Trucks	d	1	Henrico VA
+Food trailers for sale	d	1	San Antonio TX
+Food Trailers Inc	o	1	Ogden UT
+Food Trailers To go	o	1	Socorro TX
+The Food Trailer Store	o	1	Bradenton FL
+The Food Trap	d	1	Montezuma GA
+Food Tree	o	1	Rudolph WI
+Food Trend	o	1	Presque Isle ME
+Food Trend Inc	d	1	Vail CO
+Food Trends	d	1	New York NY
+Food Trio Inc	d	1	Carrollton TX
+FoodTrip	d	1	Santa Maria CA
+Foodtripto	g	1	Las Vegas NV
+The Food Trough	d	1	Nampa ID
+The Food Truck 518	d	1	Schenectady NY
+Food Truck Alley at Pik-itz	d	1	Navarre FL
+Food truck : Amistad Grill Events	d	1	Homestead FL
+Food Truck and Rock Carnival	e	1	Lakewood NJ
+Food truck Antojitos La Norteña	d	1	Ulysses KS
+Food Truck Association Los Angeles	d	1	Los Angeles CA
+Food Truck At 7Th & Boas	d	1	Harrisburg PA
+The Food Truck at Bridgemill	d	1	Canton GA
+Food Truck At Exchange Place Water Front	d	1	Jersey City NJ
+Foodtruck At LACMA	d	1	Los Angeles CA
+The Food Truck at Northbound Outfitters	d	1	Grayling MI
+Food Truck Backyard	d	1	Miami FL
+Food Truck Bazaar	d	1	Melbourne FL
+Food Truck Builders Group	d	1	Lowell MA
+Food Truck Builders of Phoenix	d	1	Glendale AZ
+Food Truck Buyers	d	1	Phoenix AZ
+food truck catracha	g	1	Greenville SC
+Food Truck Cecilia	d	1	Columbia SC
+Food Truck Central	d	1	Summerville SC
+Food Truck Central KC	d	1	Kansas City KS
+Food truck Charlotte	d	1	Charlotte NC
+Food Truck Chef Araceli & Luis	d	1	Tampa FL
+Food Truck Chilling Fusion	d	1	Buckeye AZ
+Food Truck Chow Down	d	1	Los Angeles CA
+food truck Cinco de Mayo	d	1	Guilford CT
+Food Truck Cinema	e	1	Roseville CA
+Food Truck City Jacksonville	d	1	Jacksonville FL
+Food Truck Ciyu	d	1	Philadelphia PA
+Food Truck Club	d	1	Prosper TX
+Food Truck Cluster	d	1	Aurora CO
+The Food Truck Collective - West Coast	d	1	Los Angeles CA
+Food Truck Commissary Birmingham	d	1	Gardendale AL
+Food Truck Connector - Dallas	g	1	Dallas TX
+Food Truck Connector - Dallas Food Trucks	d	1	Dallas TX
+Food Truck Cooperstown	d	1	Cooperstown NY
+Food Truck Corner	d	1	Pottsville PA
+Food Truck Court	d	1	Hot Springs National Park AR
+Food Truck Court At Hardywood	d	1	Richmond VA
+Food Truck Court at Railroad Square, Downtown Kalkaska	d	1	Kalkaska MI
+Food Truck Cove	d	1	Haleiwa HI
+Foodtruck Culichi	d	1	Salem OR
+Food Truck Daytona Beach	d	1	North Peninsula FL
+Food Truck Depot	d	1	Winston-Salem NC
+The Food Truck Depot Llc	d	1	Delaware OH
+Food Truck Doña Carmens	d	1	South Padre Island TX
+Food Truck Don Rancho	d	1	Kaufman TX
+Food Truck Eatery	d	1	Orem UT
+Food Truck El Belicon	d	1	Clinton OK
+Foodtruckeldon	d	1	Fort Collins CO
+Food Truck El Mesón	d	1	Chester SC
+Food Truck El Nene Sammy	d	1	Layton UT
+Food Truck El Pollo	d	1	Chicago IL
+Food truck EL SHUKO	d	1	High Point NC
+Food truck el taco loco in hueytown	d	1	Hueytown AL
+The Foodtruck Empire	d	1	Tampa FL
+The Food Truckers Company Laredo	d	1	Laredo TX
+Food Truck Event	d	1	Cerritos CA
+Food Truck Family Fun Night	d	1	Sheboygan WI
+Food Truck Feast - MasterCard HQ	d	1	Purchase NY
+Food Truck Fest	d	1	Las Vegas NV
+Food Truck “Fiesta Loca”	d	1	Godley TX
+Food Truck Fire Tacos	d	1	Knightdale NC
+Foodtruck Foodcourt	d	1	Columbia SC
+The Food Truck (Food Truck)	d	1	Houston TX
+Food Truck Friday at Tower Grove Park	d	1	St Louis MO
+Food Truck Friday - Clovis New Mexico	g	1	Clovis NM
+Food Truck Friday Concord at Twenty-Six Acres Brewing	d	1	Concord NC
+Food Truck Friday Dilworth	d	1	Charlotte NC
+Food Truck Friday Maricopa	d	1	Maricopa AZ
+Food Truck Fridays Annapolis	d	1	Annapolis MD
+Food Truck Friday West	d	1	Glendale AZ
+Food Truck Gabriel's Sammies and Brats	d	1	Alamo TX
+Food Truck Garage	d	1	San Antonio TX
+The Food Truck Group	d	1	Sylmar CA
+Food truck Hondu-Mex	d	1	Indianapolis IN
+Food truck Hwy 56 11:11	d	1	Moscow KS
+Food Truckin LLC	o	1	Hampton VA
+Food Truck Invasion Downtown Abacoa	d	1	Jupiter FL
+Food Truck Invasion Downtown Fort Pierce	d	1	Fort Pierce FL
+Food Truck Invasion Parkland	d	1	Pompano Beach FL
+Food Truck Invasion - Wellington	d	1	Wellington FL
+Food truck julis mexican	d	1	Oldsmar FL
+Food Truck La Jarochita	d	1	Lexington KY
+Food Truck Las Chapinas	d	1	Bowling Green KY
+Food truck las Cumbrez Mexican food	d	1	Martinez CA
+Food Truck Lonchera Hidalgo	d	1	Little Rock AR
+Food truck Los Antojitos	d	1	Charlotte NC
+Food truck "los compas"	d	1	Cleveland TN
+Food Truck Los Volcanes	d	1	Norristown PA
+The Food Truck Lot	d	1	Wisconsin Rapids WI
+Food Truck Lunch Fridays!	d	1	Orlando FL
+Food Truck Mania	d	1	Elk Grove CA
+Food Truck Manufacturing	d	1	Honolulu HI
+Food Truck Marco Polo baracoa	d	1	Cypress TX
+Food Truck Market Place In the Haines City Art Alley	d	1	Haines City FL
+Food Truck - Max T	d	1	Littleton CO
+Food Truck Meet	d	1	Westminster CA
+Food Truck Meet Up	d	1	Phoenix AZ
+Food Truck Mexicano Hermanos Aguirre	d	1	Plymouth IN
+Food truck Mil Amores	d	1	Indianapolis IN
+Food Truck Mi Pueblito	d	1	Council Grove KS
+Food truck Naranjo	d	1	St Bernard OH
+Food Truck - Ohana Donuts & Ice Cream	d	1	Fishers IN
+Food Truck-O-Rama	d	1	Charleston SC
+Food Truck - Papa D's Hots	d	1	Phoenix AZ
+Food Truck Paris	d	1	Metairie LA
+FOOD TRUCK PARK 1810 Rayford Rd Spring, Texas 77386	d	1	Spring TX
+The Food Truck Park at Three Oaks	d	1	Fort Myers FL
+Food Truck Phil Auto Sales	o	1	Northwood OH
+Food Truck Pizzeria El Mekong	d	1	Miami FL
+Food truck Pupusas y tacos	d	1	Cartersville GA
+Food Truck Quesadilla Xpress	d	1	Moraine OH
+Food Truck Ralley	d	1	Fort Collins CO
+Food Truck Rally At Cerritos High School	d	1	Cerritos CA
+Food Truck Ranch	d	1	Tampa FL
+Food Truck Rodeo	d	1	Rochester NY
+Food Truck Rodeo, Durham Central Park	d	1	Durham NC
+Food Truck Roundup	d	1	Sahuarita AZ
+Food Truck Row	d	1	Washington DC
+Food Truck Row in Granada Hills	d	1	Granada Hills CA
+Food Truck Runway	d	1	Costa Mesa CA
+Food Trucks 931	o	1	Tullahoma TN
+Food Trucks A-Go	d	1	Boothbay ME
+Food Truck Sales	o	1	Sun Valley CA
+Food Trucks Along The Chattahoochee River Whitewater	d	1	Phenix City AL
+Foodtruck San Antonio	d	1	San Antonio TX
+Foodtruck San Luis Potosi	d	1	Cedar Rapids IA
+Food Trucks At Art Park	d	1	Hollywood FL
+The Food Trucks at Circle Drive	d	1	Austin TX
+Food Trucks at Hammocks	d	1	Miami FL
+Food Truck Saturdays	d	1	Santa Clarita CA
+Food Trucks & Co	d	1	Ansonia CT
+Food Trucks Downtown LB	d	1	Long Beach CA
+Food Trucks Fridays	d	1	Dallas TX
+The Food Truck Shop	d	1	Canton MI
+foodtrucksmaui	d	1	Lahaina HI
+Food Trucks on 47th	d	1	New York NY
+Food Trucks on Front Street	d	1	Mokena IL
+Food Trucks on Georgia Street	d	1	Indianapolis IN
+Food Trucks Orlando	d	1	Orlando FL
+Food Trucks Park	d	1	Tampa FL
+The Food Trucks Plaza	d	1	Tampa FL
+Food Trucks Plymouth	d	1	Plymouth WI
+Food Truck Square	d	1	Nashville TN
+Food Truck Stadium	d	1	Honolulu HI
+Food Truck Station	d	1	Chesapeake VA
+The Food Truck Station Athens	d	1	Athens GA
+Food Trucks Thursdays At Highland Oaks Park	d	1	Miami FL
+The Food Truck Stop	g	1	North Mankato MN
+Food Truck Sundays	d	1	Irvine CA
+Food Trucks Unlimited	o	1	Peachtree Corners GA
+Food Truck Tacos Chihuas	d	1	Omaha NE
+Food truck Tacos el pechy's	d	1	Passaic NJ
+Food Truck Tacos Far West	d	1	Adel IA
+Food Truck - Taqueria Guatemala	d	1	College Station TX
+Food Truck Taqueria La Bienvenida	d	1	Onancock VA
+Food Truck Taqueria Y Pupuseria 3 Hermanos	d	1	Takoma Park MD
+Food Truck Throwdown	d	1	Boston MA
+Food Truck Thursdays at the PLAZA in Stevenson Ranch, Ca	d	1	Stevenson Ranch CA
+Food Truck Thursdays - Ravinia District	d	1	Highland Park IL
+Food Truck Tuesdays at Larkin Square	d	1	Buffalo NY
+The Food Truck Union	d	1	Pueblo CO
+Food Truck Village	d	1	Portland OR
+FOOD TRUCK WARRIORS llc	d	1	Cedar Rapids IA
+Food Truck Wednesday at Underground Atlanta	d	1	Atlanta GA
+Food Truck Wednesdays in the Garden	d	1	Clarence NY
+Food Truck Wednesday's on the Farm	d	1	Millersville MD
+The Food Truck Whitewater	d	1	Whitewater WI
+Food Truck Wynwood	d	1	Miami FL
+Food Truck Xaboo Mephaa	d	1	Lee's Summit MO
+The Food Trust’s Market	g	1	Philadelphia PA
+Food tuck - Caballus	d	1	Elk Grove CA
+Foodture	d	1	Windsor CA
+The Food Twisters	d	1	Lehigh Acres FL
+Fooducopia	d	1	Denver CO
+Food U Desire 2 Corp	d	1	Brooklyn NY
+Food Universe Clifton	g	1	Clifton NJ
+Food Universe Flatbush	g	1	Brooklyn NY
+Food Universe Iga	g	1	Atlanta GA
+Food Universe of West Hempstead	g	1	Hempstead NY
+Food Universe Passaic	d	1	Passaic NJ
+Food Valley	g	1	Houston TX
+Food Valley Gourmet Deli	d	1	New York NY
+Food Valu	g	1	Douglas AL
+Food Value	g	1	Decatur GA
+Food Van Ar	d	1	Miami FL
+Food Vendor Advocate	g	1	Long Island City NY
+Food Venture 87 Inc	g	1	Portland OR
+Foodventure East Hillsborough Llc	d	1	Tampa FL
+Food Venture Services Inc	d	1	Hackensack NJ
+Food Vibes	d	1	Monsey NY
+Food Village Inc	d	1	Flushing NY
+Food Village Market	g	1	Bakersfield CA
+Foodville Food Truck Park	d	1	El Paso TX
+Foodville Meats Of San Carlos	g	1	San Carlos CA
+Foodville Park	d	1	Houston TX
+The Food Wagon	d	1	Ferriday LA
+Food Wah Chinese Food	d	1	Lake Grove NY
+Food Walks Of Texas	v	1	McKinney TX
+Food Wall Chinese Restaurant	d	1	Jamaica Plain MA
+Foodway #2	f	1	Houston TX
+Foodway Deli	d	1	Mastic NY
+Food Way Fulton	g	1	New York NY
+Food Way of Georgetowne	g	1	Brooklyn NY
+Foodways	d	1	Baltimore MD
+Food Web	f	1	Hazard KY
+Food Wellness, Inc	g	1	Louisville KY
+Food Wholesalers	g	1	St Petersburg FL
+Food & Wine Classic	d	1	Aspen CO
+Food Wine & Co	d	1	Bethesda MD
+Food Wine Fashion	d	1	Denver CO
+Foodwise, Llc	g	1	Chandler AZ
+Foodwise Utah	g	1	Woods Cross UT
+Food With A Flair Catering and Carry Out	d	1	Sumter SC
+Food With Flavor	d	1	Spring Hill FL
+Food With Love	d	1	Sun Valley CA
+Food With Love L.C	d	1	San Antonio TX
+Food Works Brea Mall	g	1	Brea CA
+Food Works Chinese Food and Lounge	d	1	Worcester MA
+Foodworks Culinary Center	d	1	Arcata CA
+Foodworks Hospitality Group	d	1	Arlington Heights IL
+Foodworks International Llc	d	1	Clearwater FL
+Foodworks IV	d	1	Uxbridge MA
+Foodworks Natural Market and Deli	d	1	Guilford CT
+Foodworks on Main	d	1	Livingston MT
+Foodworks Restaurant	d	1	Portsmouth RI
+Food Works Winter Farmers Market	g	1	Carbondale IL
+Foodworld Cafe	d	1	New York NY
+Food World IGA - Neon KY	g	1	Neon KY
+Food World Restaurant	d	1	New York NY
+Food World SuperFresh	g	1	Belleville NJ
+Food World Supermarket Inc	g	1	Tappan NY
+Foodworx	d	1	Huntington NY
+Food Xpress	o	1	Chicago IL
+Food Xpress Dairy Barn	f	1	Columbia City IN
+Foody Blues BBQ	d	1	Vancouver WA
+Foody Bowl Restaurant	d	1	Ocala FL
+Foody Express Cajun Seafood and Wings	d	1	Los Angeles CA
+Foody Field Trips	v	1	Los Angeles CA
+Foody Goody	d	1	Lowell MA
+Foody Goody Chinese Fast Food	d	1	El Monte CA
+Foody Korner	d	1	Trenton NJ
+Food Young King	d	1	Nashville TN
+Food You Once Again, Inc	d	1	New Bern NC
+Foody's Dumpling	d	1	New York NY
+Foody's Gourmet	d	1	Houston TX
+Foodys Restaurant	d	1	Tampa FL
+Foody Turkish Grill & International Market	g	1	Tulsa OK
+Foodyz Amazing Taste	d	1	Tulsa OK
+Foodz 2 Go Inc	d	1	Bronx NY
+Foodzilla	g	1	Cambridge MA
+Foodzilla Usa	d	1	Port St Lucie FL
+Foodzon Corp	g	1	Hillside NJ
+Food Zone Chinese Restaurant	d	1	Dexter MI
+The Food Zone Grand Texas	d	1	New Caney TX
+Food Zone International Supermarket	g	1	Springfield MA
+Food Zoo Chinese and Japanese Restaurant	d	1	Warwick RI
+Food’z Snack Bar	d	1	Mercedes TX
+Food Court - State Department	d	1	
+Food King Cost Plus | Espanola	g	1	
+FOODLAND Express	o	1	
+Food Lion Grocery Store of 10508 Two Notch Road	g	1	
+Food Lion Grocery Store of 12260 Augusta Rd	g	1	
+Food Lion Grocery Store of 2111 N Pleasantburg Dr Suite A	g	1	
+Food Lion Grocery Store of 2321 West Georgia Road	g	1	
+Food Lion Grocery Store of 413-101 NC HWY 150W	g	1	
+Food Lion Grocery Store of 4439 Canton Pike	g	1	
+Food Lion Grocery Store of 5706 Wyalong Drive	g	1	
+Food Lion Grocery Store of 683 Hughes Blvd	g	1	
+Food Lion Grocery Store of 93 Mathews Dr Unit 100	g	1	
+Food Lion Grocery Store of Ahoskie	g	1	
+Food Lion Grocery Store of Angier	g	1	
+Food Lion Grocery Store of Archdale	g	1	
+Food Lion Grocery Store of Asheboro	g	1	
+Food Lion Grocery Store of Aylett	g	1	
+Food Lion Grocery Store of Ballou Park	g	1	
+Food Lion Grocery Store of Bassett Forks	g	1	
+Food Lion Grocery Store of Bennett Pointe	g	1	
+Food Lion Grocery Store of Blakely	g	1	
+Food Lion Grocery Store of Brevard	g	1	
+Food Lion Grocery Store of Brightleaf Commons	g	1	
+Food Lion Grocery Store of Broad Creek Crossing	g	1	
+Food Lion Grocery Store of Broad Street	g	1	
+Food Lion Grocery Store of Brookhollow Plaza	g	1	
+Food Lion Grocery Store of Cape Charles	g	1	
+Food Lion Grocery Store of Cardinal Crossing	g	1	
+Food Lion Grocery Store of Centreville	g	1	
+Food Lion Grocery Store of Cherryville	g	1	
+Food Lion Grocery Store of Cleco	g	1	
+Food Lion Grocery Store of Cloverleaf Shopping Center	g	1	
+Food Lion Grocery Store of Clyde	g	1	
+Food Lion Grocery Store of College Park	g	1	
+Food Lion Grocery Store of Colley Village	g	1	
+Food Lion Grocery Store of Colonial Heights	g	1	
+Food Lion Grocery Store of Colony Plaza	g	1	
+Food Lion Grocery Store of Courtland	g	1	
+Food Lion Grocery Store of Danville	g	1	
+Food Lion Grocery Store of Denton	g	1	
+Food Lion Grocery Store of Durham	g	1	
+Food Lion Grocery Store of Eden	g	1	
+Food Lion Grocery Store of Edgewood	g	1	
+Food Lion Grocery Store of Elm Street	g	1	
+Food Lion Grocery Store of Fairmont	g	1	
+Food Lion Grocery Store of Fairview	g	1	
+Food Lion Grocery Store of Fayetteville	g	1	
+Food Lion Grocery Store of Fayetteville Pavilion	g	1	
+Food Lion Grocery Store of Featherstone	g	1	
+Food Lion Grocery Store of Food Lion Plaza	g	1	
+Food Lion Grocery Store of Forest Oaks	g	1	
+Food Lion Grocery Store of Gallatin	g	1	
+Food Lion Grocery Store of Garner	g	1	
+Food Lion Grocery Store of Garner 40/42	g	1	
+Food Lion Grocery Store of Goshen Village	g	1	
+Food Lion Grocery Store of Graham	g	1	
+Food Lion Grocery Store of Greenville	g	1	
+Food Lion Grocery Store of Harper Crossing	g	1	
+Food Lion Grocery Store of Holland Road	g	1	
+Food Lion Grocery Store of Hoods Crossroads	g	1	
+Food Lion Grocery Store of Hope Mills	g	1	
+Food Lion Grocery Store of Hudson	g	1	
+Food Lion Grocery Store of Hudson Boulevard	g	1	
+Food Lion Grocery Store of Idlewild	g	1	
+Food Lion Grocery Store of Inman	g	1	
+Food Lion Grocery Store of Jamestown	g	1	
+Food Lion Grocery Store of Johnston Road	g	1	
+Food Lion Grocery Store of Kernersville	g	1	
+Food Lion Grocery Store of King's Fork	g	1	
+Food Lion Grocery Store of Lancaster	g	1	
+Food Lion Grocery Store of Laurel	g	1	
+Food Lion Grocery Store of Lee-Hy Plaza	g	1	
+Food Lion Grocery Store of Lewisville	g	1	
+Food Lion Grocery Store of Locust	g	1	
+Food Lion Grocery Store of Louisa	g	1	
+Food Lion Grocery Store of Louisburg	g	1	
+Food Lion Grocery Store of Lovingston	g	1	
+Food Lion Grocery Store of Market/Kerr	g	1	
+Food Lion Grocery Store of Marketplace	g	1	
+Food Lion Grocery Store of Marshall	g	1	
+Food Lion Grocery Store of Maryville	g	1	
+Food Lion Grocery Store of Milford	g	1	
+Food Lion Grocery Store of Mineral	g	1	
+Food Lion Grocery Store of Monroe	g	1	
+Food Lion Grocery Store of Monroe Town Square Center	g	1	
+Food Lion Grocery Store of Morehead City	g	1	
+Food Lion Grocery Store of Morrisville	g	1	
+Food Lion Grocery Store of Mount Jackson	g	1	
+Food Lion Grocery Store of Murrells Inlet	g	1	
+Food Lion Grocery Store of Myrtle Beach	g	1	
+Food Lion Grocery Store of New Kent Plaza	g	1	
+Food Lion Grocery Store of Newton	g	1	
+Food Lion Grocery Store of Nickerson Plaza	g	1	
+Food Lion Grocery Store of Noda	g	1	
+Food Lion Grocery Store of Northeast Plaza	g	1	
+Food Lion Grocery Store of North Fayetteville	g	1	
+Food Lion Grocery Store of Northside Square	g	1	
+Food Lion Grocery Store of Oakboro	g	1	
+Food Lion Grocery Store of Oak Island	g	1	
+Food Lion Grocery Store of Olde Towne Market Place	g	1	
+Food Lion Grocery Store of Orchard Hill Square	g	1	
+Food Lion Grocery Store of Palmyra	g	1	
+Food Lion Grocery Store of Patrick Henry Centre	g	1	
+Food Lion Grocery Store of Pendleton	g	1	
+Food Lion Grocery Store of Pilot Mountain	g	1	
+Food Lion Grocery Store of Piney Orchard	g	1	
+Food Lion Grocery Store of Plaza Extension	g	1	
+Food Lion Grocery Store of Poplar Crossing	g	1	
+Food Lion Grocery Store of Poquoson	g	1	
+Food Lion Grocery Store of Portsmouth	g	1	
+Food Lion Grocery Store of Raleigh Oaks	g	1	
+Food Lion Grocery Store of Reidsville	g	1	
+Food Lion Grocery Store of Richfield	g	1	
+Food Lion Grocery Store of Richmond Hill	g	1	
+Food Lion Grocery Store of Rivers Bend	g	1	
+Food Lion Grocery Store of Robersonville	g	1	
+Food Lion Grocery Store of Rockfish Commons	g	1	
+Food Lion Grocery Store of Rosehill	g	1	
+Food Lion Grocery Store of Rustburg	g	1	
+Food Lion Grocery Store of Rutherfordton	g	1	
+Food Lion Grocery Store of Selma	g	1	
+Food Lion Grocery Store of Seneca	g	1	
+Food Lion Grocery Store of Shelbyville	g	1	
+Food Lion Grocery Store of Smithfield	g	1	
+Food Lion Grocery Store of South Blvd	g	1	
+Food Lion Grocery Store of South New Hope Road	g	1	
+Food Lion Grocery Store of Southwyck Plaza	g	1	
+Food Lion Grocery Store of Statesboro	g	1	
+Food Lion Grocery Store of Strasburg	g	1	
+Food Lion Grocery Store of Taylorsville	g	1	
+Food Lion Grocery Store of Timberlake	g	1	
+Food Lion Grocery Store of Triangle Crossing	g	1	
+Food Lion Grocery Store of Troutman	g	1	
+Food Lion Grocery Store of Tuckaseegee Road	g	1	
+Food Lion Grocery Store of Union Road	g	1	
+Food Lion Grocery Store of Watauga Village	g	1	
+Food Lion Grocery Store of Waynesboro	g	1	
+Food Lion Grocery Store of Wendell	g	1	
+Food Lion Grocery Store of Whiteville-North	g	1	
+Food Lion Grocery Store of Woodcroft	g	1	
+Food Lion Grocery Store of Wytheville	g	1	
+Food Lion Grocery Store of Yadkin Valley	g	1	
+Food Lion Grocery Store of Yanceyville	g	1	
+Food Lion Grocery Store of Zoo Road	g	1	
+Foodtopia Entarprise	d	1	

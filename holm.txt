@@ -1,0 +1,371 @@
+Holmes Lumber	o	8	Sugarcreek OH;Millersburg OH;Marion OH
+Holmes Auto Repair	o	5	Pepperell MA;Stigler OK;Fort Walton Beach FL
+Holman	o	3	Fort Worth TX;Simpsonville KY;Pennsauken NJ
+Holman Stadium	e	3	Vero Beach FL;Nashua NH;Batavia OH
+Holmes Barber Shop	o	3	Oswego KS;Savannah GA;Cedar City UT
+Holmes Shoe Repair	o	3	Saint Petersburg FL;St Petersburg FL;Kenner LA
+Holman Automotive	o	2	Eden Prairie MN;Fort Lauderdale FL
+Holman National Retail Holdings	o	2	Cary NC;Raleigh NC
+Holman Ranch Tasting Room	d	2	Carmel-by-the-Sea CA;Carmel Valley CA
+Holman's Table	d	2	St Paul MN;Saint Paul MN
+Holmes	o	1	Pflugerville TX
+Holmes	d	1	New Orleans LA
+Holmes Animal Clinic	o	2	Algona IA;Waycross GA
+Holmes Auto Supply	o	2	Midland TX;Decatur TX
+Holmes Building Materials	o	2	Baton Rouge LA;Denham Springs LA
+Holmes Hall	h	2	State College PA;Brockport NY
+Holmes Hardware	o	1	Mitchell IN
+Holmes Hardware	e	1	Pueblo CO
+Holmes Hauling	o	2	Woodland Park CO;Somerville ME
+Holmes Honda	f	1	Shreveport LA
+Holmes Honda	o	1	Shreveport LA
+Holmes Liquor	o	2	Dalton GA;Los Angeles CA
+Holmes Restaurants Llc	d	2	Decatur GA;O Fallon MO
+Holmes Shoes	o	2	Peoria IL;Moline IL
+Holmes Smokehouse	d	2	Lufkin TX;Rosenberg TX
+Holmes Store	g	1	Williamsville MO
+Holmes Store	o	1	Northeast Harbor ME
+Holmes Tire LLC	o	2	Mt Vernon OH;Spencer OH
+Holm	o	1	Rogers MN
+Hol-Mac	o	1	Bay Springs MS
+Holmacres Holstein Farm	g	1	Northfield MN
+Holman & Associates Inc	g	1	Brea CA
+Holman Automotive Group	o	1	Maple Shade NJ
+Holman Auto Truck	o	1	Bartlett IL
+Holman Baseball Shed	e	1	Wichita KS
+Holman Cadillac	o	1	Mt Laurel NJ
+Holman Candies	d	1	Baden PA
+Holman Cellars	d	1	Napa CA
+Holman Collision Center	o	1	Beaverton OR
+Holman Collision Pembroke Pines	o	1	Pembroke Pines FL
+Holman Commercial Vehicles, LLC	o	1	Maple Shade NJ
+Holman Construction	o	1	Grangeville ID
+Holman Construction Company	o	1	Portland OR
+Holman Dealerships	o	1	Jackson MS
+Holman Design Group	o	1	Dallas TX
+Holman Distillery	d	1	Moravian Falls NC
+Holman Distribution	o	1	Conway AR
+Holman Draft Hall	d	1	Houston TX
+Holman Enterprices Inc	d	1	Woodland Hills CA
+Holman Enterprises	o	1	Maple Shade NJ
+Holman Enterprises, Inc	d	1	Brookville IN
+Holman Farmhouse	h	1	Fitzwilliam NH
+Holman Floor Co	o	1	Opelika AL
+Holman Floor Company, Inc	o	1	Alexander City AL
+Holman Ford Maple Shade	o	1	Maple Shade NJ
+Holman Ford Turnersville Parts	o	1	Blackwood NJ
+Holman Healthcare	o	1	Farmington MO
+Holman Honda Collision Center	o	1	Englewood CO
+Holman Horseshoe Store & Gallery	o	1	Holman NM
+Holman House Cafeteria	d	1	Paducah KY
+Holman House Furniture	o	1	Grand Junction CO
+Holman HQ	o	1	Mt Laurel NJ
+Holm Animal Hospital	o	1	Fort Dodge IA
+Holman, Inc	o	1	Jacksonville FL
+Holman INEOS Grenadier Fort Lauderdale	o	1	Fort Lauderdale FL
+Holman INFINITI	o	1	Maple Shade NJ
+Holman Insurance Services	o	1	Maple Shade NJ
+Holman Jaguar	o	1	Jackson MS
+Holman Jewelers	o	1	Springfield TN
+Holman Landscaping & Masonry	o	1	Chapel Hill NC
+Holman Lauderdale Collision Center	o	1	Fort Lauderdale FL
+Holman Management, Inc	d	1	Sarasota FL
+Holman Men	o	1	Miamisburg OH
+Holman Motorcars Fort Lauderdale	o	1	Fort Lauderdale FL
+Holman Motorcars St. Louis	o	1	Chesterfield MO
+Holman Motor Company	o	1	Amelia County VA
+Holman Motors	o	1	Batavia OH
+Holman Offroad Outfitters	o	1	Temple TX
+Holman Piano Service	o	1	Phoenix AZ
+Holman Ranch	d	1	Carmel Valley CA
+Holman Ranch Tasting Patio	d	1	Carmel Valley CA
+Holman Ranch Tavern	d	1	Carmel Valley CA
+Holman Road Farmers Market	g	1	Seattle WA
+Holman Road Sq	o	1	Seattle WA
+Holman RV	o	1	Union Twp OH
+Holman's Auto Service	o	1	Sikeston MO
+Holman's Bar & Grill	d	1	Portland OR
+Holman's Billy Small Engine Repairs	o	1	Orangeburg SC
+Holman's Body & Fender Shop	o	1	Seattle WA
+Holman's Fast Lube	o	1	McAlester OK
+Holman's Garage	o	1	Fostoria OH
+Holmans Helmets	o	1	Bessemer AL
+Holman's Inc	o	1	Albuquerque NM
+Holman's of Nevada, Inc	o	1	Las Vegas NV
+Holman's Olde Country Store	o	1	Oxford PA
+Holman & Sons Towing & Auto Repair	o	1	Winston-Salem NC
+Holman Subz Inc	d	1	Sarasota FL
+Holman Supply Co	o	1	Moultrie GA
+Holman Toyota	o	1	Mt Laurel NJ
+holman trailer repair	f	1	Fresno CA
+Holman Transmission Inc	o	1	Columbus MS
+Holman Truck Repair	o	1	Liberty TX
+Holman Valley Steakhouse	d	1	La Grange TX
+Holman Veterinary Clinic	o	1	Greenville OH
+Holman VinFast Fort Lauderdale	o	1	Fort Lauderdale FL
+Holman Wholesale Parts & Delivery	o	1	Raleigh NC
+Holm Audio	o	1	Woodridge IL
+Holm Automotive Center	o	1	Abilene KS
+Holm Automotive Center, Inc	o	1	Abilene KS
+Holmberg Farms NO RESIDENTIAL CALLS PLEASE	o	1	Lithia FL
+Holmberg Hair Salon	o	1	Youngsville PA
+Holmberg House Bed & Breakfast	h	1	Norman OK
+Holmberg Motorsports	o	1	Fridley MN
+Holmberg Oil, LLC	f	1	Osage City KS
+Holmberg Orchards	d	1	Ledyard CT
+Holmberg Upholstery	o	1	Fayetteville AR
+Holm Buick GMC	o	1	Salina KS
+Holmby Coffee	d	1	Los Angeles CA
+Holmco Insulation	o	1	Baltic OH
+Holm Collision & Service Center	o	1	Babbitt MN
+Holmdel 7-11	f	1	Holmdel NJ
+Holmdel Auto Body	o	1	Holmdel NJ
+Holmdel Bagel Market	d	1	Holmdel NJ
+Holmdel Buy Rite	o	1	Holmdel NJ
+Holmdel Commons	o	1	Holmdel NJ
+Holmdel Deli and Grocery	g	1	Hazlet NJ
+Holmdel Donuts Llc	d	1	Manasquan NJ
+Holmdel Firewood	o	1	Holmdel NJ
+Holmdel Florist	o	1	Holmdel NJ
+Holmdel Foods Llc	d	1	Holmdel NJ
+Holmdel Garden Center	o	1	Middletown NJ
+Holmdel Garden Center Inc	o	1	Middletown NJ
+Holmdel gym	o	1	Holmdel NJ
+Holmdeli	d	1	Holmdel NJ
+Holmdel Motor Inn	h	1	Holmdel NJ
+Holmdel Nails	o	1	Holmdel NJ
+Holmdel Nurseries	o	1	Holmdel NJ
+Holmdel Pharmacy Care	p	1	Holmdel NJ
+Holmdel Restaurant And Cafe	d	1	Hazlet NJ
+Holmdel Veterinary Clinic	o	1	Holmdel NJ
+Holmdel Village Pharmacy	p	1	Holmdel NJ
+Holme Circle Chiropractic	o	1	Philadelphia PA
+Holmen Auto Service	o	1	Maplewood MN
+Holmen Custom & Collision	o	1	Holmen WI
+Holmen Dr & Hale Dr	d	1	Holmen WI
+Holmen Locker and Meat Market	g	1	Holmen WI
+Holmen Locker & Meat Market	o	1	Holmen WI
+Holmen Marine	o	1	Holmen WI
+Holmer's Hot Rod Shoppe	o	1	South Bend IN
+Holmes Ace Hardware	o	1	Charlestown IN
+Holmes Auctions	o	1	Wilmington IL
+Holmes Auto	o	1	Des Moines IA
+Holmes Auto Body	o	1	Riverside CA
+Holmes Auto Center	o	1	Charles City VA
+Holmes Auto Detailing Inc	o	1	Hanover MA
+Holmes Automotive	o	1	Temple Hills MD
+Holmes Automotive and Performance	o	1	Franklin VA
+Holmes Automotive Recycling	o	1	Nekimi WI
+Holmes AutoParts Warehouse	o	1	Holmes PA
+Holmes Auto Repair And Exhausts	o	1	Cadillac MI
+Holmes Auto Sales	o	1	Augusta GA
+Holmes Auto Sales La	o	1	Bossier City LA
+Holmes Auto Sales LLC	o	1	Wadley AL
+Holmes Auto Works	o	1	Edgewater FL
+Holmes Barber Shop and Beauty Salon	o	1	Gonzales LA
+Holmes BBQ	d	1	Great Falls SC
+Holmes Beach Ace Hardware	o	1	Holmes Beach FL
+Holmes Beach Automotive Service	o	1	Holmes Beach FL
+Holmes Beach Barber Shop	o	1	Holmes Beach FL
+Holmes Beach Foodmart, Inc	g	1	Holmes Beach FL
+Holmes Beach Mart	f	1	Holmes Beach FL
+Holmes Beauty Supply Store/Salon	o	1	Troy NY
+Holmes Bend Boat Dock	e	1	Columbia KY
+Holmes Bend Campground	h	1	Columbia KY
+Holmes Bend General Store	d	1	Columbia KY
+Holmes Body Shop	o	1	Beverly Hills CA
+Holmes Boot and Shoe Repair	o	1	Forth Worth TX
+Holmesburg Auto	o	1	Philadelphia PA
+Holmesburg Auto Repair	o	1	Philadelphia PA
+Holmesburg Bakery	d	1	Philadelphia PA
+Holmesburg Field	e	1	Philadelphia PA
+Holmesburg Junction (SEPTA station)	t	1	Philadelphia PA
+Holmesburg Pharmacy	p	1	Philadelphia PA
+Holmesburg Plaza Vac And Sew	o	1	Philadelphia PA
+Holmes By Products	o	1	Millersburg OH
+Holmes Cafe	d	1	Kansas City MO
+Holmes Cafeteria	d	1	East Lansing MI
+Holmes Camp and Retreat Center	h	1	Holmes NY
+Holmes Car Wash	o	1	Shreveport LA
+Holmes Catering	d	1	Inman SC
+Holmes Center	t	1	Los Angeles CA
+Holmes Center for the Arts	e	1	Millersburg OH
+Holmes Cheese Co	g	1	Millersburg OH
+Holmes Chevrolet	o	1	Norwalk IA
+Holmes City Farmers Market	g	1	Holmes City MN
+Holmes C J	o	1	Elm Grove WI
+Holmes Clothing	o	1	Ogden UT
+Holmes Clothing Company	o	1	Cedartown GA
+Holmes Collision Repair	o	1	Muscatine IA
+Holmes Collision Repair, Inc	o	1	Muscatine IA
+The Holmes Company	o	1	Anaheim CA
+Holmes Contractor Services Llc	o	1	Baton Rouge LA
+Holmes Convocation Center	e	1	Boone NC
+Holmes County Advertiser	o	1	Chipley FL
+Holmes County Amish Flea Market	o	1	Millersburg OH
+Holmes County Country Club	o	1	Lexington MS
+Holmes County Flea Market	o	1	Millersburg OH
+Holmes County Pottery	o	1	Big Prairie OH
+Holmes County Rails To Trails	d	1	Holmesville OH
+Holmes Creek Pizza & Pasta Co	d	1	Vernon FL
+Holmes Custom Auto Llc	o	1	Ellenwood GA
+Holmes Custom Cabinets	o	1	Sour Lake TX
+Holmes Custom Carpentry	o	1	Contoocook NH
+Holmes Custom Picture Framing	o	1	Simi Valley CA
+Holmes Cycle Repair	o	1	Milford ME
+Holmes Cycling and Fitness	o	1	Camp Hill PA
+Holmes Dairy	g	1	Tylertown MS
+Holmes Dental Company	o	1	Willow Grove PA
+Holmes Diesel Repair, LLC	o	1	Fluker LA
+Holmes Dining Commons	d	1	Fitchburg MA
+Holmes dining hall	d	1	Greeley CO
+Holmes Dining Room	d	1	Ellensburg WA
+Holmes Drywall Supply	o	1	Topeka KS
+Holmes Electric Inc	o	1	Fayetteville NC
+Holmes Embroidery	o	1	Toledo OH
+Holmes Equipment Co	d	1	Omaha NE
+Holmes European Motors	o	1	Shreveport LA
+Holmes Express	f	1	Memphis TN
+Holmes Family Motors	o	1	Norfolk VA
+Holmes Family Restaurant	d	1	Murray KY
+Holmes Family Veterinary Clinic	o	1	Walpole MA
+Holmes Feline Clinic	o	1	Vestavia Hills AL
+Holmes Firearm Corporation	o	1	Parker CO
+Holmes Fitness Company	o	1	Providence RI
+Holmes Fitness Llc	o	1	Battle Creek MI
+Holmes Floorcovering & Granite	o	1	Myrtle Beach SC
+Holmes Foods Inc	g	1	Nixon TX
+Holmes Four Wheel Drive Center	o	1	Klamath Falls OR
+The Holmes Graphics	o	1	Blue Ash OH
+Holmes Greenhouse and Florist Shop	o	1	Belfast ME
+Holmes Grocery and Deli	g	1	York PA
+Holmes Guns	o	1	Wadley AL
+Holmes' Gym	o	1	Decatur GA
+Holmes Hair Studio	o	1	Anderson SC
+Holmes Harbor Apiary	d	1	Greenbank WA
+Holmes Harbor Cellars	d	1	Greenbank WA
+Holmes Harbor Golf Club	o	1	Freeland WA
+Holmes Harbor Golf Course	o	1	Freeland WA
+Holmes Healthplex	o	1	Kosciusko MS
+Holmes Hendrickson House	e	1	Holmdel NJ
+Holmes Highway Service Center	o	1	Wapello IA
+Holmes Hoagies	d	1	Wilmington DE
+Holmes Hobbies LLC	o	1	Columbia MO
+Holmes Hog Museum	e	1	Sherwood AR
+Holmes Homemade Chicken Ssgs	d	1	Los Angeles CA
+Holmes Honda Bossier City	o	1	Bossier City LA
+Holmes Honey & Fresh Cut Flowers	g	1	Lake Villa IL
+Holmes Hotdogs and Catering	d	1	Spartanburg SC
+Holmes Hot Rods and Cycles	o	1	Concan TX
+Holmes + Hudson - Plant + Mineral Based Skincare	o	1	Thomaston ME
+Holmes Improvements	o	1	Lima OH
+Holmes Jewelers	o	1	Kenansville NC
+Holmes Jewelry	o	1	Surprise AZ
+Holmes Kitchen & Bath	o	1	Lancaster OH
+Holmes & Kugler's Towing	o	1	Schenectady NY
+Holmes Lake Apple Orchard	g	1	Grantsburg WI
+Holmes Livestock & Growers Project	o	1	Lexington MS
+Holmes Logistics	o	1	Richland MS
+Holmes Lounge	d	1	St Louis MO
+Holmes Lounge Llc	d	1	Beltsville MD
+Holmes Lumber Co	o	1	Millersburg OH
+Holmes Made	g	1	Little Rock AR
+Holmes Made Salsa	g	1	Wichita KS
+Holmes-mcduffy Florist	o	1	Brockton MA
+Holmes Medical Museum	e	1	Foley AL
+Holmes Mobile Mechanics	o	1	Olean NY
+Holmes Mobile Tire and Battery	o	1	Raleigh NC
+Holmes Motors	o	1	D'Iberville MS
+Holmes Motors Birmingham	o	1	Birmingham AL
+Holmes Motors Douglasville	o	1	Douglasville GA
+Holmes Motors Montgomery	o	1	Montgomery AL
+Holmes Motor Sports	o	1	Dalton WI
+Holmes Motors Wholesale	o	1	Pensacola FL
+Holmes Ms Monte Vista Sub Div	d	1	Oxford AL
+Holmes Oil Company and Auto Parts	o	1	Hartwell GA
+Holmes One Stop Auto Shop	o	1	Woodstock VT
+Holmes & Owen Yacht Sales	o	1	Orange Park FL
+Holmes Pecan Company	g	1	Andalusia AL
+Holmes Peformance Automotive	o	1	Coxs Creek KY
+Holmes Pharmacy	p	1	Lagrange GA
+Holmes Pharmacy at Sawmill	p	1	Lagrange GA
+Holmes Photography and Gifts	o	1	Laurens SC
+Holmes Pinson	o	1	Holly Springs MS
+Holmes Pizza & Arcade	d	1	Albuquerque NM
+Holmes Plumbing and Heating Company	o	1	Kearney NE
+Holmes Pools	o	1	Wilmington MA
+Holmes Poultry	d	1	Philadelphia MS
+Holmes Power Equipment	o	1	Millersburg OH
+Holmes Property Maintenance	o	1	Draper UT
+Holmes Rd. AfterHour	d	1	Houston TX
+Holmes Regional Birthing Suites	h	1	Melbourne FL
+Holmes Rental & Sales	o	1	Sugarcreek OH
+Holmes Rental & Sales Inc	o	1	Sugarcreek OH
+Holmes Rental & Sales Inc. - Marion	o	1	Marion OH
+Holmes Rental Station	o	1	Sugarcreek OH
+Holmes Road	d	1	Eastham MA
+Holmes Road Diner	d	1	Ypsilanti MI
+Holmes Road Liquor	o	1	Memphis TN
+Holmes Sawmill	o	1	Tustin MI
+Holmes Seed Company	o	1	Canton OH
+Holmes Sew & Vac	o	1	Berlin OH
+Holmes Shoe Hospital	o	1	Baton Rouge LA
+Holmes-Shusas Florist	o	1	Worcester MA
+Holmes Siding Contractors Siding	o	1	Millersburg OH
+Holmes Slice	d	1	Alpharetta GA
+Holmes Small Engine Repair	o	1	Georgetown SC
+Holmes Speedy Mart	o	1	Idaho Falls ID
+Holmes Stadium	e	1	Diamond Bar CA
+Holmes Stair Parts Ltd	o	1	Holmesville OH
+Holmes Stationers & Gifts	o	1	Summit MS
+Holmes Studio of Dance Music & Wellness	o	1	Easthampton MA
+Holmes Suites Inn Columbus Pataskala - I-70 East	h	1	Etna OH
+Holmes Suites Ltd	h	1	Columbus OH
+Holmes Sundries	o	1	Hamilton KS
+Holmes Sundry	d	1	Hamilton KS
+Holmes Surplus Center	g	1	Wilmot OH
+Holmes Sweet Holmes Variety Mall	o	1	Bonifay FL
+Holmes' Sweet Home Bed and Breakfast	h	1	Hilo HI
+Holmestead Farm	g	1	Traverse City MI
+Holmestead Harvest	g	1	East Bridgewater MA
+Holmes Tire & Auto Repair	o	1	Griffin GA
+Holmes Tire LLC - Loudonville	o	1	Loudonville OH
+Holmes Tire LLC - Millersburg	o	1	Millersburg OH
+Holmes Tire LLC - Mount Vernon	o	1	Mount Vernon OH
+Holmes Tire LLC - West Salem	o	1	West Salem OH
+Holmestown Tire	o	1	Cleveland TX
+Holmes Transmission & Repair	o	1	Monticello IA
+Holmes Tree Service	o	1	Dyersburg TN
+Holmes Tuttle Ford	o	1	Tucson AZ
+Holme Style Pizza	d	1	Philadelphia PA
+HolmeStyle Smoke-n-Grill	d	1	Windcrest TX
+HolmeSuites Extended Stay	h	1	Bridgeport OH
+Holmes Vann Merry E DVM	o	1	Coldspring TX
+Holmes Veterinary Hospital	o	1	Laurens SC
+Holmesville Grocery 98	g	1	McComb MS
+Holmes With A View	h	1	Millersburg OH
+Holmes Wood Products	o	1	Tustin MI
+Holmes Woodwork	o	1	Memphis TN
+Holmes Wrecker Service	o	1	Sonora TX
+Holmgren Subaru	o	1	North Franklin CT
+Holm Hotels, Llc	h	1	Winter Park FL
+Holm Improvement, Inc	d	1	Winter Park FL
+Holm Made Toffee Co. Commercial Kitchen	d	1	Bend OR
+Hol-Mont Sales & Rental	o	1	Minden LA
+Holm Performance and Repair	o	1	Redmond OR
+Holmquest Farms & Greenhouse	g	1	Hudson NY
+Holmquist Furniture	o	1	Enfield NH
+Holmquist Hazelnut Orchards	d	1	Seattle WA
+Holm's Glass	o	1	Cottonwood AZ
+Holm's Hobby	o	1	Ironwood MI
+Holms Service Station	f	1	Merrick NY
+Holmstad's Plumbing & Heating	o	1	Anacortes WA
+Holmstadt Collision & Restoration	o	1	Plum City WI
+Holmstead Ranch Resort	h	1	Central UT
+Holmstead Studio	o	1	Knoxville TN
+Holmstedt Hall	h	1	Terre Haute IN
+Holm Studio	o	1	Geneva IL
+Holmtown Pub	d	1	Fort Scott KS
+Holm TRK	o	1	Mount Carroll IL
+Holmwood's Furniture and Design Center	o	1	Somersworth NH
+Holmes Camp	h	1	

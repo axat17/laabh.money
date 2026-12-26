@@ -1,0 +1,494 @@
+Grand Cafe	d	41	Las Vegas NV;Henderson NV;Bloomington IL
+Grand China	d	31	Las Vegas NV;Hilliard OH;Oklahoma City OK
+Grand China Buffet	d	30	Bradenton FL;Bogalusa LA;Palm Coast FL
+Grand Central Station	f	5	Depere WI;Appleton WI;Green Bay WI
+Grand Central Station	t	4	Yonkers NY;New York NY;Detroit MI
+Grand China Restaurant	d	12	Stoughton WI;Middleton WI;Greer SC
+Grand Central	d	4	Chicago IL;Anniston AL;Saint Paul MN
+The Grand Carousel	e	6	Queensbury NY;Winter Haven FL;Charlotte NC
+Grand Central Cafe	d	6	Wallingford CT;Dayton OH;El Monte CA
+Grand Champion BBQ	d	5	Milton GA;Roswell GA;Marietta GA
+Grand Club	d	4	Tampa FL;San Diego CA;Denver CO
+Grand Central Bakery	d	4	Portland OR;Seattle WA;Burien WA
+Grand Central Plaza	o	4	Grand Rapids MI;Hazleton PA;Horseheads NY
+Grand Cru	d	3	Turlock CA;Englewood NJ;Columbia MO
+Grand Cru	o	1	Detroit MI
+Grand Canyon Lodge - North Rim	h	2	Aurora CO;Jacob Lake AZ
+Grand Canyon Lodge - North Rim	o	1	North Rim AZ
+Grand Canyon Railway	t	3	Flagstaff AZ;Williams AZ;Grand Canyon AZ
+Grand Car Wash	o	3	New York NY;Gainesville TX;Covina CA
+Grand Central Restaurant	d	3	Winnsboro SC;Greenville PA;Provincetown MA
+Grand China Buffet & Grill	d	3	Bethlehem PA;Clarksburg WV;Fairmont WV
+The Grand Cinema	e	3	Baton Rouge LA;Tacoma WA;Hinckley MN
+Grand Collision Center	o	3	Hayward CA;San Antonio TX;Osage Beach MO
+Grand Cake Cafe	d	2	Cutler Bay FL;Miami FL
+Grand Cakes	d	2	Rockford MI;Grand Rapids MI
+Grand Canal	d	2	Philadelphia PA;Boston MA
+Grand Canyon Brewing and Distillery	d	2	Flagstaff AZ;Kingman AZ
+Grand Canyon Brewing + Distillery	d	2	Williams AZ;Page AZ
+Grand Canyon Harley-Davidson	o	2	Prescott AZ;Bellemont AZ
+Grand Canyon Helicopters	v	2	Las Vegas NV;Tusayan AZ
+Grand Canyon Home Supply	o	2	Phoenix AZ;Scottsdale AZ
+Grand Canyon Motel	h	2	Fredonia AZ;Kanab UT
+Grand Canyon Outfitters	o	2	Grand Canyon Village AZ;Waupaca WI
+Grand Canyon Plaza Hotel	h	2	Tusayan AZ;Grand Canyon Village AZ
+Grand Canyon Restaurant	d	2	Brooklyn NY;New York NY
+Grand Canyon Spirits	o	2	Flagstaff AZ;Tusayan AZ
+Grand Canyon Title Agency	o	2	Tempe AZ;Scottsdale AZ
+Grand Canyon Tours	v	1	Sedona AZ
+Grand Canyon Tours	e	1	Las Vegas NV
+Grand Care Pharmacy	p	2	Chickasha OK;Maspeth NY
+Grand Cascades Lodge	h	2	Vernon NJ;Hamburg NJ
+Grand Central Bagel	d	2	Lancaster PA;Medford OR
+Grand Central Coffee Station	d	2	Storm Lake IA;Pasco WA
+Grand Central Eatery	d	2	Surprise AZ;Atlanta GA
+Grand Central Home Furnishings	o	2	Hazleton PA;Oakland MD
+Grand Central Hotel	d	1	Windber PA
+Grand Central Hotel	h	1	Eureka Springs AR
+Grand Central Pharmacy	p	2	Kearney NE;Cedarhurst NY
+Grand Central Pizza	d	2	Elizabeth PA;Waldport OR
+Grand Central Pizza & Pasta	d	2	Carson City NV;South Lake Tahoe CA
+Grand Central Place	d	1	New York NY
+Grand Central Place	o	1	Somerset KY
+Grand Central Salon	o	2	Gridley IL;Ocala FL
+Grand Central Station Antiques	o	2	San Francisco CA;Lubbock TX
+Grand Central Station Carwash	o	2	Depere WI;Green Bay WI
+Grand Central Station Hair Salon	o	2	Wagoner OK;Charlotte MI
+Grand Champion Meats	g	2	Foley MN;Crosslake MN
+Grand China Buffet Sushi & Grill	d	2	Clarksburg WV;Washington PA
+Grand China Chinese Restaurant	d	2	West Allis WI;Citrus Heights CA
+Grand China Super Buffet	d	2	Dallas TX;Albuquerque NM
+Grand Chinese Buffet	d	2	Franklinton LA;Raynham MA
+Grand Chinese Restaurant	d	2	Pearl City HI;Houston TX
+Grand Circle Travel	v	2	Boston MA;Pembroke MA
+Grand Collision	o	2	Lowell MI;Brooklyn NY
+Grand Concourse	d	1	Pittsburgh PA
+Grand Concourse	h	1	Bronx NY
+Grand Coney	d	2	Grand Rapids MI;Allendale MI
+Grand Country Lakeside RV Park	o	1	Afton OK
+Grand Country Lakeside RV Park	h	1	Bernice OK
+The Grand Creamery	d	2	Afton OK;Cleora OK
+Grand Cru Wine & Spirits	o	2	Oklahoma City OK;New York NY
+Grand Cuts	o	2	Desoto TX;Franklin Park IL
+Grand Cab	t	1	Washington DC
+Grand Cafe and Bakery	d	1	Minneapolis MN
+Grand Cafe and Bistro	d	1	Elizabeth NJ
+Grand Cafe Aventura	d	1	Miami FL
+Grand Cafe & Bakery	d	1	Honolulu HI
+Grand Cafe Bakery Inc	d	1	Hicksville NY
+Grand Cafe Chicago	d	1	Chicago IL
+Grand Cafe Hollywood	d	1	Davie FL
+Grand Cafe Inc	d	1	Portland OR
+Grand Cafe Key West	d	1	Key West FL
+The Grand Cafe Menu	d	1	Lynchburg VA
+Grand Cafe Miami	d	1	Miami Beach FL
+Grand Cafe Pizzaria	d	1	Pittsburgh PA
+Grand Cafe Restaurant and Bar	d	1	Hyannis MA
+Grand Cafe Restaurant Inc	d	1	West Yarmouth MA
+Grand Cafe Terre Haute	d	1	Terre Haute IN
+Grand Caffe	d	1	Brooklyn NY
+Grand Caillou Fire Dept	g	1	Dulac LA
+Grand Caillou Swimming Pool	o	1	Dulac LA
+Grand Cakery, Llc	d	1	Granbury TX
+Grand Caliber	o	1	Dallas TX
+Grand Californian Valet	t	1	Anaheim CA
+Grand Canal Salon	o	1	Stockton CA
+The Grand Candy Shop	d	1	Mars PA
+Grand Cane Station	f	1	Grand Cane LA
+Grand Cane Station and Restaurant	o	1	Grand Cane LA
+Grand Canine Hotel	o	1	Indianapolis IN
+Grand Cantina	d	1	Vestavia Hills AL
+Grand Canyon	v	1	Las Vegas NV
+Grand Canyon Adventures	v	1	Flagstaff AZ
+Grandcanyonairbnb	h	1	Williams AZ
+Grand Canyon Appliance Service	o	1	Chandler AZ
+Grand Canyon Backcountry Hikes	e	1	Grand Canyon AZ
+Grand Canyon Bed and Breakfast	h	1	Williams AZ
+Grand Canyon Beverage Co	d	1	Phoenix AZ
+Grand Canyon Beverage Company	d	1	Phoenix AZ
+Grand Canyon & Beyond	e	1	Las Vegas NV
+Grand Canyon Bistro	d	1	Brooklyn NY
+Grand Canyon Brewery	d	1	Williams AZ
+Grand Canyon Bright Angle Lodge	h	1	Grand Canyon AZ
+Grand Canyon Cafe	d	1	Flagstaff AZ
+Grand Canyon Camper Village	h	1	Tusayan AZ
+Grand Canyon Caverns Main	h	1	Seligman AZ
+Grand Canyon Chocolate	d	1	Flagstaff AZ
+Grand Canyon Coffee and Cafe	d	1	Williams AZ
+Grand Canyon Conservancy Park Store	o	1	Grand Canyon AZ
+Grand Canyon Custom Tours	o	1	Flagstaff AZ
+Grand Canyon Deer Farm	e	1	Williams AZ
+Grand Canyon Destinations	v	1	Las Vegas NV
+Grand Canyon Diner	d	1	Brooklyn NY
+Grand Canyon Eco Retreat	h	1	Williams AZ
+Grand Canyon Experiences	v	1	Las Vegas NV
+Grand Canyon Fireplace	h	1	Orlando FL
+Grand Canyon Gas Station	f	1	Williams AZ
+Grand Canyon General Store	g	1	Grand Canyon AZ
+Grand Canyon Glamping Resort	h	1	Meadview AZ
+Grand Canyon Helicopter Tours	v	1	Las Vegas NV
+Grand Canyon HQ	h	1	Williams AZ
+Grand Canyon IMAX	e	1	Williams AZ
+Grand Canyon Inn	h	1	Williams AZ
+Grand Canyon International Hostel	h	1	Flagstaff AZ
+Grand Canyon Jeep Tours & Safaris	v	1	Tusayan AZ
+Grand Canyon Journeys	v	1	Sedona AZ
+Grand Canyon Journeys Llc	v	1	Sedona AZ
+Grand Canyon Kick Ass Coffee	d	1	Williams AZ
+Grand Canyon Lodges, South Rim	h	1	Grand Canyon AZ
+Grand Canyon Motel Resort & Campground	h	1	Wellsboro PA
+Grand Canyon Motorsports	o	1	Williams AZ
+The Grand Canyon National Park	h	1	Grand Canyon AZ
+Grand Canyon National Park Lodges	d	1	Grand Canyon AZ
+Grand Canyon North Rim Campground	h	1	North Rim AZ
+Grand Canyon Outpost	o	1	Williams AZ
+Grand Canyon Parkway	o	1	Las Vegas NV
+The Grand Canyon Patios	o	1	Riverside CA
+Grand Canyon Pump & Supply	o	1	Phoenix AZ
+Grand Canyon Railway Depot	t	1	Williams AZ
+Grand Canyon Railway & Hotel	t	1	Williams AZ
+Grand Canyon Railway RV Park	h	1	Williams AZ
+Grand Canyon Railway Station	t	1	Grand Canyon AZ
+Grand Canyon Ranch	h	1	Las Vegas NV
+Grand Canyon Resort Corporation	h	1	Peach Springs AZ
+Grand Canyon Rv Glamping	h	1	Williams AZ
+Grand Canyon South Rim - Geology Museum	e	1	Grand Canyon Village AZ
+Grand Canyon South Rim Tour	v	1	Tusayan AZ
+Grand Canyon Spice Co	g	1	Flagstaff AZ
+Grand Canyon Supermarket Inc	g	1	Lawrenceville GA
+Grand Canyon Ticket Center	f	1	Dolan Springs AZ
+Grand Canyon Tour and Travel	v	1	Las Vegas NV
+Grand Canyon Tour Company	v	1	Las Vegas NV
+Grand Canyon Trading	o	1	Sunnyvale CA
+Grand Canyon Trading Post	o	1	Tusayan AZ
+Grand Canyon Trading Post / Tusayan Trading Post	o	1	Tusayan AZ
+Grand Canyon Trailers	o	1	Phoenix AZ
+Grand Canyon Trailers LLC	o	1	Phoenix AZ
+Grand Canyon Train Depot	t	1	Williams AZ
+Grand Canyon Travel Center	f	1	White Hills AZ
+Grand Canyon Under Canvas	h	1	Williams AZ
+Grand Canyon University Arena	e	1	Phoenix AZ
+Grand Canyon University Golf Course	o	1	Phoenix AZ
+Grand Canyon University Hotel	h	1	Phoenix AZ
+Grand Canyon Utv Tours	v	1	Williams AZ
+Grand Canyon Veterinary Hospital	o	1	Wellsboro PA
+Grand Canyon Village Market & Deli	o	1	Grand Canyon Village AZ
+Grand Canyon Villas III Hoa	h	1	Las Vegas NV
+Grand Canyon West	v	1	Las Vegas NV
+Grand Canyon Western Ranch	h	1	Meadview AZ
+Grand Canyon West Express	v	1	Meadview AZ
+Grand Canyon / Williams KOA	h	1	Williams AZ
+Grand Canyon Wine Co	d	1	Williams AZ
+Grand Canyon Winery and Tasting events	d	1	Fountain Hills AZ
+Grand Cape African Grocery	g	1	Glenolden PA
+Grandcare	o	1	Grenada MS
+Grand Car Outlet Inc	o	1	Dolton IL
+Grand Carribean	h	1	Port Aransas TX
+Grand Carribean West Condo Perdido Key	h	1	Pensacola FL
+Grand Cars Llc	o	1	Dallas TX
+The Grand Carving Station	d	1	Honolulu HI
+Grand Car Wash and Express Lube	o	1	Chino Hills CA
+Grand Casa Real Hotel McAllen	h	1	McAllen TX
+Grand Cash 4 Junk Cars	o	1	Chicago IL
+Grand Casino Bakery and Cafe	d	1	Culver City CA
+Grand Casino Hinckley Amphitheater	e	1	Hinckley MN
+Grand Casino Hinckley Chalets	h	1	Hinckley MN
+Grand Casino Hinckley RV Resort	h	1	Hinckley MN
+Grand Casino Mille Lacs Arcade	e	1	Onamia MN
+The Grand Castalian Inn Bed and Breakfast	h	1	Berkeley Springs WV
+The Grand Castle	h	1	Lorain OH
+Grand Cata	o	1	
+Grand Cata	g	1	Washington DC
+Grand Cata At Mosaic	d	1	Fairfax VA
+The Grand Cata South	d	1	Fairfax VA
+Grand Cat Central Feline Hospital	o	1	Logan WV
+Grand Catch	d	1	Saint Paul MN
+Grand Cathedral Cigars	d	1	Tampa FL
+Grand Caymanian	d	1	Charlotte NC
+Grand Caynon	h	1	Grand Canyon AZ
+Grand Celebrations	o	1	Porter TX
+Grand cental terminal, NY	v	1	New York NY
+Grand Centeral Station	d	1	Indianapolis IN
+Grand Center Barber & Beauty	o	1	St Louis MO
+Grand Center Enterprise, Inc	d	1	Saint Louis MO
+Grand Center Inn	h	1	St Louis MO
+Grand Center Station	f	1	Salamanca NY
+Grand Central Academy of Performing Arts	e	1	Huntersville NC
+Grand Central Apple Market	g	1	Kearney NE
+Grand Central at Kennedy	h	1	Tampa FL
+Grand Central Auto	o	1	Spring Lake Park MN
+Grand Central Auto Parts	o	1	Los Angeles CA
+Grand Central Auto Parts Llc	o	1	Kissimmee FL
+Grand Central Auto Service Inc	f	1	New York NY
+Grand Central Bagel Cafe	d	1	Pleasantville NY
+Grand Central Bakery & Cafe	d	1	Portland OR
+Grand Central Bakery Wholesale	d	1	Seattle WA
+Grand Central Bakery Wholesale Office	d	1	Portland OR
+Grand Central Baking Company	d	1	Portland OR
+Grand Central Bar	d	1	Chicago IL
+Grand Central Beer	g	1	Avis PA
+Grand Central Bistro	d	1	Watertown WI
+Grand Central Bling Co	o	1	Las Vegas NV
+Grand Central Bodywork	o	1	New York NY
+Grand Central Bowl & Arcade	e	1	Portland OR
+Grand Central Brewhouse	d	1	St Petersburg FL
+Grand Central Building	o	1	Wenatchee WA
+Grand Central by Nuno Grullon	d	1	Miami FL
+Grand Central Café - Boca West	d	1	Boca Raton FL
+Grand Central Car Wash	o	1	East Grand Forks MN
+Grand Central car wash and lube center	o	1	Parkersburg WV
+Grand Central Clothing	o	1	Tucson AZ
+Grand Central Coffee Company	d	1	New York NY
+Grand Central Coffee Shop	d	1	Lake Wales FL
+Grand Central Coffee Shop 155 E. 51St New York	d	1	New York NY
+Grand Central Collectibles	o	1	Lancaster NY
+Grand Central Collision	o	1	Bellingham WA
+Grand Central Comics	o	1	Kyle TX
+Grand Central Creamery	d	1	Elmira NY
+Grand Central C-store	o	1	Gainesville TX
+Grand Central Delicatessen	d	1	Cincinnati OH
+Grand Central Depot	o	1	Estherville IA
+Grand Central Diner	d	1	Sunrise FL
+Grand Central Discount Beer	o	1	Horseheads NY
+Grand Central District	o	1	Saint Petersburg FL
+Grand Central Express	d	1	High Point NC
+Grand Central Fitness	o	1	Horseheads NY
+Grand Central Flooring	o	1	San Jose CA
+Grand Central Food Station	d	1	Miami FL
+Grand Central Gift Shop	o	1	New York NY
+Grand Central Grill	d	1	Pollok TX
+Grand Central Grocery	g	1	North Judson IN
+Grand Central Grooming	o	1	Denver CO
+Grand Central Grooming LLC	o	1	Longmont CO
+Grand Central Hair Design	o	1	Eureka MO
+Grand Central Hair Salon	o	1	Massapequa NY
+Grand Central Hair Station	o	1	Irving TX
+Grand & Central Hand Car Wash	o	1	Chicago IL
+Grand Central Hobby	o	1	Cranberry Township PA
+Grand Central Honey	o	1	Naples FL
+Grand Central Hotel & Grill	d	1	Cottonwood Falls KS
+Grand Central I-77	o	1	Winnsboro SC
+Grand Central, Inc	g	1	Newton KS
+Grand Central Jersey Events	e	1	Green Brook Twp NJ
+Grand Central Jewelry	o	1	Los Angeles CA
+Grand Central Ltd	o	1	Lincoln NE
+Grand Central Luxury Apartments	h	1	Madison WI
+Grand Central Madison	t	1	New York NY
+Grand Central Mall	o	1	Vienna WV
+Grand Central Manhattan Nyc	d	1	New York NY
+Grand Central Market	d	1	Yorktown Heights NY
+Grand Central Marketplace	g	1	Sutherlin OR
+Grand Central Medspa 曼哈頓中央醫美	o	1	New York NY
+Grand Central Motel Ely	h	1	Ely NV
+Grand Central Music and Conservatory	o	1	San Luis Obispo CA
+Grand Central Nescopeck	o	1	Nescopeck PA
+Grand Central Nutrition	d	1	Vienna WV
+Grand Central Optical	o	1	New York NY
+Grand Central Outfitters	o	1	Petal MS
+Grand Central Oyster Bar	d	1	New York NY
+Grand Central Park	o	1	Conroe TX
+Grand Central Park, Llc	d	1	Conroe TX
+Grand Central Perc	d	1	Saint Petersburg FL
+Grand Central Petaluma	d	1	Petaluma CA
+Grand Central Pet Grooming	o	1	San Antonio TX
+Grand Central Pizza & Deli	d	1	Asheville NC
+Grand Central Pizza Station	d	1	Ocoee FL
+Grand Central Pizzeria and Grill	d	1	Delta UT
+Grand Central Properties	h	1	Lakewood WA
+Grand Central Provision	g	1	Nashville TN
+Grand Central Quilt n Stitch	o	1	San Marcos CA
+Grand Central Racquet Stringers	d	1	New York NY
+Grand Central Railroad Co	o	1	Pitman NJ
+Grand Central Restaurant & Bar	d	1	Washington DC
+Grand Central Restaurant & Bowling Lounge	d	1	Portland OR
+Grand Central Spirits	o	1	Waverly KS
+Grand Central Sports Bar and Grill	d	1	Saginaw MI
+Grand Central Sta	f	1	Bella Vista AR
+Grand Central Stained Glass & Graphics	o	1	Saint Petersburg FL
+Grand central staition	o	1	Jacksonville FL
+Grand Central Star Cafe	d	1	New York NY
+Grand Central Stationary	o	1	Fort Lauderdale FL
+Grand Central Station Barber Shop	o	1	New Bedford MA
+Grand Central Station Bay Beach Shell	f	1	Green Bay WI
+Grand Central Station (Chicago)	t	1	Kankakee IL
+Grand Central Station Disc Golf Course	o	1	Central SC
+Grand Central Stationery	o	1	Fort Lauderdale FL
+Grand Central Station Inc	d	1	Belle Plaine IA
+Grand central station. In new york	t	1	New York NY
+Grand Central Station Landing	f	1	De Pere WI
+Grand Central Station Menasha Shell	o	1	Neenah WI
+Grand Central StAtion Of Denver	t	1	Denver CO
+Grand Central Station Philadelphia	t	1	Philadelphia PA
+Grand Central Station Sandwich	d	1	West Sacramento CA
+Grand Central Steak House	d	1	St Louis MO
+Grand Central Stop Store	o	1	Cottageville SC
+Grand Central Taproom	d	1	Fleetwood PA
+Grand Central Terminal	t	1	New York NY
+Grand Central Terminal Manhattan	t	1	New Rochelle NY
+Grand Central Training Facility	o	1	Springfield IL
+Grand Central Train Station	t	1	Norwalk CT
+Grand Central Vac	o	1	West Springfield MA
+Grand Central Veterinary Hospital	o	1	St Petersburg FL
+Grand Central Wine Bar	d	1	Sebago ME
+Grand Centre Massage	o	1	San Marcos CA
+Grand Century Buffet	d	1	Danbury CT
+Grand Century Cruises	v	1	Pasadena CA
+Grand Century Mall Food Court	d	1	San Jose CA
+Grand Century Market	g	1	New York NY
+Grand Century Shopping Mall	o	1	San Jose CA
+Grand Chain Lodge and Campground	d	1	Grand Chain IL
+The Grand Chalet Shoppes	o	1	Grand Blanc MI
+Grandchamp Construction	o	1	College Station TX
+Grand Champion Barbershop	o	1	Greenwood SC
+Grand Champion Bbq Llc	d	1	Roswell GA
+Grand Champion Grooming	o	1	Columbia PA
+Grand Champion Lounge	d	1	Columbus OH
+Grand Champion North	d	1	Columbus OH
+Grand Champions Barbershop	o	1	Norfolk VA
+Grand Champion Tack and Saddlery	o	1	Indianapolis IN
+Grandchamps Kitchen & Market	d	1	Brooklyn NY
+Grandchamps Navy Yard	d	1	New York NY
+The Grand Chapala bar	d	1	Trenton NJ
+The Grand Chapiteau	e	1	Atlanta GA
+Grand Chateau	d	1	Troy MI
+Grand Chau Chow Restaurant	d	1	Boston MA
+Grand Cheer	o	1	Katy TX
+Grand Cheesesteak	d	1	Philadelphia PA
+The Grand Chelsea Condominium	h	1	New York NY
+Grand Chenier Recreation Center	o	1	Grand Chenier LA
+Grand China Bistro	d	1	Poquoson VA
+Grand China Buffett	d	1	Mentor on the Lake OH
+Grand China | Chinese Cuisine	d	1	Henderson NV
+Grand China Express	d	1	Meridian MS
+Grand China Farm Inc	d	1	Salem NJ
+Grand China, Inc	d	1	Salem NH
+Grand China Of Middleton	d	1	Middleton WI
+Grand China Restraurant	d	1	Tacoma WA
+Grand China Sushi & Chinese	d	1	Ridgeland MS
+Grand China - Ventura	d	1	Ventura CA
+Grand China Wok Buffet	d	1	Vestal NY
+Grand Chinese Buffet Restaurant	d	1	Arlington TX
+Grand Chinese Kitchen	d	1	Chicago IL
+Grand Chute	d	1	Appleton WI
+Grand Cicero Car Wash	o	1	Chicago IL
+Grand & Cicero Service	o	1	Chicago IL
+Grand/Cicero station	t	1	Chicago IL
+Grand Ciel Lodge	h	1	Plankinton SD
+The Grand Cigar & Lounge	d	1	Ponca City OK
+Grand Cinema Station	o	1	Baton Rouge LA
+Grand Cinemas Yakima Valley	e	1	Sunnyside WA
+Grand Circle Grille	d	1	Page AZ
+Grand Circle Lodge	h	1	Kanab UT
+Grand Circle Tours	v	1	Kanab UT
+Grand Circus Diner	d	1	Farmington Hills MI
+Grand Cities Games	o	1	Grand Forks ND
+Grand Cities Mall	o	1	Grand Forks ND
+Grand City	o	1	St Louis MO
+Grand City 99 Cents & Up	o	1	Elmhurst NY
+Grand City Buffet	d	1	Saint Louis Park MN
+Grand City Grocery	o	1	Dallas TX
+Grand City Restaurant	h	1	Coram NY
+Grand City Tanning	o	1	Grand Rapids MI
+Grand Classroom	v	1	Charlottesville VA
+Grand Cliffs Salon	o	1	Duluth MN
+Grand & Clinton St. Fruit Stand	g	1	New York NY
+Grand Cloudcroft Hotel	h	1	Cloudcroft NM
+Grand Coffee	d	1	San Francisco CA
+Grand Coffee and Ice Cream Shop	d	1	Escondido CA
+Grand Coffee Bar	d	1	Mackinac Island MI
+Grand Coffee Cleveland	d	1	Cleveland Heights OH
+Grand Coffee Company	d	1	Shawnee KS
+The Grand Coffee of America	d	1	Miami FL
+Grand Coffee - Platte City	d	1	Platte City MO
+Grand Coffee & Provisions	d	1	Mackinac Island MI
+Grand Coffee + Smoothies - Crown Center	d	1	Kansas City MO
+Grand Coffee Too	d	1	San Francisco CA
+Grand Collective	o	1	Grand Blanc MI
+Grand Collision Center #1 LLC	o	1	San Antonio TX
+Grand Collision Specialists	o	1	Osage Beach MO
+Grand Colonial Bed and Breakfast	h	1	Herkimer NY
+The Grand Colonnade Restaurant	d	1	French Lick IN
+Grand Colorado on Peak 8	h	1	Breckenridge CO
+Grand Colorado Theater 5	e	1	Breckenridge CO
+Grand Columbia	d	1	Las Vegas NV
+Grand Comedy Club	e	1	Escondido CA
+Grand Comedy Club & Pizzeria	e	1	Escondido CA
+Grand comfort furniture	o	1	Wilmington DE
+Grand Companions Thrift Store	o	1	Fort Davis TX
+Grand Computers	d	1	Lexington SC
+Grand Concepts Salon	o	1	Riverside CA
+Grandconcord	o	1	New York NY
+Grand Concourse Railroad	e	1	Spring Hill FL
+Grand Concoursesalon	o	1	Bronx NY
+Grand Connection Thrift Store	o	1	Canton OK
+The Grand Conquista	e	1	Chino CA
+The Grand Conroe by Santikos	e	1	Conroe TX
+Grand Construction	o	1	Bensenville IL
+Grand Convenience Store	o	1	Fort Smith AR
+Grand Convenient Store	o	1	Milwaukee WI
+Grand & Coral Ballrooms	d	1	Toms River NJ
+The Grand Corner	o	1	Milwaukee WI
+The Grand Coronado Ballroom	h	1	Scottsdale AZ
+Grand Cosmetic Clinic	o	1	Los Angeles CA
+Grand Coteau Plantation	h	1	Raceland LA
+Grand Coteau Retreats	h	1	Grand Coteau LA
+Grand Cote National Wildlife Refuge	e	1	Marksville LA
+Grand Cottages	h	1	Willmar MN
+Grand Coulee Car Wash	o	1	Grand Coulee WA
+Grand Coulee Center Lodge	h	1	Grand Coulee WA
+Grand Coulee Grill	d	1	Grand Coulee WA
+Grand Coulee RV Park	h	1	Grand Coulee WA
+Grand Country Buffet	d	1	Branson MO
+Grand Country Fudge and Sweets Shoppe	d	1	Branson MO
+Grand Country Inn	h	1	Branson MO
+Grand Country Inn & Splash Park	h	1	Branson MO
+Grand Country Junction	e	1	Livingston LA
+Grand Country Music Hall	e	1	Branson MO
+Grand Country Quilters	o	1	San Marcos CA
+Grand Country Resort	e	1	Branson MO
+Grand County Automotive	o	1	Granby CO
+Grand County Roastery	d	1	Fraser CO
+Grand Cravings Restaurant Incorporated	d	1	Champaign IL
+Grand Creations	o	1	Wellsburg WV
+Grand Creation Salon	o	1	San Diego CA
+Grand Creations Salon	o	1	Yazoo City MS
+Grand Creek Liquor	o	1	West Covina CA
+Grand Creekside Lodge	h	1	Ellijay GA
+Grand Crew Wine Merchants	d	1	Lihue HI
+Grand Crossing	o	1	Brighton MI
+Grand Crossing Bar & Grill	d	1	Benton Harbor MI
+Grand Crowne Branson Resort Rentals	h	1	Branson MO
+Grand Crowne Resort	h	1	Branson MO
+Grand Crowne Resort Branson	h	1	Branson MO
+Grand Cru Beer & Cheese Market	d	1	Rhinebeck NY
+Grand Cru Bottle Shop	d	1	Baltimore MD
+Grand Cru Chicago	d	1	Chicago IL
+Grand Cru Custom Crush	d	1	Windsor CA
+Grand Crue Farm Embroidery	o	1	Versailles KY
+Grand Cru Food & Wine	d	1	Wilmington NC
+Grand Cru Limousine - Wine Tours & Transportation	t	1	Paso Robles CA
+Grand Cru Liquid Assets	o	1	Carlsbad CA
+Grand Cru Liquid Assets, Llc	o	1	Carlsbad CA
+Grand Cru Llc	d	1	Arlington VA
+Grand Cru Market Bar	d	1	Baltimore MD
+Grand Cru Vault	o	1	Santa Clara CA
+Grand Cru Wine and Spirits	o	1	Nashville TN
+Grand Cru Wine Bar	d	1	Fort Worth TX
+Grand Cru Wine Bar and Bistro	d	1	Arlington VA
+Grand Cru Wine Bar & Grill	d	1	Hyannis MA
+Grand Cru Wines & Gifts	o	1	Fort Worth TX
+Grand Cru Wine Shop	d	1	Bellevue WA
+Grand Cru Wine Tours	v	1	Monmouth OR
+The Grand Cubano	d	1	Englewood NJ
+The Grand Cupcakery	d	1	Marion IN
+Grand Cuts Barbershop	o	1	West Columbia SC
+Grand Cutters Barber Shop Inc	o	1	New York NY
+Grand Cycle	o	1	Chicago IL
+Grand Cypress Florida Lp	h	1	Orlando FL
+Grand Cypress Golf	o	1	Orlando FL
+Grand Canyon Caverns Grill	d	1	
+Grand Canyon Caverns & Inn	h	1	
+Grand Canyon Caverns RV & Campgrounds	h	1	
+Grand Canyon Oasis	h	1	
+Grand Canyon of the Yellowstone	t	1	
+Grand Coulee Dam	h	1	

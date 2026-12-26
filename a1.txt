@@ -1,0 +1,2265 @@
+A-1 Auto Repair	o	36	Honolulu HI;Seattle WA;Plymouth IN
+A1 Automotive	o	34	Erie PA;Cypress CA;Lawrence KS
+A-1 Auto Sales	o	24	Demorest GA;Clovis CA;Richmond VA
+A-1 Auto Body	o	22	Bronx NY;Prattville AL;Maywood CA
+A1 Liquor	o	20	Tampa FL;St Louis MO;Memphis TN
+A-1 Auto Glass	o	20	McAllen TX;Lakewood CO;Springfield OR
+A1 Food Mart	o	15	Birmingham AL;Dallas TX;Atlanta GA
+A1 Nails	o	20	Troy OH;Coeur d'Alene ID;Chicago IL
+A-1 Barber Shop	o	19	Rochester NY;Killeen TX;Avondale AZ
+A1 Auto	o	17	Bessemer City NC;Jackson WY;Lone Grove OK
+A1 Smoke Shop	o	17	Santa Fe NM;Johnson City TN;Tallahassee FL
+A-1 Auto Parts	o	16	Bristol VA;Mexia TX;Sequim WA
+A1 Auto Care	o	12	Portland OR;Rancho Cucamonga CA;Hobe Sound FL
+A-1 Market	g	7	Los Angeles CA;Garden Grove CA;Fair Oaks CA
+A-1 Market	o	6	Sacramento CA;Central Islip NY;Waltham MA
+A1 Massage	o	13	Santa Maria CA;Katy TX;Coral Springs FL
+A1 Motors	o	13	West Hempstead NY;Anaheim CA;Milwaukee WI
+A-1 Pizza	d	13	Chicopee MA;Lyndhurst NJ;Florence MA
+A-1 Appliance	o	11	Lincoln NE;Omaha NE;Idaho Falls ID
+A-1 Towing	o	11	Sherman TX;Bangor ME;New York NY
+A-1 Appliance Repair	o	10	Santa Barbara CA;Arlington WA;Eureka CA
+A-1 Appliance Service	o	10	Sauquoit NY;Shreveport LA;Lincolnton NC
+A1 Auto Center	o	10	Union City PA;Hilo HI;Wilson PA
+A-1 Auto Service	o	9	Indianapolis IN;Quincy FL;Lorain OH
+A1 Beauty Supply	o	9	Minden LA;Tulsa OK;Shreveport LA
+A-1 Find Truck Trailer Repair Towing & Truck Tires	o	9	Tucson AZ;Garnett KS;Chanute KS
+A-1 Transmission	o	9	Lakewood WA;Canoga Park CA;Albany NY
+A1 Auto Body & Repair	o	8	Hawaiian Gardens CA;Fremont CA;Tampa FL
+A1 Auto Detailing	o	8	Oak Park MI;Scranton PA;Burlington MA
+A1 Liquors	o	7	Glenarden MD;Bardwell KY;Red Bank NJ
+A-1 Appliance Parts	o	7	Laceys Spring AL;Pensacola FL;Jasper AL
+A-1 Car Wash	o	7	Dartmouth MA;Chicago IL;Mesa AZ
+A-1 Food Store	o	5	Downey CA;North Charleston SC;Auburn CA
+A-1 Food Store	g	2	Columbia SC;Napa CA
+A-1 Tire	o	7	Lewisburg TN;Nashville TN;York PA
+A-1 Tires	o	7	Moreno Valley CA;Fresno CA;Austin TX
+A-1 Towing & Recovery	o	7	Fort Scott KS;Charlotte NC;Hayward WI
+A-1 Tree Service	o	7	Mexico NY;Manitou Springs CO;Temple GA
+A-1 Wrecker Service	o	7	Lake Charles LA;Murfreesboro TN;Pearl River LA
+A-1 Auto Electric	o	5	Fresno CA;Houston TX;Lilburn GA
+A1 Automotive Repair	o	6	Kennewick WA;Arlington MA;Austin TX
+A-1 Deli	d	5	Brooklyn NY;Orange CA;Haverhill MA
+A1 Japanese Steakhouse	d	6	Langhorne PA;Columbia TN;Fairless Hills PA
+A-1 Vacuum	o	6	La Grande OR;Abilene TX;Indianapolis IN
+A1 Wings	d	6	Lilburn GA;Marietta GA;Batesville MS
+A-1 Appliance & Electronics	o	5	Gretna LA;Chalmette LA;Harahan LA
+A-1 Carpet	o	5	Huntington Beach CA;Cleveland TX;Poughkeepsie NY
+A1 Customs	o	5	La Salle IL;Watkinsville GA;Lakeland FL
+A-1 Detailing	o	5	Milford IA;Canton NY;Edison NJ
+A-1 Glass	o	5	North Brunswick NJ;San Francisco CA;Laurel MT
+A1 Grocery	o	3	Bronx NY;Blooming Grove TX;North Charleston SC
+A-1 Kutz	o	5	Lawrenceville GA;Snellville GA;Baltimore MD
+A1 Muffler	o	5	North Augusta SC;Portland OR;Woodland CA
+A-1 Pet Grooming	o	5	New York NY;Metairie LA;Taylorsville NC
+A-1 Radiator	o	5	West Palm Beach FL;Columbus OH;Vista CA
+A-1 Radiator Service	o	5	Edmond OK;Eugene OR;Paris TX
+A-1 Taxi	t	5	Fruitland Park FL;Dalton GA;Port Orchard WA
+A-1 tire service	o	5	Tupelo MS;Chillicothe OH;Morganton NC
+A1 Wine & Spirit	o	5	Ferguson MO;Berkeley MO;Arnold MO
+A1 Auto Spa	o	4	Sebring FL;Staten Island NY;Phoenix AZ
+A1 Auto Tech	o	4	Rock Hill SC;Hamilton NJ;Mountain View CA
+A1 Collision	o	4	Detroit MI;Long Island City NY;Medford NY
+A-1 Comics	o	4	Anchorage AK;Roseville CA;Folsom CA
+A1 Cuts	o	4	Amarillo TX;Columbia SC;Richmond VA
+A1 Cutz	o	4	Salem OR;Vancouver WA;Lagrange GA
+A1 Garage Door Service	o	3	Houston TX;Arnold MO;Seattle WA
+A1 Garage Door Service	f	1	Redondo Beach CA
+A-1 Mart	o	4	West Monroe LA;Frederick MD;Gardner MA
+A-1 Paint & Body Shop	o	4	Tallahassee FL;Houston TX;Granbury TX
+A-1 Pharmacy	p	4	Palatka FL;Lehigh Acres FL;Alhambra CA
+A-1 Service Center	o	4	Friona TX;Guin AL;East Richland OH
+A-1 Shoe Repair	o	4	Walnut Creek CA;Newark CA;Jacksonville FL
+A-1 Tint Pros	o	4	Cary NC;Wilmington NC;Raleigh NC
+A1 Tree Services	o	4	Charleston WV;Cross Lanes WV;Glasgow PA
+A-1 Used Auto Parts	o	4	Amarillo TX;Peoria IL;Framingham MA
+A-1 Used Cars	o	4	Clarks Hill IN;Nashville TN;Russellville AR
+A-1 Vacuum Sales & Service	o	4	Elizabethtown KY;Lexington KY;Radcliff KY
+A-1 Vacuum & Sewing	o	4	Spanish Fork UT;Reno NV;Provo UT
+A1 Window Tinting	o	4	Bunnell FL;Stockton CA;Olathe KS
+A1 Windshield Repair	o	4	Springfield MO;West Frankfort IL;Citrus Heights CA
+A1	g	2	Burley ID;Tehachapi CA
+A1	o	1	San Francisco CA
+A16	d	3	Napa CA;San Francisco CA;Oakland CA
+A1 Affordable Hearing	o	3	Washington NC;Williamston NC;Greenville NC
+A-1 Affordable Towing	o	3	Tulia TX;Pleasantville NJ;Jersey City NJ
+A1A Liquor	o	2	Boynton Beach FL;Naples FL
+A1A Liquor	d	1	Yulee FL
+A1 Appliances	o	3	Madison Heights MI;Philadelphia PA;San Jose CA
+A1 Auto Clinic	o	3	Ravenna OH;Rochester NY;Phoenix AZ
+A1 Auto LLC	o	3	Augusta GA;Mesa AZ;Pepperell MA
+A1 Automotive Services	o	3	Beaver Falls PA;Temple City CA;Los Angeles CA
+A-1 Auto Recyclers	o	3	Columbia MO;Kirtland NM;Farmington NM
+A1 Auto Repair & Transmission	o	3	Hayward Acres CA;New York NY;Los Angeles CA
+A-1 Auto Salvage	o	3	Albuquerque NM;South Sioux City NE;Longmont CO
+A-1 Auto Service Center	o	3	Everett WA;Tamaqua PA;Winchester VA
+A-1 Auto Services	o	3	Kenedy TX;Los Angeles CA;Shelbyville TN
+A1autosports	o	3	Havana FL;Middletown KY;Louisville KY
+A-1 Auto Upholstery	o	3	Dublin CA;Madison WI;Bartonville IL
+A-1 Auto Wreckers	o	3	Barstow CA;San Jose CA;Stoystown PA
+A-1 Beauty Salon	o	3	Littleton NC;Hereford TX;Jersey City NJ
+A1 Buffet	o	1	Gouverneur NY
+A1 Buffet	d	2	Cleburne TX;Langhorne PA
+A-1 Cars	o	3	Brookville PA;Lake Forest CA;Nashville TN
+A1 Collision Center	o	3	Lewisville TX;Escondido CA;Los Angeles CA
+A-1 Collision Repair	o	3	Superior NE;Cleveland OH;Vallejo CA
+A1 Complete Auto Repair	o	3	Houston TX;Los Angeles CA;Los Gatos CA
+A1 Convenience Store	o	3	Henderson CO;Fort Myers FL;Greensboro NC
+A1 Cutz Barbershop	o	3	Northlake IL;Hemet CA;Maywood IL
+A-1 Cycling	o	3	Manassas VA;Woodbridge VA;Herndon VA
+A-1 Donuts	d	3	Granbury TX;Sherman TX;Chicago IL
+A-1 Electronics	o	3	Walterboro SC;Bridgeview IL;Pasadena TX
+A-1 Exhaust	o	3	Louisville KY;Baltimore MD;Russellville AR
+A1 Express	f	2	East Liverpool OH;Berlin Center OH
+A1 Express	o	1	Houston TX
+A-1 Fence	o	3	San Bruno CA;Hialeah Gardens FL;Mitchellville IA
+A1 Fireworks	o	3	Denham Springs LA;Ola AR;Hot Springs AR
+A-1 Foods	g	1	Margate FL
+A-1 Foods	d	1	Sacramento CA
+A-1 Foods	f	1	Monticello GA
+A-1 Glass Co	o	3	Lumberton TX;El Cajon CA;South Windsor CT
+A1 Hair Studio	o	3	Lancaster PA;Smithville TN;Atlanta GA
+A-1 Hardware	o	3	Somerset MA;Cleveland OH;Culver City CA
+A-1 Liquor & Wine	o	2	Magee MS;Broken Bow OK
+A-1 Liquor & Wine	g	1	Idabel OK
+A-1 Marine	o	3	Moravia NY;Annandale MN;Fort Lauderdale FL
+A1 Motorsports	o	3	San Diego CA;Belgrade MT;Artesia CA
+A-1 Paint & Body	o	3	Dallas TX;Shreveport LA;Union Grove AL
+A-1 Party Rentals	o	3	Redwood City CA;Fresno CA;Dublin CA
+A1 Pet Emporium	o	3	Oklahoma City OK;Edmond OK;Norman OK
+A1 Powersports	o	3	Prince Frederick MD;Billings MT;Youngstown OH
+A1 Quick Lube	o	3	Ontario CA;Oak Park MI;Santa Fe Springs CA
+A-1 Recovery Inc	o	3	Oldsmar FL;St Petersburg FL;Clearwater FL
+A1 Smog	o	3	Davis CA;Stockton CA;Vallejo CA
+A-1 Smoke	o	2	Woodland CA;Hamilton OH
+A-1 Smoke	g	1	Othello WA
+A1 Smoke & Vape	o	3	Gahanna OH;Mount Gilead OH;Marysville OH
+A1 Stop	o	2	Allentown PA;Mobile AL
+A1 Stop	f	1	Livingston TX
+A1 Tanning Salon	o	3	St Johns MI;Hamilton AL;Union SC
+A1 The Barber	o	3	Oakland Park FL;Edmond OK;Lauderhill FL
+A-1 Tire & Auto	o	3	Crystal Lake IL;Villa Rica GA;Fletcher NC
+A1 Tires and Wheels	o	3	Dallas TX;Rialto CA;Fort Worth TX
+A1 Tire Shop	o	3	Sunrise FL;Dallas TX;Arlington TX
+A-1 Towing and Recovery	o	3	Charlotte NC;Helena MT;Dalton GA
+A-1 Transmission Auto Repair	o	3	Panama City FL;Phoenix AZ;Victorville CA
+A1 Transmissions	o	3	Rogers AR;Jackson MS;Hickory NC
+A+1 Transmission Specialists	o	3	Kerrville TX;Houston TX;Spearfish SD
+A1 Truck And Trailer Repair	o	3	Lost Hills CA;Portsmouth VA;Anderson SC
+A1 Truck Repair	o	3	Kearny NJ;Underwood IA;Woodland WA
+A-1 Vacuum Center	o	3	Salt Lake City UT;Houston TX;Green Bay WI
+A-1 Vending	d	2	Phenix City AL;Buffalo NY
+A-1 Vending	g	1	Canton OH
+A1 Wholesale	o	3	Corona CA;Dallas TX;Memphis TN
+A10 Auto Sales	o	2	Pasco WA;Jackson MS
+A1A Burrito Works Taco Shop	d	2	Palm Coast FL;Flagler Beach FL
+A1 Accessories	o	2	Racine WI;Cantonment FL
+A1A Cycle Works	o	2	St Augustine FL;St. Augustine FL
+A1A Discount Beverages	o	2	St Augustine FL;Bonita Springs FL
+A1A Food Store	o	1	Jacksonville FL
+A1A Food Store	d	1	Palm Beach Gardens FL
+A-1 Appliance Bedding & Furniture	o	2	Harvey LA;Covington LA
+A1 Appliance Repair & Service	o	2	Tarzana CA;Fair Lawn NJ
+A 1 Asphalt Paving	o	2	Plymouth OH;Gainesville TX
+A1 Auction	o	2	Phoenix AZ;Orlando FL
+A1 Auto and Truck Repair	o	2	Chico CA;Mansfield Twp NJ
+A1 Auto Body Shop	o	2	Brooklyn NY;El Paso TX
+A1 Auto Brokers	o	2	Kansas City KS;Ocean Springs MS
+A+1 Auto Care Center	o	2	McAllen TX;Miramar FL
+A-1 Auto Collision	o	2	Chelmsford MA;East Hazel Crest IL
+A1 Auto Collision Repair	o	2	Los Angeles CA;Lawrenceville GA
+A1 Auto Detail	o	2	Tuscaloosa AL;Wichita KS
+A-1 Auto Expert	o	2	Chino CA;West Covina CA
+A1 Auto Glass & Window Tinting	o	2	El Cajon CA;Colton CA
+A-1 Auto Group	o	2	Houston TX;Baldwin NY
+A-1 Automatic Transmission Service	o	2	Lubbock TX;Boston MA
+A-1 Autoplex	o	2	Mocksville NC;High Ridge MO
+A1 Auto Pros	o	2	Charlotte NC;North Charleston SC
+A1 Auto Recycling - Cash For Junk Cars - NO Parts Sold	o	1	Denver CO
+A1 Auto Recycling - Cash For Junk Cars - NO Parts Sold	d	1	Denver CO
+A-1 Auto Repair & Sales	o	2	Waukesha WI;Chichester NH
+A-1 Autos	o	2	Garland TX;Safford AZ
+A1 Auto Solutions	o	2	Indio CA;Woodbridge VA
+A1 Auto Source	o	2	Brea CA;Jenkinsburg GA
+A-1 Auto & Transmission	o	2	Harvey LA;Shepherd MT
+A1 Auto & Truck Collision	o	2	Crest Hill IL;Huron SD
+A-1 Auto Wholesale	o	2	Sacramento CA;Cleveland OH
+A1 Auto Windshields	o	2	Stanton CA;Placentia CA
+A1 Autoworks	o	2	Louisville KY;Chula Vista CA
+A1 Auto Wrecking	o	2	Fresno CA;Georgetown TX
+A-1 Barber Studio	o	2	Tucson AZ;Houma LA
+A-1 Barricade & Sign Inc	o	2	Pueblo CO;Colorado-Springs CO
+A-1 Battery Company	o	2	Bakersfield CA;Visalia CA
+A-1 Beauty	o	2	Milwaukee WI;Fayetteville NC
+A-1 Body Inc	o	2	Huron SD;Omaha NE
+A-1 Body Shop	o	2	Yuba City CA;Davis CA
+A-1 Body Works	o	2	Ardmore OK;Wilmington CA
+A-1 Budget Motel	h	2	Klamath Falls OR;Homestead FL
+A1 Building Supply	o	2	Amarillo TX;Lubbock TX
+A1 Burger	d	2	Los Angeles CA;Carrollton TX
+A1 Car Care	o	2	Memphis TN;Chantilly VA
+A-1 Carpet Cleaning	o	2	Watsonville CA;Pewaukee WI
+A-1 Carpet & Tile	o	2	Portland OR;Charlotte NC
+A-1 Car Sales	o	2	Hollywood FL;Tampa FL
+A-1 Car Stereo	o	2	San Antonio TX;Margate FL
+A1 Cheapo Depot	o	2	Hazelwood MO;O'Fallon MO
+A-1 Clock Repair	o	2	Chicago IL;Madisonville LA
+A1 Computers	o	2	Reynolds IN;Smiths Creek MI
+A1 Construction	o	2	Brooklyn NY;Leipsic OH
+A-1 Convenience	o	1	Blooming Grove TX
+A-1 Convenience	f	1	Columbus IN
+A-1 Coupling & Hose	o	2	Eugene OR;Tualatin OR
+A-1 Custom Car Care	o	2	Springfield MO;Republic MO
+A1 Detailing and Customs	o	2	Williamston MI;Okemos MI
+A1 Diesel Service	o	2	Hendersonville TN;Lubbock TX
+A1 Diesel Truck Repair	o	2	West Chester OH;Evanston WY
+A1 Dogs & Burgers	d	2	Dearborn Heights MI;Dearborn MI
+A1 Dollar Store	o	2	West Palm Beach FL;Las Vegas NV
+A1 Electronics Car & Stereo	o	2	Stafford TX;Houston TX
+A1 Emissions	o	2	Marietta GA;Jonesboro GA
+A1 Executive Auto Glass	o	2	Fair Oaks CA;Sacramento CA
+A1 Eyebrow Threading	o	2	Eugene OR;Pleasanton CA
+A-1 Fast Lube	o	2	Huntsville AL;Hazel Green AL
+A1 Feed Supply	o	2	Holdenville OK;Cedar Hill TX
+A-1 Flags Poles and Repair	e	1	Omaha NE
+A-1 Flags Poles and Repair	o	1	Omaha NE
+A-1 Flooring	o	2	Swanton VT;Marshfield WI
+A1 Floors	o	2	Franklin KY;Raleigh NC
+A-1 Food Gas Mart	o	2	Visalia CA;Lindsay CA
+A-1 Food Stores	g	1	Bakersfield CA
+A-1 Food Stores	d	1	Amityville NY
+A1 Funcycles	o	2	Nashville TN;Mt Juliet TN
+A1 Furniture & Mattress	o	2	Madison WI;Hillside NJ
+A-1 Glass Service	o	2	Cranston RI;Gainesville FL
+A-1 Grass Sand & Stone	o	2	Prosper TX;Plano TX
+A-1 Groceries	g	2	Homestead FL;San Jose CA
+A1 Grocery Store	g	1	Allentown PA
+A1 Grocery Store	o	1	Washington DC
+A1-Heritage Landscape Supply	o	2	Alpharetta GA;Cumming GA
+A-1 Home Improvement	o	2	North Hollywood CA;Rocky Hill CT
+A1imports	o	2	Greenville NC;Derwood MD
+A1 Interlock Devices	o	2	Clearfield UT;Sandy UT
+A-1 Japan Steakhouse	d	2	Canton OH;Alliance OH
+A1 Junk Car Buyers	o	2	Orlando FL;Decatur GA
+A#1 King's Buffet	d	2	Massena NY;Ogdensburg NY
+A -1 Lawn Mower Repair	o	2	New Braunfels TX;Readyville TN
+A1 Liquor Store	o	2	Douglas GA;West Memphis AR
+A-1 Masonry	o	2	Bloomington IL;Springfield TN
+A1 Massage Spa	o	2	Upland CA;Gaithersburg MD
+A-1 Maytag Home Appliance Center	o	2	Humble TX;Leesburg IN
+A1 Mini Market	g	2	Allentown PA;Newark NJ
+A1 Mobile Auto Service	o	2	Freeville NY;Galveston TX
+A1 Mobile RV Repair	o	2	Laguna Niguel CA;Pigeon Forge TN
+A1 Mobile Tire Service	o	2	Albuquerque NM;Milwaukee WI
+A-1 Motel	h	2	Des Moines IA;Egg Harbor City NJ
+A-1 Motors Inc	o	2	Chambersburg PA;Chicago IL
+A-1 Muffler Shop	o	2	Cullman AL;Muncie IN
+A1 Nail Salon	o	2	Center Moriches NY;Jersey City NJ
+A1 Nails Salon	o	2	Germantown MD;Warrenton MO
+A1Nautical	o	2	Saint Augustine FL;Daytona Beach FL
+A1 Oil Services	o	2	Marysville WA;Everett WA
+A-1 Oriental Kitchen	d	2	New Haven CT;Canton NY
+A-1 Piano Sales & Rentals	o	2	Bellevue WA;Seattle WA
+A-1 Piano Services	o	2	Pittsburgh PA;Nashville NC
+A1 Pizza and Grill	d	2	Hinsdale NH;Boston MA
+A-1 Pizza and Subs	d	2	Baltimore MD;Millersville MD
+A1 Pizza & Wings	d	2	Glendale AZ;Phoenix AZ
+A-1 Plumbing & Heating	o	2	Chickasha OK;Marion OH
+A1 Plus Auto Glass	o	2	Hawthorne NJ;Passaic NJ
+A-1 Portables	o	2	Hesperia CA;Lexington KY
+A1 Quality Auto Repair	o	2	Michigan City IN;Lyndhurst NJ
+A1 Quality Blinds	o	2	San Diego CA;Escondido CA
+A-1 Quality Transmission and Auto Repair	o	2	Roseville MI;Farmington MI
+A1 Quality Transmission & Auto Repair	o	2	Richardson TX;Dearborn Heights MI
+A1 Quick Mart	o	1	Marshfield MA
+A1 Quick Mart	f	1	Windham CT
+A1 Quick Shop	o	2	St Louis MO;Allentown PA
+A-1 Radiator Repair	o	2	Reno NV;Salt Lake City UT
+A-1 Radiator Sales & Service	o	2	Fargo ND;Novi MI
+A1 Reliable Towing	o	2	La Porte TX;Johnstown OH
+A 1 Roofing	o	2	East Bernstadt KY;Muskegon MI
+A1 Salon	o	2	Philadelphia PA;Cary NC
+A-1 Sandwich	d	2	South San Francisco CA;Sturtevant WI
+A-1 Small Engine Repair	o	2	Farmington NM;Grand Rapids MI
+A1 Smog & Repair	o	2	Pomona CA;Lodi CA
+A1 Spa	o	2	Wooster OH;Monroe NC
+A-1 Supermarket	g	1	Humble TX
+A-1 Supermarket	o	1	Fort Pierce FL
+A1 Sushi	d	2	New York NY;Baltimore MD
+A1 Sushi & Hibachi	d	2	Overland Park KS;Jonesboro AR
+A-1 Thai Restaurant	d	2	West Palm Beach FL;Delray Beach FL
+A-1 Tire and Auto	o	2	Crystal Lake IL;Bono AR
+A1 Tire & Auto Repair	o	2	Pinellas Park FL;Saginaw MI
+A-1 Tire Center	o	2	Cantonment FL;Dallas TX
+A1 Tire Co	o	2	Pompano Beach FL;Hemet CA
+A-1 Tire Store	o	2	Mobile AL;Ocala FL
+A1 Tobacco Outlet	o	2	Northport AL;Jefferson City TN
+A1 Tours & Travel	v	2	Yeslia CA;Visalia CA
+A1 Towing & Auto Repair	o	2	Le Center MN;Chattanooga TN
+A-1 Towing & Services	o	2	Gassaway WV;Allentown PA
+A1 Trading	o	2	Independence MO;Honolulu HI
+A1 Truck And Trailer Service Center	o	2	Ravenswood WV;Portland OH
+A1 Truck Wash	o	2	Post Falls ID;Pasco WA
+A-1 Turbo Industry Inc	o	2	Gardena CA;Compton CA
+A-1 Upholstery	o	2	San Antonio TX;Charlotte NC
+A1 Vacuum Solutions	o	2	Huntersville NC;Boone NC
+A1 Vapor Shop	o	2	Sanford NC;Holly Ridge NC
+A1 Variety Store	o	2	Woodhaven NY;Chicopee MA
+A-1 Window Tint	o	2	Kansas City MO;Tulare CA
+A1 Wine and Spirit	o	2	Florissant MO;St Louis MO
+A1 Wine and Spirits	o	2	Florissant MO;North Chicago IL
+A1 Wings & Seafood	d	2	Bronx NY;Cartersville GA
+A1 Wireless	o	2	Indianapolis IN;Houston TX
+A1 Wireless Works	o	2	Valdosta GA;Homerville GA
+A1 Yellow Cab	t	2	Fontana CA;La Puente CA
+A1000 Distributors	o	1	West Palm Beach FL
+A 10.0 Gymnastics	o	1	Fort Worth TX
+A100 Llc	d	1	Hayward CA
+A10 Associates	d	1	Boston MA
+A-10 Autobody	o	1	Sagle ID
+A10 Axes Remodeling Group LLC	o	1	Newtown NJ
+A10 Collectibles	o	1	Davie FL
+A10 Kitchen	d	1	New York NY
+A10 Moto	o	1	Placentia CA
+A 10 Nobile Import Export Llc	d	1	Ridgeland SC
+A10 Studio	o	1	Lancaster OH
+A10tion Academy	o	1	Fort Valley GA
+A111 Auto Parts	o	1	New York SC
+A 111 Roast Duck	g	1	Rosemead CA
+A1-1 Appliance	o	1	Redding CA
+A1-1 Auto Repair	o	1	Los Angeles CA
+A11 Floors	o	1	Long Branch NJ
+A12	d	1	Kansas City MO
+A 1 24 Hour 7 Day Emergency Las Vegas Locksmit	o	1	Las Vegas NV
+A1 24 Hour Mobile Repair Service	o	1	Valparaiso IN
+A1 24 Hour Roadside Assistance	o	1	Cicero IL
+A1 24Hr Tire	o	1	Houston TX
+A-1 24th Street Smog	o	1	Bakersfield CA
+A12 Industries	d	1	Washington DC
+A 12 Step Recovery Gift Store In New Jersey	o	1	South Amboy NJ
+A-12 Sushi & Ramen	d	1	New York NY
+A & 13 Enterprises	o	1	Prentice WI
+A1-4 Electronics	o	1	Brooklyn NY
+A16 FOG Fair at Fort Mason	d	1	San Francisco CA
+A16 La Pala	d	1	San Francisco CA
+A16 Pizzeria	d	1	Oakland CA
+A180life Wellness Studio	o	1	Newport Beach CA
+A18 Auto Broker	o	1	Artesia CA
+A 1904 Classic Hot Dog	d	1	Eureka MO
+A1 Aaa Shell	o	1	San Jose CA
+A 1 Aabel Limo Taxi Svc	t	1	Atlantic City NJ
+A1A Airport & Limousine Service	t	1	Boca Raton FL
+A1a Ale Works	d	1	Chattanooga TN
+A1a Ale Works Restaurant & Taproom	d	1	St Augustine FL
+A-1-A Appliance Service	o	1	Louisville TN
+A1A Asian Kitchen	d	1	St Augustine FL
+A1a Auto Care	o	1	Rockledge FL
+A1A Auto Center	o	1	St Augustine Beach FL
+A1A Auto Detailing	o	1	Miami FL
+A1A auto glass	o	1	New York NY
+A1A Auto Group	o	1	Warren OH
+A1a Auto Parts Inc	o	1	Lakeland FL
+A1A Auto Service	o	1	Forest Lake MN
+A1a Auto Transmission & General Repairs	o	1	Miami FL
+A#1 Abatement Service	o	1	Baltimore MD
+A1A Beverages	o	1	Flagler Beach FL
+A-1-A Bike and Mower	o	1	Satellite Beach FL
+A1A Biker Cafe	d	1	Atlantic Beach FL
+A1 Able Painting & Remodeling	o	1	Dayton OH
+a1absolute	d	1	New Haven CT
+A1A Burrito Works	d	1	St Augustine FL
+A1A Canvas	o	1	Key West FL
+A1A Car Wash	o	1	Albuquerque NM
+A-1 Accomplished Appliance Repair	o	1	Seatac WA
+A-1 Accredited Batteries	o	1	Billings MT
+A 1 Accurate Appliance Repair	o	1	Henderson NV
+A-1 Accurate Automotive	o	1	Stanton CA
+A-1 Accurate Firearms	o	1	Wickenburg AZ
+A1 Accurate Limousine And Airport Service	t	1	Toledo OH
+A1A Convenience Store	o	1	Ormond Beach FL
+A1A Crab House	d	1	St. Augustine FL
+A1A Crab Shack	d	1	St. Augustine FL
+A1 Acrylics Nail Salon	o	1	Minneapolis MN
+A1 Action Auto & Truck Repair	o	1	Islip NY
+A1 Action Group LLC	o	1	Monroe CT
+A1action refrigeration and appliance repair	o	1	Jacksonville FL
+A1 Acupressure Massage	o	1	St Clair Shores MI
+A1A Decorations	o	1	Doral FL
+A1A Discount Beverage	o	1	Bradenton FL
+A1A Discount Bevergers	o	1	Naples FL
+A1A Discount Liquor	o	1	Boynton Beach FL
+A1 Adyar Ananda Bhavan	d	1	New York NY
+A1 Aesthetics Main Line	o	1	Malvern PA
+A1A Exhaust Tech	o	1	Santa Rosa CA
+A1a Express Auto Sales Llc	o	1	Fords NJ
+A1a Facial & Salon Equipment	o	1	Englishtown NJ
+A1 Affordable Apparel	o	1	Severance CO
+A-1 Affordable Appliance Service	o	1	Fairfield CA
+A1 Affordable Auto Parts	o	1	Neosho MO
+A-1 Affordable Auto Sales	o	1	Red Oak TX
+A1 Affordable Contractors Inc	o	1	Clearwater FL
+A-1 Affordable Motors	o	1	Kennedale TX
+A1 Affordable Repair and Towing	o	1	West Bridgewater MA
+A1 Afghan Restaurant And Grocery	d	1	Roanoke VA
+A1A Fine Wine and Spirits	o	1	Palm Beach Gardens FL
+A1A Fisheries	g	1	Palm Coast FL
+A1A Food And Gas	f	1	Boynton Beach FL
+A1A Gas Mart	f	1	Fernandina Beach FL
+A1 AG Farmers Market	g	1	Lathrop CA
+A1a Grill	d	1	Ft Lauderdale FL
+A1a Grocery Inc	g	1	Lake Park FL
+A1A Guitar Studio	o	1	Ponte Vedra Beach FL
+A1A Hauling and Junk Removal	o	1	Cotati CA
+A1a Hobbies	o	1	Cape Canaveral FL
+A1A Hookah Bar & Cigar Lounge	d	1	Indian Harbour Beach FL
+A-1 Air & Automotive	o	1	Georgetown TX
+A-1 Air Care	o	1	Sumterville FL
+A 1a Island Vacation Scooter & Bicycle	o	1	Islamorada FL
+A1A Junk Removal	o	1	Palm Coast FL
+A-1 Alarm & Window Tint	o	1	San Antonio TX
+A1 Alert	o	1	Attleboro MA
+A-1 Alignment Center	o	1	Clovis NM
+A1A Liquors and Wines	o	1	Jupiter FL
+A 1 All American Auto Care Center	o	1	West Orange NJ
+A1 All Around Handyman	o	1	Meriden CT
+A-1 All Auto, Llc	o	1	Walton KY
+A-1 All Brand Vacuums	o	1	Rochester MN
+A1 All City Appliance	o	1	San Antonio TX
+A-1 Allen's Tree Specialist	o	1	Floral City FL
+A-1 Allerton Air Conditioning	o	1	Bronx NY
+A1-All German Car	o	1	New York NY
+A1 All Inclusive Travel	v	1	Palmetto Bay FL
+A-1 All Night Service	o	1	Baker CA
+A-1 American Auto Sales	o	1	Lansdowne PA
+A-1 American Cab Co	t	1	Mountain View CA
+A-1 American Electric, Inc	o	1	West Palm Beach FL
+A-1 American Fence	o	1	Orange TX
+A-1 American Limousine Inc	t	1	Schaumburg IL
+A-1 American Limousine & Taxi Inc	t	1	Fort Wayne IN
+A-1 American Services	o	1	Newport News VA
+A1 American Transmission and Automotive	o	1	Houston TX
+A-1 Amigos Smog	o	1	Modesto CA
+A1A Motel	h	1	Flagler Beach FL
+A1 Amusement Co	o	1	North Little Rock AR
+A-1 Animal Care Veterinary Services	o	1	Spokane WA
+A-1 Antenna Services	o	1	Whitestone NY
+A1 Antiques	o	1	Springfield MA
+A-1 Antiques & Collectibles	o	1	Chesapeake Beach MD
+A1 Antojitos	d	1	San Jose CA
+A1A Ocean Club	h	1	Flagler Beach FL
+A1A Oceanview Shell Mart	f	1	Indian Harbour Beach FL
+A1A Optics	o	1	Cocoa Beach FL
+A-1 Apartment Supply, Inc	o	1	Fountain Valley CA
+A1A Patio	o	1	Saint Augustine FL
+A1A PC - Computer Repair Shop	o	1	Palm Coast FL
+A1A Pet Sitters	o	1	Deerfield Beach FL
+A1a Pharmacy	p	1	Ponte Vedra Beach FL
+A1 Apparel	o	1	Macon GA
+A-1 Appliance and Furniture	o	1	Borger TX
+A-1 Appliance Bedding and Furniture	o	1	Kenner LA
+A-1 Appliance Center	o	1	Banning CA
+A-1 Appliance Co	o	1	Fort Worth TX
+A-1 Appliance Doctors	o	1	Gulfport MS
+A-1 Appliance Heating & Air Conditioning	o	1	Hastings MN
+A-1 Appliance INC	o	1	Port Charlotte FL
+A-1 Appliance Minneapolis	o	1	Minneapolis MN
+A-1 Appliance Of Rocklin	o	1	Rocklin CA
+A-1 Appliance Parts Decatur	o	1	Decatur AL
+A-1 Appliance Parts Inc	o	1	Huntsville AL
+A-1Appliance Parts of Dothan	o	1	Dothan AL
+A-1 Appliance Repair of AZ	o	1	Eloy AZ
+A1 Appliance Repair of Northglenn	o	1	Northglenn CO
+A1 Appliance Repair of Parkland	o	1	Parkland FL
+A1 Appliance Sales Group	o	1	Point Harbor NC
+A-1 Appliance Sales & Service	o	1	Blairsville GA
+A-1 Appliance Sales & Service Center	o	1	Delran NJ
+A-1 Appliance Sales & Svc	o	1	Clearwater FL
+A-1 Appliances & Electronics	o	1	Slidell LA
+A1 Appliance Service Inc	o	1	Tulsa OK
+A-1 Appliance Service-Repair	o	1	Clovis CA
+A1 appliances & furniture	o	1	Williamstown NJ
+A-1 Appliance St Paul	o	1	St Paul MN
+A-1 Appraisals & Estate Sales	o	1	Memphis TN
+A-1-A Quality Sod	o	1	Longwood FL
+A1 Arcades & Rentals	e	1	Stevensville MD
+A-1 Archery	o	1	Hudson WI
+A1 Arch Salon	o	1	Champaign IL
+A1 Arch Threading & Beauty Salon	o	1	Flushing NY
+A1 Arlington Vacuum and Sewing	o	1	Jacksonville FL
+A1 Armageddon Enterprises L.l.c	o	1	Baltimore MD
+A1armorer Gun Repair	o	1	Hayden AL
+A1 Armory LLC	o	1	El Paso TX
+A1-artistic Hair Boutique	o	1	Jackson MS
+A1A Shine	o	1	St Augustine FL
+A1 Asian Fusion	d	1	New York NY
+A1A Smoke Shop	o	1	Boynton Beach FL
+A1A Smoke Shop Vape and Cigars	o	1	Indian Harbour Beach FL
+A1A Solutions LLC	o	1	Doral FL
+A1 Asphalt Parking Lots	o	1	Bakersfield CA
+A-1 Asphaltpaving & Sealing	o	1	Marion NC
+A1A Sportswear	o	1	Fort Pierce FL
+A1A Super Inn	h	1	Ormond Beach FL
+A1a Taxi	t	1	Lake Mary FL
+A1a Towing, Llc	o	1	Yulee FL
+A1a Towing & Parking Enforcement	o	1	Hollywood FL
+A1A Transmission and Repair	o	1	Naples FL
+A1A Travel Inn	h	1	Ormond Beach FL
+A-1 Auction & Realty Inc	o	1	Vine Grove KY
+A1 audio	o	1	Tulare CA
+A1 Audio And Tint	o	1	Victorville CA
+A1 Audio & Electronic's	o	1	Fort Worth TX
+A1 Audio Video	e	1	Shingletown CA
+A-1 Audio Visual	o	1	Atlanta GA
+A1auto215	o	1	Philadelphia PA
+A-1 Auto AC Specialist and General Repair	o	1	Honolulu HI
+A-1 Auto A/C Specialist & General Auto Repair Inc	o	1	Honolulu HI
+A-1 Auto Air & Electric	o	1	Burbank CA
+A1 Auto and Cycle Salvage	o	1	Crestline OH
+A1 Auto and Desiel Repair	o	1	Pensacola FL
+A1 Auto and Tire	o	1	Chesapeake VA
+A1 Auto and Tires	o	1	Monroeville AL
+A-1 Auto And Tires, Inc	o	1	Posen IL
+A-1 Auto And Trucking Wrecking	o	1	Rialto CA
+A-1 Auto And Truck Sales, Inc	o	1	Panama City FL
+A1 Auto and Truck Salvage	o	1	Houston TX
+A1 Auto and Truck Service	o	1	Chicago IL
+A-1 Auto Auction	o	1	Montgomery PA
+A1 Auto Auction Inc	o	1	Detroit MI
+A1 Autobody and Collision	o	1	Greensboro NC
+A-1 Autobody and Paint Collision	o	1	Oceanside CA
+A1 Auto Body And Paint Shop	o	1	Houston TX
+A-1 Auto Body & Brickyard Towing	o	1	Duluth MN
+A1 Autobody Collision	o	1	Fayetteville NC
+A1 Autobody Collison	o	1	Stoughton MA
+A1 Auto Body Connection	o	1	Pahrump NV
+A1 Auto Body & Glass	o	1	Tarpon Springs FL
+A1 Auto Body & Paint	o	1	Chula Vista CA
+A-1 Auto Body & Paint Inc	o	1	South Salt Lake UT
+A1 Auto Br	o	1	Austell GA
+A 1 Auto & Brake Repair	o	1	Dade City FL
+A-1 Auto Broker Inc	o	1	San Antonio TX
+A1 Auto Brokerz	o	1	Bellflower CA
+A/1 Auto Buyers	o	1	Independence MO
+A1 Auto Care & Collision	o	1	Leesburg FL
+A-1 Auto Care Inc	o	1	Dumas TX
+A1 Auto Car Sales	o	1	Fort Worth TX
+A1 Auto Car Wash	o	1	Lyman WY
+A1 Auto Classics	o	1	Hollywood FL
+A-1 Auto Clinic 3720 West Lincolin Ave	o	1	Milwaukee WI
+A1 Auto Collision Center	o	1	Los Angeles CA
+A1 Auto Collision Towing & Sales	o	1	Fayetteville NC
+A-1 Auto Cores	o	1	Marietta GA
+A-1 Auto Corporation	o	1	Elmhurst IL
+A1 Auto Credit	o	1	Houston TX
+A1 Auto & Cycle Llc	o	1	Marlborough MA
+A1 Auto Deals	o	1	Sacramento CA
+A1 Auto Detailing /A1 Enterprises	o	1	Grenada MS
+A1 Auto Detailing and Car Storage	o	1	Hilton Head Island SC
+A1 Auto Detailing and Services	o	1	Austin TX
+A-1 Auto Detailing & Ceramic Coating	o	1	Milton VT
+A1 Auto detailing LLC	o	1	Cranberry Twp PA
+A1 Auto Detailing Wash & Wax	o	1	Ceres CA
+A-1 Auto Details & Repairs Llc	o	1	Milwaukee WI
+A-1 Auto Diagnostic Center	o	1	New York NY
+A-1 Auto & Diesel	o	1	Fort Walton Beach FL
+A-1 Auto & Diesel Repair	o	1	Alvarado TX
+A-1 Auto Electric and Used Tires	o	1	Los Angeles CA
+A1 Auto Engine Transmissions & Autobody	o	1	Silver Spring MD
+A-1 Auto & Equipment Repair	o	1	Bainbridge GA
+A-1 Auto Exchange	o	1	Orlando FL
+A1 Auto Export	o	1	Catonsville MD
+A-1 Auto Express	o	1	Spring Hill FL
+A1 Autofix	o	1	Mountain Home ID
+A1 Auto Gallery	o	1	New Bedford MA
+A1 Auto Glass And Mirror	o	1	South Chesterfield VA
+A-1 Auto Glass & Body	o	1	Munfordville KY
+A-1 Auto Glass & Mirror	o	1	Petersburg VA
+A-1 Auto Glass Service Inc	o	1	Orangevale CA
+A1 Auto Glass Specialist	o	1	Manassas VA
+A1 Auto Glass Sylmar	o	1	Sylmar CA
+A1 Autogroup Llc	o	1	Fort Worth TX
+A-1 Auto Ii	o	1	Kinston NC
+A-1 Auto Lock And Tow	o	1	Lindale GA
+A-1 Auto Maintenance & Repair	o	1	North Canton OH
+A1 Auto Mall Llc	o	1	Hasbrouck Heights NJ
+A-1 Auto & Marine Services	o	1	Milford NJ
+A-1 Auto Mart	o	1	Cleveland MS
+A1 Auto Masters	o	1	Houston TX
+A-1 Automatics & Towing	o	1	Trinidad CO
+A-1 Automatic Transmissions	o	1	Lubbock TX
+A-1 Automatic Transmission Services	o	1	Weatherford TX
+A1 Auto Mechanics & Smog	o	1	Costa Mesa CA
+A1 Auto Mobile Repair LLC	o	1	Enigma GA
+A1 Automobile Repair Specialist	o	1	Brooklyn NY
+A-1 Automotive and Mufflers performance	o	1	Norman OK
+A1 Automotive and Repair	o	1	Penns Grove NJ
+A-1 Automotive And Repair Transmission Service	o	1	Moorhead MN
+A-1 Automotive and Service	o	1	King NC
+A-1 Automotive and Towing Services	o	1	Valdosta GA
+A1 Automotive Auto Repair Center	o	1	Gadsden AL
+A1 Automotive Center	o	1	Eustis FL
+A-1 Automotive & Collision Center	o	1	Eustis FL
+A-1 Automotive Core Supplier	o	1	Santa Ana CA
+A1 Automotive Glass	o	1	Dallas TX
+A1 Automotive Group	o	1	Hallandale Beach FL
+A-1 Automotive Group Corp	o	1	Charlotte NC
+A1 Automotive Machine LLC	o	1	Springfield MO
+A-1 Automotive & Muffler	o	1	Somerville TN
+A1 Automotive NY	o	1	Bronx NY
+A1 Automotive & Performance	o	1	Logan UT
+A-1 Automotive Refinish Supply	o	1	Tucson AZ
+A-1 Automotive Repair & Service	o	1	South Elgin IL
+A1 Automotive Repair Shop	o	1	Orlando FL
+A-1 Automotive Repair South	o	1	Lincoln NE
+A-1 Automotive Repair & Towing	o	1	Metropolis IL
+A-1 Automotives	o	1	Bay St Louis MS
+A1 Automotive Service and Sales	o	1	Hudson NH
+A-1 Automotive Services Center	o	1	North Wilkesboro NC
+A-1 Automotive Specialists	o	1	Independence KS
+A1 Automotive Supply	o	1	Lorton VA
+A-1 Automotive & Transmission Center	o	1	New Britain CT
+A1 Auto Motors For You	o	1	San Diego CA
+A-1 Auto & Muffler Repair	o	1	Apache Junction AZ
+A-1 Auto of Stoneham	o	1	Stoneham MA
+A1 Auto of the Keys	o	1	Summerland Key FL
+A-1 Auto Paint and Body	o	1	Fort Worth TX
+A-1 Auto Parts and Repair	o	1	Pascagoula MS
+A-1 Auto Parts And Sales	o	1	Wilmington DE
+A1 Auto Parts & Auto Glass	o	1	Cypress CA
+A-1 Auto Parts Inc	o	1	Philadelphia MS
+A -1 Auto Parts & Repair	o	1	Pascagoula MS
+A-1 Auto Parts & Salvage	o	1	Tulsa OK
+A-1 Auto Parts & Service	o	1	Oneida TN
+A1 Auto Parts & Wrecking	o	1	Henderson NV
+A-1 Auto Radiator	o	1	Lansing MI
+A-1 Auto & Radiator Repair	o	1	Lafayette LA
+A1 AUTO RECYCLING-top cash for disabled vehicles	o	1	Riverside IA
+A1 Auto Rental And Sales	o	1	Tucson AZ
+A1 Auto Repair And Muffler	o	1	Detroit MI
+A1 Auto Repair and Storage	o	1	Tucson AZ
+A1 Auto Repair Center	o	1	Burbank CA
+A-1 Auto Repair & Detail"	o	1	Chula Vista CA
+A1 Auto Repair & Detail Center	o	1	Woodland CA
+A-1 Auto Repair & Electric	o	1	Newark NJ
+A-1 Auto Repair, Inc	o	1	Arnold NE
+A1 Auto Repair Incorporated	o	1	Arnold NE
+A-1 Auto Repairs	o	1	Brooklyn NY
+A-1 Auto Repairs & Electric	o	1	Chino CA
+A1 Auto Repair Smog	o	1	San Juan Capistrano CA
+A-1 Auto Repair & Storage Llc	o	1	Tucson AZ
+A-1 Auto Repair & Towing	o	1	Chula Vista CA
+A-1 Auto Repair & Tow Service	o	1	Winnemucca NV
+A1 Auto Repair & Tranmission	o	1	Dover DE
+A1 Auto Repair & Used Tires	o	1	Chesapeake VA
+A-1 Auto Restoration	o	1	Russia OH
+A1 Auto Restoration Collision	o	1	Houston TX
+A1 Auto Retail	o	1	Alexandria VA
+A-1 Auto Sale	o	1	East Windsor CT
+A-1 Auto Sales & 24 Hour Towing	o	1	Strasburg VA
+A1 Auto Sales and Salvage	o	1	Bossier City LA
+A1 Auto Sales and Service	o	1	Kansas City MO
+A1 Auto Sales Center	o	1	Fresno CA
+A-1 Auto Sales & Detail Shop	o	1	Saint Joseph MO
+A1 Auto Sales, Inc	o	1	Hammond IN
+A1 Auto Sales Of Dulles	o	1	Sterling VA
+A-1 Auto Sales of Montgomery LLC	o	1	Montgomery AL
+A-1 Auto Sales of South Carolina LLC	o	1	Conway SC
+A_1 Auto Sales Of Tampa Inc	o	1	Tampa FL
+A1 Auto Sales S7 L.l.c	o	1	Pontiac MI
+A1 Auto Sales & Salvage	o	1	Shreveport LA
+A1 Auto Sales & Service	o	1	Titusville PA
+A1 Auto Salon	o	1	Vallejo CA
+A-1 Auto Salvage and Used Cars	o	1	Johnson City TN
+A-1 Auto Salvage & Scrap	o	1	Ypsilanti MI
+A1 Auto's CARSTAR Collision	o	1	Spring TX
+A1 Auto Service and Repair	o	1	Bella Vista AR
+A1 Auto Service And Sales	o	1	Bridgeton NJ
+A-1 Auto Service & Smog	o	1	Modesto CA
+A1 Auto Services & Repair	o	1	Buffalo NY
+A1 Auto Services & Repair Shop	o	1	El Centro CA
+A-1 Auto Services & Smog	o	1	Modesto CA
+A-1 Auto Shop	o	1	Rainelle WV
+A1 Auto Solutions Car Audio & Security	o	1	Woodbridge VA
+A-1 Auto Specialists	o	1	Fairview Heights IL
+A1 Auto Specialties	o	1	Oakland Park FL
+A1 Autosports - Middletown	o	1	Louisville KY
+A-1 Auto & Spring	o	1	Alliance OH
+A1 Auto Styling	o	1	Clinton MD
+A-1 Auto Sunroofs & Accessories	o	1	Spokane Valley WA
+A-1 Auto Supply	o	1	Sulphur Springs TX
+A1 Auto Tech Inc	o	1	Mountain-View CA
+A1 Auto Three Brothers Car Repair	o	1	Baltimore MD
+A1 Auto Tint & Stereo	o	1	Garden Grove CA
+A-1 Auto & Tire	o	1	Sidney OH
+A-1 Auto Tire Repair-car Wash	o	1	New Orleans LA
+A-1 Auto Tire & Smog	o	1	Atwater CA
+A-1 Auto Tire & Wheel	o	1	Sacramento CA
+A-1 Auto Tire & Wheels	o	1	Sacramento CA
+A1 Auto Too, L.L.C	o	1	Mauston WI
+A1 Auto & Toy Repair	o	1	Big Rapids MI
+A1 Auto & Transmissions	o	1	Amanda OH
+A1 Auto Transport Anaheim	o	1	Anaheim CA
+A1 Auto Transport Ceres	o	1	Ceres CA
+A1 Auto Transport Chino	o	1	Chino CA
+A1 Auto Transport Crest Hill	o	1	Crest Hill IL
+A1 Auto Transport Davenport	o	1	Davenport IA
+A1 Auto Transport DeKalb	o	1	DeKalb IL
+A1 Auto Transport Downers Grove	o	1	Downers Grove IL
+A1 Auto Transport Erie	o	1	Erie PA
+A1 Auto Transport Georgetown	o	1	Georgetown TX
+A1 Auto Transport Harrisburg	o	1	Harrisburg PA
+A1 Auto Transport Lancaster	o	1	Lancaster CA
+A1 Auto Transport Lincoln	o	1	Lincoln NE
+A1 Auto Transport Rancho Cucamonga	o	1	Rancho Cucamonga CA
+A1 Auto Transport Rock Hill	o	1	Rock Hill SC
+A1 Auto Transport Stanton	o	1	Stanton CA
+A1 Auto Transport West Gulfport	o	1	Gulfport MS
+A1 Auto Transport Whitehall	o	1	Gahanna OH
+A-1 Auto Trim Shop	o	1	Greensboro NC
+A-1 Auto & Truck	o	1	Indianapolis IN
+A-1 Auto & Truck Center	o	1	Memphis TN
+A1 Auto & Truck Recyclers	o	1	Penrose CO
+A1 Auto & Truck Repair	o	1	River Grove IL
+A-1 Auto & Truck Sales	o	1	Arnold NE
+A-1 Auto & Truck Services Inc	o	1	Murrieta CA
+A-1 Auto Upholstery Inc	o	1	Green Bay WI
+A1 Autoworks Ii, Inc	o	1	Margate FL
+A1 Auto World Services	o	1	North Hollywood CA
+A1 Auto Worx	o	1	Mesa AZ
+A1 Auto Wraps	o	1	San Diego CA
+A-1 Auto & Wrecker Service	o	1	Selma AL
+A-1 Auto Wrecking of Lufkin	o	1	Lufkin TX
+A1A Vapors "LLC"	o	1	Yulee FL
+A1 Awards & Engraving	o	1	Mission Viejo CA
+A-1 Awards, Inc	o	1	Indianapolis IN
+A-1 Awards on a Budget	o	1	Gilbert AZ
+A-1 Award Transmissions	o	1	Huntington Station NY
+A1A Wholesale Transmissions	o	1	Pompano Beach FL
+A1A Yacht Brokers	o	1	St Augustine FL
+A1 Azusa Auto Repair Inc	o	1	Azusa CA
+(A-1) Badger Towing & Recovery LLC	o	1	Fairbanks AK
+A1 Baggers	o	1	Lake Havasu City AZ
+A1 Bait & Tackle	o	1	Snelling CA
+A-1 Bakery	d	1	San Francisco CA
+A1 Bakery Desserts	d	1	Rosemead CA
+A-1 Bakery Supply Inc	d	1	Wayne NJ
+A1 Barbecue and More	d	1	Dothan AL
+A1 Barber	o	1	Dallas TX
+A1 Barber and Beauty Salon	o	1	Garland TX
+A1 Barber & Beauty	o	1	Cicero NY
+A-1 Barber, Beauty & Hair Salon	o	1	Durham NC
+A-1 Barber & Beauty Salon Suites	o	1	Austell GA
+A1 Barber Club	o	1	Tampa FL
+A1BarberCutz	o	1	Patchogue NY
+A-1 Barber Lounge Salon & Spa	o	1	Kannapolis NC
+A-1 Barbers & Stylists	o	1	Houston TX
+A1 Barcode Systems	o	1	Daphne AL
+A1 Bar & Grill	d	1	East Liverpool OH
+A 1 Base	o	1	Commerce City CO
+A#1 Bass Guide Service	o	1	Indian Lake Estates FL
+A-1 Battery Distributors	o	1	Gulfport MS
+A-1 Battery & Electric Inc	o	1	Quincy MA
+A-1 Battery Sales	o	1	Cullman AL
+A-1 Battery Service	o	1	Garland TX
+A-1 Battery Shop Inc	o	1	Cleveland OH
+A1 Bazaar	g	1	Whitehall PA
+A-1 Bbq Pizza	d	1	Detroit MI
+A-1 BCC Plumbing	o	1	Black Canyon City AZ
+A1 Beauty and Beyond Beauty Supply	o	1	Lagrange GA
+A1 Beauty & Bodywork Spa	o	1	Union City NJ
+A1 Beauty Llc	o	1	Malden MA
+A1 Beauty Lounge	d	1	Miami FL
+A1 Beauty med spa	o	1	Houston TX
+A-1 Beauty Parlor	o	1	San Jose CA
+A1 Beauty Studio	o	1	Scranton PA
+A1 Beer Barn	o	1	Brookhaven PA
+A1 Beer & Wine	o	1	Walkersville MD
+A1 Beer Wine Liquors / Harvey's General	o	1	Taneytown MD
+A-1 Bellmore Auto Repair	o	1	North Bellmore NY
+A-1 Best Computer	o	1	Seattle WA
+A1 Best Plumbing & Septic	o	1	Winterville GA
+A1 Bestway Auto Sales	o	1	Melbourne FL
+A 1 Better Bed	o	1	Fresno CA
+A-1 Beverages, Inc	d	1	East Liverpool OH
+A-1 Bicycles	o	1	Point Pleasant Beach NJ
+A-1 Bill and Earls Automotive	o	1	Baltimore MD
+A1 Bizcom	o	1	San Antonio TX
+A-1 Blinds and Shutters	o	1	Bradenton FL
+A-1 Boat Canvas and Upholstery	o	1	Stuart FL
+A1 Body and Glass	o	1	Coral Springs FL
+A1 Body and Glass of Deerfield	o	1	Deerfield Beach FL
+A1 Body And Glass of West Boca	o	1	Boca Raton FL
+A1 Body And Glass Of West Palm Beach	o	1	West Palm Beach FL
+A-1 Body & Frame	o	1	Gahanna OH
+A1 Body Fuel	o	1	Sheridan WY
+A-1 Body & Glass	o	1	Geneva NE
+A1 Body Oils	o	1	Macon GA
+A1 Body Shop & Detailing	o	1	Glendale CA
+A-1 Body Shop - Durham NC	o	1	Roxboro NC
+A1 Body Shop & RV Repair	o	1	Sparks NV
+A1 Body Spa	o	1	Gilroy CA
+A-1 Bolynn Auto Recyclers Llc	o	1	Gastonia NC
+A1 Boston Bathroom Remodeling	o	1	Boston MA
+A-1 Bounce House Rentals	o	1	Dallas TX
+A1 Boxing Academy	o	1	Aurora CO
+A1 Boxing Club	o	1	Huntington Beach CA
+A-1 Braden's Towing	o	1	Bridgeport OH
+A 1 Braids and Beauty Products	o	1	Stafford TX
+A-1 Brake & Carburetor Shop	o	1	Las Vegas NV
+A-1 Brake Muffler and Tire Center	o	1	Houma LA
+A-1 Brakes and more	o	1	Kansas City MO
+A-1 Brake & Tire	o	1	Walnut Creek CA
+A1 Brick Oven Pizza	d	1	Vernon Rockville CT
+A 1 Brightside Auto Llc	o	1	Rocky Mount NC
+A-1 Broadway Foto	o	1	Vista CA
+A1 Browline	o	1	Gainesville GA
+A1 Brows	o	1	Henrico VA
+A1-B's Towing LLC	o	1	Cleveland OH
+A1 Budget	o	1	Ephrata PA
+A-1 Budget Auto Dismantling Inc	o	1	Lancaster CA
+A-1 Budget Auto Repair	o	1	Romulus MI
+A-1 Buffet & Sushi	d	1	Saranac Lake NY
+A 1 Building Materials	o	1	Long Beach CA
+A-1 Buildings	o	1	Columbia MS
+A-1 Burger House	d	1	Irving TX
+A1 Burgers & Indian Food	d	1	Myrtle Creek OR
+A1. Burgers & Wings	d	1	Wyoming MI
+A1 Business Interiors	o	1	Des Plaines IL
+A-1 Business Products	o	1	Tampa FL
+A#1 Cab Dispatch	t	1	South Elgin IL
+A1 cabinet & granite, LLC	o	1	Lincoln NE
+A1-Cabinetry	o	1	San Jose CA
+A1 Cab & Shuttle Service LLC	t	1	Beaverton OR
+A-1 Cafe	d	1	Bethesda MD
+A1 Call Towing LLC	o	1	Ellenwood GA
+A-1 Camp Grounds and Cabins	h	1	Noble LA
+A 1 Candle Company	o	1	Saginaw MI
+A-1 Car & Airport Svc	t	1	Fort Lee NJ
+A-1 Car And Truck	o	1	Brooklyn NY
+A1 Car Audio	o	1	Fort Worth TX
+A1 Car Care And Sale Inc	o	1	Orlando FL
+A1 Car Care RGV LLC	o	1	Edinburg TX
+A1 Car Dent Removers	o	1	Dallas TX
+A1Care Pharmacy	p	1	Santa Ana CA
+A1 Car Exchange	o	1	Eldon MO
+A-1 Caring Dog Grooming	o	1	Reisterstown MD
+A1 Carpet and fine floors	o	1	Liberty TX
+A1 Carpet and Flooring Center	o	1	Los Angeles CA
+A-1 Carpet Care	o	1	Huntington Beach CA
+A-1 Carpet Cleaners	o	1	Corinth MS
+A-1 Carpet & Fine Floors	o	1	Cleveland TX
+A 1 Carpet & Floor	o	1	Los Angeles CA
+A-1 Carpet & Floor Coverings	o	1	Brunswick GA
+A1 Carpet Flooring	o	1	Thousand Oaks CA
+A-1 Carpet Flooring Center	o	1	Huntington Beach CA
+A-1 Carpet & Floots	o	1	Norwalk CT
+A1 Carpet Market	o	1	Torrance CA
+A1 Carplay	o	1	El Monte CA
+A1 Car Repair	o	1	Martinsburg WV
+A1 Car Sale	o	1	Portland OR
+A1 Car Sales Llc	o	1	Roanoke VA
+A1 Cars And Trucks	o	1	Casa Grande AZ
+A1 Cars for Us	o	1	Medley FL
+A-1 Cars Independent BMW Specialist & Body Shop	o	1	Mission Viejo CA
+A-1 Cars Sales	o	1	Miami FL
+A-1 Car & Truck Auto Repair	o	1	New York NY
+A-1 Car Washing Services	o	1	York SC
+A-1 Car Wash LLC	o	1	Fairmont WV
+A1 Carz	o	1	Sacramento CA
+A1 Casters & Equipment	o	1	Salt Lake City UT
+A-1 Catering Delivery	g	1	Pilot Rock OR
+A-1 Catering/Kim McKenzie/Cara Angell	g	1	Pilot Rock OR
+A1c Care Center, Inc	o	1	Indianapolis IN
+A-1 Ceiling Specialists	o	1	Maple Grove MN
+A1Cell4u	o	1	Myrtle Beach SC
+A1 Cellars	o	1	Greenwich CT
+A1 Cellular	o	1	Pomona CA
+A-1 Cellular Repair	o	1	Russellville AR
+A-1 Cellular Repair- Bryant	o	1	Bryant AR
+A1 Ceramic Plus LLC Tint	o	1	Spring TX
+A1 Champion Transmissions	o	1	Houston TX
+A-1 Charlie's Towing	o	1	Westbury NY
+A-1 Check Cashing Service	o	1	Saint Louis MO
+A1 Chem-Dry	o	1	Redondo Beach CA
+A1 Chinese and Hibachi	d	1	Semmes AL
+A-1 Chinese BBQ	d	1	Lomita CA
+A-1 Choice	o	1	Frederick MD
+A1 Choice Indian Cusine	d	1	Houston TX
+A-1 Choice Inn	h	1	Mt Shasta CA
+A 1 Choppers	o	1	Princeton WV
+A 1 Choppers Inc	o	1	Princeton WV
+A1 Christian Car Detailing	o	1	Granbury TX
+A-1 Cigar Bar & Lounge	o	1	Houston TX
+A1 Cigaregttte And Gift	o	1	Manteca CA
+A1 Cigarettes	o	1	Fort Worth TX
+A1 City Car Wash	o	1	Tarboro NC
+A1 Class Auto Body	o	1	Paterson NJ
+A1 Classic Limo Group	t	1	Schiller Park IL
+A1 Classic Motors	o	1	Fuquay Varina NC
+A-1 Classic Parts & Restoration	o	1	Bassett VA
+A 1 Classics Auto Body	o	1	Lynwood CA
+A-1 Classy Pet	o	1	Ashland VA
+A1 Coastal Sales	o	1	Myrtle Beach SC
+A1 coastal sales New Home Appliances	o	1	Myrtle Beach SC
+A1 Collision and Auto Repair	o	1	Lowell AR
+A1 Collision & Bumper Center	o	1	Citrus Heights CA
+A-1 Collision Center Inc	o	1	Sumter SC
+A-1 Collision & Glass	f	1	Englewood FL
+A-1 Collision Masters	o	1	Austin TX
+A1 Collision Ny & Auto Care	o	1	New York NY
+A1 Collision Repair And Service	o	1	Bedford OH
+A-1 Collision Repair LLC	o	1	San Antonio TX
+A-1 Collision Super Center	o	1	Laredo TX
+A1 Coml Tire & Truck Repair	o	1	Carrollton GA
+A1 Commercial Audio	o	1	Edisto Island SC
+A-1 Commercial Grade Cleaning	o	1	Englewood FL
+A-1 Commercial Roofing Specialist	o	1	Elkhart IN
+A1 Committed Autocare & Sales	o	1	Arlington TX
+A-1 Communications	o	1	Harrah WA
+A-1 Communications Supply	o	1	Santa Fe NM
+A-1 Complete Auto Care	o	1	Guilford CT
+A 1 Complete Flooring	o	1	Dallas TX
+A1 Complete Services LLC	o	1	Platte City MO
+A-1 Components	o	1	Hialeah FL
+A-1 Compressor	o	1	Santa Rosa CA
+A1 Computer Center	o	1	Brooklyn NY
+A 1 Computer, Copier/printers, Inc	o	1	Saint Paul MN
+A1 Computer Fix, LLC	o	1	Miami FL
+A-1 Computer Geeks	o	1	Ocala FL
+A1 Computer Geeks Of Florida Inc	o	1	Lady Lake FL
+a1 computers inc	o	1	West Monroe LA
+A-1 Computers of Bremerton	o	1	Bremerton WA
+A-1 Concrete Finishing	o	1	Hixson TN
+A-1 Concrete Leveling & Foundation Repair	o	1	New Franklin OH
+A-1 Concrete Leveling & Foundation Repair Greenwood	o	1	Greenwood IN
+A-1 Concrete Leveling South Bend	o	1	Goshen IN
+A1 Concrete Service	o	1	Florence MS
+A-1 Concrete Supplies	o	1	Olympia WA
+A-1 Concrete Supplies Inc	o	1	Lacey WA
+A1 Construction Inc	o	1	Columbia City IN
+A1 Convenience Store Hoagie shop	o	1	Allentown PA
+A-1 Conveyor Service	o	1	Bristol WI
+A-1 Copier Sales Service & Supplies	o	1	Pawtucket RI
+A-1 Costumes	o	1	El Paso TX
+A-1 Coupling and Hose	o	1	Albany OR
+A1c Pharmacy	p	1	Las Vegas NV
+A1 Craft Supply	o	1	Cedar Creek TX
+A-1 Crashed Cars	o	1	South Sioux City NE
+A1 Crawford Motors Inc	o	1	Cadiz OH
+A1 Creative Design Florist	o	1	Goldsboro NC
+A1 Crossfit	o	1	West Bend WI
+A-1 Cumming Cab & Courier Service	d	1	Cumming GA
+A-1 Curiousity Shop	o	1	Yadkinville NC
+A1 Custom Auto Body	o	1	East Providence RI
+A1 Custom Cut Meats	g	1	Washingtonville OH
+A-1 Custom Cycles	o	1	Killeen TX
+A1 Custom-cyclez	o	1	Coatesville PA
+A1 Custom Golf Cars	o	1	Palm Desert CA
+A1 Custom Meats	g	1	Clayton NC
+A1 Custom Muffler	o	1	Springfield MO
+A-1 Custom Mufflers	o	1	Hereford AZ
+A-1 Custom Muffler & Service	o	1	Lee's Summit MO
+A-1 Custom Muffler Shop	o	1	Nixa MO
+A-1 Custom Muffler Shops	o	1	Springfield MO
+A-1 Custom Paint & Body Shop	o	1	Little Rock AR
+A1 Custom Paint & Bodywork	o	1	Cibolo TX
+a1customs_ny	o	1	Yonkers NY
+A1 Customs & Sales Llc	o	1	Hollywood FL
+A 1 Custom Trophies	o	1	Wheat Ridge CO
+A-1 Custom Wheels and Tires	o	1	Puyallup WA
+A-1-Cut	o	1	Stockton CA
+A1 Cuts Barbershop	o	1	St Paul MN
+A-1 Cuts & Curls	o	1	Los Lunas NM
+A1 Cuts For Kids	o	1	Artesia CA
+A1 Cuts & Styles	o	1	Montgomery AL
+A1 Cutz Barber and Hair Salon	o	1	Pine Bluff AR
+A1 Cutz Phase II	o	1	Ocala FL
+A1 Cutz Phase lll	o	1	Alachua FL
+A1 Cutz Urban Edition	o	1	Reddick FL
+A-1 Cycle Ltd	o	1	Killeen TX
+A1 cycles	o	1	Maiden NC
+A-1 Cycle Shop	o	1	Big Spring TX
+A1 Daiquiri	d	1	Birmingham AL
+A1 Dallas Window Tint	o	1	Dallas TX
+A-1 Dance and Theatrical	e	1	Castro Valley CA
+A-1 Daylighting	o	1	Salt Lake City UT
+A1 Decor and Photos	p	1	Huntington NY
+A1 Deli and Grocery	d	1	Jersey City NJ
+A1 Deli & Grocery	d	1	Baltimore MD
+A1 deli market	o	1	Allentown PA
+A1 Deli & Mini Mart	o	1	Allentown PA
+A1 Deli & Smoke	o	1	Brooklyn NY
+A1 Demo & Dirt	o	1	Abilene TX
+A-1 Dent Company	o	1	Lubbock TX
+A1 Dent Repair LLC	o	1	Tucker GA
+A-1 Dents, LLC	o	1	Middletown RI
+A-1 Designer Hair and Nail	o	1	Oklahoma City OK
+A-1 Detail	o	1	Brownwood TX
+A1 Detailing Enterprises LLC	o	1	Mansfield MO
+A1 Detailing Services	o	1	Mount Clemens MI
+A1 Detail Solutions	o	1	West Palm Beach FL
+A1 Detox & Eatery	g	1	Indianapolis IN
+A1 Detroit Auto and Diesel Repair	o	1	Detroit MI
+A-1 DFW PC Onsite Computer Services	o	1	Arlington TX
+A1 Dhaba	d	1	Austin IN
+A1 Diabetes & Medical Supply	o	1	Melbourne FL
+A-1 Diamond and Gold	o	1	Scranton PA
+A-1 Diesel	o	1	Phoenix AZ
+A-1 Diesel And Tire Service	o	1	Stockton CA
+A-1 Diesel of Amelia	o	1	Morgan City LA
+A1 Diesel Repair	o	1	Detroit MI
+A-1 Diesel Repair Inc	o	1	Lakeland FL
+A1 Diesel Repair & Parking Llc	o	1	Scott AR
+A1 Diesel Truck Repair Services Plus	o	1	Houston TX
+A-1 Diesel Truck & Trailer	o	1	Alice TX
+A-1 Diesel & Turbo	o	1	Columbia SC
+A1 Diner	d	1	Gardiner ME
+A1 Dipping and automotive paint	o	1	Tuscaloosa AL
+A1 Discount Appliance	o	1	Goldsboro NC
+A1 Discount Auto Care	o	1	Whitehall OH
+A-1 Discount Auto Glass	o	1	Pasadena TX
+A-1 Discount Batting Cages	e	1	El Monte CA
+A-1 Discount Beverage	o	1	Stuart FL
+A-1 Discount Cab (602) 910-2020	t	1	Phoenix AZ
+A-1 Discount cigarette Outlets	o	1	Lawndale CA
+A-1 Discount Exhaust & Brakes	o	1	Streator IL
+A1 Discount Grocery	g	1	Allentown PA
+A-1 Discount Liquor	g	1	West Haven CT
+A-1 Discount Satellite	o	1	Fort Worth TX
+A-1 Discount Tobacco	o	1	Sevierville TN
+A-1 Discount Towing	o	1	Charlotte NC
+A-1 Discount Transmission	o	1	Pasadena TX
+A-1 Discount Transmission Specialists	o	1	Humble TX
+A1 Discount Vitamins	o	1	Edmond OK
+A -1 Discount Water	o	1	Longmont CO
+A1 Dish Dr	o	1	Vandalia MO
+A1 Dispatcher	o	1	Tulsa OK
+A1 dispensary	o	1	Tulsa OK
+A-1 Distinctive Styles	o	1	Hartsville SC
+A1divinehairlounge	o	1	Miami FL
+A1 Dme	o	1	Laurel MD
+A-1 Doctor Tint	o	1	Gardena CA
+A1 Dog Grooming and Boarding Kennels	o	1	Howe TX
+A1 Donut	d	1	Everett WA
+A-1 Doors, Frames and Hardware	o	1	Carol Stream IL
+A-1 Drain Service	o	1	Warren OH
+A-1 Dream Vacations	v	1	Sterling VA
+A-1 Drilling	o	1	Laurel MT
+A-1 Drive In	f	1	Bremond TX
+A-1 Drive Shaft	o	1	Milwaukee WI
+A1 Driveshafts	o	1	Baltimore MD
+A-1 Drive Thru	g	1	Lebanon OH
+A1 Dryer Vent Cleaning	o	1	Gilbert AZ
+A1 Dulles Taxi	t	1	Sterling VA
+A1 Dynamics Collision	o	1	San Diego CA
+A-1 Eastern Home-Made Pickle Co	g	1	Los Angeles CA
+A-1 Easy Entry	o	1	O Fallon IL
+A-1 Easy Rent-A-Car Inc	o	1	San Jose CA
+A1 Eats	o	1	San Antonio TX
+A1 Economy Glass, Inc	o	1	Danville VA
+A1 Economy Inn	h	1	Somerset PA
+A1 Economy Suites & Extended Stay	h	1	Macon GA
+A-1 Economy Transmissions	o	1	Hamilton Twp NJ
+A-1-Eight Automotive	o	1	Salem VA
+A-1 Electric	o	1	Grand Rapids MI
+A1 Electric Automotive Accessories	o	1	Torrance CA
+A 1 Electric Auto Service	o	1	Corpus Christi TX
+A-1 Electric, Inc	o	1	Albion MI
+A-1 Electric Motor Service	o	1	Mount Pleasant TX
+A-1 Electric & Speedometer	o	1	Gardena CA
+A1 Electrolysis	o	1	Nashville TN
+A-1 Electronics and Car Stereo	o	1	Stafford TX
+A1 Electronics Outlet	o	1	Warren MI
+A-1 Electronics Service	o	1	Mooresboro NC
+A-1 Electro Tech Repairs	o	1	Nashville TN
+A1 Elegance	o	1	Pelzer SC
+A-1 Elegant Nails Spa	o	1	Fresno CA
+A1 Elite	o	1	Vancouver WA
+A-1 Embroidery	o	1	Midland TX
+A1 Emissions Testing	o	1	Lawrenceville GA
+A1 Emission Test	o	1	Acworth GA
+A1 Empire auto sales	o	1	Jacksonville FL
+A1 Empire Towing	o	1	Vernal UT
+A-1 Engine & Radiator Inc	o	1	Blackfoot ID
+A1 Engine Rebuilder	o	1	Mansfield TX
+A-1 Engine Services Inc	o	1	Schiller Park IL
+A-1 Engraving and Signs	o	1	Brighton MI
+A1 Enterprise	o	1	Muskegon MI
+A-1 Enterprises Inc	o	1	Ormond Beach FL
+A-1 Enterprises of WNY	o	1	Alden NY
+A1 Entertainment	o	1	Tampa FL
+A-1 Equine Rehabilitation Center	e	1	Mullica Hill NJ
+A1 Equipment	o	1	Wheat Ridge CO
+A-1 Equipment & Party Rentals	o	1	Lemon Grove CA
+A1 Equipment Rentals	o	1	Reedley CA
+A1 Euro Auto	o	1	Honolulu HI
+A1 Ewheels	o	1	Boca Raton FL
+A-1 Excavating, L.L.C	o	1	Springville IN
+A-1 Excel, Inc	d	1	Fremont CA
+A1 Excellent Auto Glass	o	1	Granada Hills CA
+A-1 Exclusive Auto Sales	o	1	Greenville SC
+A-1 exhaust and accessories	o	1	Omaha NE
+A-1 Exhaust Plus Auto care	o	1	Harvey LA
+A1 Exhaust & Radiator	o	1	Grove OK
+A1 Exhaust Systems	o	1	Seminole FL
+A1 exotics & smoke shop	o	1	Allentown PA
+A1 Expert Appliance	o	1	Bridgeview IL
+A1 Expert Auto Repair	o	1	Daytona Beach FL
+A-1 Expert Range Service	o	1	Brooklyn NY
+A-1 Expert Reweaving	o	1	Homewood AL
+A-1 Express Airport Parking	t	1	Tampa FL
+A-1 Express Automotive	o	1	Spring Hill FL
+A1 Express Car Care	o	1	Garland TX
+A-1 Express Collision Center	o	1	Orlando FL
+A-1 Express Collision Center Inc	o	1	Altamonte Springs FL
+A1 Express Complete Auto Repair	o	1	Kaufman TX
+A-1 Express Hair Braiding	o	1	St Paul MN
+A-1 Express Market	g	1	Allentown PA
+A1 Express Muffler	o	1	Sacramento CA
+A1 Express Smog Check	o	1	Barstow CA
+A-1 Exterminators	o	1	Salt Lake City UT
+A1ExtraSauce	o	1	Oakland CA
+A1 Extreme Repair Services	o	1	Harrisburg PA
+A-1 Eyebrow and Beauty Salon	o	1	Fresno CA
+A1 EZ Smog Check Station	o	1	Redwood City CA
+A-1 Face, Inc	o	1	Lexington NC
+A1 Face Veneer	o	1	High Point NC
+A-1 Factory Direct Carpet	o	1	San Marcos CA
+A1 Factory Direct Flooring	o	1	San Marcos CA
+A1 Fades Barbershop	o	1	Hialeah FL
+A1 Fades Barber Studios	o	1	Rancho Cucamonga CA
+A-1 Family Barbers	o	1	Warren MI
+A-1 Family Furniture	o	1	Amory MS
+A1 Family Restaurant	d	1	Middletown CT
+a1farmsllc	o	1	Hellertown PA
+A-1 Fashion	o	1	Rochester NY
+A1 Fashion and Beauty	o	1	Baton Rouge LA
+A1 Fashion Wear	o	1	Shreveport LA
+A-1 Fasteners & Tools Inc	o	1	Charlotte NC
+A-1 Fasting Retreat	h	1	Julian CA
+A-1 Feed	o	1	Sanger CA
+A-1 Feet	o	1	Irving TX
+A1 Feet Spa	o	1	Gilroy CA
+A1 Fence Company Mobile AL	o	1	Mobile AL
+A1 Fence Solutions	o	1	Orlando FL
+A-1 Fencing	o	1	Bloomington IL
+A1 Financial Cars	o	1	Orlando FL
+A-1 Fire and Safety	o	1	San Antonio TX
+A1 Fire And Safety Equipment Company	o	1	Waco TX
+A-1 Firearm Supply	o	1	Warwick Twp PA
+A-1 Fire Equipment	o	1	Miami FL
+A1 Fire Melt	d	1	Jackson TN
+A-1 Fire & Safety	o	1	Breaux Bridge LA
+A-1 Firewood	o	1	Farmington NH
+A-1 Fireworks Hot Springs Village	o	1	Hot Springs Village AR
+A-1 Fireworks Morgan/Maumelle	o	1	Maumelle AR
+A1 fish and chicken	d	1	Jackson TN
+A-1 Fishing Guide Service	e	1	Brainerd MN
+A1fitness	o	1	Los Angeles CA
+A1 Fitness Logistics	o	1	Hesperia CA
+A1 Fitness Nutrition	o	1	Calhoun GA
+A1 Fitness powered by Fight 4 Mental Health	o	1	Holland MI
+A-1 Fitness Training Center	o	1	Southaven MS
+A1Fit TV	o	1	Desoto TX
+A-1 Flags Over Lubbock	o	1	Lubbock TX
+A1 Flatbed Towing	o	1	San Leandro CA
+A1 Flea Market	o	1	Houston TX
+A1 Fleet Company	o	1	Houston TX
+A1 Fleet Maintenance	o	1	Hagerstown MD
+A1 Fleet Maintenance Inc	o	1	Hagerstown MD
+A1 Fleet Maintenance Llc	o	1	Ronkonkoma NY
+A1 Fleet Services	o	1	Orange CA
+A1 Fletchmor Tires	o	1	Saint Petersburg FL
+A-1 Floor Covering Co	o	1	Los Angeles CA
+A1 Flooring And Bath	o	1	Elmwood LA
+A1 Flooring And Granite	o	1	Lewisville TX
+A1 Flooring Inc	o	1	Sacramento CA
+A1 Flooring Kitchen and Bath	o	1	Glendora CA
+A1 Flooring Pro	o	1	Grand Prairie TX
+A1 Flooring Store	o	1	New Orleans LA
+A1 Floors and Coatings	o	1	Rochester Hills MI
+A1 Floors Inc	o	1	Andover MN
+A-1 Floors & More	o	1	Livingston TX
+A-1 Floor Specialist Llc	o	1	Montebello CA
+A-1 Floral Design Studio & Bloom Boutique	o	1	Denison TX
+A-1 Florida Renovations Pros	o	1	Oakland Park FL
+A-1 Flowers and Gifts	o	1	Blytheville AR
+A-1 Foam and Fabrics	o	1	Santa Ana CA
+A1 Food and Beverage	o	1	Rome GA
+A1 Food And Liqour	o	1	Glendale AZ
+A1 Food & Beverage	o	1	Madison FL
+A-1 Food & Liquor Store	o	1	Glendale AZ
+A1 Food Market	o	1	Newberg OR
+A-1 Food Mart and Groceries	g	1	Killeen TX
+A-1 Food Mart & Dollar Store	o	1	Chicago IL
+A-1 Food Supply	g	1	St Louis MO
+A1 Foot Reflexology	o	1	Gilbert AZ
+A1 Foot Spa	o	1	Houston TX
+A1 Foreign Auto	o	1	Mountain View CA
+A-1 Frame & Collision Inc	o	1	Port Orange FL
+A-1 Franklin Glass & Mirror	o	1	Franklin LA
+A-1 Franklin Taxi	t	1	Franklin TN
+A1 Fresh Barber	o	1	Los Angeles CA
+A-1 From Day One Auto Sales	o	1	Rockford IL
+A-1 Fuel and Supply	f	1	Memphis TX
+A-1 Fuel Llc	f	1	Bellflower CA
+A-1 Furniture	o	1	Milwaukee WI
+A1 Furniture and Appliances	o	1	Philadelphia PA
+A1 Furniture and Electronics	o	1	Houston TX
+A-1 Furniture & Car Electronics	o	1	Houston TX
+A-1 Furniture Depot, Inc	o	1	Smyrna GA
+A1 Furniture & Design	o	1	Lawrenceville GA
+A-1 Furniture Of LaSalle	o	1	La Salle CO
+A-1 Furniture Removal	o	1	Brooklyn NY
+A1 Furniture Solutions	o	1	Asheboro NC
+A1 Furniture Wholesales	o	1	Pana IL
+A-1 Galaxy Roofing Service	o	1	Marysville CA
+A-1 Games	o	1	Tulsa OK
+A1 Garage	o	1	Deer Park TX
+A-1 Garage & Body Shop	o	1	Leland NC
+A1 Garage Door and Gate Comp	o	1	Flower Mound TX
+A1 Garage Door Repair Fountain Valley	f	1	Fountain Valley CA
+A1 Garage Door Repair Las Vegas	o	1	Las Vegas NV
+A1 Garage Door Repair & Service - Las Vegas	o	1	Las Vegas NV
+A1 Garage Doors	o	1	Phoenix AZ
+A1 Garage Door Sales	o	1	Anaheim CA
+A1 Gas	f	1	Arlington WA
+A-1 Gas and Grocery	o	1	Spokane WA
+A1 Gas & Foodmart	f	1	Raeford NC
+A-1 Gas & Go	f	1	Avon SD
+A-1 Gas & Liquor	f	1	Sacramento CA
+A1 Gas & Mini Mart	f	1	Allentown PA
+A-1 Gas Station	f	1	Orange NJ
+A-1 Gear and Auto	o	1	Florence MS
+A1 Gearhead	o	1	Simi Valley CA
+A1 General Services, Inc	d	1	Carrollton GA
+A-1 Geneva Bakery	d	1	San Francisco CA
+A-1 German Car Service	o	1	Middlesex NJ
+A 1 Glass and Auto	o	1	Huntsville AL
+A1 Glass Coating	o	1	Universal City TX
+A-1 Glass Co Inc	o	1	Manassas VA
+A1 Glass Company Inc	o	1	La Crosse WI
+A-1 Glass Depot	o	1	Albuquerque NM
+A-1 Glass LLc	o	1	Paso Robles CA
+A-1 Glass & Mirror of WNY Inc	o	1	Hamburg NY
+A-1 Glass&Mirrors	o	1	Mathis TX
+A1 Glass & More	o	1	North Little Rock AR
+A-1 Glass Pro Co	o	1	Elk River MN
+A1 Glassworks, LLC	o	1	Pinellas Park FL
+A1 Golden Limousine Bay Area	t	1	San Leandro CA
+A1 Gold Rush	o	1	Dallas TX
+A-1 Golf Cars	o	1	Oceanside CA
+A1 Golf Cars Inc	o	1	Oceanside CA
+A1 Golf Cars of El Centro	o	1	El Centro CA
+A-1 Golf Cart Express	o	1	Naples FL
+A-1 Golf Carts	o	1	Chandler AZ
+A-1 Golf Cart Service, INC	o	1	Alpharetta GA
+A1 Gourmet Deli	d	1	Astoria NY
+A1 Gourmet Deli Corp	g	1	Bronx NY
+A1 Gourmet Deli & Pizz	d	1	Bronx NY
+A1 Granite, LLC	o	1	Tallahassee FL
+A1 Griffith Auto Parts & Glass	o	1	Griffith IN
+A1 Grill	d	1	Bayonne NJ
+A-1 Grille	d	1	Glenwood IL
+A1 Grill Teriyaki & Roll	d	1	Hesperia CA
+A-1 Grocery & Halal Meat	g	1	Binghamton NY
+A1 Grocery & Liquor	o	1	Decatur IL
+A-1 Grooming	o	1	Haines City FL
+A1 Grooming Palace	o	1	Dacula GA
+A1 Grooming Palace LLC	o	1	Winder GA
+A1 Group	o	1	Portland OR
+A1 Group Transportation and Taxi Service	t	1	East St Louis IL
+A1 Gun	o	1	Florence KY
+A-1 Gunrunners	o	1	St. Joseph MO
+A-1 Gunrunners, INC	o	1	St Joseph MO
+A1 Gun Works	o	1	Little River-Academy TX
+A-1 Gutter	o	1	Waukon IA
+A1 Guy's Honest Auto Repair	o	1	Portland OR
+A-1 G & V Towing and Repair	o	1	South Hill VA
+A1 Gypsy Villa Resort	h	1	Eagle River WI
+A1 Hair Braiding and Hair Weaving	o	1	Eastpointe MI
+A-1 Hair Cuts	o	1	South Houston TX
+A1 Hair Design	o	1	Brooksville FL
+A 1 Hair Pro Salon	o	1	Houston TX
+A-1 Hairstyling and Barber Shop	o	1	Kailua HI
+A-1 Hair Stylists	o	1	Morton IL
+A1 Halal Meat Groceries	g	1	Binghamton NY
+A-1 Hallandale Aluminum	o	1	Hallandale Beach FL
+A1 Hand Car Wash	o	1	Sacramento CA
+A1 Hand Car Wash Edgewater	o	1	Edgewater NJ
+A-1 Handi-mart Inc	o	1	Bradenton FL
+A1 Hand Wash	o	1	Palm Harbor FL
+A-1 Handyman	o	1	Nixa MO
+A-1 Handyman & Son	o	1	Largo FL
+A-1 Happy The Clown	e	1	Swanton OH
+A1 Hardware Dissect	o	1	Lanham MD
+A-1 Hardwood Floors	o	1	Nashville TN
+A-1 Hauling (affiliated with Northwest Auto Recycling)	o	1	Bothell WA
+A1 Health and Fitness	o	1	West Bend WI
+A-1 Healthcare Center	o	1	Vista CA
+A1 Health Pharmacy	p	1	Bronx NY
+A-1 Hearing Aid Service LLC	o	1	Rolla MO
+A-1 Heating and Cooling	o	1	Henry VA
+A1 Hemp Supply Co	o	1	Columbia TN
+A1 Herbal	g	1	King Of Prussia PA
+A1 Hibachi Grill	d	1	Morristown TN
+A-1Hibachi Steak &Sushi House	d	1	Midland MI
+A-1 HighClimbers Tree Service Bellingham	o	1	Blaine WA
+A-1 High Pressure Self Service	o	1	Omaha NE
+A-1 Hilltown Pizza	d	1	Williamsburg MA
+A -1 Hitch Center	o	1	Kingsport TN
+A-1 Hitches-trailer Sales Inc	o	1	Supply NC
+A-1 Hobby	o	1	Mesquite TX
+A1 Hoboken Liquors	o	1	Hoboken NJ
+A1 Hollywood Hairbraiding Salon and Boutique	o	1	Lindenwold NJ
+A-1 Home Appliance Center	o	1	Tupelo MS
+A-1 Home Appliances	o	1	North Tonawanda NY
+A1 Home Center	o	1	Cocoa FL
+A-1 Home Healthcare	o	1	San Clemente CA
+A 1 Home Improvements	o	1	Mount Airy NC
+A-1 Home Plans	o	1	Dallas TX
+A-1 Home Power Washing & Car Detailing	o	1	Richmond VA
+A1 Hookah Bar	d	1	Spring Valley CA
+A1 Hookah shop	o	1	Warren MI
+A1 Hop Shop 104th	o	1	Seattle WA
+A1 Hop Shop 144th	d	1	Seattle WA
+A-1 Hospitality Group Llc	h	1	Kennewick WA
+A1 Hospitality, Inc	h	1	Springfield OH
+A1 Hospitality Llc	h	1	Greenville NC
+A 1 Hot Body	o	1	Rochelle IL
+A1 Hot Body Detailing	o	1	Rochelle IL
+A-1 Hotels, Inc	h	1	Yuma AZ
+A-1 Hotels Llc	h	1	Hood River OR
+A-1 Hot Tub Spa Covers Manufacturer	o	1	Orlando FL
+A-1 Hour Photo & Studio	o	1	San Mateo CA
+A 1 Housing	o	1	Splendora TX
+A1 Hydraulics	o	1	Highland CA
+A-1 Hydraulic Services	o	1	Sarasota FL
+A1 Image	o	1	Richardson TX
+A1 Import	o	1	Irving TX
+A-1 Import Auto Parts	o	1	North Lima OH
+A1 Imported Groceries & Deli	g	1	Los Angeles CA
+A-1 Imports Autoworks	o	1	San Rafael CA
+A1 Imports Center of Greenville	o	1	Greenville NC
+A1 independent towing	o	1	Fillmore UT
+A1 Indian Grill	d	1	Dallas TX
+A1 Indian Groceries	g	1	Westmont IL
+A1 Indian Grocery and Fresh Meat	g	1	Sanford FL
+A1 Indian Market	g	1	Sparks NV
+A1 Indian Restaurant and Bar	d	1	Mason OH
+A1 Indian Restaurant & Bar	d	1	Mason OH
+A-1 Industrial Maintenance	o	1	Montgomery AL
+A1 Industrial Tools & Services	o	1	Midvale UT
+A-1 Industries	o	1	Fort Pierce FL
+A-1 Inspection Express	o	1	Houston TX
+A-1 Inspections, Inc	d	1	Lakewood CO
+A1 Installation Co	o	1	Randolph NJ
+A1 Insulation	o	1	Amarillo TX
+A-1 Interior Carpets	o	1	New York NY
+A-1international Market - Specialty Meats and Seafoods	g	1	Rancho Palos Verdes CA
+A-1 International Taxi Co	t	1	Laredo TX
+A-1 Irrigation	o	1	Valley Center CA
+A-1 Island Auto Salvage	o	1	Merritt Island FL
+A1 Janitorial Supply and Vacuum Shop	o	1	Charlotte NC
+A-1 Janitorial & Vacuum Shop	o	1	Charlotte NC
+A-1 Japanese Autocare	o	1	Royal Palm Beach FL
+A1 Japanese Auto Repair	o	1	Arlington TX
+A1 Japanese Steakhouse and Sushi Bar	d	1	Mooresville IN
+A1 Japan Hibachi & Sushi	d	1	Louisville OH
+A1 Jasper Tint	o	1	Jasper AL
+A-1 Jewelers	o	1	Richmond Heights OH
+A-1 Jewelry & Coin Buyers	o	1	Chicago IL
+A-1 Jim's Appliance Service	o	1	Waterloo IA
+A1 JL Mobile Male Massage	o	1	Quincy MA
+A-1 Joe's Transmissions	o	1	Rockford IL
+A-1 Johnson Auto Wrecking	o	1	Billings MT
+A-1 Jones' Firewood Yard	o	1	Hawthorne CA
+A-1 Junk Car Buyer	o	1	Ashland City TN
+A1 Junk Car Pros	o	1	Ann Arbor MI
+A-1 Junk Car Removal	o	1	Warren MI
+A1 Junkyard	o	1	Jacksonville FL
+A-1 K-9	o	1	Loogootee IN
+A1K9 Academy	o	1	Westbrook ME
+A1 Kabob	d	1	Lancaster CA
+A1 Karaoke	o	1	North Vernon IN
+A-1 Kars & Trucks	o	1	Dallas TX
+A1 Kelly Rims & Tires	o	1	Detroit MI
+A-1 Kendrick Fence Company	o	1	Pearl MS
+A-1 Ken's All Temperature Systems	o	1	Weirton WV
+A1 Kitchen	d	1	Decatur IN
+A-1 Kitchen Chinese Restaurant	d	1	Potsdam NY
+A1 kix	o	1	Rochester NY
+A-1 Kuts	o	1	Raleigh NC
+A1 Kuztumz	o	1	Fort Worth TX
+A-1 Lafayette Auto Repair	o	1	Lafayette LA
+A-1 Landscape Contractors	o	1	Long Beach CA
+A-1 Landscape Design & Installation Inc	o	1	Bellingham WA
+A 1 Laser	o	1	Kokomo IN
+A1 Laundromutt	o	1	Santa Barbara CA
+A1 LA Used Appliance	o	1	Lisbon ME
+A-1 Lawnmower Center	o	1	Holly Hill FL
+A-1 Lawn Mower & Garden Supply	o	1	Hialeah FL
+A1 Lawnmower Shop	o	1	Lomita CA
+A-1 Lawn Mower Shop Inc	o	1	Oklahoma City OK
+A-1 Lawnmower & Small Engine Repair	o	1	Wappingers Falls NY
+A-1 Lawn Service & Landscaping, LLC	o	1	Shreveport LA
+A-1 Leather	o	1	Las Cruces NM
+A1 Liberty Discount Party Store	o	1	Battle Creek MI
+A-1 Lift Auto Repair	o	1	San Bernardino CA
+A1 Lift, Kauai taxi and island tours	h	1	Lihue HI
+A-1 Lighting Llc	o	1	Wendell NC
+A-1 Lighting Service	o	1	Revere MA
+A-1 Lightning Protection Services Inc	o	1	Dunnellon FL
+A1 Light Trucks	o	1	Portland OR
+A-1 Limestone Haulers	o	1	Houma LA
+A-1 Limestone, Sand and Gravel	o	1	Chillicothe OH
+A-1 Limousine	t	1	Princeton NJ
+A-1 Limousine & Car Service	t	1	Maryland Heights MO
+A-1 Limousine Inc	t	1	Whitehall PA
+A1 Limousine Service	t	1	Santa Clara CA
+A1 Linden Mini Market & Deli	o	1	Allentown PA
+A-1 Linoleum & Carpet Inc	o	1	Lincoln NE
+A-1 Liquidators	o	1	San Diego CA
+A1 Liquor ABC Store	o	1	Florence SC
+A1 Liquor And Food Mart, Inc	o	1	Fremont CA
+A-1 Liquor and Super 7	o	1	Escondido CA
+A-1 Liquor & Cigarettes	o	1	Lockport IL
+A-1 Liquor & Deli	o	1	Templeton CA
+A1 Liquor & Gaming	d	1	Springfield IL
+A1 Liquor & Gas	g	1	Parlier CA
+A-1 Liquor Gas & Food	g	1	Manteca CA
+A-1 Liquor & Grocery	o	1	San Francisco CA
+A-1 Liquor & Market	o	1	Glendale CA
+A-1 Liquor Mart	o	1	Bloomington CA
+A1 Liquors and Wines	o	1	Bluffton SC
+A-1 Live Bait	o	1	Kilgore TX
+A-1 Lock & Safe	o	1	Eugene OR
+A-1 Lock & Safe Co	o	1	Newburgh IN
+A-1 Locksmith Fort Worth	o	1	Fort Worth TX
+A1 Lone Star Auto Body of Austin	o	1	Austin TX
+A-1 Lotto Mart	o	1	Columbus GA
+A1Loungeclt	d	1	Charlotte NC
+A-1 Lube & Tune	o	1	Montclair CA
+A1 Luxury Cars	o	1	Cleveland OH
+A1 Luxury Motors	o	1	Redmond WA
+A-1 Mail Shoppe	o	1	Durham NC
+A1 Maintenance an Epoxy	o	1	Seneca SC
+A1 Maintenance Master	o	1	Dracut MA
+A1 Majestic Auto Sales	o	1	Austin TX
+A1 Mangos	g	1	Fairfield NJ
+A1 Man's Best Friend Llc	o	1	Houston TX
+A-1marine Electronics	o	1	Loomis CA
+A-1 Marine Llc	o	1	Lavonia GA
+A-1 Marine Products	o	1	Humble TX
+A-1 Marine Service	o	1	Cape Coral FL
+A-1 Market 12	d	1	Central Point OR
+A-1 Market #2	o	1	Grants Pass OR
+A1 Market & Cellular	o	1	Akron OH
+A-1 Market & Deli	o	1	Lewisburg TN
+A-1 Market Inc	g	1	Akron OH
+A-1 Marketing	o	1	Dallas TX
+A-1 Market Liquor	o	1	Riverside CA
+A 1 Market & Package Liquor	o	1	Hazelwood MO
+A1 Marketplace	f	1	Sacramento CA
+A1 Martins Autobody An	o	1	San Pablo CA
+A1 Masonry & Construction	o	1	West Babylon NY
+A-1 Masonry & Restoration	o	1	Chicago IL
+A1 Massage And Wellness	o	1	Henrico VA
+A-1 Massage Therapy	o	1	Camarillo CA
+A-1 Mastectomy Care	o	1	Weston FL
+A-1 Master Service	o	1	Clifton NJ
+A-1 Master Tire	o	1	Wyoming MI
+A1 Mattress	o	1	Tucson AZ
+A1M Auto Repair	o	1	Chicago IL
+A-1 Meats	g	1	Roxbury WI
+A1 Meat Shop	g	1	Columbus OH
+A1 Mechanic & Tire Shop	o	1	La Vergne TN
+A1 Media Services Llc	d	1	Wichita KS
+A-1 Medical	g	1	Florence SC
+A1 Medical Equipment & Supply	o	1	Inglewood CA
+A1medicalsales	o	1	Miami FL
+A1 Medical Supplies	o	1	Lake Worth FL
+A-1 Metals & Auto Salvage	o	1	Paso Robles CA
+A-1 Metal Supply & Truck Bodies	o	1	Fort Pierce FL
+A1 Middletown Tents & Events	o	1	Bear DE
+A-1 Mini Mart	g	1	Allentown PA
+A-1 Mini Storage	o	1	Moulton AL
+A-1 Minnetonka Rental	o	1	Wayzata MN
+A1 Miracle Hands	o	1	Durham NC
+A1 Mission Auto Body and Frame	o	1	Hayward CA
+A-1 Mobile 24 Hour Service	o	1	Okmulgee OK
+A1 MobileAutoBodyRepair and Detailing	o	1	Seattle WA
+A1 Mobile Auto Detailing	o	1	Ahoskie NC
+A-1 Mobile Auto Mechanic	o	1	Conway SC
+A1 Mobile Auto Repair	o	1	Van Buren Township MI
+A-1 Mobile Auto Repair And Towing	o	1	Baton Rouge LA
+A-1 Mobile Auto Repair & Towing	o	1	Oklahoma City OK
+A 1 Mobile Bicycle Service Inc	o	1	Lincoln Park MI
+A1 Mobile Collision Inc	o	1	Clinton Twp MI
+A1 Mobile Detailing	o	1	Peoria AZ
+A1 Mobile Detailing Peoria Az	o	1	Peoria AZ
+A#1 Mobile Detailing Services	o	1	Augusta GA
+A-1 Mobile Glass	o	1	Center Moriches NY
+A-1 Mobile Glass Inc	o	1	Brookhaven NY
+A1 Mobile Glass Tinting	o	1	Gainesville FL
+A-1 Mobile Home	h	1	New Franklin OH
+A1 Mobile Homes	h	1	Natchitoches LA
+A-1 Mobile Home Salvage	o	1	Casa Grande AZ
+A 1 Mobile Home Service	o	1	Carter Lake IA
+A-1 Mobile Mechanic & Fleet Services	o	1	Sacramento CA
+A1 Mobile Mechanic Fresno	o	1	Fresno CA
+A1 Mobile Mechanics	o	1	Salem OR
+A1 Mobile Mechanic Services LLC	o	1	Weatherford TX
+A1 Mobile Mechanics Trk Rep L	o	1	Mountainburg AR
+A1 Mobile Paint & Body	o	1	Shreveport LA
+A-1 Mobile Rescues	o	1	Nashville TN
+A-1 Mobile Screens & Glass	o	1	El Paso TX
+A-1 Mobile Services, Inc	o	1	Salinas CA
+A1 Mobile Solutions	o	1	Lantana FL
+A1 Mobile Tint Shop	o	1	Ventura CA
+A-1 Mobile Truck And Trailer Repair Llc	o	1	Des Moines IA
+A-1 Mobile Wash	o	1	Science Hill KY
+A1 Mobil Fleet Wash and Detail Service	o	1	Houston TX
+A1 Mobil Fleet Wash & Detail Service, Inc	o	1	Houston TX
+A1 Modern	o	1	Farmington Hills MI
+A-1 Molding	o	1	Chula Vista CA
+A1 Motorcars	o	1	Houston TX
+A1 Motor Co	o	1	Livingston TX
+A1 Motor Group	o	1	San Jose CA
+A-1 Motor Lodge	h	1	Cedartown GA
+A1 Motor Sale	o	1	Schaumburg IL
+A 1 Motors Usa Llc	o	1	Miami FL
+A 1 Moulding Supplies	o	1	Chula-Vista CA
+A1 Moving Pros	o	1	Grapevine TX
+A1 Mower Service	o	1	Akron OH
+A-1 Mow & Snow, LLC	o	1	Flushing MI
+A1 Moyer's Auto Repair And Towing Service	o	1	Ashland KY
+A-1 Mr Handyman	o	1	Granby MO
+A-1 Mr. Limo	t	1	Wickliffe OH
+A1 Mudjacking Inc	o	1	New Prague MN
+A-1 Muffler & Auto Repair	o	1	Livingston MT
+A-1 Muffler & Brake Services	o	1	Grand Junction CO
+A-1 Muffler Center	o	1	Fort Payne AL
+A-1 Muffler Express	o	1	Santa Fe Springs CA
+A-1 Mufflers & Custom Works	o	1	Oakland CA
+A-1 Muffler Service	o	1	Harriman TN
+A-1 Muffler & Service Center	o	1	Hickory NC
+A 1 Muffler & Welding Service	o	1	Jonesboro GA
+A1 Mufflerz	o	1	Killeen TX
+A-1 Mulch	o	1	Caln Twp PA
+A1 Murrieta Auto Repair	o	1	Murrieta CA
+A1 Muscle Cars and Classics	o	1	New Milford CT
+A 1 Nail	o	1	Duncan SC
+A1 Nail Bar	o	1	Alexandria VA
+A1 Nail Bar Charlotte	o	1	Charlotte NC
+A1Nails-2	o	1	St Ann MO
+A1 Nails and Spa	o	1	Tinley Park IL
+A1 Nail & Spa	o	1	Duncan SC
+A1 Nails Salon and Medi Spa	o	1	Nashville TN
+A1 Nails Spa	o	1	Balch Springs TX
+A1 Nail Supply, LLC	o	1	Boise ID
+A-1 Nantz & Sons Tree Service	o	1	London KY
+A-1 Nashville Transmission	o	1	Nashville TN
+A-1 Natural Arbor Care	o	1	Dacono CO
+A1 Networks Llc	o	1	Santa Rosa CA
+A1 New Life Shoe Repair	o	1	Avon-by-the-Sea NJ
+A-1 New & Used Restaurant Equipment	o	1	Topeka KS
+A-1 New & Used Tires	o	1	West Columbia SC
+A1neycorporation	d	1	Santa Clarita CA
+A-1 Night Stand	d	1	Fresno CA
+A-1 Niles Smog	o	1	Bakersfield CA
+A-1 Nutrition Store	g	1	Passaic NJ
+A-1 Odd Job's	o	1	Hampton Bays NY
+A1 Of 1 Auto Detailing	o	1	Ridgefield NJ
+A1 Office Concepts	o	1	San Pedro CA
+A-1 Office Furniture	o	1	Midland TX
+A-1 Office Machines	o	1	Las Vegas NV
+A1 Of Miami Used Auto Parts	o	1	Hialeah FL
+A-1 Oil Corporation	f	1	East Hartford CT
+A1 Oil & Gas	f	1	Houston TX
+A-1 Omega Healthcare Services	o	1	Raleigh NC
+A1 One Stop Services	o	1	Hawthorne CA
+A-1 Onsite Truck Repair	o	1	Taylor AL
+A-1 On Track Sliding Door Repair	o	1	Campbell CA
+A1 Oriental Foot Massage	o	1	Aspen CO
+A-1 Oriental Market	g	1	Albuquerque NM
+A-1 Outdoor Power	o	1	Corcoran MN
+A1 Outlet	o	1	Dallas TX
+A-1 Outlet | Deals and Steals	o	1	Gretna LA
+A1 Pacific Auto Glass	o	1	Graham WA
+A-1 Package Liquor	o	1	Lakeville IN
+A-1 Package Liquor Corunna Indiana	o	1	Corunna IN
+A1 Package Liquor Store	o	1	Leo IN
+A1 Package Market	o	1	Monson MA
+A1 Padura Body Shop	o	1	Fort Myers FL
+A-1 Paint and Body Shop - Automotive	o	1	Center TX
+A1 Painters1	o	1	Brighton CO
+A1painting	o	1	San Dimas CA
+A1 Painting LLC	o	1	Bronx NY
+A-1 Pallets	o	1	Muscoda WI
+A1 Palmdale auto repair	o	1	Palmdale CA
+A1 Paper and LED Lighting Inc	o	1	Davie FL
+A-1 Parking Lot Renewal, Inc	t	1	Port Orange FL
+A-1 Parts	o	1	Brookfield MA
+A1 Parts Mart	o	1	Austin TX
+A-1 Party and Event Rental	o	1	Columbia MO
+A-1 Party Mart	o	1	Hillman MI
+A -1 Party Rent-all Inc	o	1	Mechanicsburg PA
+A1 Party Rentals & Events	o	1	Redwood City CA
+A1 Party & Tent Rentals	o	1	New York NY
+A1 Party & Tent Rentals Inc	o	1	Brooklyn NY
+A1 Party Time	o	1	Bastrop TX
+A1 Passport Photo Fedex N Fax	v	1	Milpitas CA
+A-1 Pastry Shoppe	d	1	Columbus NJ
+A-1 Patty's Ponies & Pets	o	1	Apple Valley CA
+A 1-Paul's Cement Work	o	1	Saint Clair Shores MI
+A1 Pavimento Designs	o	1	Green Cove Springs FL
+A 1 Pawn Shop	o	1	Malvern AR
+A1 Paw Spa	o	1	Detroit Lakes MN
+A-1 Payless Liquors	o	1	Irvington NJ
+A 1 PC Computer Shop	o	1	Pittsburgh PA
+A1 Pellet	o	1	Rocky Hill CT
+A1 Performance	o	1	Sunnyvale CA
+A-1 Performance Auto Repair	o	1	Sunnyvale CA
+A-1 Performance Auto Sales LLC	o	1	Fayetteville GA
+A-1 Performance BodyShop	o	1	Los Angeles CA
+A1 Performance European Auto Repair	o	1	San Jose CA
+A-1 Performance Exhaust Systems	o	1	Santa Ana CA
+A1 Performance & Fitness	o	1	Detroit MI
+A-1 Performance Power Sports	o	1	Cedar Rapids IA
+A1 Performance Training	o	1	Temperance MI
+A-1 Pest Control	o	1	Idaho Falls ID
+A-1 Pet Boarding and Grooming	o	1	Pineville LA
+A-1 Pet Motel	o	1	Bourg LA
+A1 Pets of Perfection	o	1	Midlothian TX
+A-1 Pet Supplies	o	1	Jacksonville FL
+A1 Pharmacy and Surgical Supply	p	1	Lexington NC
+A-1 Pharmacy Hammond	p	1	Hammond LA
+A1 Pho	d	1	San Leandro CA
+A-1 Pho & Grill	d	1	Haltom City TX
+A 1 Photo & Video Lab	o	1	Concord CA
+A1 PHX Motors	o	1	Phoenix AZ
+A-1 Piano Tuning & Repair	o	1	Clinton OH
+A1 Pick And Pull	o	1	Ogden UT
+A1 Pick A Part	o	1	Middleburg FL
+A-1 Picture Framing	o	1	Winter Haven FL
+A-1 Pillllps Paintng Speclsts	o	1	Birmingham AL
+A1 Pilsen Clutch and Auto Parts	o	1	Chicago IL
+A-1 Pit Stop	o	1	Eastaboga AL
+A-1 Pit Stop Auto	o	1	Houston TX
+A-1 Pit Stop Tire Shop	o	1	Akron OH
+A1 Pizza and Grills	d	1	Linthicum Heights MD
+A1 Pizza and Sports Pub	d	1	Fall River MA
+A-1 Pizza House	d	1	Concord CA
+A1 Pizza Kitchen	d	1	Boynton Beach FL
+A1 Pizza & Mini Mart	d	1	Allentown PA
+A1 Pizza of Winchester	d	1	Winchester NH
+A-1 Pizza on Broadway	d	1	New Haven CT
+A-1 Pizza Shop	d	1	New York NY
+A-1 Pizzeria	d	1	Saint Cloud FL
+A-1 Plano Auto & Body Repair	o	1	Plano TX
+A1 Players Premier Mobile Truck Repair	o	1	Suffolk VA
+A1 Plaza Liquors and Wines	o	1	Waldorf MD
+A1 Plug Love	o	1	Milwaukee WI
+A-1 Plumbing Supply	o	1	San Francisco CA
+A1 Plumbing Works	o	1	Hobbs NM
+A1 Plus Convenience	o	1	Worcester MA
+A 1 Plus Full Services Auto Repair and Tire Shop	o	1	Hialeah FL
+A-1 Plus Services	o	1	Canute OK
+A1 Plus Smoke Shop	o	1	San Jose CA
+A-1 Pool & Patio Supply Inc	o	1	Yakima WA
+A-1 Pools	o	1	Franklin WI
+A-1 Pools and Spas	o	1	Reisterstown MD
+A1 Pool Service & Repair	o	1	Greenwood AR
+A-1 Pool & Spa Services	o	1	Salem OR
+A-1 Pool Tables	o	1	San Leandro CA
+A-1 Pool Table Service & Sales	o	1	Fort Wayne IN
+A-1 Portable Buildings LLC	o	1	Farmington MO
+A1 Portable Toilets	o	1	Howard OH
+A1 Positive Dog Training	o	1	Concord MI
+A-1 Poultry & Livestock	g	1	Aberdeen MD
+A-1 Power Equipment	o	1	Newburgh IN
+A-1 Power Equipment - Lawnmower Sales Repair and Service	o	1	Fontana CA
+A-1 Power Equipment-Odon	o	1	Odon IN
+A1 Precision Auto	o	1	Monee IL
+A1 Precision Auto Repair	o	1	Seaside CA
+A-1 Precision Sharpening	o	1	Cedar Rapids IA
+A1 Precision Tile	o	1	Ellijay GA
+A-1 Precision Window Tinting	o	1	Norco CA
+A1 Premium Auto Detailing	o	1	Hendersonville TN
+A-1 PreOwned Cars	o	1	Duluth GA
+A1 Pressure Washing	o	1	Missouri City TX
+A1 Pressure Washing & Gutter Cleaning	o	1	Mocksville NC
+A-1 Presto Auto Body Inc	o	1	Coral Springs FL
+A-1 Printer	o	1	Richardson TX
+A1 Priority Truck Repair	o	1	Houston TX
+A1 Pro Auto Spa	o	1	Odenton MD
+A1 Pro Cabinets	o	1	Lorain OH
+A1 Pro Deals Inc	d	1	Brooklyn NY
+A 1 Produce	d	1	Edgewood TX
+A1 Produce and Veggie Deli	d	1	Northridge CA
+A-1 Professional Appliance Repair	o	1	Lawrenceville GA
+A-1 Professional Automotive	o	1	Harwood Heights IL
+A1 Professional Embroidery	o	1	Mount Sterling KY
+A1 Professional Head Lice Removal	o	1	Boca Raton FL
+A-1 Professional Tire and Wheel	o	1	Blair Twp MI
+A-1 Professional Tire & Wheel	o	1	Grawn MI
+A-1 Professional Window Tint	o	1	Colorado Springs CO
+A1 Pro Flooring	o	1	Baden PA
+A1 Pro Mobile Auto Body & Paint	o	1	Tracy CA
+A1 Pronto Auto Sales	o	1	Indian Trail NC
+A-1 Propane Llc	f	1	Manchester CT
+A-1 Propane USA LLC	f	1	Roosevelt UT
+A1 Propeller & Impeller Repair	o	1	Anchorage AK
+A1 Pro Tint inc	o	1	Sadsbury Twp PA
+A1 Pro Video Awareness	d	1	Rochester NY
+A-1 Pro Wash Huntingdon, TN	o	1	Huntingdon TN
+A-1 Pump & Supply Co	o	1	Rolla MO
+A-1 Quality Aluminum Inc	o	1	Bonita Springs FL
+A-1 Quality Appliance Service	o	1	Sun City CA
+A-1 Quality Auto	o	1	Fort Lauderdale FL
+A1 Quality Auto And Repair	o	1	Hollywood FL
+A-1 Quality Automotive	o	1	Houston TX
+A-1 Quality Car Care	o	1	Palm Springs FL
+A-1 Quality Corp	o	1	Pompano Beach FL
+A 1 Quality Glass & Window Flm	o	1	Amory MS
+A1 Quality Kutz & Stylez	o	1	Baton Rouge LA
+A 1 Quality Plumbing Maintenance And Construction	o	1	Henryville IN
+A-1 Quality Produce	o	1	Cleveland OH
+A-1 Quality Redi-Mix	o	1	Socorro NM
+A1 Quality Repair	o	1	Las Vegas NV
+A-1 Quality Services	o	1	Norfolk VA
+A-1 Quality services,LLC/A-1 Motors	o	1	Virginia Beach VA
+A1 Quality Shine Detail & Wash	o	1	Fayetteville AR
+A1 Quality State Inspections #2	o	1	Spring TX
+A-1 Quality Tire	o	1	Muscatine IA
+A1 Quality Tires	o	1	Lodi CA
+A-1 Quality Towing	o	1	Eustis FL
+A-1 Quality Window Tinting	o	1	Pensacola FL
+A1 Queen of Coiffure	o	1	Goldsboro NC
+A1 Quick Oil	o	1	Hammond LA
+A1 Quick Oil and Tire	o	1	Hammond LA
+A1 Quick Stop	f	1	Gulfport MS
+A-1 Quik Stop	o	1	Elk Point SD
+A1 Racing and Custom Exhaust	o	1	West Bridgewater MA
+A-1 Racing Products	o	1	Warminster PA
+A1 Racing Suspension	o	1	Rydal GA
+A-1 Radiator and Air Conditioning	o	1	Santa Ana CA
+A-1 Radiator And Muffler	o	1	Nampa ID
+A1 Radiator and Road Service	o	1	Milan NM
+A-1 Radiator Battery & Muffler	o	1	Fortuna CA
+a1 radiator express inc	o	1	Brooklyn NY
+A-1 Radiator Services of SW Ga	o	1	Albany GA
+A-1 Radon & Vacuum	o	1	Ashwaubenon WI
+A1 Railings and Stairs - Glass , Aluminum , Pool	o	1	Cutler Bay FL
+A-1 Railroad Salvage	o	1	Hot Springs National Park AR
+A-1 Rain Gutters	o	1	Bismarck ND
+A1 Rapid Lube	o	1	Annandale MN
+A-1 Rapid Recovery & Towing	o	1	Satsop WA
+A-1 Rebuilders	o	1	Metairie LA
+A-1 Record Shop	o	1	New York NY
+A-1 Recovery	o	1	Port Richey FL
+A1 Recovery Carnegie	o	1	Plymouth IN
+A-1 Recovery Towing of NLR	o	1	North Little Rock AR
+A1 Recreation Inc	o	1	Madera CA
+A 1 Reflexology Center	o	1	Fresno CA
+A-1 Refrigeration	o	1	Lincoln NE
+A-1 Refrigeration & Air Conditioning	o	1	Pitkin LA
+A1 Refrigeration Heating & AC	o	1	Ravenna NE
+A1 Registrations	o	1	Bakersfield CA
+A-1 Rental	o	1	Topeka KS
+A-1 Rent-ALL	o	1	Longview TX
+A-1 Rental & Sales of Lamar	o	1	Lamar CO
+A-1 Rentals Inc	o	1	Helena MT
+A1-Repair	o	1	Vacaville CA
+A1 Repairable Wrecks	o	1	Atkinson NH
+A-1 Resale Consignment Center	o	1	Cape Girardeau MO
+A1 Rescue Towing and Recovery	o	1	Mora MN
+A-1 Restaurant	d	1	Montebello CA
+A1 Restaurant Equipment	o	1	Johnson City TN
+A1 Restaurant Equipment Disitributors	d	1	Jacksonville FL
+A-1Restaurant SFO Chinatown	d	1	San Francisco CA
+A 1 Restaurants Inc	d	1	Highland CA
+A-1 Restaurant Supply	o	1	Federal Way WA
+A1 Restaurant Supply Inc	g	1	Lynnwood WA
+A-1 Restoration	o	1	Heyworth IL
+A-1 Restoration & Repair	o	1	Palm Springs CA
+A 1 Rey Shower and Closet Doors	o	1	Palm Bay FL
+A-1 Rhino Linings	o	1	Colma CA
+A1 Right Auto Repair	o	1	Seatac WA
+A1 Rigues Towing Service Inc	o	1	Sunrise FL
+A-1 Rivoli Super Service Center	o	1	Levittown NY
+A-1 Road Service	o	1	Birmingham MI
+A-1 Road Service Llc	o	1	Niles MI
+A1 Road Service & Truck Tire Service	o	1	Brooklyn NY
+A1 Rockford Airport Limo	t	1	Rockford IL
+A-1 Roofing Co	o	1	South El Monte CA
+A1 Roofing & Construction & Tree Service	o	1	Harrison AR
+A-1 Roofing & Home Repair	o	1	Saltillo MS
+A1 Roofing Indiana	o	1	Indianapolis IN
+A-1 Rooftop Chimney Sweep	o	1	Deer Park WA
+A-1 Rubber Stamp Company, LLC	o	1	Las Vegas NV
+A1 Run Rite Auto	o	1	Escondido CA
+A-1 RV Park	h	1	Edna TX
+A1 RV Repair	o	1	Malabar FL
+A1 RV Sales	o	1	Sparks NV
+A-1 RV Service Center	o	1	Camp Verde AZ
+A1 Rv's Service & Sales	o	1	Caddo Mills TX
+A-1 Rylie Auto Parts	o	1	Dallas TX
+A1 Sales	o	1	Bassett VA
+A1 Sales & Service	o	1	Monroe Twp PA
+A1 Salon 309.645.1055	o	1	Morton IL
+A1 Salon & Spa	o	1	Sacramento CA
+A-1 Sal's Auto Repair Llc	o	1	Amityville NY
+A-1 Salvage	o	1	Abilene TX
+A-1 Salvage Automobile Sales	o	1	Rupert ID
+A-1 Sam's Trailers & Welding	o	1	Belton TX
+A1 Sand Dollar Towing & Recovery	o	1	Galveston TX
+A1’s Aplex Memphis	o	1	Memphis TN
+A-1 Satellite Center, Inc	o	1	Donalsonville GA
+A-1 Satterfield Auto Repair	o	1	Lubbock TX
+A1 Savannahs	o	1	Ponca City OK
+A-1 Saw and Mower	o	1	Lodi CA
+A-1 Saw & Lawnmower	o	1	San Martin CA
+A-1 Saw Services	o	1	Taylorsville UT
+A 1 Scrap	o	1	Peabody MA
+A1 Scrapyard	o	1	Granite Falls NC
+A-1 Screen & Glass Service	o	1	Warner Robins GA
+A-1-Screven Auto Repair	o	1	Screven GA
+A1 Seaclear, LLC	o	1	Marathon FL
+A1 Seafood	d	1	Cape Charles VA
+A-1 Seafood Center	d	1	Toms River NJ
+A1 Seafood & Pho	d	1	Carrollton VA
+A1 Seafood Restaurant	d	1	New York NY
+A1 Seal Coating	o	1	Oak Ridge MO
+A-1 Seamless Gutters & Siding	o	1	Hamilton OH
+A-1 Seamless Gutters & Vinyl Siding	o	1	Danville KY
+A1 Seattle Taxi Service	t	1	Kent WA
+A-1 Security Company	t	1	Memphis TN
+A-1 Select Auto	o	1	Charlotte NC
+A1 Self Storage and Flea Market	o	1	Medford OR
+A-1 Septic Pumping	o	1	Azle TX
+A1- Septic Tank Cleaning	o	1	Holly Springs NC
+A-1 Service And Repair	o	1	Dalton GA
+A-1 Service Appliances, Inc	o	1	Los Angeles CA
+A1 Service By Graber And Sons Llc	o	1	Spencerville IN
+A-1 Service Garage	o	1	La Porte IN
+A-1 Service & Repair	o	1	Calera OK
+A-1 Services	o	1	Mason NH
+A-1 Servomotor Repair	o	1	Irving TX
+A-1 Sevier County Heating & Air	o	1	Pigeon Forge TN
+A-1 Sewer & Drain Service	o	1	Fort Wayne IN
+A-1 Sewer & Watermain Corporation	o	1	Brooklyn NY
+a1 sewing and vacuum	o	1	Conroe TX
+A 1 Sewing Machine Company	o	1	Tucker GA
+A-1 Sewing & Vacuum	o	1	Las Vegas NV
+A-1 Sewing & Vacuum Center	o	1	San Marcos CA
+A-1 Sharpening, Tractor & Small Engine	o	1	San Andreas CA
+A1 Shelby Auto Sales Llc	o	1	Shelby NC
+A-1 Shell	o	1	Los Angeles CA
+A-1 Shock Absorber Company	o	1	Silverthorne CO
+A-1 Shoe, Accessory & Luggage Repair	o	1	San Francisco CA
+a-1 Shoe And Luggage Repair	o	1	Aurora CO
+A1 Shoe & Luggage Repair	o	1	Walnut Creek CA
+A1 Shoe Repair & Alteration	o	1	Mount Vernon WA
+A-1 Shoes	o	1	Fontana CA
+A-1 Shoe Shine Services	o	1	Clayton MO
+A-1 Shoes LLC	o	1	Kennewick WA
+A1 Shower Door	o	1	Santa Ana CA
+A1 Siding & Roofing	o	1	Manchester NH
+A1 Signs	o	1	Wasilla AK
+A1 Sil Auto Body Service	o	1	Columbus OH
+A-1 Silver Star Construction, LLC	o	1	Irvington NJ
+A1 Skin And Lash	o	1	Jacksonville FL
+A1 Skyline Motors	o	1	Marietta GA
+A 1 Small Engine	o	1	Milton FL
+A1 Small Engines	o	1	Cantonment FL
+A-1 Smog and Auto Repair Center	o	1	Redding CA
+A-1 Smog and Repair Center	o	1	Redding CA
+A-1 Smog & Auto Pros	o	1	Hawthorne CA
+A-1 Smog Check	o	1	Inglewood CA
+A1 Smog Check and Test Only	o	1	Los Angeles CA
+A1 Smog Check *STAR* Station & Clean Truck Check	o	1	Livermore CA
+A-1 Smog of Bakersfield	o	1	Bakersfield CA
+A-1 Smog & Repair Center	o	1	Redding CA
+A-1 Smog Shop	o	1	Corona CA
+A1 Smog Test	o	1	El Cajon CA
+A-1 Smog Test and Repair	o	1	Chino CA
+A1 Smog Test Center	o	1	Lawndale CA
+A1 Smoke And Cigar	o	1	Lake Forest CA
+A1 Smoke and vape	o	1	Avon IN
+A1 Smoke Kings	o	1	Houston TX
+A-1 Smoke Shop Store	o	1	Fresno CA
+A1 Smoke Shop & Vape	o	1	Macomb MI
+A1smoke shop & wireless	o	1	Wilmington DE
+A-1 Smoke Vape and Gift Shop	o	1	Killeen TX
+A1 Smoke & Vapor	o	1	Henderson NV
+A-1 Sod Farms	o	1	Norman Park GA
+A1 Soft Cloth Car Wash	o	1	Melvindale MI
+A1 SolarStore LLC	o	1	Coral Springs FL
+A1 Son Appliance & Aircondition Repair	o	1	Union City CA
+A1 Soulfood	d	1	Atlanta GA
+A-1 Soul Food Cafe	d	1	New Orleans LA
+A1 Source	o	1	Eagle Mountain UT
+A1 Spa and Pool Repair, Inc	o	1	Virginia Beach VA
+A-1 Spa Control	o	1	Riverside CA
+A1 Spa Service & Sales	o	1	Jacksonville FL
+A-1 Specialties	o	1	Morgan City LA
+A-1 Specialties Inc	o	1	South Salt Lake UT
+A-1 Speed and Custom	o	1	Fredericksburg VA
+A-1 Speed and Custom Inc	o	1	Fredericksburg VA
+A1 Speed-o-motive	o	1	Fruitland ID
+A1 Speed & Sport	o	1	Anderson SC
+A1 Speedy Appliance	o	1	Long Beach CA
+A1 Spice World	g	1	Glen Head NY
+A1 Spirit Athletics	o	1	Tomball TX
+A-1 Sports	o	1	Escanaba MI
+A1 Sports Performance	o	1	Belton MO
+A-1 Sports Sales	o	1	Wadsworth OH
+A-1 Sport & Weld Supplies	o	1	Escanaba MI
+A1 Sport & Weld Supply	o	1	Escanaba MI
+A1 Spotwelder Repair Services	o	1	Riverside CA
+A1’s Prestige Car Care	o	1	Albany GA
+A-1 Spring Service	o	1	Scranton PA
+A1 Spring Services	o	1	Oakland CA
+A-1 Sprinklers and Lighting	o	1	Laguna Hills CA
+A-1 Sprinklers,Landscaping & Maintenance LLC	o	1	Colorado Springs CO
+A-1 Sprinklers LLC	o	1	Colorado Springs CO
+A-1 Stacey's Custom Muffler	o	1	Sarasota FL
+A1 Stained / Leaded Glass & Repairs	o	1	Lawrenceville GA
+A1 Star Convenience Store and Uncle Rock's Kitchen	o	1	Dallas TX
+A1 Star Smog Test And Repair	o	1	Panorama City CA
+A-1 Starter & Alternator	o	1	Abilene TX
+A-1 State Inspection Service, Llc	o	1	Dallas TX
+A1st Auto Repair	o	1	Edison NJ
+A-1st Call Glass & Mirror	o	1	Kerrville TX
+A 1 Steakhouse	d	1	Corpus Christi TX
+A1 Steam King	o	1	Canyon Lake CA
+A1 Step & Save	f	1	Los Banos CA
+A-1 Stitches	o	1	Gurnee IL
+A-1 Stoner's Radiator Sales & Service	o	1	Waterloo IA
+A-1 Stop Auto Shop	o	1	Denver CO
+A1 Stop Beauty Shop	o	1	Columbia KY
+A1 Stop Deli & Convience	o	1	Hicksville NY
+A 1 Stop Llc	f	1	Greensboro AL
+A1 Stop Shop Automotive	o	1	Spring Hill FL
+A 1 Stop Smog	o	1	Antioch CA
+A-1 Stop Smog Brentwood	o	1	Brentwood CA
+A-1 Store Fixtures	o	1	Houston TX
+A1 Stringing	o	1	Ontario CA
+A 1st Stop Auto Repair Llc	o	1	Brooklyn NY
+A1 Studios Dance and Performing Arts	o	1	Covington VA
+A1 Stump Removal	o	1	Spokane WA
+A1styles	o	1	Savannah GA
+A1 Styles Barbershop	o	1	Parma OH
+A1 Sunshine Kitchen & Bath	o	1	Hialeah FL
+A1 Sunshine Spa	o	1	DeLand FL
+A1 Super Buffet	d	1	Arlington TX
+A 1 Super Daves Truck Rd Service	o	1	Fort Lauderdale FL
+A-1 Superior	o	1	Odessa FL
+A-1 Superstop	f	1	Booneville AR
+A1supplements	o	1	Doral FL
+A-1 Supply, Inc	o	1	Poughkeepsie NY
+A#1supply yard	o	1	Pinellas Park FL
+A1 Supreme Details	o	1	Los Angeles CA
+A-1 Surplus	o	1	Rossville GA
+A-1 Surplus Co	o	1	Cincinnati OH
+A1 Sushi Cafe	d	1	New York NY
+A1 Susquehanna Campground	h	1	Piatt Twp PA
+A1 Swag	o	1	Spring Hill FL
+A1 swat Valet Parking service	t	1	Los Angeles CA
+A-1 Sweeper World	o	1	Brandon FL
+A1 Tacos	d	1	Buckeye AZ
+A-1 Tactical Ordnance	o	1	St Petersburg FL
+A1 Tactical Outdoors	o	1	Harriman TN
+A1 Tactical & Safety	o	1	Harriman TN
+A1 Tanning Supply	o	1	Lakewood WA
+A-1 Taxi Cab	t	1	Turlock CA
+A-1 Taxi & Limo Service,Edison Taxi Service	t	1	Edison NJ
+A1-Taxi Santa Rosa	v	1	Santa Rosa CA
+A-1 Taxi Service	t	1	Chelmsford MA
+A1 Taxi Tour	v	1	Niagara Falls NY
+A1tec	o	1	North Miami Beach FL
+A1 Technical Service Co	o	1	Philadelphia PA
+A1 Tech of Rolla	o	1	Rolla MO
+A1 Tech Repair & Sales	o	1	New York NY
+A 1 Techs	o	1	Fort Myers FL
+A1-Tec Service	o	1	Easley SC
+A1 Tee Off - Golf Simulators & Lounge	d	1	Pueblo CO
+A1 Tent Rentals	o	1	Findlay OH
+A-1 Tent Rental Services	o	1	Grand Rapids MI
+A-1 Tents and Party Rental	o	1	Point Pleasant NJ
+A1 Test Only Smog Center	o	1	San Bruno CA
+A1 Test Only Smog Station	o	1	Walnut Creek CA
+A-1 Texas Rita	o	1	San Antonio TX
+A-1 Thai	d	1	Royal Palm Beach FL
+A1 Thai Cuisine	d	1	Marshalltown IA
+A-1 Thomas Automotive	o	1	Camdenton MO
+A1-Thompson Towing, Inc	o	1	Charlotte NC
+A-1 Threading & Lashes	o	1	Spring Hill TN
+A-1 Thrift	o	1	Coalport PA
+A1 Thrifty Center	o	1	Woodbridge NJ
+A-1 Tile & More	o	1	Hickory NC
+A1 Tint and Truck and Boat Accessories	o	1	Higden AR
+A1 Tinting	o	1	Miami FL
+A-1 Tinting and Audio	o	1	Louisville KY
+A1 Tinting & Detailing	o	1	Indianapolis IN
+A1 Tinting KC	o	1	Riverside MO
+A1 Tint Pros Plus	o	1	Youngsville NC
+A1 Tintz	o	1	Watertown CT
+A-1 Tire & Alignment Center	o	1	Abbeville SC
+A-1 Tire and Auto Center	o	1	Longview TX
+A-1 Tire and Services	o	1	Llano TX
+A-1 Tire and Storage Co	o	1	York PA
+A-1 Tire And Truck Repair	o	1	Pacific WA
+A1 Tire and Wheel	o	1	Indianapolis IN
+A1 Tire & Auto Service	o	1	Seminole FL
+A-1 Tire Company	o	1	Casper WY
+A1 Tire Distributor	o	1	Perry Twp OH
+A-1 Tire Distributors Inc	o	1	Russellville AR
+A-1 Tire & Feed	o	1	Huntsville TX
+A-1 Tire, Lube, UHaul, and Recovery/Wrecker Services	o	1	Turbeville SC
+A-1 Tire Of Elberton	o	1	Elberton GA
+A-1 Tire of Iva	o	1	Iva SC
+A1 Tire Outlet	o	1	Sacramento CA
+A-1 Tire Plus	o	1	Lake City FL
+A-1 Tire Recycling	o	1	Conyers GA
+A-1 Tires and Auto	o	1	Kansas City MO
+A1 Tires And More	o	1	Lawrenceville GA
+A-1 Tires and Repairs	o	1	Sanford FL
+A-1 Tires and Wheels Santa Clara Auto Repair	o	1	Santa Clara CA
+A1 Tires & Auto Care LLC	o	1	Charleston WV
+A1 Tires & Auto Service	o	1	Orangeburg SC
+A-1 Tires Baseline	o	1	San Bernardino CA
+A-1 Tire Service Inc	o	1	Stacy MN
+A-1 Tire Service Llc	o	1	Austin TX
+A1 Tire Services	o	1	Oliver Twp MI
+A-1 Tire Shop #2	o	1	Moreno Valley CA
+A-1 Tire Shop #3	o	1	Hemet CA
+A-1 Tires Shop	o	1	Bloomington CA
+A1 Tires & Wheels	o	1	Vacaville CA
+A1 Tire & Wheels	o	1	Houston TX
+A1 Tobacco	o	1	Madison Heights MI
+A1 Tobacco And Vape	o	1	Milton WV
+A1 Tobacco & Checks Cashed	o	1	Roanoke VA
+A1 Tobacco & Vape	o	1	Greenwood IN
+A-1 Toilets	o	1	Calumet MI
+A1 Toners	o	1	Brooklyn NY
+A-1 Tool & Repair	o	1	Middleburg FL
+A-1 Tools Stapler and Nailers	o	1	Phoenix AZ
+A-1 Topsoil of Charleston	o	1	North Charleston SC
+A 1 Total Car Care Transmission	o	1	Tampa FL
+A-1 Total Control Dog Training Academy	o	1	Mantua NJ
+A1 TOTAL RZR Repair	o	1	Stockbridge GA
+A-1 Total Security Inc	o	1	Davenport IA
+A-1 Tours	v	1	Princeton NJ
+A-1 Tow And Recover Llc	o	1	Oneida TN
+A1 Towing And Auto Repair	o	1	Fort Lee NJ
+A-1 Towing and Recovery of Corolla, NC	o	1	Corolla NC
+A1 Towing and Repair	o	1	Twin Falls ID
+A1 Towing and Truck Repair	o	1	Charlottesville VA
+A-1 Towing & Auto Repair Inc	o	1	Long Island City NY
+A 1 Towing & Cash For Junk Cars	o	1	Detroit MI
+A1 Towing & Collision Inc	o	1	New York NY
+A1 Towing Company	o	1	Milwaukee WI
+A-1 Towing Emergency Road Service	o	1	Chicago Heights IL
+A1 Towing & Fleet Service	o	1	Shelby MT
+A-1 Towing Inc	o	1	Oak Forest IL
+A1 Towing Of Punta Gorda	o	1	Punta Gorda FL
+A1 Towing Ops Llc	o	1	Winter Haven FL
+A-1 Towing Pros	o	1	Portsmouth OH
+A1 Towing & Recovery LLC	o	1	Douglas GA
+A1 Towing & Recovery of Greeneville, LLC	o	1	Greeneville TN
+A-1 Towing & Recovery of Picayune	o	1	Picayune MS
+A-1 Towing Recovery & Trucking	o	1	Cochranville PA
+A-1 Towing & Salvage Llc	o	1	Yazoo City MS
+A-1 Towing Service	o	1	Slatington PA
+A-1 Towing Service Co	o	1	Gallup NM
+A1 Towing & Transport	o	1	Baltimore MD
+A1 Towing & Vehicle Impound Service LLC	o	1	Louisville KY
+A1 Towing & Wrecker Service	o	1	Athens AL
+A1 Tow Masters	o	1	Plant City FL
+A-1 Towncars Only	t	1	Houston TX
+A1 Toyko Llc	d	1	Mooresville IN
+A-1 Toy-Lets LLC	o	1	Calumet MI
+A-1 Toyota	o	1	New Haven CT
+A-1 Toyota Salvage	o	1	San Antonio TX
+A1 Tracy New & Used Tires	o	1	Tracy CA
+A-1 Trailer and Hitch	o	1	Lewis Center OH
+A-1 Trailer and Truck Accessories	o	1	Las Vegas NV
+A1 Trailer Rentals & Sales	o	1	Covington GA
+A1 Trailer Repair and Welding	h	1	Herriman UT
+A1 Transformation	o	1	Atlanta GA
+A-1 Transit Mix	o	1	Bronx NY
+A-1 Transking Discount Warehouse	o	1	Garland TX
+A-1 Transmission and Auto Repair	o	1	Louisville KY
+A1 Transmission and Marine	o	1	Hayward CA
+A-1 Transmission Automotive Repair	o	1	McDonough GA
+A1 Transmission & Auto Repair,LLC	o	1	Louisville KY
+A1 Transmission / Daytona Auto Repair	o	1	Holly Hill FL
+A-1 Transmission & Drive Axle Repair Center	o	1	Salem OR
+A-1 Transmission & Gear	o	1	Golden CO
+A1 Transmission LLC	o	1	Marshallville OH
+A-1 Transmission & Parts	o	1	Denver CO
+A1 Transmission & Performance	o	1	Wichita Falls TX
+A-1 Transmissions and Automotive	o	1	Roseburg OR
+A-1 Transmissions and Automotive Repair	o	1	Ocala FL
+A1 Transmissions & Auto Repair	o	1	Madison Heights VA
+A-1 Transmissions & Complete Auto Repair Center	o	1	Merrick NY
+A-1 Transmission Service of Antioch	o	1	Antioch CA
+A-1 Transmission Service Of Brentwood	o	1	Brentwood CA
+A1 Transmission Services	o	1	Frankfort KY
+A-1 Transmission Service & Supply	o	1	Buena Park CA
+A1 Transportation	v	1	Raleigh NC
+A1 Travel	v	1	Houston TX
+A1 Treat Barn	d	1	Swartz Creek MI
+A-1 Tree Experts	o	1	Coshocton OH
+A-1 Tree Farms	o	1	McMinnville TN
+A-1 Tree Service & Landscaping	o	1	Prattville AL
+A1 Tree Services Inc	o	1	Brick NJ
+A-1 Tri-County Vacuum & Sewing Center	o	1	Beaver Dam WI
+A-1 Trim Shop	o	1	Burlington NC
+A1 Tri-State Concrete Polishing	o	1	Tavares FL
+A-1 Trophies Awards/Engraving	o	1	Streamwood IL
+A#1 Trophies & Plaques	o	1	Longview TX
+A-1 Trophy	o	1	Syracuse NY
+A-1 Trophy Center	o	1	Albuquerque NM
+A-1 Truck and Equipment	o	1	Ventura CA
+A1 Truck and RV	o	1	Deerfield Beach FL
+A1 Truck and Tire Service LLC	o	1	Twin Falls ID
+A1 Truck and Trailer Repair - Portsmouth VA	o	1	Portsmouth VA
+A-1 Truck and Van Wrecking	o	1	Apache Junction AZ
+A-1 Truck & Auto	o	1	Crystal City MO
+A-1 Truck & Auto Supply	o	1	Chicago IL
+A-1 Truck & Equipment Bakersfield	o	1	Bakersfield CA
+A1 Truck Parking	t	1	Lexington NC
+A-1 Truck Parts	o	1	Pontiac MI
+A-1 Truck Parts Alma	o	1	Alma MI
+A-1 Truck Parts B2C Customer	o	1	Toms River NJ
+A-1 Truck Parts Bad Axe	o	1	Bad Axe MI
+A-1 Truck Parts Bay City	o	1	Bay City MI
+A-1 Truck & Refrigeration Service	o	1	Yuma AZ
+A-1 Truck Sales	o	1	San Antonio TX
+A-1 Truck Service	o	1	Bay AR
+A1 Truck Stop South Amboy, Nj	o	1	Sayreville NJ
+A-1 Truck - Trailer & Auto Service	o	1	Paris TX
+A-1 Truck & Trailer Repair	o	1	Saint Paul MN
+A1 Truck & Trailer Repair Inc	o	1	Dearborn MI
+A 1 Truck Wash and Lube	o	1	Houston TX
+A1 Tune And Lube	o	1	Corona CA
+A1 Turf	o	1	Chatsworth CA
+A1 Turner Towing and Used Cars	o	1	Hot Springs National Park AR
+A1 Tuscany Travel	v	1	Murrieta CA
+A-1 TV & Electronics Service	o	1	Vancouver WA
+A-1 TV & Electronics Service Inc	o	1	Vancouver WA
+A - 1 TV Repair	o	1	El Centro CA
+a-1 twice loved appliance	o	1	Butler PA
+A1 Twinvalley Campground	h	1	Carrollton OH
+A1 Unifoms Company	o	1	Savannah GA
+A-1 Uniform and Medical Supply	o	1	Ogden UT
+A-1 Uniform City	o	1	Camden NJ
+A-1 Uniforms	o	1	Coralville IA
+A-1 Uniform Sales Co	o	1	Brentwood MD
+A1 Uniform Sales Co, Inc	o	1	College Park MD
+A1 United Auto Group Inc	o	1	Cleveland OH
+A1 United Auto Services	o	1	Harrisburg PA
+A-1 United Transmissions	o	1	Garland TX
+A-1 Universal Shipping and Transport	o	1	Philadelphia PA
+A1 Upholstery Design	o	1	St. Augustine FL
+A1 Upland Smog Check	o	1	Upland CA
+A1 Used Appliance, inc	o	1	Fresno CA
+A-1 Used Appliances	o	1	Decatur GA
+A1usedautos	o	1	Atlanta GA
+A1 Used Autos & Detailing LLC	o	1	Ronceverte WV
+A-1 Used Cars Inc	o	1	Mason City IA
+A-1 Used Cars Plus LLC	o	1	Pleasant Valley MO
+A-1 Used Furniture & Appliances	o	1	Charleston WV
+A-1 Used Parts	o	1	Moore Haven FL
+A1 Used Sales	o	1	Atkinson NH
+A 1 Used Tires	o	1	Austin TX
+A1 Used Tires and Services	o	1	Fayetteville NC
+A-1 Used Tire Service	o	1	Green Bay WI
+A1 Used Tires & Service	o	1	Fayetteville NC
+A-1 Vac Svc & Supply	o	1	Radcliff KY
+A1 Vacuum and Sewing	o	1	Las Vegas NV
+A1 Vacuum Center Inc	o	1	Appleton WI
+A-1 Vacuum Cleaner Co	o	1	Columbus GA
+A-1 Vacuum Cleaner Company	o	1	Roseville MN
+A-1 Vacuum Cleaners	o	1	Lawrence IN
+A-1 Vacuum Cleaner & Sewing Machine Co	o	1	Blytheville AR
+A-1 Vacuum Cleaner Showroom	o	1	Cape Coral FL
+A-1 Vacuum Cleaners Sales	o	1	Indianapolis IN
+A-1 Vacuum Co, inc	o	1	Omaha NE
+A-1 Vacuum Depot & Miele Appliance Sales	o	1	Naples FL
+A-1 Vacuum Depot Naples - North	o	1	Naples FL
+A-1 Vacuum Depot Superstores	o	1	Bonita Springs FL
+A-1 Vacuum Service Elizabethtown	o	1	Cecilia KY
+A-1 Vacuum & Sewing Center	o	1	Kalispell MT
+A-1 Vacuum & Sewing, Inc	o	1	Fairhope AL
+A1 Valley Frenchies	o	1	Riverbank CA
+A1 Vape and Botanicals	o	1	Moscow Mills MO
+A1 Vape and Smoke	o	1	Largo FL
+A1 Vape & Botanicals	o	1	Moscow Mills MO
+A1 Vape Life	o	1	Sanford NC
+A-1 Vapes	o	1	Oklahoma City OK
+A-1 Vapes & Novelty Shop	o	1	Ardmore OK
+A1 Vapes & Tobacco	o	1	Chalmette LA
+A1 Vapor Llc	o	1	Hattiesburg MS
+A1 Vapors	o	1	Miami FL
+A1 Vapor & Tobacco	o	1	Garner NC
+A 1 Variety	o	1	Hempstead TX
+A1 Vehicle Renewal Registration Services	o	1	Citrus Heights CA
+A-1 Vet Care	o	1	Coshocton OH
+A -1 Video	d	1	Los Angeles CA
+A1 Vinyl Signs	o	1	Tulsa OK
+A1 Vista Auto Repair	o	1	Vista CA
+A1 Visual LED Wall Rental	o	1	Artesia CA
+A1 Volkswagen Repair	o	1	Salt Lake City UT
+A1 Watches	o	1	New York NY
+A-1 Watch Repair	o	1	Los Angeles CA
+A1 Way Auto Sales	o	1	Waycross GA
+A-1 Weatherstrip Co	o	1	San Jose CA
+A1 Welding Safety Equipment	o	1	West Babylon NY
+A-1 Western Nozzle	f	1	San Bernardino CA
+A1 Westside Pet Sitter	o	1	Madison WI
+A-1 Wheel Alignment	o	1	Honolulu HI
+A -1 Wheelchair Patient Transport Inc	o	1	Charlotte NC
+A-1 Wheel Inc	o	1	Tomball TX
+A1 Wheel Lift & Auto Repair	o	1	Fort Worth TX
+A-1 Wheels & Beeper	o	1	Miami FL
+A1 Wheels & Customs	o	1	Oakland CA
+A 1 Wheels & Deals	o	1	Montgomery PA
+A-1 Wheels & Tires	o	1	Miami FL
+A-1 Wheel Straightening	o	1	Spring TX
+A1 wholesale & LED	o	1	Henrico VA
+A1 Wholesale Llc	o	1	West Columbia SC
+A-1 Wholesale Window Co	o	1	Worcester MA
+A-1 Winchester's Towing & Repair	o	1	Lexington KY
+A-1 Window Tint & Auto Glass	o	1	Tulare CA
+A-1 Windshield Inc	o	1	Rexburg ID
+A-1 Windshield Rescue	o	1	Woodland Park CO
+A1 Windshields	o	1	Ypsilanti MI
+A-1 Windshield & Vinyl Repair	o	1	Jeffersonville VT
+A-1 Wine and Liquors	o	1	Wauchula FL
+A1 Wine & Liquor	o	1	New York NY
+A1 Wine & Liquors	o	1	Vicksburg MS
+A1 Wines and Liquor	o	1	Washington DC
+A-1 Wines & Liquor	o	1	Washington DC
+A1 Wings & Crab	d	1	Battle Creek MI
+A1 Wireless Cell Phone Repair Center	o	1	Dallas TX
+A-1 Wireless Plus	o	1	Houston TX
+A1 Wisconsin Dells Kangaroo Taxi	t	1	Baraboo WI
+A-1 Wok	d	1	St Louis MO
+A-1 Woods & Waters	o	1	Hillman MI
+A1Wrap	o	1	Cherry Hill NJ
+A1 Wraps Tint & Paint Protection	o	1	Cherry Hill NJ
+A-1 Wrecker & Diesel	o	1	West Memphis AR
+A-1 Wrecker Svc	o	1	Spartanburg SC
+A-1 Wrecking	o	1	Abilene TX
+A-1 Yankovich Inn	h	1	Fairbanks AK
+A - 1 Yassinger Services	o	1	Shorewood IL
+A-1 Zone Best Calzones	d	1	Ithaca NY
+A-1 Drive Shaft Co	o	1	
+A1 Landscaping and Turf Grass	o	1	
+A1 Liquor and Wine	o	1	
+A1 Motor Mart LLC	o	1	

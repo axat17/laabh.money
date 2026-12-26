@@ -1,0 +1,449 @@
+Parking Garage	t	73	San Francisco CA;New York NY;Jacksonville FL
+The Parking Spot	t	18	Houston TX;St Louis MO;Orlando FL
+Parking Area	t	8	Saugerties NY;Whately MA;Cascade Valley NY
+Parking Lot B	t	8	Whitehall Township PA;Chester PA;Austin TX
+Parking Lot 1	t	6	Oklahoma City OK;Kalamazoo MI;Rochester MI
+Parking Lot C	t	6	Chester PA;Los Angeles CA;Saint Paul MN
+Parking Deck	t	5	Rome GA;Atlanta GA;Frederick MD
+Parking Garage B	t	5	Las Vegas NV;Orlando FL;Dallas TX
+Parking Lot A	t	5	Hartford CT;Denver CO;Chicago IL
+Parking Lot D	t	5	Austin TX;San Jose CA;Immaculata PA
+Parking Company Of America	t	4	Atlanta GA;Irvine CA;Los Angeles CA
+Parking Concepts	t	4	Pasadena CA;Venice CA;Los Angeles CA
+Parking Management	t	4	Washington DC;New York NY;Long Beach CA
+Parkingmgt.Com	t	4	Tucson AZ;Indianapolis IN;Austin TX
+The Parking Spot 2	t	4	East Point GA;Phoenix AZ;Dallas TX
+The Parking Spot South	t	4	Phoenix AZ;Aurora CO;Irving TX
+Parking Structure 1	t	4	Long Beach CA;Omaha NE;Portland OR
+Parking Concepts Inc	t	3	Hollywood CA;Irvine CA;Los Angeles CA
+Parking Garage 1	t	3	Fort Myers FL;Arlington VA;Palo Alto CA
+Parking Lot 2	t	3	Fort Myers FL;Niagara Falls NY;Camden NJ
+Parking Lot E	t	3	Sacramento CA;Austin TX;Fullerton CA
+Parking Ramp	t	3	Erie PA;Minneapolis MN;Janesville WI
+Parking Solutions	t	2	Knoxville TN;Las Vegas NV
+Parking Solutions	o	1	Gainesville FL
+The Parking Spot North	t	3	Irving TX;Linthicum Heights MD;Philadelphia PA
+Parking Structure	t	3	Los Angeles CA;Porter Ranch CA;Chico CA
+Parking Structure 6	t	3	Sacramento CA;San Diego CA;Santa Monica CA
+Park Inc	t	2	Charlotte NC;Stamford CT
+Parking Deck B	t	2	Peoria IL;Secaucus NJ
+Parking Garage 2	t	2	Arlington VA;San Jose CA
+Parking Garage 4	t	2	Fort Myers FL;Gainesville FL
+Parking Garage A	t	2	Hyattsville MD;Chicago IL
+Parking Garage D	t	2	Dallas TX;Philadelphia PA
+Parking Lot 12	t	2	New Brunswick NJ;Long Beach CA
+Parking Lot 13	t	2	San Antonio TX;New Brunswick NJ
+Parking Lot 14	t	2	Durham NC;Foxborough MA
+Parking Lot 3	t	2	Niagara Falls NY;Oklahoma City OK
+Parking Lot 33	t	2	Riverside CA;Foxborough MA
+Parking Lot 5	t	2	Detroit MI;Irvine CA
+Parking Lot 6	t	2	Mountain View CA;Sedona AZ
+Parking Lot 95	t	2	Kalamazoo MI;Madison WI
+Parking Lot G	t	2	Austin TX;Fullerton CA
+Parking Lot K	t	2	Los Angeles CA;Pomona CA
+Parking Management Company	t	2	San Antonio TX;Austin TX
+Parking Management Inc	t	2	Washington DC;Baltimore MD
+Parking Pass	o	1	Las Vegas NV
+Parking Pass	t	1	New York NY
+The Parking Place	t	2	Salt Lake City UT;Olive Branch MS
+Parking Services	t	2	San Francisco CA;Kalamazoo MI
+The Parking Spot 1	t	2	Philadelphia PA;Atlanta GA
+The Parking Spot East	t	2	Saint Louis MO;Del Valle TX
+The Parking Spot (formerly Park 'n Fly)	t	2	Chicago IL;Cleveland OH
+The Parking Spot West	t	2	Austin TX;Hanover MD
+Parking Structure 2	t	2	Long Beach CA;Lexington KY
+Parking Structure #7	t	2	Columbia MO;Tempe AZ
+Parking Structure B	t	2	Los Angeles CA;Long Beach CA
+Parkinson Automotive	o	2	Las Vegas NM;Ruidoso NM
+Parkit Market	o	1	Dallas TX
+Parkit Market	g	1	Clarksville TN
+Parkie's Party Shoppe	o	1	Detroit MI
+Park Imports	o	1	Houston TX
+Park In Beverages	f	1	Denison TX
+Parkinbp	o	1	Parkin AR
+Parkin Citgo	o	1	Parkin AR
+The Park in Cornerstone Executive Suites	d	1	Houston TX
+The Park Indian Restaurant and Catering	d	1	Dayton NJ
+Parkinetic's Playground	o	1	Riverside IA
+Parking 1251	o	1	Jonesboro GA
+Parking 13th & Market	t	1	Philadelphia PA
+Parking 20Th & Penn	t	1	Pittsburgh PA
+Parking - 2210 BUTLER ST	t	1	Dallas TX
+Parking - 261 N. Indian Canyon Dr	t	1	Palm Springs CA
+Parking305	t	1	Miami FL
+Parking - 395 N. Palm Canyon Dr	t	1	Palm Springs CA
+Parking - 4	t	1	Palm Springs CA
+Parking 400 South Flower	t	1	Los Angeles CA
+Parking 411 Inc	t	1	Jacksonville FL
+Parking Area 12 Hoover Dam	t	1	Boulder City NV
+Parking Area 13	t	1	Toledo OH
+Parking Area 18	t	1	Toledo OH
+Parking Area 1N	t	1	Toledo OH
+Parking Area Eb	t	1	Little America WY
+Parking Area I-10 East	t	1	Sonora TX
+Parking Area I-20 Mm 20	t	1	Aiken SC
+Parking Area - I-59 S, Heidelberg, MS	t	1	Heidelberg MS
+Parking Area MM 250	t	1	Verona NY
+Parking Area NB/SB (No Facilities)	t	1	George West TX
+Parking Area (No Facilites)	t	1	Edmond OK
+Parking Area (No Facilities)	t	1	Town of Pamelia NY
+Parking Area WB (No Facilities)	t	1	Fairacres NM
+Parking At 176 E. 77Th	t	1	New York NY
+Parking At 555 West 57th St	t	1	New York NY
+Parking At Balboa	t	1	San Diego CA
+Parking at Burning Tree Plaza	t	1	Duluth MN
+Parking at Central Mall	t	1	Lawton OK
+Parking at Cherry Creek Shopping Center	t	1	Denver CO
+Parking at Conestoga Mall	t	1	Grand Island NE
+Parking at DAB	t	1	Daytona Beach FL
+Parking at Folsom Premium Outlets	t	1	Folsom CA
+Parking At Library Square	t	1	Little Rock AR
+Parking at Pembroke Lakes Mall	t	1	Pembroke Pines FL
+Parking at San Antonio International Airport (SAT)	t	1	San Antonio TX
+Parking at Seminole Towne Center	t	1	Sanford FL
+Parking at South Coast Plaza	t	1	Costa Mesa CA
+Parking Attendant Services	h	1	Glendale CA
+Parking At The Grove	t	1	Austin TX
+Parking Authority	t	1	Denver CO
+Parking Authority of Baltimore City	t	1	Baltimore MD
+Parking Badge	t	1	Fort Worth TX
+Parking Baker Beach	t	1	San Francisco CA
+Parking Block Store	o	1	West Chester PA
+Parking Cafeteria	d	1	Miami FL
+Parking Can Be Fun	t	1	Memphis TN
+Parking C (Crab)	t	1	Tacoma WA
+Parking Center (UPX)	t	1	Los Angeles CA
+The Parking Club	t	1	Brooklyn NY
+Parking Company Of America-dallas	t	1	Dallas TX
+Parking Company of the West	t	1	Los Angeles CA
+Parking Concepts L691	t	1	San Francisco CA
+Parking Convention Center	t	1	Fort Worth TX
+Parking Co of America	t	1	Wichita KS
+Parking Corral	t	1	Scottsdale AZ
+Parking Court	t	1	Atoka OK
+Parking Deck #65	t	1	Raleigh NC
+Parking Deck 75	t	1	Raleigh NC
+Parking Deck (Across From Huntington Building)	t	1	Canton OH
+Parking Del Valle	t	1	Calexico CA
+Parking Divisions	t	1	Los Angeles CA
+Parking Express	t	1	Tucson AZ
+Parking Facilities - Grace Community Church	t	1	Panorama City CA
+Parking Field 6	t	1	Congers NY
+Parking for 140 E. Town St	t	1	Columbus OH
+Parking for Los Peñasquitos Canyon	t	1	San Diego CA
+Parking for Old Tomball	t	1	Tomball TX
+Parking for Radnor Trail	t	1	Wayne PA
+Parking for The Fairmont San Jose	t	1	San Jose CA
+Parking for The Forum	h	1	Ocean City NJ
+The Parking Gallery	t	1	Reno NV
+Parking Garage 10 (Shands East)	t	1	Gainesville FL
+Parking Garage 11 (Performing Arts)	t	1	Gainesville FL
+Parking Garage 3 (Shands West)	t	1	Gainesville FL
+Parking Garage 4300 W Cypress St	t	1	Tampa FL
+Parking Garage 4th Floor	t	1	Indianapolis IN
+Parking Garage 5 (North/South Drive)	t	1	Gainesville FL
+Parking Garage 7 (O'Connell)	t	1	Gainesville FL
+Parking Garage 819 Ellis	t	1	San Francisco CA
+Parking Garage 8 (Norman)	t	1	Gainesville FL
+Parking Garage 9 (Archer)	t	1	Gainesville FL
+Parking Garage AA	t	1	Miami FL
+Parking Garage At Childrens Hosital Boston	t	1	Boston MA
+Parking Garage at Circus Circus Reno	t	1	Reno NV
+Parking garage at Lenox Square	t	1	Atlanta GA
+Parking garage at President's Plaza	t	1	Chicago IL
+Parking Garage At Quil Ceda Creek Casino	t	1	Tulalip WA
+Parking Garage at St. Vincent	t	1	Bridgeport CT
+Parking Garage At West Ave	t	1	Houston TX
+Parking Garage B4	t	1	Urbana IL
+Parking Garage Baseball Stadium & Veterans Memorial	t	1	Jacksonville FL
+Parking Garage Boston Globe	t	1	Boston MA
+Parking Garage - Bradley Intl	t	1	Windsor Locks CT
+Parking Garage B - Tysons Corner Center	t	1	McLean VA
+Parking Garage C	t	1	Philadelphia PA
+Parking Garage C10	t	1	Champaign IL
+Parking Garage C7	t	1	Champaign IL
+Parking Garage - CEC	t	1	Pittsburgh PA
+parking garage city north	t	1	Phoenix AZ
+Parking Garage College Park Metro	t	1	College Park MD
+Parking Garage East	t	1	Denver CO
+Parking Garage Elevator East	t	1	Naples FL
+Parking Garage Entrance	t	1	Arlington VA
+Parking Garage F	t	1	San Diego CA
+Parking Garage F29	t	1	Urbana IL
+Parking Garage For 1100 Town & Country Rd	t	1	Orange CA
+Parking Garage G	t	1	Oviedo FL
+Parking Garage (Grand Avenue Mall)	t	1	Milwaukee WI
+Parking Garage I (Trent Drive)	t	1	Durham NC
+Parking Garage Kaiser Permanente	t	1	San Francisco CA
+Parking Garage Lavaca and 13th Street	t	1	Austin TX
+Parking Garage | Lennar Foundation Medical Center	t	1	Coral Gables FL
+Parking Garage On Orange And San Fernando	t	1	Burbank CA
+Parking Garage P4	t	1	Newark NJ
+Parking Garage PNC Firstside	t	1	Pittsburgh PA
+Parking Garage - RPI	t	1	Troy NY
+Parking Garage S	t	1	Palo Alto CA
+Parking Garage - Santa Clara Convention Center	t	1	Santa Clara CA
+Parking Garages Cumberland	t	1	Charleston SC
+Parking Garage Southside Works	t	1	Pittsburgh PA
+Parking Garage West	t	1	Denver CO
+Parking Garage--Whole Foods/Courtyard Hotel	t	1	Baltimore MD
+Parking Garage WPB	t	1	West Palm Beach FL
+Parking Gate Parking Inc	t	1	New York NY
+Parking H	t	1	Jacksonville FL
+Parking Huntsville Alabama	t	1	Huntsville AL
+Parking in Manhattan	t	1	New York NY
+Parking In Shadyside Suks	t	1	Pittsburgh PA
+Parking Kingdom Jacksonville	t	1	Jacksonville FL
+The Parking Latte Cafe	d	1	Cantonment FL
+parking linc	t	1	Lincolnton NC
+Parking loggers shoulder pull out	t	1	New Portland ME
+Parking Lot 100	t	1	College Station TX
+Parking Lot 101	t	1	Piscataway NJ
+Parking Lot 103	t	1	Piscataway NJ
+Parking Lot 105	t	1	Kalamazoo MI
+Parking Lot - 10th & Hennepin	t	1	Minneapolis MN
+Parking Lot 11	t	1	Camden NJ
+Parking Lot 12 - 1801 San Jacinto Blvd	t	1	Austin TX
+Parking Lot 130	t	1	Madison WI
+Parking Lot 15	t	1	Austin TX
+Parking Lot 16	t	1	New Brunswick NJ
+Parking Lot #19090	t	1	Santa Barbara CA
+Parking Lot 19 - 203 MLK Blvd	t	1	Austin TX
+Parking Lot 1 (CGCC)	t	1	Chandler AZ
+Parking Lot 1 (Visitor Parking)	t	1	Valhalla NY
+Parking Lot 20	t	1	New Brunswick NJ
+Parking Lot 24	t	1	Baltimore MD
+Parking Lot 25 - 1111 Colorado St	t	1	Austin TX
+Parking Lot 26 - 701 W 51st St	t	1	Austin TX
+Parking Lot 27 - 101 E 11th Street	t	1	Austin TX
+Parking Lot 30	t	1	Arlington TX
+Parking Lot 39	t	1	College Station TX
+Parking Lot - 4161 Front St	t	1	San Diego CA
+Parking Lot 43	t	1	Houston TX
+Parking Lot 4 S 2nd st	t	1	Wilmington NC
+Parking Lot 50	t	1	College Station TX
+Parking Lot 55	t	1	College Station TX
+Parking Lot 91	t	1	East Lansing MI
+Parking Lot 9 North	t	1	Santa Monica CA
+Parking Lot A9	t	1	Champaign IL
+Parking Lot Annex	t	1	Jacksonville FL
+Parking Lot Area 1	t	1	Grand rapids MI
+Parking Lot Area 2	t	1	Grand Rapids MI
+Parking Lot Area 3	t	1	Grand Rapids MI
+Parking Lot Area 6A	t	1	Grand Rapids MI
+Parking Lot Arundel Mills	t	1	Hanover MD
+Parking Lot at Douglas & Rock Island	t	1	Wichita KS
+Parking Lot At Leigh High School	t	1	San Jose CA
+Parking Lot A Westminster University	t	1	Salt Lake City UT
+Parking Lot B (PLB)	t	1	Los Angeles CA
+Parking Lot C2	t	1	Cincinnati OH
+Parking Lot C - CHI Health Center	t	1	Omaha NE
+Parking Lot Chandler Fashion Center Mall	t	1	Chandler AZ
+Parking Lot C/Municipal Parking Structure	t	1	Hermosa Beach CA
+Parking Lot D2	t	1	Urbana IL
+Parking Lot D - CHI Health Center	t	1	Omaha NE
+Parking Lot E14	t	1	Champaign IL
+Parking Lot E15	t	1	Champaign IL
+Parking Lot E24	t	1	Champaign IL
+Parking Lot E38	t	1	Champaign IL
+Parking Lot F	t	1	Elizabeth NJ
+Parking Lot for 1831 Madison Ave	t	1	New York NY
+Parking Lot From Hell	t	1	Malta NY
+Parking Lot G53	t	1	Normal IL
+Parking Lot - General	t	1	Denton TX
+The Parking Lot Guys	t	1	Manhattan KS
+Parking Lot H	t	1	San Diego CA
+Parking Lot Hell	t	1	Absecon NJ
+Parking Lot In The Strip	t	1	Pittsburgh PA
+Parking Lot J	t	1	Austin TX
+Parking Lot J Cal Poly Pomona	t	1	Pomona CA
+Parking Lot J NEIU	t	1	Chicago IL
+Parking Lot L	t	1	Burlingame CA
+Parking Lot Lighting	o	1	Houston TX
+Parking Lot - Maples Pavilion	t	1	Stanford CA
+Parking Lot Mouser	t	1	Fort Worth TX
+Parking Lot, Mulberry & Walnut	t	1	Newark NJ
+Parking Lot On 53rd	t	1	Miami FL
+Parking Lot P3	t	1	Newark NJ
+Parking Lot P6	t	1	Newark NJ
+Parking Lot/Picnic Area	t	1	Doswell VA
+Parking Lot Planet	o	1	Tyler TX
+Parking Lot Plaza Midwood	t	1	Charlotte NC
+Parking Lot Pop-Ups	e	1	Altoona PA
+Parking Lot Pros	t	1	Bradenton FL
+Parking Lot Q	t	1	Stevens Point WI
+Parking Lot & Ramp	t	1	East Grand Rapids MI
+Parking Lots	t	1	New York NY
+Parking Lot S-78 - Triangle Garage	t	1	Cleveland OH
+Parking Lots At Bucks County Community College	t	1	Newtown PA
+Parking Lot Services of New Mexico	o	1	Rio Rancho NM
+Parking Lots Etc	t	1	Chesapeake VA
+Parking Lots Inc	t	1	Spring Hill FL
+Parking Lot - Solano Town Center	t	1	Fairfield CA
+The Parking Lot Sports Bar	d	1	Tyler TX
+Parking Lot Store	o	1	San Antonio TX
+Parking Lot Striping By Stroud	t	1	Peoria IL
+Parking Lot Striping Fort Worth	o	1	Fort Worth TX
+Parking Lot Striping of Columbia	t	1	Columbia MO
+Parking Lot Striping of Huntsville	t	1	Huntsville AL
+Parking Lot Striping of Peoria	t	1	Peoria AZ
+Parking Lot Striping Plano	t	1	Plano TX
+Parking Lot Theaters	e	1	Philadelphia PA
+Parking Lot To Depression	t	1	Santa Barbara CA
+Parking Lot U	t	1	Saint Paul MN
+Parking Lot V	t	1	Omaha NE
+Parking Lot - Westfield Station	t	1	Westfield NJ
+The Parking Mall	t	1	Jacksonville FL
+Parking Management Inc. (pmi)	t	1	Baltimore MD
+Parking Management Services Inc	t	1	New Orleans LA
+Parking Management Services of America	t	1	Glendale CA
+Parking Management Solutions	t	1	Bradenton FL
+Parking Meters	t	1	Tampa FL
+Parking Near Prudential Center	t	1	Newark NJ
+ParkingNexus	t	1	San Francisco CA
+Parking Office	t	1	El Paso TX
+Parking on como	t	1	Saint Paul MN
+ParkingOnMain	t	1	Haysi VA
+Parking P10	t	1	Queens NY
+The Parking Pad	e	1	Dormont PA
+Parking Panda	t	1	Baltimore MD
+Parking Plaza Garage - 0126	t	1	Philadelphia PA
+ParkingPlus	t	1	Los Angeles CA
+Parking Productions John Dent	t	1	Clark NJ
+Parking Pros	t	1	St. Augustine FL
+Parking Pro Shop	o	1	Valley Stream NY
+Parking Ramp #1 (Shaw)	t	1	East Lansing MI
+Parking Ramp #2	t	1	East Lansing MI
+Parking Ramp #5 (Comm Arts)	t	1	East Lansing MI
+Parking ramp D	t	1	Madison WI
+Parking Red 5A	e	1	Pittsburgh PA
+Parking Revenue Recovery Services, Inc	t	1	Aurora CO
+Parking riverwalk	t	1	San Antonio TX
+Parking Rockaway Beach	t	1	Queens NY
+Parking Section 102	t	1	Hershey PA
+Parking Service 2000 Inc	t	1	Van Nuys CA
+Parking Service Beverly Connection	t	1	Los Angeles CA
+Parking Shuttle Ride	t	1	Houston TX
+P.A.R King's Jeweler	o	1	Pueblo CO
+Par-King Skill Golf	e	1	Lincolnshire IL
+Parking Solutions _ 32824	t	1	Orlando FL
+parking space	t	1	Stockton CA
+Parking Space #234, Hampton Beach	t	1	Hampton NH
+Parking Spaces	t	1	Hermosa Beach CA
+Parking Spaces Inc	t	1	Chicago IL
+The Parking Space Valet	t	1	Los Angeles CA
+Parking - Special Events	t	1	Milwaukee WI
+Parking Spot 101 Groton Ct	t	1	Groton CT
+Parking Spot 13466	t	1	Minneapolis MN
+Parking Spot 13812	t	1	Minneapolis MN
+Parking Spot 14402	t	1	Minneapolis MN
+Parking Spot 14530	t	1	Minneapolis MN
+Parking Spot 14925	t	1	Minneapolis MN
+The Parking Spot 1 On Will Clayton	t	1	Humble TX
+The Parking Spot 2 on Will Clayton	t	1	Humble TX
+The Parking Spot 3	t	1	Saint Louis MO
+The Parking Spot Century	t	1	Los Angeles CA
+The Parking Spot Fly (formerly Park 'n Fly)	t	1	College Park GA
+The Parking Spot Haynes	t	1	Newark NJ
+Parking Spot Hero	t	1	New York NY
+The Parking Spot JFK - Covered Entrance	t	1	Houston TX
+The Parking Spot McClellan - (EWR Airport)	t	1	Newark NJ
+The Parking Spot Monroe	t	1	Houston TX
+The Parking Spot Plus	t	1	College Park GA
+The Parking Spot Premium	t	1	Irving TX
+The Parking Spot Sepulveda	t	1	Los Angeles CA
+The Parking Spot West (formerly USAirport Parking)	t	1	Commerce City CO
+Parking Storage	t	1	Houston TX
+Parking - Strawberry Lot	t	1	Lake Buena Vista FL
+Parking Structure 1 - SDSU	t	1	San Diego CA
+Parking Structure 2 (PSU)	t	1	Portland OR
+Parking Structure #3	t	1	Portland OR
+Parking Structure 3 (PSU)	t	1	Portland OR
+Parking Structure 3 (SDSU)	t	1	San Diego CA
+Parking Structure 4	t	1	Stanford CA
+Parking Structure - Disney's Paradise Pier Hotel	t	1	Anaheim CA
+Parking Structure D (PSD)	t	1	Los Angeles CA
+Parking Structure East	t	1	San Bernardino CA
+Parking Structure for The Towers at Bella Terra	t	1	Huntington Beach CA
+Parking Structure II (PSII)	t	1	Sacramento CA
+Parking Structure I (PSI)	t	1	Sacramento CA
+Parking Structure Lot 7	t	1	Santa Barbara CA
+Parking Structure One (PSO)	t	1	Los Angeles CA
+Parking Structure (PAS)	t	1	Sacramento CA
+Parking Structure - Row DTLA	t	1	Los Angeles CA
+Parking Structure Two (PS2)	t	1	Los Angeles CA
+Parking Structure West	t	1	San Bernardino CA
+Parking System Blue Garage	t	1	Memphis TN
+Parking Systems	t	1	Valley Stream NY
+Parking Systems, Inc	t	1	Schaumburg IL
+Parking Systems Lga Airport Parking	t	1	East Elmhurst NY
+Parking Systems of America	t	1	El Paso TX
+Parking Systems Plus	t	1	Jamaica NY
+Parking System Structure 9	t	1	Santa Monica CA
+Parking Terminal E	t	1	Boston MA
+Parking Tower	t	1	Dallas TX
+Parking & Transit Services	t	1	Lincoln NE
+Parking Under Highway	t	1	San Francisco CA
+Parking Under The I-87	t	1	Bronx NY
+Parking Warner Theatre	e	1	Washington DC
+Parking Whitcomb Hotel	t	1	San Francisco CA
+Parking Wierch Poroniec	t	1	Poland OH
+Parking Zone	t	1	Alamogordo NM
+The Park in Long Lake	d	1	Long Lake NY
+The Parkin' Lot	o	1	Manawa WI
+Parkinlotsalesllc	o	1	Frewsburg NY
+Park Inn Bar	d	1	El Paso TX
+Park Inn Birmingham Airport	h	1	Irondale AL
+Park Inn By Raddison	h	1	Ortonville MN
+Park Inn by Radisson Albany, GA	h	1	Albany GA
+Park Inn by Radisson Clarion, PA	h	1	Clarion PA
+Park Inn by Radisson, Fargo West Acres	h	1	Fargo ND
+Park Inn by Radisson Florence	h	1	Florence SC
+Park Inn by Radisson, Grand Island I-80, NE	h	1	Grand Island NE
+Park Inn by Radisson Harrisburg West	h	1	Mechanicsburg PA
+Park Inn by Radisson Indiana, PA	h	1	Indiana PA
+Park Inn by Radisson Salt Lake City-Midvale	h	1	Midvale UT
+Park Inn by Radisson Sharon, PA	h	1	West Middlesex PA
+Park Inn by Radisson, Wells	h	1	Wells NV
+Park Inn by Radisson Williamsburg Historic	h	1	Williamsburg VA
+Park Inn City	o	1	St Petersburg FL
+Park Inn Liquor	o	1	Mt Morris NY
+Park inn motel	h	1	Ardmore AL
+Park Inn Orlando Airport West	h	1	Orlando FL
+The Park Inn Tavern	d	1	Richfield Springs NY
+Parkin Place	d	1	Marshfield WI
+Parkins Bowling Supply	o	1	San Diego CA
+Parkinson's Boxing & Movement Center	o	1	Thousand Oaks CA
+Parkinson's Building Materials	o	1	Redway CA
+Parkinson's Custom Furniture Woodworking	o	1	Loves Park IL
+Parkinson's Place	o	1	Pawtucket RI
+Parkinson's Vitality Institute	o	1	Santa Rosa CA
+Parkin's Towing & Roadside Services	o	1	Lithonia GA
+Parkins Towing & Roadside Services Llc	o	1	Lithonia GA
+Park Investment Inc	f	1	Hazel Park MI
+Park Investments Enterprise Corporation	d	1	Garden Grove CA
+Park Island Brew Coffee House	d	1	New Orleans LA
+Park Island Jerk Chicken	d	1	Chicago IL
+Park Island Salon	o	1	Fargo ND
+Park-it 301 Park	t	1	New York NY
+Park Italian Gourmet	d	1	New York NY
+Park-It Garage	t	1	Baltimore MD
+Parkit Here	t	1	Bartow FL
+Park It Here llc	h	1	Grove OK
+Park-it Management	t	1	New York NY
+Parkit Market Auto Sales	o	1	Albuquerque NM
+Park-It Market Food Mart	o	1	Rockford IL
+Park-it Of Maryland	t	1	Baltimore MD
+Park It On Market	t	1	San Diego CA
+Park-it Park 28	t	1	New York NY
+Park-it Park FDB	t	1	New York NY
+Park It RV	h	1	Pearsall TX
+ParkIt Valet & Parking Services	t	1	Kansas City MO
+Parking Area EB I-40	t	1	
+Parking Area Southbound	t	1	
+Parking.Com	t	1	
+Parking Garage at 3Tree Flats	t	1	
+Parking Lot L | Nationals Park	t	1	
+Parking Lot Striping of Tucson	t	1	
+Parking Lot W | Nationals Park	t	1	
+Park It Here Covington, GA, LLC - Truck Parking	t	1	

@@ -1,0 +1,524 @@
+Smoker Friendly	o	155	Billings MT;Aurora CO;Denver CO
+Smokers Choice	o	61	Albany NY;Wilkes-Barre PA;Chesapeake VA
+Smokers Paradise	o	45	Matamoras PA;Frederick MD;Philadelphia PA
+Smokers Outlet	o	29	Odessa TX;Santee CA;Ozark MO
+Smokers Express	o	27	Langhorne PA;New Cumberland PA;West Monroe LA
+Smokers World	o	18	Las Vegas NV;Northglenn CO;Glendale AZ
+Smokers Haven	o	17	Jacksonville FL;Keansburg NJ;Matawan NJ
+Smokers Heaven	o	16	Alexandria LA;Smithville MO;Flower Mound TX
+Smokers Den	o	14	Bloomington IL;Pleasantville NJ;Lancaster NH
+Smokers Depot	o	11	Monroe NC;Howell MI;Chipley FL
+Smokers Land	o	11	Derby CT;Shelbyville IN;Blytheville AR
+Smokers Host Discount Tobacco	o	11	Greenwood IN;Princeton IN;Loogootee IN
+Smokers Palace	o	11	Bethany MO;Titusville PA;Flint MI
+Smokers Club	o	10	Shelbyville TN;Fort Wayne IN;Hartford CT
+Smoker's Discount World	o	9	Windsor Locks CT;Plainfield CT;Hamden CT
+Smokers Cabinet	o	8	Rock Hill SC;Spartanburg SC;Monroe NC
+Smoke R Us	o	8	Dothan AL;Troy AL;Ozark AL
+Smoke Rings	o	7	Greensboro NC;Lancaster CA;Archbald PA
+Smokers Corner	o	6	Black River Falls WI;Winter Park FL;La Grange KY
+Smoker's Zone	o	7	Indianapolis IN;Portland OR;Delran NJ
+Smoke Rings Smoke Shop	o	6	Chapel Hill NC;Boone NC;Wilmington NC
+Smokers Hut	o	6	Dalton GA;Boutte LA;Alamogordo NM
+Smoker's Oasis	o	6	Odessa TX;San Angelo TX;Louisville KY
+Smoker Friendly's Liquor Plus	o	5	Hurricane WV;Dunbar WV;Parkersburg WV
+Smokers Alley	o	5	Roseville MI;Bakersfield CA;Phoenix AZ
+Smokers Discount	o	4	Abilene TX;Midland TX;Maryville TN
+Smokers Hub	o	5	Oklahoma City OK;Milwaukee WI;Saint Joseph MO
+Smokers Shop	o	5	North Little Rock AR;Bartlett TN;Saline MI
+Smokers Square	o	5	Altoona PA;College Twp PA;Ebensburg PA
+Smokers Town	o	5	Orangeburg SC;Florence SC;Darlington SC
+Smokerz Depot	o	5	Lincoln NE;Craigsville WV;Dearborn MI
+Smokerz World	o	5	Laurel MS;Romeoville IL;Naperville IL
+Smoke Ring BBQ	d	4	Ozark AL;Farmington Hills MI;Checotah OK
+Smokers Edge	o	4	Chicago IL;West Palm Beach FL;Gastonia NC
+Smokers Lounge	d	3	Atlantic City NJ;Nashville TN;Omaha NE
+Smokers Lounge	o	1	Nashville TN
+Smokers Planet	o	4	Houston TX;Madison Heights MI;Fairfield OH
+Smoker Choice	o	3	Salem NH;Plaistow NH;Seabrook NH
+Smokers	o	3	Las Vegas NV;San Diego CA;West Lampeter Twp PA
+Smokers Abbey	o	2	Nashville TN;Cedar Park TX
+Smokers Abbey	d	1	Cordova TN
+Smokers City	o	3	Hattiesburg MS;San Jose CA;Shreveport LA
+Smokers Cove	o	3	Sandusky MI;Hallandale Beach FL;Miami Beach FL
+Smokers Delight	o	3	Burbank CA;Union NJ;Richmond KY
+Smoker's Destiny	o	3	Morrisville PA;Blue Bell PA;Langhorne PA
+Smoker's Discount Tobacco	o	3	Churubusco IN;Fort Wayne IN;New Haven IN
+Smokers Dream	o	3	Irondale AL;Winter Springs FL;Orlando FL
+Smokers Emporium	o	3	Morgantown WV;Phoenix AZ;Stafford CT
+Smokers Etc	o	3	Cuyahoga Falls OH;Ogden UT;Stow OH
+Smokers Heaven Smoke and Vape Shop	o	3	Highland Village TX;Jersey City NJ;Olathe KS
+Smoker's Island	o	3	Englewood CO;Berkley MI;Grand Island NE
+Smokers Kingdom	o	3	Homer Glen IL;Wilmington IL;El Paso TX
+The Smoker's Market	o	3	Strasburg VA;Broadway VA;East Norriton Twp PA
+Smoker's Mart	o	3	Des Plaines IL;Somerset KY;Thomaston CT
+Smokers Only	o	3	Waterford MI;Plymouth MI;Southfield MI
+Smokers Plus	o	3	Utica NY;Jacksonville FL;Fairmont WV
+Smoker's Stop	o	2	Halifax PA;Naperville IL
+Smoker's Stop	d	1	Hartford CT
+Smoker's Warehouse	o	3	Hogansburg NY;Round Lake IL;Elyria OH
+Smoker Zone	o	3	Clinton NC;Galloway OH;Mooresville NC
+Smoker	o	1	Omaha NE
+Smoker	d	1	Mt Dora FL
+Smoke Rattle & Roll	d	2	Stevensville MD;Chestertown MD
+Smoker box	o	2	Danbury CT;Pearl River NY
+Smoker Bruce	o	2	Collegeville PA;Montgomery Twp PA
+Smoke Ring	o	1	Sugar Land TX
+Smoke Ring	d	1	Atlanta GA
+Smoke Rings BBQ	d	2	Angel Fire NM;Port Orange FL
+Smokerise Campground	h	2	North Creek NY;Brandon VT
+Smoke Rite	o	2	Waterbury CT;Oakland CA
+Smoker Paradise	o	2	Greenwood IN;Lebanon OR
+Smokers 21	o	1	Jeffersontown KY
+Smokers 21	d	1	Louisville KY
+Smokers Box	o	2	Fayetteville NC;Fuquay-Varina NC
+Smokers Cave	o	2	Port Hueneme CA;Texarkana TX
+Smokers Choice 2	o	2	Chester WV;Concord NH
+Smoker's Choice Llc	o	2	Wellington KS;Racine WI
+The Smoker's Closet	o	2	Houston TX;Austin TX
+Smokers Cloud	o	2	Los Angeles CA;Midlothian IL
+Smokers Delight BBQ	d	2	Indian Head MD;White Plains MD
+Smokers Delite	o	2	Palm Harbor FL;Roy UT
+Smokers Dream World	o	2	Southington CT;Manchester CT
+Smokers Fantasy	o	2	Fort Myers FL;Garland NC
+Smokers Galaxy	o	1	San Antonio TX
+Smokers Galaxy	d	1	San Antonio TX
+Smoker's Genie	o	2	Pearland TX;McCalla AL
+Smokers Lane	o	2	Seabrook NH;Salem NH
+Smokers Outlet Inc	o	2	Jacksonville FL;Kirksville MO
+Smokers Outpost	o	2	Dayton OH;Flagstaff AZ
+Smokers Palace smoke shop	o	2	Camarillo CA;Mobile AL
+Smokers Paradise 2	o	2	Redding CA;Magalia CA
+Smokers Point	o	2	South Salt Lake UT;Somers Point NJ
+Smokers Source	o	2	Salt Lake City UT;Holladay UT
+Smoker's Spot	o	2	Douglasville GA;Spring TX
+Smokers Valley	o	2	Westland MI;Lower Southampton Twp PA
+Smokers Vape & Tobacco	o	2	Kenosha WI;Cary NC
+Smoker's Variety	o	2	New Haven CT;West Haven CT
+Smokers World Tobacco and Vape	o	2	Fostoria OH;Columbia SC
+Smokers Xpress	o	2	Cleveland OH;Sheffield OH
+Smokerz Castle	o	2	Hattiesburg MS;Taylor MI
+Smokerz Island	o	1	Rosenberg TX
+Smokerz Island	d	1	Summersville WV
+Smokerz Outlet	o	2	Lancaster MO;Charleston MO
+Smokerz Paradise	o	2	Elyria OH;Voorhees NJ
+Smokerz Smoke Shop	o	2	Redding CA;Brooksville FL
+Smokera420	o	1	Fort Worth TX
+Smoker Addicts	o	1	West Covina CA
+Smoke Ranch Junction	d	1	Las Vegas NV
+Smoke Rattle and Roll	d	1	Flint MI
+Smoker Box 2	o	1	Bronx NY
+Smoker Broz	o	1	Stockton CA
+Smokerbuilder MFG	o	1	Saint James MO
+Smoker Castle Inc	o	1	Atlantic City NJ
+Smoke R Chew	o	1	Whitney TX
+Smoker Choice 3	o	1	Concord NH
+Smoker choice Pelham	o	1	Pelham NH
+Smoker Choice Plaistow	o	1	Plaistow NH
+Smoker City Emporium	o	1	Colorado Springs CO
+Smoker Craft Boats	o	1	New Paris IN
+Smoker Craft Inc	o	1	Stayton OR
+Smoker Depot	o	1	Gastonia NC
+Smoke Relief	o	1	Farmington Hills MI
+Smoker Empire	o	1	Jacksonville FL
+Smoke Republic	o	1	Tyler TX
+Smoke Republic WF	o	1	Wichita Falls TX
+Smoke Restaurant Dallas	d	1	Dallas TX
+Smoker Express	o	1	Newberry FL
+Smoker Fantasy Tobacco & Vape	o	1	Clinton NC
+Smoker Frendly	o	1	Glenwood Springs CO
+Smoker Friendly # 1	o	1	San Jose CA
+Smoker Friendly - Bolivar	o	1	Bolivar MO
+Smoker Friendly - Branson	o	1	Branson MO
+Smoker Friendly Central Center	o	1	Chillicothe OH
+Smoker Friendly Cigar Express	o	1	Penn Hills Twp PA
+Smoker Friendly - Cuba	o	1	Cuba MO
+Smoker Friendly Discount Tobacco	o	1	Seymour IN
+Smoker Friendly Discount Tobacco #13	o	1	Salem IN
+Smoker Friendly Discount Tobacco #20	o	1	Trafalgar IN
+Smoker Friendly Discount Tobacco #22	o	1	Terre Haute IN
+Smoker Friendly Discount Tobacco #23	o	1	Jasper IN
+Smoker Friendly Discount Tobacco #25	o	1	Hanover IN
+Smoker Friendly Discount Tobacco #5	o	1	Paoli IN
+Smoker Friendly Discount Tobacco #8	d	1	Speedway IN
+Smoker Friendly Discount Tobacco #9	o	1	Owenton KY
+Smoker Friendly Discount Tobacco Riverside #29	o	1	Milton KY
+Smoker Friendly Dublin Smoke Shop	o	1	Dublin CA
+Smoker Friendly Express Mart 1	o	1	Olive Hill KY
+Smoker Friendly International	o	1	Boulder CO
+Smoker Friendly - Kirksville	o	1	Kirksville MO
+Smoker Friendly Liquor & Tobacco	o	1	Kearney NE
+Smoker Friendly - Marshfield	o	1	Marshfield MO
+Smoker Friendly of Macclenny	o	1	Macclenny FL
+Smoker Friendly - Rolla	o	1	Rolla MO
+Smoker Friendly's Liquor Express	o	1	Inwood WV
+Smoker Friendly Smoke Shop	o	1	Soledad CA
+Smoker Friendly - Springfield - Kearney	o	1	Springfield MO
+Smoker Friendy	o	1	Fayetteville WV
+Smoker Guru - Bourbon BBQ Supply	o	1	Paterson NJ
+Smokerhead Bbq	d	1	Newtown PA
+Smoker Holler RV Resort	h	1	Sevierville TN
+Smoker House	o	1	Trenton MI
+Smoke Rhythm	o	1	Hattiesburg MS
+Smokeria Tobacco Shop	o	1	Tucson AZ
+SmokeRidge BBQ	d	1	Spokane Valley WA
+Smoke Ridge Supplies	o	1	Jefferson Twp NJ
+Smoker Inc	g	1	Union Springs AL
+Smoke Ring Barbecue	d	1	Plano TX
+Smoke Ring BBQ Supply	o	1	St Peters MO
+The Smoke Ring Cigars	d	1	Webster TX
+Smoke Rings 21+ Recreational Dispensary	o	1	Pagosa Springs CO
+Smoke Rings 3	o	1	Lancaster CA
+Smoke Rings 4	o	1	San Dimas CA
+Smoke Rings 5	o	1	Covina CA
+Smokerings 72	o	1	Merritt Island FL
+Smoke Rings Asheville 1	o	1	Asheville NC
+Smoke Rings Barbecue	d	1	Ronkonkoma NY
+Smoke Rings Cigar Bar	d	1	Hazleton PA
+Smoke Rings Craft BBQ LLC	d	1	Fritch TX
+Smoke Rings Etc	o	1	Bloomington IL
+Smoke Ring Smoke Shop	o	1	Knoxville TN
+Smokerings Vapor	o	1	Elkhorn City KY
+The Smoke Ring Tex-Mex BBQ	d	1	Mission TX
+Smoke Rise Auto Repair	o	1	Kinnelon NJ
+Smoke Rise BBQ	d	1	Raleigh NC
+Smoke Rise Beauty Salon	o	1	Warrior AL
+Smoke Rise Bottle Shoppe	o	1	Tucker GA
+Smoke Rise Campground & Cabins	h	1	Pottersville NY
+Smoke Rise Country Club	o	1	Smokerise GA
+Smoke Rise Exxon	f	1	Ramsey NJ
+Smoke Rise Inn	d	1	Kinnelon NJ
+Smokerise in & out	o	1	Lancaster SC
+Smoke Rise Ranch	h	1	Glouster OH
+Smoke Rise Saloon	d	1	Tucker GA
+Smoke Rise Service Station	f	1	Kinnelon NJ
+Smoke Rise Steakhouse	d	1	Olney IL
+Smokerise Storage	o	1	Warrior AL
+Smoke Rise Village Inn	d	1	Kinnelon NJ
+Smoke Rising	d	1	Blackshear GA
+Smoke rite2	o	1	Albany NY
+Smoke Rite Smoke Shop	o	1	Pinellas Park FL
+Smoker King	o	1	Colorado Springs CO
+Smoker Kingdom	o	1	Sanger CA
+Smoker Land	o	1	Matamoras PA
+Smoker More Tobacco and Vape	o	1	Washington Twp PA
+Smokerolla®	o	1	Los Angeles CA
+Smokeroom BBQ	d	1	Houston TX
+The Smoke Room LLC	o	1	Abilene TX
+Smoke Royale Smoke Shop Seattle	o	1	Seattle WA
+Smoker Paradise x Best Smoke & Vape Shop in Harker Heights	o	1	Harker Heights TX
+Smoker Pro Max	o	1	Horn Lake MS
+Smokers1 paradise	o	1	New York NY
+Smokers 1st Choice	o	1	Fontana CA
+Smokers Abbey Gallatin	d	1	Gallatin TN
+Smokers Abbey Jax + Fl	d	1	Jacksonville FL
+Smokers Abbey Memphis	o	1	Memphis TN
+Smokers Alibi	o	1	Laredo TX
+Smoker's Alley Gallery	o	1	Roseville MI
+Smokers Alley Inc	o	1	Jacksonville FL
+Smokers Alley Liquor and Tobacco	o	1	Port Orchard WA
+Smokers Alley Romulus	o	1	Romulus MI
+Smoker's Alley Westland	o	1	Westland MI
+The Smoker's Alternative	o	1	Sherman TX
+Smokers and Vapers Choice	o	1	Chesapeake VA
+Smokers Asylum	o	1	Fresno CA
+Smokers Bay	o	1	Jacksonville Beach FL
+Smokers Bay Smoke Shop	o	1	Atlantic Beach FL
+Smoker's BBQ	d	1	Finksburg MD
+Smoker's BBQ Pit	d	1	Ocean City MD
+Smokers Boutique	o	1	Upland CA
+Smokers Boxc Orp	o	1	Bronx NY
+Smokers Box LLC	o	1	Bridgeport CT
+Smokers Box Tobacco and Vape	o	1	Myrtle Beach SC
+Smokers Butchering	g	1	Intercourse PA
+The Smokers Buzz	o	1	Benton AR
+Smokers Buzz 2	o	1	Austin TX
+Smokers Buzz Smoke Shop	o	1	Austin TX
+Smoker's Cabin	o	1	Newark NJ
+Smoker's Cafe	d	1	Dublin GA
+Smokers Castle	d	1	Ventura CA
+Smoker's Castle Outlet	o	1	Shively KY
+Smokers Cave Havana	o	1	Rock Hill SC
+Smokers Center Llc	o	1	Yulee FL
+Smokers Center Smoke Vape & CBD	o	1	Austin TX
+Smoker's Choice 239	o	1	Fort Myers FL
+Smokers Choice Anderson	o	1	Anderson CA
+Smoker's Choice Cigar Bar	d	1	Brownsburg IN
+Smokers Choice Glass & Vape Llc	o	1	Espanola NM
+Smokers Choice III	o	1	Virginia Beach VA
+Smoker's Choice Ii Inc	o	1	Chesapeake VA
+Smoker's Choice Inc	o	1	Crawfordsville IN
+Smokers Choice Lake Elsinore	o	1	Lake Elsinore CA
+Smokers Choice Market	o	1	Clarksville TN
+Smokers Choice & More	o	1	Abingdon VA
+Smoker's Choice Of Mid Hudson	o	1	Saugerties NY
+Smokerschoiceredlands	o	1	Redlands CA
+Smokers Choice USA	o	1	Johnstown NY
+Smokers Choice Vape Cigar and Smoke Shop	o	1	Lawndale CA
+Smokers Choice Vapes	o	1	Tucker GA
+Smokers choice wny	o	1	Buffalo NY
+Smokers Circle	o	1	San Antonio TX
+Smokers Circle smoke shop	o	1	North Fort Myers FL
+Smoker's Classic	o	1	Beverly Hills CA
+Smoker's Club 2	o	1	Ontario CA
+Smokers Club of Mt Pleasant	d	1	Mount Pleasant MI
+Smoker's Club Smoke Shop	o	1	Redlands CA
+The Smokers Connect	o	1	Dearborn MI
+Smoker's Connection	o	1	Taylorsville UT
+Smoker's Convenience	o	1	West Haven CT
+Smokers Corner of Southgate	o	1	Southgate MI
+Smoker’s Co Vape & Cigar	o	1	Orland Park IL
+Smokers Crib	o	1	Mentor OH
+Smokers Culture Smoke Shop	o	1	Los Angeles CA
+Smoker's Deli	d	1	Princeton NJ
+Smokers Delight BBQ, LLC	d	1	White Plains MD
+Smokers Delight Smokeshop	o	1	San Diego CA
+Smoker's Delight Tobacco & Vape	o	1	Hemet CA
+Smokers Dellighht	o	1	Trooper PA
+Smoker's Den / Drive Thru	o	1	Tarboro NC
+Smokers Den Easly Recretional delivry Dispensry	o	1	Dyer IN
+Smoker's Den Smoke Shop	o	1	Tyler TX
+Smokers Depo 2	o	1	Springfield MO
+Smokers Depot 2	o	1	Lawrence KS
+Smokers depot and Beyond	o	1	Garden City MI
+The Smokers Depot and Dispensary	o	1	Brookhaven NY
+Smokers Depot and More	o	1	Garden City MI
+Smokers Depot of Highland	o	1	Highland MI
+Smoker's Depot of Howell	o	1	Howell MI
+Smoker's Depot Plymouth	o	1	Plymouth MI
+Smoker’s Destiny- Bethlehem	o	1	Bethlehem PA
+Smoker’s Destiny- Paoli (Premium Cigars)	o	1	Tredyffrin Twp PA
+Smoker’s Destiny- Willow Grove	o	1	Willow Grove PA
+Smokers Discount Outlet	o	1	Dearborn Heights MI
+Smokers Discount Shop	o	1	Dardanelle AR
+Smokers' Discounts Plus Vapor	o	1	Perryville MO
+Smokers Discount World Plus	o	1	Killingly CT
+Smokers Domain	o	1	Sun City AZ
+Smokers Dream hoover	o	1	Hoover AL
+Smokers Dream & More	o	1	Heber Springs AR
+Smokers Dreams	o	1	Shingle Springs CA
+Smokers Dream Shop	o	1	Johnstown NY
+Smokers Dream World 3	o	1	Simsbury CT
+Smokers Dream World 4	o	1	Meriden CT
+Smokers Dreamz	o	1	Austin TX
+Smokers Dynasty	o	1	South Gate CA
+The Smokers Edge Smoke and Vape Shop	o	1	Maricopa AZ
+Smokers Empire Smoke Shop	o	1	San Diego CA
+Smokers Emplorium	o	1	Colorado Springs CO
+Smokers Essentials	o	1	Hartford CT
+Smokers Euphoria	o	1	Normal IL
+Smokers Expo	d	1	Homer Glen IL
+Smoker's Express-Auburn Hills	o	1	Auburn Hills MI
+Smoker's Express- Cigarette Outlet	o	1	York PA
+Smokers Express No 1401	o	1	Atlantic Beach FL
+Smokers Express Of Swartz	o	1	Monroe LA
+Smokers Express stop	o	1	Ypsilanti MI
+Smokers Express & Vape	o	1	Steelton PA
+Smokers Express Wine & Spirits	o	1	Orange TX
+Smokers Fair	o	1	Mobile AL
+Smokers Freedom	o	1	Morgantown WV
+Smokers Friendly	f	1	Happy Valley OR
+Smokers Friend Too	o	1	Radford VA
+Smokers Galaxy - Potranco	o	1	San Antonio TX
+Smokers Gallery	o	1	San Antonio TX
+Smokers Genie Trussville	o	1	Birmingham AL
+Smokers Gift Llc	d	1	Lynchburg VA
+Smoker's Gift Shop	o	1	Tracy CA
+The Smokers Golf and Cigar Club	d	1	Bakersfield CA
+Smokers Goods Miller	o	1	Miami FL
+Smokers Goods Sunset	o	1	Miami FL
+Smokers Goods Tamiami	o	1	Miami FL
+Smokers Guru	o	1	Salt Lake City UT
+Smoker's Guru II	o	1	Salt Lake City UT
+Smoker's Haven 3	o	1	Destrehan LA
+Smokers Haven Auburn ME	o	1	Auburn ME
+Smokers Haven Augusta ME	o	1	Augusta ME
+Smokers Haven & Beverage Shop	o	1	Chadbourn NC
+Smokers Haven Derry - Smoke & Vape Shop	o	1	Derry NH
+Smokers Haven Epsom - Smoke & Vape Shop	o	1	Epsom NH
+Smokers Haven- Galloway	o	1	Galloway Twp NJ
+Smokers Haven Hooksett - Smoke & Vape Shop	o	1	Hooksett NH
+Smokers Haven Keene - Smoke & Vape Shop	o	1	Keene NH
+Smokers Haven Laconia	o	1	Laconia NH
+Smokers Haven Maine	o	1	Auburn ME
+Smokers Haven Manchester	o	1	Manchester NH
+Smokers Haven Manchester West - Smoke & Vape Shop	o	1	Manchester NH
+Smokers Haven Merrimack - Smoke and Vape Shop	o	1	Merrimack NH
+Smokers Haven Nashua	o	1	Nashua NH
+Smokers Haven - Northfield	o	1	Northfield NJ
+Smoker's Haven of Southtown	o	1	West Seneca NY
+Smokers haven plus	o	1	Covington LA
+Smokers Haven - Smoke & Vape Shop	o	1	Town of Allenstown NH
+Smokers Haven - Smoke & Vape Shop - Hooksett	o	1	Hooksett NH
+Smoker’s Haze & Vape	o	1	Milwaukee WI
+Smoker's Heaven 200 East Arch St Pottsville Pa 17901	o	1	Pottsville PA
+Smoker's Heaven-Brookfield	o	1	Brookfield WI
+Smokers Heaven | Discount Smoke shop	o	1	Kansas City MO
+Smokers Heaven Outlet	o	1	Goshen NY
+Smokers Heaven Smoke Shop	o	1	Middletown NY
+Smoker's Heaven Smoke Shop & Vape Shop Elizabeth	o	1	Elizabeth NJ
+Smoker's HideAway	o	1	Hogansburg NY
+Smokers Hideout	o	1	Austin TX
+Smokers Hive	o	1	Fredericksburg VA
+Smokers Hot Spot Convenience	o	1	Hartford CT
+Smokers House And Vape	o	1	Lebanon TN
+Smokers House n Mini Mart	o	1	Searcy AR
+Smokers House Shop	o	1	Redford MI
+Smokers house smoke shop	o	1	Dallas TX
+Smokers hub 2.0	o	1	Oklahoma City OK
+Smokers Hut and Sneakers	o	1	Buffalo Grove IL
+Smokers Hut Cigar Tobacco & vape	o	1	Croydon PA
+Smoker's Hut Shop	o	1	Melvindale MI
+Smokers Hut Smoke and Vape	o	1	Cleveland GA
+Smokers I	o	1	Las Vegas NV
+Smoker's In & Out	o	1	Lakewood CO
+Smoker's In & Out Cigarettes	o	1	Wheat Ridge CO
+Smokers Island Smoke Shop # 1	o	1	San Antonio TX
+Smokers Joy	o	1	Westland MI
+Smoker's Kastle	o	1	Burton MI
+Smokers Lahana	o	1	Hampton Twp MI
+Smokers Lane & Gifts	o	1	Lakewood CO
+Smokers Mecca Premium Vape and Smoke Shop	o	1	Beacon NY
+Smokers More	o	1	Weirton WV
+Smokers Nation Inc	o	1	Jacksonville FL
+Smoker's Oasis TX	o	1	Odessa TX
+Smokers of The Two Virginias	o	1	Bluefield WV
+Smoker & Son	o	1	Geneva OH
+Smokers Only BBQ	d	1	Trenton TX
+Smokers Only Tobacco shop	o	1	Clinton Twp MI
+Smokers Outlet 2	o	1	Detroit MI
+Smokers Outlet 3 Lnc	o	1	Detroit MI
+Smoker's Outlet And Daiquiri Oasis	o	1	Midland TX
+Smokers Outlet and Grow	o	1	North Tonawanda NY
+Smoker's Outlet Baytown	o	1	Baytown TX
+Smoker's Outlet Manchester	o	1	Manchester PA
+Smokers Outlet No. 4	o	1	San Diego CA
+Smoker's Outlet Online	o	1	York PA
+Smoker's Outlet West Market Street	o	1	York PA
+Smokers Palace #2	o	1	Poplarville MS
+Smokers Palace Burton	o	1	Burton MI
+Smokers Palace Lapeer	o	1	Lapeer MI
+smokerspalace.mon	o	1	Montrose MI
+Smokers Palace No. 1	o	1	Poplarville MS
+Smoker's Paradesai Smoke Shop and Lounge	o	1	Los Angeles CA
+Smokers Paradise and Liquor	o	1	Uhrichsville OH
+Smokers Paradise and Novelties	o	1	Livingston TX
+Smokers Paradise and Spirits	o	1	Monroe LA
+Smokers Paradise Chuluota	d	1	Oviedo FL
+Smokers Paradise Clearwater	o	1	Clearwater FL
+Smoker's Paradise Discount Outlet	o	1	Vinton LA
+Smoker's Paradise Fishers	o	1	Fishers IN
+Smokers Paradise Forest Hill	g	1	Forest Hill LA
+Smokers Paradise Inc	o	1	Ripley WV
+Smokers Paradise of Swartz	o	1	Monroe LA
+Smokers Paradise The Next Generation	o	1	Porterville CA
+Smokers Paradise Tobacco And Vape	o	1	Lexington SC
+Smokers Paradise Tobacco Super Center	o	1	Brunswick NY
+Smokers Paradise Tobacco & Vape	o	1	Hallstead PA
+Smoker's Paradise Vape Shop	o	1	McMinnville TN
+Smokers Paradise Vape & Smoke	o	1	Elgin IL
+Smokers Paradize Mart	o	1	Stone Mountain GA
+Smokers Park Smoke Shop	o	1	Tampa FL
+Smokers Park Smoke Shop Fowler Vapes - Pipes - Tobacco	o	1	Temple Terrace FL
+Smoker Spin	o	1	Columbus OH
+The Smoker's Pit-Stop	o	1	Canton MO
+Smoker's Place IL, Inc	o	1	Chicago IL
+Smokers Planet Tobacco	o	1	Roseville MI
+Smoker's Pleasure	o	1	Richmond TX
+Smoker's Plus & Discount Beer & Wine	o	1	Burton MI
+Smokers Plus Vapes	o	1	Dayton OH
+Smokers Post	o	1	Sneads Ferry NC
+Smokers Pub	o	1	Milwaukee WI
+Smokers Rehab	o	1	Encino CA
+Smoker's Republic	o	1	Summerville SC
+Smokers Retreat	o	1	Nappanee IN
+Smokers Road	o	1	Miami FL
+Smokers R Us	o	1	Portland OR
+Smoker's Safari	o	1	Maitland FL
+Smokers Saver	o	1	Dayton OH
+Smoker's Section Inc	d	1	Millington TN
+Smokers Shack	o	1	New Haven IN
+Smokers Shop 1	o	1	Yonkers NY
+Smoker’s Smoke Shop #1	o	1	Bastrop TX
+Smoker’S Smoke Shop #2	o	1	Cameron TX
+Smokers' Society	o	1	Monroe MI
+Smokers Spot Convenience	o	1	Bridgeport CT
+Smokers Square Johnstown PA	o	1	Richland Twp PA
+Smokers Studio	f	1	Canandaigua NY
+Smoker's Supply Shop	o	1	Hayward CA
+Smokers Tobacco Outlet Inc	o	1	Lebanon PA
+Smokers Tobacco & Vape	o	1	Locust Grove GA
+Smokers town kingstree	o	1	Kingstree SC
+Smokers Town Third Loop	o	1	Florence SC
+Smokers Town (tobacco & Vape)	o	1	Columbia SC
+Smokers Tropical Oasis	o	1	Burnsville MN
+Smoker Studio	o	1	Muncy Creek Twp PA
+Smoker Supermarket, Inc	g	1	Thomasville AL
+Smoker Supply	o	1	Jamestown KY
+Smoker's Vape & Tobacco Shop	o	1	Cary NC
+Smokers Vapors	o	1	Manor Twp PA
+Smokers Venue	d	1	San Antonio TX
+Smokers Video Iii	o	1	Jacksonville FL
+Smoker's Village	o	1	Peoria AZ
+Smokersville	o	1	Front Royal VA
+Smokers Wanted Vapor Company	o	1	Kingsland GA
+Smokers Warehouse Fort Covington	o	1	Fort Covington NY
+Smokers Way	o	1	North Hollywood CA
+Smoker's Welcome	o	1	St Louis MO
+Smokers Wholesale 2	o	1	Detroit MI
+Smokers Wild	o	1	White Marsh MD
+Smokers Wonderland	o	1	Round Lake Beach IL
+Smokers Workshop	o	1	Jacksonville FL
+Smokers World Cigars and Accessories	o	1	Corpus Christi TX
+Smoker's World, Llc	o	1	Henrico VA
+Smokers World Minden	o	1	Minden LA
+Smoker's World Of Hollywood	o	1	Fort Lauderdale FL
+Smokers World Park Ridge	o	1	Park Ridge IL
+Smokers World Plus	o	1	Wickliffe OH
+Smoker's World Strawbridge	o	1	Virginia Beach VA
+Smokers World Vape & CBD & Adult Toys	o	1	San Antonio TX
+SmokersXchange	o	1	Dallas TX
+Smokers Xone	o	1	Greenfield WI
+Smokers Zone Vape	o	1	Tullahoma TN
+Smoker Tackle	o	1	Mansfield MO
+Smoker Town Convenience	o	1	Forest Hills NY
+Smokerus Tobacco & Vape	o	1	Newark OH
+Smoke R Us Vape & Tobacco	o	1	Blue Ridge VA
+Smokerverse	o	1	San Antonio TX
+Smokerville	o	1	Belleville MI
+Smoker World+	o	1	Sanford FL
+The Smokery	g	1	Portland OR
+Smoke & Rye	d	1	Elizabeth IN
+Smokerz	o	1	Spring Hill FL
+Smokerz Brooksville	o	1	Brooksville FL
+Smokerz City Smoke Shop (Vape & Wellness)	o	1	Dormont PA
+The Smokerz Club	o	1	Lynchburg VA
+Smokerz Crib	o	1	Newport News VA
+Smokerz Den	o	1	Clinton NC
+Smokerz Depot downtown	o	1	Detroit MI
+Smokerz Depot Royal Oak	o	1	Royal Oak MI
+Smokerz Depot Vernor	o	1	Detroit MI
+Smokerz Drip	o	1	Madison OH
+Smokerz Gallery Ypsilanti	o	1	Ypsilanti MI
+Smokerz Land	o	1	Huntington Beach CA
+Smokerz Land 2 Smoke Shop	o	1	Costa Mesa CA
+Smokerz Land Liquor & Spirits	o	1	Fountain Valley CA
+Smokerz Land Smoke Shop	o	1	Huntington Beach CA
+Smoker Zone 3	o	1	Powell OH
+Smoker Zone Smokeshop	o	1	San Francisco CA
+Smokerz Paradise #6	o	1	San Antonio TX
+Smokerz Paradise Smoke and Vape Shop	o	1	Lorain OH
+Smokerz Paradize	o	1	San Antonio TX
+Smokerz Paradize #11	o	1	San Antonio TX
+Smokerz Paradize #15	o	1	San Antonio TX
+Smokerz Paradize #2	o	1	San Antonio TX
+Smokerz Paradize #3	o	1	Live Oak TX
+Smokerz Paradize #4	o	1	San Antonio TX
+Smokerz Paradize #5	o	1	San Antonio TX
+Smokerz Paradize #7	o	1	San Antonio TX
+Smokerz Paradize #8	o	1	San Antonio TX
+Smokerz Paradize #9	o	1	San Antonio TX
+Smokerz Paradize College Station	o	1	College Station TX
+Smokerz Paradize Number 6	o	1	San Antonio TX
+Smokerz Supplies	o	1	Dearborn Heights MI
+Smokerz Vault	o	1	Livonia MI

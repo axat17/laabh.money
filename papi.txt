@@ -1,0 +1,385 @@
+Papi's Tacos	d	12	Cranston RI;Greenville SC;Warwick RI
+Papillon	o	6	Las Vegas NV;Bellevue WA;Los Angeles CA
+Papillon	d	4	West Reading PA;Skokie IL;New York NY
+Papi's	d	8	Paso Robles CA;Martinez CA;Watson IL
+Papi's Pizza	d	7	Everett WA;Trenton NJ;Baltimore MD
+Papillon Salon	o	5	Victoria TX;North Myrtle Beach SC;Roseville CA
+Papi's Kitchen	d	5	Margate FL;Bristol CT;Prescott AZ
+Papillon International Bakery	d	4	Los Angeles CA;Glendale CA;Northridge CA
+Papi's Cuban & Caribbean Grill	d	4	Kennesaw GA;Lawrenceville GA;Atlanta GA
+Papi's Grill	d	4	New York NY;Omaha TX;Pismo Beach CA
+Papitos Mexican Grill	d	4	Jacksonville AR;Madison MS;Ridgeland MS
+Papi Chulo's	d	2	Portland OR;Chicago IL
+Papi Chulo's	g	1	Jacksonville NC
+Papi Chulo's Cantina	d	3	Spencer IN;Corpus Christi TX;Bedford IN
+Papillon Boutique	o	3	Geneva NY;Lake Elsinore CA;Findlay OH
+Papi's Cuban Grill	d	3	Johns Creek GA;Forest Park GA;College Park GA
+Papi’s Mex Grill & Bar	d	3	Carrollton KY;Crestwood KY;Prospect KY
+Papi's Mexican Grill	d	3	Gretna NE;Augusta AR;Omaha NE
+Papi's Mexican Restaurant	d	3	Morgantown WV;San Antonio TX;Harlingen TX
+Papi's Place	d	3	Barnesville GA;Aurora IL;Beeville TX
+Papi’s Tacos and More	d	3	Dallas TX;Radcliff KY;Elizabethtown KY
+Papi Store	o	1	Philadelphia PA
+Papi Store	g	2	Philadelphia PA;Bristol PA
+Papi Tacos & Churros	d	3	Los Angeles CA;Norwalk CA;Santa Ana CA
+Papito's Mexican Restaurant	d	3	Purcell OK;Jackson MS;Flowood MS
+Papi Chulos Barber Shop	o	2	McAllen TX;Columbus OH
+Papichulo Tacos	d	2	Royal Palm Beach FL;Jupiter FL
+Papik Motors	o	2	Rock Rapids IA;Luverne MN
+Papillon Floral Design	o	2	Windsor CA;Santa Rosa CA
+Papillon Flowers	o	2	Los Angeles CA;Rock Island IL
+Papillon Marketplace	o	2	Olympia WA;Merritt Island FL
+Papillon Nails & Spa	o	2	Pantego TX;Fullerton CA
+Papillon Perennials	o	2	Wildwood MO;Robertsville MO
+Papillon Press	o	2	Webster Groves MO;Grand Rapids MI
+Papillon Restaurant	d	2	Fremont CA;Miami FL
+Papillon's	d	2	Rhinelander WI;Mandeville LA
+Papino's	d	2	Atlanta GA;Windsor WI
+Papio's Place	d	2	Paia HI;Kihei HI
+Papis CAFE	d	2	Miami FL;Tampa FL
+Papi's Cantina	d	2	Staten Island NY;Kirkland WA
+Papi's Chicken	d	2	Camp Springs MD;Leland NC
+Papi's Fried Chicken	d	2	Reading PA;Gloucester MA
+Papi's Mex Grill	d	2	Fresno CA;Madera CA
+Papis Tacos Al Carbon	d	2	Riverside CA;San Bernardino CA
+Papis Tacos & More	d	2	Dallas TX;Elizabethtown KY
+Papi's Taqueria	d	2	Palo Cedro CA;Old Lyme CT
+Papita y salsa	d	2	Orem UT;Haines City FL
+Papito Moe's Puerto Rican Grub	d	2	Sandy UT;Salt Lake City UT
+Papitos	d	2	Jonesboro AR;Hattiesburg MS
+Papitos Empanadas	d	2	Greenwich CT;Huntington Station NY
+Papi'	d	1	White Plains NY
+Papi Ali's	d	1	Tucker GA
+Papiano Gymnasium	o	1	Blackwood NJ
+Papi Auto Service	o	1	Hazleton PA
+Papi Banh Mi & Bistro	d	1	Del City OK
+Papi Barbershop	o	1	Palm Springs CA
+Papi Bar N Grill	d	1	Meraux LA
+Papi Burgers	d	1	McGregor TX
+Pa’ Picar	d	1	Pawleys Island SC
+Papi Chéo	d	1	Houma LA
+Papi Chicky	d	1	South El Monte CA
+Papichi Restaurant	e	1	Pinecrest FL
+Papi Chulo Caribbean BBQ and More	d	1	Morgantown WV
+Papichulo Mexican Grill	d	1	Webster TX
+Papi Chulos Barber Shop - Mission	o	1	Mission TX
+Papi Chulo's Barber Shop -Pharr-Nolana Loop	o	1	Pharr TX
+Papichulo’s Cantina Bedford	d	1	Bloomington IN
+Papi Chulo's Mexican Grill And Cantina	d	1	Scottsdale AZ
+Papi Chulo's Mexican Restaurant	d	1	Corpus Christi TX
+Papi Chulo's Street Tacos	d	1	St John IN
+Papi Chulo's Tacos & Tequila	d	1	Jacksonville FL
+Papi Chulo’s Taqueria	d	1	Bend OR
+Papi Chulo Taco and Tequila	d	1	Manassas VA
+Papi Churro	d	1	Miami FL
+Papi Clary's Kitchen	d	1	Concord CA
+Papi Claudio's	d	1	Philadelphia PA
+Papi Convenience Store	o	1	Philadelphia PA
+Papi Cuisine	d	1	Baltimore MD
+PapiCutz Barberstudio	o	1	Los Fresnos TX
+Papi Deli	d	1	Philadelphia PA
+Papier	o	1	Sewickley PA
+Papierdoll Factory	o	1	Atlanta GA
+Papier Furniture	o	1	Rye NY
+Papier Girl	o	1	Glen Ellyn IL
+Papier Plume	o	1	New Orleans LA
+Papi Evergreen Chinese Restaurant	d	1	Lawrence MA
+Papi Exotic Market	o	1	Denver CO
+Papi Fish & More	d	1	Kissimmee FL
+Papi Fish Tampa	d	1	Tampa FL
+Papi Food Market	g	1	Philadelphia PA
+Papi Gordo's	v	1	Phoenix AZ
+Papi Grande's	d	1	Amherst NY
+Papi Grande's Mexican Restaurant and Cantina	d	1	Lancaster NY
+Papi Grande's Waterfront and Beach Bar	d	1	Tonawanda NY
+Papi Grocery & Restaurant	d	1	Lawrence MA
+Papii's Cards & Collectibles	o	1	Wyoming MI
+Papi Jocho's Street Dogs & Cantina	d	1	Covington KY
+Papi Joe's Cafe	d	1	Ocean City MD
+Papi Joe's Fish & Chicken	d	1	Lynchburg VA
+Papi Joe's Italian Cafe	d	1	York PA
+Papi Joe's Tennessee Pepper Sauce	g	1	Rossville TN
+Pa’ pikar	d	1	Haines City FL
+Pa’Pikar Restaurant	d	1	Medford NJ
+Papi Kitchen	d	1	Scranton PA
+Papik Motors Sibley	o	1	Sibley IA
+Papik Motors Sibley, LLC Service	o	1	Sibley IA
+Papila Designs	o	1	Orlando FL
+Papila Restaurant	d	1	Rockville MD
+Papilio	o	1	Mt Dora FL
+PapilionUSA	o	1	Corona CA
+Papi Liquors and Kegs	o	1	Hialeah FL
+Papilla Alternative Hair Inc	o	1	Woodridge IL
+Papille Gustative	d	1	Santa Monica CA
+Papilles Bistro	d	1	Los Angeles CA
+Papillion Activity Center	o	1	Papillion NE
+Papillionaire Treasure Shop	o	1	Papillion NE
+Papillion Animal Hospital	o	1	Papillion NE
+Papillion Antiques & Emporium	o	1	Papillion NE
+Papillion Auto Service	o	1	Papillion NE
+Papillion Barbers	o	1	Papillion NE
+Papillion Bellevue	o	1	Papillion NE
+Papillion Dump Truck Services	o	1	Iowa LA
+Papillion Farmers Market	o	1	Papillion NE
+Papillion Flower Patch	o	1	Papillion NE
+Papillion Foreign Motors Inc	o	1	Papillion NE
+Papillion Hair And Nail Care	o	1	La Mirada CA
+Papillion Landing	e	1	Papillion NE
+Papillion-La Vista Zoo Academy	e	1	Omaha NE
+Papillion Market	d	1	Anaheim CA
+Papillionnaire Bicycles	o	1	Brooklyn NY
+Papillion Nutrition	d	1	Papillion NE
+Papillion Pr Llc	d	1	Papillion NE
+Papillion Salon	o	1	Lincoln CA
+Papillion Salon & Spa	o	1	Cary NC
+Papillions_Beauty_Bar	o	1	Clarksville TN
+The Papillion Taco Guy	d	1	Papillion NE
+Papillon 25	d	1	South Orange NJ
+Papillon Airways	v	1	Grand Canyon AZ
+Papillon Antiques and Papillon Two	o	1	Jerome AZ
+Papillon Bakery	d	1	Glendale CA
+Papillon Bakery & Cafe	d	1	Long Island City NY
+Papillon Bambino	o	1	Hackensack NJ
+Papillon Beauty	o	1	Middleton WI
+Papillon beauty/body	o	1	Ward AR
+Papillon Beauty Boutique	o	1	Sandpoint ID
+Papillon Beauty Salon	o	1	Huntington NY
+Papillon Bistro & Bar	d	1	New York NY
+Papillon Body Sculpting & Wellness	o	1	Benicia CA
+Papillon by the Beach	d	1	Miami Beach FL
+Papillon Cafe	d	1	Newtown PA
+Papillon Cafe & Creamery	d	1	Pasadena CA
+Papillon Cellars	d	1	Mariposa CA
+Papillon & Company	o	1	Metuchen NJ
+Papillon Cycles	o	1	Arlington VA
+Papillon Day Spa	o	1	Worthington OH
+Papillon De Couleur	o	1	Oakland Park FL
+Papillon Eastern Imports	o	1	Los Angeles CA
+Papillon Effect MedSpa and Wellness	o	1	Plymouth MN
+Papillon Enterprises	o	1	Plano TX
+Papillon Fashion Boutique	o	1	Granville NY
+Papillon Fitness	o	1	Sunnyvale TX
+Papillon Flores	o	1	Los Angeles CA
+Papillon Flowers Inc	o	1	Los Angeles CA
+Papillon French Home	o	1	Exeter NH
+Papillon Gowns	o	1	Lakewood NJ
+Papillon Grand Canyon Helicopters	v	1	Boulder City NV
+Papillon Grand Canyon Helicopter Tours	v	1	Grand Canyon Village AZ
+Papillon Hair Design	o	1	Fort Mill SC
+Papillon Hair Designs	o	1	Yorba Linda CA
+Papillon Hair & Nail Salons	o	1	Danville VA
+Papillon Hair Studio & Day Spa	o	1	Virginia Beach VA
+Papillon Helicopters - Las Vegas	v	1	Las Vegas NV
+Papillonia Dog Training Academy	o	1	Red Lion PA
+Papillon Jaune	o	1	Providence RI
+Papillon Knittery	o	1	Amarillo TX
+Papillon Lash & Brow Studio	o	1	Winter Park FL
+Papillon Lounge & Nails	o	1	Brea CA
+Papillon Motors	o	1	Atlanta GA
+Papillon Nail Studio	o	1	Santa Barbara CA
+Papillon NYC	d	1	Brooklyn NY
+Papillon Pilates Studio	o	1	Lafayette LA
+Papillon Quality Gourmet Coffees	d	1	Lafayette CA
+Papillon Rentals	o	1	North Hollywood CA
+Papillon Ribbon & Bow	o	1	Clifton NJ
+Papillon Rouge	o	1	Medford OR
+Papillon Rug Care	o	1	San Francisco CA
+Papillon Salon and MedSpa	o	1	Mt Prospect IL
+Papillon Salon and Spa	o	1	Thomasville GA
+Papillon Salon & Day Spa	o	1	Corpus Christi TX
+Papillon Salon & Spa	o	1	Conroe TX
+Papillons Cocoon	d	1	Baltimore MD
+Papillon's Grocery Store	o	1	Homestead FL
+Papillon Shop	o	1	Wildwood NJ
+Papillon's Pizza	d	1	Rothschild WI
+Papillons Ultra Cafe	d	1	Baltimore MD
+Papillon the salon	o	1	Cary NC
+Papillon Too	o	1	Cottonwood AZ
+Papillon Travel Agency	v	1	Naples FL
+Papillon Vintage Home	o	1	Boca Raton FL
+Papillon Wellness And Massage Therapy	o	1	Atlanta GA
+Papillon Wellness & Longevity	o	1	Surprise AZ
+Papillote	d	1	Savannah GA
+Papi Loco's Mexican Bar & Grill	d	1	Dublin GA
+Papi Loco Taco Shop	d	1	Monroe LA
+Papilon	d	1	Des Moines IA
+Papi Louie's Restaurant	d	1	Arcadia FL
+Papi Lounge	d	1	Pittsburgh PA
+Papi & Mami's Deli	g	1	Jersey City NJ
+Papi Mini Market Corp	g	1	Brooklyn NY
+Papi Molina	d	1	San Antonio TX
+Papin Auto	o	1	Albemarle NC
+Papin Dental Services	o	1	Plymouth MN
+Papineau Locker	g	1	Papineau IL
+Papine Restaurant	d	1	Plantation FL
+Papin Garage	o	1	Hallandale Beach FL
+Papiniahs Auto Parts and Tags	o	1	Bethlehem PA
+Papi Nice	d	1	Bronx NY
+Papi Nice Thrift Store	o	1	Mesa AZ
+Papini Family Farms	g	1	Brentwood CA
+Papinis Garage	o	1	Temecula CA
+Papino and Figlio's Italian cuisine & More	d	1	Lucedale MS
+Pa Piñones	d	1	Ruskin FL
+Papin’s Bites	d	1	Atlanta GA
+Papin's Mexican Restaurant and Bar	d	1	Sunnyvale TX
+Papio Bay Aquatic Center	e	1	Papillion NE
+Papio Bowl	e	1	Papillion NE
+Papio Creek Gems & Jewelry	o	1	Omaha NE
+Papio Fun Park	e	1	Papillion NE
+Papio Nails and Spa	o	1	Papillion NE
+Papion's Creole Bistreaux	d	1	Shreveport LA
+Papio Pit BBQ	d	1	Papillion NE
+The Papio Pub	d	1	Papillion NE
+Papio's Food & Spirits	d	1	Reese MI
+Papio Valley Auto Parts	o	1	Omaha NE
+Papio Valley Nursery	o	1	Bellevue NE
+Papipa's Deli	d	1	West Jordan UT
+Papi Pasta & Pizza	d	1	New York NY
+Papi Pastelitos	d	1	New York NY
+Papi Pincho	d	1	Groveland FL
+Papi Pollo	d	1	Arlington VA
+Papi Pollo - Bushwick	d	1	Brooklyn NY
+Papi Portland	d	1	Portland ME
+Papi Q’s Tacos	d	1	Amarillo TX
+Papi Queso	d	1	Charlotte NC
+Papi Queso Truck	d	1	Charlotte NC
+Papi Real Taco	d	1	Chicago IL
+Papi Ricko	d	1	Charlotte NC
+Papi Rico	d	1	San Francisco CA
+Papiro's Auto Solutions LLC	o	1	Cogan Station PA
+Papirry's Grill On Wheels	d	1	Medley FL
+Papi's and Beer	d	1	Salinas CA
+Papi's Authentic Mexican Food	d	1	Atascadero CA
+Papi's Auto	o	1	Freemansburg PA
+Papi's Auto Care	o	1	Pleasantville NJ
+Papi's Auto Recycling	o	1	Apopka FL
+Papi's Bakery Rest & Deli	d	1	Kissimmee FL
+Papi's Barbacoa	d	1	San Antonio TX
+Papi's Barbacoa and Bakery	d	1	San Antonio TX
+Papis Barber Shop	o	1	Beaufort SC
+papi's BBQ	d	1	Bronx NY
+Papi's Birria	d	1	National City CA
+Papi's Body Shop	o	1	Homestead FL
+Papi’s Burritos	d	1	Orlando FL
+Papi's Burritos • Bowls • Donuts	d	1	Gretna LA
+Papi's Cafe and Grill	d	1	Fort Walton Beach FL
+Papi's Car Wash & Detail	o	1	Dallas TX
+Papis Central	d	1	Baton Rouge LA
+Papi’s Cheese steaks And More	d	1	Bronx NY
+Papi’s Citation	d	1	Lexington KY
+Papi’s Cocina & Cantina	d	1	Republic MO
+Papi's Cocina & Cantina | Mexican	d	1	Ash Grove MO
+Papi's Convenient	o	1	Rochester NY
+Papi's Creamery	d	1	Yorktown VA
+Papi's Cuban	d	1	Atlanta GA
+Papi’s Cuban Cafe	d	1	Cary NC
+Papi’s Cuban Kitchen	d	1	Riverview FL
+Papi's Cuban Rest & Caribbean Grill	d	1	Tucker GA
+Papis Customz	o	1	Ocala FL
+Papi's Deli	d	1	Austin TX
+Papi's Fajita Factory	d	1	Denham Springs LA
+Papi's Fajita Factory of Covington	d	1	Covington LA
+Papi's Family Restaurant	d	1	Buffalo NY
+Papi's Food & Grille	d	1	Brooklyn NY
+Papi's Food Market	d	1	Tampa FL
+Papi’s Fresh Grill	d	1	Lakeland FL
+Papi's Fusion Deli	d	1	San Francisco CA
+Papi's Gelateria	d	1	Irvine CA
+Papi's Gourmet Pizza	d	1	Hollywood FL
+Papi's Grocery	o	1	Jersey City NJ
+Papi's Hampden	d	1	Baltimore MD
+Papi's Hibachi Grill	d	1	Compton CA
+Papi's Icehouse	d	1	Brenham TX
+Papi’s In Palomar	d	1	Lexington KY
+Papi's kiosco puertorican restaurant	d	1	Porter TX
+Papi's Kitchen II	d	1	Dickson City PA
+Papi's Latino Market	g	1	Federal Way WA
+Papi's Liquor	o	1	Monahans TX
+Papi's Liquors	o	1	Danbury CT
+Papi Smash'd	d	1	Gainesville FL
+Papi Smash'd Burger	d	1	Orlando FL
+Papi’s Mex Grill & Bar Prospect	d	1	Louisville KY
+Papis Mex Grill - Madera	d	1	Madera CA
+Papis Mexican Cuisine	d	1	Denham Springs LA
+Papis Mexican Food	d	1	Colton CA
+Papi's Mexican Grill & Cantina	d	1	Soldotna AK
+Papi's Mexican Restaurant And Bar	d	1	Lexington KY
+Papi Smokes	o	1	Las Vegas NV
+Papi's NY Pizza	d	1	Fort Lauderdale FL
+Papi's Ohana	d	1	Lahaina HI
+Papi's Pies	d	1	Round Rock TX
+Papi's Pilon	d	1	Ocala FL
+Papi's Pizza, Ice Cream, & Subs	d	1	Wildwood MO
+Papi's Pizza Pub	d	1	Springfield IL
+Papi's Pizza Roma Inc	d	1	El Cerrito CA
+Papi's Pizzeria	d	1	Los Angeles CA
+Papi's Place at Firehouse Diner	d	1	Weber City VA
+Papi’s Pollo	d	1	Paterson NJ
+Papi's Pollo - Peruvian Chicken	d	1	Burke VA
+Papi's Rapido	d	1	Lexington KY
+Papi's Restaurant	d	1	Lindon UT
+Papi's Restaurant and Lounge	d	1	Tampa FL
+Papi's Restaurant & Cantina	d	1	Nacogdoches TX
+Papi's Restaurant L.l.c	d	1	Bloomington MN
+Papis Restaurant on Wheels	d	1	West Palm Beach FL
+Papi's Restaurant & Pizza	d	1	Stuart FL
+Papi's Seafood kitchen	d	1	Akron OH
+Papi's Secret Stash	o	1	Peekskill NY
+Papi’s Shave Ice	d	1	Kerrville TX
+Papi’s smoke & vape	o	1	Danville KY
+Papis Store 2b Llc	g	1	Bridgeport CT
+Papi’s Street Tacos	d	1	Clarksville TX
+Papis Supermarket	g	1	Miami FL
+Papis Taco	d	1	Las Vegas NV
+Papi's Taco Parrillero	d	1	Howell MI
+Papi's Tacos Al Cabron	d	1	Riverside CA
+PAPI’S Tacos & Burgers	d	1	Destin FL
+Papi's Tacos Ocean City	d	1	Ocean City MD
+Papi's Tacos - Torrance	d	1	Torrance CA
+Papis Tacos Y Gorditas	d	1	Atascadero CA
+Papi's Tacos y Mas	d	1	Dallas TX
+Papi's Take Out	d	1	Orlando FL
+Papi's Tapas & Grill	d	1	New Caney TX
+Papi's Taqueria Featuring Cachitas Kitchen	d	1	Isle of Palms SC
+Papi Steak Las Vegas	d	1	Las Vegas NV
+Papi Steak Miami Beach	d	1	Miami Beach FL
+Papi's Texican Grill	d	1	Little River SC
+Papi's Tire Service	o	1	Bradenton FL
+Papistoledo	d	1	Toledo OH
+Papi's Variety Store	g	1	Danbury CT
+Papis Vegan Cuisine	d	1	Glendale AZ
+Papi's Vida Bar	d	1	Ennis TX
+Papi's Waterfront & Beach Bar	d	1	Buffalo NY
+Papi's Wine and Liquor	o	1	Rochester NY
+Papi Tacos and Churros	d	1	Santa Monica CA
+Papitas Detroit	d	1	Detroit MI
+Papi Tequila	d	1	Hilton Head Island SC
+Papi Tino's	d	1	Austin TX
+Papi Tio's Tacos	d	1	Fresno CA
+Papi Tires	o	1	Hialeah FL
+Papito	d	1	San Francisco CA
+Papito Bravito Market	g	1	Fort Myers FL
+Papitocutz	o	1	Egg Harbor Township NJ
+Papito Grocery	d	1	New York NY
+Papito Hayes	d	1	San Francisco CA
+Papito Moe's, West Jordan	d	1	West Jordan UT
+Papito Paint & Body	o	1	Hialeah Gardens FL
+Papito Restaurant	d	1	Bronx NY
+Papito.s Barbershop	o	1	Corona NY
+Papitos Beauty Lounge LLC	o	1	Leon Valley TX
+Papito’s Burritos	d	1	Lyons NY
+Papitos Cafe	d	1	Miami FL
+Papito's Cuban Bakery	d	1	Teaneck NJ
+Papitos Cuban Cafe	d	1	Tampa FL
+Papito's Grill	d	1	Ridgeland MS
+Papito's Kitchen	d	1	Baltimore OH
+Papitos Kitchen Llc	d	1	Columbus OH
+Papitos Mexican Food	d	1	Mission Viejo CA
+Papitos Mexican Grilll	d	1	Hattiesburg MS
+Papitos Towing Service Llc	o	1	Orlando FL
+Papivivi	d	1	Lynn MA
+Papi Wingz	d	1	New York NY
+Papi y Papi	d	1	Natchez MS
+Pa Pizza Llc	d	1	New Market MD
+Papizzta	d	1	Palm Harbor FL
+Papins Resort	h	1	

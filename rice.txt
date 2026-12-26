@@ -1,0 +1,719 @@
+Rice Garden	d	39	San Ramon CA;Hobart IN;Canutillo TX
+Rice Bowl	d	34	Houston TX;Katy TX;Lodi CA
+Rice King	d	19	San Diego CA;Chula Vista CA;Turnersville NJ
+Rice Box	d	18	Houston TX;Snellville GA;Syracuse NY
+Rice Tire	o	14	Hagerstown MD;Frederick MD;Fairview Twp PA
+Rice House	d	13	Florissant MO;Springfield MO;Clear Lake IA
+Rice	d	11	Sacramento CA;San Diego CA;Lake Forest CA
+Rice Cafe	d	10	Chicago IL;Portland OR;West Lafayette IN
+Rice Mediterranean Kitchen	d	10	Miami FL;South Miami FL;Coral Gables FL
+Rice Kitchen	d	8	Dallas TX;Houston TX;New York NY
+Rice N Roll	d	8	Bellevue WA;Littleton CO;Irving TX
+Rice Express	d	7	Garland TX;Rowlett TX;Fort Worth TX
+Rice & Beans	d	6	Brooklyn NY;Spring Hill FL;Deerfield Beach FL
+Rice Bowl Express	d	6	Dallas TX;Indianapolis IN;Escalon CA
+Rice & Noodles	d	6	Jacksonville FL;Lancaster PA;Campbell CA
+Rice Pot Express	d	6	Cross Roads TX;Hickory Creek TX;Plano TX
+Rice Boxx	d	5	Dallas TX;Frisco TX;Plano TX
+Rice Chicken	d	5	San Diego CA;Carrollton TX;Los Angeles CA
+Rice & Noodle	d	5	New York NY;McKinney TX;Celina TX
+Rice N Spice	d	3	Anaheim CA;Bloomington IN;Seattle WA
+Rice N Spice	g	2	Rochester MN;Concord NC
+Rice Village	d	3	West University Place TX;Chico CA;West Valley UT
+Rice Village	o	1	Houston TX
+Rice and Noodles	d	4	Pasco WA;Sacramento CA;Baltimore MD
+Rice Bistro	d	4	Port Orange FL;West Yarmouth MA;Seattle WA
+Rice Bowl Restaurant	d	4	Lauderhill FL;Angola IN;Columbus OH
+Rice N Beans	d	4	Bethlehem PA;Walnutport PA;Nazareth PA
+Rice & Nori	d	4	Pasadena CA;Los Angeles CA;La Canada Flintridge CA
+Rice Paddy	d	3	DeWitt AR;Phoenix AZ;Marquette MI
+Rice Paddy	h	1	Newburgh IN
+Rice Paper	d	3	Falls Church VA;Edina MN;Phoenix AZ
+Rice Paper	e	1	Orlando FL
+Rice's Auto Repair	o	4	Waynesboro VA;Bellerose NY;East Longmeadow MA
+Rice Shop	d	4	East Rutherford NJ;Las Vegas NV;Cleveland OH
+Rice & Spice	d	4	Tampa FL;Rancho Santa Margarita CA;Holland MI
+Rice Thai Cuisine	d	4	Gulfport FL;Roswell GA;Ventura CA
+Rice Xpress	d	4	Princeton TX;Arlington TX;Fort Worth TX
+Rice and Spice	d	3	Peoria IL;Lodi CA;Thornwood NY
+Rice Auto Sales	o	3	Rice MN;Rockford IL;Austin TX
+Rice Bar	d	3	Washington DC;The Colony TX;Arlington VA
+Rice Chinese Restaurant	d	2	Dayton OH;Los Angeles CA
+Rice Chinese Restaurant	h	1	Los Angeles CA
+Rice Culture	d	3	Chantilly VA;McLean VA;Washington DC
+Rice Inn	d	2	Bethel Park PA;Fanwood NJ
+Rice Inn	h	1	Athens TN
+Rice Palace	d	3	Crowley LA;Eau Claire WI;Mount Laurel NJ
+Rice Pot	d	3	Duncanville TX;Colleyville TX;Flower Mound TX
+Rice Restaurant	d	3	Brooklyn NY;Washington DC;Wilmington DE
+Rice Thai Bistro	d	3	Frederick MD;Cookeville TN;Winchester MO
+Rice Time	d	3	Canby OR;Camas WA;Wilsonville OR
+RiceUp Asian Kitchen	d	3	Sunrise FL;Weston FL;Pembroke Pines FL
+Rice Wok	d	3	Studio City CA;Jonesboro GA;Arlington TX
+Rice Wok Express	d	3	La Puente CA;Denton TX;Irving TX
+Rice2Go	d	2	Round Rock TX;La Vernia TX
+Rice and Beans 603	d	2	Salem NH;Nashua NH
+Rice Arena	e	2	Wayne NE;Easley SC
+Rice Auto Body	o	2	Hamilton OH;Verona KY
+Rice Bites	d	2	Sacramento CA;Twin Falls ID
+Rice Bowl Asian Kitchen	d	2	Detroit MI;East Wareham MA
+Rice Bowl Cafe	d	2	Tulsa OK;Austin TX
+Rice Bowl Chinese Restaurant	d	2	Clearfield UT;Memphis TN
+Rice Box Express	d	2	Sarasota FL;Italy TX
+Rice Boy	d	2	Compton CA;Long Island City NY
+Rice Cooker	d	2	Carmel IN;Zionsville IN
+Rice Custom Meat Processing	g	2	Farmington AR;Rudy AR
+Rice Electronics	o	2	Morgan City LA;Houston TX
+the rice factory	g	2	Honolulu HI;Scarsdale NY
+Rice Fields	d	2	Richmond VA;Chicago IL
+Rice & Fries	d	2	Sparta IL;Honolulu HI
+Rice Grocery	f	1	Tigrett TN
+Rice Grocery	g	1	Stanton TN
+Rice Guys	d	2	Falls Church VA;Los Angeles CA
+Rice Hardware	o	2	Windsor CT;Manassas VA
+Rice Heaven	d	2	Charlotte NC;Torrance CA
+Rice Home Medical	o	2	Alexandria MN;Redwood Falls MN
+Rice House Chinese Restaurant	d	2	Baxter Springs KS;Tonganoxie KS
+Rice House Express	d	2	Garland TX;Waxahachie TX
+Rice House Restaurant	d	2	Adairsville GA;North Port FL
+Rice Junky	d	2	Fremont CA;San Jose CA
+Rice King Express	d	2	South Jordan UT;Roy UT
+Rice King Restaurant	d	2	San Marcos CA;Panguitch UT
+Rice Lake Weighing Systems	o	2	Bath PA;West Jordan UT
+Riceland Foods	g	1	Newport AR
+Riceland Foods	d	1	Lonoke AR
+Rice Market	d	2	Charleston SC;Chicago IL
+Ricemill	d	2	Phoenix AZ;Glendale AZ
+Rice Noodle Cart	d	2	Brooklyn NY;New York NY
+Rice & Noodle Thai Restaurant	d	2	Palm Beach Gardens FL;Belfast ME
+Rice'n Wings	d	2	Sumter SC;Hollywood FL
+Rice & Pho	d	2	Houston TX;Glendale AZ
+Rice & Roll	d	2	Chicago IL;Nixa MO
+Rice's Barber Shop	o	2	Philadelphia PA;Eastpointe MI
+Rice&Shine	d	2	San Francisco CA;Wheeler OR
+Rice's Pharmacy	p	2	Nashua NH;Beaver Dam KY
+Rice & Spice Thai Cuisine	d	2	Moreno Valley CA;Alexandria VA
+The Rice Table	d	2	Bellevue WA;Chicago IL
+Rice & Tea	d	2	Elmhurst NY;El Monte CA
+Rice Thief	d	2	Long Island City NY;Portland OR
+Rice to Go	d	2	Floresville TX;Las Vegas NV
+Rice to Meet You	d	2	Houston TX;Nolensville TN
+Ricewood	d	1	Ann Arbor MI
+Ricewood	o	1	Tracy CA
+Rice 1 Nail Salon	o	1	Brooklyn NY
+Rice2MeatU	d	1	San Gabriel CA
+Rice2MeetU by Syep Rj	d	1	South Daytona FL
+Rice Alley	d	1	Gainesville VA
+Rice Amphitheater & Aquatic Show	e	1	Chicago IL
+Rice And Beans	d	1	New York NY
+Rice and Beans Cocina Latina	d	1	Winter Park FL
+Rice and Beans Cuban Cafe	d	1	West Palm Beach FL
+Rice and Beans Deli	d	1	Wappingers Falls NY
+Rice and Beans II	d	1	West Manchester Twp PA
+Rice and Beans Plus	d	1	Miami FL
+Rice and Bowl	d	1	Fort Wayne IN
+Rice and Broth	d	1	Troy AL
+Rice and Bubble Tea	d	1	Parkland FL
+Rice and Dough	d	1	Fort Lauderdale FL
+Rice and Fries	d	1	Sparta IL
+Rice and Kabob	d	1	Aurora CO
+Rice and Kabob (Denver)	d	1	Denver CO
+Rice and Kabob (Littleton)	d	1	Littleton CO
+Rice And Maryland	o	1	St Paul MN
+Rice and Meat	d	1	Waldo FL
+Rice And Noodle	d	1	Encino CA
+Rice and Oak	d	1	Dripping Springs TX
+Rice and River	d	1	Washington NC
+Rice and Roll	d	1	Flowood MS
+Rice And Roll Kitchen	d	1	Piscataway Township NJ
+Rice And Roux	d	1	Baton Rouge LA
+Rice and Roux | Cajun	d	1	Baton Rouge LA
+Rice and Shine Asian Fusion Cafe	d	1	Gainesville FL
+Rice and Shine Paella	d	1	Boulder CO
+Rice And Slice Deli	d	1	Indianapolis IN
+Rice and Soy	d	1	Cullman AL
+Rice and Spice 2 Go - Indian Land	d	1	Fort Mill SC
+Rice and Spice Carrollton	d	1	Carrollton GA
+Rice and Spice Teriyaki	d	1	Portland OR
+Rice and Spice Thai Street Food	d	1	Charlotte NC
+Rice and Spoon Vietnamese Cuisine	d	1	Newark CA
+Rice and Things	d	1	Philadelphia PA
+Rice And Wing	d	1	Jacksonville FL
+Rice Area Farmers Market	g	1	Rice MN
+Rice & Arlington Batting Cages	e	1	St Paul MN
+Rice Around the World	d	1	Rockville MD
+Rice Asian Cuisine	d	1	Asbury Park NJ
+Rice Asian Grill & Sushi Bar	d	1	Mobile AL
+Rice Asian House	d	1	Sunny Isles Beach FL
+Rice Asian Take Out and Catering	d	1	San Antonio TX
+Rice auction center	o	1	Rice MN
+Rice Auto Detailing	o	1	Las Vegas NV
+Rice Automotive Service	o	1	Rice MN
+Rice Auto Parts	o	1	Augusta AR
+Rice Auto Repair	o	1	Circleville OH
+Rice Auto Sales Inc	o	1	Fort Smith AR
+Rice Avenue Thai and Asian Kitchen	d	1	Sunland CA
+Rice Avenue Thriftique	o	1	Roseburg OR
+Rice Away	d	1	Boston MA
+Rice Baby	d	1	Miami FL
+Rice Bar Bibimbap Noodle	d	1	Washington DC
+Rice Bar & Grill	d	1	McDonough GA
+Rice & Barley Taphouse	d	1	Adrian MI
+Rice Bar Market Place	d	1	Washington DC
+Rice Barn	d	1	Vacaville CA
+Rice Barn Thai Bistro	d	1	Fresno CA
+Rice Basil	d	1	Holladay UT
+Ricebats	o	1	Pontotoc MS
+Rice BB Go	d	1	Plano TX
+Rice & Bean	d	1	Cypress TX
+Rice & Beans BBQ	d	1	Summerfield FL
+Rice & Beans From Alizas Kitchen	d	1	Wilmington DE
+Rice & Beans L.l.c	d	1	Saratoga Springs NY
+Rice & Beans Mexican Cuisine	d	1	Wappingers Falls NY
+Rice & Beans Restaurant	d	1	New York NY
+Rice Belt Warehouse	o	1	El Campo TX
+Riceberry Market	g	1	Sterling VA
+Riceberry Thai	d	1	Sudbury MA
+Riceberry | Thai Kitchen	d	1	Upland CA
+The Rice Bin	d	1	Oberlin LA
+Rice Bird NYC	d	1	New York NY
+Rice Birds	o	1	Georgetown SC
+Ricebird Stadium	e	1	El Campo TX
+Rice Biscayne Llc	d	1	Miami FL
+RICE Bistro and Sushi	d	1	Greenwood Village CO
+Rice Bistro & Sushi	d	1	Littleton CO
+川王府 Riceblossom: Authentic Chinese Cuisine (Taste of SHU)	d	1	Charlotte NC
+Rice Blvd	d	1	Toledo OH
+Rice Body Shop	o	1	Tulsa OK
+Rice Bomb	d	1	Williston ND
+Riceboro Campus	o	1	Riceboro GA
+Rice Bowl Asian Cuisine	d	1	Jacksonville FL
+Rice Bowl Asian House	d	1	Bradenton FL
+Rice Bowl | Chinese - Coldwater, OH	d	1	Coldwater OH
+Rice Bowl Deluxe	d	1	North Ogden UT
+Rice Bowl II	d	1	La Vergne TN
+Rice Bowl Korean Restaurant	d	1	New Albany IN
+The Rice Bowl Korean & Sushi Restaurant	d	1	St Louis MO
+Rice Bowl Llc	d	1	Mandan ND
+Rice Bowl Millender Center	d	1	Detroit MI
+Rice Bowl of India	d	1	Baytown TX
+Rice-bowl Oriental	d	1	Tallahassee FL
+Rice Bowl Sushi	d	1	Arlington TX
+Rice Box & Boba	d	1	Albuquerque NM
+RiceBox Bo&Ping	d	1	Haltom City TX
+The Rice Box Cafe	d	1	Mililani Town HI
+Rice Box | Japanese • Chinese	d	1	Clarksville TN
+Rice Box Kitchen	d	1	Reno NV
+Rice Box | Sushi • Japanese • Chinese	d	1	Greeneville TN
+Rice Box Thai	d	1	Wetumpka AL
+Rice Broker	d	1	San Francisco CA
+Rice Bros	d	1	Las Vegas NV
+Rice Brothers	d	1	East Bernstadt KY
+Rice Brothers Coffee Company	d	1	Houston TX
+Rice Bucket	d	1	Miami Lakes FL
+Rice Buick GMC	o	1	Knoxville TN
+Rice Buick GMC Truck	o	1	Knoxville TN
+Rice Building	o	1	Boston MA
+Ricebunn Onigiri	d	1	Irvine CA
+Rice Burger & Cafe	d	1	Honolulu HI
+RiceBurg Food Truck	d	1	Wellesley MA
+RiceBurg Wellesley	d	1	Wellesley MA
+小滿 Riceburrito (san Jose)	d	1	San Jose CA
+Riceby	d	1	Bolingbrook IL
+Rice By Mama	d	1	Ventura CA
+Rice By Mama 2	d	1	Ventura CA
+Rice by Mama Camarillo	d	1	Camarillo CA
+Rice Carry-Out	d	1	Westland MI
+Rice Central Llc	d	1	Miami FL
+Rice Chicken Frisco	d	1	Frisco TX
+Rice China	d	1	Stone Mountain GA
+Rice Chinese Cuisine	d	1	Owego NY
+Rice Chinese & Sushi	d	1	Canton GA
+Rice Cinema	e	1	Houston TX
+Rice City Animal Hospital	o	1	Crowley LA
+Rice City Gymnastics	o	1	Crowley LA
+Rice City Supermarket	g	1	Crowley LA
+Rice Clarinet Works	o	1	Princess Anne MD
+Rice Coffeehouse	d	1	Houston TX
+Rice Collison Ctr	o	1	Greensboro NC
+Rice & Company	d	1	Las Vegas NV
+Rice Construction	o	1	Fishers IN
+Rice Contemporary Asian Cuisine	d	1	Eagle ID
+Rice Coral Gables Llc	d	1	Coral Gables FL
+The Rice Corner Asian Bistro	d	1	Turlock CA
+Rice Cottage	h	1	Georgetown SC
+Rice Country Cafe	d	1	Hickory Ridge AR
+Rice country processing	g	1	Gully MN
+Rice County Farm Bureau Association	o	1	Lyons KS
+Rice County Historical Society	e	1	Faribault MN
+Rice Cream Shoppe	d	1	New York NY
+Rice Creek Animal Hospital	o	1	Lino Lakes MN
+Rice Creek Campground	h	1	Hugo MN
+Rice Creek Campgrounds	h	1	Hugo MN
+Rice Creek Hair Design	o	1	New Brighton MN
+Rice Creek Kennels	o	1	Little Falls MN
+Rice Creek RV Resort	h	1	Riverview FL
+Rice Creek Village	o	1	Columbia SC
+Rice Crook	d	1	Arlington VA
+Rice Crook Baltimore Llc	d	1	Baltimore MD
+Rice Cube Thai Kitchen	d	1	Lexington MA
+Rice Cues	o	1	Huntington Beach CA
+Rice Cuisine	d	1	Paramount CA
+Rice Culture - Taiyaki & Ice Cream	d	1	Vienna VA
+RiceCups	d	1	El Segundo CA
+Rice & Curry	d	1	New York NY
+Rice & Curry Cuisine	d	1	Galveston TX
+Rice & Curry I Thai & Asian Bistro	d	1	Maple Glen PA
+Rice Custom Cars	o	1	Greensboro NC
+RiceCuts	o	1	Banning CA
+Riced	d	1	South Jordan UT
+Rice Depot	d	1	Rice TX
+Rice Diesel LLC	o	1	Rice TX
+Ricedle Chinese Cuisine	d	1	Vista CA
+Rice Donuts	d	1	Rice TX
+Rice Drywall	o	1	Burleson TX
+Rice DTLA	d	1	Los Angeles CA
+Rice & Dumpling	d	1	Springfield MO
+Rice Dynasty	d	1	Berkeley CA
+Rice-Eccles Stadium	e	1	Salt Lake City UT
+Rice & Egg	d	1	Little Rock AR
+Rice Electric	o	1	Marion OH
+Rice Empire Inc	d	1	Grand Forks ND
+Rice Enterprises	o	1	Denver CO
+Rice Epicurean	g	1	Houston TX
+Rice Equipment Company LLC	o	1	Starkville MS
+Ricee Sushi Express	d	1	New York NY
+Rice Etc., Llc	d	1	Temple TX
+Rice Express Inc	d	1	Watford City ND
+Rice Factory LLC	g	1	St Paul MN
+Rice Factory Thai Restaurant	d	1	Milltown NJ
+Rice Faculty Club (Cohen House)	d	1	Houston TX
+Rice Family	d	1	Allentown PA
+Rice Family Bookstore	o	1	Winter Park FL
+Rice Farm and Tires LLC	o	1	Westport NY
+Rice Farm Chinese Restaurant	d	1	Plano TX
+Rice Farmers Co-op., Inc	o	1	El Campo TX
+Rice Feed and Supply Store	o	1	Dairy OR
+Rice Field	e	1	Waco TX
+Rice Field - Elkhart Central	e	1	Elkhart IN
+Rice Finch Antiques & Collectibles	o	1	Belmont OH
+Rice Fine Thai Cuisine - Belgrade	d	1	Belgrade MT
+Rice Fine Thai Cuisine - Billings	d	1	Billings MT
+Rice Fine Thai Cuisine - Bozeman (Downtown)	d	1	Bozeman MT
+Rice Fine Thai Cuisine - Bozeman (Stoneridge Sq.)	d	1	Bozeman MT
+Rice Fine Thai Cuisine - Downtown Missoula	d	1	Missoula MT
+Rice Fine Thai Cuisine - Livingston	d	1	Livingston MT
+Rice Fine Thai Cuisine - Missoula	d	1	Missoula MT
+Rice Fine Wines and Liquor	o	1	Bellaire TX
+Rice First Class Catering	d	1	Pine Bluff AR
+Rice & Flower	d	1	New York NY
+RICE Food & Boba	d	1	San Angelo TX
+Rice Food Markets, Inc	g	1	Houston TX
+Rice Forest	d	1	Fayetteville AR
+Rice Forest NWA	d	1	Fayetteville AR
+Rice Fruit Company	g	1	Gardners PA
+Rice Fruit Farm	d	1	Wilbraham MA
+Riceful	d	1	Berkeley CA
+Rice Fun	d	1	Statesville NC
+Rice Fun Conover	d	1	Conover NC
+Rice Fun Mooresville	d	1	Mooresville NC
+Rice Furniture	o	1	Saranac Lake NY
+Rice Furniture and Appliance	o	1	Waldron AR
+Rice Furniture and Design Center	o	1	Brevard NC
+Rice Furniture & Appliances	o	1	Heavener OK
+Rice Fushion Sushi	d	1	Algonquin IL
+Rice Fusion	d	1	Dover DE
+The Rice Gai	d	1	Salinas CA
+Rice Garden | Anchorage	d	1	Anchorage AK
+Rice Garden Asian Fusion	d	1	College Station TX
+Rice Garden Chinese Restaurant	d	1	Dallas TX
+Rice Garden (inside Brookshire's)	g	1	Tyler TX
+Rice General Construction	o	1	Wake Forest NC
+Rice Goban	d	1	San Diego CA
+Rice & Gold	d	1	New York NY
+Rice Greenhouses	o	1	Perkasie PA
+The Rice Guy	d	1	Greeley CO
+Rice Gym	o	1	San Carlos AZ
+Rice Hall	h	1	Florence AL
+The Rice Hat	d	1	Portland TX
+RICE Healthy Japanese Dining	d	1	Manhattan Beach CA
+Rice Hill RV Park LLC	h	1	Oakland OR
+Rice Hill Truck Plaza Restaurant	d	1	Oakland OR
+Rice Hollow Automotive	o	1	Montgomery Twp PA
+The Rice Homestead	e	1	Gloversville NY
+Rice Honda Suzuki	o	1	Rapid City SD
+Rice Hope Liquors	o	1	Port Wentworth GA
+Rice Hope Plantation	h	1	Moncks Corner SC
+Rice Hospital Gift Shop	o	1	Willmar MN
+Rice Hot	d	1	De Kalb MS
+Rice House Bistro	d	1	Ocean City MD
+Rice House Chinese Teriyaki	d	1	Cedar Falls IA
+Rice House Express Burleson	d	1	Burleson TX
+Rice House Express Dallas	d	1	Dallas TX
+Rice House Express Glenn Heights	d	1	Glenn Heights TX
+Rice House Of Kabob	d	1	Miami FL
+Rice House Of Kabob Llc	d	1	Miami Beach FL
+Rice Hut	d	1	Philadelphia PA
+Rice Hut Chinese Food	d	1	Philadelphia PA
+Rice Huts	d	1	Port Saint Lucie FL
+Rice Inc, Chinese Cuisine	d	1	Charlotte NC
+Rice International	o	1	Saunderstown RI
+The Rice Is Nice	d	1	Hazel Green WI
+The Rice Is Right	d	1	Cedar Park TX
+Rice James R DVM	o	1	Cynthiana KY
+Rice Jewelers	o	1	Winnemucca NV
+Rice Jewelry	o	1	Helen GA
+Rice Juice Company Inc	d	1	Aurora MI
+Rice Junkies	d	1	Portland OR
+Rice Junky - Santa Clara (korean Restaurant)	d	1	Santa Clara CA
+Rice K	d	1	Astoria NY
+Rice & Kabab	d	1	Reno NV
+Rice King 1 Restaurant	d	1	Mangonia Park FL
+Rice King 8	d	1	Knoxville TN
+Rice King Chinese Restaurant	d	1	Norwalk CT
+Rice Kingdom	d	1	Tallahassee FL
+Rice King II	d	1	Alcoa TN
+Rice King Oceana	d	1	Virginia Beach VA
+Rice Kitchen Oregon Inc	d	1	Portland OR
+Rice kitchen Thai,Sushi & Hibachi	d	1	Loudon TN
+Rice Kitty Nails	o	1	Orange CA
+Rice Krispy Kutz	o	1	Pontiac MI
+Rice Lake 2018 Inc	d	1	Rice Lake WI
+Rice Lake Animal Hospital	o	1	Rice Lake WI
+Rice Lake Collision Center	o	1	Duluth MN
+Rice Lake Diesel Service, Llc	o	1	Rice Lake WI
+Rice Lake Electric	o	1	Belle Plaine MN
+Rice Lake Express, Llc	h	1	Eau Claire WI
+Rice Lake Family Restaurant	d	1	Rice Lake WI
+Rice Lake Gardens	o	1	Duluth MN
+Rice Lake Golf and Country Club	o	1	Lake Mills IA
+Rice Lake Harley-Davidson	o	1	Rice Lake WI
+Rice Lake Hockey Arena	e	1	Rice Lake WI
+Rice Lake Lodging Inc	h	1	Rice Lake WI
+Rice Lake Splash Pad	e	1	Rice Lake WI
+Rice Lake Square	o	1	Wheaton IL
+Rice Lake True Value	o	1	Rice Lake WI
+Rice Lake, WI	o	1	Rice Lake WI
+Riceland Foods Distribution Center Docks 14-23	g	1	Stuttgart AR
+Riceland Foods Inc	g	1	Waldenburg AR
+Riceland Foods Waldenburg Facility	d	1	Weiner AR
+Riceland Hotel	h	1	Stuttgart AR
+Rice Landing	d	1	Helena MT
+Riceland Motors Inc	o	1	Orrville OH
+Riceland's Motel	h	1	Winnie TX
+Ricelicious	d	1	Amherst MA
+Rice Lincoln, Inc. Parts	o	1	Warsaw IN
+Rice Liquidation	o	1	Mentor-on-the-Lake OH
+Rice Lodge	h	1	Northborough MA
+Rice Lodge & Conference Center	h	1	Odell NE
+Rice Lovers Chinese Restaurant	d	1	Mckinney TX
+Rice Lumber Company	o	1	Shelburne VT
+Rice Lyfe	d	1	San Francisco CA
+Rice Mac	d	1	Decatur GA
+The Rice Man Hawaii	d	1	Honolulu HI
+Rice Mansion	h	1	Cambridge NY
+Rice Market and Restaurant	g	1	Tampa FL
+Rice Mart	f	1	Rice TX
+Rice Masonry Construction	o	1	Des Plaines IL
+Rice Massage Therapy	o	1	Fort Worth TX
+Rice Massage Therapy - Therapeutic Sports Medical	o	1	Fort Worth TX
+Rice Master	d	1	Burleson TX
+Rice Meats Soup	d	1	Buena Park CA
+Rice Military Truck Sales	o	1	Conway AR
+Rice Mill Lofts	h	1	New Orleans LA
+Rice Mine Holdings Llc	d	1	Tuscaloosa AL
+Rice & Miso	d	1	Brooklyn NY
+Rice Mitsubishi	o	1	Knoxville TN
+Rice & Mix	d	1	Philadelphia PA
+Rice Modern Chinese Cuisine	d	1	Armonk NY
+Rice Modern Thai	d	1	West Reading PA
+Rice Monkey	d	1	Durango CO
+Rice Monster	d	1	Millbrae CA
+Rice Motor Company	o	1	Carmi IL
+Rice & Murayama Radiator Shop	o	1	Kerrville TX
+Rice Museum	e	1	Georgetown SC
+Rice Music House	o	1	Columbia SC
+Rice Mystic Llc	d	1	Mystic CT
+Rice 'n Beans Express	d	1	Dallas PA
+Rice 'n' Beans II	d	1	New York NY
+Rice n Beans Puerto Rico	d	1	Wesley Chapel FL
+Rice'n Bread	d	1	Chicago IL
+Rice N’ Bubbles	d	1	Sunnyvale CA
+Rice N Buns	d	1	Oklahoma City OK
+Rice N Curry	d	1	Renton WA
+Rice n Fire	d	1	New York NY
+Rice N Go	d	1	Cleveland TN
+Rice N Mix	d	1	Houston TX
+Rice n Noodle	d	1	Las Vegas NV
+Rice N Noodles	d	1	Overland Park KS
+Rice N' Noodle Zone	d	1	Seattle WA
+Rice Noodle Cai	d	1	Cape Girardeau MO
+Rice & Noodle Co Thai Cuisine	d	1	Bellflower CA
+Rice Noodle House	d	1	Woodland CA
+Rice Noodle King	d	1	San Diego CA
+Rice & Noodles Chinese Kitchen	d	1	Bellevue WA
+Rice & Noodles Thai Cuisine	d	1	Ocala FL
+Rice & Noodles Thai Food	d	1	Chicago IL
+Rice & Noodles Thai Gourmet	d	1	Alexandria VA
+Rice Noodles | Vietnamese	d	1	Sacramento CA
+Rice Noodle Thai Eatery	d	1	Natick MA
+Rice Noodle Thai & Gang Thai	d	1	Omaha NE
+Rice & Noodle Thai Street Food (Take Out Only)	d	1	Lafayette IN
+Rice North Miami Llc	d	1	North Miami FL
+Rice Northwest Museum of Rocks and Minerals	e	1	Hillsboro OR
+Rice N Pho Vietnamese Restaurant	d	1	Shippensburg PA
+Rice n' Pie	d	1	Berkeley Lake GA
+Rice N' Ribbon Bridal and Special Occasion	o	1	Rockport IN
+Rice N Roll Bistro	d	1	Milwaukee WI
+Rice N Roti	d	1	Plano TX
+Rice N Shine	d	1	Brooklyn NY
+Rice N Shine Buffet	d	1	Monroe MI
+Rice N Spice Cuisine	d	1	La Crosse WI
+Rice-N-Spice Indian Grill	d	1	Bloomington IL
+Rice n Spice Indian Supermarket	g	1	Livermore CA
+Rice N' Spice Market	g	1	Concord NC
+Rice 'n' Spice Oriental Foods	g	1	Corvallis OR
+Rice N Spice Thai Cuisine	d	1	Bellevue WA
+Rice N Spice Thai Sushi	d	1	Milton GA
+Rice N Tea	d	1	Flushing NY
+Ri Center For The Book	o	1	Providence RI
+Rice NW Museum of Rocks & Minerals	e	1	Hillsboro OR
+Rice Of Korea	d	1	Carbondale IL
+Rice Oil Co Inc	o	1	La Follette TN
+Rice O Kabob	d	1	Lake Forest CA
+Rice On Dish	d	1	Artesia CA
+Rice On Fire	d	1	New Haven CT
+Rice On The Hill	d	1	Austin TX
+Rice On The Hill #2	d	1	Austin TX
+Rice-on-Wheels	d	1	Fresno CA
+Rice Operations Llc	d	1	Festus MO
+Rice or Noodle	d	1	Vienna VA
+Rice Paddies Grill	d	1	Bethesda MD
+Rice Paddy Restaurant	d	1	Georgetown SC
+Rice Pantry	g	1	Escondido CA
+Rice Paper Bistro Company	d	1	Livermore CA
+Rice Paper Hawaii	d	1	Honolulu HI
+Rice Paper North Canton	d	1	Canton OH
+Rice Paper On Shea	d	1	Scottsdale AZ
+Rice Paper Scottsdale	d	1	Scottsdale AZ
+Rice Paper Thai Cuisine	d	1	Fairlawn OH
+Rice Paper Vietnamese Cuisine	d	1	High Point NC
+Rice Paper Vietnamese Cuisine & Bar	d	1	Phoenix AZ
+Rice Paradise	d	1	Hallandale FL
+Rice Passions	d	1	Revere MA
+Rice & Pasta Shop	d	1	Terre Haute IN
+The Rice Patch	o	1	Gulfport MS
+Rice Pet Clinic & Hospital	o	1	Little Canada MN
+Rice Pharmacy	p	1	Fordsville KY
+Rice & Pho Vietnamese	d	1	Chambersburg PA
+Rice Pie	d	1	Brooklyn NY
+Rice Place Shop	o	1	Kingsland GA
+Rice Plate	d	1	Chattanooga TN
+Rice.p. - Lewisville, Inc	d	1	Carrollton TX
+Rice Pool And Water Park	e	1	Wheaton IL
+Rice Pool & Spa	o	1	Hermitage PA
+Rice Pool & Water Park	e	1	Wheaton IL
+Rice Pot Asian Cuisine	d	1	Annandale VA
+Rice Pot Cafe	d	1	Marksville LA
+Rice Pot Frisco Legacy	d	1	Frisco TX
+Rice Pot Movement	d	1	Stockton CA
+Ricepot Thai Cookhouse	d	1	Brooklyn NY
+Rice Pot Thai Restaurant	d	1	New Haven CT
+Rice Pump and Motor Repair	o	1	Fort Lauderdale FL
+Rice Queen Chinese Cuisine	d	1	Harbor City CA
+Rice Raider Stadium	e	1	Garwood TX
+Rice Ranch North	h	1	Quartzsite AZ
+Rice Ranch RV Park (under new management)	h	1	Quartzsite AZ
+Rice Rd & E Chipman Rd	d	1	Lee's Summit MO
+Rice Recreation & Wellness Center	o	1	Houston TX
+Rice Republic	d	1	Las Vegas NV
+The Rice Resort	h	1	Lake Placid FL
+Rice Restaurant & Sushi Bar	d	1	Cumming GA
+Rice Ridge Barn	h	1	Dahlonega GA
+Rice & Roll by Xing Xing	d	1	Wichita KS
+Rice Roll Carts	d	1	New York NY
+Rice & Roll’d - Manteca	d	1	Manteca CA
+Rice & Rolled	d	1	Tracy CA
+Rice Roll Express	d	1	San Francisco CA
+Rice & Rolls	d	1	Stafford TX
+Rice Rolls Production	d	1	Canoga Park CA
+Rice & Roots	d	1	Monterey CA
+Rice,Roots & Rolls-An Asian Kitchen	d	1	Spring Lake NC
+rice & roux	d	1	Baton Rouge LA
+Rice & Salt Llc	d	1	West Hollywood CA
+Rice & Sambal	d	1	Philadelphia PA
+Rice's Antiques and Architectural Salvage	o	1	Wausau WI
+Rice's Appliance & Bedding Center	o	1	Bradenton FL
+Rice's Automotive	o	1	Mars Hill NC
+Rice's automotive center	o	1	Berwick ME
+Rice's Auto Painting & Collision Works	o	1	West Hempstead NY
+Rice's Auto Sales Service Center & Towing	o	1	Grayson KY
+Rices Auto Services	o	1	Corning NY
+Rice's Barbecue	d	1	Lufkin TX
+Rice's Bar & Grill	d	1	Commodore PA
+Rice's Car Wash, Llc	o	1	Glencoe AL
+Rice's Center of the Nation Powersports	o	1	Belle Fourche SD
+Rice's Country Hams	g	1	Mt Juliet TN
+Rice's Country Store - Jenny's Way	g	1	Cordova MD
+Rice's Exhaust Service	o	1	Hutchinson KS
+Rice's Flooring and Design	o	1	Harrisburg NC
+Rice's Fried Chicken and Seafood	d	1	Houston TX
+Rice's Garage	o	1	Booker TX
+Rice's Gift Gallery	o	1	Beaver Dam KY
+Rice's Greenhouses Inc	o	1	New London WI
+Rice & Shine Asian Kitchen	d	1	Manistee MI
+Rice&Shine Esthetics	o	1	Youngstown OH
+Rice Shopping Center	o	1	Lihue HI
+Rice's House of Grooming	o	1	Marengo IA
+Rice's Irish Pub	d	1	Danielsville PA
+Rice's Jewelry	o	1	Mebane NC
+Rices Landing Bistro	d	1	Jefferson Twp PA
+Rices Landing Coffee Company	d	1	Jefferson Twp PA
+Rice's Landscaping	o	1	New Carlisle OH
+Rice's Liquor	o	1	Avenal CA
+Rice's Market	o	1	New Hope PA
+Rice's More Than Floors Llc	o	1	Marshfield WI
+Rice's Motel	h	1	Moore Haven FL
+Rice's New & Used Furniture	o	1	Gallipolis OH
+Rices & Noodles	d	1	Denver CO
+Rice & Sons Inc	o	1	South Boston VA
+Rice’s Penthouse	e	1	Storm Lake IA
+Rice's Performance	o	1	Quakertown PA
+Rice's Pharmacy & Gifts	o	1	Corvallis OR
+Rice's Piano Service	o	1	Phippsburg ME
+Rice & Spice Grill	d	1	Thornwood NY
+Rice & Spice Indian Cuisine	d	1	Sugar Land TX
+Rice & Spice Indian Restaurant	d	1	Houston TX
+Rice & Spice Thai and Sushi Bistro	d	1	Boca Raton FL
+Rice & Spicy Thai Kitchen	d	1	San Antonio TX
+Rice Spirits Llc	d	1	Saint Louis MO
+Rice's Pumpkin Patch & Vegetables	g	1	Savanna IL
+Rice's Quality Meats	g	1	Spencer IN
+Rice's Rapid Motorsports	o	1	Rapid City SD
+Rice's Repair	o	1	Arlee MT
+Rices Rides & Bodyshop	o	1	Osmond NE
+Rice's Services Llc	o	1	Slidell LA
+Rice's Shoe Store	o	1	Battle Creek MI
+Rice's Small Eng Repair Shop	o	1	Kane PA
+Rice's Spearfish Canyon Motorsports Service Department	o	1	Spearfish SD
+Rice's Sporting Equipment	o	1	Hartford MI
+Rice Stadium	e	1	Houston TX
+Rice Stadium Beer Garden	d	1	Houston TX
+Rice Stake & Wood Products	o	1	Aylett VA
+Rice Star	d	1	Yonkers NY
+Rice Station	d	1	Dacula GA
+Rice Steven Cmt-Positive	o	1	Los Altos CA
+Rice St Fish And Chicken Inc	d	1	Saint Paul MN
+Rice's Titusville Automotive and Towing	o	1	Titusville FL
+Ricestix	d	1	Dallas TX
+Rice St. Liquors	o	1	Saint Paul MN
+RiceStop	d	1	Hutto TX
+Rice Story	d	1	Greenwood Village CO
+RICES Towing	o	1	Indianapolis IN
+Rice's Towing and Recovery	o	1	Asheville NC
+Rice Street Car Wash	o	1	St Paul MN
+Rice Street Circus Studio	e	1	St Paul MN
+Rice Street Deli	d	1	Saint Paul MN
+Rice Street Do It Best Hardware	o	1	Saint Paul MN
+Rice Street Go Now	d	1	Commerce CA
+Rice Street Market	o	1	St Paul MN
+Rice Street Thai	d	1	Bell Gardens CA
+Rice Street Wireless	o	1	Saint Paul MN
+RiceString Noodle Shack	d	1	Cerritos CA
+Rice St. Teen Zone	o	1	St Paul MN
+Rice st tobacco	o	1	St Paul MN
+Rice Studio Supply Inc	o	1	Beaverton OR
+Rice's Vacation Cottages	h	1	Sardinia NY
+Ricetec	d	1	Eagle Lake TX
+Rice Temptation	d	1	San Clemente CA
+The Rice Teriyaki Sushi Roll	d	1	Manhattan Beach CA
+Rice Thai	d	1	East Patchogue NY
+Rice Thai & Asian	d	1	Boynton Beach FL
+Rice Thai Authentic Thai & Sushi Bar	d	1	Lithonia GA
+Rice Thai Cafe	d	1	Chicago IL
+Rice Thai Cookery	d	1	Milwaukie OR
+Rice Thai Dining	d	1	Hagerstown MD
+Rice Thai Eatery	d	1	South Lake Tahoe CA
+Rice Thai Market	d	1	Atlanta GA
+Rice Thai Sushi & Asian Fushion	d	1	Gainesville FL
+Rice Thai & Sushi Bar	d	1	Austin TX
+Rice Thai Tapas	d	1	Pasadena CA
+Rice Thai To Go	d	1	Southington CT
+Rice Theatre	e	1	Crowley LA
+Rice The Great	d	1	New York NY
+Rice Theory	d	1	Sacramento CA
+Rice Thing	d	1	Beacon NY
+Rice Things	d	1	Redondo Beach CA
+Rice Things Vs Ramen n Boba	d	1	Flagstaff AZ
+Rice Time Oriental Grill	d	1	Beaverton OR
+Rice Tire Co	o	1	Cumberland MD
+Rice To Meat Ya	d	1	Griswold CT
+Rice Toppers	d	1	Hawthorne CA
+Rice To Riches	d	1	New York NY
+Rice Totten Stadium	e	1	Itta Bena MS
+Ricetown Convenience	o	1	Hemingway SC
+Rice Tree Removal	o	1	Suffolk VA
+Rice Trim	d	1	Grant AL
+Rice Trucking-Soil Farm, Inc	o	1	Half Moon Bay CA
+The Rice Trunk Gift Shop	o	1	Georgetown SC
+Ricetta's Pizzeria	d	1	South Portland ME
+Rice University Campus Store	o	1	Houston TX
+Rice University Farmers Market	g	1	Houston TX
+Rice University Greenbriar Lot	e	1	Houston TX
+RiceUp Asian Kitchen - 2224 N Flamingo Rd	d	1	Pembroke Pines FL
+Rice Up Corporation	d	1	Lake Stevens WA
+Rice Up Thai Cuisine	d	1	Lake Stevens WA
+Rice Valley	d	1	Newton MA
+Rice Valley Bao & Dumpling	d	1	Oakland CA
+Rice Valley Construction	o	1	Oakland OR
+Rice Valley Shanghai Bistro	d	1	San Francisco CA
+Rice Veterinary Clinic	o	1	Rice MN
+Rice Veterinary Rvs Services	o	1	Broken Bow NE
+Rice Vice	d	1	New Orleans LA
+Rice Vice: Part One	d	1	Nashville TN
+Rice Village Animal Hospital	o	1	Houston TX
+Rice Village Diamonds	o	1	Houston TX
+Rice Village Express	d	1	Santa Fe NM
+Rice Village Farmers Market	g	1	Houston TX
+Rice Village F&b Llc	d	1	Houston TX
+Rice Village Flea	o	1	Houston TX
+Rice Village Korean Cuisine	d	1	Katy TX
+Rice Village Medical Supply	o	1	Houston TX
+Rice Village Nail and Spa	o	1	Houston TX
+Rice Village Parking Garage	t	1	Houston TX
+Rice Village Shops	o	1	Houston TX
+Riceville Activity Center	o	1	Riceville IA
+Riceville Autobody & Trailer, LLC	o	1	Riceville IA
+Riceville Auto Mart	o	1	Riceville TN
+Riceville Country Club	o	1	Riceville IA
+Riceville Golf Course	o	1	Riceville IA
+Riceville Lumber	o	1	Riceville IA
+Riceville Supply Co	o	1	Riceville TN
+Riceville Thai Kitchen	d	1	Beverly Hills CA
+Riceville True Value	o	1	Riceville IA
+Rice Villiage Shopping Center	o	1	Houston TX
+Rice Violet	d	1	Worcester MA
+Rice VS Noodle	d	1	Salem OR
+The Rice Wagon	d	1	Bryson City NC
+The Rice Wagon Cherokee	d	1	Cherokee NC
+Rice & Wheat	d	1	Dallas TX
+Rice Wok | Chinese	d	1	Orem UT
+Rice Wok Chinese Food	d	1	El Monte CA
+Rice Wok Chinese Restaurant	d	1	Grand Rapids MI
+Rice Wok Garden	d	1	Kearns UT
+Rice Wok Xpress	d	1	Irving TX
+Rice wonder House	o	1	Mason OH
+Riceworks Asian Street Food	d	1	Meridian ID
+Rice Workshop	d	1	Annapolis MD
+Riceworks Sushi & Asian Fusion Steakhouse	d	1	Kuna ID
+Rice Worx	d	1	Plano TX
+Rice X Beans	d	1	New York NY
+Rice xBox	d	1	Ellicott City MD
+Ricey's Auto Body	o	1	Coatesville PA
+Rice Yummy	d	1	Rosemead CA
+Rice Zen	d	1	Pasadena CA
+RiceZilla	d	1	Rancho Cucamonga CA
+RiceZilla Asian Restaurant	d	1	Charlotte NC
+Rice Bed Creek State Wildlife Area	e	1	
+Rice Lake State Fish and Wildlife Area	e	1	
+Rice Life Flavorful Hibachi	d	1	

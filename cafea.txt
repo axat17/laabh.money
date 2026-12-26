@@ -1,0 +1,605 @@
+Cafe Amore	d	24	Plano TX;Fairhope AL;Cranford NJ
+Cafe Aroma	d	24	New York NY;Inlet Beach FL;Hobbs NM
+Cafe Au Lait	d	13	Albuquerque NM;Bradenton FL;Poulsbo WA
+Cafe Allegro	d	9	Mission TX;Pittsburgh PA;Los Alamos NM
+Cafe Americana	d	8	Arlington TX;Columbus OH;Rego Park NY
+Cafe Americano	d	8	Miami Beach FL;Sarasota FL;Roseville CA
+Cafe Amici	d	7	Bella Vista AR;South Brunswick Twp NJ;Ho-Ho-Kus NJ
+Cafe Asia	d	6	Raleigh NC;Arlington VA;Holbrook MA
+Cafe Azul	d	6	Bal Harbour FL;Mesa AZ;Homer AK
+Cafe Al Dente	d	4	San Francisco CA;Kansas City MO;Vancouver WA
+Cafe Agape	d	4	Beaumont CA;Tullahoma TN;Pinckneyville IL
+Café A-Go-Go	d	4	Las Cruces NM;La Mesa CA;Rehoboth Beach DE
+Cafe Alfresco	d	4	Dunedin FL;Reno NV;Brewster MA
+Cafe Alma	d	4	East Providence RI;San Francisco CA;Cincinnati OH
+Cafe Amalfi	d	4	Coral Springs FL;Boston MA;Philadelphia PA
+Cafe Antigua	d	4	Chicago IL;Lynbrook NY;Lancaster CA
+Cafe Aquarius	d	4	Willis TX;Laughlin NV;Chalmette LA
+Cafe Alessio	d	3	Doylestown PA;Naples FL;Warrington PA
+Cafe Amsterdam	d	3	Los Angeles CA;Boston MA;Anchorage AK
+Cafe Antonio's	d	3	Collingswood NJ;Herndon VA;Hamilton Twp NJ
+Cafe Aroma Llc	d	3	Winnetka IL;South Miami FL;Fenton MI
+Cafe Arpeggio	d	3	New Bedford MA;Fall River MA;Boston MA
+Cafe At Pharr	d	3	Atlanta GA;Dunwoody GA;Alpharetta GA
+Cafe Aurora	d	3	Commerce Twp MI;Alexandria VA;Eastsound WA
+Cafe Azalea	d	3	Stone Mountain GA;Asheville NC;Austin TX
+Café Acadiana	d	2	Silverhill AL;Opelousas LA
+Cafe Adirondack	d	2	Pottersville NY;Chestertown NY
+Cafe Adobe	d	2	Houston TX;Shenandoah TX
+Cafe Adriatic	d	2	Spring Hill FL;San Jose CA
+Cafe Agora	d	2	Menomonee Falls WI;Eugene OR
+Cafe Ahora	d	2	Bolivia NC;Supply NC
+Cafe Ah-Roma	d	2	Cleveland OH;Berea OH
+Cafe A La Cart	o	1	Brattleboro VT
+Cafe A La Cart	d	1	Tucson AZ
+Cafe A-La Carte	d	2	Tucson AZ;White Plains NY
+Cafe Alameda	d	2	El Paso TX;San Antonio TX
+Cafe Alfredo's	d	2	San Carlos CA;Franklin Twp NJ
+Cafe Algiers	d	2	Windcrest TX;San Francisco CA
+Cafe Alley	d	2	Ardmore OK;Los Angeles CA
+Cafe Altura	d	2	Ventura CA;Richmond CA
+Cafe Amano	d	2	Elmhurst IL;Coraopolis PA
+Cafe Amante	d	2	Chicago IL;Los Angeles CA
+Cafe Ambrosia	d	2	Long Beach CA;Aurora CO
+Cafe Americain	d	2	Baton Rouge LA;Sacramento CA
+Cafe American	d	2	Baton Rouge LA;Midland MI
+Cafe Amico	d	2	Lawrenceville GA;Suwanee GA
+Cafe Amor	d	2	Spring Valley CA;Durango CO
+Cafe Amore Caterers	d	2	Hackensack NJ;Lyndhurst NJ
+Cafe Amuse	d	2	Buffalo Grove IL;Palm Springs CA
+Cafe Angelique	d	2	New York NY;Tenafly NJ
+Cafe Angolo	d	2	Lynbrook NY;San Francisco CA
+Cafe Anh Hong	d	2	Salt Lake City UT;Sandy UT
+Café Anna	d	2	Montpelier VT;Tampa FL
+Cafe Anthony	d	2	St Louis MO;Cambridge MA
+Café Aqua	d	2	New Orleans LA;Corpus Christi TX
+Cafe Aquatica	d	2	Jenner CA;Hollywood FL
+Café Aquí	d	2	Rochester MN;Tucson AZ
+Cafe Arabica	d	2	Morristown NJ;New York NY
+Cafe Argento	d	2	Boca Raton FL;Seattle WA
+Cafe A'Riana	d	2	Chicago IL;Pacific Grove CA
+Cafe Aromas	d	2	Grand Rapids MI;Lawrenceville GA
+Cafe Artista	d	2	Escondido CA;Moscow ID
+Cafe Athena	d	2	Norman OK;San Diego CA
+Cafe Athens	d	2	Loveland CO;Fort Collins CO
+Cafe Atlantic	d	2	Pasadena CA;Virginia Beach VA
+Cafe Atlantico	d	2	Washington DC;St. Augustine FL
+Cafe At Main Street	d	2	Taylorsville KY;Jeffersontown KY
+The Cafe at Spring Mountain	d	2	Spring City PA;Spring Mount PA
+Cafe at the Inn	d	2	Gallatin Gateway MT;Benicia CA
+Cafe at the J	d	2	West Orange NJ;Portland OR
+Cafe at The Mill	d	2	Millbury MA;Sellersville PA
+Cafe at the Park	d	2	Houston TX;Plymouth CA
+Café August	d	2	New York NY;Palisades Park NJ
+Cafe Au Play	d	2	Duncansville PA;Portland OR
+Cafe Aura	d	2	Bellevue WA;Manchester CT
+Cafe Ava	d	2	Providence RI;Cranston RI
+Cafe Azafran	d	2	Rehoboth Beach DE;Lewes DE
+Cafe Azteca	d	2	San Antonio TX;Santa Ana CA
+Cafe Abba	d	1	Worcester MA
+Cafe Abbondanza	d	1	New York NY
+Café Abiquiu & LaTerraza	d	1	Abiquiu NM
+Cafe Abir	d	1	San Francisco CA
+Cafe ABoDegas	d	1	Seattle WA
+Cafe Absinthe	d	1	Chicago IL
+Cafe Abuja	d	1	Houston TX
+Cafe Abyssinia	d	1	New Orleans LA
+Café Acadiana and Produce	d	1	Crosby TX
+Cafe Acai	d	1	Frisco TX
+The Cafe - A Campus Of Menlo Park Presbyterian Church	d	1	Menlo Park CA
+Cafe Acapulco	d	1	Arlington TX
+Café Access	d	1	Richmond VA
+Café Á Côté	d	1	Sacramento CA
+Cafe Acoustic	d	1	St Joseph MO
+Cafe Acoustic Concert Hall	e	1	Saint Joseph MO
+Cafe Acoustic Karaoke	e	1	St Joseph MO
+Cafe Acropolis	d	1	Summersville WV
+Cafe Adagio	d	1	Houston TX
+Cafe Adam	d	1	Great Barrington MA
+Cafe Adanus	d	1	Albuquerque NM
+Cafe Addis	d	1	New York NY
+Cafe Adecco	d	1	Melville NY
+Cafe Adel	d	1	Houston TX
+Cafe Adelaide	d	1	New Orleans LA
+Cafe Adeline	d	1	Berkeley CA
+Cafe Aden	d	1	Seattle WA
+Cafe Adobe Airport Services Llc	d	1	Houston TX
+Cafe Adobe - Sugar Land	d	1	Sugar Land TX
+Cafe Adora	o	1	Long Island City NY
+Cafe Adriana	d	1	New York NY
+Cafe Adrift	d	1	Anacortes WA
+Café Adu	d	1	Oakland CA
+Cafe Aero	d	1	San Diego CA
+Cafe Affaire	d	1	Placentia CA
+Cafe Affton Sports Bar & Grill	d	1	St Louis MO
+Cafe Aficionado	d	1	Denver CO
+Cafe Aficionado Coffee Bar	d	1	Northridge CA
+Cafe Africa	d	1	Little Rock AR
+Cafe Aftab	d	1	Los Angeles CA
+Cafe Agape 2101	d	1	New Orleans LA
+Cafe Agapé express	d	1	Collinsville IL
+Cafe Agira 2	d	1	Warren NJ
+cafe ago	d	1	Atlanta GA
+Cafe Agora Buckhead	d	1	Atlanta GA
+Cafe Aguila	d	1	Cape Coral FL
+Cafe Ahnvee	d	1	Lafayette LA
+Café Ahsah	e	1	Gardena CA
+Cafe Aiello	d	1	Lowell MA
+Cafe Aimee	d	1	Galveston TX
+Cafe Aion	d	1	Boulder CO
+Cafe Airlie	d	1	Newark NJ
+Cafe AJay	d	1	Wilkes-Barre PA
+Cafe AK	d	1	Anchorage AK
+Cafe Akroteri	d	1	Bellingham WA
+Cafe Ala Car	o	1	Yankton SD
+Cafe Alacran	d	1	Miami FL
+Cafe Aladdin	d	1	Fargo ND
+cafe Alaia	g	1	Scarsdale NY
+Cafe A La Mode	d	1	Stamford CT
+Cafe Alantro	d	1	Cottage Grove OR
+Cafe Alara	d	1	Bremerton WA
+Cafe Alba	d	1	Los Angeles CA
+Cafe Albania	d	1	Philadelphia PA
+Cafe Alcazar	d	1	St Augustine FL
+Café Alchemy	d	1	Fresno CA
+Cafe Aldea	d	1	Santa Fe NM
+Cafe Al Dente Italian Restaurant and Wine Bar	d	1	Vancouver WA
+Cafe Al Dente of New York	d	1	Hilton Head Island SC
+Café Alebrije	d	1	La Porte TX
+Cafe Alebrijes	d	1	Chicago IL
+Cafe Aleo	d	1	Raynham MA
+Café Alessie	d	1	San Diego CA
+Cafe Aletta	d	1	Surf City NJ
+Cafe Alex	d	1	Port Allen LA
+Cafe Alexander	d	1	Beverly Hills CA
+Café Alexia	d	1	Glendale CA
+Cafe Alfredo	d	1	Naples FL
+Cafe Alfresco Of Pinellas, Inc	d	1	Dunedin FL
+Café Alice	d	1	New York NY
+Cafe Alif	d	1	Chicago IL
+Cafe Alina	d	1	State College PA
+Cafe Alina Lounge	d	1	Brooklyn NY
+Cafe Aliso	d	1	Aliso Viejo CA
+Cafe Al & Jojo's	d	1	New York NY
+Cafe Allegre	d	1	Madison CT
+Cafe Allegria	d	1	Brooklyn NY
+Cafe Alley, Inc	d	1	Ardmore OK
+Cafe Allez	d	1	Cedar Rapids IA
+Cafe Alliance II	d	1	Atlanta GA
+Cafe 'allo 'allo!	d	1	St Petersburg FL
+Cafe Alma Tapas & Wine Bar	d	1	Madeira Beach FL
+Cafe al Mercato	d	1	Bronx NY
+Cafe aloaf	d	1	New York NY
+Cafe Aloe	d	1	Bellevue WA
+Cafe Aloha	d	1	Honolulu HI
+Cafe Alona	d	1	Bristol TN
+Cafe Alonsospec Coffee	d	1	North Bergen NJ
+Cafe Alpine Inc-sba Small 7a Term	d	1	New York NY
+Cafe Alsace	d	1	Decatur GA
+Cafe Altano	d	1	San Francisco CA
+cafe alter ego	d	1	Miami FL
+Cafe Alto	d	1	Detroit MI
+Cafe Alula	d	1	Brooklyn NY
+Cafe Aluminum	d	1	Gardena CA
+Cafe Alvarez	d	1	Lubbock TX
+Cafe Alyce	d	1	Jersey City NJ
+Cafe Amadeus	d	1	Washington DC
+Cafe Amalfi Restaurant	d	1	Sarasota FL
+Cafe Amalia	d	1	Kirkwood MO
+Café Amancay	d	1	Livingston Manor NY
+Cafe Amande	d	1	New York NY
+Cafe Amandine	d	1	Los Angeles CA
+Cafe Amapola	d	1	Valparaiso FL
+Cafe Amara	d	1	Beverly Hills CA
+Café Amarcord	d	1	Beacon NY
+Cafe Amar-go	d	1	Madison WI
+Cafe Amari	d	1	Portland OR
+Cafe Amarino	d	1	Virginia Beach VA
+Cafe Amaro	d	1	Boston MA
+Cafè Amasi	d	1	Houston TX
+Cafe Amasia	d	1	Tacoma WA
+Cafe Amaury	d	1	Fargo ND
+CAFE Amazing Grace	d	1	Kempner TX
+Cafe Ambassadors	d	1	Miami FL
+Cafe Ambassadors Inc	d	1	Miami FL
+Cafe Ambrosia New York	d	1	New York NY
+Cafe Amelea	d	1	Columbus OH
+Cafe Amelia	o	1	Amelia OH
+Cafe Amelie	d	1	New Orleans LA
+Cafe America	d	1	Mc Lean VA
+Cafe America and Hookah Lounge	d	1	Tustin CA
+Cafe Americain Seafood & Oyster Bar	d	1	Denham Springs LA
+Cafe Americano | Paris	d	1	Las Vegas NV
+Cafe Americuba	d	1	Austin TX
+Cafe Amichi	d	1	Boston MA
+Café Amici Beverly Hills	d	1	Beverly Hills CA
+Cafe Amici Downtown	d	1	Sarasota FL
+Cafe Amici Llc	d	1	Montclair NJ
+Cafe Amici Pasta & Pizza	d	1	Somerset NJ
+Cafe Amico Roswell	d	1	Roswell GA
+Cafe Amiga	d	1	Brownsville TX
+Cafe Amigo Scotts Valley	d	1	Scotts Valley CA
+Cafe Amilia	d	1	Santa Clara CA
+Cafe Amina	d	1	Rockaway NJ
+Cafe A' Moore	d	1	Red Cloud NE
+Cafe Amore / Amore Restaurant	d	1	Seattle WA
+Cafe Amore Bakery & Restaurant	d	1	Anaheim CA
+Cafe Amore Coffee House	d	1	Chicago IL
+Cafe Amore of Paragon	d	1	Montvale NJ
+Cafe Amore's Restaurant	d	1	New York NY
+Cafe Amore's Ristorante	d	1	New York NY
+Cafe Amorie	d	1	Boca Raton FL
+Café Amor Mio	d	1	El Cajon CA
+Cafe Amor Riverside	d	1	Durango CO
+Cafe Amri	d	1	Oxnard CA
+Cafe Amrita	d	1	New York NY
+Cafe Amulet	d	1	Petersburg IL
+Cafe An	d	1	Philadelphia PA
+Cafe Ana	d	1	Santa Barbara CA
+Cafe Anasia	d	1	Honolulu HI
+Cafe Anastasia	d	1	Tarpon Springs FL
+Cafe Anastasis	d	1	Boston MA
+Cafe Anatolia	o	1	Pittsburgh PA
+Café An’clair	d	1	Seattle WA
+Cafe An'Clair - 9th & Thomas	d	1	Seattle WA
+Cafe Andalucia	d	1	New York NY
+Cafe Andalus	d	1	Oakland CA
+Cafe Andalusia	d	1	Sonoma CA
+Café Andamiro	d	1	Baltimore MD
+Cafe and Bakery 2000	d	1	Deerfield Beach FL
+Cafe and Catering	d	1	Fort Lauderdale FL
+The Cafe and Catering Co	d	1	Telford PA
+Cafe And Coffee Company Llc	d	1	Shawano WI
+The Cafe and Creamery	d	1	Grapeland TX
+Cafe Anderson	d	1	Houston TX
+Cafe Andiamo	d	1	Johnston RI
+Cafe and Juice Bar	d	1	Riverhead NY
+Cafe and More	o	1	Ellington MO
+Cafe and More Ten Four	d	1	Valley Grove WV
+Cafe and Pupuseria	d	1	Bakersfield CA
+Cafe Andrade	d	1	Charlottesville VA
+Cafe Andree	d	1	San Francisco CA
+Cafe Andreini	d	1	Arroyo Grande CA
+The Cafe and Smoothies	d	1	Winterville NC
+Cafe And Then Some	d	1	Greenville SC
+Cafe and Toys	d	1	Luray VA
+Cafe Angelica	d	1	Solvang CA
+Cafe Angelica Bistro & Catering	d	1	Neosho MO
+Cafe Angelino	d	1	Los Angeles CA
+Cafe Angelinos	d	1	Waltham MA
+Cafe Anglais	d	1	New Orleans LA
+Cafe Anglais (British Tearoom)	d	1	Frederick MD
+Cafe Anh Dao	d	1	Westminster CA
+Cafe Anh Sang	d	1	Sioux City IA
+Cafe Anh Tuyet	d	1	Savannah GA
+Cafe Anime	o	1	Carlsbad NM
+Cafe Anna Bella	d	1	Wall Township NJ
+Cafe Anna Lisa	d	1	Wayzata MN
+Café Annand	d	1	Eugene OR
+Cafe Annapurna	d	1	Tallahassee FL
+Café Anne	d	1	Reston VA
+Cafe Annice	d	1	Lake Jackson TX
+Cafe Annie	d	1	Orlando FL
+Cafe Antalya	d	1	Sandy Springs GA
+Cafe Antigua Guatemala	d	1	Los Angeles CA
+Cafe Antiquity	d	1	Williamsburg VA
+Cafe Antler	d	1	Nashville TN
+Cafe Antonietta	d	1	Los Angeles CA
+Cafe Antonio Bistro & Bar	d	1	Morrisville PA
+Cafe Anula	d	1	Sherman Oaks CA
+Cafe Anzio	d	1	Los Angeles CA
+Cafe Apae	d	1	Sonoma CA
+Cafe Apanaire	d	1	Kansas City MO
+Cafe Apizza	d	1	Forty Fort PA
+Cafe Apollo	d	1	Chicago IL
+Cafe Apolo II	d	1	Ramsey NJ
+Cafe App	d	1	Normandy Park WA
+Cafe Appalachia	d	1	South Charleston WV
+Cafe Appalachia Downtown	d	1	Charleston WV
+Cafe Apple	d	1	Atlanta GA
+Cafe Apropos	d	1	Boston MA
+Cafe Aquaria	d	1	Atlanta GA
+Cafe Aqueduct	d	1	Palmyra NY
+Cafe Arabella	d	1	Lititz PA
+Cafe Arabique	d	1	New York NY
+Cafe Arazu	d	1	Newburgh IN
+Cafe Arbat	d	1	Brooklyn NY
+Cafe Arbor	d	1	Palo Alto CA
+Cafe Arboretum	d	1	Newington NH
+Cafe Arbuckle	d	1	Ada OK
+Cafe Arcuense	d	1	Newark NJ
+Cafe Ardour	d	1	Fort Collins CO
+Cafe Area 504	d	1	Lilburn GA
+Cafe Areito	d	1	Hialeah FL
+Cafe Areni	d	1	Los Angeles CA
+Cafe Arguello	d	1	San Francisco CA
+Cafe Aria	d	1	Washington DC
+Cafe Arielle	d	1	Stoneham MA
+Cafe Arielle at the Stabin Museum	d	1	Jim Thorpe PA
+Café Aristaõ Luka	d	1	West Warwick RI
+Cafe Armitage	d	1	Glendale CA
+Cafe Arnaud	d	1	Arnaudville LA
+Cafe Arnone	d	1	Fairlawn OH
+Cafe Aroma Coffee House	d	1	Fresno CA
+Cafe Aroma & La Casita Mexican Restaurant	d	1	Idyllwild CA
+Café Aroma Oaxaqueño	d	1	Fresno CA
+Cafe Aroma- Premium Espresso	d	1	Hoboken NJ
+Cafe Aromaz	d	1	Toledo WA
+Cafe Around The Corner	d	1	Spartanburg SC
+Café Arrivederci	d	1	San Rafael CA
+Cafe Art	o	1	Dublin CA
+Cafe Arta & Pub	d	1	Seattle WA
+Cafe Arte	d	1	New York NY
+Café Arte mi Admore	d	1	San Elizario TX
+Cafe Artemis	d	1	Campbell CA
+Cafe Artemisa	d	1	Tampa FL
+cafearteofficial	d	1	Mission TX
+Cafe Art & Faith	d	1	Fallbrook CA
+Cafe Arthur Llc	d	1	Philadelphia PA
+Cafe Arthur's	d	1	Winston-Salem NC
+Cafe Artigiano Inc	d	1	Boston MA
+Cafe Artiste	d	1	Spring Lake NJ
+The Cafe Artistes	d	1	Eureka CA
+Cafe Artist Restaurant	d	1	Garden Grove CA
+Cafe Arts	d	1	Sarasota FL
+Cafe Artys	d	1	Newport Beach CA
+Cafe Arugula	d	1	South Orange NJ
+Cafe Ascensions	d	1	Parker CO
+Cafe Asean	d	1	New York NY
+Cafe Ashiana Indian Restaurant	d	1	Seattle WA
+Cafe Asia 2	d	1	Roanoke VA
+Cafe Asia Malasian Cuisine Inc	d	1	Wichita KS
+Cafe Asian	d	1	Katy TX
+Cafe Asiana	d	1	Braintree MA
+Cafe asiatique	d	1	Morrisville VA
+Cafe Asia Washington DC	d	1	Washington DC
+Cafe assam	d	1	West Jordan UT
+Cafe Assisi	d	1	Wrentham MA
+Cafe Assorti	d	1	Arlington VA
+Cafe Astoria	d	1	St Paul MN
+Cafe At 1920	d	1	Tampa FL
+The Cafe At 2500	d	1	Fresno CA
+The Cafe at 269 Main Street	d	1	Bethel VT
+The Cafe at 32 Toccoa	d	1	McCaysville GA
+Cafe At 407	d	1	Liverpool NY
+The Cafe at 4th & Main	d	1	West Point KY
+Cafe at 6100	d	1	Charlotte NC
+Cafe at 6300	d	1	Miami Beach FL
+The Cafe at 7M Farms	d	1	Blairsville GA
+Cafe at 80 Central Street	d	1	Town of Boxborough MA
+Cafe at Airport	d	1	East Wenatchee WA
+Cafe Atalaya	d	1	Santa Fe NM
+Cafe at Arclight Sherman Oaks	d	1	Sherman Oaks CA
+Cafe at Aritzia	d	1	Scottsdale AZ
+The Cafe At Atlanta Cheesecake Company	d	1	Kennesaw GA
+The Cafe At Barclay Park	d	1	Austin TX
+The Cafe at Bellevue	d	1	Bellevue WI
+Cafe at Bobby	d	1	Nashville TN
+The Cafe at Bonita Beach	d	1	Bonita Springs FL
+The Café At Books & Books	d	1	Miami FL
+Café at Books & Books Art Day	d	1	Miami Beach FL
+Cafe at Bravo	d	1	Manchester NH
+The Café at Broad	d	1	Pasadena CA
+Cafe At Brookshire	d	1	Carmel IN
+The Cafe at Brookwood	d	1	Brookshire TX
+The Cafe at Brown's	d	1	Loganville PA
+Cafe At Bucks County Community College	d	1	Newtown PA
+The Cafe at Burnham Harbor	d	1	Chicago IL
+The Cafe at Cakes & Ale	d	1	Decatur GA
+Cafe Atcci	d	1	Fort Lee NJ
+the Cafe at Central Market	d	1	San Antonio TX
+Cafe At Central Park Of Lisle	d	1	Lisle IL
+Cafe Atchafalaya	d	1	New Orleans LA
+The Cafe at Childrens	d	1	Boston MA
+The Cafe at Churchill's	d	1	Berea KY
+The Café at Citizens	d	1	La Crosse WI
+Cafe at City Market	d	1	Savannah GA
+The Cafe at Clark's Crossing	d	1	Livingston MT
+The Cafe At Cliff Castle Casino	d	1	Camp Verde AZ
+Cafe at Coastal Maine Botanical Gardens	d	1	Boothbay ME
+Cafe At Concourse	d	1	Vienna VA
+The Cafe at Cornell Tech	d	1	New York NY
+The Cafe at Crestview	d	1	Midland TX
+Cafe at Culinard	d	1	Birmingham AL
+The Cafe At Dada	d	1	Honolulu HI
+The Café at Darien Library	d	1	Darien CT
+The Café At DCA	d	1	Arlington VA
+Cafe at Desert Ridge	d	1	Phoenix AZ
+Cafe at Dighton Middle	d	1	Dighton MA
+Cafe At Domani	d	1	Watertown WI
+The Café at Durći Chocolate	d	1	Lebanon TN
+Café at Durham Tech	d	1	Durham NC
+Cafe Atelier	d	1	New York NY
+Cafe At Factory Street	d	1	Athens OH
+Cafe at Fair Lakes	d	1	Fairfax VA
+The Cafe at Fifty-Five	d	1	Hartford CT
+Cafe at flamingo lake	d	1	Jacksonville FL
+The Cafe at Fox Run	d	1	Barksdale Afb LA
+Cafe At Franktown Corners	d	1	Reno NV
+The Café at Furnitureland South	d	1	Jamestown NC
+Cafe At Gatto Nero	d	1	St Johnsbury VT
+The Cafe At Glenlake	d	1	Atlanta GA
+The Cafe At GLSA	d	1	Libertyville IL
+The Cafe At Greystone Gardens	d	1	Waverly Township PA
+Cafe at Groton Wellness	d	1	Groton MA
+The Cafe At Har-Ber Village	d	1	Grove OK
+The Cafe At Harrah's	d	1	Las Vegas NV
+Cafe at Hennepin County Medical Center	d	1	Minneapolis MN
+Cafe at Hospital of Saint Raphael	d	1	New Haven CT
+The Cafe At House Of Sports	d	1	Ardsley NY
+The Cafe At Houston's First	d	1	Houston TX
+The Cafe At Indian Creek	d	1	Douglas City CA
+Cafe at Island Homemade Ice Cream Scoop Shop	d	1	Williston VT
+The Cafe at JKM & Company	d	1	Puxico MO
+Cafe at Klom Klorm	d	1	Brooklyn NY
+Cafe at Labor and Industries	d	1	Salem OR
+The Cafe At Lake bastrop Lodge	d	1	Bastrop TX
+Cafe Atlantique	d	1	Milford CT
+Café Atlas	d	1	San Francisco CA
+Cafe At Lexington Crossing	d	1	Lexington MA
+Cafe At Liberty Three	d	1	Chantilly VA
+The Cafe at LKSC	d	1	Stanford CA
+The Cafe at Local Leaf Market	d	1	Trexlertown PA
+The Cafe at Low Country Community Church	d	1	Bluffton SC
+Cafe At Maidens	d	1	Powhatan VA
+The Cafe At Maidens Llc	d	1	Powhatan VA
+Cafe At Marbles	d	1	Raleigh NC
+Cafe at Mather Point	d	1	Grand Canyon AZ
+Cafe At Metro V	d	1	Dublin OH
+The Café At Michael David Winery	d	1	Lodi CA
+The Cafe At Michael D's	d	1	Canton OH
+Cafe At Miracles	d	1	Portland OR
+Cafe At Mojo Books Music Coffee & Tea	d	1	Tampa FL
+The Café at Montage Beverly Hills	d	1	Beverly Hills CA
+The Cafe at Monticello	d	1	Charlottesville VA
+The Cafe at MOTO	d	1	Ferndale MI
+The Cafe at Myers	d	1	Oxford MS
+Cafe At Ncc Llc	d	1	Nantucket MA
+Cafe At Noone Falls	d	1	Peterborough NH
+The Café at Oak Lodge	d	1	Stahlstown PA
+Cafe Atomico	d	1	New York NY
+The Cafe At Oss Health	d	1	York PA
+Cafe at Pacific Cycling and Triathlon	d	1	Stamford CT
+Cafe At Pharr At Foxgloves	d	1	Atlanta GA
+Cafe At Pharr-Brookhaven	d	1	Brookhaven GA
+Cafe At Pharr East Cobb	d	1	Marietta GA
+Cafe At Pharr Vinings	d	1	Atlanta GA
+Café at Phillips 66	d	1	Houston TX
+The Cafe at Plantation	d	1	Plantation FL
+Cafe at Platina	d	1	Boynton Beach FL
+Café at Pop Up Grocer	g	1	New York NY
+The Cafe at Portsmouth	d	1	Portsmouth OH
+Cafe At Queensgate	d	1	Richland WA
+Cafe at Rahway Train Station	d	1	Rahway NJ
+Café at Revolution	d	1	Greensboro NC
+The Cafe at Ridgewood	d	1	Birdsboro PA
+Café at Riverbend	d	1	Conshohocken PA
+Cafe at Riverbend - Spring Mill	d	1	Conshohocken PA
+The Cafe at RKC	d	1	Sewell NJ
+The Cafe at Rosemont	d	1	Rosemont NJ
+Café at Saks	d	1	New York NY
+Cafe at Sam's Bakery	d	1	Brooklyn NY
+The Cafe at SCC Milford by Great Western Dining	d	1	Milford NE
+The Cafe at Scottsdale Landing	d	1	Scottsdale AZ
+The Cafe at Shields	d	1	Indio CA
+The Cafe at Shields Date Garden	d	1	Indio CA
+The Cafe at Short Path Distillery	d	1	Everett MA
+Cafe At South Street Llc	d	1	Providence RI
+The Cafe at Southwestern	d	1	Fort Worth TX
+The Cafe At Sparky's Pub	d	1	San Antonio TX
+The Cafe At Spindler's	d	1	Provincetown MA
+Cafe at Spohn South	d	1	Corpus Christi TX
+The Cafe at St. Stephen's	d	1	Richmond VA
+Cafe Attaleia - Englewood	d	1	Dayton OH
+Cafe At Target	d	1	Baton Rouge LA
+The Cafe at TechSpace	d	1	Aliso Viejo CA
+Cafe at the Arena UT	d	1	Knoxville TN
+Cafe at the Barn	d	1	Arthur IL
+Cafe At The Boars Head Sports Club	d	1	Charlottesville VA
+Cafe At The Capital	d	1	Salem OR
+The Café at the Collection	d	1	New Orleans LA
+Cafe At The Corner	d	1	Hapeville GA
+Cafe at the Cornhusker	d	1	Lincoln NE
+Cafe at the Courthouse	d	1	Vernon Rockville CT
+Cafe at The Crossing	d	1	Muncie IN
+Cafe at the Crossings	d	1	Endicott NY
+Cafe At The Dam	d	1	Beaver Dam KY
+The Café At The Doyle Hotel	d	1	Charlottesville VA
+The Cafe at the Edgewater	d	1	Madison WI
+Cafe at The Elms	d	1	Excelsior Springs MO
+Café At The End Of The Universe	d	1	Los Angeles CA
+Cafe at the Four Seasons Hotel Austin	d	1	Austin TX
+Cafe at the Gardens	d	1	Midland TX
+Cafe at the Getty Center	d	1	Los Angeles CA
+The Cafe at the Getty Villa	d	1	Los Angeles CA
+The Cafe At The Glenview Park Golf Club	d	1	Glenview IL
+Cafe At The Hideout	d	1	New Braunfels TX
+Café at the J - Boulder JCC	d	1	Boulder CO
+The Cafe at The Lake Fork Inn	d	1	Yantis TX
+The Cafe at the Lake, Lake O' the Pines	d	1	Avinger TX
+Cafe At The Lobby	d	1	Winder GA
+Cafe At The Lofts	d	1	Pittsburgh PA
+Cafe At The Loren	d	1	Austin TX
+Cafe At The Meadows	d	1	Altoona IA
+Cafe at the Mission	d	1	San Juan Capistrano CA
+Cafe at the Opera	d	1	San Francisco CA
+Cafe at the Overlook	d	1	South Bend IN
+Cafe at the Pfister	d	1	Milwaukee WI
+Cafe At The Place	d	1	Evergreen CO
+Café At The Plaza	d	1	Milwaukee WI
+Cafe at the Point	d	1	Pittsburgh PA
+Cafe At The Prop	d	1	Indianapolis IN
+Cafe At The Ranch	d	1	Bradenton FL
+Cafe at the Shores	d	1	Santa Monica CA
+Cafe At The Spa	d	1	Dripping Springs TX
+Cafe at The Space	d	1	Englewood CO
+Cafe at the Square	d	1	New Orleans LA
+Cafe at The Stella	d	1	Kenosha WI
+Cafe at the Swedish Church	d	1	New York NY
+Cafe At The Towers	d	1	Phoenix AZ
+Cafe at the Vista	d	1	Los Angeles CA
+The Café at Thistle Farms	d	1	Nashville TN
+Cafe Attila	d	1	San Ramon CA
+The Cafe at Tree City	d	1	McMinnville TN
+Cafe Attuare	d	1	Mt. Dora FL
+The Cafe At Twin Bridge Manor	d	1	Ocala FL
+The Cafe At Uptown Shop & Save	d	1	Chicago IL
+The Cafe at Venus De Fido	d	1	Palm Desert CA
+The Cafe at Viejas	d	1	Alpine CA
+The Café at Wave Hill	d	1	Bronx NY
+Cafe at Waverly Inn	d	1	Hendersonville NC
+The Cafe at Waymore's	d	1	Nashville TN
+Café at Whole Foods Market	d	1	New York NY
+Cafe At Wild Things	d	1	Chicago IL
+The Cafe at Williams Square	d	1	Irving TX
+The Café at Wine O’Clock	d	1	Ocoee FL
+The Cafe at Wittenauer's	d	1	Poland OH
+Cafe at Yellow Monkey Village	d	1	Cross River NY
+Café Au Bon Goût	d	1	New York NY
+Cafe Au Bouchon	d	1	Taneytown MD
+Cafe Auburndale	d	1	New York NY
+The Cafe - Auburn University Montgomery	d	1	Montgomery AL
+Cafe Au Creme	d	1	Sacramento CA
+Cafe Audire	d	1	Charlotte NC
+Cafe Au Dre	d	1	St Albans WV
+Cafe Audrey	d	1	Los Angeles CA
+Cafe Audrey at Fort Ben	d	1	Indianapolis IN
+Cafe Augusta	d	1	Lenexa KS
+Cafe Augustine	d	1	Youngstown OH
+Cafe Au LA	d	1	Vernon FL
+Café Au Lait - Livonia	d	1	Livonia MI
+Cafe Au Lake	d	1	Evanston IL
+Cafe Au Latte	d	1	Mayfield KY
+Cafe Au Lee	d	1	New York NY
+Café Au Life	d	1	Hayward CA
+Café Au Plait	d	1	Scottsdale AZ
+Cafe Aura At Sunset	d	1	Bellevue WA
+Cafe Aura At The Plaza	d	1	Kirkland WA
+Cafe Aurelia	d	1	Port Washington NY
+Café Aurore	d	1	Bozeman MT
+Café Avalaun	d	1	Cleveland OH
+Cafe Avalon	d	1	Los Angeles CA
+Cafe Avalon - UPMC North Childrens North	d	1	Sewickley PA
+Cafe Avanti	d	1	Miami Beach FL
+Cafe Avec	d	1	Los Angeles CA
+Cafe Avellino	d	1	Swampscott MA
+Cafe Avenida	d	1	Newark NJ
+Cafe Aventura	d	1	Aventura FL
+Cafe Aviva	d	1	Roosevelt Island NY
+Cafe Avocado	d	1	Perkasie PA
+Cafe Avole	d	1	Seattle WA
+Cafe Awtar	d	1	Houston TX
+Cafe Axe Ole	d	1	Chicago IL
+Cafe Axum	d	1	New York NY
+Cafe Ayla	d	1	Philadelphia PA
+Cafe Azitt	d	1	Honolulu HI
+Cafe Azteca Antelope Acres	d	1	Lancaster CA
+Cafe Azu	d	1	Cape Girardeau MO
+Cafe Azucar	d	1	Dallas TX
+Cafe Azul - Caracas de Ayer	d	1	Riverdale Park MD
+Cafe Azur	d	1	Houston TX
+Cafe Azure	d	1	Tacoma WA
+Cafe Azzurri Llc	d	1	Waterbury CT
+Cafe Azzurro	d	1	Gladstone NJ
+The cafe at Farmers Regional Salebarn	d	1	
+Cafe at the Circle	d	1	

@@ -1,0 +1,2663 @@
+Family Christian	o	210	San Antonio TX;Cincinnati OH;Chico CA
+Family Fare Supermarket	g	69	Omaha NE;Wyoming MI;Grand Rapids MI
+Family Pharmacy	p	55	New York NY;Enid OK;Aiken SC
+Family Dollar Store	o	54	Colorado Springs CO;Paw Paw MI;Duncan OK
+Family Market	g	33	Miami FL;Quinter KS;Oakland CA
+Family Farm and Home	o	45	Richmond MI;Youngstown OH;Holland MI
+Family Barber Shop	o	45	Mountain Home ID;Miami FL;Madison MS
+Family Hair Care	o	40	Haleyville AL;Malvern AR;Dade City FL
+Family Fare Pharmacy	p	34	Grand Rapids MI;Battle Creek MI;Holland MI
+Family Mart	o	20	Los Angeles CA;Sulphur Springs TX;Springfield MA
+Family Nails	o	28	Indianapolis IN;Dripping Springs TX;Spencerport NY
+Family Auto Sales	o	26	Rock Hill SC;Berea KY;Memphis TN
+Family Farm & Home	o	25	Canton OH;Howell MI;Clio MI
+Family Cuts	o	23	Slidell LA;Prattville AL;Lakewood CA
+Family Diner	d	21	Lynchburg OH;Kaplan LA;Fountain City IN
+Family Pizza	d	21	Meriden CT;Southington CT;Lowell MA
+Family Restaurant	d	21	Los Angeles CA;Summerville SC;Freeport NY
+Family Fare Quick Stop	f	15	Holland MI;Harrison MI;Traverse City MI
+Family Food Mart	o	13	Las Vegas NV;Mansfield MA;Chelsea MA
+Family Pet Hospital	o	18	Vacaville CA;Cedar Rapids IA;Ashland MA
+Family Dollar Stores	o	17	Chicago IL;Orlando FL;Benbrook TX
+Family Fitness	o	17	North Richland Hills TX;Oil City PA;Jacksboro TN
+Family Hair Salon	o	17	San Antonio TX;Savannah GA;Canton MI
+Family Kitchen	d	17	Irvington NJ;Adrian MI;Woonsocket RI
+Family Thrift Store	o	17	Chicago IL;Central City KY;Kansas City MO
+Family Cafe	d	16	Des Moines IA;Mount Vernon KY;La Cygne KS
+Family Furniture	o	16	Highland Park MI;Madera CA;Park Rapids MN
+Family Hair Center	o	16	Woodward OK;West Seneca NY;Portageville MO
+Family Thrift Center	o	14	Houston TX;San Antonio TX;Saint Louis MO
+Family Care Pharmacy	p	15	Hertford NC;Houston TX;Lincoln Park MI
+Family Foods	g	11	Tuskegee AL;Tamarac FL;Grundy Center IA
+Family Table	d	14	Rantoul IL;Eagle Grove IA;Carroll IA
+Family Auto Care	o	13	Vacaville CA;Erwin TN;Chandler AZ
+Family Christian Stores	o	13	Cary NC;Southaven MS;Gadsden AL
+Family Pet Clinic	o	13	Denton TX;Temple TX;Feasterville-Trevose PA
+Family Auto	o	12	Long Beach CA;Bluefield VA;Marlborough MA
+Family Garden	d	12	Brooklyn NY;Richland WA;Newark NJ
+Family Grocery	o	4	Bronx NY;Front Royal VA;Memphis TN
+Family Grocery	g	4	Moselle MS;New Brunswick NJ;Irvington NJ
+Family Table Restaurant	d	12	North Port FL;Humboldt IA;Aledo IL
+Family Auto Repair	o	11	Huntington NY;Springfield MO;Natrona Heights PA
+Family Bakery	d	11	Fort Lauderdale FL;Palm Desert CA;East Hartford CT
+Family Deli	d	10	Warner Robins GA;Moravia NY;Orange NJ
+Family Food Market	g	6	Sterling CO;Milwaukee WI;Deptford Twp NJ
+Family Food Market	o	4	San Antonio TX;Syracuse NY;Philadelphia PA
+Family Massage	o	11	Murrieta CA;Littleton CO;Brentwood CA
+Family Pathways Thrift Store	o	11	Forest Lake MN;Lindstrom MN;Wyoming MN
+Family Buffet	d	10	Concord NH;Wake Forest NC;South Orange NJ
+Family Farms	o	5	Leominster MA;Worcester MA;Upton MA
+Family Farms	g	3	Chino CA;Davie FL;Compton CA
+Family Nails & Spa	o	10	Eureka CA;Chesapeake VA;Kearney NE
+Family Affair	d	5	West Memphis AR;Longmont CO;Great Falls MT
+Family Affair	o	4	Campbellsport WI;Memphis TN;Deridder LA
+Family Fitness Center	o	9	New Hampton IA;Melrose FL;Hudson FL
+Family Hair	o	9	Canandaigua NY;Northfield MN;Las Vegas NV
+Family Hair Cuts	o	9	Vancouver WA;Fairfield CA;Arlington TX
+Family Hair Design	o	9	Alexandria VA;Pine Top KY;Pikeville KY
+Family Motors	o	9	Virginia Beach VA;Lewiston ME;Fort Johnson NY
+Family Nutrition	d	4	Camarillo CA;Spartanburg SC;Cornelia GA
+Family Nutrition	g	3	Santa Ana CA;Knoxville TN;Cathedral City CA
+Family Automotive	o	8	Canoga Park CA;Hobart IN;Pueblo CO
+Family Beauty Salon	o	8	Victorville CA;Hawaiian Gardens CA;Charlotte NC
+Family Florist	o	8	Fayetteville AR;Bella Vista AR;Deer Park NY
+Family Medical Supply	o	8	Chesapeake VA;Fayetteville NC;Shallotte NC
+Family Medical Supply LLC	o	8	Wilmington NC;Burlington NC;Durham NC
+Family Pizzeria	d	8	Walpole MA;Valley Stream NY;Bronx NY
+Family Salon	o	8	Moline IL;Marietta GA;Tarrytown NY
+Family Vision Care	o	8	Galax VA;Norfolk VA;Glen Allen VA
+Family Barber	o	7	Alexandria VA;Elizabethtown KY;Falls Church VA
+Family Car Wash	o	7	Austin TX;New York NY;Flagstaff AZ
+Family Donuts	d	7	Garland TX;Denham Springs LA;Houston TX
+Family Food Store	g	4	Central LA;Sawyer KS;Chamblee GA
+Family Food Store	o	3	Detroit MI;Tucson AZ;Atlanta GA
+Family Fresh Market	g	7	St Peter MN;New Richmond WI;Byron Center MI
+Family Grill	d	7	Simmesport LA;Lakeland FL;Iva SC
+Family Life Center	o	7	Independence MO;Houston TX;Arnold MO
+Family Store	o	3	Wallingford CT;Long Beach CA;Kissimmee FL
+Family Store	d	2	Quincy MA;Brooklyn NY
+Family Discount	o	5	Jurupa Valley CA;Eagle Pass TX;Brooklyn NY
+Family Discount Pharmacy	p	6	Logan WV;Palm Bay FL;Mount Gay WV
+Family Fish Market	g	5	Carson CA;Moreno Valley CA;Long Beach CA
+Family Hair Cut	o	6	Yakima WA;Houston TX;Anaheim CA
+Family Hair Cutters	o	6	Los Angeles CA;Morrilton AR;Cedar Park TX
+Family Hair Designs	o	6	Madison MS;London KY;Monticello KY
+Family Hairloom	o	6	Indian Trail NC;Quarryville PA;Avilla IN
+Family Health Pharmacy	p	6	Sulligent AL;Arcanum OH;Columbus GA
+Family Meat Market	g	5	Stockton CA;Clinton MA;Mims FL
+Family Outlet	o	6	Salinas CA;Los Angeles CA;Las Vegas NV
+Family Pancake House	d	6	Bremerton WA;Dallas TX;Edmonds WA
+Family Pantry	o	5	Mundelein IL;Toledo OH;Geneva IL
+FamilySearch center	e	5	Annapolis MD;Spanish Fork UT;Gainesville FL
+Family Tires	o	6	Portland OR;Forest Park GA;Harrisburg PA
+Family Traditions	d	4	West Point VA;Petersburg WV;Center TX
+Family Tree	o	5	San Carlos CA;De Witt IA;Morganton NC
+Family Tree Nursery	o	6	Manteno IL;Overland Park KS;Shawnee KS
+Family Animal Hospital	o	5	Costa Mesa CA;Maryland Heights MO;Batavia OH
+Family Auto Center	o	5	Waterbury CT;Houston TX;Norton Shores MI
+Family Auto Service	o	5	Inverness FL;Lawrence MA;War WV
+Family Auto Service & Tire Center	o	5	Alpine CA;La Jolla CA;San Diego CA
+Family Discount Furniture	o	5	Keokuk IA;Springdale OH;Port Richey FL
+Family Drug	p	4	Vansant VA;Columbiana OH;Brownstown IN
+Family Drug Center	p	4	Manchester KY;Lebanon VA;Pikeville KY
+Family Drug Mart	p	5	Port Saint John FL;Sumrall MS;Slidell LA
+Family Drug Store	p	5	Brooklyn NY;Jennings LA;Boca Raton FL
+Family Farm	g	2	Spencer NY;Lena IL
+Family Farm	e	1	Apple Valley MN
+Family Fashion	o	5	Wichita KS;Los Angeles CA;Coolidge AZ
+Family Food Center	g	5	Los Angeles CA;Madera CA;Chiloquin OR
+Family Footwear Center	o	5	Lenox MA;Manchester VT;Troy NY
+Family Fun Center	e	3	Reno NV;Lakeland FL;Creston IA
+Family Inn	h	3	Watseka IL;Branson MO;Sarasota FL
+Family Inn	d	2	Escanaba MI;Philadelphia PA
+Family Jewels	o	5	Pomona CA;Glendale CA;Northampton MA
+Family Liquor	o	4	Colorado Springs CO;Owensboro KY;Newark NJ
+Family Medical Supply, an AdaptHealth company	o	5	Lexington NC;Clinton NC;Clayton NC
+Family Mini Market	o	3	Worcester MA;Kansas City MO;Los Angeles CA
+Family Mini Market	d	2	Trenton NJ;Brooklyn NY
+Family Mini Mart	f	3	Killeen TX;Panama City FL;Porterville CA
+Family Mini Mart	o	2	Philadelphia PA;Detroit MI
+Family Nails and Spa	o	5	Oshkosh WI;South Lyon MI;Harlingen TX
+Family Pet Center	o	5	Frisco TX;Portland OR;Newtown OH
+Family RV	o	5	Modesto CA;Ontario CA;Gilroy CA
+The Family Shop	o	4	Erie PA;Cincinnati OH;Fayetteville WV
+Family Supermarket	g	4	Rocky Mount NC;Trenton NJ;Birmingham AL
+Family Thrift Shop	o	5	Hodgenville KY;Woodstock IL;Hardy AR
+Family Treasures	o	5	Tazewell TN;Exeter CA;South Ryegate VT
+Family Vision Center	o	5	Los Angeles CA;Ventura CA;Merritt Island FL
+Familia Bakery	d	4	Farmingville NY;Hampton Bays NY;Central Islip NY
+Family	o	2	Mesa AZ;Willard OH
+Family	d	2	New York NY;Los Angeles CA
+Family Affair Restaurant	d	4	Friendship WI;Freeport IL;Taylor PA
+The Family Attic	o	4	Long Beach MS;Fremont NC;Westville IL
+Family Auto Body	o	4	Upton MA;Cherryland CA;Henderson NV
+Family Barbers	o	4	Santa Barbara CA;Garden Grove CA;Montebello CA
+Family Center	o	3	Versailles MO;Farmington MO;Greenville NC
+Family Center	f	1	San Antonio TX
+Family Center Farm and Home	o	4	Sedalia MO;Paola KS;Butler MO
+Family Convenience	o	3	Front Royal VA;Dallas TX;Queens NY
+Family Convenience	f	1	Luray VA
+Family Eye Care	o	4	Berne IN;Glenville NY;Salem MO
+Family First Pharmacy	p	4	Fresno CA;Tyler TX;Jacksonville AR
+Family Ford	o	4	Marietta OH;Netcong NJ;St George SC
+Family Friends Veterinary Hospital	o	4	Grand Rapids MI;Citrus Heights CA;Frisco TX
+Family Hair Care Center	o	4	Elkin NC;Greeneville TN;Jennings LA
+Family Inns of America	h	4	Newport TN;Townsend TN;New Orleans LA
+Family Lounge	d	3	Chicago IL;San Mateo CA;Birmingham AL
+Family Nail Spa	o	4	Morris CT;Tampa FL;Plainville CT
+family optometry	o	4	Butler PA;Pico Rivera CA;Wabash IN
+Family Room	d	2	Sacramento CA;West Hollywood CA
+Family Room	g	1	Ottawa IL
+Family Room	o	1	Laytonsville MD
+Family Shoe Store	o	4	Boonville MO;Creston IA;Clarksville AR
+Family Spa	o	4	Concord CA;Albuquerque NM;Williston ND
+Family Thrift	o	4	Columbus OH;Bridgeton NJ;Ocala FL
+Family Thrift Outlet	o	4	Houston TX;San Antonio TX;Fort Worth TX
+Family Ties Restaurant	d	4	Crossville TN;Townville PA;Webster NY
+Family Wok	d	4	Northbridge MA;Elmira NY;Grand Rapids MI
+Famiglia Pizzeria	d	3	Miami FL;Brooklyn NY;New York NY
+Familia Restaurant	d	3	Ansonia CT;Los Angeles CA;Port St Lucie FL
+Familias Saludables	d	2	Lincoln Park MI;Glendale AZ
+Familias Saludables	g	1	Fabens TX
+Family Affair Beauty Salon	o	3	Cleveland OH;New York NY;Pine Hill AL
+Family Affair Haircutters	o	3	Scottsdale AZ;Spring Lake NC;Arroyo Grande CA
+Family Audiology and Hearing Centers	o	3	Urbana OH;Hamilton OH;Troy OH
+Family Auto Clinic	o	3	Rowley MA;Hyattsville MD;Belmont CA
+Family Auto Mart	o	3	Melbourne FL;Fayetteville NC;Bowling Green KY
+Family Automotive Repair	o	3	Riverside CA;Dallas NC;St Louis MO
+Family Auto Service Center	o	3	Marietta GA;Sarasota FL;Palatka FL
+Family BBQ	d	3	North Plainfield NJ;Dickson TN;Honolulu HI
+Family Beauty Supply	o	3	Buena Park CA;Minneapolis MN;Dallas TX
+Family Bowl	e	3	Hull IA;Thief River Falls MN;Waterford CT
+Family Car Care	o	3	Parkville MD;Des Plaines IL;Gloucester MA
+Family Car Care Center	o	3	Old Hickory TN;Fort Worth TX;Netcong NJ
+FamilyCare Discount Pharmacy	p	3	Lakeland FL;Orlando FL;Bradenton FL
+Family Care Rx Pharmacy	p	3	Greenacres FL;McLean VA;Jamaica NY
+Family Care Specialty Pharmacy	p	3	Rock Hill SC;New York NY;Charlotte NC
+Family Carry Out	d	2	Boca Raton FL;Cherryville NC
+Family Carry Out	o	1	Columbus OH
+Family Convenience Store	o	2	Trenton NJ;Edinburg VA
+Family Convenience Store	g	1	Maple Heights OH
+Family Cut	o	3	Harlingen TX;Hayward CA;Aurora CO
+Family Cuts & More	o	3	Livonia MI;Cranberry Twp PA;Camarillo CA
+Family Discount Drugs	p	3	Middlesboro KY;Newport TN;Owingsville KY
+Family Discount Food Store	g	2	Fort Myers FL;Jacksonville FL
+Family Discount Food Store	o	1	High Springs FL
+Family Discount Furniture Store	o	3	Newark NJ;Tampa FL;Irvington NJ
+The Family Dog	d	2	Atlanta GA;Orono ME
+The Family Dog	o	1	Rice VA
+Family Donut	d	3	Lynnwood WA;North Richland Hills TX;Edmonds WA
+Family Donut Shop	d	3	Londonderry OH;Seattle WA;Hamtramck MI
+Family Eye Care Center	o	3	Garner IA;Britt IA;Port Charlotte FL
+Family First	o	2	Auburn CA;Waterbury CT
+Family First	g	1	Oakland CA
+Family First Automotive	o	3	Sanger TX;North Chesterfield VA;Crossville TN
+Family Flooring	o	3	Chesapeake VA;Bonners Ferry ID;Luray VA
+Family Floors	o	3	Severna Park MD;Yorba Linda CA;Long Beach CA
+Family Foods Market	g	3	Harper Woods MI;St Paul MN;Spring Valley CA
+Family Fun Fireworks	o	3	Rexburg ID;Valdosta GA;Kaufman TX
+Family Fun Zone	e	3	Miami FL;Pocahontas IA;Horseshoe Bay TX
+Family Furniture & Mattress	o	3	Indianapolis IN;Pasadena TX;Evansville IN
+Family Groceries	g	3	Cincinnati OH;Bridgeport CT;Akron OH
+Family Hair & Nails	o	3	Carmichael CA;Garden Grove CA;Tustin CA
+Family Hair Salon and Barber Shop	o	3	Kissimmee FL;Sarasota FL;La Mesa CA
+Family Hair Studio	o	3	Perkasie PA;Ontario CA;San Antonio TX
+Family Hair Styles	o	3	Bryan TX;Church Hill TN;Iowa Park TX
+Family Hair Styling	o	3	Knoxville PA;Wellsboro PA;Pine Island MN
+Family Hardware	o	3	Chatham LA;Cape Coral FL;Fort Myers FL
+Family Health Center	o	1	Santa Clara CA
+Family Health Center	g	1	Sycamore IL
+Family Health Center	d	1	Cupertino CA
+Family Hearing Center	o	3	Estes Park CO;Lawrence Township NJ;Kaneohe HI
+Family House of Pancakes	d	3	Lemon Grove CA;Chula Vista CA;National City CA
+Family Leisure	o	3	Franklin TN;Oklahoma City OK;San Antonio TX
+Family Medical Equipment	o	3	Quanah TX;Vernon TX;Vineland NJ
+Family Medical Pharmacy	p	3	North Las Vegas NV;Artesia CA;Buffalo NY
+Family Motor Company	o	3	Hayden ID;Athol ID;Tualatin OR
+Family Music Centers	o	3	North Las Vegas NV;Las Vegas NV;Henderson NV
+Family Nail	o	3	Fort Worth TX;Jackson NJ;Mastic NY
+Family Nails Salon	o	3	Bellwood IL;Mattawan MI;Houston TX
+Family Nutrition Center	g	2	La Habra CA;Cleburne TX
+Family Nutrition Center	o	1	Green Bay WI
+The Family Pet	o	3	Seattle WA;Chesapeake VA;Clarkstown NY
+Family Pet Animal Hospital	o	3	Chicago IL;Garner NC;Lockport LA
+Family Pet Care	o	3	Lagrange GA;Toney AL;Fort Worth TX
+The Family Puppy	o	3	Novi MI;Farmingville NY;Troy MI
+The Family Spot	d	2	Ruston LA;Buffalo NY
+The Family Spot	o	1	Daytona Beach FL
+Family Style Pizza	d	3	Philadelphia PA;Yeadon PA;Framingham MA
+Family Styles	o	3	Fernandina Beach FL;Leechburg PA;New Bethlehem PA
+Family Tacos	d	3	San Diego CA;Oakland CA;Nashville TN
+Family Ties	d	2	Paris IL;Greensboro GA
+Family Ties	o	1	Sacramento CA
+Family Tire	o	2	Ocala FL;Camden NJ
+Family Tire	f	1	Tulsa OK
+Family Tire & Auto Service	o	3	Cleveland TN;Jacksonville NC;New Bern NC
+Family Tire Pros Auto Service Centers	o	3	Lawrence IN;Aurora CO;Loveland CO
+Family tires shop	o	3	Austin TX;Bakersfield CA;Indianapolis IN
+Family Tradition	d	2	Woodstock GA;Mount Pleasant Mills PA
+Family Tradition	o	1	Gallatin MO
+Family - US	d	2	North Fort Myers FL;Alamosa CO
+Family - US	o	1	West Babylon NY
+Family Veterinary Hospital	o	3	Fresno CA;Sanford NC;Evergreen CO
+Family Veterinary Practice	o	3	Bartlett TN;Klemme IA;Belmond IA
+Family Wellness Center	o	3	Washington DC;Carson City NV;Cupertino CA
+Family Y	o	2	Augusta GA;North Augusta SC
+Family Y	h	1	Lincolnton GA
+Famima!!	d	2	Los Angeles CA;Santa Monica CA
+Famima!!	o	1	Los Angeles CA
+Famiglia	d	2	Scottsdale AZ;Atlanta GA
+Familia barber shop	o	2	Albany NY;Worcester MA
+Familia Deli & Grocery	d	1	Perth Amboy NJ
+Familia Deli & Grocery	g	1	Philadelphia PA
+Familia Grocery	g	2	Boston MA;Newark NJ
+Familia Motors	o	2	Sacramento CA;Houston TX
+Familia Pizza	d	2	Bethlehem PA;Bridgeport NY
+Familia Pizzeria	d	2	Lagrangeville NY;Las Vegas NV
+Familiar	o	2	San Jose CA;Forest City PA
+Familia Restaurante	d	2	Los Angeles CA;Irving TX
+Families	o	2	Parkesburg PA;Dillsburg PA
+Famille	d	2	Sisters OR;Westminster CO
+Family & Aesthetic Clinic	o	2	Corona CA;Anaheim CA
+Family Afhair	o	2	Clinton IA;Whittier CA
+Family And Friends Takeout	d	2	Lee Twp MI;Pullman MI
+Family And Friends Veterinary Care	o	2	Old Hickory TN;Fort Collins CO
+family appliances	o	2	Steelton PA;Newark NJ
+Family Aquatic Center	e	2	Vernon Hills IL;Apple Valley MN
+Family Arcade	e	2	Gilmer TX;Lake George NY
+Family Asian Market	g	2	Clarksville AR;Buffalo NY
+Family Auction Center	o	2	O'Fallon MO;Athens TX
+Family Auto and More	o	2	Nampa ID;Boise ID
+Family Auto Collision	o	2	Las Vegas NV;Arvada CO
+Family Auto Group	o	2	Saint Cloud FL;Orlando FL
+The Family Auto Inc	o	2	Woodland CA;Dayton OH
+Family Auto Llc	o	2	Indianapolis IN;Las Vegas NV
+Family Automotive, L.l.c	o	2	Monmouth IL;Rock Island IL
+Family Auto parts	o	2	Medford NY;Port Jefferson Station NY
+Family Auto Services	o	2	Sonoma CA;Willowick OH
+Family Bagels Of Long Island	d	2	Coral Springs FL;Cooper City FL
+Family Bake Shop	d	2	Harrodsburg KY;Longmont CO
+Family Barber & Beauty Shop	o	2	Colton CA;Middletown OH
+Family Barber & Salon	o	2	Farmington NM;Rockville MD
+Family Barber Shop & Salon	o	2	Santa Ana CA;Killeen TX
+Family Bargain Center	o	2	Marksville LA;Shafter CA
+Family Barn	d	2	Myrtle Beach SC;Georgetown TX
+Family Basket Restaurant	d	2	Perris CA;Lake Elsinore CA
+Family best market	g	2	New York NY;Memphis TN
+Family Bike Shop	o	2	Crofton MD;Santa Ana CA
+Family Billiards	d	2	Owenton KY;Firebaugh CA
+Family Britches	o	2	Chappaqua NY;New Canaan CT
+Family Butcher Shop	g	2	Dagsboro DE;Marion KY
+Family Carpet	o	2	Princeton WV;Fairmont WV
+Family Carpet One Floor and Home	o	2	Longmont CO;Parkersburg WV
+Family Center Farm & Home	o	2	Harrisonville MO;Rolla MO
+Family Choice Restaurant	d	2	Bismarck ND;Joliet IL
+Family Christian Book Store	o	2	Bridgeville PA;Antioch TN
+Family Chrysler Dodge Jeep Ram	o	2	Philadelphia PA;North Vernon IN
+Family Clothing Outlet	o	2	North Hollywood CA;Tujunga CA
+Family Coastal Restaurant	d	2	Bristol FL;Eastpoint FL
+Family Consignment Shop	o	2	Valdosta GA;Hershey PA
+Family Country Store	o	2	Washington NC;Greeneville TN
+Family Craft Memorials	o	2	Farmington NM;Durango CO
+Family Cuisine	d	2	Nashville TN;North Miami Beach FL
+Family Custom Charters	v	2	Port Orange FL;Daytona Beach FL
+FamilyCutz	o	2	Milwaukee WI;Paramount CA
+Family Cycling Center	o	2	Santa Cruz CA;Chambersburg PA
+Family Deals	o	2	Detroit MI;Baton Rouge LA
+Family Deli & Grocery	d	1	Brooklyn NY
+Family Deli & Grocery	g	1	East Hartford CT
+Family Dog Training	o	2	Hudson MA;Marietta GA
+Family Dollar Distribution Center	o	2	Rome NY;West Memphis AR
+Family Dollar en Español	o	2	San Antonio TX;El Paso TX
+Family Dollar Warehouse	o	2	West Memphis AR;Odessa TX
+The Family Drive-In Theatre	e	2	Stephens City VA;Kane PA
+Family Eats Limited	d	2	Houston TX;Rosenberg TX
+Family Essentials	o	2	New York NY;Brooklyn NY
+Family Facets	o	2	Charlotte NC;Columbia MO
+Family Fades	o	2	Opelika AL;Fallbrook CA
+Family Fare North Carolina	o	2	Durham NC;Fayetteville NC
+Family Farmer's Market	o	1	Watertown WI
+Family Farmer's Market	g	1	Oakland Park FL
+Family Farm Market	d	1	Los Angeles CA
+Family Farm Market	g	1	Rochester NY
+Family Farm & Restaurant	d	2	Bowling Green KY;Newport TN
+Family Farm Store	o	1	Fayetteville NC
+Family Farm Store	g	1	Moultrie GA
+Family Farm Stores	o	2	Spearman TX;Dumas TX
+Family Firearms	o	2	Troy AL;Valrico FL
+Family Fireworks	o	2	Ruston LA;Hastings MI
+Family First Auto	o	2	Spartanburg SC;Winchester IN
+Family First Detailing	o	2	Kimberling City MO;Reeds Spring MO
+Family First Fitness	o	2	San Marcos TX;Schenectady NY
+Family First Vision Care	o	2	Boulder CO;Evansville IN
+Family Floral	o	2	Miles City MT;Fort Worth TX
+Family Flowers	o	2	Lenox MA;Albuquerque NM
+Family Flower Shop	o	2	Oakland CA;Brownsville TN
+Family Focus Eye Care	o	2	Live Oak FL;Columbia MO
+Family Food	g	1	Kennewick WA
+Family Food	d	1	Loves Park IL
+Family Food & Liquor	d	1	Detroit MI
+Family Food & Liquor	o	1	South Elgin IL
+Family Fresh Market Pharmacy	p	2	Saint Peter MN;Kearney NE
+Family & Friends Restaurant	d	2	Wadley GA;Williamstown PA
+Family Frozen Foods	g	2	Ocean Springs MS;Pascagoula MS
+Family Fruit Farm	g	2	Rego Park NY;Great Neck NY
+Family Fun Hobbies	o	2	Hamilton NJ;Trenton NJ
+Family Fun Rv	o	2	Saint Helens OR;Portland OR
+Family Furniture Gallery	o	2	Williamstown WV;Fort Worth TX
+Family Furniture Of America	o	2	West Palm Beach FL;Stuart FL
+Family Garden Chinese Restaurant	d	2	Brooklyn NY;Phenix City AL
+Family Garden Trailers	o	2	Guthrie OK;Sapulpa OK
+Family Golf Center	e	1	Antioch TN
+Family Golf Center	o	1	Brownsville TX
+Family Grocery Llc	g	2	Kansas City MO;Hamden CT
+Family Grocery Store	g	2	Kaneohe HI;Milwaukee WI
+Family Hair Affair	o	2	Park Rapids MN;Town of Windham ME
+Family Hair Care Salon	o	2	Henderson TN;Newnan GA
+Family Hair Clinic	o	2	Fergus Falls MN;Mooresville IN
+Family Hair Fashions	o	2	Jasper IN;Myrtle MS
+Family Hair Flair	o	2	Tescott KS;Lincoln KS
+Family Hairitage	o	2	St Leonard MD;Lafayette LA
+Family Hair & Nail Salon	o	2	Tulsa OK;Garden Grove CA
+Family Hair Stop	o	2	Hemet CA;Lawrenceville GA
+Family Headquarters	o	2	Tabor City NC;Jewett City CT
+Family Health Foods	g	1	Arthur IL
+Family Health Foods	d	1	Mesquite TX
+Family Health Food Store	g	2	Durant OK;Covington GA
+Family Health Spa	o	2	San Marcos TX;Summerville SC
+Family Hearing Services, Inc	o	2	Leesburg VA;Chantilly VA
+Family Heating & Air	o	2	Ocean Springs MS;Pensacola FL
+Family Hobby Center	o	2	Vineland NJ;Naples FL
+Family Home Medical Equipment	o	2	Wheaton IL;Carol Stream IL
+Family Home Medical Supply	o	1	Shrewsbury PA
+Family Home Medical Supply	p	1	York PA
+The Family House	d	2	Chicago IL;Schaumburg IL
+Family International Market	g	2	Bronx NY;Georgetown DE
+Family Leisure San Antonio	o	2	San Antonio TX;Schertz TX
+Family Marine	o	2	Willmar MN;Suisun CA
+The Family Market and Deli	d	1	Rufus OR
+The Family Market and Deli	o	1	Everett WA
+Family Market & Deli	o	1	Dover TN
+Family Market & Deli	g	1	Richmond CA
+Family Market Inc	g	2	Columbus OH;Houston TX
+Family Massage Therapy	o	2	Crystal Lake IL;Pekin IL
+Family Matter	o	2	Colorado Springs CO;St. Charles MO
+Family Mattress	o	2	Baltimore MD;Citrus Heights CA
+Family Mattress & Furniture	o	2	New Braunfels TX;Burlington NC
+Family Meal	d	2	Ashburn VA;Frederick MD
+Family Meal Neighborhood Eatery	d	2	Alvord TX;Decatur TX
+Family Medical Supply Store	o	2	Hoover AL;Vestavia AL
+Family Motors Inc	o	2	Fredericksburg VA;West Burlington IA
+Family Motors Too	o	2	Bartonsville PA;Towamensing Twp PA
+Family Nail Care	o	2	Jackson MS;San Bernardino CA
+Family Nails 2	o	2	Jonesboro GA;Sterling Heights MI
+Family Oil	f	1	West Covina CA
+Family Oil	o	1	Garden Grove CA
+Family Optical	o	2	Huntsville AL;Fuquay-Varina NC
+Family Pet Connection	o	2	Fallon NV;Skowhegan ME
+Family Pet Health Center	o	2	South Bend IN;Mattawan MI
+Family Pet Medical Center	o	2	Fort Lauderdale FL;Fort Dodge IA
+Family Pet Vet	o	2	Fairview PA;Berryville AR
+Family Pet Veterinary Center	o	2	Norwalk IA;West Des Moines IA
+Family Pharmacy Care	p	2	Pasadena TX;Mobile AL
+Family Pharmacy Services	p	2	Beverly Hills CA;Front Royal VA
+Family Pizza And Subs	d	2	Hopewell VA;High Springs FL
+Family Pizza Restaurant	d	2	Mentor OH;East Lyme CT
+Family Pizza & Roast Beef	d	2	Nashua NH;Rockland MA
+The Family Place	o	1	South Plainfield NJ
+The Family Place	d	1	Dawson Springs KY
+Family Ranch Market	g	1	Los Angeles CA
+Family Ranch Market	o	1	New Orleans LA
+Family recipe	d	2	New York NY;Newport VT
+Family Reflexology	o	2	Lubbock TX;Amarillo TX
+Family Resource Center	o	2	Seven Points TX;Gun Barrel City TX
+Family Roots	o	2	Coal City IL;Louisville KY
+Family RV Center	o	2	Newark NY;New Port Richey FL
+Family RV Sales	o	2	Killeen TX;Gautier MS
+Family Secrets Restaurant	d	2	Richmond VA;Mountain View CA
+Family Service Center	o	2	Hazlet NJ;Snow Hill MD
+Family's Favorite Foods	d	2	Decatur GA;Atlanta GA
+The Family Snack Shop	d	2	Benton Harbor MI;Anaheim CA
+Family's pizza	d	2	King of Prussia PA;North Tonawanda NY
+Family Sports Center	o	1	Edinburg TX
+Family Sports Center	e	1	Asheboro NC
+Family Style	d	1	Hartland VT
+Family Style	o	1	Borger TX
+Family Styles Salon	o	2	Reese MI;Richville MI
+Family Styling	o	2	Taylorville IL;Hamilton OH
+Family Suites Resort Llc	h	2	Denver CO;Orlando FL
+Family Sun Tanning	o	2	Anaheim CA;Huntington Beach CA
+The Family Tavern	d	2	Oakley MI;Brunswick OH
+Family Thai Restaurant	d	2	Buffalo NY;Tulsa OK
+Family Thrift Shoppe	o	2	Whitehall PA;Santa Barbara CA
+Family Tire Distributors	o	2	Pembroke Pines FL;Hollywood FL
+Family Tire Pros	o	2	Lake Elsinore CA;American Fork UT
+Family Tire Pros Auto Service Center	o	2	Gilbert AZ;Noblesville IN
+Family Tire & Service	o	2	Caldwell OH;Tooele UT
+Family Tradition Restaurant	d	2	Cloquet MN;Harrisville PA
+Family Traditions Cafe	d	2	Smithville MO;Cookeville TN
+Family Treasures Thrift Store	o	2	Forest City NC;Escalon CA
+Family Tree Care	o	2	Tacoma WA;Guilford CT
+Family Tree Resale	o	2	Chicago IL;Wheaton IL
+Family Tree Yoga & Wellness	o	2	Nesconset NY;Stamford CT
+Family True Value Hardware	o	2	Bluffton OH;Albion NY
+Family - USA I	o	2	Lake Mary FL;Perth Amboy NJ
+Family Value	o	2	Worthington MN;Bronx NY
+Family Value Flooring	o	2	Goshen IN;Topeka IN
+Family Veterinary Clinic	o	2	Port Angeles WA;Gambrills MD
+Family Veterinary Services	o	2	Coldwater OH;Montague NJ
+Family Vision care center	o	2	Bigspring TX;Saratoga Springs NY
+Family Wellness Massage	o	2	Morristown TN;Spencer IA
+Family Wellness Pharmacy	p	2	Yonkers NY;Cookeville TN
+Famici Wine Company	d	1	Caldwell ID
+Famico's Dojo	d	1	Newmarket NH
+Famiere Custom Window Treatments & Coverings	o	1	San Jose CA
+Famiglia Bistro	d	1	Modesto CA
+Famiglia Bistro Pizzeria	d	1	Matawan NJ
+Famiglia-De Bartolo	d	1	White Plains NY
+Famiglia E Amici Inc Pizzico East Side	d	1	Providence RI
+Famiglia Focaccia	d	1	Menifee CA
+Famiglia Fornaciari - Peabody	d	1	Peabody MA
+Famiglia Fornaciari Wood Fired Pizza	d	1	Saugus MA
+Famiglia Italian Restaurant	d	1	Pinole CA
+Famiglia Llc	d	1	Oshkosh WI
+Famiglia Pizzeria at Deno's Wonder Wheel Amusement Park	d	1	Brooklyn NY
+Famiglia Pizzeria Modern Italian Kitchen & Catering	d	1	Parsippany NJ
+Famiglia Plus One Corp	d	1	Owings Mills MD
+Famiglia Salon	o	1	Schenectady NY
+Famiglias Italian Delicatessen	d	1	Diamond Point NY
+Famiglia's Pizza	d	1	Hightstown NJ
+Famigos Ice Cream	d	1	Chula Vista CA
+FAMI Home Décor Supply	o	1	San Jose CA
+Famiies First Food Market	g	1	Milwaukee WI
+Familee Korean Shave Ice	d	1	Kapaa HI
+Familee Thriftway	g	1	Afton WY
+Famil-E Fun Camp Grounds	h	1	Mitchell SD
+Familia	d	1	Anchorage AK
+Familia Activa Saludable	g	1	Irving TX
+Familia Arcata	d	1	Arcata CA
+Familia Argentina	d	1	Roanoke VA
+Familia Auto Group Llc	o	1	Massillon OH
+Familia Automotive	o	1	Stockton CA
+Familia Auto Sales and Repair	o	1	Boyertown PA
+Familia Auto Services & Vehicle State Inspections	o	1	Arlington TX
+Familia barber salon	o	1	Nicholasville KY
+Familia Barbers Barbershop	o	1	Hawthorne CA
+Familia Barber Shop La	o	1	Brooklyn NY
+Familia Bar & Grill	d	1	Lorain OH
+Familia Barrios Catering	d	1	Lancaster CA
+Familia Barrios Pupusas	d	1	Lancaster CA
+Familia Barrios Taco Grill	d	1	Littlerock CA
+Familia Beauty Salon	o	1	Bronx NY
+Familia Bleecker Street Pizza	d	1	Newtown CT
+Familia Cafe	d	1	Chicago IL
+Familia Cafe In the Creamery District	d	1	Arcata CA
+Familia Cruz Café	d	1	Watsonville CA
+Familia Deli	d	1	Patchogue NY
+Familia Deli NY	d	1	Deer Park NY
+Familia Diaz	d	1	Santa Paula CA
+Familia Eureka	d	1	Eureka CA
+Familia Farmacia	p	1	Modesto CA
+Familia Figueroa	o	1	Ontario OR
+Familia Fit CrossFit	o	1	Haverhill NH
+Familia Food Market	g	1	Dallas TX
+Familia food market inc	g	1	Providence RI
+Familia Foods	g	1	Chicago IL
+Familia Foods Market	g	1	San Jose CA
+Familia Fresh Market	g	1	Downers Grove IL
+Familia Fresh Market Berwyn	g	1	Berwyn IL
+Familia Fruit Market	g	1	New York NY
+Familia Gonzalez	g	1	Chicago IL
+Familia Grocery Store	g	1	Dover NJ
+Familia Guerrero Llc	d	1	Napoleon OH
+Familia Hicks Wines	o	1	Canyon Country CA
+Familia HM vlogs	d	1	Jonesville NC
+Familia Juarez Restaurant	d	1	Modesto CA
+Familia La Produce And Repack	g	1	Miami FL
+Familia Lopez Cafe	d	1	San Francisco CA
+Familia Lopez Market	g	1	Sacramento CA
+Familia Manzanillo Grocery Inc	g	1	Philadelphia PA
+Familia Meat Market	g	1	Miami FL
+Familia Mexicana Carniceria	g	1	Santa Fe NM
+The Familia | Mexican Food	d	1	Roseville CA
+Familia Mini Market	g	1	Deltona FL
+Familia Motor Group	o	1	Massapequa Park NY
+Familia Nuez Deli Corp	d	1	New York NY
+Familia Nunez Restaurants, Inc. Dba Rancho Mexican Restauran	d	1	Friendswood TX
+Familia nutricion	o	1	New York NY
+Familia Outlet	o	1	Merced CA
+Familia Partida, Llc	g	1	Porterville CA
+Familia Pizza and Wings	d	1	Matthews NC
+Familia Pizza Restaurant	d	1	Bronx NY
+Familia Pomona Carniceria	g	1	Pomona CA
+Familia Quintero Automotive Services	o	1	Las Vegas NV
+Familia Ranch Market	g	1	Long Beach CA
+Familiar Bakery	d	1	Chicago IL
+Familiar Creature	d	1	Saratoga Springs NY
+The Familiar Dog Grooming Salon	o	1	Big Rapids MI
+Familia Restaurant Grill	d	1	Temecula CA
+Familia Restaurant Pizzeria	d	1	Jamaica NY
+Familiar Faces	o	1	Edgewood MD
+Familiar Faces Beauty & Barber	o	1	Columbia MD
+Familiar Faces Hair Design	o	1	Highland Park MI
+Familiar Grounds	d	1	New London WI
+Familiar Hair Salon	o	1	Pasco WA
+Familiar Myriad	d	1	Russellville AR
+Familiars	o	1	Medford WI
+Familiar Savings	o	1	Reno NV
+Familiars Coffee & Tea	d	1	Northampton MA
+Familiar Spirits	o	1	Coventry RI
+Familiars Vegan Coffee Shop	d	1	New York NY
+Familia Ruiz Taquería y Carnicería	d	1	Santa Ana CA
+Familia Salsera	o	1	Pomona CA
+Familia Saludable	o	1	Socorro TX
+Familia Skateboard Shop	o	1	Minneapolis MN
+Familias Mexican Restaurant	d	1	Breckenridge TX
+familias saludubles	d	1	Bakersfield CA
+Familia Taqueria	d	1	Folsom CA
+Familia Thrift	o	1	Dallas TX
+Familia Tire Shop	o	1	Oklahoma City OK
+Familia Toys	o	1	Salina KS
+Familia Vallejos Bakery	d	1	Providence RI
+Familia Vasquez Restaurant	d	1	Batesville TX
+Familia Y Tradicion Inc	d	1	Ogallala NE
+FamiliCare Pharmacy	p	1	Commerce Twp MI
+FamiLi Chinese Take Out	d	1	New York NY
+Families And Animals	o	1	Mesa AZ
+Families Barber Salon	o	1	Detroit MI
+Families First	e	1	Missoula MT
+Families Kitchen	d	1	Clinton SC
+Families Market	g	1	San Diego CA
+FamiliesMatters Mobile Kitchen	d	1	Toccoa GA
+Families Nutritional Center 2	o	1	Los Angeles CA
+Families Pet Grooming	o	1	Nicholasville KY
+Families Values	o	1	Whiteville NC
+Famille Group Inc-sba Small 7a Term	d	1	Gloucester City NJ
+Famille Jewelers	o	1	Greenwich CT
+Family 1 Auto Body	o	1	Los Angeles CA
+Family 1 Pharmacy	p	1	Levittown PA
+Family 1st Auto Sales & Services Llc	o	1	Guthrie KY
+Family 1st Cafe	d	1	Columbia SC
+Family 1st Deli	d	1	New York NY
+Family 1st Health Care	o	1	Salinas CA
+Family-1st Kennel	o	1	Conway SC
+Family 1st thrift	o	1	Watertown SD
+Family 48	d	1	Middletown RI
+Family 4 Fitness Center	o	1	Angels Camp CA
+Family 4 Life Complex	o	1	Cleveland OH
+Family 99¢ Plus	o	1	Ossining NY
+Family A Automax	o	1	Marietta GA
+Family Act Flea Market	o	1	De Witt AR
+Family Activities Club	d	1	Holland OH
+Family Advantage	o	1	Scotland Neck NC
+Family Adventure Camp	h	1	Lake Panasoffkee FL
+Family Adventure Charters	v	1	Crystal River FL
+Family adventures	d	1	Rowlett TX
+Family Adventure Tours	v	1	Parowan UT
+Family A Fair Concessions	d	1	Perris CA
+Family A Faire’ Eatery And Creamery	d	1	Berkeley Springs WV
+Family Affair Bakery And Espresso	d	1	Wallace ID
+Family Affair Barber & Beauty	o	1	Gun Barrel City TX
+Family Affair - Barber, Beauty & detail	o	1	Decatur IL
+Family Affair Barber Shop and Salon	o	1	Nashville TN
+Family Affair Cafe And Catering	d	1	Groveport OH
+Family Affair Campground	h	1	North East PA
+Family Affair Coffee and More	d	1	Wallace ID
+Family Affair Corner Store & More	o	1	Uniontown PA
+Family Affair Creations	o	1	Chillicothe MO
+Family Affair Fireworks to Go	o	1	New Caney TX
+Family Affair Florist	o	1	Washington NJ
+The Family Affair gift shop	o	1	Royal Oak MI
+Family Affair Hair Salon	o	1	Memphis TN
+Family Affair Hair Salon and Barber Shop	o	1	Fort Worth TX
+Family Affair Hair Salon LLC	o	1	Los Angeles CA
+Family Affair Hair Studio	o	1	Spring Hill FL
+Family Affair Hair Styling Center	o	1	North Charleston SC
+Family Affair Hand Wash & Detail	o	1	Petal MS
+Family Affair II	o	1	Sturgis KY
+Family Affair Inc	e	1	Suffolk VA
+Family affair ll	o	1	Sturgis KY
+Family Affair Party Rental	o	1	New York NY
+Family Affair Party Rentals	o	1	Livonia MI
+Family Affair Puppies	o	1	Topeka IN
+Family Affair Rentals - Premium Photobooths	o	1	Columbia SC
+Family Affairs	o	1	Salt Lake City UT
+Family Affair Salon & Barber Shop	o	1	Groveland MA
+Family Affairs Custom Embrdry	o	1	Nebo IL
+Family Affair Seafood and Grill	d	1	Slidell LA
+Family Affairs Linen Rental	o	1	Riverdale GA
+Family Affair Style Center	o	1	Seattle WA
+Family Affair Wellness and Sports Spa	o	1	Houston TX
+Family Affordable Auto Sales	o	1	Bristow OK
+Family African Market	g	1	Detroit MI
+Family Air Tours	v	1	Ketchikan AK
+Familya Kusina	d	1	Egg Harbor Twp NJ
+The Family Album	o	1	Salisbury Twp PA
+Family Album Video's	e	1	Verona WI
+Family All In One Automobile	o	1	Staten Island NY
+Family Altagracia Caribbean Cuisine	d	1	New York NY
+Family Amusement and Discount Appliance	d	1	Rogersville AL
+Family Amusement Corporation	e	1	Los Angeles CA
+Family Anchor Creations LLC	o	1	Leland NC
+Family and Adolescent Services, LLC	o	1	Richmond VA
+Family And Community Services-sba Small 7a Term	d	1	Bound Brook NJ
+Family and Friends Barbershop	o	1	Baltimore MD
+Family and Friends Community Thrift	o	1	Flat Rock MI
+Family And Friends Construction	o	1	Philadelphia PA
+Family and Friends Emporium	o	1	Judsonia AR
+Family and Friends Events Center	e	1	Beatrice NE
+Family and Friends Fireworks	o	1	Freeport TX
+Family and Friends Food Hut	d	1	Cordele GA
+Family and Friends Massage Spa	o	1	Destin FL
+Family and Friends Restaurante	d	1	Port Jervis NY
+Family and Friends RV Park	h	1	Pollock LA
+Family Animal Care Of Salina	o	1	Salina KS
+Family Animal Hospital of Friendswood	o	1	Friendswood TX
+Family Animal Medicine	o	1	Owasso OK
+Family Animal Medicine - Owasso, OK	o	1	Owasso OK
+Family Antiques	o	1	Berryville VA
+Family Apiaries of Blount County and Tekoa Apiaries	g	1	Blountsville AL
+Family Appliance	o	1	Dunedin FL
+Family Appliance & HVAC Repair	o	1	Johnstown CO
+Family Appliance LLC	o	1	Baton Rouge LA
+Family Appliance Repair	o	1	Redlands CA
+Family Arcade La/ Family Amusement Corporation	e	1	Los Angeles CA
+The Family Arena	e	1	Saint Charles MO
+Family Art Photography & Printing	o	1	Orlando FL
+Family Arts Needlework Shop	o	1	Phoenix AZ
+Family Asia Market	d	1	Denver CO
+Family Asian Cuisine	d	1	Columbus OH
+Family Asian Groceries	g	1	Buffalo NY
+Family Asian Market Llc	g	1	Fort Wayne IN
+Family Asian Restaurant	d	1	Indianapolis IN
+Family Assistance Management	o	1	Charleston SC
+Family Athletic Club-hershey	o	1	Hershey PA
+Family Attic Thrift Store	o	1	Tucson AZ
+Family Atv's & Cycles	o	1	Oklahoma City OK
+Family Auction	o	1	Russell Springs KY
+Family Auction House	o	1	Kittrell NC
+Family Audiology	o	1	Endwell NY
+Family Audiology Associates	o	1	Celina OH
+Family Auto and Motorsports Group	o	1	Vancouver WA
+Family Auto and Quick Lube Services	o	1	Lake Charles LA
+Family Auto And Trailer Sales Llc	o	1	Port Charlotte FL
+Family Auto and Truck Center	o	1	Grand Junction CO
+Family Auto Body And Paint	o	1	Los Angeles CA
+Family Autobody and Repair	o	1	Lake Worth Beach FL
+Family Auto Body Inc	o	1	Bridgeport CT
+Family Auto Body & Refinishing	o	1	Tucson AZ
+Family Auto Brokers	o	1	Roselle NJ
+Family Auto Brokers Inc	o	1	Longwood FL
+Family Auto Cab	t	1	Newark NJ
+Family Auto Car and Truck Sales	o	1	Scranton PA
+Family Auto Care and Tires	o	1	Las Vegas NV
+Family Auto Care and Towing Llc	o	1	Charlotte NC
+Family Auto Care and Transmission	o	1	Grand Junction CO
+Family Autocare - Hwy 5 Mckinney	o	1	McKinney TX
+Family Auto Care in Sunnyvale CA	o	1	Sunnyvale CA
+Family Auto Care Ltd	o	1	Millersburg OH
+Family Auto Care NY	o	1	Jamaica NY
+Family Auto Care NY Inc	o	1	Floral Park NY
+Family Auto Care & Transmission	o	1	Blaine MN
+Family Auto Cars Inc	o	1	Charlotte NC
+The Family Auto Center 2	o	1	Bakersfield CA
+Family Auto Center and Service	o	1	Plano TX
+Family Auto Centers	o	1	Fillmore CA
+Family Auto Connection	o	1	Delphi IN
+Family Auto Credit	o	1	Canton TX
+Family Auto Diagnostics And Repair	o	1	Chester PA
+The Family Auto Finance	o	1	Redford MI
+Family Auto Finance OKC	o	1	Oklahoma City OK
+Family Auto Glass	o	1	Woodbine NJ
+Family Auto Group Llc	o	1	Grand Prairie TX
+Family Auto Groups	o	1	Phoenix AZ
+Family Auto Groups 2	o	1	Phoenix AZ
+Family Auto Groups 3	o	1	Phoenix AZ
+Family Auto Group & Service	t	1	Commerce TX
+Family Auto II	o	1	Pounding Mill VA
+Family Auto Mall	o	1	Orlando FL
+Family Auto Mechanic	o	1	Everett WA
+Family Auto mobile mechanic	o	1	Pasadena TX
+Family Automotive and Tires	o	1	Rancho Cordova CA
+Family Automotive & Diesel Repair	o	1	Gilbert AZ
+Family Automotive Inc	o	1	Scranton PA
+Family Automotive Repair and Performance	o	1	Bixby OK
+Family Automotive Sales and Service	o	1	Hayden ID
+Family Automotive Service	o	1	Pittsfield MA
+Family Automotive Service Center	o	1	Port Jefferson Station NY
+Family Automotive Shope L.l.c	o	1	Concord NC
+Family Automotive & Trans	o	1	Richmond VA
+Family Automotive / Xpress Lube / U-Haul	o	1	Boynton Beach FL
+Family Auto Network	o	1	Portland OR
+Family Auto of Anderson	o	1	Anderson SC
+Family Auto Of Easley	o	1	Easley SC
+Family Auto of Fountain Inn	o	1	Fountain Inn SC
+Family Auto of Greenville	o	1	Greenville SC
+Family Auto of Greer	o	1	Greer SC
+Family Auto Of Manchester Llc	o	1	Manchester CT
+Family Auto of Pickens	v	1	Pickens SC
+Family Auto of Spartanburg	o	1	Spartanburg SC
+Family Auto of Taylors	o	1	Taylors SC
+Family Auto Of White Horse Road	o	1	Greenville SC
+Family Auto Parts And Service	o	1	Gobles MI
+Family Auto Prime	o	1	Haltom City TX
+Family Auto Pros	o	1	Nashville TN
+Family Auto Repair and Services	o	1	Lufkin TX
+Family Auto Repair & Auto Window	o	1	Modesto CA
+Family Auto Repair Inc	o	1	Frederick MD
+Family Auto Repair LLC	o	1	Chaplin CT
+Family Auto Repair Plus	o	1	Virginia Beach VA
+Family Auto Repair Shop	o	1	New York NY
+Family Auto Repair Tualatin	o	1	Tualatin OR
+Family Autos	o	1	Gambrills MD
+Family Autos 4 Sale	o	1	Tampa FL
+Family auto sale	o	1	Pocahontas AR
+Family Auto Sale and Repair	o	1	Paradise PA
+Family Auto Sales and Service	o	1	Alanson MI
+Family Auto Sales and Services	o	1	Baltimore MD
+Family Auto Sales And Towing Inc	o	1	Commerce GA
+Family Auto Sales Inc	o	1	Warsaw IN
+The Family Auto Sales LLC	o	1	Burien WA
+Family Auto Sales of Kerrville	o	1	Kerrville TX
+Family Auto Sales of Medford	o	1	Medford OR
+Family Auto Sales Partnership LLC	o	1	Charlotte NC
+Family Auto Sales & Service	o	1	Baltimore MD
+Family Auto Sales & Service LLC	o	1	Kenosha WI
+Family Auto Sales & Services	o	1	Mansfield OH
+Family Auto Services and Sales	o	1	New Haven IN
+Family Auto Service Team	o	1	Aurora IL
+Family Auto Service & Tire	o	1	Green Level NC
+Family Auto Shop	o	1	Port St Lucie FL
+Family Auto Shop And Car Audio	o	1	Euclid OH
+Family Auto Source	o	1	Glasgow KY
+The Family Auto Store	o	1	Miami FL
+Family Auto Tags	o	1	Philadelphia PA
+Family Auto & Tire Service Inc	o	1	Newton Grove NC
+Family Auto & Towing	o	1	Prince George VA
+Family Auto & Transmission Service	o	1	Montgomery TX
+Family Auto YA	o	1	Haltom City TX
+Family Bagel And Deli Corp	g	1	Brooklyn NY
+Family Bagels	d	1	Floral Park NY
+Family Bagels-Plainview	d	1	Plainview NY
+The Family Baker	g	1	Golden CO
+Family Bakery of Florida	d	1	Lauderhill FL
+Family Bakery Pompano	d	1	Pompano Beach FL
+Family Baking	d	1	Chamblee GA
+Family Balance Yoga	o	1	Fort Collins CO
+Family Barbecue	d	1	Bardstown KY
+Family Barbeque Restaurant - Halal	d	1	Garland TX
+Family Barber and Beauty	o	1	Fishersville VA
+Family Barber and Hair Design	o	1	Rosemead CA
+Family Barber and Hair Styling	o	1	Minneapolis KS
+Family Barber and Spa	o	1	West Covina CA
+Family Barber & Beauty	o	1	Staunton VA
+Family Barber & Beauty Salon	o	1	San Bernardino CA
+Family Barber Cuts Center	o	1	Lemon Grove CA
+Family Barber Hair Salon	o	1	Manchester CT
+The Family Barber Llc	o	1	Mosinee WI
+Family Barbers Fishhawk	o	1	Lithia FL
+Family Barbers Gibsonton	o	1	Gibsonton FL
+Family Barbershop2	o	1	Fort Lauderdale FL
+Family Barber Shop and Salon	o	1	Houston TX
+The Family Barbershop - Houston""	o	1	Houston TX
+Family Barber Shop II	o	1	Dewitt MI
+Family Barber Shop LLC	o	1	Plainville CT
+The family Barber Shop Of Florida LLC	o	1	Lake Wales FL
+Family Barbershop Sanford	o	1	Sanford FL
+Family Barber & Style Est. Georgias 1995	o	1	Brandon MS
+Family Bar-B-Q	d	1	Stuart FL
+Family Bar-B-Q & Snack Bar	d	1	Memphis TN
+Family Bar B-Que	d	1	Quitman TX
+Family Bargain	o	1	Philadelphia PA
+Family Bargain Bazaar	o	1	Blairsville GA
+Family Bargain Thrift	o	1	Pioneer CA
+Family Barn At Martis Camp	h	1	Truckee CA
+The Family Bean Chelan	d	1	Chelan WA
+Family Bean Coffee	d	1	Crystal Lake IL
+Family Beautiful Salon	o	1	Santa Fe NM
+Family Beauty	o	1	Doniphan MO
+Family Beauty Barber Shop	o	1	Colton CA
+FamilyBeautysalonandbarber	o	1	San Bernardino CA
+Family Beauty Salon Inc	o	1	Miami FL
+Family Beer & Liquor Store	o	1	East Dubuque IL
+Family Beer & Wine	o	1	Dallas TX
+Family Belt	o	1	Miami FL
+Family Best Furniture	o	1	Sacramento CA
+Family Beverage	o	1	North Wales PA
+Family Bicycle	o	1	Lake Worth Beach FL
+Family Bicycle Center Inc	o	1	Elkhart IN
+Family Bicycle Outfitters	o	1	Cedar City UT
+Family Bike	o	1	Agawam MA
+Family Bike Chain	o	1	Greenfield IN
+Family Bike & Sports	o	1	East Longmeadow MA
+Family Bingo	e	1	Houston TX
+Family Bingo Center	e	1	Houston TX
+The Family Bistro	d	1	Hillsborough NJ
+The Family Biz	d	1	Jackson MS
+The Family BLD	d	1	Monroe NY
+Family Block Mini Market	g	1	Philadelphia PA
+Family Blooms | Florist in Pleasanton	o	1	Pleasanton TX
+Family Boating Centers	o	1	Tampa FL
+FamilyBond	d	1	Omaha NE
+Family Bond Pipes N Tobacco	o	1	Denver CO
+Family Books & Gifts	o	1	North Highlands CA
+Family Book Shop	o	1	DeLand FL
+Family Boutique	o	1	Beaverton OR
+Family Boutique and Accessories	o	1	Goldsboro NC
+Family Bowlaway Event Center	e	1	Butler PA
+Family Bowling Center	e	1	Fort Dodge IA
+Family Boxing and Family Jiu Jitsu Fitness Center	o	1	Twin Falls ID
+Family Brands	g	1	Nashville TN
+Family Breakfast	d	1	Draper UT
+Family Breakfast & Carry Out	d	1	New Carrollton MD
+Family Bred Puppies	o	1	Goshen IN
+Family Breed	o	1	Birmingham AL
+Family Brookside	d	1	Warren PA
+Family Brothers, Llc	d	1	Dickson TN
+Family Brothers Market	g	1	Boston MA
+Family Budget	o	1	Chicago IL
+Family Budget Furniture	o	1	Devils Lake ND
+Family Budget Inn	h	1	Bethany MO
+Family Budget Inn Harrison	h	1	Harrison AR
+Family Budz Dispensary	o	1	Henryetta OK
+Family Buffet | Asian • American	d	1	Junction City KS
+The Family Buggy	d	1	Farmington Hills MI
+Family Buggy Restaurant	d	1	Rochester Hills MI
+Family Buick	o	1	Indianapolis IN
+Family Building Supply	o	1	Blountsville AL
+Family Built Motel	h	1	Columbia LA
+Family Burger	d	1	Hanford CA
+Family Business Beer Company	d	1	Dripping Springs TX
+Family Cabin Restaurant	d	1	Belton MO
+family cafe and restaurant	d	1	Staten Island NY
+Family Cafe & Diner	d	1	Crystal MN
+Family Cafe, LLC	d	1	Wichita KS
+Family Cafe NC	d	1	Trinity NC
+Family Cafeteria and Catering The Original Crockett	d	1	Milledgeville GA
+Family Cafeteria Of The Southwest Inc	d	1	Euless TX
+Family Cajun Kitchen	d	1	Chalmette LA
+The Family Cake	d	1	Providence RI
+Family Camp at Yosemite	h	1	Groveland CA
+База отдыха - Family Camp Catskill Valley Escape	h	1	East Branch NY
+Family Campers	o	1	Lebanon TN
+Family Campers & RVs	h	1	Depew NY
+Family Campground	h	1	Edmore MI
+The Family Campground on Current River	h	1	Van Buren MO
+Family Camping Outlet	o	1	Pottstown PA
+Family Camping Service Center	o	1	Amarillo TX
+Family Camp Kirtland AFB RV Park	h	1	Albuquerque NM
+Family Candy Store	d	1	New York NY
+Family Car Audio & Hobby Shop	o	1	Cleveland OH
+Family Car Buyers	o	1	Vernon CA
+Family Car Care Centers	o	1	Fort Worth TX
+Family Car Care Detail Shop	o	1	Ruston LA
+Family Car Corner LLC	o	1	Robbins IL
+Family Cards and Games	o	1	Margate FL
+Family Care	o	1	Livingston CA
+Family Care Carpet Cleaning	o	1	Jonesville NC
+Family Care Drugs	p	1	Flushing NY
+Family Care Fitness	o	1	Clinton WA
+Family Care Hearing Center Effingham	p	1	Effingham IL
+Family Care Hearing Centers	o	1	Vandalia IL
+Family Care Home Medical Equipment	o	1	Hagerstown MD
+Family Care Homes	o	1	Mesa AZ
+Family Care Massage, Llc	o	1	Latham NY
+Family Care Medical Supply, Inc	o	1	Loris SC
+Family Care Pharmacy of Jacksonville	p	1	Jacksonville NC
+Family Car Farm	o	1	Princeton IN
+Family Caribbean Market Food	g	1	Evansville IN
+Family Carpet And Draperies Hq	o	1	San Diego CA
+Family Carpet Center	o	1	Redding CA
+Family Carpet Cleaning Oxnard	o	1	Oxnard CA
+Family Carpet & Draperies	o	1	La Mesa CA
+Family Carpet & Interior	o	1	Norwalk CA
+Family Carpet Liquidators	o	1	Belpre OH
+Family Carpet One Floor & Home	o	1	Williamstown WV
+Family Carpet Outlet Inc	o	1	Parkersburg WV
+Family Carpets	o	1	Riverdale NJ
+Family Carpets of NJ LLC	o	1	Palmyra NJ
+Family Cars	o	1	Calexico CA
+Family Car Sales	o	1	Orem UT
+Family Car Sales Elburn	o	1	Elburn IL
+Family Car Sales I	o	1	Hoffman NC
+Family Car Service	t	1	Yonkers NY
+Family Cars & Truck	o	1	Duncan OK
+Family Car Wash and Auto Center	o	1	Spring Hill FL
+Family Car Wash Inc	o	1	Norfolk VA
+Family Car Wash of Groton	o	1	Groton CT
+Family Catering	d	1	Altoona PA
+Family Catering Club	d	1	Franklin TN
+Family Cellular	o	1	Anaheim CA
+The Family Center at Orem	o	1	Orem UT
+The Family Center at Riverdale	o	1	Riverdale UT
+The Family Center at Taylorsville	o	1	Salt Lake City UT
+Family Center at the J	o	1	St Louis MO
+Family Center Barber	o	1	Minneapolis MN
+Family Center Farm and Home of Ozark	o	1	Ozark MO
+Family Center Farm and Ranch Supply	o	1	Farmington MO
+Family Center IGA Food Store	g	1	Port Aransas TX
+Family Center Mendocino County	o	1	Ukiah CA
+Family Center Museum	e	1	Bristol CT
+Family Center True Value & V&s	o	1	Rolla MO
+Family Central	o	1	Holland MI
+Family Certified Auto And Truck Sales	o	1	Goffstown NH
+Family Chef Restaurant	d	1	Morrison IL
+Family Chevrolet-GMC	o	1	St George SC
+Family Chicken and Waffles	d	1	Forks Twp PA
+Family & Children's Services Thrift Store	o	1	Tulsa OK
+Family Chill and Grill	d	1	Tyrone PA
+Family Chinese Restaurant And Bar	d	1	Salisbury MA
+Family Chiropractic Clinic, P.C	o	1	Longmont CO
+Family Chiropractic Health Center	o	1	Peru IL
+Family Chiropractic of Lancaster County	o	1	Lancaster PA
+Family Chiropractic of Springfield	o	1	Springfield VA
+The Family Chocolate Shoppe	d	1	Clarence NY
+Family Choice Barbershop	o	1	Deltona FL
+Family Choice Foods	g	1	Mission Hills CA
+Family Choice Furniture	o	1	Corinth MS
+Family Choice Pharmacy	p	1	West Palm Beach FL
+Family Choice Pharmacy Corp	p	1	New York NY
+Family Choice Rentals	o	1	Amarillo TX
+Family Christian ALPHARETTA 34	o	1	Alpharetta GA
+Family Christian AUSTELL 330	o	1	Austell GA
+Family Christian BARBOURSVILLE 96	o	1	Barboursville WV
+Family Christian BRANDON 373	o	1	Brandon FL
+Family Christian CARY 161	o	1	Cary NC
+Family Christian CHANNELVIEW 229	o	1	Channelview TX
+Family Christian CHESAPEAKE 137	o	1	Chesapeake VA
+Family Christian COLUMBIA 165	o	1	Columbia SC
+Family Christian EL CAJON 274	o	1	El Cajon CA
+Family Christian ELKHART 267	o	1	Elkhart IN
+Family Christian EL PASO 215	o	1	El Paso TX
+Family Christian FAIRFAX 112	o	1	Fairfax VA
+Family Christian FORT MYERS 482	o	1	Fort Myers FL
+Family Christian FRANKLIN 95	o	1	Franklin OH
+Family Christian FRESNO 448	o	1	Fresno CA
+Family Christian FULTONDALE 446	o	1	Fultondale AL
+Family Christian GILBERT 495	o	1	Gilbert AZ
+Family Christian INDEPENDENCE 65	o	1	Independence MO
+Family Christian INDIANAPOLIS 78	o	1	Indianapolis IN
+Family Christian JOLIET 159	o	1	Joliet IL
+Family Christian KIRKLAND 188	o	1	Kirkland WA
+Family Christian LAFAYETTE 461	o	1	Lafayette IN
+Family Christian LANSING 111	o	1	Lansing MI
+Family Christian LYNDEN 185	o	1	Lynden WA
+Family Christian MADISON 177	o	1	Madison TN
+Family Christian MANTECA 419	o	1	Manteca CA
+Family Christian MATTESON 51	o	1	Matteson IL
+Family Christian MIAMI 182	o	1	Miami FL
+Family Christian MIAMI 46	o	1	Miami FL
+Family Christian MILWAUKEE 149	o	1	Milwaukee WI
+Family Christian MISHAWAKA 268	o	1	Mishawaka IN
+Family Christian MOBILE 405	o	1	Mobile AL
+Family Christian NAPERVILLE 28	o	1	Naperville IL
+Family Christian ODESSA 218	o	1	Odessa TX
+Family Christian OWENSBORO 299	o	1	Owensboro KY
+Family Christian OXFORD 407	o	1	Oxford AL
+Family Christian PRESCOTT VALLEY 255	o	1	Prescott Valley AZ
+Family Christian RALEIGH 484	o	1	Raleigh NC
+Family Christian ROCKFORD 499	o	1	Rockford IL
+Family Christian SAN ANTONIO 474	o	1	San Antonio TX
+Family Christian SCOTTSDALE 476	o	1	Scottsdale AZ
+Family Christian SELMA 444	o	1	Selma TX
+Family Christian SPRINGDALE 459	o	1	Springdale OH
+Family Christian STERLING 455	o	1	Sterling VA
+Family Christian Stores - #100	o	1	Colorado Springs CO
+Family Christian Stores - #107	o	1	Littleton CO
+Family Christian Stores - #15	o	1	West Melbourne FL
+Family Christian Stores - #166	o	1	Waldorf MD
+Family Christian Stores - #176	o	1	Lexington KY
+Family Christian Stores - #234	o	1	Lewisville TX
+Family Christian Stores #407	o	1	Oxford AL
+Family Christian WALDORF 166	o	1	Waldorf MD
+Family Christian WICHITA 450	o	1	Wichita KS
+Family Christmas Trees Fort Walton Beach FL Support Kiwanis	o	1	Fort Walton Beach FL
+Family Chrysler Jeep Dodge RAM	o	1	Commerce TX
+Family Church Gymnasium	o	1	Whittier CA
+Family Cigars	o	1	Miami FL
+Family Cinema	e	1	West Plains MO
+Family Circle Clothing & Shoes	o	1	Tompkinsville KY
+Family Circle Fitness	o	1	Hagerstown MD
+The Family Clinic	d	1	Jacksonville AR
+Family Clinic Pharmacy	p	1	Walnut Ridge AR
+Family Clipper Barber and Beauty	o	1	Kansas City MO
+Family Clips	o	1	Farmington MN
+Family Clip Shop	o	1	Natick MA
+Family Clips Littleton	o	1	Littleton CO
+The Family Closet	o	1	West Hamlin WV
+The Family Closet 2	o	1	Rockwell NC
+Family Closet Closeouts	o	1	Warren OH
+The Family Clothesline	o	1	State College PA
+The Family Clothes Tree	o	1	Dover PA
+The Family Club	d	1	South Bound Brook NJ
+Family Club Massage & Facial	o	1	Plano TX
+Family C&M Nail Salon	o	1	New York NY
+Family Coastal Eastpoint	d	1	Eastpoint FL
+Family Coastal Restaurant Of Wakulla Llc	d	1	Crawfordville FL
+Family Coat Of Arms	e	1	Solvang CA
+The Family Coffee Shop Corp	d	1	Bronx NY
+Family Coffee truck	d	1	New York NY
+Family Coin & Jewelry	o	1	Richmond VA
+Family & Co. Jewelers	o	1	Marlton NJ
+Family Collision	o	1	Springfield KY
+The Family Colombian Food	d	1	Miami FL
+Family Comb and Scissors	o	1	Harrington DE
+Family Combat Fitness	o	1	Fort Smith AR
+Family Comfort Us Llc	d	1	Paterson NJ
+Family Community Ctr, Assemblies Of God	d	1	Bakersfield CA
+Family Community Deli	o	1	New York NY
+Family Companion Animal Care Center	o	1	Mentor OH
+Family Companion Pet Salon	o	1	Smithfield RI
+Family Companions Dog Training	o	1	Sherwood OR
+Family Companions Pet Grooming Salon	o	1	Toccoa GA
+Family Concessions	d	1	Chattanooga TN
+Family Connection Barber & Style Shop	o	1	Birmingham AL
+Family Consignment Stores	o	1	Walhalla SC
+Family Contracting	o	1	Jewett IL
+Family Contractors Home Improvement Cleaning & Maintenance	o	1	Norfolk VA
+Family Convenience Center	o	1	Douglas MA
+Family Convenience & Liquors	g	1	Kearny NJ
+Family Convenience Market	o	1	Providence RI
+Family Convenient	o	1	Timmonsville SC
+Family Cookie Co. Outlet Store	d	1	Suisun CA
+Family Cooking	d	1	Villa Rica GA
+Family Corner	d	1	Portola CA
+Family Corner Deli Store Corp	g	1	Brooklyn NY
+Family Corner Grocery 2 Multiservice Inc	g	1	Lynn MA
+Family Corner Market	o	1	Atlanta GA
+Family Corner Restaurant	d	1	New York NY
+Family Cornerstone Store	o	1	Sharon Springs KS
+Family Corner Thrift Shop	o	1	Bucyrus OH
+The Family Corporation Inc	g	1	Concord NC
+Family Country Cuts	o	1	St Paris OH
+The Family Cow Soaps	o	1	North Hudson NY
+Family & Crab	d	1	Waukegan IL
+Family Craftin	o	1	Racine WI
+Family Crafts and Flowers	o	1	Lancaster KY
+Family crazy deals	o	1	Garden City NY
+FamilyCreation	o	1	Goddard KS
+Family Creations 4 You	o	1	Cape Girardeau MO
+Family Crepes CLT	d	1	Charlotte NC
+Family Crespo	o	1	San Diego CA
+Family c restaurant	d	1	Kearny NJ
+Family Crisis Center of East Texas Thrift Store	o	1	Nacogdoches TX
+Family Crispy Chicken & Rice	d	1	Dallas TX
+Family C RV Park	h	1	Forest MS
+Family Cuisine Cafe & Bakery	d	1	Houston TX
+Family Cuisine Of Tampa Llc	d	1	Tampa FL
+Family Cupboard	d	1	Croghan NY
+The Family Cupboard Restaurant & Buffet	d	1	Bird in Hand PA
+Family Cut and Color	o	1	Clawson MI
+The Family Cut Salon & Gift Shop	o	1	Middlesboro KY
+Family Cuts at Silvercreek	o	1	Granby CO
+Family Cuts Barber & Beauty Salon	o	1	Richmond TX
+Family Cuts by Elena	o	1	Laredo TX
+Family Cuts by Lorin	o	1	Danbury CT
+Family Cuts of Milledgeville	o	1	Milledgeville GA
+Family Cuts Salon	o	1	Paris TX
+Family Cuts & Styles	o	1	Murfreesboro AR
+Family Cuts V	o	1	Mandeville LA
+Family Cuts Viii	o	1	Covington LA
+Family Cutters	o	1	Calhoun GA
+Family Cuttery	o	1	Dyersburg TN
+Family CW	d	1	Anchorage AK
+Family Cycle Center	o	1	Waterbury CT
+Family Cycle Sales	o	1	Hamlet NC
+Family Cycle Works	o	1	West Allis WI
+Family Dairy Store	d	1	Hayfork CA
+The Family Dance Studio	o	1	Seminole FL
+Family Deal Direct of Ann Arbor	o	1	Ann Arbor MI
+Family Deals Furniture	o	1	Columbus OH
+Family Deals Furniture and Mattresses	o	1	Columbus OH
+Family Deals Westbank	o	1	Gretna LA
+Family Defense	o	1	Lancaster OH
+Family Deli and Catering	d	1	Mamaroneck NY
+Family Delicatessen	d	1	Maynard MA
+Family Delight Cafe	d	1	Milpitas CA
+Family Delight Food Store	o	1	New Brunswick NJ
+Family Deli & Grill	d	1	Ridgewood NY
+Family Deli & Liquor	d	1	San Pedro CA
+The Family Deli & Market	d	1	Lincoln RI
+Family Deli & Smoke Shop	o	1	Queens NY
+Family Den	d	1	Chicago IL
+Family Dentistry of Windsor	o	1	Windsor CT
+Family Depot	o	1	Falls Church VA
+Family Dermatology Of America	o	1	Santa Clarita CA
+Family Dfw Auto	o	1	Dallas TX
+The Family D Grocery	g	1	Brooklyn NY
+Family Diner & Bakery	d	1	Nancy KY
+Family diner&cafe	d	1	Fort Walton Beach FL
+Family Dinette	d	1	Washington DC
+Family Dining	d	1	Blue Bell PA
+Family Dining Cafe	d	1	Magnolia TX
+Family + Dinner	d	1	Eugene OR
+Family Dinner Time	g	1	Bradenton FL
+Family Disco Pharmacy	p	1	Heber Springs AR
+Family Discount Auto	o	1	Dayton OH
+Family Discount Center	o	1	Broadalbin NY
+Family Discount Department Stores	o	1	New York NY
+Family Discount Food	d	1	Houston TX
+Family Discount Furniture Store Tampa	o	1	Tampa FL
+Family Discount Grocery Llc	g	1	Fort Pierce FL
+Family Discount Liquor	o	1	Leesburg FL
+Family Discount Liquors Inc	o	1	Kings Park NY
+Family Discount Market	g	1	Pompano Beach FL
+Family Discount Muffler	o	1	Bradenton FL
+Family Discount Store	o	1	Los Angeles CA
+Family Discount Store Inc	g	1	New Orleans LA
+Family discount store of Palatka	g	1	Palatka FL
+Family Discount Tire	o	1	Los Angeles CA
+Family Dme Supply	o	1	Dallas TX
+Family Dog Center	o	1	Crystal Lake IL
+Family Dog Club	o	1	Chesapeake VA
+The Family Dog Groom Shop	o	1	Ashford CT
+Family Dog Naturals	o	1	Leland NC
+Family Dog Obedience	o	1	Butler PA
+Family Dog Obedience & Training	o	1	Columbus GA
+Family Dogs New Life Shelter	o	1	Portland OR
+Family Dog Training and Behavioral Center	o	1	Wichita KS
+Family Dog Training Center	o	1	Kent WA
+Family Dog Training Services	o	1	New Kent VA
+Family Dog Yoga	o	1	Peekskill NY
+Family Dollar #05931	o	1	Phoenix AZ
+Family Dollar #9343	o	1	Appleton WI
+Family Dollar DC	o	1	Maquoketa IA
+Family Dollar DC Rome, NY	o	1	Rome NY
+Family Dollar Dist.center	o	1	Marianna FL
+Family Dollar/Dollar Tree - Russellton, PA Location	o	1	Russellton PA
+Family Dollar Executive Offices & Distribution Ctr	o	1	Matthews NC
+Family Dollar on South Main	o	1	Rockford IL
+Family Dollar Store 7996	o	1	Jacksonville FL
+Family Dollar Store No 6175	o	1	Henderson NV
+Family Dollar Stores Inc	o	1	Dallas TX
+Family Dollar Stores Incorporated	o	1	Saint Charles MO
+Family Dollar Stores of Louisiana	o	1	Wasco CA
+Family Dollar Tree Wolfe City	g	1	Wolfe City TX
+Family Dollar - Whitley City, Ky	o	1	Whitley City KY
+Family Donuts & Boba Tea	d	1	Denver NC
+Family Donuts & Deli	d	1	Carmichael CA
+Family Donuts of Allen	d	1	Allen TX
+Family Dough Bagels	d	1	Mint Hill NC
+Family Dough Donuts	d	1	Denver NC
+Family Downtown Cafe	d	1	Tampa FL
+Family D.R.E.A.M. Center	o	1	Mansfield TX
+Family Drive-In	d	1	Kent WA
+Family Drug Inc	p	1	Big Stone Gap VA
+Family Drug Mart - Brandon, Ms	p	1	Brandon MS
+Family Drug Mart - Slidell, La (east Gause)	p	1	Slidell LA
+Family Drug of Carbondale	p	1	Carbondale IL
+Family Drug of Neon	p	1	Neon KY
+Family Drug Of Seymour	p	1	Seymour IN
+Family Drug of Wheelwright	p	1	Bypro KY
+Family Drug Pharmacy	p	1	Shelbyville IL
+Family Drug Shops	p	1	Branchville NJ
+Family Drugs of Indiantown	p	1	Indiantown FL
+Family Drugs Pharmacy	p	1	Detroit MI
+Family Dumpling	d	1	Brooklyn NY
+The Family Eatery	d	1	Quantico VA
+Family Eats	d	1	Houston TX
+Family Eats Partnership	d	1	Houston TX
+Family Education Network	d	1	Boston MA
+Family Elephant 99 Cents and Up Zone	o	1	Union City NJ
+Family Enterprise Embroidery	o	1	Alpena MI
+Family Entertainment Center	e	1	Fort Moore GA
+Family Escape Room	e	1	Langhorne PA
+Family Escape Rooms	e	1	Stafford VA
+Family Essence	o	1	Cincinnati OH
+Family Essence Ground Coffee	d	1	Floral Park NY
+Family Essentials of Winona	o	1	Winona MN
+Family Estate Auctions	o	1	Lakewood CO
+Family Estate Buyers	o	1	Stuart FL
+Family Estates	h	1	Nashville TN
+Family Ethiopian Restaurant	d	1	Washington DC
+Family Euro Deli	d	1	Lombard IL
+The Family Exchange	o	1	New Braunfels TX
+Family Expeditions, Llc	v	1	Mountain Brk AL
+Family Express Car Wash	o	1	Valparaiso IN
+Family express cut	o	1	Mission TX
+Family Express Valpo Calumet Ave	o	1	Valparaiso IN
+Family Eye Associates	o	1	Holden MA
+Family Eyecare Associates - Northend	o	1	Tacoma WA
+Family Eye Care Centers	o	1	Clyde OH
+Family Eye Care Centers Of Virginia	o	1	Richmond VA
+Family Eye Care Clinic	o	1	Wichita Falls TX
+Family Eye Care (David Nestorowicz, OD)	o	1	Freehold NJ
+Family Eyecare of Wharton, P.A	o	1	Wharton NJ
+Family Eye Care Professionals	o	1	Pikeville KY
+Family Eye Center	o	1	Olivia MN
+Family Eye Center-Paynesville	o	1	Paynesville MN
+Family Eye Clinic	o	1	Houston TX
+Family Eye Clinic & Contact Lens Center	o	1	Bloomington MN
+Family Eye Clinic - Li	o	1	Liberty TX
+Family Eyewear	o	1	Des Moines IA
+Family EZ Mart	o	1	Prudenville MI
+Family Fabric Shop	o	1	Sauk Centre MN
+Family Fabrics Llc / Butterfly Fabrics	o	1	Hicksville NY
+Family Fadez Barbershop LLC	o	1	Wausau WI
+Family Fair	g	1	Charlevoix MI
+Family Fair Marketplace	g	1	Detroit MI
+Family Famous Pizza and Grill	d	1	Denver CO
+Family Fare 372	o	1	Greensboro NC
+Family Fare - 8Th Street	g	1	Traverse City MI
+Family Fare - Albion	g	1	Albion MI
+Family Fare - Allendale	g	1	Allendale MI
+Family Fare - Baken Park	g	1	Rapid City SD
+Family Fare - Burlingame	g	1	Wyoming MI
+Family Fare Car Wash	o	1	Byron Center MI
+Family Fare - Charlevoix	g	1	Charlevoix MI
+Family Fare - Chums Corner	g	1	Traverse City MI
+Family Fare Convenience Store	o	1	Wilmington NC
+Family Fare Convenience Stores	o	1	Greensboro NC
+Family Fare Convenience Stores - Burlington	o	1	Burlington NC
+Family Fare Convenience Stores - Croasdaile	o	1	Durham NC
+Family Fare Convenience Stores - Fleming	o	1	Greensboro NC
+Family Fare Convenience Stores - Garner	o	1	Garner NC
+Family Fare Convenience Stores - Graham	f	1	Graham NC
+Family Fare Convenience Stores - High Point	f	1	High Point NC
+Family Fare Convenience Stores - Hospital	o	1	Winston-Salem NC
+Family Fare Convenience Stores - Jonestown Road	f	1	Winston-Salem NC
+Family Fare Convenience Stores - Lee Street	f	1	Greensboro NC
+Family Fare Convenience Stores - Maple Ave	o	1	Burlington NC
+Family Fare Convenience Stores - Parkway	f	1	Winston-Salem NC
+Family Fare Convenience Stores - Peace Street	f	1	Raleigh NC
+Family Fare Convenience Stores - Plaza	o	1	Dunn NC
+Family Fare Convenience Stores - Robinhood	o	1	Winston-Salem NC
+Family Fare - Coopersville	g	1	Coopersville MI
+Family Fare Dr & N Miriam Ave	d	1	Nappanee IN
+Family Fare - East Jordan	g	1	East Jordan MI
+Family Fare - Fulton St	g	1	Grand Rapids MI
+Family Fare Gas Station	f	1	Holland MI
+Family Fare - Gladwin	g	1	Gladwin MI
+Family Fare - Grandville	g	1	Grandville MI
+Family Fare - Grayling	g	1	Grayling MI
+Family Fare - Harrison	g	1	Harrison MI
+Family Fare - Holdrege	g	1	Holdrege NE
+Family Fare - Houghton Lake	g	1	Houghton Lake MI
+Family Fare - Jenison	g	1	Jenison MI
+Family Fare - Lakeview	g	1	Battle Creek MI
+Family Fare - Leonard St	g	1	Grand Rapids MI
+Family Fare - Ludington	g	1	Ludington MI
+Family Fare - Manistee	g	1	Manistee MI
+Family Fare - Metro Health	g	1	Wyoming MI
+Family Fare - Midland	g	1	Midland MI
+Family Fare - Northfield	g	1	Northfield MN
+Family Fare - Northland Dr	g	1	Grand Rapids MI
+Family Fare - Paw Paw	g	1	Paw Paw MI
+Family Fare - Pennfield	g	1	Battle Creek MI
+Family Fare Plaza	o	1	Bellevue NE
+Family Fare - Red Wing Main St	g	1	Red Wing MN
+Family Fare Restaurant	d	1	East Petersburg PA
+Family Fare - Rogers City	g	1	Rogers City MI
+Family Fare - Roscommon	g	1	Roscommon MI
+Family Fare - Rose City	g	1	Rose City MI
+Family Fare - Saddle Creek	g	1	Omaha NE
+Family Fare - South	g	1	Bismarck ND
+Family Fare - Sparta	g	1	Sparta MI
+Family Fare - Standish	g	1	Standish MI
+Family Fare - St. Ignace	g	1	St. Ignace MI
+Family Fare - St. Patrick	g	1	Rapid City SD
+Family Fare Supermarkets	g	1	Mio MI
+Family Fare - S. Washington	g	1	Holland MI
+Family Fare - Turnpike	g	1	Bismarck ND
+Family Fare - University	g	1	Fargo ND
+Family Fare - Urbandale	g	1	Battle Creek MI
+Family Fare - Zeeland	g	1	Zeeland MI
+Family Farmacia	p	1	Philadelphia PA
+Family Farm AG Services	g	1	Spring Hill KS
+Family Farmer Market	g	1	Saint Paul MN
+Family Farmer Markets - Richard & Edwards Farm Markets	g	1	Kidder MO
+The Family Farmers Farm Market	g	1	Punta Gorda FL
+Family Farmer’s Market of Wimauma	g	1	Wimauma FL
+Family Farmers Produce	g	1	Mountain Center CA
+Family Farm Fabric	o	1	East Earl PA
+Family Farm & Garden Supply	o	1	Many LA
+Family Farm Grown	g	1	Columbus IN
+Family Farm Handcrafts	o	1	East Earl PA
+Family Farm Ice Cream	d	1	Middletown NY
+Family Farm Meats	g	1	Hinckley IL
+Family Farm Meats, LLC	g	1	Hinckley IL
+The Family Farm on Forty-Two	o	1	Center Point IN
+Family Farm Produce	g	1	Prosser WA
+Family Farm Quilts	o	1	East Earl PA
+Family Farm Quilts of Intercourse	o	1	Ronks PA
+Family Farms Buffet	d	1	Purvis MS
+Family Farms Campground & Equine Trail	h	1	Albertson NC
+Family Farms Meat Market	g	1	Compton CA
+Family Farm Stores #3764 Dumas, TX	o	1	Dumas TX
+Family Farm Stores - Spearman	o	1	Spearman TX
+Family Farm Supermarket	d	1	Middle Village NY
+Family & Farm Veterinary Clinic	o	1	Hayward WI
+Family Fashion Furniture	o	1	Lindsay CA
+Family Fashions	o	1	Fresno CA
+Family FashionsHair Salon	o	1	Delran NJ
+Family Fashion Thrift	o	1	Pine River MN
+Family Fashion Wear	o	1	Crawfordville FL
+Family Fattoush	d	1	Phoenix AZ
+Family Fave	o	1	Passaic NJ
+Family Favorites Buffet	d	1	Mesa AZ
+Family Feast: Daily Recipe Magic	d	1	Scales Mound IL
+Family Feed	o	1	Box Springs GA
+Family Feeds	o	1	Honolulu HI
+Family Feed Supply	o	1	Raeford NC
+Family Feet	o	1	Westminster CA
+Family Fence and Supply	o	1	Perris CA
+Family Fence Inc	o	1	Riverside CA
+Family Finds & Consignment Shop	o	1	Taberg NY
+Family Finds Thrifts and Gifts Store	o	1	Wasilla AK
+Family Fine	o	1	Waco TX
+Family Fine Dining	d	1	Portsmouth VA
+Family Firearms Sales Now Triple J Armory	o	1	Colorado Springs CO
+Family Fireworks - Chanute	o	1	Chanute KS
+Family Fireworks of Aberdeen	o	1	Aberdeen SD
+Family Fireworks Superstore	o	1	Houston TX
+Family First Alert	o	1	Idaho Falls ID
+Family First Auto Care	o	1	Sanger TX
+Family First Auto Sales	o	1	Clarksville TN
+Family First Auto Sales, Inc	o	1	Chicago Heights IL
+Family First Baby Proofing	o	1	Los Angeles CA
+Family First Barber Shop	o	1	Ludlow MA
+Family First Café	d	1	Warwick RI
+Family First Camper Rental	o	1	Tampa FL
+Family First Center of Lake County - Gym	o	1	Waukegan IL
+Family First Collision Repairs	o	1	Hesperia CA
+familyfirstcompanies	o	1	California KS
+Family First Deli Company	d	1	New York NY
+Family First Discount	o	1	Brooklyn NY
+Family First Farm Fresh Produce	g	1	Clermont FL
+Family First Fitness Center	o	1	Williamson WV
+Family first furnishings LLC	o	1	Jacksonville FL
+Family First Furniture & More	o	1	Chicago IL
+Family First Gun & Gold	o	1	Leesburg FL
+Family First Inflatables	o	1	Danville IL
+Family First K9	o	1	Sacramento KY
+Family First Medicine LLC	o	1	Rainsville AL
+Family First Motors	o	1	New Salisbury IN
+Family First Motorsports	o	1	Bakersfield CA
+Family First Pharmacy & Surgical Supplies	p	1	Brooklyn NY
+Family First ribs and pies	d	1	North Little Rock AR
+Family First RV	o	1	Burleson TX
+FamilyFirst Specialized Mobile Detail	o	1	Sweetwater TN
+Family First Treasures	o	1	Palmer AK
+Family First Used Cars Llc	o	1	Pelion SC
+Family Fish and More	d	1	Louisville KY
+Family Fish and Shrimp	d	1	San Bernardino CA
+Family Fish Camp	d	1	Meridian MS
+Family Fish & Chips	d	1	Lakewood CA
+Family Fishery Inc	d	1	Mundelein IL
+Family Fish House	d	1	Hazlehurst MS
+Family Fish Market Rialto	d	1	Rialto CA
+Family Fit and Fun	o	1	San Diego CA
+Family Fit Center	o	1	Sutherland NE
+Family Fit Dance and Nutrition	o	1	Carpentersville IL
+Family Fitness Centers	o	1	Norton Shores MI
+Family Fitness Centers - Brooksville	o	1	Brooksville FL
+Family Fitness Centers Port Charlotte	o	1	Port Charlotte FL
+Family Fitness Centers Ridge Road	o	1	Port Richey FL
+Family Fitness Forum	o	1	Tempe AZ
+Family Fitness Fruitport Township	o	1	Muskegon MI
+Family Fitness/future New Hope Church	o	1	Lake Jackson TX
+Family Fitness of Alpine	o	1	Grand Rapids MI
+Family Fitness of Grand Rapids	o	1	Grand Rapids MI
+Family Fitness Of Holland	o	1	Holland MI
+Family Fitness of Killen	o	1	Killen AL
+Family Fitness Of Portage	o	1	Portage MI
+Family Fitness of Reidsville	o	1	Reidsville NC
+family fitness of sparta	o	1	Sparta MI
+Family Fitness of Wyoming	o	1	Wyoming MI
+Family Fitness Protein Bar	o	1	Hanover Park IL
+Family Fitness Sparta	o	1	Sparta MI
+Family Fitness Weschester 2716	o	1	High Point NC
+Family Fitness Works	o	1	Richmond IN
+Family Fitness Works - Liberty	o	1	Liberty IN
+Family Fitness Zone	o	1	Marshall IL
+Family Fittness Center	o	1	Holland MI
+Family Flames	d	1	Bridgeport CT
+Family Flamez Restaurant	d	1	Fairfield CT
+Family Flavaz	d	1	Albertville AL
+Family Flavors	d	1	Philadelphia PA
+Family Flavors 305	d	1	Homestead FL
+Family Flea Market	o	1	Meridian MS
+Family Flea Market Llc	o	1	Lakeport CA
+Family Fleet Garage	o	1	Plainfield IL
+Family Flippers, LLC	o	1	New London WI
+The Family Flips Bargain Hub	o	1	Conway AR
+Family Floor and Furniture	o	1	Brandon SD
+Family Flooring America	o	1	St Charles IL
+Family Flooring Center	o	1	Saint Ann MO
+Family Flooring Concepts	o	1	Houston TX
+Family Floors and More	o	1	Elk Grove CA
+Family Floors Inc	o	1	Huntington Beach CA
+Family Floors Llc	o	1	Pitcairn PA
+The Family Floor Store	o	1	Ellsworth ME
+Family Floral Designs and Events	o	1	Panama City FL
+Family Florist & Gifts	o	1	Budd Lake NJ
+Family Flowers And Gifts	o	1	Logan WV
+Family Flowers & Art - 14 years in business	o	1	Carteret NJ
+Family Flowers Doral	o	1	Sweetwater FL
+Family Flowers Greenhouse	o	1	Springfield MO
+Family Flowers Greenhouses LLC	o	1	Ozark MO
+The Family Flower Shoppe	o	1	Tampa FL
+Family Flowers LLC	o	1	Tickfaw LA
+Family Focused Eye Care	o	1	Herriman UT
+Family FoneFix - iPhone Repair Wichita	o	1	Wichita KS
+Family Food and Liquor Shop	o	1	Detroit MI
+Family Food and Tobacco	o	1	Slidell LA
+Family Food Concept Llc	d	1	Foley AL
+Family Food & Deli	d	1	New York NY
+Family Food Depot	d	1	Auburndale FL
+Family Food Grocery	g	1	Brooklyn NY
+The Family Food Group Inc	d	1	Wilson NC
+Family Food Inc	d	1	Burlingame CA
+Family Foodland	g	1	Honolulu HI
+Family Food Market Deli Grocery Lottery & Phone Fix	g	1	Baltimore MD
+Family Food Mart Inc	o	1	Deerfield Beach FL
+Family Food Meat&produces Corp	g	1	Orlando FL
+Family Foods and Liquor	g	1	Milwaukee WI
+Family Foods Corporation	g	1	Milwaukee WI
+Family Foods & Discount Liquors	g	1	Falmouth MA
+Family Foods & Gas	o	1	Terra Bella CA
+Family Foods Grocery Outlet	o	1	Fall River MA
+Family Food Shack	d	1	Baker MT
+Family Foods International	g	1	Paramount CA
+Family Foods Market Inc	g	1	Far Rockaway NY
+Family Foods Marketplace	g	1	Waterford MI
+Family Foods of Gates	g	1	Gates NC
+Family Foods of Tomahawk	g	1	Tomahawk KY
+Family Foods - Scratch & Dent Groceries	g	1	Edina MO
+Family Foods Super Market	g	1	Redford MI
+Family Foods Super Store	g	1	Detroit MI
+Family Food Supermarket	g	1	Orlando FL
+Family Food Supermarket Llc	g	1	Camden NJ
+Family Food Town	g	1	Palisade CO
+The Family Food Truck	d	1	Lehigh Acres FL
+Family Foot and Body Massage	o	1	Flowery Branch GA
+Family Foot Care Center LLC	o	1	East Hartford CT
+The Family Foot Smile massage	o	1	Morton Grove IL
+Family Foot Spa	o	1	Scottsdale AZ
+Family Ford of Bluffton	o	1	Bluffton IN
+Family Ford of Enfield	o	1	Enfield CT
+Family Ford Sales	o	1	Florence AL
+Family Ford Service	o	1	North Vernon IN
+The Family Fork	d	1	Minor Hill TN
+Family Fork Restaurant	d	1	Berkeley Springs WV
+Family Fountain Cafe	d	1	Metamora IL
+Family Frame Shop	o	1	Lebanon KY
+The Family Freeze	d	1	Wilton ME
+Family Fresh Cafe	d	1	Sunny Isles Beach FL
+Family Fresh Food and Deli	o	1	Oak Park IL
+Family Fresh Market at American Kids	g	1	Bakersfield CA
+Family Fresh Market & Deli	d	1	New Port Richey FL
+Family Fresh Mex	d	1	Columbia SC
+Family Fresh Nutritional Center	g	1	Los Angeles CA
+Family Fresh Pizza	d	1	San Bernardino CA
+Family Fresh Produce	g	1	Mount Vernon NY
+Family Fried Fish	d	1	Newark NJ
+Familyfriend	d	1	Seattle WA
+Family Friendly	g	1	Odessa WA
+Family Friendly Fright	e	1	Colorado Springs CO
+Family & Friend Pet Clinic	o	1	Athens TN
+Family & Friends	d	1	Sunny Isles Beach FL
+Family & Friends Bluegrass Festival	e	1	Palermo ME
+Family & Friends Cafe	d	1	Ozone Park NY
+Family & Friends Campground	h	1	Standish ME
+Family & Friends Country Restaurant	d	1	Wind Gap PA
+Family&friends Enterprise,inc	d	1	Halifax MA
+Family & Friends Event Hall in Joliet	e	1	Joliet IL
+Family & Friends Flea Market	o	1	Lake Charles LA
+Family & Friends Massage Spa	o	1	Destin FL
+Family & Friends Mercantile	o	1	Sutherlin OR
+Family & Friends Restaurants	d	1	East Saint Louis IL
+Family & Friends Salon	o	1	Commack NY
+Family Frnds Gift For Everyone	o	1	Linwood NJ
+Family Fruit	g	1	Staten Island NY
+Family Fruit 2, Inc	g	1	Staten Island NY
+Family Fruit And Meat Market	g	1	New York NY
+Family Fruit Market	g	1	Chicago IL
+Family Fuel	o	1	Skagway AK
+Family Fuels	o	1	Mossyrock WA
+Family Fun And Skate	e	1	Kimball MI
+Family Fun Arcade	e	1	Cape May NJ
+Family Fun Boat Tours	v	1	Islamorada FL
+Family Fun Bowling Center	e	1	Bangor ME
+Family Fun Bowling & Event Center	e	1	Drain OR
+Family Fun Center, Central Point, OR	e	1	Medford OR
+Family Fun Center & Pool	e	1	Atlantic City NJ
+Family Fun Center XL	e	1	Omaha NE
+Family Fun Central	e	1	Jonesboro AR
+Family Functional Fitness	o	1	Greenwich CT
+Family Fun Cuts	o	1	Augusta ME
+Family Fun Cutz kid's salon and party place	o	1	Omaha NE
+The Family Fun Factory	e	1	New Hartford NY
+Family Fun Fireworks- All Hours Auto	o	1	Nampa ID
+Family Fun Fireworks - Blackfoot	o	1	Blackfoot ID
+Family Fun Fireworks-Heyburn	o	1	Heyburn ID
+Family Fun Fireworks- King and Garrity	o	1	Nampa ID
+Family Fun Fireworks-Kuna	o	1	Kuna ID
+Family Fun Fireworks-Rupert	o	1	Rupert ID
+Family Fun Fireworks Tifton Ga	o	1	Tifton GA
+Family Fun Fireworks-Twin Falls	o	1	Twin Falls ID
+Family Fun & Fitness	o	1	Avon IN
+Family Fun Frontier Center	e	1	Gillette WY
+Family Fun Galaxy	e	1	Middletown DE
+Family Fun Jumps	o	1	Fremont CA
+Family Fun Kuts	o	1	Sandy Hook CT
+Family Fun Memories, Inc	h	1	Fancy Gap VA
+Family fun Michael rvs plus	d	1	St Helens OR
+Family Funnel Kake	d	1	Philadelphia PA
+Family Fun Park	e	1	Hot Springs AR
+Family Fun Party	o	1	Pocatello ID
+Family FunPlex	e	1	Greeley CO
+FamilyFunPowersports LLC	o	1	Montgomery Twp NJ
+Family Fun Rental	o	1	Nashua NH
+Family Funscape	e	1	Elizabeth PA
+Family Fun Shows	e	1	Mankato MN
+Family Funsports	o	1	Greenwood IN
+The Family Fun Spot	e	1	Aston PA
+Family Fun Station	e	1	Atlantic City NJ
+Family Funtime Foods	d	1	Steens MS
+Family Fun Tubing	e	1	Preston ID
+Family Fun Xperience Theatre	e	1	Virginia Beach VA
+Family fun zone arcade at bounce house	e	1	Claremont NH
+Family Fun Zone Usa	e	1	Danville VA
+Family Furniture and Mattress Center	o	1	Elizabethton TN
+Family Furniture and Mattress Gallery	o	1	Chattanooga TN
+Family Furniture and More	o	1	Racine WI
+Family Furniture Antiques	o	1	Winter Park FL
+Family Furniture & Carpet Inc	o	1	New Bedford MA
+Family Furniture Center	o	1	Gassaway WV
+Family Furniture Co	o	1	New Albany IN
+Family Furniture Discount Centers	o	1	Hyattsville MD
+Family Furniture Galleries	o	1	Leesburg FL
+Family Furniture Mart	o	1	Erwin NC
+Family Fusion Cafe & Deli	d	1	Waterbury CT
+Family Fusion Cocina	d	1	Yucaipa CA
+Family Game Knight	o	1	Beckley WV
+The Family Game Store	o	1	Savage MD
+Family Gamez Arcade	d	1	Charleston SC
+Family Garden（Emporium Square/next bowling plaza ）	d	1	Columbus OH
+The Family Garden Heights	o	1	Houston TX
+Family Garden Inn & Suites	h	1	Laredo TX
+Family Garden Restaurant	d	1	Rowland Heights CA
+Family Gardens	o	1	South Jacksonville IL
+Family Gassman Appliance LLC	o	1	Portland OR
+The Family General Auto Repair	o	1	Lancaster PA
+Family General, Inc	g	1	Eatonton GA
+Family Generations	o	1	Bel Air MD
+Family Gifts Inc	o	1	Massapequa Park NY
+FamilyGoKarts	o	1	Browns Valley MN
+Family Golf and Learning Center	o	1	St Louis MO
+Family Golf Car Repair And Sales LLC	o	1	Sun City West AZ
+Family Golf Park	o	1	Blue Springs MO
+Family Gourment Deli	d	1	Freeport NY
+Family Gourmet Deli Corp 11	g	1	New York NY
+Family Gras	e	1	Metairie LA
+Family Great Cuts	o	1	Snellville GA
+Family Greenery	o	1	Spokane WA
+Family Greens	d	1	Durham NC
+The family grill & bar	d	1	Morton IL
+Family Grill & Cuisine	d	1	Brooklyn NY
+Family Grill & Deli	d	1	Pittsburgh PA
+Family Grill Food Truck	d	1	Wyandanch NY
+The Family Grocer	g	1	Duvall WA
+Family Grocery And Tobacco	o	1	Baltimore MD
+Family Grocery & Deli	o	1	Husser LA
+Family Grocery Food Mart	o	1	Leesburg FL
+Family Grocery Inc	d	1	Pasadena CA
+Family Grocery No 2 Inc	d	1	New York NY
+Family Grocery & Services	g	1	Orlando FL
+Family Grocery Store Llc	g	1	West Orange NJ
+Family Grounds Cafe	d	1	Labelle FL
+Family Grounds Coffee Co	d	1	Sanford NC
+Family Grounds LLC	d	1	LaBelle FL
+Family Growers Greenhouse	o	1	Rockholds KY
+Family Guy Giggity Golf	d	1	Houston TX
+Family Gym	o	1	San Diego CA
+Family Gym National City Official	o	1	National City CA
+Family Gyro	d	1	Nashville TN
+Family Gyro and Kabab	d	1	Kent OH
+Family Hair Affair Studio	o	1	Dallas TX
+Family Hair And Nails	o	1	St Petersburg FL
+Family Hair Braiding	o	1	New York NY
+Family Hair Braiding and Weaving	o	1	Sugar Land TX
+Family Hair Braiding and Weaving Salon	o	1	Stafford TX
+Family Hair Braiding & Weaving Salon	o	1	Houston TX
+Family Hair Care and More	o	1	Wheeling WV
+Family Hair Care and Tanning Salon	o	1	Ellerslie MD
+Family Hair Care Beauty Salon	o	1	Rocky Mount NC
+Family Hair Care Inc	o	1	Glen Burnie MD
+Family Hair Care Llc	o	1	Flint MI
+Family Hair Care & Nail Spa	o	1	Huddleston VA
+Family Haircare Services	o	1	Henrico VA
+Family Hair Center and Downtown Boutique	o	1	Clinton AR
+Family Hair Clips	o	1	San Antonio TX
+Family Hair Co	o	1	Woonsocket RI
+Family Hair Connection	o	1	New Bedford MA
+Family Haircuts By Jo	o	1	Maryville TN
+Family Haircuts Salon	o	1	Pasco WA
+Family Hair Cuttery	o	1	Hercules CA
+Family Hair Cutting Inc	o	1	Carson CA
+Family Hair Depot	o	1	Parkersburg WV
+Family Hair Design & Barber	o	1	Buford GA
+Family Hair Design by Barb	o	1	McFarland WI
+Family Hair Designers	o	1	Huber Heights OH
+Family Hair Designing	o	1	West Bend WI
+Family Hair Etc	o	1	Olive Branch MS
+Family Hairitage Beauty Salon	o	1	Albuquerque NM
+Family Hairlooms	o	1	Circle MT
+Family Hair Lounge	o	1	Orange CA
+Family Hair & Nail	o	1	Oklahoma City OK
+Family Hair Nails And Skincare	o	1	Fullerton CA
+Family Hair & Nails Spa	o	1	Los Angeles CA
+Family Hair of Davie	o	1	Davie FL
+Family Hair Parlor	o	1	Wellington KS
+Family Hair Place	o	1	Edmonds WA
+Family Hair Port	o	1	Hueytown AL
+Family Hair Salon and Wellness Spa	o	1	Farmington MI
+Family Hair Salon & Barbers	o	1	San Antonio TX
+Family Hair Salon - OC	o	1	Buena Park CA
+Family Hair Service	o	1	Arco ID
+Family Hair Services	o	1	Orlando FL
+Family Hair Shop	o	1	Cookeville TN
+Family Hair & Spa	o	1	McMinnville OR
+Family Hair Station	o	1	Spring TX
+Family Hairstyling Barber	o	1	Silver Spring MD
+Family Hairworks	o	1	Terrytown LA
+Family Hair World	o	1	Taylor TX
+Family Halal Food Inc	d	1	Philadelphia PA
+Family Hall	e	1	Brooklyn NY
+Family Hallmark	o	1	Jena LA
+Family Hall Of Fame Pizza & Chicken	d	1	Canton OH
+Family Hardware Corp	o	1	Boston MA
+Family Hardware - Do it Best	o	1	Bluffton OH
+Family Headquarters Barber Shop	o	1	Homosassa FL
+Family Health and Beauty Center	o	1	Columbia MD
+Family Health And Fitness Branch	o	1	Red Bank NJ
+Family Health and Prescription	p	1	Woodbine NJ
+Family Health Care	p	1	Valdosta GA
+Family Health Care Grant Pharmacy	p	1	Grant MI
+Family Healthcare LLC	o	1	Fayetteville GA
+Family Health Center Pharmacy Broadway	p	1	Louisville KY
+Family Health Centers of North Central Washington	p	1	Omak WA
+Family Health Center South	p	1	Oklahoma City OK
+Family Health Market	g	1	Frisco TX
+Family Health Market II	d	1	Frisco TX
+Family Health Mart Pharmacy	p	1	Naples FL
+Family HealthMart Pharmacy and Home Medical	p	1	Carol Stream IL
+Family Health Mart Pharmacy & Gifts	p	1	Baton Rouge LA
+Family Health Massage	o	1	Wichita KS
+Family Health News	o	1	Miami Shores FL
+Family Health Products Inc	o	1	Omaha NE
+Family Health Services Pharmacy	p	1	Burley ID
+Family Health Source	p	1	DeLand FL
+Family Health Store and More	g	1	Phillipsburg KS
+Family Healthy Living Massage	o	1	Camp Hill PA
+Family Hearing Care Center	o	1	Bridgewater MA
+Family Hearing Care Centers	o	1	Blacksburg VA
+Family Hearing Center - Kahului Hearing Aid Specialist	o	1	Kahului HI
+Family Hearing Center of Idaho	o	1	Coeur D'Alene ID
+Family Hearing Centers	o	1	Piqua OH
+Family Hearing Professionals Inc	o	1	Kalispell MT
+Family Hearing Solutions	o	1	Andover MN
+The Family Hearth General Store	o	1	Frankfort IL
+Family Heirloom Antiques	o	1	Antioch IL
+Family Heirloom Restoration	o	1	Dover NJ
+Family Heirlooms	o	1	Ozark MO
+Family Heirlooms Fleamarket	o	1	Corning AR
+Family Heirloom Weavers	o	1	Red Lion PA
+The Family Heritage Experience	e	1	Boston MA
+Family Heritage Gift Shop	o	1	Telford PA
+Family Heritage House Museum	e	1	Bradenton FL
+Family Heritage Kitchen Llc	d	1	Alexandria KY
+Family Hernandez Colon Corp	g	1	Hialeah FL
+Family Hernandez Mayabeque Corp	g	1	Hialeah FL
+Family History Research Services	e	1	Poplarville MS
+Family Hobbies	o	1	Smyrna TN
+Family Home And	o	1	Raleigh NC
+Family Home Center	o	1	Longview TX
+Family Home Center of Douglas	o	1	Douglas GA
+Family Home Deals	o	1	Brooklyn NY
+Family Home Furnishings	o	1	Roseburg OR
+Family Home Furniture	o	1	Millbrook AL
+Family Home & Garden	o	1	Raleigh NC
+Family Home & Garden Durham	o	1	Durham NC
+Family Home Mart	o	1	Orange CA
+Family Home Medical Services	o	1	Lawton OK
+Family Homestyle Cafe	d	1	Loma Linda CA
+Family Home Treasures	o	1	Home KS
+Family Hose Center	o	1	Brooklyn NY
+Family Hospice and Palliative Care	o	1	New Castle PA
+Family Hospice Central Administration & Inpatient Unit	o	1	Pittsburgh PA
+Family Hospice-West	o	1	Pittsburgh PA
+Family Hospitality Llc	h	1	Rahway NJ
+Family Hotel Systems	h	1	Columbus GA
+Family Hot Wings & Philly	d	1	Doraville GA
+Family House 2	d	1	Chicago IL
+Family House Barbershop	o	1	Florence SC
+Family House of Fish & Poultry	d	1	Hayward CA
+Family House of Pizza	d	1	Marlborough MA
+Family House Restaurant & Bar	d	1	Bradley IL
+Family House Young Professional Advisory Council	g	1	San Francisco CA
+Family Hybrid Auto Repair	o	1	Gresham OR
+Family Hybrid Auto Repair LLC	o	1	Gresham OR
+Family Hydroponics Boulder	o	1	Boulder CO
+Family Hydroponics & Organic	o	1	Grass Valley CA
+Family Hydroponics & Organics	o	1	San Francisco CA
+Family Hyundai	o	1	Tinley Park IL
+Family Ice	d	1	Brooklyn NY
+Family Ice Center	e	1	Falmouth ME
+Family Ice Cream	d	1	Lowville NY
+Family Image Salon & Spa	o	1	Bolingbrook IL
+Family Images Barber & Beauty	o	1	Indianapolis IN
+Family Impact Center	o	1	Elberton GA
+Family Import Inc	o	1	Los Angeles CA
+Family Imports	o	1	Gloucester Twp NJ
+Family Indoor Flea Market	o	1	Albuquerque NM
+Family INDY	o	1	Columbus IN
+Family Inheritance Antique Flea Market	o	1	Steelville MO
+Family Inn Enterprises, Inc	d	1	Niles IL
+Family In New York Sightseeing Tours	v	1	New York NY
+Family Inn Manchester	d	1	Manchester WA
+Family Inn Motel	h	1	Winfield AL
+Family Inn Restaurant	d	1	Greenville KY
+Family Interactive Gallery	e	1	Bellingham WA
+Family Interiors	o	1	El Cajon CA
+Family International Supermarket	g	1	Norfolk VA
+Family Investments Llc	d	1	Rosedale MD
+Family is Everything	o	1	Fremont CA
+Family Italian Ices	d	1	North Babylon NY
+Family JewelBox LLC	o	1	Winnfield LA
+The Family Jeweler, Inc	o	1	Bradenton FL
+Family Jewelers	o	1	Algonquin IL
+Family Jewelers of Deer Park	o	1	Deer Park NY
+The Family Jewelry	o	1	Glendale AZ
+The Family Jewels Llc	o	1	Naples FL
+The Family Jewels of Texas	o	1	Houston TX
+Family Jewels Vintage Clothing	o	1	New York NY
+Family Jewelz, Llc	o	1	Kalamazoo MI
+Family Jewelz Vintage	o	1	Whitefish MT
+Family Jewlz	d	1	Overland MO
+The Family Jones Distillery	d	1	Loveland CO
+The Family Jones Spirit House	d	1	Denver CO
+Family Journey Us	o	1	Sacramento CA
+Family Junk Cars	o	1	Miami FL
+Family K9	o	1	Darien IL
+Family Karaoke 노래방	e	1	Aurora CO
+Family keepsakes	o	1	Hampton CT
+Family Kia of St. Augustine	o	1	St Augustine FL
+Family Kimbap	d	1	Buena Park CA
+Family Kingdom Amusement Park	e	1	Myrtle Beach SC
+Family Kitchen and Pizzeria	d	1	Jamaica VT
+The Family Kitchen And Smokehouse	d	1	Chester WV
+Family Kitchen & Co	d	1	Charlevoix MI
+Family Kitchen & Grill	d	1	Stockton CA
+Family Kitchen of Western Kentucky	d	1	Paducah KY
+Family Kloset Costume Shop	o	1	Plymouth MA
+Family Kneads	d	1	Boerne TX
+Family Kountry Korner	o	1	Lagrange GA
+Family Kutz	o	1	Port Barre LA
+The Family Kutz.inc	o	1	Richmond Hill NY
+Family Land Garden	o	1	Conroe TX
+Family Landscape Company Inc	o	1	Church Road VA
+Family Landscaping	o	1	West Chicago IL
+Family Lanes & Amusements	e	1	Hartselle AL
+Family Laser Dental of North Charleston	o	1	Charleston SC
+Family Laundry	h	1	Sacramento CA
+Family Laurence DVM	o	1	Schenectady NY
+Family Lavash Bakery	d	1	Palm Desert CA
+Family Legacy Estate Sale	o	1	Elgin IL
+Family Legacy Quilting	o	1	Chanute KS
+Family Legacy Ranch	g	1	Century FL
+Family Legend	d	1	Southampton PA
+Family Leisure Birmingham	o	1	Birmingham AL
+Family Leisure Indianapolis	o	1	Indianapolis IN
+Family Leisure Kansas City	o	1	Olathe KS
+Family Leisure Little Rock	o	1	North Little Rock AR
+Family Leisure Memphis	o	1	Memphis TN
+Family Leisure Minneapolis	o	1	Lakeville MN
+Family Leisure Nashville	o	1	Antioch TN
+Family Licor Store	o	1	Bronx NY
+Family LifeCare	o	1	Berne IN
+Family Life Fitness Center	o	1	Columbus OH
+Family Life Pharmacy	p	1	Comfort WV
+Family Lin	d	1	East Liverpool OH
+Family Liquidation STORE	o	1	Jacksonville FL
+Family Liquidator-Hot Bargain Deals	o	1	Wellton AZ
+Family Liquor and Water Market	o	1	Anaheim CA
+Family Liquor and Wine	o	1	Bay Shore NY
+Family Liquors	o	1	Russellville KY
+Family Liquor Store	o	1	Phillipsburg NJ
+Family loan center	o	1	San Diego CA
+Family Lodge Apartments	h	1	Fayetteville NC
+The Family Lodge At Pine Valley	h	1	Pine Valley UT
+The Family Loft	o	1	Calverton NY
+Family Loompya Corporation	g	1	National City CA
+Family Love	o	1	Northglenn CO
+Family Love Notes	d	1	Hinton WV
+Family Loyalty Estate Sales, LLC	o	1	Myrtle Creek OR
+Family Lumber & Home Center	o	1	Brooklyn NY
+FAMILY Magazine	o	1	Herndon VA
+Family Main Street Salon	o	1	Goffstown NH
+Family Main St Salon	o	1	Goffstown NH
+Family Manor Restaurant	d	1	Newark NJ
+Family Marine & RV	o	1	Willmar MN
+Family Market 1- Mayflower	f	1	Mayflower AR
+Family Market #2450	g	1	Shannon Hills AR
+Family Market 2- Hot Springs	f	1	Hot Springs AR
+Family Market #3	f	1	Greenbrier AR
+Family Market #4	f	1	Hot Springs AR
+Family Market #4515	f	1	Malvern AR
+Family Market & Bakery	g	1	New Bedford MA
+Family Market Beer & Wine	o	1	Silver Spring MD
+Family Market discount store	g	1	Philadelphia PA
+Family Market Fuel	f	1	Julesburg CO
+Family Market & Liquor	g	1	Tracy CA
+Family Market Liquor and Grocery	o	1	Lompoc CA
+Family Market LLC	o	1	Molalla OR
+Family market moraine	g	1	Moraine OH
+Family Market Of Neosho	g	1	Neosho MO
+Family Markets, Llc	g	1	Ellsworth ME
+Family Market & Tobacco	o	1	Inglewood CA
+Family Market Waltham	g	1	Waltham MA
+Family Mart #1 Valero	f	1	Blue Ridge GA
+Family Mart and Grill	g	1	Rochester NY
+Family Mart And Smoke Shop	o	1	Overland Park KS
+Family Mart & Deli	f	1	Dubuque IA
+Family Mart & Grill	o	1	Washington NC
+Family Martial Arts and Fitness	o	1	Mantua NJ
+Family Martin Inc	d	1	Christiansburg VA
+Family Mart Lavergne	o	1	La Vergne TN
+Family Mart of Eden inc	o	1	Eden NC
+Family Mason Animal Clinic	o	1	Moorpark CA
+Family Massage and Nutrition LLC	o	1	Idaho Falls ID
+Family Massage and Spa	o	1	Midland MI
+Family Massage and Wellness	o	1	Hampden MA
+Family Massage and Wellness Center	o	1	Richmond VA
+Family Massage Associates	o	1	Ossian IN
+Family Massage At Spencerport LLC	o	1	Spencerport NY
+Family Massage Care and Neuromuscular Therapy	o	1	Helena MT
+Family Massage & Day Spa	o	1	McAlester OK
+Family Massage Of Brookfield	o	1	Brookfield WI
+Family Massage short and TALL kids and ALL	o	1	San Antonio TX
+Family Massage Trust	o	1	Hinsdale IL
+Family Mastercuts	o	1	Westminster CA
+Family Matters Inc	o	1	Malta MT
+Family Mattress and HomeStore	o	1	Mansfield TX
+The Family Mattress Stop	o	1	Frederick MD
+Family Mazda of Bossier City	o	1	Bossier City LA
+familymealeatery	d	1	Decatur TX
+Family Meat	d	1	Miami FL
+Family Meat and Grocery	g	1	Tampa FL
+Family Meat Processing	g	1	Sumrall MS
+The Family Mechanic	o	1	Milwaukee WI
+Family Medical	o	1	Napa CA
+Family Medical Center Fitness and Wellness Center	o	1	Munfordville KY
+Family Medical Center of Michigan (Monroe FMC Pharmacy)	p	1	Monroe MI
+Family Medical Center Pharmacy	p	1	Little Rock AR
+Family Medical Clinic of Tazewell	o	1	Tazewell TN
+Family Medical Day & Night Clinic	d	1	Pharr TX
+Family Medical Equipment and Supply	o	1	Peoria IL
+Family Medical Store	o	1	Boaz AL
+Family Medical Supplies	o	1	Arlington Heights IL
+Family Medical Supplies LLC	o	1	Germantown MD
+Family Medical Supply and CPAP Store	o	1	La Crosse WI
+Family Medical Supply Inc	o	1	Mountain Home AR
+Family Medical & Surgical Supply Center	o	1	Jersey City NJ
+Family Medicine Of Farmville	h	1	Farmville VA
+Family Medicine Pharmacy and Gifts	p	1	Thomasville AL
+Family Mediterranean Cuisine	d	1	Pitman NJ
+Family Mediterranean Pizza	d	1	New Haven CT
+Family Mediterranean Store Llc	d	1	Farmington Hills MI
+Familymed Pharmacy Of Maiden	p	1	Maiden NC
+Family Meds Inc	p	1	Waldorf MD
+Family Medspa	o	1	Pembroke Pines FL
+Family Melody Center	o	1	Patchogue NY
+Family Member Animal Hospital	o	1	Loveland CO
+Family Member Vet	o	1	Mission Viejo CA
+Family Memorials By Gibson - Watertown	o	1	Watertown SD
+Family Mexican Deli	d	1	New York NY
+Family Mexican Grill	d	1	Hillsborough NJ
+Family Mexican Restaurant	d	1	San Antonio TX
+FAMILY MEXICAN RESTAURANT and CANTINA	d	1	Redmond WA
+Family Mexican Restaurant & Latino Store	d	1	Stanardsville VA
+Family Mini Mart and Grocery	o	1	Bellevue IL
+Family Mini Mart & Liquor	o	1	St Louis MO
+Family Ministry Center	o	1	Pitts GA
+Family Mitsubishi	o	1	Wichita KS
+Family Mixed Martial Arts	o	1	Fruitland ID
+Family Mobile Automotive Services	o	1	Lynnwood WA
+Family Mobility	o	1	Lubbock TX
+Familymoment Photography	o	1	Spring TX
+Family Mongolian BBQ	d	1	Simi Valley CA
+Family Motorcars	o	1	Canton OH
+Family Motorcycle Club	d	1	Lansing MI
+Family Motor Inn	h	1	Sullivan MO
+Family Motors Auto Body & Paint	o	1	Bakersfield CA
+Family Motors Auto Care	o	1	Stockton CA
+Family Motors Auto Group	o	1	Bakersfield CA
+Family Motors LLC	o	1	Beloit WI
+Family Motors of Lapeer	o	1	Lapeer MI
+Family Motors Of O'Fallon	o	1	O Fallon IL
+Family Motors Of Santa Maria	o	1	Santa Maria CA
+Family Motors of Tulsa	o	1	Tulsa OK
+Family Motorsports & Consignment	o	1	Lexington NC
+Family Motor Sports & Toys	o	1	Chappell Hill TX
+Family Motors Wichita	o	1	Wichita KS
+Family Museum	e	1	Bettendorf IA
+Family Music	o	1	Louisville KY
+Family Music Center	o	1	Milwaukee WI
+Family Music Center-Miller Music	o	1	Des Moines IA
+Family Music Studio	e	1	Ellicott City MD
+Family Music Theatre	e	1	Dallas TX
+Family Nail and Spa	o	1	Melville NY
+Family Nail Bar & Spa	o	1	Lafayette LA
+Family Nails 7 Spa	o	1	Fair Lawn NJ
+Family Nails Alexandria	o	1	Alexandria MN
+Family Nails Care & Spa	o	1	Fredericksburg VA
+Family Nails In The Mall	o	1	Hot Springs National Park AR
+Family Nails - Kimly	o	1	Jonesboro GA
+Family Nails & Lashes	o	1	Canyon TX
+Family Nail Spa Clermont	o	1	Clermont FL
+Family Nails Salon & Spa	o	1	McComb MS
+Family Nails & Spa Glendale	o	1	Glendale AZ
+Family Nails Spa Independence	o	1	Independence MO
+Family Nails & Spa of Longwood	o	1	Longwood FL
+FamilyNation	g	1	Riverside CA
+Family Natural Foods	g	1	Wisconsin Rapids WI
+Family Natural Pierogies	d	1	Brooklyn NY
+Family Neighborhood Store	o	1	Oklahoma City OK
+Family Nepali And Indian Cuisine	d	1	West Springfield MA
+Family Night Pizza	d	1	Panama NY
+Family Nissan	o	1	Inwood NY
+Family Nutrition And Fit Center	o	1	San Antonio TX
+Family Nutrition and Tanning Center	d	1	Vestal NY
+Family Nutrition Club	g	1	Lawrence MA
+Family Nutrition Herbalife Club	o	1	Petersburg VA
+Family Nutrition Roseville	d	1	Roseville MI
+Family Nuts	d	1	St Louis MO
+Family Oasis Hookah Bar	d	1	Lynchburg VA
+Family Oasis Mediterranean Grill	d	1	Lynchburg VA
+The Family Odyssey	v	1	Northfield IL
+Family of 6 Furniture	o	1	Fairfield VT
+The Family of All Nations	o	1	Natrona Heights PA
+Family Office Database	o	1	Key Biscayne FL
+Family Office Society Gym	o	1	Lake Havasu City AZ
+Family Of Hair	o	1	Chelsea AL
+Family of Hair and Spa	o	1	Somers CT
+Family of Light Holistic Center USA	o	1	New York NY
+Family Of Nuts	g	1	Chantilly VA
+Family of Patriots	o	1	Naples FL
+Family Of Things	o	1	Omaha NE
+Family Oil Co	f	1	Philadelphia PA
+Family Optical Inc	o	1	Middleburg Heights OH
+Family Optical Ny Inc	o	1	Elmhurst NY
+Family Optometric Care	o	1	Bloomfield CT
+Family Optometry Center	o	1	Camarillo CA
+Family Ortiz Inc	d	1	New Waverly TX
+Family Outdoor Motorsports Shop	o	1	Kansas City MO
+Family Outdoors KC	o	1	Kansas City MO
+Family Outfitters	o	1	Lynden WA
+Family Outfitters Consignment	o	1	Greenville PA
+Family Outlet Furniture	o	1	Houston TX
+Family Outlet Inc	o	1	Dudley MA
+The Family Oven	d	1	Norfolk NY
+Family Overstock	o	1	Monticello IN
+Family Owned Detailing	o	1	Colorado Springs CO
+Family Owned Markets	g	1	East Hempfield Twp PA
+Family Package Store	o	1	Elizabethtown IL
+Family Paint & Body	o	1	Delphi IN
+Family Palace	d	1	Harwood Heights IL
+Family Pancake & Dinner House	d	1	Port Orchard WA
+Family Pantry Food and Liquor	g	1	Morton Grove IL
+Family Pantry II	o	1	Toledo OH
+Family Pantry Liquor Store	o	1	Grand Rapids MI
+Family Paradise Island	h	1	Key Largo FL
+Family Pastel	d	1	Orlando FL
+Family Pathways	o	1	Cambridge MN
+Family Pathways Thrift Shop	o	1	Onamia MN
+Family Paw	o	1	Las Vegas NV
+Family Pawn	o	1	Saint George UT
+Family Paws Veterinary	o	1	Shelby Twp MI
+Family Personalized Gifts	o	1	Doniphan MO
+Family Pest Services	o	1	Lutz FL
+Family Pet and Aquarium	o	1	Nashua NH
+Family Pet and Grooming	o	1	Shelton CT
+Family Pet at Morningside	o	1	Sioux City IA
+Family Pet at Perry Creek	o	1	Sioux City IA
+Family Pet Boarding	o	1	Waukesha WI
+The Family Pet Boutique	o	1	La Porte TX
+Family Pet Care Center Inc	o	1	Hollister CA
+Family Pet Care Clinic	o	1	Algonquin IL
+Family Pet Care LLC	o	1	Republic MO
+Family Petcare Store	o	1	Novato CA
+Family Pet Center All Creatures	o	1	Warren OH
+Family Pet Clinic Feasterville	o	1	Feasterville-Trevose PA
+Family Pet Clinic Horsham	o	1	Horsham PA
+Family Pet Clinic of Grapevine	o	1	Grapevine TX
+Family Pet Clinic of Newberg	o	1	Newberg OR
+Family Pet Clinic of Phelan	o	1	Phelan CA
+Family Pet Clinic of Redondo Beach	o	1	Redondo Beach CA
+Family Pet Clinic of Richland Hills	o	1	North Richland Hills TX
+Family Pet Clinic Southampton	o	1	Southampton PA
+The Family Pet Consultant	o	1	Caldwell OH
+Family Pet Food Center	o	1	Green Bay WI
+Family Pet & Garden Center	o	1	Pembroke MA
+Family pet grooming and services	o	1	Goodrich MI
+Family Pet Health	o	1	Murfreesboro TN
+Family Pet Health Care	o	1	Decatur AL
+Family Pet Hospital of Shawnee	o	1	Shawnee KS
+Family Pet Hospital of Stone Oak	o	1	San Antonio TX
+Family Pet Medical and Surgery	o	1	Arlington WA
+Family Pet Medical Clinic	o	1	Kansas City MO
+Family Pet Medicine	o	1	Laurens SC
+Family Pet Pantry	o	1	Spokane WA
+Family Pet Practice	o	1	Waterford MI
+Family Pet Retreat LLC	o	1	Spring TX
+Family Pets	o	1	Fremont CA
+Family Pet Store In Oklahoma	o	1	Oklahoma City OK
+Family Pet & Supply	o	1	East Wareham MA
+Family Pets Veterinary Care	o	1	Fayetteville AR
+Family Pet Urgent Care	o	1	Ponderay ID
+Family Pet Vet Center	o	1	West Des Moines IA
+Family Pet Veterinary	o	1	West Branch IA
+Family Pet Veterinary Clinic	o	1	West Branch IA
+Family Pet Veterinary Hospital	o	1	Blountville TN
+Family Pet Veterinary Practice	o	1	Silver Spring MD
+Family Pet Veterinary Services	o	1	Athol MA
+Family Pharmacy At Allegro Plaza	p	1	Columbus MS
+Family Pharmacy at Leigh Mall Shell	p	1	Columbus MS
+Family Pharmacy Center	p	1	El Cajon CA
+Family Pharmacy Clinic	p	1	Mobridge SD
+Family Pharmacy Humboldt	p	1	Humboldt TN
+Family Pharmacy INC	p	1	Honolulu HI
+Family Pharmacy Linden	p	1	Linden TN
+Family Pharmacy & Medical Supply	p	1	Fort Myers FL
+Family Pharmacy Milan	p	1	Milan TN
+Family Pharmacy Of Archbald	p	1	Archbald PA
+Family Pharmacy of Hampstead	p	1	Hampstead MD
+Family Pharmacy of Jackson	p	1	Jackson KY
+Family Pharmacy Of Jessup	p	1	Jessup PA
+Family Pharmacy of Littleville	p	1	Littleville AL
+Family Pharmacy of Louisburg	p	1	Louisburg NC
+Family Pharmacy of Moscow	p	1	Moscow PA
+Family Pharmacy of Northport	p	1	Northport AL
+Family Pharmacy Of Olyphant	p	1	Olyphant PA
+Family Pharmacy Of Orange Beach	p	1	Orange Beach AL
+Family Pharmacy of Pottsboro	p	1	Pottsboro TX
+Family Pharmacy of Russellville	p	1	Russellville AL
+Family Pharmacy of Statesville	p	1	Statesville NC
+Family Pharmacy Of Statesville, Inc	p	1	Statesville NC
+Family Pharmacy Parkchester	p	1	Bronx NY
+Family Pharmacy Scotts Hill	p	1	Scotts Hill TN
+Family Pharmacy Solutions	p	1	Bronx NY
+Family Pharmacy & Surgical Inc	p	1	New York NY
+Family Pharmacy West	p	1	Enid OK
+Family Pho	d	1	Tacoma WA
+Family Pho & Banh Mi	d	1	Snohomish WA
+Family Pho Llc	d	1	Oklahoma City OK
+Family Phone	o	1	Jackson Heights NY
+Family Photo Studio	o	1	Garland TX
+Family Physicians Rx	p	1	Davie FL
+Family Physician's Rx Orlando	p	1	Orlando FL
+Family Piano Co	o	1	Waukegan IL
+Family Pit Stop	o	1	Cleveland TN
+Family Pizza & Bakery	d	1	Los Angeles CA
+Family Pizza & BBQ	d	1	Valparaiso IN
+Family Pizza & Cocktail Lounge	d	1	Ceres CA
+Family Pizza Dough	d	1	Wakefield MA
+Family Pizza Enterprises Inc	d	1	Berlin MD
+Family Pizza Express	d	1	Worcester MA
+The Family Pizzagalli	d	1	Bessemer City NC
+Family Pizza & Grill	d	1	Lindenwold NJ
+Family Pizza Holdings Llc	d	1	Bullhead City AZ
+Family Pizza House	d	1	Valdosta GA
+Family Pizza Palace	d	1	Elyria OH
+Family Pizza Plymouth	d	1	Plymouth MA
+Family Pizza & Pub	d	1	Altoona PA
+Family Pizza Restaurant & Grill	d	1	Colchester CT
+The Family Pizza Shop Inc	d	1	Miami FL
+Family Pizza South Hadley	d	1	South Hadley MA
+Family Pizza Take And	d	1	North Highlands CA
+Family Pizza & Video	d	1	Mc Daniels KY
+Family Pizzeria Europa	d	1	Springfield MA
+Family Pizzeria Restaurant	d	1	Inwood NY
+The Family Place Resale Shop	o	1	Dallas TX
+Family Place Roast Beef Pizzeria	d	1	Saugus MA
+Family Plan Auto Sales,llc	o	1	Crestview FL
+Family Planning	p	1	Mount Vernon OH
+Family Planning Clinic	d	1	Sweetwater TX
+Family Play Space	e	1	Aurora IL
+The Family Play Store	o	1	Millersburg OH
+Family Plaza Pharmacy	p	1	West Jordan UT
+family plumbing heating and refrigeration	o	1	Albuquerque NM
+Family Plus One Dollar	o	1	Los Angeles CA
+Family Plus Pharmacy	p	1	New York NY
+Family Pool	e	1	Santa Rosa County FL
+Family Pool Beachside	h	1	Kamuela HI
+FamilyPoolFun	o	1	Browns Valley MN
+Family Pool, Spa, & Billiard Center	o	1	Valdosta GA
+Family Pool & Spa Llc	o	1	Eagle ID
+Family Pools & Spas In Wooster	o	1	Wooster OH
+Family power nutrition	o	1	Houston TX
+Family Powersport	o	1	Indianapolis IN
+Family Powersports	o	1	Lubbock TX
+Family PowerSports Alamo	o	1	San Antonio TX
+Family PowerSports Austin	o	1	Spicewood TX
+Family PowerSports Denton	o	1	Denton TX
+Family PowerSports Lubbock	o	1	Lubbock TX
+Family PowerSports Odessa	o	1	Odessa TX
+Family Powersports San Angelo	o	1	San Angelo TX
+Family Prayer Center And Thrift Store	o	1	Henderson TX
+Family Prescription Center	p	1	Bethlehem PA
+Family Prescription Counter	p	1	Duryea PA
+Family Pride Butcher Shop Corp	g	1	Bronx NY
+Family Pride Cleaners	o	1	Springfield IL
+Family Pride Meats	g	1	Ipswich SD
+Family Pride Renovations	h	1	Detroit MI
+Family Produce Market	g	1	Casselberry FL
+Family Produce & Palm Beach Flowers Shop	o	1	West Palm Beach FL
+Family Promise Thrift	o	1	Monroe LA
+Family Promise Thrift of Tuscola County	o	1	Caro MI
+The Family Puppy Of Genesee Valley Center	o	1	Flint MI
+Family Pupz	o	1	Denver CO
+Family Quick Lube	o	1	Mason MI
+Family Quick Stop	o	1	Hattiesburg MS
+Family Quilt Shop	o	1	Fort Dodge IA
+Family Radiator Works	o	1	Mansfield OH
+Family Ranch	o	1	Huron CA
+Family RC inc	o	1	Clinton Twp MI
+Family Rec Center	o	1	Rock Springs WY
+Family Recreation Lanes	e	1	Norwich NY
+Family Recreation Products	o	1	Bel Air MD
+Family Reflexology Spa	o	1	Bolingbrook IL
+Family Refreshments	d	1	Philipsburg PA
+Family Refresh Spa	o	1	Springfield IL
+Family Rehab & Medical Massage	o	1	Friendswood TX
+Family relax spa	o	1	Katy TX
+Family Renew Community's Secret Attic Thrift Store	o	1	Ormond Beach FL
+Family Reptiles	o	1	Lakeland FL
+Family Resale Shop	o	1	Neosho MO
+Family Resource Center of Palm Beach County	o	1	Palm Springs FL
+Family Resource Center Wayne County, Indiana	o	1	Richmond IN
+Family Resource Home Care	o	1	Clarkston WA
+Family Resource Youth Service Center	o	1	Burkesville KY
+Family Restaurant 5 Estrellas	d	1	Pawtucket RI
+Family Restaurant & Bakery	d	1	Columbus OH
+Family Restaurant & Bar	d	1	Woonsocket RI
+Family Restaurant Buffet	d	1	Plainfield NJ
+Family Restaurant Canton	d	1	Canton MI
+Family Restaurant Group Inc	d	1	Hopkinsville KY
+Family Restaurant Holding Inc	d	1	West Covina CA
+Family Restaurant Inc	d	1	Memphis TN
+Family Restaurant Mediterranean Food	d	1	Citrus Heights CA
+Family Restaurant Of Holdredge, Llc	d	1	Holdrege NE
+Family Restaurant Of Mccook, Llc	d	1	Mc Cook NE
+Family Restaurant Pizzeria	d	1	Bronx NY
+Family Restaurants	d	1	Mansfield OH
+Family Restaurants Inc	d	1	Denver CO
+Family Rexall Drug	p	1	Hutchinson MN
+Family Rexall Pharmacy	p	1	Chesaning MI
+Family Rice & Noodles	d	1	Richardson TX
+Family Rice & Noodle Shop	d	1	Honolulu HI
+Family Richfield Kitchen	d	1	Richfield NC
+Family Rims and Tires	o	1	Fort Lauderdale FL
+Family R&J Thrift Store	o	1	Hidalgo TX
+Family Rocks	o	1	Palm Bay FL
+Family Rodriguez Inc	d	1	Conroe TX
+Family Roofing Shingle Company	o	1	Harvey LA
+Family Room Coffee & Bake Shop	d	1	Westerville OH
+The Family Room Steakhouse	d	1	Monett MO
+Family Roots Boutique	o	1	Bucyrus OH
+Family Roots Catering And Restaurant Llc	d	1	Butte MT
+Family Roots & Fruits	o	1	Danville VA
+Family Roots Gifts & Engraving	o	1	Massena NY
+Family Roots Greenhouse	o	1	Marshfield WI
+Family Roots Hair Salon LLC	o	1	Neillsville WI
+Family Roots Kitchen	d	1	McCutchenville OH
+Family Roots, LLC	d	1	Fowlerville MI
+Family Roots Nursery	o	1	Dale IN
+Family Roots Nursery and Garden Center	o	1	Opelika AL
+Family Roots Orchard	o	1	Chippewa Falls WI
+Family Roots Produce Market	g	1	Bristol CT
+Family Rootz Hair Studio	o	1	Detroit MI
+Family Rosaries & Keepsakes	o	1	Tewksbury MA
+Family RV and Marine	o	1	Malvern AR
+Family RV Association Campground	h	1	Newtown OH
+Family RV Center Abilene	o	1	Abilene TX
+Family RV Center Sweetwater	o	1	Sweetwater TX
+Family RV Group	o	1	Cincinnati OH
+Family RV Rental	o	1	Whiteland IN
+Family RV Repair and Renovation	o	1	Great Falls SC
+Family Rv's	o	1	Houston TX
+Family Rx Pharmacy	p	1	East Meadow NY
+Familysafe Certified Storm Shelters & Saferooms	o	1	Republic MO
+FamilySAFE Granbury	o	1	Granbury TX
+FamilySAFE Shelters	o	1	Owasso OK
+Family Salgados & Sushi	d	1	Silver Spring MD
+Family Salon 31	o	1	Fenton MI
+Family Salon and Barbershop	o	1	Somerville MA
+Family Salon and Spa	o	1	Forest City NC
+Family Salon Hair and Nails	o	1	Rockville MD
+Family Salon Texas	o	1	Tomball TX
+Family Salvage Discount	o	1	Gainesville GA
+Family Sanctuary Resale	o	1	Azle TX
+Family Sandwich Shop	d	1	Malden MA
+Family's Automotive	o	1	Port Jeff Sta NY
+Family's Bakery	d	1	Elizabeth NJ
+Family's Bakery And Restaurant	d	1	Berlin CT
+Family's Barber Shop	o	1	Duarte CA
+Familys Cafe	d	1	Bronx NY
+Family Scents	o	1	Tomah WI
+Family's Choice Inc	o	1	Frederick MD
+Family Scoops Ice Cream	d	1	Pine Bush NY
+Family Scratch Llc	d	1	Lake Charles LA
+Family Scripts Pharmacy	p	1	Southfield MI
+Family's Crustacean Station	d	1	Pasadena MD
+Family Scuba Center	o	1	Midland TX
+Family's Diner	d	1	Binghamton NY
+Family Seafood	g	1	Gulfport MS
+Family Seafood Market	g	1	North Charleston SC
+Family Seafood Restaurant	d	1	North Miami FL
+Family Second Hand	o	1	Fort Worth TX
+Family Secrets Bakery	d	1	Plymouth MA
+Family Secrets Inc	d	1	Richmond VA
+Family Seed Ii	d	1	Trinidad CO
+Family Seed Number Two	d	1	Trinidad CO
+Family self services car wash	o	1	Norwich CT
+Family Service Auto Repair	o	1	Honolulu HI
+Family Services	o	1	Bentonville AR
+Family Services Inc	o	1	Billings MT
+Family Service Station	o	1	Weymouth MA
+Family Service Thrift Store	o	1	Billings MT
+Family's Fried Chicken	d	1	Ypsilanti MI
+Family's Grocery	g	1	Baltimore MD
+Family's Hair Salon	o	1	Woodbridge VA
+Familysh Coffee & Organics	d	1	Glendale CA
+Family Shears	o	1	Kendallville IN
+Family Shelter Service Resale Shops	o	1	Naperville IL
+Family Shoe	o	1	Chariton IA
+Family Shoe Outlet	o	1	West Valley City UT
+Family Shoe Repair	o	1	Midvale UT
+Family Shoes	o	1	Los Angeles CA
+Family Shoes Company	o	1	Laredo TX
+Family Shoe Service	o	1	Costa Mesa CA
+Family Shoes Inc	o	1	Takoma Park MD
+Family Shop 013	o	1	Brook Park OH
+Family Shop 8	f	1	Springdale AR
+Family Shoppe	o	1	Staten Island NY
+Family shopping	g	1	Rochester NY
+Family Shopping Center	g	1	Grand Rapids MI
+The Family Sift and Thrift	o	1	Hernando FL
+Family Size Motors	o	1	Gladstone OR
+Family Skating Annex	o	1	Port Washington NY
+Family Slice Pizzeria	d	1	Smithfield PA
+Family's Main Street Cafe	d	1	Walton KY
+Family's Market	g	1	Los Angeles CA
+Familysmartstore	o	1	Maywood CA
+Family Smile Donut Shop	d	1	Irving TX
+Family Smokers	d	1	Pass Christian MS
+Family's Nails	o	1	Van Buren AR
+Family's Nail Spa	o	1	Hohenwald TN
+Family Sol	o	1	Valdosta GA
+Family's Optical	o	1	Los Angeles CA
+Family Soul	d	1	Las Vegas NV
+Family Soul Food and BBQ	d	1	Kosciusko MS
+Family Soul Food Restaurant	d	1	Amarillo TX
+The Family Soul Spot	d	1	Scotch Plains NJ
+Family Source Center	e	1	Canoga Park CA
+Family Spa Massage	o	1	Antioch CA
+Family Specialty Pharmacy	p	1	West Windsor NJ
+Family’s Pet Shop	o	1	Miami FL
+Family Spice Restaurant	d	1	Bridgeport CT
+Family's Pizza & Grinders	d	1	Vernon CT
+Family's Pizzeria Express	d	1	Bensalem PA
+Family Sport Center	o	1	Dillon SC
+Family Sports	o	1	La Mirada CA
+The Family Sports Cave	o	1	Virginia Beach VA
+Family Sports Center & Indoor Golf	o	1	DeKalb IL
+Family Sports Concepts	d	1	Tampa FL
+Family Sports Concepts Inc	d	1	Hickory NC
+Family Sports Consignments	o	1	Pembroke MA
+Family Sports Diners, Inc	d	1	Enterprise AL
+Family Sports & Fitness	o	1	Stanfield NC
+Family Sports, Llc	o	1	Osceola IA
+Family Sports Pub and Eatery	d	1	Oswego IL
+Family's Pots And Grill	d	1	Mount Vernon NY
+Family Square	d	1	Bolingbrook IL
+Family Sr Washateria	o	1	Houston TX
+Familys Salon	o	1	Sterling VA
+Family's Soul Food	d	1	Port Saint Lucie FL
+Family Stables	o	1	Berea OH
+Family Starz Luxury Custom Pet Furniture	o	1	Hollywood CA
+Family's Taxi	t	1	Forest Park GA
+Family Steak House	d	1	Potosi MO
+Family Stockyard Butcher's	g	1	Colorado Springs CO
+Family Stone Wholesalers	o	1	Tampa FL
+Family Stop Foods	o	1	Monroe LA
+Family Stop Food Store	g	1	Mesquite TX
+Family Stop & Go	g	1	Laurel Fork VA
+Family Store 99 & Plus	g	1	Fairview NJ
+Family Store Galore	o	1	Albuquerque NM
+Family Storehouse	o	1	American Fork UT
+Familystore.io Llc	g	1	Greenville RI
+Family Store Network	g	1	Orange TX
+Family Store Salvation Army	o	1	Cambridge MD
+Family Stores True Value	o	1	Taylorsville UT
+Family Store - The Salvation Army : Sharon, PA	o	1	Sharon PA
+Family Strands Tlb	o	1	Tallahassee FL
+Family street food	d	1	San Bernardino CA
+Family Strong Wellness	o	1	Mt Pleasant WI
+Family Style BBQ	d	1	Haskell OK
+Family Style Buffet	d	1	Calexico CA
+Family Style Chicken and Seafood	d	1	Glasgow KY
+Family Style Convenience Food And Deli M Art Inc	g	1	Yonkers NY
+Family Style Deli	d	1	Tampa FL
+Family Style Pet Sitting	o	1	Brookhaven PA
+Family Style Pizza 2	d	1	Essington PA
+Family style restaurant	d	1	Lowell MA
+Family Styles by Ashlyn	o	1	Madison AL
+Family Styles Hair Center	o	1	Logan Twp PA
+Family Styles Hair Salon	o	1	Henderson NV
+Family Styling Salon	o	1	Gardendale AL
+Family Stylist and Nail Salon Day Spa	o	1	Cape Coral FL
+Family Superette	g	1	Spokane WA
+Family Supermarkets Inc	g	1	Siler City NC
+Family Super Saver Inc	g	1	Milwaukee WI
+Family Supper	d	1	Bloomfield NJ
+Family Supper Discount store	o	1	Santa Ana CA
+Family Surfboards	o	1	Albany OR
+Family Sushi Llc	d	1	South Plainfield NJ
+Family Sweet Love	h	1	Moultrie GA
+Family Table Cafe	d	1	Auburn Hills MI
+Family Table Diner	d	1	Osceola IA
+Family Table Marketplace LLC	o	1	Crossville TN
+Family Table of Atlantic	d	1	Atlantic IA
+Family Table of Pocahontas	d	1	Pocahontas IA
+Family Table Of Sioux Center Ltd	d	1	Sioux Center IA
+The Family Table Restaurant and Catering	d	1	Chambersburg PA
+The Family Taco	d	1	Marseilles IL
+family taco shop mexican cuisine	d	1	Statesville NC
+Family Tacos Llc Dba Fresco Mexican Grill	d	1	Kent OH
+Family Tae Kwon Do Event Park	e	1	South Jordan UT
+Family Tailor	o	1	Oklahoma City OK
+Family Taste	d	1	Avon Park FL
+FamilyTavern SportsBar	d	1	Philadelphia PA
+Family Tavola by E&B	d	1	Little Silver NJ
+Family Tavola Point Pleasant	d	1	Point Pleasant NJ
+Family Team Discount	o	1	Buffalo NY
+The Family Tennis Pro	o	1	New Milford CT
+Family Textiles	o	1	Brownsville TX
+Family Thai Cuisine	d	1	Silverdale WA
+Family Thai Hut	d	1	Gig Harbor WA
+Family Thai Kitchen	d	1	Maplewood MN
+Family Thai Massage	o	1	Spring TX
+Family Thais Asian Bistro	d	1	Dallas TX
+Family Theater	e	1	Washington DC
+Family Theatre	e	1	East Tawas MI
+Family Therapeutic Massage Center	o	1	Kokomo IN
+Family Therapeutic Massage Center, LLC	o	1	Waterbury CT
+Family Thing	g	1	Bronx NY
+Family Threads Consignment	o	1	Moulton AL
+Family Threads Quilt Shop	o	1	San Juan Bautista CA
+Family Thrift Center - Goliad	o	1	San Antonio TX
+Family Thrift Center Outlet	o	1	Houston TX
+Family Thrift Center Outlet Store	o	1	Pasadena TX
+Family Thrift Lauderhill	o	1	Pompano Beach FL
+Family Thrift Llc	o	1	Aurora CO
+Family Thrift of Florida	o	1	Belleview FL
+FAMILY THRIFT SHOP ganmllc	o	1	Paris TN
+The Family Thrift Store Llc	o	1	Magnolia MS
+Family Thrift Store Margate	o	1	Margate FL
+Family Thrift Store Of Milton	o	1	Milton FL
+Family THYME FARM	g	1	Buckley MI
+Family Thyme Restaurant	d	1	Sturgeon Bay WI
+Family Tides	h	1	Michigan City IN
+Family Ties and Pies	d	1	Charlottesville VA
+Family Ties Antiques	o	1	New Braunfels TX
+Family Ties Antiques & Fine Art	o	1	Gresham OR
+Family Ties Apothecary	g	1	Beaver Dam WI
+Family Ties Automotive	o	1	Carthage ME
+Family Ties Auto Repair	o	1	St Johnsville NY
+Family Ties Autosales and Service	o	1	Milwaukee WI
+Family Ties Dog Boarding and Rescue	o	1	Richmond TX
+Family Ties Floral	o	1	Pikeville KY
+Family Ties Flowers and Gifts	o	1	Cloverport KY
+Family Ties Flowers & Gifts	o	1	Cloverport KY
+Family Ties Gift Shop	o	1	Moultrie GA
+Family Ties Gifts & Yogurt	d	1	Moultrie GA
+Family Ties Landscaping	o	1	Belchertown MA
+Family Ties Mac Shack	d	1	Fall River MA
+Family Ties of Louisville	d	1	Louisville KY
+Family Ties Pizzeria	d	1	Worcester MA
+Family Ties RV Park and Boat Storage	h	1	Birdseye IN
+Family Ties Sub's & Shakes	d	1	Peebles OH
+Family Ties Vintage	o	1	Lakeland FL
+Family Time ----- 47 West Trailer Sales	o	1	Troy MO
+Family Time Adventures	e	1	Brookville IN
+Family Time Campground	h	1	Columbia AL
+Family Time Designs	o	1	Shelton WA
+Family Time Dine and Play	d	1	Auburn ME
+Family Time Diner	d	1	Houston TX
+Family Time Games	o	1	Indianapolis IN
+Family Time Restaurant	d	1	Shoreline WA
+Family Time RV	o	1	Peru IN
+Family Time Rv Rentals	o	1	Fairview PA
+Family Times Deli & Thrift Store	o	1	Sheffield AL
+Family Times R V	o	1	Manchester NH
+Family Times Rv Inc	o	1	Manchester NH
+Family Time Subs, Inc	d	1	Jacksonville FL
+Family Time Trailers ----- 47 West Trailer Sales	o	1	Troy MO
+Family Tire and Automotive Service	o	1	Grapevine TX
+Family Tire and Auto Repair	o	1	Westbury NY
+Family Tire and Auto Service Center	o	1	Rural Hall NC
+Family Tire and washhouse	o	1	Pennington Gap VA
+Family Tire & Auto	o	1	Morehead City NC
+Family Tire & Automotive	o	1	Flintstone GA
+Family Tire Care	o	1	Lake Charles LA
+Family Tire Center Inc	o	1	Marion OH
+Family Tire Company	o	1	Eastaboga AL
+Family Tire Inc	o	1	Haines City FL
+Family Tire Pros & Auto Repair	o	1	American Fork UT
+Family Tires and Cycles	o	1	West Palm Beach FL
+Family Tires and More	o	1	Montgomery AL
+Family Tires Auto Llc	o	1	Philadelphia PA
+Family Tires & Auto Repair, Inc	o	1	Patchogue NY
+Family Tires Corp	o	1	Harrisburg PA
+Family Tire Service of Manistee	o	1	Manistee MI
+Family Tire Services	o	1	Wetumpka AL
+Family Tire Shop	o	1	Houston TX
+Family Tire Shop and 24 HR ROADSIDE ASSISTANCE	o	1	Benson NC
+Family tire shop LLC	o	1	Hamden CT
+Family Tires Llc	o	1	Capitol Heights MD
+Family Tobacco Inc	d	1	Coral Springs FL
+Family Tobacco Traders	o	1	Miami FL
+Family to Family Home Healthcare Agency, LLC	o	1	Meadville PA
+Family to Family Thrift Store	o	1	Hesperia CA
+Family Total Fashion	o	1	Los Angeles CA
+Family Touch Barber	o	1	Lansing IL
+Family Touch Hair Salon	o	1	New Cumberland WV
+Family Tours & Travels	v	1	Brooklyn NY
+Family Towing & Automotives	o	1	Oakland CA
+Family Towing Collision & Customs	o	1	Cleveland TN
+Family Towing N Collision / Darkhorse Customs	o	1	Cleveland TN
+Family Towing Plus	o	1	El Paso TX
+Family Toy Chest	o	1	Gilbertsville PA
+Family Toyota of Arlington	o	1	Arlington TX
+Family Toyota of Burleson	o	1	Burleson TX
+Family Tradition Antiques	o	1	Maryville TN
+Family Tradition Bar	d	1	Hatley WI
+Family Tradition Cafe	d	1	Palm Bay FL
+The Family tradition cafe, jackson center	d	1	Jackson Center OH
+Family Tradition Charters	o	1	Charleston SC
+Family Tradition Charters, Inc	o	1	Panama City FL
+Family Tradition Deer Processing	g	1	Ashland OH
+Family Tradition Flooring	o	1	Rochester MN
+Family Tradition Hickory Flat	d	1	Woodstock GA
+Family Tradition Resort	h	1	Boy River MN
+Family Traditions Animal Adventure	e	1	West Union OH
+Family Traditions Antique and Flea Mall	o	1	Sorrento LA
+Family Traditions Auto Repair	o	1	Colonial Beach VA
+Family Traditions Bakery	d	1	Taylorville IL
+Family Traditions Dance Studio	o	1	Columbus OH
+Family Traditions Distillery	d	1	Confluence PA
+Family Tradition Seafood	g	1	Defuniak Springs FL
+Family Traditions Farm	g	1	Portland TN
+Family Traditions & framing	o	1	Lebanon KY
+Family Traditions Grill	d	1	Canute OK
+Family Traditions Hair Salon	o	1	Bixby OK
+Family Traditions Hobby	o	1	Elizabethtown PA
+Family Traditions Home Decor and Furnishings	o	1	Cape Coral FL
+Family Traditions Medical Marijuana Dispensary	o	1	Holdenville OK
+Family Traditions Salon And Tanning	o	1	Bettsville OH
+Family traditions saloon	d	1	Tuscola IL
+Family Tradition Steakhouse	d	1	Jesup GA
+Family Traditions Weddings and Events	e	1	Noble OK
+Family Tradition Tavern Llc	d	1	Saint Marys OH
+Family Tradition Treestands	o	1	Charlotte MI
+Family Tradition Variety Shop	o	1	Hamlin WV
+Family Tradition Wellness	o	1	Temple TX
+Family Trailer Repair	o	1	Tyler TX
+Family TRAIN Center	o	1	Camdenton MO
+Family Tram Systems	e	1	Eldon MO
+Family Transmission	o	1	Carthage MO
+Family Travel	v	1	Los Angeles CA
+Familytravel.Com	v	1	Paradise Valley AZ
+Family Travel Forum	v	1	New York NY
+Family Traveling Tours	v	1	Falls Church VA
+Family Treasure	o	1	Vicksburg MS
+Family treasure collectibles	o	1	Bridgewater VT
+Family Treasure Flea Market	o	1	Judsonia AR
+Family Treasures Antique Mall	o	1	Broken Arrow OK
+Family Treasures Consignment	o	1	Wausau WI
+Family Treasures Estate & Tag Sales	o	1	Gregory MI
+Family Treasures Jewelers	o	1	Cuyahoga Falls OH
+Family Treasures Thrift & Gift	o	1	Pulaski VA
+The Family Treatery	d	1	Defiance OH
+Family Treats	d	1	Detroit MI
+Family Treats & Grill On Wheels	d	1	Cincinnati OH
+Family Tree Animal Clinic	o	1	Milton GA
+Family Tree Boutique	o	1	Stanton KY
+Family Tree Cafe	d	1	Dewitt MI
+Family Tree Café and Indoor Play	d	1	Baton Rouge LA
+Family Tree Cafe LLC	d	1	Nicholasville KY
+Family Tree Candle Company	o	1	Knoxville TN
+Family Tree Consignment	o	1	Frankfort KY
+Family Tree Construction	o	1	Redmond OR
+Family Tree Farm	o	1	Visalia CA
+The Family Tree Farm and Nursery	o	1	Dade City FL
+Family Tree" Farm Market	g	1	Clearfield PA
+Family Tree Florist	o	1	Nelsonville OH
+Family Tree Food	d	1	Cleveland TN
+Family Tree Furniture	o	1	Belton MO
+The Family Tree Garden Center	o	1	Snellville GA
+Family Tree Hand Wash	o	1	Lincolnton NC
+Family Treehaus Llc	d	1	Norcross GA
+Family Tree in 23 Reunion	d	1	Lisbon ND
+family tree maker	o	1	Boise ID
+Family Tree Massage and Wellness	o	1	McHenry IL
+Family Tree Meats	g	1	Grenola KS
+Family Tree Nursery Growing Facility	o	1	Kansas City KS
+Family Tree Pottery	o	1	Petaluma CA
+Family Tree Produce	g	1	Anaheim CA
+Family Tree Service	o	1	Oriskany Falls NY
+Family Tree Stables	e	1	Kent WA
+Family Tree Thrift Shoppe	o	1	Sacramento CA
+Family Tree T's Cafe	d	1	Low Moor VA
+Family TreeTs Restaurant and Catering	d	1	Clifton Forge VA
+The Family Tree Yoga & Massage	o	1	Des Moines IA
+Family Treez Apparel and Barbershop	o	1	Yucaipa CA
+Family Trends	o	1	Fresno CA
+Family Trimz	o	1	Oakland CA
+Family Trips	v	1	Midland GA
+Family Truck & Auto	o	1	Oakdale CA
+Family Trucks and Vans	o	1	Denver CO
+Family T's	o	1	Newport Beach CA
+Family Twin Cinema	e	1	Cypress CA
+Family Type Home For Adults	o	1	Freeport NY
+Family Ty's Good Eats	d	1	Pensacola FL
+Family Unisex	o	1	Baltimore MD
+Family Unisex Beauty Salon	o	1	New York NY
+Family Unisex Salon	o	1	Oakland Park FL
+Family Unit Market	o	1	Battle Creek MI
+Family Upholstery	o	1	Town of East Lyme CT
+Family - USA 3	o	1	Edgmont Twp PA
+Family Used Auto, Llc	o	1	Seymour IN
+Family Used Furniture	o	1	Kewanee IL
+Family Uz Restaurant	d	1	Brooklyn NY
+Family Vacations Inc	v	1	Fishers IN
+Family Vacations Network	v	1	Kirksville MO
+Family Vacation Travel Agency	v	1	Jacksonville FL
+Family Value Pharmacy	p	1	Auburn NE
+Family Values	o	1	Virginia Beach VA
+Family Values Bar and Grill	d	1	Seattle WA
+Family Values Hair Salon	o	1	Oshkosh WI
+Family Values Thrift	o	1	Baraboo WI
+Familyvan RV	o	1	Phoenix AZ
+Family Vansa Ghar	d	1	Akron OH
+Family Vans Of Miami Llc	o	1	Miramar FL
+Family Variety	o	1	Indianapolis IN
+Family Ventures Llc	d	1	Winston Salem NC
+The Family Vet	o	1	Long Beach CA
+Family Vet Care Center	o	1	Bethel Park PA
+Family VetCare of Chandler	o	1	Chandler AZ
+Family VetCare of Mesa	o	1	Mesa AZ
+Family VetCare of Phoenix	o	1	Phoenix AZ
+Family Veterinary Care of Oakdale	o	1	Oakdale CA
+Family Veterinary Care of Ossining	o	1	Ossining NY
+Family Veterinary Center	o	1	Chesapeake VA
+Family Veterinary Hospital of Stone	o	1	Leesburg VA
+Family Veterinary Hospital of Stone Ridge	o	1	Chantilly VA
+Family. Veterinary Inc	o	1	Los Angeles CA
+Family Vet LLC	o	1	Lake Worth Beach FL
+Family Vet of Lake St. Louis	o	1	Lake St Louis MO
+Family Village Pizzeria	d	1	Philadelphia PA
+The Family Vine	d	1	Greenville IL
+Family Virtual Fun Zone	e	1	Moorestown NJ
+Family Vision	o	1	Rochelle IL
+Family Vision Care of Broken Arrow	o	1	Broken Arrow OK
+Family Vision Clinic	o	1	Fort Morgan CO
+Family Vision Clinic of Alliance	o	1	Alliance NE
+Family Vision of Crestview	o	1	Crestview FL
+Family Vision Optical	o	1	Allendale MI
+Family Vision Solutions	o	1	Houston TX
+Family V Mini Mart	o	1	Concord NC
+Family Volkswagen Bossier City	o	1	Bossier City LA
+Family Vr	o	1	Wheaton MD
+Family Wagon Scents	o	1	Moore TX
+Family Walk-in Closet	o	1	West Palm Beach FL
+Family Wash	d	1	Nashville TN
+Family Way Restaurant	d	1	Fullerton ND
+Family Wellness Bisman	o	1	Mandan ND
+Family Wellness Chiropractic Center Inc	d	1	Orlando FL
+Family wellness club	d	1	Chesapeake VA
+Family Wellness Studio	o	1	El Segundo CA
+Family Wholesale	o	1	Canton OH
+Family Wine and Liquor	o	1	Homewood IL
+Family Wine and Liquors	o	1	Wallkill NY
+Family Wine & Liquors	o	1	Lakewood CO
+Family Wineries Direct	o	1	Napa CA
+Family Wineries Dry Creek	d	1	Healdsburg CA
+Family Wines and Liquors	o	1	Staten Island NY
+Family Wings & Philly	d	1	Smyrna GA
+Family Wireless	o	1	Lewiston ME
+Family Wireless llc	o	1	North Charleston SC
+Family Wireless Services	o	1	East Hartford CT
+Family Wok Chinese Restaurant	d	1	Montoursville PA
+Family Wok & Teriyaki	d	1	Belfair WA
+Family World Motel I-75	h	1	Cecil GA
+Family WR	d	1	Welch OK
+Family Wrench Auto Repair	o	1	Independence MO
+The Family YMCA	o	1	Los Alamos NM
+Family Ymca Of Lancaster And Fairfield County	o	1	Lancaster OH
+The Family Yoga Center Inc	o	1	Shirley NY
+Family Yogurt & Ice Cream	d	1	Delray Beach FL
+Fami Nails & Spa	o	1	Playa del Rey CA
+Fa&m Inc	g	1	Miami Gardens FL
+Famington Auto Care	o	1	Farmington MI
+FaMiri Designs	o	1	Canton MI
+Famished Eatery	d	1	Toms River NJ
+The Famished Frog	d	1	Morristown NJ
+Family Automotive Service Team	o	1	
+Family Fortune	d	1	
+Family Guest House Klongson	h	1	
+Family Tradition Western Decor	o	1	
+Family Treasure Resale Boutique	o	1	

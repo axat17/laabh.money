@@ -1,0 +1,444 @@
+City Express	f	5	Las Vegas NV;Laurinburg NC;Dothan AL
+City Egg	d	3	Bowling Green OH;Columbus OH;Toledo OH
+City-Eatz	d	2	Pompano Beach FL;Arlington TX
+City Electric Supply Doraville	o	2	Doraville GA;Atlanta GA
+City Electric Supply Duluth	o	2	Norcross GA;Peachtree Corners GA
+City Electric Supply Southern Pines	o	2	Aberdeen NC;Southern Pines NC
+City Electronics	o	2	Indianapolis IN;Dorchester MA
+The City Event Center	e	2	Durham NC;Lubbock TX
+City & East	d	1	Cleveland Heights OH
+City East Auto Body Center	o	1	Spokane Valley WA
+City East Bagel and Grille	d	1	Germantown TN
+City Eats	d	1	Alpharetta GA
+City Eats Dining Center	d	1	San Francisco CA
+City Eats Kitchen	d	1	Alpharetta GA
+City Eats Templetx	d	1	Temple TX
+City Eclair	d	1	New York NY
+City Eclipse Hair Studio Inc	o	1	Springfield IL
+City Edge Studio	o	1	Scranton PA
+City Electric	o	1	Los Angeles CA
+City Electric Co	o	1	Charleston WV
+City Electric Motor Co	o	1	Lexington KY
+City Electric Motor Service	o	1	Paris TX
+City Electric Repair	o	1	West Columbia SC
+City Electric Shoe Shop	o	1	Gallup NM
+City Electric Supply Aiken	o	1	Aiken SC
+City Electric Supply Albany	o	1	Albany GA
+City Electric Supply Albemarle	o	1	Albemarle NC
+City Electric Supply Alcoa	o	1	Alcoa TN
+City Electric Supply Aledo	o	1	Fort Worth TX
+City Electric Supply Alexander	o	1	Little Rock AR
+City Electric Supply Anderson	o	1	Anderson SC
+City Electric Supply Ann Arbor	o	1	Ann Arbor MI
+City Electric Supply Arlington	o	1	Arlington TX
+City Electric Supply Arrowhead	o	1	Las Vegas NV
+City Electric Supply Asheboro	o	1	Asheboro NC
+City Electric Supply Athens	o	1	Athens GA
+City Electric Supply Atlanta Airport	o	1	College Park GA
+City Electric Supply Auburn	o	1	Opelika AL
+City Electric Supply Austin North	o	1	Austin TX
+City Electric Supply Avon	o	1	Avon IN
+City Electric Supply Azle	o	1	Azle TX
+City Electric Supply Baldwin	o	1	Corpus Christi TX
+City Electric Supply Baltimore South	o	1	Baltimore MD
+City Electric Supply Bastrop	o	1	Bastrop TX
+City Electric Supply Batesville	o	1	Batesville AR
+City Electric Supply Beavercreek	o	1	Beavercreek OH
+City Electric Supply Bedford Park	o	1	Bedford Park IL
+City Electric Supply Berry Hill	o	1	Nashville TN
+City Electric Supply Birmingham South	o	1	Pelham AL
+City Electric Supply Boerne	o	1	Boerne TX
+City Electric Supply Bolingbrook	o	1	Bolingbrook IL
+City Electric Supply Bradenton	o	1	Bradenton FL
+City Electric Supply Branson MO	o	1	Hollister MO
+City Electric Supply Brenham	o	1	Brenham TX
+City Electric Supply Bristol	o	1	Bristol VA
+City Electric Supply Brooksville	o	1	Brooksville FL
+City Electric Supply Bryan-college Station	o	1	Bryan TX
+City Electric Supply Burbank	o	1	Burbank CA
+City Electric Supply Calhoun	o	1	Calhoun GA
+City Electric Supply Cartersville	o	1	Cartersville GA
+City Electric Supply Casa Grande	o	1	Casa Grande AZ
+City Electric Supply Castle Rock	o	1	Castle Rock CO
+City Electric Supply Cedar Park	o	1	Cedar Park TX
+City Electric Supply Central Las Vegas	o	1	Las Vegas NV
+City Electric Supply Chandler	o	1	Chandler AZ
+City Electric Supply Chapel Hill	o	1	Chapel Hill NC
+City Electric Supply Charleston Cross County	o	1	North Charleston SC
+City Electric Supply Charleston Downtown	o	1	Charleston SC
+City Electric Supply Charlotte West	o	1	Charlotte NC
+City Electric Supply Chattanooga	o	1	Chattanooga TN
+City Electric Supply Chattanooga East	o	1	Chattanooga TN
+City Electric Supply Chesapeake South	o	1	Chesapeake VA
+City Electric Supply Chesterton	o	1	Chesterton IN
+City Electric Supply Chula Vista	o	1	Chula Vista CA
+City Electric Supply Cincinnati	o	1	Cincinnati OH
+City Electric Supply Clarksville South	o	1	Clarksville TN
+City Electric Supply Clearwater West	o	1	Clearwater FL
+City Electric Supply Clermont	o	1	Clermont FL
+City Electric Supply Cleveland GA	o	1	Cleveland GA
+City Electric Supply Cleveland TN	o	1	Cleveland TN
+City Electric Supply Clinton Township	o	1	Clinton Township MI
+City Electric Supply Coconut Creek	o	1	Coconut Creek FL
+City Electric Supply Colorado Springs	o	1	Colorado Springs CO
+City Electric Supply Columbia TN	o	1	Columbia TN
+City Electric Supply Columbus Central	o	1	Columbus OH
+City Electric Supply Columbus East	o	1	Columbus OH
+City Electric Supply Commerce City	o	1	Denver CO
+City Electric Supply Conway	o	1	Conway SC
+City Electric Supply Conway AR	o	1	Conway AR
+City Electric Supply Cookeville	o	1	Cookeville TN
+City Electric Supply Cool Springs	o	1	Franklin TN
+City Electric Supply Cooper City	o	1	Cooper City FL
+City Electric Supply Corona	o	1	Corona CA
+City Electric Supply Costa Mesa	o	1	Costa Mesa CA
+City Electric Supply Crown Point	o	1	Crown Point IN
+City Electric Supply Cumberland	o	1	Cumberland MD
+City Electric Supply Dallas GA	o	1	Hiram GA
+City Electric Supply Davie	o	1	Davie FL
+City Electric Supply Dayton	o	1	Dayton OH
+City Electric Supply Daytona Beach	o	1	Holly Hill FL
+City Electric Supply Delaware	o	1	Delaware OH
+City Electric Supply Denton	o	1	Denton TX
+City Electric Supply Denver Central	o	1	Denver CO
+City Electric Supply Denver South	o	1	Centennial CO
+City Electric Supply Destin	o	1	Destin FL
+City Electric Supply Dickson TN	o	1	Dickson TN
+City Electric Supply Dunn	o	1	Dunn NC
+City Electric Supply Easley	o	1	Easley SC
+City Electric Supply East Hialeah	o	1	Hialeah FL
+City Electric Supply East Miami Airport	o	1	Miami FL
+City Electric Supply Edmond	o	1	Edmond OK
+City Electric Supply Erlanger	o	1	Erlanger KY
+City Electric Supply Escondido	o	1	Escondido CA
+City Electric Supply Farmers Branch	o	1	Farmers Branch TX
+City Electric Supply Fayetteville	o	1	Fayetteville NC
+City Electric Supply Fenton	o	1	Fenton MI
+City Electric Supply Fernandina Beach	o	1	Fernandina Beach FL
+City Electric Supply Florida City	o	1	Florida City FL
+City Electric Supply Folsom	o	1	Folsom PA
+City Electric Supply Forest City	o	1	Forest City NC
+City Electric Supply Fort Collins	o	1	Fort Collins CO
+City Electric Supply Fort Myers East	o	1	Fort Myers FL
+City Electric Supply Fort Pierce	o	1	Fort Pierce FL
+City Electric Supply Fort Worth	o	1	Fort Worth TX
+City Electric Supply Franklin	o	1	Franklin NC
+City Electric Supply Frederick CO	o	1	Frederick CO
+City Electric Supply Frisco	o	1	Frisco CO
+City Electric Supply Gainesville GA	o	1	Gainesville GA
+City Electric Supply Gallatin	o	1	Gallatin TN
+City Electric Supply Gastonia	o	1	Lowell NC
+City Electric Supply Gilbert	o	1	Mesa AZ
+City Electric Supply Gilbert South	o	1	Gilbert AZ
+City Electric Supply Glenwood Springs	o	1	Glenwood Springs CO
+City Electric Supply Grand Junction	o	1	Grand Junction CO
+City Electric Supply Grandview	o	1	Grandview MO
+City Electric Supply Greeley	o	1	Greeley CO
+City Electric Supply Greeneville TN	o	1	Greeneville TN
+City Electric Supply Greensboro East	o	1	Greensboro NC
+City Electric Supply Greensboro West	o	1	Greensboro NC
+City Electric Supply Greenville SC	o	1	Greenville SC
+City Electric Supply Greer	o	1	Greer SC
+City Electric Supply Griffin	o	1	Griffin GA
+City Electric Supply Gulfport	o	1	Gulfport MS
+City Electric Supply Gurnee	o	1	Gurnee IL
+City Electric Supply Hagerstown	o	1	Williamsport MD
+City Electric Supply Harrison	o	1	Harrison OH
+City Electric Supply Hazlehurst	o	1	Hazlehurst GA
+City Electric Supply Hendersonville TN	o	1	Hendersonville TN
+City Electric Supply Hialeah	o	1	Hialeah FL
+City Electric Supply Highland	o	1	Highland IN
+City Electric Supply Hinesville	o	1	Hinesville GA
+City Electric Supply Hollywood	o	1	Hollywood FL
+City Electric Supply Hopkinsville	o	1	Hopkinsville KY
+City Electric Supply Houston Downtown	o	1	Houston TX
+City Electric Supply Houston Northwest	o	1	Houston TX
+City Electric Supply Houston Westchase	o	1	Houston TX
+City Electric Supply Hudson Fl	o	1	Hudson FL
+City Electric Supply Humble	o	1	Humble TX
+City Electric Supply Huntersville	o	1	Huntersville NC
+City Electric Supply Huntsville Tx	o	1	Huntsville TX
+City Electric Supply Hutto	o	1	Pflugerville TX
+City Electric Supply Jacksonville NC	o	1	Jacksonville NC
+City Electric Supply Jacksonville North	o	1	Jacksonville FL
+City Electric Supply Jacksonville South	o	1	Jacksonville FL
+City Electric Supply Janesville	o	1	Janesville WI
+City Electric Supply Jersey Village	o	1	Houston TX
+City Electric Supply Johnson City	o	1	Johnson City TN
+City Electric Supply Jupiter	o	1	Jupiter FL
+City Electric Supply Kansas City North	o	1	North Kansas City MO
+City Electric Supply Katy	o	1	Katy TX
+City Electric Supply Kearny Mesa	o	1	San Diego CA
+City Electric Supply - Keller	o	1	Keller TX
+City Electric Supply Kernersville	o	1	Kernersville NC
+City Electric Supply King	o	1	King NC
+City Electric Supply Kings Mountain	o	1	Kings Mountain NC
+City Electric Supply Kingsport	o	1	Kingsport TN
+City Electric Supply Knightdale	o	1	Knightdale NC
+City Electric Supply Knoxville Downtown	o	1	Knoxville TN
+City Electric Supply Kyle	o	1	Kyle TX
+City Electric Supply Lake Geneva	o	1	Lake Geneva WI
+City Electric Supply Lake Zurich	o	1	Lake Zurich IL
+City Electric Supply La Marque	o	1	La Marque TX
+City Electric Supply Lancaster OH	o	1	Lancaster OH
+City Electric Supply Lancaster SC	o	1	Lancaster SC
+City Electric Supply La Porte	o	1	La Porte IN
+City Electric Supply Lawrenceburg	o	1	Lawrenceburg TN
+City Electric Supply Lawrenceville NJ	o	1	Lawrenceville NJ
+City Electric Supply Lenoir	o	1	Lenoir NC
+City Electric Supply Lexington NC	o	1	Lexington NC
+City Electric Supply Lexington SC	o	1	Lexington SC
+City Electric Supply Lincolnton	o	1	Lincolnton NC
+City Electric Supply Littleton	o	1	Littleton CO
+City Electric Supply Livonia	o	1	Livonia MI
+City Electric Supply Loganville	o	1	Loganville GA
+City Electric Supply Long Beach	o	1	Signal Hill CA
+City Electric Supply Longmont	o	1	Longmont CO
+City Electric Supply Loveland	o	1	Loveland CO
+City Electric Supply Lowell AR	o	1	Lowell AR
+City Electric Supply Lynwood	o	1	Lynwood IL
+City Electric Supply Macomb	o	1	Shelby Twp MI
+City Electric Supply Macon	o	1	Macon GA
+City Electric Supply Madison East	o	1	Madison WI
+City Electric Supply Madison Heights	o	1	Madison Heights MI
+City Electric Supply Madison West	o	1	Middleton WI
+City Electric Supply Mandarin	o	1	Jacksonville FL
+City Electric Supply Mansfield	o	1	Mansfield TX
+City Electric Supply Marathon	o	1	Marathon FL
+City Electric Supply Marion	o	1	Marion NC
+City Electric Supply Martinsburg	o	1	Martinsburg WV
+City Electric Supply Martinsville	o	1	Martinsville IN
+City Electric Supply Matthews	o	1	Matthews NC
+City Electric Supply Mckinney	o	1	McKinney TX
+City Electric Supply Memphis Southeast	o	1	Memphis TN
+City Electric Supply Menomonee Falls	o	1	Menomonee Falls WI
+City Electric Supply Merriam	o	1	Merriam KS
+City Electric Supply Merritt Island	o	1	Merritt Island FL
+City Electric Supply Miami Central	o	1	Miami FL
+City Electric Supply Middleburg	o	1	Middleburg FL
+City Electric Supply Midland	o	1	Midland NC
+City Electric Supply Midtown Atlanta	o	1	Atlanta GA
+City Electric Supply Milton	o	1	Milton FL
+City Electric Supply Miramar	o	1	Miramar FL
+City Electric Supply Mobile Central	o	1	Mobile AL
+City Electric Supply Mobile West	o	1	Mobile AL
+City Electric Supply Moncks Corner	o	1	Moncks Corner SC
+City Electric Supply Montgomery TX	o	1	Montgomery TX
+City Electric Supply Montrose	o	1	Montrose CO
+City Electric Supply Moore	o	1	Moore OK
+City Electric Supply Morganton	o	1	Morganton NC
+City Electric Supply Mt. Juliet	o	1	Mount Juliet TN
+City Electric Supply Murfreesboro	o	1	Murfreesboro TN
+City Electric Supply Murrieta	o	1	Murrieta CA
+City Electric Supply Myrtle Beach	o	1	Myrtle Beach SC
+City Electric Supply Nashville Downtown	o	1	Nashville TN
+City Electric Supply Nashville West	o	1	Nashville TN
+City Electric Supply Ne Columbia	o	1	Columbia SC
+City Electric Supply New Bern	o	1	New Bern NC
+City Electric Supply New Braunfels	o	1	New Braunfels TX
+City Electric Supply Newport News	o	1	Newport News VA
+City Electric Supply New Port Richey	o	1	New Port Richey FL
+City Electric Supply Norfolk Central	o	1	Norfolk VA
+City Electric Supply Norman	o	1	Norman OK
+City Electric Supply Norristown	o	1	Norristown PA
+City Electric Supply North Charleston	o	1	North Charleston SC
+City Electric Supply North Las Vegas	o	1	North Las Vegas NV
+City Electric Supply North Port	o	1	Port Charlotte FL
+City Electric Supply Northwest Las Vegas	o	1	Las Vegas NV
+City Electric Supply North Wilkesboro	o	1	North Wilkesboro NC
+City Electric Supply Novi	o	1	Novi MI
+City Electric Supply Ocala	o	1	Ocala FL
+City Electric Supply Oklahoma City Yukon	o	1	Oklahoma City OK
+City Electric Supply Olathe	o	1	Olathe KS
+City Electric Supply Orangeburg	o	1	Orangeburg SC
+City Electric Supply Orlando Central	o	1	Orlando FL
+City Electric Supply Orlando North	o	1	Orlando FL
+City Electric Supply Orlando West	o	1	Ocoee FL
+City Electric Supply Oviedo	o	1	Oviedo FL
+City Electric Supply Palm City	o	1	Stuart FL
+City Electric Supply Palm Coast	o	1	Bunnell FL
+City Electric Supply Panama City Beach	o	1	Panama City Beach FL
+City Electric Supply Pasadena Ca	o	1	Pasadena CA
+City Electric Supply Pasadena Tx	o	1	Pasadena TX
+City Electric Supply Pascagoula	o	1	Pascagoula MS
+City Electric Supply Pensacola Central	o	1	Pensacola FL
+City Electric Supply Peoria	o	1	Peoria AZ
+City Electric Supply Petersburg WV	o	1	Petersburg WV
+City Electric Supply Pflugerville	o	1	Pflugerville TX
+City Electric Supply Philadelphia Central	o	1	Philadelphia PA
+City Electric Supply Phoenix Airport	o	1	Phoenix AZ
+City Electric Supply Phoenix Central	o	1	Phoenix AZ
+City Electric Supply Phoenix North	o	1	Phoenix AZ
+City Electric Supply Placentia	o	1	Placentia CA
+City Electric Supply Plano	o	1	Plano TX
+City Electric Supply Queen Creek	o	1	Mesa AZ
+City Electric Supply Raleigh	o	1	Raleigh NC
+City Electric Supply Rochester Hills	o	1	Rochester Hills MI
+City Electric Supply Rockford	o	1	Rockford IL
+City Electric Supply Rock Hill East	o	1	Rock Hill SC
+City Electric Supply Rockingham Nc	o	1	Rockingham NC
+City Electric Supply Rockledge	o	1	Rockledge FL
+City Electric Supply Rockville	o	1	Rockville MD
+City Electric Supply Rockwall	o	1	Rockwall TX
+City Electric Supply Rome	o	1	Rome GA
+City Electric Supply Rosenberg	o	1	Rosenberg TX
+City Electric Supply Safford	o	1	Safford AZ
+City Electric Supply Salisbury	o	1	Salisbury NC
+City Electric Supply San Antonio North	o	1	San Antonio TX
+City Electric Supply San Bernardino	o	1	San Bernardino CA
+City Electric Supply Sanford Nc	o	1	Sanford NC
+City Electric Supply Santee	o	1	Santee CA
+City Electric Supply Sarasota	o	1	Sarasota FL
+City Electric Supply Savannah Downtown	o	1	Savannah GA
+City Electric Supply Savannah Midtown	o	1	Savannah GA
+City Electric Supply Savannah West	o	1	Garden City GA
+City Electric Supply Scottsdale	o	1	Scottsdale AZ
+City Electric Supply Sebring	o	1	Sebring FL
+City Electric Supply Selma	o	1	Selma NC
+City Electric Supply Shelby	o	1	Shelby NC
+City Electric Supply Sherman	o	1	Sherman TX
+City Electric Supply Sierra Vista	o	1	Sierra Vista AZ
+City Electric Supply Simpsonville	o	1	Simpsonville SC
+City Electric Supply Skokie	o	1	Skokie IL
+City Electric Supply Smyrna	o	1	Smyrna GA
+City Electric Supply Spring	o	1	Houston TX
+City Electric Supply Spring Hill	o	1	Spring Hill TN
+City Electric Supply Stafford	o	1	Stafford TX
+City Electric Supply Stapleton	o	1	Denver CO
+City Electric Supply Statesboro GA	o	1	Statesboro GA
+City Electric Supply St. Augustine	o	1	St. Augustine FL
+City Electric Supply Steamboat Springs	o	1	Steamboat Springs CO
+City Electric Supply Stuart	o	1	Stuart FL
+City Electric Supply Suffolk	o	1	Suffolk VA
+City Electric Supply Summerfield	o	1	Summerfield FL
+City Electric Supply Summerville	o	1	Summerville SC
+City Electric Supply Sumter	o	1	Sumter SC
+City Electric Supply Sun Prairie	o	1	Sun Prairie WI
+City Electric Supply Sunset	o	1	Charlotte NC
+City Electric Supply Surprise	o	1	Surprise AZ
+City Electric Supply Tamarac	o	1	Tamarac FL
+City Electric Supply Tampa Central	o	1	Tampa FL
+City Electric Supply Tampa East	o	1	Tampa FL
+City Electric Supply Tampa South	o	1	Tampa FL
+City Electric Supply Thomasville NC	o	1	Thomasville NC
+City Electric Supply Tifton	o	1	Tifton GA
+City Electric Supply Titusville	o	1	Titusville FL
+City Electric Supply Tolleson	o	1	Tolleson AZ
+City Electric Supply Tradesman	o	1	San Antonio TX
+City Electric Supply Troy	o	1	Troy OH
+City Electric Supply Tucker	o	1	Tucker GA
+City Electric Supply Tucson	o	1	Tucson AZ
+City Electric Supply Tucson South	o	1	Tucson AZ
+City Electric Supply Vail	o	1	Avon CO
+City Electric Supply Valdosta	o	1	Valdosta GA
+City Electric Supply Valparaiso	o	1	Valparaiso IN
+City Electric Supply Venice	o	1	Venice FL
+City Electric Supply Virginia Beach	o	1	Virginia Beach VA
+City Electric Supply Wadesboro	o	1	Wadesboro NC
+City Electric Supply Waller	o	1	Waller TX
+City Electric Supply Walterboro	o	1	Walterboro SC
+City Electric Supply Warner Robins	o	1	Warner Robins GA
+City Electric Supply Washington NC	o	1	Washington NC
+City Electric Supply Waxahachie	o	1	Waxahachie TX
+City Electric Supply Waxhaw	o	1	Waxhaw NC
+City Electric Supply Waycross	o	1	Waycross GA
+City Electric Supply Waynesville Oh	o	1	Waynesville OH
+City Electric Supply Weaverville	o	1	Weaverville NC
+City Electric Supply West Ashley	o	1	Charleston SC
+City Electric Supply West Chester	o	1	West Chester PA
+City Electric Supply West Columbia	o	1	West Columbia SC
+City Electric Supply West Knoxville	o	1	Knoxville TN
+City Electric Supply Westlake CA	o	1	Westlake Village CA
+City Electric Supply West Park	o	1	Miramar FL
+City Electric Supply Wichita North	o	1	Bel Aire KS
+City Electric Supply Williamsburg	o	1	Williamsburg VA
+City Electric Supply Willow Grove	o	1	Willow Grove PA
+City Electric Supply Wilmington DE	o	1	Wilmington DE
+City Electric Supply Wilson	o	1	Wilson NC
+City Electric Supply Winston Salem Central	o	1	Winston-Salem NC
+City Electric Supply Woodstock IL	o	1	Woodstock IL
+City Electric Supply Wynwood	o	1	Miami FL
+City Electric Supply Young Harris	o	1	Young Harris GA
+City Electric Supply Youngsville	o	1	Youngsville NC
+City Employee Pharmacy Program	p	1	Colorado Springs CO
+City Employees Club Of Los Angeles Store	o	1	Los Angeles CA
+City Enchanted Garden Florist	o	1	Chicago IL
+City Enterprises	o	1	Franklin TN
+City Epoxy	o	1	West Lampeter Twp PA
+City Escape Bar & Lounge	d	1	Baltimore MD
+City Escape Garden Center And Design Studio	o	1	Chicago IL
+City Escape Spa	o	1	Casselberry FL
+City Espresso	g	1	Yakima WA
+City Espresso Gourmet Coffee	d	1	San Jose CA
+City Esthetic	o	1	Miami FL
+city exchange shops	o	1	Fort Wayne IN
+City Exotic Pet Vets	o	1	Philadelphia PA
+City Express Automotive	o	1	Del City OK
+City Express By Marriott	h	1	Houston TX
+City Express by Marriott Aberdeen	h	1	Aberdeen MD
+City Express by Marriott Aiken	h	1	Aiken SC
+City Express By Marriott Amarillo Northwest	h	1	Amarillo TX
+City Express By Marriott Arnold	h	1	Arnold MO
+City Express by Marriott Bemidji	h	1	Bemidji MN
+City Express by Marriott Bonham	h	1	Bonham TX
+City Express by Marriott Chantilly Dulles Airport	h	1	Chantilly VA
+City Express by Marriott Charlotte South End	h	1	Charlotte NC
+City Express by Marriott Columbus Airport	h	1	Columbus OH
+City Express by Marriott Columbus Grove City	h	1	Grove City OH
+City Express by Marriott Danville	h	1	Danville VA
+City Express by Marriott Daytona Beach Speedway	h	1	Daytona Beach FL
+City Express by Marriott Denver Airport	h	1	Denver CO
+City Express by Marriott Draper	h	1	Draper UT
+City Express by Marriott Duluth	h	1	Duluth GA
+City Express by Marriott Elkridge	h	1	Elkridge MD
+City Express by Marriott Findlay	h	1	Findlay OH
+City Express by Marriott Freeport	h	1	Freeport IL
+City Express by Marriott Gettysburg	h	1	Gettysburg PA
+City Express by Marriott Houston Northwest	h	1	Houston TX
+City Express by Marriott I-10 West Energy Corridor	h	1	Houston TX
+City Express by Marriott King of Prussia	h	1	Upper Merion Twp PA
+City Express by Marriott Kissimmee	h	1	Kissimmee FL
+City Express by Marriott Knoxville	h	1	Knoxville TN
+City Express by Marriott Lafayette	h	1	Lafayette LA
+City Express by Marriott Louisville Southeast	h	1	Louisville KY
+City Express by Marriott Manhattan Beach	h	1	Manhattan Beach CA
+City Express by Marriott Manteno	h	1	Manteno IL
+City Express by Marriott Milford Cooperstown	h	1	Milford NY
+City Express By Marriott Minneapolis Airport	h	1	Bloomington MN
+City Express by Marriott Mountain View/Sunnyvale	h	1	Mountain View CA
+City Express by Marriott Newport News	h	1	Newport News VA
+City Express By Marriott Oklahoma City South	h	1	Oklahoma City OK
+City Express by Marriott Orlando Airport	h	1	Orlando FL
+City Express by Marriott Orlando International Drive	h	1	Orlando FL
+City Express by Marriott Petoskey Harbor Springs	h	1	Petoskey MI
+City Express by Marriott Placentia Anaheim	h	1	Placentia CA
+City Express by Marriott Pooler Savannah Airport	h	1	Pooler GA
+City Express by Marriott Rancho Cucamonga	h	1	Rancho Cucamonga CA
+City Express by Marriott Redmond Bend Airport	h	1	Redmond OR
+City Express by Marriott Richmond	h	1	Richmond KY
+City Express by Marriott Rochester Henrietta	h	1	Rochester NY
+City Express by Marriott Rolling Meadows	h	1	Rolling Meadows IL
+City Express By Marriott Ruidoso	h	1	Ruidoso NM
+City Express by Marriott Salina	h	1	Salina KS
+City Express By Marriott San Antonio Northwest	h	1	San Antonio TX
+City Express by Marriott Sandusky	h	1	Sandusky OH
+City Express by Marriott Santa Ana/Orange County Airport	h	1	Santa Ana CA
+City Express by Marriott Shepherdsville Louisville	h	1	Shepherdsville KY
+City Express by Marriott Shrewsbury	h	1	Shrewsbury MA
+City Express by Marriott Spring	h	1	Spring TX
+City Express by Marriott St. Augustine	h	1	St Augustine FL
+City Express by Marriott Tempe	h	1	Tempe AZ
+City Express by Marriott Tuscaloosa	h	1	Tuscaloosa AL
+City Express by Marriott Washington, DC Northeast	h	1	Washington DC
+City Express by Marriott Yulee	h	1	Yulee FL
+City Express Cab. Providence (BASE ACCESS)(WILL GO ANYWHERE)	t	1	Providence RI
+City Express Corvallis	h	1	Corvallis OR
+City Express Llc	f	1	Las Vegas NV
+City Express Mart	f	1	Monroe NC
+City Express Travel	v	1	Naperville IL
+City Eye	o	1	Brockton MA
+City Eyebrow	o	1	Merced CA
+City Eyebrows	o	1	Union City NJ
+City Eye Optical Elmhurst	o	1	Elmhurst NY
+City Eyewear	o	1	Houston TX
+City Eyeworks Optometry	o	1	San Francisco CA

@@ -1,0 +1,672 @@
+Tacos Locos	d	27	Houston TX;Elkhorn City KY;Durant OK
+Tacos Los Primos	d	21	Bakersfield CA;Whittier CA;Chambersburg PA
+Tacos Lupita	d	17	Brooklyn NY;Los Angeles CA;Minneapolis MN
+Tacos La Guera	d	13	Los Angeles CA;Houston TX;Asotin WA
+Tacos La Familia	d	9	Longmont CO;Phoenix AZ;Fort Sumner NM
+Tacos La Patrona	d	9	New Haven CT;Burley ID;Oakland CA
+Tacos La Villa	d	8	Bakersfield CA;Smyrna GA;Visalia CA
+Tacos Los Amigos	d	8	Lansing MI;Bakersfield CA;Wichita KS
+Tacos La Carreta	d	7	Las Vegas NV;Santa Ana CA;Long Beach CA
+Tacos La Catrina	d	7	Austin TX;Cedar Park TX;Wilkes-Barre PA
+Tacos Los Carnales	d	7	Warsaw VA;Los Angeles CA;Memphis TN
+Tacos Los Compadres	d	7	Crittenden KY;Sicklerville NJ;Brooklyn NY
+Tacos Los Poblanos	d	7	Los Angeles CA;New York NY;Charlottesville VA
+Tacos La Cabaña	d	6	Oakland CA;Tulsa OK;Avondale Estates GA
+Tacos La Michoacana	d	6	Clarksville AR;Glen Burnie MD;Jacksonville FL
+Tacos Los Gueros	d	6	Los Angeles CA;Norwalk CA;Denver CO
+Tacos La Bendicion	d	5	Los Angeles CA;Grand Island NE;Cocoa FL
+Tacos La Bonita	d	5	Oxnard CA;Los Banos CA;Arcata CA
+Tacos La Doña	d	5	Dalton GA;Hamilton City CA;Las Cruces NM
+Tacos La Estrella	d	5	Los Angeles CA;Forest Grove OR;San Jose CA
+Tacos La Morenita	d	5	Los Angeles CA;Bryan TX;Saratoga CA
+Tacos La Poblanita	d	5	Newark CA;Westbrook ME;Wilkes-Barre PA
+Tacos Lopez	d	5	West Jordan UT;Ventura CA;New York NY
+Tacos Los Compas	d	5	Methuen MA;Tucson AZ;Brick NJ
+Tacos Los Hermanos	d	5	Tulsa OK;Lincoln NE;Lone Pine CA
+Tacos Los Reyes	d	5	Los Angeles CA;Danville AR;Orange CA
+Tacos Los Toritos	d	5	Las Vegas NV;Santa Clarita CA;Sunnyvale CA
+Tacos La Calle	d	4	Orange CA;San Lorenzo CA;Buena Park CA
+Tacos La Costeña	d	4	La Porte IN;Charlotte NC;Tampa FL
+Tacos La Herradura	d	4	Conroe TX;Humble TX;Perry OK
+Tacos La Morena	d	4	Olympia WA;Detroit MI;White City OR
+Tacos La Pasadita	d	4	Elsa TX;Asheville NC;Palmetto FL
+Tacos La Piedad	d	4	Riverside CA;Fresno CA;Woodland CA
+Tacos La Toxica	d	4	Garden Grove CA;La Jara CO;Guymon OK
+Tacos Los Cholos	d	4	Huntington Beach CA;Eastvale CA;Santa Ana CA
+Tacos Los Gemelos	d	4	Redwood City CA;Milwaukee WI;Houston TX
+Tacos Los Gordos	d	4	Santa Ana CA;North Manchester IN;Ogden UT
+Tacos Los Palomos	d	4	Winnetka CA;Hemet CA;El Monte CA
+Tacos Los Panchos	d	4	Leominster MA;Coeur D'Alene ID;Fillmore UT
+Tacos Los Vaqueros	d	4	Brighton CO;Evans CO;Denver CO
+Tacos Lupe	d	4	Mesa AZ;Grayling MI;St James MN
+Tacos La Bala	d	3	Houston TX;Katy TX;Deer Park TX
+Tacos La Banqueta	d	3	Arlington TX;Fort Worth TX;Dallas TX
+Tacos La Casita	d	3	Blytheville AR;Sarasota FL;Amarillo TX
+Tacos La Central	d	3	Grapevine TX;Rialto CA;Colton CA
+Tacos La Chula	d	3	Mission TX;Los Angeles CA;Tampa FL
+Tacos La Costeñita	d	3	Nicholasville KY;Oxnard CA;Round Rock TX
+Tacos La Cuadra	d	3	Seattle WA;Kent WA;Bellevue WA
+Tacos La Esperanza	d	3	Louisville KY;Georgetown TX;Napa CA
+Tacos La Gloria	d	3	Little Rock AR;Dallas TX;North Little Rock AR
+Tacos Laguna	d	3	Houston TX;Austin TX;Chelan WA
+Tacos La Lomita	d	3	Phoenix AZ;Fremont CA;Tolleson AZ
+Tacos La Mexicana	d	3	Las Vegas NV;Mounds View MN;Forest Lake MN
+Tacos La Perla	d	3	Fremont CA;Oakland CA;Gardena CA
+Tacos La Picosita	d	3	Houston TX;Austin TX;Los Angeles CA
+Tacos La Tapatia	d	3	Dodge City KS;Denver CO;Riverside CA
+Tacos Le Taquichi	d	3	Raleigh NC;Wendell NC;Garner NC
+Tacos Los 3 Potrillos	d	3	Abilene TX;South El Monte CA;Watkins CO
+Tacos Los Altos	d	3	Flagstaff AZ;Cottonwood AZ;Hillsborough NC
+Tacos Los Cunados	d	3	Brooklyn NY;Gardena CA;Bakersfield CA
+Tacos Los Desvelados	d	3	Maywood CA;Glendale CA;Whittier CA
+Tacos Los Gorditos	d	3	Idyllwild CA;Houston TX;Louisville KY
+Tacos Los Plebes	d	3	Athens GA;Delano CA;Modesto CA
+Tacos Luna	d	3	Austin TX;Los Angeles CA;Marshall TX
+Tacos La Abuela	d	2	Porter TX;The Woodlands TX
+Tacos La Baja	d	2	Las Vegas NV;Tucson AZ
+Tacos La Bala Rosenberg	d	2	Richmond TX;Rosenberg TX
+Tacos La Bamba	d	2	Beaumont TX;Sonoma CA
+Tacos La Banqueta Puro DF	d	2	Mansfield TX;Dallas TX
+Tacos La Barca	d	2	Harrisburg PA;Williams CA
+Tacos La Cabeza	d	2	Phoenix AZ;Glendale AZ
+Tacos La Chaparrita	d	2	Hayward CA;Louisville KY
+Tacos La Comadre	d	2	Cartersville GA;Tomball TX
+Tacos La Esquina	d	2	Dallas TX;Las Vegas NV
+Tacos La Fiesta	d	2	Calistoga CA;Brunswick GA
+Tacos La Flama	d	2	Los Angeles CA;Kenosha WI
+Tacos La Flamita	d	2	Planada CA;Modesto CA
+Tacos La Fogata	d	2	Klamath Falls OR;Chandler AZ
+Tacos la Fondita	d	2	Austin TX;Tulsa OK
+Tacos La Fuente	d	2	Olympia WA;Lodi CA
+Tacos La Gordita	d	2	Tamarac FL;Plantation FL
+Tacos La Guelaguetza	d	2	Bellingham WA;Seattle WA
+Tacos La Guerita	d	2	Sunnyvale CA;Pleasant Hill CA
+Tacos La Jarocha	d	2	Naugatuck CT;Waterbury CT
+Tacos La Jefa	d	2	Alton TX;Dinuba CA
+Tacos la jerezana	d	2	Reno NV;Anaheim CA
+Tacos La Joya	d	2	Asheville NC;Alpharetta GA
+Tacos La Korita	d	2	Fontana CA;Vernon CA
+Tacos La Mexicana LLC	d	2	Arnegard ND;Williston ND
+Tacos la monarca	d	2	Holly Springs NC;Walla Walla WA
+Taco's Land	d	2	Daytona Beach FL;Kent WA
+Tacos La Oaxaqueña	d	2	Portland OR;Mountain View CA
+Tacos La Palma	d	2	Ardmore OK;Newark DE
+Tacos Lapaloma	d	2	Gresham OR;Tukwila WA
+Tacos La Ranita	d	2	Plaquemine LA;Del Rio TX
+Tacos la reina	d	1	Corpus Christi TX
+Tacos la reina	g	1	Gustine CA
+Tacos La Reyna	d	2	Oxnard CA;Waseca MN
+Tacos La Roca	d	2	Dacono CO;Chelan WA
+Tacos Las Brisas	d	2	Elko NV;Hilton Head Island SC
+Tacos Las Californias	d	2	Tampa FL;Palmdale CA
+Tacos las gueras	d	2	San Antonio TX;Los Angeles CA
+Tacos Las Palmas	d	2	Richmond CA;Grand Island NE
+Tacos La Tia	d	2	Muskogee OK;West Jordan UT
+Tacos La Union	d	2	Oceanside CA;Oakland CA
+Tacos La Vecindad	d	2	Garland TX;Oklahoma City OK
+Tacos La Victoria	d	2	Sacramento CA;Aurora CO
+Tacos La Villa Mexican Grill	d	2	Bakersfield CA;Lamont CA
+Tacos La Zacatecana	d	2	Auburndale FL;Hammond IN
+Tacos Libertad	d	2	San Diego CA;Ashland OR
+Tacos Limon	d	2	Union Gap WA;South San Francisco CA
+Tacos Locaso	d	2	Orland CA;Chico CA
+Tacos Lopez #2	d	2	West Valley City UT;Brooklyn NY
+Tacos Los Altenos	d	2	Bakersfield CA;San Antonio TX
+Tacos Los Barrios	d	2	Las Vegas NV;North Las Vegas NV
+Tacos los brothers	d	2	Houston TX;Chicago IL
+Tacos •Los Cachanillas•	d	2	Mt Vernon WA;New Caney TX
+Tacos Los Charros	d	2	Greeley CO;Reno NV
+Tacos los Chingones	d	2	Fresno CA;Reedley CA
+Tacos Los Dos Compadres	d	2	New Caney TX;Mt Vernon NY
+Tacos los huaches	d	2	Statham GA;Norman OK
+Tacos Los Irresistibles	d	2	Fort Worth TX;Forest Hill TX
+Tacos Los Martinez	d	2	Pomona CA;Torrance CA
+Tacos Los Michoacanos	d	2	New Haven CT;Oakland CA
+Tacos Los Mismos	d	2	El Monte CA;Los Angeles CA
+Tacos Los Morales	d	2	Covina CA;Whittier CA
+Tacos Los Potrillos	d	2	Norwalk CT;Rosemead CA
+Taco's Los Primos #2	d	2	Yakima WA;San Antonio TX
+Tacos Los Tapatios	d	2	Santa Ana CA;Los Angeles CA
+Tacos los tovares	d	2	Irving TX;Hurst TX
+Tacos los toxicos	d	2	El Monte CA;Colton CA
+Tacos Lucy	d	2	Yuma AZ;Austin TX
+Tacos Lulu	d	2	Whittier CA;The Dalles OR
+Tacos LA	d	1	Los Angeles CA
+Tacos LA 26!	d	1	Los Angeles CA
+TacosLa36NY	d	1	New York NY
+Tacos La Acapulqueña	d	1	Fresno CA
+Tacos La Addiccion	d	1	Dallas TX
+Tacos La Alondra	d	1	San Antonio TX
+Tacos La Angelina	d	1	Snellville GA
+Tacos La Asadita	d	1	Seattle WA
+Tacos Lab	d	1	Winter Park FL
+Tacos La Bahia	d	1	Lathrop CA
+Tacos La Baja Pastor Y Birria	d	1	San Bernardino CA
+Tacos La Bala #7	d	1	Houston TX
+Tacos La Bala Number 9	d	1	South Houston TX
+Tacos La Balita	d	1	Houston TX
+Tacos La Banda	d	1	Fort Myers FL
+Tacos La Bendición Dos	d	1	Orange TX
+Tacos La bendicion on king	d	1	Los Angeles CA
+Tacos la bendicion Slp	d	1	Beaumont TX
+Tacos la bicicleta original del Pelón	d	1	Denver CO
+Tacos la bienvenida	d	1	Gastonia NC
+Tacos la Bodega	d	1	Walnut Creek CA
+Tacos la bonita food truck	d	1	Oxnard CA
+Tacos La Brava	d	1	Richmond TX
+Tacos La Bravo	d	1	Brownsville TX
+Tacos La Broadway	d	1	New York NY
+Tacos la Bruja	d	1	Canton IL
+Tacos la buchonsita	d	1	Winchester KY
+Tacos La Bufa	d	1	Reno NV
+Tacos La Bufadora	d	1	Moreno Valley CA
+Tacos La Burra LLC	d	1	Council Bluffs IA
+Tacos La Burrita	d	1	Phoenix AZ
+Tacos La - Burrita Cha Chawww! Taqueria	d	1	Donna TX
+Tacos Laca	d	1	Burlingame CA
+Tacos la cachanilla	d	1	Stockton CA
+Tacos La Calidad	d	1	Ontario CA
+Tacos La Campechana	d	1	Austin TX
+Tacos La Canasta	d	1	North Aurora IL
+Tacos la Capital DF	d	1	Fort Worth TX
+Tacos La Capital D.F. 2	d	1	Hurst TX
+Tacos la Carranza	d	1	Durango CO
+Tacos La Carreta Asaderos	d	1	Houston TX
+Tacos La Cascada	d	1	Hollister CA
+Tacos la casita verde	d	1	McKinney TX
+Tacos la Catrina Bend	d	1	Bend OR
+Tacos La Catrina - Las Catrinas De Rosy	d	1	Fairhope AL
+Tacos La Chaparra	d	1	Chaparral NM
+Tacos La Chaparrita #2	d	1	Louisville KY
+Tacos La Chapina	d	1	Brooklyn MD
+Tacos La Chapiz	d	1	Donna TX
+Tacos la charolita	g	1	Brownsville TX
+Tacos La Charreada	d	1	Philadelphia PA
+Tacos la chata	d	1	Las Vegas NV
+Tacos la Chatitalv	d	1	Las Vegas NV
+Tacos La Chicatana	d	1	Lee's Summit MO
+Tacos La China	d	1	Los Angeles CA
+Tacos La Chingada	d	1	Palmdale CA
+Tacos La Chiquilla	d	1	Caldwell ID
+Tacos la chiquis	d	1	Pittsburg CA
+Tacos La Chita	o	1	Reno NV
+Tacos La Choca	d	1	San Jose CA
+Tacos La Choca Mexican Food	d	1	San Jose CA
+Tacos La Cholita	d	1	Bradenton FL
+Tacos La Chule Mexican Restaurant & Bar	d	1	Rockford MN
+Tacos La Chule Mexican Restaurant & Bar II	d	1	South Haven MN
+Tacos La Cochinita	d	1	Tracy CA
+Tacos la Cocinita	d	1	Spring Branch TX
+Tacos la Comarca	d	1	Denver CO
+tacos laconchita	g	1	Seadrift TX
+Tacos La Coqueta	d	1	Aurora CO
+Tacos La Corita	d	1	Pueblo West CO
+Tacos la corona del sabor	g	1	New York NY
+Tacos La Cortesia	d	1	Irving TX
+Tacos La Costa Chica	d	1	La Porte IN
+Tacos LA Creacion	d	1	Houston TX
+Tacos La Cruz	d	1	Marshalltown IA
+Tacos la Cuadra Restaurant 2	d	1	Las Vegas NV
+Tacos La Cuesta Hidalguense	d	1	Fort Worth TX
+Tacos La Diana	d	1	Salt Lake City UT
+Tacos La Differencia	d	1	Pullman WA
+Tacos LA Doña VIP	d	1	Highland CA
+Tacos La Encantada	d	1	Commerce City CO
+Tacos La Ensenada	d	1	Banning CA
+Tacos La Esmeralda	d	1	Hayward CA
+Tacos La Estación	d	1	Fort Worth TX
+Tacos La Estrella #2	d	1	McAllen TX
+Tacos La Estrella Fugas	d	1	Corning CA
+Tacos La Fe	d	1	Egg Harbor Twp NJ
+Tacos La Fiera	d	1	Milwaukee WI
+Tacos La Flor	d	1	Selma CA
+Tacos La Fonda	d	1	Los Angeles CA
+Tacos La Fortuna	d	1	Fort Worth TX
+Tacos La Frontera	d	1	Corpus Christi TX
+Tacos la Garnacha	d	1	Hamilton OH
+Tacos la Garnet	d	1	Gainesville TX
+Tacos La Gavio	d	1	Dallas TX
+Tacos La Gaviota	d	1	Los Angeles CA
+Tacos la Granja	d	1	Gunnison UT
+Tacos la gran señora	d	1	Paso Robles CA
+Tacos La Gringa	d	1	Bloomfield NJ
+Tacos La Gringa Broad St	d	1	Bloomfield NJ
+Tacos la guachita	d	1	Athens AL
+Tacos La Guachita LLC	d	1	Wendell NC
+Tacos La Guaracha	d	1	Chicago IL
+Tacos La Guelaguetza 2	d	1	Bellingham WA
+Tacos La Guera #8	d	1	Ontario CA
+Tacos La Guera Food Truck	d	1	El Paso TX
+Tacos La Güera Pico	d	1	Los Angeles CA
+Tacos La Güera Regia	d	1	Laredo TX
+Tacos "La Guera" santa fe	d	1	Huntington Park CA
+Tacos La Guera TJ #2	d	1	North Hollywood CA
+Tacos La Guera Woodburn	d	1	Woodburn OR
+Tacos La Guerra	d	1	Venice CA
+Tacos Laguna #7	d	1	Houston TX
+Tacos Laguna (Food Truck)	d	1	Houston TX
+Tacos La Hacienda	d	1	Amarillo TX
+Tacos La Herencia	d	1	Detroit MI
+Tacos La Hidalguense	d	1	Hickman CA
+Tacos la Hidalguense #2	d	1	Turlock CA
+Tacos La Hormiga	d	1	Houston TX
+Tacos la huasteca	d	1	Yoakum TX
+Tacos La Huerta	d	1	Savannah TN
+Tacos La Humadera	d	1	Los Angeles CA
+Tacos La India	d	1	Hayward CA
+Tacos La Isla NYC	d	1	New York NY
+Tacos La Jarochita Food Truck	d	1	Greensboro NC
+Tacos la jaroshaa	d	1	Raleigh NC
+Tacos La Jarra	d	1	Mission TX
+Tacos La Jefa STL	d	1	St Louis MO
+Tacos La Juanita Inc	d	1	South Sioux City NE
+Tacos La Junta	d	1	Denver CO
+Tacos La Juquilita	d	1	Lexington KY
+Tacos la juquilita oaxaquena	d	1	Highland Park CA
+Tacos La Kalaka	d	1	Hidalgo TX
+Taco's La Katrina	d	1	New River AZ
+Tacos La Kiki	d	1	San Jose CA
+Tacos La K'lera	d	1	Tolleson AZ
+Tacos La Kora	d	1	Stockton CA
+Tacos La Kora 2	d	1	Stockton CA
+Tacos La Lagunilla	d	1	Garden Grove CA
+Tacos La Leona	d	1	Independence OR
+Tacos La Ley	d	1	Brownsville TX
+Tacos Lalito	d	1	Brooklyn NY
+Tacos Lalo's	d	1	Plano TX
+Tacos la lumbre	d	1	Los Angeles CA
+Tacos La Lupita	d	1	Larkspur CA
+The TacoSlam	d	1	Bedford TX
+Tacos La Madrina ( Food Truck)	d	1	Hesperia CA
+Tacos La Madrina - Restaurant	d	1	Hesperia CA
+Tacos La Madrina (Thu-Sun)	d	1	Hesperia CA
+Tacos La Main	d	1	Chula Vista CA
+Tacos Lamar	d	1	Paris TX
+Tacos La Más Fregona	d	1	Arlington WA
+Tacos la Memoria	d	1	Glendale AZ
+Tacos La Mera Vena	d	1	Greeley CO
+Tacos La Mesita	d	1	Aurora CO
+Tacos La Mexicana 2	d	1	Eagan MN
+Tacos La Mexicana - Grand Junction	d	1	Grand Junction CO
+Tacos La Mezcla	d	1	San Diego CA
+Tacos “La michoacana” Famous Ice Cream	d	1	Riverside CA
+Tacos La Milpa	d	1	Orlando FL
+Tacos La Mira	d	1	Long Beach CA
+Tacos La Mixteca	d	1	Pensacola FL
+Tacos La Mona	d	1	Bellmead TX
+Tacos la Mordida	d	1	Albuquerque NM
+Tacos La Morelense	d	1	Lake Elmo MN
+Tacos La Morena EST. 2023	d	1	Detroit MI
+Tacos La Morena (Food Truck)	d	1	Houston TX
+Tacos La Morena Truck	d	1	Concord NC
+Tacos La Morenita Llc	d	1	Aurora CO
+Tacos La Muñeca Mx	d	1	Maple Grove MN
+Taco's La Nena	d	1	Los Angeles CA
+Tacos La Nortena	d	1	Atlanta GA
+Tacos La Norteñita	d	1	San Antonio TX
+Tacos La Nueva	d	1	Sacramento CA
+Tacos La Nueva De Tejupilco	d	1	Mesquite TX
+Tacos La Oaxaquena #2	d	1	Shelton WA
+TACOS La Oaxaqueña Y Servicio Para Fiestas	d	1	Morgan Hill CA
+Tacos la Obregón	d	1	Stockton CA
+Tacos la ocho	d	1	National City CA
+Tacos La Opcion	d	1	Culver City CA
+tacos la oriental	d	1	Mount Vernon WA
+Tacos La Pachanga	d	1	Ecorse MI
+Tacos La Pachanga Llc	d	1	Buda TX
+Tacos la Palmita	d	1	Stockton CA
+Tacos La Paloma - Food Truck	d	1	Brooklyn Center MN
+Tacos La Pantera	d	1	Santa Ana CA
+Tacos La Papa	d	1	Des Moines IA
+Tacos La Parrilla	d	1	Mattawa WA
+Tacos La Parrillita	d	1	Bakersfield CA
+Tacos La Pasadita Haine City	d	1	Haines City FL
+Tacos La Pasadita | Mexican	d	1	Green River UT
+Tacos La Patrona #2	d	1	McDonough GA
+Tacos La Patrona 209	d	1	Los Banos CA
+Tacos La Patrona (Food Truck)	d	1	Houston TX
+Tacos La Patrona LLC	d	1	San Jacinto CA
+Tacos La Patrona y mÃ¡s	d	1	Pharr TX
+Tacos La Patroncita comida mexicana	d	1	Jonesboro AR
+Tacos la Peli	d	1	Los Angeles CA
+Tacos La Pequeña	d	1	Long Beach CA
+Tacos la Perla #2 (truck)	d	1	Oakland CA
+Tacos La Perla Tapatia	d	1	St Anthony ID
+Tacos La Perlita	d	1	College Station TX
+Tacos la perrucha	d	1	Fresno CA
+Tacos La Pesada	d	1	Wichita KS
+Tacos La Pina	d	1	Costa Mesa CA
+Tacos la Piramide	d	1	Albuquerque NM
+Tacos La Placita	d	1	Atlantis FL
+Tacos La Playita	d	1	Napa CA
+Tacos La Poblana Estilo Tijuana	d	1	Littlerock CA
+Tacos La Potosina	d	1	Houston TX
+Tacos la Potranca	d	1	Tracy CA
+Tacos La Potranca & Cantina Miami	d	1	Doral FL
+Tacos La Potranca De Jalisco	d	1	King City CA
+Tacos La Potranka	d	1	Los Angeles CA
+Tacos La prima Silvia	d	1	Sioux City IA
+Tacos La Primavera	d	1	Bethany OK
+Tacos La Protanka	d	1	Compton CA
+Tacos La Providencia	d	1	Tillamook OR
+Tacos Laptam	d	1	Los Angeles CA
+Tacos La Quinta	d	1	Pasco WA
+Tacos La Rana	d	1	Roseburg OR
+Tacos La Rancherita	d	1	Othello WA
+Tacos La Raza	d	1	Richmond CA
+Tacos La Reata	d	1	Detroit MI
+Tacos laredo	d	1	Houston TX
+Tacos La Regia	d	1	Stephenville TX
+Tacos la región mixe	d	1	Huntington Park CA
+Tacos La Restirada	d	1	Los Angeles CA
+Tacos La Revancha Kitchen and Beer	d	1	Long Beach CA
+Tacos La Reyna 2	d	1	Oxnard CA
+Tacos Lareyna Demichoacan	d	1	Salt Lake City UT
+Tacos La Ricura Food Truck	d	1	Concord NC
+Tacos La Rosa	d	1	Willimantic CT
+Tacos La Rueda	d	1	Bellflower CA
+Tacos Las 2 Hermanas	d	1	Merced CA
+Tacos La Sabrosa	d	1	Omaha NE
+Tacos la sabrosita	d	1	Palisade CO
+Tacos La Sabroza	d	1	Manor TX
+Tacos La Salsita	d	1	San Antonio TX
+Tacos Las Amazonas Estilo Jalisco	d	1	Austin TX
+Tacos las amazonas estilo Jalisco # 1	d	1	Austin TX
+Tacos Las Amigas	d	1	Laredo TX
+Tacos La San Juan "Rosita"	d	1	Lakewood CO
+Tacos La San Marqueña Taco Truck	d	1	Oakland CA
+Tacos Las Brasas	d	1	Coachella CA
+Tacos Las Cachetonas	d	1	Los Angeles CA
+Tacos Las Camelias	d	1	Los Angeles CA
+Tacos las carolinas	d	1	Wake Forest NC
+Tacos Las Catrina’s	d	1	Wingate NC
+Tacos Las Cazuelas #2	d	1	Houston TX
+Taco's Las Comadares	d	1	Fort Worth TX
+Tacos Las Cuatas	d	1	San Jacinto CA
+Tacos Las Cuates	d	1	Arcadia CA
+Tacos las cuevas	d	1	Sacramento CA
+Tacos Las De Allison	d	1	Anaheim CA
+Tacos Las Delicias	d	1	Seattle WA
+Tacos Las Espadas	d	1	Redding CA
+Tacos Las Huesas	d	1	La Mesa CA
+Tacos La Shula	d	1	Orange TX
+Tacos La Silla	d	1	Mission TX
+Tacos La Sirenita	d	1	Albuquerque NM
+Tacos Las Koritas	d	1	Los Molinos CA
+Tacos Las Lupitas	d	1	Stratford TX
+Tacos Las Mamis	d	1	Cedar Park TX
+Tacos Las Marias	d	1	Fort Worth TX
+Tacos Las Momias	d	1	Manchester PA
+Tacos Las Morenita Trucks	d	1	College Station TX
+Tacos Las Multias	d	1	Spring Valley CA
+Tacos Las Musas	d	1	Riverside CA
+Tacos Las Palapas	d	1	Gonzales LA
+Tacos Las Patronas	d	1	Camden SC
+Tacos Las Pena	d	1	Spring TX
+Tacos Las Penitas	d	1	Idaho Falls ID
+Tacos Las Peñitas #2	d	1	Pocatello ID
+Tacos Las Peñitas 3	d	1	Idaho Falls ID
+Tacos Las Perlitas y Estrellita Market	d	1	Burley ID
+Tacos Las Ranitas	d	1	Merced CA
+Tacos Las Rosas	d	1	College Station TX
+Tacos Las Salsas	d	1	Bakersfield CA
+Tacos Las Tarascas	d	1	Raleigh NC
+Tacos Las Taraskitas	d	1	Atlanta GA
+Tacos Las Toxicas	d	1	Richmond VA
+Tacos Las Tres Huastecas	d	1	Houston TX
+Tacos La Sultana	d	1	Dallas TX
+Tacos La Sultana (Food Truck)	d	1	Houston TX
+Tacos La Tapatia. Little Angel's Food Service	d	1	Denver CO
+Tacos La Terraza	d	1	Redlands CA
+Tacos La Tia Paisa	d	1	Birmingham AL
+Tacos Latinos 5th de Mayo	d	1	Tulsa OK
+Tacos la tortillería	d	1	Sacramento CA
+Tacos La Tutuli	d	1	Phoenix AZ
+Tacos Lauris	d	1	Odessa TX
+Tacos La Vecina	d	1	Bay Point CA
+Tacos La Veracruzana	d	1	Sandy UT
+Tacos LA Vida	d	1	Rosebud TX
+Tacos La Viejona	d	1	Fontana CA
+Tacos La Viillita	d	1	Medford OR
+Tacos La Villa Cantina - Marietta	d	1	Marietta GA
+Tacos La Villa (white Ln)	d	1	Bakersfield CA
+Tacos La Villita	d	1	Fort Worth TX
+Tacos La Villita | Fresno	d	1	Fresno CA
+Tacos La Welta	d	1	Dallas TX
+Tacos La Wera	d	1	Whittier CA
+Tacos La Zona	d	1	Caldwell ID
+Tacos L Bandido	d	1	Orem UT
+Tacos Leah	d	1	Palm City FL
+Tacos Leales Restaurant	d	1	Brookhaven NY
+Tacos Leannita’s	d	1	Marksville LA
+Tacos Legendarios	d	1	Orlando FL
+Tacos LENCHO's Roma, Tx	d	1	Roma TX
+Tacos Leon Truck	d	1	Long Beach CA
+Tacos Leos	d	1	Herndon VA
+Tacos Lidia	d	1	Fairfield CA
+Tacos Like	d	1	Corcoran CA
+Tacos Lila en Phoenix	d	1	Phoenix AZ
+Tacos Lin	d	1	Glendale AZ
+Tacos linares	d	1	Garland TX
+Tacos Linda Vista	d	1	Roswell GA
+Tacos Lindo Michoacan	d	1	Santa Ana CA
+Tacos Lino's	d	1	Brooklyn NY
+Tacos Lionydas	d	1	Long Beach CA
+Tacos Lira	d	1	San Antonio TX
+Tacos Lira Dallas	d	1	Balch Springs TX
+Tacos Lira Laredo Tx	d	1	Laredo TX
+Tacos Lira San Antonio	d	1	San Antonio TX
+Tacos Listos	d	1	Los Angeles CA
+Taco's Lito	d	1	Beltsville MD
+Tacos Little Puebla- Food Truck	d	1	Dewitt MI
+Tacos Livermore	d	1	Livermore CA
+Tacos Lizarraga	d	1	Rosenberg TX
+TACOS Lizbeth	d	1	New York NY
+Tacos lizeth	d	1	Chicago IL
+Tacos Liz Food truck	d	1	Jurupa Valley CA
+Tacos Lobos	d	1	Los Angeles CA
+Tacos Locàl	d	1	Crested Butte CO
+Tacos Loco	d	1	Rosenberg TX
+Tacos Locos and Grill	d	1	West Columbia SC
+Tacos Locos and Margaritas	d	1	Corpus Christi TX
+Tacos Locos Beeville	d	1	Beeville TX
+Tacos Locos CD Neza	d	1	Arlington VA
+Tacos Locos Deli	d	1	New York NY
+Tacos Locos El Cholo	d	1	Acworth GA
+Tacos Locos Food Truck	d	1	Champaign IL
+Tacos Locos Laredo	d	1	Laredo TX
+Tacos Locos N More	d	1	Miami FL
+Tacos Locos N More Llc	d	1	Miami FL
+Tacos Locos Restaurant & Bar	d	1	Columbia SC
+Tacos Locos The Real Mexican Flavor	d	1	San Angelo TX
+Tacos Loco Taqueria	d	1	Lumberton NC
+Tacos Lokos 4Ever	d	1	Brooklyn NY
+Tacos Lola	d	1	Dallas TX
+Tacos Lolos y mÃ¡s	d	1	Central Point OR
+Tacos Los 2 Carnales	d	1	New York NY
+Tacos Los 2 Carnales Park Ave	d	1	New York NY
+Tacos Los 2 Pollitos	d	1	Long Beach CA
+Tacos Los 3 Hermanos	d	1	San Jose CA
+Tacos Los 3 Paisas	d	1	Fremont CA
+Tacos "Los 3 Potrillos" Estilo Jalisco	d	1	Los Angeles CA
+Tacos Los 3 Principes	d	1	Hanover Park IL
+Tacos Los 3 Reyes	d	1	San Jose CA
+Tacos Los 4 Carnales	d	1	Golden Valley MN
+Tacos Los 4 Carnales MN	d	1	Osseo MN
+Tacos Los 7 Carnales	d	1	Whittier CA
+Tacos los 98	d	1	Fort Worth TX
+Tacos Los Abuelos	d	1	Dallas TX
+Tacos Los Abundis	d	1	Long Beach CA
+Tacos Los Aguacateros	d	1	Stockton CA
+Tacos Los Alegres	d	1	Gardena CA
+Tacos Los Altos Taco Truck	d	1	Hillsborough NC
+Tacos Los Alvarados	d	1	Beasley TX
+Tacos Los Amigos - Madison Heights	d	1	Madison Heights VA
+Tacos Los Angeles Food Truck	d	1	West Jordan UT
+Tacos Los Angeles Restaurant	d	1	West Jordan UT
+Tacos Los Arellano	d	1	Tulsa OK
+Tacos los aztecas	d	1	San Antonio TX
+Tacos Los Barrios - FOOD TRUCK MLK & CHEYENNE	d	1	North Las Vegas NV
+Tacos Los Barrios - Henderson	d	1	Henderson NV
+Tacos Los Betos	d	1	El Monte CA
+Tacos Los Borrados	d	1	Eagle Pass TX
+Tacos Los Brody's	d	1	Aurora CO
+Tacos Los Brother	d	1	Las Vegas NV
+Tacos Los Cabos	d	1	Pomona CA
+Tacos Los Callejeros	d	1	Humble TX
+Tacos Los Campesinos	d	1	Reno NV
+Tacos los cardenas	d	1	South Jordan UT
+Tacos Los Carnalillos	d	1	Los Angeles CA
+TACOS Los Castros birrieria	g	1	Yuma AZ
+Tacos Los Cebollines	d	1	Houston TX
+Tacos Los Centenarios	d	1	Bellflower CA
+Tacos Los Changuitos LLC	d	1	Phoenix AZ
+Tacos Los Chanos	d	1	McKinney TX
+Tacos Los Chanos To Go	d	1	McKinney TX
+Tacos Los Chapitos	d	1	Las Vegas NV
+Tacos Los Chapitos Yeverino	d	1	San Antonio TX
+TACOS Los Chapulines	d	1	San Jose CA
+Tacosloscharros775	d	1	Reno NV
+Tacos los charros food truck	d	1	Acton CA
+Tacos Los Chavalos	d	1	Wilmington DE
+Tacos Los Chemas	d	1	Los Angeles CA
+Tacos Los Chiles	d	1	Granite Falls NC
+Tacos Los Chollos	d	1	Huntington Park CA
+Tacos Los Cholos Fullerton	d	1	Fullerton CA
+Tacos Los Chuchys	d	1	National City CA
+Tacos Los Cielitos	d	1	Hicksville NY
+Tacos Los Colegas	d	1	Northglenn CO
+Tacos Los Compitas	d	1	Thermal CA
+Tacos los consentidos de chicago	d	1	Chicago IL
+Tacos Los Corrales	d	1	Pontiac MI
+Tacos "Los Coyotes"	d	1	Fort Worth TX
+Tacos Los Cuates	d	1	Bakersfield CA
+Tacos los cuates 209	d	1	Turlock CA
+Tacos Los Cuates Wilmington	d	1	Los Angeles CA
+Tacos Los Cuatitos	d	1	Statham GA
+Tacos los Cuatitos 1	d	1	Winder GA
+Tacosloscuevas	d	1	Wilmington CA
+Tacos Los de La Indiana	d	1	La Puente CA
+Tacos Los De Reza	d	1	Aurora CO
+Tacos Los Desvelados Pasadena	d	1	Pasadena CA
+Tacos Los Dieguitos	d	1	Dallas TX
+Tacos Los Dos Amigos	d	1	Houston TX
+Tacos los Dos Carnales	d	1	Laredo TX
+Tacos Los Dos Hermanos	d	1	Turlock CA
+Tacos Los Dos Pepes	d	1	San Antonio TX
+Tacos los Dos potrillos	d	1	San Antonio TX
+Tacos Los Elis	d	1	La Ward TX
+Tacos Los Ernesto - Mexican Street Tacos	d	1	Crystal MN
+Tacos Los Flacos	d	1	El Paso TX
+Tacos Los Gallillos	d	1	Prospect Heights IL
+Tacos Los Garcia	d	1	Kemp TX
+Tacos Los Gauchi’s	d	1	Fort Lauderdale FL
+Tacos Los Goldos Sports Bar	d	1	Yoakum TX
+Tacos Los Gomez	d	1	Orem UT
+Tacos Los Gómez Food Truck	d	1	Orem UT
+Tacos los Gordos AZ	d	1	Salome AZ
+Tacos los gordos estilo tijuana	d	1	Irwindale CA
+Tacos Los Gordos Laredo,Tx	d	1	Laredo TX
+Tacos Los Gordos Restaurant	d	1	Ogden UT
+Tacos los grillos	d	1	Mesa AZ
+Tacos Los Grullenses #1	d	1	Porterville CA
+Tacos Los Guaporrinez	d	1	Fresno CA
+Tacos Los Gueros NJ	d	1	Union City NJ
+Tacos Los Guerreros	d	1	Denver CO
+Tacos Los Guichos	d	1	Los Angeles CA
+Tacos Los Guichos LLC	d	1	Las Vegas NV
+Tacos Los Hernandez	d	1	Oakland CA
+Tacos Los Huaches Mexican Restaurant	d	1	Moore OK
+Tacos Los Iniguez	d	1	Santa Rosa CA
+Tacos Los Jacona	d	1	Watsonville CA
+Tacos Los Jacona food truck	d	1	Watsonville CA
+Tacos LOS JAIBOS	d	1	Marietta GA
+Tacos Los Jarochitos	d	1	Hodgkins IL
+Tacos Los Jarochos	d	1	Memphis TN
+Tacos Los Juanes	d	1	Lemoore CA
+Tacos Los Juarez	d	1	Oklahoma City OK
+Tacos Los Machettes	d	1	Los Angeles CA
+Tacos Los Mamones	d	1	Fort Worth TX
+Tacos Los Mexicanas Catrachas	d	1	Plant City FL
+Tacos los mexicanos food truck	d	1	Hartford CT
+Tacos Los Mixes	d	1	Lennox CA
+Tacos los molcajetes	d	1	Hermiston OR
+Tacos Los Morros	d	1	East Stroudsburg PA
+Tacos Los Musicos	d	1	Santa Ana CA
+Tacos Los Neri	d	1	Henderson NV
+Tacos Los Nortenos	d	1	Thornton CO
+Tacos Los Olivarez	d	1	Indio CA
+Tacos Los Paisanos Mexican Food	d	1	Raeford NC
+Tacos Los paisas	d	1	Ulysses KS
+Tacos Los Parados	d	1	Las Vegas NV
+Tacos Los Parientes	d	1	Pearland TX
+Tacos Los parientes #2	d	1	Houston TX
+Tacos Los Patroncitos	d	1	Aurora CO
+Tacos Los Pelones	d	1	Los Angeles CA
+Tacos Los Peluches	d	1	San Jose CA
+Tacos Los Penas Estilo Nayarit	d	1	Colorado Springs CO
+Tacos Los Perez	d	1	Fresno TX
+Tacos Los Pericos	d	1	Tulare CA
+Tacos Los Perrones	d	1	Sacramento CA
+Tacos Los Poblanos #1 Estilo Tijuana	d	1	Los Angeles CA
+Tacos Los Portales	d	1	McPherson KS
+Tacos Los Potrillos (Restaurant)	d	1	West Covina CA
+Tacos Los Primitos	d	1	Whittier CA
+Tacos Los Primos de Aranda	d	1	West Covina CA
+Tacos Los Primos Del Sur	d	1	Mountain View CA
+Tacos Los Primos - Food Stand	d	1	Seattle WA
+Tacos Los Primos Llc	d	1	North Charleston SC
+Tacos Los Primos Mobile Food Truck	d	1	Arlington VA
+TACOS los primos UTAH	d	1	Draper UT
+Tacos Los Primos Yakima	d	1	Yakima WA
+Tacos los Queretanos 1	d	1	Naples FL
+Tacos Los Quincitos | Mexican Food Truck	d	1	Bandera TX
+Tacos Los Rabanitos	d	1	Taft CA
+Tacos Los Rancheros	d	1	Northglenn CO
+Tacos los regios	d	1	Kemp TX
+Tacos Los Reyes Taco Truck	d	1	Sacramento CA
+Tacos Los Robles	d	1	Pasadena TX
+Tacos Los Rochas	d	1	Homestead FL
+Tacos Los Rodriguez	d	1	Santa Ana CA
+Tacos Los Rorros	d	1	Denver CO
+Tacos Los rudos	d	1	Milliken CO
+Tacos Los Ruelas	d	1	Hayward CA
+Tacos Los Sabrosos	d	1	Bakersfield CA
+Tacos Los Salazares	d	1	Hesperia CA
+Tacos los sombreros	d	1	Laredo TX
+Tacos los tamez	d	1	Houston TX
+Tacos Los Tigres Del Bronx	d	1	Bronx NY
+Tacos Los Tios	d	1	Salem OR
+Tacos Los Tomateros	d	1	Huntington Park CA
+Tacos Los Toritos #1	d	1	Gardena CA
+Tacos Los Toros (Orange Ave) #3	d	1	Roanoke VA
+Tacos los Torres	d	1	Santa Ana CA
+Tacos Los Tres Compadres	d	1	Buckeye AZ
+Tacos los Tres Garcias	d	1	Compton CA
+Tacos Los Tres Hermanos	d	1	Sacramento CA
+Tacos Los Tres Reyes	d	1	San Jose CA
+Tacos Los Troncos	d	1	Temple TX
+Tacos los Troncos #2	d	1	Belton TX
+Tacos Los Valencia	d	1	Sacramento CA
+Tacos Los Vales	d	1	Phoenix AZ
+Tacos Los Vaqueros #4	d	1	Denver CO
+Tacos Los Vaqueros Aurora	d	1	Denver CO
+Tacos Los Vaqueros Commerce City	d	1	Commerce City CO
+Tacos Los Viejones	d	1	Thornton CO
+Tacos los volcanes	d	1	Olivehurst CA
+Tacos Los Yaquis	d	1	Los Angeles CA
+Tacos Los Zacatecanos | Mexican Food Truck	d	1	Mountain Home ID
+Tacos Loteria	d	1	Meridian ID
+Tacos L Patron	d	1	Los Angeles CA
+Tacos Lucas	g	1	Cut And Shoot TX
+Tacos Lucaz	d	1	Perris CA
+Tacos Lucerito	d	1	Longview TX
+Tacos Lucha Libre	d	1	Lovington NM
+Tacos Lujano	d	1	Mountain View CA
+Tacos Luna y Mas	d	1	Winchester KY
+Tacos Lupita 2	d	1	Brooklyn NY
+Tacos Lupita Gloucester	d	1	Gloucester MA
+Tacos Lupita - North Lawrence	d	1	Lawrence MA
+Tacos Lupitas	d	1	Passaic NJ
+Tacos Lyly's	d	1	Austin TX
+Tacos Lety	d	1	

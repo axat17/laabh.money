@@ -1,0 +1,289 @@
+Studio 3	o	21	Honolulu HI;Greensboro NC;Northwood IA
+Studio 33	o	10	Havre MT;Wichita KS;Louisville KY
+Studio 360	o	12	San Bruno CA;San Jose CA;Iron Mountain MI
+Studio 37	o	11	Austin TX;Panama City Beach FL;Westminster MD
+Studio 34	o	9	New York NY;Duncanville TX;McKean PA
+Studio 31	o	9	Prattville AL;Jackson TN;Plainville CT
+Studio 3 Salon	o	8	Sonora CA;Elk Grove CA;Hartselle AL
+Studio 36	o	7	Urbana OH;Piqua OH;Mobile AL
+Studio 310	o	6	West Hartford CT;Braceville IL;Moses Lake WA
+Studio 30	o	5	Saranac Lake NY;Latrobe PA;Stanwood IA
+Studio 304	o	5	Henryetta OK;Annapolis MD;Lincoln City OR
+Studio 32	o	5	Chicago IL;Portsmouth OH;Chesterfield IN
+Studio 39	o	3	Springfield OH;Lyons NY;Coats NC
+Studio 39	e	2	Annapolis MD;New York NY
+Studio 305	o	4	Atlanta GA;Cortez CO;St Peters MO
+Studio 306	o	4	Hazel Crest IL;Mosinee WI;Boca Raton FL
+Studio 31 Salon	o	4	Jackson TN;Verona NY;Traverse City MI
+Studio 3 Dance	o	4	Plano TX;Swanton VT;Scio Twp MI
+Studio 301	o	2	Chesapeake OH;Ukiah CA
+Studio 301	e	1	Portage WI
+Studio 303	o	3	Green Bay WI;Englewood CO;North Bergen NJ
+Studio 318	o	3	Natchitoches LA;Enterprise AL;Sheffield MA
+Studio 3:19	o	3	Monroeville AL;Lufkin TX;Opelika AL
+Studio 320	o	3	El Segundo CA;Delphos OH;St Paul MN
+Studio 35	o	3	Palacios TX;Nelson WI;L'Anse MI
+Studio 3 Salon & Spa	o	3	Waverly NY;Ooltewah TN;Pierre SD
+Studio 307	o	2	Spokane WA;Winsted CT
+Studio 309	o	2	Kingston PA;Marion OH
+Studio 30 Salon	o	2	Fenton MO;High Ridge MO
+Studio 311	d	1	Alexandria VA
+Studio 311	o	1	Rockford IL
+Studio 312	o	2	Garner NC;Dalton GA
+Studio 314	o	2	Creedmoor NC;Vestavia Hills AL
+Studio315	o	2	Hebron NE;Tully NY
+Studio 316	o	2	Rockford IL;Chambersburg PA
+Studio 31 Dance Center	e	1	Murrieta CA
+Studio 31 Dance Center	o	1	Murrieta CA
+Studio 324	o	2	Somers CT;Enfield CT
+Studio 325	o	2	Cromwell CT;West Palm Beach FL
+Studio 327	o	2	Lumberton TX;Princeton NJ
+Studio 329	o	2	Coplay PA;Warren PA
+Studio 32 Dance Company	o	2	Canfield OH;Jonesboro AR
+Studio 331	o	2	Bremen IN;Brantley AL
+Studio 33 Hair Design	o	2	Cloquet MN;Belmont NC
+Studio 343	o	2	Amenia NY;Sumner WA
+Studio 347	o	2	Los Angeles CA;Brookhaven NY
+Studio 34 Hair Salon	o	2	Jackson MS;New York NY
+Studio 355	d	1	Davis CA
+Studio 355	o	1	Rockville MD
+Studio 35 Salon	o	2	Newtown PA;Knox IN
+Studio 360 Hair Salon	o	2	Cinnaminson NJ;McSherrystown PA
+Studio 360 Salon	o	2	Sheboygan WI;Chatham NJ
+Studio 360 Salon & Spa	o	2	Paradise TX;Port Orchard WA
+Studio 365	o	2	Canal Fulton OH;Canyon Lake TX
+Studio 369	o	2	Brooklyn NY;Willow Park TX
+Studio 379	o	1	Montoursville PA
+Studio 379	e	1	Browns Mills NJ
+Studio 37 Salon	o	2	Middleville MI;Johnstown OH
+Studio 38	o	2	Sleepy Hollow NY;Billings MT
+Studio 3 Eleven	o	2	Naperville IL;Louisville KY
+Studio 3 Hair Design	o	2	Rothsay MN;Mason OH
+Studio 3 Pilates	o	2	Summit Twp MI;Wasilla AK
+Studio 3Sixty	o	2	Green Bay WI;Wilkesboro NC
+Studio 300	o	1	Havana IL
+Studio 3019	o	1	Indianapolis IN
+Studio302, Llc	o	1	Leesburg VA
+Studio 303 Wellness Collective	o	1	Haiku HI
+Studio 304 & Boutique	o	1	Harris Twp PA
+Studio 305 Hair Salon	o	1	Lockport IL
+Studio 305, Home Of The Rolle Project	o	1	Miami FL
+Studio305 Salon & Spa	o	1	Miami FL
+Studio 306 Salon and Spa	o	1	Fargo ND
+Studio 306 West Hair Salon	o	1	Columbia MO
+Studio 307 Cosmetology by Randi	o	1	Eugene OR
+Studio 307 Dance Center	o	1	Rock Springs WY
+Studio 307 Salon	o	1	Edgewater MD
+Studio 307 Salon & Beauty Co	o	1	Ringgold GA
+Studio 308	o	1	Gifford IL
+Studio 309 Salon & Color Cafe	o	1	Winston-Salem NC
+Studio 30 Disco, Inc. Dba Waterfront Grill	d	1	Herkimer NY
+Studio 30 Floral	o	1	Stanwood IA
+Studio 30 Franchising	o	1	Rancho Cucamonga CA
+Studio 30 Hair Concepts	o	1	Merrillville IN
+Studio 30 Maney	o	1	Asheville NC
+Studio 30 Nails (inside Sola Salons)	o	1	Birmingham MI
+Studio 30, The Kettlebell Fit Club	o	1	Rancho Cucamonga CA
+Studio 30three	o	1	Denver CO
+Studio 310 Hair Salon	o	1	Boston MA
+Studio 31:13	o	1	Sheboygan WI
+Studio 3:11 Cosmetics & Esthetics	o	1	Benton AR
+Studio 311 Yoga & Fitness	o	1	Daytona Beach FL
+Studio 3125	o	1	Tempe AZ
+Studio 312 Barber Lounge	o	1	Murfreesboro TN
+Studio 312 Salon	o	1	Oviedo FL
+Studio 313	o	1	Florence SC
+Studio 313 Pilates	o	1	Grosse Pointe MI
+Studio 314 Salon	o	1	Des Peres MO
+Studio 315 Hair Salon	o	1	Geneva IL
+Studio 315 Salon	o	1	Titusville FL
+Studio316 Fitness	o	1	McPherson KS
+Studio 316 Hair Salon	o	1	Rockford IL
+Studio 316 Salon	o	1	Houston TX
+Studio 317	o	1	Guilford CT
+Studio 3-17 Beauty & Barber Lounge	o	1	Mauldin SC
+Studio 317 Fitness & Cycling	o	1	Greenwood IN
+Studio 317 Salon	o	1	Austin TX
+Studio 31-81	o	1	Carlsbad CA
+Studio 318 Hair Salon	o	1	Monroe LA
+Studio 318 • Salon	o	1	Cape Girardeau MO
+Studio31 - A Pilates Studio	o	1	Oxford AL
+Studio 31 Beauty Bar	o	1	Stuart OK
+Studio 31B Hair Salon	o	1	Marlborough CT
+Studio 31 & Co	o	1	Corinth MS
+Studio 31 Hair Design	o	1	Lockport NY
+Studio 31 Hair Lab	o	1	Houston TX
+Studio 31 Hair Salon	o	1	Clarksville TN
+Studio 31 Massage	o	1	Wethersfield CT
+Studio 31 Medical + Aesthetics	o	1	Collinsville OK
+Studio 31 MS	o	1	Clinton MS
+Studio 31 Salons	o	1	Marysville OH
+Studio 3205	o	1	Pascagoula MS
+Studio 320 Dance	o	1	Kearney MO
+Studio 320 Glam Bar	o	1	Wetumpka AL
+Studio 321	o	1	Pineville NC
+Studio 321 Fitness and Dance	e	1	Palm Bay FL
+Studio 321 Fitness & Dance	o	1	Palm Bay FL
+Studio 321 Med Spa	o	1	Mansfield OH
+Studio 321 Tile & Plumbing Showroom	o	1	Hickory NC
+Studio 322	o	1	Port St Joe FL
+Studio 322LA	o	1	Woodland Hills CA
+Studio 3:23 Dance and Performing Arts	o	1	Rockwall TX
+Studio 325 Salon	o	1	Gambrills MD
+Studio 3-26	o	1	Mesa AZ
+Studio 326 Hair Designs	o	1	Bedford IN
+Studio 328	o	1	Mobile AL
+Studio 329 Hair Salon	o	1	Simi Valley CA
+Studio 329 Salon	o	1	Bentonville AR
+Studio 329 Salon & Boutique	o	1	Springdale AR
+Studio 32 barbershop San Angelo	o	1	San Angelo TX
+Studio 32 Family Hair Care	o	1	Farmland IN
+Studio 32 Grooming Lounge	o	1	Tempe AZ
+Studio 32 Hair & Nails	o	1	Anderson IN
+Studio 32NINE Salon Suites & Spa	o	1	Toledo OH
+Studio 32 Salon & Spa	o	1	Crawfordsville IN
+Studio 330	o	1	Augusta ME
+Studio 3300	o	1	Newport News VA
+Studio 33 266 South McGregor Blvd Suite103	o	1	Mobile AL
+Studio 333	o	1	Lake Helen FL
+Studio 333 Esthetics	o	1	McMinnville OR
+Studio 333 Hair & Nail Salon	o	1	Mifflinburg PA
+Studio 333 Healthy Hair Care Salon	o	1	Orange City FL
+Studio 335	o	1	Beaverton OR
+Studio 337 LLC	o	1	Lake Charles LA
+Studio33809	o	1	Lewes DE
+Studio 339 LLC	o	1	Fond du Lac WI
+Studio 33 Dance Center	o	1	Buckhannon WV
+Studio 33 Dance Company	o	1	Goldsboro NC
+Studio 33 Hair by AnaVictoria and Leah	o	1	Round Rock TX
+Studio 33 Haircare and Restoration	o	1	Springdale OH
+Studio 33 hair salon	o	1	Oak View CA
+Studio33 Kitchen Bath Home Showroom by Famous Supply	o	1	Cleveland OH
+Studio 33 - LagreeX Westfield	o	1	Westfield MA
+Studio 33 Music & Art	e	1	Harwood MD
+Studio 33 Salon & Spa	o	1	Columbus OH
+Studio 341	o	1	Orem UT
+Studio 342	o	1	Red Oak TX
+Studio 3426	o	1	Peoria IL
+Studio 345 Salon	o	1	Sparta MI
+Studio 346	o	1	Cedar Rapids IA
+Studio 348	o	1	Roseburg OR
+Studio 3490	d	1	Seaford NY
+Studio 34 Boynton Hair Salon	o	1	Boynton Beach FL
+Studio 34 Dance Company	o	1	East Providence RI
+Studio 34 Dance Studio	o	1	Oxford CT
+Studio 34 Delray Hair and Beauty Salon	o	1	Delray Beach FL
+Studio 34 Design Team	o	1	Lima OH
+Studio 34 Furniture & Design	o	1	Newnan GA
+Studio 34 Hair Design	o	1	Downers Grove IL
+Studio 34 Nutrition	d	1	Lubbock TX
+Studio 34 NVNY	o	1	Newark Valley NY
+Studio 34 Pilates	o	1	Berkeley CA
+Studio 34 Salon	o	1	Matawan NJ
+Studio 34 Salon and Day Spa	o	1	Las Vegas NV
+Studio 34 Yoga Healing Arts	o	1	Philadelphia PA
+Studio 350	o	1	Fort Lauderdale FL
+Studio 350 LifeStart Wellness	o	1	Chicago IL
+Studio 351	o	1	Wasilla AK
+Studio 351 Hair Salon	o	1	Fort Oglethorpe GA
+Studio 352	e	1	San Francisco CA
+Studio 356	o	1	Culpeper VA
+Studio 357	o	1	Sparta TN
+Studio 358	d	1	San Francisco CA
+Studio 3580 Llc-sba Small 7a Term	d	1	Philadelphia PA
+Studio 359	o	1	Saint George UT
+Studio 359 Salon & Day Spa	o	1	St George UT
+Studio 35 Beauty Suite	o	1	Freeburg PA
+Studio 35 Cinema and Drafthouse	e	1	Columbus OH
+Studio 35 Photography	o	1	Salisbury NC
+Studio 360 Barbershop & School	o	1	Charlottesville VA
+Studio 360 Dance	o	1	Cedar Rapids IA
+Studio 360 Dance and Fitness	o	1	San Antonio TX
+Studio 360 Fitness	o	1	Westport CT
+Studio 360º Hair Design	o	1	McAllen TX
+Studio 360 Hair Gallery	o	1	Missouri City TX
+Studio 360 Hair & Nails	o	1	Sparks Glencoe MD
+Studio 360 Hair Salon Txk	o	1	Texarkana TX
+Studio 360, Inc	o	1	Melbourne FL
+Studio 360. LLC	o	1	Deforest WI
+Studio 360 Med Spa	o	1	Highland Village TX
+Studio 360 Pole and Group Fitness Center	o	1	Jacksonville NC
+Studio 360 Pole & Dance	o	1	Syracuse NY
+Studio 360 Salon And Day Spa	o	1	Rocky Mount NC
+Studio 360- Sara Neuhaus	o	1	Marion IA
+Studio 364	o	1	Mountain View CA
+Studio 365 Athletic Arts	o	1	Stittville NY
+Studio 366	o	1	Hendersonville TN
+Studio 367 Beauty Salon	o	1	Cabot AR
+Studio368	o	1	El Monte CA
+Studio 369 Hair & Nails	o	1	Lena IL
+Studio 36 Bead Shop & Artisans Gallery	o	1	Limerick Twp PA
+Studio 36 Hair Salon	o	1	Tuscola IL
+Studio 36OM	o	1	Silverdale WA
+Studio 36 Organics	o	1	Del Mar CA
+Studio 36 Salon	o	1	Avon IN
+Studio 36 Salon and Spa	o	1	Kingsport TN
+Studio 36 salon & spa	o	1	Pocahontas IL
+Studio 36 - Salsa Casino School	o	1	Tampa FL
+Studio 3708 Rachel Moore/ Brandi Lee	o	1	Deatsville AL
+Studio 371	o	1	Houma LA
+Studio 372 Salon and Spa	o	1	Winter Park FL
+Studio 373degrees Fitness & Health	o	1	Mukilteo WA
+Studio 375	o	1	Monticello IN
+Studio 37 Custom Creations/Ember Shirt Co	o	1	Klamath Falls OR
+Studio 37 Eyelash Extentions and Hair	o	1	Naples FL
+Studio 37 Nail Lounge	o	1	Tucson AZ
+Studio 37 Xtreme Lashes & Hair	o	1	Naples FL
+Studio385	o	1	Eugene OR
+Studio 38 Esthetics	o	1	Freer TX
+Studio 38 Family Hair Care	o	1	Macon MO
+Studio 38 Fitness	o	1	Stoneham MA
+Studio 38 Hair Salon	o	1	Stuart FL
+Studio 390	o	1	Cresco PA
+Studio 3903	e	1	Jacksonville FL
+Studio 391	o	1	North Boston NY
+Studio 391 Salon	o	1	Boston NY
+Studio 395 Hair Salon	o	1	Kettle Falls WA
+Studio 39 Salon	o	1	Kansas City MO
+Studio 39 Salon & Spa	o	1	Plant City FL
+Studio 3 A Dance Company	o	1	Chesaning MI
+Studio 3 A Salon	o	1	Cooper City FL
+Studio 3 Barber Lounge	o	1	Corona CA
+Studio 3 Beauty and Spa	o	1	Charlotte NC
+Studio 3 Beauty Bar LLC	o	1	Dequincy LA
+Studio3b Family Hair Salon	o	1	Grafton WV
+Studio 3B Hair Design	o	1	Coeur D'Alene ID
+Studio 3B Hair & Tanning	o	1	White Hall WV
+Studio 3 & Co	o	1	Laurinburg NC
+Studio 3 Dance Academy	o	1	Springfield MO
+Studio 3D Brows, Lashes and PMU	o	1	Miami FL
+Studio 3D Nails	o	1	Manchester CT
+Studio 3eight9	o	1	Mobile AL
+Studio 3 Eleven Salon	o	1	St Matthews KY
+Studio 3 Family Salon and Spa	o	1	St Peters MO
+Studio 3 Fitness	o	1	Seattle WA
+Studio 3 FIVE 8	o	1	Cornelius NC
+Studio 3 Flowers LLC	o	1	La Plata MD
+Studio 3four3 - Nails and Boutique	o	1	David City NE
+Studio 3H	o	1	Taftville CT
+Studio 3 Hair and Nails	o	1	San Antonio TX
+Studio 3 Hair and Nail Salon	o	1	Oroville CA
+Studio 3 Hair Artistry	o	1	Fort Myers FL
+Studio 3 Hair Salon	o	1	Butler GA
+Studio 3 Massage Therapy	o	1	Jonesboro AR
+Studio 3 Nail Bar	o	1	Green Bay WI
+Studio 3 On the Plaza	o	1	Liberal KS
+Studio 3 Performing Arts Academy	e	1	Gilbert AZ
+Studio 3 Pilates Inc	o	1	Anaheim CA
+Studio 3 Pilates Incorporated	o	1	Orange CA
+Studio 3p, Llc	o	1	Irmo SC
+Studio 3Ree	o	1	Waunakee WI
+Studio 3 Salon & Spa East	o	1	Cleveland OH
+Studio 3sixT	o	1	Denver CO
+Studio 3sixty5	o	1	Santa Clara CA
+Studio 3 Slider Bar	d	1	Foxborough MA
+Studio 3 Spa & Nails	o	1	New Canaan CT
+Studio 3 Thirity 3	o	1	Tempe AZ
+Studio 3 Twenty One	o	1	Altoona PA
+Studio 3-V Dance Center	o	1	Independence MO
+Studio 3 Yoga	o	1	Upland CA

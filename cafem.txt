@@ -1,0 +1,457 @@
+Cafe Milano	d	15	Pocomoke City MD;Reno NV;Salisbury MD
+Cafe Madrid	d	12	Dallas TX;Oakland CA;Canaan CT
+Cafe Med	d	12	Waterbury CT;Deerfield Beach FL;San Francisco CA
+Cafe Mimosa	d	11	Louisville KY;Wilmington NC;Rohnert Park CA
+Cafe Metro	d	10	New York NY;Teaneck NJ;Auburn NE
+Cafe Mozart	d	10	Evanston IL;San Juan Capistrano CA;Bardstown KY
+Cafe Madeleine	d	7	San Diego CA;San Francisco CA;El Paso TX
+Cafe Monet	d	7	McLean VA;Kensington MD;Millburn NJ
+Cafe M	d	7	Bozeman MT;Berkeley CA;Savannah GA
+Cafe Max	d	7	Kalispell MT;Plano TX;Culver IN
+Cafe Muse	d	6	North Liberty IA;San Francisco CA;Fargo ND
+Cafe Mediterranean	d	6	Wichita KS;Cincinnati OH;Baton Rouge LA
+Cafe Mia	d	6	Closter NJ;Seattle WA;Washington DC
+Cafe Mexicali	d	5	Windsor CO;Fort Collins CO;Greeley CO
+Cafe Mexico	d	5	Plano TX;Northglenn CO;Westminster CO
+Cafe Mirage	d	5	Ocean City MD;Port Chester NY;Schiller Park IL
+Cafe Mocha	d	5	New York NY;Minneapolis MN;Sterling Heights MI
+Cafe Maria	d	4	Passaic NJ;Chico CA;San Francisco CA
+Cafe Martin	d	4	Roswell GA;Shelburne Falls MA;Brooklyn NY
+Cafe Maya	d	4	Madison WI;Wappingers Falls NY;Dallas TX
+Cafe Moka	d	4	Lynn MA;Charlotte NC;Tavernier FL
+Cafe Mac	d	2	Saint Paul MN;Birmingham AL
+Cafe Mac	o	1	Sonoma CA
+Cafe Madeline	d	3	Brooklyn NY;Fairfield CT;Seattle WA
+Cafe Main	d	3	Millburn NJ;Pleasanton CA;Grandview MO
+Cafe Mambo	d	2	Paia HI;Westhampton Beach NY
+Cafe Mambo	h	1	El Paso TX
+Cafe Mangia	d	3	Colchester CT;Los Angeles CA;Lafayette NJ
+Cafe Manna	d	3	Brookfield WI;New York NY;Arlington VA
+Cafe Masala	d	3	Sparks NV;Saint Petersburg FL;Rockville MD
+Cafe Medi	d	3	Miami Beach FL;Hurst TX;Keller TX
+Cafe Melange	d	2	Kirkland WA;San Francisco CA
+Cafe Melange	h	1	Sacramento CA
+The Cafe Meow	d	3	Roseville MN;Minneapolis MN;New Hope MN
+Cafe Milan	d	3	Playa del Rey CA;Fayetteville NY;Santa Clara CA
+Cafe Mix	d	3	Lancaster PA;Apache Junction AZ;Mesa AZ
+Cafe Moca	d	3	Cincinnati OH;New York NY;Ridgewood NY
+Cafe Madison	d	2	Albany NY;Seattle WA
+Cafe Magnolia	d	2	Scotts Hill TN;Kennewick WA
+Cafe Maison	d	2	Kansas City MO;Church Point LA
+Cafe Mak	d	2	Buena Park CA;Los Angeles CA
+Cafe Mandarin	d	2	Richardson TX;New York NY
+Cafe Manhattan	d	2	Clayton MO;New York NY
+Café Margarita	d	2	Tombstone AZ;Phoenix AZ
+Cafe Marguerite	d	2	Margaretville NY;Minneapolis MN
+Cafe Marie	d	2	Tunica MS;New York NY
+Cafe Marika	d	2	Cleveland OH;Sacramento CA
+Cafe Marquise	d	2	Naples FL;Marco Island FL
+Cafe Martha	d	2	Bloomsburg PA;Scottsdale AZ
+Café Matisse	d	2	Orlando FL;San Jose CA
+Cafe Maurice	d	2	Wichita KS;Los Angeles CA
+Cafe Mauro	o	1	Carle Place NY
+Cafe Mauro	d	1	North Arlington NJ
+Cafe Mavi Express	d	2	Maplewood NJ;Summit NJ
+Cafe Medina	d	2	Medina TN;New York NY
+Cafe Mekong	d	2	Blacksburg VA;Miami Gardens FL
+Cafe Mercato	d	2	New York NY;Denver CO
+Cafe Mermaid	d	2	Marina del Rey CA;Los Angeles CA
+Cafe Mezzanotte	d	2	Severna Park MD;Wilmington DE
+Cafe Miami	d	2	St Louis MO;Cleveland OH
+Cafe Miaroma	d	2	Chattanooga TN;Cleveland TN
+Cafe Michael	d	2	Chagrin Falls OH;Brownsboro AL
+Cafe Michel	d	2	Clifton Forge VA;Lexington VA
+Cafe Michelle	d	2	Aberdeen MD;Chicago IL
+Cafe Milo	d	2	Ames IA;Norfolk VA
+Café Mineiro	d	2	Deerfield Beach FL;Orlando FL
+Cafe Minerva	d	2	New York NY;Hermosa Beach CA
+Cafe Miso	d	2	Dallas TX;Chino Hills CA
+Cafe Mixx	d	2	Suwanee GA;Fullerton CA
+Cafe Mod	d	2	Ashland MA;Warsaw IN
+Cafe Mogador	d	2	New York NY;Brooklyn NY
+Cafe Momentum	d	2	Dallas TX;Pittsburgh PA
+Cafe Momo	d	2	Atlanta GA;Seattle WA
+Cafe Mona	d	2	Stillwater OK;Long Beach CA
+Cafe Monaco	d	2	Sacramento CA;Mc Lean VA
+Cafe Monarch	d	2	Littleton MA;Scottsdale AZ
+Cafe Monte	d	2	Charlotte NC;New York NY
+Cafe Monte Carlo	d	2	Cape Canaveral FL;New Bedford MA
+Cafe Montmartre	d	2	Madison WI;Reston VA
+Café Montrose	d	1	Glendale CA
+Café Montrose	h	1	Houston TX
+Café Moore	d	2	New York NY;Anaheim CA
+Cafe Morocco	d	2	Sacramento CA;Auburn CA
+Cafe Mosaic	d	2	Washington MO;Benton Harbor MI
+Cafe Motif	d	2	Gilroy CA;Los Angeles CA
+Cafe Murano	d	2	San Francisco CA;Altamonte Springs FL
+Cafe Muscat	d	2	New York NY;Great Neck Plaza NY
+Cafe M25	d	1	Naples FL
+Cafe Mabel's	d	1	Laurel MT
+Cafe Macchiato	d	1	Spencerport NY
+Cafe Macondo	d	1	San Francisco CA
+Cafe Maddalena	d	1	Dunsmuir CA
+Cafe Maddie	d	1	Quincy MA
+Cafe Maddison	d	1	East Greenbush NY
+Cafe Madeira	d	1	Springfield OR
+Cafe Madelaine	d	1	Jersey City NJ
+Café Madeleine Bakery And Wine	d	1	Farmville NC
+Cafe Mademoiselle	d	1	San Francisco CA
+Cafe Madera Pa	d	1	Waterford PA
+Cafe Madina	d	1	Irving TX
+Cafe Madinah	d	1	Hicksville NY
+Café Madison Holland	d	1	Holland PA
+Cafe Mado	d	1	New York NY
+Cafe Madre	d	1	Carmichael CA
+Cafe Madrid Deli & Bakery Llc	d	1	Orlando FL
+Cafe Madsen	d	1	Salt Lake City UT
+Cafe Maestro	d	1	Philadelphia PA
+Cafe Magazzino	d	1	Burbank CA
+Cafe' Magellan	d	1	Hot Springs Village AR
+Cafe Maggie	d	1	Tucson AZ
+Cafe Magon	d	1	Glen Mills PA
+Cafe Maharani	d	1	Honolulu HI
+Cafe Mahjaic	d	1	Lotus CA
+Cafe Mahogany	d	1	Detroit MI
+Cafemaik	d	1	Miami FL
+Cafe main street	d	1	Ferndale CA
+Cafe Main Street 254	d	1	Porterville CA
+Cafe Maiz de El Cholo	d	1	Mission Viejo CA
+Cafe Maji	d	1	Artesia CA
+Cafe Ma'kai	d	1	Nashville TN
+Cafe Makario	g	1	Everett WA
+Cafe Mako	d	1	Chicago IL
+Cafe MAKS	d	1	Niles IL
+Cafe Malaga	d	1	McKinney TX
+Cafe Malay	d	1	Houston TX
+Cafe Malbis	d	1	Daphne AL
+Cafe Mallow	d	1	Downey CA
+Cafe Malou	d	1	New Orleans LA
+Cafe Malta	d	1	Austin TX
+Café Mam	d	1	Eugene OR
+Café Mamajuana	d	1	Colchester VT
+Cafe Mami	d	1	Cambridge MA
+Cafe Mamo	d	1	Grand Rapids MI
+Cafe Mamou	d	1	Baton Rouge LA
+Cafe Mamtaz	d	1	South Boston MA
+Cafe Mana	d	1	Los Angeles CA
+Cafe Mañanero	d	1	Columbus TX
+Cafe Mandolin	d	1	Richmond VA
+Cafemandu	d	1	Irving TX
+Cafe Manet	d	1	Baltimore MD
+Cafe Mangal	d	1	Wellesley MA
+Cafe Mango	d	1	Portland OR
+Cafe Mangosix	d	1	Los Angeles CA
+Cafe Mangu	d	1	Pflugerville TX
+Cafe Maniia	d	1	New York NY
+Cafe Manila	d	1	Brentwood CA
+Cafe Manjares	d	1	Wapato WA
+Cafe Manna Java West	d	1	Dubuque IA
+Cafe Mannina	d	1	Hackensack NJ
+Cafe Manolo	d	1	Westport CT
+Cafe Manoomin	d	1	Crandon WI
+Cafe Manzano	d	1	Tijeras NM
+Cafe Manzi's	d	1	Worcester MA
+Cafe Maple	d	1	Glendale CA
+Cafe Marbella	d	1	Chicago IL
+Cafe Marbella Tapas	d	1	Chicago IL
+Cafe Marcel	d	1	Tucson AZ
+Cafe Marceline	d	1	Marceline MO
+Cafe Marche	d	1	Pascagoula MS
+Cafe Marcus	d	1	Jupiter FL
+Cafe Mardi Gras	d	1	Philadelphia PA
+Cafe Mare	d	1	Santa Cruz CA
+Café Margaux	d	1	Cocoa FL
+Café Margo	d	1	Chicago IL
+Cafe Margot	d	1	Goshen NY
+Cafe Maria 16 S Main Street	d	1	Hubbard OH
+Cafe Marianao	d	1	Chicago IL
+Cafe Marianao II	d	1	Chicago IL
+Cafe Maria's	d	1	Peoria AZ
+Café Marie Jeanne	d	1	Chicago IL
+Cafe Marie of Ann Arbor	d	1	Ann Arbor MI
+Cafe Marie Restaurant	d	1	Temperance MI
+Cafe Marimba	d	1	San Francisco CA
+Cafe Marina	d	1	Eureka CA
+Café Marina & Woodley's Bar	d	1	Eureka CA
+Cafe Marizon - Texas Panhandle Home Cooking	d	1	Amarillo TX
+Cafe Mark	d	1	Cumberland MD
+The Café & Market At Crossroads	d	1	Rochester NY
+Cafe Marly	d	1	Beverly Hills CA
+Cafe Marly Melrose	d	1	Los Angeles CA
+Cafe Marmotte	d	1	Denver CO
+Cafe Maroc	d	1	Eugene OR
+Cafe Maroon and Club	d	1	Poughkeepsie NY
+Cafe Marpha	d	1	Edmond OK
+Café Marquee	d	1	Peoria IL
+Cafe Marquesa	d	1	Key West FL
+Cafe Marquette	d	1	Westland MI
+Cafe Marra	d	1	Jersey City NJ
+Cafe Marrese	d	1	Tomball TX
+Cafe Mars	d	1	Brooklyn NY
+Cafe Mart	o	1	Houston TX
+Café Martínez	d	1	San Antonio TX
+Cafe Martino	d	1	Brooklyn NY
+Cafe Martin West Street	d	1	Newton MA
+Cafe Martorano	d	1	Fort Lauderdale FL
+Cafe Marty	d	1	Maitland FL
+Cafe Maru and Deli	d	1	Chehalis WA
+Cafe Marvin'	d	1	Miami Shores FL
+Cafe Mary	d	1	Orlando FL
+Cafe Marzocca	d	1	Lake Oswego OR
+Cafe Mas	d	1	Chicago IL
+Cafe Masaryktown	d	1	Brooksville FL
+Cafe maserati	d	1	Lakeland FL
+Cafe Maspero	d	1	New Orleans LA
+Cafe Massage Spa Llc	o	1	Tucson AZ
+Cafe massawa	d	1	Oakland CA
+Café Massé Ristorante Italiano	d	1	Clearwater FL
+Cafe Mastrioni	d	1	Las Vegas NV
+Cafe Mata	d	1	Wilmington NC
+Cafe Matchai	d	1	Brookline MA
+Café Matcha Melrose Place	d	1	Los Angeles CA
+Cafe Mathias Inc	d	1	New York NY
+Cafe Matinee	d	1	Lake Forest CA
+Cafe Maton	d	1	Key West FL
+Cafe Matou	d	1	Chicago IL
+Cafe Matteson	d	1	Carrollton TX
+Cafe Matto	d	1	Mt Pocono PA
+Café Maud	d	1	New York NY
+Cafe Maude At Loring	e	1	Minneapolis MN
+Cafe Maui	d	1	Miller Place NY
+Cafe Mauriya Garden	d	1	New York NY
+The Cafe Mawal	d	1	Houston TX
+Cafe Mawal Express	d	1	Houston TX
+Cafe Max and Rosie's	d	1	Asheville NC
+Cafe Maxim	d	1	Atlanta GA
+Cafe Max Midway	d	1	Carrollton TX
+Cafe Maxx	d	1	Pompano Beach FL
+Cafe Mayakovsky	d	1	Las Vegas NV
+Cafe Mayapan	d	1	El Paso TX
+Cafe Maybe	d	1	Houston TX
+Cafe Mazeh	d	1	Mountain View CA
+Cafe M. Bloomers	d	1	Navasota TX
+Cafe M Bloomers Elegant Garden Dining	d	1	Navasota TX
+Cafe McBryde	d	1	Richmond CA
+Cafe McGregor	d	1	Mc Gregor IA
+Café McM	d	1	Elmhurst IL
+Cafe Me	d	1	San Francisco CA
+Cafe Med By Nepule É	d	1	Miami Beach FL
+Cafe Med Eugene	d	1	Eugene OR
+Cafe Medical	d	1	Dallas TX
+Cafe Mediterano	d	1	Essex Junction VT
+Cafe Mediterranea Llc	d	1	Pickerington OH
+Cafe Mediterraneo	d	1	Portsmouth NH
+Cafe Medley	d	1	Sullivans Island SC
+Cafe Medrano	d	1	Kensington MD
+Cafe Med Restaurant & Deli	d	1	Bakersfield CA
+Cafe Med West Palm Beach	d	1	West Palm Beach FL
+Cafe Meets Boba	d	1	Boulder CO
+Cafe Mei 美而美	d	1	Fremont CA
+Cafe Mei Mei	d	1	New York NY
+Cafe Mekan	d	1	Ridgefield NJ
+Cafe Mekka	d	1	Nevada City CA
+Cafe Melao	d	1	Houston TX
+cafe melao doral florida	d	1	Doral FL
+Café Melba	d	1	Milford CT
+Cafe Meli Mellow	d	1	Redondo Beach CA
+Cafe Melissa	d	1	Avon Lake OH
+Café Mélisse	d	1	Valencia CA
+Cafe Mellow	d	1	New York NY
+Cafe Meltie	d	1	Plano TX
+Cafe Memories	d	1	Iuka MS
+Cafe Menta	d	1	West Chester PA
+Cafe Mera	d	1	Aurora CO
+Cafe Meraki	d	1	Madisonville KY
+Cafe Merci	d	1	Rockford IL
+Cafe Mereb **Closing 12/20**	d	1	San Francisco CA
+Cafe Meria	d	1	Charlevoix MI
+Cafe Meridian	d	1	Dallas TX
+Cafe Merlino	d	1	Turnersville NJ
+Café Merlot	d	1	San Diego CA
+Cafe Me-ryun Inc	d	1	Los Angeles CA
+Cafe Mesilla Llc	d	1	Las Cruces NM
+Cafe MeSo	d	1	Chandler AZ
+Café Mestiza	d	1	Medford OR
+Cafe Mestizo	d	1	Chicago IL
+Cafe Metropol	d	1	San Francisco CA
+Cafe Metropole	d	1	Avalon CA
+Cafe Metropolitan	d	1	Seattle WA
+Cafe Metrpol	d	1	San Francisco CA
+Cafe Meuse	d	1	San Francisco CA
+Cafe Mexicá	d	1	Chaparral NM
+Cafe Mexicano	d	1	Brooklyn NY
+Cafe Meyers	d	1	Danville CA
+Cafe Mez	d	1	New York NY
+Cafe Mezban	d	1	Dallas TX
+Cafe Meze	d	1	Hartsdale NY
+Cafe Mezo Inc	d	1	Atlanta GA
+Cafe Mezze	d	1	New York NY
+Cafe Mezzlauna Bistro Latino	d	1	Saugerties NY
+Cafe Mezzo	d	1	Sunnyvale CA
+Cafe MG 538	d	1	Newport Beach CA
+CafeMGRoad	d	1	Leesburg VA
+Cafe Mia Brew Bar and Bistro	d	1	Marina CA
+Cafe Miami Gardens	d	1	Miami FL
+Cafe Mi Amor	d	1	Hot Springs AR
+Café Mía Sorella	d	1	Mission TX
+Cafe Michael Burger	d	1	Galveston TX
+Cafe Michelangelo	d	1	Philadelphia PA
+Cafe Michelina	d	1	Hoboken NJ
+Cafe Michoud	d	1	New Orleans LA
+Cafe Middle East	d	1	Scottsdale AZ
+Cafe Midi, Inc	d	1	Los Angeles CA
+Cafe Miel Cordoba Llc	d	1	Portage MI
+Cafe Miele	d	1	Orland Park IL
+Cafe Mi Familia	d	1	Mission TX
+Cafe Mignon	d	1	Leonia NJ
+Café Miguel	d	1	Brooklyn NY
+Cafe Miguelito's	d	1	Fairbanks AK
+Cafe mi Habana	d	1	Jersey Village TX
+Cafe Mikes	d	1	Corinth MS
+Cafe Miki	d	1	Woodbridge VA
+Cafe Mila	d	1	The Colony TX
+Café Milagro	d	1	St Paul MN
+Cafe Milagroso	d	1	Fontana CA
+Cafe Milano Pizzeria	d	1	Clearwater FL
+Cafe Milano Pizzeria And Restaurant	d	1	Staten Island NY
+Cafe Mileto	d	1	Germantown MD
+Cafe Mil Hojas	d	1	Harrison NJ
+Café Millennium E	d	1	Redmond WA
+Cafe Mill Pond	d	1	Southampton Township NJ
+Cafe Milne Seafood and Steakhouse	d	1	Covington LA
+The Cafe Milton	d	1	Longwood FL
+Cafe MiMi	d	1	Madison WI
+Cafe Mims	d	1	Atlanta GA
+Cafe Minas	d	1	Deerfield Beach FL
+Cafe M Inc	d	1	Sacramento CA
+Café Minee	d	1	Snoqualmie WA
+Cafe Mineiro Brazilian Steakhouse	d	1	Orlando FL
+Cafe Minerál	d	1	Weed CA
+Cafe Mingala	d	1	New York NY
+Cafe Minh	d	1	New Orleans LA
+Cafe ministry street outreach	d	1	Glendale SC
+Cafe Minou	d	1	Paducah KY
+Cafe Minutka	d	1	Brooklyn NY
+Cafe Mio	d	1	Gardiner NY
+Cafe miomio / Bar Mutsumi	d	1	New York NY
+Café mío y tuyo	d	1	Houston TX
+Cafe Mi Quang Pho	d	1	Philadelphia PA
+Cafe Mir	d	1	Fertile IA
+Cafe Mira	d	1	Adams NY
+Cafe Mirabelle Of Bonds	d	1	Portsmouth NH
+Cafe Mirage - Port Chester	d	1	Port Chester NY
+Cafe Miranda	d	1	Rockland ME
+Cafe' Mirasol	d	1	Washington DC
+Café Mirchi	d	1	Greensboro NC
+Cafe Miriam	d	1	Denver CO
+Café Miriam - Uptown	d	1	Denver CO
+Cafe Miro	d	1	Westminster CA
+Cafe Mirror	d	1	Boston MA
+Cafe Mississippi	d	1	Guttenberg IA
+Cafe Mistiko	d	1	Deerfield IL
+Cafe Mistral	d	1	Miami Beach FL
+Café Mi Tierra	d	1	Paterson NJ
+Cafe Mitz	d	1	Las Vegas NV
+Cafe Mi Vitrola	d	1	Miami Lakes FL
+Cafe Mix Inc	d	1	Brooklyn NY
+Cafe Mixu	d	1	Glendora CA
+Cafe MJ What To Eat	d	1	Centennial CO
+Cafe ML	d	1	Bloomfield Twp MI
+Cafe Mobay	d	1	Bloomfield NJ
+Cafe Mobius	d	1	Silverton CO
+Cafe Moby in Roxanne	d	1	Seattle WA
+Cafe Mocha, Newark De	d	1	Newark DE
+Cafe Mochi	d	1	St Louis MO
+Cafe Mochiko	d	1	Cincinnati OH
+Café Mochilato	d	1	Fullerton CA
+Cafe Moda	d	1	Las Vegas NV
+Cafe Modena	d	1	Las Vegas NV
+Cafe Modern	d	1	Fort Worth TX
+Cafe Moderne	d	1	West Palm Beach FL
+Cafe Moderno	d	1	Montclair CA
+Cafe Modigliani	d	1	Beverly Hills CA
+Cafe M of Kemp	d	1	Kemp TX
+Cafe Mofongo	d	1	New York NY
+Café Moi	d	1	Santa Ana CA
+Cafe Mojo	d	1	Provo UT
+Cafe Mojo Beverage Bar	d	1	Elysian Fields TX
+Cafe Mojoe	d	1	La Jolla CA
+Cafe Moka Islamorada	d	1	Islamorada FL
+Cafe Mokka	d	1	Arcata CA
+Cafe Mola	d	1	New York NY
+Cafe Mollie	d	1	Phoenix AZ
+Cafe Moment	d	1	Chantilly VA
+Cafe Momento	d	1	Fort Worth TX
+Café Momentum Atlanta	d	1	Atlanta GA
+Cafe Mom's	d	1	Douglasville GA
+Cafe Momus	h	1	Akron OH
+Cafe Mon Ami Boca Raton	d	1	Boca Raton FL
+Café Moné	d	1	Brooksville FL
+Cafe Monell's	d	1	Nashville TN
+Cafe Monet Bistro	d	1	Millburn NJ
+Cafe Mong	d	1	Las Vegas NV
+Cafe Monk	d	1	Ridgewood NY
+Cafe Mono	d	1	San Francisco CA
+Cafe Monocle	d	1	Cohoes NY
+Cafe Monsivais	d	1	Chicago IL
+Cafe Monster Coffee & Games	d	1	Omaha NE
+Cafe Monster (Previously Ding Tea Lakewood)	d	1	Lakewood CA
+Cafe Montagu	d	1	Louisville KY
+Cafe Montana	d	1	Santa Monica CA
+Cafe Monte Alto	d	1	Plymouth NH
+Cafe Monte Bello	d	1	Lynchburg VA
+Cafe Montechristo	d	1	San Francisco CA
+cafe Montefiore	d	1	Bronx NY
+Cafe Monterosso Italian Ristorante	d	1	Yardley PA
+Cafe Monterrey	d	1	Auburndale FL
+Cafe' Monterrey Food Truck Webster	d	1	Webster FL
+Cafe’ Monterrey Zephryhills	d	1	Zephyrhills FL
+Cafe Monte Sion	d	1	Oakland CA
+Cafe Monti	d	1	Alexandria VA
+Cafe Monticello	d	1	Jersey City NJ
+Cafe Moo	d	1	Lebanon OR
+Cafe Mooi	d	1	Los Angeles CA
+Cafe Moon	d	1	Kihei HI
+The Cafe Moonlight	d	1	Vincennes IN
+Café Moonwater	d	1	Amarillo TX
+Cafe’ Moorings	d	1	Lantana FL
+Cafe Moran	d	1	Houston TX
+Cafe Mordisco Pastry	d	1	San Jose CA
+Cafe & More	d	1	Peoria AZ
+Cafe Moreno	d	1	Los Angeles CA
+Cafe Morey's	d	1	Honolulu HI
+Cafe Morning Buzz	d	1	Gilbert AZ
+Cafe Morris	d	1	Sanford FL
+Cafe Mosaic LLC	d	1	Eunice LA
+Cafe Mosi	d	1	Norcross GA
+Cafe Moso	d	1	Montclair NJ
+Cafe Motek - Downtown	d	1	Miami FL
+Cafe Moto	d	1	San Diego CA
+Cafe Moulin	d	1	Pittsburgh PA
+Cafe Moustache	d	1	Houston TX
+Café Moxie	d	1	Vineyard Haven MA
+Cafe Moxo	d	1	Springfield IL
+Cafe Mozart Bakery	d	1	Doraville GA
+Cafe Mozart German Bakery	d	1	St Petersburg FL
+Cafe Mozart of Europe	d	1	Los Angeles CA
+Cafe M Park	d	1	Monterey Park CA
+Cafe MSMN	d	1	New York NY
+Cafe Mua Rung	d	1	Fountain Valley CA
+Café Mueller by H-E-B	d	1	Austin TX
+Cafe Muk Bang	d	1	Los Angeles CA
+Café Mulberry	d	1	New York NY
+Cafe Mulino Italian Restaurant	d	1	Ewing NJ
+Café MuNCH	d	1	Irving TX
+Cafe Mundial	d	1	Monrovia CA
+Cafe Mundo (Coffee, Tea, & Wine Bar)	d	1	Greer SC
+Cafe Munir	d	1	Seattle WA
+Cafe Murano at Veranda Park	d	1	Orlando FL
+Cafe Murrayhill	d	1	Beaverton OR
+Cafe Musee	d	1	Reno NV
+Cafe Mustache	d	1	Chicago IL
+Cafe Mutsi	d	1	Andes NY
+Cafe Mutton	d	1	Hudson NY
+Cafe Mystique	d	1	San Francisco CA
+Cafe Mawonaj	d	1	
+Cafe Mayo	d	1	
+Cafe Mozu	d	1	

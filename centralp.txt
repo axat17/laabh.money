@@ -1,0 +1,385 @@
+Central Parking	t	69	New York NY;Denver CO;Chicago IL
+Central Pharmacy	p	25	Brooklyn NY;Chicago IL;Carrington ND
+Central Parking System	t	21	New York NY;Nashville TN;Philadelphia PA
+Central Park	d	10	Chattanooga TN;Conway SC;Greeneville TN
+Central Pizza	d	11	York PA;Clarksville TN;Central Islip NY
+Central Plaza	o	10	Lawton OK;Clark NJ;Garden Grove CA
+Central Perk	d	8	New York NY;Eagle River AK;Cedarhurst NJ
+Central Power Systems & Services	o	8	Joplin MO;Springfield MO;Salina KS
+Central Park Deli	d	7	Troy MI;New York NY;Spring TX
+Central Parking Systems	t	6	New York NY;Kansas City MO;Los Angeles CA
+Central Park Cafe	d	4	New York NY;Seguin TX;Cincinnati OH
+Central Park USA	d	4	Chattanooga TN;Dalton GA;Springfield PA
+Central Park Flowers	o	3	Clarks Green PA;New York NY;Olyphant PA
+Central Park Garage	t	2	San Mateo CA;Indianapolis IN
+Central Park Garage	o	1	Somersworth NH
+Central Parking Garage	t	3	San Mateo CA;Lancaster PA;Boston MA
+Central Pet	o	3	Amado AZ;Santa Fe Springs CA;Tampa FL
+Central Pacific Rebuilders	o	2	Anchorage AK;Honolulu HI
+Central Paint	o	2	Trenton NJ;Paterson NJ
+Central Park Aesthetics	o	2	New York NY;Denver CO
+Central Park Apartments	h	2	New York NY;Riverdale GA
+Central Park Auto Repair	o	2	Lincolnwood IL;Glendale Heights IL
+Central Park Dance Studio	o	2	Hartsdale NY;Scarsdale NY
+Central Park Express	o	2	Somersworth NH;Rochester NY
+Central Parking Deck	t	2	Kennesaw GA;Plymouth MI
+Central Park Liquor	o	2	Minneapolis MN;Steamboat Springs CO
+Central Park Liquors	o	2	Peekskill NY;San Francisco CA
+Central Park Restaurant	d	2	Fort Oglethorpe GA;Pasadena CA
+Central Perk Coffee House	d	2	Estherville IA;New York NY
+Central Perk Coffee Shop	d	2	Saint Cloud MN;Okmulgee OK
+Central Plaza Shopping Center	o	2	Elizabeth PA;Yonkers NY
+Central Plumbing and Electric Supply	o	2	Pharr TX;McAllen TX
+Central Plumbing Specialties	o	2	New York NY;Spring Valley NY
+Central Point Car Wash	o	2	Columbus OH;Central Point OR
+Central Power Equipment	o	2	Statesville NC;Warr Acres OK
+Central Pre-Mix, A CRH Company	o	2	Toppenish WA;Yakima WA
+Central Pro Supply	o	2	Olathe KS;Freeport FL
+Central Pub	d	2	Superior WI;West Haven CT
+Central PA African American Museum	e	1	Reading PA
+Central PA Auto Repair and Sales	o	1	Lebanon PA
+Central PA Bingo	e	1	Houtzdale PA
+Central Pacific Distributing	o	1	Aiea HI
+Central Pacific Railroad Freight Depot	e	1	Sacramento CA
+Central Pacific Railroad Freight Station	t	1	Sacramento CA
+Central Pacific Railroad Passenger Station	e	1	Sacramento CA
+Central Pacific Rebuilders - CPR Starters & Alternators	o	1	Honolulu HI
+Central Pacific Rebuilders - Lihue	o	1	Lihue HI
+Central Pacific Rebuilders of Alaska	o	1	Wasilla AK
+Central Pacific Travel Service	v	1	Honolulu HI
+Central Package & Display	o	1	Brooklyn Park MN
+Central Package Store	o	1	Brookfield MA
+Central Package Store Inc	o	1	Brookfield MA
+Central Package Wines & Spirits	o	1	Bethel CT
+Central Packaging Of Arkansas	o	1	Mountain Home AR
+Central PA Concerts	e	1	Hershey PA
+Central Pa Disc Golf	o	1	Hanover PA
+Central PA Flea & Farmers Market	g	1	Centre Hall PA
+Central Pa Franchisee Service Center	d	1	Manchester PA
+Central Paint and Body Shop	o	1	Albuquerque NM
+Central Paint and Building Supply of Union City	o	1	Union City NJ
+Central Paint And Hardware Of Linden Llc	o	1	Linden NJ
+Central Paint & Body Inc	o	1	Casper WY
+Central Painters Supply	o	1	Atmore AL
+Central Paint & Hardware	o	1	Elizabeth NJ
+Central Paint & Hardware - Cranford	o	1	Cranford NJ
+Central Paint & Hardware Plainfield	o	1	Plainfield NJ
+Central Painting	o	1	Kennewick WA
+Central Paint of Bayonne	o	1	Bayonne NJ
+Central Paint Of Heights	o	1	Jersey City NJ
+Central Paint of Jersey City	o	1	Jersey City NJ
+Central Paint Solutions, Inc	o	1	Bellflower CA
+Central Paint Stores Inc	o	1	Gainesville FL
+Central Paint & True Value	o	1	Hyde Park MA
+Central Palace Smoke Shop	o	1	Albuquerque NM
+Central PA Menswear & Tuxedo	o	1	Lancaster PA
+Central Pantry	d	1	Orlando FL
+Central Paper Company Birmingham	o	1	Homewood AL
+Central Parc at Howell Branch	o	1	Winter Park FL
+Central Park Aesthetique	o	1	New York NY
+Central Park - Amphitheater	e	1	New York NY
+Central Park Animal Hospital	o	1	Buffalo NY
+Central Park Antiques	o	1	Washington IA
+Central Park Antique Shows	o	1	Brimfield MA
+Central Park Athletic Club	o	1	Lisle IL
+Central Park at Market Street	o	1	The Woodlands TX
+Central Park Auto	o	1	Aurora CO
+Central Park Auto Body & Collision, Inc	o	1	Pompton Lakes NJ
+Central Park Auto Wash	o	1	Yonkers NY
+Central Park Bagel	d	1	Haddon Twp NJ
+Central Park Bandstand	e	1	Orion IL
+Central Park Bar	d	1	Chicago IL
+Central Park Barber Shop	o	1	Charlotte NC
+Central Park Beauty	o	1	New York NY
+Central Park Bed & Breakfast	h	1	Louisville KY
+Central Park Bistro	d	1	San Mateo CA
+Central Park Boathouse	d	1	New York NY
+Central Park Burgers	d	1	Pocatello ID
+Central Park Burgers*Fries*Chicken	d	1	Conway SC
+Central Park Cafe & Pizzeria	d	1	San Diego CA
+Central Park Capacci	o	1	New York NY
+Central Park Carousel	e	1	New York NY
+Central Park Carriage tours	t	1	New York NY
+Central Park Car Wash	o	1	Harlingen TX
+Central Park Cleveland TN	d	1	Cleveland TN
+Central Park Clubhouse	d	1	Carol Stream IL
+Central Park CO	o	1	Denver CO
+Central Park Coffee	d	1	Owatonna MN
+Central Park Coffee Company	d	1	Mt Pleasant IA
+Central Park Commons	o	1	Eagan MN
+Central Park Condominium	h	1	Sarasota FL
+Central Park Conservancy	o	1	New York NY
+Central Park Conservancy Gift Shop And Information Booth	o	1	New York NY
+Central Park Creamery	d	1	Valparaiso IN
+Central Park Crepes	d	1	Orlando FL
+Central Park Dance	o	1	Scarsdale NY
+Central Park Deli And Grocery	d	1	Schenectady NY
+Central Park Dental of Charleston	o	1	Charleston SC
+Central Park Discovery	v	1	New York NY
+Central Park Dispensary	o	1	Cincinnati OH
+Central Park Dog Daycare	o	1	Oklahoma City OK
+Central Parke Bar & Grill	d	1	Bloomington IL
+Central Park Experience Sightseeing	v	1	New York NY
+Central Park Family Diner	d	1	Rochester NY
+Central Park Family Restaurant	d	1	New Port Richey FL
+Central Park Farmers Market	g	1	Denver CO
+Central Park Farm Stand	g	1	New York NY
+Central Park Fine Wine & Spirits	g	1	Denver CO
+Central Park Fitness	o	1	New York NY
+Central Park Florist	o	1	Yonkers NY
+Central Park Foods	g	1	Chicago IL
+Central Park Food Station	d	1	Doral FL
+Central Park Food Station 2	d	1	Doral FL
+Central Park Food Tours	v	1	New York NY
+Central Park Framing & Finds	o	1	Owatonna MN
+Central Park Frank Rog Amphitheatre	e	1	Roseville MN
+Central Park Grill	d	1	Buffalo NY
+Central Park Grocery	o	1	New York NY
+Central Park Grocery Llc	g	1	Holland MI
+Central Park Grooming	o	1	St Petersburg FL
+Central Park Hair Design	o	1	Concord NC
+Central Park Hamburgers	d	1	Hixson TN
+Central Park Historical Society	e	1	Bethpage NY
+Central Park Hostel	h	1	New York NY
+Central Park Hotel	h	1	Benton PA
+Central Parking-3rd and Elm	t	1	Cincinnati OH
+Central Parking Facility	t	1	Naperville IL
+Central Parking Sf	t	1	San Francisco CA
+Central Parking System - Harborside 4A	t	1	Jersey City NJ
+Central Parking System Of Ri	t	1	Providence RI
+Central Parking Systems Of California	t	1	San Francisco CA
+Central Park Joy	v	1	New York NY
+Central Park Lanes	e	1	East Boston MA
+Central Park Laser Aesthetics	o	1	New York NY
+Central Park Lash	o	1	Largo FL
+Central Park Learning Center Belvedere Castle	e	1	New York NY
+Central Park Lee Highway	d	1	Chattanooga TN
+Central Park Mall	o	1	San Antonio TX
+Central Park Market	g	1	Holland MI
+Central Park Mobile Home & RV Park	h	1	Price UT
+Central Park Motel	h	1	Aberdeen WA
+Central Park Nail Bar and Salon	o	1	Garland TX
+Central Park Nails Spa	o	1	Oyster Bay NY
+Central Park Natural	o	1	San Francisco CA
+The Central Park North	h	1	New York NY
+Central Park North-110th Street	t	1	New York NY
+Central Park North Towing Company	o	1	New York NY
+Central Park Of Lisle	o	1	Lisle IL
+Central Park of Sparta	d	1	Sparta GA
+Central Park Organic Deli & Grocery	g	1	New York NY
+Central Park Paw Tour Agency	v	1	New York NY
+Central Park Pedicab	v	1	New York NY
+Central Park Performing Arts Foundation	e	1	Largo FL
+Central Park Pet Retreat	o	1	South Salt Lake UT
+Central Park Pet Spa	o	1	New York NY
+Central Park Pharmacy	p	1	Yonkers NY
+Central Park Pilates	o	1	New York NY
+Central Park Pizza Llc	d	1	Fredericksburg VA
+Central Park Pizza of N.Y	d	1	San Antonio TX
+Central Park Private Pedicab Tours	v	1	New York NY
+Central Park Produce	g	1	Chicago IL
+Central Park Quick Lube	o	1	Harlingen TX
+Central Park Regimen Solution	o	1	New York NY
+Central Park Resale & Cosignment	o	1	New York NY
+Central Park Residential	h	1	Laredo TX
+Central Park Rickshaw Tours	v	1	New York NY
+Central Park Ride/ Pedicab Tours/Central Park Pedicabs	v	1	New York NY
+Central Park Salon Suites	o	1	Davenport IA
+Central Park - Sports & Lounge	o	1	New York NY
+Central Park Sports Massage	o	1	New York NY
+Central Park Square Athletic Club	o	1	Phoenix AZ
+Central Park Stables	e	1	Apple Valley CA
+Central Park station	t	1	Chicago IL
+Central Park Station One	t	1	Denver CO
+Central Park Store	o	1	Ripley TN
+Central Park St Pete Food Hall	d	1	St Petersburg FL
+Central Park Studio	o	1	Albuquerque NM
+Central Park Studios	h	1	New York NY
+Central Park Suite	h	1	New York NY
+Central Park Summerstage	e	1	New York NY
+Central Park Tanning & Wellness	o	1	Centralia WA
+Central Park Tap	d	1	Rockford IL
+Central Park Tavern	d	1	New York NY
+Central Park Theater	e	1	Chicago IL
+Central Park Tours	v	1	New York NY
+Central Park Training	o	1	New York NY
+Central Park Trump Ice Rink	e	1	New York NY
+Central Park TV and Movie Sites Tour	h	1	New York NY
+Central Park Veterinary Clinic	o	1	Somersworth NH
+Central Parkway YMCA	o	1	Cincinnati OH
+Centralparkwego	v	1	New York NY
+Central Park West Hospitality Llc	h	1	Westlake OH
+Central Park West Hostel	h	1	New York NY
+Central Park West Med Spa	o	1	New York NY
+Central Park West Restaurant Group Llc	d	1	San Rafael CA
+Central Park West Wellness	o	1	New York NY
+Central Park Yoga	o	1	Sterling IL
+Central Park Yonkers - GameStop	o	1	Yonkers NY
+Central Park Zoo	e	1	New York NY
+Central Park Zoo Theatre	e	1	New York NY
+Central Parlour	o	1	Le Mars IA
+Central Parts Connection	o	1	Redmond OR
+Central Parts Warehouse	o	1	Tinley Park IL
+Central Party	o	1	Bakersfield CA
+Central Party & Costume	o	1	Ellensburg WA
+Central Pasco & Gulf Railroad	e	1	Spring Hill FL
+Central Pasco Vet Care	o	1	Lutz FL
+Central Pastry Shop	d	1	Middletown OH
+Central Pa Subway Development Co	d	1	Harrisburg PA
+Central Pawk Dog Wash	o	1	Alexandria KY
+Central Pawn	o	1	Hot Springs National Park AR
+Central Pawn and Jewelry Company	o	1	Ozark AL
+Central Paws	o	1	Long Lake MN
+Central Paws grooming	o	1	Statesville NC
+Central Peninsula Refrigeration	o	1	Soldotna AK
+Central Peninsula Sports Center	o	1	Soldotna AK
+Central Penna Marketing Co-Op	g	1	Reedsville PA
+Central Penn And Paper	o	1	Pottsville PA
+Central Penn Automotive	o	1	Sunbury PA
+Central Penn Carpet	o	1	Winfield PA
+Central Penn Fitness & Aquatics Center	o	1	Harrisburg PA
+Central Penn Health	o	1	Lemoyne PA
+Central Penn Music	o	1	North Londonderry Twp PA
+Central Pennsylvania Academy of Gymnastics	o	1	Mechanicsburg PA
+Central Pennsylvania Auto Auction	o	1	Mill Hall PA
+Central Pennsylvania Dance Workshop	o	1	State College PA
+Central Pennsylvania Food Bank	g	1	Williamsport PA
+Central Pennsylvania Franchisee Service Center Inc	d	1	Manchester PA
+Central Pennsylvania Museum Of Agriculture and Industry	e	1	Ralston PA
+Central Pennsylvania School of Massage	o	1	State College PA
+Central Pennsylvania SCUBA	o	1	Mount Union PA
+Central Pennsylvania Veterinary Emergency Treatment Services	o	1	State College PA
+Central Pennsylvania Youth Ballet	o	1	Carlisle PA
+Central Penn Vision Associates PC, now part of MyEyeDr	o	1	State College PA
+Central Penn Wire & Cable - Lancaster	o	1	Lancaster PA
+Central Perc European Cafe	d	1	Oakwood OH
+Central Perch	o	1	Council Bluffs IA
+Central Perk and Deli	d	1	Salamanca NY
+Central Perk Cafe	d	1	Cedarhurst NY
+Central Perk Cafe at Decades	d	1	Summerdale AL
+Central Perk Coffee Shop & Cafe	d	1	Greenwel Spgs LA
+Central Perk Deli	d	1	Elizabeth NJ
+Central Perk & Dessert	d	1	Fort Dodge IA
+Central Perk/Douglas Satellites	d	1	Foreman AR
+Central Perk Espresso	d	1	Puyallup WA
+Central Perk Resale Shop	o	1	House Springs MO
+Central Perks	d	1	Marshall TX
+Central Perks Cafe	d	1	St Petersburg FL
+Central Perk Wine and Spirits	o	1	New York NY
+CentralPet Express Care	o	1	St Petersburg FL
+Central Petroleum Co	o	1	Gibson City IL
+Central Petroleum Maintenance	o	1	Pleasanton CA
+Central Petroleum Service	f	1	Terrebonne OR
+Central Pet Supply & Grooming	o	1	Virginia Beach VA
+Central Pharmacy Charlotte	p	1	Charlotte MI
+Central Pharmacy Company	p	1	North Little Rock AR
+Central Pharmacy East	p	1	Flint MI
+Central Pharmacy - East Lansing	p	1	East Lansing MI
+Central Pharmacy Haslett	p	1	Meridian charter Township MI
+Central Pharmacy Inc	p	1	Jersey City NJ
+Central Pharmacy Laingsburg	p	1	Laingsburg MI
+Central Pharmacy MLK	p	1	Lansing MI
+Central Pharmacy Of Brooklyn	p	1	Brooklyn NY
+Central Pharmacy Supply	p	1	Springfield KY
+Central Pharmacy & Surgicals	p	1	Bronx NY
+Central Pharmacy Westside	p	1	Lansing MI
+Central Phoenix	o	1	Phoenix AZ
+Central Phoenix Animal Hospital	o	1	Phoenix AZ
+Central Phoenix Eye Care	o	1	Phoenix AZ
+Central Phoenix Hotel	h	1	Phoenix AZ
+Central Phone & Cable	o	1	Pride LA
+Central Piedmont Community College	o	1	Charlotte NC
+Central Pier Arcade and Speedway	e	1	Atlantic City NJ
+Central Piers, Inc	o	1	Fresno CA
+Central Pike Coffee Co	d	1	Zanesville OH
+Central Pike Collision Repair	o	1	Nashville TN
+Central Pine USA	o	1	Orange CA
+Central Pipe Line	o	1	White City OR
+Central Pipe Supply	o	1	Great Bend KS
+Central Piping	o	1	Kearney NE
+Central Pit Stop	o	1	Chatsworth GA
+Central Pizza and Bar	d	1	Lafayette LA
+CENTRAL Pizza + Bar Broussard	d	1	Broussard LA
+Central Pizza & Chicken	d	1	Springfield MA
+Central Pizza & Hot Dog	d	1	Poulsbo WA
+Central Pizza & Italian Restaurant	d	1	Red Lion PA
+Central Pizza-Off The Brick	d	1	Pinellas Park FL
+Central Pizza Pie	d	1	Evanston IL
+Central Pizza & Pub	d	1	Southbridge MA
+Central Pizza Restaurant	d	1	North Branford CT
+Central Pizza & Subs	d	1	St Petersburg FL
+Central Pizzeria	d	1	Shoreline WA
+Central Plains Business Forms	o	1	Salina KS
+Central Plains Co-Op	o	1	Athol KS
+Central Plains Diesel & Repair	o	1	Salina KS
+Central Plains RV Repair	o	1	Sioux City IA
+Central Plains Veterinary Clinic	o	1	Plainview TX
+Central Plant Club	o	1	San Diego CA
+Central Plaza Auto Service	o	1	Camarillo CA
+Central Plaza Cotton Candy Cart	d	1	Anaheim CA
+Central Plaza Diner	d	1	Yonkers NY
+Central Plaza Food & Gas	o	1	Fresno CA
+Central Plaza Garage	t	1	Seattle WA
+Central Plaza Liquors	o	1	Haverhill MA
+Central Plaza Parking	t	1	Los Angeles CA
+Central Plaza Popcorn Cart	d	1	Anaheim CA
+Central Plaza Shopping Center - GameStop	o	1	Baton Rouge LA
+Central Plaza Turkey Leg Cart	d	1	Anaheim CA
+Central Plumbing and Heating Supply	o	1	Schenectady NY
+Central Plumbing & Electric Supply	o	1	Weslaco TX
+Central Poboys	d	1	New Orleans LA
+Central Point Beauty Salon	o	1	Central Point OR
+Central Point Collision	o	1	San Antonio TX
+Central Point Day Spa	o	1	East Brunswick NJ
+Central Pointe Market	o	1	Salt Lake City UT
+Central Point Homes	o	1	Ridgefield WA
+Central Point Liquor Agency Inc	o	1	Columbus OH
+Central Point Liquor Store	o	1	Central Point OR
+Central Point Motor Company, Inc	o	1	Columbus OH
+Central Point , OR (4 Corners )	d	1	Central Point OR
+Central Point , OR (North Pac)	d	1	Central Point OR
+Central Point Perk & Bakeshop	d	1	Central Point OR
+Central Point Pharmacy	p	1	Columbus OH
+Central Point Screen Printing	o	1	Central Point OR
+Central Point Travel	v	1	Westerville OH
+Central Point Water	e	1	Central Point OR
+Central Police Supply	o	1	Houston TX
+Central Pool Supply	o	1	Peoria IL
+Central Pool Supply Qc, Inc	o	1	Moline IL
+Central Pop	d	1	Chandler AZ
+Central Pork	d	1	Lafayette IN
+Central Portage County Dcb	h	1	Kent OH
+Central Port Emporium	o	1	Chicago IL
+Central Post Gym	o	1	Fort Sam Houston TX
+Central Pour	d	1	San Luis Obispo CA
+Central Power Products	o	1	Arthur IL
+Central Powersports Distribution	o	1	Marshall TX
+Central Powersports Service Department	o	1	Ellensburg WA
+Central Power Systems	o	1	Oklahoma City OK
+Central Power Systems & Services Inc	o	1	Liberal KS
+Central Power Systems Training	o	1	Columbus OH
+Central Power Truck & Trailer Repair	o	1	Fresno CA
+Central Prairie Creek Restaurant	d	1	Benedict NE
+Central Pre-Mix Concrete Co	o	1	Portland OR
+Central Pre-Mix Concrete Products	o	1	Spokane Valley WA
+Central Pre-Owned Supercenter	o	1	Houston TX
+Central Printer Resources	o	1	Palm Springs CA
+Central Processing	g	1	Miller SD
+Central Produce Co	g	1	Waco TX
+Central Produce Distributors Inc	g	1	Payette ID
+Central Produce Market	g	1	New Providence NJ
+Central Propeller Co	o	1	Saint Charles MO
+Central Properties	h	1	Madison WI
+Central Property Resolutions	o	1	Saint Clair Shores MI
+Central Providence Veterinary Hospital	o	1	Charlotte NC
+Central Provisions	d	1	Portland ME
+Central Provisions Llc	d	1	Ann Arbor MI
+Central Provisions TX	d	1	Center Point TX
+Central Public House	d	1	Hopkinton MA
+Central Pump Co	o	1	Norman OK
+Central Pump & Supply Inc	o	1	Cocoa FL
+Central Pup, LLC	o	1	Beckley WV
+Central Purp	o	1	Tulsa OK
+Central Purr Cat Cafe	d	1	Panama City Beach FL
+Central Park Shop	o	1	
+Central Place Tower	t	1	

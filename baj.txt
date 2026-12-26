@@ -1,0 +1,421 @@
+Baja Fresh Mexican Grill	d	60	Scottsdale AZ;San Diego CA;Phoenix AZ
+Bajio	d	14	Salt Lake City UT;Ogden UT;Orem UT
+Bajio Mexican Grill	d	14	Provo UT;Rexburg ID;Kalispell MT
+Baja Cantina	d	13	Park City UT;Sequim WA;Boston MA
+Baja Fish Tacos	d	12	McAllen TX;Mission Viejo CA;Tustin CA
+Baja Grill	d	12	Benton AR;Little Rock AR;Portland OR
+Baja Burrito	d	9	Kent WA;Nashville TN;Raleigh NC
+Baja Tacos	d	8	Santa Fe NM;Oceanside CA;North Charleston SC
+Baja Bistro	d	6	San Diego CA;McLean VA;North Charleston SC
+Baja Taco	d	6	Victorville CA;Crescent City FL;Waltham MA
+Baja Auto Sales	o	5	Canoga Park CA;Williston ND;Riverside CA
+Baja Cali Fish & Tacos	d	5	Alhambra CA;Pasadena CA;Long Beach CA
+Baja's Fresh Grill	d	5	Manchester CT;Cranston RI;Coventry RI
+Baja Sharkeez	d	5	Manhattan Beach CA;Santa Barbara CA;Hermosa Beach CA
+Baja Tires	o	5	Maywood CA;Hawthorne CA;San Jose CA
+Baja Burrito Co	d	3	Killington VT;Clinton NJ;Midvale UT
+Baja Cafe	d	4	Tucson AZ;Deerfield Beach FL;Lighthouse Point FL
+Baja Duty Free	o	4	San Ysidro CA;San Diego CA;Laredo TX
+Baja Automotive	o	3	San Antonio TX;Tualatin OR;Hillsboro OR
+Baja Auto Repair	o	3	Lawton OK;Los Banos CA;South Gate CA
+Baja Beach Club	d	2	Philadelphia PA;Hallandale Beach FL
+Baja Beach Club	o	1	Tulsa OK
+Baja Beach Tanning Club	o	3	Reading PA;York PA;Malvern PA
+Baja Bean Co	d	3	Charlottesville VA;Richmond VA;Staunton VA
+Baja Bud's	d	3	Los Angeles CA;Woodland Hills CA;Santa Monica CA
+Baja California Grill	d	3	Jacksonville AL;Addison TX;Snead AL
+Baja Imports	o	2	Pismo Beach CA;Mesquite NV
+Baja Imports	e	1	Bandon OR
+Baja Joe's	d	3	Huntington Park CA;Saint Cloud MN;Mesa AZ
+Baja Sol	d	3	Columbus OH;Arden Hills MN;Saint Paul MN
+Baja Sol Tortilla Grill	d	3	Minneapolis MN;Saint Paul MN;Saint Cloud MN
+Baja Tire	o	3	San Jose CA;San Rafael CA;Azusa CA
+Bajeko Sekuwa	d	3	Irving TX;New York NY;Aurora CO
+Baja	d	1	Jersey City NJ
+Baja	o	1	Mt Pleasant WI
+Baja Autos	o	2	Columbus NE;Los Angeles CA
+Baja Bar & Grill	d	2	Pittsburgh PA;Las Vegas NV
+Baja Beach Bar	d	2	Fort Lauderdale FL;Los Angeles CA
+Baja Beach Cafe	d	2	San Diego CA;Newport Beach CA
+Baja Burrito Kitchen	d	2	Altamonte Springs FL;Orlando FL
+Baja Cali Tacos	d	2	Norwalk CA;North Hollywood CA
+Baja Catch and Grill	d	2	Los Angeles CA;Culver City CA
+Baja Fish	d	2	San Pedro CA;Salem OR
+Baja Grille	d	2	Mason MI;Washington DC
+Baja Heat Tanning Salon	o	2	Winter Haven FL;Lakeland FL
+Baja Jack's Burrito Shack	d	2	Owasso OK;Tulsa OK
+Baja Market	o	1	North Las Vegas NV
+Baja Market	g	1	Los Angeles CA
+Bajamar Seafood & Tacos	d	2	Las Vegas NV;Henderson NV
+Baja Mar Taco	d	2	Alhambra CA;Pico Rivera CA
+Baja Mexican Grill	d	2	Rogersville AL;Prescott AZ
+Bajan café	d	2	New York NY;Brooklyn NY
+Baja Pizzeria	d	2	San Diego CA;East Brady PA
+Baja Ranch Market	g	2	Monrovia CA;Covina CA
+Baja Restaurant	d	2	Winfield IN;Virginia Beach VA
+Baja's	d	2	Orange CT;Raynham MA
+Baja Sales	o	2	Fremont CA;Fresno CA
+Baja Salon	o	2	Burlington KY;Lincoln NE
+Baja Seafood	d	2	San Diego CA;Pasco WA
+Baja Shack	d	2	Durham NC;Riverside CA
+Baja-Sun Tanning	o	2	Idaho Falls ID;Hammond IN
+Baja Tan	o	2	Fox Point WI;Hamilton OH
+BajaTangas	o	2	Wesley Chapel FL;Mine Hill NJ
+Baja Tap	d	2	Washington DC;Baltimore MD
+Bajio National	d	2	Ogden UT;American Fork UT
+Bajo La Luna	o	2	Deming NM;Santa Fe NM
+Bajrang Corporation	g	1	Charlotte NC
+Bajrang Corporation	h	1	Gallup NM
+Bajrangi Inc	d	2	Jonesboro GA;Auburn MA
+Baja 1000 Auto Repair	o	1	Escondido CA
+Baja 2000	d	1	Santa Fe Springs CA
+Baja 328 Tequila Bar Southwest Grill	d	1	Beacon NY
+Baja 4 Less	d	1	San Ysidro CA
+Baja 600	d	1	Kansas City MO
+Baja Auto Center Smog & Lamp	o	1	Ontario CA
+Baja Auto Electric	o	1	La Puente CA
+Baja Auto Parts & Machine Shop	o	1	San Diego CA
+Baja Auto Repair LLC	o	1	Elko NV
+Baja Auto Sales West	o	1	Las Vegas NV
+Baja Auto Service	o	1	Bowling Green KY
+Baja Auto Windshields	o	1	El Cajon CA
+Baja Auto Works	o	1	Santee CA
+Baja Auto Wrecking	o	1	San Diego CA
+Baja Avion Mariscos & Bar	d	1	Canutillo TX
+Baja Az Guns	o	1	Rio Rico AZ
+Baja Bakery & Deli	d	1	Reno NV
+Baja Bar And Grill	d	1	Farmingville NY
+Baja Bay Grill	d	1	San Diego CA
+Baja Bay Surf N Taco	d	1	Ventura CA
+Baja Beach	d	1	West Berlin NJ
+Baja Beach Biloxi	d	1	Biloxi MS
+Baja Beach House Grill	d	1	Bethany Beach DE
+Baja Beach Tacos	d	1	Los Angeles CA
+Baja Beach Wellness	o	1	Wyomissing PA
+Baja Bean Co Restaurante Y Cantina	d	1	Charlottesville VA
+Baja Beans Coffeehouse	d	1	Burbank CA
+Baja Beauty	o	1	Toms River NJ
+Baja Bertos Beachside Burritos	d	1	Englewood CO
+Baja Betty's	d	1	San Diego CA
+Baja Billy's Restaurant and Cantina	d	1	Cripple Creek CO
+Baja Billy's Restaurant & Cantina	d	1	Cripple Creek CO
+Baja Blues	e	1	Costa Mesa CA
+Baja Blue Taco's/ Baja to you	d	1	Yuma AZ
+Baja Bob's	d	1	Rehoboth Beach DE
+Baja Bodyworks	o	1	Saint George UT
+Baja Bowls	d	1	Asheboro NC
+Baja Box	d	1	Quincy MA
+Baja Boys Grill	d	1	Sarasota FL
+Baja Boyz Towing	o	1	Coachella CA
+Baja-B-Que	d	1	Bridgewater NJ
+Baja Brokers Offroad	o	1	Fallbrook CA
+Baja Brothers Grill	d	1	La Mesa CA
+Baja Buds - Brentwood	d	1	Los Angeles CA
+Baja Burrito Bowls	d	1	Port Orford OR
+Baja Burrito Company	d	1	Lexington TN
+Baja Cabana Inc	d	1	San Pedro CA
+Baja Cactus and Succulents	o	1	Watsonville CA
+Baja Cactus Restaurant	d	1	Milpitas CA
+Baja Cafe on Campbell	d	1	Tucson AZ
+Baja Cafe On Ina	d	1	Tucson AZ
+Baja Cali	d	1	Belleville IL
+Baja Cali Fish & Tacos (highland Park)	d	1	Los Angeles CA
+Baja Cali Fish & Tacos | Long Beach	d	1	Long Beach CA
+Baja Cali Fish & Tacos (westfield-santa Anita)	d	1	Arcadia CA
+Baja California Bar & Grill	d	1	Fontana CA
+Baja California Cantina	d	1	Hoover AL
+Baja California Cantina and Grill	d	1	Gardendale AL
+Baja California Cantina & Grill	d	1	Rainbow City AL
+Baja California Cycle Usa	o	1	Chula Vista CA
+Baja California Fish T	d	1	El Segundo CA
+Baja California Fish Tacos	d	1	Fullerton CA
+Baja California Mexican Food	d	1	Anaheim CA
+Baja California Mexican Grill	d	1	Anaheim CA
+Baja California Restaurant & Cantina	d	1	Las Vegas NV
+Baja California Tacos	d	1	Los Angeles CA
+Baja California Wine Tours	v	1	Chula Vista CA
+Baja Cali Mexican Kitchen	d	1	South Padre Island TX
+Baja Cali Taco Co	d	1	Syracuse NY
+Baja Cali Taqueria & Grill	d	1	Orinda CA
+Baja Cantina and Fiesta	d	1	The Woodlands TX
+Baja Cantina & Grill	d	1	Carmel CA
+Baja Canvas	o	1	San Diego CA
+baja_chalupas	d	1	Kalaheo HI
+Baja Chalupas waimea	d	1	Waimea HI
+Baja Charlie's California cuisine	d	1	Lee MA
+Ba'ja Chevron	f	1	Fort McDowell AZ
+Baja Coastal Kitchen	d	1	Gulf Breeze FL
+Baja Cocina	d	1	Ridgefield CT
+Baja Coffee	d	1	Virginia Beach VA
+Baja Coffee Co	d	1	Virginia Beach VA
+Baja College, Inc	d	1	San Diego CA
+Baja Concrete	o	1	Mount Holly NC
+Baja Contract	o	1	San Diego CA
+Baja Coop	d	1	Dalton GA
+Baja Custom Trailers, Inc	o	1	Gardena CA
+Bajada Mountain Candleworks	o	1	Peoria AZ
+Baja Day	v	1	San Diego CA
+Baja Desert Tire Co	o	1	Holtville CA
+Baja Diesel Truck & Trailer Repair Inc	o	1	Victorville CA
+Baja Diving & Watersports, Llc	o	1	San Diego CA
+Baja Duty Free-Brownsville	o	1	Brownsville TX
+Baja Duty Free- Calexico	o	1	Calexico CA
+Baja Duty Free-Camino de la Plaza	o	1	San Ysidro CA
+Baja Duty Free- Eagle Pass	o	1	Eagle Pass TX
+Baja Duty Free- Otay	o	1	San Diego CA
+Baja Duty Free-Tecate	o	1	Tecate CA
+Baja Dynamics	o	1	Carson City NV
+Baja East Surf Shop	o	1	Point Pleasant NJ
+Baja Ensenada Fish Tacos	d	1	San Jacinto CA
+Baja Experience Tours	v	1	San Diego CA
+Baja Express	d	1	Temecula CA
+Baja Farms	o	1	Welsh LA
+Baja Fish Gear	o	1	Lomita CA
+Baja Fish Grill	d	1	Harbor City CA
+Baja Fishing Tackle	o	1	Lomita CA
+Baja Fish Mart	d	1	San Diego CA
+Baja Fish Taco & Burgers	d	1	San Diego CA
+Baja Fish Tacos Llc	d	1	Phoenix AZ
+Baja Fish Tacos & More	d	1	Phoenix AZ
+Baja Fleet Services	o	1	Los Angeles CA
+Baja Flooring	o	1	Chula Vista CA
+Baja Food Market	g	1	National City CA
+Baja Foods Llc	g	1	Chicago IL
+Baja Fresh Express	d	1	Los Angeles CA
+Baja Fresh - Glendale	d	1	Glendale CA
+Baja Fresh Grill	d	1	Coral Gables FL
+Baja Fresh Mex Grill	d	1	Samburg TN
+Baja Fresh Mexican & Canyon Burgers	d	1	Bozeman MT
+BAJA FRESH MEXICAN GRILL (Feasterville-Trevose)	d	1	Feasterville Trevose PA
+Baja Fresh - Redmond	d	1	Redmond WA
+Baja Fresh Rockville	d	1	Rockville MD
+Baja Fresh - Torrance	d	1	Torrance CA
+Baja Fresh Wheedpatch	d	1	Bakersfield CA
+Baja Furniture	o	1	Montclair CA
+Baja Fusion Grill	d	1	San Diego CA
+Baja Gas Station	f	1	Fort McDowell AZ
+Baja Giant Pizza	d	1	San Diego CA
+Baja Gourmet	d	1	San Diego CA
+Baja Grill & Bar	d	1	Lexington TN
+Baja Grill & Bellas	d	1	Santa Ana CA
+Baja Grill Food Truck	d	1	Fredericksburg VA
+Baja Grill, Neo-Mexican Cuisine	d	1	Worcester MA
+Baja Haus	d	1	Wayzata MN
+Baja HQ	o	1	San Juan Capistrano CA
+Bajah's Cat Cafe	d	1	Tiverton RI
+Baja Ice Cream and Bionicos	d	1	Fairfield CA
+Baja Image Paintless Dent Removal	o	1	Kansas City MO
+Baja Italiana Italian & Mexican	d	1	Carol Stream IL
+Baja Italian Ice	d	1	Santa Anna TX
+Baja Joe's Coastal Grill & Cantina	d	1	Florence SC
+Baja Joint	d	1	Fresno CA
+Baja Jones Adventures Travel	v	1	Surprise AZ
+Bajakian Williamson Pa	d	1	Boynton Beach FL
+Baja King Fish Tacos	d	1	San Bernardino CA
+Baja King Fish Tacos and Mariscos	d	1	Hawthorne CA
+Baja king fish tacos food truck	d	1	Rialto CA
+Bajala	d	1	Portland OR
+Baja LEDS	o	1	Caro MI
+Bajalia Group, Inc	g	1	Saint Augustine FL
+Bajalia International Group	o	1	Winter Park FL
+Bajalia Trading Company	o	1	Winter Park FL
+Baja Line	d	1	Morganton NC
+Baja Lounge	d	1	Chula Vista CA
+Baja Mama's Munchies	d	1	San Diego CA
+Baja Management Corporation	h	1	Fort Scott KS
+Baja Mar	d	1	Riverside CA
+Baja Mar at Americana	d	1	Flagstaff AZ
+Baja Mar Downtown	d	1	Flagstaff AZ
+Baja Mar Fish Taco	d	1	Monrovia CA
+Bajamar Golf Resort	h	1	San Diego CA
+Baja Marine	o	1	Chocowinity NC
+Baja Marketplace	g	1	San Diego CA
+Baja Mar Mariscos Y Cahuamanta	d	1	Tucson AZ
+Baja Mar Restaurante	d	1	Tucson AZ
+Baja Mar Seafood	d	1	Flagstaff AZ
+Bajamar Seafood and Tacos - Henderson	d	1	Las Vegas NV
+Baja Mar Seafood Cuisine	d	1	Flagstaff AZ
+Baja Mar Tucson	d	1	Tucson AZ
+Baja Meat Market	g	1	Indio CA
+Baja Meat Market & Liquor #2	o	1	Indio CA
+Baja Mex	d	1	Exeter CA
+Baja Mex Grill	d	1	Frisco TX
+Baja Mex Grill - Grapevine	d	1	Grapevine TX
+Baja Mexicali	d	1	San Antonio TX
+Baja Mexican	d	1	Milton FL
+Baja Mexican Cuisine	d	1	Hoboken NJ
+Baja Mexican Food	d	1	Rio Rancho NM
+Baja Miguel's	d	1	Las Vegas NV
+Baja Mini Golf	e	1	Ocean City MD
+Baja Motel	h	1	Oakland MD
+Baja Motorsports LLC	o	1	Flint MI
+Baja Muffler	o	1	Hawthorne CA
+Baja muffler and catalytic	o	1	Las Vegas NV
+Bajan Bistro	d	1	New York NY
+Bajan Delight	d	1	Snellville GA
+Bajan Divas	o	1	Upper Marlboro MD
+The Bajanking CAR WASH	o	1	Clewiston FL
+Baja Nola Mexicajun Cafe & Lounge	d	1	Kenner LA
+Bajan Paradise Massage LLC	o	1	Richmond VA
+Baja Oyster and Sushi Bar	d	1	San Diego CA
+Baja Peninsula	d	1	West Lafayette IN
+Baja Performance Machine Shop	o	1	Las Vegas NV
+Baja Point Tacos	d	1	Greenville NC
+Baja Products Ltd	o	1	Tucson AZ
+Baja Quesadilla	d	1	Justin TX
+Baja Racing Motorsports	o	1	Bakersfield CA
+BajaRack - Adventure Equipment	o	1	San Diego CA
+Baja Radiators	o	1	Coachella CA
+Baja Ranch Supermarket	g	1	Pasadena CA
+Bajarang	f	1	Murphysboro IL
+Bajarangi Foodmart Inc	g	1	Provo UT
+Bajarangi Hospitality	h	1	Bowman ND
+Bajarangi Must Stop	f	1	Preston ID
+Baja Ready Mix LLC	o	1	Phoenix AZ
+Baja Restaurant Group, Llc	d	1	Miami FL
+The Baja Restaurant Inc	d	1	Pittsburgh PA
+Bajarex Motorsports	o	1	Orange CA
+Baja Rick's Cantina	d	1	San Diego CA
+Baja Rios Mexican Kitchen Llc	d	1	Cove AR
+Baja Rita's	d	1	Lewisville TX
+Bajarito	d	1	Peekskill NY
+Bajarito's	d	1	Brookhaven GA
+Baja Riverside	d	1	Minneapolis MN
+BajaRon's Custom Performance Spyder & Ryker Gear	o	1	Greeneville TN
+Baja Roots Az	d	1	Phoenix AZ
+Baja Rosarito	d	1	Hawthorne CA
+Bajart Post	d	1	Yonkers NY
+Baja Salsa	d	1	Colorado Springs CO
+Baja's Authentic Mexican Restaurant	d	1	Orange CT
+Bajas Auto Sales	o	1	Fresno CA
+Bajas Auto Wrecking	o	1	San Diego CA
+Baja's Bar and Grill	d	1	Southlake TX
+Baja's Bar & Grill - Sushi Y Mariscos	d	1	Salinas CA
+Baja’s Bistro	d	1	Belleview FL
+Baja's Catch Fresh Grill	d	1	Temecula CA
+Bajas Catch Llc	d	1	Temecula CA
+Bajas Downey Cantina	d	1	Downey CA
+Baja Sea Depot & Fish Market	g	1	San Diego CA
+Baja Seafood Market	d	1	Rosemead CA
+Baja's Express	d	1	Attleboro MA
+Baja's Fresh Grill 2	d	1	Warren RI
+Baja's Fresh Grill #3	d	1	East Providence RI
+Bajas Fresh Grill X	d	1	New Bedford MA
+Bajas Fresh Grill XI - Westerly	d	1	Westerly RI
+Baja's Grill	d	1	Los Angeles CA
+Baja's Grill Express	d	1	Johnston RI
+Baja Shop	g	1	Hubbardsville NY
+the_baja_shrimp	d	1	Lake Elsinore CA
+The Baja Shrimp-Food truck	d	1	Lake Elsinore CA
+Baja Shrimp Properties Llc	d	1	Irving TX
+Baja's Middletown	d	1	Middletown RI
+Baja Smog & Test Only Center	o	1	Los Angeles CA
+Baja Smoothies	d	1	Woodbury MN
+Baja Sol-corporate Office	d	1	Inver Grove Heights MN
+Baja Sol Restaurant Group, Inc	d	1	Inver Grove Heights MN
+The Baja Sol Tortilla Grille	d	1	Rochester MN
+Baja Sol Tortilla Grill - Eden Prairie	d	1	Eden Prairie MN
+Baja Sol Tortilla Grill - Saint Louis Park	d	1	Minneapolis MN
+Baja Sonora	d	1	Los Alamitos CA
+Baja Sonora Mexican Restaurant	d	1	Long Beach CA
+Baja Spay And Neuter Foundation	o	1	San Diego CA
+Baja Springs Market	d	1	Palm Springs CA
+Baja's Restaurants	d	1	Rumford RI
+Bajas Southern Cooking	d	1	Gulfport FL
+Baja St	d	1	Austin TX
+Baja's Taqueria	d	1	Providence RI
+Bajas Tex Mex Grill	d	1	Providence RI
+Bajas Tex Mex Taqueria	d	1	North Providence RI
+Baja Street Mexican Grill	d	1	Bridgeport TX
+Baja Street Tacos & Wings	d	1	Oakland MD
+Baja Studio NYC	o	1	New York NY
+Baja Subs Market & Deli	d	1	Northridge CA
+Baja Subs & Salads	d	1	Albuquerque NM
+Baja Sun	o	1	Fort Worth TX
+Baja Sur Fresh Mex + Tequila Bar	d	1	Tomball TX
+Baja Surf Tacos	d	1	Mission Viejo CA
+Baja Sur MX Cafe and Deli	d	1	Fresno CA
+Baja Sur Restaurant	d	1	Jackson TN
+Baja Taco House	d	1	Huntington Beach CA
+Baja Taco Mami	d	1	Phoenix AZ
+Baja Taco Plus	d	1	Victorville CA
+Baja Tacos and Burritos	d	1	Nashua NH
+Baja Tacos and Shots	d	1	Bettendorf IA
+Baja Tacos & Cantina	d	1	Oceanside CA
+Baja Tacos De Pojoaque	d	1	Santa Fe NM
+Baja Tacos Fish Chef	d	1	Los Angeles CA
+Baja Taco Village Mexican Grill	d	1	Yucaipa CA
+Baja Tan And Suntan Center	o	1	Escondido CA
+Baja Tanning	o	1	Duluth MN
+Baja Tanning Co	o	1	Lexington TN
+Baja Tanning Salon	o	1	Richmond IN
+Baja Taqueria	d	1	Oakland CA
+Baja Taste Mexican Grill	d	1	Ogden UT
+Baja Texas Auto	o	1	Mansfield TX
+Baja Tilly's	d	1	Tempe AZ
+Baja Tint	o	1	Bakersfield CA
+Baja Tire 2 Service	o	1	Glasgow KY
+Baja Tires and Automotive Repair	o	1	Anaheim CA
+Baja Tires and Wheels	o	1	Inglewood CA
+Baja Tires & Detailing	o	1	Federal Way WA
+Baja Tires & Wheels	o	1	Yucaipa CA
+Baja Tours and Transport	v	1	San Diego CA
+Baja trading	o	1	Chula Vista CA
+Baja Transmissions	o	1	Azusa CA
+Baja Truck Wash Steaming	o	1	Los Angeles CA
+Baja Urban Seafood	d	1	La Puente CA
+Baja Viches	d	1	Yuma AZ
+BAJA Welding and Repair, LLC	o	1	Punxsutawney PA
+Baja West Coast Kitchen	d	1	Orrville OH
+Baja Winery Tours	v	1	San Diego CA
+Baja Worx Enterprises	o	1	Yucca Valley CA
+Baja Xpress	v	1	San Diego CA
+Bajayas Auto Repair	o	1	Sacramento CA
+Baja Zero	d	1	Hutto TX
+Bajco	o	1	Houston TX
+Bajco Global Management Llc	d	1	Canfield OH
+Baje Hair Studio	o	1	Sandy Springs GA
+Bajeko Sekuwa Baltimore	d	1	Middle River MD
+Bajek's Automotive	o	1	Buffalo NY
+Bajeunissez Votre Ame	o	1	Houma LA
+Baji Baji	d	1	New York NY
+Bajio At Pineview Plaza	d	1	Saint George UT
+Bajio Cocina & Bar	d	1	Garland TX
+Bajio Grill - Centerville	d	1	Centerville UT
+Bajio Grill-Utah	d	1	Provo UT
+Bajio Mexican	d	1	Murray UT
+Bajio Mexican Grill (SWFL)	d	1	Fort Myers FL
+Bajio's Mexican Restaurant	d	1	Bowling Green KY
+Bajipuna Hospitality Llc	h	1	Temecula CA
+Bajis Cafe	d	1	Mountain View CA
+Bajita's Bicycle Shop	o	1	Porterville CA
+Bajito Body Shop	o	1	Odessa TX
+Bajito Restaurant & Lounge	d	1	Doral FL
+Bajjis Indian Cuisine	g	1	Lone Tree CO
+Bajka Wine Company	d	1	San Miguel CA
+Bajo Cero MICHOACANA	d	1	Lake Station IN
+Bajo Cero San Marcos	d	1	Rock Hill SC
+Bajo La Luna Tex-Mex Restaurant	d	1	Jonestown TX
+Bajón en Seattle	d	1	Seattle WA
+Bajon Piano Studio	o	1	Grayslake IL
+Bajon's Pharmacy Inc	p	1	White Castle LA
+Bajor fab & auto service LLC	o	1	Cornelius OR
+Bajo Sexto Taco Lounge	d	1	Nashville TN
+BajoTaco	d	1	Nashville TN
+Bajozero	d	1	Kissimmee FL
+Bajo Zero Ranch	e	1	Donna TX
+Bajra Indian Bistro	d	1	Richmond VA
+Bajrang Bali Corp	d	1	Randallstown MD
+Bajrangi Hotels Llc	h	1	Dallas TX
+Bajrang, Inc	h	1	Metairie LA
+Bajrang Llc	h	1	Monroe OH
+BAJREE Couture	o	1	Atlanta GA
+Bajucol Dance Studio	o	1	Boston MA
+Ba Juicy Seafood And Bar	d	1	Broken Arrow OK
+BA Jumper Rentals	o	1	Mesa AZ
+Bajwa Aesthetics	o	1	Fort Lauderdale FL
+Bajwa Convenience Store Llc	d	1	Harrisburg PA
+Bajwa Food Market	g	1	Corona NY
+Bajwa Group Of Companies Inc	d	1	Ontario CA
+Bajwa Hotel Llc	h	1	Reno NV
+Baja California Grille	d	1	

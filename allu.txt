@@ -1,0 +1,811 @@
+Allure Salon	o	79	Mankato MN;Eau Claire WI;Tulsa OK
+Allure Nails & Spa	o	39	Stockton CA;Lake Elsinore CA;Tampa FL
+Allure Nail Spa	o	26	Kennesaw GA;Flowood MS;Chicago IL
+Allure Hair Studio	o	25	Arlington MA;Topeka KS;Denver CO
+All Uniform Wear	o	23	Pembroke Pines FL;Miami FL;Charlotte NC
+Allure Hair Salon	o	23	Hollywood FL;Arlington VA;Fountain Valley CA
+Allure Medical	o	23	Simpsonville SC;Lakewood Ranch FL;Bowling Green KY
+Allure Nails	o	23	Scottsdale AZ;Monroe GA;Santa Ana CA
+Allure Nails and Spa	o	23	Chesapeake VA;Fredericksburg TX;Yorktown NY
+Allure Salon and Spa	o	19	Albert Lea MN;Allentown PA;Chantilly VA
+Allure Salon & Spa	o	18	Shelbyville KY;Idaho Falls ID;Elkhart IN
+Allure	o	10	Pittsburgh PA;Baltimore MD;Franklin NC
+Allure Aesthetics	o	13	Willoughby OH;Belmont MA;Wichita KS
+Allure Nail Bar	o	13	Washington DC;Delran Twp NJ;Denton TX
+Allure Beauty Bar	o	12	Lafayette LA;New York NY;Grand Junction CO
+Allure Beauty Salon	o	12	Sunnyvale CA;Kirkland WA;Spearman TX
+Allure Hair Design	o	10	Stevens Point WI;Tinley Park IL;Newberg OR
+Allure Med Spa	o	9	Denver CO;Nederland TX;Elk Grove CA
+Allure Beauty Lounge	o	8	St Louis MO;Lancaster PA;Oak Park IL
+Allure Dance Studio	o	8	Old Saybrook CT;Ocoee FL;Atlanta GA
+Allure Beauty	o	7	Spokane WA;Springfield Twp OH;Missoula MT
+Allure Day Spa	o	7	Davie FL;Killeen TX;Hurst TX
+Allure Intimate Apparel	o	7	Edina MN;Mequon WI;Brookfield WI
+Allure Boutique	o	6	Gainesville FL;Camas WA;Port Lavaca TX
+Allure Nail Salon	o	6	Indianapolis IN;Cuyahoga Falls OH;New York NY
+Allure Esthetics	o	5	Colorado Springs CO;Danbury CT;Greenwood IN
+Allure Medical Spa	o	5	Gillette WY;Orlando FL;Springfield MO
+Allure Studio	o	5	Willow Grove PA;Cuyahoga Falls OH;Mobile AL
+Allure Beauty Studio	o	4	San Jose CA;El Campo TX;Roswell GA
+Allure Jewelers	o	4	Frederick MD;Hyattsville MD;Atlanta GA
+Allure Lounge	d	3	Washington DC;Houston TX;Newark NJ
+Allure Lounge	o	1	Titusville FL
+Allure Nail and Spa	o	4	Stafford VA;University Park TX;Merrillville IN
+Allure Nail Lounge	o	4	Harrisonburg VA;Slidell LA;Mission Viejo CA
+Allure Salon Suites	o	4	Columbus OH;Rome GA;Hot Springs AR
+Allure Spa Nails	o	4	York PA;Lancaster PA;Madison MS
+Allure Studios	o	4	Omaha NE;Custer SD;Mansfield OH
+Allura	d	2	La Jolla CA;North Wilkesboro NC
+Allura	o	1	Houston TX
+Allure Aesthetics and Wellness	o	3	Wichita KS;Danvers MA;Cleveland MS
+Allure Auto Spa	o	3	Croton-On-Hudson NY;Newport Beach CA;Casselberry FL
+Allure Hair Designs	o	3	Cleveland OH;Hudson FL;Spokane WA
+Allure Medical Aesthetics	o	3	Westborough MA;Thousand Oaks CA;Brownsville TX
+Allure Nails Salon	o	3	Lake Charles LA;Indian Harbour Beach FL;Atlanta GA
+Allure Salon Group	o	3	East Norriton Twp PA;Trexlertown PA;Wilkes-Barre PA
+Allure Skin Care	o	3	Emerson NJ;Pleasanton CA;Zachary LA
+Allure Skincare Studio	o	3	Southlake TX;Colleyville TX;Deer Park NY
+Allure Spa	o	3	Suwanee GA;Morgantown WV;Midlothian VA
+Allure Window Treatments	o	3	Philadelphia PA;Radnor PA;Cherry Hill NJ
+Allusions	o	3	Colville WA;Akron OH;Belton MO
+All Under One Woof	o	2	Oakland Twp MI;Kokomo IN
+All United Auto	o	2	Plant City FL;Irwindale CA
+All Upholstery	o	2	Englewood CO;Beaver Dam WI
+Allura Salon	o	2	Sapulpa OK;Greenville SC
+Allura Skin Laser and Wellness Clinic	o	2	Loveland CO;Fort Collins CO
+Allure Aesthetics & Medical Spa	o	2	Henderson TX;Fayetteville NC
+Allure Apparel	o	2	Grosse Pointe Park MI;Harrisburg PA
+Allure Artistry	o	2	Kansas City MO;Cramerton NC
+Allurea Salon and Spa	o	2	Dayton OH;Frankenmuth MI
+Allure Beauty Supply	d	1	Kelseyville CA
+Allure Beauty Supply	o	1	Margate FL
+Allure Body Sculpting	o	2	Tukwila WA;Vacaville CA
+Allure Body Spa	o	2	Sterling Heights MI;Philadelphia PA
+Allure Bridal Boutique	o	2	Gainesville FL;Lawton TX
+Allure Brows & Beauty	o	2	Garden City ID;Tucson AZ
+Allure Day Spa & Hair Design	o	2	New York NY;Fortuna CA
+Allure Facials	o	2	New Bern NC;La Junta CO
+Allure Floral Design	o	2	Monroe Township NJ;East Brunswick NJ
+Allure Hair and Beauty	o	2	Austin TX;Danvers MA
+Allure Hair and Nail Salon	o	2	Mayfield KY;Beaumont TX
+Allure Hair Artistry	o	2	Port St Joe FL;Logansport IN
+Allure House Of Beauty	o	2	Brooklyn OH;Rochester NY
+Allure Hues	o	2	Los Angeles CA;Beverly Hills CA
+Allure Infinite Beauty	o	2	Mesa AZ;Tempe AZ
+Allure Laser Med Spa	o	2	Waipahu HI;Tinley Park IL
+Allure Lashes	o	2	New York NY;Beverly Hills CA
+Allure Lash Lounge	o	2	Miami FL;Cincinnati OH
+Allure Motors	o	2	Bronx NY;Miami FL
+Allure Myko	o	2	Cincinnati OH;Henderson NV
+Allure Nail Salon & Spa	o	2	Hilton Head Island SC;Ashburn VA
+Allure Nails & Bar	o	2	Alpharetta GA;Puyallup WA
+Allure Nails & Lashes	o	2	Bradenton FL;Fayetteville GA
+Allure Nail Studio	o	2	Walla Walla WA;Powell OH
+Allure Of Jewels	o	2	Winter Park FL;Orlando FL
+Allure Pharmacy	p	2	East Brunswick NJ;Los Angeles CA
+Allure Restaurant and Lounge	d	2	New York NY;Orlando FL
+Allure Salon and Bridal Bar	o	2	Wilmington NC;Wallace NC
+Allure Salon and Day Spa	o	2	Grand Junction CO;El Cajon CA
+Allure Salon and Tanning	o	2	Gordon NE;Normal IL
+Allure Salon & Day Spa	o	2	Lakeland FL;Salem OR
+Allure Salon de Beauté	o	2	Montrose CA;Glendale CA
+Allure Salon Group Salon Suites	o	2	Trexlertown PA;Moosic PA
+Allure Salons	o	2	Friendswood TX;Columbus OH
+Allure Salon Studios	o	2	Manhattan KS;Los Angeles CA
+Allure Skin	o	2	Jacksonville FL;Royse City TX
+Allure Skin and Laser	o	2	Longview WA;Queen Creek AZ
+Allure Skin Studio	o	2	Lemont IL;Alameda CA
+Allure Skin & Wellness	o	2	Houston TX;Flagstaff AZ
+Allure Spa & Salon	o	2	Boardman OH;Redmond WA
+Allure Studio Salon	o	2	Fort Myers FL;Sheridan WY
+Allure Traveling Beauty	o	2	Suffield CT;East Windsor CT
+Allure Ultra Lounge	d	2	Shreveport LA;Saint Louis MO
+Alluring Aesthetics	o	2	Rockford IL;San Antonio TX
+Alluring Aesthetics llc	o	2	Edgewater MD;Lanham MD
+Alluring Africa	v	2	Winter Park FL;Orlando FL
+Alluring Beauty by Jewels	o	2	Plantation FL;South Portland ME
+Alluring Hair Design	o	1	Mansfield LA
+Alluring Hair Design	h	1	Houston TX
+Alluring Image Salon	o	2	Benson AZ;Memphis TN
+Alluring Looks	o	2	Spartanburg SC;Orlando FL
+Alluring Salon	o	2	Elmhurst IL;Hutsonville IL
+All Used Cars LLC	o	2	Brooklyn NY;Waterloo IA
+Allusion Brewing Company	d	2	Vandergrift PA;Allison Park PA
+Allusions Salon	o	2	Casper WY;Russellville AR
+Alluvium Cellars	d	2	Woodinville WA;Redondo Beach CA
+All U Can EAT: Sushi	d	1	Ronkonkoma NY
+Alluem Yoga	o	1	Cranford NJ
+Alluette's Cafe	d	1	Charleston SC
+Alluettes Restaurant	d	1	Hampton SC
+All U Garage	o	1	Orange Park FL
+All U, Inc	o	1	Albany NY
+All U Knead Skin Care, Llc	o	1	Overland Park KS
+Allula Design Group	o	1	Miami FL
+Alluma Yoga	o	1	Marquette MI
+Allumed - Grand Prairie	o	1	Grand Prairie TX
+Allume Med Spa	o	1	Petaluma CA
+Allumette	d	1	Los Angeles CA
+Alluminare salon	o	1	Tucson AZ
+Allumine Skin Clinic	o	1	Pleasanton CA
+Allums Auction House	o	1	Plain Dealing LA
+Allums Imports	o	1	St. Petersburg FL
+Allums Paint & Body	o	1	Crane Hill AL
+Al Lunardi & Sons Meat Co Inc	g	1	San Leandro CA
+Alluna Skin Care Canton	o	1	Canton MA
+Alluna Skin Care Spa	o	1	Hanover MA
+All Undercover RV Park	h	1	Beaumont TX
+All Under Heaven	o	1	Arcata CA
+All Under One Roof Boutique and Workshops	o	1	Hot Springs Village AR
+All Under Wraps Window Tinting, Vinyl & RV Carpets	o	1	Cape Coral FL
+All U Need 3	o	1	Morgantown WV
+All U Need Furniture	o	1	Jamaica NY
+All uniforms N More	o	1	Houston TX
+All Uniform Wear-WPalmBeach	o	1	West Palm Beach FL
+All United Auto Center	o	1	Pomona CA
+All United Electrical Solutions	o	1	Houston TX
+All United Imports	g	1	Chicago IL
+All Universal Day Spa & Massage	o	1	Orlando FL
+All Up in Stitches	o	1	Emporia KS
+Al Lupo Ristorante	d	1	Cincinnati OH
+All Upper Management, Llc	d	1	Naples FL
+Allura Aesthetic	o	1	San Jose CA
+AlluraDerm MD Med Spa	o	1	Albuquerque NM
+Allura Event Furniture	o	1	Valencia CA
+Allura Fine Jewelers	o	1	Highland Park IL
+Allura Hair & Wellness by Janelle Sjodin	o	1	Minnetonka MN
+Allura Health & Wellness	o	1	North Miami Beach FL
+Allura Marie Handmade Jewelry	o	1	Statesville NC
+Allura MD	o	1	Puyallup WA
+AlluraMD Aesthetics + Wellness | Wellington	o	1	Wellington FL
+Allura MD Laser Aesthetics	o	1	Salem VA
+Allura Medical Esthetics	o	1	Providence RI
+Allura Medspa and Wellness	o	1	Boynton Beach FL
+Allura Nail Bar	o	1	Capitol Heights MD
+Allura Nail Bar and Spa Vegan Organic	o	1	Los Angeles CA
+Allura Nail Boutique	o	1	Verona WI
+Allura Nails and spa ,Denham Spring	o	1	Denham Springs LA
+Allura Nails Lounge	o	1	Westminster CO
+Allurant Laser	o	1	San Diego CA
+Allurant Medical Spa	o	1	San Diego CA
+Allura Salon and Spa	o	1	Vancouver WA
+Allura Salon & Day Spa	o	1	Greenwich CT
+Allura Salon & Spa	o	1	Lowell MA
+Allura Salon Suites	o	1	Boynton Beach FL
+Allura Skin & Laser Center	o	1	San Mateo CA
+Allur'd Skyn and Esthetix Pampering Parlour	o	1	Charlotte NC
+Allure 13	o	1	New York NY
+Allure 30/30	d	1	Virginia Beach VA
+Allure365 Health & Fitness, Llc	o	1	Fairfield AL
+Allure Accents	o	1	San Jose CA
+Allure Aesthetica	o	1	Hales Corners WI
+Allure Aesthetic Associates	o	1	Mt Washington KY
+Allure Aesthetic Center	o	1	Alpharetta GA
+Allure Aesthetics and Beauty Co	o	1	Oregon IL
+Allure Aesthetics and Wellness Studio	o	1	Midwest City OK
+Allure Aesthetics Beauty and Waxing Salon	o	1	Gilbert AZ
+Allure Aesthetics & Body Glam	o	1	Saint Louis MO
+Allure Aesthetics by Elizabeth	o	1	Owasso OK
+Allure Aesthetics by Emily	o	1	Hilton Head Island SC
+Allure Aesthetics Denver	o	1	Centennial CO
+allure aesthetics KC	o	1	Bonner Springs KS
+Allure Aesthetic Skin Center	o	1	Cleburne TX
+Allure Aesthetics LLC	o	1	King of Prussia PA
+Allure Aesthetics Lounge,LLC	o	1	Lake Elsinore CA
+Allure Aesthetics-Lufkin Tx	o	1	Lufkin TX
+Allure Aesthetics MedSpa and Wellness	o	1	Blacksburg VA
+Allure Aesthetics of Bel Air	o	1	Bel Air MD
+Allure Aesthetics of Gray	o	1	Gray GA
+Allure Aesthetics RN	o	1	Spring TX
+Allure Aesthetics Skin & Beauty	o	1	Saratoga Springs NY
+Allure Aesthetics & Wellness	o	1	New Albany IN
+Allure Aesthetix	o	1	Corpus Christi TX
+Allure Airbrush and Aesthetics	o	1	Ripley WV
+Allure and Co	o	1	Boynton Beach FL
+Allure and More Virgin Hair	o	1	Washington DC
+Allure and Soul	o	1	Tampa FL
+Allure Anti-Aging & Aesthetics	o	1	Huntington Beach CA
+Allure Antique Company	o	1	Boca Raton FL
+Allure Apparel Salon	o	1	Decatur GA
+Allure Artistry Lash	o	1	Bountiful UT
+Allure Ascension Beauty And Wellness	o	1	New York NY
+Allure at Scripps Ranch Apartments	h	1	San Diego CA
+Allure At the Curlery	o	1	Wheaton IL
+Allure auto and body	o	1	Atlanta GA
+Allure Auto Group	o	1	Milwaukee WI
+Allure Auto Repair	o	1	Whittier CA
+Allure Auto Sales	o	1	Hollywood FL
+Allure Aveda Concept Salon	o	1	Rhinebeck NY
+Allure Avenue Aesthetics	o	1	Tucson AZ
+Allure Ballroom	o	1	Santa Maria CA
+Allure Banquet Halls	h	1	Glendale CA
+Allure Bar	d	1	Washington DC
+Allure Bar and Lounge	d	1	Humble TX
+Allure Barber and Beauty	o	1	Nashville TN
+Allure Barber & Beauty Suites	o	1	Baton Rouge LA
+Allure Barber Lounge	o	1	Oak Forest IL
+Allure Barbershop	o	1	Valparaiso IN
+Allure Beaute Bar	o	1	Peoria IL
+Allure Beautique	o	1	Marietta GA
+Al. Lure Beauty 2	o	1	Hazleton PA
+Allure Beauty and Facial Bar	o	1	Lakeland FL
+Allure Beauty and Photography	o	1	Sharpsburg MD
+Allure Beauty and Spa	o	1	Sarasota FL
+Allure Beauty and Wellness Med Spa	o	1	McAllen TX
+Allure Beauty Babes Inc	o	1	Patchogue NY
+Allure Beauty Bar 426	o	1	Brewton AL
+Allure Beauty Bar & Barbershop	o	1	Redlands CA
+Allure Beauty & Barber	o	1	New Haven CT
+Allure Beauty Bar & Spa	o	1	Waldorf MD
+Allure Beauty & Body Lounge	o	1	Kenmore NY
+Allure Beauty Boutique	o	1	Edmond OK
+Allure & Beauty By Andrea	o	1	Fort Myers FL
+Allure Beauty By Jade	o	1	Huntington Beach CA
+Allure Beauty Center	o	1	San Mateo CA
+Allure Beauty Co	o	1	Danielson CT
+Allure Beauty Fit	o	1	Houston TX
+Allure Beauty & Glam Salon	o	1	Channelview TX
+Allure Beauty House	o	1	Hyattsville MD
+Allure Beauty Latham	o	1	Colonie NY
+Allure Beauty Loft	o	1	Marlboro NJ
+Allure Beauty Palm Beach	o	1	Delray Beach FL
+Allure Beauty Salon & Spa	o	1	Painesville OH
+Allure Beauty Saloon	o	1	Winnemucca NV
+Allure Beauty Space	o	1	Feasterville-Trevose PA
+Allure Beauty Spa Llc	d	1	Aurora CO
+Allure Beauty Stop	o	1	Parker CO
+Allure Beauty Stop Skin Care	o	1	Castle Rock CO
+Allure Beauty Studios	o	1	Raleigh NC
+Allure Beauty Supply carissa	o	1	New Orleans LA
+Allure Beauty Supply LLC	o	1	Beloit WI
+Allure Blow & Makeup Bar	o	1	Downey CA
+Allure Body and Wellness	o	1	Philadelphia PA
+Allure Body, Beauty, & Boutique	o	1	Pharr TX
+Allure Body Image	o	1	Miami Gardens FL
+Allure BodyLux	o	1	Universal City TX
+Allure Body Studio	o	1	Memphis TN
+Allure Boutique by Shireisla Kelly	o	1	Ridgeland MS
+Allure Boutique - Sheridan	o	1	Sheridan WY
+Allure Box & Display Co	o	1	Garfield NJ
+Allure Braid and Beauty Center	o	1	Murfreesboro TN
+Allure Bridal & Prom	o	1	Lawton OK
+Allure Bridals	o	1	Bartlett TN
+Allure Bridal Salon	o	1	Livonia MI
+Allure Brow	o	1	Huntersville NC
+Allure Brows	o	1	Athens GA
+Allure Buckhead Village Apartments	h	1	Atlanta GA
+Allure by Abby's Hairem	o	1	Cumberland MD
+Allure By Alena	o	1	Grandville MI
+Allure by Alexandra	o	1	Carmel IN
+Allure By Amore	o	1	Mobile AL
+Allure by Bautista	o	1	Oswego IL
+Allure by Grisseth Wax & Nails	o	1	Norfolk VA
+allure by injector beth	o	1	Ankeny IA
+Allure by Kiah	o	1	Denver CO
+Allure By Maggy	o	1	Yuma AZ
+Allure By Paige	o	1	Terre Haute IN
+allure by Stephanie	o	1	Spring TX
+Allure By the Sea	o	1	Delray Beach FL
+Allure By Val	o	1	Maitland FL
+Allurebyzani	o	1	Houston TX
+Allure cabaret	d	1	Superior WI
+The Allure Chicago	o	1	Chicago IL
+Allure Cigars	o	1	Minneapolis MN
+Allure Clinic	o	1	Slidell LA
+Allure Clothing Boutique	o	1	Cookeville TN
+Allure Clubhouse	d	1	Orange CA
+Allure & Co	o	1	Spirit Lake IA
+Allure & Co Aesthetics	o	1	Show Low AZ
+Allure Coffee	d	1	Lawrenceville GA
+Allure Color Specialist	o	1	Charleston SC
+Allure Compounding Pharmacy	p	1	Frisco TX
+Allure Consignment Boutique	o	1	Honesdale PA
+Allure Contour Body Studio	o	1	Syracuse NY
+Allure Contour Med Spa	o	1	Oakdale MN
+Allure & co. Salon	o	1	Liberty KY
+Allure Cosmetic	o	1	Los Angeles CA
+Allure Cosmetic and Aesthetic Center of Georgia	o	1	Gainesville GA
+Allure Cosmetic of Beverly Hills	o	1	Los Angeles CA
+Allure Cosmetics Center	o	1	Mechanicsville MD
+Allure Cosmetics Ltd	o	1	Astoria NY
+Allure Cosmetic Spa	o	1	Danvers MA
+Allure Cosmetic Studio	o	1	Albany LA
+Allure & Co. | The Warehouse	o	1	Okoboji IA
+Allure Couples Store	o	1	Chattanooga TN
+Allure Crêperie & Café	d	1	Williamsburg VA
+Allure Cuts & Styles	o	1	Richmond VA
+Allure Dance	o	1	Orlando FL
+Allure Dance Academy	o	1	Uintah UT
+Allure Dance Creation	o	1	Charlotte NC
+Allure Dance & Fitness	o	1	Carmel IN
+Allure Dance LA	o	1	Los Angeles CA
+Allure Danz Studio	o	1	Pharr TX
+Allured Artistry, Llc	o	1	Virginia Beach VA
+Allure Day Spa And Hair Design	o	1	Anchorage AK
+Allure Day Spa and Hair Salon	o	1	Neosho MO
+Allure Day Spa Body Contouring	o	1	Edgewood KY
+Allure Day Spa & Salon	o	1	West Caldwell Twp NJ
+Allured Beauty Studio	o	1	Houston TX
+Allured by Amanda Paige	o	1	Aiken SC
+Allure De Brazil Med Spa	o	1	Denver CO
+Allure Depot	o	1	Helotes TX
+Allure Design Nails	o	1	Union City NJ
+Allure Designs Salon + Boutique	o	1	Libertyville IL
+Allure Desires Closet	o	1	Pensacola FL
+Allure Detail	o	1	San Marino CA
+Allure De Vie Day Spa & Med Spa	o	1	Chicago IL
+Allured Fashion	o	1	Tallahassee FL
+Allure Diamonds	o	1	New York NY
+Allure Dior Plush	o	1	Houston TX
+Allure Dobermans	o	1	Sanford NC
+Allure Dollhouse Body Studio	o	1	West Norriton PA
+Allure Downtown Salon & Spa	o	1	Salina KS
+Allure Dry Bar Athens	o	1	Athens GA
+Allure Electrolysis	o	1	Adams NY
+Allure Electrolysis and Skin Care	o	1	Denton TX
+Allure Elite Medical Day Spa	o	1	Dalton GA
+The Allure Empire	o	1	Detroit MI
+Allure Energy Inc	o	1	Austin TX
+Allure Enhancement Center	o	1	Lafayette LA
+Alluree Skyn Oasis	o	1	Fayetteville NC
+Allure essentials	o	1	Crete NE
+Allure Esthetics and Nails	o	1	Fresno CA
+Allure Esthetics, Llc	o	1	Danville VA
+Allure Et Beaute	o	1	Naples FL
+Allure European Day Spa	o	1	Flagler Beach FL
+Allure Event Rentals	o	1	Carmel-by-the-Sea CA
+Allure Extensions	o	1	Little Rock AR
+Allure Fabrics	o	1	Sunrise FL
+Allure Faces	o	1	Sunnyvale CA
+Allure Face Spa	o	1	Hallandale Beach FL
+Allure Facial And Wax Bar	o	1	Pompano Beach FL
+Allure Farms	o	1	Doral FL
+Allure Fashion & Beauty	o	1	Largo FL
+Allure Fashion Boutique	o	1	Santa Rosa CA
+Allure Fashions Boutique	o	1	Seward NE
+Allure Flea Market	o	1	Springfield MO
+Allure Floatspa	o	1	Henderson NV
+Allure Flower Boutique	o	1	Aurora CO
+Allure FOOD FUN Entertainment	d	1	Dillon SC
+Allure Foods	g	1	Brooklyn NY
+Allure Foot Spa	o	1	Houston TX
+Allure Formal Wear	o	1	Modesto CA
+Allure Formal Wear Boutique	o	1	Modesto CA
+Allure Furniture & Mattress	o	1	Crystal Lake IL
+Allure Galore Salon and Spa	o	1	North College Hill OH
+Allure Gems	o	1	New York NY
+Allure Gifts	o	1	Chiefland FL
+Allure & Glamour Beauty Bar	o	1	Crown Point IN
+Allure Glamour Boutique LLC	o	1	Hemet CA
+Allure & Grace Co Boutique	o	1	Glenwood IA
+Allure & Grace Spa	o	1	Stow MA
+Allure Grand Salon and Day Spa	o	1	Newport AR
+Allure ( gym )	o	1	Las Vegas NV
+Allure Hair and Beauty Supply	o	1	Pottstown PA
+Allure Hair and Braiding Salon	o	1	Philadelphia PA
+Allure Hair and Makeup Bar	o	1	Del Mar CA
+Allure Hair and Nails	o	1	Morgan Hill CA
+Allure Hair and Nail Spa	o	1	Mcdonough GA
+Allure Hair and Nail Studio	o	1	Armona CA
+Allure Hair and Skin Studio	o	1	Villa Park CA
+Allure Hair and Spa	o	1	Lutz FL
+Allure Hair Bar	o	1	Webster TX
+Allure Hair & Boutique	o	1	National City CA
+Allure Hair & Co	o	1	Oviedo FL
+Allure Hair Company	o	1	Fenton MI
+Allure Hair Design II	o	1	Cleveland TN
+Allure Hair Designs Inc	o	1	Hudson FL
+Allure Hair Dynasty	o	1	Chicago IL
+ALLURE Hair Loft	o	1	Lincolnshire IL
+Allure Hair & Makeup Salon	o	1	Danville IL
+Allure Hair & Makeup Studio	o	1	Daphne AL
+Allure Hair & Nails	o	1	Moreno Valley CA
+Allure Hair & Nail Salon Llc	o	1	Gaylord MI
+Allure Hair.Nails.Cosmetics	o	1	Milwaukee WI
+Allure Hair & Nail Studio	o	1	Lewiston ME
+Allure Hair Nashville	o	1	Nashville TN
+Allure Hair Parlour	o	1	Stone Mountain GA
+Allure Hair Removal	o	1	Vernon Rockville CT
+Allure Hair Salon and Spa	o	1	Mukwonago WI
+Allure Hair Salon & Boutique	o	1	Maynardville TN
+Allure Hair Salon, LLC	o	1	Lake Park GA
+Allure Hair Salon Opelousas, LA	o	1	Opelousas LA
+Allure Hair & Skin Studio	o	1	Riverview FL
+Allure Hair Spa	o	1	Northborough MA
+Allure Hair Studio 21st	o	1	Topeka KS
+Allure Hair studio 305	o	1	Miami FL
+Allure Hair Studio 68	o	1	Hialeah FL
+Allure Hair Studio and Spa	o	1	Gresham OR
+Allure Hair Studio & Day	o	1	Bel Air MD
+Allure Hair Studio & Esthetics	o	1	Pontotoc MS
+Allure Hair Studios and Salon	o	1	Duluth GA
+Allure Hair Studio & Spa	o	1	Warwick RI
+Allure Hair Studio West	o	1	Topeka KS
+Allure Hair & Tanning Salon	o	1	Lake Park GA
+a.l.l.ure head spa & studios	o	1	Fort Myers FL
+Allure Health & Beauty Salon	o	1	Allentown PA
+Allure Health & Med Spa	o	1	Omaha NE
+Allure Health Products	g	1	Temecula CA
+Allure Health & Wellness Center, Llc	o	1	Lakeland FL
+Allure Home Creations	o	1	Boonton NJ
+Allure Home Fragrance	o	1	Dallas TX
+Allure Hookah Lounge	d	1	Toledo OH
+Allure II	o	1	Shreveport LA
+Allure Iii	o	1	Boise ID
+Allure-Image By Design	o	1	Fort Wayne IN
+Allure Image Enhancement	o	1	Upland CA
+Allure Imagery	o	1	Tempe AZ
+Allure Impressions Salon	o	1	Washington PA
+Allure Inc Salon & Spa	o	1	Lancaster PA
+Allure Indian Bistro	d	1	Cumming GA
+Allure Indy	o	1	Muncie IN
+Allure Ingenious	o	1	San Antonio TX
+Allure Ink	o	1	Brookfield WI
+Allure In Sawgrass Hair Salon	o	1	Sunrise FL
+Allure Integrated Pet Specialists	o	1	New Braunfels TX
+Allure Jazz and Cigars	d	1	Desoto TX
+Allure Jewelers & Gifts	o	1	San Antonio TX
+Allure Jewelry & Watches	o	1	East Brunswick NJ
+Allure Joli Customs Llc	o	1	Smithfield NC
+Allure Juice Bar	d	1	Walker MI
+Allure Kitchens	o	1	Churchville MD
+Allure Kouture	o	1	Jacksonville FL
+Allure Laser And Aesthetics	o	1	Superior WI
+Allure Laser Center	o	1	Pooler GA
+Allure Laser & Day Spa	o	1	Round Rock TX
+Allure Laser & Day Spa Inc	o	1	Round Rock TX
+Allure Laser & Medical Spa	o	1	Sherman TX
+Allure Laser Medispa	o	1	Tallahassee FL
+Allure Laser Med Spa Hilo	o	1	Hilo HI
+Allure Laser Med Spa Llc/ Allure Derm And Wellness Center	o	1	Ewa Beach HI
+Allure Laser Studio	o	1	Houston TX
+Allure Laser & Wellness Spa	o	1	Los Angeles CA
+Allure Lash And Beauty	o	1	Stoneham MA
+Allure Lash and Beauty Artistry	o	1	Marion MA
+Allure Lash And Beauty Bar	o	1	Orlando FL
+Allure Lash and Beauty Studio	o	1	Indianapolis IN
+Allure Lash and Brow	o	1	Lehi UT
+Allure Lash and Micro Blading Studio	o	1	Denton TX
+Allure Lash and Skin Care	o	1	Seattle WA
+Allure Lash And Skin Care Studio	o	1	Las Vegas NV
+Allure Lash Bar Llc	o	1	Chicago IL
+Allure Lash & Beauty Bar	o	1	Orlando FL
+Allure Lashes & Laser Day Spa	o	1	Indianapolis IN
+Allure Lashes, LLC	o	1	Newtown PA
+Allure Lash & Hair	o	1	South Jordan UT
+Allure Lash Studio	o	1	Salem WI
+Allure Limo Services LLC	t	1	Canton OH
+Allure Limousine Svc Inc	t	1	Floral Park NY
+Allure Limo Wine Tours	v	1	Napa CA
+Allure Lingerie	o	1	New York NY
+Allure Llc	o	1	Sturgeon Bay WI
+Allure Locs Salon	o	1	Lovejoy GA
+Allure Locs Spa #110 (inside Lifestyle Salon Suites)	o	1	Duluth GA
+Allure Luxe Spa	o	1	Harvey LA
+Allure Lux Medical Spa	o	1	Hanover PA
+Allure Luxury Spray Tans	o	1	Walnut Creek CA
+Allure Makeup Academy	o	1	Oceanside CA
+The Allure Marian Unisex Salon	o	1	Brooklyn NY
+Allure Massage	o	1	Margate FL
+Allure Massage Spa	o	1	Barrington IL
+Allure Massage Therapy by Julie	o	1	Sun City Center FL
+Allure Maui Wedding & Events	o	1	Wailuku HI
+AllureMD	o	1	Chicago IL
+Allure MD Spa & Wellness Center	o	1	Morganville NJ
+Allure Me	o	1	Austell GA
+Allure Med Aesthetics	o	1	Yorba Linda CA
+Allure Medical Aesthetics Institute	o	1	Brownsville TX
+Allure Medical Aesthetics LLC	o	1	Chehalis WA
+Allure Medical Spa and Laser Center	o	1	Bethlehem PA
+Allure Medical Spas	o	1	Fresno CA
+Allure Medica Medical Spa	o	1	Tyler TX
+Allure MediSpa	o	1	Paoli PA
+Allure Med Spa and Salon	o	1	Quincy MA
+Allure Medspa And Wellness Center	o	1	Sterling VA
+Allure MedSpa & Wellness	o	1	North Little Rock AR
+Allure Med Spa Westfield	o	1	Westfield NJ
+alluremen	o	1	Glen Mills PA
+Allure Mequon	o	1	Mequon WI
+Allure Me the Hair Estate	o	1	Durham NC
+Allure Me The Meda Spa	o	1	Durham NC
+Allure Miami Retail	o	1	Hallandale Beach FL
+Allure Mke	d	1	Milwaukee WI
+Allure Mobile Detail	o	1	Santa Monica CA
+Allure Mobility & Medical Supply	o	1	San Francisco CA
+Allure Modern Nails Spa	o	1	Longview TX
+Allure Nail	o	1	Nutley NJ
+Allure Nail And Beauty Studio	o	1	Nashville TN
+Allure Nail Bar 10% Off 1st Time Customer	o	1	Broomfield CO
+Allure Nail Bar and Organic Spa	o	1	Newtown Square PA
+Allure Nail Bar at Spalding	o	1	Sandy Springs GA
+Allure Nail Bar Cedar Hill	o	1	Cedar Hill TX
+Allure Nail Bar Druid Hills	o	1	Decatur GA
+Allure Nail Bar Duluth	o	1	Duluth GA
+Allure Nail Bar Glenwood	o	1	Atlanta GA
+Allure Nail Bar, Hampton	o	1	Hampton GA
+Allure Nail Bar Head Spa	o	1	Peachtree Corners GA
+Allure Nail Bar Hoschton	o	1	Hoschton GA
+Allure Nail Bar II	o	1	Grand Rapids MI
+Allure Nail Bar Sandy Springs	o	1	Sandy Springs GA
+Allure Nail Hair & Spa	o	1	Milton FL
+Allure Nail Salon and Spa	o	1	Charlotte NC
+Allure Nails and Diva Salon	o	1	Bradenton FL
+Allure Nails and Head Spa	o	1	Midland TX
+Allure Nails and Lashes	o	1	Lafayette CO
+Allure Nails and Spa Boutique	o	1	Brentwood MO
+Allure Nails and Spa Riverside	o	1	Lawrenceville GA
+Allure Nails and Spray Tanning	o	1	Winnetka IL
+Allure Nails HEB San Juan	o	1	San Juan TX
+Allure Nail Spa And Hair Studio	o	1	Akron OH
+Allure Nail Spa at Hiram	o	1	Hiram GA
+Allure Nailspa - Old Monrovia	o	1	Huntsville AL
+Allure Nail Spa on Cobb Parkway	o	1	Atlanta GA
+Allure Nail Spa Salon	o	1	Atlanta GA
+Allure Nail Spatique	o	1	Katy TX
+Allure Nails San Juan	o	1	San Juan TX
+Allure Nails Spa LLC	o	1	Annapolis MD
+Allure Nails Spa of Moore	o	1	Moore OK
+Allure Nails Spa of Norman	o	1	Norman OK
+Allure Nail Supply	o	1	North Kansas City MO
+Allure Nails & Wax	o	1	Kansas City MO
+Allure Natural Beauty Salon	o	1	Nashville TN
+Allure Natural Hair Extensions Salon	o	1	Miami FL
+Allure Organic Beauty	o	1	Las Vegas NV
+Allure Ortho	o	1	Whitinsville MA
+Allure Performing Arts Studio	o	1	Johnson City TN
+Allure Permanent Makeup Artistry	o	1	Lake Jackson TX
+Allure Pet Salon	o	1	Lilburn GA
+Allure Photo Studio	o	1	Balsam Lake WI
+Allure Plastic Surgery Center	o	1	Red Bank NJ
+Allure Premiere Events	o	1	Menomonie WI
+Allure Rejuvenation & Anti-Aging	o	1	Hallandale Beach FL
+Allure Rejuvenation & Anti-aging Med-spa	o	1	Hallandale FL
+Allure Rejuvenation Center	o	1	Walnut Creek CA
+Allure Resort International Drive Orlando	h	1	Orlando FL
+Allure Restaurant	d	1	Rockwall TX
+Allure Restaurant And Bar	d	1	Bronx NY
+Allure Restaurant & Bar	d	1	Brooklyn NY
+Allure Royalty Brows & Studio	o	1	Colorado Springs CO
+Allure RV Park and storage	h	1	Diberville MS
+Allure Salon and Spa LLC	o	1	Tishomingo OK
+Allure Salon and Supply	o	1	Fresno CA
+Allure Salon & Barber Shop	o	1	Lugoff SC
+Allure Salon & Beauty Center	o	1	Redlands CA
+Allure Salon Clarkston	o	1	Clarkston MI
+Allure Salon Color and Design	o	1	New York NY
+Allure Salon Concepts	o	1	Oregon WI
+Allure Salon Day Spa & Photo	o	1	Fort Walton Beach FL
+Allure Salon Hair Stylists	o	1	Mountain View CA
+Allure Salon Lli	o	1	Arlington TX
+Allure Salon & Menz Grooming Lounge, LLC	o	1	Watertown SD
+Allure Salon & Nails by Cindy Slater	o	1	Tarpon Springs FL
+Allure Salon Oakland	o	1	Oakland CA
+Allure Salon Of East Cobb	o	1	Marietta GA
+Allure Salon Professionals	o	1	Kalamazoo MI
+Allure Salon Spa and Boutique	o	1	Lowell NC
+Allure Salon Spa & Boutique	o	1	Michigan City IN
+Allure Salon & Spa/Ciao Bella Salon	o	1	Alamo CA
+Allure Salon & Spa Lakeway	o	1	Lakeway TX
+Allure Salon & Spa- PA	o	1	Allentown PA
+Allure Salon Suites Llc	o	1	West Allis WI
+Allure San Marcos Llc	d	1	San Marcos TX
+Allure Serenity Spa	o	1	Charlotte NC
+Allure Skin and Nails	o	1	Lower Makefield Twp PA
+Allure Skin, Body and Brows	o	1	Cedar Rapids IA
+Allure Skin Boutique	o	1	Mt Morris MI
+Allure Skincare And Electrolysis	o	1	Stillwater MN
+Allure Skincare & Laser Center	o	1	Astoria NY
+Allure Skincare & Lash	o	1	Denver CO
+Allure- Skin Care Nails Body	o	1	Lahaska PA
+Allure Skin Care Salon	o	1	Houston TX
+Allure Skincare Salon By Michelle	o	1	Ormond Beach FL
+Allure Skin Health	o	1	Sun Prairie WI
+Allure Skin & Laser Center	o	1	Elmhurst IL
+Allure Skin Spa	o	1	Downers Grove IL
+Allure Skin & Wax Studio	o	1	New Whiteland IN
+Allure SKN & Body	o	1	Richmond VA
+Allure Society	o	1	Sheridan WY
+Allure Spa and Lounge	o	1	Albuquerque NM
+Allure Spa and Nails	o	1	Southfield MI
+Allure Spa and Salon	o	1	Rogersville TN
+Allure Spa And Skin Health Boutique	o	1	Pearisburg VA
+Allure Spa and Wellness	o	1	Seaside OR
+Allure Spa Esthetics Llc	o	1	Charlotte NC
+Allure Spa Nails and Hair Salon	o	1	Washington DC
+Allure Spa Nails Bar	o	1	Decatur GA
+Allure Spa - Nashville TN	o	1	Nashville TN
+Allure Specialty Pharmacy	p	1	New York NY
+Allure Spiritual Jewelry	o	1	Charlotte NC
+Allure's Post Op and Body Sculpting	o	1	Jacksonville FL
+Allure's Post Op & Body Sculpting	o	1	Jacksonville FL
+The Allure Spot	o	1	Temple Terrace FL
+Allure Store	o	1	New York NY
+Allure Studio & Academy	o	1	El Sobrante CA
+Allure Studio And Academy	o	1	San Jose CA
+Allure Studio By Eva	o	1	Coral Gables FL
+Allure Studios Beauty Bar	o	1	Columbia SC
+Allure Styles	o	1	Lawrenceburg IN
+Allure Styling Salon	o	1	Charleston WV
+Allure Suites	h	1	Fort Myers FL
+Allure's Wet Bar	d	1	Macon GA
+Allure Tan	o	1	Campbell CA
+Allure Tan and Salon	o	1	Happy Valley OR
+Allure Tanning And Salon	o	1	Grants Pass OR
+Allure Tanning Salon	o	1	Hastings MN
+Allure Tanning Tequesta	o	1	Jupiter FL
+Allure Tan & Spa	o	1	Alexandria MN
+Allure-that hair place	o	1	Walling TN
+Allure The Art Of Beauty	o	1	Maumee OH
+Allure The Venue Bar	o	1	Yucaipa CA
+Allure Threading	o	1	Brockton MA
+Allure Threading & Beauty Spa	o	1	Saint Petersburg FL
+Allure Threads & Beauty Salon	o	1	McAllen TX
+Allure Total Body Sculpt	o	1	Tigard OR
+Allure Unisex Salon	o	1	Dania Beach FL
+Allure Verdure	o	1	Andover MA
+Allure Veterinary Hospital and Urgent Care	o	1	New Braunfels TX
+Allure Veterinary Partners	o	1	Rancho Cordova CA
+Allure Vibes	o	1	Atlanta GA
+Allure Vixen Lash	o	1	Missoula MT
+Allure Wax and Lash Studio	o	1	Ventura CA
+Allure Waxing	o	1	Vernon NJ
+Allure Waxing Studio	o	1	Naples FL
+Allure Wax & Lash Studio	o	1	Ventura CA
+Allure Wellness Massage Fredericksburg	o	1	Fredericksburg VA
+Allure Wellness Spa	o	1	Wellsboro PA
+Allure Window Treatments HQ	o	1	Philadelphia PA
+Allure Window Treatments Main Line	o	1	Radnor PA
+Allure Winery	d	1	Napa CA
+Allure Wine & Spirits	o	1	Kingston Springs TN
+Allure Xtensions Beauty Studio	o	1	Morrisville PA
+Allurez	o	1	New York NY
+All Ur Favs	d	1	Columbus OH
+Alluria Nails & Spa	o	1	Hollywood FL
+Alluring Acres	e	1	New Auburn WI
+Alluring Aesthetics Beauty & Wellness	o	1	Colorado Springs CO
+Alluring Aesthetics By Amber	o	1	Newport News VA
+Alluring Aesthetics by Rachelle	o	1	Knoxville TN
+Alluring Aesthetics, Pllc	o	1	Surprise AZ
+Alluring Aesthetic Studio	o	1	Granbury TX
+Alluring Air Llc	o	1	Riverdale GA
+Alluringangelsbeauty	o	1	Atlanta GA
+Alluring Artistry	o	1	Grand Rapids MI
+Alluring Artistry LLC	o	1	Madison WI
+Alluring Asia Inc	v	1	Lynden WA
+Alluring Attire Inc	o	1	Los Gatos CA
+Alluring Autos And More	o	1	Roanoke VA
+The Alluring Bead Boutique	o	1	Taylorsville NC
+Alluring Beauty	o	1	Ketchikan AK
+Alluring Beauty By Alix	o	1	Omaha NE
+Alluring Beauty By Bri	o	1	Miami FL
+Alluring Beauty Lounge	o	1	Cary NC
+Alluring Beauty Studio	o	1	Brentwood TN
+Alluring Beauty Wax Studio	o	1	Edison NJ
+Alluring Belle	o	1	Baton Rouge LA
+Alluring Blooms	o	1	Madison WI
+Alluring Body Sculpture	o	1	Santa Rosa CA
+Alluring Bombshell Salon	o	1	Los Angeles CA
+Alluring Bridal Makeup & Hair	o	1	Coral Gables FL
+Alluring Brides	o	1	Nanuet NY
+Alluring Brows By Anadeysi	o	1	Killeen TX
+Alluring Brows By Marissa	o	1	Round Rock TX
+Alluring Brows Studio 9	o	1	Solon OH
+Alluring Cleanse V Spa	o	1	Livermore CA
+Alluring Concepts Llc	o	1	Venice FL
+Alluring Contour	o	1	Valley Stream NY
+Alluring Corner Co	o	1	San Gabriel CA
+Alluring Creations Llc	o	1	Houston TX
+Alluring Curves	o	1	Northridge CA
+Alluring Designs	o	1	Leominster MA
+Alluring Designs A Salon	o	1	Murrysville PA
+Alluring Edge	o	1	Somerset PA
+Alluring Esthetics	o	1	Vancouver WA
+Alluring Eyes	o	1	Saint Paul MN
+Alluring Eyez Optical	o	1	Staten Island NY
+Alluring Faces	o	1	Miami FL
+Alluring Facials By Jonai Llc	o	1	Jacksonville FL
+Alluring Fashion Cafe Llc	o	1	Detroit MI
+Alluring Flooring Inc	o	1	Boca Raton FL
+Alluring floral & Event Planning	o	1	Flint MI
+Alluring FX Salon LLC	o	1	Rochert MN
+Alluringglow_	o	1	Atlanta GA
+Alluring Grace Esthetics	o	1	Mocksville NC
+The Alluring Group Inc	o	1	Miramar FL
+Alluring Hair Boutique	o	1	Carson CA
+Alluring Hair By Amanda	o	1	Port Charlotte FL
+Alluring Hair by Nikki	o	1	Suamico WI
+Alluring Hair By Rina	o	1	Smyrna GA
+Alluring Hair Designs	o	1	Daytona Beach Shores FL
+Alluring Hall of Beauty	o	1	Morrow GA
+Alluring Illusions Hair Braiding & Weaving Bar	o	1	Spotsylvania VA
+Alluring Image Medspa & Wellness	o	1	Delray Beach FL
+Alluring Images Hair Studio	o	1	Oxford PA
+Alluring Lash Academy	o	1	Honolulu HI
+Alluringlashbyjulie	o	1	Wesley Chapel FL
+Alluring Lashes Houston	o	1	Sugar Land TX
+Alluring Lashes & Orenda's Intuitive Healing	o	1	Marana AZ
+Alluring Lashes & Permanent Makeup	o	1	Bonita Springs FL
+Alluring Locks	o	1	Mt Carmel IL
+Alluring Locz Kingdom & Fades And Meaux Barber Studio	o	1	Houston TX
+Alluring Looks Hair Studio	o	1	Simpsonville SC
+Alluring Look Skin & Laser Artistry	o	1	Vancouver WA
+Alluring Looks Spa	o	1	Chattanooga TN
+Alluring Looks Spa and Beauty Bar	o	1	Pittsburg CA
+Alluring Makeup By Dayna	o	1	Chandler AZ
+Alluring Massage & Spa	o	1	Jonesboro GA
+Alluring Nail Bar	o	1	Katy TX
+Alluring Nails	o	1	Anchorage AK
+Alluring Nail Salon	o	1	Carmel IN
+Alluring Nails And Spa	o	1	Everett WA
+Alluring Nail Spa Mckinney	o	1	McKinney TX
+Alluring Nails & Spa	o	1	Springfield MO
+Alluring Oaks RV Park	h	1	Rockport TX
+Alluring Passions	o	1	Boston MA
+Alluring Perception Associates Llc	o	1	Houston TX
+Alluring Permanent Makeup	o	1	Winter Park FL
+Alluring Permanent Makeup & Esthetics	o	1	Colorado Springs CO
+Alluring PMU & Aesthetics	o	1	Jacksonville FL
+Alluring Profiles	o	1	Gainesville FL
+AlluringRTFacts	o	1	Ashburn VA
+Alluring Salon and Spa	o	1	Zion IL
+Alluring Soul	o	1	Joplin MO
+Alluring Spa & Microblading	o	1	Weatherford TX
+Alluring Studio LLC	o	1	Pembroke Pines FL
+Alluring Stylez Boutique	o	1	Romulus MI
+Alluring Touch Med Spa	o	1	El Paso TX
+Alluring Transformations	o	1	South Daytona FL
+Alluring Treasures Boutique and Patio Bar	o	1	New Braunfels TX
+Alluring Vacations Inc	v	1	Plattsburgh NY
+Alluring Vapors	o	1	Hazleton PA
+Alluring Vibes Aesthetics Wax & Skin Studio	o	1	Upper Merion Twp PA
+Alluring Vibe Studio	o	1	Houston TX
+Alluring View B&B Log Cabin near Banner Elk	h	1	Jonas Ridge NC
+Alluring Vision's Wellness Center	o	1	Cranston RI
+Alluring Whims	o	1	Wichita KS
+Alluring Window NYC	o	1	New York NY
+Alluring Yoga	o	1	Southfield MI
+Alluring Yours Fragrances	o	1	Charlotte NC
+Allurin' Sculptures	o	1	Tallahassee FL
+Allurious Beauty	o	1	Memphis TN
+Allurious Beauty Boutique	o	1	Memphis TN
+Allurish Beauty	o	1	Memphis TN
+Allurologie Beauty Bar	o	1	Pacific Grove CA
+Allurouge Day Spa	o	1	Bucksport ME
+Allurre Glamour Boutique	o	1	Perris CA
+All Ur Travel	v	1	Clarion PA
+All USA Clothing	o	1	Waterford MI
+ALL USA Motors	o	1	San Jose CA
+All U.s. Coins & More	o	1	Reading PA
+Allusion Cocktail Bar	d	1	Colorado Springs CO
+Allusion Cocktail Bar (Downtown)	d	1	Colorado Springs CO
+Allusions Barber-Beauty Studio	o	1	Petersburg VA
+Allusions Barbershop	o	1	Colonial Heights VA
+Allusions Bar & Lounge	d	1	Tampa FL
+Allusions Cosmetics	o	1	Doylestown PA
+Allusions Hair Center	o	1	Lake Havasu City AZ
+Allusions Hair & Nails	o	1	Latham NY
+Allusions Hair Salon	o	1	St. Louis MO
+Allusions Hair Studio	o	1	Davenport IA
+Allusions, Inc	d	1	Marion IA
+Allusions Restaurant & Lounge	d	1	Jacksonville FL
+Allusions Salon and Spa	o	1	Greenwood IN
+Allusions Salon & Boutique	o	1	Branford CT
+Allusions Salon & Day Spa	o	1	Deland FL
+Alluska's Unisex	o	1	Hialeah FL
+Allu U.s.a	o	1	New York NY
+Alluvia	d	1	Atlanta GA
+Alluvial Brewing Company	d	1	Ames IA
+The Alluvian	h	1	Greenwood MS
+Alluvia Spa Cheyenne Mountain Resort	o	1	Colorado Springs CO
+Alluvia Spa & Wellness Retreat	o	1	Colorado Springs CO
+Alluvion Inc	o	1	Haleiwa HI
+Alluvion Stage Company	e	1	Lynchburg VA
+Alluvit Personal Trainers Tustin	o	1	Tustin CA
+Alluvium Marine	o	1	Pequot Lakes MN
+The Alluvium Suite	o	1	Bay St Louis MS
+Alluv Place	o	1	Brentwood CA
+A.L Luxe Couture	o	1	Philadelphia PA
+Alluxe Nails And Spa	o	1	Scarborough ME
+Al Luxury Aesthetics	o	1	Dayton OH
+Alluzions 2.0	d	1	Garfield Heights OH
+Alluzions by Angela	o	1	Roanoke Rapids NC
+Allure Couture Salon	o	1	

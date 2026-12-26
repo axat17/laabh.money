@@ -1,0 +1,287 @@
+Rich's Car Wash	o	25	Mobile AL;Montgomery AL;Daphne AL
+Rich's Famous Burgers	d	6	Sullivan MO;Steelville MO;Pacific MO
+Rich's	o	3	Washington PA;Ada OH;Corpus Christi TX
+Rich's Auto Body	o	5	New London CT;Asbury Park NJ;Cudahy WI
+Rich's Auto Repair	o	5	Palmyra MO;Redkey IN;Gillette WY
+Rich's Barber Shop	o	5	Philadelphia PA;Waukesha WI;Oshkosh WI
+Rich's Ice Cream	d	5	Lanoka Harbor NJ;Sacramento CA;Surf City NJ
+Rich's Automotive	o	3	Granville NY;Brick NJ;Chandler AZ
+Rich's Auto Service	o	3	Frostburg MD;Grand Haven MI;Little Ferry NJ
+Rich's Bar	d	3	Sandstone MN;Fresno CA;Montello WI
+Rich's Body Shop	o	3	Arcata CA;Ithaca NY;Gary IN
+Rich's Cafe	d	3	Rockville MD;New Haven IN;Fort Wayne IN
+Rich's Family Hair Cutters	o	3	Marion VA;Glade Spring VA;Kingsport TN
+Rich's Auto Care	o	2	Milwaukee WI;Sunbury OH
+Rich's Auto Center	o	2	Fort Wayne IN;Philadelphia PA
+Rich’s auto detailing	o	2	Plainwell MI;Red Wing MN
+Rich's Auto Parts	o	2	Port Clinton OH;Hudson MA
+Rich's Bagels	d	2	Holladay UT;Sandy UT
+Rich's Cars N Credit	o	2	North Logan UT;Hyde Park UT
+Rich's Citgo	o	2	Berlin CT;Waupaca WI
+Rich's Deli	d	2	Stockholm NJ;Chicago IL
+Rich's For the Home	o	2	Tukwila WA;Lynnwood WA
+Rich's Frozen Custard	d	2	St Louis MO;Festus MO
+Rich's Gun Shop	o	2	St George UT;Donald OR
+Rich's House of Cakes	d	1	Waukesha WI
+Rich's House of Cakes	g	1	Milwaukee WI
+Richs Market	o	1	Alameda CA
+Richs Market	g	1	Conowingo MD
+Rich's One Stop Auto Repair	o	2	Stockbridge GA;McDonough GA
+Richs Performance Exhaust Center	o	2	Weatherford TX;Medford OR
+Rich's Place	o	1	Crestwood IL
+Rich's Place	d	1	St Charles MO
+Rich's Repair	o	2	Hinckley MN;Challis ID
+Rich's Restaurant	d	2	Taylor PA;Menomonee Falls WI
+Rich's Splish Splash Car Wash	o	2	Rock Creek OH;Andover OH
+Rich's Tire Service	o	2	Bethel Park PA;Collinsville IL
+Rich's Wash Dat	o	2	New Orleans LA;Kenner LA
+Rich's 5 Star Pizza	d	1	Kent WA
+Rich's Amoco	o	1	Milesburg PA
+Rich's Antiques	o	1	Decatur AL
+Rich's Appliance Repair	o	1	Caldwell ID
+Rich's Appliance Service	o	1	Seattle WA
+Richs Aquarium	o	1	Palisades Park NJ
+Rich Sarrazin Bowling Center	e	1	Fort Wayne IN
+Rich’s As Seen On Tv	o	1	Clearwater FL
+Rich's Auctions	o	1	Aiken SC
+Rich's Auto	o	1	Schaumburg IL
+Rich's auto and cycle	o	1	Edgewater MD
+Richs Auto And Truck Repair	o	1	Cheektowaga NY
+Rich's Autobody Shop Inc	o	1	Amherst OH
+Rich's Auto Care and Dyno Service	o	1	Boise ID
+Rich's Auto Clinic	o	1	Aliquippa PA
+Rich's Auto Clinic & All Hours Towing	o	1	Ontario OR
+Rich's Auto Collision Repair	o	1	Rutledge TN
+Rich's Auto Glass	o	1	Bakersfield CA
+Rich's Auto Mart	o	1	Muskegon MI
+Rich's Automotion	o	1	Milwaukee WI
+Rich's Automotive Repair and Towing	o	1	Valdosta GA
+Rich's Automotive Repair Inc	o	1	Gillette NJ
+Rich's Automotive Repair & Towing	o	1	Valdosta GA
+Rich's Automotive Sales & Services	o	1	Reading PA
+Rich's Automotive Specialists	o	1	Emerson NJ
+Rich's Automotive & Truck Repair	o	1	St Louis MO
+Rich's Auto Paint & Body Repair	o	1	Petaluma CA
+Rich's Auto Repair & Smog	o	1	Sonora CA
+Rich's Auto Sales	o	1	Philadelphia PA
+Rich's Auto Sales & Parts	o	1	Port Clinton OH
+Rich's Auto Service Inc	o	1	Sugar Grove IL
+Rich's Auto Services	o	1	Walnut Creek CA
+Rich's Auto Technology Services	o	1	West Melbourne FL
+Rich's Auto & Truck Repair	o	1	Norristown PA
+Rich's Backwoods Tavern & Biergarten	d	1	Bedford IN
+Rich's Bait & Tackle	o	1	Howard PA
+Rich's Barber & Salon	o	1	Monroe LA
+Rich's Barbershop LLC	o	1	Oshkosh WI
+Rich’s Barbershop Supply	o	1	Amarillo TX
+Rich's Barber & Style	o	1	Greenville OH
+Rich's BBQ	d	1	Green Cove Springs FL
+Rich's Beauty Salon	o	1	San Jose CA
+Rich's Boardsports	o	1	Madison WI
+Rich's Brew	d	1	Johnston IA
+Rich's Burger	d	1	Pacific MO
+Rich's Burgers	d	1	Pine Bluff AR
+Rich's Burgers-N-Grub	d	1	Salt Lake City UT
+Rich's Butcher Shop Inc	g	1	Chico CA
+Rich's Car Cool	o	1	Longwood FL
+Rich's Car Corner	o	1	Shoreline WA
+Rich's Carpet One Floor and Home	o	1	Trenton NJ
+Rich's Carpet One Floor & Home	o	1	Trenton NJ
+Rich's Car Wash - Alvin	o	1	Alvin TX
+Rich's Car Wash - Barker Cypress	o	1	Houston TX
+Rich's Car Wash - Belforest	o	1	Daphne AL
+Rich's Car Wash - Carter Hill	o	1	Montgomery AL
+Rich's Car Wash - Cypress Creek	o	1	Houston TX
+Rich's Car Wash - Fry Rd	o	1	Cypress TX
+Rich's Car Wash - Hillcrest	o	1	Mobile AL
+Rich's Car Wash - Louetta Rd	o	1	Spring TX
+Rich's Car Wash - Moffett Rd	o	1	Mobile AL
+Rich's Car Wash - Pepperell	o	1	Opelika AL
+Rich's Car Wash - Porter	o	1	Porter TX
+Rich's Car Wash - Tamina Rd	o	1	Magnolia TX
+Rich's Car Wash - University	o	1	Mobile AL
+Rich's Car Wash - Wallisville	o	1	Houston TX
+Rich's Car Wash - Wetumpka	o	1	Wetumpka AL
+Rich's Car Works	o	1	Naugatuck CT
+Rich's Cigar Store	o	1	Portland OR
+Rich's Classic Auto	o	1	Post Falls ID
+Rich's Classic Automotive	o	1	Morris IL
+Rich's Clearance Outlet	o	1	Mount Vernon WA
+Rich's Collision LLC	o	1	Sabin MN
+Rich's Collision Repair	o	1	Adamsville AL
+Rich's Country BBQ	d	1	Coshocton OH
+Rich's Country Store	o	1	Lansing MI
+Richs Custom Engines	o	1	Basehor KS
+Richs Custom Seats	o	1	Kingston WA
+Rich's Cycle Center	o	1	St Louis MO
+Rich's Daily Grindz & Bagel	d	1	Wahiawa HI
+Rich's Delicatessen	d	1	Fort Washington PA
+Rich's Deluxe Restaurant	d	1	Danville IL
+Rich's Den	o	1	Calumet City IL
+Rich's Diesel and Auto Repair	o	1	Chardon OH
+Rich's Diner	d	1	Sebring FL
+Richs Dockside Deli and Custard Shoppe	d	1	Winthrop Harbor IL
+Rich's Drive-In Restaurant	d	1	Somers CT
+Rich's Drive Service	o	1	Bensenville IL
+Rich's Drive Thru	o	1	Port Clinton OH
+Rich's Eggspress	d	1	Waterbury CT
+Rich's Electrical Supply	o	1	Boswell PA
+The Rich's Erbs	o	1	Bradenton FL
+Rich Sewer & Drain, Inc	o	1	Bloomington IL
+Rich's Express	o	1	Mobile AL
+Rich's Family Restaurant	d	1	Tilton IL
+Rich's Famous Burgers-Owensville	d	1	Owensville MO
+Rich's Famous Burgers Sullivan	d	1	Sullivan MO
+Rich's Famous Dogs	d	1	Town of Aberdeen NJ
+Rich's Flooring	o	1	Belgrade MT
+Richs Foods And Liquors Inc	g	1	Harwood Heights IL
+Rich's Foods & Liquors	g	1	Harwood Heights IL
+Rich's Foodtown Inc	g	1	Great Falls MT
+Rich's For The Home - Bellevue	o	1	Bellevue WA
+Rich's for the Home - Silverdale	o	1	Bremerton WA
+Rich's For The Home - Tacoma	o	1	Tacoma WA
+Rich's for the Home - Tigard	o	1	Tigard OR
+Rich's Fresh Market	g	1	River Grove IL
+Rich's Full Services Station	o	1	Franklinville NY
+Rich's Galaxy Upholstery	o	1	Riverside IL
+Rich's Garage	o	1	Hackettstown NJ
+Rich's Gas & Deli	d	1	Spokane Valley WA
+Rich's Gas & Service	o	1	De Smet SD
+Rich's German Motorwerks	o	1	Springfield OR
+Rich's Girl's	o	1	Colorado Springs CO
+Rich's Gold And Silver	o	1	Parkland WA
+Rich's Golf Center	e	1	Wyoming PA
+Rich's Greenhouse and Farm Market	g	1	Swartz Creek MI
+Rich's Gym LLC	o	1	Minooka IL
+Rich's Hair Art	o	1	Diamond Bar CA
+Rich's Hair Salon	o	1	Maplewood MO
+Rich's Handyman Service	o	1	Orlando FL
+Rich's Haunted Hallow	e	1	Grand Junction CO
+Rich's Heating & Cooling Repair	o	1	Celina TN
+Rich's Hide-A-Way	d	1	Nanticoke PA
+Rich's High Tech Service Center	o	1	Ogden UT
+Rich Shine Car Wash	o	1	Louisa VA
+Rich Shine Mobile Detailing	o	1	Lancaster SC
+Rich Shirk	o	1	Tomball TX
+Rich's Home Fashion Center	o	1	Parsippany-Troy Hills Twp NJ
+Rich's Home Fashions	o	1	Parsippany NJ
+Rich's Home Furnishings	o	1	Carmel IN
+Richs Horse Shoeing	o	1	Savannah TN
+Rich's Ice Cream II	d	1	Toms River NJ
+Rich's Ice Fishing	h	1	Warroad MN
+Rich's Iga, Inc	g	1	Wewahitchka FL
+Rich's, Inc	d	1	Pine Bluff AR
+Rich Sips	d	1	San Diego CA
+Rich's Karpet Korner	o	1	Pittsfield IL
+RichSkin Medical Aesthetics	o	1	Hampton Falls NH
+RichSkin Medical Aesthetics Med Spa	o	1	Salem NH
+Richs line Mariscos y snak	d	1	Hillsboro OR
+Richs Line Mexican & Seafood	d	1	Hillsboro OR
+Rich Smart	o	1	New York NY
+Rich’s Mini Mart	f	1	Parma OH
+Rich Smith	g	1	Turbotville PA
+Rich's Mobile Auto Repair	o	1	Susanville CA
+Rich's Mobile Detailing	o	1	Carson City NV
+Rich's Modern Flooring	o	1	Billings MT
+Rich Smokedpit	d	1	Longwood FL
+Rich's Montana Guest Ranch	h	1	Bonner MT
+Richs Morristown Tn	g	1	Morristown TN
+Rich's Muffler House and Auto Repair	o	1	Junction City KS
+Rich Snapshots Real Estate Photography	d	1	Orlando FL
+Rich's News	o	1	Portland OR
+Rich's Noodle Shop	d	1	San Francisco CA
+Rich Snow Shack	d	1	Ruston LA
+Rich's Nutrition	o	1	Miami OK
+Rich's of Newhall	o	1	Newhall IA
+RichSoles	o	1	Houston TX
+Rich Sommer Construction Co	o	1	O'Fallon MO
+Rich & Sons Automotive and Light Truck Repair	o	1	Hackettstown NJ
+Rich & Sons RV Headquarters	o	1	Grand Island NE
+Rich's Other Place	d	1	Spring House PA
+Richsound Violins	o	1	Sugar Land TX
+Rich's Outdoor World	o	1	Summerville PA
+Rich South Performing Arts Center	e	1	Richton Park IL
+Rich's Package Store	o	1	Bull Shoals AR
+The Rich Spa Now	o	1	Santa Monica CA
+Rich's Parkside Den	d	1	McKeesport PA
+Rich's Performance Automotive	o	1	Nicholasville KY
+Rich's Performance Diesel	o	1	Buellton CA
+Rich's Performance Muffler	o	1	Wylie TX
+Rich's Pet Services	o	1	Healdsburg CA
+Rich's Pharmacy	p	1	South Plainfield NJ
+Richs Pinups Bar	d	1	Milwaukee WI
+Rich Spirit Bagels	d	1	Wheat Ridge CO
+Rich's Pizza Joint	d	1	Frankfort IL
+Rich's Pizza Tinley	d	1	Tinley Park IL
+Rich-Spring Golf Club	o	1	Cold Spring MN
+Rich's Products	d	1	Union City CA
+Rich's Proper Food & Drink	d	1	Covington KY
+Rich's Quality Auto Body	o	1	Cutchogue NY
+Rich's Quality Lawnmower	o	1	Cortlandt Manor NY
+Rich Square Market	g	1	Rich Square NC
+Rich's Quick Lube	o	1	Wheatfield IN
+Rich's Real Pit Bar-B-Que	d	1	Jacksonville FL
+Rich's Real Pit BBQ	d	1	Yulee FL
+Rich's Record and Audio	o	1	Collinsville IL
+Richsrecycle Inc	o	1	San Jose CA
+Rich's Reliable Rides	o	1	Nampa ID
+Rich's Remodeling	o	1	Laurinburg NC
+Rich's Repair's	o	1	Three Rivers CA
+Rich's Restaurant Ogden	d	1	Ogden IL
+Rich's Roadside Cafe	d	1	Interlochen MI
+Rich's Rod N Custom	o	1	Tecumseh MI
+Rich's Rolling Repairs	o	1	Martinton IL
+Rich's Roundhouse Sales	o	1	Easton MD
+Rich's Route Service Center	o	1	Ballston Spa NY
+Rich's Rugs	o	1	Southampton PA
+Rich's Sausage Shak	g	1	Lublin WI
+Richs Seafood	d	1	Norfolk VA
+Rich's Service Center	o	1	Groton CT
+Rich's Service Station	o	1	Swoyersville PA
+Rich's Sew & Vac	o	1	Salem OR
+Rich's Shop	o	1	Du Quoin IL
+Rich's Shop Equipment	o	1	Magna UT
+Rich's Smog & Repair	o	1	Fremont CA
+Rich's Smoke & Gift	o	1	Yakima WA
+Rich's Store	g	1	Savannah TN
+Rich's Supermarket and Fuel Center	g	1	Wewahitchka FL
+Rich Stadium	e	1	Orchard Park NY
+Rich Stadium Orchard Park Ny	o	1	Lilburn GA
+Rich's Take-Out	d	1	Bass Harbor ME
+Rich Steve Chainsaws	o	1	Town of Berlin VT
+Rich's Tiki Bar	d	1	Cincinnati OH
+Rich's Tint Shoppe	o	1	Walnut CA
+Rich's Tire Barn	o	1	Roseville CA
+Rich's Tires	o	1	San Jose CA
+Rich's Tire Services	o	1	Mountain View CA
+Rich's Tires Of Sunnyvale	o	1	Sunnyvale CA
+Rich's Tires W Hedding	o	1	San Jose CA
+Rich's Total Computer	o	1	Clinton IA
+Richs Towing	o	1	Spring Valley NY
+Rich's Towing and Services	o	1	Middleburg Heights OH
+Rich's Towing Service	o	1	North Brunswick NJ
+Rich's Towing Service Inc. Oakwood Village	o	1	Bedford OH
+Richstoybox	o	1	Fayetteville GA
+Rich's Trailer Repair	o	1	Kalamazoo MI
+Richs Transmissionserv	o	1	Cincinnati OH
+Rich's Treasures & Collectibles	o	1	Prairie Grove AR
+Rich St. Records fka Roots	o	1	Columbus OH
+Rich's Tree Service, LLC	o	1	Tama IA
+Rich's Truck & Auto	o	1	Fond Du Lac WI
+Rich's Truck & Auto Repair	o	1	Fond du Lac WI
+Rich's Trucking	o	1	Cocoa FL
+Rich Stuffed PoBoy's	d	1	Raleigh NC
+Rich's TV and Appliance	o	1	Portsmouth OH
+Rich Styles Studio	o	1	Fort Lauderdale FL
+Rich Sudz Detail & Tint LLC	o	1	Riverton IL
+Rich's University Express	o	1	Mobile AL
+Rich's Vo-Vos Only	o	1	Portland OR
+Rich's Wash & Wax Auto Detailing	o	1	Grass Valley CA
+Rich's Westside Convenience	o	1	Corinth MS
+Rich's Window Tinting	o	1	Orlando FL
+Rich's Wings and Things	d	1	New Milford CT
+Rich's Wood Dale Tire & Auto Care Center	o	1	Wood Dale IL
+Rich's Wooden Dreams	o	1	Rapid City SD
+Rich's Wrecker Service	o	1	Lonoke AR
+Rich's Wrecking & Salvage	o	1	Gering NE
+Richs Yamaha	o	1	Lockport IL

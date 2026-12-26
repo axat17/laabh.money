@@ -1,0 +1,791 @@
+Kabob House	d	38	St Louis MO;San Diego CA;Richland WA
+Kabuki Japanese Restaurant	d	23	Pasadena CA;Irvine CA;Oxnard CA
+Kabab House	d	17	Seattle WA;Chicago IL;Atlantic City NJ
+KabaFusion	p	13	Indianapolis IN;Charlotte NC;Centennial CO
+Kabab King	d	12	New York NY;Hicksville NY;Phoenix AZ
+Kabob Grill	d	11	Rochester Hills MI;Charlotte NC;Las Vegas NV
+Kabob Corner	d	7	Turlock CA;Leesville LA;North Las Vegas NV
+Kabab & Curry	d	7	Williamsville NY;Kansas City MO;Anchorage AK
+Kabab Grill	d	7	Chandler AZ;Danbury CT;Los Angeles CA
+Kabuki	d	7	Los Angeles CA;Tacoma WA;Tempe AZ
+Kabab City	d	6	Fresno CA;Hanford CA;Fowler CA
+Kabob Korner	d	6	Las Vegas NV;Lynnwood WA;Katy TX
+Kaboom Fireworks	o	6	Republic MO;What Cheer IA;Frankfort KY
+Kabuki Japanese Steak House	d	6	Danbury CT;Montgomery AL;Chester VA
+Kabuki Sushi	d	6	Philadelphia PA;Antioch CA;Northridge CA
+Kabul Mart	g	4	Fredericksburg VA;Rochester NY;Charlottesville VA
+Kabul Mart	o	2	Dallas TX;El Cajon CA
+Kabob Express	d	5	Falls Church VA;Centreville VA;Irvine CA
+Kabob Palace	d	5	Elk Grove CA;Saint Louis MO;Las Vegas NV
+Kabob Place	d	5	Las Vegas NV;Turlock CA;Westlake OH
+Kabob Village	d	5	Los Angeles CA;San Juan Capistrano CA;San Diego CA
+Kabul Halal Market	g	5	Woodbridge VA;Aurora CO;West Haven CT
+Kabuto Japanese Steak House	d	5	Charlotte NC;Huntersville NC;Indianapolis IN
+Kabab Express	d	4	Bridgeport CT;New York NY;Lake Forest CA
+Kabab Hut	d	4	Lilburn GA;Catonsville MD;Houston TX
+Kababish	d	4	Manchester MO;Oklahoma City OK;Fort Worth TX
+Kababji Grill	d	4	Wichita KS;Round Rock TX;Anaheim CA
+Kabab Paradise	d	4	Teaneck NJ;South Bound Brook NJ;Parsippany-Troy Hills Twp NJ
+Kabelin Ace Hardware	o	4	South Bend IN;Walkerton IN;Plymouth IN
+Kabob Cafe	d	4	Henderson NV;Oak Park MI;Sugar Land TX
+Kabob & Curry	d	4	Linthicum Heights MD;Maple Grove MN;Long Beach CA
+Kabob King	d	4	Lake Hiawatha NJ;Tampa FL;Albuquerque NM
+Kabob Land	d	4	Fresno CA;Toledo OH;Atlanta GA
+Kabob On the Cliff	d	4	Englewood NJ;Rutherford NJ;Cliffside Park NJ
+Kabob Stop	d	4	Van Nuys CA;Mount Pleasant MI;South Salt Lake UT
+Kabuki Restaurant	d	4	Knoxville TN;Centerville OH;Eden Prairie MN
+Kabuki Sushi Thai Tapas	d	4	West Palm Beach FL;Wellington FL;Boynton Beach FL
+Kabul Afghan Cuisine	d	4	Sunnyvale CA;Philadelphia PA;San Carlos CA
+Kabuto Japanese Steakhouse and Sushi Bar	d	4	Rosedale MD;Parkville MD;Jacksonville FL
+Kabab2Go	d	3	Silver Spring MD;Orlando FL;Charlotte NC
+Kabab and Curry	d	3	Buffalo NY;Durham NC;Wilmington DE
+Kabab Corner	d	3	Windsor Mill MD;Seattle WA;West Sacramento CA
+Kabab & Curry House	d	3	New York NY;West Hartford CT;Durham NC
+The Kabab Factory	d	3	Metuchen NJ;Burbank CA;Linden NJ
+Kababjees	d	3	Hicksville NY;Morton Grove IL;Selden NY
+Kabab Palace	d	3	Poughkeepsie NY;Flushing NY;Redmond WA
+Kabir's Bakery	d	3	Brooklyn NY;Astoria NY;Jamaica NY
+Kabloom	o	3	Wray CO;Natick MA;Libertyville IL
+Kabob	d	3	Rochester NY;Portland OR;Houston TX
+Kabob Hut	d	3	Revere MA;Towson MD;Sterling Heights MI
+Kabob Lounge	d	3	Carlsbad CA;San Diego CA;Tyler TX
+Kabob Shack	d	3	Los Angeles CA;Brooklyn NY;Hilliard OH
+Kabob Station	d	3	Northridge CA;Denver CO;Lorton VA
+Kabob Town	d	3	Toledo OH;Chesterfield Twp MI;Dearborn Heights MI
+Kabob Zone	d	3	Woodbridge VA;Bethesda MD;Manassas VA
+Kaboom	o	2	Virginia Beach VA;Indianapolis IN
+Kaboom	d	1	Pomona CA
+K & A Boutique	o	3	San Francisco CA;Fredericksburg VA;Las Vegas NV
+Kabsah	d	3	Orlando FL;Temple Terrace FL;Kissimmee FL
+Kabul Express STL	d	3	St Louis MO;Lemay MO;Saint Louis MO
+Kabul Halal Grill	d	3	Central Islip NY;Patchogue NY;Brentwood NY
+Kabul Market	g	3	Boise ID;Cleveland OH;Columbia MO
+KABA African Hair Braiding	o	2	New York NY;Brooklyn NY
+Kabab And Grill	d	2	Racine WI;Cary NC
+Kabab and Naan	d	2	Forty Fort PA;Moosic PA
+Kabab Bistro	d	2	Culver City CA;Richmond VA
+Kabab Cafe	d	2	Astoria NY;Wayne PA
+Kabab Crush	d	2	Corona CA;Artesia CA
+Kabab & Curry's	d	2	Santa Clara CA;Cupertino CA
+Kababe Grill	d	2	Northridge CA;Canoga Park CA
+Kabab El Basha	d	2	Riverside CA;Corona CA
+Kababeque	d	2	Austin TX;Round Rock TX
+Kababeque Indian Grill	d	2	Sahuarita AZ;Tucson AZ
+Kababesh Grill	d	2	Kirksville MO;Overland Park KS
+Kababistan	d	2	Plano TX;San Francisco CA
+Kabab King Grill	d	2	Naperville IL;Chicago IL
+Kabab & More	d	2	Los Angeles CA;Memphis TN
+Kabab Stop	d	2	Wilmington DE;Baltimore MD
+Kabab Twist	d	2	Kerman CA;Kingsburg CA
+Kabab Xpress	d	2	Kissimmee FL;Mobile AL
+Kaba Hair Braiding	o	2	Brooklyn NY;Marietta GA
+Kabana Rooftop	d	2	Ruther Glen VA;Richmond VA
+Kabar Beauty Studios	o	2	Charlotte NC;Augusta GA
+Kabashi Hibachi Grill & Sushi Japanese Express	d	2	Independence MO;Kansas City MO
+Kabayan Grill	d	2	Farmingville NY;East Meadow NY
+Kabilian's Car Kare	o	2	Marshfield MA;Pembroke MA
+The Kabin	h	1	Sevierville TN
+The Kabin	d	1	New York NY
+Kabinett & Kammer	o	2	New York NY;Andes NY
+Kabob.A.Licious	d	2	Schaumburg IL;Cocoa Beach FL
+Kabob and More	d	2	Hazel Park MI;Blacksburg VA
+Kabob Bazaar	d	2	Bethesda MD;Arlington VA
+Kabob Connection	d	2	Columbia MD;Hanover MD
+Kabob House And Grill	d	2	Buffalo NY;Redford MI
+Kabob-Ish	d	2	Johns Creek GA;Duluth GA
+Kabobistan	d	2	Cliffside Park NJ;Annandale VA
+Kabob Kabob	d	2	Lathrup Village MI;Savannah GA
+Kabob-Licious	d	2	Hoover AL;Clarkesville GA
+Kabob N Karahi	d	2	Gaithersburg MD;Silver Spring MD
+Kabobs House	d	2	Duluth GA;Birmingham AL
+Kabobske	d	2	Cincinnati OH;Florence KY
+The kabob stand	d	2	Granada Hills CA;Flushing NY
+Kabob Village Restaurant	d	2	Dearborn MI;Dearborn Heights MI
+Kabob Xpress	d	2	Brentwood CA;Evansville IN
+Ka-Boomers Fireworks	o	2	Webster City IA;Paola KS
+Kabredlos	o	2	Derby KS;Parsons KS
+Kabuki Cafe	d	2	Bay Lake FL;Lake Buena Vista FL
+Kabuki Japanese Steakhouse & Sushi Bar	d	2	Logan UT;Fernandina Beach FL
+Kabuki Sushi & Grill	d	2	Portland OR;Peoria AZ
+Kabul Corner	d	2	Tucson AZ;Bloomington IN
+Kabul Cuisine	d	2	Houston TX;Dallas TX
+Kabul Grill	d	2	Jamaica NY;Hicksville NY
+شیریخ و ژاله Kabul Icy Treats Cafe	d	2	Concord CA;Fremont CA
+Kabul Kabab House	d	2	Westbury NY;Flushing NY
+Kabul Kabob	d	2	Bridgeview IL;Roswell GA
+Kabul Kabob House	d	2	Gainesville VA;El Cajon CA
+Kabul Restaurant	d	2	Madison WI;Syracuse NY
+Kabuto	d	2	Las Vegas NV;Cincinnati OH
+Kabuto Restaurant	d	2	San Francisco CA;Seal Beach CA
+Kabylo's Pizza By the Slice	d	2	North Richland Hills TX;North Attleboro MA
+KAB111 Healing Hair Salon ( Kick Ass Beauty )	o	1	Fort Pierce FL
+Kabaab Guys	d	1	Linthicum Heights MD
+Kaba African Market	g	1	Boston MA
+Kabab	d	1	Miami FL
+Kabab and Biryani	d	1	Iselin NJ
+Kabab And Chutney	d	1	Easton PA
+Kabab and Curry - Raleigh	d	1	Raleigh NC
+Kabab and Curry Restaurant	d	1	Pittsburgh PA
+Kabab and Grill Indian Style - Avenue 19	d	1	Colorado Springs CO
+Kabab And Naan Indian Halal Food	d	1	Brookhaven PA
+Kabab Avenue	d	1	Houston TX
+Kababayan Bakery	d	1	Spring Valley CA
+Kababayan Fast Food	d	1	San Francisco CA
+Kababayan Fil-Am Store	g	1	Ridley Twp PA
+Kababayan Filipino Gourmet Food	d	1	Woodbridge VA
+Kababayan Filipino Kitchen	d	1	Woodbridge VA
+Kabab BBQ world	d	1	Manhattan NY
+Kababbq Grill and Cafe	d	1	San Rafael CA
+Kabab Burger Mediterranean Grill	d	1	Lafayette CA
+Kabab Cafe & Bakery	d	1	Paramus NJ
+Kabab & Cary House	d	1	New York NY
+Kabab & Chicken	d	1	Baltimore MD
+Kabab. Chicken & grill	d	1	Sunrise FL
+Kababchi Grill	d	1	San Antonio TX
+Kabab Chi Restaurant	d	1	Glen Oaks NY
+Kabab Corner Restaurant	d	1	Arlington TX
+Kabab Culture	d	1	Somerset NJ
+Kabab & Curry Annex	d	1	Santa Clara CA
+Kabab & Curry Cafe	d	1	Jackson Heights NY
+Kabab Curry Cuisine of India	d	1	Torrance CA
+Kabab & Curry Express	d	1	Edison NJ
+Kabab & Curry Indian Restaurant	d	1	Little Rock AR
+Kabab & Curry Restaurant	d	1	Elmhurst NY
+Kabab Delight	d	1	Euharlee GA
+Kababees	d	1	Troy NY
+Kababery Grill	d	1	Franklin Park NJ
+Kabab Express LG	d	1	Lake George NY
+Kabab Falafel Addiction	d	1	Rehoboth Beach DE
+Kabab Food Group Inc	d	1	Gainesville FL
+Kabab Fusion	d	1	Niles IL
+Kabab-G	d	1	Peoria IL
+Kabab Ghar	d	1	Austin TX
+Kababgi grill	d	1	New York NY
+Kabab Grill and Halal Meat Market	d	1	Fresno CA
+Kabab Grille	d	1	North Chesterfield VA
+Kabab & Grill Inc	d	1	Sacramento CA
+Kabab Grill & Pizzeria	d	1	Burlington MA
+Kabab Grill Restaurant | Mediterranean	d	1	Westminster CA
+Kabab Guys DeWitt	d	1	Syracuse NY
+Kabab Guys Fairmount	d	1	Syracuse NY
+Kabab Guys Halal Charcoal Grill	d	1	Huntington Station NY
+Kabab & Gyro Grill	d	1	South Richmond Hill NY
+Kabab House Gainesville	d	1	Gainesville FL
+Kabab House Inc	d	1	Kirkland WA
+Kabab House of Ormond Beach	d	1	Ormond Beach FL
+Kabab House Orlando	d	1	Orlando FL
+Kabab & Hummus House	d	1	Southport CT
+Kababi Cafe By Kuluck	d	1	Sunrise FL
+Kababi Mediterranean Cuisine	d	1	Murfreesboro TN
+Kababish BBQ & Grill	d	1	Chicago IL
+Kababish Cafe	d	1	Cary NC
+Kababish Halal Grill	d	1	Binghamton NY
+Kababish Indian Cuisine	d	1	Naperville IL
+Kababish Indian Cuisine, Naperville	d	1	Naperville IL
+Kababish Karahi & Grill	d	1	Lombard IL
+Kababish Tandoor and Grill	d	1	Camp Hill PA
+Kababi Zaytoon	d	1	Sugar Land TX
+Kababi Zaytoon Grill	d	1	Spring TX
+Kababjee of Texas	d	1	Dallas TX
+Kababjees Houston	d	1	Houston TX
+Kabab-Je Rotisserie & Grille	d	1	Matthews NC
+Kababji Food Truck Doral	d	1	Doral FL
+Kababji Mediterranean Grill	d	1	Springfield MA
+Kabab Kabab	d	1	North Hollywood CA
+Kabab Kahani	d	1	Houston TX
+Kabab & Karahi	d	1	Berkeley CA
+Kabab karavan Mediterranean food truck	d	1	Brownsville TX
+Kabab King Mehal	d	1	West Hempstead NY
+Kabab King Pittsburgh	d	1	Pittsburgh PA
+Kabab Kings	d	1	Houston TX
+Kabab Korner	d	1	Dover DE
+Kabab Luxor	d	1	Chicago IL
+Kabab Mahal	d	1	Villa Park IL
+Kabab Mahaleh	d	1	Los Angeles CA
+Kabab Masala	d	1	Halfmoon NY
+Kabab Master	d	1	Erie PA
+Kabab N Chutney	d	1	Sacramento CA
+Kabab N Curry	d	1	Farmington Hills MI
+Kabab N Curry Bangladeshi Restaurant	d	1	Doraville GA
+Kabab N Grill	d	1	Mooresville NC
+Kabab N Grill House	d	1	Kennewick WA
+Kabab N Kurry St Charles	g	1	Saint Charles MO
+Kabab N More	d	1	Charlotte NC
+Kabab n Sharab	d	1	Houston TX
+Kabab Omar	d	1	Chicago Ridge IL
+Kabab Palace Albany	d	1	Colonie NY
+Kabab Palace Fine Indian Dining	d	1	Tempe AZ
+Kabab Place كباب پیلیس	d	1	Kent WA
+Kabab Platter & Burger	d	1	Babylon NY
+Kabab Plus Mediterranean Fusion Grill	d	1	Thousand Oaks CA
+Kababpoint Persian restaurant	d	1	Glendale Heights IL
+Kabab Restaurant	d	1	Rochester MN
+Kabab Roti	d	1	Brooklyn NY
+Kababs	d	1	Wichita KS
+Kababs & Curries	d	1	Ashburn VA
+Kabab Shack	d	1	Sugar Land TX
+Kabab Shack & Grill	d	1	Sugar Land TX
+Kabab.shakomako	d	1	Houston TX
+The Kabab Shop	d	1	Little Ferry NJ
+Kababs 'N' More	d	1	Culpeper VA
+The Kabab Station	d	1	Lancaster PA
+Kababstic Mediterranean Grill	d	1	Arcadia CA
+Kabab Table	d	1	Brooklyn NY
+Kabab & Tandoor	d	1	Waltham MA
+Kabab Time	d	1	Fresno CA
+Kabab Town	d	1	New York NY
+Kabab Villa	d	1	Gwynn Oak MD
+Kabab Village Mediterranean Restaurant	d	1	Fort Myers FL
+Kabab Way	d	1	Glendale CA
+Kabab & Wings	d	1	Lemoore CA
+K & A Baby Zone	o	1	Helena AR
+Kaba Caribe	d	1	Barrington NH
+Kabachi	d	1	Arlington TX
+Kabachi Bubble Tea	d	1	Shelby Township MI
+Kabachi Cajun Cafe	d	1	Los Angeles CA
+Kabada Enterprises Llc	g	1	Omaha NE
+K & A Bagel Cafe	d	1	Cherry Hill NJ
+Kabahayan	d	1	Culver City CA
+Kaba Ilco Corporation	o	1	Winston Salem NC
+Kaba, Inc	d	1	Fort Worth TX
+Kab Air Manufacturing Inc	o	1	Fort Worth TX
+Kabajhed Enterprises	o	1	Florence AZ
+Kaba Ks	o	1	Brooklyn NY
+Kabalance	d	1	Doral FL
+Kabala Tires	o	1	Long Beach CA
+Kabalen	d	1	Jersey City NJ
+Kabali	d	1	Northridge CA
+Kaballos Mexican Kitchen	d	1	Newbury Township OH
+Kaballos Mexican Kitchen & Bar	d	1	Middlefield OH
+Kabal Restaurant and Nightclub	d	1	Kansas City MO
+Kabana	o	1	Plano TX
+Kabana Grill | Brazilian Steakhouse	d	1	Wahiawa HI
+Kabana Inc	o	1	Albuquerque NM
+Kabana-King	g	1	Kennewick WA
+Kabana Restaurant	d	1	Berkeley CA
+Kabana Restaurant & Lounge	d	1	Arlington VA
+Kabanas Bar and Grill	d	1	Marietta GA
+Kabana Tanz	o	1	Smithville MO
+Kabani's Auto Repair	o	1	Tulsa OK
+Kabanos Polish Deli	d	1	Copiague NY
+Kaban Persian Cuisine	d	1	Los Angeles CA
+Kaban Pinoy Restaurant	d	1	Los Angeles CA
+Kabao815	d	1	Rockford IL
+Ka-Bar	o	1	Olean NY
+Ka' Bar Boutique	o	1	Newport Beach CA
+KabarCatering	d	1	Ferndale MI
+Kabaret Restaurant	d	1	Spotswood NJ
+Kabaret Room	d	1	Austin TX
+Kabarna's Grill and Galleria	d	1	Indianapolis IN
+Kabartsy Jewelry	o	1	Los Angeles CA
+Kaba's African & Caribbean Market	g	1	Cleveland OH
+KABA Sports	o	1	Oak Forest IL
+Kabat's Fortuna Ace Hardware	o	1	Yuma AZ
+Kabaty Coffee	d	1	Sumner WA
+K.a.b Auto World Llc	o	1	Grand Prairie TX
+Kabayan Asian Food Mart	g	1	Tyler TX
+Kabayan Asian Multi Mart	g	1	Carson City NV
+Kabayan Asian Store	g	1	Lawton OK
+Kabayan Authentic Filipino Cuisine	d	1	Woodside NY
+Kabayan Bistro Lounge and Banquet	d	1	Woodside NY
+Kabayan City Mart	o	1	Daly City CA
+Kabayan Collectibles	o	1	Escondido CA
+Kabayan Eatery	d	1	Fayetteville AR
+Kabayan Filipino American Restaurant	d	1	Fort Washington MD
+Kabayan Filipino Oriental Store	d	1	Union NJ
+Kabayan Filipino Restaurant-Folsom	d	1	Folsom CA
+Kabayan Filipino Store and Cafe	d	1	Dallas TX
+Kabayan Filipino Store Cafe	d	1	Lewisville TX
+Kabayan Food & Grocery	g	1	Merritt Island FL
+Kabayan Grill Filipino Restaurant	d	1	Kissimmee FL
+Kabayan Grill Food Truck	d	1	New York NY
+Kabayan Grocery	g	1	Pensacola FL
+Kabayan Karaoke Night pensacola	e	1	Pensacola FL
+Kabayan KU	d	1	Fresh Meadows NY
+Kabayan Kusina	d	1	San Antonio TX
+Kabayan Oriental Market	g	1	Bradenton FL
+Kabayan Restaurant	d	1	Royal Palm Beach FL
+Kabayan Restaurant Queens Blvd Ny	d	1	New York NY
+Kabayan Sari-Sari Store	g	1	Junction City KS
+Kabayo	d	1	Los Angeles CA
+Kabbab Grill	d	1	Doral FL
+Kabba Custom	o	1	Washington DC
+Kabba Ice Cream	d	1	Lanham MD
+The Kabbalah Centre Washington DC Study Group	o	1	Washington DC
+Kabba's Kitchen	d	1	Portland OR
+Kabboord's Martial Arts	d	1	Satellite Beach FL
+Kabbo Pizza And Fried Chiken Inc	d	1	New York NY
+Kabbuh	o	1	Doral FL
+Kabbuki Sushi	d	1	Bossier City LA
+Kabby´s Deli	d	1	Houston TX
+Kabco Industrial, Llc	o	1	Decatur IL
+Kab Collision	o	1	Las Vegas NV
+Kabco Oil & Gas Company	f	1	Longview TX
+KAB Customs	o	1	Fort Lauderdale FL
+Kab Dry Cleaning Inc	d	1	Minneapolis MN
+KA Beauty	o	1	Sycamore IL
+KA Beauty Concept	o	1	Boca Raton FL
+K & A Beauty Studio	o	1	Castle Rock CO
+Ka Beauty Supply	o	1	Houston TX
+Kabecas tacos	d	1	Austin TX
+KàBee Boutique	o	1	Marcellus NY
+Kabeel Bazel	o	1	Los Angeles CA
+Kabeer Investments Group Inc	h	1	National City CA
+Kabekona Collision	o	1	Laporte MN
+Kabekona Hills Retreat Center	h	1	Newburg MO
+Kabekona Kennels	o	1	Laporte MN
+Kabekona Kustom Boats & Storage	o	1	Laporte MN
+Kabekona Lake Point of Pines	h	1	Laporte MN
+Kabele's Trading Post	o	1	Spirit Lake IA
+Kabel Hearing, LLC	o	1	Decatur AL
+Kabello Beauty	o	1	Vero Beach FL
+Kabellos Hair Salon	o	1	Tampa FL
+Kabellos Salon & Envios De Dinero	o	1	Seguin TX
+Kabelly Salon	o	1	Clinton MD
+Kabeltec North America Llc	d	1	Houston TX
+Kabeosile Food Truck	d	1	Tampa FL
+Kaber Floral Co	o	1	La Porte IN
+Kaber Floral Company	o	1	Laporte IN
+Kaber's Supper Club	d	1	Prairie Du Chien WI
+Kabes Fencing	o	1	Elmira NY
+Kabetogama Blind Pig	d	1	Kabetogama MN
+Kabetogama Boat Tours	v	1	Kabetogama MN
+Kabetogama Outdoors	o	1	Kabetogama MN
+Kabeyo.Beauty	o	1	Albuquerque NM
+Kab Hospitality, Llc	h	1	Middletown DE
+Kabi CAFE	d	1	Canyonville OR
+Kabico Inc	d	1	Palisades Park NJ
+KABI - Japanese Steak & Sushi	d	1	Ste Genevieve MO
+Kabila	d	1	San Ramon CA
+Kabila Sweets and Restaurant	d	1	Santa Clara CA
+Kabila Sweets & Cuisine of India	d	1	Union City CA
+Kabinet Depot	o	1	Newark NJ
+Kabinetree Koncepts	o	1	Houghton Lake MI
+Kabinets By Kinsey	o	1	Tampa FL
+Kabinett and Kammer	o	1	Franklin NY
+Kabinett PDX	o	1	Portland OR
+Kabinett Wine Bar & Garden	d	1	Easton PA
+kabin kreek pet parlor	o	1	Moulton AL
+Kabin Kruser's Oyster Bar	d	1	Rochester MI
+Kabin Lounge	d	1	Washington DC
+Kabir Auto	o	1	Austin TX
+Kabir Grocery Inc	g	1	Clearwater FL
+Kabir Guru Inc	h	1	Poteau OK
+Kabir Inc	h	1	Destin FL
+Kabir Inn Inc	h	1	Oklahoma City OK
+Kabir Mediterranean Buffet & Lounge	d	1	San Antonio TX
+Kabir Partners, Llc	h	1	Caryville TN
+Kabir Pramukh Hospitality Llc	h	1	Baldwin WI
+Kabir Pramukh Macomb Hospitality Llc	h	1	Macomb IL
+Kabir & Sons Llc	d	1	Thornwood NY
+Kabisera	d	1	New York NY
+Kabisera Canal	d	1	New York NY
+Kabish Restaurant	d	1	Canton MI
+Kabita Hibachi	d	1	Mt Vernon MO
+Kabita Hibachi Grill & Sushi	d	1	Fort Smith AR
+Kabiyesi African Store Main Store	g	1	Katy TX
+Kabizza - Mediterranean & Pizza	d	1	Tempe AZ
+Kabj Alliance Llc	h	1	Harvey IL
+K'ab Juun	o	1	New York NY
+Kablar Electric	o	1	Niles IL
+Kable House Inn	h	1	Mt Morris IL
+Kable House Presents	e	1	York PA
+Kabler Automotive	o	1	Temple TX
+Kabler School For Dogs	o	1	Asheville NC
+Kabler School For Dogs of Columbia	o	1	Columbia SC
+Kab Lodging Llc	h	1	San Antonio TX
+Kabloom Flowers	o	1	Parachute CO
+KaBloom of Chandler	o	1	Chandler AZ
+KaBloom of Mesa	o	1	Mesa AZ
+Kabloom of Rocklin	o	1	Rocklin CA
+Kabloom of Tulsa	o	1	Tulsa OK
+Kablosile Botanica	o	1	Miami FL
+K.A.B Luxury Salon	o	1	Aiken SC
+Kab Medical Solutions Group, Inc	d	1	Powell OH
+K.A.B. Motors	o	1	Battle Ground WA
+Kabo Apparel & Accessories, Llc	o	1	Tampa FL
+Kabob 2 Go	d	1	Charlotte NC
+Kabob 2 Restaurant	d	1	Chicago IL
+Kabob And Co	d	1	Northville MI
+Kabob and Curry	d	1	Providence RI
+Kabob and Curry Cafe	d	1	Arbutus MD
+Kabob and Curry House - Halal	d	1	Alexandria VA
+Kabob and Curry Restaurant	d	1	Las Vegas NV
+Kabob and Kurry	d	1	Gilbert AZ
+Kabob Arbeel	d	1	Sterling Heights MI
+Kabob Aroma	d	1	North Fort Myers FL
+Kabob & Beyond	d	1	North Hollywood CA
+Kabobbi's	d	1	Baltimore MD
+Kabob Bistro	d	1	Redford MI
+Kabob Bowl	d	1	Los Angeles CA
+Kabob Boys	d	1	Frederick MD
+Kabobbq	d	1	Waldorf MD
+Kabob Brazilian Grill	d	1	Marietta GA
+Kabob by Dangerfield's	d	1	Shakopee MN
+Kabob By Faraj	d	1	Los Angeles CA
+Kabob Cafe & Grill	d	1	Tampa FL
+Kabob Castle	d	1	Clinton Twp MI
+Kabob Center	d	1	Manassas VA
+Kabob Central	d	1	Alameda CA
+Kabobchi	d	1	Chicago IL
+Kabob & Chicken	d	1	Sterling VA
+Kabob Chutney Grill	d	1	Sacramento CA
+Kabob City	d	1	Flint MI
+Kabob City Grill	d	1	Vancouver WA
+Kabob Coney Island	d	1	Oak Park MI
+Kabob Corner 2	d	1	Woodbridge VA
+Kabob Corner of Fredericksburg	d	1	Fredericksburg VA
+Kabob Corner Of Fredericksburg Inc	d	1	Fredericksburg VA
+Kabob Corner of Stafford	d	1	Stafford VA
+Kabob Cowboy	d	1	Richardson TX
+Kabob Cuisine	d	1	Sterling Heights MI
+Kabob & Curry House	d	1	Saginaw MI
+Kabob Dlite	d	1	Hagerstown MD
+Kabob E	d	1	Jacksonville FL
+Kabobeesh	d	1	Philadelphia PA
+Kabobeesh Northeast	d	1	Philadelphia PA
+Kabobeesh Pizza & Grill	d	1	Philadelphia PA
+Kabob'Em	d	1	Huntington WV
+Kabob Empire	d	1	Las Vegas NV
+Kabob Express Halal	d	1	San Leandro CA
+Kabob Express LLC	d	1	Laveen AZ
+Kabob factory	d	1	Las Vegas NV
+Kabob & Falafel	d	1	Leesburg VA
+Kabob & Famous Pizza	d	1	Arlington VA
+Kabob Fusion	d	1	Fremont CA
+Kabob G	d	1	Woodbridge VA
+Kabob Garden	d	1	Arlington VA
+Kabob Garden Mediterranean Cuisine	d	1	Belleville MI
+Kabobgee Grill	d	1	San Diego CA
+Kabob-G Grill	d	1	Castle Shannon PA
+KabobG - Indo Pak Halal Restaurant	d	1	Memphis TN
+Kabob & Greens	d	1	Warrenton VA
+Kabob Grill Birmingham	d	1	Birmingham MI
+Kabob Grill/Cafe	d	1	Dearborn MI
+Kabob Grill Cuisine	d	1	Port Huron MI
+Kabob Grill - Eatsmart	d	1	Hagerstown MD
+Kabob Grill N Go	d	1	Phoenix AZ
+Kabob Guys	d	1	McAllen TX
+Kabobgy	d	1	Southfield MI
+Kabob & Gyro Grill	d	1	Lodi CA
+Kabob & Gyro House	d	1	Stockton CA
+Kabob & Gyro Hub	d	1	Yuba City CA
+Kabob Gyros	d	1	Nashville TN
+Kabob & Gyro Xpress	d	1	Sacramento CA
+Kabob Hot	d	1	Charlotte NC
+Kabob Hot House	d	1	Rochester NY
+Kabob House Brazilian Grill	d	1	Bridgewater MA
+Kabob house dc	d	1	Washington DC
+Kabob house III Tysons Corner	d	1	Vienna VA
+Kabob House Main Office	d	1	Yakima WA
+The Kabob House Mediterranean Grill	d	1	Macomb IL
+Kabob House & Mouchak Sweets	d	1	Hamtramck MI
+Kabob House NOLA	d	1	Metairie LA
+Kabob House of Folsom	d	1	Folsom CA
+Kabob House Recovery	d	1	Yakima WA
+Kabob House Restaurant Persian & Kerdish Cusine	d	1	Albuquerque NM
+Kabob House San Simeon	d	1	San Simeon CA
+Kabob Hub	d	1	Milwaukee WI
+Kabob Hutt	d	1	Corona CA
+Kabobi	d	1	Raleigh NC
+Kabobi By The Helmand	d	1	Herndon VA
+Kabobi Charcoal Grill Fusion	o	1	Philadelphia PA
+Kabobi Express	d	1	Vienna VA
+Kabobi Fresh Express	d	1	Richardson TX
+Kabobi Fresh Mediterranean	d	1	Richardson TX
+Kabobi Go	d	1	Lodi CA
+Kabob Inn	d	1	Dearborn Heights MI
+Kabob International	d	1	Cordova TN
+Kabobi - Persian and Mediterranean Grill	d	1	Chicago IL
+Kabobish Cafe & Grill	d	1	Katy TX
+Kabobish Grill	d	1	Germantown MD
+Kabobish Of California	d	1	Corona CA
+Kabob Island	d	1	Warren MI
+Kabob Island & Grill I	d	1	Sterling Heights MI
+Kabobistan Arlington	d	1	Arlington VA
+Kabobistan Woodbridge	d	1	Woodbridge VA
+Kabob It	d	1	Toledo OH
+Kabob It Bowling Green	d	1	Bowling Green OH
+Kabobji	d	1	North Miami Beach FL
+Kabobji Middle Eastern Restaurant	d	1	North Bay Village FL
+Kabob Jo	d	1	Lynchburg VA
+The Kabob Joint	d	1	College Park MD
+Kabob Juction	d	1	Plano TX
+Kabob Kafe	d	1	Chicago IL
+Kabob Kingdom	d	1	Nashville TN
+Kabob King of Orlando	d	1	Orlando FL
+Kabob Kings	d	1	Bloomfield Hills MI
+Kabob Kings Food Truck	d	1	Los Angeles CA
+Kabob Kitchen	d	1	West Dundee IL
+Kabob Kitchen Mediterranean Grill	d	1	Las Vegas NV
+Kabob Korner - Monroe	d	1	Monroe WA
+Kabob Land Mediterranean Food	d	1	Porterville CA
+Kabob Land Restaurant	d	1	Glendale CA
+Kabob Master Mediterranean Cusine	d	1	Lakewood CA
+Kabob Mates	d	1	Tracy CA
+Kabob Mediterranean Grill	d	1	Columbus OH
+Kabob Middle Eastern Cuisine	d	1	Flint MI
+Kabob mix food truck	d	1	Chantilly VA
+Kabob & More	d	1	Washington DC
+Kabob-n-curry	d	1	Oklahoma City OK
+Kabob N Grill	d	1	Detroit MI
+Kabob n Korma	d	1	Catonsville MD
+Kabob N More	d	1	Las Vegas NV
+Kabob Nook	d	1	Chantilly VA
+Kabob Oasis	d	1	Henderson NV
+Kabobo Grill	d	1	Mesa AZ
+Kabob On Wheels	d	1	New Castle DE
+Kabob Palace & Subs	d	1	Fairfax VA
+Kabob Place Mediterranean Grill	d	1	Turlock CA
+Kabob Platters	d	1	Pittston PA
+Kabob Platters Afghani Restaurant & Bakery	d	1	Wilkes-Barre Township PA
+Kabob Point	d	1	San Lorenzo CA
+Kabob Q	d	1	Willowbrook IL
+Kabob Republic-taste Of Mediterranean	d	1	Costa Mesa CA
+Kabob Restaurant	d	1	North Hollywood CA
+Kabob Royale	d	1	Madison Heights MI
+Kabobs afghan grill	d	1	Jacksonville FL
+Kabobs And Gyros Corner	d	1	Colorado Springs CO
+Kabobs And Pupuseria	d	1	Mountain View CA
+Kabob's at The Option House	d	1	Bradford PA
+Ka-Bobs Bistro	d	1	West Allis WI
+Kabob Shack - Broadway	d	1	Chula Vista CA
+Kabob Shack - Eastlake	d	1	Chula Vista CA
+Kabobshak	d	1	Selden NY
+Kabob's Indian Grill	d	1	Bloomington MN
+Kabobs Inn	d	1	Arlington VA
+Kabobs King	d	1	Greenbelt MD
+Kabob's Lebanese & Greek	d	1	Baton Rouge LA
+Kabobs N More	d	1	Humble TX
+Kabob Social	d	1	Los Angeles CA
+kabobs on fourth	d	1	Winston-Salem NC
+Kabobs Pita Factory & Market	g	1	Saint Charles IL
+Kabob Spot	d	1	Blue Ridge GA
+Kabobs Southlake	d	1	Morrow GA
+Kabob-ster	d	1	Chattanooga TN
+Kabob & Tandoori Ghar	d	1	Healdsburg CA
+Kabob Tavern	d	1	Vienna VA
+Kabob Time Mediterranean Food	d	1	Columbus OH
+Kabob Trolley	d	1	San Francisco CA
+Kabob Trolley, Llc	d	1	San Francisco CA
+Kaboburritos	d	1	Kennett Square PA
+Kabob Villa	d	1	Alexandria VA
+Kabob World	d	1	Glendale CA
+Kaboby Mexican Dance	d	1	Redondo Beach CA
+Kabobzi Mediterranean Grill	d	1	Austin TX
+Kabob Zone Llc	d	1	Flushing MI
+Kabo Cafe	d	1	Long Beach CA
+Kabocha Food Truck	d	1	Olympia WA
+Kabocha Japanese Brasserie	d	1	Chicago IL
+Kabo Connection	o	1	San Francisco CA
+Kabod Beauty Salon and Nail Spa	o	1	New York NY
+Kabod Coffee	d	1	Denver CO
+Kabod Studio Nail and Waxing	o	1	Amityville NY
+Kabo/Indie's Place	d	1	Beatrice NE
+Kabo Kitchen	d	1	Santa Ana CA
+Kabomelette Food Truck	d	1	Minneapolis MN
+Kaboodle Home Gallery	o	1	Rockville MD
+Kaboodle Home Store	o	1	Atlanta GA
+Kaboodle Pizzeria & Grille	d	1	Spencer MA
+Kaboodles	o	1	Denison TX
+Kaboodles Boutique	o	1	Marianna FL
+Kaboodles Etc	o	1	Mansura LA
+Kaboodles Ice Cream	d	1	Normandy Beach NJ
+Kaboodles Kafe'	d	1	Akron NY
+KaboodleWorld	o	1	Redwood City CA
+Kabooki Sushi	d	1	Orlando FL
+Kabooki Sushi - East Colonial	d	1	Orlando FL
+Kaboole	o	1	Casper WY
+Kaboolie's Korner Massage Therapy	o	1	Stuart FL
+Kaboom Art Gallery	o	1	Garner NC
+Kaboom Beauty and Barber Salon	o	1	Phoenix AZ
+Kaboom Books	o	1	Houston TX
+Kaboom Bros Fireworks	o	1	West Richland WA
+Kaboom Comics & Collectibles	o	1	McAllen TX
+Kaboom Comics Weslaco Tx	o	1	Weslaco TX
+Kaboom Dance Studio	o	1	Los Alamos NM
+Ka Boomers	o	1	Waverly NE
+Ka-Boomers 1/2 Price Fireworks - Seward, NE Location	o	1	Seward NE
+Ka-Boomers Firework Outlet	o	1	Creston IA
+Ka-Boomers Fireworks - Hillsdale, Kansas	o	1	Paola KS
+Kaboomers Fireworks (Rolla, Missouri)	o	1	Rolla MO
+Ka-Boomers ½ Price Fireworks of Ogallala	o	1	Ogallala NE
+KaBoom Fireworks Showroom	o	1	Maud OK
+Kaboom Fried Chicken & Pizza Sports Bar	d	1	Miami Beach FL
+Kaboom Jamaican Flavor	d	1	Los Angeles CA
+Kaboom Kettle Korn	g	1	Fresno CA
+Kaboom Kitchen	d	1	Tampa FL
+KaBoom Nutrition	d	1	Camden AR
+The Kaboom Room Fireworks	o	1	Geneva AL
+Kaboom Salon Inc	o	1	Sequim WA
+Kabooms Amusement & Party Center	e	1	Davie FL
+Kaboom Smoke Shop	o	1	Montebello CA
+KaBooms of McCrory	o	1	McCrory AR
+Kaboomtown fireworks	o	1	Bellevue KY
+Kaboora Chef	d	1	Sacramento CA
+Kabooshi Lounge	d	1	Taylor TX
+Kabooty	o	1	Tampa FL
+Kabooz's Bar and Grill	d	1	New York NY
+Kabora Gyros and Kabab	d	1	Littleton CO
+Kabora Kebob	d	1	Boulder CO
+Kabosu Japanese Cuisine	d	1	Los Angeles CA
+Kaboto Express Japanese Grill	g	1	Columbia SC
+Kabou Taxi & Cab Service In Michigan	t	1	Southfield MI
+Kab Property Management Llc	h	1	Hotchkiss CO
+KAB Repairs	o	1	Keene NH
+Kabrick Auto, Llc	o	1	Spencer IA
+Kabrick Distributing	g	1	Mason City IA
+K&A Brothers Corner Inc	g	1	Brooklyn NY
+Kabsa	d	1	San Diego CA
+Kabsa House	d	1	Warr Acres OK
+Kabsah Restaurant	d	1	Houston TX
+Kabsanka	d	1	Bakersfield CA
+Kabs Pharmacy	p	1	Tampa FL
+KAB Sports Cards and Collectibles	o	1	Billings MT
+K. A. B Tire Service	o	1	Osage City KS
+Kab Transportation Services	t	1	Buffalo NY
+Kabu Bar Lounge	d	1	Flushing NY
+Kabu East Norriton Inc	d	1	East Norriton PA
+Kabugy’s Auto Detail & Tints Llc	o	1	South Windsor CT
+K.A. building Supply	o	1	Waxahachie TX
+Kabu Japanese Steakhouse & Sushi	d	1	Laurel MD
+Kabuke	d	1	Souderton PA
+Kabuki at Royersford	d	1	Royersford PA
+Kabuki Bar & Bistro	d	1	San Francisco CA
+Kabuki Cherry Hill Llc	d	1	Cherry Hill NJ
+Kabukicho	d	1	Los Angeles CA
+Kabuki Downtown Jeffersonville	d	1	Jeffersonville IN
+Kabuki Express New Albany	d	1	New Albany IN
+Kabuki Food Truck Cane Run Louisville	d	1	Louisville KY
+Kabuki Food Truck Clarksville	d	1	Clarksville IN
+Kabuki Food Truck Dixie Hwy	d	1	Louisville KY
+Kabuki Hair And Skin Care	o	1	San Francisco CA
+Kabuki Hibachi & Juicy Seafood & Bar	d	1	Horn Lake MS
+Kabuki Hibachi & Ramen	d	1	Jeffersonville IN
+Kabuki Hibachi & Sushi	d	1	Flint MI
+Kabuki Hibachi Truck - Winkler Ave	d	1	Louisville KY
+Kabuki Hughes Center Inc	d	1	Los Angeles CA
+Kabuki Japanese	d	1	Farmington Hills MI
+Kabuki Japanese Cuisine	d	1	Cherry Hill NJ
+Kabuki Japanese Cuisine and Bar	d	1	Johnstown PA
+Kabuki Japanese Restaurant - Las Vegas	d	1	Las Vegas NV
+Kabuki Japanese Restaurant & Sushi Bar	d	1	Wilmington NC
+Kabuki Japanese Seafood and Steakhouse	d	1	Lexington NC
+Kabuki Japanese Steak House and Sushi Bar	d	1	Opelika AL
+Kabuki Japanese Steak House & Sushi	d	1	Cary NC
+Kabuki Japanese Steak & Seafood	d	1	Lawrenceville GA
+Kabuki - Japanese, Sushi & Steak	d	1	Blakely PA
+Kabuki Japanesse Steak House	d	1	Wilkesboro NC
+Kabuki Jeffersonville Indiana	d	1	Jeffersonville IN
+Kabuki Korean Restaurant and Sushi Bar	d	1	Dublin OH
+Kabukima Theatre Troupe	e	1	Claremont CA
+Kabuki Okazuya Hawaii	d	1	Aiea HI
+Kabuki Oriental Buffet	d	1	Kissimmee FL
+Kabuki Power	o	1	Clackamas OR
+Kabuki Restaurant at Pasadena Colorado St	d	1	Pasadena CA
+Kabuki Restaurant Dallas	d	1	Dallas TX
+Kabuki Restaurant Hollywood	d	1	Los Angeles CA
+Kabuki Restaurant H & Y Inc	d	1	Seminole FL
+Kabuki Restaurant Inc	d	1	Knoxville TN
+Kabuki Restaurant Irving	d	1	Irving TX
+Kabuki Restaurant Pasadena	d	1	Pasadena CA
+Kabuki Restaurants, Inc	d	1	Los Angeles CA
+Kabuki Restaurant Summerlin	d	1	Las Vegas NV
+Kabuki Romanza	d	1	Amarillo TX
+Kabuki Springs & Spa	o	1	San Francisco CA
+Kabuki Steak and Seafood	d	1	Arlington VA
+Kabuki Strength Lab	o	1	Clackamas OR
+Kabuki Sushi and Roll	d	1	Bossier City LA
+Kabuki Sushi And Teriyaki	d	1	Arlington VA
+Kabuki Sushi Bar & Hibachi	d	1	Oxford MS
+Kabuki Sushi Canton	d	1	Canton MI
+Kabuki Sushi & Hibachi	d	1	League City TX
+KABUKI Sushi & Poke	d	1	Maple Glen PA
+Kabuki Sushi & Thai	d	1	Ballwin MO
+Kabuki Theater - Venue Archives	e	1	San Francisco CA
+Kabuki Too	d	1	Vineland NJ
+Kabuku Coffee	d	1	Palmer AK
+Kabul Afghan Restaurant	d	1	Hayward CA
+Kabul Asia auto sales	o	1	Moore OK
+Kabul Auto	o	1	Fort Worth TX
+Kabul Auto Sales and Repairs	o	1	Lebanon TN
+Kabul Bakery and Food Market	d	1	Phoenix AZ
+Kabul Barfi Ice Cream شیریخ و ژاله	d	1	Fremont CA
+Kabul Bazaar	g	1	Syracuse NY
+Kabul Bazaar Halal Market	g	1	Alexandria VA
+Kabul Bazaar Market & Restaurant	g	1	Sacramento CA
+Kabul Bazaar Meat Market	g	1	Folsom CA
+Kabul Boutique	o	1	South Salt Lake UT
+Kabul Castle Kabob	d	1	Washington DC
+Kabul Chef	d	1	Fayetteville AR
+Kabul City Market & Restaurant	o	1	Sacramento CA
+Kabul Corner New Jersey	d	1	Kendall Park NJ
+Kabul Darbar	d	1	Concord CA
+Kabul Express Halal Restaurant	d	1	Modesto CA
+Kabul Express Kabob	d	1	Newark CA
+Kabul Express Supermarket	g	1	Modesto CA
+Kabul Fashion House	o	1	Chicago IL
+Kabulfivestar restaurant	d	1	Clarkston GA
+Kabul Food Inc	d	1	Huntington Station NY
+Kabul Food Market	g	1	Parsippany-Troy Hills Twp NJ
+The Kabul | Fresh Grill	d	1	Baltimore MD
+Kabul Garden	d	1	Martinez CA
+Kabul Green Market	g	1	El Cajon CA
+Kabul Green Restaurant Llc	d	1	Lakeside CA
+Kabul Grocery	d	1	Houston TX
+Kabul Halal Food	d	1	New York NY
+Kabul Halal Lunch	d	1	New York NY
+Kabul Halal Meat and Indian	d	1	Flushing NY
+Kabul Halal Supermarket	g	1	Houston TX
+Kabul House Afghan Fine Cuisines	d	1	Skokie IL
+Kabul House Express	d	1	Chicago IL
+Kabul House Restaurant	d	1	Evanston IL
+Kabuli Flavor	d	1	Salem OR
+Kabuli Kabobs	d	1	Concord CA
+Kabul International Halal Market	g	1	Austin TX
+Kabuli Pulao	d	1	Washington DC
+Kabul Kabob Cuisine	d	1	Sacramento CA
+Kabul Kabob Express (Eat Kabob)	d	1	Alexandria VA
+Kabul Kabob & Grill	d	1	Dublin CA
+Kabul Kabob & Gyro	d	1	Parsippany NJ
+Kabul Kabob House Food Truck	d	1	Reston VA
+Kabul Kabob Restaurant	d	1	Springfield VA
+Kabul Kebabs	d	1	Kent WA
+Kabul Kitchen	d	1	West Valley City UT
+Kabul Market LLC	g	1	Decatur GA
+Kabul Mart Grocery Halal Meat	g	1	Henrico VA
+Kabul NY	d	1	Huntington NY
+Kabul Pizza and Bakery	d	1	Jacksonville FL
+Kabul Punjab Halal Market	g	1	Kent WA
+Kabul Restaurant and Cafe	d	1	Fredericksburg VA
+Kabul Restaurant and Market	d	1	Antioch CA
+Kabul Star Restaurant	d	1	El Cajon CA
+Kabul Super Market	g	1	Garden Grove CA
+Kabul Supermarket- Halal	g	1	Newport News VA
+Kabul West Afghan Cuisine	d	1	San Diego CA
+Kabul West House Of Kabob	d	1	San Diego CA
+Kabus Auto Body & Recovery	o	1	Independence WI
+Kabus Pumpkins	g	1	Topeka KS
+Kabuto Arizona Properties, Llc	h	1	Litchfield Park AZ
+Kabuto Boonville Japanese Express	d	1	Boonville MO
+Kabuto Grill Japanese Express	d	1	Fort Oglethorpe GA
+Kabuto Hibachi and Sushi	d	1	Rockville MD
+Kabuto Japanese House of Steak	d	1	Henrico VA
+Kabuto Japanese House of Steaks and Sushi	d	1	Midlothian VA
+Kabuto Japanese Restaurant -greenwood	d	1	Greenwood IN
+Kabuto Japanese Steakhouse & Sushi Bar	d	1	Charlotte NC
+Kabuto Japanese Steakhouse & Sushi Bar (Tyvola Rd Location)	d	1	Charlotte NC
+Kabuto Japanese Stkhse & Sushi	d	1	Cincinnati OH
+KABUTO Jr HIBACHI HOUSE	d	1	Richmond VA
+Kabutos	d	1	Charlotte NC
+Kabuto Spanish Fork	d	1	Spanish Fork UT
+Kabuto Sushi	d	1	St George UT
+Kabuto Sushi & Grill	d	1	Winter Springs FL
+Kabuto Sushi & Teppanyaki	d	1	Charlottesville VA
+Kabyco Designs	o	1	Portland ME
+Kabylia	d	1	Philadelphia PA
+Kabylia Baguette	d	1	Akron OH
+Kababji Grill & Bar	d	1	
+Kabob Bites	d	1	
+Kabob Capital	d	1	
+Kabuto Sushi, Hibachi & BBQ	d	1	

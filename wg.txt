@@ -1,0 +1,307 @@
+W.G. Grinders	d	21	Columbus OH;Columbia MO;Carmel IN
+WG&R Furniture	o	6	Green Bay WI;Grand Chute WI;Sheboygan WI
+W Golf Rd	d	1	Des Plaines IL
+W Golf Rd	o	1	Schaumburg IL
+W Green Room	d	2	Los Angeles CA;Seattle WA
+WG&R Sleep Shop	o	2	Green Bay WI;Fond du Lac WI
+W Guadalupe Rd	o	2	Mesa AZ;Tempe AZ
+WG0001 - Commerce (Washington)	d	1	Commerce CA
+WG0003 - Ontario (S. Milliken)	d	1	Ontario CA
+WG0006 - Santa Ana (E. Warner)	d	1	Santa Ana CA
+WG0007 - Commerce (Whittier)	d	1	Commerce CA
+WG0008 - Los Angeles (S Alameda)	d	1	Los Angeles CA
+WG0009 - Ontario (W Philadelphia)	d	1	Ontario CA
+WG0013 - Laguna Niguel (Town Center)	d	1	Laguna Niguel CA
+WG0014 - Tarzana (Ventura)	d	1	Tarzana CA
+WG0015 - Chino (Edison)	d	1	Chino CA
+WG0016 - Los Angeles (Whittier Blvd & S. Soto St)	d	1	Los Angeles CA
+WG0017 - Huntington Park (State)	d	1	Huntington Park CA
+WG0018 - Fontana (Sierra Ave & Marygold Ave)	d	1	Fontana CA
+WG0019 - Santa Ana (E 17 St)	d	1	Santa Ana CA
+WG0020 - Oxnard (N Oxnard)	d	1	Oxnard CA
+WG0021 - Yucaipa (Oak Glen)	d	1	Yucaipa CA
+WG0022 - Fullerton (S Euclid)	d	1	Fullerton CA
+WG0023 - Rancho Cucamonga (Haven)	d	1	Rancho Cucamonga CA
+WG0024 - Walnut (Lemon)	d	1	Walnut CA
+WG0028 - Whittier (Carmenita)	d	1	Whittier CA
+WG0030 - Huntington Beach (Beach Blvd)	d	1	Huntington Beach CA
+WG0031 - Downey (Firestone)	d	1	Downey CA
+WG0034 - Covina (N Azusa)	d	1	Covina CA
+WG0035 - Corona (Magnolia)	d	1	Corona CA
+WG0036 - Highland (Greenspot)	d	1	Highland CA
+WG0039 - Claremont (Auto Center)	d	1	Claremont CA
+WG0040 - Los Angeles (E Washington)	d	1	Los Angeles CA
+WG0041 - West Covina (Barranca)	d	1	West Covina CA
+WG0042 - Rancho Cucamonga (Milliken)	d	1	Rancho Cucamonga CA
+WG0044 - Gardena (S Western)	d	1	Gardena CA
+WG0045 - Fontana (Sierra Lakes Pkwy & Sierra Ave by Costco)	d	1	Fontana CA
+WG0046 - Baldwin Park (N Maine)	d	1	Baldwin Park CA
+WG0047 - Torrance (W Carson)	d	1	Torrance CA
+WG0048 - Orange (W Chapman)	d	1	Orange CA
+WG0049 - Bell Gardens (Eastern)	d	1	Bell Gardens CA
+WG0050 - Anaheim (E Lincoln)	d	1	Anaheim CA
+WG0051 - Orange (E Katella)	d	1	Orange CA
+WG0052 - Glendora (S Grand)	d	1	Glendora CA
+WG0053 - South Gate (Tweedy)	d	1	South Gate CA
+WG0054 - Eastvale (Limonite)	d	1	Eastvale CA
+WG0055 - Hesperia (12721 Main)	d	1	Hesperia CA
+WG0057 - Riverside (La Sierra)	d	1	Riverside CA
+WG0058 - Riverside (Canyon Springs Pkwy)	d	1	Riverside CA
+WG0059 - San Fernando (Foothill)	d	1	San Fernando CA
+WG0060 - Anaheim (S Beach)	d	1	Anaheim CA
+WG0061 - Upland (W Foothill)	d	1	Upland CA
+WG0062 - Inglewood (W Century)	d	1	Inglewood CA
+WG0063 - Bellflower (Bellflower)	d	1	Bellflower CA
+WG0064 - Los Angeles (S Central)	d	1	Los Angeles CA
+WG0066 - Rialto (Foothill)	d	1	Rialto CA
+WG0067 - Los Angeles (Western)	d	1	Los Angeles CA
+WG0068 - Foothill Ranch (Portola Parkway)	d	1	Foothill Ranch CA
+WG0069 - Pasadena (Arroyo Parkway)	d	1	Pasadena CA
+WG0071 - Los Angeles (Manchester)	d	1	Los Angeles CA
+WG0072 - Van Nuys (Sepulveda)	d	1	Van Nuys CA
+WG0073 - Los Angeles (N San Fernando )	d	1	Los Angeles CA
+WG0074 - Lynwood (Long Beach)	d	1	Lynwood CA
+WG0075 - Loma Linda (Barton)	d	1	Loma Linda CA
+WG0076 - Fontana (Cherry)	d	1	Fontana CA
+WG0077 - Norwalk (Firestone)	d	1	Norwalk CA
+WG0078 - South Gate (Santa Ana)	d	1	South Gate CA
+WG0080 - La Verne (Foothill)	d	1	La Verne CA
+WG0083 - San Bernardino (W Base Line)	d	1	San Bernardino CA
+WG0084 - Wildomar (Clinton Keith)	d	1	Wildomar CA
+WG0086 - Maywood (E Slauson)	d	1	Maywood CA
+WG0089 - Anaheim (S Anaheim)	d	1	Anaheim CA
+WG0090 - San Bernardino (W Kendall)	d	1	San Bernardino CA
+WG0091 - Temecula (Temecula)	d	1	Temecula CA
+WG0092 - Chino Hills (Chino Hills Parkway)	d	1	Chino Hills CA
+WG0093 - Victorville (Roy Rogers Dr)	d	1	Victorville CA
+WG0094 - Hesperia (1555 Main St)	d	1	Hesperia CA
+WG0096 - Panorama City (Nordhoff)	d	1	Panorama City CA
+WG0097 - Temecula (Ynez)	d	1	Temecula CA
+WG0098 - Castaic (Castaic)	d	1	Castaic CA
+WG0104 - Los Angeles (Wiltern Theater)	d	1	Los Angeles CA
+WG0107 - Azusa (W Foothill)	d	1	Azusa CA
+WG0113 - Rialto (Renaissance Pkwy)	d	1	Rialto CA
+WG0114 - Rancho Cucamong (Haven & Base Line by Ralph's)	d	1	Rancho Cucamonga CA
+WG0119 - San Pedro (Gaffey)	d	1	San Pedro CA
+WG0125 - Los Angeles (N Figueroa)	d	1	Los Angeles CA
+WG0129 - Santa Clarita (Soledad Canyon)	d	1	Santa Clarita CA
+WG0130 - Hawthorne (Hawthorne)	d	1	Hawthorne CA
+WG0131 - Long Beach (Willow)	d	1	Long Beach CA
+WG0135 - San Bernardino (N Sierra Way)	d	1	San Bernardino CA
+WG0136 - Irwindale (Rivergrade)	d	1	Irwindale CA
+WG0137 - Alhambra	d	1	Alhambra CA
+WG0139 - Compton (S Central Ave)	d	1	Compton CA
+WG0140 - Ontario (S Archibald)	d	1	Ontario CA
+WG0142 - Santa Ana (E McFadden)	d	1	Santa Ana CA
+WG0143 - Santa Ana (W Warner)	d	1	Santa Ana CA
+WG0147 - Ontario (N Mountain)	d	1	Ontario CA
+WG0148 - Paramount (Paramount)	d	1	Paramount CA
+WG0150 - Redlands (San Bernardino)	d	1	Redlands CA
+WG0151 - Corona (W 6th)	d	1	Corona CA
+WG0154 - Anaheim (W Chapman)	d	1	Anaheim CA
+WG0155 - Anaheim (N. Magnolia)	d	1	Anaheim CA
+WG0156 - Santa Ana (W McFadden)	d	1	Santa Ana CA
+WG0157 - Stanton (Katella)	d	1	Stanton CA
+WG0160 - Santa Paula (Harvard Blvd)	d	1	Santa Paula CA
+WG0161 - Winchester (Benton)	d	1	Winchester CA
+WG0163 - Lakewood (Woodruff)	d	1	Lakewood CA
+WG0170 - Apple Valley (Dale Evans Pkway)	d	1	Apple Valley CA
+WG0171 - Los Angeles (N Broadway)	d	1	Los Angeles CA
+WG0172 - Riverside (Orange Terrace Pkwy.)	d	1	Riverside CA
+WG0173 - Corona (N McKinley)	d	1	Corona CA
+WG0174 - Riverside (Van Buren & Arlington)	d	1	Riverside CA
+WG0175 - Los Angeles (Sunset)	d	1	Los Angeles CA
+WG0176 - Colton (N. Pepper Ave)	d	1	Colton CA
+WG0177 - Ontario (E 4th St & N. Grove Ave)	d	1	Ontario CA
+WG0179 - Ontario (E 4th )	d	1	Ontario CA
+WG0185 - Signal Hill (Cherry & E Willow St)	d	1	Signal Hill CA
+WG0186 - Tempe (N Scottsdale)	d	1	Tempe AZ
+WG0189 - Carson (Torrance)	d	1	Carson CA
+WG0191 - Rancho Cucamonga (Foothill)	d	1	Rancho Cucamonga CA
+WG0192 - Chino (Philadelphia)	d	1	Chino CA
+WG0193 - Simi Valley (Cochran)	d	1	Simi Valley CA
+WG0194 - Fillmore	d	1	Fillmore CA
+WG0196 - Colton (S Mt. Vernon)	d	1	Colton CA
+WG0199 - Fontana (Foothill)	d	1	Fontana CA
+WG0204 - Placentia (N Rose)	d	1	Placentia CA
+WG0205 - Diamond Bar (Grand)	d	1	Diamond Bar CA
+WG0210 - Pomona (Rancho Valley)	d	1	Pomona CA
+WG0211 - Rancho Cucamonga (Base Line)	d	1	Rancho Cucamonga CA
+WG0212 - Victorville (Bear Valley)	d	1	Victorville CA
+WG0213 - Calimesa (Cherry Valley Blvd)	d	1	Calimesa CA
+WG0215 - Riverside (Arlington)	d	1	Riverside CA
+WG0217 - Los Angeles (S. Western)	d	1	Los Angeles CA
+WG0218 - Monrovia (W Foothill)	d	1	Monrovia CA
+WG0220 - Perris (N Perris)	d	1	Perris CA
+WG0223 - Lake Elsinore (Grape)	d	1	Lake Elsinore CA
+WG0224 - Montclair (Central)	d	1	Montclair CA
+WG0227 - Ventura (Telephone)	d	1	Ventura CA
+WG0229 - La Habra (W Whittier)	d	1	La Habra CA
+WG0231 - Cerritos (Artesia)	d	1	Cerritos CA
+WG0234 - Northridge (Nordhoff)	d	1	Northridge CA
+WG0235 - Oxnard (S Rose)	d	1	Oxnard CA
+WG0236 - Oxnard (Channel Islands)	d	1	Oxnard CA
+WG0237 - Sun Valley (Laurel Canyon)	d	1	Sun Valley CA
+WG0238 - Santa Ana (E First)	d	1	Santa Ana CA
+WG0241 - Riverside (Magnolia)	d	1	Riverside CA
+WG0243 - Fontana (Sierra Ave & Jurupa Ave)	d	1	Fontana CA
+WG0244 - Van Nuys (Vanowen)	d	1	Van Nuys CA
+WG0245 - Garden Grove (Chapman)	d	1	Garden Grove CA
+WG0249 - Colton (N Mt. Vernon)	d	1	Colton CA
+WG0250 - Hemet (N Sanderson)	d	1	Hemet CA
+WG0252 - Riverside (Chicago)	d	1	Riverside CA
+WG0253 - Camarillo (E. Daily)	d	1	Camarillo CA
+WG0254 - Fountain Valley (Warner)	d	1	Fountain Valley CA
+WG0256 - Loma Linda (Redlands)	d	1	Loma Linda CA
+WG0260 - Pico Rivera (Slauson)	d	1	Pico Rivera CA
+WG0261 - Jurupa Valley (Etiwanda)	d	1	Jurupa Valley CA
+WG0262 - Ontario (S. Grove Ave)	d	1	Ontario CA
+WG0263 - Long Beach (The Pike)	d	1	Long Beach CA
+WG0264 - Claremont (E Baseline)	d	1	Claremont CA
+WG0265 San Diego (El Cajon Blvd)	d	1	San Diego CA
+WG0267 - Moreno Valley (Moreno Valley)	d	1	Moreno Valley CA
+WG0268 - South Gate	d	1	South Gate CA
+WG0269 - Huntington Beach (Bolsa Chica)	d	1	Huntington Beach CA
+WG0270 - Tustin (Newport Ave)	d	1	Tustin CA
+WG0274 - Avondale (W McDowell)	d	1	Avondale AZ
+WG0275 - Hawaiian Gardens	d	1	Hawaiian Gardens CA
+WG0276 - North Hollywood (Lankershim)	d	1	North Hollywood CA
+WG0277 - Lancaster (10th Street)	d	1	Lancaster CA
+WG0278 - Bakersfield (California)	d	1	Bakersfield CA
+WG0279 - San Diego (Clairemont Mesa Blvd)	d	1	San Diego CA
+WG0281 - Chula Vista (Broadway)	d	1	Chula Vista CA
+WG0282 - Bakersfield (Ashe Road)	d	1	Bakersfield CA
+WG0283 - San Dimas (Gladstone St)	d	1	San Dimas CA
+WG0284 - Covina (Grand Ave)	d	1	Covina CA
+WG0285 - South El Monte (Durfee)	d	1	South El Monte CA
+WG0286 - San Bernardino (University Pkwy)	d	1	San Bernardino CA
+WG0287 - San Bernardino (Highland)	d	1	San Bernardino CA
+WG0288 - City of Industry (Gale Ave)	d	1	City of Industry CA
+WG0289 - Santa Fe Springs (Washington Blvd)	d	1	Santa Fe Springs CA
+WG0290 - La Mirada (Telegraph Rd)	d	1	La Mirada CA
+WG0291 Fresno (N. Brawely Ave)	d	1	Fresno CA
+WG0292 - Henderson (St Rose Parkway)	d	1	Henderson NV
+WG0293 Manteca	d	1	Manteca CA
+WG0294 - Dallas (Fort Worth Ave)	d	1	Dallas TX
+WG0295 - Hollywood (Vermont)	d	1	Los Angeles CA
+WG0297 - Long Beach (Atlantic Ave)	d	1	Long Beach CA
+WG0298 Laveen	d	1	Laveen Village AZ
+WG0299 Moorpark	d	1	Moorpark CA
+WG0309 West Covina (Azusa Ave)	d	1	West Covina CA
+WG0310 Paradise	d	1	Las Vegas NV
+WG0311 Durango	d	1	Las Vegas NV
+WG0312 Clovis	d	1	Clovis CA
+Wg3 Interprise Inc	o	1	St Louis MO
+WGA	o	1	Winthrop MA
+Wgad Radio	o	1	Gadsden AL
+The W Gallery	o	1	Rocky River OH
+W Gandy Blvd	o	1	Tampa FL
+W G Auto Collections	o	1	Guthrie OK
+WG Automotive	o	1	Leominster MA
+WG Auto Repair and Collision	o	1	Fort Myers FL
+WG Auto Repair and Towing	o	1	Clifton NJ
+WG Baker and Son	o	1	Smyrna TN
+WG Bee Farm	g	1	Eden NC
+Wgbh Parking	t	1	Boston MA
+WGB's Sports Craft Bar & Grill	d	1	Crystal River FL
+W G Burgers Shreveport Llc	d	1	Shreveport LA
+WGC02 - City of Industry (Crossroads Pkwy)	d	1	City of Industry CA
+WGC04 - El Monte (Valley)	d	1	El Monte CA
+WGC08 - La Puente (Hacienda)	d	1	La Puente CA
+WGC25 - Baldwin Park (Garvey)	d	1	Baldwin Park CA
+WGC27 - Yorba Linda (Yorba Linda)	d	1	Yorba Linda CA
+WGCC Cricket Ground	e	1	Winston-Salem NC
+Wgcf Investment Llc	d	1	Magnolia TX
+Wgc Golf Course	o	1	Xenia OH
+W.G. Creole House	h	1	New Orleans LA
+WG Creole House 1850	h	1	New Orleans LA
+W.g. Daley, Inc. D/b/a The Vermont Country Store	d	1	Brattleboro VT
+WG Day Camp Willows Building	h	1	Hatboro PA
+Wgd Holdings Llc	d	1	Mount Holly NJ
+Wge	g	1	Jurupa Valley CA
+W G Ellerkamp Inc	o	1	Peterborough NH
+W Georgia	d	1	Taylors SC
+W Germantown Pike	o	1	Norristown PA
+W&G flooringLLC	o	1	Kennewick WA
+W&g Food Service Llc	d	1	Logan UT
+Wg Foot Spa	o	1	Hyde Park NY
+Wgg Interest, Inc	d	1	Round Rock TX
+W&g Global Electronics Inc	o	1	Irvine CA
+W.g. Grinders Gahanna Deli & Catering	d	1	Gahanna OH
+W.g. Grinders Hard Rd	d	1	Columbus OH
+Wg Grinders - London	d	1	London OH
+Wgg Store 101 Llc.dba Steins Rathdrum Market	g	1	Hayden ID
+W.g.g. Store #104, Llc	g	1	Eureka MT
+WG Hair Studio	o	1	Reading PA
+WGH Fitness Zone	o	1	Long Beach CA
+W. G. & H., Inc	g	1	Cassopolis MI
+WGH Leasing and Sales	o	1	Leesburg AL
+W G H R Farm	o	1	Bedminster NJ
+WGH Success	o	1	Franklin TN
+WG Hydroponics	o	1	Simi Valley CA
+Wgi Holdings Ii, Llc	d	1	Birdsboro PA
+W G I Investments LLC	o	1	Cleveland OH
+Wgi Sacramento Llc	h	1	Sacramento CA
+WGIS - World's Greatest Improv School	e	1	Los Angeles CA
+WGI World Championships	e	1	Dayton OH
+Wg Joyeria Y Variedades Inc	o	1	Jackson Heights NY
+WG Kitchen & Bar	d	1	Hamilton OH
+W. Glenn Sedams	o	1	Perry NY
+W G Lenoir Museum	e	1	Norris TN
+Wg Management Inc	d	1	Albuquerque NM
+WG Manufacturing LLC	o	1	Seminole TX
+WGM Apparel	o	1	El Paso TX
+WG Marketplace	o	1	Joplin MO
+WGM Auto Rebuilders	o	1	Chicago IL
+W G Meneou Cabinet Company	o	1	Orland Park IL
+Wgm Food Corp	g	1	Brooklyn NY
+W.G. Miller Creatins And Designs By Ron	o	1	Richmond VA
+Wg Miller Creations Florist Studio	o	1	Henrico VA
+W G Mills	o	1	Orlando FL
+Wgm Jeweler	o	1	Seattle WA
+W.G. Nails Salon	o	1	Mesa AZ
+W. Goike's Family Farm Market	g	1	Washington MI
+Wgp All Stars	o	1	Columbus OH
+Wg Parsons Enterprises	o	1	San Antonio TX
+W. G. Pauley Lumber Company	o	1	Hastings NE
+W. G. Pearson Cafeteria	d	1	Durham NC
+WG Pizzas	d	1	Chicago IL
+W G Products Inc	o	1	Totowa NJ
+Wgp - Wholesale Gadget Parts	o	1	Bixby OK
+W Grand Ave	d	1	Surprise AZ
+W Granfield Ave. & N Alexander St	d	1	Plant City FL
+W Grant Rd	o	1	Tucson AZ
+W G & R Bedding	o	1	Two Rivers WI
+W. G. Restaurant Corp	d	1	Gap PA
+WG&R Express - Wausau	o	1	Wausau WI
+Wgr Hospitality, Inc	d	1	Waconia MN
+W Grill	d	1	Houston TX
+Wgr Inc	d	1	Farmingdale NY
+W Grind	d	1	Woodinville WA
+W Grooming Studio	o	1	Alexandria VA
+Wgroom Worldwide	o	1	Peyton CO
+WG&R Sleep Shop - Appleton	o	1	Appleton WI
+WG Salon for Women and Men	o	1	Cary IL
+WG Satterlee and Sons Station	f	1	Indiana PA
+WG's Auto Care	o	1	Statesville NC
+Wgs Consulting & Investments Llc	d	1	Ashland NE
+Wg Sea Dogs Bar	d	1	Kissimmee FL
+Wg Service And Repair	o	1	Helena MT
+WGS Guns Wholesale	o	1	Lakewood WA
+WGS Homestylin	d	1	Sacramento CA
+WG Siding and Roofing	o	1	Fairless Hills PA
+Wgs Investments Inc	d	1	Maple Grove MN
+WG Snack Shack	d	1	San Jose CA
+WG Specialty Vehicles	o	1	Napoleon OH
+W G's Tavern	d	1	Savannah GA
+WG's Wings	d	1	Columbia SC
+WG Town Center Resort	h	1	Kissimmee FL
+W & G Trucks Repair, Llc	o	1	Tampa FL
+WGT Wings	d	1	Atlanta GA
+WGV Baseball Academy	e	1	St Augustine FL
+WGV Gymnastics	o	1	St Augustine FL
+WG Welding	o	1	Tampa FL
+Wg Wellness Center	o	1	Washington DC
+WG Wood Products	o	1	Sarasota FL
+W G &#x26 H Inc	g	1	Cassopolis MI
+W G Minami	g	1	

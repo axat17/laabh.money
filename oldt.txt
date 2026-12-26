@@ -1,0 +1,1124 @@
+Old Town Cafe	d	20	Lafayette AL;Belton MO;Palm Harbor FL
+Old Town Barber Shop	o	17	Chicago IL;Lewisville TX;Milton-Freewater OR
+Old Town Tavern	d	13	Carmel IN;Mandan ND;Kissimmee FL
+Old Town Market	o	7	Baltimore MD;San Diego CA;Stockton CA
+Old Town Market	g	5	Rock Hill SC;Tylertown MS;Santa Maria CA
+Old Town Pizza	d	12	Auburn CA;Klamath Falls OR;Roseville OH
+Old Town Grill	d	9	Wolf Point MT;Newport News VA;Tazewell TN
+Old Town	d	4	Dallas TX;Slidell LA;Holtville CA
+Old Town	t	2	Lewisville TX;New York NY
+Old Town Liquors	o	7	Englewood CO;Chicago IL;Novato CA
+Old Town Buffet	d	6	Pittsburgh PA;Dover DE;Bowling Green OH
+Old Town Deli	d	6	Harrisburg PA;Twin Falls ID;Alexandria VA
+Old Town Marketplace	o	3	Longmont CO;Columbus GA;Cottonwood CA
+Old Town Marketplace	g	2	Bandon OR;Salinas CA
+Old Town Pharmacy	p	6	Monett MO;Old Town FL;Pierce City MO
+Old Time Barber Shop	o	5	San Antonio TX;Belton TX;Tavares FL
+Old Town Automotive	o	5	St Charles MO;Clayton IN;Florissant MO
+Old Town Coffee	d	5	Goleta CA;Santa Barbara CA;Sumrall MS
+Old Town Diner	d	5	Galt CA;Pleasantville OH;Laurelville OH
+Old Town Inn	h	4	New Shoreham RI;San Diego CA;Crested Butte CO
+Old Town Liquor	o	5	Tomball TX;San Diego CA;Elk Grove CA
+Old Town Saloon	d	5	Laughlin NV;Portland OR;San Diego CA
+Old Town Trolley Tours	v	4	Nashville TN;San Diego CA;Charleston SC
+Old Trading Post	o	4	Little Rock AR;Clearwater FL;Booth TX
+Old Time Cafe	d	4	Bakersfield MO;Olney TX;Madison OH
+Old Town Bar	d	4	Wagoner OK;Flat Rock MI;New York NY
+Old Town BBQ	d	4	Collinsville TX;Alamosa CO;Ramona CA
+Old Town Farmers' Market	g	4	Eureka CA;Fort Collins CO;Rock Hill SC
+Old Town Pub	d	4	Bordentown NJ;Steamboat Springs CO;Silverdale WA
+Old Town Smoke Shop	o	4	Albuquerque NM;Burney CA;Scottsdale AZ
+Old Timers	d	2	Chicago IL;Vermontville MI
+Old Timers	o	1	Meade KS
+Old Town Ale House	d	3	Seattle WA;Chicago IL;Fishers IN
+Old Town Antiques	o	3	Eureka CA;Albuquerque NM;Quincy IL
+Old Town Barber Co	o	3	Chester Springs PA;Moscow ID;North Tazewell VA
+Old Town Bar & Grill	d	3	Clitherall MN;Newberg OR;Lancaster KS
+Old Town Bistro	d	3	Sterling CO;Socorro NM;Katy TX
+Old Town Books	o	3	San Angelo TX;Alexandria VA;Tempe AZ
+Old Town Creamery	d	3	Carrollton TX;Dallas TX;Tustin CA
+Old Towne Market	g	2	Cedar Hill TX;Lynnfield MA
+Old Towne Market	o	1	Hendersonville NC
+Old Town Flea Market	o	3	Jennings OK;Pasadena CA;Clovis CA
+Old Town Garage	o	3	Capistrano Beach CA;Union Gap WA;Mankato MN
+Old Town General Store	o	3	San Diego CA;Elk Grove CA;Lansing MI
+The Old Town Guest House	h	3	St Charles MO;Colorado Springs CO;Park City UT
+Old Town Gym	o	3	Bay City MI;Essexville MI;Pinconning MI
+Old Town Hall Museum	e	3	Southbury CT;Salem NH;Enfield CT
+Old Town Junction	o	2	Nipomo CA;Winder GA
+Old Town Junction	d	1	Santa Clarita CA
+Old Town Massage	o	3	Silverdale WA;Scottsdale AZ;La Quinta CA
+Old Town Mexican Cafe	d	3	Key West FL;San Diego CA;Santa Maria CA
+Old Town Museum	e	3	Old Town ME;Burlington CO;Elk City OK
+Old Town Music	o	2	Kenai AK;Portland OR
+Old Town Music	e	1	Portland OR
+Old Town Nails & Spa	o	3	La Quinta CA;Temecula CA;Alexandria VA
+Old Town Photo	o	2	Alexandria VA;Tacoma WA
+Old Town Photo	h	1	Alexandria VA
+Old Town Pour House	d	3	Oak Brook IL;Chicago IL;Naperville IL
+Old Town Roots	o	3	Fall River Mills CA;Mangham LA;Tehachapi CA
+Old Town Soap Co	o	3	Landis NC;Kannapolis NC;China Grove NC
+Old Town Square	o	3	Steamboat Springs CO;Cottondale FL;Cottonwood AZ
+Old Town Store	o	2	Corydon IN;Olive Branch MS
+Old Town Store	f	1	Garland TX
+Old Town Veterinary Hospital	o	3	Murrieta CA;Georgetown TX;Winston-Salem NC
+Old Tyme Barber Shop	o	3	Milledgeville GA;Sitka AK;Arlington TX
+Old Tavern Farm	h	1	Greenfield MA
+Old Tavern Farm	g	1	Quinton VA
+The Old Teahouse	d	2	Ithaca NY;Davis CA
+The Old Theater	e	2	Oriental NC;Lowell MI
+Old Time Clock Shop	o	2	Nacogdoches TX;Lubbock TX
+Old Time Garage	o	2	Newton Lower Falls MA;West Newton MA
+The Old Time Grill	d	2	Millsboro DE;Smithfield NC
+Old Time Pizza	d	2	Kearny AZ;New Paris IN
+Old Timer	o	1	Medina TX
+Old Timer	d	1	Jackson WY
+Old Timers Barbershop	o	2	Marianna FL;Burleson TX
+Old Timers Club	d	2	Hartsville SC;Saginaw MI
+Old Time Saloon	d	2	Cincinnati OH;Conshohocken PA
+Old Time Soda Fountain	d	2	Allerton IA;Apalachicola FL
+Old Time Watch & Clock Shop	o	2	Allentown PA;Phillipsburg NJ
+Old Tobacco Shop	o	2	Dickinson ND;Spearfish SD
+Old Town Animal Hospital	o	2	Seabrook NH;Katy TX
+Old Town Athletic Club	o	2	Fort Collins CO;Warrenton VA
+Old Town Auto Care	o	2	Independence OR;Pleasanton CA
+Old Town Auto Glass	o	2	Clovis CA;Staten Island NY
+Old Town Auto Sales	o	2	Lewisville TX;Winston-Salem NC
+Old Town Auto Service	o	2	Eureka CA;Danville CA
+Old Town Auto Service LLC	o	2	Salem Twp PA;Lake Ariel PA
+Old Town Bagels	d	2	Owatonna MN;Port Jefferson Station NY
+Old Town Bakery	d	2	Harleysville PA;Key West FL
+Old Town Baking Company	d	2	Rancho Cucamonga CA;San Bernardino CA
+Old Town Barbers	o	2	Temecula CA;Key West FL
+Old Town Bed & Breakfast	h	2	Albuquerque NM;Chicago IL
+Old Town Campground	h	2	Old Town FL;Ozawkie KS
+Old Town Cigars	d	1	Camarillo CA
+Old Town Cigars	o	1	Wichita KS
+Old Town Club	o	1	Winston-Salem NC
+Old Town Club	d	1	Casa Grande AZ
+Old Town Coffee Company	d	2	La Quinta CA;Hartselle AL
+Old Town Convenience	o	2	Victorville CA;Punta Gorda FL
+Old Town Discovery Center	e	1	St Augustine FL
+Old Town Discovery Center	v	1	Saint Augustine FL
+Old Town Donuts	d	2	Florissant MO;Cottleville MO
+Old Towne Antiques	o	2	San Dimas CA;Fairview TN
+Old Towne Car Wash	o	2	Orange CA;Manasquan NJ
+Old Towne Pizza	d	2	Tehachapi CA;Gainesville GA
+Old Towne Pub	d	2	Clarkesville GA;Pasadena CA
+Old Towne Pub & Eatery	d	2	Geneva IL;Campton Hills IL
+Old Town Espresso and Ice Cream	d	2	Mountain View AR;Heber Springs AR
+Old Town Flooring	o	2	Bluffton SC;Tustin CA
+Old Town Florist	o	2	Portland OR;Alexandria VA
+Old Town Gardens	o	2	Chicago IL;Oakland OR
+Old Town Gift Shop	o	2	Stewartstown PA;San Diego CA
+Old Town Grocery	o	2	Portland OR;Bay St Louis MS
+Old Town Hall	e	2	Bloomington MN;Wilmington DE
+Old Town Hot Pot	d	2	Aurora CO;New York NY
+OLD Town Ice Cream	d	2	Pocatello ID;San Diego CA
+Old Town Ice cream Co	d	2	Cape Girardeau MO;Kissimmee FL
+Old Town Kitchen	d	2	Missouri Valley IA;Silverdale WA
+Old Town Local	d	1	Scottsdale AZ
+Old Town Local	o	1	San Diego CA
+Old Town Mall	o	2	Davenport IA;Baltimore MD
+Old Town Market 2	o	1	Hendersonville NC
+Old Town Market 2	f	1	Ridgeland MS
+Old Town Med Spa	o	2	Chicago IL;Burleson TX
+Old Town Parking	t	2	Los Gatos CA;San Diego CA
+Old Town Parking Garage	t	2	Temecula CA;Winchester VA
+Old Town Parking Structure	t	2	Traverse City MI;Fort Collins CO
+Old Town Pasadena	o	2	Pasadena CA;Azusa CA
+Old Town Patio	d	2	El Segundo CA;Chicago IL
+Old Town Pilates	o	2	Lansing MI;Alexandria VA
+Old Town Relics	o	2	Wiggins MS;Buffalo TX
+Old Town Salon	o	2	Barnwell SC;Sioux City IA
+Old Town Salon and Spa	o	2	Elk Grove CA;Cheyenne WY
+Old Town Scottsdale	o	1	Scottsdale AZ
+Old Town Scottsdale	e	1	Scottsdale AZ
+Old Town Shopping Center	o	2	Dallas TX;Odessa TX
+Old Town Smokehouse	d	2	Wentzville MO;Sacramento CA
+Old Town station	t	1	Lewisville TX
+Old Town station	o	1	Burleson TX
+Old Town Sushi	d	2	Lewiston ID;San Mateo CA
+Old Town Tap	d	2	Truckee CA;Crete IL
+Old Town Trading Post	o	2	Old Town ME;Alexandria VA
+Old Town Upholstery	o	2	Old Town FL;Escondido CA
+Old Town Vintage	o	2	Mankato MN;Albuquerque NM
+Old Town Wine And Spirits	o	2	Florence AL;Temecula CA
+Old Town Wine & Spirits	o	2	Fort Collins CO;Key West FL
+Old Town Yoga	o	2	Clovis CA;Fort Collins CO
+Old Tyme Burger Shoppe	d	2	Wake Village TX;Texarkana AR
+Old Tyme Portraits	o	2	Gatlinburg TN;Myrtle Beach SC
+Old Tabby Golf Links	o	1	Okatie SC
+Old Tabby Links	o	1	Okatie SC
+Old Taft Depot	d	1	Taft TN
+Old Takoma Ace Hardware	o	1	Takoma Park MD
+The Old Talbott Tavern	h	1	Bardstown KY
+Old Tale Inn	h	1	Leadville CO
+Old Tamarack Lodge	h	1	Mellen WI
+Old Tampa Bay	f	1	San Antonio FL
+Old Tanery Saloon	d	1	Austin PA
+Old Taos Guesthouse	h	1	Taos NM
+Old Tapatio Restaurant	d	1	West Orange NJ
+Old Tappan Bar & Grill	d	1	Old Tappan NJ
+Old Tappan Boot Camp	o	1	Old Tappan NJ
+Old Tappan Brewing Co	d	1	Bayville NY
+Old Tappan Convenience	o	1	Old Tappan NJ
+Old Tappan Golf Course	o	1	Old Tappan NJ
+Old Tappan NJ #248 - Bistate Plaza	d	1	Old Tappan NJ
+Old Tappan Veterinary	o	1	Norwood NJ
+Old Tar Canvas	o	1	Gloucester MA
+Old Taro	d	1	Fremont CA
+Old Taro Taiwanese Cuisine	d	1	Las Vegas NV
+Old Tarpley Townsquare	g	1	Tarpley TX
+Old TAS	o	1	Blairstown NJ
+Old Tascosa Brewing Company	d	1	Amarillo TX
+Old Taste of India	d	1	Portland OR
+The Old Taste Of Tropics	d	1	Brooklyn NY
+Old Taste Plus	d	1	New York NY
+Old Tater Barn Trading Post	o	1	Oriental NC
+The Old Tattered Flag	o	1	Watertown NY
+The Old Tavern	o	1	Washington VA
+Old Tavern Antique Co	o	1	Bruning NE
+Old Tavern Antiques	o	1	New Trenton IN
+Old Tavern Bar & Grill	d	1	Sacramento CA
+Old Tavern Farm Distillery	d	1	Stillwater NY
+Old Tavernier Restaurant & Lounge	d	1	Tavernier FL
+Old Tavern Inn	d	1	Niles MI
+Old Tavern Junction - Southern Country Store & Grill	o	1	Powhatan VA
+Old Tavern Museum	e	1	Tuscaloosa AL
+Old Taylor Antiques	o	1	Oxford MS
+Old Taylor Bar	d	1	Louisville KY
+Old Taylor High	e	1	Taylor TX
+Old Taylor Wine and Liquor	o	1	Oxford MS
+Old Tbilisi Garden	d	1	New York NY
+Old Tbilisi Georgian Cuisine	d	1	Vancouver WA
+Old Tbilisi Kitchen	d	1	Millcreek UT
+Old Telephones by Phoneco	o	1	Galesville WI
+Old Temecula Walking Tours	v	1	Temecula CA
+Old Templars Hall Poway	e	1	Poway CA
+Old Tennessee Distilling Company	d	1	Sevierville TN
+Old Testament Firearms	o	1	Eau Claire WI
+Old Texas BBQ	d	1	Fort Davis TX
+Old Texas Brewing Co	d	1	Fort Worth TX
+Old Texas Brewing Company (Burleson)	d	1	Burleson TX
+Old Texas Bunkhouse	h	1	Wills Point TX
+Old Texas Grill	d	1	Harlingen TX
+Old Texas Saloon LLC	d	1	Premont TX
+The Old Texas Theater	e	1	Ballinger TX
+Old Texas Wood Floors	o	1	Bryan TX
+Old Theatre Antiques and Resale	o	1	Wilmington IL
+The Old Theatre On Main	o	1	Lillington NC
+Old The Best Vintage	o	1	New York NY
+Old Things And Blings	o	1	Fullerton CA
+Old Things and Objects	o	1	Astoria OR
+Old Things New	o	1	Calabash NC
+Old Thompson Barn	o	1	Carbondale CO
+Old Thompsons	d	1	Manito IL
+Old Thousand	d	1	Austin TX
+Old Thousand II - "Dope Chinese"	d	1	Austin TX
+Oldthreads Antique Textiles	o	1	Franklinville NY
+Old Threads Co	o	1	Orem UT
+Old Thunder Brewing Company	d	1	Blawnox PA
+Old Thyme Bed and Breakfast	h	1	Redding CA
+Old Thyme Cafe	d	1	Philadelphia PA
+Old Thyme Deli	d	1	Benicia CA
+Old Thyme Growers Country Market	g	1	Chillicothe OH
+Old Thyme Herb Shop	g	1	Perryopolis PA
+Old Thyme Inn Bed and Breakfast	h	1	Half Moon Bay CA
+Old Thyme Kitchen	d	1	West Des Moines IA
+Old Thyme Loghouse Gardens	o	1	Otisco IN
+Old Thyme Medicine	o	1	Front Royal VA
+Old Thyme Nursery	o	1	Taylor TX
+Old Tibet	o	1	Boulder CO
+The Old Tiger	d	1	Winona MN
+Old Timber Inn	d	1	Cincinnati OH
+The Old Timber Lodge & Venue	e	1	Edgefield SC
+Old Timbers Diner	d	1	Madison IN
+Old Time 60s Deli	d	1	El Centro CA
+Old Time Antiques	o	1	Greenbrier AR
+Old Time Antiques and Collectibles	o	1	Nacogdoches TX
+Old Time Antiques & More	o	1	Crestview FL
+Old Time Auto Llc	o	1	Harrison MI
+Old Time Automotive	o	1	Lanoka Harbor NJ
+Old Time Auto Repair	o	1	Orlando FL
+Old Time Auto Sales Inc, Service Dept	o	1	Milford MA
+Old Time Bagels	d	1	Hazlet NJ
+Old Time Bakery	d	1	Henrico VA
+Old Time Burger	d	1	Lancaster KY
+Old Time Burgers	d	1	Carney OK
+Old Time Butcher Block	g	1	Brushton NY
+Old Time Candy Company	o	1	Lagrange OH
+The Old Time Candy Shoppe	d	1	Hardy AR
+Old Time Candy Store	d	1	Hardy AR
+Old Time Classics	o	1	Belmont NC
+Old Time Coffee Company	o	1	San Jose CA
+Old Time Coffee Shop	d	1	Fultonville NY
+Old Time Corner Store	f	1	Lehighton PA
+Old Time Country Kitchen	d	1	Castalia NC
+Old Time Country Kitchen & Buffet	d	1	Tallapoosa GA
+Old Time Deli	d	1	Pittston PA
+Old Time Diner	d	1	Leesburg FL
+Old Time Diner Drive Thru	d	1	Keota OK
+Old Time Diner Leesburg Fl	d	1	Lady Lake FL
+Old Time Donuts	d	1	Damariscotta ME
+Old Time Drive In	d	1	Sun Valley CA
+Old Time "e" Antiques	o	1	Lakeside AZ
+Old Time Electric LLC	o	1	Green Valley AZ
+Old Time Expressions	o	1	Ayden NC
+Old Time Farm Supply, Inc	o	1	Gonzales LA
+Old Time Feed & Mercantile	g	1	Gladewater TX
+Old Time Feed N' Things	o	1	Granby CO
+Old Time Finds	o	1	High Ridge MO
+Old Time Fireman Lodge	e	1	Northport AL
+Old Time Five & Dime	o	1	Tacoma WA
+Old Time Flea Market	o	1	Farmington MO
+Old Time Flowers	o	1	Montpelier VT
+Old Time Foods	g	1	Westville IN
+Old Time Garage Ltd	o	1	Needham MA
+Old Time Gatherings & The Back Porch	o	1	Summit MS
+Old Time General Store	g	1	Concordia MO
+Old Time General Store and Mercantile	o	1	Gleason WI
+Old time General store hwy 321	d	1	Sevierville TN
+Old Time Handy Man	o	1	Murrieta CA
+Old Time Home Furnishings	o	1	Farmersville TX
+Old Time Ice Cream & Candy Shoppe	d	1	Van Buren AR
+The Oldtime Ice Cream Shoppe	d	1	Scottsdale AZ
+Old Time Meat and Deli Shop	g	1	Champaign IL
+Old Time Motorcycles	o	1	Central SC
+The Oldtime Muffler Shop	o	1	Sanford MI
+Old Time New England Seaffod Co	d	1	Athol MA
+Old Time Noodle House	d	1	Gardena CA
+OLD TIME Pasties	d	1	Falmouth MI
+Old Time Photo Number 5	o	1	Pigeon Forge TN
+Old Time Photos	o	1	Lake George NY
+Old Time Photos by Yesteryear Images	o	1	Lake Ozark MO
+Old Time Photo Supply	o	1	Pigeon Forge TN
+The Old Time Pickin Parlor	e	1	Nashville TN
+Old Time Pit BBQ	d	1	San Angelo TX
+Old Time Pottery Parma Heights	o	1	Cleveland OH
+Old Time Print Shop	e	1	Mountain View AR
+Old Time Pub	d	1	Highland IL
+Old Time Ranch	d	1	Fortson GA
+Old Timer Barber Supplies	o	1	Houston TX
+Old Timer Cafe	d	1	St Ignatius MT
+Old Timer & Cook	d	1	Mercer Island WA
+Old Time Restoration	o	1	Loomis CA
+Old Timer Restaurant	d	1	Clinton MA
+Old Timer Restoration Center	o	1	Harvard MA
+Old Timer's Antique Mall	o	1	Dexter MO
+Old Timers Antiques	o	1	Asbury MO
+Old Timers Bar and Griddle	d	1	Massillon OH
+Old Timers Bar and Grill	d	1	Sedro-Woolley WA
+Old Timer's Bar-B-Q	d	1	Richland MS
+Oldtimers Bottom Dollar	o	1	Greeneville TN
+Old Timers Flea Market	o	1	Deming NM
+Old Timers Full Service	o	1	Covington TN
+Old Timers Garage	o	1	Muncy PA
+Old Timers Inn	d	1	Oswego NY
+Old Timers Inn Inc	d	1	Sedro Woolley WA
+Old Timers Lounge	g	1	El Paso TX
+Old Timers Market	d	1	Ravenna KY
+Old Timers Restaurant	d	1	Millington TN
+Old Timer's Retail Liquor Shop	o	1	Jetmore KS
+Oldtimers Shop	o	1	Sanford ME
+Old Timers Tire Repair	o	1	Yale OK
+Old Timer Tavern	d	1	Marshalltown IA
+Old Times	o	1	Sauk Centre MN
+Old Time Sake MKE	d	1	Milwaukee WI
+Old Times Barber Shop	o	1	Altamonte Springs FL
+The Old Time Shoppe	o	1	McGregor IA
+Old Time Smokey Delights	d	1	Newberry MI
+Old Times N Such	o	1	Marine City MI
+Old Time Soda	d	1	Corinth MS
+Old Time Sports	o	1	Salisbury MA
+Old Times-Quilters Heaven	o	1	Princeton IL
+Old Times Sake Antiques	o	1	Amherst WI
+Old Time Tap	d	1	Chicago IL
+Old Time Tree Cutter	o	1	Wrentham MA
+Old Time Watch & Clock	o	1	Grants Pass OR
+Old Time Wood Creations and Things	o	1	Bismarck ND
+Old Time Wooden Nickel Company	e	1	San Antonio TX
+Old Timey Ice Cream	d	1	Spring Creek NV
+The Old Timey Orchard LLC	g	1	Merryville LA
+The Old Timey Shop Antique Mall	o	1	Milton WV
+Old Tin Barn, LLC	o	1	Mexia TX
+Old Tin Can	d	1	Sandpoint ID
+Old Tin Cup Antiques & Home Decor	o	1	Mt Victory OH
+Old Tin Gin Odds & Ends	o	1	Newnan GA
+Old Tinley Pub & Eatery	d	1	Tinley Park IL
+Old Tin Roof	o	1	Kalama WA
+The Old Tin Roof Antiques	o	1	Cambridge City IN
+The Old Tin Shed	g	1	Williamsburg MO
+Old Tin Shed Creations	o	1	Deville LA
+Old Tioga Farm	d	1	Stillwater PA
+The Old Tioga Inn Bed and Breakfast	h	1	Benton PA
+Old Tippecanoe Coffee Co	o	1	Tipp City OH
+Old tj taco	d	1	Lakewood WA
+The Old Toad	d	1	Rochester NY
+Old Tobacco Barn	e	1	Solsberry IN
+Old Tobacco Market	o	1	North Myrtle Beach SC
+The Old Tobacconist Inn	h	1	Milan OH
+Old Toccoa Farm Resort	h	1	Mineral Bluff GA
+Old Tokyo Steakhouse	d	1	Wichita KS
+Old Toll Gate Inn	d	1	Johnstown PA
+Old Toll House	o	1	Zanesville OH
+Old Tomball BBQ	d	1	Tomball TX
+Old Tombstone Western Theme Park	e	1	Tombstone AZ
+The Old Tome Emporium	o	1	Afton NY
+Old Tom's Beer, Wine, & Wares	o	1	Manteo NC
+Old Tom's Cellar Bar	d	1	Windsor PA
+Old Tom’s Pub	d	1	Sylacauga AL
+Old Tom's Sports Bar Kendall	d	1	Miami FL
+Old Tom's Sports Bar Miami Springs	d	1	Miami Springs FL
+Old to New Construction	o	1	Eau Claire WI
+Old To New Floors LLC	o	1	Southampton MA
+Old Tony's	d	1	Redondo Beach CA
+Old Tool Shed Antiques	o	1	Genoa WI
+Old Tool Tavern	d	1	Randolph NY
+Old Top Farm Golf Course	o	1	Crystal Lake IL
+Old Topper	d	1	Greencastle IN
+Old Toro Viejo Inc	g	1	Hayden Lake ID
+Old Torrance Coffee & Tea	d	1	Torrance CA
+The Old Tower House	h	1	Coos Bay OR
+Old Tower Ice Cream	d	1	Jeffersonville VT
+Old Tow Mexican Cafe Inc	d	1	Key West FL
+Old Town 56 Boutique	o	1	Ravenna NE
+Old Town Abbey Floors & Blinds	o	1	Salinas CA
+Old Town Ace	o	1	Tazewell TN
+Old Town Ace Hardware	o	1	Lake Forest CA
+Old Town Actors Studio	e	1	Pocatello ID
+Old Town Alexandria, VA	o	1	Alexandria VA
+Old Town Amish	g	1	Berea KY
+Old Town Amphitheater	e	1	Rock Hill SC
+Old Town Amusements Rides Office	e	1	Kissimmee FL
+Old Town Animal Care Center	o	1	Chicago IL
+Old Town Antique Faire	o	1	Temecula CA
+Old Town Antique Lighting	o	1	Eureka CA
+Old Town Antique Mall	o	1	Grants Pass OR
+Old Town Antique Market	o	1	Vancouver WA
+old town antiques and upholsterery	o	1	Wake Forest NC
+Old Town Antiques & Books	o	1	Duluth MN
+Old Town Antiques & Collectibles	o	1	Ozark MO
+Old Town Apothecary	p	1	Jefferson City MO
+Old Town Appliance	o	1	Wichita KS
+Old Town Aquarium	o	1	Chicago IL
+Old Town Aquatic Park	e	1	Lewisville TX
+Old Town Arcade	e	1	Kissimmee FL
+Old Town Archery & Survival	o	1	Old Town ME
+Old Town Architectural Salvage	o	1	Wichita KS
+Old Town Art & Craft Show	o	1	St. Augustine FL
+Old Town Artisans | Downtown Tucson Shops	o	1	Tucson AZ
+Old Town Artisan Studios	o	1	Eureka CA
+Old Town Arvada	o	1	Arvada CO
+Old Town Asia Market	g	1	Flushing NY
+Old Town Asian Market Inc	g	1	New York NY
+Old Town Asian Restaurant Corp	d	1	Mount Kisco NY
+Old Town Athletic Campus	o	1	Warrenton VA
+Old Town Auburn Antiques	o	1	Auburn CA
+Old Town Auto Body and Paint	o	1	Alexandria VA
+Old Town Auto Body and Sales	o	1	Rogers AR
+Old Town Auto Care & Gas	o	1	Alexandria VA
+Old Town Auto LLC	o	1	Moorhead IA
+Old Town Automobile	o	1	Huntingtown MD
+Old Town Automotive Services	o	1	Carrollton TX
+Old Town Auto Repair	o	1	Wichita KS
+Old Town AUTO Repair (HYBRID)	o	1	Fredericksburg VA
+Old Town Auto Works	o	1	Winston-Salem NC
+Old Town Bagel	d	1	Swedesboro NJ
+Old Town Bait and Tackle	o	1	Fernandina Beach FL
+The Old Town Bakery and Sweet Shop	d	1	Winchester VA
+Old Town Bar and Grill	d	1	Lancaster KS
+Old Town Barbecue	d	1	Harleyville SC
+Oldtownbarber818	o	1	Los Angeles CA
+Old Town Barber and Hair Salon	o	1	Christiansburg VA
+Old Town Barbershop c.c.c	o	1	Canoga Park CA
+Old Town Barber Shop Palm City	o	1	Palm City FL
+Old Town Barber & Stylist	o	1	Lafayette CO
+Old Town Bark and Supply	o	1	Rainier WA
+Old Town Bath and Kitchen	o	1	Alexandria VA
+Old Town Battle Grounds Coffee & Deli	d	1	Battle Ground WA
+Old Town Bay St Louis	o	1	Bay St Louis MS
+Old Town Bed and Breakfast	h	1	Homer AK
+Old Town Beer Exchange	o	1	Huntsville AL
+Old Town Beer & Wine	o	1	Tucson AZ
+Old Town Bicycle	o	1	Olympia WA
+Old Town Bicycle Co	o	1	Temecula CA
+Old Town Biergarten	d	1	Orcutt CA
+Old Town Bike Barn and Adventures	o	1	Bluffton SC
+Old Town Bike Garage	o	1	Park City UT
+Old Town Bike Garage & Tours	o	1	Park City UT
+Old Town Bike Shop	o	1	Colorado Springs CO
+Old Town Bingo and Pull-tabs	e	1	Kenai AK
+Old Town Blacksmith and Supply	d	1	Dothan AL
+Old Town - Block 33	t	1	Portland OR
+Old Town Blues Club	d	1	Temecula CA
+Old Town Bluffton	d	1	Bluffton SC
+Old Town Bluffton Carriage House	h	1	Bluffton SC
+Old Town Bluffton Inn	h	1	Bluffton SC
+Old Town Books & Lounge	o	1	Norman OK
+Old Town Boutique	o	1	Temecula CA
+Old Town Boutique District	o	1	Alexandria VA
+Old Town Bowie	o	1	Bowie MD
+Old Town Bowie Welcome Center	e	1	Bowie MD
+Old Town Bowling Center	e	1	Old Town ME
+Old Town Brasserie	d	1	Chicago IL
+Old Town Bread Co	d	1	Rowley MA
+Old Town Brew	d	1	Nipomo CA
+Old Town Brewing	d	1	Portland OR
+Old Town Buda Antique Mall	o	1	Buda TX
+Old Town Burger	d	1	Upland CA
+Old Town Burger and Breakfast	d	1	Battle Ground WA
+Old Town Burger & Breakfast	d	1	Vancouver WA
+Old Town Burgers	d	1	Valdez AK
+Old Town Burger Saloon	d	1	Chicago IL
+Old Town Burial Ground	o	1	Sandwich MA
+Old Town Burrito	d	1	Wichita KS
+The Old Town Butcher	g	1	DeLand FL
+Old Town Cafe & Catering	d	1	Covington KY
+Old Town Cafe & Comics	o	1	Williston VT
+Old Town Cafe & Espresso	d	1	Scappoose OR
+Old Town Caffe	d	1	Pasadena CA
+Old Town Camarillo	o	1	Camarillo CA
+Old Town Candy Company	d	1	North Beach MD
+Old Town Candy & Toys	d	1	Scottsdale AZ
+Old Town Car Care	o	1	Franklin IN
+Old Town Car Company	o	1	Pasadena CA
+Old Town Card Spot	o	1	Lansing MI
+Old Town Carriage	v	1	Eureka CA
+Old Town Caterers & Deli	d	1	Manassas VA
+Old Town Cellars	d	1	Park City UT
+Old Town Celtic Shop	o	1	Albuquerque NM
+Old Town Center	e	1	Holmen WI
+Old Town Center For the Arts	e	1	Cottonwood AZ
+Old Town Charm - Door Hanger Shop	o	1	Oxford AR
+Old Town Chinatown Max Station	t	1	Portland OR
+Old Town Churn	d	1	Fort Collins CO
+Old Town Cibolo	d	1	Cibolo TX
+Old Town Cidery	d	1	Winchester VA
+Old Town Classics - Classic Car Buyer	o	1	San Diego CA
+Old Town Classics FL, LLC	o	1	Winter Haven FL
+Old Town Clock Shop	o	1	Winston-Salem NC
+Old Town Coffee and Gen Store	d	1	Oxford MS
+Old Town Coffee & Chocolates	d	1	Eureka CA
+Old Town Coffee Club	d	1	Park City UT
+Old Town Coffee Herndon	d	1	Herndon VA
+Old Town Coffee Saloon	d	1	Jordan MN
+The Old Town coffee shop	d	1	Picayune MS
+The Old Town Coffee & Tea Shop	d	1	Coronado CA
+Old Town Collision	o	1	Rock Hill SC
+Old Town Collision Home of Silver & Stone Customs	o	1	Wichita KS
+Old Town Copper Center Inn & Restaurant	h	1	Copper Center AK
+Old Town Copper Co	o	1	Cottonwood AZ
+Old Town Corral Parking	t	1	San Diego CA
+Old Town Country Club	d	1	Winston-Salem NC
+Old Town Country Kitchen	d	1	Bath NC
+Old Town Country Store	o	1	St Peters MO
+Old Town Crab	d	1	Lawrenceville GA
+Old Town Crab 2	d	1	Atlanta GA
+Old Town Crab (Decatur)	d	1	Decatur GA
+Old Town Creations	o	1	Elk Grove CA
+Old Town Creperie	d	1	Flagstaff AZ
+Old Town Crepes	d	1	Myrtle Beach SC
+Old Town Crossing	o	1	Southampton NY
+Old town c store and smoke	o	1	Chicago IL
+Oldtown Csv Cardlock	f	1	Oldtown ID
+Old Town Cuts	o	1	Hermiston OR
+Old Town Cycles	o	1	Madison WI
+Old Town Dairy Bar	d	1	Jonesborough TN
+Old Town Dance Wear	o	1	Warrenton VA
+Old Town Deals and Discounts	g	1	Old Town FL
+Old Town Deli- Cious	d	1	Alexandria VA
+Old Town Delights	d	1	University Place WA
+The Old Town Deli Temecula	d	1	Temecula CA
+Old Town Depot Antiques	o	1	Helotes TX
+Old Town Design Group, Llc	d	1	Carmel IN
+Old Town Diner, Myersville, MD	d	1	Myersville MD
+Old Town Dispensary	d	1	Bluffton SC
+Old Town Distillery by Wonder	d	1	Saginaw MI
+Old Town Distilling Co	d	1	Fort Collins CO
+Old Town District	d	1	Black Mountain NC
+Old Town Dog	d	1	Apple Valley CA
+Old Town Dog Groomers	o	1	Lewisville TX
+Old Town Dog Grooming	o	1	Cary NC
+Old Town Donuts - Clovis, CA	d	1	Clovis CA
+Oldtown Downtown Wichita	e	1	Wichita KS
+Old Town Drafthouse	d	1	Las Vegas NM
+Old Town Draught House	d	1	Greensboro NC
+Old Town Drive-In	d	1	Saginaw MI
+Old Towne Animal Hospital	o	1	Fair Oaks CA
+Old Towne Antique & Craft Mall	o	1	Three Rivers MI
+Old Towne Antique Mall	o	1	Kewaunee WI
+Old Towne Antiques and Upholstery	o	1	Olive Branch MS
+Old Town Eats Food Trailer	d	1	Scotland Neck NC
+Old Towne Auto And Trailer Registration	o	1	Tehachapi CA
+Old Towne Autos	o	1	Doolittle MO
+Old Towne Bakery	d	1	Olive Branch MS
+Old Towne Bakery & Cafe	d	1	Somerset PA
+Old Towne Barber Styling	o	1	Moline IL
+Old Towne Barbery	o	1	Evergreen CO
+Old Towne Bed and Breakfast	h	1	Signal Mountain TN
+Old Towne Beer Hall & Growler Co	d	1	Franklin IN
+Old Towne Beverage and Pizza	d	1	Lomira WI
+Old Towne Bookshop	o	1	Mt. Dora FL
+Old Towne Boutique & Deli	d	1	Harrisonburg LA
+Oldtowne Cafe	d	1	Allendale MO
+Old Towne Coffeehaus	d	1	Port Royal SC
+Old Towne Country Grill	d	1	Leetonia OH
+Old Towne Country Restaurants	d	1	Cumming GA
+Old Towne Cracker Co	g	1	Souderton PA
+Old Towne Creamery	d	1	Easton MD
+Old Towne Danville Bakery and Cafe	d	1	Danville CA
+Old Towne Diner	d	1	Leo IN
+Old Towne Eatery	d	1	Rolla MO
+Old Towne Estate and Antique Sales LTD	o	1	Crystal Lake IL
+Old Towne Fitness CrossFit OT	o	1	Olive Branch MS
+Old Towne Furniture	o	1	Crystal City MO
+Old Towne Gas / Ryan's Auto Service	f	1	Alexandria VA
+Old Towne Grill	d	1	Provo UT
+Old Towne Grove & Garden Grove Wedding Chapels	o	1	Groveland IL
+Old Towne Hair	o	1	Chisago City MN
+Old Towne Hall Antiques	o	1	Stratham NH
+Old Towne Havana	o	1	Orange CA
+Old Towne Inn Supper Club	d	1	Westby WI
+Old Towne Jalapenos	d	1	Orange CA
+Old Towne Kensington	o	1	Kensington MD
+Old Towne Kids	o	1	Jonesborough TN
+OldTown Electric Inc	o	1	Sacramento CA
+Old Town Elks Lodge #1287	h	1	Old Town ME
+Old Towne Lodge	h	1	Twin Falls ID
+Old Towne Mall	o	1	Crete IL
+Old Towne Mall Of Tomahawk	o	1	Tomahawk WI
+Old Towne Man Cave	o	1	Manassas VA
+Old Towne Marine	o	1	Annapolis MD
+Old Towne Market Place	g	1	Petersburg VA
+Old Town Emmet Farm Market	g	1	Petoskey MI
+Old Towne Motel	h	1	Westby WI
+Old Towne Motors	o	1	Petersburg VA
+Old Towne Motors Body Shop	o	1	Harrodsburg KY
+Old Town Emporium	o	1	Albuquerque NM
+Old Towne Music	o	1	Swedesboro NJ
+Old Towne News & Coffee	d	1	Portsmouth VA
+Old Towne Nursery	o	1	Tehachapi CA
+Old Towne Packy	o	1	Harwinton CT
+Old Towne Parish	d	1	Olive Branch MS
+Old Towne Petersburg Farmers Market	g	1	Petersburg VA
+Old Towne Petersburg Va	d	1	Petersburg VA
+Old Towne Pizza Buffet	d	1	Seneca SC
+Old Towne Pizza Murrayville	d	1	Murrayville GA
+Old Towne Pomona Antique Mall & Collectibles	o	1	Pomona CA
+Old Towne Restaurant	d	1	Trumbull CT
+Old Towne Rug Gallery	o	1	Collierville TN
+Old Towne Rv Ranch (Park)	h	1	Thackerville OK
+Old Towne's Alibi	d	1	Petersburg VA
+Old Towne Salon	o	1	Faribault MN
+Old Towne Saloon	d	1	Jonesborough TN
+Old Towne & Sanna's	d	1	Philadelphia PA
+Old Towne Shoppes of Science Hill	o	1	Science Hill KY
+Old Towne Spirits	o	1	Middlebury CT
+Old Towne Sports Pub	d	1	Manassas VA
+Old Towne Sports Pub, Llc	d	1	Manassas VA
+Old Town Espresso	d	1	Cabot AR
+Old Town Espresso & Coffee	d	1	Cabot AR
+The Old Town Esthetician	o	1	Scottsdale AZ
+Old Towne Strings	o	1	La Crosse WI
+Old Towne Style & Barber Shop	o	1	Conyers GA
+The Old Towne Sweet Shoppe	d	1	Morristown TN
+Old Towne Tavern	d	1	Glen Carbon IL
+Old Towne Therapeutics	o	1	Lafayette CO
+Old Towne Toffee	d	1	Seattle WA
+Old Towne Top Shelf	d	1	Marion OH
+Old Towne treasures	o	1	Marion MI
+Old Town European Market	g	1	Springfield MO
+Old Town European Restaurant	d	1	Lemont IL
+Old Town Event Hall	e	1	Elk Grove CA
+Old Towne Veterinary Clinic	o	1	Manassas VA
+Old Towne Vibes	d	1	Olive Branch MS
+Old Towne Village	o	1	Madison TN
+Old Town Exxon	o	1	Alexandria VA
+Old Town Fabric	o	1	Berea KY
+Old Town Fabric Shop	o	1	Chillicothe OH
+Old Town Family Fun & Amusements	e	1	Casper WY
+Old Town Family Restaurant	d	1	Clinton IA
+Old Town Farm and Art Market	g	1	Wichita KS
+Old Town Farmers' Market, Alexandria, VA	g	1	Alexandria VA
+Old Town Farmers Market in Scottsdale	g	1	Scottsdale AZ
+Old Town Farm Inn	h	1	Chester VT
+Old Town Farmstand	g	1	Three Forks MT
+Old Town Fiberglass	o	1	Orange CA
+Old Town Fields, LLC	e	1	Shawsville VA
+Old Town Firearms	o	1	Fredericksburg VA
+Old Town Fireworks LLC	o	1	Bettendorf IA
+Old Town Fish And Chips	d	1	Salinas CA
+Old Town Fish Bar	d	1	Chicago IL
+Old Town Fish & Chips	d	1	Salinas CA
+Old Town Fitness	o	1	Key West FL
+Old Town Flooring Scottsdale	o	1	Scottsdale AZ
+Old Town Floors & More	o	1	Temecula CA
+Old Town Florence	o	1	Florence OR
+Old Town Florist LLC	o	1	Chadbourn NC
+Old Town Flowers	o	1	Ellicott City MD
+Old Town Flowers and Design	o	1	West Palm Beach FL
+Old Town Flowers and Gifts	o	1	Lilburn GA
+Old Town Food Factory	d	1	Plano TX
+Old Town Food Service Corporat	d	1	Alexandria VA
+Old Town Food Service Llc	d	1	Alexandria VA
+Old Town Food Tour	v	1	Fort Collins CO
+Old Town Frame Company	o	1	Silver City NM
+Old Town Framing Company	o	1	Astoria OR
+Oldtown Fresh Foods, Inc	g	1	Cut Bank MT
+Old Town Front Street	t	1	Temecula CA
+Old Town Fuel	f	1	San Diego CA
+Old Town Furniture	o	1	Santa Rosa CA
+Old Town Gallery	o	1	Colorado Springs CO
+Old Town Garage Repair	o	1	Fort Worth TX
+Old Town Garden Villas	h	1	Key West FL
+Old Town Gem Mine	o	1	Gatlinburg TN
+Old Town Gifts	o	1	San Diego CA
+Old Town Gifts & Designs	o	1	Salisbury NC
+Old Town Gifts & Sign Shop	o	1	St Augustine FL
+Old Town Golden Treasures	o	1	Mechanicsville VA
+Old Town Golf and Sportland	o	1	Frenchtown Twp MI
+Old Town Grain & Feed	d	1	Fort Smith AR
+Old Town Grill And Cafe	d	1	Fredericksburg VA
+Old Town Grill & Coney Island	d	1	Livonia MI
+Old Town Grille	d	1	Childersburg AL
+Old Town Grill of Corbin	d	1	Corbin KY
+Old Town Grill of London	d	1	London KY
+Old Town Grill Steak And Seafood	d	1	Leesburg VA
+Old Town Grill & Tap	d	1	Frankfort MI
+Old Town Grocery Alder St	f	1	Tacoma WA
+Old Town Grocery & Tackle	g	1	Helena AR
+Old Town Guitars	o	1	Georgetown TX
+Old Town Gunslingers	o	1	Pocatello ID
+Old Town Gymnasium	o	1	Pasadena CA
+Old Town Gymnastics Academy	o	1	Pfafftown NC
+Old Town Gypsy	o	1	Scottsdale AZ
+Old Town Gyro	d	1	Portland OR
+Old Town Hair Co	o	1	Calabasas CA
+Old Town Hair Company	o	1	Fort Collins CO
+Old Town Hair Creations	o	1	Manassas VA
+Old Town Hair Designers	o	1	Tacoma WA
+Old Town Hair & Nail Co	o	1	Lenexa KS
+Old Town Hair Salon	o	1	Scottsdale AZ
+Old Town Hair Saloon	o	1	Placentia CA
+Old Town Hair Works	o	1	Eureka CA
+Old Town Hall & Cafe	d	1	Covington TN
+Old Town Hall History Center	e	1	Melbourne Beach FL
+Old Town Hall Incorporated	d	1	Munster IN
+Old Town Hall Produce	g	1	Rainelle WV
+Old Town Hall Restaurant & Bar	d	1	Townsend WI
+old town hall winery	o	1	Lexington MI
+Old Town Hamburgers	d	1	Pantego TX
+Oldtown Hardware & Rental Center	o	1	Oldtown ID
+Old Town Hardware & Supply	o	1	Old Town FL
+Old Town Harrisburg	o	1	Houston TX
+The Old Town Hat Shop and Accessory Boutique	o	1	Albuquerque NM
+Old Town Haunted History Ghost Tours	v	1	Eureka CA
+Old Town Helotes Family Food Park	d	1	Helotes TX
+Old Town Helotes Texas	o	1	Helotes TX
+Old Town Hibachi Buffet	d	1	Lilburn GA
+Old Town Hideaway	h	1	Folsom CA
+Old Town Hobbies and Games	o	1	Albuquerque NM
+Old Town Hobby	o	1	Auburn CA
+Old Town Horse & Pet	o	1	Tucson AZ
+Old Town Hospitality Llc	d	1	Bowie MD
+Old Town Hotel Group Llc	h	1	Baltimore MD
+Old Town Hot Rods - Lee Gibson	o	1	Lucerne Valley CA
+The Old Townhouse Restaurant	d	1	San Diego CA
+Old Town Hubbard, Texas	o	1	Hubbard TX
+Old Town Hydro	o	1	Manassas VA
+Old Town Hydro - Beltsville	o	1	Beltsville MD
+Old Town Hydro - Falls Church	o	1	Falls Church VA
+Old Town Ice Cream and Candy	d	1	Pocatello ID
+Old Town IceCream Co. Orlando Vineland Premium Outlet	d	1	Orlando FL
+Old Town Ice Cream Parlor	d	1	Albuquerque NM
+Old Town Ice House	d	1	Keller TX
+Oldtown Idaho Flea Market	o	1	Oldtown ID
+Old Town Import Repair	o	1	Fort Collins CO
+Old Town Imports	o	1	Murray UT
+Old Town Improv Company	e	1	San Diego CA
+Old Town Inn L.p	h	1	San Diego CA
+Old Town Inn St. Augustine	h	1	Saint Augustine FL
+Old Town Inn - St Augustine South/Elkton	h	1	Elkton FL
+Old Town Inspection Station	o	1	Lewisville TX
+Old Town Iron	o	1	Upper Lake CA
+Old Town Iron Kelseyville	o	1	Kelseyville CA
+Old Town Jerky and Root Beer	o	1	San Diego CA
+Old Town Jewelers	o	1	Lewisville TX
+Old Town Jewelry and Loan Co	o	1	Albuquerque NM
+Old Town Jewelry Inc	o	1	Albuquerque NM
+Old Town Junk and Flea Market	o	1	McAlester OK
+Old Town Kitchen & Bar	d	1	Lompoc CA
+Old Town Kitchen & Cocktails	d	1	Rock Hill SC
+Old Town Kokopelli Cafe	d	1	Albuquerque NM
+Old Town Ladies and Gents	o	1	Evansville IN
+Old Town Lake Bait & Tackle	o	1	Helena AR
+Old Town La Quinta Certified Farmers Market	g	1	La Quinta CA
+Old Town La Quinta Gas Station Inc	f	1	Redlands CA
+Old Town Laramie, Wyoming	o	1	Laramie WY
+Old Town Leander Farmer’s Market	g	1	Leander TX
+Old Town Leather	o	1	Kissimmee FL
+Old Town Legacy House	e	1	Lewisville TX
+Old Town Lenexa	o	1	Lenexa KS
+Old Town Lewisville	o	1	Lewisville TX
+Old Town Liberty Gas	f	1	Alexandria VA
+Old Town Liquor LLC	o	1	St Augustine FL
+Old Town Liquor Store	o	1	Cumming GA
+Old Town Lodging Limited Partnership	h	1	San Diego CA
+Old Town Los Gatos	o	1	Los Gatos CA
+Old Town Lounge	d	1	Orland CA
+Old Town Magic and Gifts	o	1	San Diego CA
+Old Town Manassas	e	1	Manassas VA
+Old Town Manassas Farmer's Market	g	1	Manassas VA
+Old Town Manassas Parking Garage	t	1	Manassas VA
+Old Town Mankato	o	1	Mankato MN
+Old Town Manor	h	1	Key West FL
+Old Town Marblehead	o	1	Marblehead MA
+Old Town Market & RV Park	o	1	Round Top TX
+Old Town Market Shops	o	1	Wake Forest NC
+Old Town Market Vintage Venue Warrenton Texas	o	1	Round Top TX
+Old Town Mart	f	1	Alexandria VA
+Old Town Martini	d	1	Wichita KS
+Old Town Massage Center, Inc	o	1	Alexandria VA
+Old Town Massage Studio	o	1	Culpeper VA
+Old Town Meat Market	d	1	Lewisville TX
+Old Town Med Spa (Bucktown)	o	1	Chicago IL
+Old Town Mercantile	o	1	Temecula CA
+Old Town Mexican Grill	d	1	Canton MS
+Old Town Microblading	o	1	Alexandria VA
+Old Town Mini-Golf	e	1	Franklin ID
+Old Town Mission Thrift Store	o	1	Cottonwood AZ
+Old Town Model Railroad Depot	o	1	San Diego CA
+Old Town Monrovia	g	1	Monrovia CA
+Old Town Monrovia Barber Shop	o	1	Monrovia CA
+Old Town Montrose	o	1	Montrose CA
+Old Town Moore	e	1	Moore OK
+Old Town Morrow	e	1	Morrow GA
+Old Town Motorcoach	o	1	Nacogdoches TX
+Old Town Motors	o	1	Hyattsville MD
+Old Town Motorsports	o	1	Wichita KS
+Old Town Music And The Market	e	1	Cottonwood AZ
+Old Town Music Hall	e	1	El Segundo CA
+Old Town Nails	o	1	Chicago IL
+Old Town Nails and Spa	o	1	Steamboat Springs CO
+Old Town Nail Shoppe	o	1	Santa Maria CA
+Old Town Needlework & Framing	o	1	Scottsdale AZ
+Old Town Newhall Farmers Market	g	1	Santa Clarita CA
+Old Town Newhall Ice	o	1	Newhall CA
+Old Town Newhall Parking Garage	t	1	Santa Clarita CA
+Old Town North Farmers Market	g	1	Alexandria VA
+Old Town North Neighborhood	g	1	Alexandria VA
+Old Town Nursery	o	1	Pearland TX
+Old Town Nutrition	d	1	Temecula CA
+Old Town Oak Shop	o	1	Polo IL
+Old Town Oasis Men Spa	o	1	Key West FL
+Old Town of Eaton Museum	e	1	Eaton NY
+Old Town Oil	g	1	Chicago IL
+Old Town Old Times	e	1	Ballinger TX
+Old Town Olive	g	1	Albuquerque NM
+Old Town Opera House Theatre	e	1	Libby MT
+Old Town Optical	o	1	Pocatello ID
+Old Town Oriental Foods	d	1	Las Vegas NM
+Old Town Package Liquor	o	1	Pelican LA
+Old Town Parking Deck	t	1	Traverse City MI
+Old Town Party Boat	v	1	St Augustine FL
+Old Town Party House	o	1	Lubbock TX
+Old Town Party Store	o	1	Bay City MI
+Old Town Pasadena California	o	1	Los Angeles CA
+Old Town Pavers	o	1	Bonita Springs FL
+Old Town Pepper Company	d	1	Cottonwood AZ
+Oldtown Perks	d	1	Petersburg VA
+Old Town Pet Grooming	o	1	Garden Grove CA
+Old Town Pet Salon & Barkery	o	1	Colorado Springs CO
+Old Town Photo Co	h	1	Lantana FL
+Old Town Pinball	o	1	St Augustine FL
+Old Town Pittsburg	o	1	Pittsburg CA
+Old Town Pizza and Tap House	d	1	Elk Grove CA
+Old Town Pizza & Brewing	d	1	Portland OR
+Old Town Pizza & Chicken	d	1	Baltimore MD
+Old Town Pizza Co	d	1	Schaumburg IL
+Old Town Pizza Of Lombard, Inc	d	1	Lombard IL
+Old Town Pizza Parlor	d	1	Albuquerque NM
+Old Town Pizza & Pasta	d	1	Bandon OR
+Old Town Pizza Plus	d	1	Randolph WI
+Old Town Pizza & Tap House	d	1	Elk Grove CA
+Old Town Pizzeria	d	1	Bay City MI
+Old Town Pizzeria II	d	1	Greenfield OH
+Old Town Pizzeria & Tap House	d	1	Wahiawa HI
+Old Town Playhouse	e	1	Traverse City MI
+Old Town Plaza Fairfax Public Parking	t	1	Fairfax VA
+Old Town Pocatello	e	1	Pocatello ID
+Old Town Poco a Poco Patio	o	1	Albuquerque NM
+Old Town Portola Event Center	e	1	Portola CA
+Old Town Pour House (downtown Crown - Gaithersburg)	d	1	Gaithersburg MD
+Old Town Praline	o	1	Metairie LA
+Old Town Propane Co	f	1	Colorado Springs CO
+Oldtown Properties	o	1	Bandon OR
+Old Town Pub & Grub	d	1	Temecula CA
+Old Town Public	d	1	San Diego CA
+Old Town Public House	d	1	Cornelius NC
+Old Town Pub n Grub	d	1	Tampico IL
+Old Town Pub of Crestwood	d	1	Crestwood IL
+Old Town Pump, Inc	f	1	Casper WY
+Old Town Pump Saloon	d	1	Union Gap WA
+Old Town Puppets	o	1	Kissimmee FL
+Old Town Putt	e	1	Fort Collins CO
+Old Town Quilts	o	1	Keller TX
+Old Town Quilt Shop	o	1	Santa Maria CA
+Old Town Ramona	o	1	Ramona CA
+Oldtown Rbl	d	1	San Diego CA
+Old Town Records	o	1	Temecula CA
+Old Town Records & Skate Shop	o	1	Hot Springs AR
+Old Town Red Rooster Cafe	d	1	Cottonwood AZ
+Old Town Resort	h	1	Clitherall MN
+Old Town Restaurant	d	1	Las Cruces NM
+Old Town Restaurant and Bakery	d	1	Pasadena CA
+Old Town Restaurant and Bar	d	1	Bastrop TX
+Old Town Restaurant & Bakery	d	1	Moorpark CA
+Old Town Restaurant, Llc	d	1	Los Angeles CA
+Old Town Restoration	o	1	Kingman AZ
+Old Town Road Dairy	d	1	Clearfield PA
+Old Town Road Flea Market	o	1	Poplar Bluff MO
+Old Town Road Market	o	1	Kingston Springs TN
+Old Town Road Resale and Consignment	o	1	Salado TX
+Old Town Roast	d	1	Millville PA
+Old Town Roasted Nuts San Diego	g	1	San Diego CA
+Old Town Roasting	d	1	Santa Ana CA
+Old Town Rocks	o	1	Cottonwood AZ
+Old Town Rodeo	d	1	Key West FL
+Old Town Root Beer Company	d	1	Temecula CA
+Old Town Rootbeer Factory	d	1	Chico CA
+Old Town Root Beer Stand	d	1	Muncie IN
+Old Town Sacramento	v	1	Sacramento CA
+Old Town Salinas Antique Mall	o	1	Salinas CA
+Old Town Salon and Barber Shop	o	1	Kearney NE
+Old Town Salon Nails & Spa	o	1	Tazewell TN
+Old Town Salon & Spa	o	1	Alexandria VA
+Old Town Saloon & Eatery	d	1	Three Lakes WI
+Old Town Saloon Naples	d	1	Naples FL
+The Old Town Salvage Co	o	1	Fletcher NC
+Old Town San Clemente	o	1	San Clemente CA
+Old Town Sandwich Shop	d	1	Alexandria VA
+Old Town Sarajevo	d	1	Phoenix AZ
+Old Town School Music Store	o	1	Chicago IL
+The Old Town School's Music Store	o	1	Chicago IL
+Old Town Scooters	v	1	Scottsdale AZ
+Old Town Scottsdale, AZ	o	1	Scottsdale AZ
+Old Town Scottsdale Fa	o	1	Phoenix AZ
+Old Town Scottsdale Rodeo Museum	e	1	Scottsdale AZ
+Old Town Scottsdale Shoppes	o	1	Scottsdale AZ
+Old Town Scottsdale Towing	o	1	Scottsdale AZ
+Old Town Serbian Gourmet Restaurant	d	1	Milwaukee WI
+Old Town Shanghai	d	1	Sunnyvale CA
+The Old Town Shear Shop of Plain City LLC	o	1	Plain City UT
+Old Town Shirt Co	o	1	San Diego CA
+Old Town Shoe & Luggage Repair	o	1	Alexandria VA
+Old Town Shoe Repair & Leatherworks	o	1	San Diego CA
+The Old Town Shop	o	1	Alexandria VA
+Old Town Shops	o	1	Flagstaff AZ
+Old Town Skate	e	1	Louisville CO
+Old Town Skating Rink	e	1	Atwater CA
+Old Town Slidell Soda Shop	d	1	Slidell LA
+OldTown SlingShot	e	1	Kissimmee FL
+Old Town Smethport	d	1	Smethport PA
+Old Town Smog Test Only Center	o	1	Gilroy CA
+Old Town Smokehouse Bar-B-Que	d	1	Cushing OK
+Oldtown Smokes and Kicks	o	1	Chicago IL
+Old Town Smoothie Bar	d	1	Camarillo CA
+Old Towns Most Haunted	v	1	San Diego CA
+Old Town Snow White Grill	d	1	Winchester VA
+Old Town Soccer Shop	o	1	Temecula CA
+Old Town Sock Co	o	1	Alexandria VA
+Old Town Sonora Commercial Building	o	1	Sonora CA
+Old Town Sound	o	1	Warrenton VA
+Old Town Spaghetti Store	d	1	Jackson TN
+Old Town Spice Shop	g	1	Fort Collins CO
+Old Town Spice & Tea Merchants	g	1	Temecula CA
+Old Town Sports	o	1	Novato CA
+Old Town Sportsmen's Club	o	1	Clearfield PA
+Old Town Spring	o	1	Spring TX
+Old Town Spring Ghost Walk	v	1	Spring TX
+Old Town Spring Glass	o	1	Spring TX
+Old Town Spring Kettle Korn & Pork Rinds	d	1	Spring TX
+Old Town Spring RV Park	h	1	Spring TX
+Old Town Spring Texas	d	1	Spring TX
+Old Town Square Antique Mall	o	1	Crown Point IN
+The Old TownSquare Boutique & Gift Shop	o	1	Gothenburg NE
+Old Town Square Shopping Center	o	1	Chicago IL
+Old Town St Aigustine, Fl	o	1	St Augustine FL
+Old Town Stained Glass	o	1	Winchester VA
+Old Town Station Cafe	o	1	McCall ID
+Old Town Station Inc	d	1	Union Gap WA
+Old Town Station Restaurant	d	1	Union Gap WA
+Old Town Steamboat	h	1	Steamboat Springs CO
+Old Town Stock House	d	1	Guntersville AL
+Old Town Strength	o	1	Lewisville TX
+Oldtown Strength & Conditioning	o	1	Alexandria VA
+Old Town Studio Hair Parlor	o	1	Show Low AZ
+Old Town Subs	d	1	Overland MO
+Old Town Suites	h	1	Key West FL
+Old Town Sweets and Antiques	d	1	Parkville MO
+Old Town Sweet Shop	d	1	Temecula CA
+Old Town Tactical Clovis	o	1	Clovis CA
+Old Town Tails LLC	o	1	Lansing MI
+Old Town Talavera	o	1	San Diego CA
+Old Town Tap & Grill	d	1	Bandon OR
+Old Town Tap & Restaurant	d	1	Downs IL
+Old Town Taste	d	1	Tempe AZ
+Old Town Tavern and Beer Garden	d	1	Key West FL
+Old Town Taxi, Llc	t	1	Beaufort NC
+Old Town Tea House & Restaurant	d	1	Mount Kisco NY
+Old Town Temecula California	d	1	Temecula CA
+Old Town Temecula Civic Center Plaza	e	1	Temecula CA
+Old Town Temecula Community Theater	e	1	Temecula CA
+Old Town Temecula Harley-Davidson	o	1	Temecula CA
+Old Town Temecula House of Jerky	g	1	Temecula CA
+Old Town Temecula Mining Co & Mercantile	o	1	Temecula CA
+Old Town Temecula Salon & Day	o	1	Temecula CA
+Old Town Tequila Factory	d	1	San Diego CA
+Old Town Thai Massage SD	o	1	San Diego CA
+The Old Town Theatre	e	1	Old Town ME
+Old Town Theatre Ridgecrest, CA	e	1	Ridgecrest CA
+Old Town Theme Park Kissemmee, FL	e	1	Orlando FL
+Old Town Timber	o	1	St Augustine FL
+Old Town Tiques Mall	o	1	Midland TX
+Old Town Tire	o	1	Bridgewater VA
+Old Town Tire and Alignment	o	1	Elk Grove CA
+Old Town Tire and Automotive	o	1	Albuquerque NM
+Old Town Tire & Auto Center	o	1	Santa Clarita CA
+Old Town Tire & Service	o	1	Temecula CA
+Old Town Tobacco Outlet	o	1	Winston-Salem NC
+Old Town Tortilla Factory	d	1	Scottsdale AZ
+Old Town Tours	v	1	Fairfax VA
+Old Town Trading Post - Lincoln	o	1	Lincoln ME
+Old Town Trainstop	o	1	Sacramento CA
+Old Town Transportation Center	t	1	San Diego CA
+Old Town Trolley Simply Savannah	v	1	Savannah GA
+Old Town Trolley Tours Key West	v	1	Key West FL
+Old Town Trolley Tours of Boston	v	1	Boston MA
+Old Town Trolley Tours Of Savannah	v	1	Savannah GA
+Old Town Trolley Tours Of Savannah - Edwin O Swift III	v	1	Savannah GA
+Old Town Trolley Tours Of St Augustine	v	1	St. Augustine FL
+Old Town Trolley Tours San Antonio	v	1	San Antonio TX
+Old Town Trolley Tours St Augustine	v	1	St Augustine FL
+Old Town Trolley Tours - Stop 11	t	1	Key West FL
+Old Town Trolley Tour Stop	v	1	San Diego CA
+Old Town Trolley Tours Washington Dc	v	1	Washington DC
+Old Town Trolley Welcome Center Us-1	v	1	St Augustine FL
+Old Town T-shirt Co	o	1	Albuquerque NM
+Old Town Valdez Museum	e	1	Valdez AK
+Old Town Valero	f	1	Clovis CA
+Old Town Vape	o	1	Kingman AZ
+Old Town Vapes	o	1	Easley SC
+Old Town Vapor	o	1	North Platte NE
+Old Town Vapor Lounge	o	1	St. Augustine FL
+Old Town Variety Mall	o	1	Morristown TN
+The Old Town Vault Interiors & Antiques	o	1	Saginaw MI
+Old Town Veterinary Care	o	1	Independence MO
+Old Town Village Antiques & Uniques	o	1	Waxahachie TX
+Old Town Village Condominiums	h	1	St Augustine FL
+Old Town Vineyard	d	1	Ida Grove IA
+Old Town Vintage & More	o	1	Palestine TX
+Old Town Vinyl	o	1	Cornelius NC
+Old Town Violins	o	1	Lexington KY
+Old Town Violins Louisville	o	1	Louisville KY
+Old Town Waffle	d	1	Clovis CA
+Old Town Welcome Center	v	1	Savannah GA
+Old Town Wellness Studios	o	1	Colorado Springs CO
+Old Town Wine Cellar	o	1	Yuma AZ
+Old Town Wine Cellar & Restaurant	d	1	Saint Augustine FL
+Old Town Wine House	d	1	Lewisville TX
+Old Town Wine Skins	o	1	Tacoma WA
+Old Town Yoga Basalt	o	1	Basalt CO
+Old Toy Box	o	1	Mason City IA
+Old Toys Live On	o	1	Kenosha WI
+Oldtoystore.Com	o	1	Atlanta GA
+Old Trace Farm	o	1	Canton MS
+Old Trace Outdoors	o	1	Houston MS
+Old Trace Wine Market	g	1	Ridgeland MS
+Old Trade Brewery	d	1	Brandy Station VA
+Old Trading Post Grocery	o	1	Little Rock AR
+Old Traditional Polish Cuisine	d	1	New York NY
+Old Traditions Gentlemen's Parlor	o	1	Los Alamitos CA
+Old Trafford Stadium Hotel	h	1	Hobe Sound FL
+Old Trafford West	e	1	Metuchen NJ
+Old Trail Auto Sales	o	1	Etters PA
+Old Trail Fabric Ctr	o	1	Shamokin Dam PA
+Old Trail Golf Club	o	1	Crozet VA
+Old Trail Inn	d	1	Hadley NY
+Old Trail Museum Inc	e	1	Choteau MT
+Old Trails	d	1	Washington PA
+Old Trails Inn Sports Grill	d	1	Eglon WV
+Old Trails Museum	e	1	Winslow AZ
+Old Trails True Value	o	1	Williams AZ
+Old Trail Tackle and Sports	o	1	Shamokin Dam PA
+Old Trail Tavern	d	1	Liverpool PA
+Old Trail Town	e	1	Cody WY
+Old Trail Variety Store	o	1	York Haven PA
+The Old Train Station	e	1	Forest Grove OR
+The Old Train Station Depot	d	1	Quanah TX
+Old Trapper Inn	h	1	Logan UT
+Old Treasury Building	e	1	Annapolis MD
+Old Trestle Distillery	d	1	Truckee CA
+The Old Triangle	d	1	Buffalo NY
+Old Trieste Restaurant	d	1	San Diego CA
+Old Trolley Barn	d	1	Spokane WA
+Old Trolley Building	o	1	Tacoma WA
+Old Trolley Public House	d	1	Summerville SC
+Old Trolley Rd	o	1	Summerville SC
+Old Trolley Road Animal Clinic	o	1	Summerville SC
+Old Trolley Theatre	e	1	Summerville SC
+Old Trooper Gunsmiths	o	1	Toledo OH
+Old Troy Pike Veterinary Clinic	o	1	Huber Heights OH
+Old Truckee Jail Museum	e	1	Truckee CA
+Old Truck Greenhouse	o	1	Ely MN
+Old Trucks And Shell Signs	f	1	Myrtle Creek OR
+Old Truck Stop	f	1	Tallulah LA
+The Old Trunk	o	1	Hood River OR
+Old Tucker Fountain	d	1	Stone Mountain GA
+Old Tucson	e	1	Tucson AZ
+Old Tucson Cobbler	o	1	Vista CA
+Old Tucumcari Train Station	t	1	Tucumcari NM
+Old tulsa hills ps	o	1	Tulsa OK
+The Old Turner Home	h	1	Russellville AR
+The Old Turner Inn	h	1	Avalon CA
+Old Turnpike Restaurant	d	1	Mifflinburg PA
+Old Twenty Market	o	1	Winthrop IA
+Old Twin Tanks General Store	o	1	Fairmount GA
+Old Tyme Auctions	o	1	New Oxford PA
+Old Tyme Auto (Lukoil)	f	1	Rensselaer NY
+Old Tyme Barber Shoppe	o	1	DeBary FL
+Old Tyme Cafe	g	1	Union MI
+Old Tyme Cafe & Catering	d	1	Crowley LA
+Old Tyme Chet's	d	1	East Aurora NY
+Old Tyme Coins & Collectibles Pawn	o	1	Irvine KY
+Old Tyme Corner Store	o	1	Columbus GA
+Old Tyme Country Antiques	o	1	Woodville TX
+Old Tyme Country Buffet	d	1	Gainesville FL
+Old Tyme Country Store	g	1	Raven VA
+Old Tyme Deli	d	1	Santa Ana CA
+Old Tyme Deli Cigars and Wine	d	1	Henderson NV
+Old Tyme Deli & Meat Shop	d	1	Evansville IN
+Old Tyme Diner	d	1	Caledonia MO
+Old-Tyme Diner & Grocery	d	1	Holdenville OK
+Old Tyme Feed & Garden Supply	o	1	Fairhope AL
+Old Tyme Flea Market, LLC	o	1	Thayer MO
+Old Tyme Garden Center LLC	o	1	Dequincy LA
+Old Tyme Grill & Buffet	d	1	Jonesboro GA
+Old Tyme Grille	d	1	Buckland OH
+Old Tyme Inn's Famous Burgers	d	1	Sandwich IL
+Old Tyme Italian Cuisine	d	1	Lynn MA
+Old Tyme Jewelers	o	1	Worcester MA
+Old Tyme Liquors	o	1	Santa Claus IN
+Old Tyme Meat Shoppe	g	1	Belfield ND
+Old Tyme Motors	o	1	Henderson KY
+Old Tyme Photo Shop	o	1	Seaside OR
+Old Tyme Photos Llc	o	1	Kemah TX
+Old tymers bar&grill	d	1	Bridgeport AL
+Old Tymer's Cafe	d	1	Red River NM
+Old Tymers Gun & Pawn	o	1	Brooksville FL
+Old Tymers Restaurant	d	1	Blanding UT
+Old Tyme Saloon	d	1	Altoona AL
+Old Tymes Cafe	d	1	Lafayette NY
+Old Tyme Shop & Ice Cream Parlor	d	1	Tijeras NM
+Old Tyme Treats	d	1	San Francisco CA

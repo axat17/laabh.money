@@ -1,0 +1,294 @@
+Cafe Paradiso	d	14	Fairfield IA;New York NY;Charleston SC
+Cafe Paris	d	9	Brooklyn NY;Los Angeles CA;Metuchen NJ
+Cafe Petra Greek & Lebanese Restaurant	d	8	Houston TX;Humble TX;Missouri City TX
+Cafe Primo	d	5	Orlando FL;Largo FL;Bardstown KY
+Cafe Primo	g	2	Kansas City MO;King Of Prussia PA
+Cafe Piazza	d	6	Saint Louis MO;Plains Twp PA;Kingston PA
+Cafe Panini	d	5	Berkeley CA;Honolulu HI;Grants Pass OR
+Cafe Patachou	d	5	Indianapolis IN;Mason OH;Carmel IN
+Cafe Piccolo	d	5	Avon OH;Fort Lauderdale FL;Fairfield CT
+Cafe Primavera	d	5	Somerset NJ;San Jose CA;Menlo Park CA
+Cafe Promenade	d	3	Anchorage AK;Bethesda MD;Placida FL
+Cafe Promenade	h	2	Santa Monica CA;Baltimore MD
+Cafe Pacific	d	4	Dallas TX;Johnson City TN;Rancho Palos Verdes CA
+Cafe Panache	d	4	Ramsey NJ;Greeley CO;San Antonio TX
+Cafe Papillon	d	4	Miami Beach FL;Miami FL;Rehoboth Beach DE
+Café Parisien	d	4	Berkeley CA;Palo Alto CA;Arlington VA
+Cafe Plaza	d	4	Columbus NM;Lower Merion Twp PA;Edgewater NJ
+Cafe Plus	d	4	Brooklyn NY;New York NY;Oakley CA
+Cafe Porto Bello	d	4	Boston MA;North Attleboro MA;Coppell TX
+Cafe Portofino	d	4	Boone NC;Hiawassee GA;Lihue HI
+Cafe Prague	d	4	Morrison CO;San Francisco CA;New York NY
+Cafe Provence	d	4	Santa Rosa Beach FL;Delray Beach FL;Brandon VT
+Cafe Pacifica	d	3	Colorado Springs CO;Pacifica CA;Portland OR
+Cafe Paprika	d	3	Norwood MA;Aurora CO;Bridgton ME
+Cafe Perks	d	3	Longwood FL;Sanford FL;Casselberry FL
+Cafe Phoenicia	d	3	Denham Springs LA;Central LA;Zachary LA
+Cafe Picasso	d	3	Williston Park NY;Somerville NJ;Goleta CA
+Cafe Ponte	d	3	Clearwater FL;San Francisco CA;Portland OR
+Cafe Positano	d	3	Hempstead NY;Orlando FL;Lake Mary FL
+Cafe Paradise	d	2	San Jose CA;National City CA
+Cafe Parlay	d	2	Pingree Grove IL;Wheeling IL
+Cafe Pasta	d	1	Greensboro NC
+Cafe Pasta	g	1	Staten Island NY
+Cafe Pastis	d	2	Miami FL;South Miami FL
+Cafe Patio	d	2	Edwards CO;Fullerton CA
+Cafe Perk	d	2	Tacoma WA;New York NY
+Cafe Pesto's	d	2	Farmington CT;Bloomfield CT
+Cafe Petra	d	2	St Francisville LA;Chico CA
+Cafe Phin	d	2	West Valley City UT;New York NY
+Cafe Phoenix	d	2	Arcata CA;San Francisco CA
+Cafe Pierrot	d	2	Andover NJ;Sparta NJ
+Cafe Pinar	d	2	Orlando FL;Sweetwater FL
+Cafe Pita	d	2	Knoxville TN;Houston TX
+Cafe Pizzaiolo	d	2	Arlington VA;Alexandria VA
+Cafe Pizzaria	d	2	Bloomington IN;Fairfield IA
+Cafe Pizzazz	d	1	Mohegan Lake NY
+Cafe Pizzazz	g	1	Mohegan Lake NY
+Cafe Pizzeria	d	2	Necedah WI;New Castle DE
+Cafe & Play	d	2	Fort Walton Beach FL;Meridian ID
+Café Polonia	d	2	Salem MA;Boston MA
+Cafe Posada	d	2	Weslaco TX;Gilbert AZ
+Cafe Potpourri	d	2	Cape Coral FL;Ridgecrest CA
+Café Presse	d	2	Seattle WA;Las Vegas NV
+Cafe Presto	d	2	Santa Monica CA;Rochester MN
+Cafe Pri	d	2	Brooklyn NY;Middle Village NY
+Cafe Provencal	d	2	Kirkwood MO;Williamsburg VA
+Cafe Pachuca	d	1	Chicago IL
+Cafe Pacific, Inc	d	1	Dallas TX
+Cafe Pacific, L.l.c	d	1	Tucson AZ
+Cafe Pacific Plaza	d	1	San Francisco CA
+Cafe Padella	d	1	Henderson NV
+Cafe Padre	d	1	Des Moines IA
+Cafe Paesano's	d	1	Miami Beach FL
+The Cafe Pagosa Springs	d	1	Pagosa Springs CO
+Cafe Paisano	d	1	Longwood FL
+Cafe Paladar	d	1	San Antonio TX
+Cafe Palette	d	1	Palm Springs CA
+Cafe Palladio	d	1	Memphis TN
+Cafe Palma	d	1	Jacksonville FL
+Cafe Palm Breeze	d	1	Orange Beach AL
+Cafe Palmetto	d	1	Palm Springs CA
+Cafe Palmira	d	1	Minneapolis MN
+Cafe Palm Isle	e	1	Boynton Beach FL
+Cafe Palms	d	1	West Palm Beach FL
+Cafe Paloma	d	1	Seattle WA
+Cafe Palooza - DTC	d	1	Greenwood Village CO
+Cafe Pamlico	d	1	Buxton NC
+Cafe Pamplona	d	1	Cambridge MA
+Cafe Pan	d	1	Las Vegas NV
+Café Paname	d	1	Isle of Palms SC
+Cafe Panamericana	d	1	Los Angeles CA
+Café Pancho	d	1	Chicago IL
+Cafe Pandulce	d	1	North Chesterfield VA
+Cafe Pane e Cioccolato	d	1	New York NY
+Cafe Panino Mucho Giusto	d	1	New York NY
+Cafe Paniny	d	1	Paso Robles CA
+Cafe Panuzzo's	d	1	Oviedo FL
+Café Pan y Chisme	d	1	Dalton GA
+Café Pão com Manteiga	d	1	Newark NJ
+Cafe Paolina	d	1	Swampscott MA
+Cafe Paparazzi	h	1	Covington LA
+Cafe Pappadeaux	d	1	Houston TX
+Cafe Parachute	d	1	Parachute CO
+Cafe Paradee	d	1	Woodward OK
+Cafe Paradise Restaurant	d	1	Chicago IL
+Cafe Paradisio	d	1	Redding CA
+Cafe Paradiso Bistro and Social Club	d	1	Titusville FL
+Cafe Paradiso DC	d	1	Washington DC
+Cafe Paragon	d	1	Providence RI
+Cafe Paragon Steak & Pancake	d	1	Ririe ID
+The Cafe - Paramount Commissary	d	1	Los Angeles CA
+Cafe Pardee	d	1	Jackson CA
+Cafe Paris Coffee & Bakery	d	1	Carrollton TX
+Cafe Paris Garden	d	1	Miami Beach FL
+Cafe Park Llc	d	1	Princeton NJ
+Cafe Parkside	d	1	Honolulu HI
+CAFE Parlay- Pingree Grove	d	1	Pingree Grove IL
+Cafe Partners Llc	d	1	Deltaville VA
+Cafe Parx	d	1	Bensalem PA
+Cafe Pascale	d	1	San Diego CA
+Cafe Pascal, Llc	d	1	Richmond CA
+Cafe Paso Coffee	d	1	Sacramento CA
+Cafe Pasqual's	d	1	Santa Fe NM
+Cafe Passe	d	1	Tucson AZ
+Cafe Passionne	d	1	Corpus Christi TX
+Cafe Pastelitos	d	1	Wellington FL
+Cafe Patanaro	d	1	Old Bridge NJ
+Café Patoro	d	1	New York NY
+Cafe Patou	h	1	Rockford IL
+Cafe Patteen	d	1	Minneapolis MN
+Café Paulette	d	1	New York NY
+Cafe Paulista Grille	d	1	Greenville SC
+Cafe Pause	d	1	Los Angeles CA
+Cafe Pavilion	d	1	Pawleys Island SC
+Cafe Pawz	d	1	Becker MN
+Cafe PAX	d	1	Anchorage AK
+Café Pazzo	d	1	Providence RI
+Cafe Pazzo Llc	d	1	Poughkeepsie NY
+Cafe Peace In The Garden	d	1	Rockledge FL
+Cafe Peanut	d	1	Jersey City NJ
+Café Pearl	d	1	Providence RI
+Cafe Pecugas	d	1	San Antonio TX
+Cafe Pedigo	d	1	Walker LA
+Cafe Peninsula	d	1	Riverdale IL
+Cafe People	h	1	Flushing NY
+Cafe Pepe	d	1	Tampa FL
+Cafe Pepe Rosso	d	1	New York NY
+Cafe Pere-Dale	d	1	Denham Springs LA
+Cafe Perera	d	1	Tampa FL
+Cafe Perks 17-92	d	1	Lake Mary FL
+Cafe Perks OBT	d	1	Orlando FL
+Cafe Perkview	d	1	Pueblo CO
+Cafe Peroni	d	1	South Boston VA
+Cafe Perrelli Pizza Restaurant	d	1	Wurtsboro NY
+Cafe Perrin	d	1	Milwaukee WI
+Café Persona	d	1	Los Angeles CA
+Cafe Per Tutti	d	1	North Bergen NJ
+Cafe Peru Henderson	d	1	Henderson NV
+Cafeperuog	d	1	Union City NJ
+Cafe Pesto Hilo Bay	d	1	Hilo HI
+Cafe Petisco	d	1	New York NY
+Cafe Petite	d	1	Torrance CA
+Cafe Petit Four	d	1	Doraville GA
+Cafe Petit Marche	d	1	Edgewater NJ
+Cafe Petra Greek&Lebanese-Katy Fry Rd	d	1	Katy TX
+Cafe Pettirosso	d	1	Seattle WA
+Cafe Pettopia	d	1	Highwood IL
+Cafe Pharr Out	d	1	Atlanta GA
+Cafe Phenix Llc	d	1	Columbus OH
+Cafe Phil	d	1	Brooklyn NY
+Cafe Phillips	d	1	Washington DC
+Cafe Phillips - 77 K St. NE	d	1	Washington DC
+Cafe Phipps	d	1	Pittsburgh PA
+Cafe Phix Midtown Llc	d	1	Cleveland OH
+Café Pho	d	1	Seattle WA
+Cafe Pho Ga	d	1	Philadelphia PA
+Cafe & Pho Hoang	d	1	Lancaster PA
+Cafe Phuong	d	1	Allentown PA
+Cafe Piala	d	1	New York NY
+Cafe Piazza Dolce	d	1	Winchester MA
+Cafe Picadeli (Walnut Creek Library)	d	1	Walnut Creek CA
+Cafe Picasso Restaurant	d	1	Westminster CA
+Cafe Piccolo Inc	d	1	Mahopac NY
+Cafe Piccolo Pastry & Bagels	d	1	Carmel NY
+Cafe Pick Me Up	d	1	New York NY
+Cafe Pico	d	1	Los Angeles CA
+Cafe PIE	d	1	Tukwila WA
+Café Pierre	d	1	Manhattan Beach CA
+Cafe Pierremont	d	1	Shreveport LA
+Cafe Pig	d	1	Peachtree City GA
+Cafe Pilar	d	1	Chicago IL
+Cafe Pili	d	1	Kendall FL
+Cafe Pilipinas	d	1	Miami FL
+Cafe Pilipino	d	1	Jersey City NJ
+Café Piña	d	1	Jasper IN
+Café Piña Bakery	d	1	Jasper IN
+Café Pinar Cuban Market	g	1	Katy TX
+Cafe Pinar Pizzería	d	1	Katy TX
+Cafe Pink Blossom	d	1	Lewes DE
+Cafe Pinncchio	d	1	Absecon NJ
+Cafe Pinoli	d	1	Lakeside AZ
+Cafepino Llc Dba Pino	d	1	Phoenix AZ
+Cafe Pinot	d	1	Los Angeles CA
+Café Pintón ec	d	1	Orlando FL
+Cafe Pintxos	d	1	St Louis MO
+Cafe Piquet Cuban Cuisine	d	1	Bellaire TX
+Cafe Piranha	d	1	Cuddebackville NY
+Café Piro	d	1	Socorro TX
+Cafe Pisa	d	1	Fort Lauderdale FL
+Cafe Pisillo	d	1	New York NY
+Café Pisolino	d	1	Chicago IL
+Cafe Pistachio	d	1	Brooklyn NY
+Cafe Pita [Restaurant Coffee Dessert]	d	1	Houston TX
+Cafe PITTI	d	1	Newburgh NY
+Cafe Pizza NYC	d	1	New York NY
+Cafe Pizzarelli	d	1	Medford MA
+Cafe & Pizzeria Rio	d	1	Fall River MA
+Cafe Plaid	d	1	Norman OK
+Cafe Plaka Inc	g	1	San Antonio TX
+Cafe Plan C	d	1	Harvey IL
+Cafe Platano	d	1	Tracy CA
+Cafe Platano 2	d	1	Oakland CA
+Cafe Plato Loco	d	1	Cedar Hill TX
+Cafe Playa	d	1	Cocoa Beach FL
+Café Plaza at CalPERS	d	1	Sacramento CA
+Cafe Plaza Deli	d	1	New York NY
+Cafe Plaza De Mesilla Inc	d	1	Las Cruces NM
+Cafe Plaza Inc	d	1	Atlanta GA
+The Cafe Plenty	d	1	Vacaville CA
+Cafe Plov and Borsch	d	1	Salt Lake City UT
+Cafe Pobeda	d	1	Brooklyn NY
+Cafe Poblano	d	1	Gloucester City NJ
+Cafe Poca Cosa	d	1	Tucson AZ
+Café Pogacha	d	1	Bellevue WA
+Cafe Point	d	1	Lakewood WA
+Cafe Pointe Orlando	d	1	Orlando FL
+Cafe Poland by Iwona	d	1	Columbia MO
+Cafe Policastro	h	1	Hackensack NJ
+Cafe Polis	d	1	Tarpon Springs FL
+Cafe Polish Nail Studio	o	1	Miami FL
+Cafe POM	d	1	Paoli PA
+Café Pomegranate	d	1	San Jose CA
+Cafe Pomigliano	d	1	Libertyville IL
+Cafe Pomodoro	d	1	Wilmington DE
+Cafe Pontalba	d	1	New Orleans LA
+Café Pontchartrain	d	1	Kenner LA
+Cafe Pontotoc	d	1	Memphis TN
+Cafe Pony Espresso	d	1	St. Joseph MO
+C-afe Pop	d	1	Tacoma WA
+Cafe Poppy	d	1	Hopland CA
+Cafe Porche & Snowbar | Coffee, Brunch, Pastries & Snowballs	d	1	New Orleans LA
+Cafe Porta Alba	d	1	Madison WI
+Cafe Portlandia	d	1	Portland OR
+Cafe Portugal	d	1	New Bedford MA
+Cafe Posh	d	1	Atlanta GA
+Cafe Posh Buckhead	d	1	Atlanta GA
+Cafe Positano's	d	1	Ocoee FL
+Café Postale	d	1	Omaha NE
+Cafe Post Script	d	1	Buffalo NY
+Cafe Pottery	d	1	Manassas VA
+Cafe Poulet, Inc. Dba Roastnco	d	1	Forest Hills NY
+Cafe Pranzo	d	1	Scottsdale AZ
+Cafe Preeya	d	1	Huntingdon Valley PA
+Café Prego	d	1	Atlanta GA
+Cafe Prego Restaurant	d	1	Little Rock AR
+Cafe Premiata	d	1	Flushing NY
+Cafe Premier	d	1	Cleveland OH
+Cafe Premiere	d	1	Atlanta GA
+Cafe Presby	d	1	Dallas TX
+The Cafe Presented By Almost Home	d	1	Jersey City NJ
+Cafe Presidio	d	1	Tubac AZ
+Cafe Prezzo	d	1	Los Angeles CA
+Cafe Prezzo Bethesda	d	1	Bethesda MD
+Cafe Prima Pasta	d	1	Miami Beach FL
+Cafe Prime Buffet	d	1	New York NY
+Cafe Prince	d	1	Detroit MI
+Cafe Princess Pig	d	1	Honolulu HI
+Cafe Pringles	d	1	Billerica MA
+Cafe Pro Bono	d	1	Palo Alto CA
+Cafe Procopio	d	1	Revere MA
+Cafe ProFusion	d	1	Dillon CO
+Cafe Progreso	d	1	Miami FL
+Cafe Project Llc	d	1	North Liberty IA
+Cafe promenade / Harry's at Montreal Inn	d	1	Cape May NJ
+Cafe Pronto	d	1	Charlotte NC
+Cafe Pronto at DoubleTree Suites	d	1	Santa Monica CA
+Cafe Protege	d	1	West Palm Beach FL
+Cafe Provance	d	1	Solvang CA
+Cafe Provecho	d	1	Grandview MO
+Cafe Provencal French Restaurant	d	1	Upland CA
+Cafe Province	d	1	Anthem AZ
+Cafè Publix	g	1	Port Charlotte FL
+Cafe Puccino	d	1	Universal City CA
+The Cafe-Puckle's Place	d	1	Sonoita AZ
+Café Puente	d	1	Petaluma CA
+Cafe Pulido's	d	1	Arlington TX
+Cafe Pulse	d	1	Boston MA
+Cafe Punta De Cielo	d	1	San Antonio TX
+Cafe Pure	d	1	Denver CO
+Cafe Pyaala	d	1	Richmond TX
+Cafe Pyala	d	1	Aurora IL
+Cafe Pyala & Catering Services	d	1	Dallas TX
+Cafe Pyrenees	d	1	Libertyville IL
+Cafe Phillips | White House East	d	1	

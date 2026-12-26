@@ -1,0 +1,366 @@
+Cafe Luna	d	22	Champaign IL;Naples FL;Cambridge MA
+Cafe Latte	d	10	Chicago IL;Clifton NJ;Peoria IL
+Cafe Lola	d	7	Las Vegas NV;Henderson NV;Lafayette LA
+Cafe Lucia	d	6	Atlanta GA;Healdsburg CA;Summerfield FL
+Cafe Lafayette	d	5	Seal Beach CA;Brooklyn NY;Exeter CA
+Cafe Landwer	d	5	Boston MA;Los Angeles CA;Hallandale Beach FL
+Cafe Latino	d	5	Houston TX;Bogota NJ;Orlando FL
+Cafe La Vie	d	5	Tacoma WA;Westminster CA;Santa Cruz CA
+Cafe Lulu	d	5	Albany NY;Williamsburg VA;Eagle Pass TX
+Cafe Lavande	d	4	La Jolla CA;Metairie LA;Milton GA
+Cafe Luigi	d	4	Bedford MA;Birmingham AL;East Haven CT
+Cafe La Fortuna	d	3	Willowbrook IL;Hinsdale IL;New York NY
+Cafe Lago	d	3	Dallas TX;Seattle WA;Lakeway TX
+Cafe L'ami	d	3	Naperville IL;Frederick MD;Niles IL
+Café Laurel	d	3	Miami FL;Killingworth CT;Albuquerque NM
+Cafe Leah	d	3	Houston TX;San Francisco CA;Palisades Park NJ
+Cafe Lily	d	3	Poway CA;Brooklyn NY;Decatur GA
+Cafe Lotus	d	3	Gardena CA;Fairfax CA;Fort Morgan CO
+Cafe La	d	2	Bellflower CA;Alexandria LA
+Cafe La Belle	d	2	Hollywood FL;Oconomowoc WI
+Cafe LaDeDa	d	1	Highlands NJ
+Cafe LaDeDa	g	1	Red Bank NJ
+Cafe La Fleur	d	2	Laurel MS;Egg Harbor City NJ
+Cafe La Grange	d	2	Denham Springs LA;Lagrange OH
+Cafe La Jolie	d	2	Palisades Park NJ;Flushing NY
+Café LaLa	d	2	Coralville IA;Palisades Park NJ
+Cafe Landmark	d	2	Johns Creek GA;Matteson IL
+Café LAPIN	d	2	Honolulu HI;Atlanta GA
+Cafe Largo	d	2	New York NY;Largo FL
+Cafe Lark	d	2	Henrico County VA;Albany NY
+Cafe Latino & Restaurant	d	2	Bloomfield NJ;Frederick MD
+Cafe Lava and Bento	d	2	Boston MA;Brighton MA
+Cafe Le Jardin	d	2	New Iberia LA;Audubon NJ
+Cafe Le Monde	d	2	Sacramento CA;Forest Grove OR
+Cafe Leo	d	2	Woodland Park CO;Leonia NJ
+Café Leon Dore	d	1	West Hollywood CA
+Café Leon Dore	o	1	New York NY
+Cafe Le Reve	d	2	Riverside CA;Maryville TN
+Cafe L'Europe	d	2	Palm Beach FL;Sarasota FL
+Cafe Liberty	d	2	Kenilworth NJ;Wheaton IL
+Cafe Lido	d	2	Philadelphia PA;Santa Barbara CA
+Cafe Lift	d	1	Philadelphia PA
+Cafe Lift	e	1	San Jose CA
+Cafe Lilah	d	2	Carbondale PA;Olyphant PA
+Cafe Lilla	d	2	Jackson MI;Saint Paul MN
+Cafe Liquid	d	2	Niceville FL;Chicago IL
+Cafe Local	d	2	Englewood NJ;Washington MI
+Cafe Loft	d	2	Los Angeles CA;New Port Richey FL
+Cafe Lolo	d	2	Santa Rosa CA;Seattle WA
+Cafelombia	d	2	Linden NJ;Rockaway NJ
+Cafe Louis	d	2	Kentwood MI;South Portland ME
+Cafe Lou Lou	d	2	Louisville KY;Nutter Fort WV
+Cafe Lu	d	2	Houston TX;Santa Ana CA
+Cafe Lucca	d	2	Providence RI;New York NY
+Cafe Luce	d	2	New York NY;Los Angeles CA
+Cafe Luci	d	2	Hamilton IL;East Moline IL
+Cafe Lucy	d	2	Santa Monica CA;Yakima WA
+Cafe Luise	d	2	New York NY;Oakland CA
+Cafe Lumiere	d	2	Monterey CA;Sacramento CA
+Cafe Lune	d	2	Tonasket WA;Palisades Park NJ
+Cafe Lurcat	d	2	Naples FL;Minneapolis MN
+Cafe Luxx	d	2	Culver City CA;Minneapolis MN
+Cafe L	d	1	Omaha NE
+Cafe La Argentina	d	1	Kissimmee FL
+Cafe Lab	d	1	Newark CA
+Cafe LaBamba at Universal	d	1	Orlando FL
+Cafe La Bella	d	1	Phoenix AZ
+Cafe La Bella Notte	d	1	South Farmingdale NY
+Cafe La Bendicion	d	1	San Francisco CA
+Cafe La Boca	d	1	Sacramento CA
+Cafe La Boheme	d	1	San Francisco CA
+Cafe LA Brea	d	1	Los Angeles CA
+Cafe La Buca, Llc	d	1	Pompano Beach FL
+Cafe Laca	d	1	Houston TX
+Cafe La Carreta	d	1	Miami FL
+Cafe la Casita	d	1	Los Angeles CA
+Cafe La Cave Restaurant	d	1	Chicago IL
+Cafe La Cerra	d	1	New York NY
+Cafe La Clave del Sabor	d	1	Hialeah FL
+Cafe La Creme	d	1	Dallas TX
+Cafe La Crepe	d	1	Montclair NJ
+Cafe La Cucina	d	1	Hanover PA
+Cafe Lacuna	d	1	Chicago IL
+Cafe Ladro	d	1	Seattle WA
+Cafe La Estrella	d	1	Fabens TX
+Cafe LaFaye	d	1	McKinney TX
+Cafe Lafayette Dinner Train	d	1	Woodstock GA
+Cafe Lafayette Dinner Train & Depot	d	1	North Woodstock NH
+Cafe La Fe	d	1	New York NY
+Cafe La Flore	d	1	San Francisco CA
+Cafe La Flore Irving	d	1	San Francisco CA
+Cafe La Fonda	d	1	Santa Barbara CA
+Cafe La Fong's	d	1	Oakland CA
+Cafe' Lafontaine	d	1	Lafayette LA
+Cafe La France	d	1	Providence RI
+Cafe La France-Amtrak	d	1	Providence RI
+Cafe Lagniappe	d	1	Brandon MS
+Cafe Laguardia	d	1	Chicago IL
+Cafe Laguna	d	1	Mesa AZ
+Cafe La Haye	d	1	Sonoma CA
+Cafe Lahoma	d	1	San Diego CA
+Cafe Lahooti	d	1	Smithtown NY
+Cafelaine	d	1	Lynnwood WA
+Cafe Lainey	d	1	Wheaton IL
+Café La Jefa	d	1	Palm Springs CA
+Cafe La Joie	d	1	San Francisco CA
+Cafe La Jolla Persian Cuisine	d	1	La Jolla CA
+Cafe Lajsiab	d	1	Sacramento CA
+Cafè Lakay	d	1	New York NY
+Café La Labor Del Viejo	d	1	Paso Robles CA
+Cafe La Lele	d	1	San Antonio TX
+Cafe Lalibela Ethiopian Cuisine	d	1	Tempe AZ
+Café La Llave	d	1	Miami FL
+Café La Lomita	d	1	McAllen TX
+Cafe La Luna	d	1	Houston TX
+Cafe La Malinche	d	1	El Paso TX
+Cafe La Maude	d	1	Philadelphia PA
+Cafe La Maze	d	1	National City CA
+Cafe Lambretta	d	1	San Francisco CA
+Cafe Lambretta Inc	d	1	San Francisco CA
+Cafe La Merienda	d	1	Danville AR
+Cafe La Moda	d	1	Newark NJ
+Cafe L'Amore	d	1	Oakland NJ
+Cafe La Morena	d	1	Brooklyn NY
+Cafe L'Amour	d	1	Cresskill NJ
+Cafe LaNae & Bakery	d	1	Wood River IL
+Cafe Landia Express	d	1	Converse TX
+Cafe Landwer Las Vegas	d	1	Las Vegas NV
+Cafe Langley	d	1	Langley WA
+Cafe Làng văn	d	1	Falls Church VA
+Cafe Lanikai	d	1	Los Angeles CA
+Cafe Lanka	d	1	La Crescenta CA
+Cafe Lanotte	d	1	New York NY
+Cafe La Notte ll	d	1	Brooklyn NY
+Cafe La Nueva Restaurant	d	1	Jackson Heights NY
+Cafe La Oficina	d	1	Laredo TX
+Cafe Laon	d	1	Las Vegas NV
+Café La Onda	d	1	Woodburn OR
+Cafe Lapa	d	1	Long Branch NJ
+Cafe La Palette	d	1	New York NY
+Cafe La Paloma	d	1	Milwaukee WI
+Cafe La Paz	d	1	Boston MA
+Cafe La Paz Restaurant	d	1	Los Angeles CA
+Cafe La Peche	d	1	Atlanta GA
+Cafe La Piaza	d	1	Orlando FL
+Cafe La Porte	d	1	La Porte TX
+Cafe L'Appetito	d	1	Chicago IL
+Cafe La Praviana	d	1	Los Angeles CA
+Cafe Laragosta	d	1	Ardmore PA
+Cafe La-Re	d	1	Albany OR
+Café La Reine	d	1	Manchester NH
+Café La Renaissance	d	1	Berkeley CA
+Cafe Largesse	d	1	Austin TX
+Café La Roca	d	1	Huntington Park CA
+Cafe La Rosa	d	1	San Francisco CA
+Cafe L'artisan	d	1	Miami FL
+Cafe L-ART-TE	d	1	Sunnyvale CA
+Cafe La Ruche	d	1	Washington DC
+Cafe La Rue	d	1	La Jolla CA
+Cafe La Scala	d	1	Milwaukee WI
+Cafe Las Delicias	d	1	Chicago IL
+Cafe la Selva miami	d	1	Hialeah Gardens FL
+Cafe Las Pupusas	d	1	Fontana CA
+Cafe Las Pupusas Aka P'acos Inside San Dimas Burger Co	d	1	San Dimas CA
+Cafe La Strada	d	1	Hauppauge NY
+Cafe La Tartine	d	1	Redwood City CA
+Cafe La Tasca	d	1	Orlando FL
+Cafe La Tay's	d	1	Clarkston WA
+Cafe La Taza	d	1	San Francisco CA
+Cafe La Tazita	d	1	San Francisco CA
+Cafe La Tea	d	1	Houston TX
+Café Laterre	d	1	Solana Beach CA
+Cafe Latino Deli & Grocery	d	1	Islip NY
+Cafe Latino Deli Restaurant	d	1	Port Jefferson NY
+Cafe Latino Llc	d	1	Derry NH
+Cafe Latino TN	d	1	Clarksville TN
+Cafe La Trova	d	1	Miami FL
+Cafe Latte 1880 Inc	d	1	Staten Island NY
+Cafe Lattea	d	1	Cupertino CA
+Cafe Latte Coffee House	d	1	Cranston RI
+Cafe Latte Company	d	1	Galt CA
+Cafe Latte Da	d	1	Sebastian FL
+Cafe L'Aube	d	1	Philadelphia PA
+Cafe Laundry	d	1	Louisville KY
+Cafe La Union and Market	d	1	Miami FL
+Cafe Laura	d	1	State College PA
+Café Laura O'	d	1	Stamford CT
+Cafe Lauren	d	1	North Little Rock AR
+Cafe Laurent	d	1	Los Angeles CA
+Cafe La Vaca	d	1	Lilburn GA
+Cafe Lavareda	d	1	South River NJ
+Cafe Lavasa	d	1	Sacramento CA
+Cafe Lavazza	d	1	Camp Verde AZ
+Cafe Lavender	d	1	San Francisco CA
+Cafe La Veracruzana	d	1	Brownsville TX
+Cafèlavie at The Victorian	d	1	West Jefferson OH
+Cafe La Vies	d	1	Sacramento CA
+Cafe LaVie Vietnamese	d	1	Boca Raton FL
+Cafe La Vogue	d	1	Hoquiam WA
+Cafe La Vos	d	1	Ogden UT
+Cafe La Vue	d	1	Pasadena CA
+Cafe Layal	d	1	Houston TX
+Cafe Lazeez	d	1	Manchester MO
+Cafe Lazio	d	1	Hoover AL
+Cafe Laziz	d	1	Dallas TX
+Cafe Le	d	1	San Francisco CA
+Cafe Le Bank	d	1	New London CT
+Cafe Lebanon	d	1	Springfield MA
+Cafe Leblanc	d	1	Highland MI
+Cafe le Bon	d	1	Roswell GA
+Cafe Le Caprice	d	1	Hialeah FL
+Cafe Le Coq	d	1	Oak Park IL
+Cafe Le Crème Brûlée	d	1	Cudahy WI
+Cafe Le Crumbs	d	1	Nashville TN
+Cafe Le Delice	d	1	Lake Oswego OR
+Café Le Doux	d	1	Goldsboro NC
+Cafe Lee	d	1	Hamilton OH
+Cafe Le Fleur	d	1	Omaha NE
+Cafe Le Fleurs	d	1	Happy Valley OR
+Cafe Leflore	d	1	Greenwood MS
+Café Legation	d	1	Austin TX
+Cafe Legato	d	1	San Jose CA
+Café Le Groom	o	1	El Cajon CA
+Cafe Leila	d	1	Berkeley CA
+Café LeLe	d	1	Colquitt GA
+Cafe Le Me	d	1	Santa Ana CA
+Cafe Le Mirage	d	1	Falls Church VA
+Cafe Lemon, Llc	d	1	Houston TX
+Café Lemont	d	1	Lemont PA
+Cafe Lena	d	1	Portland OR
+Café Lentz	d	1	Mt Pleasant NC
+Cafe' Lenza	d	1	Oakland CA
+Cafe Leon	d	1	Oakland CA
+Cafe Leonelli	d	1	Houston TX
+Cafe Leon Mexican Restaurant	d	1	Fresno CA
+Café Leovici	d	1	Tustin CA
+Cafe Le Piew	d	1	Santa Monica CA
+Cafe le Richet	d	1	Paris CA
+Cafe Le Rue	d	1	Columbus GA
+Cafe Les Baux	d	1	Millbrook NY
+Cafe Levain	d	1	Minneapolis MN
+Cafe Levant	d	1	New Orleans LA
+Cafe Levantine	d	1	McLean VA
+Cafe Level Up & Lounge	d	1	La Grange Park IL
+Cafeleven at Optum Corporate Campus	d	1	Eden Prairie MN
+Cafe Le Ville	d	1	Richmond VA
+CAFE Libelle	d	1	Prineville OR
+Cafe Libra	d	1	Chicago IL
+Café Life	d	1	Rancho Cordova CA
+Cafe Lift Haddonfield	d	1	Haddonfield NJ
+Cafe Lift Narberth	d	1	Narberth PA
+Cafe Light	d	1	Philadelphia PA
+Cafe Lili	d	1	Houston TX
+Cafe Lilia	d	1	Mountlake Terrace WA
+Cafe Lilly	d	1	Clemmons NC
+Cafe Limelight	d	1	Santa Cruz CA
+Cafe Lime Tree	d	1	Fort Lee NJ
+Cafe Limon	d	1	Minneapolis MN
+Cafe Limonada	d	1	St Augustine FL
+Cafe Linda's	d	1	Pasadena CA
+Cafe Lindo	d	1	Kennett Square PA
+Cafe Lindo HPP	d	1	Honolulu HI
+Café Linger	d	1	Orlando FL
+Cafe Linh	d	1	Philadelphia PA
+Cafe Lini Latin Cuisine	d	1	Miami FL
+Cafe Liquors	o	1	Hagerstown MD
+Cafe Lit	d	1	Memphis TN
+Cafe Lite	d	1	Stuart FL
+Cafe Literato	d	1	West Lafayette IN
+Cafelito	d	1	Key West FL
+Café Little Europa	d	1	Brookfield CT
+Cafe Littles	d	1	Jersey City NJ
+Café Little Treasure	d	1	Newburgh NY
+Café Liv	d	1	Ypsilanti MI
+Cafe Livorno	d	1	Rye NY
+Cafe Liz	d	1	Philadelphia PA
+Café Ljiljan	d	1	Boston MA
+Cafe Llama	d	1	New York NY
+The Cafe, Llc	d	1	Graford TX
+Cafe L'Noyer	d	1	Mission Viejo CA
+Cafe Lobo	d	1	Slidell LA
+Cafe Loc	d	1	Seattle WA
+Cafe Locale	d	1	Attleboro MA
+Cafe Loco	d	1	Westminster VT
+Café Loco Espresso Bar	d	1	Anchorage AK
+Cafe Logan	d	1	Chicago IL
+Cafe Loka	d	1	Haddonfield NJ
+Cafe Lola Bistro	d	1	Johnson City TN
+Cafe Lola - Rue Louis	d	1	Lafayette LA
+Cafe Lolita’s	d	1	Silvis IL
+Cafe Lombardi	d	1	Horsham PA
+Cafe Lombardi's	d	1	Horsham PA
+Cafe London Monochrome	d	1	Los Angeles CA
+Cafe Loredo	d	1	Austin TX
+Cafe Lorel	d	1	Long Beach CA
+Cafe Lorelei	d	1	Marina Del Rey CA
+Cafe Loren	d	1	Avalon NJ
+Cafe Loret	d	1	Red Bank NJ
+Cafe Lori	d	1	Monrovia CA
+Cafe Lorraine	d	1	Woodinville WA
+Café Lorusso's	d	1	Newport RI
+Café Los Abuelos	d	1	Jamaica NY
+Cafe Los Amigo's	d	1	Cedartown GA
+Cafe Los Arcos	h	1	Santa Barbara CA
+Cafe Los Feliz	d	1	Los Angeles CA
+Cafe Los Reyes	d	1	Eagle Pass TX
+Cafe Los Rosas	d	1	San Antonio TX
+Café Los Sueños	d	1	Baltimore MD
+Cafe Lotte	d	1	Richmond TX
+Cafe Lotti	d	1	East Burke VT
+Cafe Louie	d	1	Franklin NH
+Cafe Louii	d	1	Houston TX
+Cafe Louisa	d	1	Montgomery AL
+Cafe Louis Coffee & Espresso Bar Boca Raton	d	1	Boca Raton FL
+Cafe Louisiana	d	1	Yankton SD
+Cafe Lou Lou-Highlands	d	1	Louisville KY
+Cafe Lounge	d	1	Brooklyn NY
+Cafe & Lounge Italiano	d	1	Moab UT
+Cafe Louvre	d	1	Edmonds WA
+Cafe Love	d	1	Olympia WA
+Cafe LOVE Box	d	1	Hacienda Heights CA
+Café Lovi	d	1	Santa Monica CA
+Cafe Lovish	d	1	Ames IA
+Cafe Lowell Bakery (Korean French Bakery)	d	1	Garden Grove CA
+Cafe Luca	d	1	Pleasant Valley NY
+Cafe Luca Belle	d	1	Wallingford CT
+Cafe Lucano	d	1	Larkspur CA
+Cafe Lucci	d	1	Glenview IL
+Cafe Luce Hell’s Kitchen – Italian Restaurant	d	1	New York NY
+Cafe Luc Huyen Can	d	1	San Diego CA
+Cafe Luciano	d	1	Chicago IL
+Cafe Luciano's	d	1	Evanston IL
+Café Lucille	d	1	Texarkana TX
+Cafe Luck	d	1	Santa Barbara CA
+Cafe Lucky Bones	d	1	Marlton NJ
+Cafe Luhena	d	1	Las Vegas NV
+Cafe Luigi Pizza	d	1	Chicago IL
+Cafe Luisa, Llc	d	1	Montclair NJ
+Cafe Lujan	d	1	Pittsburg CA
+Cafe Luka	d	1	New York NY
+Cafe Luke	d	1	Slidell LA
+Cafe Lula at the Ryman	d	1	Nashville TN
+Café Luli	d	1	Stevenson MD
+Cafe Luluc	d	1	Brooklyn NY
+Cafe LuMar	d	1	Monrovia CA
+Cafe Lumina	d	1	Ashland OR
+Cafe Luna Astoria	d	1	New York NY
+Cafe Luna at Ramada Inn	d	1	Naples FL
+Cafe Luna Falmouth	d	1	Falmouth ME
+Cafe Luna Liberty Plaza	d	1	Naples FL
+Cafe Luna Spaghetteria	d	1	Stockton CA
+Cafe Luna West Village	d	1	New York NY
+Café Lupine	d	1	Truckee CA
+Cafe Lura	d	1	Chicago IL
+Cafe' Lurchee	d	1	Yorkville IL
+cafe lush	d	1	Albuquerque NM
+Cafe Lutecia	d	1	Philadelphia PA
+Café Luwak	d	1	Ypsilanti MI
+Cafe Lux	d	1	Oxford OH
+Cafe Luxe	d	1	Los Angeles CA
+Cafe Luxembourg	d	1	New York NY
+Cafe Luxo	d	1	Emeryville CA
+Cafe Luz	d	1	Houston TX
+Cafe Lydia's	d	1	San Jose CA
+Cafe Lynn	d	1	Mandeville LA
+Cafe Lyria	d	1	New York NY

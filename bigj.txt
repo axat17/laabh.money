@@ -1,0 +1,475 @@
+Big Joe's	d	7	San Francisco CA;Imlay City MI;Chicago IL
+Big John's	d	4	Munday TX;Bode IA;South Hutchinson KS
+Big John's	o	3	Abingdon VA;Mountain Ranch CA;Kalispell MT
+Big John Steak & Onion	d	10	Lansing MI;Burton MI;Flint MI
+Big John's BBQ	d	8	Albuquerque NM;Redstone Arsenal AL;Crossville TN
+Big Jake's BBQ	d	7	Ashdown AR;Hope AR;Tucson AZ
+Big John's Barbershop	o	5	Reseda CA;Lawrenceburg KY;Lincoln Park MI
+Big Jim's	d	3	Saucier MS;Chicago IL;New Philadelphia OH
+Big Jim's	o	1	Santa Clara CA
+Big John's Auto Repair	o	4	McAlester OK;Brooksville FL;Krebs OK
+Big John's Christmas Trees	o	4	Atlanta GA;Cumming GA;Mounds View MN
+Big John's Grill	d	4	Richmond VA;Buena Vista VA;Pamplico SC
+Big John's Pizza	d	4	San Antonio TX;Bridgeton NJ;Randolph NY
+Big Jake's	d	2	Moscow TX;Van Buren AR
+Big Jake's	o	1	Quincy CA
+Big Joe's Auto Sales	o	3	Feasterville-Trevose PA;Cleveland OH;Hayes Twp MI
+Big John's Car Wash	o	3	Bellevue NE;Winfield TN;Flint MI
+Big John's Liquor	o	2	Walnut Springs TX;Campbellsville KY
+Big John's Liquor	d	1	Long Beach CA
+Big John's Restaurant	d	3	Little Falls MN;Jackson MS;Albany NY
+Big Jud's	d	3	Rexburg ID;Boise ID;Ashton ID
+Big Jack's BBQ	d	2	Roseville MI;Lewisville TX
+Big Jake's Bar-B-Que	d	2	Texarkana TX;Oklahoma City OK
+Big Jay's Pizzeria	d	2	Rome NY;Marcy NY
+big jays smoke shop	o	2	West Bend WI;Manitowoc WI
+Big Jerk	d	2	Findlay OH;Las Vegas NV
+Big Jerk Caribbean Restaurant	d	2	Elmsford NY;Nyack NY
+Big Jim's BBQ	d	2	Melbourne FL;San Rafael CA
+Big Jim's Donuts	d	2	Los Angeles CA;Glendale CA
+Big Jim's Food Mart	o	2	Tarboro NC;Enfield NC
+Big Jims Liquor Store	o	2	Athens AL;Avon MA
+Big Jim’s Pizza	d	2	Goldsboro NC;Lockport IL
+Big Jim's Pizzeria	d	2	New Milford NJ;Haledon NJ
+Big Jim's Tire	o	2	Minto ND;Grand Forks ND
+Big Jim's Wing Shack	d	2	Senoia GA;Griffin GA
+Big J J Fish & Chicken	d	2	Champaign IL;Rock Island IL
+Big Joe's Backyard BBQ	d	2	Oak Lawn IL;Collingswood NJ
+Big Joe's BBQ	d	2	Sacramento CA;Salinas CA
+Big Joe's Hook & Tow	o	2	Center Rutland VT;Rutland VT
+Big Joe's Pizza	d	2	Imlay City MI;Fort Worth TX
+Big Joe's Pizza & Pasta	d	2	Haslet TX;Haltom City TX
+Big Joe's Pizzeria	d	2	East Meadow NY;Irvington NJ
+Big Joe’s Sandwich Shop	d	2	Bremerton WA;Tinicum Twp PA
+Big Joe's Tire Shop	o	2	Stockton CA;Casa Grande AZ
+Big Joe’s Towing	o	2	Valencia PA;Ocala FL
+Big John's Burgers	d	2	Jonesville LA;Winnsboro LA
+Big John's Closeouts	o	2	Mountain City TN;Elizabethton TN
+Big Johns Customs	o	2	Leesburg FL;Minneola FL
+Big Johns Deli	d	2	Ewing NJ;Mountain Brk AL
+Big John's Fireworks	o	2	Bridge City TX;Orange TX
+Big John's Garage	o	2	Tucson AZ;Sebring FL
+Big John's Market & Deli	g	1	Abingdon VA
+Big John's Market & Deli	o	1	Waynesboro TN
+Big Johnson Jeeps	o	2	Big Lake MN;Addison TX
+Big John's Package Store	o	2	Stone Mountain GA;West Point GA
+Big Johns Pizzeria	d	2	Canton PA;Key West FL
+Big Johns Saloon	d	2	Ranson WV;Hays KS
+Big John's Tavern	d	2	Cuba NY;Charleston SC
+Big John Steak and Onion	d	2	Flint MI;Lansing MI
+Big John's Texas BBQ	d	2	Page AZ;Flagstaff AZ
+Big John's Treat Shoppe	d	2	Dalton GA;Calhoun GA
+Big Jon's	d	2	Fayetteville AR;Mount Carmel IL
+Big Jon's Used Appliances	o	2	Plainfield IN;Indianapolis IN
+Big J's	d	1	Springfield LA
+Big J's	g	1	Seguin TX
+Big J's Pizza	d	2	St Anthony ID;Watsonville CA
+Big J's Road House	d	2	Harrisburg SD;Humboldt SD
+Big Jack Auto Sales	o	1	Rock Island IL
+Big Jack's	d	1	Round Lake Park IL
+Big Jack's Auto Service & Towing	o	1	Dedham MA
+Big Jack's Bait and Tackles	o	1	Lewisville TX
+Big Jack's Bait & Tackle	o	1	Dover DE
+Big Jack's Bait Tackle and Convenience Store	o	1	Lewisville TX
+Big Jacks Bar B Que	d	1	Memphis TN
+Big Jacks BBQ Shack	d	1	Groveland FL
+Big Jack's Coffeehouse & Cafe	d	1	Lawrenceburg KY
+Big Jack’s Coffeehouse & Café- Park Drive	d	1	Lawrenceburg KY
+Big Jack's Lounge	d	1	Waterville OH
+Big Jack's Smoke Shop	o	1	Dana Point CA
+Big Jack's Used Cars	o	1	Greenville SC
+Big Jaes Car Audio	o	1	Houston TX
+Big Jag Auto Service Llc	o	1	Inkster MI
+Big Jakes Auto Sales	o	1	Marshfield MO
+Big Jake’s BBQ and catering	d	1	Kingsburg CA
+Big Jake's Dogs & Catering LLC	d	1	Casa Grande AZ
+Big Jake’s Food Truck	d	1	Sedalia MO
+Big Jakes Garden	o	1	Damascus VA
+Big Jakes House of Iron	o	1	Canton MI
+Big Jake's mini burgers & hot dogs	d	1	Fairfield NJ
+Big Jake's Pawn Shop and Jewelry	o	1	Bronx NY
+Big Jakes Que	d	1	Tifton GA
+Big Jake's Sandwich Shop	d	1	Belle Chasse LA
+Big Jake's Smokehouse	d	1	Texarkana TX
+Big Jake's Tires	o	1	Benton AR
+Big Jake's Upholstery	o	1	Dripping Springs TX
+Big James Feel Good Food	d	1	Chantilly VA
+Big James Transmissions	o	1	Natchez MS
+Big Ja's	o	1	Bronx NY
+Big J Auction Company	o	1	Rosepine LA
+Big J Auto Sales	o	1	Mexico MO
+Bigjay Autos Llc	o	1	Miami Gardens FL
+Big Jayke's	d	1	Lompoc CA
+Big Jays Auto Sales	o	1	Shelby Twp MI
+Big Jay's Barbecue & Catering	d	1	Murphy NC
+Big Jay's Barbershop	o	1	Los Angeles CA
+Big Jay's Fish Chicken & Shrimp	d	1	Breckenridge Hills MO
+Big Jay's Hurricane Grill	d	1	New Castle PA
+Big Jay's Lodge	h	1	Montgomery Center VT
+Big Jay's Market And Deli	d	1	Cincinnati OH
+Big Jay's Pizza Arcade	d	1	Brainerd MN
+Big Jays Place	d	1	Cincinnati OH
+Big Jay's Towing	o	1	Lakeland FL
+Big Jay Tavern	d	1	Montgomery Center VT
+Big J Burgers	d	1	Preston ID
+Big J Burgers - Richmond	d	1	Richmond UT
+Big J Deli	d	1	Woodside NY
+Big JD's Auctioneer Service	o	1	Waynesburg PA
+Big Jeep Tours	v	1	Bisbee AZ
+Big Jeff Audio	o	1	Ocala FL
+Big Jeff's Barbecue	d	1	Chattanooga TN
+Big Jeff's World Famous Cigar Bar and Deli	d	1	Wayland MA
+Big Jerk Kitchen + Lounge	d	1	Las Vegas NV
+Big Jerrys Sno Shack	d	1	Hope AR
+Big Jer's Barber & Style Shop	o	1	Federal Way WA
+Big Jess' Barbershop	o	1	Bakersfield CA
+Big Jess Tires	o	1	Albany OR
+BIG Jewelers	o	1	Miami FL
+Big Jez Deer Camp	d	1	Middle River MN
+Bigjigicerig Llc	o	1	Glendale WI
+Big Jim Auto Repair	o	1	Cedar Rapids IA
+Big Jimbo's Diner	d	1	Brockton MA
+Big Jim Brewing Company	d	1	Surprise AZ
+Big Jim Enterprises	o	1	Wilmerding PA
+Big Jim Food Store	g	1	White Hall AR
+Big Jimmies Galley	d	1	Severna Park MD
+Big Jimmy's	d	1	Nashville TN
+Big Jimmy's Rockin Sports n Spirits	d	1	Sheboygan Falls WI
+Big Jimmy Z's Pizza	d	1	Winona MN
+Big Jim Plus	o	1	Omaha NE
+Big Jim's 395 Grill	d	1	Vista CA
+Big Jim's Auto	o	1	Chesterfield MI
+Big Jim's Autobody	o	1	Beverly MA
+Big Jim's Auto Electric	o	1	Lufkin TX
+Big Jim's Automotive	o	1	Yorkville NY
+Big Jims Auto Wrecking, Towing, & Auto Sales	o	1	Salem OR
+Big Jim's Barber Shop	o	1	Omaha NE
+Big Jim's Bar-B-Que	d	1	Charlottesville VA
+Big Jim's BBQ, Burgers and Pizza	d	1	Hilton Head Island SC
+Big Jim's BBQ & catering	d	1	Nashville IN
+Big Jim's BBQ Ribs	d	1	Monticello IN
+Big Jim's Beverage	d	1	Gettysburg PA
+Big Jim's Bow Company	o	1	Sylvester GA
+Big Jim's Burger	d	1	Ogden UT
+Big Jim's Burgers	d	1	New Philadelphia OH
+Big Jim's Collision & Restoration	o	1	Marseilles IL
+Big Jim's Concessions	g	1	Firebaugh CA
+Big Jims Coneys And Su	d	1	Springfield OH
+Big Jim's Corner Market	g	1	Estacada OR
+Big Jim's Custom Exhaust	o	1	Phoenix AZ
+Big Jim's Deer Processing	g	1	Eatonton GA
+Big Jim's Deli	d	1	Baltimore MD
+Big Jims Diesel And Automotive	o	1	Pueblo CO
+Big Jim’s Discount Liquor	o	1	Dallas TX
+Big Jim's Discount Liquor Store	o	1	Laredo TX
+Big Jim's Drive In	d	1	The Dalles OR
+Big Jim's Drive In Hood River	d	1	Hood River OR
+Big Jim's Express Auto Wash	o	1	Ripley MS
+Big Jim's Family Barber Shop	o	1	Jacksonville Beach FL
+Big Jim’s Family Pharmacy	p	1	Albany KY
+Big Jim's Family Restaurant	d	1	Sun Valley CA
+Big Jim's Famous	d	1	Largo FL
+Big Jim's Famous Sandwiches	d	1	Largo FL
+Big Jim's Fireworks	o	1	Pineville LA
+Big Jim's Fishing and Hunting Gear	o	1	Spencer IN
+Big Jim's Floors Inc	o	1	Blue Ridge GA
+Big Jim's Galley	d	1	Stratford CT
+Big Jim’s Grill and Meat Market	d	1	Mendenhall MS
+Big Jim's Grocery Store	o	1	Trinity NC
+Big Jim - Sheets CDJR	o	1	Beckley WV
+Big Jim's Home Center	o	1	Concord NH
+Big Jim's Hut	d	1	Millsboro DE
+Big Jim's Liquor	o	1	Milwaukee WI
+Big Jim's Liquors	o	1	Bluffton SC
+Big Jim's LLC	d	1	Oconto NE
+Big Jim's Old South Bar-B-Q	d	1	Encinitas CA
+Big Jim's on Lake Seminole	d	1	Donalsonville GA
+Big Jim's Pizza Co	d	1	Amarillo TX
+Big Jim's Place	d	1	Cleveland OH
+Big Jim's Pro Shop	o	1	Brooklawn NJ
+Big Jim's Records	o	1	Buchanan NY
+Big Jim's Restaurant	d	1	Donalsonville GA
+Big Jim's Restaurant & Bar	d	1	Pittsburgh PA
+Big Jim's Ribs	d	1	Parker CO
+Big Jim's Rib Tickler	d	1	Parker CO
+Big Jim's Roadhouse	d	1	Canonsburg PA
+Big Jims Roast Beef	d	1	San Diego CA
+Big Jim's Sports Bar	d	1	Fall Creek WI
+Big Jim's Towing	o	1	Perry OK
+Big Jims Towing Service	o	1	Spokane WA
+Big Jim's Transmissions	o	1	Charlotte NC
+Big Jim Tucker's Bar	d	1	Philadelphia PA
+Big JJ Fish and Chicken	d	1	Davenport IA
+Bigjj quad cities	d	1	Davenport IA
+Big J J's Fish and Chicken	d	1	Peoria IL
+Big J Lanches	d	1	Bridgeport CT
+Big J Market	o	1	Detroit MI
+Big J Meat Processing	d	1	Hueysville KY
+Big J Mini Mart Inc	f	1	Everett WA
+Big Joe Appliance Repair Service	o	1	San Diego CA
+Big Joe Auto	o	1	Colorado Springs CO
+Big Joe Auto Sales	o	1	Alexandria KY
+Big Joe Bbq	d	1	Homer Glen IL
+Big Joe Brewski's	d	1	St Pete Beach FL
+Big Joe Handling Systems	o	1	Hayward CA
+Big Joel's Safari Petting Zoo & Educational Park	e	1	Wright City MO
+Big Joe's 8	d	1	San Bruno CA
+Big Joe's Bangin' Foods	d	1	Orlando FL
+Big Joe's Bar	d	1	Maple Grove Twp MI
+Big Joe's Bar-B-Que	d	1	Jonesboro LA
+Big Joe's Bar N Grill Llc	d	1	Sparta MI
+Big Joe's BBQ Shack	d	1	Jackson MS
+Big Joe's Cafe	d	1	Burlingame CA
+Big Joe's Car Wash	o	1	Wareham MA
+Big Joe's Chicken and Ribs	d	1	Shelby Twp MI
+Big Joe’s Customs	o	1	Hilliard OH
+Big Joes Cycle Shop	o	1	Bartlett TN
+Big Joe's Dent Removal	o	1	Manhattan Beach CA
+Big Joe’s Fuel & Go	f	1	Kohler WI
+Big Joe's Garage	o	1	Port Jervis NY
+Big Joe's Grill	d	1	Tyrone GA
+Big Joe's Grille	d	1	Newnan GA
+Big Joe's Kitchen	d	1	Cincinnati OH
+Big Joe's Little Gym	o	1	Phoenix AZ
+Big Joe's Love Nest	d	1	Baltimore MD
+Big Joe Smash Burgers	d	1	Miami Beach FL
+Big Joe’s Midway	d	1	Mount Arlington NJ
+Big Joe Smoke and Vape	o	1	Lafayette LA
+Big Joe's Muffler and Automotive Services	o	1	Garden Grove CA
+Big Joe's Pizza And Subs	d	1	Manassas VA
+Big Joe's Pizza Chicken Ribs Seafood	d	1	Shelby Township MI
+Big Joe's Pizza & Deli	d	1	Kalamazoo MI
+Big Joe's Pizza Roasted Chicken Ribs & Seafood	d	1	Roseville MI
+Big Joe's Smokeshop	d	1	Salamanca NY
+Big Joe's State Park Motel	h	1	Harrisville MI
+Big Joe's Subs	d	1	New Smyrna Beach FL
+Big Joe's Tacos	d	1	Shafter CA
+Big Joe's Tire & Auto	o	1	Corpus Christi TX
+Big Joe Stomp Box Company	o	1	Shelton CT
+Big Joe Truck Town	o	1	Colorado Springs CO
+Big John	d	1	New York NY
+Big John and Sons Mobile Mechanic Service	o	1	Houston TX
+Big John and Sparks Deals on Wheels	o	1	Monroe LA
+Big John at Princeton	o	1	Princeton IL
+Big John Corporation	o	1	Bellefonte PA
+Big John Grocery & Food	g	1	Walnut Springs TX
+Big John Leyden Christmas Tree	o	1	West Greenwich RI
+Big John Leyden's Tree Farm	o	1	West Greenwich RI
+Big John McLeod Stadium	e	1	Hephzibah GA
+Big John Mechanic Shop	o	1	Brookhaven MS
+Big John Mfg	o	1	Osmond NE
+Big John Nolt's BBQ & Catering	d	1	Stevens PA
+Big Johnny's Burgers	d	1	Lynnville TN
+Big Johnnys Diner	d	1	Belmont NY
+Big John Products Inc	o	1	Canoga Park CA
+Big John's Ace Hardware	o	1	Glenwood Springs CO
+Big Johns Ace Lumber	o	1	Cedaredge CO
+Big John's Alabama BBQ	d	1	Tampa FL
+big johns american iron	o	1	Cabot AR
+Big John's Antiques	o	1	Landrum SC
+Big John's Appliance Service	o	1	Minneapolis MN
+Big Johns Auto	o	1	Steubenville OH
+Big johns auto body & paint	o	1	Mesa AZ
+Big John's Auto Glass & Body	o	1	Omaha NE
+Big John's Automotive	o	1	Rockdale TX
+Big John's Auto Repairs	o	1	Houston TX
+Big John's Bait & Tackle	o	1	Cape May Court House NJ
+Big John's Bar and Grill	d	1	Muncie IN
+Big John's Barbecue	d	1	Bear DE
+Big Johns Barbecue and Donuts	d	1	Bonifay FL
+Big John's Bar-B-Q	d	1	Hohenwald TN
+Big John's Bar-B-Que	d	1	Ferriday LA
+Big John's Bar-B-Que & Catering	d	1	Harlingen TX
+Big John's Bar & Grill	d	1	Yuba City CA
+Big John’s BBQ & Company	d	1	Huntsville AL
+Big John's Berlin	d	1	West Berlin NJ
+Big John's Boxing Gym	o	1	Phoenix AZ
+Big John's Brake & Alignment Service	o	1	St Petersburg FL
+Big John's Buffet	d	1	Birmingham AL
+Big Johns Burgers Jena	d	1	Jena LA
+Big John's Cajun Meats	d	1	Marksville LA
+Big John's Catering and Concessions	d	1	High Point NC
+Big John's Cheesesteaks and More	d	1	West Berlin NJ
+Big John's Christmas Trees (roswell)	o	1	Roswell GA
+Big John's Coffee Shop & Grill	d	1	Brooklyn NY
+Big Johns Collision and Towing	o	1	Loogootee IN
+Big John’s Collision Repair	o	1	Delbarton WV
+Big John's Company INC	o	1	West Wyoming PA
+Big John's corner	d	1	Hardin IL
+Big John's Corner Bar	d	1	Independence MO
+Big john's Crumpy's Wings & Things	d	1	Jacksonville FL
+Big John's Crumpy's Wing & Things	d	1	Jacksonville FL
+Big John’s Deer Processing	g	1	Warthen GA
+Big Johns Deli And Convenience Store	d	1	West Haven CT
+Big Johns Dining and Catering	d	1	Newark OH
+Big John's Donuts	d	1	Long Beach CA
+Big John's Dunwoody	o	1	Dunwoody GA
+Big John's Eatery	d	1	West Palm Beach FL
+Big Johns Estate Furniture	o	1	Snead AL
+Big John's Express	d	1	Dalton GA
+Big John's Family Fixin's	d	1	Davis WV
+Big John's Farm Market	g	1	Lowell IN
+Big John's Feed Lot	d	1	Big Spring TX
+Big John's Feed & Western Supply	o	1	Fort Pierce FL
+Big John's Flea Market	o	1	Rockdale IL
+Big John's Ford	o	1	Minden NE
+Big John's Furniture Warehouse	o	1	Alamosa CO
+Big John's Gourmet Burgers	d	1	Union NJ
+Big John's Grocery	g	1	Pleasant Hill NC
+Big John's Grocery Store	g	1	Newark NJ
+Big John's Hometown Pizza	d	1	Pendleton OR
+Big Johns House of Food	d	1	Randolph MA
+Big John’s House of Smoothies	d	1	Tampa FL
+Big John’s Huntsville	d	1	Huntsville AL
+Big John's IceHouse	d	1	Houston TX
+Big John's Karaoke	d	1	Brownsville KY
+Big John's & Little Debby's Cards & Comics	o	1	Chicago IL
+Big John's Market	g	1	Healdsburg CA
+Big John's (Meadowmont)	f	1	Chapel Hill NC
+Big John's Military Surplus	o	1	Riverside CA
+Big John’s Mobile Auto Service LLC	o	1	Fort Edward NY
+Big John's Motor Co	o	1	Haltom City TX
+Big John’s Motorsport’s	o	1	San Martin CA
+Big John's Mountain Grill	d	1	Frazier Park CA
+Big Johns Muffler Center	o	1	Thief River Falls MN
+Big Johns New and Used Appliance	o	1	Bunnell FL
+Big John's Nursery	o	1	Cedar Hill TX
+Big John's of Soldotna	o	1	Soldotna AK
+Big John's Of Sterling	o	1	Soldotna AK
+Big Johns Oil and Lube and Automotive	o	1	Tacoma WA
+Big Johnson Brewing Company	d	1	Elwood NE
+Big Johnson Deli	d	1	College Station TX
+Big Johnson Fireworks	o	1	Port Angeles WA
+Big Johnson Liquor & Beer	o	1	Abilene TX
+Big Johnson Performance Engines	o	1	West Earl Twp PA
+Big Johnsons Automotive	o	1	Rohnert Park CA
+Big Johnson's BBQ	d	1	Layton UT
+Big Johnson's Beer Garden	d	1	Dallas TX
+Big Johnson's Doghouse Saloon	d	1	Cashton WI
+Big Johnson's Guitars	o	1	Torrington CT
+Big Johnson’s Market	g	1	Swanville MN
+Big Johnson Tires	o	1	Richfield MN
+Big John’s Pacific Food Importers	g	1	Seattle WA
+Big John's Paint and Body Shop	o	1	Temple TX
+Big John's Paint & Body	o	1	Belton TX
+Big John's Pasta House	d	1	Buffalo NY
+Big John's Pelican Pizza	d	1	Pelican Rapids MN
+Big John's Performance Tires Service	o	1	Santa Clarita CA
+Big John's PFI	g	1	Seattle WA
+Big John's Pizza Brew	d	1	Brooklyn NY
+Big John's Pizza II	d	1	Vineland NJ
+Big Johns Pizza Joint	d	1	Plainfield CT
+Big John's Pizza & Pasta	d	1	Queens Village NY
+Big John's Pizza Pasta & Subs	d	1	Key West FL
+Big John's Pizza Queen	d	1	Vineland NJ
+Big John's Pizza - Queens Village NY	d	1	Queens Village NY
+Big John's Pre-Owned Appliances	o	1	Bunnell FL
+Big John’s Produce Stand	g	1	Cresson TX
+Big John's Pub & Grub	d	1	Park Falls WI
+Big Johns Racks N Reels	o	1	Loogootee IN
+Big John's Remodeling Inc	o	1	Florissant MO
+Big Johns Ribs and Seafood Shack	d	1	Clarkston WA
+Big John's Rockin' BBQ	d	1	Kissimmee FL
+Big Johns Scrap Metal Service	o	1	Lawrenceburg TN
+Big John's Seafood	d	1	Erath LA
+Big John's Shark Shack	d	1	Green Lake WI
+BIG John's Soul Food Restaurant and BBQ GRILL	d	1	Marion SC
+Big John's Steak n Pub	d	1	Lake Havasu City AZ
+Big John's Steak & Seafood	d	1	Rayville LA
+Big John's Supply	o	1	Chiefland FL
+Big John’s Tastee Donuts N Deli	d	1	Kenner LA
+Big John’s Taste of Chicago	d	1	Greenville MS
+Big Johns Tires	o	1	Bakersfield CA
+Big John's Tire Service	o	1	San Jose CA
+Big John's Tires Plus	o	1	Port Richey FL
+Big Johns Towing	o	1	Boulder City NV
+Big John's Towing & Recovery	o	1	Durham NC
+Big John's Trading Post indoor flea/storage	o	1	Tracy City TN
+Big John's Transmission	o	1	Watauga TX
+Big Johns Transmission Service	o	1	Brownwood TX
+Big John's Trophies Inc	o	1	Tacoma WA
+Big John's Truck & Automotive Repairs	o	1	Rockaway NJ
+Big John's Vapes	o	1	Brandon FL
+Big John's Wood Joint	o	1	Glocester RI
+Big Johnz' BBQ	d	1	Princeton KY
+Big Joker Towing and Repair	o	1	Garner NC
+Big Jolly	o	1	Knoxville TN
+Big Jones	d	1	Chicago IL
+Big Jon Fitness	o	1	Nampa ID
+Big Jons Auto	o	1	Denver CO
+Big Jon's- Belvidere, IL	d	1	Belvidere IL
+Big Jon's Burgers	d	1	Cooper TX
+Big Jon’s Fitness	o	1	Nevada TX
+Big Jon's Hot Dogs	d	1	Richmond VA
+Big Jon's Lunch Box	d	1	Mt Carmel IL
+'BIG' Jon's Party Bar & Grill	d	1	Sandusky OH
+Big Jon Sports	o	1	Interlochen MI
+Big Jon's Trucks	d	1	Denver CO
+Big Jon Teal- Your Midlands Area Car Guy	o	1	Lexington SC
+Big Jo Pizza	d	1	Wabasha MN
+Big Jo's	d	1	Santa Monica CA
+Big Josh's Fireworks	o	1	Pineville KY
+Big Jo's Tires	o	1	Raleigh NC
+Big Jo True Value Hardware	o	1	Santa Fe NM
+Big Joy - Fresh Grill Bar	d	1	Marietta GA
+Big Joy II Chinese	d	1	Lawrenceville GA
+Big Joys	o	1	New York NY
+Big Joy Wigs and Beauty	o	1	Austin TX
+Big J Refinery	o	1	New York NY
+Big J - Sabor Villero	d	1	Lewisville TX
+Big Js Auto	o	1	Odessa MO
+Big J's Auto LLC	o	1	Odessa MO
+Big J's Auto Repair	o	1	Breaux Bridge LA
+Big J's Auto Repair and Fleet Services	o	1	Riverside CA
+Big J's Auto Sales	o	1	Carencro LA
+Big J's Bar and grill	d	1	Warsaw MO
+Big J's Barbershop	o	1	Iowa City IA
+Big J's Barber Studio	o	1	Raytown MO
+Big J's BBQ	d	1	Wasilla AK
+Big J's Bikes & Pain	o	1	Salem OR
+Big J's Bubba-Q	d	1	Arden NC
+Big J's Chicken Shack	d	1	Portland ME
+Big J's Classics	o	1	Odem TX
+Big J's Comics	o	1	Lafayette LA
+Big J's Counter Culture	o	1	Laredo TX
+BIGJ Seafood Basket	d	1	Lewisville TX
+Big J's Family Restaurant-Lounge	d	1	Hamburg NY
+Big J's Fried Fish	d	1	Peoria AZ
+Big J's Grill & Market	d	1	Rutledge TN
+Big J's Homestyle Kitchen	d	1	Boyce LA
+Big j's hotdog house	d	1	Elkins WV
+Big J's International Sandwich Shoppe	d	1	Cleveland OH
+Big J's Outdoor Store	o	1	Orting WA
+Big J's Pizza & Pasta	d	1	East Brady PA
+Big J's Pizza Shack	d	1	Hot Springs National Park AR
+Big J's Service Station	o	1	Milaca MN
+Big J’s Side Porch	o	1	Clinton LA
+Big J's Smokin' Stuff	o	1	Auburn CA
+Big J's Southern Cooking & Catering	d	1	Temple GA
+Big J's - Southern Home Cooking & BBQ	d	1	Villa Rica GA
+Big J's Stuff LLC	o	1	Baldwinsville NY
+Big J's Tire Shop & Roadside Assistance LLC	o	1	Tampa FL
+BIG J's TOYS	o	1	Orlando FL
+Big J's Transmission & Auto Repair	o	1	Palmdale CA
+Big J's Undercoating and Hydraulics	o	1	Leslie MI
+BIG J’s VP	d	1	Yorkville NY
+Big J's Wines & Liquors	o	1	Brooklyn NY
+BigJ Taxi Services	t	1	Cincinnati OH
+Big J Tire	o	1	Wilmington CA
+Big J Transportation	t	1	Petersburg VA
+Big Jt's Craft Bbq	d	1	Columbus IN
+Big Juan's Auto Repair & Detailing	o	1	Wynnewood OK
+Big Juans tacos y burros	d	1	Tucson AZ
+Big Juan's Tejano smokehouse and cantina	d	1	Peoria IL
+Big Juds Ashton	d	1	Ashton ID
+Big Jud's Express	d	1	Ririe ID
+Big Jud's Meridian	d	1	Meridian ID
+Big Juggz V Twin	o	1	Oxnard CA
+Big Juice Bar	d	1	Cathedral City CA
+Big Juicy Nails	o	1	Eugene OR
+Big Juicy's Car Wash	o	1	Gardendale AL
+Big Juicy Slices	d	1	Los Angeles CA
+Big Julio’s	d	1	Lyons GA
+Big Jumbo's Dairy Barn	d	1	Sycamore OH
+Big June And V's Soul Food	d	1	Henderson NC
+Big Junkyard & Auto Gallery	o	1	Spotswood NJ

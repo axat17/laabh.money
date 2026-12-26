@@ -1,0 +1,830 @@
+Brass Rail	d	32	Allentown PA;Kansas City MO;Dallas TX
+Brass Monkey	d	20	St Pete Beach FL;Wyandotte MI;Providence RI
+The Brasserie	d	9	Los Angeles CA;Kansas City MO;Houston TX
+Brass Lantern	d	8	Transfer PA;Hampton VA;Hanover MA
+Brassica	d	7	Houston TX;Cincinnati OH;Atlanta GA
+Brasas	d	6	McAllen TX;Santa Fe NM;St Louis MO
+Brass Rail Bar & Grill	d	5	Redway CA;Plymouth IN;Binghamton NY
+The Brass Ring	d	3	Chicago IL;Bolton Landing NY;Haubstadt IN
+The Brass Ring	o	2	Heuvelton NY;Whitmore Lake MI
+Brass Tacks	d	3	San Francisco CA;Denver CO;Houston TX
+Brass Armadillo Antique Mall	o	4	Grain Valley MO;Des Moines IA;Omaha NE
+Brass Kettle	d	3	Sanford NC;Copley OH;Aberdeen SD
+Brass Kettle	o	1	Cameron NC
+The Brass Rail Tavern	d	4	Troutdale OR;Topeka KS;Grand Junction CO
+Brasa	d	3	Ocean City MD;Seattle WA;Washington DC
+Brasão Brazilian Steakhouse	d	3	Irving TX;Plano TX;San Antonio TX
+Brasa Rotisserie	d	3	Minneapolis MN;St Paul MN;Santa Ana CA
+Brasas Mexican Grill	d	3	Provo UT;Douglas AZ;Corcoran CA
+Brasas Restaurant	d	3	Lexington KY;Cicero IL;Bronx NY
+Brashears Furniture	o	3	Berryville AR;Branson MO;Springdale AR
+Brass	d	3	Rochester NY;Mt Pleasant MI;New York NY
+Brass Monkey Lounge	d	2	Kansas City MO;Marathon FL
+Brass Monkey Lounge	h	1	Chicago IL
+Brassrail Lounge	d	3	Ozark AL;Rapid City SD;Minneapolis MN
+Brass Rail Pub	d	3	North Bergen NJ;Cliffside Park NJ;Pasadena MD
+Brass Tacks Coffee Co	d	3	Green Cove Springs FL;Fruit Cove FL;Jacksonville FL
+Brasa Peruvian Kitchen	d	2	Astoria NY;New York NY
+BrasArte	o	1	Oakland CA
+BrasArte	e	1	Berkeley CA
+Brasero Chicken	d	2	West New York NJ;Union City NJ
+Brash Coffee	d	2	Atlanta GA;Alpharetta GA
+Brashear's Pharmacy	o	1	Inverness FL
+Brashear's Pharmacy	p	1	Lecanto FL
+The Bra Shoppe	o	2	Bakersfield CA;Wilmington NC
+Brasil Cafe	d	2	Miami Beach FL;Houston TX
+Brasitas	d	2	Stamford CT;Norwalk CT
+Brass & Bean	d	2	Atlanta GA;Grand Prairie TX
+Brass + Bone	d	2	Perryville MO;Norwalk CT
+The Brass Cat	o	1	Hardy AR
+The Brass Cat	d	1	Easthampton MA
+Brass Door	d	2	San Ramon CA;Memphis TN
+Brass Eagle Barbershop	o	2	Mt Laurel NJ;Gresham OR
+Brasseaux's Automotive	o	2	Saint Martinville LA;St Martinville LA
+Brasserie Astuce	d	2	Beverly Hills CA;Pomona CA
+Brasserie Du Soleil	d	2	Wilmington NC;Greensburg PA
+Brasserie Jo	d	2	Boston MA;Chicago IL
+Brasserie Perrier	d	1	Philadelphia PA
+Brasserie Perrier	h	1	Philadelphia PA
+Brasserie Ridgewood	d	2	Ridgewood NJ;Cambridge MD
+Brasseux's Hardware	o	2	Abbeville LA;Maurice LA
+Brass Eye	d	2	Columbus OH;Niles MI
+The Brass Fork	d	2	Las Vegas NV;Henderson NV
+Brass Hardware	o	2	Montgomery AL;Brooklyn NY
+The Brass Horse	d	1	Waterbury CT
+The Brass Horse	o	1	Pinole CA
+Brass House	o	1	Columbus GA
+Brass House	d	1	Austin TX
+Brass Knuckle Garage	o	2	Marine City MI;Fallon NV
+Brass Lantern Inn	h	2	Nantucket MA;Stowe VT
+Brass Lantern Restaurant	d	2	Lewiston ID;Genesee ID
+Brass Masters	o	2	Ashland KY;Brooklyn NY
+Brass Ring Pub	d	2	Jupiter FL;North Palm Beach FL
+The Brass Swan	o	1	Thief River Falls MN
+The Brass Swan	d	1	Roslyn NY
+Brass Tack	o	1	Santa Ynez CA
+Brass Tack	d	1	Chicago IL
+The Brass Tap - Craft Beer Bar	d	2	Gilbert AZ;Sachse TX
+Bras That Fit	o	2	Michigan Center MI;Poplar Bluff MO
+Bras	o	1	Miami Beach FL
+Brasa America	d	1	Cape Coral FL
+Brasa Ardiente Restaurant	d	1	Pascagoula MS
+Brasa’a Steakhouse Churrasqueria	d	1	West Covina CA
+Brasabana	d	1	Lexington KY
+The Brasa - Bar & Grill	d	1	Richardson TX
+Brasa Bella Pizzaria	d	1	Meriden CT
+Brasa & Bourbon	d	1	Columbia SD
+Brasa Brazilian Steakhouse	d	1	Raleigh NC
+Brasa Bros	d	1	San Francisco CA
+Brasa Burgers	d	1	Bridgeport CT
+brasa chicken	d	1	San Antonio TX
+Brasa Churrascaria and Brewpub	d	1	Santa Rosa CA
+Brasa Churrasqueria	d	1	Metairie LA
+Brasa Cocina Latina	d	1	North Bergen NJ
+Brasada Canyons	o	1	Powell Butte OR
+Brasada Estates	h	1	San Dimas CA
+Brasada Ranch	h	1	Powell Butte OR
+Brasada Ranch Resort	h	1	Powell Butte OR
+Brasada Ranch Resort Range Restaurant	d	1	Powell Butte OR
+Brasa Fiesta	d	1	Miami FL
+Brasa Grill	d	1	Tampa FL
+Brasa Grill Orlando	d	1	Orlando FL
+Brasa Haya	d	1	Portland OR
+Brasa Latina	d	1	Lakeland FL
+Brasa Marina	d	1	Paterson NJ
+Bras and Honey Boutique	o	1	San Diego CA
+Brasa Norte	d	1	National City CA
+Brasa Nova Grill	d	1	Miami FL
+Brasao Steak & Grill	d	1	Southwest Ranches FL
+Brasa Peruvian Financial District	d	1	New York NY
+Brasa & Pisco	d	1	Sarasota FL
+Brasa Premium Rotisserie	d	1	Hopkins MN
+Brasa Pub & Restaurant	d	1	Bridgeport CT
+Brasa Restaurant	d	1	Albany OR
+Brasa Rodizio	d	1	Mineola NY
+Brasa Rodizio II	d	1	Williston Park NY
+Brasa Roja	d	1	Tempe AZ
+Brasa Roja Express	d	1	Chicago IL
+Brasa Roja Montrose	d	1	Chicago IL
+Brasa Roja Pulaski	d	1	Chicago IL
+Brasa Roja Restaurant	d	1	Fairfax VA
+Brasa Roja Restaurant Corp	d	1	Las Vegas NV
+Brasa & Sabor the Taste of the Grill	d	1	Amagansett NY
+Brasas BBQ	d	1	Toms River NJ
+Brasa's Brazilian Steakhouse	d	1	Houston TX
+Brasas Cafe	d	1	Altamonte Springs FL
+Brasas del Peru	d	1	Chicago IL
+Brasas Do Brazil Churrascaria	d	1	Concord CA
+Brasas & Fogones	d	1	Paterson NJ
+Brasas Fusion	d	1	New York NY
+Brasas Grill	d	1	Murfreesboro TN
+Brasas Grill Brazilian Steakhouse	d	1	Merritt Island FL
+Brasas Grill Brazilian steak House Churrascria	d	1	Cocoa FL
+Brasas Kearny	d	1	Kearny NJ
+Brasas Key Biscayne	d	1	Key Biscayne FL
+Brasas Latin Fusion	d	1	Concord NC
+Brasas Latin Fusion Kitchen	d	1	Manassas VA
+Brasas Meat	g	1	Deming NM
+Brasas Mexican Grill Llc	d	1	Provo UT
+Brasa South American Steakhouse	d	1	New Orleans LA
+Brasas Pancake House	d	1	Cicero IL
+Brasas Peru	d	1	Baton Rouge LA
+Brasas Peruanas By Lima Criolla	d	1	Round Rock TX
+Brasas Peru Bistro	d	1	Franklin Square NY
+Brasas Peru Bistro Bar	d	1	Huntington NY
+Brasas Peruvian Grill	d	1	Indialantic FL
+Brasas Pizzeria	d	1	Revere MA
+Brasas Steakhouse & Grill	d	1	Naples FL
+Brasas Tacos	d	1	Eustis FL
+Brasa Steakhouse	d	1	Raleigh NC
+Brasas y salsas	d	1	Cleveland OH
+Brasas y Vinos	d	1	Miami FL
+Brasato Euro-American Bistro	d	1	Snohomish WA
+Brasa Viva Restaurant	d	1	Myrtle Beach SC
+Brasa Wood-Fired Grill	d	1	Warren NJ
+Brasbytarlen Deli Corporation	d	1	New York NY
+Brascar Auto Sales	o	1	Pompano Beach FL
+Brascenter Market	g	1	Orlando FL
+Brasco Florist	o	1	Waltham MA
+Brasco's Burgers & More	e	1	Norman OK
+Brasco’s Chicken & Waffles	d	1	Norman OK
+Braselman Auto Repair	o	1	St Louis MO
+Braselton 211	f	1	Hoschton GA
+Braselton Animal Hospital	o	1	Braselton GA
+Braselton Automotive	o	1	Braselton GA
+Braselton Beverage	o	1	Braselton GA
+Braselton Crossing Hospitality Inc	h	1	Braselton GA
+Braselton Family Salon	o	1	Braselton GA
+Braselton Farmers Market	g	1	Braselton GA
+Braselton Fine Bakery	d	1	Braselton GA
+Braselton Fit Body Boot Camp	o	1	Braselton GA
+Braselton Gallery	o	1	Braselton GA
+Braselton HeadSpa	o	1	Hoschton GA
+Braselton LifePath	e	1	Braselton GA
+Braselton Pharmacy	p	1	Braselton GA
+Braselton Smoke Bar	d	1	Hoschton GA
+Braseria by EDO	d	1	Las Vegas NV
+Braserie Dearie	o	1	Erie PA
+Braseritos Restaurant	d	1	Chicago IL
+Brasero	d	1	Chicago IL
+Brasero Chicken Restaurant	d	1	Passaic NJ
+Brasero Cocina & Cantina	d	1	Muscatine IA
+Braseros	d	1	New Albany OH
+Brasero's Restaurant and Bar	d	1	Miami FL
+Braseros Steakhouse	d	1	Weston FL
+Brasero Tacos Y Tequila	d	1	Phoenix AZ
+Braseth Lois & Cory	o	1	La Grande OR
+Brasfield Auto Sales LLC	o	1	Henderson TN
+Brasfield Construction Incorporated	o	1	Jackson TN
+Brasfield’s Body Shop & Wrecker Service	o	1	Dyersburg TN
+Bras For Body & Soul	o	1	Fremont CA
+Bras For Trikes	o	1	Smyrna GA
+Bras Galore	o	1	Chicago IL
+Brashae's Beauty Supply	o	1	Houston TX
+Brash Beauty Bar	o	1	Pensacola FL
+Brash Brewing	d	1	Houston TX
+Brash Brow And Lash Bar	o	1	Birmingham AL
+Brashear Catering Company	d	1	Brashear TX
+Brashear House Bed and Breakfast	h	1	Kirksville MO
+Brashears Boutique	o	1	Merritt Island FL
+Brashears Boxing & Fitness	o	1	Amarillo TX
+Brashears Homes	o	1	Waco TX
+The Brashear Store	o	1	Brashear TX
+Brasher-gunn Chevrolet Parts	o	1	La Grange TX
+Brasher Motor Co. Of Weimar	o	1	Weimar TX
+Brashers Auto Auction Sacramento	o	1	Rio Linda CA
+Brasher's Fleet Repair	o	1	Cullman AL
+Brasher's Home Furnishings	o	1	Bruce MS
+Brasher's Hometown Hardware	o	1	Dawson Springs KY
+Brasher's Idaho Auto Auction	o	1	Boise ID
+Brasher's Lil' Nashville	e	1	Owensboro KY
+Brasher's Northwest Auto Auction	o	1	Eugene OR
+Brasher's Reno Auto Auction	o	1	Reno NV
+Brasher's Salt Lake Auto Auction	o	1	Salt Lake City UT
+Brasher, Town of	d	1	Brasher Falls NY
+Brasher Trophy & Specialty	o	1	Amarillo TX
+BRASH Esthetics Studio	o	1	Springfield MO
+Brash Hairdressers	o	1	Alpharetta GA
+Brash Haus Beauty	o	1	Austin TX
+BRASHhh	o	1	Rehoboth Beach DE
+Brashier Beer and Wine Garden	d	1	Deer Park TX
+Brashley Vineyards Tasting Room and Winery	d	1	Philo CA
+Brash-llc	o	1	Tifton GA
+The Bra Shop	o	1	Worcester MA
+The Bra Shoppe Bakersfield, CA	o	1	Bakersfield CA
+Brash Pizza, Llc	d	1	Beebe AR
+Brash & Sassy	o	1	Henderson NV
+Brasicca	d	1	Indianapolis IN
+Brasier	d	1	New York NY
+Brasier's Bar & Lounge	d	1	Okmulgee OK
+Brasil Arts Café	d	1	Santa Barbara CA
+Brasil Auto	o	1	San Jose CA
+Brasil Auto Center	o	1	El Paso TX
+Brasil BBQ	d	1	Petaluma CA
+Brasil Bistro	d	1	El Cerrito CA
+Brasil Brazil	d	1	East Boston MA
+Brasil & Brazil Restaurant	d	1	Fairview NJ
+Brasil Casa Nossa	d	1	Long Branch NJ
+Brasil Coffee Shop	d	1	Fall River MA
+Brasil Corporation	d	1	Union City NJ
+Brasileirinho	o	1	Marlborough MA
+Brasileirinho em nashua	d	1	Nashua NH
+Brasileirinho Market	d	1	Marlborough MA
+Brasileirinho Supermarket	g	1	Destin FL
+Brasileiríssimo	d	1	Orlando FL
+Brasileiro Steakhouse Miami	d	1	Miami FL
+Brasil Forever	g	1	Deerfield Beach FL
+Brasilia	d	1	St Louis MO
+Brasilia Churrasco Steakhouse	d	1	Asheville NC
+Brasilia Grill	d	1	Newark NJ
+Brasiliana Pizza	d	1	Atlanta GA
+Brasiliana Pizza - Atlanta	d	1	Atlanta GA
+Brasiliana Pizzaria Orlando	d	1	Orlando FL
+Brasilian Bistro	d	1	Mt Vernon NY
+Brasilian Blow Dry Bar	o	1	West Hollywood CA
+Brasilian Blowout Bar	o	1	Naples FL
+Brasilian Grill & More	d	1	Miami FL
+Brasilian Sweets and Treats	d	1	Columbia PA
+Brasilian Texture Finishes	o	1	Los Angeles CA
+Brasilina	d	1	New York NY
+Brasil In Motion/Balance Studio	o	1	Seattle WA
+Brasil Kiss Coffeebar	d	1	Los Angeles CA
+Brasil Legal	d	1	Marietta GA
+Brasil Legal Cafe	d	1	Chicago IL
+Brasil Mania	g	1	Torrance CA
+Brasil no Prato	d	1	Lowell MA
+Brasil On Ferry	d	1	Malden MA
+Brasil Paradise Grill	d	1	Montclair NJ
+Brasil's Jewelers	o	1	Santa Clara CA
+Brasil Star Steak House	d	1	Palm Beach Gardens FL
+Brasil Tropical	d	1	Henrico VA
+Brasington Motors	o	1	Bremen GA
+Brasington's	o	1	Wadesboro NC
+Brasi's Pizzeria	d	1	Lisle IL
+Braska Bar & Grill	d	1	Lincoln NE
+Braska Construction	o	1	Dewitt MI
+Brasky's Bar & Grill	d	1	Peoria IL
+Brasliced Food & Market	d	1	Deerfield Beach FL
+Bra Smyth	o	1	New York NY
+Bras ‘N More	o	1	Latrobe PA
+The Bra Spa	o	1	Tucson AZ
+Bra Spectrum	o	1	Bryn Mawr PA
+Braspy’s Trinkets	o	1	Wabash IN
+Brassa 51	d	1	Johnson City TN
+Brass Accents	o	1	Salem OH
+Brass Alignment Inc	o	1	Williamsport PA
+Brass Alley Pub	d	1	Morgantown WV
+The Brass Alligator	o	1	Clayton MO
+The Brass Alligator Boutique	o	1	Bonita Springs FL
+The Brass Anchor Co	o	1	Saugatuck MI
+Brass And Bull	d	1	French Lick IN
+Brass And Burl	o	1	East Hampton NY
+Brass and Classic Motorworks LLC	o	1	Dallas GA
+Brass and Copper Shop	o	1	Frederick MD
+Brass and Oak Women's Clothing Boutique	o	1	Brighton MI
+Brass And Reed Music Center	o	1	Daytona Beach FL
+Brass and Woodwind Shop	o	1	Lutz FL
+Brass Anvil	d	1	Carbondale CO
+The Brass Armadillo	o	1	Monroe GA
+Brass Armadillo Antique Mall - Denver	o	1	Wheat Ridge CO
+Brass Armadillo Antique Mall - Phoenix	o	1	Phoenix AZ
+Brass Artcrafts Co	o	1	Annapolis MD
+Brass Asp	d	1	El Paso TX
+Brassa Tacos & Taps	d	1	Jacksonville NC
+Brassavolas Floral Couture	o	1	Chino Hills CA
+Brass Ball Fruit Market	d	1	Salem WI
+Brass Balls	o	1	Huntington Beach CA
+Brass Balls Cyles	o	1	Oklahoma City OK
+Brass Balls Saloon	d	1	Ocean City MD
+Brass Bar	d	1	Saint Louis MO
+Brass & Barrel Gun Works	o	1	Lewisville TX
+Brass Basin Cleansing Spa	o	1	Midland TX
+Brass & Bass	o	1	Murrieta CA
+The Brass Bazaar	o	1	Lake Buena Vista FL
+Brass Bear	o	1	Hoover AL
+Brass Bear Bar	d	1	Avon CO
+Brass Bear Brewing	d	1	Santa Barbara CA
+The Brass Beard Barbershop	o	1	Greer SC
+Brass Bear Deli	d	1	Walnut Creek CA
+The Brass Bear Delicatessen	d	1	Alamo CA
+Brass Bear Uptown	d	1	Santa Barbara CA
+Brass Beauty Revival And Styling Salon	o	1	Brookfield OH
+The Brass Bed	o	1	Denver CO
+Brass Bed Antiques	o	1	Duluth MN
+The Brass Bed, Fine Linens & Furnishings	o	1	Boulder CO
+Brass Bed Hotel Lounge and Ballroom	h	1	Carbondale PA
+Brass Beds Of Virginia	o	1	Marietta GA
+Brass Beds of Virginia Inc	o	1	Richmond VA
+The Brass Bee Salon and Boutique	o	1	Greenville SC
+The Brass Bell	o	1	Pennville IN
+Brass Bell Cottages	h	1	Diamond City AR
+Brass Bell Inn & Suites	h	1	Chesaning MI
+Brass Bell Lounge	d	1	East Chicago IN
+Brass Bell Music Store	o	1	Glendale WI
+Brass Bell Pottery	o	1	St Albans WV
+Brass Bell Steakhouse	d	1	Virginia Beach VA
+The Brass Bird	o	1	Pineville NC
+Brass Bird Coffee and Cafe	d	1	Santa Barbara CA
+Brass Bird Coffee & Kitchen	d	1	Carpinteria CA
+Brass Boar Lounge	d	1	Castro Valley CA
+Brass Boar's Den	d	1	West Allis WI
+Brass & Bock Pub	d	1	Bayonne NJ
+Brass Bodies Tanning Salon	o	1	Bedford MA
+The Brass Bottle	d	1	Brooklyn NY
+BrassboundBarber	o	1	Stevensville MT
+Brassbound Collective	o	1	Cashmere WA
+The Brass Bowl	o	1	Auburn ME
+Brass Boxing & Fitness	o	1	Kansas City MO
+Brass Brewing Company	d	1	Colorado Springs CO
+Brass & Bronze Foundry Bar	d	1	Lorain OH
+The Brass Buckle	d	1	Greenfield MA
+The Brass Buckle Bar & Grill	d	1	Wolcott IN
+Brass Buckle Mountain Top	d	1	Mountain Top PA
+Brass Buckle Restaurant	d	1	Conyngham PA
+Brass Buff Antiques	o	1	Newton MA
+Brass & Bull Irish Pub Restaurant	d	1	French Lick IN
+Brass Bull Tavern	d	1	Morton IL
+Brass Bunkhouse	o	1	Ericson NE
+Brass Bunny Unique Boutiques	o	1	Gainesville TX
+Brass Burger	d	1	St Louis MO
+The Brass Butterfly	o	1	West Pawlet VT
+Brass Butterfly Trading Co	o	1	Weyauwega WI
+Brass Butterfly Vintage	o	1	Hobart IN
+Brass Caboose Shop	o	1	Hanson MA
+Brass Candy	o	1	Flossmoor IL
+Brass Cannon Brewing	d	1	Williamsburg VA
+Brass Cannon Restaurant	d	1	Gainesville VA
+Brass Cap	d	1	Santa Monica CA
+The Brass Captain	d	1	Madeira Beach FL
+Brass Captain Saloon & BBQ	d	1	Madeira Beach FL
+Brass Castle Import Salvage	o	1	Oxford NJ
+Brass Castle Market	d	1	Oxford NJ
+The Brass Cat Llc	o	1	New Port Richey FL
+The Brass Center	o	1	New York NY
+Brass Chuckers Firearms	o	1	Calumet IA
+Brass City Automotive	o	1	Waterbury CT
+Brass City Ballet	o	1	Middlebury CT
+Brass City Barber and Salon	o	1	Middlebury CT
+Brass City Barber & Salon	o	1	Waterbury CT
+Brass City Bistro	d	1	Waterbury CT
+Brass City Diner	d	1	Waterbury CT
+Brass City Express Auto Wash	o	1	Waterbury CT
+Brass City Games	o	1	Lake Villa IL
+Brass City Generator, LLC	o	1	Waterbury CT
+Brass City Harvest	g	1	Waterbury CT
+Brass City Mall, Waterbury, Connecticut USA	d	1	Waterbury CT
+Brass City Paint & Decorating Llc	o	1	Waterbury CT
+Brass City Petals	o	1	Waterbury CT
+Brass City Pharmacy	p	1	Waterbury CT
+Brass City Raceway & Axe Throwing	e	1	Waterbury CT
+Brass City Smoke & Vape	o	1	Waterbury CT
+Brass City Technologies	o	1	Naugatuck CT
+Brass City Thrift	o	1	Waterbury CT
+Brass City Tile Designs LLC	o	1	Waterbury CT
+Brass City Tint	o	1	Waterbury CT
+Brass City Trophy and Gift Shop	o	1	Oakville CT
+Brass City Vape	o	1	Oakville CT
+Brass & Classy Boutique	o	1	Abilene TX
+Brass Clipper Barbershop	o	1	Coleman WI
+Brass Clothing	o	1	Boston MA
+Brass Collar Brewing Company	d	1	Souderton PA
+Brass Compass Cafe	d	1	Rockland ME
+Brass Coyote	d	1	Savannah GA
+Brasscraft-corona	d	1	Corona CA
+Brasscraft Lancaster	o	1	Lancaster TX
+Brass Crane Cafe	d	1	Daleville AL
+Brass Crane Hippie x Chelsie’s Charms	o	1	Paris TX
+Brass Customs	o	1	Killeen TX
+The Brass Dagger	o	1	St Petersburg FL
+Brass Depot	o	1	Ridgecrest CA
+Brass Door Motel	h	1	Gassville AR
+Brass Door Restaurant	d	1	Carrollton IL
+Brass Door Restaurant and Lounge	d	1	Osage Beach MO
+Brass Dragon Games	o	1	Mt Juliet TN
+The Brass Dragon - Maryland Renaissance Festival	e	1	Annapolis MD
+The Brass Duck	d	1	Laurel MD
+The Brass Duck Antiques	o	1	Fairbanks AK
+Brass Duo	o	1	Cedar City UT
+The Brass Eagle Antiques	o	1	Greenville SC
+Brass Eagle Jewelry & Bridal Center	o	1	Roxboro NC
+The Brass Eagle Restaurant	d	1	Gap PA
+The Brass Elephant	h	1	South San Francisco CA
+The Brass Elephant Lounge and Grill	d	1	Vance SC
+Brasseler Usa	o	1	Savannah GA
+Brass Elk Brewing	d	1	Elkhart IN
+Brasserie 1605	d	1	New York NY
+Brasserie 1863	d	1	Charleston WV
+Brasserie 19	d	1	Houston TX
+Brasserie 23	d	1	Granger IN
+Brasserie 28	d	1	Andover MA
+Brasserie 292	d	1	Poughkeepsie NY
+Brasserie 360	d	1	New York NY
+Brasserie 44	d	1	New York NY
+Brasserie 513	d	1	Califon NJ
+Brasserie 529	d	1	Savannah GA
+Brasserie 73	d	1	Skippack PA
+Brasserie 8 1/2	d	1	New York NY
+Brasserie 823	d	1	Beaufort NC
+Brasserie83 Inc	d	1	Dover NH
+Brasserie Airport Bar And Rest	d	1	St Paul MN
+The Brasserie and Neighborhood Cafe at PARISH	d	1	Atlanta GA
+Brasserie Athenee	d	1	New York NY
+Brasserie Azur	d	1	Miami FL
+The Brasserie Bar & Bistro	d	1	Camillus NY
+Brasserie Beck	d	1	Washington DC
+Brasserie Benelux	d	1	Saratoga Springs NY
+Brasserie Bonjour	d	1	Edgewater NJ
+Brasserie Boulder	d	1	Boulder CO
+Brasserie B Parisian Steakhouse	d	1	Las Vegas NV
+Brasserie Brickell Key	d	1	Miami FL
+Brasserie Brightwell	d	1	Easton MD
+Brasserie Brixton	d	1	Denver CO
+Brasserie by c&c	d	1	Chicago IL
+Brasserie by Chef Aless	d	1	Massapequa NY
+Brasserie by LM	d	1	Chicago IL
+Brasserie by Niche	d	1	St Louis MO
+Brasserie Byronz	d	1	Baton Rouge LA
+Brasserie Cafe	d	1	Arlington VA
+Brasserie Cafe Creme	d	1	New York NY
+Brasserie Central	d	1	Coral Gables FL
+Brasserie Circa	d	1	Macon GA
+Brasserie Cognac	d	1	New York NY
+Brasserie Cognac Américain (Bryant Park)	d	1	New York NY
+Brasserie Cognac Central Park South	d	1	New York NY
+Brasserie Communautaire	d	1	Oxnard CA
+Brasserie Copain	d	1	Charlotte NC
+Brasserie Creole	d	1	New York NY
+Brasserie Creperie	d	1	Arlington VA
+Brasserie D	d	1	Nyack NY
+Brasserie De La Couronne	d	1	Valley Stream NY
+Brasserie de Paris	d	1	Hoboken NJ
+Brasserie Des Artistes	d	1	Beverly Hills CA
+Brasserie Ducote Trois	d	1	Knoxville TN
+Brasserie du Dragon	d	1	Flushing NY
+Brasserie du Monde	d	1	Sacramento CA
+Brasserie du Parc	d	1	Houston TX
+Brasserie Du Parc Houston	d	1	Houston TX
+Brasserie Du Vin	d	1	Honolulu HI
+Brasserie Ecosse	d	1	Spartanburg SC
+Brasserie Excelsior	d	1	La Jolla CA
+Brasserie Felix	d	1	Denver CO
+Brasserie Fouquet’s	d	1	New York NY
+Brasserie Four	d	1	Walla Walla WA
+Brasserie French Steakhouse	d	1	Columbia MO
+Brasserie Gigi	d	1	Charleston SC
+Brasserie Grille	d	1	Newark DE
+Brasserie Halevi	d	1	Cedarhurst NY
+Brasserie Honoré	d	1	Sarasota FL
+Brasserie Julien	d	1	New York NY
+Brasserie La Banque	d	1	Charleston SC
+Brasserie La Provence	d	1	Albuquerque NM
+Brasserie La Vie	d	1	New York NY
+Brasserie LeBrun	d	1	Bar Harbor ME
+Brasserie Le Coze	d	1	Atlanta GA
+Brasserie Le Maison	d	1	Greenville SC
+Brasserie Le New York	d	1	Miami FL
+Brasserie Le Steak	d	1	Larchmont NY
+Brasserie Les Voyous	d	1	Los Angeles CA
+Brasserie Liberté	d	1	Washington DC
+Brasserie Llc	d	1	Phoenix AZ
+Brasserie Louis	d	1	Lewisburg PA
+Brasserie Lundi	d	1	Atlanta GA
+Brasserie M	d	1	McFarland WI
+Brasserie Magritte	d	1	New York NY
+Brasserie Margot	d	1	Atlanta GA
+Brasserie Max & Julie	d	1	Houston TX
+Brasserie Melrose	d	1	Phoenix AZ
+Brasserie Memere	d	1	Closter NJ
+Brasserie Mon Chou Chou	d	1	San Antonio TX
+Brasserie Montiel	d	1	Charlottesville VA
+Brasserie Montmartre	d	1	Portland OR
+Brasserie Pascal	d	1	Newport Beach CA
+Brasserie Pavil	d	1	San Antonio TX
+Brasserie Persil	d	1	Oceanside NY
+Brasserie Pip	d	1	Ivoryton CT
+Brasserie Porte Rouge	d	1	Missoula MT
+Brasserie Provence	d	1	Louisville KY
+Brasserie Provision	d	1	Fishkill NY
+Brasserie Pushkin	d	1	New York NY
+Brasserie Restaurant	h	1	Silver Spring MD
+Brasserie Restaurant Cafe Bar	d	1	New York NY
+Brasserie Robert	d	1	Houston TX
+Brasserie Rouge	d	1	Denver CO
+Brasserie Royale	d	1	Sterling VA
+Brasserie Ruhlmann	d	1	Chicago IL
+Brasserie Saint Germain	d	1	Ridgefield CT
+Brasserie Saint James	d	1	Reno NV
+Brasserie Saint Marc	d	1	New York NY
+Brasserie Saison	d	1	Charlottesville VA
+Brasserie Seoul	d	1	Brooklyn NY
+Brasserie SLO	d	1	San Luis Obispo CA
+Brasserie Solera	d	1	Santa Barbara CA
+Brasserie Swiss	d	1	Ossining NY
+Brasserie Tatin	d	1	Baltimore MD
+Brasserie Tenafly	d	1	Tenafly NJ
+Brasserie Ten Ten	d	1	Boulder CO
+Brasserie V	d	1	Madison WI
+Brasserie Vendome	d	1	Studio City CA
+Brasserie Viet-Nam	d	1	New York NY
+Brasserie Witlof	d	1	Brooklyn NY
+Brasserie Zapp	d	1	Cohasset MA
+Brasserie Zentral	d	1	Minneapolis MN
+Brassero Grill	d	1	Braddock PA
+Brassett Interiors	o	1	Anaheim CA
+Brasseur Electric Trains Inc	o	1	Saginaw MI
+Brasseur Inc	o	1	Los Angeles CA
+Brasseux's Outdoors	o	1	Abbeville LA
+Brass Exchange	o	1	Blowing Rock NC
+Brass Exchange Home	o	1	Charlotte NC
+The Brass Faucet Bar & Grill	d	1	Spokane Valley WA
+Brassfield Estates Winery	d	1	Glenhaven CA
+Brassfield Estate Winery	d	1	Clearlake Oaks CA
+Brassfield Farms	o	1	West Plains MO
+Brassfield Laserwash	o	1	Greensboro NC
+Brassfield Mc Breairty Homes	o	1	Mt. Pleasant SC
+Brassfield Shopping Center	o	1	Greensboro NC
+Brassfield’s Provisions	g	1	Nashville TN
+Brassfields Salon and Day Spa	o	1	University Place WA
+Brass Foghorn Vintage Saxophones	o	1	Newport OR
+Brass Foundry Brewing Co	d	1	Long Lake MN
+The Brass Fountain	d	1	Solon IA
+Brass & Friends Antiques	o	1	Hallowell ME
+Brass From The Past	e	1	Palatine IL
+Brass Gallery	o	1	Waynesboro VA
+Brass Gavel Firearms	o	1	Hunlock Creek PA
+The Brass Grasshopper	o	1	Matthews NC
+Brass Hall	e	1	Marble Falls TX
+The Brass Hammer	o	1	Seattle WA
+The Brass Hand	o	1	Columbus OH
+Brass Hanger Boutique	o	1	McComb MS
+The Brass Hat	d	1	Waconia MN
+Brass Hat Café	d	1	Westminster MD
+Brass Hat Collision Inc	o	1	Bronx NY
+Brass Hat Midtown	d	1	Hattiesburg MS
+Brass Heart	d	1	Chicago IL
+The Brass Heart Inn	h	1	Chocorua NH
+Brass Hen	d	1	Baltimore MD
+Brass Honcho	o	1	Zebulon NC
+Brass Horn Coffee Roasters	d	1	Murfreesboro TN
+The Brass Horn Men's Clothing	o	1	Decatur IL
+The Brass Horse Cafe	d	1	Barkhamsted CT
+Brass Horse Pizzeria	d	1	Hogansburg NY
+Brasshouse Boardroom	o	1	Mansfield OH
+The Brass House Restaurant	d	1	Waterbury CT
+The Brass Hub Coffee Bar	d	1	Cosmopolis WA
+Brass Hydrant Pet Grooming Salon	o	1	Rapid City SD
+Brassica Farm	e	1	Stonewall LA
+Brassica in Bexley	d	1	Bexley OH
+Brassica in Shaker Heights	d	1	Shaker Heights OH
+Brassica in the Short North	d	1	Columbus OH
+Brassica in Upper Arlington	d	1	Upper Arlington OH
+Brassica Kitchen & Cafe	d	1	Jamaica Plain MA
+Brassicas Farm Fresh Market & Cafe	g	1	Aldie VA
+The Brass Idol	d	1	Gary IN
+The Brassie Golf Club	o	1	Chesterton IN
+Brassie Grille	d	1	Melbourne Beach FL
+Brassie’s Farm Market	g	1	Vineland NJ
+Brassies Grill	d	1	Young Harris GA
+Brassie Spoon	d	1	Red Wing MN
+Brassies Pub	d	1	Sunset Beach NC
+Brass Inc	d	1	Boise ID
+Brass In Pocket	o	1	Los Angeles CA
+Brass Instrument Workshop	o	1	Marietta GA
+Brass Kactus	d	1	Cumberland MD
+The Brass Kettle Cafe	d	1	Broadway NC
+Brass Kettle Family Restaurant	d	1	Sanford NC
+The Brass Key	o	1	Tampa FL
+Brass Key Coffee	d	1	Alexandria KY
+The Brass Key Guesthouse	h	1	Provincetown MA
+Brass Key Guesthouse The	h	1	Key West FL
+Brass Key Hospitality, Llc	h	1	Provincetown MA
+Brass Key Lounge	d	1	East Peoria IL
+Brass Key Restaurant	d	1	Milwaukee WI
+Brass Key Tavern	d	1	Middletown VA
+Brass Kitchen and Bar	d	1	Steamboat Springs CO
+The Brass Knob Architectural Antiques	o	1	Washington DC
+Brass Knocker Lounge	e	1	Omaha NE
+Brass Knuckle Automotive	o	1	Palmer Twp PA
+Brass Knuckle Bistro	d	1	Seattle WA
+Brass Knuckle Kustoms	o	1	San Antonio TX
+Brass Knuckles	d	1	San Francisco CA
+Brass Knuckle Tattoo	o	1	Houston TX
+The Brass Kraken Pub	d	1	Poulsbo WA
+Brass Ladle Bistro	d	1	Chadds Ford PA
+The Brass Lamp	d	1	Long Beach CA
+Brass Lamp Bistro	d	1	Huntsville UT
+Brass Lamp Trailer Park	h	1	Washougal WA
+Brass Lamp Villa	d	1	North Branch MI
+Brass Lantern Antiques	o	1	Waynesville OH
+Brass Lantern Antiques & Decorators	o	1	Point Pleasant NJ
+Brass Lantern Antiques & More	o	1	Harriman TN
+Brass Lantern Bed and Breakfast	h	1	Seward AK
+Brass Lantern Corporation Of Gatlinburg	d	1	Gatlinburg TN
+Brass Lantern Lodge	h	1	Vowinckel PA
+The Brass Lantern Pub and Grill	d	1	Chippewa Falls WI
+The Brass Lantern Restaurant & Lounge	d	1	Crossville TN
+Brass Lantern Steak House	d	1	Dunn NC
+Brass Lantern Tavern	d	1	Chenango Bridge NY
+Brass Light Gallery	o	1	Milwaukee WI
+The Brass Lily Bed and Breakfast	h	1	Oriskany Falls NY
+The Brass Lion	d	1	St Joseph MO
+Brassloom	o	1	Boston MA
+Brass Lyon	o	1	Newburyport MA
+Brass mill	o	1	Waterbury CT
+Brass Mill Center	o	1	Waterbury CT
+Brass Mill Commons	o	1	Waterbury CT
+Brass Mill Convenience Store	o	1	Waterbury CT
+Brass Mill Food Court	d	1	Waterbury CT
+Brass Mill Pharmacy	p	1	Waterbury CT
+Brass Monkey 2 Pub & Grill	d	1	Milwaukee WI
+Brass Monkey Barbershop	o	1	Bentonville AR
+The Brass Monkey Bar & Grill	d	1	Starford PA
+Brass Monkey Bike Shop	o	1	Phoenix AZ
+The Brass Monkey Boutique	o	1	Mount Pleasant SC
+Brass Monkey Cartridge Company	o	1	Tucson AZ
+Brass Monkey Home	o	1	Cold Spring NY
+Brass Monkey Mercantile	o	1	Newark DE
+Brass Monkey Music	o	1	Amherst NY
+Brass Monkey Pub	d	1	Sayreville NJ
+Brass Monkey Pubhouse	d	1	Santa Clarita CA
+Brass Monkeys	d	1	Marathon FL
+The Brass Monkey Slidell	d	1	Slidell LA
+Brass Monkey Sports Bar and Grill	d	1	Lake Worth Beach FL
+Brass Monkey Tattooz	e	1	Louisa VA
+Brass Monkey Wine and Spirits	o	1	Louisville CO
+Brass Moon & Bellwether	o	1	Muskegon MI
+Brass Moon Espresso Bar	d	1	Cleveland OH
+Brass Moon Vintage	o	1	Muskegon MI
+Brass Mug Liquor	o	1	Livonia MI
+Brass Mule Saloon	d	1	Meadville PA
+Brass Munky Lounge	d	1	Midland TX
+Brass N' Bounty	o	1	Marblehead MA
+Brass N Bullets Retail Sales of WV	o	1	Poca WV
+Brassneck Barbershop	o	1	Richmond VA
+Brass Note	o	1	Hagerstown MD
+Brass + Oak	o	1	Placerville CA
+Brass & Oak Galleries	o	1	Churchville MD
+Br Associates	d	1	Greenfield IN
+The Brass Onion	d	1	Overland Park KS
+Brass Ovaries	o	1	Austin TX
+The Brass Owl	o	1	Astoria NY
+Brass Parrot	d	1	Kemah TX
+The Brass Peacock	o	1	Savage MN
+The Brass Pearl	d	1	Knoxville TN
+The Brass Pelican	o	1	Virginia Beach VA
+Brass Pelican on the Lake	d	1	Willard OH
+Brass Pelican Restaurant	g	1	Benton PA
+Brass Pelican Varsity Club	d	1	Sandusky OH
+The Brass Pickle Deli	d	1	Victorville CA
+Brass Pig Smoke & Alehouse	d	1	Bloomington IL
+Brass Pineapple Inn	h	1	Charleston WV
+The Brass Pineapple Salon	o	1	Little River SC
+Brass Pin Linen LLC	o	1	Apopka FL
+Brass Pipe Cigar and Tobacco Shop	o	1	Fort Pierce FL
+Brass Plum	d	1	Worland WY
+Brass Pointe	d	1	Farmington Hills MI
+Brass Pony	d	1	Bristol CT
+The Brass Poodle	o	1	Enid OK
+Brass Poppy	d	1	Austin TX
+Brass Prism Boutique	o	1	Saginaw MI
+The Brass Rabbit	d	1	Healdsburg CA
+The Brass Rabbit PSL	d	1	Port St Lucie FL
+Brass Rabbit Pub	d	1	Arlington VA
+The Brass Rabbit Salon	o	1	Westlake LA
+Brass Rail Bar and Grill	d	1	Tuscarora Twp MI
+The Brass Rail Bar- Port Huron	d	1	Port Huron MI
+Brass Rail Beverage	o	1	South Londonderry Twp PA
+Brass Rail Cafe II	d	1	Cincinnati OH
+Brass Rail Pizza Bar	d	1	Detroit MI
+Brass Rail Restaurant	d	1	Henderson NC
+Brass Rail Restaurant and Bar	d	1	Phillipsburg NJ
+The Brass Rail Salon	o	1	Hays KS
+The Brass Rail Sports Bar	d	1	Romney WV
+Brass Rail Steakhouse	d	1	Pocatello ID
+Brass Ram	d	1	Dallas TX
+Brass Ranch	o	1	Sun Valley ID
+Brass Ranch River Run	o	1	Ketchum ID
+Brass Reed	o	1	Redding CA
+Brass Reed & Guitar Shop	o	1	Vancouver WA
+Brass & Reed Music Center	o	1	Merritt Island FL
+Brass&Reed Music Center Of Brevard Inc	o	1	Merritt Island FL
+Brass Restaurant & Brewery	h	1	South Barrington IL
+Brass Ring Amusements	e	1	Fair Oaks CA
+Brass Ring Bar and Restaurant	d	1	Madison WI
+The Brass Ring Bourbon Bar	d	1	Burlington KY
+Brass Ring Brewing	d	1	Grand Rapids MI
+Brass Ring Brewing Company Llc	d	1	Grand Rapids MI
+Brass Ring Campus	o	1	Chicago IL
+The Brass Ring Center for the Performing Arts	e	1	Ardmore OK
+Brass Ring Entertainment Cmplx	d	1	Kansas City KS
+Brass Ring Golf Club	g	1	Logan OH
+The Brass Ring, Hair Design & Day Spa	o	1	Port Orchard WA
+The Brass Ring Lounge	d	1	Indianapolis IN
+Brass Ring North	d	1	Princeton IN
+Brass Ring Pub Sports Bar and Grille	d	1	Royal Palm Beach FL
+Brass & Rockers	d	1	Twentynine Palms CA
+The Brass Room	d	1	Huntington WV
+The Brass Room at Lakeside	d	1	Inverness FL
+The Brass Rooster	o	1	Milwaukee WI
+Brass Rooster Wing Factory	d	1	Deerfield Beach FL
+Brass Rose Cafe	d	1	Kiowa OK
+Brass Rubbing Medieval Arts Center	e	1	Long Beach CA
+Brass Saddle	d	1	Smithton PA
+Brass Sales Co	o	1	Felton DE
+Brass Scale Antiques	o	1	West Palm Beach FL
+Brass Shears	o	1	Shelbyville TN
+Brass Shears Hair Salon	o	1	New Orleans LA
+Brass Shop	o	1	Westfield NJ
+Brass Shoppe & Fireplace Center	o	1	Henderson NC
+Brass & Silver Workshop	o	1	Charleston SC
+Brass Slingers LLC	o	1	Newtown OH
+Brass Smoothies	d	1	Salt Lake City UT
+Brass Social	d	1	Louisville KY
+The Brass Spur Bar & Grill	d	1	Arlington TX
+The Brass Standard Barber Co	o	1	Edgewood MD
+The Brass Star Club	d	1	Tyler TX
+Brass Studio	o	1	Houston TX
+The Brass Swan Bakery	d	1	Perry OH
+Brass Tack Restaurant	d	1	Frankfort NY
+Brass Tacks Barber Shop	o	1	Dallas TX
+Brass Tacks Custom Ammunition	o	1	Madrid NY
+Brass Tacks Custom Upholstery	o	1	Winter Park FL
+Brass Tack Shoe and Leather Repair	o	1	Cleveland OH
+Brass Tacks Munitions	o	1	Vancouver WA
+Brass Tacks Provisions	o	1	Oklahoma City OK
+Brass Tacks Resale	o	1	Sun Prairie WI
+Brass Tacks Sandwiches	d	1	Portland OR
+Brass Tacks Tactical	o	1	Palm Beach Gardens FL
+Brass Tacks Upholstery	o	1	Branford CT
+Brass Tacs Cafe	d	1	Waterbury CT
+The Brass Tag	d	1	Park City UT
+The Brass Tap at Yard 56	d	1	Baltimore MD
+The Brass Tap - Austin	d	1	Austin TX
+The Brass Tap - Colorado Springs	d	1	Colorado Springs CO
+The Brass Tap - Crossroads	d	1	Cross Roads TX
+The Brass Tap - Frisco	d	1	Frisco TX
+Brass Tap Hapeville	d	1	Hapeville GA
+The Brass Tap - Marina	d	1	Marina CA
+The Brass Taproom	d	1	Wichita KS
+Brasstaps	d	1	Greensboro NC
+The Brass Tap - Sunlake	d	1	Lutz FL
+The Brass Tap Tavern	d	1	Pottsville PA
+The brass teapot	d	1	Albuquerque NM
+Brass Top Bar & Restaurant	d	1	Henderson MN
+Brasstown Beef	g	1	Franklin NC
+Brasstown Beef The Farm Store	g	1	Murphy NC
+Brasstown Chocolate	d	1	Winston-Salem NC
+Brasstown Creek Gathering Place BBQ	d	1	Westminster SC
+Brasstown Farmer's Market	g	1	Brasstown NC
+Brasstown Pharmacy Drug & Gun	o	1	Blairsville GA
+Brasstown Valley Antiques	o	1	Young Harris GA
+Brasstown Valley Golf Club	o	1	Young Harris GA
+Brasstown Valley Resort and Spa	h	1	Young Harris GA
+Brasstown Valley Resort Dining	d	1	Young Harris GA
+Brasstown Valley Resort & Spa	o	1	Young Harris GA
+Brasstown Valley Stables	e	1	Young Harris GA
+Brass Trunk Inc	o	1	Marshall TX
+The Brass Turtle Lodge	h	1	Ingleside TX
+Brass Unicorn Inc	o	1	Fresno CA
+Brass Union	d	1	Somerville MA
+Brass Velvet Trading Co./Velvet Scent Lounge	o	1	Billings MT
+Brasswell	d	1	Saint Louis MO
+Brasswerks Specialty Sink Store	o	1	Houston TX
+Brass Wheel	d	1	Harlingen TX
+Brass Wheel Metal Restoration	o	1	Abbottstown PA
+Brass Willy Llc	o	1	Rochester NY
+Brass Wok	d	1	Fremont NE
+Brasswood Annex	h	1	Provincetown MA
+Brasswood Bar + Kitchen	d	1	St Helena CA
+Brasswood Inn	h	1	Provincetown MA
+Brass & Woodwind Repair	o	1	Columbus OH
+Brass & Woodwind Shop	o	1	Burnt Hills NY
+Brass & Woodwind Specialists	o	1	Montrose CO
+Brassworks 4 Sheet Music Sales	o	1	Farmington NM
+Brass Works Brewing Company	d	1	Waterbury CT
+Brassworks Fine Home Details	o	1	Providence RI
+Brassworks LLC	o	1	Orlando FL
+Brass Wraps	o	1	Wetumpka AL
+Brassy Buddha Yoga Studio	o	1	Westfield NJ
+Brassy Butterfly	o	1	Portland OR
+Brast and Sons Repair	o	1	Cat Spring TX
+Brastina's Nutrizen	g	1	Lorain OH
+Brasuca Store	o	1	Weymouth MA
+Brasure's Auto Repair	o	1	Selbyville DE
+Bras Usa Auto Care Inc	o	1	Boca Raton FL
+Braswell Boat Canvas & Marine Upholstery	o	1	Jarvisburg NC
+Braswell Carburetion	o	1	Tucson AZ
+Braswell Custom Construction, Inc	o	1	Four Oaks NC
+Braswell detail	o	1	Macon GA
+Braswell Drugs	p	1	Covington LA
+Braswell Flower Shop	o	1	Wilson NC
+Braswell Gymnastics	o	1	Laurens SC
+Braswell Hair Skin Body	o	1	Decatur AL
+Braswell Interiors & Floral	o	1	Marshville NC
+Braswell Interiors Inc	h	1	Harahan LA
+Braswell Masonry Contracting	o	1	Marquand MO
+Braswell Nails	o	1	Magnolia TX
+Braswell Office Systems	o	1	Corpus Christi TX
+Braswell & Son	o	1	Little Rock AR
+Brasero Atlantico	d	1	
+Brassfield	o	1	

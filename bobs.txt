@@ -1,0 +1,1370 @@
+Bob's Barber Shop	o	58	Indianapolis IN;Buffalo NY;Springfield VA
+Bob's Discount Furniture and Mattress Store	o	44	Easton PA;Phoenix AZ;El Cajon CA
+Bob's Auto Repair	o	34	Middleboro MA;San Clemente CA;Burdett NY
+Bob's Stores Footwear & Apparel	o	31	Simsbury CT;Middleton MA;Manchester CT
+Bob's Market	g	12	San Bernardino CA;Santa Monica CA;Oakland CA
+Bob's Market	o	10	Tracy CA;North Las Vegas NV;Boston MA
+Bob's Garage	o	19	Westfield IN;San Marcos CA;Marietta GA
+Bob's Auto Body	o	16	St Johns MI;Mercer PA;Crystal Falls MI
+Bob's Automotive	o	16	Kennewick WA;Springfield MO;Ukiah CA
+Bob's Bar	d	16	Indianapolis IN;Peshtigo WI;Topeka KS
+Bob's Auto Service	o	14	Louisville KY;Uxbridge MA;Rapid City SD
+Bob's Body Shop	o	14	Calumet City IL;Nashville TN;Lancaster TX
+Bob's Place	d	12	Virginia City MT;Casco ME;Moscow ID
+Bob Sumerel Tire	o	14	Zanesville OH;Ravenna OH;Menallen Twp PA
+Bob's Big Boy	d	13	Los Angeles CA;Sun Valley CA;Orange CA
+Bob's Carpet & Flooring	o	13	St Petersburg FL;Tampa FL;Wesley Chapel FL
+Bob's Diner	d	13	Manchester Center VT;Pittsburgh PA;Louisville CO
+Bob's Burgers	d	11	Albuquerque NM;La Puente CA;Seatac WA
+Bob's Pizza	d	11	Chicago IL;Zanesville OH;Greeley CO
+Bob's Auto Sales	o	10	Canton OH;Hollow Rock TN;Portland OR
+Bob's Car Wash	o	10	North Las Vegas NV;Windsor CO;Half Moon Bay CA
+Bob's Mobile Auto Glass	o	10	Union City CA;San Carlos CA;Kingsburg CA
+Bob's Steak & Chop House	d	10	Shenandoah TX;Dallas TX;Tucson AZ
+Bob's Restaurant	d	9	Vinton VA;Pelham NY;Kempton IN
+Bob's Steak and Chop House	d	9	Fernandina Beach FL;Grapevine TX;Plano TX
+Bob Sumerel Tire Company	o	9	Hubbard OH;Lexington KY;Carnegie PA
+Bob's Burgers & Brew	d	8	Bellingham WA;Ferndale WA;Lynden WA
+Bob's Cafe	d	8	Los Angeles CA;Ethridge TN;Chanute KS
+Bob's Auto	o	7	Groton CT;Spencer MA;West Springfield MA
+Bob's Drive In	d	6	Sunnyside WA;Tulare CA;Miller SD
+Bob's Service Center	o	6	Glenside PA;Madawaska ME;Florence KY
+Bob's Sub	d	7	Pittsburgh PA;Indiana PA;McCandless Twp PA
+Bob's Liquor	o	5	Laredo TX;Leesburg FL;Fullerton CA
+Bob's Repair	o	6	Brandon WI;Grayland WA;Caledonia MI
+Bob's Service	o	6	Denver CO;Krakow WI;Punxsutawney PA
+Bob's Appliance Repair	o	5	Kalispell MT;Jackson TN;Fall River MA
+Bob's Auto Center	o	5	Nanticoke PA;Whittier CA;Turlock CA
+Bob's Auto Glass	o	5	Bakersfield CA;Rapid City SD;Delano CA
+Bob's Burgers and Brew	d	5	East Wenatchee WA;Marysville WA;Puyallup WA
+Bob's Discount Liquor	o	4	Milpitas CA;Union City CA;Southaven MS
+Bob's Discount Liquors	o	5	Union City CA;New York NY;Santa Clara CA
+Bob's Family Restaurant	d	5	Orlando FL;Midland NC;Durant OK
+Bob's Grill	d	5	Rockville MD;Kill Devil Hills NC;Ocean City NJ
+Bob's Liquors	o	5	Fulton NY;Greenwood MS;Redding CA
+Bob's Shoe Repair	o	5	Long Lake MN;Brodhead WI;Jersey City NJ
+Bob's Small Engine Repair	o	5	Dewitt MI;Dewitt Twp MI;Marion IA
+Bob's Tavern	d	5	Avis PA;Lincoln NE;Shelton WA
+Bob's Tire Center	o	5	Chico CA;Salisbury MD;Corning CA
+Bob's Tire Service	o	5	Berkeley Springs WV;Oberlin OH;Menifee CA
+Bob's Towing	o	5	Appleton WI;Oxnard CA;Weimar TX
+Bob's Transmissions	o	5	Georgetown Twp MI;Barnegat NJ;Henderson NV
+Bob Sumerel Tire & Service	o	5	Cincinnati OH;Lancaster OH;Columbus OH
+Bobs Auto Body Inc	o	4	Manchester CT;Bartlett IL;Montague MA
+Bob's Automotive Repair	o	4	Elkins WV;Manhasset NY;Richland Hills TX
+Bob's Auto & Truck Service	o	4	Wickliffe OH;South Dartmouth MA;Elkhart IN
+Bob's Bait and Tackle	o	4	Independence KS;Redby MN;Vermilion OH
+Bob's Bait & Tackle	o	4	Duck NC;La Crosse WI;St Augustine FL
+Bob's Car Care	o	4	Mokena IL;Streetsboro OH;Glenshaw PA
+Bob's Christmas Trees	o	4	Dinuba CA;Dover DE;Mauston WI
+Bob's Country Store	o	2	Roseboom NY;North Liberty IN
+Bob's Country Store	g	2	Albany GA;Summit Twp MI
+Bob's Cycle Supply	o	4	St Paul MN;Chisago City MN;Phoenix AZ
+Bob’s Fireworks	o	4	Mobile AL;Daingerfield TX;Columbia MO
+Bob's Food Mart	o	3	Chester SC;Fort Worth TX;Indianapolis IN
+Bob's Food Mart	g	1	Rosiclare IL
+Bob's Furniture	o	4	Erie PA;Parker AZ;Aberdeen MD
+Bob's Grocery	o	2	Tacoma WA;Galveston TX
+Bob's Gun Shop	o	4	Norfolk VA;Russells Point OH;Alpena MI
+Bob's Muffler Shop	o	4	Rancho Cucamonga CA;Abingdon VA;Sherman TX
+Bob's Pizza Plus	d	4	Casper WY;Billings MT;Albany OR
+Bob's Pub	d	4	Wright City MO;Omaha NE;Stantonsburg NC
+Bob's Sporting Goods	o	4	Oyster Bay NY;Hazleton PA;Biscoe NC
+Bob's Trading Post	o	3	East Dundee IL;Danville IL;West Dundee IL
+Bob's Trading Post	d	1	Kane PA
+Bob's Transmission	o	4	Tallahassee FL;South Barre VT;Columbus GA
+Bob's Your Uncle	d	3	Iowa City IA;New York NY;Miami Beach FL
+Bob's Alignment	o	3	Okanogan WA;Los Angeles CA;Naples NY
+Bob's Auto Parts	o	3	Lemoore CA;Conshohocken PA;West Norriton Twp PA
+Bob's Auto Sales & Service	o	3	Richmond ME;New Tazewell TN;Pittsburgh PA
+Bob's Auto & Salvage	o	3	Butler PA;Newark NJ;Griffin GA
+Bob's Auto Services	o	3	Westford MA;Riverside CA;Saco ME
+Bob's Auto & Truck Repair	o	3	Des Plaines IL;Palm Bay FL;Salem IL
+Bob's Bait	o	3	Town of Bozrah CT;Toronto OH;Luverne MN
+Bob's Bakery	d	3	Chicopee MA;Memphis TN;Rockville MD
+Bob's Barbecue	d	3	Baton Rouge LA;Smyrna TN;Homer NY
+Bob's Bar-B-Que	d	3	Honolulu HI;Mc Kenzie TN;Kapolei HI
+Bob's Bike Shop	o	3	Port Orange FL;Scottsdale AZ;Le Mars IA
+Bob's Clam Hut	d	3	Kittery ME;Town of Carrabassett Valley ME;Portland ME
+Bob's Coffee Shop	d	3	Ceres CA;Rocky Hill CT;Hughson CA
+Bob's Floor Covering	o	3	Findlay OH;Elkhorn WI;Lake Geneva WI
+Bob's Giant Burgers	d	3	Modesto CA;Pleasanton CA;Fremont CA
+The Bob Shop	o	3	Vale NC;Lincolnton NC;Portland OR
+Bob's Lounge	d	3	Savannah GA;Pierre SD;Morganton NC
+Bob's Marine	o	3	Bellevue IA;Modesto CA;Dover OH
+Bob's Marine Service	o	3	Clear Lake IA;Mendon MA;Prairie Du Chien WI
+Bob's Market and Greenhouses	o	3	Belpre OH;Pittsburgh PA;Gallipolis OH
+Bob's Package Store	o	3	Bonaire GA;Essex CT;North Brookfield MA
+Bob's Parking	t	3	Jersey City NJ;Strafford MO;Nashville TN
+Bob's Party Store	o	3	White Cloud MI;Hubbell MI;Hayes Twp MI
+Bob's Processing	g	3	South Haven MI;Bloomer WI;Trinidad CO
+Bob's Seafood	d	2	Galliano LA;Windham ME
+Bob's Seafood	g	1	Saint Louis MO
+Bob's Service Station	f	3	Hastings on Hudson NY;Osgood IN;Stratford CT
+Bob's Sunoco	o	3	Callaway MD;Cincinnati OH;New Bedford MA
+Bob's Tire	o	3	Moberly MO;Winder GA;Maysville GA
+Bob's Tire & Auto	o	3	Pine City MN;Toledo OH;Winters TX
+Bob's Tree Service	o	3	Gary IN;Butte Des Morts WI;Danbury CT
+Bob's Truck Repair	o	3	Riverton WY;Toronto OH;Pauls Valley OK
+Bob's Tu Your Door Pizza	d	3	Greenwood IN;Mooresville IN;Indianapolis IN
+Bob Sumerel Tire and Service	o	3	Harrison OH;Walton KY;Cincinnati OH
+Bob Sumerel Tire Co	o	3	Wooster OH;Louisville KY;Milford OH
+Bob's Used Tires	o	3	Columbus OH;Pahrump NV;Potosi MO
+Bob's Watches	o	3	New York NY;Newport Beach CA;Naples FL
+The BOB Salon	o	2	Fort Wayne IN;Stroudsburg PA
+Bob's Antiques	o	2	Somerset Center MI;Hope AR
+Bob's Appliance	o	2	Alvarado TX;Mt Vernon MO
+Bob's Army & Navy Store	o	2	Ossining NY;Mojave CA
+Bob's Auto Body & Paint Llc	o	2	New Richmond OH;Cincinnati OH
+Bob's Auto Body Shop	o	2	Bolivar NY;White Plains NY
+Bob's Auto Clinic	o	2	Livonia MI;Lansdale PA
+Bob's Auto Detailing	o	2	Midland MI;Westbrook ME
+Bob's Auto Mart	o	2	Mt Sterling KY;Lewistown MT
+Bob's Automotive Service	o	2	Lomita CA;Mokena IL
+Bobs Automotive Services	o	2	Quincy MA;Belmont MA
+BobsAutoPerformanceLLC	o	2	Carroll OH;Lancaster OH
+Bob's Auto Service Center	o	2	Grand Rapids MI;Bloomington MN
+Bob’s Auto Shop	o	2	Myrtle Beach SC;Middleboro MA
+Bob's Auto Supply	o	2	Cleburne TX;Monticello KY
+Bobs Auto Works	o	2	Merced CA;Edgewood FL
+Bob’s Backyard Barbeque	d	2	Pickerington OH;Lancaster OH
+Bob's Bait Shop	o	2	Mesick MI;Isleton CA
+Bob's Bar and Grill	d	2	Lincoln CA;Yelm WA
+Bob's Barbeque	d	2	Mt Sidney VA;Middleton TN
+Bob's Barber Styling	o	2	Sarasota FL;South Lyon MI
+Bob's Barber Stylist	o	2	San Mateo CA;El Cajon CA
+Bob's Bargain Barn	o	2	Van Wert OH;Bradenton FL
+Bob's Bar & Grill	d	2	Ponca NE;Columbus OH
+Bob's BBQ Emporium	d	2	Mazomanie WI;Arena WI
+Bob's Beach Shack	o	2	Delavan WI;Lake Geneva WI
+Bob's Bicycles	o	2	Fort Walton Beach FL;Boise ID
+Bob's Bikes	o	2	Poolesville MD;Homewood AL
+Bobs & Brews	d	2	Clovis CA;Fresno CA
+Bob's Butcher Block	g	2	Georgetown Twp MI;Jenison MI
+Bob's Butcher Shop	g	2	Roscommon MI;Moberly MO
+Bob's Carpet	o	2	Mountain Home ID;Jonesboro AR
+Bob's Carpet and Flooring	o	2	Sarasota FL;Barnegat NJ
+Bob's Carry-Out	d	2	Martinsburg WV;Baltimore MD
+Bob's Collision Center	o	2	Weymouth MA;Norwalk CT
+Bob's Construction	o	2	Oronoco MN;Phoenix AZ
+Bob's Corner Deli	d	2	Bristol CT;Florence NJ
+bobs country kitchen	d	2	Irons MI;Lanesborough MA
+Bob's Country Market	o	1	Petersburg MI
+Bob's Country Market	g	1	Bovey MN
+Bob's Crab House	d	2	Jacksonville FL;Philadelphia PA
+Bob's Custom Meats	g	2	North Bend NE;Chester SD
+Bob's Cycle Center	o	2	Roseville CA;Fair Oaks CA
+Bob's Deli	d	2	Stuart FL;Roseburg OR
+Bob's Discount Mattresses	o	2	Colorado Springs CO;Monument CO
+Bob's Discount Pharmacy	p	2	Savannah TN;Dresden TN
+Bob's Distributing, Inc	o	2	Fort Worth TX;Grand Prairie TX
+Bob's Dogs	d	2	Fort Smith AR;Oak Island NC
+Bob’s Donuts	d	2	Mill Valley CA;San Francisco CA
+Bob's Drive Inn	d	2	Milford IA;Le Mars IA
+Bob's Electric	o	2	Port Angeles WA;Dodgeville WI
+Bob's Factory Outlet	o	2	Greeneville TN;Ashland WI
+Bob's Flower Shop	o	2	Belleville IL;Northampton PA
+Bobs Food Store	o	2	Gorman TX;Beverly Hills FL
+Bob's Foreign Car Repair	o	2	Hayes VA;North Little Rock AR
+Bob's Freeze	d	2	San Gabriel CA;Los Angeles CA
+Bobs Fuels	f	2	Brownwood TX;Glen Elder KS
+Bobs Gas	o	1	Puckett MS
+Bobs Gas	f	1	Oceanside CA
+Bob's Glass	o	2	The Dalles OR;Lake Mary FL
+Bob's Gym	o	2	San Diego CA;Marco Island FL
+Bob's Hair Shop	o	2	Mechanicsville VA;Phoenix AZ
+Bob's Hoagy Steaks	d	2	Hayward CA;Fremont CA
+Bob's IGA	g	2	Munising MI;Wrangell AK
+Bob's Inn	d	2	Murrysville PA;Kaukauna WI
+Bob's Kitchen	d	2	Land O Lakes FL;Irving TX
+Bob's Lock & Safe	o	2	Dixon CA;La Crosse WI
+Bob's Main Street Auto & Towing	o	2	West Bend WI;Hubertus WI
+Bob's Masterbend Muffler	o	2	Walterboro SC;Summerville SC
+Bob's Meat Market	g	2	St Albans VT;Lakewood NJ
+Bob Smith Auto Sales	o	2	Mineola TX;Mineola CA
+Bob Smoke Shop	o	2	Newark NJ;San Diego CA
+Bob's Motel	h	2	Commerce CA;Massena NY
+Bob's Muffler	o	2	Turlock CA;Galax VA
+Bob's Music	o	2	Olympia WA;Plattsburgh NY
+Bob's Original Sweeper Shop	o	2	Cold Spring KY;Erlanger KY
+Bob's Paint and Body Shop	o	2	West Orange TX;Broken Arrow OK
+Bob's Paint & Body	o	2	Canton TX;Fort Dodge IA
+Bob's Paint & Body Restorations	o	2	Four Oaks NC;Smithfield NC
+Bob's Pharmacy	p	2	Oklahoma City OK;Los Angeles CA
+Bob's Power Equipment	o	2	Vestavia Hills AL;Birmingham AL
+Bob's Pro Shop	o	2	Wilmington NC;Schenectady NY
+Bob's Quick Stop	f	1	Tifton GA
+Bob's Quick Stop	o	1	Irasburg VT
+Bob's Radiator Shop	o	2	Fillmore CA;San Bernardino CA
+Bob's Repair Shop	o	2	Amory MS;Augusta ME
+Bob's Seafood Market	d	2	Northfield NJ;Absecon NJ
+Bob's Shrimp	d	2	Gary IN;Hammond IN
+Bob's Smoke Shop	o	2	Pahrump NV;Oakland CA
+Bob's Snack Shack	d	2	Stanford KY;Farmersburg IN
+Bob's Sports Chalet	o	2	Bristol CT;Avon CT
+Bobs Steakhouse	d	2	Erie PA;Gettysburg SD
+Bob's Sub and Sandwich Shop	d	2	Brookville PA;Clarion PA
+Bob's Superette	f	2	Lincolnton NC;Clover SC
+Bob's Supermarket	g	1	Townsend MT
+Bob's Supermarket	o	1	Wolcott NY
+Bob's Take-N-Bake Pizza	d	2	Ceres CA;Modesto CA
+Bob Starks Beef Shop	g	2	McAllen TX;Mission TX
+Bob Steele Salon	o	2	Marietta GA;Alpharetta GA
+Bobs Texas T-Bone & Frostys Lounge	d	2	The Dalles OR;Rufus OR
+Bob's Tire and Auto Service	o	2	Brighton MI;Smithtown NY
+Bob's Tire Services	o	2	Riverside NJ;Springhill LA
+Bob's Tire Shop	o	2	Hillsville VA;San Antonio TX
+Bob's Tire Store	o	2	Eldon MO;Clare MI
+Bob's Towing & Recovery, Inc	o	2	Bay City MI;Lebanon IN
+Bob's Transmission Service	o	2	Spokane Valley WA;Wilton WI
+Bob's Tropical Fish	o	2	Augusta GA;Los Angeles CA
+Bob's Tropicals	o	2	Kapaa HI;Phoenix AZ
+Bobs True Value	o	2	Otsego MI;Lexington NE
+Bobs True Value Hardware	o	2	Whiting NJ;Longview WA
+Bob's Up The Creek Outfitters	o	2	Moneta VA;Amherst VA
+Bob's Used Cars	o	2	Fuquay Varina NC;Lexington KY
+Bobs 14th Street Bikes & Surreys	d	1	Ocean City NJ
+Bob's 151 Transmission Center	o	1	Fond du Lac WI
+Bobs 19	o	1	West Islip NY
+Bob's 19th Hole	d	1	South Bend IN
+Bob's 1-Stop Auto Center-Parts & Cars	o	1	Clinton IA
+Bob's 21 Club	d	1	Post Falls ID
+Bob's 231 Car Sales	o	1	Lebanon TN
+Bob's 303 Cafe	d	1	Minneapolis MN
+Bob's 66 Tire & Auto	o	1	Maryland Heights MO
+Bob's 82 Mini Mart	o	1	Hulbert OK
+Bob's 88 Shabu Shabu	d	1	Rockville MD
+Bob's 8th Street Drive Thru and Maka Mia Pizza	f	1	Cincinnati OH
+Bob's 99 Store	o	1	Brooklyn NY
+Bob's A-1 Cash Register	o	1	San Francisco CA
+Bob's AAA paint & body	o	1	De Leon Springs FL
+Bob's A/C and Auto Repairs	o	1	Alamo TX
+Bob's Ace Hardware	o	1	Syracuse NY
+Bob's Adium	f	1	Brandon MN
+Bob's Adult Videos and Books	o	1	Salem OR
+Bob's Advanced Auto and Tire	o	1	Coal City IL
+Bobs Af Super, Inc	g	1	Lakin KS
+Bob's After Hours Auto Repair, LLC	o	1	Aurora CO
+Bob S Airboat Services	o	1	Jupiter FL
+Bob's Air Conditioning	o	1	Marco Island FL
+Bob's Airport Cafe	d	1	Corona CA
+Bob Saks of Farmington Hills	o	1	Farmington Hills MI
+Bob's Alignment & Muffler	o	1	Manning SC
+Bob's All Makes Auto Repair	o	1	Pasadena MD
+Bob & Sally Mooney Hall	e	1	Richmond VA
+Bob Salon Llc	o	1	Austin TX
+Bob & Sal's Quicky Lube 2.0	o	1	New York NY
+BOBS American Store & Cafe	d	1	Shady Spring WV
+Bob's American Used Cars	o	1	Ephrata PA
+Bob Sands Fishing Tackle	o	1	Van Nuys CA
+Bob Sang Korean BBQ	d	1	Antioch CA
+Bob Sang Korean Kitchen	d	1	Niles IL
+Bob Sang Stadium	e	1	Huntington WV
+Bob San Restaurant	d	1	Chicago IL
+Bob's Antique Auto Parts	o	1	Gardena CA
+Bobs appliance and hvac repairs	o	1	Morton PA
+Bob's Appliance Center	o	1	Cassville MO
+Bob's Appliance Repair Service LLC	o	1	Rochester MN
+Bob's Appliance Sales and Services	o	1	Sumter SC
+Bob's Appliance Sales & Service	o	1	Concord NC
+Bob's Appliance Service	o	1	San Francisco CA
+Bob's Archery	o	1	Morocco IN
+Bob Saremi Auto	o	1	Bakersfield CA
+Bobs Army & Navy	o	1	Clearfield PA
+Bob's Army Navy Surplus	o	1	Keithville LA
+Bob Sass Flowers	o	1	Hastings NE
+Bob's Athletic Wear / Sparkle Sports	o	1	Moultrie GA
+Bob's Atomic Burgers	d	1	Golden CO
+Bob Sato's Auto Repair Shop	o	1	Waipahu HI
+Bob's At The Marina	d	1	Stockton CA
+Bob's Audiovideo & Appliances	o	1	Celina OH
+Bob Sauers' Cycle Shop	o	1	New Berlin PA
+Bob's Auto and Brakes	o	1	Ocala FL
+Bob's Auto and Tire Service	o	1	San Bernardino CA
+Bob's Auto and Truck Painting	o	1	Red Bluff CA
+Bob's Auto and Truck Repair	o	1	Vineland NJ
+Bob's Auto Body and Paint	o	1	Provo UT
+Bob's Auto Body & Auto Repair	o	1	Daytona Beach FL
+Bob's Auto Body Collision Specialists, INC	o	1	Boscobel WI
+Bob’s Auto Body Llc	o	1	Pikesville MD
+Bob's Auto Body & Paint	o	1	Tomahawk WI
+Bob's Auto Body & Refinishing	o	1	New Salem PA
+Bob's Auto Body Repair	o	1	Cathedral City CA
+Bob's Auto Body Sales	o	1	St Clairsville OH
+Bob's Auto Body Sales & Service	o	1	Souderton PA
+Bob's Auto Body & Truck painting	o	1	Salem OR
+Bob's Auto Care	o	1	Lisbon ME
+Bob's Auto Center Wilmington	o	1	Wilmington NC
+Bob's Auto Collision	o	1	Halethorpe MD
+Bob's Auto Detailing & Sales	o	1	Auburn MI
+Bob's Autodynamics	o	1	Las Vegas NV
+Bob's Auto Electric and Repair	o	1	La Verne CA
+Bob's Auto & Equipment Repair	o	1	Riverton WY
+Bob's Auto Exchange	o	1	Harrisburg PA
+Bob's Auto Express	o	1	Spring TX
+Bob's Auto Gallery	o	1	New York NY
+Bob's Autoglass -N- Tint	o	1	Yucca Valley CA
+Bob's Auto Glass Repair	o	1	Brookfield WI
+Bob's Auto Hail Repair	o	1	Oklahoma City OK
+Bob's Auto Machine	o	1	Bristol CT
+Bob's Auto Maintenance	o	1	Wilmington CA
+Bob's Automatic Transmissions Sales & Service	o	1	Tucson AZ
+Bob's Automobilia	o	1	Templeton CA
+Bobs Automotive and Fabrication	o	1	Mishawaka IN
+Bob's Automotive and Muffler	o	1	Deridder LA
+Bob's Automotive And Towing	o	1	Kennewick WA
+Bob’s Automotive Inc	o	1	Fairfield IA
+Bob's Automotive Machine Shop Inc	o	1	La Crescenta CA
+Bob's Automotive Performance	o	1	Medford OR
+Bob's Automotive Repair and Service	o	1	Middle River MD
+Bob's Automotive Service and Truck Repair	o	1	Harrisburg PA
+Bobs Automotive Service of Sunrise	o	1	Sunrise FL
+Bob's Automotive & Wrecker Service	o	1	Dover NH
+Bobs Auto NAPA Service Center	o	1	Hamilton IN
+Bob's Auto Orphanage	e	1	Kutztown PA
+Bob's Auto Paint & Equipment	o	1	Merced CA
+Bob's Auto Parts & Repair	o	1	East Saint Louis IL
+Bob's Auto Pro Inc	o	1	Warners NY
+Bob's Auto Radiator	o	1	Feeding Hills MA
+Bob's Auto Ranch	o	1	Lino Lakes MN
+Bob's Auto Refinishing	o	1	Kahului HI
+Bob's Auto Refinishing LLC	o	1	Wailuku HI
+Bob's Auto Repair and Collision Center	o	1	Tallahassee FL
+Bob's Auto Repair And Radiator Shop	o	1	Sharon PA
+Bob's Auto Repair and Sales LLC	o	1	Anthony FL
+Bob's Auto Repair and Towing	o	1	Corvallis OR
+Bob's Auto Repair of Boise	o	1	Garden City ID
+Bob's Auto Repair of Kingston	o	1	Kingston NH
+Bob's Auto Repairs	o	1	Wingdale NY
+Bob's Auto Repair Service	o	1	Bridgeport CT
+Bob's Auto Repair Shop And Sales, Llc	o	1	Fort Myers FL
+Bob's Auto Repair & Tow	o	1	Glenoma WA
+Bob's Auto Sales & Salvage	o	1	Arkdale WI
+Bob's Auto Shack	o	1	Sedalia MO
+Bob's Auto & Son's Storage Center	o	1	Bishop CA
+Bob's Autos & Parts	o	1	Plainfield Twp MI
+Bob's Auto Sport	o	1	West Babylon NY
+Bob's Auto Sports	o	1	Tampa FL
+Bob's Auto Store	o	1	Orangeburg SC
+Bobs Auto Supply - Adams	o	1	Adams NY
+Bobs Auto & Tire Service	o	1	Masury OH
+Bob's Autotorium	o	1	Whitaker PA
+Bob's Auto Towing	o	1	Vernal UT
+Bobs Auto Trim And Interiors	o	1	Castle Rock CO
+Bob's Auto & Truck Center	o	1	Phoenixville PA
+Bob's Auto Truck & Equipment Repair	o	1	Eaton OH
+Bob's Auto & Truck Stop	f	1	Pixley CA
+Bob's Auto Wholesale	o	1	Holly MI
+Bob's Auto World & Body Shop	o	1	Geneva OH
+Bobs Auto Wrecking inc	o	1	Milan OH
+Bob's Auto Wrecking & Recovery	o	1	Milan OH
+Bobs Back Antiques	o	1	Chatham MA
+Bobs Back Yard Art	o	1	Fort Worth TX
+Bob's Bagels	d	1	Lyndhurst NJ
+Bob,'s Bait And Tackle Shop	o	1	Marshalltown IA
+Bob's Bait Shack	o	1	Winthrop MA
+Bob’s Bait Shop & C-Store	f	1	Gettysburg SD
+Bob's Bakery Distributors	d	1	Bohemia NY
+Bob's Bake Shop	d	1	Alfred ME
+Bob's Balloons	v	1	Davenport FL
+Bob's Bar At Russ' Barn & Grille	d	1	Silver Lake IN
+Bob's Barber	o	1	Erie KS
+Bob's Barber Shop and Salon	o	1	Fishersville VA
+Bob's Barber & Style Shop	o	1	Atoka TN
+Bob's Barber & Stylg Shop	o	1	Cincinnati OH
+Bob's Bar-B-Q Pit	d	1	Tacoma WA
+Bob’s Bar-B-Que Kapolei	d	1	Kapolei HI
+Bob's Bar Dining & Motel	d	1	Neihart MT
+Bobs Bargain Outlet LLC	o	1	Johnstown NY
+Bobs Bargains	o	1	Sheridan AR
+Bob's Bar & Grill LLC	d	1	Buckeye Lake OH
+Bob's Bar High Hampton	d	1	Whitehall NY
+Bob's Barn	g	1	Fairfield IA
+Bob's Barn Antiques and Collectibles	o	1	Littleton NH
+Bob's Bar NYC	d	1	New York NY
+Bob’s Bar & Q	d	1	Gambrills MD
+Bob's Barricades	o	1	Fort Myers FL
+Bob's Barronett Produce	g	1	Barronett WI
+Bob's BBQ	d	1	Honolulu HI
+Bob's BBQ & Country Cooking	d	1	Portsmouth VA
+Bob's Beach Bicycle Works	o	1	Indialantic FL
+Bob's Beach Books	o	1	Lincoln City OR
+Bob's Beachside Bar and Grill	d	1	St Peters MO
+Bob's Bear Bait LLC	o	1	Appleton WI
+Bob's Beauty Salon	o	1	Owenton KY
+Bobs Bedding & Furniture	o	1	Tarentum PA
+Bob's Beds Mattress Outlet	o	1	Riverview FL
+Bob's Beer and Soda	o	1	Hanover PA
+Bob's Beer and Wine	o	1	Bellingham MA
+Bob's Beer Distributor	o	1	Pleasant Hills PA
+Bob's Beer Vault	d	1	Mesick MI
+Bob's Belts	o	1	Palm Desert CA
+Bobs Benz And Brits	o	1	Burien WA
+Bob's Best Corndogs	g	1	Belton TX
+Bob's Best Shot	d	1	Mediapolis IA
+Bob's Better Burger	d	1	Midland TX
+Bob's Beverage	o	1	Ridgway PA
+Bob's Beverages and Drive Thru	d	1	New Philadelphia OH
+Bob's Bicycle And Repair	o	1	Evansville IN
+Bob's Bicycle Shop	o	1	Indian Harbour Beach FL
+Bob's Big Beef Barbecue & Catering	d	1	Berkeley Springs WV
+Bob's Big Beef Inc	d	1	Berkeley Springs WV
+Bob’s Big Belly Deli & Market	d	1	Ellwood City PA
+Bob's Big Boards	o	1	Longview WA
+Bobs big booms fireworks and more	o	1	New Whiteland IN
+Bob's Big Boys Toys	o	1	El Paso TX
+Bob's Big Cup	d	1	Helena MT
+Bob’s Big Dog Deer Processing	g	1	Macedon NY
+Bob's Big Gas Subs and Pub	d	1	Winston-Salem NC
+Bob's Big Tent Fireworks	o	1	Leitchfield KY
+Bob's Billiards	d	1	Jermyn PA
+Bob’s Billiards & BBQ	d	1	Mountain Home AR
+Bobs Binding, Llc	o	1	Minneapolis MN
+Bob's Bins	o	1	Ludlow MA
+Bob's Bird House	o	1	Delaware City DE
+Bob's Biscotti, Benish's Bakery	d	1	Kansas City MO
+Bob's Bistro	d	1	O'Fallon MO
+Bob's Bitchin' BBQ	d	1	Dodgeville WI
+Bob's Blueberry Farm	o	1	Hudson FL
+Bob's Blueberry Patch	g	1	Kent WA
+Bob's Blue Collar Tavern	d	1	Elgin TX
+Bob's Blues & Jazz Mart	o	1	Chicago IL
+Bob's BMW	o	1	Jessup MD
+Bob's Boat Trailers	o	1	Norfolk VA
+Bob's Bodacious Bbq	d	1	Los Alamos NM
+Bob's Body and Paint	o	1	Williamsburg OH
+Bob's Body Business	o	1	Le Roy MN
+Bob's Body Craft	o	1	Brookfield IL
+Bob's Body & Service	o	1	Norwalk OH
+Bob's Body Shop Inc	o	1	Tremonton UT
+Bobs Bookstore	o	1	Salem OH
+Bob's Boot & Shoe Repair	o	1	Temple TX
+Bobs Bottle Shop	o	1	El Cajon CA
+Bobs, Bouffants & Buzzcuts	o	1	Chicago IL
+Bob's Bowling	e	1	Tilden NE
+Bob's Bowling Alley	e	1	Metropolis IL
+Bob's Brainfreeze	d	1	Salt Lake City UT
+Bob's Brake & Alignment	o	1	Pueblo CO
+Bobs Brake Barn LLC	o	1	Ionia MI
+Bob's Brake Muffler & Auto Repair	o	1	Warminster PA
+Bob's Bread Barn	d	1	Gilbertsville PA
+Bob's Breadworks	d	1	Stowe VT
+BOBS Breakfast on Beech Street	d	1	Abilene TX
+B.O.B.'s Brewery	d	1	Grand Rapids MI
+Bob's Brickyard	o	1	Milford MI
+Bob's Bridge Collision Center (bbcc)	o	1	Fremont CA
+Bob's British Bike Company	o	1	Jupiter FL
+Bob's Broiled Chicken	d	1	Portsmouth NH
+Bob's Broiler	d	1	San Francisco CA
+Bobs Budget Pharmacy	p	1	Tucumcari NM
+Bob's Buff & Shine	o	1	Grants Pass OR
+Bob's Bug Barn	f	1	Tucson AZ
+Bob's Bullpen	o	1	Alpena MI
+Bob's Bullseye Auto Glass	o	1	Duluth MN
+Bob's Bump Shop	o	1	Cass City MI
+Bob's Bunz Bakery & Restaurant	d	1	Islamorada FL
+Bob's Burger	d	1	New York NY
+Bob’s Burger Barn	d	1	Pipe Creek TX
+Bob's Burger & Brew	d	1	Marysville WA
+Bob's Burger Express	d	1	Salem OR
+Bob's Burgers and Brew - Downtown	d	1	Bellingham WA
+Bob's Burgers And Salads	d	1	Layton UT
+Bob's Burgers at the 50's Style Diner	d	1	Pigeon Forge TN
+Bob's Burgers & Brew Birch Bay	d	1	Blaine WA
+Bob's Burger Shack	d	1	Brookeland TX
+Bob's Burgers, Pasta, & Pizza	d	1	Bells TN
+Bob's Burgerz	d	1	Austin TX
+Bobs Business	o	1	Bensenville IL
+Bob's Butcher Block West	g	1	Holland MI
+Bob's Cabinet Center	o	1	Cleveland OH
+Bob's Cabins On Lake Superior	h	1	Two Harbors MN
+Bob's cafeteria food truck	d	1	Plymouth IN
+Bobs Cajun Boil Restaurant & Market	d	1	Victorville CA
+Bob's Camper & RV	o	1	Williamstown MA
+Bob's Campground	h	1	Newellton LA
+Bob's Candy Service	o	1	Yankton SD
+Bob's Canine Academy	o	1	Harrington DE
+Bob's Canopies	o	1	Louisville OH
+bob's car audio	o	1	Rockford IL
+Bob's Car Audio & Electronics	o	1	Torrance CA
+Bob's Carbs	o	1	Oceanside CA
+Bob's Car Center	o	1	Orlando FL
+Bob's Car Cleaning and Used Car Sales	o	1	Schenectady NY
+Bob's Car Corner	o	1	Roanoke VA
+Bob's Card and Gift Shop	o	1	New York NY
+Bob's Card & Gift (Hallmark)	o	1	Southampton PA
+Bob's Cards & Gifts	o	1	New York NY
+Bob’s Caribbean BBQ	d	1	Orofino ID
+Bob's Car Korner Truck & Bus	o	1	Oklahoma City OK
+Bob's Carlsbad Clock Shop	o	1	Carlsbad CA
+Bob's Carpet Mart	o	1	Venice FL
+Bob's Carpets	o	1	Brodhead WI
+Bob's Carpet Service	o	1	Bayonne NJ
+Bob's Carry Out and Deli	d	1	New Hudson MI
+Bob's Carryout & Delivery	d	1	Sioux Falls SD
+Bobs Carry Out Pileem Up	d	1	Charlotte NC
+Bob's Carwash And Detail	o	1	Roseville CA
+Bob's Carwash Of Kannapolis	o	1	Kannapolis NC
+Bob’s Catfish N More	d	1	Georgetown TX
+Bob's CB Shop	o	1	Strattanville PA
+Bob's Cellular	o	1	Brownsville TX
+Bob Schaefer Hall	h	1	Green Bay WI
+Bob's Chair Shop	o	1	Lancaster KY
+Bob Scheer Piano Service	o	1	Edmond OK
+Bob's Chevy Trucks	o	1	Mesa AZ
+Bob's Chicken and Seafood	d	1	Mansfield TX
+Bob Schmidt Body Shop	o	1	Dekalb IL
+Bob Schoen Auto Services	o	1	Louisville KY
+Bob Schoenborn's Jewelry	o	1	Kiel WI
+Bob's Chop Shop	o	1	Argentine Twp MI
+Bob’s Chowder Bar And BBQ	d	1	La Conner WA
+Bob's Christmas Village, LLC	e	1	Chillicothe MO
+Bob's Chrome Zone	o	1	Lake Station IN
+Bob's Citgo	f	1	Oshkosh WI
+Bob's Citgo Gas Station	f	1	Trenton NJ
+Bob's City Garage	o	1	Corpus Christi TX
+Bob's Classic Auto Glass	o	1	Blachly OR
+Bob's Classic Barber Shop	o	1	Oklahoma City OK
+Bob’s Classic Bicycles	o	1	Sidney OH
+Bob's Classic Bikes	o	1	Westport IN
+Bobs Classic Brass and Brew	d	1	Wenatchee WA
+Bob's Classic Chevy	o	1	Mesa AZ
+Bobs Classic Golf Cart Repair	o	1	La Quinta CA
+Bob's Classic Kicks	o	1	Detroit MI
+Bobs Classic Restaurant	d	1	East Wenatchee WA
+Bob's Classic Restaurant & Distillery	d	1	East Wenatchee WA
+Bob's Classic Restoration	o	1	Maple Grove WI
+Bob's Clock Repair Services of Winston	o	1	Winston-Salem NC
+Bob's Club	d	1	Elk Grove CA
+Bob's Cobblery	o	1	Minocqua WI
+Bobs Coffee And Doughnuts Inc	d	1	Los Angeles CA
+Bob's Coffee & Doughnuts	d	1	Los Angeles CA
+BOBS COIN Jewelry & Resale	o	1	Cuero TX
+Bob's Coins and hobbies	o	1	Milwaukee WI
+Bob's Coins And Jewelry	o	1	Summerfield FL
+Bob's Coins & Jewelry	o	1	Summerfield FL
+Bob's Coins of Manchester	o	1	Manchester NH
+Bob's Collision	o	1	Buffalo NY
+Bobs collision and auto body repair	o	1	Canby MN
+Bob's Collision & Customs	o	1	Preston NY
+Bob's Collision Repair Inc	o	1	Excelsior Springs MO
+Bob's Collision Service	o	1	Grand Rapids MI
+Bob's Comic Castle	o	1	Muncie IN
+Bob's Comics	o	1	Birmingham AL
+Bob's Complete Auto	o	1	Waterford MI
+Bob's Complete Automotive Repair	o	1	Chino Valley AZ
+Bob's Complete Auto Service	o	1	Salem OH
+Bob's complete construction Inc	o	1	Wyoming MI
+Bob's Computers and Repairs	o	1	Conroe TX
+Bob's convenience & smoke shop	o	1	Springfield MA
+Bob's Convenience Store and Gas	f	1	Oklahoma City OK
+Bob's Convenient Mart	o	1	Goldsboro NC
+Bob's Corner Store	o	1	Romulus NY
+Bob Scott Nursery	o	1	Yukon OK
+Bob Scott Rv's Inc - Sales	o	1	Grand Junction CO
+Bob Scott RVs - Parts and Service	o	1	Grand Junction CO
+Bob & Scott's	g	1	Primghar IA
+Bob Scott's Authentic Indian Jewelry	o	1	Grand Lake CO
+Bobs Country Bar	d	1	Niagara WI
+Bob's Country Body Shop	o	1	Storm Lake IA
+Bob's Country Corner	g	1	Menlo Park CA
+Bob's Country Meats	g	1	Santa Clarita CA
+Bob's Cowboy Bar and Rodeo Room	d	1	Guymon OK
+Bob's Crab Shack	d	1	Jacksonville FL
+Bob's Curb Market	f	1	Greensboro NC
+Bob's Custom Auto Body & Paint	o	1	Orlando FL
+Bob's Custom Car Cleaning	o	1	Danville VA
+Bob's Custom Cycle	o	1	Lowry MN
+Bob's Custom Firearms	o	1	Palmetto GA
+Bobs Custom Framing	o	1	San Francisco CA
+Bobs Custom Furniture Shop	o	1	Stringer MS
+Bob's Custom Paint Inc	o	1	Glendale AZ
+bobscustomplates	o	1	Warren MI
+Bob's Custom Saddles	o	1	Scottsdale AZ
+Bob's Custom Shoe Repair	o	1	Vero Beach FL
+Bob's Custom Trophies	o	1	Indianola IA
+Bob's Custom Woodworks	o	1	Helena MT
+Bob's cutlery	o	1	Dover PA
+Bob's Cycle Barn And Museum	o	1	Charles City VA
+Bob's Cycle Repair	o	1	Houston OH
+Bobs Cycle Sounds	o	1	Huber Heights OH
+Bob's Dairy Dream	d	1	East Peoria IL
+Bob's Dairyland	d	1	Roan Mountain TN
+Bob's Deals On Wheels Llc	o	1	Elkhart IN
+Bob's Deer Processing	g	1	Middlebury Twp MI
+Bob's Defense and Electronics Products	o	1	Oelwein IA
+Bob's Delcatesn	d	1	Port Chester NY
+Bob's Deli Grocery	d	1	New York NY
+Bob's Deli Station	d	1	Houston TX
+Bob's Design and Estate Jewelry	o	1	Boca Raton FL
+Bob's Designs	o	1	Midland TX
+Bob's Detailing LLC	o	1	Ashtabula OH
+Bob's Detail Shop	o	1	La Habra CA
+Bob's Diesel	o	1	Yuma AZ
+Bobs Diner and Bakery	d	1	Greybull WY
+Bob's Discount Alcohol and Firearms	o	1	Topeka KS
+Bob's Discount Carpet	o	1	Grass-Valley CA
+Bobs Discount Floors Llc	o	1	Klamath Falls OR
+Bob's Discount Furniture Careers	o	1	Manchester CT
+Bob's Discount Furniture Distribution Center	o	1	Taftville CT
+Bob's Discount Furniture Flushing	o	1	Flushing NY
+Bob's Discount Furniture Freehold	o	1	Freehold NJ
+Bob's Discount Furniture Lowell	o	1	Lowell MA
+Bob's Discount Furniture North Plainfield	o	1	North Plainfield NJ
+Bob's Discount Furniture Reading	o	1	Reading PA
+Bob's Discount Furniture Stamford	o	1	Stamford CT
+Bob's Discount Furniture Warehouse	o	1	Shorewood IL
+Bob's Discount Hardware	o	1	Robertsdale AL
+Bob's Discount Home Improvement Center	o	1	Effingham IL
+Bob's Discount House	o	1	South Yarmouth MA
+Bobs Discount Liquor Inc	o	1	New York NY
+Bob's Discount Liquors # 8	o	1	Union City CA
+Bob's Discount Liquors #9	o	1	Santa Clara CA
+Bob's Discount Marine Supply	o	1	Port Orange FL
+Bob's Discount Plants	o	1	Port Orange FL
+Bob's Discount Store	o	1	Englewood TN
+Bob's Discount Tire & Auto	o	1	Largo FL
+Bobs Discount Tobacco & Beer	o	1	Clarksville TN
+Bob's Dive Shop	o	1	Fresno CA
+Bob's Dog House	d	1	Spring Hill FL
+Bob's Donut & Pastry Shop	d	1	San Francisco CA
+Bob's Donuts at Farmer's Market	d	1	Los Angeles CA
+Bob's Donuts & Deli	d	1	Eugene OR
+Bobs Donut Shop	d	1	Mckees Rocks PA
+Bobs Downtown Diner	d	1	Mobile AL
+Bob's Downtown Restaurant	d	1	Mobile AL
+Bob's Drive-In Hamburger	d	1	Meade KS
+Bobs Drive Thru	o	1	Cambridge OH
+Bobs Driveway	h	1	Port Richey FL
+Bobs Drugs	p	1	Hesperia MI
+Bob's East Side Deli	d	1	Las Vegas NV
+Bob's Eatery	d	1	Blue Ridge GA
+Bobs Egg Palace	d	1	Chicago IL
+Bob's El Aguila Negra	d	1	Los Angeles CA
+Bob's Electrical Service	o	1	Kenton OH
+Bobs Electric Food Truck	d	1	Sisters OR
+Bob's Electric Motor Service Inc	o	1	Denver CO
+Bob's Electric of Wausau	o	1	Wausau WI
+Bob Self Shoes	o	1	Dumas TX
+Bob Sellers Auto Clinic	o	1	Daytona Beach FL
+Bob's El Stop	d	1	Chicago IL
+Bob's Engine	o	1	Tarzana CA
+Bobs Engines and Transmissions	o	1	Calimesa CA
+Bob's Engine Service	o	1	Fond du Lac WI
+Bobs Enterprise	o	1	Hurricane UT
+Bob Sept DVM	o	1	Chugiak AK
+Bob's Equipment Repair	o	1	West Plains MO
+Bob's Equipment Sales & Rentals	o	1	Honolulu HI
+Bob's Espresso	d	1	Snoqualmie Pass WA
+Bob's Espresso Bar	d	1	North Hollywood CA
+B obsessed hair braiding	o	1	Baltimore MD
+Bob Settle Sales Co	o	1	Fort-Smith AR
+Bob's Express	d	1	Richmond TX
+Bob's Express & Catering	d	1	Mc Kees Rocks PA
+Bob's E-Z Stop Convenience Store	o	1	Nixa MO
+Bob's F 100 Parts	o	1	Riverside CA
+Bob's Factory Outlet Park Falls	o	1	Park Falls WI
+Bob's Family Barber Shop	o	1	Great Meadows NJ
+Bob's Family Furniture	o	1	Palmyra NY
+Bob's Famous Bar-B-Q Pit	d	1	Jacksonville FL
+Bob's Famous BBQ	d	1	Yulee FL
+Bob's Famous Boiled Peanuts	o	1	Headland AL
+Bob's Famous Corner	d	1	Point Pleasant Beach NJ
+Bob's Famous Foodmart and Discount Liquors	o	1	Stoughton MA
+Bob's Famous Ice Cream and Gourmet Express Deli	d	1	Bethesda MD
+Bob's Farm Home and Garden	o	1	Dover Foxcroft ME
+Bob's Farmhouse Furniture	o	1	Newhall CA
+Bob's Farm Market	g	1	Wethersfield CT
+Bob's Fender Shop Inc	o	1	Hilo HI
+Bob's Fine Cars	o	1	Eureka CA
+Bob's Fine Food and BBQ	d	1	Dadeville AL
+Bob's Fine Vine Charcoal	o	1	Eugene OR
+Bob's Fine Wines	o	1	San Clemente CA
+Bob's Fireworks City	o	1	Bismarck ND
+Bob's Fish and Seafood	d	1	Oklahoma City OK
+Bob's Fishing Hole	o	1	Chesapeake VA
+Bob's Fishing Lake & Camp Grounds	h	1	Savannah MO
+Bob's Fishing Tackle	o	1	Norwalk CA
+Bob's Fishkill Auto Body	o	1	Fishkill NY
+Bobs Fish Lakes	o	1	Mt Airy NC
+Bob's Fish Market	d	1	Shelter Island NY
+Bob’s Fish & Seafood MWC	d	1	Oklahoma City OK
+Bob's Fitness Complex	o	1	Bellevue NE
+Bobs Fix-It	o	1	Eloy AZ
+Bob's Flags	o	1	Pineville NC
+Bob's Flatbed Services	o	1	Ossining NY
+Bob's Flooring & Restoration	o	1	Mountain Home ID
+Bob's Flowers	o	1	Tifton GA
+Bob's Flower Shop and Greenhouse	o	1	Kiowa KS
+Bob's Foam Factory	o	1	Fremont CA
+Bob's Food City	g	1	Mt Ida AR
+Bob's Food Court	d	1	Geneva-on-the-Lake OH
+Bob's Food Enterprise Inc	d	1	Vienna VA
+Bob's Food & Fuel	f	1	Lexington SC
+Bob's Foodliner	g	1	Scott City MO
+Bob's Food & Liquor	o	1	Woodland CA
+Bob's Food Market	d	1	Philadelphia PA
+Bob's Food Mart and Liquors	o	1	Los Angeles CA
+Bob's Food Shop	g	1	Covington KY
+Bob's Footlongs	d	1	Fortuna CA
+Bob's Foreign Auto, Inc	o	1	Colorado Springs CO
+Bob's Foreign Auto Repair	o	1	Clovis CA
+Bob's Foreign Car Service	o	1	New Hartford CT
+Bob’s Franks	d	1	Monticello KY
+Bob's Fresh Seafood	d	1	Naples FL
+Bob's Friendly Auto Repairs Inc	f	1	Midland Park NJ
+Bob's Frozen Custard	d	1	Belle MO
+Bob's Full Service	o	1	Roland AR
+Bob's Full Service Station	f	1	Sulphur LA
+Bob's Furniture & Bedding	o	1	Middlebury VT
+Bob's Furniture & Mattress of North Carolina	o	1	Asheboro NC
+Bobs furniture Warehouse	o	1	Livonia MI
+Bob's Garage and Bar	d	1	Scottsbluff NE
+Bob's Garage And Towing	o	1	Lewisport KY
+Bob's Garage Auto Sales and Towing	o	1	Storm Lake IA
+Bob's Garage & Diesel	o	1	Tooele UT
+Bob's Garage Inc	o	1	Biddeford ME
+Bob's Garage & Towing	o	1	Painesville OH
+Bob's Garden	g	1	McEwen TN
+Bob's Garden Center	o	1	Egg Harbor Twp NJ
+Bobs Garden Center H&Gs	o	1	Egg Harbor Township NJ
+Bob’s Gas Inc	f	1	St Lawrence SD
+Bob's Gasoline Alley	o	1	Cuba MO
+Bob's General Store	f	1	Hungry Horse MT
+Bob's German Auto Repair	o	1	Stockton CA
+Bob's Gift & Garden Center	o	1	Southgate MI
+Bob's Girl Produce	g	1	West Jefferson NC
+Bob's Glass Plus	o	1	Ponca City OK
+Bob's Glass Service Inc	o	1	Waukesha WI
+Bobs Glass Shop	o	1	San Diego CA
+Bob's Glass Works	o	1	Jersey City NJ
+Bob's Goat Barn	o	1	Slater IA
+Bob's Golden Palace	o	1	Flushing NY
+Bob's Gone Saloon	d	1	Huber Heights OH
+Bob's Good Burger	d	1	Clovis CA
+Bob's Gotcha Covered at Beaver Toyota	o	1	St Augustine FL
+Bob's Greenhouse	o	1	Havre MT
+Bob's Grill and Cafeteria	d	1	Conway AR
+Bob's Grill & Cafe	d	1	Omaha NE
+Bob's Grocery and Market	o	1	Balch Springs TX
+Bob's Grocery & Market	g	1	Sandersville MS
+Bob's Grocery & Meat Market	g	1	Grannis AR
+Bobs Guide Service	d	1	Laguna Vista TX
+Bob's Guitar Hospital	o	1	Red Bank NJ
+Bob's Guitars	o	1	Cedar Falls IA
+Bob's Gun and Tackle Shop Inc	o	1	Hastings MI
+Bob's Gun & Archery Shop	o	1	Webster MA
+Bob's Gun Exchange	o	1	Darien CT
+Bob's Gun Repair & Sales	o	1	Sherwood Twp MI
+Bob's Guns	o	1	Edenton NC
+Bob's Guns & Bows LLC	o	1	Ridgeley WV
+Bob's Gun Shop & Indoor Shooting Range	o	1	McKean PA
+Bob's Guns & Knives	o	1	Jefferson City MO
+Bob's Guns & Sporting Goods	o	1	Mountain Home AR
+Bob's Gun & Tackle Shop	o	1	Hastings MI
+Bob's Hair And Design	o	1	Phoenix AZ
+Bob's Hair Center	o	1	Cleveland OH
+Bob's Haircutting	o	1	Langdon ND
+Bob's Hair Designs	o	1	Philadelphia PA
+Bob's Hairport	o	1	DeMotte IN
+Bob's Hamburg	d	1	Akron OH
+Bob's Hamburgers	d	1	Harbor City CA
+Bob's Hamburg on Wheels	d	1	Uniontown OH
+Bob's Handyman	o	1	Nederland TX
+Bob's Handyman & Maintenance Services	o	1	Augusta GA
+Bob's Handyman Services	o	1	Vallejo CA
+Bob's Handy Pantry	o	1	Portland OR
+Bobs Hardware	o	1	Rockford IL
+Bobs Hardware Inc	o	1	Philadelphia PA
+Bob's Hardware & Supply	o	1	Baxley GA
+Bob's Hardwoods	o	1	Paradise CA
+Bob's Haven Deli	d	1	Phoenixville PA
+Bob's Hawaiian Style Restaurant	d	1	Gardena CA
+Bob Shaw Lock and Key	o	1	Indianapolis IN
+Bob Shaws Italian Sandwich Shop	d	1	Manchester NH
+Bobs Heating & Cooling	o	1	Berry AL
+Bob's Heating, Cooling & Sheet Metal Work	o	1	Blue Island IL
+Bob Shelton Stadium	e	1	Buda TX
+Bob & Sheree's Beer & Wine Shop	o	1	Fayetteville NC
+Bob & Sher's	d	1	Cleveland OH
+Bob Shetler Campground	h	1	Johnston IA
+Bob's Hienie's McCarthy's (Of Tinley Park)	d	1	Tinley Park IL
+Bob’s High Rock Airfield	d	1	Dawson MD
+Bobs Hitches and Trailer Repair	o	1	Hesperia CA
+Bob's Hobbies and Collectibles	o	1	Springfield MA
+Bob's Hobby Center	o	1	Saint Cloud FL
+Bobs Hobby Shop	o	1	Watervliet MI
+Bob's Hobby Shop & RC	o	1	Midway AR
+Bob Shoda Hair	o	1	Beverly Hills CA
+Bob's Home Appliance Service	o	1	Harrison NY
+Bob's Homebrew Supply	g	1	Seattle WA
+Bob's Home Cooking	d	1	Duluth GA
+Bob's Home Improvement Co	o	1	Anamosa IA
+Bob's Home Improvements	o	1	Lebanon CT
+BOB'S Homemade BAKE SHOP	d	1	Waterboro ME
+Bob's Homemade Ice Cream	d	1	Bolton Landing NY
+Bob's Home Maintenance Plus	o	1	Mount Holly VT
+Bobs Hometown Hardware	o	1	Elfrida AZ
+Bob's Hometown Pizza	d	1	Noel MO
+The Bob Shoppe	o	1	Woodburn OR
+Bob Shore Stadium	e	1	Camdenton MO
+Bob's Hot Dogs LLC	d	1	Savannah GA
+Bob's House	d	1	Tompkinsville KY
+Bob's House of Basses	o	1	Bowie MD
+Bob's House of Crabs	d	1	Philadelphia PA
+Bob's House of Gold LaserWash Car Wash	o	1	West Lafayette IN
+Bob's House of Honda	o	1	Jackson TN
+Bob's Icebox Repair	o	1	Belgrade MT
+Bob Siemon Designs	o	1	Santa Ana CA
+Bob Sierra YMCA Gymnastics Center	o	1	Tampa FL
+Bob Sight Chrysler Dodge Jeep Ram	o	1	Lawrence KS
+Bob Sight Collision Center	o	1	Lee's Summit MO
+Bob Sight Ford	o	1	Lee's Summit MO
+Bob Sight Independence Kia Service Department	o	1	Independence MO
+Bob's II Subs and Pizza	d	1	Butner NC
+Bob Simon at pines auto	o	1	Davie FL
+Bob Simon's Auto Repair	o	1	Davie FL
+Bob's Import Sales & Service	o	1	Clinton IL
+Bob's In Arnolds Park	d	1	Arnolds Park IA
+Bob's Inc	f	1	Downs KS
+Bob's Indian Kitchen	d	1	Brownsburg IN
+Bob's Indian Sales & Service	o	1	Etters PA
+Bobs Inspection	o	1	Denham Springs LA
+Bob's Irresistible Auto Sales	o	1	Erie PA
+Bob's Italian Foods	d	1	Medford MA
+Bob's Java Hut	d	1	Minneapolis MN
+Bob's Java Jive	d	1	Tacoma WA
+Bob's Jewelers Inc	o	1	Hilo HI
+Bob's Jewel Shop	o	1	Lumberton NC
+Bob's Jewel Shop, Inc	o	1	Laurinburg NC
+Bob's Jungle	o	1	Bakersfield CA
+Bobs Kabob House	d	1	Lake Forest CA
+Bob's Kabobs	g	1	Brentwood MD
+Bob's Kailua	d	1	Kailua HI
+Bobs Kart Shop	o	1	Ellenboro NC
+Bob's Kern River Bait	o	1	Bakersfield CA
+Bob Skinner's Ski & Sports	o	1	Newbury NH
+Bob's Korner	o	1	Othello WA
+Bob's Kozy Korner	d	1	Orrington ME
+Bob Skufca & Son Auto Body	o	1	Ashtabula OH
+Bob's Kwik Services	o	1	Rigby ID
+Bobs Kwik Shop Foods Co	g	1	Kearney NE
+Bob's Lake Bar	d	1	Akron OH
+Bob's Lake Country Motel	h	1	Kingston OK
+Bob's Landmark Eatery	d	1	Comanche OK
+Bob Slate Stationer	o	1	Cambridge MA
+Bob's Lawn & Garden	o	1	Godfrey IL
+Bob's Lawnmower Engine Service	o	1	Maryland NY
+Bob's Lawnmower Repair	o	1	Clintonville WI
+Bob's Lawnmower Sales and Service	o	1	North Miami Beach FL
+Bob's Lawnmower Shop	o	1	Metairie LA
+Bob's Leather	o	1	Orangevale CA
+Bob's Leather Craft and Repair	o	1	Weathersfield VT
+Bob's Leather & Shoe Repair	o	1	Charlottesville VA
+Bob's Leather Shop	o	1	Austwell TX
+Bobs Leather Works	o	1	Macksville KS
+Bob's Lenoir Optical Services	o	1	Lenoir NC
+Bob's Lil Car Hospital	o	1	Kelso WA
+Bob's 'Lil Key West North	d	1	Chillicothe IL
+Bobs Limo Service	t	1	Damascus MD
+Bob's Liquor and Food ATM	o	1	Benicia CA
+Bob's Liquor and Wine	o	1	Knoxville TN
+Bobs Liquor Cabinet	d	1	Fremont NE
+Bob's Liquor Llc	o	1	San Mateo CA
+Bob's Liquors & Deli	d	1	Berkeley CA
+Bobs Liquors Hyannis	o	1	Hyannis MA
+Bob's Liquor Store	o	1	Katy TX
+Bob's Little Acre	d	1	Keyesport IL
+Bob's Little Sport Shop	o	1	Glassboro NJ
+Bob's Little Sugar Shack	d	1	Malone NY
+Bob’s Live Bait	o	1	Plainfield IL
+Bob's Local Honey & Texas Pecans (aka HQ's Honeypot)	o	1	Spring TX
+Bob's Lounge & Grill	d	1	Houston TX
+Bob's Lube & Oil	o	1	Stockton CA
+Bob's Lucky Penny	d	1	Harvey LA
+Bob's Lumber & Supply	o	1	Pierz MN
+Bob's Lunch	d	1	Moundsville WV
+Bob's Machine Shop	o	1	Vernal UT
+Bob's Machining	o	1	Harvard IL
+Bob's Magazine & Video	o	1	Salt Lake City UT
+Bob's Magic Mart	o	1	Roberta GA
+Bob's Main Street Auto and Towing	o	1	Hubertus WI
+Bob's Main Street Auto & Towing- Sumner Street	o	1	Hartford WI
+Bob's Main Street Auto & Towing (Towing)	o	1	West Bend WI
+Bob's Maintenance and Repair	o	1	Sandpoint ID
+Bob Small Florist Inc	o	1	Pine Bluff AR
+Bobs Maple Shop	o	1	Manchester Center VT
+Bob's Marine and Recreation	o	1	Tremonton UT
+Bob's Marine Service LLC	o	1	Clarkesville DE
+Bob's Market 2	g	1	Lancaster CA
+Bob's Market and Greenhouses, Inc	o	1	Mason WV
+Bob's Market and Greenhouses - Mason Store	o	1	Mason WV
+Bob's Market & Carry-Out	o	1	Columbus OH
+Bob's Market & Deli	o	1	Stanwood WA
+Bobs Market/Diner	o	1	Gouverneur NY
+Bob's Market & Greenhouse	g	1	Danville IL
+Bob's Market & Greenhouses, Inc	o	1	Mason WV
+Bobs Market Shaver Lake	g	1	Shaver Lake CA
+Bob's Mart	o	1	Greenville RI
+Bob's Mechanical Service	o	1	Shippenville PA
+Bob's Men's Cuts	o	1	Valparaiso FL
+Bob's Men's Shop	o	1	Boonton NJ
+Bob's Merchandise	o	1	La Follette TN
+Bob's Midland Services	o	1	Niagara WI
+Bob's Midway	o	1	Stormville NY
+Bob's MidWest Transmission	o	1	Milaca MN
+Bob's Mini Market	o	1	Wasilla AK
+Bob's Mini Mart	o	1	Akron OH
+Bob's Miscellaneous Store	o	1	Kenneth MN
+Bob Smith Blvd & E Andrew Johnson Hwy	d	1	Greeneville TN
+Bob Smith Bmw	o	1	Calabasas CA
+Bob Smith Enterprises	o	1	Canby OR
+Bob Smith Florist	o	1	Hawthorne NJ
+Bob Smith Ford, Inc	o	1	Hardin MT
+Bob Smith Hardin Ford	o	1	Hardin MT
+Bob Smith Lincoln, Inc	o	1	Billings MT
+Bob Smith Mazda	o	1	Billings MT
+Bob Smith Motor Co	o	1	Kansas City MO
+Bob Smith Motors	o	1	Billings MT
+Bob Smith's Coachworks Inc	o	1	Gainesville TX
+Bob Smith's Complete Auto Service	o	1	Louisville KY
+Bob Smith's K9 Association	o	1	Tacoma WA
+Bob Smith's Sports Club	d	1	Hudson WI
+Bob Smith's Tree Farm	o	1	Mora MN
+Bob Smith Toyota	o	1	La Crescenta CA
+Bob Smith Volvo Cars Calabasas	o	1	Calabasas CA
+Bobs Mobil	o	1	Union Grove WI
+Bobs Mobile Diesel Repair	o	1	Dalhart TX
+Bob's Mobile Home Sales	h	1	Lomita CA
+Bob's Mobile Service Inc	o	1	Springfield PA
+Bobs Mobile Smokehouse	d	1	Wabash IN
+Bob's Mobil Repair	o	1	Vallejo CA
+Bob's Mobil Service	o	1	Union Grove WI
+Bob's Modern Homes	o	1	Gaylord MI
+BOB Smoke Shop & SAME DAY DELIVERY	o	1	Tampa FL
+Bob's Monogram Embroidery and Screen Printing Wholesale	o	1	San Antonio TX
+Bob's Motor Co	o	1	Hollywood AL
+Bob's Motorcycle Repairs	o	1	Wichita Falls TX
+Bob's Motorcycle Sales	o	1	Hopkinton RI
+Bob's Motorcycle Service Center	o	1	Goldfield IA
+Bob's Motor Home Rental	o	1	Anaheim CA
+Bob's Motor & Pump Repair	o	1	Sarasota FL
+Bob's Motors	o	1	Washington DC
+Bob's Motors Cheyenne	o	1	Cheyenne WY
+Bob's Motor Works	o	1	Assonet MA
+Bob's Motor Workshop	o	1	Milford MA
+Bob's Mountain Grocery	o	1	Beacon NY
+Bob's Mowers & More L.L.C	o	1	Medina OH
+Bob's Muffin Shop	d	1	Weymouth MA
+Bob's Muffin Shop at Stoughton Bakery	d	1	Stoughton MA
+Bob's Muffler and Radiator	o	1	Bakersfield CA
+Bob's Muffler & Auto Repair	o	1	Alpena MI
+Bob's Muffler Center	o	1	Petersburg WV
+Bob's Muffler Shop of Goldsboro	o	1	Goldsboro NC
+Bob's Music Store	o	1	Russell NY
+Bob's Music World	o	1	Mount Sterling KY
+Bob's Mustang Village	o	1	Pensacola FL
+Bob's My Shop	o	1	Lake Havasu City AZ
+Bob's Natural Foods	g	1	Long Beach NY
+Bob's Neat Books	o	1	Trappe MD
+Bob's Neighborhood Store	o	1	Madawaska ME
+Bob’s New And Shop Mini Market	o	1	Westville NJ
+Bob's New Castle Bicycle Repair	o	1	New Castle CO
+Bob's News & Book Store	o	1	Fort Lauderdale FL
+Bob's New & Used Appliances	o	1	Myrtle Creek OR
+Bob's New York Deli	d	1	West Falls NY
+Bob's-N-Motion	d	1	Kansas City MO
+Bob's Noodle 66	d	1	Rockville MD
+Bob's Nursery & Landscaping	o	1	Church Point LA
+Bob's Nutrition Plus	g	1	Winter Park FL
+Bob Snyder Auto Exchange	o	1	Orrville OH
+Bob's Off the Square	d	1	Granbury TX
+Bobs of Mankato	d	1	Mankato KS
+Bob's Oil	f	1	Grand Forks ND
+Bob's Oil Can	o	1	Baltimore OH
+Bobs Ok Tire	o	1	Salem OR
+Bob's OK Tire Store	o	1	Salem OR
+Bob's Olde Fashion Barber Shop	o	1	Norfolk VA
+Bob's on Baker Street	d	1	San Francisco CA
+Bob & Son Car Care Center	o	1	Chicago IL
+Bob's One Stop	o	1	Augusta GA
+Bob's On Margaret	d	1	Key West FL
+Bob & Sons	o	1	Raeford NC
+Bob & Sons Automotive	o	1	Manchester NH
+Bob & Sons Auto Repair & Wrecker Service	o	1	Siler City NC
+Bob's On Sheridan	d	1	Mt Pleasant WI
+Bob's Onsite Computers	o	1	Dunedin FL
+Bob's on the Avenue	d	1	Fond du Lac WI
+Bob's on Washington Barber Shop	o	1	Racine WI
+Bob's Orchards and Honey	g	1	Chelsea MI
+Bob's Original Pizza	d	1	Genesee Twp MI
+Bobs Outback	e	1	Arcadia LA
+Bob's Outdoor	o	1	Livingston MT
+Bob's Outdoor Books Store	o	1	Bena MN
+Bob's Outdoor Power Equipment Llc	o	1	Lewisberry PA
+Bob's Outlet	o	1	Sauk City WI
+Bob's Oven Bakery	d	1	Mt Shasta CA
+Bob's Package Store Inc	o	1	Bainbridge GA
+Bob's Package Store Llc	o	1	Meriden CT
+Bob's Paint and Auto Body	o	1	Columbus MS
+Bob's Paint and Body Collision Center	o	1	Akron OH
+Bob's Paint & Body Shop	o	1	Pasadena CA
+Bob's Paint & Body Works	o	1	Prince George VA
+Bob's Paint Land	o	1	Vancouver WA
+Bob's Pantry & Deli	d	1	Highland Park IL
+Bob's Pawn	o	1	Greensboro NC
+Bob's Peanut & Candy	d	1	Lewiston ME
+Bob's Pedal Pusher	o	1	Burlington WI
+Bob's Performance Center	o	1	Gardnerville NV
+Bob's Pet and Pond	o	1	Lewiston ID
+Bob's Pet Grooming	o	1	Champaign IL
+Bob's Phillip 66	f	1	Santa Rosa NM
+Bob's Philly's Best Inc	d	1	Irvine CA
+Bob's Photo	o	1	Bismarck ND
+Bob's Photo Manhasset	o	1	Manhasset NY
+Bobs Piano Restoration	o	1	Manawa WI
+Bob's Pianos and Organs	o	1	West Palm Beach FL
+Bob's Pick & Pay	g	1	Fairmont NC
+Bob's Pig Shop	d	1	Pauls Valley OK
+Bob's Pita Bakery	g	1	Boston MA
+Bob's Pit & More	d	1	Weslaco TX
+Bob’s Pit Stop	o	1	Hendersonville NC
+Bob's Pit Stop And BBQ	d	1	Guthrie Center IA
+Bob's Pizza and Subs	d	1	Nashua NH
+Bob's Pizza & Chicken	d	1	Upper Darby PA
+Bob's Pizza Den	d	1	Willow Street PA
+Bob's Pizza Greentown	d	1	Uniontown OH
+Bob's Pizza House	d	1	Logan OH
+Bob's Pizza Palace	d	1	Detroit MI
+Bobs Pizza Place	d	1	Woodburn IN
+Bob's Pizza Randolph	d	1	Randolph OH
+Bob's Pizza Restaurant	d	1	Hartford CT
+Bob's Pizza Stop	d	1	Barnesville OH
+Bob's Pizza West Loop	d	1	Chicago IL
+Bob's Pizzeria	d	1	Kailua HI
+Bob’s Place Bar & Restaurant	d	1	Royersford PA
+Bob's Place Restaurant	d	1	Parker PA
+Bob's Plants	o	1	Florence SC
+Bob's Plants Nursery	o	1	Live Oak FL
+Bob's Plastering & Painting	o	1	Hammond IN
+Bob's Pool and Garden Center	o	1	Ogden NY
+Bob's Pool Service Inc	o	1	Ridgeland MS
+Bob's Pour House	o	1	Wellman IA
+Bob's Power Antenna Service	o	1	Cleveland OH
+Bob's Power Center	o	1	Rhinelander WI
+Bob's powerhouse antiques	o	1	Marionville MO
+Bob's Power Sports	o	1	Sedgewickville MO
+Bob's Precision Auto Center	o	1	Lodi CA
+Bob's Precision Front End	o	1	Alamogordo NM
+Bob's Pro-auto Service Llc	o	1	San Leandro CA
+Bob's Produce	g	1	Springdale AR
+Bob's Produce Ranch	g	1	Fridley MN
+Bob's Property Solutions	o	1	Puyallup WA
+Bob's Prop Shop	o	1	Duncanville TX
+Bob's Pump House	d	1	Georgetown IL
+Bob's Pure Local Honey	g	1	Spring TX
+Bob's Quads	o	1	Meridian ID
+Bob's Quality Auto Repair	o	1	Port Washington NY
+Bob's Quality Carpet Cleaning	o	1	Fate TX
+Bobs Quality Catering	d	1	Ada MN
+Bob's Quality Meats	g	1	Seattle WA
+Bob's Quality New & Used Tires	o	1	Citrus Heights CA
+Bob's Quality Tires	o	1	Carmichael CA
+Bob's Quality Transportation	t	1	Newburgh NY
+Bob's Quick Mart	o	1	Athens AL
+Bob's Radiator	o	1	Grand Rapids MI
+Bob's Radiator and Auto Repairs	o	1	New York NY
+Bob's Radiator and Muffler	o	1	Durham NC
+Bob's Radiator & Auto Repair	o	1	Walker MI
+Bob's Radiator Repair Inc	o	1	Omaha NE
+Bob's Radiator Service	o	1	Waterford Twp NJ
+Bob's Ranchhouse	d	1	Etna CA
+Bob's Red Bluff Transmissions	o	1	Red Bluff CA
+Bob's Red Carpet	d	1	Clarksville TN
+Bob's Red Fox	g	1	Pleasant Hill IL
+Bob's Red Mill Warehouse	o	1	Clackamas OR
+Bob's Reel Service	o	1	Cedar Rapids IA
+Bob's Refrigeration	o	1	Rockford IL
+Bob's Repair And Tow	o	1	Spirit Lake IA
+Bob's Repair Service	o	1	Paterson NJ
+Bob's Restaurant and Krispy Krunchy Chicken	d	1	Jim Thorpe PA
+Bob's Restaurant & Catering	d	1	Madison NC
+Bobs Restoration	o	1	Beulah ND
+Bob's Restoration & Body	o	1	Beulah ND
+Bob's Retail Liquor	o	1	Winfield KS
+Bob's Retreading	o	1	Odessa MO
+Bob's Riverfront Restaurant	d	1	Fort Benton MT
+Bob's Road Services	o	1	Perrysville IN
+Bob's Roadside Stand	g	1	Emmett MI
+Bob's Rock Creek Gardens	g	1	Rockford IL
+Bob's Rock Shop	o	1	Kemmerer WY
+Bob's Roofing	o	1	Phillipsburg MO
+Bob's Roswell Vacuum	o	1	Roswell GA
+Bob's Rubber Stamps	o	1	Santa Maria CA
+Bob's Rusty Relics	o	1	Elkville IL
+Bob's RV and Automotive Repair	o	1	Cosmopolis WA
+Bob's Rv Depot Inc	o	1	Mount Clemens MI
+Bob’s RV Park	h	1	Bay City TX
+Bob's RV Repair	o	1	Sabin MN
+Bob's RV Sales	o	1	Hemet CA
+Bob's Rv Service	o	1	Lewisville TX
+Bob's Safety Lights Inc	o	1	East-Point GA
+Bob's Sales & Auction	o	1	Norwich CT
+Bob's Salt & Feed	o	1	West Chicago IL
+Bob's Sandwich Shop	d	1	Brookhaven MS
+Bob's Sandwich Shop on the Boulevard	d	1	Brookhaven MS
+Bob's Sawdust Productions	o	1	Williamsport PA
+Bob's Saw Sharpening	o	1	Fort-Lauderdale FL
+Bob's Screens	o	1	Yorba Linda CA
+Bob's Sea and Ski	o	1	Fairhaven MA
+Bob's Seafood Cafe & Wine Bar	d	1	Mashpee MA
+Bob's Seafood Co	g	1	Nottingham MD
+Bob's Second Hand Merchandise	o	1	Philadelphia PA
+Bob's Security	o	1	Bardonia NY
+Bob's Septic & Drain	o	1	North Miami FL
+Bob's Septic Tank Service	o	1	Sunbury OH
+Bobs Service Center - Parts City Auto Parts	o	1	Claflin KS
+Bob's Service Garage	o	1	Durham NC
+Bobs Services	o	1	Saint Paul NE
+Bob's Services, LLC	o	1	Anchorage AK
+Bob's Sew and Vac	o	1	Missoula MT
+Bob's Sewing and Vacuum Center	o	1	Albuquerque NM
+Bob's Sewing & Vacuum Centers	o	1	Albuquerque NM
+Bob's Sew & Vac	d	1	Whittier CA
+Bob’s Shack	d	1	Las Vegas NV
+Bob's Shanghai 66	d	1	Rockville MD
+Bob's Sharpening Service	o	1	Shelby OH
+Bob's Shaved Ice	d	1	Forney TX
+Bob's Shell Service	o	1	Carson City NV
+Bob’s Shoes and Leather Repair	o	1	New York NY
+Bob's Shoe Service	o	1	Cape Girardeau MO
+Bob's Shoe Shine Stand	o	1	San Francisco CA
+Bob's Shoes & Outlet Warehouse	o	1	Mount Pleasant TN
+Bob's Shooting Supplies	o	1	Monroe IA
+Bob's Side Piece	d	1	St Petersburg FL
+Bob's Sign Service, INC	o	1	Framingham MA
+Bob's Silver Star Lounge	d	1	Lead SD
+Bob's Sinclair	f	1	Oklahoma City OK
+Bob's Ski-Doo & Power Center	o	1	Easton MA
+Bob's Small Engine	o	1	Iola KS
+Bobs Small Engine-Maxi Storage	o	1	Little Suamico WI
+Bob's small engines	f	1	El Paso TX
+Bob's Small Engines Sales	o	1	Bucksport ME
+Bob's Small Town Grille	d	1	Royston GA
+Bob's SM Food Mart	f	1	Richburg SC
+Bob's Smokehouse	g	1	Kirby TX
+Bob´s Smokers	o	1	Houston TX
+Bobs Smoke Shop And Market	o	1	Baton Rouge LA
+BOB's Smoke Shop & Vapor	o	1	North Las Vegas NV
+Bob's Smoke Stack Ribs	d	1	Byron MN
+Bob's Smoke Stack Ribs Down	d	1	Rochester MN
+Bob's Smokin' Southern BBQ	d	1	Fayetteville NC
+Bob’s Sno Shack	d	1	Pryor OK
+Bobs Snow-Kones	d	1	Mesquite TX
+Bob's Southern Saloon	d	1	Bartow FL
+Bob's Southern Smokehouse	d	1	Pikeville KY
+Bob's South Tower Service	o	1	Superior WI
+Bob's Speed & Auto Parts Inc	o	1	Quincy MA
+Bob's Speedometer	o	1	Howell MI
+Bob's Speed Products	o	1	Fort Lauderdale FL
+Bob's Speed Shop	o	1	Mobile AL
+Bob's Speedy Lube	o	1	Rockdale TX
+Bob's Sports	o	1	Lancaster PA
+Bob's Sports Bar	d	1	Grand Rapids MI
+Bob's Sports Bar and Grill	d	1	Memphis TN
+Bob's Sports Bar And Grille	d	1	Alta IA
+Bob's Sports Bar & Grill	d	1	Memphis TN
+Bob's Sports Cards & Memorabilia	o	1	Howell NJ
+Bob's Sports Corner	o	1	Pennsbury Twp PA
+Bob's Sports Store	o	1	Waynesville NC
+Bob's Sprinkler Service	o	1	Costa Mesa CA
+Bob's Square Deal	o	1	Forked River NJ
+Bob's Standard Service	f	1	Tower MN
+Bob's Steak & Chop House - Amelia Island	d	1	Fernandina Beach FL
+Bob's Steak & Chop House - Downtown Austin	d	1	Austin TX
+Bob's Steak & Chop House - Nashville	d	1	Nashville TN
+Bob’s Steak & Chop House - Omni Oklahoma City Hotel	d	1	Oklahoma City OK
+Bob's Steakhouse Cameron TX	d	1	Cameron TX
+Bob's Steak N' Spirits	d	1	Nyssa OR
+Bob’s Steaks and Hoagies	d	1	Philadelphia PA
+Bob's Stop & Shop	o	1	Gould City MI
+Bob's Stoves & Spas	o	1	Roswell NM
+Bob's Styling Salon And Barbershop	o	1	College Place WA
+Bob's Sub and Cone Family Restaurant	d	1	South Wellfleet MA
+Bob's Sub and Donut Connection	d	1	Delmont PA
+Bob's Sub & Sandwich Shop	d	1	Slippery Rock PA
+Bob's Subs & Pizza	d	1	Berwick PA
+Bob's Sub Stop	d	1	Newton Upper Falls MA
+Bob's Sugarhouse	o	1	Dover Foxcroft ME
+Bob's Sunrise Cafe	d	1	Meridian ID
+Bobs Sunset Bar and Grill	d	1	Akron OH
+Bob's Sunshine Inn	d	1	Hammond IN
+Bob's Super Services	o	1	Tuscola IL
+Bob's Sweeper Mart	o	1	Zanesville OH
+Bob's & Swise Towing & Repair	o	1	Canton IL
+Bob's Tacos	d	1	Miami FL
+Bob's Taco Station	d	1	Rosenberg TX
+Bob's Tailgate House	d	1	Ann Arbor MI
+Bob's Tail Guide Service	v	1	Bastrop TX
+Bob's Tails	o	1	Riverton IL
+Bob's Take Out	o	1	Jackson MI
+Bob Staley Jewelry Artisan	o	1	Cartersville GA
+Bob Stall Chevrolet	o	1	La Mesa CA
+Bob & Stan Rib House	d	1	Philadelphia PA
+Bobst Auto Parts	o	1	Beaver OH
+Bob's Tavern & Motel	d	1	Finleyville PA
+Bobst Collision, Inc	o	1	Columbus OH
+Bob Steele Chevrolet	o	1	Cocoa FL
+Bob Steele Chevrolet, Inc	o	1	Cocoa FL
+Bob Steele Salon Alpharetta	o	1	Alpharetta GA
+Bob Steele Salon Atlanta Post Riverside	o	1	Atlanta GA
+Bob Steele Salon East Cobb	o	1	Marietta GA
+Bob Steele Salon North Buckhead	o	1	Atlanta GA
+Bob Steele Salon Roswell	o	1	Roswell GA
+Bob Steele Salon Smyrna	o	1	Smyrna GA
+Bob Steele's Flower & Gift Shop	o	1	Fulton MS
+Bob Steele Used Cars - Melbourne	o	1	Melbourne FL
+Bob Steele Used Cars, Trucks & SUVS | Merritt Island, FL	o	1	Merritt Island FL
+Bob Steiner	o	1	Turin IA
+Bob Steinmetz Automotive Inc	o	1	Jefferson City MO
+Bob Stephen Motors	o	1	Manchester IA
+Bobster Eyewear	o	1	San Diego CA
+Bob Stevenson's Shoe Repair	o	1	St Louis MO
+Bob & Steve's Holiday Carwash	o	1	Worthington MN
+Bob & Steves Shop	o	1	Roberts WI
+Bob & Steve's Valvoline Quick	o	1	River Falls WI
+Bob's Texaco	o	1	Parksley VA
+Bob's the Place For Hair	o	1	Athens AL
+Bob's Thin Crust Pizza	d	1	Tappan NY
+Bob's Thriftway	g	1	Lovington NM
+Bob's Tie Yard	o	1	Memphis TN
+Bob's Tiki Bar	d	1	Fairport NY
+Bob's Tinker Town	o	1	Pillager MN
+Bob's Tiny Mart	g	1	Porterville CA
+Bob's Tire & Alignment	o	1	Sheffield AL
+Bob's Tire and Alignment Service	o	1	Victorville CA
+Bobs Tire and Auto	o	1	Carrolltown PA
+Bob's Tire and Auto Repair	o	1	Owosso MI
+Bob's Tire and Brake	o	1	Ocala FL
+Bob's Tire & Auto Ctr	o	1	Lewisville TX
+Bob's Tire & Auto Services	o	1	Pompano Beach FL
+Bob's Tire Co	o	1	Gilbertsville PA
+Bob's Tire Corral	o	1	Tempe AZ
+Bob's Tires	o	1	Chesapeake OH
+Bob's Tire Sale	o	1	Solvay NY
+Bob’s Tire Service Inc	o	1	Nashua NH
+Bob's Tires & Wheels	o	1	Hawthorne NJ
+Bob’s Tire Town	o	1	Los Angeles CA
+Bob's Tobacco House	o	1	Mineral Wells TX
+Bob Stone Freeway Autocenter	o	1	The Dalles OR
+Bob's Tools Inc	o	1	Des Moines IA
+Bob's Too Market	g	1	Lancaster CA
+Bob's Top Shop	o	1	Sandy UT
+Bob Stotlar Building Ctr Inc	o	1	Marion IL
+Bob Stott Custom Blades & Tools	o	1	Bainbridge GA
+Bob Stough Body Shop	o	1	York PA
+Bob's Towing and Collision	o	1	Estes Park CO
+Bob's Towing and Gas	o	1	Mobile AL
+Bob's Towing & Repair	o	1	Prairie du Chien WI
+Bob's Towing Service	o	1	Campbell CA
+Bob's Town & Country	f	1	Canton TX
+Bob's Tow Service	o	1	Vallejo CA
+Bob's to Your Door Pizza	d	1	Indianapolis IN
+Bob's Tractor & Mower Repair	o	1	Dover Plains NY
+Bob's Tractor Parts & Equipment	o	1	McEwen TN
+Bob's Trailer Hitches	o	1	Winter Haven FL
+Bob's Trailer Park	h	1	Garrison MN
+Bob's Trailer Sales	o	1	Pomona KS
+Bob's Trailer Supply, Inc	d	1	Hemet CA
+Bob's Train	d	1	Sarasota FL
+Bob's Trans Auto Service	o	1	Vauxhall NJ
+Bob's Transmission and Automotive	o	1	Crockett TX
+Bob's Transmission & Automotive Service	o	1	Maryland Heights MO
+Bob's Transmission & Auto Repair	o	1	Warnock OH
+Bob's Transmission Center	o	1	Glendale CA
+Bob's Transmission Inc	o	1	Columbus GA
+Bob's Transmissions & Complete Car Care	o	1	Coopersburg PA
+Bob's Transmission Service And Sales	o	1	Milaca MN
+Bob's Transmission Service, Inc	o	1	Schenectady NY
+Bob's Transmissions & Service Center	o	1	Euless TX
+Bob's Transmissions-west Michigan	o	1	Grand Rapids MI
+Bob's Treasures & Collectables	o	1	Greenville NC
+Bob's Tree Farm	o	1	Iola TX
+Bob's Trees	o	1	Hagaman NY
+Bob's Tree & Stump Service	o	1	Clarence NY
+Bobs Trike Shop LLC	o	1	Lincoln NE
+Bob's Trophy / BT Specialties	o	1	Park Ridge NJ
+Bob's Tropical Fruit Hut	d	1	Kahuku HI
+Bob's Truck & Bus Repair	o	1	Durango CO
+Bob's Truck Care	o	1	Pasadena TX
+Bob's Truck & Car Repairs	o	1	Beckley WV
+Bob's Truck Repair & Car Care Center	o	1	Port Huron MI
+Bob's Turning Lounge	d	1	Clarksdale MS
+Bob Stutler's Auction	o	1	Iva SC
+Bob's TV & Appliance	o	1	Ritzville WA
+Bob's TV Audio and Video	o	1	Summerfield FL
+Bob's TV Home Furnishings	o	1	Stronghurst IL
+Bob's Twin Kitchen	d	1	Indio CA
+Bob's Twist and Shake	d	1	Venice FL
+Bob's Ugly Bagels	d	1	Shapleigh ME
+Bob Sullivan Motors	o	1	New Palestine IN
+Bob Sullivan Restorations	o	1	Central Point OR
+Bob Sumerel Tire and Service - Milford	o	1	Milford OH
+Bob Sumerel Tire OTR	o	1	Dayton OH
+Bob's Uniforms	o	1	Red Bank NJ
+Bobs Union Inc	f	1	El Segundo CA
+Bob's Unique Woodcrafting	o	1	Dunlap TN
+Bob's Upholstery And Decorating Center	o	1	Marietta GA
+Bob's Upholstery Tent Awnings	o	1	Fort Morgan CO
+Bob's Used Appliances	o	1	Riverside CA
+Bob's Used Furniture	o	1	Rockmart GA
+Bob's Used Motorcycle Parts	o	1	Phoenix AZ
+Bob's Used Rv's Sales & Parts	o	1	High Springs FL
+Bob Suter's Capitol Ice Arena	e	1	Middleton WI
+Bob Suter's Legacy20 Arena Middleton	o	1	Middleton WI
+Bob's Vacuum Cleaner Center	o	1	Milledgeville GA
+Bob's Valley Market	g	1	Helena MT
+Bob's Vape & Smoke Shop	o	1	Phoenix AZ
+Bob's Variety	o	1	Sun City West AZ
+Bob's Variety Store	o	1	Berlin NH
+Bob's Victory Grille	d	1	Tuscaloosa AL
+Bob's Village Automotive	o	1	Cheltenham PA
+Bob's Villa Mart, Inc	f	1	Clovis CA
+BOBS Vintage & Antiques	o	1	Tallahassee FL
+Bobs Vintage Vinyl & Audio	o	1	Shelton WA
+Bobs V-Twin	o	1	Porter Twp MI
+Bob's VW Parts	o	1	West Valley City UT
+Bob's V W Service	o	1	Strattanville PA
+Bob's W. 8th St. Marathon	f	1	Cincinnati OH
+Bob Swanson's Garage	o	1	North East PA
+Bob's Watches Miami - Sell Rolex	o	1	Miami FL
+Bobs Watches: Pre-Owned Rolex Exchange	o	1	Huntington Beach CA
+Bob's Watering Hole	d	1	Sioux City IA
+Bob's Weiner Stand	d	1	Eugene OR
+Bob's Welding & Auto Repair	o	1	Carson WA
+Bob's Well Bread	d	1	Solvang CA
+Bob's Well Bread Bakery	d	1	Los Alamos CA
+Bob's West 64	o	1	Merrill WI
+Bob's Western Motel	h	1	Kremmling CO
+Bob's Western Wear	o	1	Payson AZ
+Bob's Westside Liquors	o	1	Colorado Springs CO
+Bob's Wheel Alignment	o	1	Charlottesville VA
+Bob's Wholesale Carpet	o	1	Lancaster OH
+Bob's Whph Inc	o	1	Roberta GA
+Bob's Wild Horse Tours	v	1	Corolla NC
+Bob's Windham IGA	g	1	Willimantic CT
+Bob's Windshield Repair	o	1	Cedar Park TX
+Bob's Windshield Repair Service	o	1	Colorado Springs CO
+Bob's Windshield Replacement	o	1	Hartland WI
+Bob's Wine and Spirits	o	1	Nashville TN
+Bob Swinson Auto Body Repair	o	1	Wade NC
+Bob's Woodstock Motel	h	1	Woodstock IL
+Bob Swope Ford	o	1	Elizabethtown KY
+Bob's Workout Warehouse	o	1	Fresno CA
+Bob's Yard Maintenance	o	1	Brookings OR
+Bob Sykes Bar-B-Q	d	1	Bessemer AL
+Bob Sykes BBQ	d	1	Calera AL
+Bob's Zippy Market	o	1	Fruitland Park FL
+Bob's Zippy Market II	o	1	Leesburg FL
+Bob's Appliance Service Center	o	1	
+Bob's Grill Too	d	1	

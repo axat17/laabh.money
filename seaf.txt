@@ -1,0 +1,533 @@
+Seafood Shack	d	32	Jackson MS;Dallas TX;Bridge City TX
+Seafood Express	d	15	Angier NC;Wilmington MA;Battle Creek MI
+Seafood Palace	d	11	Minneapolis MN;Garden Grove CA;Industry CA
+Seafood King	d	10	Manchester NH;Norfolk VA;Brooksville FL
+Seafood Kitchen	d	10	Chesapeake VA;Hampton VA;Atlantic Beach FL
+Seafood Market	d	6	Corolla NC;Los Angeles CA;Mesa AZ
+Seafood Market	g	4	Fort Myers FL;New York NY;Wilmington DE
+Seafood Junction	d	9	Chicago IL;Oak Park IL;Algoma MS
+Seafood Station	d	8	Winter Springs FL;Saint Martinville LA;Pearland TX
+Seafood Connection	d	7	New Iberia LA;Houston TX;Marcus Hook PA
+Seafood House	d	7	Myrtle Beach SC;Katy TX;Baton rouge LA
+Seafood and More	d	5	Columbia SC;Sugar Land TX;Augusta GA
+Seafood Heaven	d	5	Houston TX;Pine Hills FL;Jamaica NY
+Seafood Hut	d	6	Bridgeport CT;Woodlyn PA;Clute TX
+Seafood Center	d	3	Arundel ME;Jacksonville NC;Madison WI
+Seafood Center	g	2	San Francisco CA;Madison WI
+The Seafood Company	d	4	Austin TX;McComb MS;Alsip IL
+Seafood Etc	d	5	Alvin TX;Norwich CT;Haverhill MA
+Seafood Factory	d	5	Sanibel FL;Margate City NJ;Jersey City NJ
+Seafood Haven	d	4	Tobyhanna PA;New York NY;Westerly RI
+Seafood Island	d	5	Brooklyn NY;Milwaukee WI;San Diego CA
+Seafood To Go	d	5	Minneapolis MN;Walkertown NC;Florence SC
+Sea Foam Motel	h	4	Panama City FL;Nags Head NC;Lauderdale-by-the-Sea FL
+Seafood Corner	d	4	Warner Robins GA;Beaumont TX;Gonzales LA
+Seafood Empire	d	4	Minden LA;San Gabriel CA;Lakewood CO
+Seafood Paradise	d	4	Westminster CA;Chicago IL;Brooklyn NY
+Seafood Restaurant	d	4	Richmond TX;Irving TX;Chicago IL
+The Seafood Spot	d	4	Arlington TX;Gadsden AL;Greenville SC
+Seafood Unlimited	d	2	Pawcatuck CT;Philadelphia PA
+Seafood Unlimited	g	1	Abbeville AL
+Seafood Unlimited	o	1	Mount Savage MD
+Seafood Village	d	4	Honolulu HI;Willowbrook IL;Newburgh NY
+Seafood & Wings	d	4	Greenville NC;Ocoee FL;Haines City FL
+Seafire Grill	d	3	Orlando FL;New Port Richey FL;New York NY
+Seafolly Australia	o	3	San Diego CA;Newport Beach CA;Honolulu HI
+Seafood	d	3	Sylvania OH;Las Vegas NV;Porter TX
+Seafood Bar	d	3	Suquamish WA;Palm Beach FL;Seattle WA
+Seafood Cafe	d	3	Bluefield VA;Porterville CA;Riverdale GA
+Seafood Delight	d	3	Jamaica NY;Englewood NJ;Staten Island NY
+Seafood Delite	d	3	Trenton NJ;Jamaica NY;Camp Springs MD
+Seafood Peddler	g	2	Plainville MA;Bellingham MA
+Seafood Peddler	d	1	San Rafael CA
+Seafood Sam's	d	3	Sandwich MA;Falmouth MA;Yarmouth MA
+The Seafood Shanty	d	3	Buzzards Bay MA;Edgartown MA;Fort Washington MD
+The Seafood Shop	d	1	Wainscott NY
+The Seafood Shop	o	1	Wichita KS
+The Seafood Shop	g	1	Wichita KS
+Seafood Town	d	2	Torrance CA;New Braunfels TX
+Seafood Town	g	1	Winnie TX
+The Seafarer	d	2	Highlands NJ;Charlotte NC
+The Seafood Academy	d	2	Orangeburg SC;Columbia SC
+Seafood and Crawfish	d	2	Riverside CA;Pomona CA
+The Seafood Bistro	d	2	Montgomery AL;Towson MD
+Seafood Boil	d	2	North Brunswick NJ;Dunellen NJ
+Seafood Boiler	d	2	Norco CA;Breaux Bridge LA
+The Seafood Box	d	2	Brooklyn NY;Durham NC
+Seafood Central	g	1	Cypress TX
+Seafood Central	d	1	Jacksonville FL
+Seafood City Restaurant	d	2	Westminster CA;Fort Worth TX
+The Sea-food Depot	d	2	Port Gibson MS;Everglade City FL
+Seafood Dock	d	2	Paris TX;Gainesville FL
+Seafood Festival Inc	d	2	Bel Air MD;Joppa MD
+Seafood From The Soul	d	2	Chester PA;Brooklyn NY
+The Seafood Grill	d	2	Hayward CA;Armonk NY
+Seafood Grille	d	2	Brandon MS;Provincetown MA
+Seafood Harbor	d	2	Rochester NY;Chicago IL
+Seafood & Hibachi	d	2	Hampton VA;Staten Island NY
+Seafood Imports	d	2	Jackson MS;New York NY
+Seafood International	d	1	Henderson LA
+Seafood International	g	1	Houston TX
+Seafood Island Inc	d	2	Lauderhill FL;Pittsburgh PA
+Seafood Islitas de Nayarit	d	2	North Highlands CA;Sacramento CA
+Seafood Legend	d	2	Sykesville MD;Bladensburg MD
+Seafood legend express	d	2	Windsor Mill MD;Baltimore MD
+Seafood Lovers Delight	d	2	Miami FL;Fort Pierce FL
+Seafood Mania	d	2	Shreveport LA;Hempstead NY
+Seafood Market & Restaurant	d	2	Mesa AZ;Oxnard CA
+Seafood Mart	d	1	Thomasville AL
+Seafood Mart	g	1	New Iberia LA
+Seafood & More	d	2	Gary IN;Williston SC
+Seafood Noodle House	d	2	Eagle Pass TX;Irvine CA
+Seafood Party	d	2	Lawton OK;Oklahoma City OK
+The Seafood Place	d	2	Tullahoma TN;Rialto CA
+Seafood Plus	d	2	Detroit MI;Raymond MS
+Seafood Pot	d	2	North Charleston SC;New Sarpy LA
+Seafood Producers Cooperative	g	1	Sitka AK
+Seafood Producers Cooperative	d	1	Bellingham WA
+Seafood Ranch Market	g	2	Los Angeles CA;Carson CA
+Seafood shack and steak	d	2	Merrillville IN;Chicago IL
+The Seafood Shack & More	d	2	Center TX;Petal MS
+Seafood Supply Company	g	1	Dallas TX
+Seafood Supply Company	d	1	Houston TX
+Seafood Supreme	d	2	Detroit MI;Sarasota FL
+Seafood Warehouse	g	1	Jacksonville NC
+Seafood Warehouse	d	1	Baton Rouge LA
+Seafood Westwego	g	1	Westwego LA
+Seafood Westwego	d	1	Marrero LA
+Seafood World	d	2	Anniston AL;Westminster CA
+Seafood Zone	d	2	New Orleans LA;Huntington Beach CA
+Seafresh Seafood	d	2	Seabrook TX;Louisville KY
+Seafab Cafe	d	1	Seattle WA
+SeaFair Restaurant	d	1	St. Augustine FL
+Seafairy Beauty and Esthetics	o	1	Kailua Kona HI
+SeaFane Smoke Shop + Hookah	o	1	Roselle NJ
+Seafare	h	1	Seaside OR
+Seafare Chippery Fish and Chips	d	1	Fanwood NJ
+The Seafare of Williamsburg	d	1	Williamsburg VA
+Seafarer at Cliffside	h	1	Homer AK
+Seafarer Beachfront	h	1	Englewood FL
+Seafare Restaurant	d	1	Williamsburg VA
+The Seafarer Inn	h	1	Rockport MA
+Seafarer Inn & Suites, Ascend Hotel Collection	h	1	Jekyll Island GA
+Seafarer Marine of Fort Lauderdale	o	1	Fort Lauderdale FL
+Seafarer Marine Supply	o	1	Largo FL
+Seafarer Resort And Beach	h	1	Key Largo FL
+Seafarer Restaurant	d	1	Lanham MD
+Seafarers Express	o	1	Cape Canaveral FL
+Seafarer Shop LTD	o	1	Galloway Twp NJ
+Seafarers Inc	g	1	Medley FL
+Seafarers International House	h	1	New York NY
+seafarers international uonin california state	d	1	Wilmington CA
+Seafarer's Restaurant & Seafood Market	d	1	Manquin VA
+Seafarers Sports Bar & Grill	d	1	Tacoma WA
+Seafarer Suites	h	1	Homer AK
+Seafarer's Union	d	1	Wilmington CA
+Seafarer Surfboards	o	1	Sarasota FL
+Seafarer Yacht Services	o	1	Gibsonton FL
+Seafares	v	1	Fort Lauderdale FL
+Seafari Springs Aquatic Center	e	1	Hanover Park IL
+Seafari Yacht Charters	v	1	Boca Raton FL
+Sea Farms	d	1	Hudgins VA
+Seafeast Sushi	d	1	Schaumburg IL
+Sea Festival of Trees	e	1	Salisbury MA
+Sea Fever Beach	h	1	Fruitland Twp MI
+Sea Fever Gear	o	1	Chatham MA
+Seafield Cottage	h	1	Narragansett RI
+Sea Finds Rehoboth - Beach Home Decor	o	1	Rehoboth Beach DE
+Seafire Condominium	h	1	New Smyrna Beach FL
+The Sea Fire Grill Westchester	d	1	Yonkers NY
+Sea Fire Restaurant And Bar Inc	d	1	Scarsdale NY
+SeaFit by Breeze Lagree | Adams	o	1	Huntington Beach CA
+SeaFit Fitness Studio	o	1	Upper Twp NJ
+SeaFit Huntington Beach	o	1	Huntington Beach CA
+SeaFit Irvine	o	1	Irvine CA
+SeaFit on Beach	o	1	Huntington Beach CA
+Sea Fix Marine Co	o	1	Vero Beach FL
+Seaflex Inc	o	1	Huntington Beach CA
+Seafloor Carpet Hardwood and More	o	1	Berlin MD
+Sea Flower Cafe	d	1	Bodega Bay CA
+Seaflower Fish Market	d	1	New York NY
+Seaflower Spa	o	1	Pensacola FL
+Sea Foam	h	1	New York NY
+Sea Foam Coffee	d	1	Galveston TX
+The Seafoam Dining Room	d	1	Ponte Vedra Beach FL
+Seafoam Lodge	h	1	Little River CA
+Sea Foam Soap Company by Blue Eden	o	1	Stone Harbor NJ
+Sea Foam Stadium	e	1	St Paul MN
+Sea Foam Suites	h	1	Panama City FL
+Seafod boil	d	1	Fort Worth TX
+Seafolk Coffee	d	1	Rockport ME
+Seafolly	o	1	Livermore CA
+Seafood 1555	d	1	Laguna Hills CA
+Seafood 24	d	1	Baton Rouge LA
+Seafood 2 Geaux	g	1	Mandeville LA
+Seafood 2 Geaux, LLC	g	1	Amite City LA
+The Seafood Academy of Columbia	d	1	Columbia SC
+Seafood Alley	g	1	Charleston SC
+Seafood and Beyond	d	1	Mansfield LA
+Seafood And Birrieria El Prieto	d	1	El Cajon CA
+Seafood And Land Corporation	d	1	Monrovia CA
+Seafood and More Too	d	1	Blairs VA
+Seafood and Sons Food truck	d	1	Cross SC
+Seafood and Steak Restaurant	d	1	Jacksonville FL
+Seafood and Subs Crab House	d	1	Oxon Hill MD
+Seafood and Taco shop	d	1	Guymon OK
+Seafood And Tacos Luis #2	d	1	Downey-Norwalk CA
+Seafood and Tacos Raul	d	1	Bellflower CA
+Seafood At Biryani Point	d	1	Tucker GA
+Seafood Atlantic	d	1	Cape Canaveral FL
+Seafood at the Shack	d	1	Silver Spring MD
+Seafood &Bait Barge, LLC	o	1	Wilmington NC
+Seafood Bandits	d	1	Orlando FL
+The Seafood Barge	d	1	Southold NY
+The Seafood Bar & Grill	d	1	Waimea HI
+Seafood Barn	g	1	Princeton WI
+Seafood Basket	d	1	Homewood IL
+Seafood Bay Inc	d	1	Philadelphia PA
+Seafood Bay Restaurant	d	1	Los Angeles CA
+Seafood BBQ 청담동 조개구이	d	1	Los Angeles CA
+Seafood Boil Nc	d	1	Mount Holly NC
+Seafood Boil & Sushi House	d	1	Carteret NJ
+Seafood Boss	d	1	North Brentwood MD
+Seafood Bounty II	d	1	Cincinnati OH
+Seafood Bowls	d	1	Charlotte NC
+Seafood Brasserie	h	1	Santa Rosa CA
+Seafood Brokers	d	1	Orlando FL
+Seafood Bucket	d	1	South Salt Lake UT
+Seafood Buffet	d	1	Park City UT
+Seafood Business Inc - Sac7663	d	1	East Peoria IL
+Seafood Buying Club	d	1	Hudson NY
+Seafood by Crushed Velvet	d	1	Belleville IL
+Seafood Cafe-Stockbridge Ga	d	1	Stockbridge GA
+Seafood & Cahuamanta Los Yaquis	d	1	Fontana CA
+Seafood Cajun Express Llc	d	1	Beaumont TX
+Seafood Carry-Out	d	1	Jacksonville NC
+Seafood Castle	d	1	Rockmart GA
+The Seafood Chef	d	1	McDonough GA
+Seafood & Chicken Express	d	1	Meridian MS
+Seafood & Chicken Market	g	1	New Orleans LA
+Seafood City Eagle Rock Market	d	1	Los Angeles CA
+Seafood City Houston	g	1	Sugar Land TX
+Seafood City Las Vegas	d	1	Las Vegas NV
+Sea Food City Sacramento California	d	1	Sacramento CA
+Seafood City Supermarket Hayward	g	1	Hayward CA
+Seafood City Vallejo	g	1	Vallejo CA
+Seafood Club in Gastonia	d	1	Gastonia NC
+Seafood Company The	d	1	Fresno CA
+Seafood & Cones	d	1	Raynham MA
+Sea Food Connection Charlotte	d	1	Charlotte NC
+Seafood Connection Clt Llc	d	1	Charlotte NC
+Seafood Connection Express	d	1	Savannah GA
+Seafood Connection Fl Stone Crab	g	1	Hudson FL
+Seafood Connection (On Float 8)	g	1	Westport WA
+Seafood Corner LLC	d	1	Baton Rouge LA
+Seafood Courier	d	1	Hacienda Heights CA
+Seafood Cove	d	1	Garden Grove CA
+Seafood Cove 2	d	1	Westminster CA
+Seafood Cove Inc	d	1	Glen Head NY
+Seafood Crab - Juicy Seafood	d	1	Greenwood MS
+Seafood & Crab Restaurant	d	1	Trabuco Canyon CA
+Seafood Craze	d	1	Sacramento CA
+Seafood Daddy & Steaks	d	1	Dallas TX
+Seafood Dat's Rollin	d	1	Gretna LA
+Seafood Day to Day	d	1	Baltimore MD
+Seafood Destiny	d	1	Greensboro NC
+Seafood Distributors	d	1	Los Angeles CA
+Seafood D'Light	d	1	White Plains NY
+Seafood D'Lite	d	1	Birmingham AL
+Seafood Driven	d	1	Ann Arbor MI
+Seafood & Eat	d	1	Windsor CA
+Seafood El Cacho #2	d	1	San Diego CA
+Seafood el pata Salada Sinaloa style2	d	1	Houston TX
+Seafood Emporium	d	1	Sunny Isles Beach FL
+Seafood Emporium Fish Company	d	1	North Hempstead NY
+Seafood ent	d	1	Cincinnati OH
+Seafood Exchange	d	1	Brownsville TX
+Seafood Express Crabs House	d	1	Lauderhill FL
+Seafood Express Market and Deli	d	1	Monroe LA
+Seafood Express & More	d	1	Jacksonville FL
+Seafood Fiesta restaurant and Bar	d	1	Long Beach WA
+Seafood Fish and Chicken Crib	d	1	Chicago IL
+Seafood For You	d	1	Mobile AL
+Seafood Frenzy	g	1	Enfield NC
+Seafood Fresh Ltd	g	1	Columbus OH
+Seafood & Fries Bistro	d	1	Kissimmee FL
+Seafood Fusions Inc	d	1	Lanham MD
+Seafood Galley	d	1	Haddon Heights NJ
+Seafood Galley & Deli Restaurant	d	1	Covington LA
+Seafood Galore Grill & Bar	d	1	Neptune Beach FL
+Seafood Go	d	1	Columbus OH
+Seafood Gourmet	d	1	Maywood NJ
+Seafood Grill & Bar Club Level Amway Center	d	1	Orlando FL
+Seafood Grill On The Bay	d	1	Freeport NY
+Seafood & Grill San Miguel	d	1	Tyler TX
+Seafood Grill Shack	d	1	Westford MA
+Seafood Grotto	d	1	Hermosa Beach CA
+Seafood Gyal	d	1	Charlotte NC
+Seafood Harbor - Liverpool,Syracuse	d	1	Liverpool NY
+Seafood Harbor Restaurant	d	1	Millbrae CA
+Seafood Harvest	d	1	Seadrift TX
+Seafood Heaven Inc	d	1	Chicago IL
+Seafoodheaven Llc	d	1	Hartford CT
+Seafood Heaven Louisville	d	1	Louisville KY
+Seafood Hibachi Gourmet	d	1	Marcus Hook PA
+Seafood Holic	d	1	Garden Grove CA
+Seafood Hotpot	d	1	Philadelphia PA
+The Seafood Hot Spot & More	d	1	Jackson MS
+The Seafood Hotspot Togo	d	1	Jackson MS
+Seafood House 2	d	1	Bronx NY
+Seafood House Aiken	d	1	Aiken SC
+Seafood House Covington	d	1	Covington LA
+Seafood House Quan Oc	d	1	Sacramento CA
+Seafoodie	d	1	Hamlet NC
+Seafoodie NYC	d	1	New York NY
+Sea Food Inc	d	1	Howard Beach NY
+Seafood IncSeafood Sol Y Mar Seafood IncInc	d	1	Burbank CA
+Seafood In The Buff	g	1	Germantown MD
+Seafood In The Buff Wheaton	d	1	Silver Spring MD
+Seafood In The Sea	d	1	Fresno CA
+Seafood Island And Ice	d	1	Coldwater OH
+Seafood Island Bar & Grille	d	1	Jacksonville FL
+Seafood Island Fish Market	g	1	Dolton IL
+Seafood Island-Kankakee IL	g	1	Kankakee IL
+Seafood Island Restaurant	d	1	Lafayette LA
+The seafood jamboreeeee	d	1	Huntington Beach CA
+The Seafood Joint	d	1	Poughkeepsie NY
+Seafood Juction	d	1	Chicago IL
+Seafood Junction Algoma	d	1	Pontotoc MS
+Seafood Junction Madison st	d	1	Chicago IL
+Seafood Junction Market	d	1	Milwaukee WI
+Seafood Junction Market & Produce	d	1	Philadelphia PA
+Seafood Junction Too	d	1	Byhalia MS
+Seafood Junction Uptown Chicago	g	1	Chicago IL
+Seafood Junction Wentworth	d	1	Chicago IL
+Seafood Junkies L.R	d	1	Little Rock AR
+Seafood Karb Queenz	d	1	Baton Rouge LA
+Seafood Ketch	d	1	Bass Harbor ME
+The Seafood King Bessemer	d	1	Bessemer AL
+Seafood Kingdom	d	1	Anaheim CA
+Seafood King Genes	d	1	Chattanooga TN
+The Seafood King - Hoover	d	1	Hoover AL
+Seafood King Llc	d	1	Abbeville LA
+Seafood King Seafood Market	d	1	Houston TX
+Seafood Kingz	d	1	Bronx NY
+Seafood Kingz 2	d	1	Bronx NY
+Seafood Kitchen & Grill	d	1	Jersey City NJ
+Seafood Kitchen Halal	d	1	Virginia Beach VA
+Seafood Kitchen Houston	d	1	South Houston TX
+Seafood Kitchens	d	1	Jacksonville FL
+Seafood Kitchen Tidewater Dr	d	1	Norfolk VA
+Seafood La 57	d	1	San Diego CA
+The Seafood Lady	d	1	Louisville KY
+Seafood Lady - Lexington	d	1	Lexington KY
+Seafood Lamongan Tri Tunggal	d	1	Warren OH
+SeaFood Land	d	1	Chicago IL
+Seafood Landing	g	1	Denver CO
+Seafood Las Gueras Inc	d	1	Escondido CA
+Seafoodlicious	d	1	Savannah GA
+Seafood Lines Inc	d	1	Texarkana TX
+Seafood Los Dos Leones	d	1	Chicago IL
+The Seafood Lounge	d	1	Byram MS
+Seafood Lover Inc	d	1	Beaumont TX
+Seafood Lover Market	d	1	Missouri City TX
+Seafood Lovers Fried	d	1	Freehold NJ
+Seafood Mama's	d	1	Bryan TX
+Seafood Man Shack	d	1	Houston TX
+Seafood Mariscos estlo Sinaloa	d	1	Oakland CA
+The Seafood Market at The Lighthouse	d	1	Colonial Beach VA
+The Seafood Market, Llc	g	1	Heber Springs AR
+Seafood Market Los Altos	g	1	Ontario CA
+Seafood Market Los Ermanos E.R.K	d	1	Chicago IL
+Seafood mikes	d	1	Largo FL
+Seafoodmixer	d	1	Bronx NY
+Sea Food-n-eat.llc	d	1	Alliance OH
+Seafood Number 1	d	1	Trenton NJ
+Seafood Ocean Japanese Llc	d	1	Fairlawn OH
+Seafood of Crushed Velvet	d	1	Belleville IL
+Seafood On Broad	d	1	Philadelphia PA
+Seafood On The Bay Inc	d	1	Glens Falls NY
+Seafood On The Block	d	1	Miramar FL
+Seafood On The Table Inc	d	1	Miami FL
+Seafood On The Tables	d	1	Chicago IL
+Seafood Originals	d	1	Chicago IL
+Seafood Our Specialty	d	1	Essington PA
+Seafood Outlet	d	1	Thibodaux LA
+Seafood Pacific	d	1	Willamina OR
+Seafood Palace Buffet	d	1	Annapolis MD
+Seafood Palace II	d	1	Anaheim CA
+Seafood Palace Monterey park	d	1	Monterey Park CA
+Seafood Paradise Market	g	1	Rosemead CA
+Seafood Party Midwest City	d	1	Midwest City OK
+Seafood Pasta and Desserts To-Go	d	1	Memphis TN
+Seafood Pavilion	d	1	Vernon CA
+Seafood Peddler Restaurant And Fish Market	d	1	Sausalito CA
+Seafood Phil	d	1	Stockbridge GA
+Seafood & Pho Daiquiris Corporation	d	1	Arlington TX
+The Seafood Pier	d	1	Knoxville TN
+Seafood Place Chinese Restaurant	d	1	Garden Grove CA
+The Seafood Place Plus	d	1	Cleveland Heights OH
+Seafood Pleasurez	d	1	Philadelphia PA
+Seafood Port Chinese Restaurant	d	1	Torrance CA
+Seafood Pot 2	d	1	Douglasville GA
+The Seafood Pot Destrehan	d	1	New Sarpy LA
+Seafood Potomac Whasington DC	d	1	Washington DC
+Seafood Premium	d	1	New York NY
+Seafood & Produce Market	d	1	Philadelphia PA
+Seafood Quality Service	g	1	Medley FL
+Seafood Quick and Deli	d	1	Bronx NY
+Seafood Ranch Grill	d	1	Chino Hills CA
+Seafood Restaurant Fish & Wings	d	1	Fresno CA
+Seafood R'evolution	d	1	Ridgeland MS
+Seafood Ring	d	1	Paterson NJ
+Seafood Sacs	d	1	Lebanon TN
+Seafood Sales	d	1	Syosset NY
+Seafood Sally's	d	1	New Orleans LA
+Seafood Sam Deli & Market	d	1	Cocoa FL
+Seafood Sanctuary	g	1	Dublin OH
+Seafood Savannah's	d	1	Hammond LA
+SeafoodSeacrets	d	1	Seffner FL
+Seafood Select	d	1	Tampa FL
+Seafood Seller & Cafe	d	1	Crystal River FL
+Seafood Sensation	d	1	Nashville TN
+Seafood Sensation Of Murfreesboro	d	1	Murfreesboro TN
+Seafood Sensations	d	1	Philadelphia PA
+Seafood Services Inc	g	1	Dothan AL
+Seafood Shack and Deli	d	1	Calumet City IL
+Seafood Shack and Steak Market on Stony	d	1	Chicago IL
+Seafood Shack at Tobay Beach	d	1	Wantagh NY
+Seafood Shack & Chicken	d	1	Norfolk VA
+Seafood Shack - Dallas	d	1	Dallas TX
+The Seafood Shack Hazlehurst	g	1	Hazlehurst MS
+The Seafood Shack Marina, Bar & Grill	d	1	Cortez FL
+Seafood Shack Market & Deli	g	1	Moss Point MS
+Seafood Shack & Mojito Bar	d	1	Las Vegas NV
+Seafood Shack SoCal	d	1	Riverside CA
+Seafood Shack,Walkertown NC	d	1	Greensboro NC
+Seafood Shak	d	1	Conway SC
+Seafood Shake	d	1	Cleveland Heights OH
+Seafood Shake Boil	d	1	Strongsville OH
+The Seafood Shed	g	1	Golden Meadow LA
+The Seafood Shop Gourmet & Charcuterie	d	1	North Hollywood CA
+The Seafood Shop, Llc	g	1	Wichita KS
+Seafood Shoppe Wholesale	d	1	St Augustine FL
+Seafood Shuffle	d	1	Old Lyme CT
+Seafood Social East	d	1	Decatur GA
+Seafoods of the World	g	1	Billings MT
+Seafood Soulfood Carribean Food	d	1	Hampton VA
+Seafood Soundz & Bar	d	1	Las Vegas NV
+Seafood & Spaghetti Works	d	1	Port Aransas TX
+Seafood Specialist	d	1	Milwaukee WI
+Seafood Specialties	g	1	Anna IL
+Seafood Sports Cafe	d	1	Stockbridge GA
+The Seafood Spot and Market	d	1	Hapeville GA
+Seafood Spot Llc	d	1	Greenville SC
+Seafoods Resturaunt Inc	d	1	Richardson TX
+Seafood SSB Inc	d	1	Surfside Beach SC
+Seafoods Station Llc	d	1	Pensacola FL
+Seafood Stall	d	1	Upland PA
+Seafood steak	d	1	Panama City Beach FL
+Seafood STEAK & GRILL Bertram	d	1	Bertram TX
+Seafood Stop	d	1	Wilmington DE
+Seafood Stories	d	1	San Francisco CA
+Seafood Straight Drop	d	1	Ludowici GA
+Seafood Stream Llc	d	1	Miami Beach FL
+Seafood Street Eatery	d	1	Boca Raton FL
+Seafood & Such Inc	d	1	Fredericksburg TX
+Seafood Sundays	d	1	San Bernardino CA
+Seafood Sundaze	d	1	Independence MO
+Seafood Supreme Corp	d	1	Manahawkin NJ
+Seafood & Taco's Raul	d	1	Downey CA
+Seafood Tango	d	1	Greensburg PA
+Seafood Time	d	1	Tucson AZ
+Seafood & Tingz Inc	g	1	Brooklyn NY
+Seafood Trading	g	1	Seattle WA
+The Seafood Trap	d	1	Des Moines IA
+Seafood Trap Kitchen HTX	d	1	Houston TX
+Seafood Treasures	d	1	Lacey Twp NJ
+Seafood Truck	d	1	Hartford CT
+Seafood Tucacas	d	1	Doral FL
+Seafood Union Square	d	1	Houston TX
+Seafood Unlimited Inc	d	1	Quakertown PA
+Seafood URWAY	d	1	Brooklyn NY
+Seafood USA	d	1	Wayne PA
+Sea Food Usa Llc	d	1	Augusta GA
+Seafood Venue	g	1	Napoleonville LA
+Seafood Village Louisiana Cajun	d	1	Wayne NJ
+Seafood Village Restaurant	d	1	Los Angeles CA
+Seafood Village R. H	d	1	Rowland Heights CA
+Seafood Wholesalers	d	1	Houston TX
+Seafood Wok	d	1	Owings Mills MD
+Seafood World Calabash Seafood and Steak Buffet	d	1	Myrtle Beach SC
+Seafood World Cop	d	1	Westminster CA
+Seafood World Family Restaurant	d	1	Birmingham AL
+Sea Food World Fish Mkt	d	1	Indianapolis IN
+Seafood World Inc	d	1	Springfield IL
+Seafood World Mkt and Restaurant	d	1	Lighthouse Point FL
+Seafood Xperience	d	1	Los Angeles CA
+Seafood Xpress	d	1	Diboll TX
+Sea Forager Seafood & Tours	g	1	San Francisco CA
+Seaford Animal Hospital	o	1	Seaford DE
+Seaford Brewing Company	d	1	Seaford NY
+Seaford Car Wash	o	1	Seaford NY
+Seaford Chemists Pharmacy	p	1	Seaford NY
+Seaford Cigarette Outlet	o	1	Seaford DE
+Seaford Cinemas	e	1	Seaford NY
+Seaford Citgo	f	1	Seaford NY
+Seaford Cleaners	o	1	Seaford NY
+Seaford Country Market	o	1	Seaford VA
+Seaford Delicatessen Inc	d	1	Seaford NY
+Seaford Discount Beverages	o	1	Seaford NY
+Seaford Flooring	o	1	Seaford DE
+Seaford Florist	o	1	Blades DE
+Seaford Garden and Lawn Equipment	o	1	Benton KY
+Seaford Harbor	h	1	Seaford NY
+Seaford Harbor Deli	d	1	Seaford NY
+Seaford Hi Food Market Corp	g	1	Seaford NY
+Seaford Historical Museum	e	1	Seaford NY
+Seaford Investments Llc	h	1	Chattanooga TN
+Seaford Lawn Equipment	o	1	Benton KY
+Seaford Liquors	o	1	Seaford DE
+The Seaford Manor Deli and Caterers	d	1	Hempstead NY
+Seaford Meadows	h	1	Seaford DE
+Seaford Museum	e	1	Seaford DE
+Seaford Music	o	1	Seaford DE
+Seaford Paint Place	o	1	Woodside NY
+Seaford Paint Place & Design Center	o	1	Seaford NY
+Seaford Palace Diner	d	1	Seaford NY
+Seaford Pharmacy	p	1	Seaford DE
+Seaford Pizza Corp	d	1	Seaford NY
+Seaford Plaza	o	1	Seaford NY
+Seaford Saturday Farmers Market	o	1	Seaford NY
+Seaford Scallop Co	o	1	Seaford VA
+Seaford Smash N Dash Burgery	d	1	Seaford DE
+Seaford Sports Complex	o	1	Seaford DE
+Seaford Station	t	1	Seaford NY
+Seaford Stop Shop	g	1	Hempstead NY
+Seaford Ventures Llc	d	1	Seaford DE
+Seaford Veterinary Medical Center	o	1	Yorktown VA
+seaford VFW	d	1	Seaford DE
+Seaford Wine & Liquor	o	1	Hempstead NY
+Seaford Wireless	o	1	Blades DE
+Seaforest Bakeshop	d	1	Philadelphia PA
+Sea Forest Beach Club Townhomes, New Port Richey, Florida	h	1	New Port Richey FL
+Seaforth Landing Bait & Tackle	o	1	San Diego CA
+Seaforth Mineral & Ore Co	o	1	Cleveland OH
+Sea Four Change	d	1	Brooklyn NY
+Sea Fox Boat Works	o	1	Moncks Corner SC
+Sea Fox Liquidation	o	1	Pompano Beach FL
+Seafreeze Limited	g	1	North Kingstown RI
+Sea Fresh	d	1	Las Vegas NV
+Sea Fresh Channel Island Harbor	d	1	Port Hueneme CA
+Sea Fresh Channel Islands	d	1	Oxnard CA
+Seafresh Ojai	d	1	Ojai CA
+Seafresh Trading	g	1	Los Angeles CA
+Sea Fresh USA	g	1	North Kingstown RI
+S & E african hair braiding	o	1	Nashville TN
+Sea Friendly Charters	v	1	Honolulu HI
+Seafrigo	o	1	Newark NJ
+SeaFront Baking Company	d	1	Crescent City CA
+Sea Fruits International	d	1	San Diego CA
+Sea Fur Sewing	o	1	Sitka AK
+Seafood and Crab	d	1	
+Seafood & Things	d	1	

@@ -1,0 +1,1875 @@
+Sam's Club Pharmacy	p	287	San Antonio TX;Oklahoma City OK;Gilbert AZ
+Sam's Club Optical Center	o	222	San Antonio TX;St Louis MO;Wichita KS
+Sam's Club Bakery	d	204	Plano TX;Oklahoma City OK;Orlando FL
+Sam's Southern Eatery	d	118	Shreveport LA;Bossier City LA;Oklahoma City OK
+Sam's Club Gas Station	f	52	Philadelphia PA;Houston TX;Columbia SC
+Sam's Place	d	42	Nashville TN;Lebanon OR;Bonifay FL
+Sam's Club Cafe	d	46	Plano TX;Kansas City MO;Dallas TX
+Sam's Barber Shop	o	43	Baltimore MD;Detroit MI;New York NY
+Sam's Xpress Car Wash	o	37	Charlotte NC;Fort Mill SC;Huntersville NC
+Sam's Food Stores	o	25	Hartford CT;Providence RI;Waterbury CT
+Sam's Pizza	d	31	Bronx NY;Smithville OH;Fall River MA
+Sam's Mart	o	25	Charlotte NC;Norcross GA;Roswell GA
+Sam's Market	o	12	Santa Rosa CA;Cunningham TN;Los Angeles CA
+Sam's Market	g	11	Los Angeles CA;La Mesa CA;San Francisco CA
+Sam's Food Store	o	12	Hartford CT;New Haven CT;Jewett City CT
+Sam's Cafe	d	19	Lansing MI;Houston TX;Phoenix AZ
+Sam's Hot Dog Stand	d	18	Huntington WV;Lexington KY;Charleston WV
+Sam's Deli	d	18	New York NY;Boonton NJ;Templeton CA
+Sam's Diner	d	17	Kill Devil Hills NC;Lordsburg NM;St Helen MI
+Sam's	d	9	Scottsville KY;Athens PA;Elizabeth NJ
+Sam's	o	6	Clarksville TN;Port Charlotte FL;San Antonio TX
+Sam's Liquor	o	14	Laredo TX;West Melbourne FL;Detroit MI
+Sam's Auto Sales	o	15	Chicago IL;Lodi NJ;North Highlands CA
+Sam's Restaurant	d	15	Kellogg ID;Quincy MA;Titusville PA
+Sam's Club Hearing Aid Center	o	14	Las Cruces NM;Round Rock TX;Overland Park KS
+Sam's Donuts	d	13	Long Beach CA;San Jose CA;Trinidad TX
+Sams Food Mart	o	7	Cleveland OH;Evansville IN;Columbia SC
+Sams Food Mart	f	4	Spokane WA;Bennettsville SC;Conyers GA
+Sam's Hot Dogs	d	13	Charleston WV;Poca WV;Hazard KY
+Sam's Smoke Shop	o	13	Vivian LA;Costa Mesa CA;Tampa FL
+Sam's Club Tire & Battery	o	12	Riverview FL;Owasso OK;Cape Coral FL
+Sam's Crispy Chicken	d	12	Portland OR;Los Angeles CA;New York NY
+Sam's Food Market	g	7	West Palm Beach FL;Ragland AL;Buffalo NY
+Sam's Food Market	o	5	Houston TX;Amelia OH;Fort Myers FL
+Sam's Auto Repair	o	11	San Antonio TX;San Pedro CA;Dallas TX
+Sam's Gyros	d	11	Elizabethtown KY;Bowling Green KY;Omaha NE
+Sam's Kitchen	d	11	Honolulu HI;Woburn MA;Charlottesville VA
+Sam's Mini Mart	o	8	Philadelphia PA;Harrison OH;Sioux City IA
+Sam's Quick Stop	f	4	Earle AR;Mount Vernon GA;Phoenix AZ
+Sam's Quick Stop	o	4	Johnsonville SC;Phoenix AZ;Maywood IL
+Sam's Automotive	o	9	Indian Trail NC;Gallup NM;Oakland Park FL
+Sam's Club Car Wash	o	9	Chandler AZ;Alpharetta GA;Kentwood MI
+Sam's Club Floral	o	8	Easton PA;Muncy PA;Las Cruces NM
+Sam's Nail Supply	o	8	Garland TX;Tulsa OK;Oklahoma City OK
+Sam's Auto	o	8	Racine WI;Petersburg VA;Haverhill MA
+Sam's Auto Service	o	8	Espanola NM;Coventry RI;Anniston AL
+Sam's Body Shop	o	8	Irving TX;Oklahoma City OK;Houston TX
+Sam's Car Wash	o	8	Los Angeles CA;San Diego CA;Salisbury NC
+Sam's Corner	d	4	Memphis TN;Murrells Inlet SC;Pawleys Island SC
+Sam's Corner	o	3	Pelham NC;Los Angeles CA;Charleston SC
+Sam's Italian Foods	d	8	Lewiston ME;Auburn ME;Brunswick ME
+Sam Snead's Tavern	d	8	Orlando FL;Maitland FL;Plymouth IN
+Sam's Auto Body	o	7	Charleston WV;Bemidji MN;Brooklyn NY
+Sam's Automotive Repair	o	7	North Bergen NJ;Morristown NJ;Denver CO
+Sam's Bagels	d	7	Los Angeles CA;Baltimore MD;Santa Monica CA
+Sam's Furniture	o	7	Springdale AR;Seaside CA;Nashville TN
+Sam's Sushi	d	7	Rancho Mirage CA;La Quinta CA;Nashville TN
+Sam's Tavern	d	7	Seattle WA;Mogadore OH;Bossier City LA
+Sam's Auto Care	o	6	Robbins IL;Austin TX;Plano TX
+Sam's Burgers	d	6	Bell Gardens CA;Houston TX;Commerce CA
+Sam's Convenience Store	o	6	Chicopee MA;Phoenix AZ;Martinsville VA
+Sam's Corner Store	o	6	Akron OH;Marianna AR;Crescent Valley NV
+Sam Seltzer's Steakhouse	d	6	Tampa FL;Palm Harbor FL;Altamonte Springs FL
+Sam's Gas	f	6	Jacksonville FL;Millbury MA;Foley AL
+Sam's Grill	d	6	Alton IL;Jenkintown PA;Scottsdale AZ
+Sam's Grocery	o	3	Shreveport LA;Waco TX;Selma AL
+Sam's Grocery	g	3	Houston TX;Columbia SC;Tamarack MN
+Sam's Liquor Store	o	5	Los Angeles CA;South El Monte CA;Temple TX
+Sam's Pit Stop	f	3	Lake Waccamaw NC;Hallsboro NC;Delco NC
+Sam's Pit Stop	o	3	Whiteville NC;Chadbourn NC;Berea KY
+Sam's Pizza and Subs	d	6	Ruther Glen VA;Fredericksburg VA;Elkridge MD
+Sam's Pizza & Subs	d	6	Fredericksburg VA;Stafford VA;Locust Grove VA
+Sam's Pizzeria	d	6	Del Mar CA;Olcott NY;Caldwell OH
+Sam's Sorrento Pizza	d	6	Clinton Township MI;Mt Clemens MI;Clinton Twp MI
+Sam's Bagel & Deli	d	5	West Caldwell Twp NJ;Wayne NJ;Reisterstown MD
+Sam's Bar	d	5	Pensacola FL;Waco TX;Green Sea SC
+Sam's Bar-B-Q	d	5	Humboldt TN;Robstown TX;Montgomery AL
+Sam's Beauty Supply	o	5	Dallas TX;Wichita KS;Chula Vista CA
+Sam's Boat	d	5	Montgomery TX;Stafford TX;Houston TX
+Sam's Club Distribution Center	o	5	New Braunfels TX;Villa Rica GA;Buckeye AZ
+Sam's Delicatessen	d	5	Verona NY;McLean VA;Mc Lean VA
+Sam's Deli & Grocery	d	3	Washington Twp NJ;Glendale NY;Baltimore MD
+Sam's Flaming Grill	d	5	Santa Clarita CA;Valencia CA;Moorpark CA
+Sam Smoke Shop	o	5	Seattle WA;El Monte CA;Holiday FL
+Sam's Package Store	o	5	Americus GA;Beaumont TX;Big Spring TX
+Sam's Tires	o	5	Jacksonville FL;Middletown OH;Dayton OH
+Samsara	d	3	Seattle WA;Phoenix AZ;New York NY
+Samsara	e	1	Flushing NY
+Sam's Donut Shop	d	4	Sanger CA;Hemet CA;Collierville TN
+Sam's Fish & Chicken	d	4	Daytona Beach FL;Indianapolis IN;Cincinnati OH
+Sams Gas Station	g	2	Laredo TX;Harvey LA
+Sams Gas Station	f	2	McDonough GA;Lone Tree CO
+Sam's General Store	d	3	Calistoga CA;Sonoma CA;Saint Helena CA
+Sam's General Store	o	1	Fairfield TX
+Sam's Hair Salon	o	4	Smithville TX;Louisville KY;Atlanta GA
+Sam's Joint	d	4	Coopersville MI;Caledonia MI;Spring Lake MI
+Sam's Liquors	g	2	Montebello CA;Alpharetta GA
+Sam's Liquors	o	2	Woodridge IL;Stratford CT
+Sam's Nails	o	4	Ocala FL;Indianapolis IN;Columbia SC
+Sam's Pizza Restaurant	d	4	Rockton IL;Philadelphia PA;Union City NJ
+Sam's Seafood & Grill	d	4	Pensacola FL;Bradenton FL;Mobile AL
+Sam's Shoe Repair	o	4	Wichita KS;New York NY;Houston TX
+Sam's Shop	o	4	Dearborn MI;Merced CA;Rentz GA
+Sam's Snack Shack	d	3	Shreveport LA;Richmond VA;Henrico VA
+Sam's Snack Shack	o	1	Strongsville OH
+Sam's Sports Grill	d	4	Nashville TN;Hendersonville TN;Murfreesboro TN
+Sam's Steakhouse	d	4	St Louis MO;Swedesboro NJ;Seattle WA
+Sam's Super Market	g	4	Brooklyn NY;Orlando FL;Grand Rapids MI
+Samsung Experience Store	o	4	Houston TX;Palo Alto CA;Garden City NY
+Sam's Used Cars	o	4	Abingdon VA;Lexington KY;Hagerstown MD
+Sam's Auto Body Shop	o	3	Marietta GA;Brooklyn NY;Worcester MA
+Sam's Auto Center	o	3	Pensacola FL;Crisfield MD;Los Angeles CA
+Sam's Auto Clinic	o	3	La Crescenta CA;Skokie IL;Tampa FL
+Sam's Auto Glass	o	3	Stanton CA;Richmond VA;Toledo OH
+Sam's Auto Services	o	2	Springfield OR;Puxico MO
+Sam's Auto Services	f	1	Bellwood IL
+Sam's Auto Shop	o	3	Racine WI;Chula Vista CA;Manhasset NY
+Sam's Bakery	d	3	Fall River MA;Sherman TX;San Francisco CA
+Sam's Bar and Grill	d	3	Charter Oak IA;Sayre PA;Spanaway WA
+Sam's BBQ	d	3	Midland TX;Odessa TX;Austin TX
+Sam's Burger	d	3	Fresno CA;Bakersfield CA;Grants Pass OR
+Sam's Chowdermobile	d	3	San Francisco CA;Redwood City CA;Foster City CA
+Sam's Club Connection Center	o	3	Round Rock TX;West Melbourne FL;North Charleston SC
+Sam's Discount Liquor	o	2	Fort White FL;Springfield MI
+Sam's Discount Liquor	g	1	Lawtey FL
+Sam's Donuts & Coffee	d	3	Los Angeles CA;Hyattsville MD;Memphis TN
+Sam's Family Restaurant	d	3	Louisville KY;Cortland IL;Morrison IL
+Sam's Fine Jewelry	o	3	Ketchikan AK;Sikeston MO;Garland TX
+Sam's Floor Covering	o	3	Carmel NY;Winchester KY;Yonkers NY
+Sam's Flooring	o	3	Dalton GA;St Thomas PA;Bronx NY
+Sam's Food City	g	3	Turlock CA;Patterson CA;Modesto CA
+Sam's Furniture and Appliance	o	3	Fort Worth TX;Arlington TX;Irving TX
+Sam's Hair	o	3	Fort Lee NJ;Palisades Park NJ;New York NY
+Sam's Hideaway	d	2	Florida City FL;Kailua-Kona HI
+Sam's Hideaway	h	1	Medina OH
+Sam's Hot Dogs Stand	d	3	Belfry KY;Charleston WV;Ashland KY
+Sam's Italian Restaurant	d	3	Swartz Creek MI;Dobbs Ferry NY;Topsham ME
+Sam's Jewelers	o	3	Concord CA;Indianapolis IN;Antioch CA
+Sams Lotson Bookstore	o	3	White Twp PA;Greensburg PA;Pittsburgh PA
+Samsonite Company Store - Tanger Factory Outlet Center	o	3	Gonzales LA;Riverhead NY;San Marcos TX
+Samsonite Company Store - Tanger Outlet Center	o	3	Rehoboth Beach DE;Mebane NC;National Harbor MD
+Samsonite Outlet	o	3	Miramar Beach FL;Oxon Hill MD;Camarillo CA
+Sam & Sons Auto Sales	o	3	Tampa FL;Garland TX;Petersburg VA
+Sam's Optical	o	3	Holland OH;Edmond OK;Oklahoma City OK
+Sam's Outdoor Outfitters	o	3	Brattleboro VT;Swanzey NH;Hadley MA
+Sam's Party Store	o	3	Knoxville TN;Lansing MI;Kalamazoo MI
+Sam's Pharmacy	p	3	Detroit MI;Houston TX;Brooklyn NY
+Sam's Pizza Shop	d	3	Youngstown OH;Canonsburg PA;Newton Falls OH
+Sam's Pub	d	3	Seaside OR;Liberty TX;Cayuga IN
+Sam's Seafood	d	3	Huntington Beach CA;Hingham MA;Lexington KY
+Sam's Shoe Service	o	3	Southfield MI;Auburn NY;Bryan TX
+Sam's Southern Eatery & Seafood	d	3	Shreveport LA;Midwest City OK;Shawnee KS
+Sams Spot	d	3	Boston MA;Brooklyn NY;Valdez AK
+Sam's Stop	f	2	Nacogdoches TX;Ingleside TX
+Sam's Stop	o	1	Monroe MI
+Sam's Stop and Shop	f	2	Spokane Valley WA;Bonners Ferry ID
+Sam's Stop and Shop	o	1	Spokane Valley WA
+Sam's Sweets	d	3	Manor TX;Westernport MD;Mt Pleasant TX
+Sam's Tacos	d	3	Los Angeles CA;Karnes City TX;Muskegon MI
+Sam's Tailoring	o	3	Mission Viejo CA;Westlake OH;Brea CA
+Sam's Tire Service	o	3	Glencoe MN;Salt Lake City UT;Bristol IN
+Sam's Tire Shop	o	3	Henderson TX;Port Arthur TX;Vinita OK
+Sam's Tobacco & Vape	o	3	Rowlett TX;Goose Creek SC;Anaheim CA
+Sam's To Go	d	3	Santa Barbara CA;Goleta CA;Mansfield Center CT
+Sam's Towing	o	3	Fayetteville NC;Hawthorne CA;Kenmore WA
+Samsung Appliance Repair	o	3	Oceanside CA;Houston TX;Northglenn CO
+Sam's Used Tires	o	3	Lafayette LA;Harvey LA;Akron OH
+Sam's Vape & Tobacco	o	3	Schererville IN;Wilmington NC;Circleville OH
+Sam's Window Tinting	o	3	Nanuet NY;Russellville KY;Dumont NJ
+Sam Sylk's Chicken And Fish	d	3	South Euclid OH;Cleveland OH;Shaker Heights OH
+Sam Sylks Chicken & Fish	d	3	Valley View OH;Elyria OH;Chicago IL
+Sam Salon	o	2	Fort Worth TX;East Brunswick NJ
+Sam's Appliances	o	2	Detroit MI;Littlerock CA
+Samsara Wellness Center	o	2	Ann Arbor MI;Bakersfield CA
+SAMsARA Wine Co	d	2	Goleta CA;Los Olivos CA
+Sam's Auction	o	2	Boaz AL;Rockingham NC
+Sams Auto Body Inc	o	2	Bakersfield CA;Phoenix AZ
+Sam's Auto Body Works	o	2	Fountain Hill PA;Middletown CT
+Sam's Automotive Service	o	2	Evansville IN;New Cumberland PA
+Sam's Auto Parts	o	2	Hazel Park MI;Minneapolis MN
+Sam’s Autos	o	2	Port Arthur TX;Petersburg VA
+Sam's Auto World	o	2	Roselle NJ;Fridley MN
+Sam's Bait and Tackle	o	2	Middletown RI;Orange Beach AL
+Sam's Barbecue	d	2	Bonham TX;Columbus GA
+Sam's Bar-B-Que	d	2	San Jose CA;Montgomery AL
+Sam's Bar & Grill	d	2	Houston TX;Ringwood NJ
+Sam's Beach Bar	e	1	Hudson FL
+Sam's Beach Bar	d	1	Hudson FL
+SamsBeauty Warehouse	o	2	Bedford Park IL;Melrose Park IL
+Sam's Bottle Shop	o	1	Sandy Springs GA
+Sam's Bottle Shop	d	1	Durham NC
+Sam's Butcher Shop	g	2	Philadelphia PA;Moscow PA
+Sam's Car Care	o	2	Miami FL;Squires MO
+Sam's Caribbean Marketplace	g	1	Hempstead NY
+Sam's Caribbean Marketplace	d	1	West Hempstead NY
+Sam's Carryout	d	2	Philadelphia PA;Oakland CA
+Sam's Cats & Dogs Naturally	o	2	Everett WA;Redmond WA
+Sam's Cell Phone Repair	o	2	O'Fallon MO;Montebello CA
+Sam's Chicken & Ribs	d	2	Chicago IL;Evanston IL
+Sam's Chinese	d	2	San Francisco CA;Burnt Hills NY
+Sam's Chinese Kitchen	d	2	Clarion IA;South San Francisco CA
+Sam's Chinese Restaurant	d	2	Vacaville CA;El Paso TX
+Sam’s Chowder House	d	2	San Francisco CA;Half Moon Bay CA
+Sam's Club Food Court	d	2	Corona CA;Long Beach CA
+Sam's collection	o	2	Germantown MD;Los Angeles CA
+Sam’s Convenience	o	2	Inwood NY;Richburg SC
+Sam's Corner Market	o	1	Milton-Freewater OR
+Sam's Corner Market	g	1	Hickman KY
+Sam's Country Store	o	2	Americus GA;Fleischmanns NY
+Sam's Crab House	d	2	Richmond VA;Petersburg VA
+Sam's Cuts	o	2	Los Angeles CA;Chicago IL
+Sam's Dapper Dog	o	2	Merrimack NH;Salem NH
+Sam’s Discount	o	1	Wilmington DE
+Sam’s Discount	g	1	Memphis TN
+Sams Discount Food Mart	f	1	Jacksonville FL
+Sams Discount Food Mart	o	1	Jacksonville FL
+Sam's Discount Tire	o	2	Inglewood CA;Dequincy LA
+Sams Dog Grooming	o	2	Lewiston ID;Auburn GA
+Sam's Drive Thru	o	2	Columbus OH;Dayton OH
+Sam's Drug Store	p	2	Lumberton NC;Fayette MO
+Sam's Express	d	1	Forrest City AR
+Sam's Express	o	1	Nashville TN
+Sam's Family Diner	d	2	Rogers AR;Centerton AR
+Sam's Farmers Market	g	2	Allentown PA;Des Plaines IL
+Sam's Fashions	o	2	Meridian MS;Dallas TX
+Sam's Fish & Chick	d	1	Millville NJ
+Sam's Fish & Chick	o	1	Williamstown NJ
+Sam's Florist	o	2	Sterling Heights MI;Shelby Twp MI
+Sam's Flowers	o	2	Cherry Hill NJ;Aberdeen MS
+Sam's Flying Frog Ranch	o	2	Yulee FL;Fernandina Beach FL
+Sam's Flying Scoops	d	2	Wendell NC;Smithfield NC
+Sams Food & Deli	o	1	Chicago IL
+Sams Food & Deli	g	1	Chicago IL
+Sam's Food Supermarket	g	2	Farmersville CA;Atwater CA
+Sam’s Fuel	f	2	Thousand Oaks CA;Canoga Park CA
+Sam's furniture & mattress outlet	o	2	Chicago IL;Lansing IL
+Sam's Garage	o	2	Huntingdon PA;Hawthorne FL
+Sam's Greek Cafe	d	2	Clarksville TN;Oak Grove KY
+Sam's Grocery Store	g	1	Philadelphia PA
+Sam's Grocery Store	o	1	Dallas TX
+Sam's Gyro	d	2	West Hartford CT;Radcliff KY
+Sam's Hair & Beauty Supply	o	2	Brooklyn NY;Kinston NC
+Sam's Hofbrau	d	2	Los Angeles CA;Sacramento CA
+SAM Shortline Excursion Train	t	2	Americus GA;Cordele GA
+Sam's Hot Chicken	d	2	Woodside NY;New York NY
+Sam's Ice Cream	d	2	Las Vegas NV;Clemmons NC
+Sam's Italian Sandwich Shoppes	d	2	Harpswell ME;Brunswick ME
+Sams Liquor Party Shop	o	2	Mullins SC;Basehor KS
+Sam's Lounge	d	2	Jackson MS;Pensacola FL
+Sam's Mart Inc	f	1	Spencerport NY
+Sam's Mart Inc	o	1	Sandy Springs GA
+Sam's Meat Market	g	2	St Louis MO;New Orleans LA
+Sam's Meats	g	2	Philadelphia PA;Aurora CO
+Sam's Men's Fashions	o	2	Plant City FL;Baton Rouge LA
+Sam's Mobile Detailing	o	2	Salem MA;Saint Petersburg FL
+Sam's Mobile Truck & Trailer Repair	o	2	Bishopville SC;Timmonsville SC
+Sam's Nail Studio	o	2	West Covina CA;Indianapolis IN
+Sam Snead's	d	2	Fort Myers FL;Savannah GA
+Sam Sneads Oak Grill And Tavern	d	2	Myrtle Beach SC;Orlando FL
+Sam Snead Tire	o	2	Abingdon VA;Bristol TN
+Sam's New & Used Tires	o	2	Richmond VA;Lafayette LA
+Sam's New York Pizza	d	2	New Port Richey FL;Land O Lakes FL
+Sam's New York System	d	2	North Providence RI;Warwick RI
+Sam's No 3	d	2	Glendale CO;Denver CO
+Sam's Nursery	o	2	Phoenix AZ;Alvin TX
+Samson & Delilahs	o	2	Arcade NY;Lafayette IN
+Samson & Delilah's Salon	o	2	Rochester NY;Grand Rapids MN
+Samson fitness	o	2	El Paso TX;Prague OK
+Samsons	o	2	Laredo TX;North Miami Beach FL
+Sam & Sons Barber Shop	o	2	Rio Rancho NM;Kalamazoo MI
+Samson's Gourmet Hot Dogs	d	2	Dallas TX;Garland TX
+Sam's Outlet	o	2	Kenosha WI;Detroit MI
+Sams Package	o	2	Savannah GA;Caruthersville MO
+Sam's Paradise Vape	o	2	Hapeville GA;Stockbridge GA
+Sam's Paradise Vape & CBD	o	2	Marietta GA;Woodstock GA
+Sam's Philly Steak	d	2	Los Angeles CA;Grand Rapids MI
+Sam's Repair	o	2	Presho SD;Harper KS
+Sam's Repair Shop	o	2	Petersburg VA;Boardman OR
+Sams Roadhouse	d	2	Novato CA;Cut and Shoot TX
+Sam's Salon	o	2	Herman NE;Conroe TX
+Sam's Saloon	d	2	Fort Worth TX;Oxnard CA
+Sam's Service	o	2	Norwood CO;Burns OR
+Sam's Service Station	f	2	Fairfield NJ;Liberty NY
+Sam's Smog Check	o	2	Rancho Cucamonga CA;Santa Ana CA
+Sam's Smog Test Only	f	1	El Monte CA
+Sam's Smog Test Only	o	1	Los Angeles CA
+Sam's Snack Stand	d	2	San Antonio TX;Gulfport MS
+Sam's Snoball Paradise	d	2	Johnson City TN;Erwin TN
+Sam's Southern Restaurant	d	2	Jacksonville FL;St. Augustine FL
+Sam's Sports Bar	d	2	Kent WA;Brockton MA
+Sams St Johns Seafood Restaurant	d	2	Summerfield FL;Orange Park FL
+Sams Stop & Shop	g	1	Glendale AZ
+Sams Stop & Shop	f	1	Rathdrum ID
+Sam's Style Studio	o	2	Rogers AR;Silver Grove KY
+Sam's Subs	d	2	Port Charlotte FL;Eau Claire WI
+Sam's Sub Shop	d	2	Sacramento CA;Kennett Square PA
+Sams Table	d	2	Huntsville TX;Montclair NJ
+Sam's Threading Salon	o	2	New York NY;Seattle WA
+Sam's Tires & Wheels	o	2	Citrus Heights CA;Fort Worth TX
+Sam's Tobacco	o	2	South St Paul MN;Forney TX
+Sam's Towing & Transport Inc	o	2	Sacramento CA;Rancho Cordova CA
+Sam's Town	h	1	Las Vegas NV
+Sam's Town	o	1	Danielsville GA
+Sam's Trading Post	o	2	Stokesdale NC;McCammon ID
+Sam's Transmissions	o	2	Middlesboro KY;Salem OR
+Sam's Travel Center	f	1	Toledo OH
+Sam's Travel Center	o	1	Monteagle TN
+Sam's Treasure Chest	o	2	Runnemede NJ;Key West FL
+Sam's Tree Service	o	2	College Station TX;Shrewsbury PA
+Samsung Electronics	o	2	Richardson TX;Irvine CA
+Samsung Electronics America	o	2	Compton CA;Mountain View CA
+Samsung Store	o	2	Chula Vista CA;Sunrise FL
+Sam's Unisex Barber Shop	o	2	Myrtle Beach SC;New Haven CT
+Sams Warehouse Liquors	o	2	Vineland NJ;Federal Heights CO
+Sam's Wine and Spirits	o	2	Lexington SC;Ithaca NY
+Sam's Wine & Liquor	o	2	Waterbury CT;Old Greenwich CT
+Sam's Wireless	o	2	Bossier City LA;Abbeville LA
+Sams Xpress Car Wash #341	f	2	Camilla GA;Greenville NC
+Sam's 1	f	1	Russellville AR
+Sam's #1 Beauty Supplies Inc	o	1	Pembroke Pines FL
+Sam's 24Hr Towing	o	1	Franklin Park IL
+Sam's 2U	d	1	Goleta CA
+Sam's 4x4	o	1	Tulsa OK
+Sams 7	g	1	Tulare CA
+Sam's 99 Cent Store	o	1	Fort Worth TX
+Sam's Academy of Gymnastics	o	1	Berlin CT
+Sam's Academy Of Gymnastics And Tumbling	o	1	East Berlin CT
+Sam's Accessories Inc	o	1	Portales NM
+Samsaen	d	1	New York NY
+Sam's Agway	o	1	Oakland MD
+Samsa Hospitality Llc	h	1	Midland TX
+Sam Saidian Rare Jewels	o	1	New York NY
+Sam's Airport Diner	d	1	Spring Green WI
+Sam's Alignment	o	1	National City CA
+Sam's Alignment and Brakes	o	1	Tulsa OK
+Sam's Alignment and Tire Center	o	1	Lawndale CA
+Sam's Alignment, Brakes & Tires	o	1	Gardena CA
+Sam Salituro Inc Dba Vision Care Specialists	d	1	Des Plaines IL
+Sam's All Pets Animal Clinic	o	1	Arlington TX
+Sam's Alterations	o	1	Webster TX
+Sam & Sal Tours	v	1	Washington DC
+Sam's American Bistro	h	1	Stamford CT
+Sam's American Eatery	d	1	San Francisco CA
+Sams American Pantry	o	1	Nokomis FL
+Sam & Sam New and Used Tires	o	1	Lafayette LA
+Sam's Am Pm Mini Market	d	1	Palmdale CA
+Samsam Restaurant	d	1	Columbus OH
+SamSam's Bodywork LLC	o	1	Boynton Beach FL
+SAM (sam.style)	o	1	New York NY
+Sam's Anchor Cafe	d	1	Tiburon CA
+Sams and Coffee	d	1	Spokane Valley WA
+SamSan Glow spray tans	o	1	Gainesville FL
+Sam Sann Warriors	o	1	Houston TX
+Sam Santa Paula Market	g	1	Santa Paula CA
+Sam's Antiques	o	1	Spring TX
+Sams Apparel Inc	o	1	New York NY
+Sam's Appliance and Parts	o	1	Nampa ID
+Sam's Appliance & More	o	1	Cromberg CA
+Sam's Appliance Repair	o	1	Joplin MO
+Sam's Appliances Sales-Repair	o	1	Las Vegas NV
+Sam's Appliances TV & Furniture	o	1	Norwood MA
+Samsara Aesthetics and Wellness	o	1	Plantation FL
+Samsara Body Mind Spirit	o	1	San Antonio TX
+Samsara Body Rejuvenation Center	o	1	Brooklyn NY
+Samsara Cues	o	1	Rugby ND
+The Samsara Den	o	1	Tulsa OK
+Samsarafest	o	1	Enumclaw WA
+Samsara Foot & Body Spa new	o	1	Albuquerque NM
+SamSara Gear	o	1	Wayne PA
+Sam & Sarah Corporation	g	1	Los Angeles CA
+Samsara Home	o	1	Parkville MO
+Samsarah Salon	o	1	Appleton WI
+Samsara Llc	h	1	Kingston Springs TN
+Samsara Mind and Body Spa	o	1	Albuquerque NM
+Samsara - Restaurant & Lounge	d	1	Phoenix AZ
+Samsara Ridge at Wolf Creek	h	1	Sterling WI
+Samsara San Francisco Imports from Nepal India Tibet	o	1	San Francisco CA
+Samsara Southeast Asian Cuisine	d	1	Blair Twp MI
+Samsara Wellness	o	1	East Greenwich RI
+Sam's Armenian Bakery	d	1	Glendale CA
+Sam's Arms Repair	o	1	Concord MA
+Sam's ASE Auto Tech	o	1	Apache Junction AZ
+Sam's Asian Cuisine	d	1	Lower Merion Township PA
+Samsati Yoga	o	1	Kapaa HI
+Sam Sato's	d	1	Wailuku HI
+Sam's Attic Eclectic Thrift	o	1	Beaverton OR
+Sams Auction & Bargain Barn	o	1	Clendenin WV
+Sams Audio	o	1	Houma LA
+Sam’s Auto Beauty And Glass	o	1	Milwaukee WI
+Sam's Auto Body and Paint	o	1	Portland OR
+Sam's Autobody Collision Center	o	1	Philadelphia PA
+Sam's Auto Body & Paint	o	1	Houston TX
+Sam's Auto Body & Rv	o	1	Ridgecrest CA
+Sam's Auto Care Llc	o	1	Manassas VA
+Sam's Auto Electric	o	1	Orlando FL
+Sam's Auto Electric And Car Repair	o	1	Orlando FL
+Sam's Auto Glass & Tint	o	1	Lake Elsinore CA
+Sam's Auto Group	o	1	Cranston RI
+Sam's Auto Haus	o	1	Klamath Falls OR
+Sams Auto Imports	o	1	Theodore AL
+Sam's Auto Land	o	1	Gardena CA
+Sams Automall	o	1	La Grange IL
+Sam's Auto Mart	o	1	Chicago IL
+Sam's Auto Master Mechanic	o	1	Grand Ledge MI
+Sam's Automatic Transmission Service	f	1	Egg Harbor Township NJ
+Sam's Automotive Care, Inc	o	1	Montclair CA
+Sam's Automotive Center	o	1	Harwich MA
+Sam's Automotive Detailing	o	1	Willow River MN
+Sam's Automotive Maintenance Shop	o	1	Frankfort KY
+Sam's Automotive Repair LLC	o	1	De Soto KS
+Sam's Automotive Repairs & Collision	o	1	New York NY
+Sam's Automotive Sales	o	1	Alamogordo NM
+Sam's Automotive Service & Repair	o	1	Phoenix AZ
+Sam's Automotive Services	o	1	Waterford MI
+Sam's Automotive & Tire	o	1	Gatesville TX
+Sam's Automotive & Tire Mart	o	1	Fox Lake WI
+Sam's Auto R & C	o	1	Barnstable MA
+Sam's Auto Repair and 4x4 Customs	o	1	New Port Richey FL
+Sam's Auto Repair And Body Shop	o	1	Evanston IL
+Sam's Auto Repair and Diagnostics Center	o	1	Bunnell FL
+Sam's Auto Repair And Sales Llc | Reliable Auto Services	o	1	Harrisburg PA
+Sam's Auto Repair and Tire	o	1	Jacksonville FL
+Sam's Auto Repair & Diagnostic Center	o	1	Altamonte Springs FL
+Sam's Auto Repair Inc	o	1	Perry OK
+Sam’s Auto Repair LLC	o	1	Modesto CA
+Sam's Auto Repair Service	o	1	Sarasota FL
+Sam's Auto Repair Services	o	1	Harrisburg PA
+Sam's Auto Repair Shop	o	1	Garden Grove CA
+Sam's Auto Repair & Smog	o	1	Fresno CA
+Sam's Auto Repair & Tire	o	1	St. Louis MO
+Sams Auto Sale	o	1	Greenville SC
+Sam's Auto Sales and Repair	o	1	Fayetteville GA
+Sam's Auto Sales and Salvage	o	1	Liberal KS
+Sam's Auto Sales and Service	o	1	Fort Worth TX
+Sams Auto Sales & Service Inc	o	1	Hazleton PA
+Sam's Auto Salvage	o	1	Houston TX
+Sam's Auto Salvage & Repair	o	1	Grantsburg WI
+Sam's Auto Service Center	o	1	Ypsilanti MI
+Sam's Auto Service & Repair	o	1	Warminster PA
+Sam's Auto Service & Sales	o	1	Escondido CA
+Sam's Auto Services Inc	o	1	Woodside NY
+Sam's Auto Show	o	1	Allentown PA
+Sam's Auto Spa	o	1	Spring Valley NY
+Sam’s Autospace hometown auto repair and Diagnostic	o	1	Medway OH
+Sam's Auto Specialists	o	1	Unionville MO
+Sam's Auto Specialties	o	1	Unionville MO
+Sam's Auto Town	o	1	Memphis TN
+Sams Auto & Truck Service	o	1	New Brighton PA
+Sam's Auto Wash Express	o	1	Oklahoma City OK
+Sam's Auto Wholesale	o	1	East Los Angeles CA
+Sam's Auto Works	o	1	Pittsburgh PA
+Sam's Autoworks and Collision Center	o	1	Bangor PA
+Sam's Auto Wreckers	o	1	Bronx NY
+Sam's Auto & Wrecker Service	o	1	Bay St Louis MS
+Sams Awesome Auto Deals	o	1	Sidney NY
+Sam's Backyard BBQ	d	1	Butte MT
+Sam's Bagels and Deli	d	1	Verona NJ
+Sam's Bagels & Deli	d	1	Schnecksville PA
+Sam's Bagels Deli and Cafe	d	1	North Arlington NJ
+Sams Bagles	d	1	Baltimore MD
+Sam's Bait House	d	1	Houston TX
+Sam's Baked and Blessed Bakery	o	1	Carrollton GA
+Sam's Bake Shop	d	1	Davie FL
+Sam's Bann Thai	d	1	Riverside CA
+Sam's Bar and Gaming	d	1	Tinley Park IL
+Sams Bar and Grill, Hudson Florida	d	1	Hudson FL
+Sam's Bar and Grill P.C.N.Y	d	1	Port Chester NY
+Sam's Barber-Beauty Shop	o	1	Phoenix AZ
+Sam's Barber & Salon	o	1	Minerva Park OH
+Sam's Barber Shop & Hair Styling	o	1	Bellmore NY
+Sam's Barbershop LaGrange	o	1	La Grange IL
+Sam's Barber Shop & Salon	o	1	San Bernardino CA
+Sam's Barber & Styling	o	1	Lutherville Timonium MD
+Sam's Barber Styling Shop	o	1	Palo Alto CA
+Sam's Bargains	o	1	West Palm Beach FL
+Sams Bargain Store	o	1	Milwaukee WI
+Sam's Bar & Gaming - Homer Glen	d	1	Homer Glen IL
+Sam's Bar & Grille	d	1	Blackwood NJ
+Sam's Bar Lewis Center	d	1	Lewis Center OH
+Sam's Bar & Lounge	d	1	Denver CO
+Sam’s bar rest	d	1	Elizabeth City NC
+Sams Bar Woodway	d	1	Waco TX
+Sam's Batting Cages	e	1	Melrose Park IL
+Sam's BBQ-1	d	1	Marietta GA
+Sam's BBQ and Grill	d	1	Castaic CA
+Sam's BBQ and Private Bar	d	1	Boyd TX
+Sam's BBQ Diner	d	1	San Jose CA
+Sam's BBQ & Fish	d	1	Roselle NJ
+Sam's BC Nurseries	o	1	Brentwood NY
+Sam's Beauty	o	1	Middle River MD
+Sam’s Beauty Land	o	1	Gilbert AZ
+Sam's Beauty Outlet	o	1	San Diego CA
+Sam's Beauty Plus	o	1	National City CA
+Sams Beauty Salon	o	1	Las Vegas NV
+Sam’s Beauty Supply And Salon	o	1	Grass Valley CA
+Sams Beer Distributor	d	1	Philadelphia PA
+Sam's Bellmore Auto Repair	o	1	North Bellmore NY
+Sam's Best Brands Plus	o	1	Springfield IL
+Sam's Best Buys	o	1	Oklahoma City OK
+Sam's Beverage Company	o	1	Irmo SC
+Sam's Beverage Place	o	1	East Hampton NY
+Sam's Bidino's Pizza	d	1	Ashland MA
+Sam's Blue Moon Cafe	d	1	Round Lake IL
+Sam's Boardwalk Pizza & Dairy Bar	d	1	Havertown PA
+Sams Boat Gulf Coast Kitchen Bar	d	1	Cypress TX
+Sam's Boat Pearland	d	1	Pearland TX
+Sams Boat - Seabrook	d	1	Seabrook TX
+Sam's Body Glass & Auto Repair	o	1	Lathrop MO
+Sam's Body Restoration	o	1	Beach City OH
+Sams Body Shop OKC	o	1	Oklahoma City OK
+Sam's Boiling Point Crawfish	d	1	Alvin TX
+Sam's Bolens, LLC	o	1	Crown Point IN
+Sam's Books	o	1	Oldsmar FL
+Sam’s Breads and Bakes	d	1	Lithia FL
+Sam's Breakfast	d	1	Newport News VA
+Sams Brick Oven Pizza	d	1	Ardmore PA
+Sam's bridal	o	1	Redmond WA
+Sams Broadway Deli	d	1	New York NY
+Sam's Broadway Liquors	o	1	Denver CO
+Sam's Brow Bar	o	1	Holmen WI
+Sam's Burger Deli	d	1	Rome GA
+Sams Burger House	d	1	Dallas TX
+Sam's Burger Joint	d	1	San Antonio TX
+Sam's Burgers #2	d	1	Norwalk CA
+Sam's Burgers & Gyros	d	1	Houston TX
+Sam's Burgers & Subs	d	1	Richmond VA
+Sam's Business Machines	o	1	Prescott AZ
+Sam's Butcher Block	g	1	Bosque Farms NM
+Sam's Butcher Shop - Artisan Meats	g	1	Moscow PA
+Sam's By the Beach	d	1	Santa Monica CA
+Sam's By The Sea	d	1	San Diego CA
+Sam's Cable Car Lounge	d	1	San Francisco CA
+Sam's cafe and grill	d	1	Jacksonville FL
+Sam's Cafe & Grill	d	1	Swedesboro NJ
+Sams Cafe Llc	d	1	Charleston SC
+Sam's Cakes and Catering	d	1	Rio Vista CA
+Sam's Camera Exchange	o	1	Scarsdale NY
+Sam's Car	o	1	Pensacola FL
+Sams Car Audio	o	1	Arona PA
+Sam's Car & Dry Wash	o	1	Jackson OH
+Sams Caribbean Restaurant & Bakery	d	1	Snellville GA
+Sam's Carpet & Furniture	o	1	San Jose CA
+Sam's Carpet One Floor & Home	o	1	Pueblo CO
+Sam's Carry Out BBQ	d	1	Valdosta GA
+Sams Cars	o	1	Sarasota FL
+Sam's Car Sales	o	1	Michigan City IN
+Sam's Car Shop	o	1	Mobile AL
+Sam's Car Wash & Lube Center	o	1	Lexington NC
+Sam's Car Wash Self Serve	o	1	Manassas VA
+Sam's Cats and Dogs Naturally	o	1	Monroe WA
+Sam's Cellar Bar and Oven	d	1	Neosho MO
+Sam's Cell Phone & Accessories	o	1	Tupelo MS
+SAMS CELL Phones	o	1	Holly Springs MS
+Sam's Cell Phones & Accessories	o	1	New Albany MS
+Sam's Cell Phones Accessories & Tbcc	o	1	Oxford MS
+Sam's Center Cafe	d	1	Stamford CT
+Sam's Certified Auto Repair	o	1	Middleburg FL
+Sam's Charbroiled Burgers	d	1	Los Angeles CA
+Sam’s Cheesesteak	d	1	Baltimore MD
+Sam's cherryland Grocery	g	1	Hayward CA
+Sam's Chicago Grill	d	1	Louisville KY
+Sams Chicago Style Hot Dogs	d	1	Chillicothe IL
+Sam's Chicago Style Pizza	d	1	Glendale AZ
+Sam's Chicken	f	1	Hartford CT
+Sam's Chicken Land	d	1	Syracuse NY
+Sam's Chicken & Pizza	d	1	New Brunswick NJ
+Sam's China Bistro	d	1	El Paso TX
+Sam's China Inn	d	1	Groves TX
+Sam's Chinese and Vietnamese Restaurant	d	1	Boulder CO
+Sam's Chinese Barbecue	d	1	South El Monte CA
+Sam Schmitt Enterprises Ltd	d	1	Waucoma IA
+Sam's Chop Shop	o	1	Palmetto FL
+Sam's Chop Suey	d	1	Chicago IL
+Sam Schultz Consulting	o	1	Chanute KS
+Sam’s Cigar and Tobacco	o	1	White Plains NY
+Sam's Cigars & Tobacconist Shop	o	1	Vista CA
+Sam Scism Ford	o	1	Farmington MO
+Sam Scism Motors, Inc. Lincoln	o	1	Park Hills MO
+Sams Citgo	o	1	Shreveport LA
+Sam's Classic Antiques	o	1	Sylvan Lake MI
+Sam's Classic Burgers	d	1	Citrus Heights CA
+Sam's Classic Grille	d	1	McKeesport PA
+The Sams Clinic	o	1	Mill Valley CA
+Sam's Closeout	o	1	Ridgewood NY
+Sam's Closet	o	1	Charleston SC
+Sam's Clothing	o	1	Oelwein IA
+Sam's Clothing and Shoes	o	1	Nashville TN
+Sam's Clothing Store	o	1	Ann Arbor MI
+Sam's Club #8187 - New Build	o	1	Davenport FL
+Sams Club Café 8168	d	1	Fishers IN
+Sams Club DC	o	1	Charlotte NC
+Sam's Club DC 4965	o	1	Oklahoma City OK
+Sam’s Club Deli	d	1	Buffalo NY
+Sam's Club Diner	d	1	Lenexa KS
+Sam's Club Distriburion	o	1	Sanger TX
+Sam’s Club Fuel	f	1	Lebanon TN
+Sam's Club Fueling Station	f	1	El Paso TX
+Sam's Club Gasoline Station	f	1	Pineville NC
+Sams Club Gurnee Mills	g	1	Gurnee IL
+Sam's Club Kansas City (Liberty), MO	g	1	Kansas City MO
+Sam's Club Knoxville	g	1	Knoxville TN
+Sam's Club Plaza	o	1	Colonial Heights VA
+Sams club tire	o	1	Cincinnati OH
+Sams club tire center	o	1	Hoover AL
+Sams Club Tires & Batteries	o	1	Sacramento CA
+Sam's Coal Fired Pizza	d	1	Orlando FL
+Sam’s Coal Fired Pizza Rated 8.4 Barstool Sports	d	1	Daytona Beach FL
+Sam's Coastal Shop	o	1	Half Moon Bay CA
+Sam's Coffee House	d	1	Dearborn MI
+Sam's Coffee Lounge	d	1	Junius NY
+Sam's Coffee Shop & Diner	d	1	Long Beach NY
+Sam's Coin Carwash	o	1	Southgate MI
+SAM's Cold Cuts	d	1	Philadelphia PA
+Sam's Cold Take Out Beer	d	1	Morrisville PA
+Sam's College Fund Shaved Ice	d	1	Benton AR
+Sam's Collision and Tint	o	1	Buckholts TX
+Sam's colorful Hair n Nails	o	1	Perry OK
+Sam's Community Service Station	o	1	Providence RI
+Sams Complete Autocare & Smog	o	1	Ceres CA
+Sam's Coney Island & Family Restaurant	d	1	Lapeer MI
+Sam's Construction	o	1	Santa Fe NM
+Sam's Convenience Store and Cafe	d	1	Denver CO
+Sam's Convenient	o	1	Westlake OH
+Sam's Corner Bar	d	1	Monroe MI
+Sam's Corner Carryout	o	1	Raceland KY
+Sam's Corner Deli	d	1	Pottsville PA
+Sam's Corner Grocery	g	1	Cincinnati OH
+Sam's Corner, Inc	g	1	Otisville MI
+Sam's Corner Kitchen & Deli	o	1	Tupelo MS
+Sam's Corner Myrtle Beach	d	1	Myrtle Beach SC
+Sams Corner Waitsburg	f	1	Waitsburg WA
+Sam's Corral	d	1	Crosby TX
+Sams Cottage	h	1	Houston TX
+Sam's Country Bar-B-Q	d	1	Houston TX
+Sam's Country Buffet	d	1	Tallahassee FL
+Sam's country club	d	1	Pickens SC
+Sam's Country Kitchen	d	1	Homestead FL
+Sam's Country Market	o	1	Los Angeles CA
+Sam's Couscous Morocco To Go	d	1	New York NY
+Sam's Cove	d	1	Westlake LA
+Sam's Creations	o	1	Redding CA
+Sams Creek Cellars	d	1	Gold Hill OR
+Sam's Creek Community Center	o	1	Metter GA
+Sam Scrementi's (Sam's Bar & Grill)	d	1	Mokena IL
+Sam's Crispy Chicken - SoMa	d	1	San Francisco CA
+Sam's Crystal River Seafood of Macclenny	d	1	Macclenny FL
+Sams Cub Gas Station	g	1	Beckley WV
+Sam's Cuisine	d	1	Davis CA
+Sam's Curb Market - Fish & Seafood Markets	g	1	Anderson SC
+Sam's Custom Auto Body	o	1	Damascus MD
+Sam's Custom Cakes & Catering	d	1	Rio Vista CA
+Sam's Custom Framing	o	1	Tullahoma TN
+Sams Custom Gunworks Llc	o	1	Cartersville VA
+Sam's Custom Shears	o	1	Dinuba CA
+Sam's Custom Shop	o	1	Fort Myers FL
+Sams Cutz	o	1	Garland TX
+Sam's Cycle Service	o	1	Rancho Mirage CA
+Sam's Cycle Service, Llc	o	1	Grandview WA
+Sams Cycle Supply	o	1	Las Vegas NV
+Sam's Dairy & Deli	g	1	St Paul MN
+Sam's Danfair Express	o	1	Americus GA
+Sam's Dark Side of the Moon	o	1	Oregon IL
+Sam's Datsun	o	1	Winnetka CA
+Sams Dawg House	d	1	Orlando FL
+Sam's Dc Oswego	d	1	Oswego IL
+Sam's Deli 2	d	1	Rockaway Twp NJ
+Sam's Deli &amp Snak Corporation	g	1	Bronx NY
+Sam's Deli and Catering	d	1	Edgewood MD
+Sam's Deli and Grill	d	1	Homewood AL
+Sam's Deli and Grocery	d	1	Yonkers NY
+Sam's Deli and Market	d	1	Utica NY
+Sam's Deli and Shop	d	1	Little Falls NY
+Sam’s Deli & Beverage	o	1	Parma OH
+Sam's Delicatessen Summit	d	1	Summit NJ
+Sam's Deli Diner	d	1	Houston TX
+Sam's Deli & Grill	d	1	Upper Darby Twp PA
+Sams Deli Grocery Corp	g	1	Bronx NY
+Sam's Deli Island	d	1	Southfield MI
+Sam's Deli & Sweet Box Bakery	d	1	McMinnville TN
+Sam's Delway	d	1	Tonawanda NY
+Sam's Department Store	o	1	Shaftsbury VT
+Sams Depot	o	1	Missouri City TX
+Sam's Designer Cakes and More, INC	d	1	Homestead FL
+Sam's Detail Shop	o	1	Palmer AK
+Sam’s Detox Deli & Grill	d	1	Brooklyn NY
+Sam's Diesel & Auto Repair	o	1	Ukiah CA
+Sam's Diesel Repair, Llc	o	1	Perrysburg OH
+Sam's Diner To Go	d	1	Phoenix AZ
+Sam's Discount Auto	o	1	Arlington TX
+Sam's Discount Beauty	o	1	Chicago IL
+Sam's Discount Fireworks	o	1	Springdale AR
+Sam's Discount Food and Beverage	o	1	Pompano Beach FL
+Sam's Discount Food Store	o	1	Apopka FL
+Sam's Discount Handyman Repair and Remodeling Services	o	1	Silver Spring MD
+Sam's Discount Market	o	1	Deltona FL
+Sam's Discount Party Store	o	1	Battle Creek MI
+Sams Discount Store	o	1	San Francisco CA
+Sam's Discount Tobacco and Beer	o	1	Nashville TN
+Sam's Discount Used Cars	o	1	Charleston WV
+Sam's Discount World	o	1	Wethersfield CT
+Sam's Dispensary And Vape	o	1	Summerville SC
+Sam's Distribution Center	o	1	Hattiesburg MS
+Sam’s Dock Twin Coves	o	1	Flower Mound TX
+Sam's Dog House	d	1	El Sobrante CA
+S.A.M.S. Dog Training Center	o	1	Meadville PA
+Sam's Dollar	o	1	Dallas TX
+Sam's Dollar Plus Mini Mart	o	1	Rialto CA
+Sam's Dollar Saver	o	1	Wichita Falls TX
+Sam's Donut	d	1	Los Angeles CA
+Sam's Donut Factory	d	1	Los Angeles CA
+Sam's Donut House	d	1	Los Angeles CA
+Sam's Door Shop	o	1	Chico CA
+Sam's Down South BBQ	d	1	Memphis TX
+Sam's Downtown Feed & Pet Supply	o	1	San Jose CA
+Sam's Dream Kreations	o	1	West Point MS
+Sam's Drink All	o	1	Muskegon MI
+Sam's Drive-In	d	1	Byron IL
+Sam's Drive In Grocery	o	1	Fairfield TX
+Sam's Drive-Inn Grocery	o	1	Houston TX
+Sams Drugs	p	1	Brooklyn NY
+Sams Dumpling Kitchen	d	1	Centennial CO
+Samsea candy & convenience	g	1	Bronx NY
+Sam's Eatery	d	1	Dayton OH
+Sams Eatery on grand ave in fort smith ar	d	1	Fort Smith AR
+Sam Sebastian Somatics	o	1	San Francisco CA
+Sam Sedan	t	1	Ashburn VA
+Sam's Egyptian Food	d	1	Spotswood NJ
+Sam's Electronic	o	1	Grand Prairie TX
+Sam's Electronics	o	1	Irving TX
+Sam Sells Cars	o	1	Brewer ME
+Sam's Embroidery and Designs	o	1	Santa Maria CA
+Sam's Emissions	o	1	Douglasville GA
+Sam's Emporium Jewelry	o	1	Akron OH
+Sam's Energy	f	1	Milford MA
+Samsen Furniture & Mattress	o	1	Genoa OH
+Sam's Engraving and Gifts	o	1	Athens GA
+Sam's Equipment & Outdoor Supplies	o	1	Chester SC
+Sams Equipment Supplies	o	1	Fresno CA
+Sam's Equipment & Used Parts	o	1	Dawson MN
+Sam Service	o	1	Albany GA
+Sam Service Station Inc LLC	o	1	Orlando FL
+Sam's Euro Car Care and Custom	o	1	Bow NH
+Sam's Express Care	o	1	Salisbury NC
+Sam's Express Car Wash	o	1	Fleetwood PA
+Sam's Express Food Mart	o	1	Jackson MS
+Sam's Express Sushi & Grill	d	1	Overland Park KS
+Sam's Eyebrows and Beauty Bar	o	1	Glendale AZ
+Sams Fairview Beach Inc	d	1	King George VA
+Sam's Falafel	d	1	New York NY
+Sams Falafel & Shawarma	d	1	Somerville MA
+Sam's Fam Bam Auto Detail	o	1	San Marcos CA
+Sams Family Cuts	o	1	American Falls ID
+Sam's Family Grocery	g	1	Lyerly GA
+Sam's Family Spa	h	1	Desert Hot Springs CA
+Sam's Family Spa and Hot Water Resort	o	1	Desert Hot Springs CA
+Sam's Famous Grill	d	1	Chicago IL
+Sam's Famous Original Steaks	d	1	Bellflower CA
+Sam's Famous Pizza	d	1	New York NY
+Sam's Famous Subs	d	1	Mesa AZ
+Sam's Farm	g	1	Falls Church VA
+Sam's Farm Fresh	d	1	Escondido CA
+Sam's Farm Market	g	1	Hazlet NJ
+Sam’s Farm’s & Tobacco	o	1	Clinton MA
+Sam's Fast Food	d	1	Louisville KY
+Sam's Fence & Deck Services	o	1	North Chesterfield VA
+Sam's Fenkell Market	o	1	Detroit MI
+Sam's Ferndale Grill	d	1	Ferndale MI
+Sam's Fine Food Egg Rolls	d	1	Des Moines IA
+Sam's Fine Food & Spirits	d	1	Valders WI
+Sams Fine Wine and Spirits Killian Road	o	1	Columbia SC
+Sam's Fine Wine, Beer and Spirits	o	1	Walpole MA
+Sam's Firearms	o	1	Houma LA
+Sam's Fish, Chicken and Gyros	d	1	Indianapolis IN
+Sam's Fish Chicken & Sandwiches	d	1	DeKalb IL
+Sam's Fish Company	d	1	Cross SC
+Sams Fish Fry	d	1	Texarkana AR
+Sams Fitness Apparel	o	1	Chico CA
+Sam's Fitness Center	o	1	Goose Creek SC
+Sam's Five & Dime	d	1	Eden SD
+Sam's Floor Designs	o	1	Elgin TX
+Sam's Flooring and Supply Co	o	1	Palatine IL
+Sam's Flooring Gallery Conroe	o	1	Conroe TX
+Sam's Floors & Remodeling	o	1	Norcross GA
+Sam's Florist & Greenhouse	o	1	Duluth MN
+Sam's Food and Smoke Shop	o	1	Chicopee MA
+Sam's Food & Beverage	o	1	Lakewood OH
+Sams Food Carryout & Delivery Llc	d	1	Knoxville TN
+Sam's Food Corp I	g	1	Brooklyn NY
+Sam's Food & Liquor	o	1	New Orleans LA
+Sam's Food Market and Smoke Shop	g	1	Evansville IN
+Sam’S Food Mart And Taqueria Las Lolitas	g	1	Grand Prairie TX
+Sam's Food Mart Fort Worth	f	1	Fort Worth TX
+Sam's Food Shop	o	1	Jacksonville FL
+Sam's Food & Smoke Shop	o	1	Rockland MA
+Sam's Food & Spirits	d	1	Floyds Knobs IN
+Sam’s Foods Supermarket	g	1	Corcoran CA
+Sams Food Store And Gas	g	1	Brimfield MA
+Sam's For Play Cafe & Catering	d	1	Santa Rosa CA
+Sam's Frame & Alignment	o	1	North Charleston SC
+Sam’s Fresh Fades	o	1	Chicago IL
+Sam's Fresh Mexican Grill	d	1	Corte Madera CA
+Sam’s fresh pretzel & hot dogs	d	1	Waterloo NY
+Sam's Fresh Seafood and Grill	d	1	Jacksonville NC
+Sam's Fresh Spot	d	1	Philadelphia PA
+Sam's Fried Chicken & Donuts	d	1	Houston TX
+Sam's Fried Ice Cream	d	1	New York NY
+Sam's Fried Steak & Tacos	d	1	Fort Worth TX
+Sam's Front End Alignment	o	1	Richmond VA
+Sam's Frosts and Fades	o	1	Atoka OK
+Sam’s Frozen Yogurt	d	1	Anthem AZ
+Sam's Fruit And Vegetable Mart Inc	d	1	Chicago IL
+Sam's Fudge	d	1	Augusta KS
+Sam's Fuel & Auto	f	1	East Greenwich RI
+Sams Fuel Northwest	g	1	Wichita KS
+Sam's Full-Headshop	o	1	Byron IL
+Sam's Fun City	e	1	Pensacola FL
+Sam's Furniture And Electronic	o	1	New York NY
+Sams Furniture and Mattress Center	o	1	Henderson NC
+Sam's Furniture and Mattresses	o	1	Cleveland OH
+Sam's Furniture & Appliance	o	1	Haltom City TX
+Sam's Furniture & Art, Inc	o	1	Dallas TX
+Sam's Furniture - Fort Smith	o	1	Fort Smith AR
+Sam's Furniture & liquidation outlet	o	1	Leominster MA
+Sam's Furniture Outlet	o	1	Tucson AZ
+Sam's Furniture Store	o	1	Clarkson KY
+Sam’s Garage and Home Services	o	1	Saint Louis Park MN
+Sam's Garage Inc	o	1	Montclair NJ
+Sam's Garden Shoppe	o	1	Gaston OR
+Sam's Garden Supply	o	1	Alhambra CA
+Sam's Gas and Auto Repair	f	1	New Bedford MA
+Sam's Gas And Food Mart	f	1	Los Lunas NM
+Sam's Gas & Auto Repair	o	1	Duxbury MA
+Sam's Gas Kiosk	f	1	Long Beach CA
+Sam's Gas Plus	f	1	Kingman AZ
+Sam's Gas Pumps	g	1	Tuscaloosa AL
+Sam's Gas & Repair	f	1	Warwick RI
+Sams Gas & Wash	o	1	Raleigh NC
+Sam's General Merchandise Wholesale & Retail	o	1	Chicago IL
+Sam's Giant Manhattan Pizza	d	1	Grover Beach CA
+Sam's Gift & Discount Store	o	1	Glendale CA
+Sam's Gift Shop	o	1	Alamogordo NM
+Sam's Glass Shop	o	1	Jemez Pueblo NM
+Sams Global Enterprises	o	1	Wantagh NY
+Sam's Go Kart & Game Room	e	1	Bristol TN
+Sams Gold Buying Etc Llc	d	1	River Edge NJ
+Sam's Golden Bakery	d	1	Everett WA
+Sam's Golden Scissors	o	1	Hawthorne NJ
+Sam's Golf Course	o	1	Cocoa FL
+Sam's Good RV Park	h	1	Vancouver WA
+Sam's Gourmet Jams	g	1	San Francisco CA
+Sam's Gourmet Liquor Store	g	1	Irvington NJ
+Sam's Graces Cafe	d	1	Petoskey MI
+Sam's Graces Cafe & Bakery	d	1	Harbor Springs MI
+Sam's Grain Bin	g	1	Gracey KY
+Sam's Greek & Lebanese	d	1	Gonzales LA
+Sams Greek & MORE	d	1	Pleasant View TN
+Sam's Greenhouse	o	1	East Palestine OH
+Sam's Green Paw	o	1	Studio City CA
+Sams Grill and Seafood	d	1	Dallas TX
+Sam's Grill and Seafood Restaurant	d	1	San Francisco CA
+Sam's Grill & Bar	d	1	Fort Worth TX
+Sam's Grille	d	1	Lynn MA
+Sam's Grilled Chicken	d	1	Chatsworth CA
+Sam's Grille & Pizzeria	d	1	Whitehall MI
+Sam's Grill & Seafood Restaurant	d	1	San Francisco CA
+Sam's grill teriyaki house	d	1	Anaheim CA
+Sams Grocery 2	o	1	Shreveport LA
+Sam's Grocery and Carry Out	o	1	Frametown WV
+Sam's Grocery & Check Cashing	g	1	Phoenix AZ
+Sam's Grocery, Inc	g	1	Winston Salem NC
+Sam’s Groom Room	o	1	Oskaloosa IA
+Sams Grow Tents	o	1	Los Angeles CA
+Sam's Guest Houses	h	1	Northfork WV
+Sam's Gulf Express	f	1	East Bridgewater MA
+Sam's Gulf Llc	f	1	Meriden CT
+Sam's Gun & Pawn	o	1	Bristol TN
+Sam's Gyro and Seafood clearwater	d	1	Clearwater FL
+Sam's Gyro and Shish Kebab	d	1	Clemson SC
+Sam's Gyro Halal	d	1	Austin TX
+Sam's Gyros and Kabobs	d	1	Woodland Park CO
+Sam's Gyros and Seafood	d	1	St Petersburg FL
+Sam's Gyros Cafe	d	1	Clarksville TN
+Sam's Gyros Cafe 2	d	1	Clarksville TN
+Sams Gyros Cafe Inc	d	1	Clarksville TN
+Sam's Gyros & Seafood	d	1	Saint Petersburg FL
+Sam's Gyros y Tacos	d	1	Clarksville TN
+Sams Hair and Barber Shop	o	1	Williamstown NJ
+Sam’s Hair Artistry	o	1	West Bend WI
+Sam's Haircare	o	1	Emmett MI
+Sam's Hair Care N More	o	1	Crystal Lake IA
+Sam's haircut	o	1	Chicago IL
+Sam's Hair Design	o	1	Pinconning MI
+Sam's Hair Designer	o	1	Cypress CA
+Sam's Hair Fantastic	o	1	Chico CA
+Sam's Hairquarters	o	1	Decatur TX
+Sam's Hair Salon & Barber	o	1	Riverside CA
+Sam’s Hair Studio	o	1	Blue Earth MN
+Sam's Hair Studio One	o	1	Cataumet MA
+Sam's Hairstyling & Barbering	o	1	Alhambra CA
+Sam's Hairworks	o	1	Pocatello ID
+Sam's halal	d	1	Philadelphia PA
+Sam’s Halal Food	d	1	East Elmhurst NY
+Sam's Halal Market and Butcher	g	1	Lexington KY
+Sam's Halal Shop	g	1	Youngstown OH
+Sams Hamburger House	d	1	Roanoke TX
+Sam's Hamburgers & Chili	d	1	Bixby OK
+Sam's Happy Feet	o	1	Pleasantville NY
+Sam's Hardware	o	1	Woodside NY
+Sam's Hardware Hank	o	1	Randolph NE
+Sam's Hardware & Moriama's Restaurant	o	1	San Antonio TX
+Sam's Hawaiian Bar B Que	d	1	Camp Verde AZ
+Sam Shaw's Treatery	d	1	Philadelphia PA
+Sam's Headlight Restoration	o	1	Buena Park CA
+Sam's Health Mart Pharmacy	p	1	Moberly MO
+Sam's Health Mart Pharmacy # 3	p	1	Fayette MO
+Sam Shepard Hair Artistry	o	1	San Diego CA
+Sam's High Country Travel Plaza	o	1	Helena MT
+Sam's Hilltop Bar & Grill	d	1	La Porte IN
+Sam's Hip Hop	o	1	Temple Terrace FL
+Sam's Hobbies Of Childress	o	1	Childress TX
+Sam's Home Baking Company	d	1	Pflugerville TX
+Sam's Home Center	o	1	Chester SC
+Sam’s HomeGoods	o	1	Brooklyn NY
+Sam's Homemade	o	1	Clinton MA
+Sam's Hookah	d	1	Rockville MD
+SAM Shortline Train Station at Georgia Veterans State Park	t	1	Cordele GA
+Sams Hospitality	d	1	Portland OR
+Sam's Hot Bagels & Deli	d	1	Rochelle Park NJ
+Sams Hotdogs Lavalette	d	1	Lavalette WV
+Sam's Hot Dogs-Lexington	d	1	Lexington VA
+Sam's Hot Dogs of Oleander	d	1	Wilmington NC
+Sam's Hot Dogs of Verona	d	1	Staunton VA
+Sam's Hotdogs Stand Ashland	d	1	Ashland KY
+Sam's Hot Dogs-Stuarts Draft, VA	d	1	Stuarts Draft VA
+Sam's Hot Dog Stand - Camden Road	d	1	Huntington WV
+Sam's Hot Dog Stand, Downtown Lexington	d	1	Lexington KY
+Sam's Hot Dog Stand Of Wilmington	d	1	Wilmington NC
+Sam's Hot Dog Stand Valley Drive	d	1	Beckley WV
+Sams Hotdog Stauton	d	1	Staunton VA
+Sams Hotel Group Llc	h	1	Colorado Springs CO
+Sam's Hot Spot	o	1	Jersey City NJ
+Sam's House Memphis Style BBQ	d	1	Carrollton GA
+Sam's House Of Pizza	d	1	Camden SC
+S.a.m.s Housing Group	h	1	New York NY
+Sam's Hudson Beach Restaurant	d	1	Hudson FL
+Sam Shumway	o	1	Fairborn OH
+Sam's Ice Cream - Bermuda Run	d	1	Advance NC
+Sam's ice cream, deli, and more	d	1	Wickliffe OH
+Samsi International Market	g	1	Marietta GA
+SamSik E	d	1	Los Angeles CA
+Samsik E NE Restaurant	d	1	Los Angeles CA
+Samsiluna Limo, Llc	t	1	Fridley MN
+SamSim Braiding & Things	o	1	Norcross GA
+Sam Simms Stained Glass Accessories	o	1	Antioch TN
+Sam's Import Auto Repair	o	1	Peoria IL
+Sam's Import Repair	o	1	Old Hickory TN
+Sam's Indian Food & Pizza	d	1	Joshua Tree CA
+Sam's Indian Grocery	g	1	Collierville TN
+Sam's Industrial Sewing Machines	o	1	Philadelphia PA
+Sam Sing Co	g	1	Rolling Fork MS
+Sam's Inn	d	1	Warwick RI
+Sam's In N Out homemade biscuits	d	1	Sumter SC
+Sams Inn Restaurant	d	1	Quantico VA
+Sam's International Group DBA BLUEMOON Distribution	o	1	Woburn MA
+Sam's International Market	g	1	El Cajon CA
+Sam's International Meat Market	g	1	Long Beach CA
+Sam's In The Alley	d	1	San Francisco CA
+Sam's in the Strip	d	1	Pittsburgh PA
+Sam Sipkins Mechanic	o	1	Oakland CA
+Sam Sipkins Porsche	o	1	Oakland CA
+Sam's Island Music	o	1	Merritt Island FL
+Sam's Italian & American Restaurant	d	1	Albany NY
+Sam's Italian Cafe	g	1	Fort Worth TX
+Sam's Italian Deli & Market	g	1	Fresno CA
+Sam's Italian Market and Bakery	d	1	Willow Grove PA
+Sams Italian Market Inc	g	1	Willow Grove PA
+Sam's Italian Pizza	d	1	Springfield IL
+Sam's Italian Pizzeria	d	1	Maybee MI
+Sam's Italian Villa	d	1	Council Bluffs IA
+Sam’S Japanese Bbq & Hot Pot	d	1	Brookhaven NY
+Sams Jewelers Exclusive	o	1	Indianapolis IN
+Sam's Jewelry	o	1	River Edge NJ
+Sam's Jewelry (Cortana Mall)	o	1	Baton Rouge LA
+Sam's Jewelry Emporium	o	1	Akron OH
+Sam's Jewelry & Watch Repairs	o	1	Los Angeles CA
+Sam's Jewelry & Wireless	o	1	Camden NJ
+Sam's Joint Restaurant	d	1	Plainwell MI
+Sam’s Juice Bar & Grill	d	1	New York NY
+Sam's Kabab Gyro	d	1	Nashville TN
+Sam's Kabob House	d	1	Clinton Twp MI
+Sam's Kamp K-9	o	1	Youngsville LA
+Samskara Yoga & Healing	o	1	Sterling VA
+Sam's Kar Fix	o	1	Hendersonville NC
+Sam’s Kebab	d	1	Los Angeles CA
+Sam's Kebob & Gyros Mediterranean Grill	d	1	Concord CA
+Sam's Kid	d	1	Baltimore MD
+Sam Skillman	o	1	Orlando FL
+Sam's Kitchen And Grill	d	1	Eufaula AL
+Sam's Kitchen Halal	d	1	Charleston SC
+Sam’s Kitchen Indian Grab & Go	d	1	Manteca CA
+Sam's Korean BBQ	d	1	La Quinta CA
+Sam's Korners	o	1	Otisville MI
+Sam's Kosher Bakery	d	1	Los Angeles CA
+Sam's Kosher Style Restaurant & Deli	d	1	Fair Oaks CA
+Sam's Kustom Hydraulics	o	1	Denver CO
+Sams Kwik Lube	o	1	Salisbury NC
+Sam's Kwik Mart	f	1	Louisville KY
+Sam's Kwik Stop	o	1	Flint TX
+Samsky's Market	o	1	Manassas VA
+Sams Lake Bird Sanctuary	e	1	Fayetteville GA
+Sam's Lake House LLC	d	1	Laona WI
+Sam's La Roma Pizza House	d	1	Geneseo IL
+Sams Lasting Beauty Studio	o	1	Lowell MA
+Sam's Late Night Auto	o	1	Rives Junction MI
+Sam's Lawnmower Shop Inc	o	1	Orange CA
+Sams Lawn Riders	o	1	Sherman TX
+Sam Sleedz	g	1	Akron OH
+Sam's-Leon Mexican Supplies	d	1	Omaha NE
+Sams Liqour	o	1	Tempe AZ
+Sam's Liquor and Convenience	o	1	Lemay MO
+Sams Liquor and Deli	d	1	Dover NJ
+Sam's Liquor and Food	d	1	Citrus Heights CA
+Sam's Liquor and Junior Market	o	1	Lebec CA
+Sam's Liquor and Market	o	1	Los Angeles CA
+Sam's Liquor Beer and Fine Wine	o	1	Peachtree City GA
+Samsliquorbnfw	o	1	Peachtree City GA
+Sam's Liquor Center	o	1	Holland MI
+Sams Liquorette	d	1	Montebello CA
+Sam's Liquor & Gas	o	1	Bakersfield CA
+Sam's Liquor & Grocery	o	1	Antioch CA
+Sams Liquor & Market	d	1	Fontana CA
+Sams Liquor Mart	o	1	Upland CA
+Sam's Liquor Stop	o	1	Pontiac MI
+Sam's Liquor & Tobacco	o	1	Leesville LA
+Sam S Liquor Warehouse R	o	1	Plano TX
+Sam's Liquor & Wine	o	1	McHenry IL
+Sam’s Listening Bar	d	1	Saint Johnsbury VT
+Sams Little Pibs Barbeque 2 Llc	d	1	Spartanburg SC
+SamsLivExpress	t	1	Woburn MA
+Samslivexpress,llc- Limousines And Airport Car Service	t	1	Woburn MA
+Sams LLC	o	1	Belle Plaine KS
+Sam Sloat Coins	o	1	Westport CT
+Sam's Locker	o	1	Boise ID
+Sam's Lock & Key Shoppe	o	1	Greenville NC
+Sams Lodging Llc	h	1	Nephi UT
+Sam's Log Cabin	d	1	Albany CA
+Sam’s Lounge Formerly the Airport	d	1	Eufaula AL
+Sam's Lube Express	o	1	Palmdale CA
+Sam's Luncheonette	d	1	Rahway NJ
+Sam's Lunch Room	d	1	Bowling Green KY
+Sam's Luxury Auto	o	1	Alpharetta GA
+Sam's Main Street Eatery	d	1	Memphis TN
+Sam's Main Street Market	g	1	Solon IA
+Sams Malts And More	d	1	Beckville TX
+Sam's Man Cave	o	1	Lancaster PA
+Sam's Mansion	h	1	Bentonville AR
+Sam's Marathon	f	1	Cary IL
+Sam's Marine International	o	1	Ramseur NC
+Sam's Market #2	f	1	Nashville TN
+Sam's Market #8	d	1	Santa Rosa CA
+Sam's Market and Deli	o	1	Wilderville OR
+Sam's Market and Krispy Krunchy Chicken	d	1	Richmond VA
+Sam's Market and Liquor	o	1	Scottsdale AZ
+Sam's Market Deli and Grill	g	1	Edgewater MD
+Sam’s Market & Eats	g	1	Oldsmar FL
+Sam's Market I I I	g	1	Sebastopol CA
+Sam's Market in Oak Park	g	1	Sacramento CA
+Sam's Market & Liquor	o	1	Upland CA
+Sam's Market & Meat	g	1	Minneapolis MN
+Sam's Market Place	o	1	Galveston TX
+Sams Mart 1025	f	1	Grimesland NC
+Sams Mart 1041	f	1	Stone Mountain GA
+Sam's Mart #105	f	1	Charlotte NC
+Sam's Mart #108	f	1	Huntersville NC
+Sam's Mart #1081	f	1	Fort Mill SC
+Sam's Mart #110	f	1	Charlotte NC
+Sams Mart#112	f	1	Winston Salem NC
+Sams Mart #113	f	1	Charlotte NC
+Sams Mart 1784	f	1	Greensboro NC
+Sams Mart #215	f	1	Charlotte NC
+Sam's Mart #25	f	1	Charlotte NC
+Sams Mart #35	f	1	Charlotte NC
+Sam's Mart #503	o	1	Alpharetta GA
+Sam's Mart #526	o	1	Kennesaw GA
+Sam's Mart # 57	f	1	Charlotte NC
+Sam's Mart # 706	f	1	Monroe NC
+Sam's Mart # 722	f	1	Charlotte NC
+Sam's Mart #723	f	1	Concord NC
+Sam's Mart # 84	f	1	Stallings NC
+Sam's Mart 88	f	1	Fort Mill SC
+Sam's Mart # 92	f	1	Indian Trail NC
+Sams Mart #93	f	1	Charlotte NC
+Sam's Mart #99	f	1	Charlotte NC
+Sam's Mart CARWASH	o	1	Fort Mill SC
+Sam's Mart Corporate Office	o	1	Matthews NC
+Sams Mart Exxon	f	1	Charlotte NC
+Sam's Mart/Shell	f	1	Charlotte NC
+Sam's Material Co/si Lawn & Landscape	o	1	Pinckneyville IL
+Sam's Mattress and Furniture	o	1	Charlotte NC
+Sam's Mattress and Furniture Warehouse	o	1	Nashville TN
+Sam's Mattress & Furniture	o	1	Charlotte NC
+Sams Meat	d	1	Lewisville TX
+Sam's Meat Cleaver	g	1	Morristown TN
+Sams Meat Co	g	1	Chicago IL
+Sam's Meat Company	g	1	Chicago IL
+Sam's Meat & Deli	g	1	Aurora CO
+Sams Meats & Deli	g	1	Wilmington OH
+Sam's Meat Warehouse	g	1	Goshen NY
+Sam's Mechanical Service LLC	o	1	Gap PA
+Sam's Mechanic Service	o	1	Houston TX
+Sam's Mediterranean Catering & Deli	d	1	Rohnert Park CA
+Sam's Mediterranean Cuisine	d	1	Seattle WA
+Sams Memorial Stadium	e	1	Brownsville TX
+Sam's Mens Suits and Tuxedos	o	1	Clovis CA
+Sam's Men's Wear	o	1	Birmingham AL
+Sam S Mexican Restaurant & Bar	d	1	Yonkers NY
+Sam's MINI GOLF	e	1	Longview WA
+Sam's Mini Market	o	1	Utica NY
+Sam's Mini Mart NRH	o	1	North Richland Hills TX
+Sam's mini mart & wireless	o	1	Laurel MD
+Sam's Mini Stop	o	1	Concord NC
+Sam Smith Performance	o	1	Stone Mountain GA
+Sam Smith Performance Car Care Center	o	1	Fayetteville GA
+Sam Smith School of Dance	o	1	Amherst NY
+Sam's Mkt	d	1	Harbor City CA
+Sam's Mobile and Commercial Tires	o	1	Crystal River FL
+Sam's Mobile RV Repair	o	1	Smithfield NC
+Sam's Mobile Tire Service LLC	o	1	Glendale AZ
+Sams Mobile Truck & trailer repair LLC	o	1	Jacksonville FL
+Sam's (Modads), Princeton, WV	d	1	Princeton WV
+Sam Smoker	o	1	Urbana OH
+Sam Smoke Shop & Vape Shop	o	1	Montgomery AL
+Sam's Moroccan Sandwich Shop	d	1	Seattle WA
+Sam's Motel & Apartments	h	1	Phenix City AL
+Sam's Moto Garage	o	1	Portland OR
+Sam's Motorcars	o	1	Cleveland OH
+Sam's Motorcycles	o	1	Bensalem PA
+Sam's Motorcycle Sales	o	1	Houston TX
+Sam's Motor Group	o	1	Jacksonville FL
+Sam's Motors	o	1	Westminster CA
+Sams Motor Sales Inc	o	1	Sylva NC
+Sams Motor Sports	o	1	Perrysburg OH
+Sam’s Mountain	d	1	Dublin VA
+Sam's Movers Inc	o	1	Tampa FL
+Sam's Muffler and Radiators	o	1	Chula Vista CA
+Sam's Muffler & Brakes	o	1	Flint MI
+Sam's Mufflers	o	1	Whittier CA
+Sam's Music	o	1	Nashville TN
+Sams Music Audio	o	1	Los Angeles CA
+Sam Smyth Imported Car Service Inc	o	1	Cincinnati OH
+Sam Snack	d	1	East Bernard TX
+Sam Snack Memphis, Tn	d	1	Memphis TN
+Sam's Nail Art Studio	o	1	Birdsboro PA
+Sams nail salon	o	1	Johnston RI
+Sams Name Tapes	o	1	Port Royal SC
+Sam Snead's Grill	d	1	Myrtle Beach SC
+Sam Sneads Mountain Tire	o	1	Johnson City TN
+Sam Snead's Tavern at Lely Resort	d	1	Naples FL
+Sam Snead Tavern	d	1	Hot Springs VA
+Sam's Neighborhood Food	f	1	Ben Wheeler TX
+Sam's New and Used Tires	o	1	Richmond VA
+Sams news	o	1	Stratford CT
+Sam's No. 3 Aurora	d	1	Aurora CO
+Sams No 3 On Curtis	d	1	Denver CO
+Sams Noodle Shop Bar and Grill	d	1	New York NY
+Sam's Noodle Station	d	1	Alhambra CA
+Sam's Noodle Town	d	1	Carnation WA
+Sam's N Son 24 Hour Towing and Auto Repair	o	1	Dearborn Heights MI
+Sam's N Supermarket	g	1	Battle Creek MI
+Sam's Nursery & Landscaping	o	1	Buchanan Dam TX
+Sam’s Nutrition	o	1	Plainfield NJ
+Sam's Nutrition Center	o	1	Monterey Park CA
+Sam's NW BBQ Co	o	1	Sherwood OR
+Sam's Ny Pizza	d	1	Tampa FL
+Sam's NY Style Pizza	d	1	Largo FL
+Sam's Oasis	d	1	Grand Rapids MI
+Sam's Ocean Basket	d	1	Hattiesburg MS
+Sam's Ocean View Restaurant Kapaa Kauai	d	1	Kapaa HI
+Sam's Oc Hair Cuts	o	1	Ocean City MD
+Sams Of Arlington Restaurant	d	1	Arlington Hts IL
+Sam's Office-cocktl Lounge	d	1	Hawthorne CA
+Sams Office Furniture Outlet	o	1	Tyler TX
+Sam's Off The Top Barbershop	o	1	Channahon IL
+Sam's of Gedney Way	d	1	White Plains NY
+Sam's of San Francisco	d	1	Atlanta GA
+Sam's Oil Co	f	1	Hobart OK
+Sam's Old Barber Shop	o	1	Roseville MI
+Sam's Olde Tyme Hamburgers	d	1	Rogers AR
+Sam's Old Poway Barber Shop	o	1	Poway CA
+Sam's Old School Barbershop	o	1	Banning CA
+Samson And Delilah	o	1	Logan UT
+Samson and Delilah's Hair Salon & Spa	o	1	Arcade NY
+Samson and Delilas	o	1	Brazil IN
+Samson and the Lion Natural Food	g	1	Asheboro NC
+Samson Appliances	o	1	Lihue HI
+Samson Auto Parts	o	1	Atlanta GA
+Samson Auto Repair	o	1	Grand Prairie TX
+Samson. Body Shop, Service Center, Auto Glass and Towing	o	1	Mesa AZ
+Samson Botanicals	o	1	Samson AL
+Samson Brands, Llc	o	1	Danbury CT
+Samson Cafe ToGo	d	1	Tampa FL
+Samson Co	o	1	Syracuse NY
+Samson Crane Service	o	1	Baton Rouge LA
+Samsondale Plaza	o	1	West Haverstraw NY
+Samsondale Wine & Liquors	d	1	West Haverstraw NY
+Samson & Delilah Hair Design	o	1	Raleigh NC
+Samson & Delilah Hair Salon	o	1	Los Angeles CA
+Samson & Delilah of Conneaut	o	1	Conneaut OH
+Samson & Delilah's Hair Salon	o	1	Gadsden AL
+Samson & Delilah's Salon and Spa	o	1	Rochester NY
+Samson & Delila's	o	1	Brazil IN
+Samson Design Llc	o	1	Marshall MO
+Samson Development Company	d	1	Miami FL
+Samson Development LLC - Thrift n Pick Shop	o	1	Peterson IA
+Samson Drugs	p	1	Samson AL
+Sam's One	o	1	Los Angeles CA
+Sams One auto service	o	1	Marysville OH
+Samson Ebikes	o	1	Simi Valley CA
+Samson Electrical Supply	o	1	South Plainfield NJ
+Samson Electronics Inc	o	1	Maywood CA
+Samson Energy Development Corporation	o	1	South Richmond Hill NY
+Samson Estates Winery	d	1	Everson WA
+Sam's One Stop Auto	o	1	Addison IL
+Sams One Stop Shop Llc	g	1	Philadelphia PA
+Samson Family Farms	g	1	Blackwater MO
+Samson Fastener Co	o	1	Hampstead NH
+Samson Flower & Gift	o	1	Samson AL
+Samson Furniture & Bedding	o	1	Holmes PA
+Samson Glass	o	1	Conway AR
+Samson Grey Llc	d	1	New York NY
+Sam & Son Grocery Wholesale	g	1	Atlanta GA
+Samson Hair Shop	o	1	Canoga Park CA
+Sam's On Harlem	d	1	Machesney Park IL
+Samson Harness Shop	o	1	Gilbert MN
+Samson Health & Fitness Center	o	1	Stonecrest GA
+Samson Historical	o	1	Lebanon IN
+Samsonic Trading Co	o	1	New York NY
+Samsonite Company Store	o	1	Elmont NY
+Samsonite Company Store - Arundel Mills	o	1	Hanover MD
+Samsonite Company Store - Birch Run Premium Outlets	o	1	Birch Run MI
+Samsonite Company Store - Carlsbad Premium Outlets	o	1	Carlsbad CA
+Samsonite Company Store - Chicago Premium Outlets	o	1	Aurora IL
+Samsonite Company Store - Cincinnati Premium Outlets	o	1	Monroe OH
+Samsonite Company Store - Citadel Outlets	o	1	Commerce CA
+Samsonite Company Store - Colorado Mills	o	1	Lakewood CO
+Samsonite Company Store - Columbia Gorge Outlets	o	1	Troutdale OR
+Samsonite Company Store - Ellenton Premium Outlets	o	1	Ellenton FL
+Samsonite Company Store - Fashion Outlets of Chicago	o	1	Rosemont IL
+Samsonite Company Store - Fashion Outlets of Niagara	o	1	Niagara Falls NY
+Samsonite Company Store - Folsom Premium Outlets	o	1	Folsom CA
+Samsonite Company Store - Gilroy Premium Outlets	o	1	Gilroy CA
+Samsonite Company Store - Grapevine Mills	o	1	Grapevine TX
+Samsonite Company Store - Great Mall	o	1	Milpitas CA
+Samsonite Company Store - Grove City Premium Outlets	o	1	Grove City PA
+Samsonite Company Store - Houston Premium Outlets	o	1	Cypress TX
+Samsonite Company Store - Indiana Premium Outlets	o	1	Edinburgh IN
+Samsonite Company Store - Junction Commons	o	1	Park City UT
+Samsonite Company Store - Las Americas Premium Outlets	o	1	San Diego CA
+Samsonite Company Store - Las Vegas Premium Outlets - North	o	1	Las Vegas NV
+Samsonite Company Store - Leesburg Premium Outlets	o	1	Leesburg VA
+Samsonite Company Store - Merrimack Premium Outlets	o	1	Merrimack NH
+Samsonite Company Store - Napa Premium Outlets	o	1	Napa CA
+Samsonite Company Store - North Georgia Premium Outlets	o	1	Dawsonville GA
+Samsonite Company Store - Opry Mills	o	1	Nashville TN
+Samsonite Company Store - Outlets at Barstow	o	1	Barstow CA
+Samsonite Company Store - Outlets at Traverse Mountain	o	1	Lehi UT
+Samsonite Company Store - Potomac Mills	o	1	Prince William VA
+Samsonite Company Store - Rio Grande Valley Premium Outlets	o	1	Mercedes TX
+Samsonite Company Store - Round Rock Premium Outlets	o	1	Round Rock TX
+Samsonite Company Store - San Francisco Premium Outlets	o	1	Livermore CA
+Samsonite Company Store - San Marcos Premium Outlets	o	1	San Marcos TX
+Samsonite Company Store - Sawgrass Mills Mall	o	1	Sunrise FL
+Samsonite Company Store - St. Louis Premium Outlets	o	1	Chesterfield MO
+Samsonite Company Store - Tampa Premium Outlets	o	1	Lutz FL
+Samsonite Company Store - Tanger Outlets Palm Beach	o	1	West Palm Beach FL
+Samsonite Company Store - The Outlet Collection at Riverwalk	o	1	New Orleans LA
+Samsonite Company Store - The Outlet Shoppes at El Paso	o	1	Canutillo TX
+Samsonite Company Store - Twin Cities Premium Outlets	o	1	Eagan MN
+Samsonite Company Store - Vacaville Premium Outlets	o	1	Vacaville CA
+Samsonite Company Store - Waikele Premium Outlets	o	1	Waipahu HI
+Samsonite Company Store - Williamsburg Premium Outlets	o	1	Williamsburg VA
+Samsonite Company Store - Woodburn Premium Outlets	o	1	Woodburn OR
+Samsonite Company Store - Woodbury Common Premium Outlets	o	1	Woodbury NY
+Samsonite Company Store - Wrentham Village Premium Outlets	o	1	Wrentham MA
+Samsonite Factory Outlet	o	1	Lancaster PA
+Samsonite Outlet Store - Jacksonville Warehouse	o	1	Jacksonville FL
+Samsonite - San Francisco Centre	o	1	San Francisco CA
+Sams Online Auto Sales	o	1	Pensacola FL
+Sam's On Main	d	1	Grayson GA
+Samson Men's Emporium	o	1	Columbus OH
+Samson Motorcars	o	1	Bowling Green VA
+Samson Motors	o	1	Philadelphia PA
+Samson PCS	o	1	National City CA
+Samson Pharmaceuticals Inc	o	1	Commerce CA
+Samson Powder Coating Formerly Premier	o	1	Huntington IN
+Samson Press	o	1	Anchorage AK
+Samson R C Hobby Shop	o	1	Marshall MO
+Sam & Sons Auto Barn	o	1	Dinwiddie VA
+Samson's Auto Body	o	1	Garland TX
+Samsons Auto Group	o	1	Strasburg VA
+Sam & Son's Auto Repair	o	1	Murfreesboro TN
+Samson's Bar & Restaurant	d	1	Castleton-On-Hudson NY
+Samson's Body Building	o	1	Rochester NY
+Samsons Cafe	d	1	Tampa FL
+Samson's Coffee House	e	1	Endicott NY
+Samson's Corner, SD	d	1	Sturgis SD
+Samson's Country Maid	d	1	Newark DE
+Samson's Ethiopian Restaurant	d	1	Fort Worth TX
+Samson's Gym	o	1	Hamilton OH
+Samson's hair goods	o	1	Los Angeles CA
+Samson's Health & Fitness Ctr	o	1	Lithonia GA
+Sam & Sons, Inc	g	1	New Orleans LA
+Samson's Island Grill	d	1	Montpelier ID
+Sam & Sons Jewelers	o	1	Oak Lawn IL
+Samsons Manufacturing	o	1	Waynesboro GA
+Samson's Manufacturing Corporation	o	1	Waynesboro GA
+Samson's Market Bistro	d	1	Fort Worth TX
+Samson & Sons Automotive	o	1	Redmond OR
+Samson’s Pizzeria of Booneville	d	1	Booneville MS
+Samson Sports	o	1	Camas WA
+Samson Spots Complex Emerald Fields	e	1	Knoxville TN
+Samson Square West	o	1	Bellevue NE
+Samsons RV Restoration	o	1	Bend OR
+Samson's Salads & Sandwiches	d	1	Mankato MN
+Samson's Secret	o	1	Marion IL
+Samson's Secret Hair Studio	o	1	Jefferson GA
+Samson's Stylist	o	1	Chico CA
+Sam & Sons Tire Service	o	1	Davenport IA
+Samson's Wine & Spirits	o	1	Newark DE
+Samson Technologies Corporation	o	1	Hicksville NY
+Sam's On The Harbor	d	1	Scituate MA
+Sam's On The Waterfront	d	1	Annapolis MD
+SAMSON Towing and Recovery	o	1	Holbrook AZ
+Samson True Value Hardware	o	1	Fairbanks AK
+Samson V-Twin	o	1	Samson AL
+Samson Way	o	1	Bellevue NE
+Samson Welding Supply Co	o	1	Clarksburg WV
+Sam's on Wheels	d	1	Loganville GA
+Sam's On Wolf	o	1	Syracuse NY
+Samsoonye Bakery	d	1	Tustin CA
+Sam's Oriental Rugs	o	1	Dallas TX
+Sam's Oriental Store	g	1	Little Rock AR
+Sam's Original Restaurant	d	1	Fairfield TX
+Sam's Outdoor & More	o	1	St Joseph MN
+Sam Southern Antique Market	o	1	Hattiesburg MS
+Sam's Oven and Grill	d	1	Greensboro NC
+Sams Oven & Grill	d	1	Greensboro NC
+Sams Oven & Grill Ii Inc	d	1	Greensboro NC
+Sams Oven & Grill Inc	d	1	Greensboro NC
+Sam’s Oyster Bar	d	1	Fort Walton Beach FL
+Sam's Pacific Auto Repair	o	1	Glendale CA
+Sams Paging	o	1	Baton Rouge LA
+Sam's Paint And Body Supply	o	1	Altoona WI
+Sam's Paint & Body, Inc	o	1	Albuquerque NM
+Sam's Paint & Glass	o	1	Ridgecrest CA
+Sam's Palace	d	1	Barstow CA
+Sam's Pamper Camper	o	1	La Crosse WI
+Sam's Panini	d	1	San Francisco CA
+Sams Pantry	d	1	Northlake IL
+Sam's Pantry and Deli	d	1	Streamwood IL
+Sam's Pantry & Deli, Inc	d	1	Chicago IL
+Sam's Paradise Vape, CBD, Smoke, and Hookah	o	1	Sandy Springs GA
+Sams Parking	t	1	Los Angeles CA
+Sam's Park & Shop	o	1	Washington DC
+Sam's Party Rentals	o	1	Fresno CA
+Sam's Party Rental & Sales	o	1	Fresno CA
+Sam's Party Shoppe	o	1	Saint Clair Shores MI
+Sam's Path Petting Zoo	e	1	Hartwell GA
+Sam's Pearl Street Deli	d	1	New York NY
+Sam speedway HD	o	1	Concord NC
+Sam's Performance Shocks	o	1	Lino Lakes MN
+Sam's Performance Specialties	o	1	Charleston SC
+Sam's Perfumes and Fashion	o	1	Nogales AZ
+Sam's Persian restaurant	d	1	Amarillo TX
+Sam's Personal Studio	o	1	McAllen TX
+Sam's Pet & Home Services	o	1	Seattle WA
+Sam's Petro Mart Inc	f	1	Detroit MI
+Sam's Pet Salon	o	1	Cattaraugus NY
+Sam's Phone Repair	o	1	Newark CA
+Sam's Photo Inc	o	1	Brooklyn NY
+Sam's Pita and Kabab	d	1	Riverside CA
+Sam's Pit Stop #60	f	1	Bolton NC
+Sam's Pizza and More	d	1	Stockton CA
+Sam's Pizza and Mr. B's Bar	d	1	Cedar Rapids IA
+Sam's Pizza and Pub	d	1	Highland IL
+Sam's Pizza and Salads	d	1	Raleigh NC
+Sam's Pizza Barn	d	1	Ashland KS
+Sam's Pizza & Bistro	d	1	Hatboro PA
+Sam’s Pizza & Burgers	d	1	San Francisco CA
+Sam’s Pizza Cafe’	d	1	Alexandria VA
+Sam's Pizza & Deli Café	d	1	Tampa FL
+Sam's Pizza Etc	d	1	Walnut Cove NC
+Sam's Pizza & Heroes	d	1	Doylestown OH
+Sam's Pizza House	d	1	Nashville TN
+Sam's Pizza II	d	1	Taunton MA
+Sam's Pizza Island	d	1	West Chester PA
+Sam's Pizza Of Janesville, Inc	d	1	Janesville WI
+Sam's Pizza of Schofield	d	1	Schofield WI
+Sam's Pizza Palace	d	1	Wildwood NJ
+Sam's Pizza & Pasta	d	1	Schnecksville PA
+Sam's Pizza Pub	d	1	Hot Springs AR
+Sam's Pizza Sycamore	d	1	Sycamore IL
+Sam's Pizza - Wausau	d	1	Wausau WI
+Sams Pizza Wildwood Boardwalk	d	1	Wildwood NJ
+Sam's Pizzeria and Cafe	d	1	Northampton MA
+Sam's Place Antiques	o	1	Sedalia MO
+Sam's Place Auto Repair	o	1	Tucson AZ
+Sams Place Deli and Subs	d	1	Seminole FL
+Sam's Place & Diner	d	1	Cornell WI
+Sam's Place - Florence	d	1	Florence AL
+Sam's Place - Hair & Nail Salon	o	1	Syracuse NE
+Sam's Place Lottery and Tobacco Hometown Commons	o	1	Rush Twp PA
+Sam's Place Lottery and Tobacco Muncy	o	1	Muncy Creek Twp PA
+Sam's Place Lottery & Tobacco	o	1	Schuylkill Haven PA
+Sam's Place Lottery & Tobacco, Inc	e	1	Danville PA
+Sam's Place Lottery & Tobacco: Montoursville	o	1	Montoursville PA
+Sams Place Murray	d	1	Lubbock TX
+Sams Place Nippers Cor	d	1	Nashville TN
+Sam S Place Tamaqua	o	1	Tamaqua PA
+Sam's Place Tobacco	o	1	South Williamsport PA
+Sam's Plants	o	1	Morgantown WV
+Sam's Plaza	o	1	Citra FL
+Sam's Plaza Body Shop	o	1	Westminster MD
+Sams Point Bar and Grill	d	1	McAlester OK
+Sam's Pool Supply	e	1	Miami FL
+Sam's Pop & Beer Shop	o	1	Arnold PA
+Sam's Pop-up Shop	o	1	Canon City CO
+Sam's Power Equipment Service & Repair	o	1	Erie PA
+Samspra Academy (International Dance Music & Culture)	e	1	Austin TX
+Sam's Precision Cuts Barbershop	o	1	Scarsdale NY
+Sam Sprig P.I	o	1	Concord CA
+Sams Produce	g	1	Denver CO
+Sam's Professional Barbering	o	1	Orlando FL
+Sam's Pro Shop	o	1	Georgetown IL
+Sam's Pub & Lounge	d	1	Kissimmee FL
+Sam's Pull-A-Part	o	1	Worcester MA
+Sam's Pumpkin Patch	o	1	Pickerington OH
+SAM's Q Stop Citgo	f	1	Bessemer AL
+Sam's Quality Air Llc	o	1	Jacksonville FL
+Sam's Quality Auto Care	o	1	El Cajon CA
+Sams Quality Motors	o	1	Casper WY
+Sam's Quarter Pound Burgers	d	1	San Lorenzo CA
+Sam's Quickie Pickie	o	1	Liberty Hill TX
+Sam's Quick Lube	o	1	St Clair Shores MI
+Sam's Quick Mart	o	1	Westland MI
+Sam's Quick Shop	o	1	Advance MO
+Sam's Quik Shop	o	1	Durham NC
+Sam's Quik Way Food Stores	g	1	Amarillo TX
+Sam's Qwik Stop	o	1	Kenduskeag ME
+Sam's Radiator	o	1	Austin TX
+Sam's Ranch Market	g	1	Fullerton CA
+Sam's Redhots	d	1	Chicago IL
+Sam's Refrigeration Air Conditioning & Heating	o	1	Diamond Bar CA
+Sam's Regent Pharmacy	p	1	Albuquerque NM
+Sam's Rendezvous Bar & Grill	d	1	Petaluma CA
+Sams Renegade	d	1	Novato CA
+Sam's Restaurant and Bar	d	1	Houston TX
+Sam's Restaurant And Deli	d	1	Knoxville TN
+Sam's Restaurant and Lounge	d	1	Portland OR
+Sam's Restaurant and Pizzeria	d	1	Bristol RI
+Sam’s Restaurant & Fox’s Pizza	d	1	Corry PA
+Sams Restaurant Llc	d	1	Corry PA
+Sam's Restaurant & Lounge	d	1	Clackamas OR
+Sam's Restaurant & Saloon	d	1	Glenolden PA
+Sam's Retail Inc	g	1	Madera CA
+Sam's Retaining Walls	o	1	Pacific MO
+Sam’s rims & tires	o	1	Meridian MS
+Sam’s rims & tires 2	o	1	West Monroe LA
+Sam's Ristorante	d	1	Defiance OH
+Sam's Ristorante & Pizzeria	d	1	Rockford IL
+SAMS Ristorante Riverside Boulevard & Harlem Rd Locations	d	1	Rockford IL
+Sam's Riverside	o	1	Des Moines IA
+Sam's Riverside Glass & Wheel	o	1	Des Moines IA
+Sam's Riverside Vehicle Sales	o	1	Des Moines IA
+Sam's Roadside Service LLC	o	1	Indianapolis IN
+Sam’s Rocket Arcade	e	1	Crowley LA
+Sam's Rollingwood Market	g	1	Flint MI
+Sam's Roofing Materials	o	1	Paramount CA
+Sam's Royal Salon	o	1	Willowbrook IL
+Sams Rubs and Spices	g	1	Harleysville PA
+Sam's Safety Equipment Inc	o	1	Houston TX
+Sam's Safety Service	o	1	Kansas City KS
+Sam's Sally's Nails and Spa 2	o	1	Ellaville GA
+Sam's Saloon & Grill	d	1	Randolph WI
+Sam's Salvage & Sandblasting	o	1	Liberal KS
+Sam's Sandwiches	d	1	Burlingame CA
+Sam's Sandwiches & Coffee	d	1	Daly City CA
+Sam’s Satellite	d	1	Richmond VA
+Sam's Satellite & Electronics Llc	o	1	Lexington KY
+Sams Saticoy Liquor	o	1	Ventura CA
+Sams Scoops	d	1	Freeport NY
+Sam’s Scooters	o	1	Cincinnati OH
+Sam's Seafood and Chicken	d	1	Leesburg FL
+Sam's Seafood and Grill	d	1	Louisville KY
+Sam's Seafood Company Inc	d	1	Honolulu HI
+Sams Seafood Inc	d	1	Manassas VA
+Sam's Seafood Market	d	1	Honolulu HI
+Sam's Seafood Southern Eatery	d	1	Port Arthur TX
+Sam's Seafood & Steak	d	1	Cypress TX
+Sam's Seafood Steakhouse	d	1	Johnstown NY
+Sam's Seafood & Steaks	d	1	Pensacola FL
+Sam's Seaside Cafe	d	1	Seaside OR
+Sam's Select Auto Mobile Service Llc	o	1	Buford GA
+Sam's Service and Garage	o	1	Florence AL
+Sam's Service Center	o	1	Kansas City MO
+Sams Service Ctr	o	1	Ironton MO
+Sam's Service Exxon	f	1	West Harrison NY
+Sam's Servicenter	o	1	Robersonville NC
+Sam's Service Towing and Transport	o	1	Burns OR
+Sam’s Shaved Ice	d	1	Bogata TX
+Sam’s shawarma	d	1	Peoria AZ
+Sam's Shears	o	1	Anmoore WV
+Sam's Shine Shop	o	1	Mount Vernon WA
+Sam's Shoe Outlet	o	1	Lathrup Village MI
+Sam's Shoes	o	1	Pittsburgh PA
+Sam's Shoe Service & Repair	o	1	New York NY
+Sam's Shoe Services	o	1	Freeport NY
+Sam's Shoes & Shoe Repair	o	1	San Clemente CA
+Sam's Shoe Store	o	1	Reedley CA
+Sam's Shooters Emporium	o	1	Lake Havasu City AZ
+Sams Shop2	o	1	Pineville MO
+SAMS Shop & Repairing	d	1	Clinton MD
+Sams Shortline Railroad	t	1	Cordele GA
+Sam’s Signature Dog Grooming	o	1	Okmulgee OK
+Sam's Silver Circle	d	1	Indianapolis IN
+Sams Sinclair Auto Services	f	1	Aurora CO
+Sams sip N go	d	1	Spring Grove IL
+Sam's Ski & Golf	o	1	Haverhill MA
+Sam's Skin n Scuba Dive Shop	o	1	Independence MO
+Sam’s Skin Sanctuary	o	1	Rochester Hills MI
+Sam's Smog ️	o	1	Rancho Cucamonga CA
+Sam's Smoke and Vape	o	1	Willow Springs IL
+Sam's Smokehouse	d	1	Fayette AL
+Sam's Smokehouse and Saloon	d	1	Boise ID
+Sam's Smokehouse BBQ	d	1	Walton NY
+Sam's Smokes	o	1	Seattle WA
+Sam’s Smoke Shop And Hookah	o	1	Colorado Springs CO
+Sams Smoke Shop & Electronics	o	1	Chaparral NM
+Sam’s Smokes & Vape Shop	o	1	Citrus Heights CA
+Sam's Snack Bar and Beach	d	1	Westerly RI
+Sam's Snack Express Inc	o	1	Southaven MS
+Sam's Snacks	g	1	Memphis TN
+Sams Snac Shak	d	1	Laurel MS
+Sam's Snappy Lube	o	1	Espanola NM
+Sams Snappy Lube Inc	d	1	Espanola NM
+Sam's Snazzy Pizza	d	1	Sullivan MO
+Sam's Sno	d	1	Seminary MS
+Sam's Snocone Shack	d	1	Boise City OK
+Sam's Snowball Shack	d	1	Bogalusa LA
+Sam's Snow Biz	d	1	Mobile AL
+Sam's Social Club	d	1	Calistoga CA
+Sam's Sodas & Sandwiches	d	1	Carroll IA
+Sam's Sofa & Mattress	o	1	North Highlands CA
+Sam's Son Deli	d	1	Minneapolis MN
+Sam's Sorrento Pizza #41	d	1	Washington MI
+Sam's Soul Food & Barbeque	d	1	Lawton OK
+Sam's Soul Food Restaurant Bar & Lounge	d	1	Bronx NY
+Sam's Sourdough Cafe	d	1	Fairbanks AK
+Sam's Southeast Liquors	o	1	Aurora CO
+Sam's Southern Eatery - Ada	d	1	Ada OK
+Sam's Southern Eatery - Amarillo	d	1	Amarillo TX
+Sams Southern Eatery - Bartlesville, OK	d	1	Bartlesville OK
+Sam’s Southern Eatery Baton Rouge	d	1	Baton Rouge LA
+Sam's Southern Eatery Dardanelle	d	1	Dardanelle AR
+Sam's Southern Eatery Denison	d	1	Denison TX
+Sam’s Southern Eatery / Dumas	d	1	Dumas TX
+Sams Southern Eatery Guthrie	d	1	Guthrie OK
+Sams Southern Eatery - Jackson, MS	d	1	Jackson MS
+Sam's Southern Eatery, Joplin Mo	d	1	Joplin MO
+Sam's Southern Eatery - Lawton	d	1	Lawton OK
+Sam's Southern Eatery - Midwest City	d	1	Midwest City OK
+Sam's Southern Eatery Pampa	d	1	Pampa TX
+Sam's Southern Eatery - Ridgeland, MS	d	1	Ridgeland MS
+Sam's Southern Eatery (Russellville)	d	1	Russellville AR
+Sam’s Southern Eatery (searcy)	d	1	Searcy AR
+Sam’s Southern Eatery- Siloam Springs, AR	d	1	Siloam Springs AR
+Sam’s Southern Eatery Slidell	d	1	Slidell LA
+Sam's Southern Eatery (Vivian)	d	1	Vivian LA
+Sam’s Southern Eatery Wichita	d	1	Wichita KS
+Sams southern Eatry Altus ok	d	1	Altus OK
+Sam's Southern Grill	d	1	Hendersonville TN
+Sam's Spa	o	1	Las Vegas NV
+Sam's Sparkle Shop	o	1	Sparks NV
+Sam's Sports Bar and Grill	d	1	Altoona IA
+Sam's Sports Bar And Grill Inc	d	1	Bedford TX
+Sam's Sports Grill - Decatur	d	1	Decatur AL
+Sam's Sports Grill - Florence	d	1	Florence AL
+Sams Sports Grill - Florence Llc	d	1	Nashville TN
+Sam's Sports Grill-hendersonville Llc	d	1	Nashville TN
+Sam's Sports Grill - Murfreesboro Llc	d	1	Nashville TN
+Sams Sports Grill - Nippers Corner Llc	d	1	Nashville TN
+Sam's Sport Shop	o	1	Lakeland FL
+Sam's Sportwear	o	1	Indianapolis IN
+Sam's Spring Roll	d	1	New York NY
+Sams Stamp Shop	o	1	Norton MA
+Sam’s Stanley Deli	d	1	Brooklyn NY
+Sam's Station	d	1	Corvallis OR
+Sam's Steak & Grill	d	1	Valley Stream NY
+Sam's Steak & Seafood House	d	1	Jacksonville FL
+Sam's Steam Auto Detail	o	1	Los Angeles CA
+Sam's Steel Llc	d	1	Brooklyn NY
+Sam's St.johns Seafood	d	1	Ocala FL
+Sam's St Johns Seafood - Normandy Blvd - Jax	d	1	Jacksonville FL
+Sam's St Johns Seafood of Jacksonville	d	1	Jacksonville FL
+Sam's St. Johns Seafood of Ocala	d	1	Ocala FL
+Sam's St. Louis Packing Company	g	1	St Louis MO
+Sam's Stop N Shop Inc	f	1	Chesapeake VA
+Sams Stop & Shop 14	f	1	Bonners Ferry ID
+Sam's Store	o	1	Laie HI
+Sams Stores	o	1	Manchester CT
+Sam's Street Deli and Grocery	d	1	New York NY
+Sam's Strings Violin Shop	o	1	Katy TX
+Sams Style	o	1	Sterling Heights MI
+Sam's Style Hair Salon	o	1	Clinton Township MI
+Sam's Style PMU	o	1	Brandon FL
+Sam's Styles	o	1	Myrtle Beach SC
+Sam's Styles & Barbershop	o	1	Nashville TN
+Sam's Stylin De' Furs	o	1	Mansfield TX
+Sam's Styling & Manicures	o	1	Oakley KS
+Sam's Subs & More	d	1	Toronto OH
+Sam's Suit Factory	o	1	Southfield MI
+Sam’s Suit Factory ( 8 Mile & Dequindre )	o	1	Hazel Park MI
+Sam's Sun Sandwich	d	1	Pittsburgh PA
+Sam's Sunshine at Genesis Weight Clinic	o	1	Roanoke AL
+Sam's Super Burger	d	1	Grand Bay AL
+Sam's Super Burgers	d	1	San Leandro CA
+Sam’s Superette	g	1	Wilmington NC
+Sams super markets & meat	g	1	Bakersfield CA
+Sam's Super Samwiches	d	1	Homewood AL
+Sam's Super Saver	o	1	Youngstown OH
+Sam's Super Service	o	1	Elmer NJ
+Sam’s Supper Club	d	1	Avon Lake OH
+Sam's Surplus	o	1	Stanton TX
+Sam's Surprises	o	1	Flushing NY
+Sam's Sushi Bar & Grill	d	1	Seattle WA
+Sam's Sushi Bistro	d	1	Farmingville NY
+Sams Svc	f	1	Norwood CO
+Sam's Sweet Addictions	d	1	Redmond OR
+Sam’s Sweets & Treats	d	1	Paragould AR
+Sam's Sweet Treats	d	1	Houston TX
+Sam's Sweet Treats and Honey Sweetened Ice Cream	d	1	Waynesville MO
+Sam's & Syds Cafe	d	1	Honolulu HI
+SAM's Syrup	g	1	Marietta NY
+Sam's Table Restaurant and Wine Bar	d	1	Huntsville TX
+Sam's Take Out	d	1	Lawrence MA
+Sams Take Time	d	1	Moline IL
+Sam's Tap	d	1	Milwaukee WI
+Sam's Taproom	d	1	Red Lodge MT
+Sam's Tap Room & Kitchen	d	1	Red Lodge MT
+Sam's Tastee Treat	d	1	Olathe KS
+Sam's Taste of Thai	d	1	Fairbanks AK
+Sam Steel Café	d	1	Las Cruces NM
+Sam's Teriyaki	d	1	Fairfield CA
+Sam Steven	o	1	Oxford MS
+Sam Stevens Motors	o	1	Tupelo MS
+Sam Stevens Motors Inc Parts and Service	o	1	Amory MS
+Sam & Steve's House of Beef	d	1	Newport News VA
+Sams' The Family Barber Shop	o	1	Philadelphia PA
+Sam's Threading & Beauty Salon	o	1	Mamaroneck NY
+Sam's Tint & Accessories	o	1	Hazel Park MI
+Sam's Tint And Stereo, Inc	o	1	Los Angeles CA
+Sam's Tint Gallery	o	1	Los Angeles CA
+Sam's Tire	o	1	Beltsville MD
+Sam's Tire & Alignment	o	1	Hawthorne CA
+Sam's Tire and Auto Services	o	1	Smithville TN
+Sam’s Tire And Battery	o	1	Florence SC
+Sam's Tire & Auto Repair	o	1	Toledo OH
+Sam's Tire & Auto Service	o	1	Tullahoma TN
+Sam's Tire & Battery Center	o	1	Plano TX
+Sam’s Tire Outlet	o	1	Jacksonville FL
+Sam's Tire Repair	o	1	Waukegan IL
+Sam's Tires & Automotive Inc	o	1	Saratoga Springs NY
+Sam’s tires & auto repair	o	1	Jacksonville FL
+Sam's Tire Shop #2	o	1	Port Arthur TX
+Sam's Tires & Mufflers, Inc	o	1	Austell GA
+Sam's Tires of USA	o	1	Jacksonville FL
+Sam's Tires & Rims	o	1	Monroe LA
+Sam's Tires Shop	o	1	West Palm Beach FL
+Sam's Tobacco and Vape	o	1	Jacksonville NC
+Sam's Tobacco & Convinience	o	1	Providence RI
+Sam's Tobacco & Grocery	o	1	Burlington NC
+Sams Tobacco Shop	o	1	Pasadena MD
+Sam Stokes Nursery	o	1	Forest Hill LA
+Samstone Auto Repair	o	1	Plano TX
+Samstone Auto Repair Foreign & Domestic	o	1	Richardson TX
+Samstone Auto Repair & Quick Lube	o	1	Addison TX
+Sam's Too Italian Pizza	d	1	Sherman IL
+Sam Stop Express	d	1	Bronx NY
+Sam Store 14702 Corp	g	1	Jamaica NY
+Samstores	o	1	Rolling Meadows IL
+Sam's Towing and Services	o	1	Fayetteville NC
+Sams Towing LLC	o	1	Tucson AZ
+Sam's Town Cyclery	o	1	Shingle Springs CA
+Sam's Town Hotel & Gambling Hall	h	1	Las Vegas NV
+Sam's Town Market	g	1	Mantachie MS
+Sam's Town Parking Garage	t	1	Shreveport LA
+Sam's Town Point	d	1	Austin TX
+Sam's Town RV Park	h	1	Las Vegas NV
+Sam's Town Spa Blue	o	1	Shreveport LA
+Sam's Toys	o	1	El Paso TX
+Sam's Tractor Tires	o	1	Hamptonville NC
+Sam's Trading	o	1	Los Angeles CA
+Sam's Trading Company	o	1	Mountain View AR
+Sam's Trailer Park	h	1	Clallam Bay WA
+Sam’s Trans-Fur-Mation’s Pet Salon	o	1	Easton NY
+Sam's Transmission	o	1	Somerset KY
+Sam's Transmission and Auto Care	o	1	Lexington KY
+Sam's Transmission Center	o	1	Aurora IL
+Sam's Treats & Eats	d	1	Dallas TX
+Sam's Tree Service & Landscaping	o	1	Santa Ana CA
+Sams Tree Service Union City	o	1	Union City CA
+Sam Street Food Truck	d	1	Charlotte NC
+Sams Trenton Plaza	o	1	McAllen TX
+Sam's Tri-County Automotive	o	1	North Ridgeville OH
+Sam's Triple Crown	d	1	Orland Hills IL
+Sam's Truck Parts	o	1	Kenna WV
+Sam's Truck Repair	o	1	Houston TX
+Sam's Truck Sales	o	1	Fontana CA
+Sam's Truck Service	o	1	Springdale PA
+Sam's Truck Stop	f	1	Van Horn TX
+Sam's Truck Tiers Service	o	1	Houston TX
+Sam's Truck Tire Service #2	o	1	Humble TX
+Sam's Truck & Tire Shop	o	1	Coatesville PA
+Sam's Truck & Trailer Repair	o	1	Temple TX
+Sam's T-Shirts	o	1	Long Beach CA
+Sam's Tune Up Center	o	1	Los Banos CA
+Sam's Tune-Up Master	o	1	Spring Valley CA
+Sam Styles Me	o	1	Charlotte NC
+Sam subs	d	1	Azusa CA
+Samsula Gardens	g	1	New Smyrna Beach FL
+Sam's Ultimate Body Shop	o	1	Huntington Beach CA
+Sam's Ultimate Car Wash	o	1	Geneseo IL
+Sam's Una Pizza	d	1	Sturgis KY
+Sam's Una Pizza - Morganfield	d	1	Morganfield KY
+Samsun Athletic Footwear	o	1	Philadelphia PA
+Samsun Footwear	o	1	Philadelphia PA
+Samsung 837	o	1	New York NY
+Samsung America	o	1	New York NY
+Samsung Auto Care	o	1	Fairfax VA
+Samsung Bbq Grill	d	1	Los Angeles CA
+Samsung Cafe	d	1	San Jose CA
+Samsung Care Pharmacy	p	1	Los Angeles CA
+Samsung Corporate Gym	o	1	Mountain View CA
+Samsung Dryer & Washer Repair	o	1	New York NY
+Samsung Experience Store Mall of America	o	1	Bloomington MN
+Samsung Experience Store Queens Center	o	1	New York NY
+Samsung Experience Store Stonebriar Centre	o	1	Frisco TX
+Samsung Experience Store The Americana at Brand	o	1	Glendale CA
+Samsung Fitness Center	o	1	Austin TX
+Samsung Galaxy Cracked Glass Repair Service	o	1	Bakersfield CA
+Samsung Galaxy Studio	o	1	Garden City NY
+Samsung Galaxy Studio at Penn	o	1	Philadelphia PA
+Samsung Galaxy Studio at Texas A&M	o	1	College Station TX
+Samsung Galaxy Studio at University of Miami	o	1	Coral Gables FL
+Samsung Galaxy Studio SoHo	o	1	New York NY
+Samsung Gym	o	1	Ridgefield Park NJ
+Samsung House	o	1	New York NY
+Samsung Led America Inc	o	1	Atlanta GA
+Samsung Medical Supply	o	1	Los Angeles CA
+Samsung Mobile Charging Lounge DFW A33	o	1	DFW Airport TX
+Samsung Mobile Lounge	d	1	Grapevine TX
+Sam sung Plaza	o	1	Honolulu HI
+Samsung Repair Services	o	1	Plano TX
+Samsung Semiconductor	o	1	Schaumburg IL
+Samsung Store | Dolphin Mall	o	1	Miami FL
+Samsung Telecommunications America	o	1	Bridgewater NJ
+Samsung Ultra Unfolds Popup	o	1	New York NY
+Sam's Unique Catering	h	1	Camillus NY
+Sam's Unisex	o	1	Irvington NJ
+Sam’s Unlimited	o	1	Senatobia MS
+Samsun Mech	o	1	Indianapolis IN
+Sam Sunny	d	1	New York NY
+Samsun Sportswear	o	1	Upper Darby PA
+Sam Sun Trading	o	1	Dallas TX
+Sam's Upholstery	o	1	Tampa FL
+Sam's Uptown Cafe	d	1	Charleston WV
+Sam's Used Appliance	o	1	Dallas GA
+Sam's Used Appliances	o	1	Colbert GA
+Sam's Used Auto Sales and Tires	o	1	Mechanicsville MD
+Sam's Used Car Sales	o	1	Bossier City LA
+Sams Used Parts	o	1	Mableton GA
+Sam's Used Tire & Automotive Service	o	1	Columbus GA
+Sam Sushi Art & Music	d	1	Framingham MA
+SAM Sushi & Ramen	d	1	Lexington KY
+Sams Valley Automotive Service	o	1	White City OR
+Sam's Vape and Tobacco	o	1	Garland TX
+Sam's Vapes Smokes & Cigars	o	1	Las Vegas NV
+Sam's Variety	o	1	Quincy MA
+Samsville Gallery	o	1	Santa Fe NM
+Sam's Vintage	o	1	Pittsburgh PA
+Sam's Vintage Ford Parts	o	1	Denver CO
+Sams Vintage Tools	o	1	Alderson WV
+Sam's Vinyl Tops	o	1	Boyd TX
+Sam's VIP Detailing	o	1	Euclid OH
+Sam’s Vivid Colour	o	1	Corning NY
+Sam's Warehouse Liquor	o	1	Oklahoma City OK
+Sam's Washington Bar	d	1	Gretna LA
+Sam's Watch & Jewelry	o	1	Lake Mary FL
+Sams Waterfront Grill	d	1	Hudson FL
+Sam's Watermelons	g	1	Los Angeles CA
+Sam's Wax Studio	o	1	Rochester Hills MI
+Sam's Wayne Tire	o	1	Detroit MI
+Sam's Wear	o	1	Highland Park MI
+Sam's Wedge Inn	d	1	Youngstown OH
+Sam's Wedges & Pizzeria	d	1	Yonkers NY
+Sam's Western Store	o	1	Beaumont TX
+Sam's West Indian Store	g	1	Miramar FL
+Sam's Wholesale	o	1	Belleville NJ
+Sams Wholesale Automotive	o	1	Orlando FL
+Sam's Wholesale Cars	o	1	Sarasota FL
+Sam's Wholesale Custom Jewelry	o	1	Houston TX
+sam's wholesale liquor	o	1	Oklahoma City OK
+Sam's Wholesale On 23rd	o	1	Oklahoma City OK
+Sam's Wholesale Priced Liquor	o	1	Rowlett TX
+Samswich Sandwich Co	d	1	Wilmington DE
+Sam's Wine Shop	d	1	Minneapolis MN
+Sam's Wine & Spirits	o	1	Owings Mills MD
+Sams Wing Counter	g	1	Upper Marlboro MD
+Sam's Wings	d	1	Westfield MA
+Sam's Wings & Subs & Pizza	d	1	Yorktown VA
+Sams Wireless 3 Car Audio	o	1	Baton Rouge LA
+Sam's Wireless Kiosk	o	1	Westworth TX
+Sam's Wireless Warehouse	o	1	Richmond Hill NY
+Sam's Wok	d	1	Dallas TX
+Sam's Wood Fired Pizza Company	d	1	Manchester VT
+Sam's Wood Furniture	o	1	Burlington VT
+Sam Swope Advantage Plan	o	1	Louisville KY
+Sam Swope Auto Group	o	1	Louisville KY
+Sam Swope Cadillac	o	1	Louisville KY
+Sam Swope Fiat	o	1	Louisville KY
+Sam Swope Infiniti	o	1	Louisville KY
+Sam Swope Lexus of Louisville	o	1	Louisville KY
+Sam Swope Mitsubishi	o	1	Louisville KY
+Sams World Discount	o	1	Modesto CA
+Sam's World Famous Steak Sandwiches	d	1	Lakewood CA
+Sam's World Inc	o	1	Miami FL
+Sam's Wrecker Service	o	1	Houston TX
+Sam's Wrecker Service LLC Brooksville	o	1	Brooksville FL
+Sams Xpress Car Wash#314	f	1	Mint Hill NC
+Sams Xpress Car Wash #316	f	1	Wake Forest NC
+Sams Xpress Car Wash #320	f	1	Knightdale NC
+Sams Xpress Car Wash #321	f	1	Raleigh NC
+Sams Xpress Car Wash #322	f	1	Lake Wylie SC
+Sams Xpress Car Wash #323	f	1	Indian Trail NC
+Sams Xpress Car Wash #324	f	1	Waxhaw NC
+Sams Xpress Car Wash #327	f	1	Rocky Mount NC
+Sams Xpress Car Wash #329	f	1	Winston Salem NC
+Sams Xpress Car Wash #333	f	1	Raleigh NC
+Sams Xpress Car Wash #334	f	1	Fort Mill SC
+Sams Xpress Car Wash #335	f	1	Williamsburg VA
+Sams Xpress Car Wash #336	f	1	Fuquay Varina NC
+Sams Xpress Car Wash #338	f	1	Mechanicsville VA
+Sams Xpress Car Wash #339	f	1	Charlotte NC
+Sams Xpress Car Wash #342	f	1	Chester VA
+Sams Xpress Car Wash #343	f	1	Rock Hill SC
+Sams Xpress Car Wash #345	f	1	Mint Hill NC
+Sams Xpress Car Wash #349	f	1	Clayton NC
+Sams Xpress Car Wash #351	f	1	Durham NC
+Sams Xpress Car Wash #352	f	1	Hampton VA
+Sams Xpress Car Wash #354	f	1	High Point NC
+Sams Xpress Car Wash #356	f	1	Henrico VA
+Sams Xpress Car Wash #357	f	1	Fredericksburg VA
+Sams Xpress Car Wash #358	f	1	Suffolk VA
+Sams Xpress Car Wash #361	f	1	Charlotte NC
+Sams Xpress Car Wash #365	f	1	Henrico VA
+Sam's Xpress Car Wash - Clayton, NC	o	1	Clayton NC
+Sam's Xpress® Car Wash (Denver, NC)	o	1	Denver NC
+Sam & Sydney	o	1	Edina MN
+Sam Sylk's	d	1	Maple Heights OH
+Sam Sylk's Chicken And Fish Akron Ohio	d	1	Akron OH
+Sam Sylk's Chicken And Fish Euclid	d	1	Euclid OH
+Sams Yum Yum Donuts	d	1	Taylor MI
+Sam's Smoke Shop #2	o	1	
+Sam Sung Tofu	g	1	
+Sam's World's Best Cheeseburger	d	1	

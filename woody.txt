@@ -1,0 +1,614 @@
+Woody's	d	30	Stockton CA;Jacksonville FL;Rochester PA
+Woody's Bar-B-Q	d	27	Jacksonville FL;Sebastian FL;Euless TX
+Woody's BBQ	d	15	Indialantic FL;North Miami FL;Santa Barbara CA
+Woody's Barber Shop	o	12	Mechanicsville MD;Fallston MD;Myrtle Beach SC
+Woody's Bar & Grill	d	11	Mineral Wells TX;Colorado Springs CO;Oak Ridge TN
+Woody's Diner	d	9	Huntington Beach CA;Roxie MS;Newport Beach CA
+Woody's Pizza	d	9	Clarksville TN;Paris TN;Folly Beach SC
+Wood You Furniture	o	7	Jacksonville FL;Orange Park FL;Springfield MO
+Woody's Car Wash	o	7	Palm Springs FL;Helena MT;Alexandria MN
+Woody's Food Stores	o	5	Kokomo IN;Wickenburg AZ;Holbrook AZ
+Woody's Food Stores	f	2	Aguila AZ;Cortez CO
+Woody's Tavern	d	7	Columbus OH;Kirkwood NY;Odessa MO
+Woodys Bar and Grill	d	6	Las Vegas NV;Miami OK;Stillwater MN
+Woody's Bar-B-Que	d	6	Inglewood CA;Plant City FL;Miami FL
+Woody's Country Store	o	5	Hopkinsville KY;Highlandville MO;Cazenovia NY
+Woody's Auto Sales	o	5	Randolph MN;Louisville KY;Jackson MO
+Woody's Bar	d	5	Galveston TX;Tucson AZ;Shoreline WA
+Woody's Food Store	o	3	Lake Havasu City AZ;Kingman AZ;Bullhead City AZ
+Woody's Garage	o	5	Watsonville CA;Highland IN;Atlanta TX
+Woody's Restaurant	d	5	Cleveland OH;Fairmont WV;Upper Sandusky OH
+Woody's Sports Bar	d	5	Watertown SD;Wood Dale IL;Allentown PA
+Woody's Auto Body	o	4	Oronoco MN;Spencer MA;Los Angeles CA
+Woody's Automotive	o	4	Randolph Twp NJ;Los Angeles CA;Wichita KS
+Woody's Auto Repair	o	4	Owenton KY;Odessa TX;Fortuna CA
+Woody's Drive-In	d	4	Moses Lake WA;Alton IL;Murray UT
+Woody's Hot Dogs	d	4	Reno NV;Waipahu HI;Honolulu HI
+Woody's Liquor	o	4	Boston MA;Okarche OK;San Francisco CA
+Woody Creek Bakery & Cafe	d	3	Lone Tree CO;Denver CO;Aurora CO
+Woody's Barbeque	d	3	Tampa FL;Chattanooga TN;Nanuet NY
+Woody's Cafe	d	3	Piscataway NJ;Oakland CA;Canandaigua NY
+Woody's Chicago Style	d	3	Northglenn CO;Colorado Springs CO;Littleton CO
+Woody's Eatery	d	3	Chincoteague VA;Isle of Palms SC;Cumberland MD
+Woody's Family Restaurant	d	3	El Paso IL;Groveland IL;Minonk IL
+Woody's Liquors	o	3	Revere MA;Lubbock TX;Somerville MA
+Woody's Market	o	2	Southside AL;Round Rock TX
+Woody's Market	g	1	White Pine TN
+Woody's Music	o	3	Rock Hill SC;Warrenton MO;Saint Louis MI
+Woody's Pet Food Deli	o	3	Woodbury MN;Minneapolis MN;Eagan MN
+Woody's Pharmacy	p	3	Independence VA;Dahlonega GA;Clermont GA
+Woody's Place	d	3	Merrill MI;Ivanhoe MN;Clinton NC
+Woody's Roadside	d	3	Biloxi MS;Ocean Springs MS;Gulfport MS
+Woody's Service Center	o	2	New York NY;Thibodaux LA
+Woody's Service Center	f	1	Oxford NC
+Woodys Smoke Shop	o	3	Marengo IL;Brighton MI;Crystal Lake IL
+Woody's Steak House	d	3	Nashville TN;Clifton NJ;Ottawa IL
+Woody's Tire Service	o	3	Everett MA;Manchester NH;Hooksett NH
+Woody's Towing	o	3	Doswell VA;Columbus OH;Fenton MI
+Woody's Tree Service	o	3	Hardy VA;Winchester TN;Decherd TN
+Woodys Wood fired pizza	d	3	Joplin MO;Golden CO;Broomfield CO
+Woody Anderson Ford	o	2	Huntsville AL;Fayetteville TN
+Woodyard’s	o	2	Jacksonville IL;Gallipolis OH
+Woody Butts Automotive	o	2	Warner Robins GA;Cochran GA
+Woody Creek Distillers	d	1	Basalt CO
+Woody Creek Distillers	o	1	Carbondale CO
+Woody Creek Tavern	d	2	Aspen CO;Woody Creek CO
+Woody Hut	o	2	San Clemente CA;Dana Point CA
+Woody's Auction Service	o	2	Tuscola IL;Claremore OK
+Woody's Automotive Group	o	2	Kansas City KS;Chillicothe MO
+Woodys Auto Parts	o	2	Ellenville NY;Roachdale IN
+Woody's AUTO Service	o	2	Noblesville IN;Arnold MO
+Woody’s Bar and Grille	d	2	Seneca Falls NY;Waterloo NY
+Woody's Barbecue	d	2	Lake Placid FL;Trussville AL
+Woody's Barber Salon	o	2	South Holland IL;Langhorne PA
+Woody's Body Shop	o	2	Eaton NY;Burlington NC
+Woody's Cheesesteaks	d	2	Atlanta GA;Hendersonville NC
+Woody's Chuck Wagon	d	2	Lake Ozark MO;Ware MA
+Woody's Gas Express	f	1	Lansing KS
+Woody's Gas Express	o	1	Topeka KS
+Woodys General Store	o	1	Lubbock TX
+Woodys General Store	g	1	Okarche OK
+Woody's Grill	d	2	Dallas TX;Rocky Gap VA
+Woody's Hand Tossed Pizza	d	2	Clarksville TN;Oak Grove KY
+Woody's Lounge	d	2	Caruthersville MO;Odessa TX
+WOODYS Mercantile	o	2	Crestline CA;Woodstock VT
+Woody's Oasis	d	2	East Lansing MI;Okemos MI
+Woody's One Stop	o	2	Sault Ste Marie MI;Springville IA
+Woody's on the Water	d	2	Twin Lakes WI;Tacoma WA
+Woody's Pub & Grill	d	1	Sioux Falls SD
+Woody's Pub & Grill	e	1	Boise ID
+Woody's Roadhouse	d	2	Colton CA;Albion IA
+Woodys Smokehouse	d	2	Centerville TX;Airport Drive MO
+Woody's Sports Bar & Grill	d	2	Cripple Creek CO;Winchester KY
+Woody's Sports Tavern & Grill	d	2	Cary NC;Morrisville NC
+Woody's Tavern & Grill, Inc	d	2	Bee Cave TX;Austin TX
+Woody's Twisters	d	2	Breckenridge MI;Saginaw MI
+Woodys Used Cars	o	2	Columbus OH;Whiteland IN
+Woodys Wing House	d	2	Columbus OH;Hilliard OH
+Woody Acres Kennels	o	1	New Holland PA
+Woody Acres RV Park and Mobile Home Resort	h	1	Fulton TX
+Woody and Anne's	d	1	Madison WI
+Woody Anderson of Madison	o	1	Madison AL
+Woody And Winnie Meet And Greet	e	1	Orlando FL
+The Wood Yard	o	1	Concord GA
+Woodyard Auto Sales	o	1	Fredericksburg VA
+Woodyard Auto Service	o	1	Dublin VA
+Woodyard Barber Shop	o	1	Clinton MD
+Woodyard Bar-B-Que	d	1	Kansas City KS
+Woodyard Creations	o	1	Sutton WV
+Woodyard Crossing	o	1	Clinton MD
+Woodyard Embroidery	o	1	Sarasota FL
+Woodyard Grill	d	1	Newberry FL
+Woodyard Market	o	1	Upper Marlboro MD
+Woodyard Shell	f	1	Clinton MD
+Woodyards Old Fashion Car Wash	o	1	Lagrange GA
+Woody Associates	o	1	Kansas City MO
+Woody Auction	o	1	Douglass KS
+Woody Barnett Track and Field Complex	e	1	Pearl MS
+Woody Bilton Ford	o	1	Moncks Corner SC
+woodybrooke_campground	h	1	Ider AL
+Woody B's Bbq	d	1	Richardson TX
+Woody Buick Gmc Of Gurnee	o	1	Gurnee IL
+Woody Butts Chevrolet Inc	o	1	Cochran GA
+Woody Candy Company	d	1	Oklahoma City OK
+Woody Clothing	o	1	Los Angeles CA
+Woody Creek	d	1	Denver CO
+Woody Creek Bar-B-Q	d	1	Fort Worth TX
+Woody Creek BBQ	d	1	Springtown TX
+Woody Creek Station	f	1	Aspen CO
+Woodycrest Ave	g	1	New York NY
+Woody Crest Lodge	h	1	Afton OK
+Woody Family Cars	o	1	Oklahoma City OK
+Woody Family Farms	g	1	Darlington IN
+Woody Folsom Automotive, Inc. Chevrolet Gmc	o	1	Baxley GA
+Woody Folsom CDJR of Baxley	o	1	Baxley GA
+Woody Folsom CDJR of Douglas	o	1	Douglas GA
+Woody Folsom Chrysler Dodge Jeep Ram	o	1	Douglas GA
+Woody Folsom Chrysler Dodge Jeep Ram of Baxley	o	1	Baxley GA
+Woody Folsom Chrysler Dodge Jeep Ram of Vidalia	o	1	Vidalia GA
+Woody Folsom Ford	o	1	Baxley GA
+Woody Folsom Nissan	o	1	Vidalia GA
+Woody Folsom Nissan of Baxley Inc	o	1	Baxley GA
+Woody Folsom Outdoors	o	1	Baxley GA
+Woody Folsom Overflow	o	1	Jesup GA
+Woody Folsom Ram	o	1	Hazlehurst GA
+Woody Folsom's Automotive	o	1	Hazlehurst GA
+Woody Folsom Trailers	o	1	Baxley GA
+Woody Folsom Trailers and Feed	o	1	Baxley GA
+Woody Ford	o	1	Madill OK
+Woody General Store	o	1	Crossville TN
+Woody Gifts	o	1	Boca Raton FL
+Woody Gifts Laser engravings	o	1	Coral Springs FL
+Woody Global Market	o	1	East Orange NJ
+Woody Guthrie Center	e	1	Tulsa OK
+Woody Guthrie Folk Music Center	e	1	Pampa TX
+Woody Hall	h	1	Bolivar MO
+Woody Hayes Quaker Stadium	e	1	New Philadelphia OH
+Woody & Jo's House of Ribs	d	1	Columbus OH
+Woody & Jo's Legacy	d	1	Columbus OH
+Woody Lees Tire Auto	o	1	Punta Gorda FL
+Woody Lodge Winery	d	1	Ashville PA
+Woody Lumber Co	o	1	Toomsboro GA
+Woody Mann Vacuums	o	1	Richardson TX
+Woody Michleb Beauty Salon	o	1	Palm Beach FL
+Woodymood Llc	o	1	Cypress TX
+Woody Mosch Cabinet Makers	o	1	Bethlehem CT
+Woody Motors	o	1	El Dorado Springs MO
+Woody Mountain	e	1	Blue Ridge GA
+Woody Mountain Campground	h	1	Flagstaff AZ
+Woody O'Brien's	d	1	Saginaw MI
+Wood You Be Mine Custom Designs	o	1	Sebring FL
+Wood You Fancy	o	1	Lenexa KS
+Wood You of Gainesville	o	1	Gainesville FL
+Woody Outfitters	o	1	Aiken SC
+woody petes	o	1	Houston TX
+Woody Resin Surf Products	o	1	Oceanside CA
+Woody Ridge Golf Course	o	1	Shelby OH
+Woody River Hardwoods	o	1	Tulsa OK
+Woody RV Gulf Shores	h	1	Gulf Shores AL
+Woody's 2.0	d	1	Twin Falls ID
+Woody's 222 Ice-Cream's	d	1	St Helen MI
+Woody’s 2 Go	d	1	Dewey Beach DE
+Woody's 4x4 Inc	o	1	Vancouver WA
+Woody's 50's Diner	d	1	Le Roy IL
+Woodys Accessories	o	1	Kelso WA
+Woody's Accessories & Offroad	o	1	Tyler TX
+Woody's Advanced Fabrication	o	1	Odessa TX
+Woody's Adventure Gear	o	1	Petoskey MI
+Woody's Adventures	v	1	Cayucos CA
+Woody’s a Gentleman’s Barbershop	o	1	Fairbanks AK
+Woody's Airboat Tours	v	1	Fremont NE
+Woody's Ale House & Grille	d	1	Towanda PA
+Woody's Alibi Bar	d	1	Erie PA
+Woody's American Italian Grill	d	1	Orlando FL
+Woody Sander Ford	o	1	Cincinnati OH
+Woody Sander Ford Inc	o	1	Cincinnati OH
+Woody's Antiques	o	1	Orange CA
+Woodys Appliance Repair	o	1	Show Low AZ
+Woody's Appliances	o	1	Tampa FL
+Woody's at City Market	d	1	Raleigh NC
+Woody's At Del mesa	d	1	Carmel CA
+Woody’s at K-Ville	d	1	Kettlersville OH
+Woody’s at Links at St Annes	d	1	Middletown DE
+Woody's At The Airport	d	1	Monterey CA
+Woody's at Watsonville Airport	d	1	Watsonville CA
+Woody's At Wellington Shoe and Boot Repair	o	1	Wellington FL
+Woodys Audio & Tint	o	1	Modesto CA
+Woody's Auto and Custom Exhaust	o	1	Charleston WV
+Woody's Auto Care	o	1	Imperial Beach CA
+Woody's Auto Center	o	1	Columbia MO
+Woody's Automotive Center	o	1	Leesport PA
+Woody's Automotive - Indian Hills	o	1	Wichita KS
+Woody's Automotive North	o	1	Wichita KS
+Woody's Automotive Repair	o	1	Brainerd MN
+Woody's Automotive Service & Sales	o	1	Wichita KS
+Woody's Automotive Services Llc	o	1	Mesa AZ
+Woodys Automotive Specialists	o	1	Gulfport MS
+Woody's Auto & Pick-Up Salvage	o	1	Deaver WY
+Woody's Auto Repair and Towing	o	1	Pelham NH
+Woody's Auto Repairs And Restorations	o	1	Jersey Shore PA
+Woody's Auto Repair Service	o	1	Ankeny IA
+Woody's Auto Repair Shop	o	1	Manchester PA
+Woody's Auto Sales & Body Shop	o	1	Bassett VA
+Woody's Auto Salvage	o	1	McComb MS
+Woody's Auto Services	o	1	Onancock VA
+Woody's Auto Trim & Upholstery	o	1	Mitchell NE
+Woody's Auto & Truck Repair	o	1	Ishpeming MI
+Woody's Auto Works	o	1	Downey CA
+Woody's Backdoor Brews	d	1	Marysville WA
+Woody's Backwater BARge & Grill	d	1	Erie PA
+Woody's Backyard Grill	d	1	Miami Springs FL
+Woody's bait	o	1	Albion NY
+Woody's Bait & Tackle	o	1	Sand Springs OK
+Woodys Bancroft TAVERN	d	1	Bancroft MI
+#Woody’s Bar Akron	d	1	Akron OH
+Woody's Bar And Backyard Paradise	d	1	Pottsville PA
+Woody's Bar and Carry Out	d	1	Circleville OH
+Woody's Barber Shop & Hair Styling	o	1	Homestead FL
+Woody's Barber Shop & Styling	o	1	Langhorne PA
+Woody's Bar•B•Q Express	d	1	Lake Mary FL
+Woody's Bar-B-Q GREEN COVE	d	1	Green Cove Springs FL
+Woodys Bar-b-q Holding Inc	d	1	Ponte Vedra Beach FL
+Woody's Bar-B-Q - Murfreesboro	d	1	Murfreesboro TN
+Woody's Bar-B-Q of Fernandina Beach	d	1	Fernandina Beach FL
+Woody's Bar-B-Q - Oxford Commons	d	1	Durham NC
+Woody's Bar & Diner	d	1	Lapel IN
+Woody's Bar Entertainment and Events	d	1	Wood Lake MN
+Woody's Bar & Grille	d	1	Cleveland OH
+Woody's Bar n grill	d	1	Oxford NE
+Woody's Bar & Offsale	d	1	Sandstone MN
+Woody's BBQ and Grill	d	1	Houston TX
+Woody's BBQ & Burgers	d	1	Warren TX
+Woody's B-B-Q & Catering	d	1	Waldenburg AR
+Woody's Beach BBQ	d	1	Chincoteague VA
+Woodys Beach Rentals	o	1	Myrtle Beach SC
+Woody's Bicycles	o	1	Sewanee TN
+Woody's Bicycle Shop	o	1	Eldora IA
+Woodys Board	o	1	Kents Store VA
+Woodys Board llc	o	1	Kents Store VA
+Woody’s Boba Drinks	d	1	Santa Maria CA
+Woody's Body & Paint	o	1	Provo UT
+Woody's Bondurant	o	1	Bondurant IA
+Woody's Boot and Repair	o	1	Russellville AR
+Woody's Boutique & Vapor Shop	o	1	Bryan TX
+Woody's Bowling Center	e	1	Buckhannon WV
+Woody's Breakfast and Burgers	d	1	San Diego CA
+Woody's Brewing Company	d	1	Redding CA
+Woody's Brew & Que	d	1	Mayslick KY
+Woody's Brick Oven Pizza	d	1	York ME
+Woody's BullPen Bar & Grille	d	1	Kennewick WA
+Woodys burger and beer	d	1	Sunny Isles Beach FL
+Woody's Burgers & Beer	d	1	Palm Springs CA
+Woody's Burger Shack	d	1	Fallon NV
+Woody's Burgers San Diego	d	1	San Diego CA
+Woody's Butcher Block	g	1	Santa Maria CA
+Woody's Cafe Bar & Grill	d	1	Kelseyville CA
+Woody's Cafe, Grill & Pub	d	1	Kelseyville CA
+Woody’s Campstove Kitchen	d	1	Amboy IL
+Woodys Car Audio Installs	o	1	Waco TX
+Woodys Carmel	d	1	Carmel IN
+Woody's Carry Out	o	1	Hueysville KY
+Woody's Car Stereo & Accessories	o	1	Marquette MI
+Woody's Catfish and Catering	d	1	Smackover AR
+Woodys Ccp, Inc	d	1	Gold River CA
+Woodys Ceramic & Detail NWA	o	1	Bentonville AR
+Woody's Chainsaw Shop	o	1	Griffin GA
+Woody's Chair Shop	o	1	Spruce Pine NC
+Woodys CheeseSteaks Buckhead	d	1	Atlanta GA
+Woody's Chicago Style Hot Dog	d	1	San Bruno CA
+Woodys Chicago Style Hotdogs	d	1	Pueblo CO
+Woody's Classic Automotive	o	1	Cedar Bluff VA
+Woody's Classic Cars & Baseball Museum	e	1	Cross Plains TX
+Woody's Classic Grill	d	1	Grand Terrace CA
+Woody's Classic Man	o	1	Chelan WA
+Woody's Classic Man - Ellensburg	o	1	Ellensburg WA
+Woody's Classic Man - Leavenworth	o	1	Leavenworth WA
+Woodys Classic Man- Wenatchee	o	1	Wenatchee WA
+Woody's Club	d	1	Red Oak TX
+Woody's Coffee & Ice Cream	d	1	Cromwell CT
+Woodys Collectibles	o	1	Kaufman TX
+Woody's Collision	o	1	Rochester NY
+Woody's Collision Center	o	1	Spencer MA
+Woody's Collision & Mechanical Repair	o	1	Kenner LA
+Woody's Commerce Deli	d	1	Commerce CA
+Woody's Computer & Electronics	o	1	Sikeston MO
+Woody's Cone Stop	d	1	Grand Rapids MI
+Woody’s Corner Pub	d	1	Columbus OH
+Woody's Country House	d	1	Blakeslee PA
+Woody's Country Kitchen	d	1	Delhi NY
+Woody's Country Market	f	1	Austin TX
+Woody's Country Music Jamboree	e	1	Aurora IN
+Woody's Crab House	d	1	North East MD
+Woody's Crankshaft Service	o	1	Clinton NC
+Woody's Custom Arms	o	1	Fargo ND
+Woodys Custom Cabinets	o	1	Amarillo TX
+Woody's Custom Shop	o	1	Costa Mesa CA
+Woody's Cycle	o	1	East Tawas MI
+Woody's Deer Cooler	g	1	Jonesville SC
+Woody's Deli	d	1	Le Roy NY
+Woody's Detail	o	1	Santa Barbara CA
+Woodys detailing	o	1	Spencer MA
+Woodys Detail Shop	o	1	Bentonville AR
+Woody's Dewey Beach	d	1	Dewey Beach DE
+Woody’s Diesel Performance	o	1	Orange Grove TX
+Woody's Dog House Tavern	d	1	Frenchtown NJ
+Woody's Dog Wash	o	1	Pittsburgh PA
+Woody's Downtowner Deli & Catering	d	1	Ardmore OK
+Woody’s Downtown Pharmacy	p	1	Dahlonega GA
+Woody's Drive Thru	d	1	Columbus OH
+Woody's Eats	d	1	Coeur d'Alene ID
+Woody's Electric	o	1	Kankakee IL
+Woody's Electric & Refrigeration	o	1	Bristol IN
+Woody's Entertainment	d	1	Carson City NV
+Woody's Express Car Wash	o	1	Cincinnati OH
+Woody's Famous Cheesesteaks	d	1	Marietta GA
+Woody's Famous Salads	d	1	Tampa FL
+Woody's Fargo	d	1	Fargo ND
+Woody's Fast Stop	f	1	Stockton MO
+Woody's Finished & Unfinished Furniture	o	1	St Louis Park MN
+Woody's Fireworks	o	1	Trade TN
+Woody’s Five Star Detailing	o	1	Orchard Park NY
+Woody's Five & Ten Cent Store	o	1	Quitman MS
+Woody's Flooring	o	1	West Bend WI
+Woody's Flowers	o	1	Licking MO
+Woody's Fly Shop	o	1	Lander WY
+Woody’s Food + Bar	d	1	Mountain Brook AL
+Woody's Food Center	g	1	Newcastle WY
+Woody's Food & Spirits	d	1	Herbster WI
+Woody's Frankfort Auto Body	o	1	Frankfort IL
+Woody's Frat House	d	1	Green Bay WI
+Woody's Frozen Custard	g	1	Sunrise Beach MO
+Woody's Frozen Yogurt	d	1	Corolla NC
+Woody's Frozen Yogurt Co	d	1	Buellton CA
+Woody's Fuel Stop & Liquor Store	f	1	Stanford MT
+Woody's Furniture	o	1	Apex NC
+Woody's Furniture All Wood Outlet Store	o	1	Fayetteville NC
+Woodys Furs	o	1	Houston TX
+Woodys Gags Gifts & Smoke Shop	o	1	Bryan TX
+Woody's Garage and Towing	o	1	Hanover VA
+Woody’s Garage & Auto Sales	o	1	Bowling Green KY
+Woody's Garage Llc	o	1	Universal City TX
+Woody's Gas	f	1	Upper Lake CA
+Woody's General Store & Restaurant	g	1	Sublette IL
+Woodys Gift Gallery	o	1	Las Cruces NM
+Woody's Gold Dollar	h	1	Plentywood MT
+Woodys Golf Carts	o	1	Oak Harbor OH
+Woody's Golf & Industrial Vehicles	o	1	Denair CA
+Woody's Goodies Llc	o	1	Gobles MI
+Woody's Goodys (Faces Bay St)	o	1	Port Orchard WA
+Woody's Grand Lake	d	1	Presque Isle MI
+Woody's Greenhouse	o	1	New Castle PA
+Woody's Grill Bar & Deck	d	1	Sacramento CA
+Wood'ys Grill & Bar-Rocklin	d	1	Rocklin CA
+Woody's Grille	d	1	Eden Prairie MN
+Woody's Grille & Spirits	d	1	Sparks NV
+Woody's Grill & Tap	d	1	Boston MA
+Woody's Grocery	o	1	Shallotte NC
+Woody's Grooming Lounge	o	1	Dallas TX
+Woody's Hair Salon	o	1	Frederick MD
+Woody's Hair Studio	o	1	Tallahassee FL
+Woodys Halfpipe	o	1	Dunwoody GA
+Woody's Hamburgers	d	1	Hamilton TX
+Woodys Hardware & Home	o	1	Evarts KY
+Woody's Head Shed	o	1	Delaware OH
+Woody's Hideaway Conroe	d	1	Conroe TX
+Woody's Hideaway Kirkwood	d	1	Houston TX
+Woody's Hog Heaven	d	1	Niceville FL
+Woody's Hometown Pizza	d	1	Newark NY
+Woodys Hot Dog	d	1	St Helen MI
+Woody's Huntington Motors	o	1	Huntington IN
+Woody's Ice Cream	d	1	Fairfax VA
+Woody's Ice Cream Alley	d	1	North East MD
+Woody's Ice Cream Place	d	1	Herkimer NY
+Woody's Ice Cream Shack	d	1	Hamburg NY
+Woody's Icehouse	d	1	Dinuba CA
+Woody's II	o	1	Chillicothe MO
+Woody's Ii Convenience Market Llc	d	1	Parker AZ
+Woody Sims BBQ Vallejo	d	1	Vallejo CA
+Woody's Indoor Outdoor Grub	d	1	Mariposa CA
+Woody's INN	d	1	Richmond VA
+Woody's Italian Restaurant & Pizzeria	d	1	Asheville NC
+Woody's Jerkwater Pub	d	1	Syracuse NY
+Woody's Jet-Pep	o	1	Southside AL
+Woody's Jewelry	o	1	Portales NM
+Woody's Jewelry & Repair	o	1	Bowling Green MO
+Woody's Jewelry Repair and Sales	o	1	Bullard TX
+Woody's Just Chicken	d	1	Toledo OH
+Woody's KC	d	1	Kansas City MO
+Woody's Lake Drive-In Market	g	1	St. Joseph MO
+Woody's Lanes	e	1	Crystal Falls MI
+Woody's Last Stand	v	1	Port Aransas TX
+Woody's Le Roy, Inc	d	1	Le Roy IL
+Woodys Le Roy Inc - Wac2799	d	1	Le Roy IL
+Woody's Liquor and Sporting	d	1	Kimball NE
+Woody's Liquor & Bar	d	1	Jessup MD
+Woody's Liquor Box	o	1	Randolph MN
+Woodys Liquor Drive-Inn	d	1	Bellflower CA
+Woodys Liquor & Fine Wine	o	1	Clearwater FL
+Woody's Liquor & Sporting Goods	o	1	Kimball NE
+Woody's Live Bait and Tackle	o	1	Wellesley Island NY
+Woody's Lodge	h	1	Scottsboro AL
+Woody’s L Street	d	1	Boston MA
+Woody's Lumber Inc	o	1	Toomsboro GA
+Woody's Lunch Box	d	1	Lake Buena Vista FL
+Woody's Macayo	d	1	Phoenix AZ
+Woody's Main Street USA	d	1	Washington Court House OH
+Woody's Market and Deli & Liquor	o	1	Loomis CA
+Woody's Market & Deli	o	1	Maryville TN
+Woody's Market & Variety	o	1	Stockton CA
+Woody's Meat Market	g	1	Blossom TX
+Woody's Meats and Spices	g	1	Twin Falls ID
+Woody's Men & Kids Cuts	o	1	Brodheadsville PA
+Woody's Mens Clothiers	o	1	St Louis MO
+Woody Smith Ford	o	1	Rexburg ID
+Woody Smith Hyundai	o	1	Idaho Falls ID
+Woody's Mobile Boat Repair	o	1	Fort Myers Beach FL
+Woodys Mobile Kitchen	d	1	Fitzgerald GA
+Woody Smokes	o	1	Morrilton AR
+Woodys Motorcycle Grips	o	1	Francisco IN
+Woody's Motors	o	1	Fort Wayne IN
+Woody's Muffler	o	1	Artesia CA
+Woodys Muffler & Tire	o	1	Ellenville NY
+Woody's Music Store	o	1	Fort Mill SC
+Woody's New Orleans West	d	1	Oakhurst CA
+Woody's Newsstand	o	1	Greeley CO
+Woody's Nursery	o	1	Duluth GA
+Woody's Oasis Bar & Grill	d	1	East Lansing MI
+Woody's Ocean Grille	d	1	Sea Bright NJ
+Woody's Ocean Grille Tinton Falls	d	1	Tinton Falls NJ
+Woody's Of Rose Creek	d	1	Rose Creek MN
+Woodys Oildale Liquors & Deli	o	1	Bakersfield CA
+Woodys Old Time Barber Shop	o	1	Atascadero CA
+Woody's Old Town Grill	d	1	Winona MS
+Woody's on 37	d	1	Central Square NY
+Woodys on Baxter	o	1	Louisville KY
+Woody's One Up Bar	d	1	Oxford OH
+Woodys On Monroe Corp	d	1	Rochester NY
+Woodys on The Boulevard	d	1	Logan Twp PA
+Woody's On The Hill	d	1	Aurora IN
+Woody's on the River	d	1	Rockport IN
+Woody's On The Trail	d	1	Walled Lake MI
+Woody's on the Wharf	d	1	Santa Cruz CA
+Woodys on Weiss	d	1	Cedar Bluff AL
+Woody's On Wheels	d	1	Smyrna DE
+Woody's Orchard	g	1	Plano IL
+Woody's Original Mountain Music	e	1	Marion NC
+Woody’s OTP	d	1	Craigmont ID
+Woody's Outdoor Power	o	1	Caldwell ID
+Woody's Outdoor Power Equipment	o	1	Chillicothe MO
+Woody's Outpost	o	1	Thompson Twp MI
+Woody's Pack and Ship	o	1	Monroe LA
+Woody's Paint & Body Shop	o	1	Albuquerque NM
+Woody's Paint Shop	o	1	Osceola IN
+Woody's Palm House	d	1	Palm Springs CA
+Woody's Parkside Grill	d	1	Sparkill NY
+Woody's Parkway Pub	d	1	Everett MA
+Woody's Performance Center	o	1	Roachdale IN
+Woodys Performance Motor Sports	o	1	Payson AZ
+Woodys Pet Food Deli St Paul	o	1	St Paul MN
+Woody's Pet Grooming	o	1	Dallas TX
+Woody's Pet Supplies and Grooming	o	1	West Columbia SC
+Woody's Piazza Bar	d	1	Irwin PA
+Woody's Pit Stop	o	1	Kamas UT
+Woody's Pizza and Wings	d	1	Wesley Chapel FL
+Woody's Pizza & Grill	d	1	Lubbock TX
+Woody's Pizza Grill and Pub	d	1	Lubbock TX
+Woody's Place Diner and Coffee House	d	1	Catawissa PA
+Woody’s Popcorn	d	1	Sterling IL
+Woody's Popcorn Company	d	1	Kirksville MO
+Woody's Powersport Madness	o	1	Banning CA
+Woody’s Powersports & Marine	o	1	Brookville KS
+Woody's Press Box	d	1	Wyoming MI
+Woodys Pro Sound And Music	o	1	Chilhowie VA
+Woodys Pub	d	1	Lackawanna NY
+Woody's Pub And Grill	d	1	Orwell OH
+Woody's Pub and Grub	d	1	Ashland MO
+Woody's Pub Grub	d	1	Essex MD
+Woody's Public House	d	1	Cortland NY
+Woody's Pub n Grub	d	1	Syracuse NY
+Woody's Pump N Munch	o	1	Randolph MN
+Woody's Q Shack	d	1	Alamosa CO
+Woody's Quick Stop	o	1	Berryville VA
+Woody's Radiator Agricultural & Vintage Industrial	o	1	Fairborn OH
+Woody's Raw Bar and Grill	d	1	Chesapeake VA
+Woody's Raw Bar & Grill	d	1	Chesapeake VA
+Woody's Recycling Inc	o	1	King Of Prussia PA
+Woody's Repair	o	1	Sundance WY
+Woody's Restaurant and Bar	d	1	Richmond KY
+Woody's Restaurant Development, Llc	d	1	North East MD
+Woody's Restaurant & Lounge	d	1	Central City NE
+Woody's Rides	o	1	Bucyrus OH
+Woody’s River Roo Pub, Grill & Tiki Bar	d	1	Ellenton FL
+Woody's Roadside Gulfport	d	1	Gulfport MS
+Woody's Roadside Tavern	d	1	Farmingdale NJ
+Woody’s Rocks	o	1	Highlandville MO
+Woody's Rollin Smoke BBQ At the Cook Shack	d	1	Carbondale CO
+Woody's Rooftop Cantina	d	1	Baltimore MD
+Woody's Run Inc	o	1	Escanaba MI
+Woody's RV Resort	h	1	Sebring FL
+Woody's Sales & Service	o	1	Timberlake NC
+Woodys Sango	d	1	Clarksville TN
+Woody's Seafood Saloon - Charlotte	d	1	Charlotte NC
+Woody’s Seafood Shake	d	1	Old Orchard Beach ME
+Woody's Seahorse Aquarium and Supply	o	1	Portland OR
+Woody's Septic Specialties	o	1	Long Beach WA
+Woody's Serious Food	d	1	Chincoteague VA
+Woody's Service	f	1	Antioch CA
+Woody's Service and Auto Sales	o	1	Baudette MN
+Woody's Shave Ice	d	1	Austin TX
+Woody's Shirts and Scrubs	o	1	Statesboro GA
+Woodys Shirts & Scrubs	o	1	Statesboro GA
+Woody's Small Engine Repair	o	1	Zeeland MI
+Woodys smoke & convenient store	o	1	Fort Myers FL
+Woody's Smokes & Brews	o	1	Franklin TN
+Woody's Smoke Shack	d	1	Des Moines IA
+Woody’s Smoke Shop- Ann Arbor	o	1	Ypsilanti MI
+Woodys SNACK SHACK	d	1	Easley SC
+Woody's Snowcone & Pizza	d	1	Hanceville AL
+Woody’s Soft Serve and More	d	1	Mechanicsville VA
+Woody's Solana Beach	d	1	Solana Beach CA
+Woody's Spillway Camp & Bait	h	1	Peru IN
+Woody's Spirits	o	1	Evans GA
+Woody's Sporting Goods	o	1	Wernersville PA
+Woody's Sports Bar and Grill	d	1	Pace FL
+Woody's Sports Club	d	1	Columbus OH
+Woody's Sports, Karaoke & Live Entertainment	e	1	Des Moines IA
+Woody's Sports Restaurant	d	1	Frisco TX
+Woody's Steakhouse/seafood & Grill	d	1	Fort Payne AL
+Woody's Stop N Shop	o	1	Noxapater MS
+Woody's Sunglass Shop	o	1	Hilton Head Island SC
+Woody's Sunset Bay Spa And Resort	h	1	Hull MA
+Woody's Supermarket & Grill	g	1	Ridgeway VA
+Woody's Surf City Grill	g	1	Huntington Beach CA
+Woodys Tackle and Gifts	o	1	Richland NY
+Woody's Tackle Shop	o	1	Pulaski NY
+Woody's Tacos	d	1	Vancouver WA
+Woody's Taphouse	d	1	Eastsound WA
+Woodys Tar Heel Tavern and Grill	d	1	Chapel Hill NC
+Woodys Tavern And Grill Inc	d	1	Bee Cave TX
+Woody's Tavern Fenton	d	1	Fenton MI
+Woody's Taxidermy	o	1	Baldwin GA
+Woody's Tf Grille Llc	d	1	Tinton Falls NJ
+Woody's Thai Kitchen	d	1	Seward AK
+Woody's Timber Ridge	d	1	San Bernardino CA
+Woody's Tire and Auto	o	1	Anderson AL
+Woody's Tire Center, Inc	o	1	Phoenix AZ
+Woodys Tobacco Shop	o	1	Albion MI
+Woody's Towing and Restoration	o	1	Weiser ID
+Woody's Towing Services Llc	o	1	Brown City MI
+Woody's Towne Cafe	d	1	Allentown NJ
+Woody's Train Shop	o	1	Marysville PA
+Woody's Transmission & Auto Repair	o	1	Huntington TX
+Woody's Tree Trimming & Removal	o	1	Plymouth WI
+Woody's Truck Center	o	1	Corpus Christi TX
+Woody's Truck Sales & Parts	o	1	Ocala FL
+Woody's Tupelo	d	1	Tupelo MS
+Woody's Used Parts and Junk Cars	o	1	Columbus OH
+Woodysushi	d	1	Roanoke VA
+Woody's Vacuum Cleaners	o	1	Mineola TX
+Woody's Variety Store	o	1	Huntsville AL
+Woody's Village Saloon	d	1	Massapequa park NY
+Woodys Vintage Gp Products	o	1	Mukwonago WI
+Woody's Vintage Wine Bar & Scotch Library	d	1	Salem OR
+Woody's Wabbits	o	1	Astoria OR
+Woody's Waterfront	d	1	St Pete Beach FL
+Woody's Waterside Island Rum & Grill	d	1	Saint James City FL
+Woody's Way Barber Salon	o	1	Pecos TX
+Woody's Weathered Wood	o	1	Athens WI
+Woodys West End Tavern	d	1	Miami Springs FL
+Woody's Western Wear	o	1	Sturgis MI
+Woody's Wharf	d	1	Newport Beach CA
+Woody's Wheels	o	1	Pulaski WI
+Woody's Wheel Works	o	1	Denver CO
+Woody's Wiggly Worms	o	1	Addison MI
+Woodys Wild Wings	d	1	Ocala FL
+Woody's Wine Tours	v	1	Santa Rosa CA
+Woody’s Wings	d	1	New Haven CT
+Woody's Wings 2	d	1	Aurora CO
+Woody's Wings 2 Bennett	d	1	Bennett CO
+Woody's Wings 3	d	1	Englewood CO
+Woody's Wings and Bar	d	1	Aurora CO
+Woody's Wings and Things	d	1	Westminster CO
+Woody’s Wings Downtown New Haven	d	1	New Haven CT
+Woodys Wings Llc	d	1	New Haven CT
+Woody's Wings N Things	d	1	Aurora CO
+Woody's Wood Fired Pizza & Watering Hole	d	1	Denver CO
+Woody's Woodfire Pizza	d	1	Longmont CO
+Woodys Woodfire Pizzawoodys Woodfire Pizza	d	1	Golden CO
+Woody's Wrecker Service	o	1	Waco TX
+Woody T. Barrel	d	1	Bend OR
+Woody Teague	o	1	Raleigh NC
+Woody True Value	o	1	Sublette IL
+Wood Yu	d	1	San Diego CA
+Woody Wagon Key West	d	1	Key West FL
+Woody Walls - Wood Wall Paneling	o	1	Miami FL
+Woody Warehouse Nursery, Inc	o	1	Lizton IN
+Woody Weaver Pharmacy	p	1	Tyler TX
+Woody Winfree Fire Transport Museum	e	1	Hopkinsville KY
+Woody Wood Chinking	o	1	Monroe VA
+Woody Woods Guitar Lessons	o	1	Colorado Springs CO
+Woodyz Acres	h	1	New London MO
+Woody'z Bar and Grill	d	1	Caseyville IL
+Woodyzzz Motel	h	1	Caro MI
+Woody's Automotive and Towing LLC	o	1	
+Woody's Custom Cuts	g	1	

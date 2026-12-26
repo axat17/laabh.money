@@ -1,0 +1,454 @@
+Fairway Inn	h	8	Lewiston MI;Elkhart IN;La Porte TX
+Fairway Market	g	10	New York NY;Brooklyn NY;Delray Beach FL
+Fairway Cafe	d	9	Ritzville WA;Coarsegold CA;Harwich MA
+Fairway One Stop	o	4	Thomasville NC;Haw River NC;Greensboro NC
+Fairway One Stop	f	3	Archdale NC;Burlington NC;Greensboro NC
+Fairway Auto Repair	o	6	Blue Springs MO;Phoenix AZ;Little River SC
+Fairway Auto Sales	o	6	Rochester NH;Hainesport NJ;Washington MO
+Fairway	d	3	Roseville CA;Lakewood NJ;Salem OR
+Fairway	g	2	Sauk Village IL;Winston-Salem NC
+Fairway Foods	g	4	Monmouth IL;Idyllwild-Pine Cove CA;Morton MS
+Fairway Motors	o	5	El Paso TX;Port Arthur TX;Tucker GA
+Fairway Tavern	d	5	Brattleboro VT;Washington WI;Red Hook NY
+Fairway Grill	d	4	Hilo HI;Woodstock VT;McRae-Helena GA
+Fairway Lounge	d	3	Dexter ME;Ellicott City MD;Fresno CA
+Fairway Lounge	o	1	Fitchburg WI
+Fairways Bar & Grill	d	4	Toledo OH;North Windham CT;Everett PA
+Fairway Auto Center	o	3	Tyler TX;Walnut CA;Melbourne FL
+Fairway Bar and Grill	d	3	Coral Springs FL;Manchester NH;Eastpointe MI
+Fairway Ford	o	3	Greenville SC;Placentia CA;Canfield OH
+Fairway Golf Carts	o	3	Tampa FL;Salado TX;Escondido CA
+Fairway Liquors	o	1	Ramsey MN
+Fairway Liquors	g	1	Denver CO
+Fairway Liquors	d	1	Colorado Springs CO
+Fairway Restaurant	d	3	Kihei HI;Cherokee Village AR;Sagaponack NY
+Fairways	d	3	Peoria IL;Los Angeles CA;Broomfield CO
+Fairways Cafe	d	3	St. Augustine FL;Bath PA;Port Saint Lucie FL
+Fairways Golf Course	o	3	Lincoln NE;Lowell IN;Rochelle IL
+Fairways Restaurant	d	3	Old Orchard Beach ME;Catskill NY;West Dover VT
+Fairweather	d	3	New York NY;Portland OR;Charlotte NC
+Fairway Auto Brokers, LLC	o	2	Auburn AL;Opelika AL
+Fairway Bar & Grill	d	2	Daytona Beach FL;Palm Springs CA
+Fairway Bistro	d	2	Richmond Hill GA;Rincon GA
+Fairway Carts	o	2	Minden LA;Monroe LA
+Fairway Carwash	f	1	Duluth GA
+Fairway Carwash	o	1	Fort Mill SC
+Fairway Cigar Lounge	o	1	Melbourne FL
+Fairway Cigar Lounge	d	1	Livingston LA
+The Fairway Club	o	1	Lee's Summit MO
+The Fairway Club	d	1	Brownwood TX
+Fairway Collision Center	o	2	Englewood CO;Forest Lake MN
+Fairway Commons	o	1	Roseville CA
+Fairway Commons	h	1	Sacramento CA
+Fairway Creamery	d	2	Kansas City MO;Fairway KS
+Fairway Custom Golf	o	2	Fishers IN;Fortville IN
+Fairway Discount Stores	o	2	Vassar MI;Byron MI
+Fairway Driving Range	o	2	Pittsboro NC;New Castle IN
+Fairway Farms	o	2	Goldston NC;Crystal MI
+Fairway Floor Covering	o	2	Lackawanna NY;Bluffton IN
+Fairway Grille	d	2	Fort Leavenworth KS;Pittsburgh PA
+Fairway Inc	h	1	Manchester ME
+Fairway Inc	o	1	Albuquerque NM
+Fairway Leathers	o	2	Lincolnton NC;Wooster OH
+Fairway Park Donuts	d	2	Hayward CA;Oakland CA
+Fair Way Pharmacy	p	2	Roanoke VA;Houston TX
+Fairway Plaza	o	2	Pasadena TX;Rowland Heights CA
+Fairway Restaurant & Pizzeria	d	2	North Eastham MA;Eastham MA
+Fairway RV Park	h	2	Nacogdoches TX;Ellsworth KS
+Fairways Golf Club	o	1	Warrington PA
+Fairways Golf Club	h	1	Saint Cloud MN
+Fairways Grille	d	2	Delray Beach FL;Warrenton MO
+Fairway Subaru	o	2	Hazle Twp PA;Greenville SC
+Fairway Supermarket	g	2	Woodbridge VA;Cincinnati OH
+Fairway Supply	o	2	Austin TX;Nashville TN
+Fairway Village	h	1	Ocean View DE
+Fairway Village	o	1	Waldorf MD
+Fairway Village Golf Course	o	2	Vancouver WA;Largo FL
+Fair Winds Bar & Grill	d	2	Lewisville TX;Bluffton SC
+Fairwinds Motel	h	2	Bear DE;Arcata CA
+Fairwater Feed & Supply LLC	o	1	Fairwater WI
+Fairwater Florist	o	1	Orlando FL
+Fairwater Historical Society	e	1	Fairwater WI
+Fairwater Store	o	1	Groton CT
+Fairway 12	d	1	Conneaut Lake PA
+Fairway24 Golf Club	o	1	Aliso Viejo CA
+Fairway 54	o	1	Pleasant Grove UT
+Fairway 74th Street Cafe	g	1	New York NY
+Fairway ABC	o	1	Fort Mill SC
+Fairway Acres Brewery	d	1	Newton NC
+Fairway Advantage Massage	o	1	Myrtle Beach SC
+Fairway and Bloom Massage Therapy	o	1	St Augustine FL
+Fairway Animal Hospital	o	1	Fairway KS
+Fairway Appliances & mattress	d	1	Eastpointe MI
+Fairway at Big Canyon Apartments	h	1	Newport Beach CA
+Fairway Auto And Logistics	o	1	Chicago IL
+Fairway Auto Auction LLC	o	1	Edgerton WI
+Fairway Auto Body	o	1	Greenville SC
+Fairway Auto Body Shop	o	1	Hazle Township PA
+Fairway Auto Body Works	o	1	Mamaroneck NY
+Fairway Auto Brokers	o	1	Opelika AL
+Fairway Auto Brokers - Foley	o	1	Foley AL
+Fairway Auto Care Center	o	1	Cedar Rapids IA
+Fairway Auto Clinc	o	1	Carlsbad NM
+Fairway Automotive - Arnold	o	1	Arnold MO
+Fairway Automotive Classics	o	1	St. Louis MO
+Fairway Automotive Group	o	1	Jenkintown PA
+Fairway Automotive - Kingshighway	o	1	Saint Louis MO
+Fairway Automotive Repair	o	1	Stockton CA
+Fairway Automotive - Sappington	o	1	Sappington MO
+Fairway Automotive - Watson	o	1	Crestwood MO
+Fairway Auto Parts	o	1	Deerfield Beach FL
+Fairway Auto Sales INC	o	1	Melrose Park IL
+Fairway Auto Sales LLC	o	1	Gresham OR
+Fairway Auto Sales & Service	o	1	Rochester NH
+Fairway Auto Service	o	1	Englewood CO
+Fairway Auto Service of Garland	o	1	Garland TX
+Fairway Bagels & Donuts	d	1	Logan UT
+Fairway Barbers	o	1	Whippany NJ
+Fairway Barber Shop	o	1	Huntsville TX
+Fairway Bay 3	h	1	Longboat Key FL
+Fairway Beef	g	1	Worcester MA
+Fairway Beverage	o	1	Dresher PA
+Fairway Body Shop	o	1	Marseilles IL
+Fairway Boot & Shoe	o	1	Wills Point TX
+Fairway Brothers, Llc	d	1	Orlando FL
+Fairway Buick Gmc Truck	o	1	Las Vegas NV
+Fairway Building Products	o	1	Mount Joy PA
+Fairway Buildings	o	1	Gastonia NC
+Fairway Cafe at Dinsmore	d	1	Staatsburg NY
+Fairway Café at Soboba Casino	d	1	San Jacinto CA
+Fairway Cafe' at the South Golf Course	d	1	Cherokee Village AR
+Fairway Canyon Gym	o	1	Beaumont CA
+Fairway Cars Inc	o	1	Schenectady NY
+Fairway Carts Parts & More	o	1	North Canton OH
+Fairway Carts Service and Parts	o	1	Minden LA
+Fairway Car Wash and Automotive Services	o	1	Roseville CA
+Fairway CDJR LLC	o	1	Fostoria OH
+Fairway Center	e	1	Lynden WA
+Fairway Chevrolet	o	1	Las Vegas NV
+Fairway Chevrolet GMC	o	1	East Liverpool OH
+Fairway Chrysler Dodge Jeep Ram	o	1	Fostoria OH
+Fairway Cigar Lounge & Co	d	1	Melbourne FL
+Fairway Cigars	d	1	Tucson AZ
+Fairway Cocktail Lounge	d	1	South San Francisco CA
+Fairway Coffee	d	1	Vancouver WA
+Fairway Collision and Automotive	o	1	Vadnais Heights MN
+The Fairway Columbus	d	1	Upper Arlington OH
+Fairway Contractors	o	1	Lafayette LA
+Fairway Creek	o	1	Roseville CA
+Fairway Custom Golf of Terre Haute	o	1	Terre Haute IN
+Fairway Dairy Cream	d	1	South Windsor CT
+Fairway Dairy & Ingredients	g	1	Lakeville MN
+Fairway Deli	f	1	Decatur IN
+Fairway Diamond Inc	o	1	New York NY
+Fairway Diner	d	1	Brockton MA
+Fairway Dreams Indoor Golf	o	1	Avondale AZ
+Fairway Drive Investments L.l.c	h	1	Miami Springs FL
+Fairway Drug	p	1	Lynden WA
+Fairway Engine Exchange	o	1	Sterling Heights MI
+Fairway Equipment Truck Repair	o	1	Kings Park NY
+Fairway Estate Garden Center	o	1	Midland Park NJ
+Fairway Estates Senior Mobile Home Park	h	1	Everett WA
+Fairway Eurosport	o	1	Adamsburg PA
+Fairway EV	o	1	Morgan Hill CA
+Fairway Express	f	1	Fort Worth TX
+Fairway Express Lube	f	1	Roseville CA
+Fairway Extended Stay	h	1	Manchester ME
+Fairway Eye Center	o	1	Raytown MO
+Fairway Factory	o	1	Huntington Beach CA
+fairwayfades barbershop	o	1	San Marcos CA
+Fairway Family Cabin	h	1	Truckee CA
+Fairway Family Restaurant	d	1	Greencastle IN
+Fairway Farm	o	1	West End NC
+Fairway Finer Foods	g	1	Dolton IL
+Fairway Fireplace & Patio	o	1	North Canton OH
+Fairway Fix Dallas	o	1	Dallas TX
+Fairway Floor	o	1	Post Falls ID
+Fairway Flooring Company Llc	o	1	Scott LA
+Fairway Florals	o	1	Beallsville PA
+Fairway Flyerz Discs	o	1	Little Canada MN
+Fairway Food Center	g	1	Edgefield SC
+Fairway Food & Liquor	o	1	Shelbyville KY
+Fairway Food Market	g	1	North Massapequa NY
+Fairway Food Mart	o	1	Hillcrest TX
+Fairway Foodmart Store	o	1	Largo FL
+Fairway Ford Commercial Vehicle Center	o	1	Greenville SC
+Fairway Ford Henderson	o	1	Henderson TX
+Fairway Ford Henderson Parts	o	1	Henderson TX
+Fairway Ford Inc	o	1	Burgaw NC
+Fairway Ford Inc Parts & Service	o	1	Burgaw NC
+Fairway Ford Lincoln Service	o	1	Bradford PA
+Fairway Ford Of Augusta Inc	o	1	Evans GA
+Fairway Ford Parts	o	1	Kingsport TN
+Fairway Fordpro Elite Commerc	o	1	Greenville SC
+Fairway Ford Service Center	o	1	Greenville SC
+Fairway Forest condo	h	1	Sapphire NC
+Fairway Forest Resort	h	1	Sapphire NC
+Fairway Forms & Printing	o	1	Mint Hill NC
+Fairway Frank's Bar & Grill	d	1	Norwalk IA
+Fairway Fuels	f	1	Fort Mill SC
+Fairway Garden Carwash	o	1	City of Industry CA
+Fairway Garden Center	o	1	Bolivar OH
+Fairway Gas & Liquor	f	1	Eureka CA
+Fairway Glen Liquors	o	1	Santa Clara CA
+Fairway Golf	o	1	San Diego CA
+Fairway Golf Car	o	1	Lewiston ID
+Fairway Golf Car Corp	o	1	Medford NY
+Fairway Golf Car Mobile Services	o	1	Wildwood FL
+Fairway Golf Cars	o	1	Cary IL
+Fairway Golf Course	o	1	Wheatley KY
+Fairway Golf Simulation	o	1	San Antonio TX
+Fairway & Greene	o	1	Barneveld WI
+The Fairway Grill At The North Kingstown Golf Course	d	1	North Kingstown RI
+The Fairway Grill At World Golf	d	1	Colorado Springs CO
+Fairway Grille at Buck Hill Falls	d	1	Cresco PA
+Fairway Grill LLC	d	1	Portland CT
+Fairway Groceries	g	1	Eugene MO
+Fairway Grocery	o	1	Hoquiam WA
+Fairway Grocery and Gas	f	1	Coeur D'Alene ID
+Fairway Hb Inc	d	1	Roseville CA
+Fairway Hills Golf Club	o	1	Columbia MD
+Fairway Hills Golf Course	o	1	Virginia IL
+Fairway Hills in The Ridges	h	1	Las Vegas NV
+Fairway Hunan Restaurant	d	1	Pasadena TX
+Fairway Inn - Baytown La Porte TX	h	1	La Porte TX
+Fairway Inn Bluffton	h	1	Bluffton OH
+Fairway Inn, Florence, Indiana	h	1	Florence IN
+Fairway Inn Lounge	d	1	Pueblo CO
+Fairway Inn Restaurant	d	1	Dayton OH
+Fairway Inn & Suites	h	1	Mishicot WI
+Fairway Karts Unlimited	o	1	Amsterdam NY
+Fairway Knolls Veterinary Hospital	o	1	Bloomington IL
+Fairway Landscape & Nursery	o	1	San Antonio TX
+Fairway Landscaping & Lawn Care	o	1	South Easton MA
+Fairway Lanes	e	1	Centralia WA
+Fairway Lawns	o	1	Conway AR
+Fairway Lighting, Inc	o	1	Waukesha WI
+Fairway Lincoln Mazda	o	1	Savannah GA
+Fairway liquor and market	g	1	Santa Barbara CA
+Fairway Liquor Market	o	1	Mesa AZ
+Fairway Liquor Mart	o	1	Milford CT
+Fairway Lube & Wash	o	1	Fort Mill SC
+Fairway Manor	d	1	Fulton NY
+Fairway Manufacturing Company	o	1	Maryland Heights MO
+Fairway Mattresses Furniture Appliances & More	o	1	Detroit MI
+Fairway Men's Health	o	1	Cottleville MO
+Fairway Mews	d	1	Spring Lake NJ
+Fairway Mews Community and Golf Club	o	1	Spring Lake Heights NJ
+Fairway Mews Golf Shop	o	1	Spring Lake Heights NJ
+Fairway Mitsubishi	o	1	Virginia Beach VA
+Fairway Motel	h	1	San Bernardino CA
+Fairway Motor Lodge	h	1	Manchester ME
+Fairway Motors Buy Here Pay Here	o	1	Grants Pass OR
+Fairway Motors Llc	o	1	Port Arthur TX
+Fairway Nest A California Limited Partnership	h	1	Walnut CA
+Fairway New and Used Furniture	o	1	Crothersville IN
+Fairway North Barber Shop	o	1	Kansas City KS
+Fairway Oaks Bed and Breakfast	h	1	Morganton NC
+Fairway Oaks Community Center	o	1	Jacksonville FL
+Fairway Oil Co	f	1	Blair NE
+Fairway One at The Lodge	h	1	Pebble Beach CA
+Fairway One Stop #10	f	1	Haw River NC
+Fairway One Stop #11	o	1	Burlington NC
+Fairway One Stop #12	f	1	Burlington NC
+Fairway One Stop #16	f	1	Archdale NC
+Fairway One Stop #19	f	1	High Point NC
+Fairway One Stop #20	f	1	High Point NC
+Fairway One Stop #21	f	1	Greensboro NC
+Fairway Optical Products	o	1	Kansas City MO
+Fairway Package Store	o	1	Duluth GA
+Fairway Paint & Body	o	1	Houston TX
+Fairway Park Apartments	h	1	Akron OH
+Fairway Park Shopping Center	o	1	Hayward CA
+Fairway Party Store	o	1	River Rouge MI
+Fairway Pines Cafe & Lounge	d	1	Ridgway CO
+Fairway Pizza & Sports Page Pub	d	1	Palm Harbor FL
+Fairway Pizza Too	d	1	New Port Richey FL
+Fairway Plus	o	1	Eureka CA
+Fairway Preserve Condominiums	h	1	Naples FL
+Fairway Property Services	o	1	Palestine TX
+Fairway Rent-A-Car Sales & Repairs	o	1	Las Vegas NV
+Fairway Restaurant and Bar	d	1	Evanston WY
+Fairway-restaurant-equipment	d	1	Orlando FL
+Fairway River Links	o	1	Rayland OH
+The Fairway Room	d	1	Union KY
+Fairway Rv Park 300 Evans St Ellsworth Ks	h	1	Ellsworth KS
+Fairways 5	h	1	San Antonio TX
+Fairways 55+ MHP	h	1	Casa Grande AZ
+Fairway Salon Suites	o	1	Wilmington OH
+Fairway's and Dream's	h	1	Pulaski NY
+Fairways and Greens	d	1	Lincolnton NC
+Fairways and Greens Golf Center	o	1	Knoxville TN
+Fairways Apartment Homes	h	1	Bryan TX
+Fairways At Auburn	o	1	Auburn AL
+The Fairways At Cascades	d	1	Sylmar CA
+Fairways At Dairy Creek	d	1	San Luis Obispo CA
+Fairways At Fishers	d	1	Bensalem PA
+The Fairways At Grayce’s Garage	o	1	Paris KY
+Fairways at Howard's Barn	o	1	Fifty Lakes MN
+Fairways at Hunter's Run	h	1	Watford City ND
+Fairways at Lowry	h	1	Aurora CO
+Fairways at Madden's	d	1	Brainerd MN
+Fairways At O'Bannon Creek Ln	o	1	Loveland OH
+The Fairways at Sandestin Golf & Beach Resort	h	1	Miramar Beach FL
+Fairways at the Griff	d	1	Greenwich CT
+The Fairways at Twin Lakes	o	1	Kent OH
+The Fairways at Westridge	h	1	Stevenson Ranch CA
+Fairways At Woburn Country Club	d	1	Woburn MA
+Fairway Sav-mor Drugs	o	1	Eastpointe MI
+Fairways Bar and Grill	d	1	Tappahannock VA
+Fairways BBQ & Grill	d	1	Newport News VA
+Fairways Cantina	d	1	Austin TX
+Fairways Country Club	o	1	Orlando FL
+Fairway Seed	o	1	Armour SD
+Fairways Golf Membership	o	1	Columbia Station OH
+Fairways Golf Range and Pro Shop	o	1	Branford CT
+Fairways Golf Simulators	o	1	Bigfork MT
+The Fairway's Grill House	d	1	Orlando FL
+Fairway Shopping Center	o	1	Upper Dublin Twp PA
+Fairway Shops	o	1	Lahaina HI
+Fairway Shores	o	1	Zimmerman MN
+Fairways Indoor Golf Co	o	1	Union NY
+Fairways Indoor Golf Lounge	e	1	Mountain Home AR
+The Fairways Inn of Naples	h	1	Naples FL
+Fairways Kitchen & Bar	d	1	Oceanside CA
+Fairways Ladies Golf Club	o	1	Cheney WA
+Fairways Lounge	d	1	Braddock PA
+Fairways Nursery, Inc	o	1	Cumming GA
+Fairway Social Alpharetta	d	1	Alpharetta GA
+Fairway Social Trilith	d	1	Fayetteville GA
+Fairways of Canton Golf Club	o	1	Canton GA
+The Fairways of Halfmoon	o	1	Mechanicville NY
+Fairways of Naperville	h	1	Naperville IL
+Fairways of Oakmont	h	1	Oakmont PA
+Fairways of Tamarac	h	1	Tamarac FL
+Fairways of the Mountains	h	1	Lake Lure NC
+Fairways of Woodside Clubhouse	o	1	Lisbon WI
+Fairways On 4	d	1	Hamilton OH
+Fairways On High	o	1	North Andover MA
+Fairways on Main	d	1	Oshkosh WI
+Fairway Sports Bar & Grill Inc	d	1	Eastpointe MI
+Fairway Sports Vehicles	o	1	Salado TX
+Fairways Prime	d	1	Hurricane WV
+Fairway Springs	h	1	Park City UT
+Fairways Pro Shop	o	1	Orlando FL
+Fairways Pub	d	1	Orland FL
+Fairways Pub & Grille	d	1	Pottstown PA
+Fairways Pub Grub & Indoor Golf	d	1	Lancaster CA
+The Fairways Restaurant of Danville	d	1	Danville KY
+Fairways RV Resort	h	1	Port Hueneme CA
+Fairways & Stogies	o	1	Amherst NY
+Fair Way Stations Inc	f	1	Springfield OR
+Fairway Sterling & Stones	o	1	Sun City AZ
+Fairways To Heaven Golf Travel	v	1	Simsbury CT
+Fairway Stores	g	1	Castroville CA
+Fairway Studios	o	1	Boynton Beach FL
+Fairway Styles Inc	o	1	Raleigh NC
+Fairway Suites at Peek'n Peak	h	1	Clymer NY
+Fairway Tavern & Grill	d	1	Poultney VT
+Fairway Tile & Carpet	o	1	Clawson MI
+Fairway Tire	o	1	Poplarville MS
+Fairway Tire and Auto	o	1	Charlotte NC
+Fairway Tire & Auto Services	o	1	Lenoir NC
+Fairway Tires	o	1	Niles OH
+Fairway Tires - Body & Cars	o	1	Houston TX
+Fairway Title Replacement	o	1	East Hanover NJ
+Fairway Towing & Recovery LLC	o	1	Mamaroneck NY
+Fairway Trading	o	1	Commerce CA
+Fairway Travel	v	1	Carrollton TX
+Fairway Vacation Rentals	h	1	Palm Desert CA
+Fairway Valley Golf Club	o	1	Washington NJ
+FairwayVegan	o	1	Mt MT
+Fairway View Lounge	d	1	Arnold CA
+Fairway View Pavilion	d	1	Allegany NY
+Fairway Village Apartments	h	1	Austin TX
+Fairway Village Shopping Center	o	1	Rancho Cucamonga CA
+Fairway Villa Resorts	h	1	East Stroudsburg PA
+Fairway Villas At Rumbling Bal	h	1	Lake Lure NC
+Fairway Vista	h	1	Nashport OH
+Fairway VW	o	1	Kingsport TN
+Fairway Wholesale Distribution	o	1	South Hadley MA
+Fairway Wine & Spirits	o	1	Walton KY
+Fairway Wines & Spirits	d	1	Pelham NY
+Fair Weather Acres	g	1	Rocky Hill CT
+Fair Weather Bushwick	d	1	Brooklyn NY
+Fairweather Cafe and Bar	d	1	Middlefield CT
+Fairweather Cider Co	d	1	Austin TX
+Fairweather Dining Room at Glacier Bay Lodge	d	1	Gustavus AK
+Fairweather Finds	o	1	South Bend NE
+Fair-weather Friend	d	1	Oklahoma City OK
+Fairweather Gallery	o	1	Yachats OR
+Fairweather Inn	h	1	Virginia City MT
+Fairweather Natural Foods	g	1	Park City UT
+Fairweather POINTE	h	1	Lake Stevens WA
+Fairweather Rooftop Bar	d	1	San Diego CA
+Fairweathers Cafe	d	1	Columbus OH
+Fairweather Social Club	d	1	Prescott AZ
+Fairweather Travel	v	1	Cedar Rapids IA
+Fairwest Grocery	g	1	Petaluma CA
+Fair Wheel Bikes	o	1	Tucson AZ
+Fair Wheel Bikes Warehouse	o	1	Tucson AZ
+Fair Wholesale Llc	o	1	Lexington SC
+Fairwind Auto Repair and Sales	o	1	Wingdale NY
+Fair Wind Cruises	v	1	Kailua-Kona HI
+Fair Wind East Marine Canvas & Upholstery	o	1	Ormond Beach FL
+Fair Wind Fasteners	o	1	Newport RI
+Fairwind Gaming - 15th Street	d	1	Lawrenceville IL
+Fairwind Hotel Miami	h	1	Miami Beach FL
+Fair Wind Lodge	h	1	Clayton NY
+Fairwind Marine Supply	o	1	New Harbor ME
+Fairwinds And Following Seas	v	1	New Orleans LA
+Fairwinds Automotive	o	1	Bear DE
+Fairwinds Auto Sales	o	1	De Witt AR
+Fairwinds Barber Shop	o	1	Bear DE
+Fair Winds Boat Repairs	o	1	St Augustine FL
+Fair Winds Brewing Company	d	1	Lorton VA
+Fairwinds Canvas	o	1	Racine WI
+Fairwinds Cigarette Outlet	o	1	Bear DE
+The Fairwinds Company	o	1	Landrum SC
+Fairwinds CrossFit	o	1	Annapolis MD
+Fairwinds Deli	d	1	Fair Haven NJ
+Fairwinds Estate Winery	d	1	Calistoga CA
+Fairwinds Express	f	1	Hallettsville TX
+Fairwinds Florist of Blue Hill	o	1	Blue Hill ME
+Fair Winds Flower Farm	o	1	Trenton MO
+Fair Winds Hot Air Balloon Flights	v	1	Lafayette CO
+Fairwinds Lavender	g	1	Jamestown TN
+Fairwinds Liquors	o	1	Bear DE
+Fairwinds Motel Inc	h	1	Fort Lauderdale FL
+Fairwinds Mountain Cottages	h	1	Eureka Springs AR
+Fair Winds Outboards	o	1	Marblehead MA
+Fair Winds Sae’Lon	o	1	Ashwaubenon WI
+Fair Winds Sailing Co	o	1	Destin FL
+Fair Winds Senior Pet Care	o	1	Galveston TX
+Fairwinds Spa	o	1	Sebasco Estates ME
+Fairwinds Tower	t	1	Orlando FL
+Fairwind Sunglasses Trading Co	o	1	Miami FL
+FairWinds Winery	d	1	Port Townsend WA
+Fairwin Farm	e	1	Sarasota FL
+The Fair Wiregrass Mall	o	1	Wesley Chapel FL
+Fair Witness Fancy Drinks	d	1	Winston-Salem NC
+The Fairwood 226	d	1	Charlotte NC
+Fairwood Animal Hospital	o	1	Spokane WA
+Fairwood Brothers	o	1	St Louis MO
+Fairwood Cafe	d	1	Newark CA
+Fairwood Cafe Wine & Spirits	d	1	Bowie MD
+Fairwood Cuts	o	1	Renton WA
+Fairwood Drive Inn	d	1	Honolulu HI
+Fairwood Farmers Market	g	1	Spokane WA
+Fairwood Green Shopping Center	o	1	Bowie MD
+Fairwood Hair Care	o	1	Renton WA
+Fairwood Lanes	e	1	Roanoke Rapids NC
+Fairwood Liquors	o	1	New Fairfield CT
+Fairwood Nails	o	1	Renton WA
+Fairwood Pet Center	o	1	Renton WA
+Fairwood Plaza Animal Clinic	o	1	Renton WA
+Fairwood Pond Apartments	h	1	Renton WA
+Fairwood Shopping Center	o	1	Renton WA
+Fairwood West Apartments	h	1	O'Fallon IL
+Fairwood Wines & Liquors	o	1	New Fairfield CT
+Fairwork landscaping LLC	o	1	Hyattsville MD
+Fair World Fashion	o	1	San Diego CA
+Fairworth	d	1	Los Angeles CA
+Fairway 76	d	1	
+Fairwinds Golf Course	o	1	

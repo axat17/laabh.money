@@ -1,0 +1,538 @@
+New Dragon	d	20	New York NY;Valparaiso IN;Denver CO
+NewDay Veterinary Care	o	14	North Chesterfield VA;San Antonio TX;Fort Myers FL
+New Dimensions	o	12	Fort Madison IA;Camden SC;Napa CA
+New Day Cafe	d	11	Las Vegas NV;Colorado Springs CO;Henderson NV
+New Day Massage	o	9	Sioux Falls SD;Ojai CA;Sanford ME
+New Dragon Chinese Restaurant	d	8	Hockessin DE;Atlanta GA;Hemingway SC
+New Dimensions Salon	o	7	Radford VA;Roanoke AL;McCook NE
+New Dixie Mart	o	5	Roanoke Rapids NC;Rocky Mount NC;Williamston NC
+New Deli	d	6	Fayetteville NC;Farmington Hills MI;Oswego NY
+New Dimension Comics	o	6	Butler PA;Munhall PA;Cranberry Twp PA
+New Day Spa	o	5	Midland TX;Miami FL;Vallejo CA
+New Delhi Palace	d	5	Pasadena CA;Yuba City CA;Artesia CA
+New Dimensions Barber Shop	o	4	Jonesboro LA;Baltimore MD;Ontario CA
+New Dragon Acupressure	o	4	Duluth MN;Minnetonka MN;Ashwaubenon WI
+New Dynasty	d	4	Parker CO;Washington DC;New York NY
+New Day Auto Sales	o	3	West Fargo ND;Fargo ND;Nashville TN
+New Day Bakery	d	3	Belgrade MT;Morgantown WV;Eugene OR
+New Day Market	o	1	Portland OR
+New Day Market	g	2	Tacoma WA;Monsey NY
+New Deal Cafe	d	3	Greenbelt MD;Portland OR;Gainesville FL
+New Deal Used Cars	o	3	Odessa TX;Spokane Valley WA;Durant OK
+New Delhi Indian Restaurant	d	3	New York NY;Philadelphia PA;Portland OR
+New Deli Grocery	d	3	Bronx NY;Corona NY;Brooklyn NY
+New Dimension	o	3	Marion AR;Sunnyside WA;Brooklyn NY
+New Dixie Oil	f	3	Roanoke Rapids NC;Halifax NC;Littleton NC
+New Dragon Acupressure Massage	o	2	Mankato MN;Minneapolis MN
+New Dragon Acupressure Massage	d	1	Minnetonka MN
+New Dragon Buffet	d	3	Owosso MI;West Dundee IL;San Leandro CA
+New Dragon Palace	d	3	Allentown PA;Kernersville NC;Brooklyn NY
+New Dragon Restaurant	d	3	New York NY;Los Angeles CA;Hialeah FL
+New Dynasty Chinese Restaurant	d	3	Jersey City NJ;Worland WY;Williston Park NY
+New Dynasty Restaurant	d	3	Falls Church VA;Congers NY;Neenah WI
+New Dawn Hair Design	o	2	Jackson PA;Cheektowaga NY
+New Dawn Massage	o	2	Portland OR;Kansas City MO
+New Dawn Restaurant	d	2	Long Island City NY;Morehead City NC
+New Day Car Wash	o	2	Birmingham AL;Tuscaloosa AL
+New Day Coffee + Smoothies	d	2	Lincoln NE;Hickman NE
+New Day Massage Spa	o	2	Walnut Creek CA;Coppell TX
+New Day Salon	o	2	Satsuma AL;Goldsboro NC
+New Day Thrift Store	o	2	Little Canada MN;Yucca Valley CA
+New Delhi indian Cuisine	d	2	Sterling Heights MI;San Rafael CA
+New Delhi Restaurant	d	2	Shoreline WA;Bellevue WA
+New Deluxe Bakery	d	2	Chicago Ridge IL;Detroit MI
+New Design Hair Salon	o	2	Temple City CA;El Cajon CA
+New Designs Salon	o	2	Branch Township MI;Blue River WI
+NEWD (gym)	o	2	Hendersonville TN;Murrieta CA
+New Diamond Restaurant	d	2	Perth Amboy NJ;Philadelphia PA
+New Digz Consignment	o	2	Crofton MD;Upper Marlboro MD
+New Dimension Hair Salon	o	2	West Seneca NY;Woonsocket RI
+New Dimensions Hair Studio	o	2	Dickinson ND;Mason City IA
+New Directions	o	2	Houlton ME;Sherman TX
+New Distributing Co Inc	f	2	Katy TX;Victoria TX
+New Donut	d	2	Los Angeles CA;Whittier CA
+New Donut Depot	d	2	Baton Rouge LA;Slaton TX
+New Donuts	d	2	Los Angeles CA;Compton CA
+New Dorp Nails	o	2	New York NY;Staten Island NY
+New Do's Hair Salon	o	2	Kannapolis NC;Concord NC
+New Dragon Express	d	2	Buffalo NY;South Fayette Twp PA
+New Dragon Massage	o	2	Sioux City IA;Roseville MN
+New Dynasty Buffet	d	2	East Lansing MI;Woodbury MN
+New'd	o	1	Salem VA
+New’d Aesthetics	o	1	Tampa FL
+New Dai Hing Restaurant Inc	d	1	Jamaica NY
+New Daily Bagel	d	1	Lansing MI
+New Dairy Way	o	1	Mesquite TX
+New Dairyway Grocery	g	1	Dallas TX
+The New Daisy's Diner	d	1	Brooklyn NY
+New Daisy Theatre	e	1	Memphis TN
+Newdale Body Paint and Glass	o	1	Newdale ID
+Newdale Towing	o	1	Chester ID
+New Dallas Chinese Restaurant	d	1	Dallas TX
+New Dallas Food Mart	o	1	Waco TX
+New Dallas Grill	d	1	Dallas TX
+New Daly City Market	g	1	Daly City CA
+New Dance Group Arts Center	o	1	New York NY
+The NEW Dance Mode Studio	o	1	San Carlos CA
+Newda Noodles	d	1	Edison NJ
+New Da Noodles - Edison, NJ	d	1	Edison NJ
+The New Dante's Restaurant	g	1	Pittsburgh PA
+New Danvers House of Pizza	d	1	Danvers MA
+New Darling Nails	o	1	San Jose CA
+New Dash Designs	o	1	Phoenix AZ
+The New Dating Game	d	1	Chicago IL
+New David's Mexican Grill	d	1	Franklin Park IL
+New Dawn	d	1	Cottage Grove OR
+New Dawn African Market	g	1	Euclid OH
+New Dawn Art	e	1	Charlotte NC
+New Dawn Auto Mall	o	1	Fort Myers FL
+New Dawn Aviation	v	1	Houston TX
+New Dawn Bakery	d	1	Auburn CA
+New Dawn Bar and Grill	d	1	Worth Twp MI
+New Dawn barber shop	o	1	Woodside NY
+New Dawn Beauty Salon	o	1	Florence NJ
+New Dawn Coffee Co	d	1	St Petersburg FL
+New Dawn Coffee Shop	d	1	Matthews NC
+NewDawn CrossFit	o	1	Holly Ridge NC
+New Dawn Duplicate Bridge Club	o	1	Post Falls ID
+New Dawn Esthetics	o	1	San Luis Obispo CA
+New Dawn Farm	g	1	Wakeman OH
+New Dawn Farriery	o	1	Winchester OH
+New Dawn Hair Co	o	1	Neptune Twp NJ
+New Dawn Healing	o	1	Ogden UT
+New Dawn Hot Yoga	o	1	Cedar Falls IA
+New Dawn Investments-aurora, Limited Partnership	d	1	Aurora NE
+New Dawn Lab Grown Diamonds Chicago	o	1	Chicago IL
+New Dawn Laser and Medical Spa	o	1	Sugar Land TX
+New Dawn Massage Center LLC	o	1	Lexington KY
+New Dawn Medispa	o	1	Peachtree City GA
+New Dawn Myotherapy Center	o	1	Louisville KY
+New Dawn Native Nursery	o	1	Louisville KY
+New Dawn Natural Foods	o	1	Saint Louis MO
+New Dawn Orchard	g	1	Holcombe WI
+New Dawn Outdoors	o	1	Troy SC
+New Dawn Products	o	1	Sun City AZ
+New Dawn Salon and Day Spa	o	1	Youngstown OH
+New Dawn Skin Spa	o	1	Raleigh NC
+New Dawn Tanning Salon	o	1	Mashpee MA
+New Dawn Theater Company	e	1	Duluth GA
+New Dawn Therapeutic Massage & Bodywork	o	1	Fairfield CT
+Newdawn Towing & Recovery LLC	o	1	Cincinnati OH
+New Dawn Trading Company, LLC	o	1	Adams WI
+New Dawn Travels Dream Vacations	h	1	Venice FL
+NewDawn X Light WRK Personal Training Studio	o	1	Newport Beach CA
+New Dawn Yoga Therapy	o	1	San Francisco CA
+New Day Academy	e	1	New York NY
+New Day Aesthetic Medicine	o	1	Hood River OR
+New Day African Market	g	1	Fairfield OH
+New Day Barber & Style	o	1	Birmingham AL
+New Day Bargain Bins	o	1	Lewis Center OH
+Newday Beauty And Wellness	o	1	Hempstead NY
+New Day Body Sculpting & Aesthetics	o	1	Winchester VA
+New Day Bodyworks, Llc	o	1	Rockaway NJ
+New Day Bodyworks Therapeutic Massage	o	1	Rockaway NJ
+New Day Cafe Brunch House	d	1	Fort Worth TX
+New Day Cafe Woodbine	d	1	Woodbine GA
+New Day Christian Distributors	o	1	Hendersonville TN
+New Day Coffee and Smoothies	d	1	Lincoln NE
+New Day Coffee Roasters	d	1	North Tonawanda NY
+New Day Collision Center	o	1	New Caney TX
+New Day Collision Center, Llc	o	1	New Caney TX
+New Day Cooperative Distribution	g	1	Seattle WA
+New Day CrossFit	o	1	Lorton VA
+New Day Dance Academy	o	1	Palm City FL
+New Day Eatery	d	1	Port Angeles WA
+New Day Family Medicine & Medical Spa	o	1	Battle Creek MI
+New Day Farms	g	1	Bealeton VA
+New Day Fisheries	g	1	Port Townsend WA
+New Day Fitness	o	1	Roanoke Rapids NC
+New Day Fitness Gym	o	1	Fort Madison IA
+New Day Floors LLC	o	1	San Antonio TX
+New Day Flower Farm	o	1	Brooklyn IA
+Newday Food & Bakery	d	1	Oakland Park FL
+New Day Gluten Free	d	1	Clayton MO
+New Day Hair Designs	o	1	Fuquay Varina NC
+New Day Hair Salon	o	1	Shelton CT
+New Day Hair & Skin Salon	o	1	Shelton CT
+New Day Health Solutions	o	1	Boca Raton FL
+New Day-Hypnosis & Healing	o	1	Norwell MA
+New Day II Barber Shop	o	1	Wharton TX
+New Day, Inc	g	1	Lexington AL
+Newday Jewelry & Nepali Clothing	o	1	South Middleton Twp PA
+Newday Massage and Bodywork	o	1	Missoula MT
+New Day Massage and Spa	o	1	Dayton TX
+New Day Massage & Bodywork	o	1	Keene NH
+New Day Massage Therapy	o	1	Forsyth GA
+New Day Massage Therapy & Reiki	o	1	Sandpoint ID
+New Day Massage & wellness	o	1	Fort Wayne IN
+New Day Medspa	o	1	Jacksonville FL
+New Day Medspa Jacksonville	o	1	Jacksonville FL
+New Day Medspa Youngstown	o	1	Youngstown OH
+New Day Mercantile	d	1	New Haven MO
+New Day Motors Inc	o	1	Athens NY
+New Day Myopain Center Llc	o	1	Louisville KY
+New Day Nails	o	1	Enfield CT
+New Day Nails and Spa	o	1	Troy MI
+New Day New Hair	o	1	Glendale AZ
+New Day Nutrition	g	1	Pikeville KY
+New Day Office Furnishings	o	1	Suffolk VA
+New Day Office Products & Furn	o	1	Suffolk VA
+New Day Organics	o	1	Akron OH
+New Day Perennials	o	1	Coloma MI
+New Day Pharmacy	p	1	Garden Grove CA
+New Day Salon and Spa	o	1	Pittsburgh PA
+New Day Salon & Spa	o	1	Midlothian TX
+New Day Seafood Inc	d	1	Brooklyn NY
+New Day Skin	o	1	Coral Springs FL
+New Days Market	o	1	Randle WA
+New Days Market Corp	g	1	Flushing NY
+New Day smoke	o	1	Bakersfield CA
+New Day Smoothie Cafe'	d	1	Nashville TN
+New Day Soap	o	1	Ponte Vedra Beach FL
+New Day Spa Riverview	o	1	Dallas City IL
+New Day Spa Salon	o	1	Oak Lawn IL
+New Day Sports	o	1	Miami Lakes FL
+New Day Studio	o	1	Watkinsville GA
+New Day Thrift Shop	o	1	Fort Walton Beach FL
+New Day Uniforms	o	1	Clarksville TN
+NewDay Veterinary Care Amelia	o	1	Yulee FL
+NewDay Veterinary Care Apollo Beach	o	1	Apollo Beach FL
+NewDay Veterinary Care Birmingham	o	1	Birmingham AL
+NewDay Veterinary Care Bonita Springs	o	1	Bonita Springs FL
+NewDay Veterinary Care Cedar Park	o	1	Cedar Park TX
+NewDay Veterinary Care Coconut Creek	o	1	Coconut Creek FL
+NewDay Veterinary Care Fleming Island	o	1	Fleming Island FL
+NewDay Veterinary Care Georgetown	o	1	Georgetown TX
+NewDay Veterinary Care Greenville	o	1	Greenville SC
+NewDay Veterinary Care Jacksonville Airport	o	1	Jacksonville FL
+NewDay Veterinary Care Lake Buena Vista	o	1	Orlando FL
+NewDay Veterinary Care Lake Nona	o	1	Orlando FL
+NewDay Veterinary Care Lake Norman	o	1	Huntersville NC
+NewDay Veterinary Care Lakewood Ranch	o	1	Bradenton FL
+NewDay Veterinary Care Oakleaf	o	1	Middleburg FL
+NewDay Veterinary Care Peachtree City	o	1	Sharpsburg GA
+NewDay Veterinary Care Sanford	o	1	Sanford FL
+NewDay Veterinary Care Snellville	o	1	Snellville GA
+NewDay Veterinary Care St Johns WGV	o	1	St. Augustine FL
+NewDay Veterinary Care University Blvd	o	1	Jacksonville FL
+NewDay Veterinary Care Winter Garden	o	1	Winter Garden FL
+New Dayy Barbershop	o	1	Miami FL
+New Day Yoga	o	1	Kennesaw GA
+New Day Yoga and Fitness	o	1	Derby KS
+New Day Yoga and Wellness	o	1	Chippewa Falls WI
+New Day Yoga Studio	o	1	Overland Park KS
+New Day Yoga & Wellness	o	1	Chippewa Falls WI
+The New DCP	o	1	Columbia SC
+New Deal	o	1	San Francisco CA
+New Deal Auto Sales	o	1	Milwaukee WI
+New Deal Auto Salvage	o	1	Waterloo IA
+New Deal Day Care and Learning Center Inc	h	1	Saint-Albans NY
+New Deal Distillery and Bottle Shop	d	1	Portland OR
+New Deal Farms, LLC	g	1	Arthurdale WV
+New Deal Fish Market	g	1	Cambridge MA
+New Deal Fruit Inc	d	1	Revere MA
+New Deal Furniture	o	1	El Paso TX
+The New Deal General Store	f	1	Wakefield NH
+New Deal Homestead Museum	e	1	Arthurdale WV
+New Deal Lumber Company	o	1	Philadelphia PA
+New Deal Market	g	1	Mound Bayou MS
+New Deal Metal Buildings	o	1	Denham Springs LA
+New Deal Motors	o	1	Mineral Ridge OH
+New Deal Motors LLC	o	1	Waterloo IA
+New Deal Ny Inc	o	1	New York NY
+New Deal Paint & Body	o	1	Benson NC
+New Deal Paint & Body Shop Ii	o	1	Smithfield NC
+New Deal Pre-Owned Autos	o	1	Glendale AZ
+New Deal Restaurant	d	1	Philadelphia PA
+The New Deal Restaurant and Wine Bar	d	1	Burbank CA
+New Deal Steakplace	d	1	Westbrook CT
+New Deal Strictly Kosher Meat and Poultry Market	d	1	North Miami Beach FL
+New Deal Used Car	o	1	Houston TX
+New Deal Used Cars Inc	o	1	Zanesville OH
+New Debosree Fashion Inc	o	1	Jackson Heights NY
+New Decade Hair Designers	o	1	Melrose MA
+New Deck City	d	1	Philadelphia PA
+New Deck Tavern	d	1	Philadelphia PA
+New Deleon	d	1	New York NY
+New Delhi Bar & Restaurant	d	1	Minneapolis MN
+New Delhi Bistro	d	1	Moraga CA
+New Delhi Cafe	d	1	Eureka Springs AR
+New Delhi Chaat	d	1	Sunnyvale CA
+New Delhi Deli	d	1	Eureka Springs AR
+New Delhi Dhabba	d	1	Upper Darby PA
+New Delhi Diamond's	d	1	Ithaca NY
+New Delhi Hookah Lounge	d	1	Philadelphia PA
+New Delhi Imports	g	1	Duluth GA
+New Delhi Palace-Cuisine Of India	d	1	Tucson AZ
+New Delhi Restaurant & Bar	d	1	San Francisco CA
+New Delhi Restaurant of India	d	1	Schaumburg IL
+New Delhi Spice Corporation	g	1	Coral Springs FL
+New Delhi Spiceland	d	1	Los Angeles CA
+New Deli 1	d	1	New York NY
+The New Deli After Dark	d	1	Dedham MA
+New Deli Cafe	d	1	Walnut Creek CA
+New Delicate China Restaurant	d	1	Norfolk VA
+New Deli Corner	d	1	Allentown PA
+New Deli Food, Inc	g	1	Brooklyn NY
+New Deli Foods	d	1	Brooklyn NY
+Newdeli Subs	d	1	Hollywood FL
+New Deli World	d	1	West New York NJ
+The New Delmar Inn	d	1	Hagerstown MD
+New Delta Auto Center	o	1	Berwyn IL
+New Delta Restaurant	d	1	Chicago IL
+New Dennis II	d	1	Philadelphia PA
+New Dennis Pizza	d	1	Philadelphia PA
+New Denni's Pizza II	d	1	Philadelphia PA
+New Denos Pizza	d	1	Long Beach CA
+New Deshi Village Halal Restaurant	d	1	Norristown PA
+New Desi Bazar	g	1	Lilburn GA
+New Design	o	1	Whitesville KY
+New Design Architects	e	1	Easton MA
+New Design Auto Body	o	1	Hyattsville MD
+New Design Custom Electronics, Llc	o	1	Arlington TX
+New Designer Cuts	o	1	Pittsburg CA
+New Design Floral	o	1	Grand Rapids MI
+New Design Furniture	o	1	Los Angeles CA
+New Design Furniture Manufacturer	o	1	Lauderdale Lakes FL
+New Design Hair Studio	o	1	Clermont FL
+New Design Jewelers	o	1	Arlington Heights IL
+New Design Nail	o	1	Bronx NY
+New Design Nails	o	1	Houston TX
+New Designs CT LLC	o	1	West Hartford CT
+New Designs Hair Salon	o	1	Caldwell NJ
+New Designs Hairstyling & Tng	o	1	Maple Lake MN
+New Designs Kennel	o	1	Rockwell City IA
+New Design Unisex	o	1	Miami FL
+New Destiny Fashions	o	1	Avon MA
+New Detroir Bagel & Deli	d	1	Sterling Heights MI
+New Detroit Auto Parts	o	1	Detroit MI
+New Detroit Auto Repair	o	1	Detroit MI
+New Detroit Liquor Shopps	o	1	Detroit MI
+New Development Fabrication & Welding	o	1	Lakewood NJ
+New Development Llc	f	1	Memphis TN
+New Development Llc Lamar	f	1	Memphis TN
+New Development Llc Olive Branch	f	1	Olive Branch MS
+New Devon Video	o	1	Chicago IL
+New Dew Yoga	o	1	Stamford CT
+New De Xing	d	1	Laurelton NY
+New Dey Rising Cafe & Bakery	d	1	Beech Grove IN
+New DFAC, Bldg 350	d	1	Cp Atterbury IN
+New Dhaka Grocery & Halal Meat Corp	g	1	Brooklyn NY
+New Dhaka Pharmacy	p	1	New York NY
+New Dhaka Products Inc	g	1	Jamaica NY
+New Dia Cannabis Co	o	1	Boston MA
+New Dial Wong Kitchen	d	1	Brooklyn NY
+New Diamond Auto Sales Inc	o	1	Mt Ephraim NJ
+New Diamond Chinese Restaurant	d	1	New Rochelle NY
+New Diamond Connection Corp	o	1	New York NY
+New Diamond Construction	o	1	Bronx NY
+New Diamond Food Inc	o	1	Lakeland FL
+New Diamond Grill	d	1	Chicago IL
+New Diamond Grocers	g	1	Bedford TX
+New Diamond Palace	d	1	Philadelphia PA
+New Diamond Spa	o	1	Philadelphia PA
+New Diamond spa | Asian Massage | Astoria massage NY Asian	o	1	Queens NY
+New Dick Market	g	1	Oakland CA
+The New Difference Salon	o	1	Placentia CA
+New Diggings General Store-Inn	d	1	Benton WI
+New Diggin's	o	1	Oatman AZ
+New Digs Clothing Exchange	o	1	Las Cruces NM
+New Dimension Barber Shop	o	1	Bronx NY
+New Dimension Carpet	o	1	Spooner WI
+New Dimension Controls	v	1	Honolulu HI
+New Dimension Fitness Center	o	1	Bottineau ND
+New Dimension Furniture	o	1	Paramount CA
+New Dimension General Construction	d	1	Anaheim CA
+New Dimension Hair Studio	o	1	Elgin IL
+New Dimension Hardwood Floors	o	1	Eugene OR
+New Dimension Inc	o	1	New York NY
+New Dimension Pharmacy	p	1	Houston TX
+New Dimension Salon	o	1	Manitowoc WI
+New Dimensions Automotive	o	1	Mesa AZ
+New Dimensions Beauty & Barber	o	1	Fordyce AR
+New Dimensions Beauty Salon	o	1	North Richland Hills TX
+New Dimensions Bodywork	o	1	Grand Blanc MI
+New Dimensions Dance Academy	o	1	Oviedo FL
+New Dimensions Frame & Gallery	o	1	Seattle WA
+New Dimensions Framing	o	1	Bellevue WA
+New Dimensions Fur & Leather	o	1	Orlando FL
+New Dimensions Hair Design	o	1	Evansville IN
+New Dimensions Hair Designs	o	1	Wichita KS
+New Dimensions Hair Salon Inc	o	1	Sterling Heights MI
+New Dimensions Hair Styles	o	1	Beaumont TX
+New Dimensions Hair Styling	o	1	Pikeville KY
+New Dimensions Hairstyling & Tanning Salon	o	1	Kershaw SC
+New Dimensions Health Fitness & Tanning Center	o	1	Perry FL
+New Dimensions In Wellness	o	1	Omaha NE
+New Dimensions Llc	d	1	Montgomery AL
+New Dimensions of Beauty	o	1	Long Beach CA
+New Dimension Spa & Salon	o	1	Weslaco TX
+New Dimensions Realty	e	1	Mobile AL
+New Dimensions Styling Salon	o	1	Troy AL
+New Dimensions Tan & Fitness	o	1	New Lexington OH
+New Dimension Styling Tanning	o	1	Church Hill TN
+New Dimensions Wellness Club, Inc	o	1	Orlando FL
+New Dimensionz	o	1	Lorain OH
+New Dime Store	o	1	Kansas City MO
+New Diner's Drive-In	d	1	Honolulu HI
+New Dinette Restaurant	d	1	New York NY
+The NEW Dingy Dan's	d	1	Hanna WY
+New Dinner Theater	e	1	Overland Park KS
+New Direct Chrysler Dodge Jeep Ram	o	1	Wytheville VA
+The New Direction	e	1	Fargo ND
+New Direction Automotive LLC	o	1	Clinton MO
+New Direction Automotive Sales	o	1	Marietta GA
+New Direction Bar and Grill	d	1	Louisville KY
+New Direction Christian Book Store	o	1	Allendale SC
+New Direction Contracting	o	1	Long Beach CA
+New Direction Custom Embroidery	o	1	Waupaca WI
+New Direction Design & Marketing LLC	o	1	Norwalk OH
+New Direction Flooring	o	1	Rochester MN
+New Direction Health & Wellness	o	1	Oak Harbor OH
+New Direction Nutrition	d	1	Princeton TX
+New Directions Barbershop	o	1	Akron OH
+New Directions Barber Shop and Salon	o	1	Baltimore MD
+New Directions Beauty Institute	o	1	Columbus OH
+New Directions Beauty Salon	o	1	Monticello IN
+New Directions Cruises & Tours	v	1	Longwood FL
+New Directions Dance Studio	o	1	Bronxville NY
+New Directions Guest House	h	1	Thorp WI
+New Directions Hair & Nail	o	1	Tulsa OK
+New Directions Hair & Nail Salon	o	1	Little Rock AR
+New Directions Hair Styling	o	1	Toney AL
+New Directions Health & Bodywork Professionals, Inc	o	1	Winter Park FL
+New Directions Health & Fitness Club	o	1	Tell City IN
+New Directions Nail Salon	o	1	Williston ND
+New Directions RV Campsite	h	1	Saint Helena Island SC
+New Directions Salon	o	1	Dubuque IA
+New Directions Salon by JD Anderson IV	o	1	Carlisle PA
+New Directions Studio	o	1	Madisonville TN
+New Directions Stylists	o	1	Port Saint Lucie FL
+New Directions Travel	v	1	Charlotte NC
+New Discount Market	g	1	Des Moines IA
+New Discount Store	o	1	Lufkin TX
+New Discovery Electronics	o	1	West New York NJ
+New Discovery Tours	v	1	Walnut Creek CA
+New District Brewing Company	d	1	Arlington VA
+Newdittyswag	o	1	South Padre Island TX
+New diva nails	o	1	Greenlawn NY
+New Divas Island Threading Salon	o	1	Staten Island NY
+New Dixie	o	1	Halifax NC
+New Dixie 11	f	1	Henderson NC
+New Dixie 213	f	1	Roanoke Rapids NC
+New Dixie Fasteners	o	1	Greenville MS
+New Dixie Food Mart	f	1	Louisville MS
+New Dixie Mart #08	o	1	Littleton NC
+New Dixie Mart and Grill	o	1	Dortches NC
+New Dkda Unisex	o	1	Hialeah FL
+Newdle Bar	d	1	Kent OH
+New D Mitchell Salon Location	o	1	Houston TX
+New DNA 1 Unisex	o	1	New York NY
+New DNA Cafe	d	1	San Francisco CA
+New Documents	o	1	Los Angeles CA
+New Dodge Lounge	e	1	Hamtramck MI
+The New Dodies On Greenville	d	1	Dallas TX
+New Do For You Family Hair Care	o	1	Oklahoma City OK
+Newdogday	o	1	Wausau WI
+New Dogs - Old Trix	o	1	Tucson AZ
+New Dokil Bakery	d	1	Chicago IL
+The New Dollarhide Community Center	o	1	Compton CA
+New Dollar Items	o	1	Chicago IL
+New Dollar Max Plus	o	1	Detroit MI
+New Dollar Plaza Plus Inc	d	1	Chicago IL
+New Dollar point	o	1	Camden NJ
+New Dollar Store Inc	d	1	Chicago IL
+New Doll House Cafe	d	1	Lakewood CO
+New Dolls Place Llc	d	1	New Brunswick NJ
+New Dominican Beauty Lounge	o	1	Saint Albans NY
+The New Dominican Beauty Salon by JC	o	1	New York NY
+New Dominion	o	1	Prague OK
+New Dominion Bookshop	o	1	Charlottesville VA
+New Dominion Clubs Inc	d	1	Newport News VA
+New Dongan Hills Wine & Liquor	o	1	Staten Island NY
+New Dong Fang	d	1	Highland Falls NY
+New Dong Hung Asian Ma	d	1	Grand Rapids MI
+New Donut and Water	d	1	Bell Gardens CA
+New Donuts and Water	d	1	Maywood CA
+The New Door Salon Of Plano	o	1	Plano TX
+New Door Store	o	1	Sacramento CA
+The New Dorado	d	1	Lakewood NJ
+New Doren Market	g	1	Columbus OH
+New Doris Market Inc	d	1	Marydel DE
+New Dorp Deli	d	1	Staten Island NY
+New Dorp Fitness	o	1	Staten Island NY
+New Dorp food cart	d	1	Staten Island NY
+New Dorp Halal Station	d	1	Staten Island NY
+New Dorp Lane Florist	o	1	Staten Island NY
+New Dorp Nails Ii	o	1	Staten Island NY
+New Dorp Pharmacy	p	1	Staten Island NY
+New Dorp Plz Liquors Store	o	1	Staten Island NY
+New Do's Salon	o	1	Benson VT
+New Double Dragon	d	1	New York NY
+New Double Fire	d	1	Brooklyn NY
+New Double Happiness	d	1	Brooklyn NY
+New Double Happy Inc	d	1	Woodhaven NY
+New Double Happy Kitchen Inc	d	1	Woodhaven NY
+New Double Luck Chinese Restaurant	d	1	San Jose CA
+New Double Win Trading Inc	o	1	Flushing NY
+The New-Doug’s Famous	d	1	Niagara Falls NY
+New Dover High School Job Site	o	1	Dover DE
+New Downtown Pizza Llc	d	1	New Haven CT
+New Dowon	d	1	Chicago IL
+New Dp Mart	o	1	Naugatuck CT
+New Dragon Asian Food Market	g	1	Conway AR
+New Dragon Bakery Llc	d	1	Brooklyn NY
+New Dragon Cafe	d	1	Denver CO
+New Dragon Cafe Inc	d	1	Shakopee MN
+New Dragon Chef	d	1	Waltham MA
+New Dragon Chinese Buffet And Mongolian Grill	d	1	Destin FL
+New Dragon City Inc	d	1	Henrico VA
+New Dragon Diner	d	1	West Jordan UT
+New Dragon Fountain	d	1	Hillsboro OR
+New Dragon Garden	d	1	South San Francisco CA
+New Dragon Garden Restaurant	d	1	Albany NY
+New Dragon House	d	1	Concordia KS
+New Dragon Inc	d	1	Elmhurst NY
+New Dragon Kitchen	d	1	New York NY
+New Dragon Kitchen Inc	d	1	Suffolk VA
+New Dragon Reflexology	o	1	Augusta GA
+New Dragon Restaurant | Chinese	d	1	Guymon OK
+New Dragon Spa	o	1	Columbus OH
+New Dragon Star	d	1	Bronx NY
+New Dragon Star Inc	d	1	Bronx NY
+New Dragon Star Restaurant	d	1	Somerville MA
+New Dragon Town Chinese Restaurant 龙腾	d	1	Flushing NY
+New Dragon Toy Wholesale Inc	o	1	New York NY
+New Dragon Village	d	1	Granville OH
+New Dragoon Star	d	1	Philadelphia PA
+New Dream Discount Corp	o	1	Bronx NY
+New Dreamland Deli Grocery Corp	g	1	Ridgewood NY
+New Dream Pizza Inc	d	1	Fremont CA
+New Dreams Beauty Studio	o	1	Sacramento CA
+Newdreams Design	o	1	Hallandale Beach FL
+The "New" Driftwood Lounge	d	1	Lucerne CA
+New Drive Thru	o	1	Niles OH
+New Drop Snacks & Tobacco	o	1	Staten Island NY
+New Drug Loft	p	1	New York NY
+Newd Skin	o	1	Bakersfield CA
+New Dubo Miami Style Beauty Salon	o	1	Miami FL
+New Duluth Auto	o	1	Duluth MN
+New Dumbo Building Supply	o	1	Brooklyn NY
+New Dumpling	d	1	El Cerrito CA
+New Dungeness Light Station	o	1	Sequim WA
+New Dungeness Nursery	o	1	Sequim WA
+New Durham Enterprises Llc	h	1	Edison NJ
+New Durham General Store	g	1	New Durham NH
+New Durham Hardware	o	1	Westville IN
+New Dutch Farms	d	1	Brooklyn NY
+The New Dutch Inn Restaurant	d	1	Collinsville VA
+New Dutch Trading Co	d	1	Orlando FL
+NEWD Wax Studio	o	1	Fort Atkinson WI
+New Dye Handcrafted Tie-Dye Garments & Housewares	o	1	Alburgh VT
+New Dyker Restaurant	d	1	Brooklyn NY
+New Dynamic Inn Motel	h	1	Guerneville CA
+New Dynasty Auto	o	1	La Puente CA
+New Dynasty Chinese Restaurant Llc	d	1	Bronx NY
+New Dynasty Department Store	o	1	Houston TX
+New Dynasty Motorsports	o	1	Phoenix AZ
+New Dzyn Beauty Salon	o	1	Los Angeles CA

@@ -1,0 +1,999 @@
+Crossroads	d	45	North Haven CT;New York NY;Murray KY
+Crossroads	o	25	Bremen OH;Eastvale CA;Rocky Mount NC
+Crossroads Cafe	d	81	Brooklyn NY;Middlebury VT;East Northport NY
+Crossroads Trading	o	25	Los Angeles CA;New York NY;San Francisco CA
+Crossroads Restaurant	d	24	Umatilla OR;Magnolia OH;Gridley CA
+Crossroads Shopping Center	o	22	Highland Park IL;Statesville NC;Magnolia OH
+Crossroads Animal Hospital	o	21	Greenwell Springs LA;Miami FL;Londonderry NH
+Crossroads Bar & Grill	d	17	DeLand FL;Raymond MS;Ypsilanti MI
+Crossroads IGA	g	8	Bowling Green KY;Evansville IN;Louisville KY
+Crossroads IGA	o	5	Bowling Green KY;Cave City KY;Lexington KY
+Crossroads Diner	d	13	Dallas TX;Troy TN;Whitwell TN
+Crossroads Inn	h	8	Quantico VA;Shelby MT;Oneonta NY
+Crossroads Inn	d	5	Tigerton WI;Keymar MD;Summerfield FL
+Crossroads Market	o	9	Naples FL;Sapulpa OK;Port Saint Lucie FL
+Crossroads Tavern	d	13	Bunnell FL;Alexandria LA;Bismarck ND
+Crossroads Liquor	o	11	Gainesville TX;Hustonville KY;Clara City MN
+Crossroads Nutrition	d	8	Corinth MS;Ray City GA;Lubbock TX
+Crossroads Nutrition	g	3	Jena LA;Peosta IA;Carroll IA
+Crossroads Veterinary Clinic	o	12	Three Rivers MI;Victoria TX;Cortland NY
+Crossroads Automotive	o	11	Bossier City LA;Richmond ME;Benson NC
+Crossroads Building Supply	o	11	East Moline IL;Corinth MS;Jackson TN
+Crossroads Country Store	o	10	Leoma TN;Villa Rica GA;Senatobia MS
+Crossroads Grill	d	11	High Point NC;Bear Creek NC;Fayetteville TN
+Crossroads Grocery	o	6	Creedmoor NC;Decatur AL;Asheville NC
+Crossroads Grocery	g	5	Zachary LA;High Point NC;Maple Falls WA
+Crossroads Plaza	o	11	Cary NC;Meridianville AL;Adrian MI
+Crossroads Veterinary Hospital	o	11	Defiance MO;Raleigh NC;Summit Twp PA
+Crossroads Convenience Store	o	5	Brinktown MO;Athens OH;Hinckley MN
+Crossroads Convenience Store	f	4	Chatsworth GA;Logan OH;Abbeville SC
+Crossroads Family Restaurant	d	9	Versailles IN;Lancaster PA;Langdon ND
+Crossroads Pharmacy	p	9	Pineville LA;Rogersville AL;Newton NC
+Crossroads Barber Shop	o	8	Dayton OH;Longview WA;Bellevue WA
+Crossroads BBQ	d	8	Carmel-by-the-Sea CA;Balcones Heights TX;Carmel CA
+Crossroads General Store	o	5	Bowling Green MO;Montgomery City MO;Walker WV
+Crossroads Motel	h	8	Manly IA;Vandalia OH;Trenton SC
+Crossroads Pizza	d	8	Bridgeport CT;Malvern OH;Branson MO
+Crossroads Animal Clinic	o	7	Fort Walton Beach FL;Arlington TX;Houston TX
+Crossroads Bar and Grill	d	7	Jefferson City MO;Brooksville FL;Covington OH
+Crossroads Center	o	6	Gulfport MS;Falls Church VA;Rochester MN
+Crossroads Convenience	o	6	Green Lake WI;Newnan GA;West Plains MO
+Crossroads Mall	o	7	Beckley WV;Fort Dodge IA;Omaha NE
+Crossroads Saloon	d	7	Palatka FL;Interlachen FL;Rockingham NC
+Crossroads Store	o	3	West Point GA;Spring TX;Coffeeville MS
+Crossroads Store	f	3	Fort Valley GA;Kingston OK;Galena MO
+Crossroads Auto Repair	o	6	Roseboro NC;Fort Oglethorpe GA;Waterloo IA
+Crossroads Bar	d	6	Skiatook OK;Little Ferry NJ;Hartsville SC
+Crossroads Car Wash	o	6	Lancaster SC;Zion Crossroads VA;El Paso TX
+Crossroads Collision Center	o	6	Olympia WA;Big Spring TX;Lake Elmo MN
+Crossroads Music	o	6	Portland OR;Scottsbluff NE;Hanover MA
+Crossroads Antiques	o	5	Piedmont AL;Conroe TX;Walnut Ridge AR
+Crossroads Auto Sales	o	5	East Berlin PA;Seguin TX;Rossville GA
+Crossroads Cantina	d	5	Gilman IL;Corpus Christi TX;Kansas City MO
+Crossroads Coffee House	d	5	Cross Plains WI;Clinton TN;Boiling Springs SC
+Crossroads Food Mart	o	4	Canton GA;Roland AR;Salisbury MD
+Crossroads Marketplace	o	4	Chino Hills CA;Titusville FL;La Junta CO
+Crossroads Mart	f	2	Beaver Dam WI;Cary NC
+Crossroads Mart	o	2	Boston MA;Lexington NC
+Crossroads Trading Co	o	5	New York NY;Berkeley CA;West Hollywood CA
+Crossroad Motors	o	4	Olive Branch MS;Abilene TX;Caseyville IL
+Crossroads Coffee	d	4	Bells TX;Somerset CA;Durango CO
+Crossroads Country Market	g	3	Climax NC;Fremont MI;Medford OK
+Crossroads Country Market	f	1	Lenoir NC
+Crossroads Express	o	3	Bowling Green KY;Balko OK;Oberlin KS
+Crossroads Farmers Market	g	3	Takoma Park MD;Bellevue WA;Aubrey TX
+Crossroads Farmers Market	d	1	Takoma Park MD
+Crossroads Ford	o	4	Fuquay-Varina NC;Kearney NE;Cary NC
+Crossroads Liquors	o	4	Hustonville KY;Westminster MD;East Freetown MA
+Crossroads Lounge	d	4	Carson City NV;Anchorage AK;Shongaloo LA
+Crossroads RV Park	h	4	Mohave Valley AZ;Mt Pleasant IA;Wells NV
+Crossroads Service Center	o	4	Loves Park IL;Hebron IN;Eau Claire WI
+Crossroads Wine & Spirits	o	3	Grand Junction CO;New York NY;Dunlap IA
+Crossroads Wine & Spirits	g	1	Baxter TN
+The Crossroad	o	2	Cushing OK;Memphis TN
+The Crossroad	f	1	Northport AL
+Crossroad Inn	d	2	Columbia City IN;Baldwin MI
+Crossroad Inn	h	1	Lineville AL
+Crossroad Market	g	2	Fresno TX;Lawrenceburg TN
+Crossroad Market	o	1	Wapato WA
+Crossroads Antique Mall	o	3	Hershey PA;Fort Smith AR;Burnet TX
+Crossroads Auto	o	3	Branchville NJ;Van Alstyne TX;Newton NJ
+Crossroads Auto Center	o	3	Casa Grande AZ;Van Alstyne TX;Hayesville NC
+Crossroads Bakery	d	3	Kingstree SC;Bellevue WA;Lykens PA
+Crossroads Corner Store	o	2	McNeil AR;Harrison MI
+Crossroads Corner Store	f	1	Brenham TX
+Crossroads Deli	d	2	San Diego CA;Los Angeles CA
+Crossroads Deli	g	1	Shongaloo LA
+Crossroads Garden Center	o	3	Lubbock TX;Vergas MN;Detroit Lakes MN
+Crossroads Grille	d	3	Horse Shoe NC;Suwanee GA;Antioch TN
+Crossroads Hardware	o	3	Leonard TX;East Bend NC;Greeneville TN
+Crossroads Hotel	h	3	Chicago IL;McGregor MN;Kansas City MO
+Crossroads Inn and Suites	h	3	Conway SC;Victoria TX;Salem MO
+Crossroads Kitchen	d	3	Lima OH;Oberlin KS;Los Angeles CA
+Crossroads One Stop	o	1	Iuka MS
+Crossroads One Stop	f	1	Kingston OK
+Crossroads One Stop	g	1	Falls of Rough KY
+CrossRoad's Pub	d	3	Sullivan MO;Braintree MA;Mobile AL
+Crossroads Roofing Supply	o	3	Enid OK;Stillwater OK;Oklahoma City OK
+Crossroads Salon	o	3	Kettering OH;Pharr TX;Oakboro NC
+Crossroads Sports Bar	d	3	Bellingham WA;Palm Bay FL;St Louis MO
+Crossroads Thrift Store	o	3	Ocala FL;Molino FL;Bellingham WA
+Crossroads Tire Service	o	3	Victoria TX;Childress TX;Blum TX
+Crossroads Towne Center	o	3	Gilbert AZ;North Las Vegas NV;Surprise AZ
+Crossroads Trailer Sales & Service Inc	o	3	Sioux Falls SD;Garden City KS;Wichita KS
+Crossroads Truck Stop	f	2	Umatilla OR;Colman SD
+Crossroads Truck Stop	g	1	Coahoma MS
+Crossroads Valero	f	2	San Antonio TX;Redding CA
+Crossroads Valero	o	1	Nevada TX
+Crossroads Veterinary Services	o	3	Nolensville TN;Lexington SC;Glenrock WY
+Cross Rhodes	o	1	Albia IA
+Cross Rhodes	d	1	Evanston IL
+Crossroad Café	d	2	Bozeman MT;Claudville VA
+Crossroad Collision	o	2	Bremond TX;Deer Park TX
+Crossroad Cuts	o	2	Kimball MI;Soldotna AK
+Crossroad Designs	o	2	Tecumseh NE;Mc Gregor TX
+Crossroads Ace Hardware	o	2	Dallas GA;Bellevue WA
+CrossRoads American Grille	d	2	Sand Lake NY;Venice FL
+Crossroads Auto Body	o	2	Danbury CT;Salisbury NC
+Crossroads Autobody Inc	o	2	Salisbury NC;Rapid City SD
+Crossroads Auto Care	o	2	Ravenna OH;Marble Falls TX
+Crossroads Auto Glass	o	2	Bemidji MN;Buffalo NY
+Crossroads Beauty Palace	o	2	Merritt Island FL;Cocoa FL
+Crossroads Bistro	d	2	Sparrows Point MD;Cedar Rapids IA
+Crossroads Blueberry Farm	o	1	West Olive MI
+Crossroads Blueberry Farm	g	1	West Olive MI
+Cross Roads Boutique	o	2	Smyrna TN;Hico TX
+Crossroads Cafe & Cantina	d	2	Guthrie OK;Freer TX
+Crossroads Cafe & Catering	d	2	Springdale AR;Penn Laird VA
+Cross Roads Campground	h	2	Blacksburg SC;Centre AL
+Cross Roads Cars	o	2	Falls Church VA;Roaring River NC
+Crossroads Catering	d	2	Irving TX;Woodstock VA
+Crossroads Centre	o	2	Rossford OH;Charleston SC
+Crossroads Chevrolet	o	2	Reed City MI;Corinth MS
+Crossroads Coffee Co	d	2	Dewey OK;Vass NC
+Crossroads Coffee Company	d	2	Tucson AZ;Decatur AL
+Crossroads Commons	o	2	Boulder CO;Las Vegas NV
+Crossroad's Connection	d	2	Wichita KS;Coushatta LA
+Crossroads Country Kitchen	d	2	Ocala FL;Orangeburg SC
+Crossroads Creamery	d	2	Rural Retreat VA;Hershey PA
+Crossroads Cycles	o	2	North Baltimore OH;London KY
+Crossroads Cycling Co	o	2	Lewisville NC;Statesville NC
+Cross Roads Dance Academy	o	2	Metairie LA;Slippery Rock PA
+Crossroads Distributors	o	2	Florence MS;Jackson MS
+Crossroads East Shopping Center	o	2	Columbus OH;Bellevue WA
+Crossroads Fitness	o	2	South Ogden UT;Helena MT
+Crossroads Funnel Cakes	d	1	Pigeon Forge TN
+Crossroads Funnel Cakes	g	1	Pigeon Forge TN
+Crossroads Furniture	o	2	Cleveland MS;Clarksdale MS
+Crossroads Gardens	e	1	Boulder CO
+Crossroads Gardens	o	1	Pineville AR
+Crossroads Hair Studio	o	2	Brockport NY;East Bend NC
+Crossroads Hospitality, Inc	h	2	Waldorf MD;Chicago IL
+Crossroads II Pizza & Subs	d	2	Franklin WI;New Berlin WI
+Crossroads Inn & Suites	h	2	Gatlinburg TN;San Antonio TX
+Crossroads Liquor, Beer & Wine	o	2	Gun Barrel City TX;New Haven MI
+Crossroads Mini Mart	o	2	Shelby NC;Lake Isabella CA
+Crossroads Mobile Maintenance	o	2	Williamsburg IA;Reed City MI
+Crossroads Outdoors	o	2	Corinth MS;Bishopville SC
+Crossroads Party Store	o	1	Owosso MI
+Crossroads Party Store	d	1	New Haven MI
+Crossroads Quickstop	o	1	Summit MS
+Crossroads Quickstop	f	1	Corinth MS
+Crossroads Restaurant & Bar	d	2	Chicago IL;Mundelein IL
+Crossroads Ribshack	d	2	Ripley MS;Corinth MS
+Cross Roads Sales	o	2	Beeville TX;Draper UT
+Crossroads Specialty Foods	g	2	Castro Valley CA;Palo Alto CA
+Crossroads Square	o	2	Morristown TN;Pembroke Pines FL
+Crossroads Storage	o	2	North Fort Myers FL;Galena MO
+Crossroads Tire & Auto	o	2	Russell Springs KY;Easley SC
+Crossroads Tire & Automotive Services	o	2	Victoria TX;Port Lavaca TX
+Crossroads Towing	o	2	Manteca CA;Asheville NC
+Crossroads Towing and Recovery	o	2	Fort Collins CO;Jay FL
+Crossroads Trading Post	o	2	Saint Charles MO;Perrysville OH
+Crossroads Trading Post	g	1	
+Crossroads Trailer Sales & Service	o	2	Albert Lea MN;Sioux Falls SD
+Crossroads Travel Plaza	o	2	Sheldon IA;Springfield CO
+Crossroads Truck Repair	o	2	Marquette MI;Ixonia WI
+Crossroads Village	o	2	Mount Pleasant PA;Canton MI
+Crossroads Wine and Spirit	o	2	Fishkill NY;Sardis MS
+CrossRafter Arena	e	1	Bovey MN
+Cross Ranch Mercantile	o	1	Biddle MT
+Cross Repair Shop	o	1	Vaughn MT
+Cross Restorations	o	1	Bristol VA
+Cross Resurrection Golf Carts and Trailers	o	1	Rincon GA
+Cross Retro Corner	o	1	Dothan AL
+Cross Rhoades Bargain Outlet	o	1	Jackson CA
+CrossRidge	o	1	Indian Land NC
+CrossRidge Cafe	d	1	Fort Mill SC
+Cross Ridge Pavillion	o	1	Glen Allen VA
+Cross Rip Campground	h	1	Deltaville VA
+Cross Rip Development	o	1	Nantucket MA
+Cross River Animal Hospital	o	1	Cross River NY
+Cross River Bait & Tackle	o	1	Cross River NY
+Cross River Dental	o	1	Cross River NY
+CrossRiver Fitness	o	1	Newport KY
+Cross River Hair Salon	o	1	Cross River NY
+Cross River Heritage Center	e	1	Schroeder MN
+Cross River Lodge	h	1	Grand Marais MN
+Cross River Pharmacy	p	1	Cross River NY
+Cross River Veterinary Service	o	1	Bangor PA
+Cross River Wine Merchant	o	1	Lewisboro NY
+Crossroad Animal Hospital	o	1	Savannah GA
+Crossroad Auctions and Liquidations	o	1	Chatsworth CA
+Cross Road Auto Center	o	1	Oakdale CA
+Crossroad Automotive Jackson	o	1	Jackson CA
+Cross Road Auto Repair	o	1	Fredericksburg VA
+Cross Road Auto Sales LLC	o	1	Ocala FL
+Crossroad Autoworks	o	1	Fountain Hills AZ
+Crossroad Bar	d	1	Hartsville SC
+Crossroad Barbecue	d	1	Gibson GA
+Cross Road BBQ & Blues	d	1	McAlester OK
+Crossroad Bikes	o	1	San Antonio TX
+Crossroad Bistro	d	1	Gallipolis OH
+Cross Road BK	d	1	Brooklyn NY
+Crossroad Building Supply	o	1	Dothan AL
+Crossroad Cafe and Bakery	d	1	Indiana PA
+Crossroad Cafe & BBQ	d	1	San Angelo TX
+Crossroad Car Connection	o	1	Shelbyville IL
+Crossroad Car Connection Inc	o	1	Kent OH
+Crossroad Choppers	o	1	Tifton GA
+Crossroad Christian Fellowship	d	1	Lockhart TX
+Crossroad Classics	o	1	Rogersville AL
+Crossroad Classics and Customs	o	1	Pine Mountain Valley GA
+Cross Road Coffee	d	1	Easley SC
+Crossroad Comics and Collectibles	o	1	Pitman NJ
+Crossroad Community Center	o	1	Simms TX
+Crossroad Corner Shops	o	1	North Garden VA
+Crossroad Customs	o	1	Olive Branch MS
+Crossroad Customs Inc	o	1	Hillsboro OR
+Crossroad Cycles	o	1	Lebanon OR
+Crossroad Diesel & Auto	o	1	Brazoria TX
+crossroad fabrics	o	1	Freedom CA
+Crossroad Family Restaurant	d	1	Kimball Twp MI
+Crossroad Farm Norwich	o	1	Norwich VT
+Crossroad Farms Dairy	d	1	Indianapolis IN
+Crossroad Fine Wine & Spirit	o	1	Middle River MD
+Crossroad Fitness	o	1	Sharpsburg GA
+Crossroad Food Mart	f	1	Roanoke VA
+Crossroad Games	o	1	Standish ME
+Crossroad Garage	o	1	Ellensburg WA
+Crossroad Grocery & Deli	g	1	Nederland TX
+Crossroad Hand Car Wash	o	1	Bakersfield CA
+Cross Road Hibachi	d	1	Amarillo TX
+Crossroad Holdings Llc	d	1	Loveland CO
+Crossroad Hot Chicken	d	1	Tampa FL
+Cross Road Hotels Inc	h	1	Waterloo IA
+Crossroad Ingredients	g	1	Fairfield NJ
+Crossroad Invesment Group Llc	d	1	Hayward CA
+Crossroad Liquor	o	1	Tiverton RI
+Crossroad Liquors	o	1	Hagerstown MD
+Crossroad Maple	d	1	Hardwick VT
+Crossroad Mart	o	1	Rock Hill SC
+Crossroad Motorsports	o	1	London KY
+Crossroad Nissan	o	1	Greenville MS
+Crossroad Orchard	g	1	Miamisburg OH
+cross road package	o	1	Lakeland GA
+Crossroad Package Store	o	1	Perry GA
+Crossroad Pizzeria	d	1	San Francisco CA
+Crossroad Plaza Inc	h	1	Lawrenceburg KY
+Crossroad Powersports	o	1	Upper Darby PA
+Crossroad Pub Restaurant	d	1	Warren RI
+Crossroad Quality Mart	o	1	Wadesboro NC
+Crossroad Quick Stop LLC	o	1	Greenville SC
+Crossroad Quik Shop	o	1	Landrum SC
+Crossroad RV Park	h	1	Sagle ID
+Crossroads #13	f	1	Dayton TX
+Crossroads 15-40	f	1	Barstow CA
+Crossroads #16	f	1	Porter TX
+Crossroads 20 Movie Theater	e	1	Cary NC
+Crossroads35173	o	1	Attalla AL
+Crossroads 44	d	1	Eustis FL
+Crossroads 46 Diner	d	1	Spencer IN
+Crossroads 4 Coffee and Tea	d	1	Simpsonville SC
+Crossroads 561 Grill & Music Bar	e	1	Tavares FL
+Crossroads 66	f	1	Bowling Green MO
+Crossroads 67	d	1	Campbellsport WI
+Crossroads 84/51	o	1	Brookhaven MS
+Crossroads Abc	o	1	Lancaster SC
+Crossroads Ace Hdw/Riverview	o	1	Riverview FL
+Crossroads Advanced Clinical Massage	o	1	North Mankato MN
+Crossroads Amoco	o	1	Falls Church VA
+Crossroads Animal Care	o	1	Knoxville TN
+Crossroads Animal Care Center	o	1	Woodbridge VA
+Crossroads Animal Clinic, LLC	o	1	Republic MO
+Crossroads Animal Clinic Waco, Tx	o	1	Woodway TX
+Crossroads Animal Emergency	o	1	Huntington Beach CA
+Crossroads Animal Emergency Clinic	o	1	Alexandria LA
+Crossroads Animal Hospital and Pet Resort	o	1	Jackson MI
+Crossroads Animal Shelter & Community Veterinary Clinic	o	1	Buffalo MN
+Crossroads anson tx	f	1	Anson TX
+Crossroads Antique & Deli	d	1	Perry MO
+Crossroads Antiques and Consignments	o	1	Home PA
+Crossroads Antiques & Collectibles	o	1	Bishop GA
+Crossroads Antiques of Lima	o	1	Lima NY
+Crossroads Antiques & Treasures	o	1	Travelers Rest SC
+Crossroads Apartments	h	1	Columbia SC
+Crossroads Appliance	o	1	Hanford CA
+Crossroads Appliance Center	o	1	Supply NC
+Crossroads Appliance LLC	o	1	Loveland CO
+Crossroads Archery	o	1	Summerton SC
+Crossroads Arena	e	1	Corinth MS
+The Crossroads at 290 RV Park	h	1	McDade TX
+The Cross Roads at Chesapeake Square	o	1	Chesapeake VA
+The Crossroads at Firestone Blvd	o	1	South Gate CA
+Crossroads at House of Blues	d	1	New Orleans LA
+Crossroads At Kapolei	o	1	Kapolei HI
+Crossroads at Mid-America Travel Plaza	d	1	Belle Fourche SD
+Crossroads at Orenco Station	o	1	Hillsboro OR
+Crossroads At Pleasant Hill	o	1	Pleasant Hill CA
+Crossroads at Rocky River	o	1	Monroe NC
+Crossroads at Santa Maria	o	1	Santa Maria CA
+Crossroads At The Corners	d	1	New Richmond WI
+CrossRoads Attic	o	1	Shoshone ID
+Crossroads ATV Discount Parts	o	1	Poplarville MS
+Crossroads At Waipio	o	1	Waipahu HI
+Crossroads Atzimba Mexican Restaurant	d	1	Wildersville TN
+Crossroads Auction Center	o	1	Central Square NY
+Crossroads Auction House	o	1	Guntersville AL
+Crossroads Auctions And Selling Services Llc	o	1	Clarksville AR
+Crossroads Audio Video	o	1	Wall Twp NJ
+Crossroads Auto Leasing	o	1	Rockville Centre NY
+Crossroads Auto Mall	o	1	Oklahoma City OK
+Crossroads Automotive Group	o	1	Wake Forest NC
+Crossroads Automotive Inc	o	1	Ringgold VA
+Crossroads Automotive LLC	o	1	Walworth NY
+Crossroads Automotive Of Corinth Inc	o	1	Corinth MS
+Crossroads Autoplex Llc	o	1	Spring TX
+Crossroads Auto Plus	o	1	Blooming Grove PA
+Crossroads Auto Recycling	o	1	Frankfort IN
+Crossroads Auto Repair Llc	o	1	Selbyville DE
+Crossroads Auto Repair & Service	o	1	Jacksonville FL
+Crossroads Auto Repair Services	o	1	Laurel MD
+Crossroads Auto Repair Specialists	o	1	Thedford NE
+Cross Roads Auto Repair Welding & Hauling	o	1	Bryan OH
+Crossroads Auto Sales and Service	o	1	Loves Park IL
+Crossroads Auto Sales Inc	o	1	Alabaster AL
+Crossroads Auto Sales of Eau Claire	o	1	Eau Claire WI
+Crossroads Auto Service	o	1	Portage MI
+Crossroads Auto Spa	o	1	Plainfield IL
+Crossroads Autoworks	o	1	Harbeson DE
+Crossroads Awards & Gifts	o	1	York NE
+Crossroads AZ Bar and Grill	d	1	Tempe AZ
+Crossroads Bagel and Coffee Shoppe	d	1	Millis MA
+Cross Roads Bait	o	1	Knifley KY
+Crossroads Bait and Beer	o	1	Cross City FL
+Crossroads Bait and Tackle	o	1	Salisbury MA
+Crossroads Bakery & Bistro	d	1	Bulverde TX
+Crossroads Bake Shop	d	1	Doylestown PA
+Crossroads Bar and Grill at The Summit Thornton	d	1	Thornton CO
+Crossroads Bar and Grille	d	1	Lansing NY
+Crossroads Bar and Restaurant	d	1	Marquette MI
+Cross Roads Bar & BBQ	d	1	Buffalo WY
+Crossroads Barber Academy	o	1	Victoria TX
+Crossroads Barber Shop & Hair Design	o	1	Saint Petersburg FL
+Crossroads Barber Style C	o	1	Chickamauga GA
+Crossroad's Bar & Bistro	d	1	Houston TX
+Crossroads Bar-B-Q	d	1	Franklin TX
+Crossroads Bargains & Bins	o	1	Clarksville AR
+Crossroads Bar & Grille	d	1	Flowery Branch GA
+Crossroads Bar & Grill Inc	d	1	Southington OH
+Crossroads Base Camp	h	1	Neville OH
+The Crossroads Bazaar	o	1	Pantego TX
+Crossroads BBQ Pit & Pub	d	1	Prineville OR
+Crossroads Beach	d	1	Ponte Vedra Beach FL
+Crossroads Bed & Breakfast	h	1	Mansfield PA
+Crossroads Beer and Wine	d	1	Kountze TX
+Crossroads Bellevue	o	1	Bellevue WA
+Crossroads Benton Boutique	o	1	Bryant AR
+Crossroads Beverage and Deli	d	1	Waterbury VT
+Crossroads Biryani & Grill	d	1	Fairborn OH
+Crossroads Blends	g	1	Union NJ
+Crossroads Blm Campground, 2050 Parker Dam Rd, Earp, Ca	h	1	Parker Dam CA
+Crossroads Blueberry Market	g	1	West Olive MI
+Crossroads Blues Fusion	o	1	Eugene OR
+Crossroads Body & Fender Works	o	1	Manorville NY
+Crossroads Body Shop	o	1	Wingate NC
+Crossroads Book & Music	o	1	Sioux Falls SD
+Crossroads Bookshop	o	1	Walkertown NC
+Crossroads Botanica	o	1	El Paso TX
+Crossroads Boutique and Cattiva	o	1	Greensburg PA
+Cross Roads Boutique Smyrna TN	o	1	Smyrna TN
+Crossroads Bowling Alley	e	1	Eldersburg MD
+Crossroads Bowling Center	e	1	Beaumont TX
+Crossroads Boxing	o	1	Lubbock TX
+Cross Roads Bp Inc	f	1	Harrogate TN
+Crossroads Brewery	d	1	O'Fallon MO
+Crossroads Brewing Co. - Catskill Taproom	d	1	Catskill NY
+Crossroads Brewing Company	d	1	Athens NY
+Crossroads Building Products	o	1	Indianapolis IN
+Crossroads Building Supply Inc	o	1	Augusta GA
+CrossRoads Building Supply Inc. Dothan	o	1	Dothan AL
+Crossroads Building Supply Mobile	o	1	Mobile AL
+Crossroads Butcher & Market	g	1	Daleville IN
+Crossroads Buys Cars	o	1	Milford OH
+crossroadscafe64	d	1	Athens OH
+Crossroads Cafe and 6 Pack	d	1	Hooversville PA
+Crossroads Café and Biergarten	d	1	Cuero TX
+Crossroads Cafe And Ca	d	1	Penn Laird VA
+Crossroads Cafe and Catering	d	1	Demorest GA
+Crossroads Cafe and Grill	d	1	Conyers GA
+Crossroads Cafe at McGill’s	o	1	Clover SC
+Crossroads Cafe at Unity	d	1	Rochester NY
+Cross Roads Cafe & Coffee Bar	d	1	Delhi NY
+CrossRoads Cafe & Convenience	o	1	La Cygne KS
+Crossroads Cafe & Deli	d	1	Hanover MA
+Crossroads Cafe & Farmers Market	d	1	Lavalette WV
+Crossroads Cafe II	d	1	Houston TX
+Crossroads Cafe Inc	d	1	Catonsville MD
+Crossroads Cafe' & Market	d	1	Thorn Hill TN
+Crossroads Cafe PCC	d	1	Portland OR
+Crossroads Cafe St Jos	d	1	Houston TX
+CrossRoads Camp & Conference Center	h	1	Roseland VA
+Crossroads Camper Tops & Truck Accessories	o	1	East Bend NC
+Crossroads Candles Factory Store	o	1	Bucyrus OH
+Crossroads Cannabis	o	1	Oklahoma City OK
+Crossroads Cannabiz	o	1	Seattle WA
+Crossroads Car and Truck	o	1	Milford OH
+Crossroads Car Care	o	1	Weatherford TX
+Crossroads Car Center LLC	o	1	Palmyra IN
+Crossroads Card & Gift	o	1	Norwalk CT
+Crossroads Care Center	o	1	West Chillisquaque Twp PA
+Crossroads Care Pharmacy	p	1	Bainbridge IN
+The Crossroads Carmel	o	1	Carmel-by-the-Sea CA
+Crossroads Caro	o	1	Caro MI
+Crossroads Carplex	o	1	South Houston TX
+Crossroads Car Sales	o	1	Mt Pleasant Mills PA
+Crossroads Car & Truck	o	1	Milford OH
+Crossroads Cat Café	d	1	Nashville TN
+Crossroads Cat Clinic	o	1	Hammond LA
+Crossroad’s Catfish	d	1	Clarksdale MS
+Crossroads Cattle Ranch	d	1	Buchanan GA
+Crossroads Center Business Condos	o	1	Normal IL
+Crossroads Center Food Court	d	1	Waite Park MN
+Crossroads Center Thrift Store - Kearney	o	1	Kearney NE
+Crossroads Centre - Pasadena	o	1	Pasadena TX
+Crossroads Chapel Hill	d	1	Chapel Hill NC
+Crossroads Chateau	d	1	Montello WI
+Crossroads Chem-Dry	o	1	Westfield IN
+Crossroads Chemists Pharmacy	p	1	Edison NJ
+Crossroads Chiropractic-Dr Manzo	o	1	Sacramento CA
+Crossroads Christian Books Music & Gifts	o	1	Springfield TN
+Crossroads Christian Bookstore	o	1	Springfield TN
+CrossRoads Christian Café	d	1	Madison Heights VA
+Crossroads Christian Camp	h	1	Bradley ME
+Crossroads Christian School	d	1	Deerfield Beach FL
+Crossroads Chrysler Dodge Jeep Ram Fiat of Henderson	o	1	Henderson NC
+Crossroads Chrysler Dodge Jeep Ram of Henderson	o	1	Henderson NC
+Crossroads Chrysler Jeep Dodge Ram	o	1	Prince George VA
+Cross Roads Cigar	o	1	Horn Lake MS
+Crossroads Cigars	o	1	Lafayette IN
+CrossRoads Cinemark Gulfport, MS	e	1	Gulfport MS
+Crossroads Citgo 2	f	1	Cochran GA
+Crossroads City Mobile Detailing	o	1	Indianapolis IN
+Crossroads Clinic	o	1	Urbana IL
+Crossroads Clothing Co	o	1	Fairfield TX
+Crossroads Club & Grub llc	d	1	Kinsley KS
+CrossRoads Coach Resort	h	1	Lake City SC
+Crossroads Coatings Inc	o	1	Statesville NC
+Crossroads Coffee and Confections	d	1	Gilbert LA
+Crossroads Coffee Beans	d	1	Westport Island ME
+Cross Roads Coffee & Bistro	d	1	Malta MT
+Crossroads Coffee Cafe	d	1	Gladstone OR
+Crossroads Coffee & Espresso	d	1	Devils Lake ND
+Crossroads Coffee & Ice Cream	d	1	Richmond VA
+Crossroads Coffee Lab	d	1	Sapulpa OK
+Crossroads Coffee Roasters	d	1	Hattiesburg MS
+Crossroads Coffee Shop	d	1	Onley VA
+Crossroads Coffee & Tea	d	1	Mansfield OH
+Crossroads Coins, Inc	o	1	Vandalia OH
+Crossroads Collective	o	1	Lafayette LA
+Crossroads Collective Food Hall	d	1	Milwaukee WI
+Crossroads Collision	o	1	Senoia GA
+Crossroads Collision and Auto Repair	o	1	Carver MA
+Crossroads Collision Inc	o	1	Salina KS
+Crossroads Collision Repair	o	1	Edna TX
+Crossroads Collision & Restoration	o	1	Houston TX
+Crossroads Colorado	o	1	Denver CO
+Crossroads Comics and Art	o	1	Kansas City MO
+Crossroads Commons at 174	o	1	Cleburne TX
+Crossroads Community Center - Rosewood	o	1	Fruithurst AL
+Crossroads Companion Animal Hospital	o	1	Hearne TX
+Crossroads Cone City	d	1	Owosso MI
+Crossroads Conoco	f	1	Glendive MT
+Crossroads Consignment	o	1	Midland NC
+Crossroads Contractor Supply	o	1	Champaign IL
+Crossroads Convenience Center	f	1	Clitherall MN
+Crossroads Convience Store	f	1	Parma MI
+Crossroads Cookery	d	1	Sapulpa OK
+Crossroads Cooperative	o	1	Woodburn KY
+Crossroads Corner	o	1	Salem MO
+Crossroads Corner Consignment	o	1	Champaign IL
+Crossroads Corner Restaurant & Bar	d	1	Pelican Rapids MN
+Crossroads Corner Salon	o	1	Lebanon TN
+Crossroads Corn Maze	e	1	Wendell NC
+Crossroads Corporate Center	e	1	Princeton NJ
+Cross Roads Country	d	1	Chesterfield SC
+CrossRoads Country Buffet & Seafood Restaurant	d	1	Orangeburg SC
+Crossroads country cafe	d	1	Middlefield OH
+Crossroads Country Tavern	d	1	Morris PA
+Crossroads County Market	g	1	Wausau WI
+Crossroads Craft and Crystals	o	1	Cape Coral FL
+Crossroads C-Store	f	1	Rosholt SD
+Cross Roads Cuisine	d	1	Jarrell TX
+Crossroads Culinary Center	d	1	Buffalo NY
+Crossroads Custard and Cold Brew	d	1	Cashiers NC
+Crossroads Custom Cycle	o	1	Joliet IL
+Crossroads Custom Framing	o	1	Farmington MO
+Crossroads Custom Tackle	o	1	Denton Twp MI
+Crossroads Cuts & Spa	o	1	Englewood OH
+Crossroads Cycle	o	1	Falls Church VA
+Crossroads Cycle North	o	1	Wellsboro PA
+Crossroads Cyclery	o	1	Terre Haute IN
+CrossRoads Cycling Co. Clemmons	o	1	Clemmons NC
+Crossroads Cycling Company - Clemmons	o	1	Clemmons NC
+Crossroads Dairy Bar	d	1	Seaman OH
+Crossroads Dance Concepts	o	1	Middlefield OH
+Crossroads Deli and Catering	d	1	Bergenfield NJ
+Crossroads Delicatessen	d	1	Minnetonka MN
+Crossroads Deli & Grill	d	1	Sebring FL
+Crossroads Deli Inc	d	1	Gainesville GA
+Crossroads Denver Theater	e	1	Denver CO
+Crossroads Design & Construction Company	o	1	China Grove NC
+Crossroads Detailing LLC	o	1	Fort Gratiot MI
+Crossroads Diamond Shamrock	f	1	El Paso TX
+Crossroads Diesel and Auto	o	1	Rickman TN
+Crossroads Diesel Mechanics Inc	o	1	Tremonton UT
+Crossroads Diesel - Mobile Repair | Crane Inspection	o	1	Midland TX
+Cross Roads Diesel Repair and Mobile Truck Repair	o	1	Greenville MS
+Crossroads Dining Hall	d	1	Chattanooga TN
+The Crossroads Dinor	d	1	Edinboro PA
+Crossroads Disc Golf Supply	o	1	Walker LA
+Crossroads Discount Tobacco and Mini Mart	o	1	Madisonville TN
+Crossroads Dodge Chrysler Jeep Ram	o	1	Liberty TX
+Crossroads Donuts	d	1	Caseyville IL
+Crossroads Door and Hardware Inc	o	1	Terre Haute IN
+Crossroads Drips & Dips	d	1	Gainesville MO
+Cross Roads Drive In	f	1	Marquez TX
+Crossroads Drive in At Shiner	e	1	Shiner TX
+Cross Roads Drive In & Feed	o	1	Fort Worth TX
+Crossroads Eagle Stop	o	1	Springfield MO
+Crossroads Eatery	d	1	Wayne NJ
+Crossroads Electronics	o	1	Chickasha OK
+Crossroads Elite Gymnastics Academy	o	1	Strongsville OH
+Crossroads Emporium and Flea Market	o	1	Buffalo Junction VA
+Crossroads Emporium - Clarksville, VA	o	1	Clarksville VA
+Crossroads Equine Veterinary Services	o	1	Ringgold GA
+Cross Roads Escape Games	e	1	Anaheim CA
+Crossroads Estate at Firestone Winery	d	1	Los Olivos CA
+Crossroads Estate Liquidation Services, Llc	o	1	Lancaster OH
+Crossroads Estate Sales	o	1	Troy OH
+CrossRoads Event Center	e	1	Henderson NC
+The Crossroads Exchange	o	1	Lake City SC
+Crossroads Express And Cafe	o	1	Gray Court SC
+Crossroads Express Car Wash	o	1	Statesville NC
+Crossroads Express Lube	o	1	Bowling Green KY
+Crossroads Express Market	d	1	Gladstone VA
+Crossroads Exxon	o	1	Selma AL
+Crossroads Fair Trade Goods & Gifts	o	1	Bloomington IL
+Crossroads Family Camp	h	1	Fairmount IN
+Crossroads Family Pharmacy	p	1	Menlo GA
+Crossroads Farm And Nursery	o	1	McMinnville TN
+Cross Roads Farm & Craft Market	o	1	Westfield NY
+Crossroads: Farm To Truck	d	1	Austin TX
+Crossroads Farm Trading Post	o	1	Kodak TN
+Crossroads Farrier Supply	o	1	Louisa VA
+Crossroads Feed	o	1	Red Bluff CA
+Crossroads Feed And Supply	o	1	Boswell PA
+Crossroads Feed Store	o	1	Victoria TX
+Crossroads Fieldhouse	e	1	Vandalia OH
+Cross Roads Firearms	o	1	Knoxville TN
+Crossroads Fireworks	o	1	Waterloo IA
+Crossroads Fireworks Des Moines Superstore	o	1	Des Moines IA
+Crossroads Fireworks I-80 Little Amana	o	1	Williamsburg IA
+Crossroads Fireworks Quad Cities Superstore	o	1	Bettendorf IA
+Crossroads Fitness Downtown	o	1	Grand Junction CO
+Crossroads Fitness North	o	1	Grand Junction CO
+Crossroads Fitness Sandy	o	1	Sandy UT
+Crossroads Fitness Studio	o	1	Hustisford WI
+Crossroads Fitness Studio & Boutique	o	1	Powell TN
+Crossroads Flea Market	o	1	Kansas City MO
+Crossroads Flea Market and Farmers Market	g	1	Troy VA
+Crossroads Flooring	o	1	Benson NC
+Crossroads Flooring And Design	o	1	Victoria TX
+Crossroads Flooring & Construction	o	1	Churchville VA
+Crossroads Floral Delivery	o	1	Indianapolis IN
+Crossroads Floral Design and Boutique	o	1	Waldron AR
+Crossroads Florist	o	1	Mahwah NJ
+Crossroads Florist & Gifts	o	1	Cleveland AL
+Crossroads Flowers and Gifts	o	1	Murdo SD
+Crossroads Flowers & Antiques	o	1	Fort Wayne IN
+Crossroads Food Court	d	1	East Lansing MI
+Crossroads Food Park	d	1	Georgetown TX
+Crossroads Food Shop Inc	d	1	Hillsdale NY
+Crossroads Foods Mahopac	d	1	Mahopac NY
+Crossroads Ford Lincoln	o	1	Sanford NC
+Crossroads Ford Lincoln of Morganton	o	1	Morganton NC
+Crossroads Ford Lincoln of Sanford	o	1	Sanford NC
+Crossroads Ford Lincoln of Shelby	o	1	Shelby NC
+Crossroads Ford Lincoln of Southern Pines	o	1	Southern Pines NC
+Crossroads Ford of Apex	o	1	Apex NC
+Crossroads Ford of Dunn-Benson	o	1	Dunn NC
+Crossroads Ford of Henderson	o	1	Henderson NC
+Crossroads Ford of Indian Trail	o	1	Indian Trail NC
+Crossroads Ford of Kernersville	o	1	Kernersville NC
+Crossroads Ford of Kernersville, Inc	o	1	Kernersville NC
+Crossroads Ford of Lumberton	o	1	Lumberton NC
+Crossroads Ford of Pittsboro	o	1	Pittsboro NC
+Crossroads Ford of Sanford	o	1	Sanford NC
+Crossroads Ford of Siler City	o	1	Siler City NC
+Crossroads Ford of Southern Pines	o	1	Southern Pines NC
+Crossroads Ford of Wake Forest	o	1	Wake Forest NC
+Crossroads Ford of Waynesville	o	1	Waynesville NC
+Crossroads Ford Service	o	1	Coeymans NY
+Crossroads Ford Sumter Service Department	o	1	Sumter SC
+Crossroads Foreign Auto Repair	o	1	Corvallis OR
+Crossroads Fort Mill	d	1	Fort Mill SC
+Crossroads Frames	o	1	Lexington NC
+Crossroads Fuel	f	1	Bandera TX
+Crossroads Fuel Stop	f	1	York NE
+cross roads furniture and antiques	o	1	Wappingers Falls NY
+Crossroads Furniture, Inc	o	1	Tallapoosa GA
+Crossroads Furniture & Mattress Company	o	1	Crawfordsville IN
+Crossroads Furniture & Thrift Shop	o	1	New Auburn WI
+CrossRoads Gallery	o	1	Dallas GA
+Crossroads Games & Comics	o	1	Victoria TX
+Crossroads Garage	o	1	Watseka IL
+Crossroads Gas station/Deli	d	1	Beaufort NC
+Crossroads Gastro	d	1	West Nyack NY
+Crossroads Gathering Place	d	1	Oak Island NC
+CrossRoads Gift & Bookstore	o	1	Lewisburg PA
+Crossroads Gift Shop	o	1	Hopewell Junction NY
+Crossroads Giovanni's	d	1	Huntington WV
+Cross Roads Golf Club	o	1	Carrington ND
+Crossroads Golf Course	o	1	Glen Ullin ND
+Crossroads Golf KC	o	1	Kansas City MO
+Crossroads Granite	o	1	Tulsa OK
+Crossroads Grill and Bar	d	1	Leslie MI
+Crossroads Grill and Market	d	1	Lancaster SC
+Crossroads Grill & Burgers	d	1	Bellevue WA
+Crossroads Grill & General Store	o	1	Orrtanna PA
+Crossroads Grilling Station	d	1	Rocky Mount NC
+Crossroads Grill & Lounge	d	1	Cape Coral FL
+Crossroads Grill & Nightclub	d	1	Tawas City MI
+Crossroads Grocery / Gasmart 3	o	1	Winchester VA
+Crossroads Grocery, Grill & Sport's Bar	g	1	Kinston NC
+Crossroads Grocery Sav-Go	o	1	East Bend NC
+Crossroads Grocery Two	o	1	Ormond Beach FL
+Crossroads Grooming and Boarding	o	1	Urbana IL
+Crossroads Grooming & Boarding	o	1	Urbana IL
+Crossroads Guitar Instruction	o	1	Amelia OH
+The Crossroads Guitars and Art	o	1	Gilbertsville PA
+Crossroads Guitar Shop	o	1	Salt Lake City UT
+Crossroads Gym	o	1	Santa Monica CA
+Crossroads Gymnastics Center	o	1	Troy VA
+Crossroads Hair Design	o	1	Corpus Christi TX
+Crossroads Hair Designers	o	1	North St Paul MN
+Crossroads HAIRitage	o	1	Corinth MS
+Crossroads Hair & Nail Design	o	1	Ocala FL
+CrossRoads Hand Car Wash	o	1	Ontario CA
+Crossroads Hardware & Building	o	1	Trenton GA
+Crossroads Hardware St	o	1	Magnolia OH
+Cross Roads Harley-Davidson	o	1	Wilkesboro NC
+Crossroads Health & Cosmetic Center PC	o	1	Goshen IN
+Crossroads Highway Products	o	1	Mooresville IN
+Crossroads Hiker Hostel	h	1	Dunsmuir CA
+Crossroads Hobbies & Crafts of Salem	o	1	Salem VA
+Crossroad Shoe Repair	o	1	Oakland Park FL
+Crossroads Holistic	o	1	Hurst TX
+Crossroads Homemade Goodies	g	1	Victoria TX
+Crossroads Honda	o	1	Duncan OK
+Crossroads Hospice	o	1	Saint Louis MO
+Crossroads Hospice Gladstone	o	1	Gladstone MO
+Crossroads Hospice Warrensburg	o	1	Warrensburg MO
+Crossroads Hotel and Bar	d	1	Downingtown PA
+The Crossroads Hotel and Suites	h	1	Irving TX
+Crossroads Hotel Group Llc	h	1	Kansas City MO
+Crossroads Hotel Hellertown	d	1	Bethlehem PA
+Crossroads Hotel-huron Event Center	h	1	Huron SD
+Crossroads Hotel Huron (South Dakota)	h	1	Huron SD
+Crossroads House of Pain	e	1	Orangeburg SC
+Crossroads Hyundai	o	1	Loveland CO
+The Crossroads Ice Cream	d	1	Chestertown NY
+Crossroads Ice Cream & Coffee	d	1	Mill Spring NC
+Crossroads Ice Cream Parlor	d	1	Onalaska WI
+Crossroads IGA #782	g	1	Louisville KY
+Crossroads II	o	1	Cochran GA
+Crossroads III Snack Bar	d	1	Walpole MA
+Crossroads Imports	o	1	Green Bay WI
+Crossroads INFINITI of Raleigh	o	1	Raleigh NC
+CrossRoads Ink	o	1	Arlington TX
+Crossroads In Memory of Hope	o	1	Sedgewickville MO
+Crossroads Inn and Motel	d	1	Leechburg PA
+Crossroads Inn - Downtown Sacramento	h	1	Sacramento CA
+Crossroads Inn Effingham	h	1	Effingham IL
+The Crossroads Inspired Living	o	1	De Witt IA
+Crossroads Irish Dance	o	1	Richmond VA
+Crossroads Italian Bistro	d	1	Doswell VA
+Crossroads Italiano	d	1	Bellevue WA
+Crossroads Jewelers	o	1	Winona MS
+Crossroads Jiffy	f	1	Jasper TX
+Crossroads Junction Restaurant	d	1	Cass City MI
+Crossroads Junktion Too	o	1	Zachary LA
+Crossroads Kennels LLC	o	1	Clinton MO
+Crossroads Kitchen & Bar	d	1	Middleton MA
+Crossroads Kitchen Las Vegas	d	1	Las Vegas NV
+Crossroads Kombucha	d	1	Franklin IN
+The Crossroads La	d	1	Hawthorne CA
+Crossroads Lanes & Sports Bar	e	1	Spooner WI
+Crossroads Lawn and Garden	o	1	Benton KY
+Crossroads Lincoln of Southern Pines	o	1	Southern Pines NC
+Crossroads Liquidations and Auctions	o	1	Fort Smith AR
+Cross Roads Liquor - Beer Wine & More	o	1	Cross Roads TX
+Crossroads Liquor & Deli	o	1	San Luis Obispo CA
+Crossroads Liquor Store	o	1	St Petersburg FL
+Crossroads Liquor Store Inc	o	1	Knoxville TN
+Crossroads Livestock and Diner	d	1	Poplarville MS
+Crossroads Living Center	o	1	Dixon CA
+The Crossroads Lodge At Historic Lebanon Station	h	1	Inglis FL
+Crossroads Luxury RV Park	h	1	Wichita Falls TX
+CrossroadsMadisonville Fleamarket	o	1	Madisonville TN
+Crossroads Mall Carousel	o	1	Portage MI
+Crossroads Mall of the Poconos	o	1	Stroudsburg PA
+Crossroads Marathon	f	1	Abbeville SC
+Crossroads Market and Auction	g	1	Lykens Twp PA
+Crossroads Market And Deli	d	1	Clarksdale MS
+Crossroads Market and General	o	1	Kelso TN
+Cross Roads Market & Bistro	d	1	Clyde TX
+Cross Roads Market Car Wash	o	1	Arlington WA
+Crossroads Market & Deli	d	1	Palm Beach Gardens FL
+Crossroads Market & Grill	d	1	Jasper FL
+Crossroads Market Kitchen	d	1	Gerber CA
+Crossroads Market of Whittemore	f	1	Whittemore MI
+Crossroads Marketplace Huntington	d	1	Huntington NY
+Crossroads - Marsalis Rd	d	1	Athens LA
+Crossroads Mart 1	o	1	Mocksville NC
+Crossroads Martial Arts	d	1	Corinth MS
+Crossroads Massage Clinic	o	1	Omaha NE
+Crossroads Massage Therapy	o	1	Olympia WA
+Crossroads Massage Therapy Llc	o	1	Vandalia OH
+Cross Roads Mattress	o	1	Denton TX
+Crossroads Mealhouse	d	1	Petersburg TN
+Crossroads Meats	g	1	Adelphi OH
+Crossroads Medical Supply	o	1	Corinth MS
+Crossroads Medical Supply, LLC	o	1	Bowie TX
+CrossRoads Mercantile	o	1	Shoshone ID
+Crossroads Mercantile, Inc	d	1	Lexington NC
+Crossroads Mercedes	o	1	Roanoke VA
+Crossroads Mini Mart 3	f	1	Lincolnton NC
+Crossroads Minimart And Grill	f	1	Lawndale NC
+Crossroads Mini Mart & Grill	d	1	Beaufort NC
+Crossroads Mission Thrift Store	o	1	Yuma AZ
+Crossroads Mitsubishi- Lumberton	o	1	Lumberton NC
+Crossroads Mobil	o	1	Black River Falls WI
+Crossroads Mobile Glass	o	1	Sandston VA
+Crossroads Motel & Cabins	h	1	Oxford WI
+The Crossroads Motel Elkhorn near Lake Geneva	h	1	Elkhorn WI
+Crossroads Motors	o	1	Knoxville TN
+Crossroads Motors, Fortville IN	o	1	Fortville IN
+Crossroads Motors llc	o	1	Hamilton MI
+Crossroads Motorsports	o	1	Lafayette IN
+Crossroads Mower Center	o	1	Canonsburg PA
+Crossroads Museum	e	1	Corinth MS
+Crossroads Music Cafe'	e	1	Torrington WY
+Crossroads Music House	o	1	Upperco MD
+Crossroads Music Instrument	o	1	Cupertino CA
+Crossroads Music Production Education	o	1	Paducah KY
+Crossroads Music Series	e	1	North Andover MA
+Crossroads Music Venue	e	1	Tyler TX
+Crossroads Nail Bar	o	1	Orange MA
+Crossroads Nails Salon	o	1	Bellevue WA
+Crossroads Needlepoint	o	1	Wentzville MO
+CrossRoads Neighborhood Grill & Bar	d	1	North Mankato MN
+The Crossroads New Plaza	o	1	Peekskill NY
+Crossroads Nissan Of Hickory	o	1	Hickory NC
+Crossroads Nissan of Wake Forest	o	1	Wake Forest NC
+Crossroads Nissan of Wake Forest - Parts Department	o	1	Wake Forest NC
+Crossroads No. 3	f	1	Cochran GA
+Crossroads Nutrition Auburn	g	1	Auburn GA
+CrossRoads Odds and Ends	o	1	Arnoldsville GA
+Crossroads Of America Auto Truck And Tire Center	o	1	Braidwood IL
+Crossroads of Elm Grove	o	1	Clare MI
+Crossroads Of Fashion	o	1	Indianapolis IN
+Crossroads of Lakeville	o	1	Lakeville MN
+Crossroads Of Roanoke	o	1	Roanoke VA
+Crossroads of Saltillo	o	1	Saltillo MS
+Crossroads of San Antonio	o	1	San Antonio TX
+Crossroads of Shakopee	o	1	Shakopee MN
+The Crossroads of Taylorsville	o	1	Salt Lake City UT
+Crossroads Of The West Gun Show	o	1	Costa Mesa CA
+Crossroads of the World	o	1	Bay Lake FL
+Crossroads Old & Unique	o	1	Hartselle AL
+Crossroads Optical	o	1	Sarasota FL
+Crossroads Outdoor Power Equipment	o	1	Victoria TX
+Crossroads Package	o	1	Covington GA
+Crossroads Paint and Body Shop	o	1	Orange City FL
+Crossroads Pantry	o	1	Markle IN
+Crossroads Pantry Bluffton, Inc	f	1	Bluffton IN
+Crossroads Pecans	g	1	Williamston NC
+Crossroads Petals and Stems	o	1	Silsbee TX
+Crossroads Pet Hospital	o	1	Carrollton TX
+Crossroads Petro	f	1	Elba AL
+Crossroads Pets- Shop & Adopt	o	1	Nashville TN
+Crossroads Pharmacy, LLC	p	1	Knoxville TN
+Crossroad Spirit	o	1	Centerville GA
+Crossroads pizza and subs	d	1	Big Bend WI
+Crossroads Pizza & Carry-Out	d	1	Germantown OH
+Crossroads Pizza House	d	1	Bridgeport CT
+Crossroads Pizza Inc	d	1	Magnolia OH
+Crossroads Pizza Kent	d	1	Kent OH
+Cross Roads Pizza & Pub	d	1	Rocklin CA
+Crossroads Pizza Wings & More	d	1	Lockport NY
+Crossroads Pizzeria	d	1	Bakersfield CA
+Crossroads Place	o	1	Falls Church VA
+Crossroads Plaza - GameStop	o	1	Lexington KY
+Crossroads Plaza Merrillville IN	o	1	Merrillville IN
+Crossroads Pointe Llc	h	1	Statesboro GA
+Crossroads Pottery	o	1	Baldwyn MS
+Cross Roads Power Equipment	o	1	Amityville NY
+Crossroads Precision Rifles Llc	o	1	Victoria TX
+Crossroads Processing	g	1	Batesburg-Leesville SC
+Crossroads Produce	g	1	Lithia FL
+Cross Roads Produce & Blooms	g	1	Cross Roads PA
+Crossroads Pub and Grill	d	1	Pine CO
+Crossroads Pub and Grub	d	1	Jacksontown OH
+Crossroads Pub and Steak House	d	1	Eufaula AL
+Crossroads Pub & Grill	d	1	Madras OR
+Crossroads Que	d	1	Bay Shore NY
+Crossroads Quick Shop	f	1	Coeburn VA
+Crossroads Quickstop & Cafe	o	1	George West TX
+Crossroads Radiators	o	1	San Antonio TX
+Cross Roads Ranch	h	1	Chester AR
+Crossroads Ranch Barn and Breakfast	h	1	Depew OK
+Crossroads Ranch Campground and Cabins	h	1	Lucas IA
+Crossroads Ranch Lodging Llc	h	1	Arnold NE
+Crossroads R&C	o	1	Sallisaw OK
+Crossroads Records	o	1	Richmond VA
+Crossroads Recycled Lumber	o	1	North Fork CA
+Crossroads Regional Center	o	1	Riverbank CA
+Crossroads Repair	o	1	Jamestown ND
+Crossroads Resale Shop	o	1	East Jordan MI
+Crossroads Restaurant and Lounge	d	1	Bonne Terre MO
+Crossroads Restaurant & Grill	d	1	Chester SC
+Crossroads Restaurant Group Inc	d	1	Lake Oswego OR
+Crossroads Restaurant & Sports Bar	d	1	Gretna VA
+Crossroads Ribshack Corinth, MS	d	1	Corinth MS
+Crossroads Ribshack- Tupelo, Llc	d	1	Tupelo MS
+Crossroads Ristorante	d	1	Hicksville NY
+Crossroads Robinsons	o	1	Batesville MS
+Crossroads RV Park & Campground	h	1	Lyndon KS
+Crossroads RV Park & Horse Motel Amarillo	h	1	Amarillo TX
+Crossroads RV Park & Propane Refill	h	1	Lyndon KS
+Crossroads RV Village	h	1	Victoria TX
+Crossroads Sales And Delivery	o	1	Fort Wayne IN
+Cross Roads Salon Suites	o	1	Plano TX
+Crossroads Saloon and Steakhouse	d	1	Fredericksburg TX
+Crossroads School of Dog Training	o	1	Quincy WA
+Crossroads Seafood	d	1	Hernando MS
+Crossroads Seafood & Grill	d	1	Poplarville MS
+Crossroads Seed & Feed	o	1	Poplarville MS
+Crossroads Service Plaza	o	1	Irwin PA
+Crossroads Shell	f	1	Jensen Beach FL
+Crossroads Shell Rapid Lube	o	1	Hastings MN
+Crossroads Shell Truck Stop	f	1	York NE
+Crossroads Shoe Repair	o	1	Roanoke VA
+Crossroads Shooting Sports	o	1	Mt Washington KY
+Crossroads Shoppe	g	1	Honey Brook PA
+Crossroads Shoppette	o	1	Roopville GA
+Crossroads Shopping Center Merchants	o	1	Olathe KS
+The Crossroads Shopping Plaza	o	1	California MO
+Crossroads Skate Shop	o	1	Ogden UT
+Crossroads Small Engine Repair	o	1	Winona MS
+Crossroads Smart Phone Repair	o	1	Victoria TX
+Crossroads Smokehouse & Deli	g	1	Benicia CA
+Crossroads Social House	e	1	Wytheville VA
+Crossroads Sod Farm	o	1	Belvidere TN
+Crossroads Soul Food Restaurant and Treat Shop	d	1	Roanoke VA
+Crossroads Sound & Stage Theater	e	1	Atlanta GA
+Crossroads South Automotive	o	1	Spartanburg SC
+Crossroads Spa	o	1	Kansas City MO
+Crossroads Spa and Salon LLC	o	1	Plain WI
+CrossRoads Specialty Pharmacy	p	1	Livingston NJ
+Crossroads Speed Equipment	o	1	Peachland NC
+Crossroads Sports Bar and Bites	d	1	Torrington CT
+Crossroads Sports Bar and Grill	d	1	Cincinnati OH
+Crossroads Sports Center	e	1	Altoona AL
+Crossroad's Steak & Grill	d	1	Danville AL
+Crossroads Steakhouse	d	1	Philadelphia MS
+CrossRoads Steakhouse & Lounge	d	1	Walla Walla WA
+Crossroads STM 8	e	1	Bellevue WA
+Crossroads Stone	o	1	Broken Arrow OK
+Crossroads Storage & Gifts Inc	o	1	Castalian Springs TN
+Crossroads Store & Grill	d	1	Pelahatchie MS
+Crossroads Strength & Conditioning	o	1	Salem MA
+Crossroads Strength & Fitness	o	1	Orwigsburg PA
+Crossroads Super Center	o	1	Anderson SC
+Crossroads Supermarket	g	1	Hartford CT
+Crossroads Tabletop Tavern	d	1	Manassas VA
+Crossroads Tackle And Bait	o	1	Hogansville GA
+Cross Roads Tap	d	1	West Bend WI
+Crossroads Tavern and Grille	d	1	Quinebaug CT
+Crossroads Tavern & Eatery	d	1	Wood Dale IL
+Crossroads Tavern & Grille	d	1	Memphis TN
+CrossRoads Tavern Inc	d	1	Lake Hughes CA
+Crossroads Taxidermy	o	1	Seaboard NC
+Crossroads Texaco	d	1	York NE
+Crossroads Theatre	e	1	Waterloo IA
+Crossroads Thrift	o	1	Shelby NC
+Crossroads Tipicos	d	1	Louisville KY
+Crossroads Tire and Automotive Service Tire Pros	o	1	Victoria TX
+Crossroads Tire And Service Llc	o	1	Beulaville NC
+Crossroads Tire Service, LLC	o	1	Victoria TX
+Crossroads Tire Shop	o	1	Poplarville MS
+Crossroads Tires Inc	o	1	Falls Church VA
+Cross Roads Tire Store	o	1	Midland NC
+Crossroads Tobacco & Wellness Center	o	1	Akwesasne NY
+Crossroads Tours International	v	1	New York NY
+Crossroads Towing and Salvage	o	1	Nampa ID
+Crossroads Towing and Truck Repair	o	1	Cave City KY
+Crossroads Towne Center Animal Hospital	o	1	Surprise AZ
+Crossroads Trading Co. Inc	o	1	Oakland CA
+Cross Roads Trailer	o	1	Cross Roads TX
+Crossroads Trailer Sales	o	1	Newfield NJ
+Crossroads Trailer Sales and Service of Colorado	o	1	Hudson CO
+Crossroads Trailer Services	o	1	Irving TX
+Cross Roads Transmissions	o	1	Oklahoma City OK
+Crossroads Travel	v	1	Bountiful UT
+Crossroads Travel Center	o	1	Alburgh VT
+Crossroads Travel Inc	v	1	North Chesterfield VA
+Crossroads Travel RV Park	h	1	Perry GA
+Crossroads Treasures	o	1	Canton MS
+Crossroads Trike & Powersports	o	1	South Salt Lake UT
+Crossroads Tropical Sno	d	1	Winona MS
+Cross Roads Truck and Auto	o	1	Finksburg MD
+Crossroads Truck and Auto Wash	o	1	Jamestown ND
+Crossroads Truck Center	o	1	Oklahoma City OK
+Crossroads Truck Equipment	o	1	Decatur IL
+Crossroads Truck Equipment Trailer Shop	o	1	Effingham IL
+Crossroads Truck & Trailer	o	1	Aberdeen SD
+Crossroads Truck Wash	o	1	West Memphis AR
+Cross Road Sugar Company	d	1	West Rutland VT
+Crossroads Upholstery	o	1	Asheville NC
+Crossroads Urban Center	o	1	Salt Lake City UT
+Crossroads USA	o	1	Fort Pierce FL
+Crossroads Used Auto Sales	o	1	Garfield AR
+Crossroads Used Cars Inc	o	1	Tremont IL
+Crossroads Valero 380	f	1	Cross Roads TX
+Crossroads Valley Barbershop	o	1	Haymarket VA
+Crossroads Valley Coffee House	d	1	Blanchardville WI
+Crossroads Vendor Market	o	1	Olive Branch MS
+Crossroads Vendors Market	o	1	Effingham IL
+Crossroads Vet	o	1	Bellevue WA
+Crossroads Veterinary Clinic: Brandt Chris DVM	o	1	Selbyville DE
+Crossroads Veterinary Hospice	o	1	Farmington Hills MI
+Crossroads Veterinary Hospital Inc	o	1	Seguin TX
+Crossroads Veterinary Services, Inc	o	1	Glenrock WY
+Crossroads Veterinary Services LLC	o	1	Mullinville KS
+Crossroads Video	e	1	Gerald MO
+Crossroads Village and Antiques	o	1	Doswell VA
+Crossroads Village & Huckleberry Railroad	e	1	Flint MI
+Crossroads Village Melbourne	o	1	Melbourne FL
+Crossroads Village Shopping Center	o	1	Perryville MO
+Crossroads Vineyard	d	1	Healdsburg CA
+Crossroads Vintage & Antiques	o	1	Troy VA
+Crossroads Vintage Restorations	o	1	Kyle TX
+Crossroads Wellness Center	o	1	Cushing OK
+Crossroads West	o	1	Riverbank CA
+Crossroads West Cafe	d	1	Los Angeles CA
+Crossroads Western Wear	o	1	North Little Rock AR
+Crossroads West Shopping Center	o	1	Columbia MO
+Crossroads West Veterinary Center	o	1	Henrico VA
+CrossRoads Wine and Spirits	o	1	Bryant AR
+Crossroads Wine & Liquor	o	1	Massapequa NY
+Crossroads Winery	d	1	Santa Barbara CA
+Crossroads Wine Shop	d	1	Carlisle PA
+Crossroads Yamaha-Suzuki-Polaris	o	1	Albemarle NC
+Crossroads Yarn	o	1	Waco TX
+Crossroads Yoga	o	1	Milton GA
+Cross Road Tack Shop	o	1	Lebanon PA
+Cross Road Tavern	d	1	Sealy TX
+Crossroad Tires	o	1	Benson NC
+Cross Road Tobacco & Vape	o	1	Princeton WV
+Crossroad Trading Co	o	1	Manchester TN
+Crossroad Treasures LLC	o	1	Wagoner OK
+Crossroad Truck Service	o	1	Brimfield IL
+Crossroad Vape & Cigar Shop	o	1	Hogansville GA
+Crossroad Vapors	o	1	Hogansville GA
+Crossroad Village and Railroad	e	1	Mt Morris MI
+Cross Road Village Club House	d	1	Asheboro NC
+Crossroad Wine & Liquor	o	1	Clarksdale MS
+Cross Roadz Automotivez	o	1	Fort Wayne IN
+Cross Roadz Auto Repair	o	1	Carteret NJ
+Cross Roast BBQ	d	1	Anaheim CA
+Cross Roast BBQ Eatery	d	1	Anaheim CA
+Cross.Rockbridge	o	1	Stone Mountain GA
+CROSS ROOTS organic Salon	o	1	Gilford NH
+crossrun Auto	o	1	Paulsboro NJ
+Cross RV Park	h	1	Henderson TX
+Cross Ryan Salon	o	1	Shamrock TX
+Cross Roads Camp and Retreat Center	h	1	
+Crossroads IGA - 795	g	1	

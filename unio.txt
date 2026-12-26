@@ -1,0 +1,1560 @@
+The Union	d	14	Chicago IL;Carson City NV;Charlotte NC
+The Union	o	8	San Antonio TX;Los Angeles CA;Asheville NC
+Union Pacific Railroad	t	26	Herington KS;Stockton CA;Northlake IL
+Union Market	g	8	New York NY;Brooklyn NY;Union OR
+Union Market	o	6	St Louis MO;Hayward CA;Tustin CA
+Union Station	t	6	St Louis MO;Temple GA;Denver CO
+Union Station	o	5	Uniontown KS;Fort Worth TX;New Haven CT
+Union Square	d	6	Longview WA;Miami FL;Fort Worth TX
+Union Auto Sales	o	9	Chicago IL;Vauxhall NJ;Bakersfield CA
+Union Cafe	d	9	Schenectady NY;Nacogdoches TX;Lynn MA
+Union Hotel	h	9	Santa Rosa CA;Gettysburg PA;Los Angeles CA
+Union House	d	6	Genesee Depot WI;Milwaukee WI;Walden NY
+Union House	o	2	Wyoming MN;Alliance OH
+Union Kitchen	d	7	Houston TX;West Hartford CT;Cypress TX
+Union Tavern	d	8	Union WV;Somerville MA;Spokane WA
+Union Depot	t	4	Saranac Lake NY;Kansas City MO;Pueblo CO
+Union Depot	e	2	Duluth MN;Opelika AL
+Union Mart	o	5	Granby MA;Holyoke MA;Easthampton MA
+Union Mart	f	2	Southwick MA;West Union IL
+Union Auto Parts	o	6	Memphis TN;Gulfport MS;Southaven MS
+Union Barbershop	o	6	Union NJ;St Louis MO;Salt Lake City UT
+Union Coffee	d	6	Dallas TX;Greensboro NC;Lambertville NJ
+Union Pharmacy	p	6	Union WV;Bakersfield CA;Newton MA
+Union Street Market	d	2	Bloomington IN;Storrs CT
+Union Street Market	o	2	Athens OH;Concord NC
+Union Street Market	g	2	Everett MA;Manchester NH
+Union Bar & Grill	d	5	Newark NY;McClusky ND;Hudson WY
+Union Batteries Inc	o	5	Los Angeles CA;Compton CA;Jurupa Valley CA
+Union County Historical Society	e	5	Maynardville TN;Cranford NJ;Lewisburg PA
+Union Grill	d	5	Union MO;Big Stone Gap VA;Ogden UT
+Union Nails	o	5	Union City TN;San Francisco CA;Totowa NJ
+Union Pacific	t	4	Morrill NE;Missouri Valley IA;Palestine TX
+Union Pacific Railroad Company	t	5	Shreveport LA;Addis LA;Tehachapi CA
+Union Street Cafe	d	5	San Francisco CA;Brooklyn NY;Storrs CT
+Union Yoga	o	5	San Diego CA;International Falls MN;San Francisco CA
+Union Auto Repair	o	4	San Leandro CA;Endicott NY;Fitchburg MA
+Union Barber Co	o	4	Portland OR;Lubbock TX;Bellingham WA
+Union Diner	d	4	Hollis Hills NY;Laconia NH;Gastonia NC
+Union Hall	d	3	Rayne LA;Hoboken NJ;Waco TX
+Union Hall	e	1	Brooklyn NY
+Union Jack	d	3	Appleton WI;Tucson AZ;Pleasanton CA
+Union Jack	o	1	Dallas TX
+Union Liquors	o	4	Waterbury CT;Union City NJ;Lake Butler FL
+Union Marine	o	4	Bellingham WA;Milton WA;Seattle WA
+Union Pacific Railroad Co	t	4	Dalhart TX;Long Beach CA;Yuma AZ
+Union Restaurant	d	4	Portland ME;Milton GA;Jeffersonville IN
+Union Square Donuts	d	4	Somerville MA;Lynnfield MA;Brookline MA
+Union Studio	o	4	Reno NV;Manawa WI;Webster Groves MO
+Union Supermarket	g	4	Lawrence MA;Newark NJ;St Louis MO
+Union Auto Body	o	3	Union Beach NJ;Dallas TX;Azusa CA
+Union Automotive	o	2	Brockton MA;Bronx NY
+Union Automotive	h	1	Valley Stream NY
+Union Bakery	d	3	Chicago IL;South Pasadena CA;Lake Worth Beach FL
+The Union Bar and Grill	d	3	Hyattsville MD;Gering NE;Great Barrington MA
+Union Care Pharmacy	p	3	Wilmington DE;Elizabeth NJ;Houma LA
+Union Car Wash	o	2	Taylor PA;Union NJ
+Union Car Wash	f	1	Lakewood CO
+Union County Museum	e	3	Union OR;Cobden IL;Union SC
+Union Food Mart	o	2	Union KY;Ballston Spa NY
+Union Food Mart	d	1	Lodi NJ
+Union Gas	f	3	Tucson AZ;Cleveland OH;San Jose CA
+Union Hotel Restaurant	d	2	Santa Rosa CA;Port Deposit MD
+Union Hotel Restaurant	h	1	De Pere WI
+Union Jack's	d	3	Columbia MD;Fort Atkinson WI;Burlington VT
+Union Jack's British Pub	d	3	Arlington VA;Gaithersburg MD;Bethesda MD
+Union Pizza	d	3	Cedar Rapids IA;Schenectady NY;College Park MD
+Union Public House	d	3	Pensacola FL;Tucson AZ;Nashua NH
+Union Salon	o	3	Pasadena CA;Lakewood CO;Tacoma WA
+Union Square Shopping Center	o	3	Monroe NC;Sandy UT;Red Bank NJ
+Union Station Garage	t	3	New Haven CT;Springfield MA;Worcester MA
+Union Station, Washington DC	t	3	New York NY;Washington DC;Halethorpe MD
+Union Street Barber Shop	o	3	Opelousas LA;Rockland MA;Schenectady NY
+Union Street Station	d	2	Naugatuck CT;Traverse City MI
+Union Street Station	f	1	Mount Gilead OH
+Union Taco	d	3	Chesapeake VA;Philadelphia PA;Norfolk VA
+Union Theatre	e	3	Attleboro MA;Union Point GA;Los Angeles CA
+Union Alehouse	d	2	Virginia Beach VA;Prospect Heights IL
+Union Animal Hospital	o	2	Union NJ;Spokane WA
+Union Antiques	o	2	Checotah OK;San Jose CA
+Union Auto	o	2	New Bedford MA;Union IA
+Union Auto Care	o	2	Union MO;San Jose CA
+Union Auto Group	o	2	Los Angeles CA;Garland TX
+Union Autos	o	2	Dallas TX;Endicott NY
+Union Auto Service	o	2	New Bedford MA;Union NJ
+Union Auto & Truck Repair	o	2	Buffalo NY;Sloan NY
+Union Ave Barber Shop	o	2	Knoxville TN;Holbrook NY
+Union Avenue Liquors	o	2	San Jose CA;New Rochelle NY
+Union Barber	o	2	Ferndale MI;Birmingham MI
+Union BBQ	d	2	Union NJ;San Diego CA
+Union Bear Brewing Co	d	2	McKinney TX;Plano TX
+Union Bowling Center	e	2	Manhattan KS;Warrensburg MO
+Union Brothers Brewing	d	2	Jackson Twp PA;Harmony PA
+Union Center Pharmacy	p	2	Seattle WA;Dallas TX
+Union City Country Club	o	2	Union City PA;Union City OH
+Union City Pharmacy	p	2	Union City PA;Union City NJ
+The Union Coffee Shop	d	2	Bellingham WA;Newark NJ
+Union County Farmers Market	g	2	Blairsville GA;Marysville OH
+Union County Performing Arts Center	e	2	Rahway NJ;Blairsville GA
+Union Court	d	2	Boston MA;Durham NH
+Union Creek Campground	h	2	Prospect OR;Baker City OR
+Union Deli	g	1	Queens Village NY
+Union Deli	d	1	Cleveland OH
+Union Discount Tires	o	2	Los Angeles CA;Union NJ
+Union Drug	p	2	West Union IA;Big Stone Gap VA
+Union Eye Care	o	2	Akron OH;Brunswick OH
+Union Fair Auto	o	2	Union ME;Thomaston ME
+Union Family Pharmacy	p	2	Union SC;Dubuque IA
+Union Fare	d	2	New York NY;Athens GA
+Union Fitness	o	2	Pittsburgh PA;Eagan MN
+Union Food Market	d	1	Flushing NY
+Union Food Market	g	1	Holtville CA
+Union Foods Inc	d	1	Chicago IL
+Union Foods Inc	g	1	Clifton NJ
+Union Food Store	o	2	Totowa NJ;Houston TX
+Union Garage	o	2	Bridgeport CT;Brooklyn NY
+Union General	o	2	Clarkston MI;Washington DC
+Union Grille	d	2	Charlotte NC;Saratoga Springs NY
+Union Grounds	d	1	Brooklyn NY
+Union Grounds	e	1	New York NY
+Union Grove Campground	h	2	Cleveland GA;Salado TX
+Union Hair Station	o	2	Dallas GA;Union MO
+Union Hall General Store	g	1	North Salem NY
+Union Hall General Store	o	1	Union Hall VA
+Union Hardware	o	2	Bethesda MD;Seymour IN
+Union Heights	h	1	Union WA
+Union Heights	o	1	Sandy UT
+Union Hill Animal Hospital	o	2	Canton GA;Kansas City MO
+Union Hills	d	1	Glendale AZ
+Union Hills	o	1	Phoenix AZ
+Union Historical Society	e	2	Union ME;Union CT
+Union Hmong Kitchen	d	2	Saint Paul MN;Minneapolis MN
+Union Hotel & Apartments	h	2	Union OR;Meridian MS
+Union Inn	d	1	Schenectady NY
+Union Inn	h	1	Union SC
+Union Jack's Pub	d	2	Glenside PA;Rutland VT
+Union Landing	d	1	Louisville TN
+Union Landing	o	1	Union City CA
+Union Lumber Company	o	2	Marysville CA;New Albany MS
+Unionmade	o	2	San Francisco CA;Larkspur CA
+Union Mills Homestead	e	2	Reisterstown MD;Westminster MD
+Union Mini Mart	o	2	Union OH;Rowland NC
+Union Motors	o	2	Brownsville TX;Seymour TN
+Union Oil	f	2	Los Angeles CA;Mission Hills CA
+Union Optical	o	2	Duluth MN;Massillon OH
+Union Pacific Railroad Depot	t	1	Coffeyville KS
+Union Pacific Railroad Depot	e	1	Concordia KS
+Union Pie	d	2	Washington DC;Vienna VA
+Union Pizza Company	d	2	Torrance CA;Manhattan Beach CA
+Union Point Gym	o	2	Milwaukee WI;Union Point GA
+Union Pub	d	2	Buffalo NY;Washington DC
+Union Roasters	d	2	Coeur d'Alene ID;Coeur D'Alene ID
+Union Seafood	d	2	Troy NY;Albany NY
+Union Shop	o	1	Chester PA
+Union Shop	d	1	College Park MD
+Union Square Apartments	h	2	New York NY;Campbell CA
+Union Square Barber Shop	o	2	Tulsa OK;Cleveland OH
+Union Square Bistro	d	2	Riverside RI;Somerville MA
+Union Square Farmers Market	g	2	Somerville MA;New York NY
+Union Square Pizza	g	1	New York NY
+Union Square Pizza	d	1	Somerville MA
+Union Stadium	e	2	Sacramento CA;Mead WA
+Union Station Cafe	d	2	Anchorage AK;Dugger IN
+Union Station Grill	d	2	Columbia PA;Phillipsburg NJ
+Union Station Parking Garage	t	2	Indianapolis IN;Seattle WA
+Union Station Video Cafe	d	1	Cincinnati OH
+Union Station Video Cafe	e	1	Cleveland OH
+Union Stop	f	1	Columbus MS
+Union Stop	g	1	Rochester NY
+Union Stoplight	d	2	Union OR;La Grande OR
+Union Straw	d	2	Taunton MA;Foxborough MA
+Union Street Auto	o	2	Fostoria OH;Manchester NH
+Union Street Auto Sales	o	2	West Springfield MA;Lafayette IN
+Union Street Farmers Market	g	2	Wilmington DE;Gainesville FL
+Union Street Grill	d	2	Franklin MA;Lawrence MA
+Union Street Inn	h	2	San Francisco CA;Nantucket MA
+Union Studio Yoga	o	2	Houston TX;Andover MA
+Union Sushi	d	2	New York NY;Chicago IL
+The Union Tap	d	2	Philadelphia PA;Elmwood Park IL
+Union Taxi	t	2	Englewood CO;New Rochelle NY
+Uniontown Marathon	f	2	Crothersville IN;Uniontown OH
+Union Underground	e	1	Austin TX
+Union Underground	d	1	Manchester Center VT
+Union Veterinary Clinic	o	2	Farmerville LA;Washington DC
+Unionville Market	g	1	Unionville TN
+Unionville Market	f	1	Monroe NC
+Union 116	f	1	Cleveland OH
+Union16	o	1	Atlanta GA
+Union 206 Studio	o	1	Alexandria VA
+Union 22 Barbershop	o	1	Concord NC
+Union 22 Plaza	o	1	Union NJ
+Union 28	d	1	Midlothian TX
+Union 29	d	1	Des Moines IA
+Union 30	d	1	St Louis MO
+Union 32 Craft House	d	1	Eagan MN
+Union 3 Auto Services	o	1	Los Angeles CA
+Union 41	d	1	Bristol VA
+Union 42 Bourbon And Brew	d	1	Union KY
+Union 45	d	1	Frisco TX
+Union 4-Way Stop	f	1	Union MS
+Union 50	d	1	Indianapolis IN
+Union 5 and 10	o	1	Paterson NJ
+Union 6 Salon	o	1	Renton WA
+Union 72 Barbecue	d	1	Wesley Chapel FL
+Union 76	f	1	Odessa FL
+Union 76 of Marin & Castrol	f	1	San Rafael CA
+Union 82	d	1	Mountain View CA
+Union 99¢ & Discount	o	1	New York NY
+Union African Hair Braiding	o	1	New York NY
+Union Air Services Ltd	h	1	Honolulu HI
+Union An American Bistro	d	1	Castle Rock CO
+Union and Main	o	1	Kingston PA
+Union And Main Collective	o	1	Somerset PA
+Union and Mane Salon	o	1	Traverse City MI
+Union and Ridge Automotive	o	1	St Louis MO
+Union Antique Mall	o	1	Pueblo CO
+Union Antique Traders Co	o	1	Union ME
+Union Appliance & Furniture	o	1	New Albany MS
+Union Appliances Llc	o	1	Providence RI
+Union Aquarium	o	1	Schenectady NY
+Union Arena	e	1	Woodstock VT
+Union Arms Co	o	1	Berwyn IL
+Union Arts Center	e	1	Union NJ
+Union Asian Market	g	1	Sheboygan WI
+Union Assembly	d	1	Detroit MI
+Union at 25th	e	1	Seattle WA
+Union At Compound	d	1	Long Beach CA
+The Union at Dana Herbert	o	1	Portland OR
+Union Athletic Complex	e	1	Union OR
+Union at Midtown	h	1	Detroit MI
+The Union at the Montgomery	o	1	Sheridan WY
+Union at the Park	h	1	Denver CO
+Union Auto And Radiator Repair Center Llc	o	1	Williamsport PA
+Union Auto Body Repair	o	1	Brooklyn NY
+Union Auto Body Shop	o	1	Miami FL
+Union Auto Center	o	1	Los Angeles CA
+Union Auto Center & Discount Tire Store	o	1	Bishop CA
+Union Auto Concept, Llc	o	1	Orlando FL
+Union Auto Electric Service	o	1	Los Angeles CA
+Union Auto Glass	o	1	Newark DE
+Union Auto Maintenance	o	1	San Antonio TX
+The Union Auto Mobile Car Wash & Detail	o	1	Sugar Land TX
+Union Automotive Service	o	1	Bishop CA
+Union Automotive Services	o	1	Indian Trail NC
+Union Auto Parts, Inc	o	1	North Bergen NJ
+Union Auto Parts & Sales	d	1	Union KY
+Union Auto Plaza	o	1	Bakersfield CA
+Union Auto Program	o	1	Dunwoody GA
+Union Auto Repair Shop	o	1	Chula Vista CA
+Union Auto Repair & Tire Services	o	1	Paterson NJ
+Union Auto Sales LLC	o	1	San Antonio TX
+UNION Autosales of SC	o	1	Gaston SC
+Union Auto Sales & RV	o	1	Everett WA
+Union Auto Service Center	o	1	Anaheim CA
+Union Auto Services	o	1	Somerville MA
+Union Auto Traders LLC	o	1	Alpharetta GA
+Union Auto Wholesale	o	1	Union NJ
+Union Auto Wreckers	o	1	Union NJ
+Union Ave Books	o	1	Knoxville TN
+Union Ave Deli	d	1	Bloomingdale NJ
+Union Ave Motel	h	1	Portland OR
+Union Avenue Auto Body and Repair	o	1	Fredericksburg IA
+Union Avenue Automotive Services	o	1	Laconia NH
+Union Avenue Bar and Eatery	d	1	Fergus Falls MN
+Union Avenue Brew	d	1	North Bend OR
+Union Avenue Compounding Pharmacy	p	1	Tacoma WA
+Union Avenue Gas Station	f	1	Framingham MA
+Union Avenue General Store	o	1	Orland Park IL
+Union Avenue Guest Nest	h	1	Havre De Grace MD
+Union Avenue Liquor store	d	1	New Rochelle NY
+Union Avenue - Memphis Tn	o	1	Memphis TN
+Union Avenue Opera	e	1	St. Louis MO
+Union Avenue Pharmacy	o	1	Bound Brook NJ
+Union Avenue Supermarket	g	1	Paterson NJ
+Union Avenue Tap	d	1	Sheboygan WI
+Union Avenue Veterinary Hospital	o	1	Tacoma WA
+Union Ave Salon + Suites	o	1	Boise ID
+Union Ave Tap	d	1	Sheboygan WI
+Union Awning & Iron Works	o	1	Union SC
+Union Bagel	d	1	Los Angeles CA
+Union Bagel Cafe	d	1	Lynbrook NY
+Union Bagel Co	d	1	Portland ME
+Union Bagel Company	d	1	South Portland ME
+Union Baking Co	d	1	Carmel IN
+Union Baking Company	d	1	Carmel IN
+Union Ballroom	e	1	Manhattan KS
+The Union Bank	e	1	Tallahassee FL
+Union Bank Café	d	1	Monterey Park CA
+Union Bank of California - Lot #111	t	1	Portland OR
+Union Bank of Encinitas	t	1	Encinitas CA
+Union Bar	d	1	Gering NE
+Union bar and restaurant	d	1	Seattle WA
+Union Bar and Soda Fountain	d	1	Fort Collins CO
+Union Barbecue Grill	d	1	Union NJ
+Union Barber Company	o	1	Pittsburgh PA
+Union Barber Station	o	1	Torrance CA
+Union Barershop	o	1	Ferndale MI
+The Union Bar Iowa City	d	1	Iowa City IA
+Union Bar & Kitchen	d	1	New York NY
+The Union Bar & Provisions	d	1	East Rutherford NJ
+Union Barrel	d	1	Salem OR
+UNION Barrelhouse	d	1	Scottsdale AZ
+Union Barrel Works	d	1	Reamstown PA
+Union Batteries Alternators & Starters	o	1	Los Angeles CA
+Union Battery Disposal	o	1	Ontario CA
+Union Bay	o	1	Kent WA
+Union Bay Cafe	d	1	Seattle WA
+Union Bay Garage	o	1	Seattle WA
+Union Bay Garage, Inc	o	1	Seattle WA
+Union BBQ Company	d	1	New Castle PA
+Union Beach Grill	d	1	Union Beach NJ
+Union Beach Hess Gas Station	f	1	Union Beach NJ
+Union Beach Social	d	1	Union Beach NJ
+Union Bean & Co	d	1	Elk Point SD
+Union Bear	d	1	Dallas TX
+Union Bear Brewing Company - Denton	d	1	Denton TX
+Union Beauty Lab	o	1	Irving TX
+Union Beauty Lounge	o	1	Medford NJ
+Union Beauty Salon	o	1	New York NY
+Union & Beech	t	1	San Diego CA
+The Union Beer House	d	1	Lebanon PA
+Union Beer Store	d	1	Miami FL
+Union Beverage and Deli	o	1	Cleveland OH
+Union Beverage Center	d	1	Schenectady NY
+Union Beverages	o	1	Allentown PA
+Union Biscuit	d	1	Las Vegas NV
+Union Bistro and Jazz	d	1	Richmond VA
+Union Bistro Steakhouse And Sushi	d	1	Fresh Meadows NY
+Union Block	e	1	Mt Pleasant IA
+Union Block Bakery	d	1	Dalton MA
+Union Block Bar & Eatery	d	1	Boise ID
+Union Block Bistro	d	1	Mount Vernon WA
+Union Block Coffee	d	1	McMinnville OR
+Union Block Italian At The Landing	d	1	Penn Yan NY
+Union Block Italian Bistro	d	1	Hammondsport NY
+The Union Block Suites	h	1	Tecumseh MI
+Union Bluff Grill & Pub	d	1	York ME
+Union Bluff Hotel	h	1	York Beach ME
+Union Blvd	d	1	Lakewood CO
+Union Blvd All American Car Wash	o	1	Allentown PA
+Union Blvd Deli	d	1	Bay Shore NY
+Union Body Shop	o	1	Los Angeles CA
+Union Botanicals	o	1	Waxhaw NC
+Union Boutique NW	o	1	Battle Ground WA
+Union Bower Mart	f	1	Irving TX
+Union Branch	v	1	Union NJ
+Union Breakfast & Pizza	d	1	Lebanon ME
+Union Brewed Coffee Co	d	1	Kelso WA
+Union Brewery Llc	d	1	Grand Rapids MI
+Union Brewery Saloon	d	1	Virginia City NV
+Union Brew House	d	1	Weymouth MA
+Union Brewing Company	d	1	Carmel IN
+Union Bridge Liquors	o	1	Union Bridge MD
+Union Bridge Pharmacy	p	1	Union Bridge MD
+Union Brothers Meat Market	g	1	Peachtree Corners GA
+Union Burger Bar	d	1	Southampton NY
+Union Burger PDX	d	1	Portland OR
+The Union by Old Salt	d	1	Helena MT
+Union Cab Company	t	1	Mesa AZ
+Union Cab Of Madison Cooperative	t	1	Madison WI
+Union Cajun Seafood & Wings	d	1	Schenectady NY
+Union Camp	h	1	Newtown CT
+Union Camp Collective	o	1	Raleigh NC
+Union Canaan Cafe & Bakery	d	1	New York NY
+Union Cannabis Club	o	1	San Francisco CA
+Union Carpet	o	1	Flushing NY
+Union Car Services	t	1	Phila PA
+The Union Cattle Co	d	1	Pasadena CA
+Union Cattle Company	d	1	Hermosa Beach CA
+Union Cellars	d	1	Lewisburg PA
+Union Center	o	1	Union NJ
+Union center wines and liquors	o	1	Union NJ
+Union Central and Northern model railroad	e	1	Cheyenne WY
+Union Central Cold Storage	o	1	Los Angeles CA
+Union Chapel Lodge	h	1	Jamestown KY
+Union Checker Taxi	t	1	Union NJ
+Union Chemicar America Inc	o	1	San Diego CA
+Union Chill Cannabis Lambertville Dispensary	o	1	Lambertville NJ
+Union Chinese Food	d	1	Los Angeles CA
+Union Chinese Restaurant	d	1	San Jose CA
+Union Chowder House	d	1	Weymouth MA
+Union Church Millworks	o	1	Covington VA
+Union Cigar	o	1	Monroe NC
+Union Cigar Club	o	1	Gettysburg PA
+Union Cigar Hanover, Llc	o	1	Hanover PA
+Union Cigar Society	d	1	Seattle WA
+Union Circle Parking Garage	t	1	Denton TX
+Union City 2660 Rest Llc	d	1	Union City NJ
+Union City Affordable Carpet Cleaning	o	1	Union City CA
+Union City Animal Clinic	o	1	North Bergen NJ
+Union City Antiques Mall	o	1	Union City IN
+Union City Appliance Repair Pros	o	1	Union City CA
+Union City Athletics	o	1	Prospect CT
+Union City Auto Body	o	1	Union City CA
+Union City Auto Credit	o	1	Union City TN
+union city - Bart Station	t	1	Union City CA
+Union City Beverage Co Inc	o	1	Union City PA
+Union City Beverage Inc	o	1	Union City NJ
+Union City Brakes and Clutches	o	1	Union City CA
+Union City Cafeteria & Restaurant	d	1	Union City NJ
+Union City Car Care	o	1	Union City TN
+Union City Carpet Center	o	1	Union City TN
+Union City Carry Out Liquor	o	1	Union City IN
+Union City Carry Out Liquor Beer and Wine	d	1	Union City IN
+Union City Cars	o	1	Union City CA
+UNION City Carwash	o	1	Union City GA
+Union City Chrysler Dodge Jeep Ram Fiat Service Center	o	1	Union City GA
+Union City Commercial and Fleet Sales	o	1	Union City GA
+Union City Cosmetics	o	1	Union City NJ
+Union City CrossFit	o	1	Union City NJ
+Union City Diner	d	1	Union City MI
+Union City Discount	o	1	Union City NJ
+Union City Elks Lodge	h	1	Union City GA
+Union City Express	d	1	Union City CA
+Union City Express Wash	o	1	Union City GA
+Union City Farm	g	1	Prospect CT
+Union City Farmers' Market	g	1	Union City CA
+Union City Fitness Center	o	1	Union City IN
+Union City Florist	o	1	Union City NJ
+Union City General Store	o	1	Richmond KY
+Union City Glass Company	o	1	Union City TN
+Union City & Hayward / Eden Shores	d	1	Hayward CA
+Union City Historical Museum	e	1	Union City CA
+Union City Home Center	o	1	Union City NJ
+Union City Hotel Llc Dba Hotel Chimayo	h	1	Albuquerque NM
+Union City Hotel Management Corporation	h	1	San Diego CA
+Union City I-85 Store	f	1	Union City GA
+Union City IN Super Wash	o	1	Union City IN
+Union City Leisure Service	o	1	Union City CA
+Union City Liquor	o	1	Union City NJ
+Union City Livestock Auction	g	1	Union City PA
+Union City Marine	o	1	Union City TN
+Union City Market	g	1	Union WA
+Union City Mart	o	1	Union City IN
+Union City Mattress & Bedding Store	o	1	Union City CA
+Union City Mitsubishi	o	1	Union City GA
+Union City Museum & Historical Society	e	1	Union City PA
+Union City Nail Salon	o	1	Union City NJ
+Union City Park and Ride	t	1	Atlanta GA
+Union City Parking Authority	t	1	Union City NJ
+Union City Parking Lot 2	t	1	Union City CA
+Union City Performing Arts Center	e	1	Union City NJ
+Union City Pet Hospital	o	1	Union City PA
+Union City Pizzeria	d	1	Union City PA
+Union City Rv Park	h	1	Union City OK
+Union City RV Park UCRV	h	1	Union City TN
+Union City Smog Check	o	1	Union City CA
+Union City Society For Historic Preservation	e	1	Union City MI
+Union City Softball Field	h	1	Union City OK
+Union City Speed Shop	o	1	Union City MI
+union city sports center	o	1	Union City CA
+Union City Sports Complex	o	1	Union City PA
+Union City Sports Turf Management	o	1	Union City TN
+Union City Sunrooms & Patios	o	1	Union City CA
+Union City Towing	o	1	Union City GA
+Union City-union Square	o	1	Union City CA
+Union City Vape & Smoke	o	1	Union City TN
+Union City Veterinary Medical Center & Emergency Clinic	o	1	Union City GA
+Union Club	o	1	Kenosha WI
+Union Club Bar	d	1	Missoula MT
+Union Club Hotel	h	1	West Lafayette IN
+The Union Club Llc	d	1	Hermiston OR
+Union Cms Financial Services Llc	g	1	Tulsa OK
+Union Coachworks Inc	o	1	Saratoga Springs NY
+Union Cocktail Bar	d	1	Statesboro GA
+Union Coffee Bar	d	1	Lake Stevens WA
+Union CoffeeCafe	d	1	Dodge Center MN
+Union Coffee Club	d	1	Oroville CA
+Union Coffee Co	d	1	Peoria AZ
+Union Coffee Company	d	1	Milford NH
+Union Coffee House	d	1	Austin TX
+Union Coffee House & Cafe	d	1	Buchanan MI
+Union Coffee Roaster	d	1	Ayer MA
+Union Collective	o	1	Baltimore MD
+Union College Memorial Hall	e	1	Schenectady NY
+Union Collision	o	1	Union NJ
+Union Collision Center	o	1	Union OR
+Union Colony Civic Center	e	1	Greeley CO
+Union Color Salon	o	1	Wellington FL
+Union Comedy	e	1	Somerville MA
+Union Comedy Training Center	e	1	Cambridge MA
+Union Commercial Co	o	1	Bristol RI
+Union Common	d	1	Nashville TN
+Union Commons	h	1	Cincinnati OH
+Union Community Center 3459 Tarsus Road Palmyra Tn	o	1	Palmyra TN
+Union Computer Exchange, Inc	o	1	Minneapolis MN
+Union Connection Bbq, Llc	d	1	Union KY
+Union Convenience	d	1	Schenectady NY
+Union Convenient & Drive-Thru	o	1	Cleveland OH
+Union Corner	f	1	Tulsa OK
+Union Corner Auto and Truck Repair	o	1	Martinsburg WV
+Union Corner Deli Convenience	d	1	Flushing NY
+Union Corrugating Company	o	1	Fayetteville NC
+Union Country Club	o	1	Union ME
+Union Country Store	g	1	Union WA
+Union County Animal Clinic	o	1	Morganfield KY
+Union County Animal Hospital	o	1	Maynardville TN
+Union County Boat Dock	o	1	Speedwell TN
+Union County Canning Plant	g	1	Blairsville GA
+Union County Child Safety Seat Station	o	1	Garwood NJ
+Union County Civic Center	e	1	Blairsville GA
+Union County College Gym	o	1	Cranford NJ
+Union County Collision	o	1	Roselle Park NJ
+Union County Co-op	f	1	Liberty IN
+Union County Country Club	o	1	Anna IL
+Union County Cycles	o	1	New Albany MS
+Union County Dance Centre	o	1	Cranford NJ
+Union County Gymnastics	o	1	Monroe NC
+Union County Heritage Center	e	1	Blairsville GA
+Union County Heritage Festival	e	1	Maynardville TN
+Union County Heritage Museum	e	1	New Albany MS
+Union County Historical Courthouse	e	1	Blairsville GA
+Union County Historical Museum	e	1	Liberty IN
+Union County Historical Society & Museum	e	1	Elk Point SD
+Union County Historical Village	e	1	Creston IA
+Union County Humane Society	o	1	Maynardville TN
+Union County KIA	o	1	Monroe NC
+Union County Local Foods	g	1	Monroe NC
+Union County Motor Company	o	1	Maynardville TN
+Union County Opry	e	1	Maynardville TN
+Union County Probate Court	h	1	Marysville OH
+Union County Seating	o	1	Kenilworth NJ
+Union County Sports Complex	e	1	Marysville OH
+Union County Stadium	e	1	Union SC
+Union County TN Farmers Market	g	1	Maynardville TN
+Union County Vapor	o	1	Morganfield KY
+Union County Vendor Mall	o	1	Maynardville TN
+Union County Veterinary Clinic	o	1	Blairsville GA
+Union County Wrecker	o	1	New Albany MS
+Union Court Apartments	h	1	Manteca CA
+UNION Craft Brewing	d	1	Baltimore MD
+The Union Craft House	d	1	Taylor PA
+Unioncraft Stone & Cabinet	o	1	Las Vegas NV
+Union Creek Campground- Rogue River	h	1	Prospect OR
+Union Creek Food & Bar	d	1	Frisco CO
+Union Creek Resort	h	1	Medford OR
+Union Cross Animal Hospital	o	1	Kernersville NC
+Union Cross Cafe	o	1	Kernersville NC
+Union Crossing	o	1	Manteca CA
+Union Crossing Apartments	o	1	Lawrence MA
+Union Cross Mart	o	1	Kernersville NC
+Union Cross Thrift Store	o	1	Kernersville NC
+Union Crown Mobil	f	1	St Louis MO
+The Union Cuisine Restaurant	d	1	Colorado Springs CO
+Union Cup	d	1	Sheboygan WI
+Union Cycle	o	1	Attleboro MA
+Union Cycle Center	o	1	Union City NJ
+Union Cycle + Strength	o	1	Fort Worth TX
+Union Cycle Works	o	1	Shipshewana IN
+Union Dairy	d	1	Freeport IL
+Uniondale Auto Care	o	1	Uniondale NY
+Uniondale Beverage Center	o	1	Hempstead NY
+Uniondale Jewelers	o	1	Uniondale NY
+Uniondale Liquor	o	1	Uniondale NY
+Uniondale Shamrock	f	1	Uniondale NY
+Union de amigos	d	1	Valley Springs CA
+Union Deli Grocery	d	1	Brooklyn NY
+Union Deli Grocery Inc	g	1	Brooklyn NY
+Union Deli Ny Corp	d	1	Westbury NY
+Unión de Luz Texas	o	1	Grand Prairie TX
+Union Deposit	f	1	Harrisburg PA
+Union Depot and Atlantic Coast Line Freight Station	t	1	Live Oak FL
+Union Depot Auction LLC	o	1	Grayson KY
+Union Depot Bar & Grill	d	1	Saint Paul MN
+Union Depot (El Paso)	t	1	El Paso TX
+Union Depot Parking Garage	t	1	Saint Paul MN
+Union Depot Parking Lot A	t	1	Saint Paul MN
+Union Depot Parking Lot C	t	1	St Paul MN
+Union Depot Railroad Museum	e	1	Mendota IL
+Unionderm - Hamptons	o	1	Water Mill NY
+Union Diner & Family Restaurant	d	1	Allentown PA
+Union Dining Center	d	1	Fargo ND
+Union Discount Market Inc	g	1	Delray Beach FL
+Union Discount Pharmacy Inc	p	1	Maynardville TN
+Union Discount Tire	o	1	Los Angeles CA
+Union Dispensary	o	1	Portland OR
+Union Distributing Company	f	1	Tucson AZ
+Union Dog Food Truck	d	1	Ashburn VA
+Union Dog Spa LLC	o	1	Union MO
+Union Dollar	o	1	Cedar Grove WI
+Union Dough	d	1	New York NY
+Union - Downtown Mobile	d	1	Mobile AL
+The Union Draft House	d	1	El Paso TX
+Union Drafthouse Canyons	d	1	El Paso TX
+Union Drafthouse Eastlake	d	1	Horizon City TX
+Union Drafthouse George Dieter	d	1	El Paso TX
+Union Draft House Nolana	d	1	McAllen TX
+Union Draft House Northeast	d	1	El Paso TX
+Union Drafthouse Sunland	d	1	El Paso TX
+Union Draft House Tierra Este	d	1	El Paso TX
+Union Drafthouse Transmountain	d	1	El Paso TX
+Union Drive-In Grocery Store	g	1	South Houston TX
+Union Drive Marketplace	d	1	Ames IA
+Union Drive-Thru	g	1	Cleveland OH
+Union Drug Co. & Soda Fountain	d	1	Union OR
+Union Drugs	p	1	Gastonia NC
+Union Drummer Boy	o	1	Gettysburg PA
+Union Dumpling House	d	1	Chicago IL
+Union Eastern Tire	o	1	Los Angeles CA
+Uni One Gourmet Deli	d	1	New York NY
+Union Electronic Distributors	o	1	Beecher IL
+Union Electronics	o	1	Honolulu HI
+Union Energy Market	o	1	Union SC
+Unione Restaurant	d	1	New York NY
+Union Es Vida Zumba	o	1	San Bernardino CA
+Union Express	o	1	Lake Zurich IL
+Union Express Car Wash	o	1	Cleveland OH
+Union Express Fair Oil	o	1	Union MS
+Union Fades	o	1	Chicago IL
+Union Family Corporation	d	1	Jersey City NJ
+Union Family Fitness	o	1	Lake Butler FL
+Union Family Pharmacy, Union, Sc	p	1	Union SC
+Union Family Restaurant	d	1	West Seneca NY
+Union Farmers' Market	g	1	Union ME
+Union Farm Goods	o	1	Markle IN
+Union Farm Market	g	1	Elizabeth NJ
+Union Farms	d	1	Naples FL
+Union Fashion	o	1	El Paso TX
+Union Fashion Ltd	o	1	El Paso TX
+Union Fast Food Llc	d	1	Washington DC
+Union Feed and Seed	o	1	New Albany MS
+Union Feed Inc	o	1	Union IL
+Union Field	e	1	Pittsburgh PA
+Union & Finch	d	1	Allentown PA
+Union Firearms & Training	o	1	Union SC
+The Union Firehouse	e	1	Mt Holly NJ
+Union Fireside Lounge	d	1	Milwaukee WI
+Union Fire Store	o	1	Seattle WA
+Union Fireworks	o	1	Tyler TX
+Union Fish	d	1	Plymouth MA
+Union Fisheries	d	1	Chicago IL
+Union Fish Hingham	d	1	Hingham MA
+Union Fish Market	g	1	Roosevelt NY
+Union Fit Club	o	1	Hood River OR
+The Union Fit Hub	o	1	Atlanta GA
+The Union Fitness and Fun Huebner	o	1	San Antonio TX
+Union Fitness Barre & Boxing	o	1	Deerfield Beach FL
+Union Flats Seafood Co	d	1	New Bedford MA
+Union-Florence, KY	o	1	Union KY
+Union Flower Shop	o	1	Union NJ
+Union Food And Gas	f	1	Englewood OH
+Union Food Court	d	1	Memphis TN
+Union Food & Liquor	o	1	Fairfield CA
+Union Food Services, Inc	d	1	Georgetown SC
+Union Foreign Auto Parts Inc	o	1	Ballston Spa NY
+Union Forge Heritage Association	e	1	Hampton NJ
+Union Fork Bait & Tackle	o	1	Soddy-Daisy TN
+Union Fried Chicken & Grill	d	1	Union NJ
+Union Fruit Company	d	1	Union IL
+Union Fruit Market	g	1	New Bedford MA
+Union Fruit Market Inc	g	1	New Bedford MA
+Union Fuel	f	1	Union NJ
+UNION FULL BOARD, Wrigleyville	d	1	Chicago IL
+Union Furniture	o	1	Riverside CA
+Union Furniture Company	o	1	Macon GA
+Union Furniture & Flooring	o	1	Union MO
+Union Furnitures East	o	1	Valdosta GA
+Union Gables Inn and Libby Supper Club	h	1	Saratoga Springs NY
+The Union Gallery	o	1	Houghton Lake MI
+Union Ganadera Regional de Chihuahua	o	1	Santa Teresa NM
+Union Gap Fashion	o	1	Union Gap WA
+Union Gap Mall	o	1	Yakima WA
+Union General Wellness Center	o	1	Blairsville GA
+Union Gent Haircutters	o	1	San Francisco CA
+Union Glass	o	1	Farmerville LA
+Union Goldsmiths	o	1	Olympia WA
+Union Golf Course	o	1	Union IA
+Union Gospel Mission	o	1	Tigard OR
+Union Gospel Mission, LC Valley	o	1	Lewiston ID
+Union Gospel Mission Thrift Store	o	1	Salem OR
+Union Gospel Mission Thrift Stores	o	1	Spokane WA
+Union Gourmet	d	1	Philadelphia PA
+Union Gourmet Market & Cafe	d	1	Philadelphia PA
+Union Green Car Wash & Dog Wash	o	1	Lakewood CO
+The Union Grill and Pub - The Union Bluff Hotel	d	1	Concord CA
+Union Grill and Tap	d	1	Gilbert AZ
+The Union Grill & Bar	d	1	McClusky ND
+Union Grille Restaurant	d	1	Fort Benton MT
+Union Grill Oakland	d	1	Pittsburgh PA
+Union Grocery and Deli	d	1	Union City NJ
+Union Grounds Coffee House	d	1	Bayonne NJ
+Union Group Of Limousine And Car Services	t	1	Albany NY
+Union Grove Ace Hardware	o	1	McDonough GA
+Union Grove Apartments	h	1	Barrington NJ
+Union Grove Beer Garden	d	1	Union Grove WI
+Union Grove Car Show	o	1	Union Grove WI
+Union Grove Collision Center	o	1	Union Grove WI
+Union Grove Distillery	d	1	Arkville NY
+Union Grove Flea Market	o	1	Union Grove WI
+Union Grove Floral	o	1	Union Grove WI
+Union Grove Food Town	o	1	Union Grove AL
+Union Grove Football Stadium “The Grove”	e	1	McDonough GA
+Union Grove General Store	o	1	Union Grove NC
+Union Grove Hardware	o	1	Harmony NC
+Union Grove High School Performance Center	e	1	Union Grove WI
+Union Grove Lane	h	1	Salado TX
+Union Grove Lumber	o	1	Harmony NC
+Union Grove Milling Co	o	1	Union Grove NC
+Union Grove Music	o	1	Santa Cruz CA
+Union Grove Park	h	1	Salado TX
+Union Grove Quick Stop	f	1	Union Grove NC
+Union Grove Tire and Automotive	o	1	Harmony NC
+Union Hair	o	1	San Francisco CA
+Union Hair & Barbering Co	o	1	Shrewsbury PA
+Union Hair Care	o	1	Fayetteville AR
+Union Hair Co	o	1	Phoenix AZ
+Union hair company	o	1	Southgate MI
+Union Haircutters	o	1	Rutherford NJ
+Union Hair Lounge	o	1	Vancouver WA
+Union Hair Parlor	o	1	Madison WI
+Union Hair Studio	o	1	Pueblo CO
+Union Hall at The American Factory	d	1	Valparaiso IN
+Union Hall Ballroom	d	1	Missoula MT
+Union Hall Brewery	d	1	Bozeman MT
+Union Hall Inn Restaurant and Catering	d	1	Johnstown NY
+Union Hall Supply Co	o	1	Albany NY
+Union Hall Supply Company	o	1	Saratoga Springs NY
+Union Hall Theater	e	1	Chesterhill OH
+Union Hands Mobile Massage	o	1	Irmo SC
+Union Health Center For Fitness and Performance	o	1	Terre Haute IN
+Union Health Services Medical Center	p	1	Chicago IL
+Union Heights Center	o	1	Midvale UT
+Union Heights Pantry	o	1	North Charleston SC
+Union Hideaway	d	1	Madison WI
+Union High Museum	e	1	Gallatin TN
+Union High School Football Field and Running Track	e	1	Union NJ
+Union Hill Athletic Club	o	1	Kansas City MO
+Union Hill Ballpark	e	1	New Prague MN
+Union Hill Bar & Grill	d	1	New Prague MN
+Union Hill Bed And Breakfast	h	1	Ionia MI
+Union Hill Cafe	d	1	Union Hill IL
+Union Hill Cider Co	d	1	East Wenatchee WA
+Union Hill Coffee	d	1	Sonora CA
+Union Hill Electric	o	1	Chickasha OK
+Union hill flea market/thrift	o	1	Canton GA
+Union Hill Grill	d	1	Canton GA
+Union Hill Grills LLC	o	1	New Prague MN
+Union Hill Grocery	g	1	Union Grove AL
+Union Hill Group	d	1	San Francisco CA
+Union Hill Kitchen	d	1	Atlanta GA
+Union Hill Kitchen & Craft Bar	d	1	Baltimore MD
+Union hill mercantile	g	1	New Prague MN
+Union Hill Salon	o	1	Asheville NC
+Union Hills Animal Hospital	o	1	Phoenix AZ
+Union Hills Golf Club	o	1	Sun City AZ
+Union Hill Supremo Pharmacy	p	1	Marlboro Twp NJ
+Union Hills Vape Shop	o	1	Phoenix AZ
+union hills village	o	1	Phoenix AZ
+Union Hill Tiger Mart	f	1	Denville NJ
+Union Hill Trading Post	d	1	Goodlettsville TN
+Union Hill Valero	o	1	Canton GA
+Union Hill Veterinary Hospital	o	1	Athens TN
+Union Hill Vineyard LLC	d	1	Union NE
+Union Hmong Kitchen - North Loop	d	1	Minneapolis MN
+Union Home & Industrial Inc	o	1	Carlsbad NM
+Union Horse Distilling Co	d	1	Lenexa KS
+Union hose	d	1	Annville PA
+Union Hospitality	o	1	Greenville SC
+Union Hospital Sports Performance Plus	o	1	Terre Haute IN
+Union Hot Bagels	d	1	Union NJ
+Union Hotel, Ascend Hotel Collection	h	1	Brooklyn NY
+Union Hotel Brooklyn	h	1	Brooklyn NY
+Union Hotel Corfu Ny Llc	e	1	Corfu NY
+The Union Hotel, La Porte, California	e	1	La Porte CA
+Union Hotel Los Alamos	h	1	Los Alamos CA
+Union Hotel Restaurant & Bar	d	1	Flemington NJ
+Union Hotel (Shepherdstown, Pennsylvania)	h	1	Mechanicsburg PA
+Union House Bar and Restaurant	d	1	Parma OH
+Union House Cedarburg	d	1	Cedarburg WI
+Union House Inn	d	1	Walden NY
+Union House Kitchen	d	1	Winfield IL
+Union House Oddities	o	1	Hopkinton NH
+Union House on the Common	h	1	Union ME
+Union House Taproom & Livery	d	1	Richland PA
+Union House Tavern	d	1	Madison WI
+Union Hydroseed,Inc	o	1	Riverside CA
+Union Ice Cream & Yogurt Shop	d	1	Flushing NY
+Union Inn Corporation	h	1	Houston TX
+Union Installations, Inc	o	1	Haverhill MA
+Union International Food	g	1	Union City CA
+Union Investments Usa Llc	h	1	Anaheim CA
+Union Jack 4X4	o	1	Garden Grove CA
+The Union Jack Bar	d	1	Scottsdale AZ
+Union Jack Barber & Salon	o	1	Allen TX
+Union Jack British Auto Restoration	o	1	San Martin CA
+Union Jack British Cafe	d	1	Rainbow City AL
+The Union Jack British Pub - Mesa	d	1	Mesa AZ
+The Union Jack British Pub - Tucson	d	1	Tucson AZ
+Union Jack Cafe	d	1	Rainbow City AL
+Union Jack Fish and Chips	d	1	Fountain Valley CA
+Union Jack Fish & Chips II	d	1	Costa Mesa CA
+Union Jack Liquor	o	1	Louisville CO
+Union Jack Ltd	o	1	Roanoke VA
+Union Jack Market	g	1	Beverly MA
+Union Jack Of Annapolis, Llc	d	1	Annapolis MD
+Union Jack Pub	d	1	Indianapolis IN
+Union Jack Pub and Restaurant	d	1	Winchester VA
+Union Jack's Inn on the Manatawny	d	1	Boyertown PA
+Union Jack's Knoxville	d	1	Knoxville TN
+Union Jack's Olde Congo Hotel	d	1	Barto PA
+Union Jack's Tea	d	1	Glendale CA
+Union Jewelers Exchange	o	1	Union NJ
+Union Jiu Jitsu	o	1	North Bend OR
+Union Joints	d	1	Clarkston MI
+Union Joints Llc	d	1	Clarkston MI
+Union Junction	o	1	Union MS
+Union JunKtion	o	1	Union NE
+Union Kar Connection	o	1	Union SC
+Union Kennel and Farm Supply	o	1	El Dorado AR
+Union Kitchen and Tap Encinitas	d	1	Encinitas CA
+Union Kitchen and Tap Gaslamp	d	1	San Diego CA
+Union Kitchen & Bar	d	1	Wilton Manors FL
+Union Kitchen + Drinks	d	1	Fayetteville AR
+Union Kitchen Eckington	d	1	Washington DC
+Union Kitchen Food Truck	d	1	Jamaica NY
+The Union Knot	o	1	Cannon Beach OR
+Union Kustoms	o	1	Monroe NC
+Union Kwik Lube/ Tiny Bubbles Car Wash	o	1	Union SC
+Union Laguna Garage - Lot #207	t	1	San Francisco CA
+Union Lake Crossing	o	1	Millville NJ
+Union Lake DQ	d	1	Commerce Twp MI
+Union Lake Golf Course	o	1	Commerce Township MI
+Union Lake & Grove Rd	d	1	Commerce Township MI
+Union Lake Liquor Shoppe	o	1	Commerce Township MI
+union lake orchard	g	1	Barrington NH
+Union Lake Peach Orchard	g	1	Barrington NH
+Union Lake Pizza Company Llc	d	1	Commerce Township MI
+Union Lake Sarah Campground	h	1	Erskine MN
+Union Lake Tap Bar and Grill	d	1	Waterford MI
+Union Lake Training Center	o	1	Waterford MI
+Union Lake Veterinary Hospital	o	1	Waterford MI
+Unionland Feed & Food Market	g	1	West Union IA
+Union Landing Restaurant	d	1	Brielle NJ
+Union Landing Shopping Center	o	1	Union City CA
+Union Larder	d	1	San Francisco CA
+Union Laser & Aesthetics Center	o	1	Clark NJ
+Unión Latina	g	1	Salisbury MD
+Union League	d	1	New Haven CT
+Union League Golf	o	1	Philadelphia PA
+Union League Golf Club at Torresdale	o	1	Philadelphia PA
+The Union League Guard House	d	1	Gladwyne PA
+Union League National Golf Club	o	1	Cape May Court House NJ
+Union League Of Philadelphia - Club Box 29	e	1	Philadelphia PA
+Union League Whitebrier	d	1	Avalon NJ
+Union Leasing	o	1	Schaumburg IL
+Union Leather	o	1	Galena IL
+Union Lighting Usa Llc	o	1	Pompano Beach FL
+Union Limo & Car Service	t	1	Brooklyn NY
+Union Limo Services LLC	t	1	Hamden CT
+Union Limousine	t	1	Albany NY
+Union Limousine Service in New York City	t	1	Brooklyn NY
+Union Line Garage	o	1	Pennington NJ
+Union Liquor Land	o	1	Commerce Twp MI
+Union Liquor Market	o	1	Los Angeles CA
+Union Liquor & Mini Mart	o	1	Manteca CA
+Union Liquor Store	o	1	Minneapolis MN
+Union Loafers Cafe and Bread Bakery	d	1	St Louis MO
+Union Lodge #32 F&AM	h	1	Memphis TN
+Union Lodge No.1	d	1	Denver CO
+Union Lodge No. 5 AF&AM Stamford CT	h	1	Darien CT
+Union Lofts	o	1	New Orleans LA
+Union Lotus	d	1	Union NJ
+Union Lounge Old Sacramento	d	1	Sacramento CA
+Union Lube Shop	o	1	Union NJ
+Union Lumber Company Store	o	1	Fort Bragg CA
+Union & Main	d	1	East Greenwich RI
+Union Mall Llc	o	1	Fresh Meadows NY
+Union Management Company Tallahassee	h	1	Boulder CO
+Union & Mane	o	1	San Francisco CA
+Union Market Ace Hardware	o	1	Washington DC
+Union Market &amp Deli, Llc	d	1	Portland OR
+Union Market And Deli	o	1	Portland OR
+Union Market DC	o	1	Washington DC
+The Union Market & Gallery	d	1	Tuckerton NJ
+The Union Market Llc	d	1	Tuckerton NJ
+Union Marketplace and Eatery	d	1	Buffalo NY
+Union Market & Taqueria	d	1	Idaho Falls ID
+Union Market & Teriyaki	d	1	Seattle WA
+Union Martial Arts	e	1	Indian Trail NC
+Union Masonic Lodge Hall	h	1	Mifflintown PA
+Union Mattress & Bedding Store	o	1	Union NJ
+Union Mattress LLC	o	1	Baltimore MD
+Union Max	o	1	Brooklyn NY
+Union Meat Company	g	1	Washington DC
+Union meats market	g	1	New York NY
+Union Medical Pharmacy	p	1	West Seneca NY
+Union Medical Supply	o	1	Lake Butler FL
+Union Memorial Hospital Gift Shop	o	1	Baltimore MD
+Union Mercantile	g	1	Anthony NM
+Union Merchant	d	1	Georgetown TX
+The Union Method	o	1	Kirkland WA
+Union Mill Crossing	h	1	Union SC
+Union Mills Confectionery Inc	d	1	West Portsmouth OH
+Union Mills Feed	o	1	Mulino OR
+Union Mills Grocery	o	1	Lacey WA
+Union Mills Learning Center, Inc	e	1	Union Mills NC
+Union Mills Market	o	1	Union Mills NC
+Union Mine Football Stadium	e	1	El Dorado CA
+Union Mission Thrift Stores	o	1	Norfolk VA
+Union Mitsubishi	o	1	Los Angeles CA
+Union Motor Cars	o	1	Cleveland OH
+Union Motorcycle Classics	o	1	Nampa ID
+Union Motors Auto Sales	o	1	Garland TX
+Union Motorwerke	o	1	Norman OK
+Union Museum of History and Art	e	1	Farmerville LA
+Union Music	o	1	Worcester MA
+Union Music Company	o	1	San Francisco CA
+Union Nail Spa	o	1	San Francisco CA
+Union Nails & Spa	o	1	Union SC
+Union N Eritrean And Ethiopian Bar And Restaurant	d	1	Seattle WA
+Union New American	d	1	Tampa FL
+Union, NJ	d	1	Union NJ
+Union Nutrition	g	1	Union SC
+Union Office Interiors	o	1	Wilmington MA
+Union Office Mall	o	1	Springfield VA
+Union of Humanity Smokeshop	o	1	Houston TX
+Union Oil Company Building	e	1	Santa Paula CA
+Union One Auto Detailing	o	1	Detroit MI
+Union on Main	d	1	Elk City OK
+The Union on Peachtree	d	1	Atlanta GA
+Union on the Hill Restaurant	d	1	Kansas City MO
+Union On Yale	d	1	Claremont CA
+Union Optical Plan	o	1	Cincinnati OH
+Union Orchard	g	1	Union NE
+Union Orchard: Central Apple Market	g	1	Nebraska City NE
+Union Orthotics and Pedorthics	o	1	Niskayuna NY
+Union Outlet, Inc	o	1	Los Angeles CA
+Union Overall Co	o	1	Norfolk VA
+Union Oyster House	d	1	Boston MA
+Union PAC	e	1	Tulsa OK
+Union Pacfc Mrysvlle HSTRC DPT Trust	o	1	Marysville KS
+Union Pacific 36 St Yard	t	1	Denver CO
+Union Pacific Bailey Yard	t	1	North Platte NE
+Union Pacific Beaumont Yard	t	1	Beaumont TX
+Union Pacific Benicia Railyard	t	1	Benicia CA
+Union Pacific Brooklyn Yard	t	1	Portland OR
+Union Pacific-Cheyenne Station	t	1	Cheyenne WY
+Union Pacific Depot	t	1	Lawrence KS
+Union Pacific Engine House	t	1	Omaha NE
+Union Pacific (Englewood) Railyard	t	1	Houston TX
+Union Pacific Evanston	t	1	Evanston WY
+Union Pacific Foods, Inc	d	1	Wixom MI
+Union Pacific Global 4	t	1	Joliet IL
+Union Pacific Global III	t	1	Rochelle IL
+Union Pacific Hearne Yard	t	1	Hearne TX
+Union Pacific Jenks Shop	e	1	North Little Rock AR
+Union Pacific Los Nietos Yard	t	1	Santa Fe Springs CA
+Union Pacific Marion Intermodal Facility	t	1	Marion AR
+Union Pacific Milford	t	1	Milford UT
+Union Pacific Milpitas Yard	t	1	Milpitas CA
+Union Pacific - Mira Loma	t	1	Mira Loma CA
+Union Pacific North Little Rock Terminal	t	1	North Little Rock AR
+Union Pacific Railroad Abilene,Texas	t	1	Abilene TX
+Union Pacific Railroad Boone	t	1	Boone IA
+Union Pacific Railroad Depot (Cheyenne, Wyoming)	e	1	Cheyenne WY
+Union Pacific Railroad Depot (Rawlins, Wyoming)	t	1	Rawlins WY
+Union Pacific Railroad Desert Yard	t	1	Oakland CA
+Union Pacific Railroad-Flatonia,tx	t	1	Flatonia TX
+Union Pacific Railroad Fueling Facility	t	1	Rawlins WY
+Union Pacific Railroad Historical Society	e	1	Cheyenne WY
+Union Pacific Railroad Julesburg Depot	e	1	Julesburg CO
+Union Pacific Railroad - Marysville, KS Depot	t	1	Marysville KS
+Union Pacific Rail Road Mojave Ca	t	1	Mojave CA
+Union Pacific Railroad Museum	e	1	Council Bluffs IA
+Union Pacific Railroad Ogden Yard	t	1	Ogden UT
+Union Pacific Railroad: Smithville, Tx Depot	t	1	Smithville TX
+Union Pacific Railroad Sweetwater Depot	t	1	Sweetwater TX
+Union Pacific Rail Road: Texarkana Yard	t	1	Texarkana TX
+Union Pacific Railroad Yard	t	1	Marion AR
+Union Pacific Railroad Yards	t	1	Council Bluffs IA
+Union Pacific Rail Yard	t	1	Chicago IL
+Union Pacific Railyard-Port Laredo	t	1	Laredo TX
+Union Pacific Railyard Turntable	t	1	Melrose Park IL
+Union Pacific Reisor Yard	t	1	Shreveport LA
+Union Pacific R.R	t	1	Los Angeles CA
+Union Pacific RR Del Rio Depot	t	1	Del Rio TX
+Union Pacific Santa Teresa Termimal	t	1	Anthony NM
+Union Pacific. South Pekin Yard	t	1	South Pekin IL
+Union Pacific Spokane Headquarters	t	1	Spokane WA
+Union Pacific Station	t	1	Salt Lake City UT
+Union Pacific Steam Shop	t	1	Cheyenne WY
+Union Pacific Store	o	1	Omaha NE
+Union Pacific Train Depot	t	1	Greeley CO
+Union Package Store	o	1	Easthampton MA
+Union Paint & Body	o	1	Union SC
+Union Paint & Body, Llc	o	1	Union SC
+Union Paint & Body Shop	o	1	Garland TX
+Union Paper Corporation	o	1	Elkton VA
+Union Park Animal Hospital	o	1	Orlando FL
+Union Park at McLean - The Brownstones	h	1	McLean VA
+Union Park Automotive Group	o	1	New Castle DE
+Union Park BMW	o	1	Wilmington DE
+Union Park Buick GMC	o	1	Wilmington DE
+Union Park Cafe	d	1	Oceanside NY
+UnionPark Coffee and Cocktails	d	1	Canton OH
+Union Park Collision Center and Body Shop	o	1	Wilmington DE
+Union Park Condominiums	h	1	Westfield MA
+Union Park Dining Room	d	1	Cape May NJ
+Union Park Fitcamp	o	1	Aubrey TX
+Union Park Guest House	h	1	Leavenworth KS
+Union Park Honda	o	1	Wilmington DE
+Union Parking Garage	t	1	Towson MD
+Union Park Jaguar	o	1	Wilmington DE
+Union Park Lounge	d	1	Chicago IL
+Union Park Nutrition and Energy	d	1	Aubrey TX
+Union Park Pizza	d	1	Boston MA
+Union Park Street	t	1	Boston MA
+Union Park Tavern	d	1	Kenosha WI
+Union Park Veterinary Hospital	o	1	Cottonwood Heights UT
+Union Park Volvo Cars	o	1	Wilmington DE
+Union Parts & Recreation	o	1	Venice CA
+Union Passenger Terminal	t	1	New Orleans LA
+Union Pawn & Gun	o	1	Union SC
+Union Performance	o	1	Oklahoma City OK
+Union Perk	d	1	San Antonio TX
+Union Pet Hospital	o	1	Union KY
+Union Pets of New York	o	1	New York NY
+Union Pharmacy and Medical Supplies	p	1	Miami FL
+Union Pharmacy and Medical Supplies II	p	1	Miami FL
+Union Pharmacy Needham	p	1	Needham MA
+Union Pharmacy Newtonville	p	1	Newton MA
+Union Pie Burger + Fry	d	1	Washington DC
+Union Pie Co	d	1	Pittsburgh PA
+Union Pier Market	o	1	Union Pier MI
+Union Pier Social	d	1	Union Pier MI
+Union Pier Summer House	h	1	Union Pier MI
+Union Pig and Chicken	d	1	Pittsburgh PA
+Union Pilates	o	1	Seattle WA
+Union Pizza Llc	d	1	New Haven CT
+Union Pizza & Smash	d	1	Sioux Falls SD
+Union Pizza Works	d	1	Brooklyn NY
+Union Pizzeria	d	1	Evanston IL
+Union Pizzeria and Sports Bar	d	1	Omaha NE
+Union Pizzeria & Sports Bar	d	1	Omaha NE
+Union Place Apartments	h	1	Placentia CA
+Union Place Bar & Grill	d	1	Knoxville TN
+Union Place Coffee Roasters	d	1	Rochester NY
+Union Place South	t	1	Hartford CT
+Union Plaza Bar & Liquors	o	1	Hazlet NJ
+Union Plaza Diner	o	1	Union NJ
+Union plaza shopping center	o	1	Union NJ
+Union Plaza Tortilleria Panaderia Market	g	1	Los Angeles CA
+Union Plaza Transit Terminal Parking Garage	t	1	El Paso TX
+Union Pointe VetCare	o	1	Union KY
+Union Point Towing	o	1	Dalton GA
+Union Pool	d	1	Brooklyn NY
+Union Pork Company	g	1	West Berlin NJ
+Union Pork Store	g	1	Union NJ
+Unionport Candy Llc	g	1	Bronx NY
+Union + Post	h	1	Windham NY
+Union Post Supply	o	1	Eau Claire WI
+Union Pottery	o	1	Union ME
+Union Power and Equipment	o	1	Union SC
+Union Powersports	o	1	Blairsville GA
+Union Prescription Center	p	1	Monessen PA
+Union Prescription Center and Medical Supplies	p	1	Mt Morris MI
+Union Prime	d	1	New York NY
+Union Prime Steak & Sushi	d	1	Great Neck NY
+Union Proper	d	1	Hilton Head Island SC
+Union Provisions	d	1	Charleston SC
+Union Pub and Bistro Volcano Ca	d	1	Volcano CA
+The Union Pub and Grill	d	1	Huntington WV
+Union Pub Co Llc	d	1	Portsmouth NH
+Union Public House Galveston	d	1	Galveston TX
+The Union Public House Llc	d	1	Pensacola FL
+Union Publick House	d	1	Jim Thorpe PA
+UniÓN Puebla Produce	g	1	McAllen TX
+Union Putnam	d	1	Putnam CT
+Union Quick Mart	o	1	Union IL
+Union Quick Stop	o	1	Saint Louis MO
+Union RAC No	h	1	Uniontown PA
+Union Ramen Bar	d	1	New Orleans LA
+Union Rd	o	1	Gastonia NC
+Union Rec	d	1	Ann Arbor MI
+Union Recreation	e	1	Salt Lake City UT
+Union Repair Pro Cellphone & Computer Service	o	1	Kissimmee FL
+Union Repertory Theatre	e	1	Tulsa OK
+Union Restaurant and Bar Latino	d	1	Haverstraw NY
+Union Restaurant and Public House	d	1	Butler MO
+The Union Restaurant & Bakery	d	1	Moore OK
+Union Restaurante	d	1	Providence RI
+Union Restaurant Llc	d	1	Green Bay WI
+Union Restaurant & Lounge	d	1	Las Vegas NV
+Union Restaurants Ii Llc	d	1	Overland Park KS
+Union Retreat	o	1	San Francisco CA
+Union River Art & Frame	o	1	Ellsworth ME
+Union River Book and Toy Co	o	1	Ellsworth ME
+Union River Gallery & Custom Framing	o	1	Trenton ME
+Union River Grille	d	1	Belfair WA
+Union River Lobster Pot	d	1	Ellsworth ME
+Union Road Barbers	o	1	Gastonia NC
+Union Road Guest House	h	1	Paso Robles CA
+Union Rooftop	d	1	Minneapolis MN
+Union Rose	o	1	Portland OR
+The Union, Rose Hulman Inst Tech	d	1	Terre Haute IN
+Union Route 22 Center Store	o	1	Union NJ
+Union Row	h	1	Washington DC
+Union Sacre Winery	d	1	Paso Robles CA
+Union Sailing Club	e	1	Longmont CO
+Union Sales	o	1	Houston TX
+Union Sales Corporation	o	1	Olean NY
+Union Sales & Service	o	1	Pittstown NY
+Union Salon and Spa	o	1	Wilmington NC
+Union Salon Covina	o	1	Covina CA
+Union Salon South	o	1	Pasadena CA
+Union Salon Studio	o	1	Ocala FL
+Union Salon Suites	o	1	Union KY
+Union Saloon	d	1	Seattle WA
+Union Sandwich Co	d	1	Alexandria VA
+Union Seattle	d	1	Seattle WA
+Union - Seattle, WA	d	1	Seattle WA
+Union Service Center	o	1	Holbrook MA
+Union Service Co	o	1	San Francisco CA
+Union Services Center	o	1	Fullerton CA
+Union Shave	o	1	Saugerties NY
+Union Shoe Service	o	1	Philadelphia PA
+Union Shop Apparel	o	1	Kansas City MO
+UNION (Signature)	o	1	Union NJ
+Union Skate Center	e	1	Union SC
+Union Skate Supplies	o	1	Beaver PA
+Union Slaughter	g	1	Del Rio TX
+Union Slough National Wildlife Refuge	e	1	Bancroft IA
+Union Smith Café	d	1	Brooklyn NY
+Union Smog Test Only	o	1	Redwood City CA
+Union Smoke & Vape Shop	o	1	Colorado Springs CO
+Union Soccer Club Complex Concession Stand	e	1	Tulsa OK
+Union Social	d	1	Fort Wayne IN
+Union Social | Bowling, Axe Throwing, Arcade, & Restaurant	e	1	Harrisburg SD
+Union Social House	d	1	Durango CO
+Union South Pub & Provisions	d	1	Bennington VT
+Union Space	o	1	Little Rock AR
+Union Spa NYC	o	1	New York NY
+Union Special	d	1	Raleigh NC
+Union Speed and Style	o	1	Osseo MN
+Union Spirits	d	1	Washington NC
+The Union Sport Complex	o	1	Lyndhurst NJ
+Union Sports Bar Restaurant	d	1	New Rochelle NY
+Union Sports Inc	o	1	Whitestone NY
+Union Spot Exotics	o	1	Hartford CT
+Union Springs Associates Grocery	g	1	Union Springs AL
+Union Springs BP Station	f	1	Union Springs AL
+Union Springs Country Club	d	1	Union Springs AL
+Union Springs Home Center	o	1	Union Springs AL
+Union Springs Supermarket	g	1	Union Springs NY
+Union Sq Donuts	d	1	Hingham MA
+Union Sq Greenmarket Rockhill Bakehouse Stand	o	1	New York NY
+Union SQ plumbing and Heating	o	1	New York NY
+Union Square 14th Street	e	1	New York NY
+Union Square 14th & University Pl. NYC	e	1	New York NY
+Union Square 4K	o	1	San Francisco CA
+Union Square Artist Market	o	1	New York NY
+Union Square Beckley	d	1	Beckley WV
+Union Square Beer & Wine	d	1	Somerville MA
+Union Square Cafe	d	1	New York NY
+Union Square Cafe Ii Llc	d	1	New York NY
+Union Square Charleston	d	1	Charleston WV
+Union Square Cinemas	e	1	Union SC
+Union Squared	d	1	Evanston IL
+Union Square Daiquiris & Great Room	d	1	Bogalusa LA
+Union Square Deli	d	1	Union WA
+Union Square Disc Golf	o	1	Milford NH
+Union Square Donuts: Boston Public Market	d	1	Boston MA
+Union Square Donuts: Harvard Square	d	1	Cambridge MA
+Union Square Donuts Seaport Pop-Up	d	1	Boston MA
+Union Square East	o	1	New York NY
+Union Square Events Kitchen	d	1	New York NY
+Union Square Eye Care	o	1	Sandy UT
+Union Square Fitness	o	1	Union WA
+Union Square Flowers	o	1	San Francisco CA
+Union Square Foods	d	1	New York NY
+Union Square Foot Body Massage	o	1	Middletown Twp NJ
+Union Square Furniture	o	1	Somerville MA
+Union Square Gold Buyers	o	1	San Francisco CA
+Union Square Greenmarket	g	1	New York NY
+Union Square Guest Quarters	h	1	El Dorado AR
+Union Square Gym	o	1	San Diego CA
+Union Square Holiday Market	o	1	New York NY
+Union Square Hotel Llc	h	1	Tucson AZ
+Union Square Inn	h	1	New York NY
+Union Square Mall	o	1	Dover-Foxcroft ME
+Union Square Marketplace	o	1	Union City CA
+Union Square/Market Street station	t	1	San Francisco CA
+Union Square Music Hall	e	1	Newark OH
+Union square N, R, Q train station	t	1	New York NY
+Union Square Pharmacy Inc	p	1	Lakewood CO
+Union Square Pizza and Pasta	d	1	Woonsocket RI
+Union Square Pizza & Kitchen	d	1	San Francisco CA
+Union Square Pizza & Sub	d	1	Somerville MA
+Union Square Pizzeria	d	1	Leominster MA
+Union Square Play	e	1	New York NY
+Union Square Plaza Hotel	h	1	San Francisco CA
+Union Square Restaurant	d	1	Newburgh NY
+Union Square Savings Bank Site	e	1	New York NY
+Union Square SF	d	1	San Francisco CA
+Union Square Smoke Shop	o	1	Somerville MA
+Union Square Sports Bar	d	1	San Francisco CA
+Union Square Station	t	1	Washington DC
+Union Square Stress Reduction Center	o	1	San Francisco CA
+Union Square Studio	o	1	San Francisco CA
+Union Square Subway	d	1	New York NY
+Union Square Supply	o	1	New York NY
+Union Square Tailors	o	1	New York NY
+Union Square - Unique Event or Rental Space	e	1	Alexandria VA
+Union Square Veterinary Clinic	o	1	Somerville MA
+Union Square Wine and Spirits	o	1	New York NY
+Union Square Wine & Spirits	o	1	San Francisco CA
+Union Stage	e	1	Washington DC
+Union Standard Barber Collective	o	1	Indianapolis IN
+Union Standard Electric	o	1	Hampstead MD
+Union Star Cheese Factory	g	1	Wolf River WI
+Union Star International Llc	g	1	Charlottesville VA
+Union Star Station	f	1	Union Star MO
+Union Station 1820	o	1	Marysville OH
+Union Station (Albany, New York)	t	1	Albany NY
+Union Station Alliance Llc	h	1	Loveland CO
+Union Station Amtrack	t	1	Portland OR
+Union Station Amtrak	t	1	St Louis MO
+Union Station Barber Shop	o	1	Utica NY
+Union Station Bar & Grill	d	1	Texarkana AR
+Union Station Brewery	d	1	Providence RI
+Union Station Brewing Company	d	1	Jesup GA
+Union Station Brick & Materials Co	o	1	Nashville TN
+Union Station by JP's	d	1	Manhattan KS
+Union Station (Chatham, New York)	t	1	Chatham NY
+Union Station (Columbia, South Carolina)	t	1	Columbia SC
+Union Station (Columbia, Tennessee)	t	1	Columbia TN
+Union Station CrossFit	o	1	Chicago IL
+Union Station Deli	d	1	Bakersfield CA
+Union Station Deli and Event Center	d	1	Joplin MO
+Union Station Deli & Catering	d	1	Raleigh NC
+Union Station Deli & Sweets	d	1	Monroe NC
+Union Station. Denver, Colorado	t	1	Denver CO
+Union Station Diner	d	1	New Braunfels TX
+Union Station-Downtown St Louis	o	1	St Charles MO
+Union Station (Erie, Pennsylvania)	t	1	Erie PA
+Union Station Event Parking	e	1	Wichita KS
+Union Station Farmers Market	o	1	Denver CO
+Union Station Fish House	d	1	Union MS
+Union Station Flowers & Gifts	o	1	Chicago IL
+Union Station Food Court	d	1	Washington DC
+Union Station Food & Ice Cream	d	1	Union City MI
+Union Station (Gary, Indiana)	t	1	Gary IN
+Union Station Hair Designers	o	1	Starkville MS
+Union Station Homes in Cumming	o	1	Cumming GA
+Union Station (Jackson, Mississippi)	t	1	Jackson MS
+Union Station Kansas City	t	1	Kansas City MO
+Union Station Llc	d	1	Harrisonburg VA
+Union Station LoDo	d	1	Denver CO
+Union Station/LoDo/Coors Field (RTD)	t	1	Denver CO
+Union Station Lot	t	1	Northampton MA
+Union Station (Louisville)	t	1	Louisville KY
+Union Station Market	g	1	Seattle WA
+Union Station Memories Museum	e	1	St Louis MO
+Union Station (Meridian, Mississippi)	t	1	Meridian MS
+Union Station Model Train Experience	t	1	Kansas City MO
+Union Station Music Depot	e	1	Union SC
+The Union Station Nashville Yards, Autograph Collection	h	1	Nashville TN
+Union Station (New Haven)	t	1	New Haven CT
+Union station (NJ Transit)	t	1	Union NJ
+Union Station (Northampton, Massachusetts)	t	1	Northampton MA
+Union Station (Oklahoma City)	t	1	Oklahoma City OK
+Union Station (Owensboro, Kentucky)	t	1	Owensboro KY
+Union Station Parking	t	1	Los Angeles CA
+Union Station (Petersburg)	t	1	Petersburg VA
+Union Station Philadelphia	t	1	Philadelphia PA
+Union Station (Pine Bluff, Arkansas)	e	1	Pine Bluff AR
+Union Station (Pittsfield, Massachusetts)	t	1	Pittsfield MA
+Union Station Pizza	d	1	Phillipsburg NJ
+Union Station Plaza	o	1	Portland ME
+Union Station (Providence)	t	1	Providence RI
+Union Station Railroad Museum	e	1	Aberdeen NC
+Union Station (Salisbury, Maryland)	t	1	Salisbury MD
+Union Station's Best Shoe Shine and Repair	o	1	Los Angeles CA
+Union Station Self Park	t	1	Chicago IL
+Union Station Shore Shine	o	1	Baltimore MD
+Union Station Smokehouse	d	1	Durand MI
+Union Station/South 19th Street station	t	1	Tacoma WA
+Union Station (South Bend, Indiana)	t	1	South Bend IN
+Union Station Sports Bar	d	1	Saginaw MI
+Union Station Sports Bar & Grill	d	1	Cedar Rapids IA
+Union Station, Springfield MA	t	1	Springfield MA
+Union Station (St. Louis)	t	1	St Louis MO
+Union Station St. Louis, Mo	t	1	St Louis MO
+Union Station (Tacoma, Washington)	t	1	Tacoma WA
+Union Station Theater District	e	1	Kansas City MO
+Union Station Thrift	o	1	Bemidji MN
+Union Station Valet	t	1	Denver CO
+Union Station Vintage	o	1	Houston TX
+Union Station Wakefield Nh	e	1	Union NH
+Union Station (Walpole, Massachusetts)	t	1	Walpole MA
+Union Station - Washington D.C. (WAS)	t	1	Hyattsville MD
+Union Station West	t	1	Los Angeles CA
+Union Station, West Hall	t	1	Washington DC
+Union Station West Lot	t	1	St Louis MO
+Union St. Auto Repair	o	1	Earlville IL
+union st auto sales	o	1	Lafayette IN
+Union St Cafe	d	1	Franklin MA
+Union Steaks	d	1	Uppr Chichstr PA
+Union Steel Of Texas	o	1	Odessa TX
+Union St Hydration Bar & Aesthetics	o	1	New Bedford MA
+Union Still	d	1	Manawa WI
+Union St (Lot 14)	t	1	Akron OH
+Union St Pojangmacha	d	1	Flushing NY
+Union Street	o	1	San Francisco CA
+Union Street Antiques	o	1	Rochester NH
+Union Street Athletic Complex	o	1	Bangor ME
+Union Street Automotive Inc	o	1	Newark NY
+Union Street Bakehouse	d	1	Plainfield CT
+Union Street Bakery And Cake Shop	d	1	Brunswick ME
+Union Street Barbers	o	1	Clarksville TN
+Union Street Bed & Breakfast	h	1	Brooklyn NY
+Union Street Bistro & Bakery	d	1	Easthampton MA
+Union Street Boxing	o	1	Woburn MA
+Union Street Brewing Co. - Hudson	d	1	Hudson NY
+Union Street Brewing Co. Kingston	d	1	Kingston NY
+Union Street Carvery	d	1	Irvine CA
+Union Street Coffee House	d	1	Spencerport NY
+Union Street Coffee Roastery	d	1	San Francisco CA
+Union Street Coffee Shop	d	1	Petersburg VA
+Union Street Convenience Store	o	1	Wynne AR
+Union Street Dance	o	1	Brooklyn NY
+Union Street Deli	d	1	Hackensack NJ
+Union Street Deli & Pizza Inc	g	1	Montgomery NY
+Union Street Diner	d	1	Athens OH
+Union Street Driving Range	o	1	Bangor ME
+Union Street Eatery	d	1	Spencerport NY
+Union Street Fields	o	1	Bangor ME
+Union Street Flowers & Gifts	o	1	Westfield IN
+Union Street Garage, Inc	o	1	San Francisco CA
+Union Street Gastropub	d	1	San Francisco CA
+Union Street Grille	d	1	Bryan OH
+Union Street Grocery	o	1	Brandon VT
+Union Street Guest House	h	1	Hudson NY
+Union Street Guitar Works	o	1	Occoquan VA
+Union Street Hair Salon	o	1	Milton DE
+Union Street Hairworkx	o	1	Greenville OH
+Union Street Hotel Opco Llc	h	1	New York NY
+Union Street Ice Cream	d	1	Windsor CT
+Union Street Jewelers	o	1	San Francisco CA
+Union Street Lanes	e	1	Holbrook MA
+Union Street Lodging	h	1	Austin NV
+Union Street Market, Washington DC	d	1	Washington DC
+Union Street Meats	g	1	Spartanburg SC
+Union Street Medspa	o	1	San Francisco CA
+Union Street Office	o	1	Schenectady NY
+Union Street Papery	o	1	San Francisco CA
+Union street Parking structure	t	1	Pasadena CA
+Union Street Partners Llc	o	1	Hialeah FL
+Union Street Perk	d	1	Newport WA
+Union Street Pizza	d	1	Brooklyn NY
+Union Street Players	e	1	Pella IA
+Union Street Players Costume Shop	o	1	Pella IA
+Union Street Plaza	o	1	San Francisco CA
+Union Street Plaza Garage	o	1	San Francisco CA
+Union Street Produce Company	g	1	San Francisco CA
+Union Street Pub	d	1	Wilmington DE
+Union Street Public House	d	1	Alexandria VA
+Union Street Restaurant, Bar & Patio	d	1	Newton MA
+Union Street Salon	o	1	London OH
+Union Street Sandwich Company	d	1	Pasadena CA
+Union Street Shop	o	1	New Orleans LA
+Union Street Social	d	1	Emporia KS
+Union Street Square- Belk Building	d	1	Concord NC
+Union Street Station Guest House	t	1	Magnolia AR
+Union Street Styles	o	1	Sumner IA
+Union Street Taproom	d	1	Erwin TN
+Union Street Theatre	e	1	Danville VA
+Union Street Towing	o	1	Bangor ME
+Union Street Veterinary Hospital	o	1	Schenectady NY
+Union Street Wine and Spirits	o	1	New York NY
+Union Street Wine & Liquor	o	1	Flushing NY
+Union Street Wines & Liquors	o	1	Franklin MA
+Union Street Yoga	o	1	Worcester MA
+Union Strength and Conditioning	o	1	Schenectady NY
+Union St Salon	o	1	Nashville TN
+Union St Salon, Jessica Lee	o	1	Kingston Springs TN
+Union St Sourdough	d	1	Camden ME
+The Union Studios Northside	o	1	Spokane WA
+UNION Studio Tampa	o	1	Tampa FL
+Union St Wine and Spirits	o	1	Shelbyville TN
+The Union St. Yard	e	1	Warsaw IN
+Union Style Studio	o	1	Lafayette IN
+Union sub	d	1	Chicago IL
+Union Suites	h	1	Oblong IL
+Union Superette 2	d	1	Jersey City NJ
+Union Supermarket Providence	g	1	Providence RI
+Union Super Store	o	1	Paterson NJ
+Union supper club	d	1	Union IA
+Union Supper Pub	d	1	Sturgeon Bay WI
+Union Supply	o	1	Jacksonville FL
+Union Supply Company Hardware	o	1	Union MS
+Union Sushi + Barbeque Bar	d	1	Chicago IL
+Union Sushi & Steak	d	1	Southampton NY
+Union Swapmeet	o	1	Los Angeles CA
+Union Symphony Orchestras	e	1	Monroe NC
+Union Table & Tap	d	1	Henrico County VA
+Union Tandoori	d	1	Schenectady NY
+Union Tank Car Co	o	1	Chester PA
+Union Tap Beer & Wine Bar	t	1	Dallas TX
+The Union Tap House	d	1	Philadelphia PA
+The Union Taproom and Restaurant	d	1	Pocatello ID
+Union Taproom & Pizza Kitchen	d	1	Winter Haven FL
+Union Taverne Llc	d	1	Woodland Park NJ
+Union Tavern - Local 902	d	1	Anacortes WA
+Union Tavern Pok	d	1	Poughkeepsie NY
+The Union Tavern: Restaurant and Event Space	d	1	Rochester NY
+Union Tea Cafe	d	1	Olean NY
+Union Technology Corporation	o	1	Monterey Park CA
+Union Tee Golf	o	1	Olean NY
+Union Teller Coffee Counter	d	1	Nashville TN
+Union Teller Delicatessen	d	1	Nashville TN
+Union Teriyaki and Burgers	d	1	Seattle WA
+Union Terminal - Cmc	e	1	Cincinnati OH
+Union Terminal Piers	o	1	Mackinac Island MI
+Union Theatres	e	1	Union NJ
+Union Threading	o	1	Appleton WI
+Union Three	o	1	Tampa FL
+Union Tire	o	1	Yorkville WI
+Union Tire & Auto Center	o	1	Union OH
+Union Tire LLC	o	1	Kodiak AK
+Union Tires and Wheels Inc	o	1	Bakersfield CA
+Union Tire Service	o	1	Sanford NC
+Union Tire Shop	o	1	Dallas TX
+Union Tobacco	o	1	St Paul MN
+Union Tobacco Mart	o	1	Union MS
+Uniontown Antique Mall	o	1	Uniontown OH
+Uniontown Antique Shoppe	o	1	Uniontown OH
+Uniontown Auto Spring Co	o	1	Uniontown PA
+Uniontown Barber Shop	o	1	Uniontown OH
+Uniontown Bar & Grill at Harkers Hollow	d	1	Phillipsburg NJ
+Uniontown Beer	d	1	Uniontown PA
+Uniontown Brewing Co. of Ashland, OH	d	1	Ashland OH
+Union Town Center	o	1	Indian Trail NC
+Uniontown Detailing	o	1	Uniontown PA
+Uniontown Diner	d	1	Union Twp PA
+Uniontown DQ Grill & Chill - Connellsville Street	d	1	Uniontown PA
+Uniontown Farm and Produce Stand	g	1	Phillipsburg NJ
+Uniontown Fireman's Social Hall	e	1	Uniontown PA
+Uniontown Food Mart	g	1	Uniontown KY
+Uniontown Grocery	g	1	Uniontown AR
+Uniontown Industrial Equipment	o	1	Lemont Furnace PA
+Uniontown Kawasaki	o	1	Smock PA
+Uniontown Koa Holiday	h	1	Connellsville PA
+Uniontown Liquidation Outlet	o	1	Uniontown PA
+Uniontown Mall	o	1	Uniontown PA
+Uniontown Market & Smoke Shop	o	1	Uniontown PA
+Uniontown Moose Lodge 20	h	1	Uniontown PA
+Uniontown Owl’s Nest	d	1	Astoria OR
+Uniontown Pharmacy	p	1	Uniontown OH
+Union Town Provisions	d	1	Lorain OH
+Uniontown Rising Hospitality Llc	h	1	Uniontown PA
+Union Township Historic	e	1	Union NJ
+Uniontown Shopping Center	o	1	Uniontown PA
+Uniontown Star Hospitality Llc	h	1	Uniontown PA
+Uniontown Tire Co Inc	o	1	Uniontown OH
+Uniontown Veterinary Clinic	o	1	Uniontown OH
+Union Town Woodshop	o	1	Livonia MI
+Uniontown Worship & Service Center	o	1	Uniontown PA
+Union Track Field	e	1	Tulsa OK
+Union Trail Brewing	d	1	Belle Plaine MN
+Union Trailer and Power Equipment	o	1	Chippewa Falls WI
+UNION Training & Performance	o	1	San Jose CA
+Union Train Station	t	1	Petersburg VA
+Union Transfer	e	1	Philadelphia PA
+Union Transmission Parts	o	1	Brooklyn NY
+Union Travel & Multi Service	v	1	Lynn MA
+Union Travel Services	v	1	Yorkville IL
+Union Tree Services	o	1	Sacramento CA
+Union Truck Repair Inc	o	1	Patterson CA
+Union Truck Tire Services	o	1	Ann Arbor MI
+Union True Value	o	1	Union ME
+The Union Trust Building	d	1	Washington DC
+Union Turnpike Restaurant Llc	d	1	Melville NY
+Union Turnpike Restaurant, Llc Dba K.pac	d	1	New Hyde Park NY
+Union Tuttle Stadium	e	1	Tulsa OK
+Union Twist	o	1	Allston MA
+Union Twist Cannabis Co	o	1	Framingham MA
+Union Twist - NOW OPEN	o	1	Framingham MA
+Union Underwear Company	o	1	Bowling Green KY
+Union University Wellness Center	o	1	Jackson TN
+Union Urena Supermarket	g	1	Camden NJ
+Union Used Auto Parts, service, and repair	o	1	Union NH
+Union U-Wear Spirit Store	o	1	Tulsa OK
+Union Vacations	v	1	Sacramento CA
+Union Vacuum	o	1	Union NJ
+Union Valero	f	1	Union NJ
+Union Valley Book Affair	o	1	Dodgeville WI
+Union Valley Farms	g	1	Nixon TX
+Union Valley Music Barn	e	1	Whiteville NC
+Union Valley Reservior - West Point Campground	h	1	Pollock Pines CA
+Union Valley Sawmill	o	1	Westminster MD
+Union Valley Vineyard & Winery	d	1	Hokah MN
+Union Vapors 570	o	1	Dickson City PA
+Union Variety	o	1	Lynn MA
+Union Veterinary Associates	o	1	Union MO
+Union Village	f	1	Bakersfield CA
+Unionville Auto Body	o	1	Unionville CT
+Unionville Automotive	o	1	Hilltown Twp PA
+Unionville Barber Shop	o	1	Unionville NC
+Unionville Cafe	d	1	Wallkill NY
+Unionville Cafe And Ice Cream Shoppe	d	1	Unionville MI
+Unionville Equine	o	1	Oxford PA
+Unionville Family Restaurant	d	1	Unionville CT
+Unionville Florist	o	1	Rhoadesville VA
+Unionville Grocery	o	1	Monroe NC
+Unionville Gym	o	1	Macon GA
+Unionville Mart	f	1	Unionville CT
+Unionville Mini Market	g	1	Shelbyville TN
+Unionville Museum	e	1	Unionville CT
+Unionville Organic Market	o	1	Unionville CT
+Unionville Small Animal Associates	o	1	Unionville PA
+Unionville Station Townhomes	h	1	Hilton NY
+Unionville Tavern	d	1	Hawthorne NY
+Unionville Tire & Auto	o	1	Monroe NC
+Unionville Tire Service	o	1	Unionville VA
+Unionville Veterinary Clinic	o	1	Unionville MO
+Unionville Vineyards	d	1	Ringoes NJ
+Unionville Walk	h	1	East Marlborough Twp PA
+Unionville Water Park	e	1	Unionville MO
+Union & Vine	d	1	Atascadero CA
+Union Vital Care	p	1	New Hyde Park NY
+Union Way	o	1	Portland OR
+Union Weber Autocare	o	1	St Louis MO
+Union Wellness	o	1	Seattle WA
+Union Wellness Tacoma	o	1	Tacoma WA
+Union West	h	1	Chicago IL
+Union West Apartments	h	1	Lakewood CO
+Union West Auto Sales	o	1	Union City NJ
+Union Wharf Market	g	1	Portland ME
+Union Whiskey	d	1	Olean NY
+Union Wholesale Company	o	1	Wilmington DE
+Union Wholesale Food Company	g	1	Oakland CA
+Union Window Shade & Awning Co	o	1	Union NJ
+Union Wine and Liquor	o	1	Cheektowaga NY
+Union Wine and Liquors	o	1	Wilmington DE
+Union Wine Co	d	1	Anacortes WA
+Union Wine & Liquor	o	1	Cheektowaga NY
+Union Wine & Liquors	o	1	West Islip NY
+Union Wine & Spirits	o	1	Lakewood CO
+Union Wireless	o	1	St Louis MO
+Union Wood Fired Grill	d	1	Oklahoma City OK
+Union Woodshop	d	1	Clarkston MI
+Union Works Brewing Co	d	1	Humboldt KS
+Union Works Kitchen & Cafe	d	1	Narrowsburg NY
+Union Yards	d	1	Chester PA
+Union Yoga and Wellness	o	1	Fortville IN
+Union Yoga Co	o	1	Everett WA
+Union Yoga Studio	o	1	Powell OH
+Union Bay Campground	h	1	
+Union City, GA	d	1	
+Union Kitchen Grocery	g	1	
+Union Meat Co	d	1	
+Union Place Gym	o	1	
+Union Reservoir East Campground	h	1	
+Union River Big Bear Campground	h	1	
+Union Springs, AL	d	1	
+Union Stage Tap Room	d	1	
+Union Station #2	d	1	
+Uniontown Bar and Grill	d	1	
+Union West Campground	h	1	
+Union West-Grinder's Switch Metroplex	h	1	

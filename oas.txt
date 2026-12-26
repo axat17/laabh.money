@@ -1,0 +1,1319 @@
+Oasis	d	74	Greensboro NC;Houston TX;Hershey PA
+Oasis Cafe	d	51	New York NY;Chicago IL;Tempe AZ
+Oasis Car Wash	o	34	Garden City KS;Jackson MI;Mesa AZ
+Oasis Restaurant	d	28	Fort Myers FL;Nashville TN;Miami FL
+Oasis Spa	o	28	Denville NJ;Las Vegas NV;Albuquerque NM
+Oasis Nail Spa	o	27	Nottingham MD;Omaha NE;West Hempstead NY
+Oasis Massage	o	24	Auburn AL;West Covina CA;Westminster CO
+Oasis Nails & Spa	o	22	Keller TX;Duvall WA;San Antonio TX
+Oasis Salon	o	22	Newport News VA;Cutler Bay FL;Lake Geneva WI
+Oasis Bar & Grill	d	21	Lee MA;Mobile AL;Roswell NM
+Oasis Day Spa	o	21	New York NY;Columbia MD;Arvada CO
+Oasis Market	g	7	Los Angeles CA;Redlands CA;Inglewood CA
+Oasis Market	o	6	Desert Hot Springs CA;Eden Prairie MN;South San Francisco CA
+Oasis Market	f	5	Baytown TX;Saint Paul MN;Crows Landing CA
+Oasis Nails	o	19	Franklin Lakes NJ;Sacramento CA;McKinney TX
+Oasis Hair Salon	o	16	Huntington Beach CA;Giddings TX;New Port Richey FL
+Oasis Lounge	d	16	Oakland CA;Ash Fork AZ;Philadelphia PA
+Oasis Motel	h	16	New York NY;Tulsa OK;Truth or Consequences NM
+Oasis Bar	d	14	Columbus NE;Orofino ID;Mt Morris MI
+Oasis Stop 'N Go	o	10	Twin Falls ID;Jerome ID;Paul ID
+Oasis Salon & Spa	o	12	Lodi CA;Springfield OH;Mill Hall PA
+Oasis Massage Spa	o	11	Edmond OK;Pembroke Pines FL;Hicksville NY
+Oasis Hookah Lounge	d	10	Albuquerque NM;North Brunswick NJ;Lafayette LA
+Oasis Nails and Spa	o	10	Vancouver WA;Sulphur Springs TX;Portland ME
+Oasis Salon and Spa	o	10	Bossier City LA;Gladwin MI;Rocky Mount VA
+Oasis Bar and Grill	d	9	Taft CA;Hicksville OH;Southport NC
+Oasis Grill	d	9	San Francisco CA;Lake Havasu City AZ;Jamesville NC
+Oasis Massage Therapy	o	9	Conway AR;Grover Beach CA;Allentown PA
+Oasis Nail Bar	o	9	Cypress TX;Grand Prairie TX;Carmel CA
+Oasis Tanning Salon	o	9	Lacey WA;Raynham MA;Philadelphia PA
+Oasis Tavern	d	8	Fort Smith AR;Jersey City NJ;Auburn GA
+Oasis Auto Spa	o	7	McKinney TX;Idaho Falls ID;Henderson NV
+Oasis Beauty Salon	o	7	Ponca City OK;Vallejo CA;South Gate CA
+Oasis Coffee House	d	7	Belden NE;Lexington MI;Grand Island NE
+Oasis Diner	d	7	White Plains NY;Burlington VT;Plainfield IN
+Oasis Drive Thru	o	6	Bellefontaine OH;Blanchard OK;El Paso TX
+Oasis Nutrition	d	6	Derby NY;Appleton WI;De Soto KS
+Oasis RV Park	h	7	Van Horn TX;Hollister MO;Irrigon OR
+Oasis Coffee Shop	d	6	Tipton IA;Bronx NY;Rockbridge OH
+Oasis Liquors	o	6	El Paso TX;Chattanooga TN;Marengo IN
+Oasis Pizza	d	6	Pittsburgh PA;Bradley Beach NJ;Northglenn CO
+Oasis Smoke Shop	o	6	Cheektowaga NY;Hammond IN;Phoenix AZ
+Oasis Auto Sales	o	5	Weeping Water NE;Phoenix AZ;Conover NC
+Oasis Barbershop	o	5	Lincoln NE;Boca Raton FL;Moorpark CA
+Oasis Food Mart	f	2	Harriman TN;Lake Havasu AZ
+Oasis Liquor	o	4	Winfield TX;Pequot Lakes MN;Cypress TX
+Oasis Med Spa	o	5	Stuart FL;Madison AL;Saginaw TX
+Oasis Tanning	o	5	Paducah KY;Little Rock AR;Sierra Vista AZ
+Oasis Therapeutic Massage	o	5	Grandview WA;Farmington Hills MI;Palmview TX
+Oasis Campground	h	4	Ontario OR;Hancock WI;Clearlake Oaks CA
+Oasis Deli	d	4	Leighton AL;San Jose CA;Las Vegas NV
+Oasis Esthetics	o	4	Bartlett TN;Longwood FL;Missoula MT
+Oasis Express	d	2	Houston TX;Sacramento CA
+Oasis Express	o	2	Dunedin FL;Cleveland TN
+Oasis Express Car Wash	o	4	Thomasville GA;Marietta GA;Yuma AZ
+Oasis Express Wash	o	4	Valdosta GA;Albany GA;Moultrie GA
+Oasis Hair Design	o	4	Los Angeles CA;Pittsfield MA;Alma NE
+Oasis Inn	h	4	San Francisco CA;Borrego Springs CA;Oacoma SD
+Oasis Massage Studio	o	4	St. Peters MO;Wapakoneta OH;Newburgh IN
+Oasis Medical Spa	o	4	Summerville SC;Houma LA;Fredonia KS
+Oasis Mediterranean Cuisine	d	4	Livonia MI;Warren MI;Brea CA
+Oasis Mediterranean Restaurant	d	4	Gallup NM;Carmichael CA;New York NY
+Oasis Mexican Restaurant	d	4	Ridgecrest CA;Crest Hill IL;Spring TX
+Oasis Nail and Spa	o	4	Cordova TN;Rochester Hills MI;Ventura CA
+Oasis Nail Lounge	o	4	Houston TX;Fultondale AL;Reno NV
+Oasis Nail Salon	o	4	New York NY;North Myrtle Beach SC;Salem OR
+Oasis Restaurant & Bar	d	4	Sarasota FL;West Fargo ND;New York NY
+Oasis Tan	o	4	Lacey WA;Aurora MN;Mason City IA
+Oasis Tea Zone	d	4	Seattle WA;Renton WA;Edmonds WA
+Oasis Window Tinting	o	4	Lawrenceville GA;Buford GA;Atlanta GA
+Oasis Wine & Spirits	o	4	Centennial CO;Malvern PA;Des Moines IA
+Oasis Auto Wash	o	3	Webster TX;Norwich CT;Stafford CT
+Oasis Beauty Bar	o	3	Toms River NJ;Dickson TN;Morristown TN
+Oasis Beauty Supply	o	2	Pensacola FL;Lynn MA
+Oasis Beauty Supply	h	1	Bronx NY
+Oasis Car Care	o	3	Baton Rouge LA;Houston TX;Maysville NC
+Oasis Car Spa	o	3	Sherman TX;Jacksonville NC;Fayetteville NC
+Oasis Club	d	2	Hamilton MT;Bridgeport CT
+Oasis Club	e	1	Breckenridge TX
+Oasis Daiquiris	o	1	Monroe LA
+Oasis Daiquiris	d	2	West Monroe LA;Ruston LA
+Oasis Dance Center	o	3	Temecula CA;Buffalo NY;Tonawanda NY
+Oasis Falafel	d	3	Omaha NE;New York NY;Iowa City IA
+Oasis Food Store	o	2	Fort Worth TX;Medina TN
+Oasis Food Store	f	1	Midlothian TX
+Oasis Foot Spa	o	3	Wheaton IL;Cranston RI;Portland OR
+Oasis Garden Hydroponics	o	3	Hialeah FL;Miami FL;Tampa FL
+Oasis Gift Shop	o	3	San Diego CA;Orange Beach AL;Austin TX
+Oasis Healing Center	o	3	Los Angeles CA;Orleans MA;Moore OK
+Oasis Health Center	o	3	Arcadia CA;Garland TX;Phillipsburg NJ
+The Oasis Hotel	h	3	Shorter AL;Fort Lauderdale FL;New Alexandria PA
+Oasis Inn & Suites	h	3	Lake Charles LA;Twentynine Palms CA;Lincoln NE
+Oasis Kitchen	d	3	Dearborn MI;Galveston TX;Oakland CA
+Oasis Lanes	e	3	Union MO;Apple Valley CA;El Paso TX
+Oasis Lodge	h	3	Carrizo Springs TX;Las Vegas NV;Pleasanton TX
+Oasis Massage and Wellness	o	3	New Braunfels TX;Kendallville IN;Gulf Breeze FL
+Oasis Massage Therapy, LLC	o	3	Wilmington NC;Buffalo WY;Orange City FL
+Oasis Mexican Grill	d	3	Springdale OH;Denver CO;Collingswood NJ
+Oasis Mini Mart	o	2	Glendale AZ;Chicago IL
+Oasis Mini Mart	f	1	Newman CA
+Oasis Nails & Day Spa	o	3	Wood Village OR;Hilltown Twp PA;Dedham MA
+Oasis Pet Spa	o	3	Mt Airy NC;Castle Rock CO;Franktown CO
+Oasis Pharmacy	p	3	Falls Church VA;Victorville CA;Sugar Land TX
+Oasis Pub	d	3	Fort Lauderdale FL;Erie PA;New London CT
+Oasis Raspados	d	3	Phoenix AZ;Glendale AZ;Mesa AZ
+Oasis Resort	h	3	Mesquite NV;Gulfport MS;Palm Springs CA
+Oasis Salon And Day Spa	o	3	Goldsboro NC;Lavonia GA;Joplin MO
+Oasis Shaved Ice	d	3	Cocoa Beach FL;West Blocton AL;Woodbridge VA
+Oasis Skin Care	o	3	Eagle ID;Orangeburg SC;Colonia NJ
+Oasis Spa & Salon	o	3	Woodinville WA;Macomb MI;Yakima WA
+Oasis Studio	o	3	Ellenville NY;Lancaster PA;Saint George UT
+Oasis Travel Center	f	2	Robertsdale AL;Gascozark MO
+Oasis Travel Center	o	1	North Platte NE
+Oasis Water Park	e	3	El Paso TX;Phoenix AZ;Bloomingdale IL
+Oasis Wellness Center	o	3	Fairfax VA;Thousand Oaks CA;Bartonville TX
+Oasis Wellness Spa	o	3	Syracuse NY;Bellevue WA;Walnut Creek CA
+Oasian	d	2	Mesa AZ;Seattle WA
+Oasis Animal Hospital	o	2	Chandler AZ;Henderson NV
+Oasis Apartments	h	2	Sierra Vista AZ;Galveston TX
+The Oasis at Death Valley	h	2	Furnace Creek CA;Death Valley CA
+Oasis Auto Body	o	2	Skokie IL;Sayreville NJ
+Oasis Auto Center	o	2	Tempe AZ;Gilbert AZ
+Oasis Balayage Studio	o	2	Metairie LA;Mandeville LA
+Oasis Bar and Casino	d	2	Glendive MT;Shelby MT
+OASIS BAR and Lounge	d	2	Pensacola FL;Melbourne Beach FL
+Oasis Bar & Grille	d	2	Scottsdale AZ;Palm Desert CA
+Oasis Bar & Restaurant	d	2	Van Nuys CA;Newark NJ
+Oasis Beauty	o	2	La Fayette GA;Texarkana TX
+Oasis Beauty Lounge	o	2	Hillsboro OR;York PA
+Oasis Beauty Studio Llc	o	2	Hales Corners WI;Milwaukee WI
+Oasis Body Sculpting	o	2	Charlotte NC;Yucaipa CA
+Oasis Bodywork	o	2	Berwick PA;Mt Dora FL
+The Oasis: Cafebar	d	2	Morristown VT;Las Vegas NV
+Oasis Cafe Grill	d	2	Mason OH;Atlanta GA
+Oasis Cafeteria	d	2	Miami FL;Hialeah FL
+Oasis Canteen	d	2	Bay Lake FL;Glendale AZ
+Oasis Catering	d	2	Morrow GA;Medford MA
+Oasis Christian Book Store	o	2	Hesperia CA;Farmington MO
+Oasis Day Spa and Wellness	o	2	Anderson SC;Clemson SC
+Oasis Day Spa & Salon	o	2	Carrollton GA;Kill Devil Hills NC
+Oasis discotec	d	2	Baltimore MD;Little Rock AR
+Oasis Food Truck	d	2	Boston MA;Odessa TX
+Oasis Galley	d	2	Jacksonville FL;West Point NY
+Oasis Gaming	e	1	Grand Junction CO
+Oasis Gaming	o	1	Waco TX
+Oasis Greenhouse	o	2	Hagerstown MD;Fairview MT
+Oasis Grill & Bar	d	2	Brentwood CA;Corpus Christi TX
+Oasis Grooming	o	2	Bozeman MT;Hernando MS
+Oasis Guest House	h	2	Boston MA;Key West FL
+Oasis Hair	o	2	Spokane Valley WA;Spokane WA
+Oasis Hair Lounge	o	2	Rogers MN;Maple Grove MN
+Oasis Hair & Nail Salon	o	2	Allentown PA;Tyler TX
+Oasis Hair Studio	o	2	Myrtle Beach SC;Geneva IL
+Oasis Hair & Tanning	o	2	Greers Ferry AR;Mars Hill ME
+Oasis hand car wash	o	2	Phoenix AZ;Las Vegas NV
+Oasis Haven	d	1	Philadelphia PA
+Oasis Haven	o	1	Costa Mesa CA
+Oasis Healing Arts	o	2	Bozeman MT;Woodbridge CT
+Oasis Hot Tub Gardens	o	2	Kalamazoo MI;Comstock Park MI
+Oasis Inn and Suites	h	2	Fallon NV;Santa Barbara CA
+Oasis International Market	g	2	Plano TX;Cheektowaga NY
+Oasis Lawn Care	o	2	Kalamazoo MI;Coulee Dam WA
+Oasis Lebanese Cuisine	d	2	Beaverton OR;Hillsboro OR
+Oasis Luxury Smart Homes	o	2	Newport Beach CA;Long Beach CA
+Oasis Massage Salon	o	2	Conroe TX;Houston TX
+Oasis Medaesthetics	o	2	Douglas GA;Cary NC
+Oasis Mediterranean Grill	d	2	Minneapolis MN;Cincinnati OH
+Oasis Nails Salon	o	2	Santa Clara CA;Vancouver WA
+The Oasis Nails & Spa Llc	o	2	Warren OH;Howland Twp OH
+Oasis Nails & Spa Salon	o	2	San Jose CA;Freeport NY
+Oasis Nightclub	d	2	Hereford TX;Huntsville AL
+Oasis of Beauty	o	2	Louisville KY;Chicago IL
+oasis of st lucie	o	2	Port Saint Lucie FL;Port St Lucie FL
+Oasis Outdoors	o	2	St Augustine FL;North Fort Myers FL
+Oasis Palisades	o	2	Pacific Palisades CA;Santa Monica CA
+Oasis Pastry Shop	d	2	Hillside NJ;Elizabeth NJ
+Oasis Pilates	o	2	Phoenix AZ;Matthews NC
+Oasis Pilates Studio	o	2	Goshen IN;Ridgefield NJ
+Oasis Quench	d	2	Scottsdale AZ;Phoenix AZ
+The Oasis Relaxation Center	o	2	Kerrville TX;Little Elm TX
+Oasis Restaurant and Bar	d	2	Selma AL;Austin TX
+Oasis Restaurant and Lounge	d	2	Farmersburg IN;Fairbanks AK
+The Oasis Restaurant & Delivery	d	2	Perrysburg OH;Toledo OH
+Oasis Room	d	2	Laramie WY;Perry Township OH
+Oasis RV	o	2	Marion IL;Tucson AZ
+Oasis Sales	o	2	Perry MO;Tempe AZ
+Oasis Salon & Day Spa	o	2	West Chatham MA;Bartow FL
+Oasis Salon Suites	o	2	Port St Lucie FL;Richmond VA
+Oasis Saloon	d	2	Sanger CA;Sorrento FL
+Oasis Sauna	o	2	San Gabriel CA;Whitney TX
+The Oasis Southwest Grill	d	2	Kuttawa KY;Madisonville KY
+OASIS Spa Massage	o	2	Phoenix AZ;Pasadena CA
+Oasis Spa & Wellness	o	2	Overland Park KS;Oviedo FL
+Oasis Sun Spa	o	2	Philadelphia MS;Ashland KY
+Oasis Super Wash	o	2	Stafford TX;Brownfield TX
+Oasis Tans	o	2	Gillette WY;Emory TX
+Oasis Thai Massage	o	2	Katy TX;Fort Mohave AZ
+Oasis Thrift Store	o	2	Clarkfield MN;Beaumont CA
+Oasis Tire	o	2	Hartford CT;Alpine TX
+Oasis Tire & Wheels	o	2	El Paso TX;Socorro TX
+Oasis Towing	o	2	Old Bridge NJ;East Brunswick NJ
+Oasis Travel Plaza	o	1	Richland MO
+Oasis Travel Plaza	d	1	Laurel DE
+Oasis Vape & CBD Store	o	2	Albuquerque NM;Mesa AZ
+Oasis Veterinary Hospital	o	2	Martinez CA;Theodore AL
+Oasis Yoga	o	2	Huntersville NC;Denver CO
+Oasaka Japanese Restaurant	d	1	Sugar Land TX
+OA Salons	o	1	Charlotte NC
+OAS Custom Classics	o	1	Winston-Salem NC
+O & A Seafood at the Pig-Fairhope	d	1	Fairhope AL
+Oaseas Resort LLC	h	1	Panama City FL
+O & A Security Services	o	1	Bakersfield CA
+OASE Day Spa	o	1	Greenville SC
+Oase Grille	d	1	Clinton NJ
+Oas Electronics	o	1	Hayward CA
+O & A Services Supplies	o	1	Miami FL
+Oase Salon	o	1	Brookfield WI
+Oases Mexican Restaurant	d	1	Wapello IA
+OASES New York	d	1	New York NY
+O & A's Flaming Wok	d	1	Live Oak TX
+The O A S Group Inc	o	1	Troy MI
+OA's Gym On The Hill	o	1	Potomac MD
+O Asian Fusion	d	1	Norman OK
+O Asian Grill	d	1	Miami Beach FL
+Oasia Spa	o	1	Oro Valley AZ
+Oasia Suites Kuala Lumpur, Malaysia by Far East Hospitality	h	1	Solon OH
+Oasier	o	1	Fort Smith AR
+OASIQ Furniture	o	1	New York NY
+Oasis 100% Natural	d	1	Union Gap WA
+Oasis 110 Liquor Store	o	1	Troup TX
+Oasis 1405 Food, Llc	d	1	Baytown TX
+Oasis #15	f	1	Rocky Mount NC
+Oasis 2	d	1	Phoenix AZ
+Oasis2128	o	1	Chicago IL
+Oasis 27 Salon	o	1	Churubusco IN
+Oasis 41	o	1	Naples FL
+Oasis 519	f	1	Texas City TX
+Oasis 5 Cafe	d	1	Roseland NJ
+Oasis 64 Xpress Lube, Car & Dog Wash	o	1	Beebe AR
+Oasis 71 Inc	g	1	Deerfield Beach FL
+Oasis 72 Inc	g	1	Miramar FL
+Oasis 76	f	1	Seattle WA
+Oasis 82 RV Park	h	1	Waynesville GA
+Oasis 86	d	1	Jackson Heights NY
+Oasis916	d	1	Carmichael CA
+Oasis 9 Spa	o	1	Midland TX
+Oasis Accents	o	1	Frisco TX
+Oasis Acupuncture and Spa	o	1	Milpitas CA
+Oasis Adult Bookstore	o	1	Victorville CA
+Oasis Advanced Gastroenterology: Mehrdad Asgeri, MD	h	1	Rancho Mirage CA
+Oasis Aesthetics	o	1	Riverside CA
+Oasis Africa Hair Braids & Dreadlocs Studio	o	1	Houston TX
+Oasis Alfalfa	g	1	Scott City KS
+Oasis A Ministry-St Luke's	o	1	Livingston TX
+Oasis Animal Adventures	e	1	Eucha OK
+Oasis Animal Hospital and Vet Emergency	o	1	Mauldin SC
+Oasis Animal Hospital & Emergency Center	o	1	Mauldin SC
+Oasis Antique Oriental Rugs	o	1	Seattle WA
+Oasis Appliance	o	1	Memphis TN
+The Oasis Arcade	e	1	Wausau WI
+Oasis Asian Kitchen	d	1	Las Vegas NV
+Oasis Asian Market	g	1	Comer GA
+Oasis Asian Massage	o	1	Boca Raton FL
+Oasis Asian Spa	o	1	Miami FL
+The Oasis at Bear Run Farms	h	1	Mt Storm WV
+Oasis At Bird In Hand	g	1	Ronks PA
+Oasis At Carr Mill	d	1	Carrboro NC
+The Oasis at Cat Mountain	h	1	Tucson AZ
+The Oasis at Fit4U	d	1	Miami FL
+Oasis at hollywood	h	1	Hollywood FL
+The Oasis at Magic Ranch	h	1	Florence AZ
+Oasis At Morongo	h	1	Cabazon CA
+The Oasis at Park Creek	d	1	Davidson NC
+The Oasis at Rose Hill	o	1	Montpelier VA
+Oasis at The Mill	d	1	Winston-Salem NC
+The Oasis At the Phoenician Resort	h	1	Scottsdale AZ
+Oasis at the Pond	e	1	Colorado Springs CO
+Oasis At The River Room Salon	o	1	Walnut Creek CA
+The Oasis at the Shrine	d	1	Sheridan WY
+Oasis at The Views Restaurant	d	1	Lake Havasu City AZ
+Oasis At Zolfo Springs	h	1	Zolfo Springs FL
+Oasis Audio	o	1	Crossett AR
+Oasis austin home	h	1	Manchaca TX
+Oasis Auto	o	1	Minden LA
+Oasis Auto Bath	o	1	Plant City FL
+Oasis Auto Body & Paint	o	1	Murray UT
+Oasis Auto Fix	o	1	Orlando FL
+Oasis Auto Glass	o	1	Oakland CA
+Oasis Auto Group	o	1	Mechanicsburg PA
+Oasis Automotive	o	1	El Paso TX
+Oasis Auto Repair	o	1	Redding CA
+OASIS Auto Repair & Garage Corp	o	1	New York NY
+Oasis Auto Repair Llc	o	1	Houston TX
+Oasis Auto Sales Inc	o	1	Mount Washington KY
+Oasis Auto Shop	o	1	Avenal CA
+Oasis Auto Shop Llc	o	1	Haltom City TX
+Oasis Autosound	o	1	Sioux City IA
+Oasis Auto Spa and Coin Laundry	o	1	Joplin MO
+Oasis Auto Spa Neosho	o	1	Neosho MO
+Oasis Auto Spa & Service	o	1	Mechanicsburg PA
+Oasis Aveda Spa and Salon	o	1	Sterling VA
+Oasis Aveda Spa & Salon	o	1	Dulles VA
+Oasis Babe. Co	o	1	Chicago IL
+Oasis Backyard Patio	e	1	Jacksonville FL
+Oasis Bagels	d	1	Goodyear AZ
+Oasis Bags	o	1	Beverly Hills CA
+Oasis Bakery محل ومخبز الولاء	d	1	Hickory Hills IL
+Oasis Bakery And Cafe	d	1	Plano TX
+Oasis Bakery and Cuisine	d	1	Tempe AZ
+OASIS BAKERY and MIDDLE EASTERN FOODS	d	1	Tampa FL
+Oasis Bakery & Cafe	d	1	Lauderhill FL
+Oasis Bakery Collection Inc	d	1	Flushing NY
+Oasis Bakery & Eatery	d	1	Lakewood OH
+Oasis Baklava	d	1	Sunnyvale CA
+Oasis Bamboo	o	1	St Cloud FL
+Oasis Bamboo Tropical Nursery	o	1	Eustis FL
+Oasis Banquet Hall - Miami Banquet Hall	e	1	Miami FL
+Oasis Bar and Fireside Lounge	d	1	Sturgis SD
+Oasis Bar and Grill at Joe Pool	d	1	Grand Prairie TX
+Oasis Bar and Grill, Oasis Wyo	d	1	Glendo WY
+Oasis Bar and Hookah Lounge	d	1	Denver CO
+The Oasis Bar and Pit	d	1	St Joseph MN
+Oasis Bar and Restaurant	d	1	Indian Springs NV
+Oasis Barber and Beauty	o	1	Inkster MI
+Oasis Barber and Beauty Shop	o	1	Colorado Springs CO
+Oasis Barber Co	o	1	Shelton CT
+Oasis Barberia & Salon	o	1	Passaic NJ
+Oasis Barbershop - INC	o	1	New York NY
+Oasis bar & grill Oxford nc	d	1	Oxford NC
+Oasis Bar & Lounge	d	1	Rocky Mount NC
+Oasis Bay Apartments	h	1	Las Vegas NV
+Oasis Bay Suites	h	1	Tampa FL
+Oasis Bbq	d	1	Hancock VT
+Oasis BBQ Islands	d	1	Fresno CA
+The Oasis Beach Bar	d	1	Orlando FL
+Oasis Beach Grille	d	1	Wildwood NJ
+Oasis Beach House	h	1	Hollywood FL
+Oasis Bead Lounge	o	1	Bellingham WA
+Oasis Beauties	o	1	Concord NC
+Oasis Beauty and Barber	o	1	Gardena CA
+Oasis Beauty and Massage	o	1	Sanford FL
+The Oasis Beauty Bar & Boutique	o	1	Princeton WV
+Oasis Beauty Bar LLC	o	1	Blytheville AR
+Oasis Beauty Center	o	1	Carrollton TX
+Oasis Beauty & Electrolysis Center	o	1	Pembroke Pines FL
+Oasis Beauty Medical Aesthetics	o	1	Henderson NV
+Oasis Beauty Salon & Spa	o	1	Jamaica NY
+Oasis Beauty Salon Unisex	o	1	Miami FL
+Oasis Beauty Skin Llc	o	1	Tucson AZ
+Oasis Beauty Spa	o	1	Duluth GA
+Oasis Beauty Studio	o	1	Voluntown CT
+Oasis Beauty & Wellness Medical Spa	o	1	Redlands CA
+The Oasis Beauty &Wellness Salon & Spa	o	1	Columbus OH
+Oasis Bed & Breakfast	h	1	Springville NY
+Oasis Bedrooms	o	1	Mesa AZ
+Oasis Bedrooms & Waterbeds	o	1	Phoenix AZ
+Oasis Beef Hut	d	1	Hazel Crest IL
+Oasis Beer and Wine	d	1	Corpus Christi TX
+The Oasis Beer Garden of Menlo Park	o	1	Menlo Park CA
+Oasis Bellydance Studio	o	1	Lafayette LA
+Oasis Beyond Health	o	1	Brigantine NJ
+Oasis Bike Works	o	1	Fairfax VA
+Oasis Bikini Bar	d	1	Riverside CA
+Oasis Bingo	e	1	Harker Heights TX
+Oasis Bionicos & Boba	d	1	Downey CA
+Oasis Bistro & Lounge	d	1	Hyannis MA
+Oasis boba	d	1	Taft CA
+Oasis Body Care	o	1	Johnsburg IL
+Oasis Body & Foot Spa	o	1	Merced CA
+Oasis Body Shop	o	1	Huntington Park CA
+Oasis Body Therapies	o	1	Greenville PA
+Oasis Bodyworks Asian Spa	o	1	Miami FL
+The O-Asis Bonita	h	1	Bonita Springs FL
+Oasis Books	o	1	Gloucester VA
+Oasis Books and Conversation	o	1	Logan UT
+Oasis Bookstore	o	1	Chattanooga TN
+Oasis Bookstore & Kaffe	o	1	Miami FL
+Oasis Bordello Museum	e	1	Wallace ID
+Oasis Botanical Lounge	d	1	Carrboro NC
+Oasis Boutique Motel	h	1	Boulder City NV
+Oasis Boutiques	o	1	Joplin MO
+Oasis Bowl	e	1	Fallon NV
+Oasis Bowling Center	e	1	Loganville GA
+Oasis Brazilian Restaurant	d	1	Medford MA
+Oasis Breads	d	1	San Marcos CA
+Oasis Breakfast & Coffee	d	1	Reading MA
+Oasis Brewery	d	1	Carol Stream IL
+Oasis Brewing Co	d	1	Denver CO
+Oasis Brow Studio	o	1	Costa Mesa CA
+Oasis Buffet	d	1	Las Vegas NV
+Oasis Burger	d	1	Highland CA
+Oasis Burger & Shake	d	1	Sacramento CA
+Oasis Business Supply	o	1	Los Angeles CA
+Oasis By 59	o	1	Hoffman Estates IL
+Oasis by Belle Facce	o	1	South Haven MI
+Oasis By Blonde Me Sisi	o	1	Sacramento CA
+Oasis by Diona Scala	o	1	East Hanover NJ
+The Oasis by Hoopes	d	1	Napa CA
+The Oasis By L'edito	d	1	Sunny Isles Beach FL
+Oasis By Plush	o	1	Columbus OH
+Oasis By Sandra	o	1	New York NY
+Oasis by Seaport	h	1	Wildwood NJ
+Oasis by SWG	d	1	Santa Monica CA
+Oasis by the Sea Greek Restaurant	d	1	Hollywood FL
+Oasis By Val	o	1	Sanford FL
+The Oasis Cafe and Bakery	d	1	Sarasota FL
+Oasis Cafe And Grill	d	1	Denver CO
+The Oasis Cafe And Hobby Center Llc	d	1	Saint Albans WV
+Oasis Cafe and Market	d	1	Catheys Valley CA
+Oasis Cafe At Sunrise	d	1	Puyallup WA
+Oasis Cafe at The Pyramids	d	1	Indianapolis IN
+Oasis Cafe & Bakery	d	1	Medford MA
+Oasis Cafe Coffee House	d	1	Bonita CA
+Oasis Café- DTSA	d	1	Santa Ana CA
+Oasis Cafe Jdk Inc	d	1	Ocala FL
+Oasis Cafe & Motel	d	1	Juntura OR
+Oasis Cafe On the Green	d	1	Pembroke Pines FL
+Oasis Cafeteria To Go	d	1	Orlando FL
+Oasis Cake and Candy Making Supplies	d	1	Bensalem PA
+Oasis Cake and Candy Supply Co	o	1	Bensalem PA
+Oasis Cakes	d	1	Orlando FL
+Oasis Camel Dairy Farm	d	1	Ramona CA
+Oasis Campervans	o	1	Buena Vista CO
+Oasis Cannabis	o	1	Albuquerque NM
+Oasis Cannabis Dispensary - Las Vegas	o	1	Las Vegas NV
+Oasis Cannabis Llc	o	1	Madison ME
+Oasis Cannabis | North Chandler	o	1	Chandler AZ
+Oasis Cannabis Superstore	o	1	Denver CO
+Oasis Cantina & Sports Bar	d	1	Little Rock AR
+Oasis Car Finance	o	1	Houston TX
+Oasis Caribbean	d	1	Lynchburg VA
+Oasis Caribbean Cuisine	d	1	Norwood MA
+Oasis Caribbean Restaurant	d	1	Dorchester MA
+Oasis Carports	t	1	Indio CA
+Oasis Carts	o	1	Little Elm TX
+Oasis car wash & car detailing	o	1	Pflugerville TX
+Oasis Car Wash & Detail	o	1	Winter Haven FL
+Oasis Car Wash LLC	o	1	Cheyenne WY
+Oasis Car Wash & Lube	o	1	Sacramento CA
+Oasis Car Wash of Manning	o	1	Manning SC
+Oasis Car Wash of Pratt	o	1	Pratt KS
+Oasis Cash & Carry	g	1	Lake Charles LA
+Oasis Casino	d	1	Fairview MT
+Oasis Catering & Conference Center	h	1	Springfield NJ
+Oasis Catering Inc	d	1	Lawrence NY
+Oasis Cave Market & Liquor	o	1	Twentynine Palms CA
+Oasis CBD Shop/ THC	g	1	Brownsville TX
+The Oasis Center	o	1	Sugar Land TX
+The Oasis Center Gift Shop	o	1	Belvidere IL
+Oasis Charleston	d	1	Charleston SC
+Oasis Charm	h	1	Memphis TN
+Oasis Chevrolet	o	1	Old Bridge NJ
+Oasis Chicken & Grill	d	1	Franklin WI
+Oasis Chinese Foot Spa Massage	o	1	Murfreesboro TN
+Oasis Chinese Restaurant	d	1	Bloomington IN
+Oasis Chiropractic	o	1	Newark CA
+Oasis Church - Higher Grounds Cafe	d	1	Pascagoula MS
+Oasis Cigar	o	1	Sunrise FL
+The Oasis Cigar Lounge	d	1	Lancaster TX
+Oasis Cigar Lounge-NC	d	1	Holly Springs NC
+Oasis Cinema	e	1	Nogales AZ
+Oasis Cinema 9	e	1	Nogales AZ
+Oasis City Spa	o	1	Los Angeles CA
+Oasis Cleaning Services, Inc. Dba Oasis Natural Cleaning	d	1	La Verne CA
+Oasis Club Apartments	h	1	Orlando FL
+Oasis Club & Lounge	d	1	Tallahassee FL
+Oasis & Co	o	1	Columbus OH
+Oasis Coffee	d	1	Ajo AZ
+Oasis Coffee & Chai	d	1	Mettawa IL
+Oasis Coffee Co Inc	d	1	Norwalk CT
+Oasis Coffee Company	d	1	Allen TX
+Oasis Coffee Garden	d	1	Oakland CA
+Oasis Coffee & Juice Bar	d	1	Jackson CA
+Oasis Coffee Shop 2.0	d	1	Logan OH
+Oasis Coffee Spot	d	1	New Port Richey FL
+Oasis Collision Center	o	1	Brownwood TX
+The Oasis Comedy Theatre	e	1	Oneida NY
+Oasis Community Church	d	1	Middletown DE
+Oasis Computers	o	1	Roswell NM
+Oasis Conoco Convenience Store	o	1	Oacoma SD
+Oasis Construction	o	1	Canton GA
+Oasis Convenience	f	1	Cheecktowaga NY
+Oasis Convenience and Liquor	o	1	Moorhead MN
+Oasis Convenience Store	o	1	Valley Twp PA
+Oasis Convenient Mart	o	1	Portsmouth OH
+Oasis coolers	d	1	Orlando FL
+Oasis Co. - Selmer, TN	d	1	Selmer TN
+The Oasis Country Club	o	1	Palm Desert CA
+Oasis Crossroads Bar and Grill	d	1	Phoenix AZ
+Oasis Cryo & Health Spa	o	1	San Antonio TX
+Oasis C Store Glyndon	o	1	Glyndon MN
+Oasis C Store Inc	f	1	Moorhead MN
+Oasis Curl Salon	o	1	Rockville MD
+Oasis Curl Studio-Serena Beach Hair	o	1	Peoria AZ
+Oasis Custom Firearms	o	1	Colorado Springs CO
+Oasis Custom Shutters Co	o	1	Santa Ana CA
+Oasis Cycles	o	1	Brandon MS
+Oasis Cycle + Wellness Club	o	1	Scottsdale AZ
+Oasis Dance Academy	o	1	Chester VA
+Oasis Day Camp in Bayside	h	1	Oakland Gardens NY
+Oasis Day Camp in Central Park	h	1	New York NY
+Oasis Day Spa and Nails	o	1	West Lake Hills TX
+Oasis Day Spa and Salon	o	1	Florence AL
+Oasis Day Spa and Salon of Albany	o	1	Albany GA
+Oasis Day Spa and Wellness Center	o	1	Vestavia Hills AL
+Oasis Day Spa & Body Shop	o	1	Charlottesville VA
+Oasis Day Spa by Back to Basics	o	1	Danville KY
+Oasis Day Spa & Hair Salon	o	1	Giddings TX
+Oasis Day Spa of the Desert	o	1	La Quinta CA
+Oasis de frutas	d	1	Everett WA
+Oasis Deli And Grill	g	1	New York NY
+Oasis Deli & Cafe	d	1	Tampa FL
+The Oasis Delicatessen	d	1	Springfield OR
+Oasis Deli Gourmet	d	1	Brooklyn NY
+Oasis Deli & Grocery	g	1	Trenton NJ
+Oasis Deli & Mart	f	1	Eufaula AL
+Oasis Del Norte	d	1	Duluth MN
+Oasis Dental	o	1	Aurora CO
+Oasis Dental Solutions	o	1	Tewksbury MA
+Oasis de Salud	o	1	Wilmington CA
+Oasis de Spa	o	1	Youngstown OH
+Oasis Detailing & Supplies	o	1	Orange CA
+Oasis Detail Mobile Car Detailing	o	1	Towson MD
+Oasis Detox Spa for Women	o	1	Adairsville GA
+Oasis Dfac	d	1	Fort Campbell KY
+Oasis Diner Restaurant	d	1	Brooklyn NY
+Oasis Discount Beverages Inc	o	1	Poughkeepsie NY
+Oasis Discount Liquor	o	1	Corpus Christi TX
+Oasis Discounts	o	1	Sparks NV
+Oasis Dispensaries	o	1	Chandler AZ
+Oasis Dispensaries | South	o	1	Chandler AZ
+Oasis Dog Spa and Shoppe	o	1	Wyomissing PA
+Oasis Dog Spa & Shoppe	o	1	Muhlenberg Twp PA
+Oasis Donuts and Good Eats	d	1	Yuma AZ
+Oasis Dream Spa	o	1	Doral FL
+Oasis Drinks	o	1	Calvert City KY
+Oasis Drip Hydration & Wellness Spa	o	1	Houston TX
+Oasis Drive-In	d	1	Crosby MN
+Oasis Drive Inn	d	1	Saint Charles MN
+Oasis Drive-Thru and Liquor Store	o	1	Lakeview OH
+Oasis Eateries	d	1	Lake Havasu City AZ
+Oasis Eatery, Juicery, & Herbary	o	1	Gastonia NC
+Oasis el chuekoo	d	1	Paramount CA
+Oasis Emporium	d	1	Fort Lauderdale FL
+Oasis Enterprises Inc	o	1	Milwaukee WI
+Oasis Enterprize Group I	d	1	Dorchester MA
+Oasis Equestrian Facility	e	1	Omak WA
+Oasis Equipment Rental	o	1	Morro Bay CA
+Oasis Espresso	d	1	Spokane WA
+Oasis Essentials	o	1	Boynton Beach FL
+Oasis Estetica Y Spa	o	1	New York NY
+Oasis Ethnobotanicals	d	1	Casper WY
+Oasis European Skin Care	o	1	Avon CT
+Oasis Event Center	e	1	Sanford NC
+Oasis Express Bakery	d	1	Sunnyside NY
+Oasis Express Car Wash & Detail	o	1	Houston TX
+Oasis Express Lube	o	1	Las Vegas NV
+The Oasis Extended Stay Hotel	h	1	Cushing OK
+Oasis Eyebrow Threading & Spa	o	1	Austin TX
+Oasis Eye Care	o	1	Venice FL
+Oasis Face Bar	o	1	Columbus OH
+Oasis Face Bar Austin	o	1	Austin TX
+Oasis Face Bar Brickell	o	1	Miami FL
+Oasis Face Bar Delaware	o	1	Delaware OH
+Oasis Face Bar Dublin	o	1	Dublin OH
+Oasis Face Bar East Nashville	o	1	Nashville TN
+Oasis Face Bar Grandview	o	1	Columbus OH
+Oasis Face Bar Kalamazoo	o	1	Kalamazoo MI
+Oasis Face Bar Lincoln Park	o	1	Chicago IL
+Oasis Face Bar Nashville	o	1	Nashville TN
+Oasis Face Bar Oakley	o	1	Cincinnati OH
+Oasis Face Bar OTR	o	1	Cincinnati OH
+Oasis Face Bar Pickerington	o	1	Pickerington OH
+Oasis Face Bar Raleigh 40/42	o	1	Raleigh NC
+Oasis Face Bar Rocky River	o	1	Rocky River OH
+Oasis Face Bar Scottsdale	o	1	Scottsdale AZ
+Oasis Face Bar St Joseph	o	1	St. Joseph MO
+Oasis Face Bar Tempe	o	1	Tempe AZ
+Oasis Face Bar Worthington	o	1	Worthington OH
+Oasis Family Aquatic Park	e	1	Brighton CO
+Oasis Family Farmhouse	o	1	Oakley CA
+The Oasis Family Fun Center	e	1	Glen Mills PA
+Oasis Family Ranch	e	1	Knightsen CA
+Oasis Family Restaurant	d	1	El Paso TX
+Oasis Farm Market	g	1	Bronx NY
+Oasis Fashions	o	1	Virginia Beach VA
+Oasis Feed and Supply	o	1	Catheys Valley CA
+Oasis Fiberglass Swimming Pools	o	1	Largo FL
+Oasis Fire Grill	d	1	Bartlett TN
+Oasis Fireplace	o	1	Las Vegas NV
+The Oasis Fish and Coral Boutique	o	1	Lakeland FL
+Oasis Fit	o	1	Hallandale Beach FL
+Oasis Fitness	o	1	Newark CA
+Oasis Fitness Center	o	1	Corona del Mar CA
+Oasis Fitness Spa and Salon	o	1	Andalusia AL
+Oasis Float Company	o	1	Chambersburg PA
+Oasis Floors and Design	o	1	Lake Havasu City AZ
+Oasis Florida Bar & Grill	d	1	Lakeland FL
+Oasis Fly Tying Benches	o	1	Hereford AZ
+Oasis Food	g	1	Houston TX
+Oasis Food & Fuel	f	1	Parrish FL
+Oasis Food Inc	g	1	Lake Charles LA
+Oasis Food Market	g	1	Oakland CA
+Oasis Foodservice Inc	d	1	Blacksburg VA
+Oasis Food & Spirit	d	1	Glennie MI
+The Oasis Food Truck Patio & Party Venue	d	1	Belen NM
+The Oasis for Healing	o	1	South Windsor CT
+Oasis for Women	o	1	Hollister CA
+Oasis Framing Construction	o	1	San Antonio TX
+The Oasis Frankfort	d	1	Frankfort IN
+Oasis Fresh	d	1	Chicago IL
+Oasis Fresh Foods	d	1	Milwaukee WI
+Oasis Fresh Market	g	1	Tulsa OK
+Oasis Fresh Market and Deli	g	1	Siler City NC
+Oasis Fresh On the Run	d	1	Des Moines IA
+Oasis Fruit	d	1	Longmont CO
+Oasis Fruit Cones	d	1	Tucson AZ
+Oasis fruits	g	1	Las Cruces NM
+Oasis Fuels	o	1	Olive Branch MS
+Oasis Fuels Inc	f	1	Long Beach CA
+Oasis Fuel Stop	f	1	Ishpeming MI
+Oasis Furniture	o	1	Apple Valley CA
+Oasis Fusion Kitchen	d	1	San Francisco CA
+Oasis Games	o	1	Salt Lake City UT
+Oasis Garage Doors	o	1	Charlotte TN
+Oasis Garden	o	1	Bridger MT
+Oasis Garden and Patio	o	1	Ventura CA
+Oasis Garden Center LLC	o	1	Wytheville VA
+Oasis Garden & Patio	o	1	Santa Clarita CA
+Oasis Gardens & Gallery	o	1	St George UT
+Oasis Gardens Greenhouse	o	1	Loomis NE
+Oasis Gas	o	1	Buhl ID
+Oasis Gas and Mini Mart	f	1	Windham NH
+Oasis Gas N' Go	f	1	Blanchard OK
+Oasis Gasoline	f	1	Congers NY
+Oasis Gas Plaza	o	1	Brunswick OH
+Oasis Getaways Vacation Rentals & Management	h	1	Treasure Island FL
+Oasis GLAM	o	1	Waycross GA
+Oasis Glass Tinting	o	1	Chattanooga TN
+Oasis Glass & Vape	o	1	Tyler TX
+OASIS - GlenBrook	d	1	Grenada MS
+Oasis Glow Aesthetics	o	1	Palm Desert CA
+Oasis Golf	e	1	Laramie WY
+Oasis Golf Center	o	1	Plymouth MI
+Oasis Golf Club	o	1	Loveland OH
+Oasis Golf Club & Lounge	d	1	Tucson AZ
+Oasis Gourmet Aguas Frescas y Sus Delicias	d	1	Commerce CA
+Oasis Gourmet Cuisine	g	1	Royal Oak MI
+Oasis Gourmet Deli	d	1	New York NY
+Oasis Grille	d	1	Harvey Cedars NJ
+Oasis Grill & Market	g	1	Providence RI
+Oasis Grill & Restaurant	d	1	Lowell MA
+Oasis Groceries Liquor	o	1	Des Moines IA
+Oasis Grocery House Inc	g	1	Webster NY
+Oasis Grooming Barbershop	o	1	Southaven MS
+Oasis Grooming Beauty and Barber spa	o	1	Southaven MS
+Oasis Growers	o	1	Phoenix AZ
+Oasis Gymnasium	o	1	Cape Coral FL
+Oasis Gymnastics and Sports Center	o	1	Peoria AZ
+Oasis Hair and Beauty	o	1	Buffalo NY
+Oasis Hair and Nail Salon	o	1	Lebanon PA
+Oasis Hair and Nails Salon	o	1	Dalton GA
+Oasis Hair and Skin Care	o	1	Santa Cruz CA
+Oasis Hair and Spa	o	1	Fayetteville TN
+Oasis hair and spa by YUKA	o	1	Redondo Beach CA
+Oasis Hair + Beauty Lounge	o	1	Tooele UT
+Oasis Hair & Beyond Ltd	o	1	Pearl River NY
+Oasis Hair Co	o	1	Fort Gratiot MI
+Oasis Haircuts	o	1	Gilbert AZ
+Oasis Hair Designs	o	1	Conroe TX
+Oasis Hair Make Up and Spa	o	1	Chicago IL
+Oasis Hair & Nails Salon	o	1	Bothell WA
+Oasis Hair & Natural Nail Salon	o	1	Bloomsburg PA
+Oasis Hair Salon & Barber Shop	o	1	Kissimmee FL
+Oasis Hair Salon Unisex and Barbershop	o	1	Washington DC
+Oasis Hair, Skin, and Nails	o	1	Brighton MO
+Oasis Hair Southpark	o	1	Buffalo NY
+Oasis Hair Spa	o	1	Oak Creek WI
+Oasis Hair Studio LLC	o	1	Hillside NJ
+Oasis Hair Studios	o	1	Leonardtown MD
+Oasis Hair Styling	o	1	Cincinnati OH
+Oasis Halal Grill	d	1	Ithaca NY
+Oasis Handbags And Accessories	o	1	Los Angeles CA
+The Oasis Hand Car Wash & Detail Shop	o	1	Houston TX
+The Oasis - Harrison's #1 Bar and Grill	d	1	Harrison AR
+Oasis Head Spa	o	1	Villa Park IL
+Oasis Head Spa and Nail Lounge	o	1	Savannah GA
+Oasis Head Spa Wytheville	o	1	Wytheville VA
+Oasis Healing Esthetics	o	1	Los Angeles CA
+The Oasis Healing Lounge & Hair Studio	o	1	Lebanon TN
+Oasis Healing Massage & Crystal Boutique	o	1	Hamilton Twp NJ
+Oasis Healing Spa	o	1	Miami FL
+Oasis Health and Beauty Salon Suites	o	1	Riverview FL
+Oasis Health and Wellness Center	o	1	Santa Ana CA
+Oasis Health + Beauty	o	1	Lynnwood WA
+Oasis Health Foods	g	1	Waterford MI
+Oasis Health Food Store	g	1	Tahlequah OK
+Oasis Health Market	g	1	Waterford MI
+Oasis Health Massage	o	1	Modesto CA
+Oasis Health Spa	o	1	Billings MT
+The Oasis Hocking Hills	h	1	Logan OH
+Oasis Home Center	o	1	Marion IL
+Oasis Home Essentials	o	1	Perth Amboy NJ
+Oasis Home Improvement	o	1	East Orange NJ
+Oasis Homestead	g	1	Coldwater MS
+Oasis Home Studio	o	1	Winter Park FL
+Oasis Hookah bar	d	1	Omaha NE
+Oasis Hookah Lounge & Cafe	d	1	Roanoke VA
+Oasis Hookah Smoke	o	1	Brooklyn NY
+Oasis Hookah & Vape	o	1	Detroit MI
+Oasis Hostel 2	h	1	Los Angeles CA
+Oasis Hot Dogs	d	1	Calexico CA
+Oasis Hot Dog Truck	d	1	Suffolk County NY
+Oasis Hotel and Casino	h	1	Mesquite NV
+Oasis Hotel and Convention Center	h	1	Springfield MO
+The Oasis Hotel & Bar	h	1	Sheboygan Falls WI
+Oasis Hotel & Tower	h	1	Palm Springs CA
+Oasis Hotel Waikiki	h	1	Honolulu HI
+Oasis Hot Springs Mobile Home & RV Park	h	1	Desert Hot Springs CA
+Oasis Hot Spring Spa and Sauna	o	1	Kalispell MT
+Oasis Hot Tubs	o	1	El Paso TX
+Oasis Hot Tub Spa	o	1	North Grafton MA
+Oasis Ice Cream	d	1	Omaha NE
+Oasis Ice Cream Bar	d	1	Santa Fe NM
+Oasis Ice Cream & Grill	d	1	Hartford MI
+Oasis Ice Cream Parlor	d	1	San Diego CA
+Oasis Ice Rink	e	1	Las Vegas NV
+The Oasis III	d	1	Lakeland FL
+Oasis Imports	o	1	Malibu CA
+Oasis In Austin Texas	d	1	Austin TX
+Oasis In Cedar Park	h	1	Seattle WA
+Oasis Inc. Massage Sanctuary	o	1	Denver CO
+Oasis Indoor Golf & Sports Bar	d	1	Salem OH
+The Oasis in MidlothianGrill	d	1	Midlothian TX
+Oasis Inn 29 Palms-Joshua Tree	h	1	Twentynine Palms CA
+oasis inn cantina	d	1	El Paso TX
+Oasis Inn Kenosha	h	1	Kenosha WI
+Oasis Inn Operations, Llc	h	1	Springfield MO
+Oasis Inn Sacramento Elk Grove	h	1	Sacramento CA
+Oasis in San Mateo	d	1	San Mateo FL
+Oasis Integrations	o	1	Winston-Salem NC
+Oasis Interiors	o	1	Fort Collins CO
+Oasis International African Market	g	1	Knightdale NC
+Oasis Internet Gaming	d	1	Monterey Park CA
+Oasis In The Desert	d	1	Las Vegas NV
+Oasis Investment Group Of Nm Llc	h	1	Raton NM
+Oasis Irrigation	o	1	Brunswick GA
+Oasis Island Apartments	h	1	Las Vegas NV
+Oasis Island Hospitality Llc	h	1	Jersey Village TX
+Oasis Island of Terror	e	1	Robbinsville NJ
+Oasis IT Tires	o	1	Miami FL
+Oasisiv Med Spa	o	1	Plantation FL
+Oasis Jackets	o	1	Beverly Hills CA
+Oasis Jerk Center	d	1	Huntsville AL
+Oasis Jewelry	o	1	Whittier CA
+Oasis Jimma Juice Bar	d	1	New York NY
+Oasis Juice Bar	d	1	Redondo Beach CA
+Oasis Juice Bar LLC	d	1	Watertown CT
+Oasis Juice Bar & Market	d	1	Galveston TX
+Oasis Junction Mobile Home & RV Park	h	1	Apache Junction AZ
+Oasis Kava Bar	d	1	Tallahassee FL
+Oasis K.D. Bar	d	1	Flushing NY
+Oasis Kitchen & Bar	d	1	Anaheim CA
+Oasis Kitchen & Cafe	d	1	Wadesboro NC
+Oasis Korean Restaurant	d	1	Aurora CO
+Oasis Kosher Café	d	1	Milwaukee WI
+Oasis Kwik Wash	o	1	Florissant MO
+Oasis Kwik Wash - Auto Wash and Detail	o	1	Wentzville MO
+Oasis Lake Buchanan	h	1	Bluffton TX
+Oasis Lakes at the Fountains	h	1	Orlando FL
+Oasis Landscape Management	o	1	Athens GA
+Oasis Las Vegas RV Resort	h	1	Las Vegas NV
+Oasis Latino market	g	1	Culpeper VA
+The Oasis Lazy River At the Wharf	h	1	Orange Beach AL
+Oasis League City	f	1	League City TX
+The Oasis Licensed Massage Therapy Service Llc	o	1	Cleveland OH
+Oasis Liquor and Bar	d	1	Newark NJ
+Oasis Liquor and Market	g	1	Bell CA
+Oasis Liquors and Lounge	o	1	Panama City FL
+Oasis Liquors and Vapes	o	1	Peyton CO
+The Oasis Liquor Shack	o	1	Chickasha OK
+Oasis Liquor Store	d	1	Aransas Pass TX
+Oasis Liquor Wine & Spirits Inc	o	1	Tamarac FL
+Oasis List	g	1	Staten Island NY
+Oasis Live	d	1	Yakima WA
+Oasis Live ‘25 Fan Store	o	1	Los Angeles CA
+Oasis Living Cuisine	d	1	Malvern PA
+Oasis Los Cuatro Vientos	d	1	Wimauma FL
+Oasis Lounge and Hookah bar	d	1	Miami FL
+Oasis Lounge At Embassy Suites	d	1	Kissimmee FL
+Oasis Lounge at the Four Points Sheraton	d	1	Schiller Park IL
+Oasis Lounge Cocktails & Snacks	d	1	San Diego CA
+OASIS Lubbock	o	1	Lubbock TX
+Oasis Luxury Med Spa	o	1	Pearland TX
+Oasis Lv Massage	o	1	Las Vegas NV
+Oasis Makers Community Markets	g	1	Columbus GA
+Oasis Market and Convenience Store	o	1	Ocean View NJ
+Oasis Market And Deli	d	1	Minneapolis MN
+Oasis Market and Liquor	o	1	Turlock CA
+Oasis Market & Cafe	d	1	Cocoa FL
+Oasis Market- Chevron	o	1	Turlock CA
+Oasis Market & Grill	d	1	Turlock CA
+Oasis Market Inc	o	1	Bridgeport CT
+Oasis Market Pearsall	f	1	San Antonio TX
+Oasis Market & Produce	o	1	Manteca CA
+Oasis Market & Truck Stop	f	1	Ducor CA
+Oasis Mart	o	1	Kenly NC
+Oasis Massage And Bodywork, Inc	o	1	Montgomery AL
+Oasis Massage And Bodywork Llc	o	1	Scottsdale AZ
+Oasis Massage and Day Spa	o	1	Canton TX
+Oasis Massage and Spa	o	1	Poplar Bluff MO
+Oasis Massage and Spa LLC	o	1	Teutopolis IL
+Oasis Massage & Bodywork Clinic	o	1	Columbia SC
+Oasis Massage & Bodyworks	o	1	Rochester NY
+The Oasis Massage Center	o	1	Inver Grove Heights MN
+Oasis Massage & Day Spa	o	1	Sulphur LA
+Oasis Massage for Women	o	1	Hutchinson KS
+Oasis Massage & Reiki	o	1	Spearfish SD
+Oasis Massage therapy Jacob	o	1	Olyphant PA
+OASIS Massage & Wellness	o	1	Beaver PA
+Oasis Matcha	d	1	Las Vegas NV
+the oasis, maupin, OR	d	1	Maupin OR
+Oasis Mechanics, LLC	o	1	Alamogordo NM
+The Oasis Medical Aesthetics	o	1	Keller TX
+Oasis Medical Clinic & Spa	o	1	McKinney TX
+Oasis Medical Mass	o	1	Las Vegas NV
+Oasis Medical Massage	o	1	Las Vegas NV
+Oasis Medispa	o	1	Poughkeepsie NY
+Oasis Mediterranean	d	1	Los Angeles CA
+Oasis Mediterranean and Latin Cuisine	d	1	Oviedo FL
+Oasis Mediterranean Cafe'	d	1	Sarasota FL
+Oasis Mediterranean Market	g	1	Syracuse NY
+oasis mediterrean Cuisine	d	1	Warren MI
+Oasis Med Spa at WSNM	o	1	Albuquerque NM
+Oasis MedSpa & IV Bar	o	1	Meridian ID
+Oasis Med Spa & Laser Center	o	1	Dallas TX
+Oasis Med Spa & Nails	o	1	Rosenberg TX
+Oasis Mega Market	g	1	Brooklyn NY
+Oasis Mexican	d	1	Georgetown CA
+Oasis Mexican and Italian Cuisine	d	1	Bradley Beach NJ
+Oasis Mexican Cafe	d	1	San Antonio TX
+Oasis Mexican Grocery	g	1	West Lafayette IN
+Oasis Mexican Kitchen & Bar	d	1	Lockport IL
+Oasis Mexican Snacks & Drinks	d	1	Houston TX
+Oasis Middle Eastern Restaurant	d	1	Newark DE
+Oasis Mind-Body Conditioning	o	1	Dallas TX
+Oasis Mobile Detailing	o	1	San Antonio TX
+Oasis Mobile Home Park	h	1	Fallon NV
+Oasis Mobile Massage & Bodywork	o	1	Jackson MS
+Oasis Mobile Village RV Park	h	1	Niland CA
+Oasis Modern Protein Café	d	1	Santa Ana CA
+Oasis Montana, Inc	o	1	Stevensville MT
+Oasis Moroccan Bath	o	1	Houston TX
+Oasis Morocco Tours	v	1	Dallas TX
+Oasis Motel & Rv Park	h	1	Meeteetse WY
+Oasis Motocross	e	1	Clearlake Oaks CA
+Oasis Motor Co	o	1	Corpus Christi TX
+Oasis Motor Company	o	1	Corpus Christi TX
+Oasis Motors Inc	o	1	Ahoskie NC
+Oasis Moving	v	1	Dallas TX
+Oasis Multicuisine	d	1	Baton Rouge LA
+Oasis Multi Cuisine & Seafood	d	1	Baton Rouge LA
+Oasis Multiservice	o	1	Ossining NY
+Oasis Music	o	1	Johnston RI
+Oasis Myofascial Therapy	o	1	Florence SC
+Oasis Nacogdoches	f	1	San Antonio TX
+Oasis Nail and Day Spa	o	1	Portland OR
+Oasis Nail Bar Apex	o	1	Apex NC
+Oasis Nail Bar & Spa	o	1	Denham Springs LA
+Oasis Nail Inc	o	1	New York NY
+Oasis nail & Lash spa	o	1	Garden City NY
+Oasis Nail Salon & Spa	o	1	Suffolk VA
+Oasis Nails and Day Spa	o	1	Palm Coast FL
+Oasis Nails by Rose	o	1	Pompano Beach FL
+Oasis Nails Livermore	o	1	Livermore CA
+Oasis Nails Lounge	o	1	Houston TX
+Oasis Nails & Massage	o	1	Portland OR
+Oasis Nail Spa Pearland	o	1	Pearland TX
+Oasis Nail Spa Royse City	o	1	Royse City TX
+Oasis Nails Resort	o	1	Holly Springs NC
+Oasis Nails & Spa 2	o	1	Clifton CO
+Oasis Nails Spa StoneyBrook	o	1	Winter Garden FL
+Oasis Nails Spa Windermere	o	1	Orlando FL
+The Oasis Naples	d	1	Naples FL
+The Oasis Natural Hair Salon	o	1	Gibsonville NC
+Oasis Natural Health Center whitsett, NC	o	1	Whitsett NC
+Oasis Natural Products Midland TX	o	1	Midland TX
+Oasis Neveria	d	1	Green Bay WI
+Oasis News & Gifts	o	1	Tucson AZ
+Oasis New York Bar & Lounge	d	1	Brooklyn NY
+Oasis Nursery	o	1	Naukati Bay AK
+Oasis Nutrition - Springdale	d	1	Fairfield Twp OH
+The Oasis of 1817	o	1	Lansing MI
+Oasis of Beauty Spa and Salon	o	1	New York NY
+The Oasis of Cortez	o	1	Cortez CO
+Oasis Of Greenpoint	d	1	Brooklyn NY
+The Oasis of Health	o	1	Damascus MD
+Oasis of Life SPA	o	1	New City NY
+Oasis Of Love Salon and Spa	o	1	Roseville MN
+The Oasis of Nails	o	1	Philadelphia PA
+Oasis Of North Carolina	h	1	Marston NC
+Oasis of Pittsburg	d	1	Pittsburg TX
+Oasis of Relaxation Massage Therapy	o	1	Roseville MI
+Oasis of Rocklin Fitness Studio	o	1	Rocklin CA
+Oasis of Serenity	o	1	Orono ME
+Oasis of the foods	g	1	West Palm Beach FL
+Oasis Of Valdosta	o	1	Valdosta GA
+Oasis of Wellness Med Spa	o	1	Orange CA
+Oasis Oil Change & Car Wash	o	1	Stephenville TX
+The oasis on blueberry lake	d	1	Couderay WI
+Oasis On Bluff Lake	d	1	Antioch IL
+The Oasis On Church	d	1	Hendersonville NC
+Oasis One Car Wash and Detail	o	1	McAllen TX
+The Oasis on Eisenhower	h	1	Loveland CO
+Oasis One Stop	f	1	Summerville SC
+Oasis On Front Street	d	1	Castle Rock WA
+The Oasis On Lake Travis	d	1	Austin TX
+Oasis On Main	o	1	Westfield IN
+Oasis on Pacific	o	1	Santa Cruz CA
+Oasis on Shelly	d	1	Collegeville PA
+Oasis on the Beach	d	1	Kapaa HI
+Oasis on the Boardwalk Cafe and Boutique	d	1	Fort Walton Beach FL
+Oasis on the Hill	e	1	Dallas TX
+Oasis on the Rim	h	1	Page AZ
+Oasis On The Run	o	1	Holiday FL
+Oasis On The Snake	h	1	Huntington OR
+The Oasis Open Air Market	g	1	Siler City NC
+OASIS: Optimal Automotive Solutions and Innovative Services	o	1	Lubbock TX
+Oasis Organic Beauty Spa	o	1	Manhasset NY
+Oasis Organics	g	1	Brawley CA
+The Oasis original Ark-Mex	d	1	Eureka Springs AR
+Oasis Ornamentals	o	1	Monroe GA
+Oasis Otr Salon	o	1	West Haven CT
+Oasis Outback	d	1	Uvalde TX
+Oasis Outdoor	o	1	Pineville NC
+Oasis Outdoor Living	o	1	Sagamore Beach MA
+Oasis Outdoor Living And Construction	o	1	Homestead PA
+Oasis Outdoors - Home Center	o	1	Marion IL
+Oasis Outfitters, LLC	o	1	Seguin TX
+The Oasis Outpost	d	1	Rockbridge OH
+Oasis Outreach Christian Coffee House	d	1	Hot Springs National Park AR
+Oasis Oyster Bar & Grill	d	1	Clinton NC
+Oasis package	o	1	Cobb County GA
+Oasis Package Liquors	o	1	Winslow AZ
+Oasis Package Store	o	1	Columbia TN
+Oasis Palace	d	1	Newark CA
+Oasis Palms Café	d	1	Orlando FL
+Oasis Palms Enterprises	h	1	St Petersburg FL
+Oasis Palms Resort	h	1	Treasure Island FL
+Oasis Palms RV Resort	h	1	Thermal CA
+Oasis Pamper Nails & Spa	o	1	Stuart FL
+Oasis Paradise Spa	o	1	Austin TX
+Oasis Park	o	1	Prentiss MS
+Oasis Park & Sell	o	1	Spring TX
+Oasis Park & Sell - #2	o	1	Tomball TX
+Oasis Party Rentals and Water Store	o	1	Adelanto CA
+Oasis Party Store	o	1	Benton Harbor MI
+Oasispartyvenue	e	1	Columbus OH
+The Oasis Pasta House	d	1	Cecil PA
+The Oasis Patio & Grill	d	1	Milwaukee WI
+Oasis Patio Outlet	o	1	Rancho Cucamonga CA
+Oasis Patios	o	1	Austin TX
+Oasis Performing Arts School	e	1	Charlotte NC
+Oasis Pet Grooming	o	1	Phoenix AZ
+Oasis Pet Hospital	o	1	Rancho Cucamonga CA
+Oasis Pet Resort Inc	o	1	Cocoa FL
+Oasis Pet Salon	o	1	Strasburg PA
+Oasis Pet Spa and Grooming	o	1	Fullerton CA
+Oasis Pet Spa Llc	o	1	Seattle WA
+Oasis Pharmacy Services	p	1	West Columbia SC
+Oasis Physical Therapy & Sports Rehab	o	1	Richland WA
+Oasis Pismo and Catering	d	1	Pismo Beach CA
+Oasis Pizza and Cafe	d	1	Austin TX
+Oasis Pizza & Food Mart	o	1	Louisville KY
+Oasis Pizza Inc	d	1	Yuma AZ
+Oasis Pizza Station	d	1	Barbourville KY
+Oasis Pizzeria & Bakery	d	1	Davie FL
+Oasis Plant Shop	o	1	Dallas TX
+Oasis Plaza	o	1	Palm Harbor FL
+OasisPlus Therapies	o	1	Roy UT
+Oasis Point RV Resort & Adventure Lake	h	1	Ashland KY
+Oasis Pond	o	1	Sparks NV
+Oasis Pool and Water Park	e	1	Barstow CA
+Oasis Pool Bar	d	1	Captiva FL
+Oasis Pool Bar and Grill	d	1	Courtdale PA
+The Oasis Pool Bar at WorldMark Anaheim	d	1	Anaheim CA
+Oasis Pool Bars Inc	d	1	Hilton Head Island SC
+Oasis Pool Café	d	1	Miami FL
+Oasis pool Choctaw Resort	h	1	Durant OK
+Oasis Pool Maintenance	o	1	Henderson NV
+Oasis Pool & Spa	o	1	Visalia CA
+Oasis Pools & Spas	o	1	Edmond OK
+Oasis Pool Supply	o	1	Mesa AZ
+Oasis Pottery	o	1	Las Vegas NV
+Oasis Powerlifting - 24/7 Gym Boston	o	1	Boston MA
+Oasis Powersports	o	1	Marion IL
+Oasis Pressure Washing	o	1	Brookhaven GA
+Oasis Prime Rib & Seafood Restaurant	d	1	Inglewood CA
+Oasis Private Pool and Pool Bar	d	1	Allentown PA
+Oasis Project llc	h	1	Hot Springs MT
+Oasis Property	h	1	Mason OH
+Oasis Pub and Grill	d	1	Neptune City NJ
+The Oasis pub&grill	d	1	Cleveland OH
+Oasis Pump N Camp Llc	h	1	Oacoma SD
+Oasis Pupuseria	d	1	Monterey Park CA
+Oasis Pure Water	g	1	Garden Grove CA
+Oasis Quality Car Wash	o	1	McAllen TX
+Oasis Ramen House	d	1	New York NY
+The Oasis Ranch Mini Golf	e	1	Seneca SC
+Oasis Raspados Atl	d	1	Atlanta GA
+Oasis Raspas & Snacks	d	1	Edinburg TX
+Oasis Red Bull Tavern	d	1	Kewadin MI
+OASIS Refresqueria	d	1	San Luis AZ
+Oasis Relaxing Spa	o	1	Cresskill NJ
+Oasis Relax Spa	o	1	Los Angeles CA
+Oasis Remodeling	o	1	Lilburn GA
+The Oasis Resort at The Wharf	h	1	Orange Beach AL
+Oasis Resort & Rv Park	h	1	La Marque TX
+Oasis Resort & Spa	o	1	Fort Myers FL
+The Oasis Restaurant and Delivery	d	1	Toledo OH
+Oasis Restaurant and Motel	d	1	Raton NM
+Oasis Restaurant and Wine Lounge	d	1	Pleasanton CA
+Oasis Restaurant & Catering	d	1	Pismo Beach CA
+Oasis Restaurant Corporation	d	1	Poughkeepsie NY
+Oasis Restaurante y Bar	d	1	Spring Valley NY
+Oasis Restaurant, Inc	d	1	San Luis Obispo CA
+Oasis Restaurant, Lake Travis	d	1	Austin TX
+Oasis Restaurant Lake Travis Austin	d	1	Houston TX
+Oasis Restaurant & Lounge	d	1	San Diego CA
+Oasis Restaurant & Sport BAr	d	1	Bronx NY
+Oasis Restaurant & Sports Bar Inc	d	1	Bronx NY
+Oasis resturant	d	1	Hampton VA
+Oasis Retirement	o	1	Tempe AZ
+Oasis Retreat	o	1	Circleville OH
+Oasis Ridge Apartments	h	1	Las Vegas NV
+Oasis Rock Cafe Sports Bar and Grill	d	1	East Liverpool OH
+OASIS Rolling Video Games of Grand Forks	o	1	Grand Forks ND
+Oasis Root Kava Bar and Lounge	d	1	Jupiter FL
+Oasis Rotisserie Chicken II	d	1	Port Richey FL
+Oasis Rotisserie Chicken & More	d	1	Tampa FL
+Oasis Rugs & Pearl Home	o	1	Miramar Beach FL
+Oasis RV Park and Lodging	h	1	Barstow CA
+Oasis RV Park & Golf Course	h	1	Ephrata WA
+Oasis RV Park LLC	h	1	Versailles MO
+Oasis RV Park Nixon	h	1	Nixon TX
+Oasis RV Park spot 14	h	1	Irrigon OR
+The Oasis RV Park & Storage	h	1	Clinton AR
+Oasis RV Resort Amarillo	h	1	Amarillo TX
+Oasis RV Resort & Cottages Durango	h	1	Durango CO
+Oasis RV Resort & Cottages Gunnison	h	1	Gunnison CO
+Oasis Salon and Spa Streator il	o	1	Streator IL
+Oasis Salon and Suites	o	1	Cookeville TN
+Oasis Salon And Wellness Center	o	1	Davidson NC
+Oasis salon Brandon hair by Mfer	o	1	Brandon FL
+Oasis Salon by Bea	o	1	Derry NH
+Oasis Salon, Inc	o	1	Palm Harbor FL
+Oasis Salon, Inc. - Dunedin	o	1	Dunedin FL
+Oasis Salon, Inc. - Oldsmar	o	1	Tampa FL
+Oasis Salon KCMO	o	1	Kansas City MO
+Oasis Salon MCX	o	1	Iron Mountain MI
+Oasis Salon & Medi Spa	o	1	Webster TX
+Oasis Salon of Inglewood	o	1	Inglewood CA
+Oasis Salon Southbridge	o	1	Southbridge MA
+Oasis Salon & Spa DBQ	o	1	Dubuque IA
+Oasis Salon Studio	o	1	Park Forest IL
+Oasis Salon Studio and Spa	o	1	Largo FL
+The Oasis Salon Suite - Cosmobyde	o	1	Sioux Falls SD
+Oasis Salon Suites and Spa	o	1	San Antonio TX
+Oasis Salon & Tanning	o	1	Danville VA
+Oasis Salon & Tanning Spa	o	1	Cedar Rapids IA
+Oasis Salon Temecula	o	1	Temecula CA
+Oasis Salon & Wax Studio	o	1	Columbia SC
+Oasis Salon & Wellness Spa	o	1	Pennington NJ
+The Oasis Sanctuary	e	1	Benson AZ
+Oasis Sandbar	e	1	Marion IA
+Oasis Sandwiches	d	1	Jacksonville FL
+Oasis Sandwich Shop	d	1	Monroe NC
+Oasis Sauna & Tanning	o	1	Jackson TN
+Oasis Screen Company	o	1	Panama City Beach FL
+Oasis Seafood	d	1	Las Vegas NV
+Oasis Seafood & Wings	d	1	Tampa FL
+Oasis Self Service Car Wash	o	1	Orange Park FL
+Oasis Serenity Therapeutic Massage	o	1	Peru IN
+Oasis Service	o	1	Vona CO
+Oasis Services	o	1	El Paso TX
+Oasis Shade Sails	o	1	Hurricane UT
+The Oasis Shalimar	d	1	Shalimar FL
+Oasis Shawarma BBQ	d	1	Van Nuys CA
+Oasis Shoppe	o	1	Death Valley CA
+Oasis Shower and Tile	o	1	Ellisville MS
+Oasis Showroom - Altoona	o	1	Altoona PA
+Oasis Showroom - Greensburg	o	1	Greensburg PA
+Oasis Showroom - Lebanon	o	1	Lebanon PA
+Oasis Showroom - Mechanicsburg	o	1	Mechanicsburg PA
+Oasis Showroom - New Oxford	o	1	New Oxford PA
+Oasis Showroom - North Hills	o	1	Pittsburgh PA
+Oasis Showroom - Pleasantville	o	1	Pleasantville NJ
+Oasis Showroom - Plum Borough	o	1	Pittsburgh PA
+Oasis Showroom - Vineland	o	1	Vineland NJ
+Oasis Showroom - Wilkes Barre	o	1	Kingston PA
+Oasis Sim Racing	e	1	New Braunfels TX
+Oasis Sinks	o	1	Shelbyville KY
+Oasis Skateshop	o	1	Hilo HI
+Oasis Skin and Wellness Center	o	1	Murphysboro IL
+Oasis Skin & Body SPA	o	1	Lexington MA
+OASIS Skin Care and Massage Therapy, LLC	o	1	Shillington PA
+Oasis Skin Care Center	o	1	Johnson City TN
+Oasis Skincare Studio	o	1	Goldsboro NC
+The Oasis Skincare & Wellness	o	1	Roseville CA
+Oasis Skin Clinic	o	1	Garden Grove CA
+Oasis Skin Studio	o	1	Huntington Woods MI
+Oasis Skin & Wellness	o	1	Phoenix AZ
+Oasis Skin & Wellness Center Inc	o	1	Murphysboro IL
+Oasis Small Animal and Exotics Veterinary Hospital	o	1	Midlothian VA
+Oasis: Smoke/Cannabis/Vape	o	1	Gallup NM
+Oasis Smoke Shop 98th	o	1	Albuquerque NM
+Oasis Smokeshop Coors	o	1	Albuquerque NM
+Oasis Smoke Shop Heights	o	1	Albuquerque NM
+Oasis Smoke Shop Midtown	o	1	Albuquerque NM
+Oasis Smoke Shop Rio Rancho	o	1	Rio Rancho NM
+Oasis Smoke Shop San Mateo	o	1	Albuquerque NM
+Oasis smoke vape shop 7	o	1	Depew NY
+Oasis Snack Bar	d	1	Lufkin TX
+Oasis Snack Delights & Purified Water	d	1	San Antonio TX
+Oasis Snack Shack	d	1	San Diego CA
+Oasis Sno Balls And Tamales	d	1	Arabi LA
+Oasis Snocone Stand	d	1	Canyon TX
+Oasis snowballs	d	1	Houston TX
+Oasis Snow Ball Stand	d	1	Houston TX
+Oasis Soul Care	o	1	Wilmington NC
+The Oasis Southwest Grill of Franklin	d	1	Franklin KY
+Oasis Spa 2	o	1	Los Angeles CA
+Oasis Spa - Advanced Skin Treatments - Saugus, MA	o	1	Saugus MA
+Oasis Spa and Dry Eye Center	o	1	Belleville IL
+Oasis Spa and Hair Extension Studio	o	1	Valley Village CA
+Oasis Spa and Massage	o	1	Kingston WA
+Oasis Spa and Salon	o	1	Wrightsville PA
+Oasis Spa and Tanning	o	1	South Chicago Heights IL
+Oasis Spa And Wellness Center	o	1	Minneapolis MN
+Oasis Spa at Baptist Health/Milestone Wellness Center	o	1	Louisville KY
+Oasis Spa - Austin	o	1	Austin TX
+Oasis Spa by Leidy llc	o	1	Ocala FL
+Oasis Spa Foot Reflexology	o	1	Honolulu HI
+Oasis Spalon	o	1	Nacogdoches TX
+Oasis Spa & Nails	o	1	Winter Haven FL
+Oasis Spa Nails & Hair Salon	o	1	South Charleston WV
+Oasis Spa One	o	1	Maplewood NJ
+Oasis Spa Suites	o	1	Murphysboro IL
+Oasis Spa & Tanning	o	1	La Crosse WI
+Oasis Spirits	o	1	La Center KY
+Oasis Spirits & Wine	o	1	Arcola TX
+Oasis Splash LLC	d	1	Edinburg TX
+Oasis Splash Park	e	1	Michigan City IN
+Oasis Sport Bar	d	1	Houston TX
+Oasis Sports Bar and Restaurant	d	1	West Palm Beach FL
+Oasis Sports Complex	o	1	Marion IL
+The Oasis Sports Complex “The Crown”	o	1	Mansfield OH
+Oasis Sports Park	o	1	Chesterfield VA
+Oasis Spring Massage	o	1	Houston TX
+Oasis Springs & Emerald Apartments	h	1	Las Vegas NV
+Oasis Sprinkler Systems	o	1	Billings MT
+The Oasis's Puddle Side Tiki Bar	d	1	Sorrento FL
+Oasis Steakhouse	d	1	Winchester TN
+Oasis Stop and Go	o	1	Buhl ID
+Oasis Store and Fuel	f	1	Sylvia KS
+The Oasis Studio By Min	o	1	Cypress TX
+Oasis Studio of Hair Design	o	1	Lancaster PA
+Oasis Style & Co. Barbershop	o	1	Salem OR
+Oasis Styling Bar	o	1	Cleveland OH
+Oasis Suites Hotel	h	1	Nags Head NC
+Oasis Summer Day Camp	h	1	Highland Park IL
+Oasis Sundeck	d	1	Steamboat Springs CO
+Oasis Supermarket	g	1	Calumet City IL
+Oasis Supply	o	1	Van Nuys CA
+Oasis Sushi & Teriyaki	d	1	Montebello CA
+Oasis Sutil Spa	o	1	Philadelphia PA
+Oasis Sweetex High Ratio Shortening	g	1	Bensalem PA
+Oasis SW Grill Corporate	d	1	Eddyville KY
+Oasis tacos	d	1	San Antonio TX
+Oasis Tan & Hair Salon	o	1	Biwabik MN
+Oasis Tanning and Nails	o	1	The Plains OH
+Oasis Tanning | Massapequa's #1 Tanning Salon	o	1	North Massapequa NY
+OASIS TANNING | Miller Place's #1 Tanning Salon	o	1	Miller Place NY
+Oasis Tan & Spa	o	1	Perryville MO
+Oasis Taproom	d	1	Pittsburgh PA
+Oasis Taqueria	d	1	Indianapolis IN
+Oasis Tasting Room & Kitchen	d	1	Santa Cruz CA
+Oasis Tech	o	1	Houston TX
+Oasis Technologies	o	1	Prosser WA
+Oasis Tees	o	1	Lawrenceville GA
+Oasis Tents	o	1	Acushnet MA
+Oasis Tents & Moonwalk Rentals	o	1	Town of Westport MA
+Oasis Tequila Grill	d	1	Laredo TX
+Oasis Teriyaki And Pho	d	1	Pullman WA
+Oasis Texas	d	1	Austin TX
+Oasis Thai Massage & Spa	o	1	Manhattan Beach CA
+Oasis Thai Massage & Spa - Redondo Beach	o	1	Redondo Beach CA
+Oasis Thai Spa	o	1	Campbell CA
+Oasis Theater Company	e	1	West Mifflin PA
+Oasis the Center of Healing	o	1	Bethel CT
+OASIS The Kitchen Lounge	d	1	Immokalee FL
+Oasis The Listening Bar	d	1	Arlington VA
+Oasis Therapeutic	o	1	Moultrie GA
+Oasis Therapeutic Acupressure	o	1	Cherry Hill NJ
+Oasis Therapeutic Massage, LLC	o	1	Jefferson City MO
+Oasis Therapy Center	o	1	Berkeley CA
+Oasis Therapy Massage	o	1	Eden Prairie MN
+Oasis Therapy Massage And Bodywork	o	1	Glendale AZ
+Oasis Therapy & Spa	o	1	Arlington VA
+Oasis Tiki Bar and Grill	d	1	Daytona Beach FL
+Oasis Tiki Bar and Pub of Orlando Florida	d	1	Orlando FL
+Oasis Tiki Huts	o	1	St Petersburg FL
+Oasis Tiki Spa	o	1	Macomb MI
+Oasis Tile	o	1	Lakewood NJ
+Oasis Tinting and Graphics	o	1	Mobile AL
+Oasis Tire and Wheel	o	1	El Paso TX
+Oasis Tires and Wheels	o	1	Las Cruces NM
+OASIS Tire Shop and Brakes	o	1	West Columbia SC
+Oasis Tires & Wheels	o	1	El Paso TX
+Oasis Too	d	1	Bergenfield NJ
+Oasis Touch Free Car Wash	o	1	Manning SC
+Oasis Touch Massage	o	1	Santa Rosa CA
+Oasis Touch Massage Therapy	o	1	Santa Rosa CA
+Oasis Tower	h	1	Fort Lauderdale FL
+Oasis Towing and Recovery	o	1	St Petersburg FL
+Oasis Town & Country Car-Truck Wash	o	1	Springdale AR
+Oasis To You	o	1	Berlin MD
+Oasis to Zen Transformation Spa	o	1	Las Vegas NV
+Oasis Trade, Inc	o	1	San Diego CA
+Oasis Trailer Park	h	1	North Las Vegas NV
+Oasis Training Facility	o	1	Murrieta CA
+Oasis Tranquilo	h	1	Granbury TX
+The Oasis Transitional Homes	o	1	Dallas TX
+Oasis Transport	t	1	Murrieta CA
+Oasis Travel	v	1	Chicago IL
+Oasis Travel and Events	v	1	Hiram GA
+Oasis Travel and Truck Stop	f	1	Halifax NC
+Oasis Travel & Tours	v	1	Falls Church VA
+Oasis Tree Farm	o	1	Pahokee FL
+Oasis Tropical Cafe	d	1	Ocala FL
+Oasis Tropical Fish	o	1	Tucson AZ
+Oasis Tropical Frutería	g	1	San Antonio TX
+Oasis Tropical Ice Cream	d	1	Porterville CA
+Oasis Tropicals	o	1	Pleasanton TX
+Oasis Tropical Tanning	o	1	Northville MI
+Oasis Tropical Tans	o	1	Whitney TX
+Oasis Truck Parts	o	1	Hesperia CA
+Oasis Truck Plaza	f	1	Richland MO
+Oasis Truck Stop	o	1	Canadian TX
+Oasis Truck Tire Center	o	1	Fort Stockton TX
+Oasis Turf	o	1	Bakersfield CA
+Oasis Ultimate Day Spa Sln	o	1	Brentwood CA
+Oasis Under The Sun	d	1	San Diego CA
+Oasis Unisex	o	1	Aurora IL
+Oasis Unisex Beauty	o	1	Haines City FL
+Oasis Unisex Hair Studio	o	1	New York NY
+Oasis Urban Cafe	d	1	Cleveland OH
+Oasis Usa, Inc	d	1	Chicago IL
+Oasis Uzbek Kebab House	d	1	Pikesville MD
+Oasis Vacations	v	1	Fords NJ
+Oasis Vape Corporate	o	1	Tempe AZ
+Oasis Vape Country Club	o	1	Mesa AZ
+Oasis Vape Edgewood	o	1	Edgewood NM
+Oasis Vape Paseo	o	1	Albuquerque NM
+Oasis Vapes	o	1	Hartford CT
+Oasis Vape Shop Golf Course	o	1	Albuquerque NM
+Oasis Vape, Smoke and CBD Shop	o	1	Bernalillo NM
+Oasis Vegan Veggie Parlor	d	1	Dorchester MA
+Oasis Vegetarian Cafe	d	1	Riverside CA
+Oasis Vietnamese Cuisine	d	1	Pacifica CA
+Oasis Vietnamese Restaurant	d	1	Lake George NY
+Oasis Village	h	1	Fort Worth TX
+Oasis Vineyard	d	1	Hume VA
+Oasis Vinings Apartments	h	1	Las Vegas NV
+Oasis Virtual Lounge Ltd	e	1	Alliance OH
+OasisVRX	e	1	Holmdel NJ
+Oasis Water And Ice	o	1	Las Vegas NV
+Oasis Water and Ice Thrifty Ice Cream	d	1	Litchfield Park AZ
+Oasis Water Efficient Gardens	o	1	Escondido CA
+Oasis Waterfront Restaurant	d	1	Sag Harbor NY
+Oasis Waterpark in Woodlands Resort	e	1	The Woodlands TX
+Oasis Water Store | Alkaline pH9.5	o	1	Los Angeles CA
+Oasis Wax Bar LLC	o	1	Houston TX
+Oasis Wellness Care	o	1	Cedar Bluff VA
+The Oasis Wellness Lounge	o	1	Fairfax VA
+Oasis Wellness Massage	o	1	Eagan MN
+Oasis West Realty Llc	h	1	Los Angeles CA
+Oasis West RV Park	h	1	Gustine CA
+Oasis Wheels And Tires	o	1	West Columbia SC
+Oasis Window Tinting AZ	o	1	Scottsdale AZ
+Oasis Wine and Spirits	o	1	Aurora CO
+Oasis Wine Bar & Grill	d	1	New York NY
+Oasis Wine & Liquor	o	1	Athens TN
+Oasis Wine Liquor and Hard Cider	o	1	Hamburg NY
+Oasis Winnie	f	1	Winnie TX
+Oasis Wireless Boost Mobile	o	1	Cincinnati OH
+The Oasis with Mary	o	1	Wilsonville OR
+Oasis Wood Flooring	o	1	La Puente CA
+Oasis World Market	g	1	Blacksburg VA
+Oasis Wynwood	d	1	Miami FL
+OasisxHLND Salon and Barber	o	1	Granite Bay CA
+Oasis Xpress Car Wash	o	1	Mendota CA
+Oasis Yacht Seattle	o	1	Seattle WA
+Oasis Yoga and Wellness	o	1	Amherst NY
+Oasis Yoga Studio	o	1	Kuna ID
+Oasis Yoga + Wellness	o	1	Solon OH
+Oasit’s Sweet Dessert Studio	d	1	Brookline MA
+Oasiz Bar & Grill	d	1	Hyattsville MD
+O&A’s Piano Bar	d	1	Paducah KY
+OA Sports Arena	e	1	Saco ME
+Oassis Hair Salon	o	1	Houston TX
+Oassis Resturant	d	1	Beaverton OR
+O'Astarte Distillery	d	1	Allentown PA
+Oasthouse Kitchen and Bar	d	1	Austin TX
+O'A Sushi	d	1	Reno NV
+Oasys Bakery & Latin Cafeteria	d	1	Miami Gardens FL
+Oasys Beauty Nails Spa	o	1	Doral FL
+Oasys Day Spa	o	1	Wood-Ridge NJ
+Oasys Sports	o	1	Charlotte NC

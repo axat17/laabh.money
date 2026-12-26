@@ -1,0 +1,575 @@
+Parkway Inn	h	14	Whitesburg KY;Vestal NY;Newport TN
+Parkway Animal Hospital	o	13	Little Rock AR;Jacksonville FL;Callaway FL
+Parkway Motors	o	12	Athens TN;Quinlan TX;Calumet MI
+Parkway Pizza	d	12	Levittown PA;Minneapolis MN;Cheyenne WY
+Parkway Cafe	d	11	Lewisburg TN;Asheville NC;Boulder CO
+Parkway Liquor	o	10	St Paul MN;Bronx NY;Katy TX
+Parkway Pharmacy	p	11	Salyersville KY;New York NY;Crozet VA
+Parkway Plaza	o	11	Canandaigua NY;Fort Oglethorpe GA;Diberville MS
+Parkway Motel	h	10	Billings MT;Red Wing MN;Daytona Beach FL
+Parkway Market	o	5	Cleveland TX;Indio CA;La Mesa CA
+Parkway Market	g	4	Detroit MI;Cincinnati OH;Buellton CA
+Parkway	t	3	Philadelphia PA;Baltimore MD;Memphis TN
+Parkway Auto Body	o	8	Fresno CA;St Paul MN;Dublin CA
+Parkway Auto Sales	o	7	Sebring FL;Opelika AL;Hudsonville MI
+Parkway Car Wash	o	7	Rapid City SD;Bend OR;Mobile AL
+Parkway Pub	d	7	West Milwaukee WI;Springfield IL;Lincoln NE
+Parkway Restaurant	d	7	Whitesburg KY;Brooklyn NY;Portage PA
+Parkway Tavern	d	7	Monroeville PA;Longs SC;Aberdeen WA
+Parkway Veterinary Hospital	o	7	Folsom CA;Cape May Court House NJ;Boston MA
+Parkway Diner	d	6	Hanover Twp PA;Louisville KY;Worcester MA
+Parkway Express	o	3	Potsdam NY;Lorton VA;Canton NY
+Parkway Express	f	3	Bay Shore NY;Raymondville NY;Memphis TN
+Parkway Grill	d	6	Wichita Falls TX;Geneseo IL;Pasadena CA
+Parkway Liquors	o	6	Berwyn Heights MD;Phillipsburg NJ;Longs SC
+Parkway Shopping Center	o	6	Lubbock TX;Allentown PA;Richmond VA
+Parkway Automotive	o	5	Cincinnati OH;Little Rock AR;Cleveland OH
+Parkway Barber Shop	o	5	New York NY;Calhoun GA;Oneida NY
+Parkway Service Center	o	5	Hodgenville KY;Barbourville KY;Lawrenceburg TN
+Parkway Animal Clinic	o	4	Peoria AZ;Ringgold GA;Clarksville TN
+Parkway Deli	d	4	Shirley NY;Jackson TN;Akron OH
+Parkway Family Restaurant	d	4	Rochester NY;Madison WI;Livingston TN
+Parkway Food Mart	o	3	Athens TN;Sevierville TN;New Caney TX
+Parkway Food Mart	f	1	East Ellijay GA
+Parkway Grille	d	4	Floyd VA;Pontiac MI;Wilsonville OR
+Parkway Grocery	g	3	Ripley TN;Appomattox VA;Greenwood MS
+Parkway Grocery	o	1	Townsend TN
+Parkway Lanes	e	4	Lincoln NE;Mishawaka IN;Elmwood Park NJ
+Parkway Veterinary Clinic	o	4	Plymouth MI;Springfield IL;Burke VA
+Park West	d	1	New York NY
+Park West Apartments	h	4	San Francisco CA;Vernon Rockville CT;El Cajon CA
+Park West Salon	o	4	Winston-Salem NC;Arlington MA;Plano TX
+Parkway Ford	o	3	Pampa TX;Ogdensburg NY;Dover OH
+Parkway Mini Mart	o	2	Klamath Falls OR;Fresno CA
+Parkway Mini Mart	f	1	London KY
+Parkway Supermarket	g	3	Irvington NJ;Louisville KY;Chicago IL
+Park West Cafe	d	3	Brooklyn NY;Akron OH;Farmers Branch TX
+Park Wine & Spirits	o	3	Plano TX;Broomfield CO;Linthicum Heights MD
+Parkway American Grill	d	2	Clark NJ;Rancho Santa Margarita CA
+Parkway Antiques	o	2	Maryville TN;Boulder City NV
+Parkway Athletic Club	o	2	Sparks NV;Carson City NV
+Parkway Auto Care	o	2	St Paul MN;Shawnee KS
+Parkway Auto Center	o	2	Deer Park WA;Cordova TN
+Parkway Auto Laundry	o	2	Bloomington IL;Normal IL
+Parkway Autoplex	o	2	Cedar City UT;Russellville AR
+Parkway Bar & Grill	d	2	Houston TX;Columbus OH
+Parkway Bistro	d	2	Asheville NC;Longs SC
+Parkway Boutique	o	2	Gatlinburg TN;Arab AL
+Parkway Car Stereo	o	2	North Babylon NY;Oyster Bay NY
+Parkway Center	o	2	El Cajon CA;Tallahassee FL
+Parkway Chevrolet	o	2	Tomball TX;Canton NY
+Parkway Convenience	o	1	Atlanta GA
+Parkway Convenience	f	1	Cary NC
+Parkway Drive In	o	1	Brownwood TX
+Parkway Drive In	d	1	Logan WV
+Parkway East Apartments	h	1	Worland WY
+Parkway East Apartments	t	1	Greer SC
+Parkway Exxon	f	2	Union NJ;Elmwood Park NJ
+Parkway Floral	o	2	Sumiton AL;South Milwaukee WI
+Parkway Furniture	o	2	Tomball TX;Tyler TX
+Parkway Honda	o	2	West Roxbury MA;Dover OH
+Parkway House Family Restaurant	d	2	Concord NC;Charlotte NC
+Parkway House Restaurant	d	2	Hickory NC;Albemarle NC
+Parkway Inn & Suites	h	2	Decatur AL;Quincy FL
+Parkway Liquor Store	d	1	Columbus GA
+Parkway Liquor Store	o	1	Gatlinburg TN
+Parkway Liquor & Tobacco	o	2	Salyersville KY;Huntsville AL
+Parkway Lounge	d	2	Fairfield CA;Oakland CA
+Parkway Marathon	f	2	Saint Paul MN;Caneyville KY
+Parkway Motor Inn	h	2	South Amboy NJ;Elmont NY
+Parkway Nutrition	d	1	Huntsville AL
+Parkway Nutrition	o	1	Westerville OH
+Parkway Package Store	o	2	East Point GA;Meriden CT
+Parkway Parking	t	2	Philadelphia PA;Tampa FL
+Parkway Performance	o	2	New Phila OH;Dover OH
+Parkway Place	o	2	Greenwood MS;Huntsville AL
+Parkway Plaza Shopping Center	o	2	Scottsboro AL;Norman OK
+Parkway Shell	o	1	Burke VA
+Parkway Shell	f	1	Sumter SC
+Parkway Spa	o	2	Oklahoma City OK;Myrtle Beach SC
+Parkway Sports Bar	d	2	Columbus GA;Maumee OH
+Parkway Theater	e	2	West Jefferson NC;Minneapolis MN
+Parkway Theatre	e	2	New York NY;Baltimore MD
+Parkway Village	o	1	Provo UT
+Parkway Village	e	1	Tukwila WA
+Parkway Village Shopping Center	o	2	Memphis TN;Goodyear AZ
+Parkway Wine and Spirits	o	2	Smyrna TN;Castle Pines CO
+Parkway Wine & Liquor	o	2	Dobbs Ferry NY;Bristol TN
+Parkway Wine & Spirits	d	1	Lawrence KS
+Parkway Wine & Spirits	o	1	Vestal NY
+Parkway Wrecker Service	o	2	Winston Salem NC;Tallahassee FL
+Parkwest Fitness	o	2	West Lafayette IN;Lafayette IN
+Park West Pharmacy	p	2	Little Rock AR;New York NY
+Parkwest Shopping Center	o	2	Fort Wayne IN;San Jose CA
+Parkwhiz	t	2	Los Angeles CA;Chicago IL
+Parkwood	d	1	Olean NY
+Parkwood	f	1	Plano TX
+Parkwood Auto Spa	o	2	South Bend IN;Mishawaka IN
+Parkwood Inn & Suites	h	2	Manhattan KS;Anchorage AK
+Parkwood Pharmacy	p	2	Alvin TX;Wyoming MI
+Parkwood Plaza	o	2	Orlando FL;Shoreline WA
+Parkwoods Liquors	d	1	Baltimore MD
+Parkwoods Liquors	o	1	Stockton CA
+Park & Walk Lot 2 at Bradley International Airport	t	1	Windsor Locks CT
+Park&Walk-Marriott Parking Facility	t	1	Pasadena CA
+Park-Ward Motors	o	1	Crystal Lake IL
+Park Warehouse	o	1	Boca Raton FL
+Parkway - 30th Street Station	t	1	Philadelphia PA
+Parkway 8 Cinemas	d	1	Sarasota FL
+Parkway - 8th & Arch Lot	t	1	Philadelphia PA
+Parkway Amoco Food Shops	o	1	Auburn AL
+Parkway Animal Center	o	1	Fairfield CA
+Parkway Antiques & Collectibles	o	1	Sevierville TN
+Parkway Antiques & Interiors	o	1	Fort Payne AL
+Parkway Athletic Club at Saint Mary's	o	1	Reno NV
+Parkway Athletic Club - Fallon	o	1	Fallon NV
+Parkway Athletic Club - Fernley	o	1	Fernley NV
+Parkway Athletic Club South Reno	o	1	Reno NV
+The Parkway at Hunter's Creek Apartments	e	1	Orlando FL
+Parkway Audio	o	1	Kansas City MO
+Parkway Auto	o	1	Denver CO
+Parkway Auto Body Shop Llc	o	1	Norwalk CT
+Parkway Auto car Wash	o	1	Westland MI
+Parkway Auto Collision	o	1	New York NY
+Parkway Auto Exchange	o	1	Taghkanic NY
+Parkway Auto-Mart	o	1	Moulton AL
+Parkway Automotive Sales Llc	o	1	Warner Robins GA
+Parkway Automotives LLC	o	1	Center Point AL
+Parkway Auto Parts	o	1	Phillipsburg NJ
+Parkway Auto Rebuilders	o	1	Harvey IL
+Parkway Auto Repair	o	1	Gwynn Oak MD
+Parkway Auto Sales LLC	o	1	Oklahoma City OK
+Parkway Auto Sales of Johnson City	o	1	Johnson City TN
+Parkway Auto Services	o	1	Houston TX
+Parkway Auto Spa and Detail Center	o	1	McKinney TX
+Parkway Avenue Design & Merc	o	1	Draper UT
+Parkway Bait And Tackle	o	1	Middletown OH
+Parkway Bakery & Tavern	d	1	New Orleans LA
+Parkway Bank Park Entertainment District	e	1	Rosemont IL
+Parkway Bank Sports Complex Rosemont	e	1	Rosemont IL
+Parkway Bar and Grill	d	1	Aurora CO
+Parkway Barbers	o	1	Roslindale MA
+Parkway Barbershop - Randy's	o	1	Oceana WV
+Parkway Barber & Styling	o	1	Berea OH
+Parkway Barber Stylists	o	1	St Paul MN
+Parkway BBQ Company	d	1	Collierville TN
+Parkway Beverage	o	1	Clinton Twp MI
+Park-Way Body Shop	o	1	Rochester IN
+Parkway Bottle Shoppe	g	1	Forest Park GA
+Parkway Bowl	e	1	El Cajon CA
+Parkway Bowling Lanes	e	1	Fond du Lac WI
+Parkway Brewing Company	d	1	Roanoke VA
+Parkway Brewing Company Salem	d	1	Salem VA
+Parkway Buick GMC	o	1	Sherman TX
+Parkway Cabins	h	1	Boone NC
+Parkway Cadillac	o	1	Santa Clarita CA
+Parkway Cafe & Terrace	d	1	Dallas TX
+Parkway Campground	h	1	Kimball SD
+Parkway Car Care	o	1	Rowlett TX
+Parkway Caribbean	d	1	Allentown PA
+Parkway Cars	o	1	San Jose CA
+Parkway Cars and Tires	o	1	Morgantown KY
+Parkway Castaic	o	1	Castaic CA
+Parkway CDRJ	o	1	Pampa TX
+Parkway Center Barber Shop	o	1	Allentown PA
+Parkway Center City Middle College	o	1	Philadelphia PA
+Parkway Center Mall	o	1	Pittsburgh PA
+Parkway Central Pharmacy	p	1	East Orange NJ
+Parkway Centre	o	1	Middleburg Heights OH
+Parkway Centre East	o	1	Grove City OH
+Parkway Centre South	o	1	Grove City OH
+Parkway Chevron	o	1	Caneyville KY
+Parkway Chevron Service	f	1	Bellingham WA
+Parkway Chrysler Dodge Jeep Ram	o	1	Clinton Twp MI
+Parkway Chrysler Dodge Ram Jeep	o	1	Pampa TX
+Parkway Chrysler Inc	o	1	Benton KY
+Parkway Cigars	d	1	Tallahassee FL
+Parkway Cinema 6	e	1	Natchitoches LA
+Parkway Cinemas	e	1	Bloomington IL
+Parkway Club	d	1	Streator IL
+Parkway Collision & Repair, Llc	o	1	Des Moines IA
+Parkway Collision Service	o	1	Farmington MN
+Parkway Collision Service Inc	o	1	Burnsville MN
+Parkway Commons	h	1	Carol Stream IL
+Parkway Commons Plaza	o	1	Rochester NY
+Parkway Complete Detailing	o	1	Dover OH
+Parkway Convinence Store	o	1	Prestonsburg KY
+Parkway Corner Deli	d	1	Philadelphia PA
+Parkway Country Store	f	1	Lisbon NY
+Parkway Craft Center	o	1	Blowing Rock NC
+Parkway Crafts	o	1	Marietta GA
+Parkway Creamery	d	1	Merritt Island FL
+Parkway Crossing	o	1	Parkville MD
+Parkway Crossing West	o	1	Woodbridge VA
+Parkway Cycle	o	1	Everett MA
+Parkway Dance Centre	o	1	Middleburg Heights OH
+Parkway Deli And Grill	d	1	Brooklyn NY
+Parkway Deli & Cafe	d	1	Oklahoma City OK
+Parkway Deli & Catering	d	1	Albertson NY
+Parkway Delicatessen	d	1	Bronxville NY
+Parkway Deli & Restaurant	d	1	Silver Spring MD
+Parkway Dental	p	1	Pennsauken NJ
+Parkway Detailing	o	1	Moneta VA
+Parkway Development Corporation	h	1	Rock Hill SC
+Parkway Diner and Restaurant	d	1	Easton PA
+Parkway Discount Grocery	g	1	Memphis TN
+Parkway Discount Liquors	o	1	Commerce City CO
+Parkway Discount Pharmacy	p	1	Longs SC
+Parkway Discount Wine and Liquor	o	1	Johnson City TN
+Parkway Discount Wine & Liquor	o	1	Rochester NY
+Parkway Dispensary	o	1	Fox Lake IL
+Parkway Dispensary Tilton	o	1	Tilton IL
+Parkway Distillery	d	1	St Joseph MO
+Parkway Dodge Chrysler Jeep Ram	o	1	Canton NY
+Parkway Donuts	d	1	Yukon OK
+Parkway Drive Antiques	o	1	Crescent City CA
+Parkway Drive Gun and Pawn	o	1	Salyersville KY
+Parkway Drive-In Theatre	e	1	Maryville TN
+Parkway Drugs	p	1	Utica NY
+Parkway Drugs, a Walgreens Rx	p	1	Glencoe IL
+Parkway Drug Stores	p	1	Lincolnwood IL
+Parkway Eagle Stop	f	1	Osage Beach MO
+Parkway East Huffman Shopping Center	t	1	Birmingham AL
+Parkway East Shopping Center	o	1	Niceville FL
+Parkway Eatery	d	1	Silver Spring MD
+Parkway Electronics	o	1	Mobile AL
+Parkway Equipment Inc	o	1	Loxley AL
+Parkway Essentials	o	1	Lyndhurst NJ
+Parkway Expess	f	1	Morristown NY
+Parkway Express #2	f	1	Potsdam NY
+Parkway Express Hermon	o	1	Hermon NY
+Parkway Express Hopkinton	f	1	Potsdam NY
+Parkway Express IGA	g	1	Waddington NY
+Parkway Express Lube Inc	o	1	Corbin KY
+Parkway Express Morley	o	1	Canton NY
+Parkway Express Quick Lube And Car Wash	o	1	Wyoming MI
+Parkway Express - Raymondville	o	1	Raymondville NY
+Parkway Express Travel Center, Malone	d	1	Malone NY
+Parkway Falcons Pop Warner Football Practice Field	e	1	West Roxbury MA
+Parkway Family Eye Clinic	o	1	Forest Park GA
+Parkway Family Kia	o	1	Houston TX
+Parkway Family Kia Parts Center	o	1	Houston TX
+Parkway Family Mazda	o	1	Kingwood TX
+Parkway Famous Grilled Chicken	d	1	Islip NY
+Parkway Farmers Market	g	1	Opelika AL
+Parkway Farmers Market Inc	g	1	Opelika AL
+Parkway Feed	o	1	Crescent City CA
+Parkway Feed and Pet Supply	o	1	Houston TX
+Parkway Fish Market	d	1	Memphis TN
+Parkway Fitted	o	1	Virginia Gardens FL
+Parkway Flamingo	d	1	Las Vegas NV
+Parkway Flea & Farmers Market	o	1	Spruce Pine NC
+Parkway Fleet Services	o	1	Tomball TX
+Parkway Flooring And Interiors	o	1	Arab AL
+Parkway Florist Colorado Springs	o	1	Colorado Springs CO
+Parkway Florist & Flower Delivery	o	1	Pittsburgh PA
+Parkway Flowers & Gift	o	1	Thomaston GA
+Parkway Food Hall	d	1	Longmont CO
+Parkway Food & Liquor	o	1	Vacaville CA
+Parkway Food Market	o	1	Memphis TN
+Parkway Foods	g	1	Detroit MI
+Parkway Food Store	o	1	Davison MI
+Parkway Food Truck	d	1	Marietta GA
+Parkway Ford North	o	1	Winston-Salem NC
+Parkway Ford of Lexington	o	1	Lexington NC
+Parkway Ford Parts Department	o	1	Winston-Salem NC
+Parkway Ford - University	o	1	Winston-Salem NC
+Parkway Fuel Ct	f	1	Decatur AL
+Parkway Fuels	f	1	Chesterfield MO
+Parkway Garage	t	1	Norristown PA
+Parkway Gas	f	1	Rural Retreat VA
+Parkway Gas N'go	o	1	Lubbock TX
+Parkway Gas & Services	f	1	West Roxbury MA
+Parkway General Store	d	1	Fort Payne AL
+Parkway Gifts	o	1	Gatlinburg TN
+Parkway Golf Course	o	1	Pound WI
+Parkway Greenhouse	o	1	Huntsville AL
+Parkway Grill And Bar	d	1	Greer SC
+Parkway Grill Club	o	1	Wichita Falls TX
+Parkway Group Estate Sales	o	1	Ardmore OK
+Parkway Grub	d	1	Powell OH
+Parkway Gymnasium	o	1	Chula Vista CA
+Parkway Hair Design	o	1	Whitesburg KY
+Parkway Hair Fashions Inc	o	1	Beloit WI
+Parkway Hair Salon	o	1	Athens TN
+Parkway Hardware	o	1	Bossier City LA
+Parkway Hibachi Buffet	d	1	Huntsville AL
+Parkway Hoagies	d	1	Chicago IL
+Parkway Hopitality Llc	h	1	Louisville KY
+Parkway Hospitality Group Llc	h	1	Orem UT
+Parkway Hospitality Llc	h	1	South Plainfield NJ
+Parkway Hotel	h	1	St Louis MO
+Parkway Hotel Partners Llc	h	1	Knoxville TN
+Parkway Hotels Llc	h	1	College Park MD
+Parkway House Goshen	h	1	Goshen NY
+Parkway Hyundai	o	1	Valencia CA
+Parkway Ice Cream	d	1	Fort Payne AL
+Parkway Inn Airport Motel	h	1	Miami Springs FL
+Parkway Inn Arlington Six Flags	h	1	Arlington TX
+Parkway Inn Jacksonville	h	1	Orange Park FL
+Parkway Inn Jellico	h	1	Jellico TN
+Parkway Inn of Jackson Hole	h	1	Jackson WY
+Parkway International Resort	h	1	Kissimmee FL
+Parkway Jewelers	o	1	Whitehall Township PA
+Parkway Kebab & Grill	d	1	Calabasas CA
+Parkway Kebab & Grill Moorpark	d	1	Moorpark CA
+Parkway Kia South	o	1	Iowa Colony TX
+Parkway Lakeside	h	1	O'Fallon IL
+Parkway Lakes RV Park	h	1	Morgan Hill CA
+Parkway Lane Cabin Rentals	h	1	Arden NC
+Parkway Liberty Place Garage	t	1	Philadelphia PA
+Parkway Lincoln of Lexington	o	1	Lexington NC
+Parkway Liquors Minoa	o	1	Minoa NY
+Parkway Liquor & Wine	o	1	Lowville NY
+Parkway Lodging Realty Llc	h	1	East Windsor NJ
+Parkway Major Deegan South	f	1	Bronx NY
+Parkway Manor	h	1	Portland OR
+Parkway Marine	o	1	Tallahassee FL
+Parkway Market and Deli	o	1	Thorn Hill TN
+Parkway Market & Coffeehouse	g	1	Lanesboro MN
+Parkway Market Place	o	1	Virginia Beach VA
+Parkway Market Shell	f	1	Cleveland TX
+Parkway Mattress Outlet	o	1	Las Vegas NV
+Park Way Meats	g	1	New York NY
+Parkway Mechanic & Towing	o	1	Union NJ
+Parkway Medical Care	o	1	Alvarado TX
+Parkway Minit Mart	f	1	Hazard KY
+Parkway Mitsubishi	o	1	La Grange GA
+Parkway Modern Salon	o	1	Bellingham WA
+Parkway Motel & Marina	h	1	Chokoloskee FL
+Parkway Motor	o	1	Sheldon IA
+Parkway Motor Co	o	1	Dothan AL
+Parkway Motor Sales LLC	o	1	Lafayette OH
+Parkway Music	o	1	Clifton Park NY
+Parkway Nails	o	1	Livingston TN
+Parkway Natural Foods	g	1	McMinnville OR
+Park Wayne Diner	d	1	Wayne NJ
+Parkway Nissan	o	1	Dover OH
+Parkway Nissan Service	o	1	Dover OH
+Parkway North	h	1	Cartersville GA
+Parkway of Wilmington Used Cars	o	1	Wilmington NC
+Parkway Optical	o	1	West Des Moines IA
+Parkway Package Shop	d	1	North Augusta SC
+Parkway Package Shops	o	1	Aiken SC
+Parkway Paints & Flooring	o	1	Elmira NY
+Parkway Palms Resort Maingate Condominium Association, Inc	h	1	Kissimmee FL
+Parkway Pancake House	d	1	Pigeon Forge TN
+Parkway Pantry And Grocery Llc	g	1	Bronson TX
+Parkway Pantry Plus	o	1	Addison IL
+Parkway Parking - 100 East Marshall Street	t	1	Richmond VA
+Parkway Parking - 229 Guilford Avenue	t	1	Baltimore MD
+Parkway Parking Facility	t	1	Philadelphia PA
+Parkway Parking Garage	t	1	Philadelphia PA
+Parkway Party Store	o	1	Detroit MI
+Parkway Pawlor	o	1	Stilwell KS
+Parkway Pawn	o	1	Woodbridge VA
+Parkway Pet Lodge	h	1	Wexford PA
+Parkway Petroleum Inc	f	1	Lafayette IN
+Parkway Pharmacy LLC	p	1	Sterlington LA
+Parkway PharmacySouth	p	1	Monroe LA
+Parkway Pines	d	1	Greenwood WI
+Parkway Pizza Incorporated	d	1	Marysville OH
+Parkway Pizza & Italian Kitchen. Family Restaurant	d	1	Trenton NJ
+Parkway Pizza Roseville	d	1	Roseville MN
+Parkway Pizza & Subs	d	1	Lafayette IN
+Parkwaypizz Parkwaypizz	d	1	Thomaston CT
+Parkway Place Mall	o	1	Huntsville AL
+Parkway Plaza - Carle Place	o	1	Carle Place NY
+Parkway Plaza - GameStop	o	1	Marion IL
+Parkway Plaza - Hamden	o	1	Hamden CT
+Parkway Plaza Mall	o	1	Madisonville KY
+Parkway Plaza Pharmacy	p	1	Allentown PA
+Parkway Plaza Pumpkin Patch	o	1	El Cajon CA
+Parkway Plaza Tire	o	1	Osage Beach MO
+Parkway Pointe	o	1	Atlanta GA
+Parkway Point Shopping Center	o	1	Springfield IL
+Parkway Pourhouse	d	1	Chattanooga TN
+Parkway Premier Llc	d	1	Clinton Township MI
+Parkway Pre-Owned Motors	o	1	Hinesville GA
+Parkway Presents	o	1	Northbrook IL
+Parkway Prime Steakhouse & Lounge	d	1	Niagara Falls NY
+Parkway Produce	g	1	Louisville KY
+Parkway Products LLC	o	1	Seneca SC
+Parkway Pub N Food Hall	d	1	Pittsburgh PA
+Parkway Pure	f	1	Kosciusko MS
+Parkway Quick Lube & Tire	o	1	Madison MS
+Parkway Radiator	o	1	New Iberia LA
+Parkway Research	o	1	Houston TX
+Parkway Restaurant Enterprises Inc	d	1	Boulder CO
+Parkway Ridge	d	1	Salamanca NY
+Parkway Room	d	1	Philadelphia PA
+Parkway RV Campground	h	1	Cody WY
+Parkway RV Center	o	1	Ringgold GA
+Parkway Rv & Mobile Home Park	h	1	Lakeview OR
+The Parkway RV Resort & Campground	h	1	Orland CA
+Parkway Salon	o	1	Pooler GA
+Parkway Salon Suites	o	1	Oklahoma City OK
+Parkway Scrubs	o	1	Huntsville AL
+Parkway Self Serve Auto Wash	o	1	Westland MI
+Parkway Services	o	1	Nashville TN
+Parkway Service Station	o	1	Pittsburgh PA
+Parkway Service Store	o	1	Lewistown PA
+Parkway Shoe Repair	o	1	Mt Vernon IL
+Parkway Shopping Plaza	o	1	Chelsea MA
+Parkway Shops	o	1	Jacksonville FL
+Parkway Small Animal & Exotic Hospital	o	1	Clinton Twp MI
+Parkway Social Kitchen	d	1	Kansas City MO
+Parkway Sod and Sprinkler	o	1	Tea SD
+Parkways of Auburn Hills	h	1	Auburn Hills MI
+Parkway Sound and Security	o	1	Everett MA
+Parkway South High Theater	e	1	Manchester MO
+Parkway South Patriots Stadium	e	1	Manchester MO
+Parkway Spirits	o	1	Greer SC
+Parkway Sports Grille	d	1	Erie CO
+Parkway Springs Animal Hospital	o	1	Henderson NV
+Parkway Square	o	1	St Francis WI
+Parkway Square Shopping Center	o	1	Tukwila WA
+Parkway's Snack Food Truck	d	1	Encino CA
+Parkway Stereo	o	1	Hempstead NY
+Parkway Style	o	1	Asheboro NC
+Parkway Subaru of Jacksonville NC	o	1	Jacksonville NC
+Parkway Subs & Salads	d	1	Cape Coral FL
+Parkway Supercenter	o	1	Tukwila WA
+Parkway Surplus and The Sneaky Tiki Bar	d	1	Wayne MI
+Parkway Suzuki	o	1	New Philadelphia OH
+Parkway Suzuki Parts and Service	o	1	Dover OH
+Parkway Tavern and Grill	d	1	Plano TX
+Parkway Teriyaki	d	1	Federal Way WA
+Parkway Texaco & Wrecker Services	o	1	Winston Salem NC
+The Parkway Theater & Film Lounge	e	1	McKees Rocks PA
+Parkway Therapy Massage	o	1	Dallas TX
+Parkway Tire and Automotive	o	1	Winston-Salem NC
+Parkway Tire and Service	o	1	Panama City FL
+Parkway Tire & Service	o	1	Panama City FL
+Parkway Towers Cafe	d	1	Clayton MO
+Parkway Towing	o	1	Boston MA
+Parkway Toyota	o	1	Englewood Cliffs NJ
+Parkway Toyota Body Shop	o	1	Englewood NJ
+Parkway Toyota of Boston	o	1	Boston MA
+Parkway Trails Shopping Center	o	1	Fresno CA
+Parkway Transmission	o	1	Lincoln Park MI
+Parkway Travel Park	h	1	Harrison AR
+Parkway Truck & Trailer	o	1	Beaver Dam KY
+Parkway True Value Hardware	o	1	Iowa Park TX
+Parkway Used Appliances	o	1	Marietta GA
+Parkway Used Auto Parts Inc	o	1	Houston TX
+Parkway Vape & Tobacco	o	1	Schenectady NY
+Parkway Vapor	o	1	Bristol TN
+Park Way, Variety & Bar	d	1	Georgetown CA
+Parkway Veterinary Center	o	1	Sarasota FL
+Parkway Veterinary Emergency Clinic	o	1	Lakeland FL
+Parkway Village Companion Animal Hospital	o	1	Memphis TN
+Parkway Village Mobile Home Estates	h	1	Nederland TX
+Parkway Volkswagen	o	1	Valencia CA
+Parkway Volvo Cars	o	1	Wilmington NC
+Parkway Volvo Cars Service & Parts	o	1	Wilmington NC
+Parkway Volvo Subaru Hyundai	t	1	Wilmington NC
+Parkway West High Dramatics Company	e	1	Chesterfield MO
+Parkway Wholesale Electric Supply	o	1	North Hollywood CA
+Parkway Window Tinting	o	1	Sherman TX
+Parkway Window Works	o	1	Fairport NY
+Parkway Wine And Liquor	o	1	Cordova TN
+Parkway Wine & Spirit	o	1	Port St Lucie FL
+Parkway Wine & Spirits - Spring Hill	o	1	Spring Hill TN
+Parkway Wines & Spirits	o	1	Knoxville TN
+ParkWay Yellowstone Guest House 2	h	1	Gardiner MT
+Parkwell	t	1	Denver CO
+Parkwerkz Cycle Shop	o	1	Floral City FL
+Park Wess	o	1	Torrance CA
+Parkwest Apartment Homes	h	1	Hattiesburg MS
+ParkWest Arms	o	1	Sturgis SD
+Park West - A Senior Desert Community	h	1	Tucson AZ
+Park West Auto Body	o	1	New York NY
+Parkwest Bagel and Deli	d	1	Woodland Park NJ
+Parkwest Bagel Cafe	d	1	Woodland Park NJ
+Park West Barbering	o	1	Raleigh NC
+Park West BBQ Smokehouse	d	1	Villa Park IL
+Park West by Express Homes	h	1	Guyton GA
+Parkwest Crossing	o	1	Durham NC
+Park West Diner	d	1	Little Falls NJ
+Park West Fitness Center	o	1	Irvine CA
+Park West Grille	d	1	St Louis MO
+Park West Hair Design & Spa	o	1	Canandaigua NY
+The Park West Hotel	h	1	New York NY
+Park West Inn	h	1	Austin TX
+Park West Landscaping	o	1	Santa Ana CA
+Park West Life	h	1	College Station TX
+Park West Liquor Wine and Beer	o	1	Chicago IL
+Parkwest Main Pharmacy	p	1	Knoxville TN
+Park West Nail Spa	o	1	Morrisville NC
+Park West Pancake House	d	1	Villa Park IL
+Park West Pilates	o	1	Lodi CA
+Park West Place	o	1	Stockton CA
+Park West Plaza Pharmacy	p	1	West Hills CA
+Park West station	t	1	Miami FL
+Parkwest Studio	o	1	Vancouver WA
+Park West Tavern	d	1	Ridgewood NJ
+ParkWest Town Center	o	1	Philadelphia PA
+Park West Veterinary	o	1	Mt. Pleasant SC
+Park West Veterinary Associates	o	1	Mt Pleasant SC
+Park West Village	o	1	Morrisville NC
+Park West Vintage	o	1	Marietta GA
+The Park Wholesale	o	1	Chatsworth CA
+Parkwin & 1200 Park Apartment Homes	h	1	Rochester NY
+Parkwin Convenience Parkwin Convenience Parkwin Co	o	1	Anniston AL
+Park Wine and Liquor	o	1	East Orange NJ
+Park Wine and Liquor Store	o	1	Albany NY
+Park Wine and Spirits	o	1	Cranston RI
+Park Wine & Liquor	o	1	East Hartford CT
+Park Wine & Liquor Shop	o	1	National Park NJ
+Park Wine Merchants	d	1	Orlando FL
+Park Wireless 38	o	1	Fort Pierce FL
+Park Wireless 40	o	1	Holiday FL
+Park With The Shark	t	1	Columbus OH
+Park Wolfpack Football	e	1	Cottage Grove MN
+Parkwood American Grille	d	1	Friendswood TX
+Parkwood "Amphitheater"	e	1	Denver CO
+Parkwood Animal Hospital	o	1	Durham NC
+Parkwood Animal Hospital & Boarding	o	1	Friendswood TX
+Parkwood at Mill Creek Apartments	h	1	Mill Creek WA
+Parkwood Automall	o	1	Elmwood Park NJ
+Parkwood Auto Spa South	o	1	South Bend IN
+Parkwood Barbers	o	1	West Hills CA
+Parkwood Barber Shop	o	1	Kansas City KS
+Parkwood Chicago, Inc	o	1	Wheeling IL
+Parkwood Coffee	d	1	Jacksonville FL
+Parkwood Collision	o	1	Frisco TX
+Parkwood Collision Aubrey	o	1	Little Elm TX
+Parkwood Convenience Store	o	1	Durham NC
+Park Wood Deli	d	1	Midland Park NJ
+Park Wood Diner	d	1	Maplewood NJ
+Parkwood Drive Thru	o	1	Cleveland OH
+Parkwood Eye Center	o	1	Elkin NC
+Parkwood Family Carry-Out	o	1	Columbus OH
+Parkwood Flowers and Formal	o	1	Harlan KY
+Parkwood Food Mart	o	1	Charlotte NC
+The Parkwood Grille	d	1	Brunswick ME
+Parkwood Hairstyling Salon & Spa	o	1	Philadelphia PA
+Parkwood High Stadium	e	1	Monroe NC
+Parkwood Inn	d	1	Greensburg PA
+The Parkwood Inn and Suites	h	1	Mountain View AR
+Parkwood Lodge - Door County	h	1	Fish Creek WI
+Park wood Manor	h	1	Oak Harbor WA
+Parkwood Market, Inc	f	1	Madera CA
+Parkwood Mobile Park	h	1	Indianapolis IN
+Parkwood Motel	h	1	Glendive MT
+Parkwood Motors	o	1	Snellville GA
+Parkwood Motors INC	o	1	Tucker GA
+Parkwood Nails	o	1	Middle Village NY
+Parkwood Pet Resort Locust Point	o	1	Baltimore MD
+Parkwood Pet Resort West	o	1	Baltimore MD
+Parkwood Place Antiques	o	1	Ellwood City PA
+Parkwood RV Park	h	1	Columbus MS
+Parkwood RV Park & Cottages	h	1	Statesboro GA
+Parkwoods	d	1	Atlanta GA
+Parkwoods Beauty Salon	o	1	Stockton CA
+Parkwoods Gym	o	1	Oakland CA
+Parkwood Shopping Center	o	1	Philadelphia PA
+Parkwood Square	o	1	Parrish FL
+Parkwood Street Road Pharmacy	p	1	Bensalem PA
+Parkwood's Yogurt Shoppe	d	1	Stockton CA
+Parkwood Truck Repair	o	1	Romeoville IL
+Parkwood Village	h	1	Dunwoody GA
+Parkwood Wines & Spirits	o	1	Clifton Park NY
+Parkway Rv Park	h	1	
+Parkway West Shopping Center	o	1	

@@ -1,0 +1,73 @@
+I-70 Plaza	o	1	Rostraver Township PA
+I-70 Plaza	d	1	Knightstown IN
+I-75 Flea Market	o	2	Ocala FL;Rossville GA
+I-75 Liquor	o	1	Bushnell FL
+I-75 Liquor	d	1	Bushnell FL
+I70 and Tower	d	1	Aurora CO
+I70 Auctions	o	1	Salesville OH
+I-70 Auto Auction	o	1	Topeka KS
+I-70 Auto Sales of Ohio	o	1	Columbus OH
+I-70 Auto Service	o	1	Kansas City MO
+I-70 Auto Service & Machine	f	1	Wentzville MO
+I 70 Cover Park	e	1	Denver CO
+I-70 Diner	d	1	Flagler CO
+I-70 Diner/Alex Taverna	d	1	Flagler CO
+I-70 Drive-In Theatre	e	1	Kansas City MO
+I-70 Eastbound Rest Area	t	1	Belmont OH
+I-70 Express Pizza and Deli	d	1	Bates City MO
+I 70 Golf Range	o	1	Frederick MD
+I 70 & Harlan Service At Phillips	o	1	Wheat Ridge CO
+I-70 & Harlan Towing	o	1	Arvada CO
+I-70 Montgomery City Truck Parking WB	t	1	Montgomery City MO
+I-70 Performance	o	1	St Louis MO
+I70Powersports	o	1	Springfield OH
+I-70 RV Center	o	1	Williamsburg MO
+I-70 Towing & Recovery	o	1	Columbia MO
+I70 Truck Center Inc	o	1	Effingham IL
+I-70 Truck Parking Area Odessa Missouri	t	1	Odessa MO
+I-70 Truck Repair	o	1	Hays KS
+I-70 Truck Stop	f	1	Bates City MO
+I-70 Truck Trailer Repair Inc	o	1	Brazil IN
+I-70 Wrecker Service & Garage	o	1	Camby IN
+I 71 Nb Rest Area	t	1	Jeffersonville OH
+I-71 North Truck Rest Area	t	1	Mount Gilead OH
+I74 W/b Rest Area	t	1	Farmer City IL
+I 75 And Laplaisance Inc	f	1	Monroe MI
+I-75 Autos	o	1	Lake City FL
+I-75 Auto Sales	o	1	Byron GA
+I-75 Business Park	o	1	Chula GA
+I-75 Camper Village	h	1	Dry Ridge KY
+I75 Cargo	o	1	Fort Myers FL
+I 75 Exit.146	f	1	Fort Valley GA
+I75 Lollygaggers	d	1	Chula GA
+I 75 North	o	1	Forsyth GA
+I-75 Northbound Weigh Station	t	1	Luna Pier MI
+I-75 Parking	t	1	Wesley Chapel FL
+I-75 Pierson Automotive Inc	o	1	Middletown OH
+I-75 Plaza	o	1	Mackinaw City MI
+I-75 Powersports	o	1	Cleveland TN
+I-75 RV Park	h	1	Tifton GA
+I75 South Chattanooga , Tennessee	t	1	Ooltewah TN
+I-75 Tires & Maintenance	o	1	Sarasota FL
+I75Trailers	v	1	Saginaw MI
+I-75 Truck Sales, Inc	o	1	Forsyth GA
+I-75 Truck Stop Llc	f	1	Detroit MI
+I-75 Truck & Trailer Repair	o	1	Sweetwater TN
+I-75 Wine & Spirits	o	1	Cleveland TN
+I-75 Wrecker Service	o	1	Valdosta GA
+I-76 Antique Mall	o	1	Ravenna OH
+I 76 Towing	o	1	Keenesburg CO
+I77 Cb & Chrome	o	1	Harmony NC
+I-77 Chevrolet	o	1	Ripley WV
+I-77 Chrysler jeep dodge	o	1	Ripley WV
+I-77 Ford	o	1	Ripley WV
+I-77 Rest Stop in Virginia	f	1	Bastian VA
+I-77 Truck Service	o	1	Winnsboro SC
+I-77 Truck Service Corp	o	1	Lodi OH
+I-78 Quick Stop	f	1	Kutztown PA
+I-78 Truck Center	o	1	Bethel PA
+I-79 Honda Mazda	o	1	Mount Morris PA
+I79 Service Center	o	1	Elkview WV
+I-79 Southbound Rest Area	t	1	Bridgeport WV
+I-70 Parking	t	1	
+I75 South Bound Exit 31	d	1	

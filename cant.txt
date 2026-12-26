@@ -1,0 +1,1273 @@
+Canteen	d	36	Brooklyn NY;Morgantown KY;Levittown PA
+Cantina	d	37	San Antonio TX;Cincinnati OH;Las Vegas NV
+Cantina Laredo	d	35	Dallas TX;Jacksonville FL;Fort Myers FL
+Canton Chinese Restaurant	d	20	Simi Valley CA;West Hollywood CA;Venice FL
+Canton Restaurant	d	18	Santa Cruz CA;Houston TX;Poughkeepsie NY
+Canton House	d	14	Arlington Heights IL;Rochester NY;Munster IN
+Cantina Louie	d	10	Jacksonville FL;St Johns FL;Ponte Vedra FL
+Canton Express	d	10	Chicago IL;Speedway IN;Burnsville MN
+Canton	d	6	Visalia CA;North Canton OH;Columbia SC
+Canton Inn	d	6	Springfield MO;Hillsboro IL;Newark DE
+Canton Inn	h	2	Canton IL;Canton OH
+Canton Garden	d	7	Robbinsdale MN;Boca Raton FL;Gonzales CA
+Canton Car Wash	o	6	Baltimore MD;Glen Burnie MD;Towson MD
+Cantina Del Rio	d	5	Warwick RI;South Kingstown RI;El Paso TX
+Canton Cafe	d	5	Springfield VA;Sacramento CA;Grants NM
+Canton Farmers Market	g	4	Canton OH;Canton MI;Canton MA
+Cantoni	o	5	Washington DC;Los Angeles CA;Irvine CA
+Canton Village	d	4	Spanish Fork UT;Hialeah FL;Murray UT
+Canteen Bar	d	4	Zanesville OH;Cranston RI;Sierra Vista AZ
+canteenM	d	4	New York NY;Austin TX;Seattle WA
+Canteen Vending Services	d	2	Hayward CA;Altamonte Springs FL
+Canteen Vending Services	g	2	Bloomington IL;Houston TX
+Canterbury Animal Hospital	o	4	Fairmont WV;Tigard OR;Delmar NY
+Cantina 76	d	4	Columbia SC;Greenville SC;Mt Pleasant SC
+Cantina Del Sol	d	4	McAllen TX;Albany CA;Seattle WA
+Cantine	d	4	Broadview Heights OH;Austin TX;New York NY
+Canton Market	o	3	Baltimore MD;Canton MA;San Francisco CA
+Canton Market	g	1	Honolulu HI
+Canton Veterinary Clinic	o	4	West Peoria IL;Canton TX;Canton MA
+Canton Wok	d	4	The Dalles OR;Pawtucket RI;Lewiston ME
+Cantina Cinco De Mayo	d	3	Little Rock AR;Carlisle AR;Benton AR
+Cantina D'italia	d	3	Herndon VA;Fairfax VA;Winchester VA
+Cantina Mexicana	d	3	Arlington VA;Stamford CT;Staten Island NY
+Cantina Restaurant	d	3	Fall River MA;Bradenton FL;North Chicago IL
+Cantina Tacos & Tequila	d	3	Tallahassee FL;Haysville KS;Sharpsburg GA
+Cantinetta	d	3	Miami Beach FL;St Helena CA;Seattle WA
+Canton Buffet	d	3	Burley ID;Buffalo MO;Sacramento CA
+Canton Chinese Food	d	3	Pompano Beach FL;Moreno Valley CA;Riverside CA
+Cantonese Kitchen	d	3	Springfield MO;Coram NY;Henrico County VA
+Canton Glass	o	3	Canton OH;Massillon OH;Canton GA
+Canton Kitchen	d	3	Inglewood CA;New York NY;Decatur GA
+Canton Motel	h	3	Canton OK;Canton MO;Canton TX
+Canton Nutrition	d	3	Canton MS;Canton GA;Canton MA
+Canton Pearl	d	3	Lisbon ME;Lisbon Falls ME;Portland OR
+Can't Stop Smokin' BBQ	d	3	Alamogordo NM;Chandler AZ;McAllen TX
+Cantaberry	d	2	Ellijay GA;Blue Ridge GA
+Cantaritos Mexican grill	d	2	Oklahoma City OK;Edmond OK
+Cantaritos Mexican Restaurant	d	2	Richmond VA;Corona NY
+Canta y No Llores	d	2	Miami FL;Miami Shores FL
+Can't Believe It's Not Meat	d	2	Chicago IL;Orland Park IL
+Canteen Cafe	d	2	Menlo Park CA;Devens MA
+Canteen Corrections	d	2	San Diego CA;Whiteville TN
+Canteen Grill	d	2	Dennison OH;Los Angeles CA
+Canteen Vending Service	g	1	Winston-Salem NC
+Canteen Vending Service	d	1	Durham NC
+Canterbury Inn	h	1	Ocean Shores WA
+Canterbury Inn	d	1	Wichita KS
+Canterbury Suites	h	2	Los Angeles CA;Ocean Springs MS
+Canter's Deli	d	2	Los Angeles CA;Las Vegas NV
+Canter’s Delicatessen	d	2	Los Angeles CA;Reno NV
+Cantigny Dining Facility	d	2	Fort Riley KS;Fort Knox KY
+The Cantiki	d	2	Los Angeles CA;Glendale CA
+Cantina 1511	d	2	Charlotte NC;Mooresville NC
+Cantina 32	d	2	Bolton Landing NY;Edinburg TX
+The Cantina at Silver Reef	d	1	Ferndale WA
+The Cantina at Silver Reef	o	1	Ferndale WA
+The Cantina Bar & Grill	d	2	Panama City Beach FL;Pharr TX
+Cantina Bravo	d	2	Saint Robert MO;Bethany OK
+Cantina Di Gerardo	d	2	Littleton NH;St Johnsbury VT
+Cantina Dos Amigos	d	2	Satellite Beach FL;Indialantic FL
+Cantina Grill	d	2	Denver CO;Oologah OK
+Cantina jalisco	d	2	Washington IN;Alliance OH
+Cantina La Martina	d	2	Jenkintown PA;Philadelphia PA
+Cantina Lime Cocina y Copas	d	2	Ardmore OK;Anna TX
+Cantina Mexican Grill	d	2	Cambridge OH;Grand Rapids MI
+Cantina On The Go	d	2	Philadelphia PA;Cheltenham PA
+Cantina Sol	d	2	North Fort Myers FL;Richmond VA
+Cantina Taco	d	2	Rockford IL;Loves Park IL
+Cantina Taco & Tequila Bar	d	2	White Plains NY;Yonkers NY
+Cantina Taqueria & Tequila Bar	d	2	New York NY;Cleveland OH
+Cantinho Brasileiro	d	2	Los Angeles CA;Philadelphia PA
+Canton ABM Office	o	2	Canton GA;Canton OH
+Canton Animal Hospital	o	2	Canton MI;Canton MS
+Canton Auto Body	o	2	Canton MA;Canton MS
+Canton Auto Repair	o	2	Canton PA;Canton OH
+Canton Auto Sales	o	2	Canton MI;Canton MS
+Canton Auto Salvage	o	2	Canton OH;Canton TX
+Canton Bakery旺角面包店	d	2	Philadelphia PA;National City CA
+Canton Barber Shop	o	2	New York NY;Canton MA
+Canton Bistro	d	2	Canton MI;La Quinta CA
+Canton Body Shop	o	2	Canton OK;Canton PA
+Canton Chinese Buffet	d	2	Vancouver WA;Vernal UT
+Canton City	d	2	Antioch CA;Heber UT
+Canton City Restaurant	d	2	Montebello CA;Vernal UT
+Canton Computers Inc	o	2	Redford MI;Canton MI
+Canton Dragon	d	2	Prescott AZ;Phoenix AZ
+Canton Flea Market	o	2	Canton MS;Canton TX
+Canton Flower Shop	o	2	Canton OH;San Francisco CA
+Canton Foodmart	o	1	Canton TX
+Canton Foodmart	f	1	Canton TX
+Canton Garden Restaurant	d	2	Park Hills MO;Greeley CO
+Canton Historical Society	e	1	Canton MA
+Canton Historical Society	v	1	Canton ME
+Canton House Chinese Restaurant	d	2	Stuart FL;Canton GA
+Canton House Chop Suey	d	2	St Louis MO;Berkeley MO
+Canton Icehouse	d	1	Canton GA
+Canton Icehouse	e	1	Canton MA
+Cantoni's Pizzeria	d	2	Morgantown WV;Columbus OH
+Canton Lockers	g	2	Canton KS;Canton SD
+Canton Marketplace	o	2	Canton GA;Canton TX
+Canton Motors	o	2	Canton MS;Canton SD
+Canton, OH	o	1	Canton OH
+Canton, OH	v	1	North Canton OH
+Canton on Wheels	d	2	Nixa MO;Rogersville MO
+Canton Palace	d	2	Loveland CO;Somerville NJ
+Canton Palace Chinese Restaurant	d	2	Miami FL;Oklahoma City OK
+Canton Pharmacy	p	2	Canton PA;Canton MI
+Canton Phoenix	d	2	Wilsonville OR;Tigard OR
+Canton Rd	f	1	Marietta GA
+Canton Rd	o	1	Marietta GA
+Canton Star	d	2	Chicago IL;Miami FL
+Canton Tea Garden	d	2	Antioch IL;Park Ridge IL
+Cantrell Motorsports	o	2	Bellevue WA;Kirkland WA
+Cantrell's Body Shop	o	2	Enumclaw WA;Hayesville NC
+Cantu's Auto Repair	o	2	Corpus Christi TX;Laguna Heights TX
+Cantwell - Cleary Co Inc	o	2	Richmond VA;Elkridge MD
+Cantwell Mattress Company	o	2	Olmos Park TX;San Antonio TX
+Cantwell Short Stop	f	1	Vincennes IN
+Cantwell Short Stop	o	1	Vincennes IN
+Cantabarry Grills	d	1	Ferndale MI
+Cantabile Piano Arts Inc	o	1	Yonkers NY
+Cantabile Youth Singers	e	1	Los Altos CA
+The Cantab Lounge	d	1	Cambridge MA
+Cantabria	h	1	Bradenton FL
+Cantabria Coffee Company	d	1	Bemidji MN
+Canta Como Tus Idolos	o	1	Doral FL
+Canta Corazón Brickell	d	1	Miami FL
+Canta Corazón Wynwood	d	1	Miami FL
+Cantadora Wine	d	1	Yountville CA
+Cantafio's Buckhorn Supper Club	d	1	Beaver Dam WI
+Cantafio's Collison Center	o	1	Scranton PA
+Cantaimer Shopping	o	1	Hico TX
+Cantala	h	1	Palm Springs CA
+Cantalini's Express	d	1	Los Angeles CA
+Cantalini's Salerno Beach Restaurant	d	1	Playa del Rey CA
+Cantaloop - Culver City	d	1	Culver City CA
+Cantaloupe Island Cocktails	d	1	Austin TX
+Cantamar Mexican Restaurant	d	1	Huntington Beach CA
+Cantamar Mexican Restaurants Inc	d	1	Huntington Beach CA
+Cantamessa USA	o	1	New York NY
+Canta Napoli	d	1	Mt Prospect IL
+Canta Napoli Pizzeria & Rstrnt	d	1	West Springfield MA
+The Cantankerous Crow	o	1	Lady Lake FL
+The Cantankerous Fish	d	1	Mountain View CA
+Can Tans	o	1	Boca Raton FL
+Cantara Cellars	d	1	Camarillo CA
+Cantara Commercial Collision	o	1	Kennebunk ME
+Cantara Concealment	o	1	Concord NH
+Canta Rana	d	1	Sarasota FL
+Cantaranas Taqueria	d	1	Baytown TX
+Cantarella III P	o	1	South Plainfield NJ
+Cantarella School of Dance	o	1	Pittsfield MA
+Cantareras school of craft	o	1	El Paso TX
+Cantarero Mini Store	o	1	Bradenton FL
+Cantares Bar	d	1	Brownsville TX
+Cantarito Cocina Y Bar	d	1	South Lake Tahoe CA
+Cantarito El Agua Pura	d	1	Anaheim CA
+Cantarito Grill	d	1	Long Beach CA
+Cantarito Mexican Grill	d	1	Long Beach CA
+Cantarito Mexican Restaurant	d	1	Spokane WA
+Cantarito's	d	1	Waukesha WI
+Cantarito Salvadorian Restaurant	d	1	Lancaster CA
+Cantarito's Bar	d	1	Milwaukee WI
+Cantaritos Cafe	d	1	Adkins TX
+Cantaritos Cafe & Bar	d	1	Athens GA
+Cantaritos El Güero	d	1	Houston TX
+Cantaritos Fiesta Mexican Restaurant	d	1	Novi MI
+Cantaritos Grill & Cantina	d	1	Pella IA
+Cantaritos Mexican Kitchen	d	1	Okatie SC
+Cantaritos & micheladas	d	1	Wichita KS
+Cantaritos Pearl River	d	1	Pearl River LA
+Cantaritos Restaurant & Bar	d	1	Fremont CA
+Cantaritos royal oak	e	1	Royal Oak MI
+Cantaritos Sports Cantina	d	1	Porter TX
+Cantaritos: Tacos - Drinks	d	1	Houston TX
+Cantaritos Tacos & Tequila	d	1	Del City OK
+Cantaritos Taqueria and Bar	d	1	Rancho Cordova CA
+Cantaritos y tequila bar	d	1	Gonzales TX
+Cantaritto's Taqueria & Bar	d	1	Hoffman Estates IL
+Cantaritto’s Tequila Bar and Grill	d	1	McHenry IL
+Cantarroso Farm	h	1	Erwin TN
+Cantata	o	1	Los Angeles CA
+Cantata Coffee Company	d	1	San Francisco CA
+Cantata Media Llc Dba Daily Voice	d	1	Norwalk CT
+Cantata Singers	e	1	Boston MA
+Can't Be Beat Automotive	o	1	Junction City OR
+Cant Be Faded Barbershop	o	1	Bakersfield CA
+Can't Believe It's Vegan	d	1	Westerville OH
+Can't Cook Right Llc	d	1	Chipley FL
+Can't Dance Bar	d	1	Eaton CO
+Cantean	d	1	Hamden CT
+Canteana Cafe Juice Bar	d	1	El Paso TX
+Cante Ao Vinho	d	1	Rocklin CA
+Cante Ao Vinho Winery	d	1	Wheatland CA
+Cantebria Crossing Apartments - Bedford, TX	h	1	Bedford TX
+Cantebury BP Amoco Service	o	1	Coralville IA
+Cantech Automotive Inc	o	1	Syracuse NY
+Canteen127	d	1	Buford GA
+Canteen 2.0	d	1	Sulphur Springs TX
+Canteen 3255	d	1	Minneapolis MN
+Canteen 411	d	1	Winston-Salem NC
+Canteen 554	d	1	League City TX
+Canteen 82	d	1	New York NY
+Canteen 900	d	1	Kingston PA
+Canteen 912	d	1	Baytown TX
+Canteena Mexican Restaurant	d	1	Brooklyn NY
+The Canteen and Cottage Catering	d	1	Rugby TN
+Canteen Ashland	d	1	Ashland VA
+The Canteen - At 9 Mile Garden	d	1	St Louis MO
+Canteen at Campfire Hotel	d	1	Bend OR
+The Canteen at Midtown	d	1	Dearborn MI
+The Canteen at Neuehouse	d	1	New York NY
+The Canteen at Shooters	d	1	Louisville OH
+Canteen Bar & Grill	d	1	College Station TX
+Canteen Bar & Grille	d	1	North Platte NE
+Canteen Brewhouse	d	1	Albuquerque NM
+Canteen by Camp Colvos	d	1	Tacoma WA
+Canteen Candies	d	1	North Platte NE
+Canteen Cash Bingo	e	1	Sulphur Springs TX
+Canteen Central	d	1	Pittston PA
+Canteen Chow	d	1	Kansas City MO
+Canteen Coffee	d	1	Menlo Park CA
+Canteen Coffee And Bar	d	1	Phoenix AZ
+Canteen Coffee Co. LLC	d	1	Cambridge NY
+Canteen Correctional Facilities	o	1	Maple NC
+Canteen Correctional Food Service	d	1	Bartlett TX
+Canteen Creemee Company	d	1	Waitsfield VT
+Canteen Delicatessen and Cafe	d	1	Brooklyn NY
+Canteen Delmare	d	1	South Lebanon OH
+Canteen Desi Dhaba	d	1	Jersey City NJ
+Canteen Dining	d	1	Edinburg VA
+Canteen Food Hall	d	1	Las Vegas NV
+The Canteen Fort Cobb Lake	d	1	Fort Cobb OK
+Canteen Hospitality, Llc	h	1	North Platte NE
+Canteen Indian Bistro	d	1	Jersey City NJ
+The Canteen -La Cantina	d	1	Houghton MI
+Canteen Lifestyle and Design	o	1	Thousand Oaks CA
+Canteen Lunch In The Alley	d	1	Ottumwa IA
+Canteen Market & Bistro	d	1	Winston-Salem NC
+Canteen Meats	g	1	Petaluma CA
+Canteen Modern Tequila Bar	d	1	Tempe AZ
+Canteen Nyc 饭堂	d	1	New York NY
+The Canteen On 13	o	1	Brooklyn NY
+Canteen on Paces	d	1	Atlanta GA
+Canteen Park	d	1	Kingston PA
+Canteen Restaurant	d	1	Barrington IL
+The Canteen Restaurant and Bar	d	1	Oklahoma City OK
+Canteen Russell Kansas VFW Post 6240	d	1	Russell KS
+Canteen Snack Bar	d	1	King of Prussia PA
+Canteen Store	o	1	Manchester NH
+The Canteen Tap House and Tavern	d	1	Breckenridge CO
+Canteen Taproom	d	1	Albuquerque NM
+Canteen To Go	d	1	Jersey City NJ
+The Canteen VFW Post 8560	d	1	Sulphur Springs TX
+Cantele Car Wash Valatie	o	1	Valatie NY
+Canteles Laserwash	o	1	Greenport NY
+Cantelmi Hardware	o	1	Bethlehem PA
+Cantelmi's Forks Hardware LLC	o	1	Easton PA
+Canteloupe Hills Kennel	o	1	Muscatine IA
+Cantepore Inc	o	1	Ontario CA
+Cantera	d	1	Durango CO
+Cantera Aggregates, LLC	o	1	Centerville IA
+Cantera and Limestone Design	o	1	Weslaco TX
+Cantera Auto Sales	o	1	Laredo TX
+Cantera Carved Stone	o	1	Tucson AZ
+Cantera Event Center	e	1	Warr Acres OK
+Cantera Latina Restaurant	d	1	Orange NJ
+Canter Appliance	o	1	Kingsport TN
+Cantera Stone Art Corp	o	1	Phoenix AZ
+Cantera Stone the Masters	o	1	Phoenix AZ
+Canteras y Macetas de México	o	1	Laredo TX
+Canter Battery Co Inc	o	1	Cincinnati OH
+Canterberry Farm and Orchard	g	1	Chandler Twp MI
+Canterbiry Liquor And Pantry	o	1	Sandwich MA
+Canterbury Ales	d	1	Huntington NY
+Canterbury AleWorks	d	1	Canterbury NH
+Canterbury American Grill	d	1	Canterbury CT
+Canterbury Antiques	o	1	Dallas TX
+Canterbury Art Shoppe	o	1	Los Angeles CA
+Canterbury Automotive Inc	o	1	Worcester MA
+Canterbury Auto Sales	o	1	Fayette AL
+Canterbury Books and Gifts	o	1	Roanoke VA
+Canterbury Booksellers Inn	h	1	Madison WI
+Canterbury Book Store	o	1	Escanaba MI
+Canterbury Brook Inn	d	1	Cornwall NY
+Canterbury Cafe	d	1	Stamford CT
+Canterbury Cafe & Country Store	d	1	Canterbury NH
+Canterbury Cantina	d	1	Avon Lake OH
+Canterbury Car Wash	o	1	Shakopee MN
+Canterbury Center Bed & Breakfast	h	1	Canterbury NH
+Canterbury Chateau Bed and Breakfast	h	1	Brighton MI
+Canterbury Chimney Sweeps	o	1	Burleson TX
+Canterbury Choral Society Inc	e	1	New York NY
+Canterbury Clothiers	o	1	Tuscaloosa AL
+Canterbury Coins and Currency	o	1	Hampden Twp PA
+Canterbury Community Farmers Market Association	g	1	Canterbury NH
+Canterbury Cones	d	1	Canterbury CT
+Canterbury Corner	d	1	Flemington NJ
+Canterbury & Co. Salon	o	1	Fort Myers FL
+Canterbury Cottage Interiors	o	1	Holland MI
+Canterbury Cottage & Kids	o	1	Holland MI
+Canterbury Country Homes	o	1	Hill NH
+Canterbury Court	o	1	Corsicana TX
+Canterbury Creative	o	1	Youngstown OH
+Canterbury Creek Gardens - Westlake	o	1	Westlake OH
+Canterbury Creepers Haunted House and More	e	1	Phenix City AL
+Canterbury Cuisine	d	1	Sandwich MA
+Canterbury Cutz	o	1	Canterbury CT
+Canterbury Deli & Catering	d	1	Aberdeen SD
+The Canterbury Emporium	o	1	Summerville SC
+Canterbury Equestrian Center	e	1	Grovetown GA
+Canterbury Farms Pool House	o	1	Cumming GA
+Canterbury Farms Wholesale Nursery	o	1	Hudson FL
+Canterbury Floor and Home	o	1	Manhattan KS
+Canterbury Garden Cafe	d	1	Fennimore WI
+Canterbury Gardens	o	1	Spencer OK
+Canterbury Gardens Apartments	h	1	Jacksonville FL
+Canterbury Gardens & Gifts	o	1	Escondido CA
+Canterbury Gardens Marian	h	1	Wheatfield NY
+Canterbury Green Golf Course	o	1	Fort Wayne IN
+Canterbury Greenhouse	o	1	Green Bay WI
+Canterbury Gulf	f	1	Canterbury NH
+Canterbury Hill Equestrian Center	o	1	Covina CA
+Canterbury Hill Winery and Restaurant	d	1	Holts Summit MO
+Canterbury Horticulture	o	1	Canterbury CT
+Canterbury Hotel	h	1	Indianapolis IN
+Canterbury House	h	1	Woodstock VT
+Canterbury Inn And Suites	h	1	Broken Arrow OK
+Canterbury Inn & Suites.parsons,ks 67357	h	1	Parsons KS
+The Canterbury Kitchen at Mayberry Diner	d	1	Albany GA
+The Canterbury Kitchen & Bar	d	1	Indianapolis IN
+Canterbury Leather	o	1	Orleans MA
+Canterbury Leather & Sandal	o	1	Chatham MA
+Canterbury Liquors	o	1	Canterbury CT
+Canterbury Manor	d	1	Los Angeles CA
+Canterbury Manufactured Homes	h	1	Lakewood WA
+Canterbury Market	o	1	Sandwich MA
+Canterbury Mews Community Center	o	1	Sewell NJ
+Canterbury Nails	o	1	Mountain Brk AL
+Canterbury Of Crestline	o	1	Mountain Brk AL
+Canterbury Palace	d	1	Redford MI
+Canterbury Park Apartments	h	1	Livonia MI
+Canterbury Pilgrimages	v	1	Fort Lauderdale FL
+Canterbury Plantation	o	1	Canterbury NH
+Canterbury Records	o	1	Pasadena CA
+Canterbury Recreational VHCL	o	1	Goshen IN
+Canterbury Renaissance Fair Of Northeast Texas	e	1	Mount Pleasant TX
+Canterbury Rest Area	t	1	Canterbury NH
+Canterbury Restaurant	d	1	Hanover MD
+Canterbury Royale Gourmet	h	1	Fort Fairfield ME
+Canterbury Service Center	f	1	Richmond VA
+Canterbury's Fine Men's Clothing	o	1	Cranston RI
+Canterbury Shaker Village	e	1	Canterbury NH
+Canterbury Shopping Center	o	1	Canterbury CT
+Canterburys Nursery	o	1	Thonotosassa FL
+Canterbury's Oyster Bar & Grill	d	1	Oyster Bay NY
+Canterbury Spa	o	1	North Canton OH
+Canterbury Spirits	o	1	Canterbury NH
+Canterbury Square Apartment Housing	h	1	Baton Rouge LA
+Canterbury Square condominium	h	1	Alexandria VA
+Canterbury Stables	e	1	Wilmington NC
+Canterbury Station	o	1	Gadsden AL
+Canterbury string shop hot springs south dakta	o	1	Hot Springs SD
+Canterbury Suites B&B	h	1	Bar Harbor ME
+Canterbury Suites of Hattiesburg, MS	h	1	Hattiesburg MS
+Canterbury Suites of Laurel, MS	h	1	Laurel MS
+Canterbury Summer Theatre	e	1	Michigan City IN
+Canterbury Tails Pet Care Center	o	1	Green Bay WI
+Canterbury Tails Veterinary Clinic	o	1	Ware MA
+Canterbury Townhomes	h	1	Boynton Beach FL
+Canterbury Travel	h	1	Sandwich MA
+Canterbury Tree Farm	o	1	Canterbury CT
+Canterbury Used Furniture & Antiques	o	1	Felton DE
+Canterbury Village Center	o	1	Manassas VA
+Canterbury Vision Care	o	1	West Boylston MA
+Canterbury Vision Care Center	o	1	Bedford NH
+Canterbury Voices	e	1	Oklahoma City OK
+Canterbury Woods Apartments	h	1	Inkster MI
+Canterbury Woods Country Club	o	1	Canterbury NH
+Canter Cart	o	1	Saint Petersburg FL
+Canterero Mexican Grille	d	1	Lynchburg TN
+Canter Flute Repair & Sales	o	1	Beaverton OR
+Cantering Cafe	d	1	Brooklyn WI
+Canter Inn	d	1	New Glarus WI
+Canterino Sports Bar and Grill	d	1	Girard OH
+Cantero	d	1	Austin TX
+Cantero Brewing Company	d	1	Albuquerque NM
+Cantero Family Wines	d	1	Lockeford CA
+Canter Office Equipment	o	1	Houston TX
+Cantero Roll-Offs & Trailer	o	1	Joliet IL
+Canterra Lighting	o	1	Scottsdale AZ
+Canter's Cave	h	1	Jackson OH
+Canter's Cave 4-H Camp	h	1	Jackson OH
+Canters Country Side Auto	o	1	Sand Springs OK
+Canter's Delicatessen and Restaurant	d	1	Los Angeles CA
+Canter's Deli Downtown Express	d	1	Los Angeles CA
+Canters Inn	d	1	Lewiston ID
+Canterwood Cabinets	o	1	Lockport NY
+Cantey Acres	g	1	Lincolnton GA
+Cantey Guitars	o	1	Geismar LA
+Can't Fish Enough	o	1	Cudjoe Key FL
+Can't Get Enough Fishing	v	1	Kodiak AK
+Canth Awards	o	1	Bellevue NE
+Can't Hide Pretty Boutique	o	1	Panama City FL
+Can Tho Bistro & Bar	d	1	Greenville SC
+Can Tho City	d	1	Philadelphia PA
+Can Tho Market	g	1	Hillsboro OR
+C Anthony Men's Apparel	o	1	Irondequoit NY
+C. Anthony Men's Shop	o	1	Rochester NY
+Can Tho Restaurant	d	1	Garden Grove CA
+Cantiague Golf Course	o	1	Hicksville NY
+Cantiague Park Ice Rink	e	1	Hicksville NY
+Cantia Los Tres Reno	d	1	Reno NV
+Cantic Auto Repair	o	1	Chicago IL
+Cántico Cafe	d	1	Fairfield CA
+Cantiere Hambirreria New York	d	1	New York NY
+Cantiga Wineworks	d	1	Somerset CA
+Cantigny Golf	o	1	Wheaton IL
+Cantigny Golf Course & Clubhouse	o	1	Wheaton IL
+Cantigny Park Beer Garden	d	1	Wheaton IL
+Cantigny War Museum	e	1	Wheaton IL
+Cantigny Warrior Restaurant	d	1	Fort Riley KS
+Cantigny Youth Links Golf Course	o	1	Wheaton IL
+Cantiki Taco Deck	d	1	Norwalk CT
+Cantilever Distillery	d	1	Ranier MN
+Cantilever Hotels, Llc	h	1	Coralville IA
+Cantilever Shoe Store	o	1	Metairie LA
+Cantillano's Auto Repair	o	1	Kenner LA
+Cantillo's Auto Transport	o	1	Hollywood FL
+Cantina #1	d	1	Bloomington MN
+Cantina 109	d	1	Fort Myers FL
+Cantina138	d	1	Brooklyn NY
+Cantina 1436	d	1	New York NY
+Cantina 1511 - Uptown	d	1	Charlotte NC
+Cantina 18	d	1	Raleigh NC
+Cantina 18- Park West Village	d	1	Morrisville NC
+Cantina 1910	d	1	Chicago IL
+Cantina 1948	d	1	Temple TX
+Cantina 22	d	1	Charleston WV
+Cantina 229	d	1	New Marlborough MA
+Cantina 27	d	1	Miami Beach FL
+Cantina 2 Twenty Five	d	1	Apex NC
+Cantina 33	d	1	New York NY
+Cantina 35	d	1	New York NY
+Cantina 46	d	1	Chicago IL
+Cantina 512	d	1	Austin TX
+Cantina 51s	d	1	Ridgeland MS
+Cantina 52	d	1	Crystal Lake IL
+Cantina5 tacos y tequila	d	1	Tomah WI
+Cantina 62	d	1	Buffalo NY
+Cantina 62: Mexican American Eats	d	1	Lackawanna NY
+Cantina 62 Mexican Express	d	1	Buffalo NY
+Cantina 69	d	1	Savannah GA
+Cantina 70 Bar & Grill	d	1	Lisbon OH
+Cantina 71	d	1	Miami Beach FL
+Cantina 72 Bar & Restaurant	d	1	Dallas TX
+Cantina 73	d	1	Mt Pleasant NC
+Cantina 914	d	1	Yonkers NY
+Cantina Agave	d	1	Cincinnati OH
+Cantina Amigos Mexican Grill	d	1	Knoxville TN
+Cantina Añejo	d	1	Gainesville FL
+The Cantina at Dicks Sporting Goods Park	d	1	Commerce City CO
+The Cantina at Eldorado Polo Club	d	1	Indio CA
+The Cantina at Presidio	d	1	Goodyear AZ
+Cantina at the Club	d	1	Destrehan LA
+Cantina Avenida	d	1	Philadelphia PA
+Cantina Azteca	d	1	Carmichael CA
+Cantina Azteca Mexican	d	1	Pensacola FL
+Cantina Azul	d	1	Huntington NY
+Cantina Bamba: Sabor a Mexico Restaurant	d	1	Cadillac MI
+Cantina Bambina	d	1	Washington DC
+The Cantina Bar and Lounge	d	1	Albuquerque NM
+Cantina Bar an Grill	d	1	Veblen SD
+Cantina Barba	d	1	Houston TX
+Cantina Bar & Restaurant	d	1	Harrison NJ
+Cantina bay	d	1	Copiague NY
+Cantina beach	d	1	Old Saybrook CT
+Cantina Bella	d	1	New York NY
+Cantina Blue Santa	d	1	Westerville OH
+Cantina Bravo Mexican Grill	d	1	Tahlequah OK
+Cantina Bravo Mexican Grille	d	1	Saint Robert MO
+Cantina Bravo Mexican Grille - Webb City	d	1	Webb City MO
+Cantina Brazil	d	1	Orlando FL
+CantinaBuenavista	d	1	Kerrville TX
+Cantina By Cascabel	d	1	New York NY
+The Cantina by El Dorado	d	1	Las Vegas NV
+Cantina C	d	1	Denver CO
+Cantina Cabo	d	1	Boca Raton FL
+The Cantina Cadillac	d	1	Fort Worth TX
+Cantina Cafe Ristorante	d	1	Middletown CT
+Cantina Calafia	d	1	Portland ME
+Cantina California	d	1	San Jose CA
+Cantina Calle N, Llc	d	1	Washington DC
+Cantina Cancun	d	1	Las Vegas NV
+Cantina Captiva	d	1	Captiva FL
+Cantina Catering	d	1	Wausau WI
+Cantina Catrin	d	1	Yorkville NY
+Cantina Catrina	d	1	Orlando FL
+Cantina Catrina - Miami	d	1	Miami FL
+Cantina Cocina & Tequila	d	1	Brookings SD
+Cantina Contramar	d	1	Las Vegas NV
+Cantina Crossfit	o	1	Albuquerque NM
+Cantina Cruz LLC	d	1	Independence WI
+Cantina Cubana	d	1	New York NY
+Cantina Cumbancha	d	1	Brooklyn NY
+Cantina Curbside	d	1	Springfield MA
+Cantina Da Serra	d	1	Kearny NJ
+Cantina de Candelora	d	1	Sleepy Hollow IL
+Cantina de Davis	d	1	Chandler AZ
+Cantina De Laase Vip Lounge	d	1	Temecula CA
+Cantina Del Mar	d	1	Kankakee IL
+Cantina Del Mar Fresh Mexican Grill	d	1	Panama City FL
+Cantina De Los Pobres	d	1	Beeville TX
+Cantina De Papaw	d	1	Castle Hills TX
+Cantina de Ramses	d	1	Houston TX
+Cantina De Reyes	d	1	San Diego CA
+Cantina De Romero	d	1	Houston TX
+Cantina De Sabor Latina	d	1	Houston TX
+Cantina de Salsa	d	1	Cherry Valley NY
+Cantina Diablo's	d	1	Ferndale MI
+Cantina di Napoli	d	1	Wilmington DE
+Cantina D'Italia Restaurant	d	1	Gaithersburg MD
+Cantina Do Brasil Rest	d	1	Matthews NC
+Cantina Dos Segundos	d	1	Philadelphia PA
+Cantina Eastwood	d	1	Lansing MI
+Cantina El Alebrije	d	1	San Antonio TX
+Cantina El Cubetazo	d	1	Dallas TX
+Cantina El Dorado	d	1	Auburn Hills MI
+Cantina El Dos De Oro	d	1	Kissimmee FL
+Cantina El General	d	1	Mission TX
+Cantina El Rey	d	1	El Paso TX
+Cantina El Sol	d	1	Omaha NE
+Cantina en la 8	d	1	Northfield OH
+Cantina Enterprises Iii Inc	d	1	Shelby Township MI
+Cantina Enterprises Iiinc	d	1	Rochester Hills MI
+Cantina Express Mexican Restaurant	d	1	Providence RI
+Cantina Falls	d	1	Niagara Falls NY
+Cantina Felix	d	1	Philadelphia PA
+Cantina Feliz	d	1	Ambler PA
+Cantina Fina by Bocado	d	1	Dallas TX
+Cantina Fresh Mex Grill	d	1	Miami FL
+Cantina Frida	d	1	Beverly Hills CA
+Cantina Fuego	d	1	Morgantown WV
+Cantina Grill At Coral Reef Village Inc	d	1	Miami FL
+Cantina Grill At Palm Springs Mile Inc	d	1	Hialeah FL
+Cantina Grill Commissary Llc	d	1	Miami FL
+Cantina Grill / Sneaky Petes	d	1	Alabaster AL
+Cantina Gueros	d	1	Peoria AZ
+Cantina Gueros Goodyear	d	1	Goodyear AZ
+Cantina Guerrero	d	1	Austin TX
+Cantina Holdings Llc	d	1	Roswell GA
+Cantina Holly	d	1	Austin TX
+Cantina Hospitality, Llc	d	1	Greenwich CT
+Cantina Hussong	d	1	Costa Mesa CA
+Cantina Imperfecto	d	1	Myrtle Beach SC
+Cantina International	d	1	Tampa FL
+Cantina Italiana	d	1	Boston MA
+Cantina Ixtaccíhuatl	d	1	Portsmouth OH
+Cantina Jack's	d	1	Pleasant Hill CA
+Cantina & Karaoke	e	1	Vancouver WA
+Cantinaku	d	1	Chico CA
+Cantinal 35	d	1	Minneapolis MN
+Cantina La20- Icon Brickell	d	1	Miami FL
+Cantina La 43	d	1	Phoenix AZ
+Cantina La 87	d	1	New York NY
+Cantina La Casita	d	1	Atlanta GA
+Cantina La Esquina	d	1	Oklahoma City OK
+Cantina La Kika	d	1	Phoenix AZ
+Cantina La Luz	d	1	Gulf Shores AL
+Cantina La Malquerida	d	1	Reno NV
+Cantina La Martina - Kensington	d	1	Philadelphia PA
+Cantina La Mexicana	d	1	Somerville MA
+Cantina La Pachanga	d	1	Plano TX
+Cantina la Picante	d	1	Houston TX
+Cantina Lardeo	d	1	Jackson MS
+Cantina Laredo #190	d	1	Huntsville AL
+Cantina Laredo 707	d	1	Plantation FL
+Cantina Laredo Clayton	d	1	Clayton MO
+Cantina Laredo - DFW	d	1	Dallas TX
+Cantina Laredo Restaurants, L.l.c	d	1	Dallas TX
+Cantina Laredo Syracuse Lp	d	1	Dallas TX
+Cantina Laredo Tyler	d	1	Tyler TX
+Cantina La Rosa	d	1	Dallas TX
+Cantina Latina	d	1	New York NY
+Cantina latín bar	d	1	Palmetto FL
+Cantina La Veinte	d	1	Miami FL
+Cantina Leon	d	1	Coral Gables FL
+Cantina Lime	d	1	Denison TX
+Cantina Liquor	o	1	Wellington CO
+Cantina Lobos	d	1	Pelham NY
+Cantina Locale	d	1	Augusta GA
+Cantina Loca Sports & Grill	d	1	Albuquerque NM
+Cantina Loca Taqueria & Margarita Bar	d	1	Sugar Hill GA
+Cantina Loco	d	1	Buffalo NY
+Cantina Los Agaves Mexican Grill	d	1	Ocean City MD
+Cantina Los Amigos	d	1	Grand Rapids MI
+Cantina Los Angeles	d	1	Westhampton Beach NY
+Cantina Los Caballitos	d	1	Philadelphia PA
+The Cantina Los Gatos	d	1	Los Gatos CA
+Cantina Los Mayas	d	1	San Francisco CA
+Cantina Los Primos Tacos y Cerveza	d	1	Woodland CA
+Cantina Los Tres Hombres	d	1	Sparks NV
+Cantina Louie (Melbourne, FL)	d	1	West Melbourne FL
+Cantina Louie (South Charlotte)	d	1	Charlotte NC
+Cantina Lounge	d	1	Fullerton CA
+Cantina Lucha Bar	d	1	St Petersburg FL
+Cantina Mamma Lucia	d	1	Hanover MD
+Cantina Margarita	d	1	Denver CO
+Cantina Margaritas Mexican Grill	d	1	Stanley WI
+Cantina Marina	d	1	Washington DC
+Cantina Maximo At The Airport	d	1	Myrtle Beach SC
+Cantina Max Restaurant & Bar	d	1	Boca Raton FL
+Cantina Mayahuel	d	1	San Diego CA
+Cantina Mexicana Norwalk	d	1	Norwalk CT
+Cantina Mexicana Restaurant	d	1	Arlington VA
+Cantina Mexicana Sports Bar & Grill	d	1	Pleasantville NJ
+Cantina Mexican Grill & Bar	d	1	Tampa FL
+Cantina Miami	d	1	North Miami FL
+The Cantina Mimll Valley	d	1	Mill Valley CA
+Cantina Monarca	d	1	Bellevue WA
+Cantina Mongtomery	d	1	Montgomery AL
+Cantina Mr. Pancho Mexican Grill	d	1	Palm Coast FL
+Cantina Munoz Bar and Grill	d	1	Woodfin NC
+Cantina Muñoz Bar and Grill AVL	d	1	Asheville NC
+Cantina Nueva	d	1	Albuquerque NM
+Cantina Of Virginia Llc	h	1	Chesapeake VA
+Cantina Olvera	d	1	La Puente CA
+Cantina Pacifico	d	1	Indianapolis IN
+Cantina Paisa Bar	d	1	New York NY
+Cantina Panaderia	d	1	San Diego CA
+Cantina Panchos	d	1	Hayward CA
+Cantina Paraiso DC	d	1	Washington DC
+Cantina Pasadita	d	1	Chicago IL
+Cantina Paseo	d	1	Fort Worth TX
+Cantina Patrón	d	1	Dallas TX
+Cantina per Vini	d	1	Medina OH
+Cantina Phoenix	d	1	Hendersonville NC
+Cantina & Pisco Bar	d	1	New York NY
+Cantina Records	o	1	San Francisco CA
+Cantina Restaurant Group, Llc	d	1	Charlevoix MI
+Cantina Rio	d	1	Bernalillo NM
+Cantina Rooftop	d	1	New York NY
+Cantina Rosa	d	1	Chicago IL
+Cantina Royal	d	1	Brooklyn NY
+Cantina's	d	1	Summerville SC
+Cantina Santa Fe	d	1	Corpus Christi TX
+Cantina Sauvage	d	1	Seattle WA
+Cantina's Downtown	d	1	New Iberia LA
+Cantinaseventythree	d	1	Mt Pleasant NC
+Cantinas La Fina	d	1	Miami FL
+Cantinas Leida	d	1	Hialeah FL
+Cantina's Mexican Kitchen	d	1	Clermont FL
+Cantina South	d	1	Raleigh NC
+Cantina Southwestern Grill	d	1	Layton UT
+Cantina Southwestern Grill in Jordan Commons	d	1	Sandy UT
+Cantina Southwest Grill & Tequila Bar	d	1	Stamford CT
+Cantina's Pizza	d	1	Astoria NY
+Cantina Sports Bar and Grill	d	1	Gahanna OH
+Cantina Sports Bar & Grill	d	1	San Antonio TX
+Cantina Steamboat	d	1	Steamboat Springs CO
+Cantina Sundown	d	1	New York NY
+Cantina sweets	d	1	Bellflower CA
+Cantina Taco's	d	1	Lubbock TX
+Cantina Taqueria	d	1	New York NY
+Cantina Tarasca	d	1	Bronx NY
+Cantina Tejados	d	1	Rockwall TX
+Cantina Tequila	d	1	Henderson NV
+Cantina Texas	d	1	Waco TX
+Cantina Tex Mex Tequila Bar	d	1	Ocala FL
+cantinatina	d	1	Dundalk MD
+Cantina Tulum	d	1	Savannah GA
+Cantina TwentyTwo	d	1	Suttons Bay MI
+Cantina Valencia Tex-Mex & Tequila Bar	d	1	Staten Island NY
+Cantina Vapes	o	1	Littleton CO
+Cantina Verde	d	1	Green Mountain Falls CO
+Cantina Viajero	d	1	New Port Richey FL
+cantina vida	d	1	Talent OR
+Cantina Xica	d	1	Portland OR
+Cantin Chevrolet	o	1	Laconia NH
+Cantine Parisienne	d	1	New York NY
+Cantineros Mexican food	d	1	New York NY
+Cantinetta Bellevue	d	1	Bellevue WA
+Cantinetta Luca	d	1	Carmel IN
+Cantinetta Pizza and Pasta	d	1	Las Vegas NV
+Cantine Winepub	d	1	Aptos CA
+Cantinflas Mexican and Vegetarian Cuisine	d	1	Greenville SC
+Cantinflas Mexican deli	d	1	New York NY
+Cantinflas Mexican Grill	d	1	Sallisaw OK
+Cantinflas Restaurant & Bar Mxcn & Vgtrn Grmt Csne	d	1	Greenville SC
+Canting Wok & Noodle Bar	d	1	Cherry Hill NJ
+Cantinho Bar & Grill	d	1	Pawtucket RI
+Cantinho Brasileiro | Order Food Online | Clorder	d	1	Los Angeles CA
+Cantinho Brasileiro "sabor Mineiro"	d	1	Myrtle Beach SC
+Cantinho Brazil Marinos Café	d	1	Tampa FL
+Cantinho Caipira	d	1	Silver Spring MD
+Cantinho D'Avo	d	1	Newark NJ
+Cantinho De Minas Cafe Bakery Pizzeria & Restaurant	d	1	Hartford CT
+Cantinho Do Brazil	o	1	Worcester MA
+Cantinho Domingas	d	1	Newark NJ
+Cantinho dos Acores Restaurant	d	1	Taunton MA
+Cantinho Hardware	o	1	Elizabeth NJ
+Cantinho Latino Restaurant	d	1	Elizabeth NJ
+Cantinho Liquors	o	1	Elizabeth NJ
+Cantinho Mineiro 2	d	1	Newark NJ
+Cantinho Mineiro Newark	d	1	Newark NJ
+Cantinho Sagrado	o	1	Goose Creek SC
+Cantinho Tasca do Tony	d	1	Newark NJ
+Cantini's Shoreline Beverage	o	1	Conneaut OH
+Cantini's Village Market	g	1	Rock Creek OH
+The Cantinita	d	1	Midland TX
+Cantinita Gaffney SC	d	1	Gaffney SC
+Cantiq	o	1	Los Angeles CA
+Cantiq Los Angeles	o	1	Los Angeles CA
+Cantius Flowers	o	1	Cleveland OH
+Can't Knock My Style Barber Studio	o	1	Los Angeles CA
+Cantler's Riverside Inn	d	1	Annapolis MD
+Cantley & Company	o	1	Birmingham AL
+Cantley's Auto Parts	o	1	Columbus OH
+Can’t Live Without	o	1	Asher OK
+Cantlon's Collectibles	o	1	Saint Charles IL
+Can't Miss Embroidery	o	1	Moss Point MS
+Cantner's Drug Store	p	1	Federalsburg MD
+Canto 34 Coffee Lounge	d	1	Brevard NC
+Canto 6	d	1	Jamaica Plain MA
+Canto Blu	d	1	Brooklyn NY
+CANTO DIEM Marijuana Collective	o	1	Los Angeles CA
+Canto Do Brazil	d	1	Morrisville NC
+Canto Family Motors Llc	o	1	Atwater CA
+Canto House	d	1	Philadelphia PA
+Canton 11	d	1	Philadelphia PA
+Canton #32	g	1	Canton TX
+Canton 4 Chinese	d	1	Miami FL
+Canton 51 Mufflers and Tires	o	1	Canton MS
+Canton60freemasons	h	1	Canton OH
+Canton8	d	1	Berwyn IL
+Canton ABC Store	o	1	Canton NC
+Canton Aggregate	o	1	Canton OH
+Canton American Theatre	e	1	Canton NY
+Canton Animal Clinic	o	1	Canton NY
+Canton Animal Hospital LLC	o	1	Canton CT
+Canton Animal Hospital PA	o	1	Canton NC
+Canton Antiques	o	1	Canton TX
+Canton Antiques & Such	o	1	Canton PA
+Canton Appliance Repair	o	1	Canton OH
+Canton Area Heritage Center	e	1	Canton IL
+Canton Arts District	e	1	Canton OH
+Canton Asian Bistro	d	1	Juneau AK
+Canton Asian Restaurant	d	1	Coeur D Alene ID
+Canton Auto Center	o	1	Canton GA
+Canton Auto Clinic	o	1	Canton MA
+Canton Auto Exchange	o	1	Canton CT
+Canton Auto Group	o	1	Canton MA
+Canton Automotive Machine and Repair	o	1	Canton NC
+Canton Auto Repair and Exhaust	o	1	Canton MI
+Canton Auto Retailer	o	1	Canton GA
+Canton Auto Services & Auto Body	o	1	Canton MA
+Canton Auto Supply	o	1	Canton CT
+Canton Auto Wash	o	1	Canton MI
+Canton Ballet	o	1	Canton OH
+Canton Bandag Tire Co	o	1	Canton OH
+Canton Barbell	o	1	Canton OH
+Canton Barbers	o	1	Baltimore MD
+Canton Barn, Llc	o	1	Canton CT
+Canton Baseball/ Softball Indoor Batting Cages	e	1	Canton IL
+Canton Bazaar	o	1	San Francisco CA
+Canton Bend RV Park	h	1	Camden AL
+Canton Bikram Yoga	o	1	Canton MI
+Canton Bistro Asian Cuisine	d	1	Redlands CA
+Canton Bowling Lanes	e	1	Canton PA
+Canton Brewing Company	d	1	Canton OH
+Canton Brew Works	d	1	Canton MI
+Canton Buddha	d	1	Atlanta GA
+Canton Budget Cars Llc	o	1	Canton OH
+Canton Budget Vehicles Llc	o	1	Canton OH
+Canton Building Supply	o	1	Canton PA
+Canton Bulk Foods, Smoothies & Frozen Yogurt	d	1	Canton MI
+Canton Cafe and Catering	d	1	Canton MS
+Canton Cakery	d	1	Canton MI
+Canton Cakes Llc	d	1	Alpharetta GA
+Canton Canopies	o	1	Canton MI
+Canton - Canton Ga	o	1	Canton GA
+Canton Car Center Inc	o	1	Canton MA
+Canton Carpet and Floors	o	1	Canton MI
+Canton Carpets	o	1	Wills Point TX
+Canton Car Wash -Haven	o	1	Baltimore MD
+Canton Center	t	1	Canton MA
+Canton Center Animal Hospital	o	1	Canton MI
+Canton Center Auto Repair	o	1	Canton MI
+Canton Center Pizza	d	1	Canton MA
+Canton Center Station	t	1	Canton MA
+Canton Centre Mall	o	1	Canton OH
+Canton Chatterbox	d	1	Canton PA
+Canton China Restaurant	d	1	Canton MI
+Canton Chinese Cuisine	d	1	West Des Moines IA
+Canton Chinese Fast Food	d	1	Mountain View CA
+Canton Chinese Restaurant Inc	d	1	Twin Falls ID
+Canton Citgo	f	1	Canton CT
+Canton City Car Wash	o	1	Canton MI
+Canton City Grantsville	d	1	Grantsville UT
+Canton City Market	o	1	Canton MI
+Canton City Street Dept	d	1	Canton MO
+Canton Classic Car Museum	e	1	Canton OH
+Canton Classic Cuts Barbershop	o	1	Baltimore MD
+Canton Clay Works LLC	o	1	Canton CT
+Canton Cloth Company	o	1	Canton OH
+Canton Club Event Ctr	g	1	Canton OH
+Canton Coffee Co	d	1	Canton GA
+Canton Coffee Shop & Lanes	e	1	Canton PA
+Canton Collision	o	1	Wayne MI
+Canton Colonics & More	g	1	Canton OH
+Canton Combat Club	o	1	Canton OH
+Canton Comedy Boom	e	1	Canton OH
+Canton Community Theater	e	1	Canton MA
+Canton Community Theatre	e	1	Canton MA
+Canton Computers	o	1	Livonia MI
+Canton Concrete	o	1	Canton MS
+Canton Cook	d	1	Marietta GA
+Canton Cooks	d	1	Atlanta GA
+The Canton Corner Barbershop	o	1	Baltimore MD
+Canton Cosplay	o	1	Perry Twp OH
+Canton Country Store	o	1	Salem NJ
+Canton Creamery	d	1	Canton CT
+Canton Creations	o	1	Canton MA
+Canton Creek RV Park	h	1	Wills Point TX
+Canton Crossing Wine & Spirits	o	1	Baltimore MD
+Canton Cuisine	d	1	Mesquite NV
+Canton Cultural Center for the Arts	e	1	Canton OH
+Canton Cycle Specialties	o	1	Canton OH
+Canton Daily Stop & DQ	f	1	Canton NC
+Canton Dance	o	1	Canton TX
+Canton Dance Studio	o	1	Canton TX
+Canton Delight	d	1	Gaithersburg MD
+Canton Delights Seafood Restaurant	d	1	Cupertino CA
+Canton Depot Museum	e	1	Canton SD
+Canton Dim Sum & Seafood Restaurant	d	1	San Francisco CA
+Canton Discount Drugs	p	1	Canton MS
+Canton Dominos	d	1	Canton MS
+Canton Donuts	d	1	Canton MS
+Canton Donuts and Bakery	d	1	Canton MA
+Canton Dragon Asian Grill & Bar	d	1	Scottsdale AZ
+Canton Dragon Chinese Cuisine	d	1	Prescott Valley AZ
+Canton / East Sparta KOA Holiday	h	1	East Sparta OH
+Canton Eatery	d	1	Boston MA
+CantonEats	g	1	Phoenix AZ
+Canton Elite Dance and Twirl Academy	o	1	Canton OH
+Cantonement	f	1	Cantonment FL
+Cantone Party Barn	e	1	Fayetteville NY
+Canton Equestrian Center	e	1	North Easton MA
+Cantonese Beef Delights	d	1	Brooklyn NY
+Cantonese Chef Restaurant	d	1	Savannah GA
+Cantonese Express	d	1	Newport News VA
+Cantonese Express 2	d	1	Newport News VA
+Cantonese Express Food	d	1	Salinas CA
+Cantonese Express Inc	d	1	Salinas CA
+Cantonese Gourmet East	d	1	Flint MI
+Cantonese Gourmet South	d	1	Flint MI
+Cantonese House	d	1	Duluth MN
+Cantonese House Chinese Restaurant	d	1	Union Grove WI
+Cantonese Village Restaurant	d	1	Westland MI
+Cantonesia Restaurant	d	1	Chicago IL
+Cantone's New York Pizza Inc	d	1	Staten Island NY
+Cantones's Southern Italian Restuarant	d	1	Harrisburg PA
+Canton Express Restaurant	d	1	Augusta ME
+Canton Fairgrounds	e	1	Canton TX
+Canton Family Restaurant	d	1	Canton IL
+Canton Fast Chinese Food	d	1	Lansing MI
+Canton Fields Hotel, Inc	h	1	Canton MI
+Canton Fireman's Social Hall	e	1	Canton PA
+Canton Fitness	o	1	Canton MA
+Canton Fitness Center	o	1	Canton PA
+Canton Floral Gardens	o	1	Canton MI
+Canton Florist	o	1	Canton GA
+Canton Florist Co	o	1	Canton IL
+Canton Food Company	g	1	Los Angeles CA
+Canton Food Enterprises	d	1	Medley FL
+Canton Food Services Llc	g	1	Canton MS
+Canton Food Tours	d	1	Canton OH
+Canton Ford	o	1	Canton TX
+Canton Ford Lilley - Drive Thru	d	1	Canton MI
+Canton Fuel	f	1	Canton OH
+Canton Fuel Mart Iii	f	1	Canton MI
+Canton, GA	d	1	Canton GA
+Canton Games	o	1	Baltimore MD
+Canton Gateway Office Park	d	1	Canton CT
+Canton Golf Carts	o	1	Canton TX
+Canton Gourmet	d	1	Flushing NY
+Canton Gourmet Inn	d	1	Annapolis MD
+Canton Grand Safari Adventure	e	1	Grand Saline TX
+Canton Greek Fest	e	1	Canton OH
+The Canton Grill	d	1	Canton PA
+Canton Grill Dragon Lounge	d	1	Portland OR
+Canton Guns & Ammo	o	1	Canton TX
+Canton Gymnastics Center	o	1	Ball Ground GA
+Canton Hair Design	o	1	Murrieta CA
+Canton Hair Studio	o	1	Baltimore MD
+Canton Hall	e	1	Dallas TX
+Canton Harbor	d	1	Queens NY
+Canton Hardware	o	1	Canton TX
+Canton Harvester Inn	h	1	Canton IL
+Canton Health Foods	g	1	Canton TX
+Canton High Memorial Field	e	1	Canton MA
+Canton Historical Museums	e	1	Canton CT
+The Canton Historical Society and Museum	e	1	Canton Township MI
+Canton Holly Springs, Ga	o	1	Canton GA
+Canton Home & Farm Supply	o	1	Canton SD
+Canton Hooters	d	1	Canton OH
+Canton Hospitality Llc	h	1	Canton MI
+Canton Hotel Llc	h	1	Canton GA
+Canton Hotel Ventures Llc	h	1	Canton OH
+Canton House aka Da Chinamen	d	1	Berkeley MO
+Canton House Gourmet	d	1	San Francisco CA
+Canton House Restaurant	d	1	Port St Lucie FL
+Canton House Restaurant and Event Hall	d	1	Duluth GA
+Canton I 20 RV Park	h	1	Wills Point TX
+Cantonian Llc	d	1	Canton OH
+Cantoni Distribution Center	o	1	Dallas TX
+Canton II Restaurant	d	1	Philadelphia PA
+Canton Importing	g	1	Canton OH
+Canton Independent Sentinel	o	1	Canton PA
+Canton Indoor Golf Center	o	1	Canton CT
+Canton Inn Inc	d	1	Hillsboro IL
+Canton Inn Restaurant	d	1	Evansville IN
+Cantoni's	d	1	Morgantown WV
+Cantoni's Pizza	d	1	Fairmont WV
+Cantoni Trade Dallas Design District	o	1	Dallas TX
+Canton Jewelry	o	1	Canton GA
+Canton Junction Sports Pub	d	1	Canton MA
+Canton Junction Train Station	t	1	Canton MA
+Canton junk scrap cars 24/7	o	1	Canton OH
+Canton Junk Scrap Cars Llc	o	1	Canton OH
+Canton King	d	1	Hialeah FL
+Canton Kitchen Chinese Cuisine	d	1	Portland OR
+Canton Kitchen (Dadeland)	d	1	Miami FL
+Canton KOA	h	1	Canton TX
+Canton Lake Campground	h	1	Canton IL
+Canton Lee Restaurant	d	1	Miami FL
+Canton Liquor House	d	1	Baltimore MD
+Canton Liquors	o	1	Canton MI
+Canton Liquor Town	o	1	Canton MS
+Canton Lodging, Llc	h	1	North Canton OH
+Canton Low Restaurant	d	1	El Segundo CA
+Canton Lube Express	o	1	Canton OH
+Canton Lube Express 2	o	1	Canton OH
+Canton Lumber Company	o	1	Canton TX
+Canton Luxury LLC	o	1	Canton OH
+Canton Main Street	o	1	Canton IL
+Canton Main Street Farmers Market	g	1	Canton CT
+Canton Manor	d	1	Bayside NY
+Canton Manufacturing	o	1	North Branford CT
+Canton Marine Towing	o	1	Canton MO
+Canton Mart Fleetway	f	1	Jackson MS
+Canton MART/Liquor Store	o	1	Canton MS
+Canton Mart Square	o	1	Jackson MS
+Canton Massage Bliss	o	1	Canton GA
+Canton Memorial Fieldhouse	e	1	Canton OH
+Cantonment Barber Shop	o	1	Cantonment FL
+Cantonment General Store	o	1	Cantonment FL
+Cantonment Mercantile	o	1	Cantonment FL
+Cantonment On Wheels, Llc	o	1	Cantonment FL
+Cantonment Pharmacy Inc	p	1	Cantonment FL
+Canton, MI	o	1	Canton MI
+Canton Michoacàno	d	1	Kenosha WI
+Canton Mini Mart	o	1	Canton MI
+Canton Moose Lodge	h	1	Canton PA
+Canton Motor Company	o	1	Edgewood TX
+Canton Mowers	o	1	Canton OH
+Canton Museum of Art	e	1	Canton OH
+Canton Music Center	o	1	Canton OH
+Canton Music City LLC	o	1	Canton OH
+Canton Music Shoppe	o	1	Canton GA
+Canton Mutual	o	1	Canton MA
+Canton Nail Bar	o	1	Canton TX
+Canton Nail Care Hair And Spa	o	1	Canton GA
+Canton Nails	o	1	Baltimore MD
+Canton Nail Salon	o	1	Canton MI
+Canton Nails Salon	o	1	Canton MA
+Canton Nails & Spa - Best Nail Salon Canton	o	1	Canton GA
+Canton Noodle Co	o	1	Chicago IL
+Canton Noodle House	d	1	Seattle WA
+Canton Nutrition North	d	1	Canton GA
+Canton NY Farmers Market	g	1	Canton NY
+Canton Of 8th Street	d	1	Miami FL
+Canton, Oh. Aerie 141	d	1	Canton OH
+Canton, OH- Dressler Rd	d	1	Canton OH
+Canton, Ohio	d	1	Canton OH
+Cantonology	o	1	Canton OH
+Canton One Stop	o	1	Canton OK
+Canton Package	o	1	Marietta GA
+Canton Paint & Body	o	1	Canton TX
+Canton Palace Theatre	e	1	Canton OH
+Canton Pallet Liquidation	o	1	Canton MN
+Canton Park Hotel & Tavern	d	1	Canton PA
+Canton Parking Garage	t	1	Winter Park FL
+Canton Park & Ride	t	1	Canton CT
+Canton Party Store	o	1	Canton MI
+Canton Pavilion Ice Rink	e	1	Canton NY
+Canton Performing Arts Center	e	1	Canton SD
+Canton Pet Spa	o	1	Canton GA
+Canton Pickin Treasures	o	1	Canton TX
+Canton & Piedmont Rd	d	1	Marietta GA
+Canton Pita by My Shawarma	d	1	Canton MI
+Canton Pizza and Deli	d	1	Baltimore MD
+Canton Pizza Llc	d	1	Katy TX
+Canton Pizza Works	d	1	Canton CT
+Canton Police Patrolmen's Association Inc. Hall	o	1	Canton OH
+Canton Pools Of Wayne, MI	o	1	Wayne MI
+Canton Powersports Connection	o	1	Canton TX
+Canton Preservation Society Store	o	1	Canton OH
+Canton Pretzel Store	d	1	Baltimore MD
+Canton Qsl Llc	d	1	Bloomsburg PA
+Canton Quilt Retreat	h	1	Canton SD
+Canton Railroad Company	t	1	Baltimore MD
+Canton Rd Car Care	o	1	Marietta GA
+Canton Regio	d	1	Chicago IL
+Canton Relax Massage	o	1	Canton MI
+Canton Reserve	h	1	Canton MA
+Canton Restaurant - Cháo Cá Chợ Cũ	d	1	Westminster CA
+Canton Restuarant	d	1	Oakland CA
+The Canton Rib Cage Inc	d	1	Canton OH
+Canton Road	f	1	Marietta GA
+Canton Road Garden Center	o	1	Akron OH
+Canton Road Jewelry and Pawn	o	1	Marietta GA
+Canton Road Muffler and Auto	o	1	Marietta GA
+Canton Road Veterinary Hospital	o	1	Jackson MS
+Canton Rodeo	d	1	Paramus NJ
+Canton Rose	d	1	Miami FL
+Canton RV Park	h	1	Canton TX
+Canton Sam's Club	o	1	Canton MI
+Cantons Best Carpet Cleaning	o	1	Canton OH
+Canton's Cafe	d	1	Canton TX
+Canton SD Farmers Market	g	1	Canton SD
+Canton Seafood	d	1	Oklahoma City OK
+Canton Seafood Restaurant	d	1	Honolulu HI
+Canton Service Center	o	1	Canton KS
+Canton Shoe Repair	o	1	Baltimore MD
+Canton Shopping Center	o	1	Canton MI
+Canton Shopping Guide	o	1	Canton TX
+Canton South Automotive	o	1	Canton OH
+Canton South Barbers	o	1	Canton OH
+Canton South Car Wash	o	1	Canton OH
+Canton South High School Performing Arts Center	e	1	Canton OH
+Canton Sports	o	1	Plymouth MI
+Canton Sportsplex	e	1	Canton MA
+Canton Sportswear & Tanning	h	1	Canton OH
+Canton Square	d	1	Baltimore MD
+Canton Square Antiques	o	1	Canton MS
+Canton Square Bed & Breakfast	h	1	Canton TX
+Canton Square Massage	o	1	Baltimore MD
+Canton Station	d	1	Fayetteville NC
+Canton Stop	f	1	Canton TX
+The Canton Street Cafe	d	1	Roswell GA
+Canton Street Farmers Market	g	1	Roswell GA
+Canton St. Social	d	1	Roswell GA
+Canton Super Buffet	d	1	Franklin TN
+Canton Supermarket	g	1	Rochester NY
+Canton Symphony Orchestra	e	1	Canton OH
+Canton Taco Shack	d	1	Canton TX
+Canton Taxi	t	1	Canton GA
+Canton Theater	e	1	Canton MO
+Canton Theatre	e	1	Canton GA
+Canton Tire	o	1	Canton NY
+Canton Tire and Rim	o	1	Canton OH
+Canton Tire Chicago	o	1	Chicago IL
+Canton Tires	o	1	Canton MS
+Canton Tire & Wheel	o	1	Canton GA
+Canton Tobacco And Vapor Cigar	o	1	Canton GA
+Canton Topsoil	o	1	Canton MI
+Canton Towing	o	1	Canton OH
+Canton Towing and Recovery	o	1	Canton MI
+Canton Township Volunteer Fire Co No 1	o	1	Washington PA
+Canton Trade Days	o	1	Canton TX
+Canton Transmission Co LLC	o	1	Canton OH
+Canton Travel Center	f	1	Canton TX
+Canton Trophies & Awards	o	1	Canton MA
+Canton Truck Sales & Service	o	1	Canton OH
+Canton Trucks & Automotive	o	1	Wills Point TX
+Canton Used Cars	o	1	Canton GA
+Canton Used Furniture and More	o	1	Canton IL
+Canton Valero	f	1	Canton MS
+Canton Vapor Station	o	1	Canton OH
+Canton Variety Store	o	1	Canton ME
+Canton Veterinary Clinic, L.L.C	o	1	Canton MO
+Canton Veterinary Clinic Palmyra	o	1	Palmyra MO
+Canton Veterinary Hospital	o	1	Canton MA
+Canton Village Chinese Restaurant	d	1	Gardiner ME
+Canton Village Condominium Management Office	o	1	Canton MA
+Canton Village Construction Company	o	1	Canton CT
+Canton-Village Nutrition	d	1	Canton GA
+Canton Village Theatre	e	1	Canton MI
+Canton Village Wine & Spirits	o	1	Canton MA
+Canton Waleska Flowers and Gifts	o	1	Canton GA
+Canton Waleska Flowers & Gift Shop	o	1	Canton GA
+Canton Wash & Gas	f	1	Canton MA
+Canton Wear Master	o	1	Plymouth MI
+Canton Wholesale	o	1	Canton MA
+Canton Wine and Spirits Warehouse	o	1	Canton GA
+Cantonwine's Diesel Performance	o	1	Fort Lupton CO
+Canton Wings & More	d	1	Marietta GA
+Canton Wok - Lewiston	d	1	Lewiston ME
+Canton Wong	d	1	Phoenix AZ
+Canton Wong #2	d	1	Phoenix AZ
+Canton Wong #3	d	1	Phoenix AZ
+Canton Wonton House	d	1	Seattle WA
+Canton Woods	h	1	Canton MA
+Canton Yoga Loft	o	1	Canton NY
+Canton Youth Acres Organization	h	1	Canton IL
+Canton Youth Symphony	e	1	Canton OH
+Cantoola	o	1	Gaylord MI
+Cantoo Latin Asian Rotisserie	d	1	San Francisco CA
+Cantore's Pizza	d	1	Lebanon NH
+Cantor Jewelry	o	1	New York NY
+Cantoro Italian Market Trattoria	g	1	Romulus MI
+Cantoro Italian Trattoria	d	1	Troy MI
+Cantoro's Italian Market	g	1	Livonia MI
+Cantoro Trattoria	d	1	Plymouth MI
+The Cantor Roof Garden Bar	d	1	New York NY
+Cantos en Vivo y Conferencias by Joseph	e	1	Stuart FL
+Canto USA	o	1	Marietta GA
+Canto UWS	d	1	New York NY
+Canto VI	d	1	Chatsworth CA
+Canto West Village	d	1	New York NY
+Cantown Creamery	d	1	Fort Pierce FL
+Can't Quit Smokin' BBQ	d	1	Winnsboro SC
+Cantrall Buckley County Park	h	1	Jacksonville OR
+Cantrece	o	1	North Brunswick NJ
+Cantrece's Custom Crafts	o	1	San Antonio TX
+Cantrel Gym	o	1	Fort Polk LA
+Cantrell	d	1	Little Rock AR
+Cantrell Ace Hardware	o	1	Little Rock AR
+Cantrell Animal Clinic	o	1	Little Rock AR
+Cantrell Auctions	o	1	Archie MO
+Cantrell Automotive Inc	o	1	Maryland Heights MO
+Cantrell Collision	o	1	Oakwood VA
+Cantrell Cottage by Indian Cave Villas	h	1	Hendersonville NC
+Cantrell Enterprises	d	1	Albuquerque NM
+Cantrell Farms & Lumber	o	1	Bald Knob AR
+Cantrell Fitness Center	o	1	Fort Johnson South LA
+Cantrell Furniture Design Center	o	1	Little Rock AR
+Cantrell Garden Center	o	1	Indianapolis IN
+Cantrell Gardens Nursery	o	1	Little Rock AR
+Cantrell Jerry Automotive Service	o	1	Smyrna GA
+Cantrell Market	o	1	Goodlettsville TN
+Cantrell & Melton Barber Shop	o	1	Shelby NC
+Cantrell Oil First Stop	o	1	Winchester OH
+Cantrell Outdoors	o	1	Stanwood WA
+Cantrell Racing & Transmissions	o	1	Joplin MO
+Cantrell's Auto Clean-Up & Detail	o	1	Smithville TN
+Cantrell's Auto Detailing	o	1	Taylors SC
+Cantrell’s Automotive LLC	o	1	Elkmont AL
+Cantrell's Auto Services	o	1	Cleveland TN
+Cantrells Barber Shop	o	1	Muncie IN
+Cantrell's Body & Fender Works	o	1	Tacoma WA
+Cantrells Body Shop & Used Cars	o	1	Cookeville TN
+Cantrell's Carpet Cleaning	o	1	Livonia MI
+Cantrell's Computer Sales & Service	o	1	Concord CA
+Cantrell's Computer Sales & Services	o	1	Pleasant Hill CA
+Cantrell's Country Kitchen	d	1	Dallas GA
+Cantrell's COZY Crochet Corner	o	1	Newland NC
+Cantrell Seafood	g	1	Topsham ME
+Cantrell Service Center	o	1	North Little Rock AR
+Cantrell's Furniture & Appliances	o	1	Smithville TN
+Cantrell's General Merchandise	f	1	Wedowee AL
+Cantrell's Towing	o	1	Colona IL
+Cantrell's Truck & Auto Garage	o	1	Marshfield MO
+Cantrell Supply Inc	o	1	Winchester KY
+Cantrell Towing and Recovery	o	1	Houston MO
+Cantrell Trailer & Auto Sales	o	1	Edgar Springs MO
+Cantrell Turf Equipment	o	1	Sacramento CA
+Cantrell Wines and Spirits	o	1	Little Rock AR
+Can't Resist Clothing	o	1	Tamarac FL
+Can’t Resist Coffee	o	1	Fort Worth TX
+Can't Resist, LLC	o	1	La Fayette GA
+Cantric Wellness	o	1	Plano TX
+Cantril Fox Den	d	1	Cantril IA
+Cantril Lumber and Hardware	o	1	Cantril IA
+Cantril Truck & Trailer	o	1	Cantril IA
+Cantrip Candles	o	1	Los Angeles CA
+Cantrip Cards & Games	o	1	Ithaca NY
+Cantrip Coffee	d	1	Mt Pleasant TX
+The Cantry	o	1	Belton MO
+Cant Sleep Cafe	d	1	Los Angeles CA
+Can Tso Fast Foods	d	1	Springfield MA
+Can't Stop Candle Company	o	1	Genoa City WI
+Can't Stop Running Co	o	1	Piqua OH
+Can't Stop Running Co - Coldwater	o	1	Coldwater OH
+Can't Stop Smackin'	d	1	Normandy Park WA
+Cant Stop Smokin' Bbq Mesa	d	1	Mesa AZ
+Can't Stop Smokin' BBQ/Sons of BBQ	d	1	Payson AZ
+Can't Stop Style	o	1	Perryville MO
+Can't Stop Traveling	v	1	Satellite-Beach FL
+Can’t tell me What to Bake Bakery	d	1	Youngstown OH
+Can't Top This	d	1	Eustis FL
+Can't Touch This	o	1	Fresno CA
+Can't Touch This Hair Salon	o	1	Cumming GA
+Cantu AC Commercial Refrigeration	o	1	Edinburg TX
+Cantu Auto and Tire Care	o	1	Houston TX
+Cantu Auto Body & Paint	o	1	West Palm Beach FL
+Cantu Auto Repair	o	1	Osborne KS
+Cantu Auto Servicio	o	1	Edinburg TX
+Cantu Barber Shop	o	1	Glendale AZ
+Cantuccio’s	d	1	Evanston IL
+Cantu Chapa Tire shop	o	1	Edinburg TX
+Cantu Chevrolet	o	1	Freer TX
+Cantu Clinical Massage Therapy	o	1	Oshkosh WI
+Cantu Commercial Properties	o	1	Spokane WA
+Cantu Estates	h	1	Raymondville TX
+Cantu Fine Jewelry	o	1	Beaumont TX
+Cantu Garden Center	o	1	Laredo TX
+Cantu Hospitality	d	1	Fulshear TX
+Cantu Hydraulics	o	1	Big Spring TX
+Cantu Imports	o	1	Round Rock TX
+Cantu Kantinas	d	1	San Antonio TX
+Cantu Mechanics	o	1	Dallas TX
+Cantu Motor Sports	o	1	Uvalde TX
+Cantu Nursery & Landscape	o	1	Round Rock TX
+Cantu Oil Change & Tire Shop	o	1	Alamo TX
+Cantu Pool Service	o	1	Mission TX
+Cantu Racing	o	1	Victoria TX
+Cantura Cycle Cisters	o	1	Las Vegas NV
+Canturi Jewels	o	1	Las Vegas NV
+Cantus	e	1	Minneapolis MN
+Cantu's Antique Thrift Shop	o	1	Mission TX
+Cantu's Auto and Customs	o	1	Lubbock TX
+Cantu's Auto Glass & Body Part	o	1	Rio Grande City TX
+Cantu's Auto Repair and Wrecker	o	1	Port Isabel TX
+Cantu's Car Care LLC	o	1	Hillsboro OR
+Cantu's Coastal Automotive	o	1	Bay City TX
+Cantu's Embroidery	o	1	Clarksville TN
+Cantu Service Center	o	1	Eagle Pass TX
+Cantu & Sons	o	1	Robstown TX
+Cantu's Pharmacy	p	1	Edinburg TX
+Cantu 's Pollos Asados Y Mas	d	1	Edinburg TX
+Cantu's Restaurant & Bar	d	1	Columbus TX
+Cantu's Special Events	o	1	McAllen TX
+Cantu's Tacos	d	1	Laredo TX
+Cantu's Tire and Auto	o	1	Refugio TX
+Cantus Tire Shop	o	1	Beaumont TX
+Cantu's Wrecker Service Inc	o	1	Refugio TX
+Cantuta Cafe	d	1	Charles Town WV
+Cantuta Inn Bed and Breakfast in Harpers Ferry	h	1	Harpers Ferry WV
+Cantutas Florist	o	1	Katy TX
+Cantu Tire	o	1	Freer TX
+Cantu Upholstery and More	o	1	Port Clinton OH
+Cantu Wrecker Service	o	1	Lubbock TX
+Can't Wait Flowers	o	1	Maple Plain MN
+Cantwell Brothers Hardware	o	1	Lakeview MI
+Cantwell Honey Farms	g	1	Wichita Falls TX
+Cantwell House Bed & Breakfast	h	1	Odessa DE
+Cantwell Lodge	d	1	Cantwell AK
+Cantwell Lodging and Longhorn Saloon	h	1	Cantwell AK
+Cantwell Mattress Co	o	1	Corpus Christi TX
+Cantwell RV Park	h	1	Cantwell AK
+Cantwell Service Center	o	1	Vincennes IN
+Cantwells Grocery Market and Deli	g	1	Santa Barbara CA
+Cantwell's Marathon	f	1	Vincennes IN
+Cantwell's Market	d	1	Summerland CA
+Cantwell's Tavern	d	1	Odessa DE
+Canty Boots MT	o	1	Harrison MT
+Canty Cow Creamery	d	1	Turner ME
+Canty Dance Centre	o	1	Webster MA
+Canty Forklift Inc	o	1	Nacogdoches TX
+Cantina 202	d	1	
+Canton Disco	d	1	

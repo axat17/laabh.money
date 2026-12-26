@@ -1,0 +1,420 @@
+Salon M	o	40	Albany GA;Hickory NC;St Louis MO
+Salon Meraki	o	23	Reedy WV;Phoenix AZ;Knoxville TN
+Salon Muse	o	17	Lincoln NE;Broussard LA;Winter Park FL
+Salon Mia Bella	o	10	Coral Springs FL;Jackson TN;San Bruno CA
+Salon Moxie	o	10	Traverse City MI;Vancouver WA;Visalia CA
+Salon Michelle	o	9	Sarasota FL;Spring Hill FL;Des Moines WA
+Salon Melange	o	8	Upper St Clair PA;Dickson TN;South Fayette Twp PA
+Salon Mia	o	8	Sioux Falls SD;Hellertown PA;Rancho Cucamonga CA
+Salon Montage	o	8	Tustin CA;Ashburn VA;Leesburg VA
+Salon Magnolia	o	7	Pittsburgh PA;Philadelphia PA;Alexandria AL
+Salon Moda	o	7	Norwalk CT;Norwood MA;Huntingdon Valley PA
+Salon Monet	o	7	Wakefield MA;Grayson GA;Arcadia CA
+Salon Mystique	o	7	Redlands CA;Crestwood MO;Austin TX
+Salon Medusa	o	6	West Hartford CT;Long Beach CA;La Crosse WI
+Salon Monte Carlo	o	4	Randolph MA;Garland TX;Lawrence MA
+Salon Monte Carlo	e	2	Los Angeles CA;Tulsa OK
+Salon Metro	o	5	San Bernardino CA;Seattle WA;Oldsmar FL
+Salon Michele	o	5	Lemoyne PA;Encino CA;Stratford CT
+Salon Milan	o	5	Decatur GA;Toms River NJ;Stockton CA
+Salon MK	o	5	Nashua NH;Lansing MI;Temecula CA
+Salon Monaco	o	5	Boca Raton FL;Rockford IL;Roselle Park NJ
+Salon Mosaic	o	5	Fircrest WA;Virginia Beach VA;North Caldwell NJ
+Salon Moxi	o	5	Glen Mills PA;Chadds Ford PA;Seattle WA
+Salon Mane	o	4	Wilmington OH;Chicago IL;Fort Mill SC
+Salon M.D	o	4	Glendale AZ;Sherwood AR;Marietta GA
+Salon Mirage	o	4	Mt Pleasant SC;Arlington VA;Fort Lee NJ
+Salon Mirror Mirror	o	4	Elgin OK;Toms River NJ;Solana Beach CA
+Salon Monroe	o	4	Belmont MA;Mt Pleasant IA;Patchogue NY
+Salon Madison	o	3	Bainbridge Island WA;Fredericksburg VA;Dumont NJ
+Salon Magic	o	3	Bridgeville PA;Las Vegas NV;Castle Hills TX
+Salon Marcel	o	3	Iron River WI;Danville CA;Santa Rosa CA
+Salon Marigold	o	3	Brentwood TN;Pasadena CA;Covington TN
+Salon Massimo	o	3	La Jolla CA;San Diego CA;Branford CT
+Salon Max	o	3	Lansing IL;Covington GA;Hickory Hills IL
+Salon MB	o	3	Braintree MA;Baltic SD;Lake Charles LA
+Salon Me	o	3	Atlanta GA;Boynton Beach FL;Culver City CA
+Salon Method	o	3	Atlanta GA;Towson MD;Petaluma CA
+Salon Mexico	d	3	New Rochelle NY;Fairplay CO;Norwalk CA
+Salon Mona Lisa	o	3	Montebello CA;Cresskill NJ;Los Gatos CA
+Salon Madrid	o	2	Rancho Cucamonga CA;Selah WA
+Salon Magique	o	2	Oceanside NY;Huntington Beach CA
+Salon Maia	o	2	New Orleans LA;Metairie LA
+Salon Maral	o	2	Colorado Springs CO;Stoneham MA
+Salon Marcello	o	2	Alameda CA;Lexington MA
+Salon Maria	o	2	Hesperia CA;Brookline MA
+Salon Maria Loren Trellis Hair Extensions	o	2	Ocoee FL;Winter Garden FL
+Salon Mariposa	o	2	Tewksbury MA;Phoenix AZ
+Salon Masc	o	2	Carrollton TX;Dallas TX
+Salon Masquerade	o	2	Jamaica Plain MA;Daphne AL
+Salon Matteo	o	2	Milton MA;Weymouth MA
+Salon Maven	o	2	Snohomish WA;Grafton WI
+Salon Maverick	o	2	North Canton OH;Spring Hill FL
+Salon Mecca	o	2	Port Neches TX;Salem OR
+Salon Melrose	o	2	Hendersonville TN;Healdsburg CA
+Salon Mercury	o	2	Seattle WA;Knoxville TN
+Salon Metaxa	o	2	Mooresville NC;Cornelius NC
+Salon Metta	o	2	North Andover MA;Hamden CT
+Salon Midori	o	2	Fullerton CA;La Habra CA
+Salon Mila	o	2	Scottsdale AZ;Cave Creek AZ
+Salon Milano	o	2	Gladstone MO;Newport Beach CA
+Salon Millan	o	2	Yardley PA;Lake Worth Beach FL
+Salon Millennium	o	2	San Carlos CA;Vineland NJ
+Salon Mingle	o	2	Midwest City OK;Howland Twp OH
+Salon Mio	o	2	Tulsa OK;Harlingen TX
+Salon Mira Bella	o	2	San Antonio TX;Boston MA
+Salon Mishele	o	2	Miramar FL;Cooper City FL
+Salon Mix	o	2	Los Angeles CA;Chicopee MA
+Salon Mixx	o	2	Davie FL;Lake Charles LA
+Salon MJ2	o	2	Florissant MO;St Louis MO
+Salon Mjm	o	2	Denver PA;East Cocalico Twp PA
+Salon MM	o	2	Saint Augustine FL;Mobile AL
+Salon Mod	o	2	Honolulu HI;Florence AL
+Salon Modish	o	2	Erlanger KY;Bluffton SC
+Salon Monarca	e	1	Thornton CO
+Salon Monarca	o	1	Austin TX
+Salon Monti	o	2	Ouray CO;Ridgway CO
+Salon Motif	o	2	Arcadia CA;Redlands CA
+Salon Mv	o	2	Ridgefield NJ;Madison GA
+Salon M3	o	1	Hales Corners WI
+Salon M8	o	1	Watauga TX
+Salon M.A.C	o	1	Ware Shoals SC
+Salon Macclesh	o	1	Marietta GA
+Salon Macias	o	1	San Francisco CA
+Salon Maciel	o	1	Rosenberg TX
+Salon MACKK	o	1	Crystal Lake IL
+Salon MACKK and Company	o	1	Crystal Lake IL
+Salon Macomb	o	1	Washington DC
+Salon Madava	o	1	Newfoundland NJ
+Salon Maddison	o	1	Mill Valley CA
+Salon Made	o	1	Arlington TN
+Salon Madeleine	o	1	Melbourne FL
+Salon Madeline	o	1	Lockport LA
+Salon Madette	o	1	Ridgeland MS
+Salon Madness	o	1	Highland IN
+Salon M Adore	o	1	Louisville CO
+Salon Maeda	o	1	Louisville KY
+Salon Maeve	o	1	The Woodlands TX
+Salon Maffei	o	1	White Plains NY
+Salon Magda Beauty	o	1	Houston TX
+Salon Magnashear	o	1	Killeen TX
+Salon Magnifique	o	1	East Moline IL
+Salon Magnolia - Color Specialist	o	1	Winston-Salem NC
+Salon Magnolias	o	1	Williamsport PA
+Salon Magus by Peter Nunn	o	1	Alpharetta GA
+Salon Mairead	o	1	Lakewood WA
+Salon Maison	o	1	Seattle WA
+Salon Maison Style Bar	o	1	Bellevue WA
+Salon Maj	o	1	Chicago IL
+Salon Majestic	o	1	Peoria AZ
+Salon Majik	o	1	Tamarac FL
+Salon Major	o	1	Mount Pleasant SC
+Salon Makai	o	1	Puyallup WA
+Salon Make Me Ova, Llc	o	1	Columbia SC
+Salon Makenzie	o	1	Flint MI
+Salon Malave	o	1	Brooklyn NY
+Salon Maleah	o	1	Wellesley MA
+Salon Malizia	o	1	Frankfort IL
+Salon Mall	o	1	Houston TX
+Salon Malou	o	1	Trenton NJ
+Salon Manal	o	1	Tampa FL
+Salon Manali	o	1	Houston TX
+Salon Manaz	o	1	Richmond CA
+Salon Mandalfino	o	1	Cleveland OH
+Salon M and Spa	o	1	Reedsburg WI
+Salon Mangino	o	1	Neshannock Twp PA
+Salon Manivanh	o	1	Upper Moreland Twp PA
+Salon Mantra	o	1	Fort Lauderdale FL
+Salon Mar	o	1	Manhattan Beach CA
+Salon Maranda & Co	o	1	Bossier City LA
+Salon Marbella	o	1	Santa Ana CA
+Salon Marcé	o	1	Rochester NY
+Salon Marceline	o	1	Santa Barbara CA
+Salon Marc Harris	o	1	Boston MA
+Salon Marchessa	o	1	La Mesa CA
+Salon Marchi Day Spa	o	1	Piqua OH
+Salon Marciahna	o	1	Priest River ID
+Salon Marciano	o	1	Liberty MO
+Salon Marc Joseph	o	1	Wayne NJ
+Salon Marco	o	1	Marco Island FL
+Salon Mare	o	1	Sandy Springs GA
+Salón Marely’s	o	1	Greensboro NC
+Salon Margarita	o	1	Jamaica NY
+Salon Margaux	o	1	Estes Park CO
+Salon Margo	o	1	Southington CT
+Salon Margo'lise	o	1	North Haven CT
+Salon Margot	o	1	Plant City FL
+Salon Margrit	o	1	Palm Beach FL
+Salon Mari	o	1	Carrollton TX
+Salon Maria Isabel	o	1	Monroe WA
+Salon Mariani	o	1	White Bear Lake MN
+Salon Marie	o	1	Hales Corners WI
+Salon Marielle	o	1	Ellicott City MD
+Salon Marielle By the Bay	o	1	Havre de Grace MD
+Salon Marifer	o	1	Durham NC
+Salon Marilyn	o	1	Chesterfield Twp MI
+Salon Marina	o	1	East Norriton Twp PA
+Salon Marinos Hair & Massage	o	1	Lynchburg VA
+Salon Marionne	o	1	Kenner LA
+Salon Mario Russo	o	1	Boston MA
+Salon Mariposa LLC	o	1	Tigard OR
+Salon Marjan	o	1	Denver CO
+Salon Marjorie	o	1	Taos NM
+Salon Mark Anthony & Antique Corner	o	1	McLean VA
+Salon Mark Hall	o	1	Seminole FL
+Salon Marosie	o	1	St Louis MO
+Salon Marquee	o	1	Wayzata MN
+Salon Marquez	o	1	Roswell GA
+Salon Marsal	o	1	Belmar NJ
+Salon Marsof	o	1	Decatur GA
+Salon Martin	o	1	San Antonio TX
+Salon Martone	o	1	East Northport NY
+Salon Marvin Hayes	o	1	Gainesville FL
+Salon Mary	o	1	Seatac WA
+Salon Maryam	o	1	Philadelphia PA
+Salon Mary So	o	1	Seattle WA
+Salon Marzano	o	1	Boardman Twp OH
+Salon MarZell	o	1	Sumter SC
+Salon Màs at Image Studios	o	1	Brentwood TN
+Salon Masaya	o	1	Philadelphia PA
+Salon Más Luz	o	1	Fallbrook CA
+Salon Masoero	o	1	Newcastle WA
+Salon Massenelli	o	1	Grove City OH
+Salon Masters	o	1	Chesapeake VA
+Salon Matarazzo	o	1	Bellevue WA
+Salon Mathis	o	1	The Woodlands TX
+Salon Matiana	o	1	Farmington Hills MI
+Salon Matias	o	1	Knoxville TN
+Salon Matisse	o	1	West Bloomfield MI
+Salon Matos	o	1	Spring TX
+Salon Matthews Hall	e	1	Clearwater FL
+Salon Mauve Suite	o	1	Lawrenceville GA
+Salon Ma Vie	o	1	Staten Island NY
+Salon Mavrae	o	1	Plainville MA
+Salon Max & Fi	o	1	Fort Myers FL
+Salon Maxima	o	1	Wenonah NJ
+Salon Maxima Total Image Center	o	1	Mullica Hill NJ
+Salon Maxime	o	1	Beverly Hills CA
+Salon Max Nail	o	1	Chicago IL
+Salon Max Spa	o	1	Staten Island NY
+Salon Maxx	o	1	Citrus Heights CA
+Salon Maya	o	1	North Andover MA
+Salon Mayfair	o	1	Wauwatosa WI
+Salon Mayne	o	1	Roslyn Heights NY
+Salon M'Bellish	o	1	Detroit MI
+Salon MBM	o	1	Ralpho Twp PA
+Salon MC	o	1	Clinton TN
+Salon McBeth	o	1	Harrisburg PA
+Salon M Color & Design	o	1	Savannah GA
+Salon M & Company	o	1	Fall River MA
+Salon McQueen	o	1	Seattle WA
+Salon M Design	o	1	Haddonfield NJ
+Salon MDK	o	1	Amarillo TX
+Salon Me 620	o	1	Round Rock TX
+Salon Méche	o	1	Greenville NC
+Salon Mecho	o	1	Brooklyn NY
+Salon Medo	o	1	Scarsdale NY
+Salon Meek	o	1	Decatur GA
+SalonMeishon	o	1	Baltimore MD
+Salon Meke	o	1	Baton Rouge LA
+Salon M Eldorado	o	1	Frisco TX
+Salon Melisa Hair Studio	o	1	Lutz FL
+Salon Mèlynde	o	1	Fort Worth TX
+Salon Memoir	o	1	Wichita KS
+Salon Menagerie	o	1	Philipsburg PA
+Salon MEO	o	1	Latham NY
+Salon Meow	o	1	Edmonds WA
+Salon Mer	o	1	Oakland CA
+Salon Meraki 222	o	1	Cozad NE
+Salon Meraki Inc by Yosi	o	1	Walworth WI
+Salon Meraki Queen St	o	1	Alexandria VA
+Salon Meraki & Spa	o	1	Buckhannon WV
+Salon Meritage	o	1	Seal Beach CA
+Salon Merite	o	1	Seattle WA
+Salon Merlot	o	1	North East PA
+Salon Meshach	o	1	Farmington MI
+Salon Messina	o	1	Maineville OH
+Salon Messon	o	1	Oswego IL
+Salon Met	o	1	Chicago IL
+Salon Meta	o	1	Joliet IL
+Salon Metamorphosis	o	1	Nashville TN
+Salon Metanoia	o	1	Apple Valley MN
+Salon Metric	o	1	Lee's Summit MO
+Salon Metropolis of Mobile	o	1	Mobile AL
+Salon Meucci	o	1	Lynnwood WA
+Salon Meyerland	o	1	Houston TX
+Salon Mez A Me	o	1	Upland CA
+Salon Mezzmerize	o	1	North Haven CT
+Salon MG	o	1	Corydon IA
+The Salon | MG & Co	o	1	Overland Park KS
+Salon M hair design llc	o	1	Spring Hill FL
+Salon m Hair Studio	o	1	Sioux Falls SD
+Salon MI	o	1	Las Vegas NV
+Salon Mia LLC	o	1	San Antonio TX
+Salon Miami	o	1	Miami FL
+Salon Miance	o	1	Elgin TX
+Salon Miaou	o	1	Pittsford NY
+Salon Mi Aura	o	1	Maple Valley WA
+Salon Mia- West Side	o	1	Sioux Falls SD
+Salon Micah	o	1	Suwanee GA
+Salon Michaela's	o	1	Seattle WA
+Salon Michael Domenic	o	1	Cambridge MA
+Salon Michael Logan	o	1	Oswego IL
+Salon Michaels	o	1	Mentor OH
+Salon Michaelyn	o	1	Lakewood CO
+Salon Michele Rene, LLC	o	1	Glendale AZ
+Salon Michelle Michelle	o	1	Miami FL
+Salon Michel & Spa	o	1	McLean VA
+Salon Mi Cheri	o	1	Boynton Beach FL
+Salon Michoacan	o	1	Los Angeles CA
+Salon Midi	o	1	Neenah WI
+Salon Midtown	o	1	Greensboro NC
+Salon-Miel	o	1	San Francisco CA
+salon mi encanto	o	1	Huntsville AL
+Salon Mi Fiesta	o	1	Haw River NC
+Salon Mignon	o	1	Gretna LA
+Salon Mignyon	o	1	Sarasota FL
+Salon Miguel	o	1	Branford CT
+Salon Miho	o	1	Fircrest WA
+Salon Mii	o	1	Methuen MA
+Salon Mii No.2	o	1	Haverhill MA
+Salon Mii Studio	o	1	Methuen MA
+Salon Mikhail	o	1	Scottsdale AZ
+Salon Mikimoto	o	1	North Palm Beach FL
+Salon Mikolaj ✂	o	1	Beverly Hills CA
+Salon Milage	o	1	Somerville MA
+salon milan 2101	o	1	Stockton CA
+Salon Milan and Nails	o	1	Lithonia GA
+Salon Milan & Day Spa	o	1	Tulsa OK
+Salon Milan LLC	o	1	Judsonia AR
+Salon Milano and Spa	o	1	Olympia WA
+salon milano & spa Aveda	o	1	Olympia WA
+Salon Milan Suites at Stonecrest	o	1	Lithonia GA
+Salon Millenium	o	1	Palo Alto CA
+Salon Millennium (inside Casual Chic Salon)	o	1	Palo Alto CA
+Salon Millie	o	1	Denver CO
+Salon Milton, LLC	o	1	Milton DE
+Salon Mimado	o	1	Palm Harbor FL
+Salon Mimosa	o	1	Scarborough ME
+Salon Mimoza Greenwich	o	1	Greenwich CT
+Salon Ming	o	1	San Jose CA
+salon ming 3	o	1	San Jose CA
+salon MINK	o	1	San Marcos TX
+Salon Mint	o	1	San Diego CA
+Salon Mio Mio	o	1	San Francisco CA
+Salon Mir	o	1	Kansas City MO
+Salon Mirabilia	o	1	Grand Junction CO
+Salon Mirage and Med Spa	o	1	Tyler TX
+Salon Mirage Day Spa & Fitness Center	o	1	Saranac Lake NY
+Salon Mirage Lofts	o	1	Tampa FL
+Salon Mirela	o	1	Branford CT
+Salon Mirella	o	1	St Petersburg FL
+Salon Miri	o	1	Denver CO
+Salon Miriani & Company	o	1	Ellisville MO
+Salon Mirro Bella	o	1	Norwood MA
+Salon Mirsa	o	1	San Rafael CA
+Salon Misa	o	1	Sacramento CA
+Salon Misael	o	1	Omaha NE
+Salon Mischa	o	1	Wyandotte MI
+Salon Misha	o	1	Denver CO
+Salon Mishon	o	1	Clemmons NC
+Salon Mission and Day Spa	o	1	Overland Park KS
+Salon Mistris	o	1	Nutley NJ
+Salon Misty Hair Designer	o	1	Alpharetta GA
+Salon Mizu	o	1	Newport News VA
+Salon Mizuno	o	1	New York NY
+Salon Mj	o	1	Manchester NH
+Salon MLK	o	1	Rockville MD
+Salon M'Lynn	o	1	Marietta GA
+Salon MMM	o	1	Palatine IL
+Salon M&N	o	1	Folsom PA
+Salon M Nino	o	1	Voorhees Township NJ
+Salon Mocha	o	1	Nashville TN
+Salon Moda Capelli Denver ✂	o	1	Denver CO
+Salon Moda Enzo	o	1	Greenwich CT
+Salon Moda Fina	o	1	Scottsdale AZ
+Salon Modello	o	1	Atlanta GA
+Salon Modello Hair	o	1	Seattle WA
+Salon Modern Classics	o	1	Overland Park KS
+Salon Moderno in Berlin, MD	o	1	Berlin MD
+Salon Modesty	o	1	Corpus Christi TX
+Salon Modified	o	1	Suffolk VA
+Salon Modify	o	1	Charlotte NC
+Salon Modus	o	1	Hempstead NY
+Salon M of Bradenton	o	1	Bradenton FL
+Salon M of Massapequa	o	1	Massapequa NY
+Salon M Of Mount Lookout	o	1	Cincinnati OH
+Salon Mogulz	o	1	Nashville TN
+Salon Mojo	o	1	Portland OR
+Salon Moka	o	1	Chicago IL
+Salon Mõkah	o	1	Dallas TX
+Salon Molalla	o	1	Molalla OR
+Salon Molecule	o	1	Chicago IL
+Salon-mon ami	o	1	Wyandotte MI
+Salon Monarch	o	1	Helena AL
+Salon Monarkita	o	1	Campbell CA
+Salon Mondial	o	1	Haddonfield NJ
+Salon Monet's	o	1	Steamboat Springs CO
+Salon Monette	o	1	Bellevue WA
+Salon M on Hudson	o	1	Croton-on-Hudson NY
+Salon Monika	o	1	Collegedale TN
+Salon Monique Day Spa	o	1	Canton MA
+Salon Mon Sharé	o	1	Cutler Bay FL
+Salon Montaage	o	1	Oceanside NY
+Salon Montage and Suites	o	1	Hutchinson MN
+Salon Montage Studio	o	1	Leesburg VA
+Salon Montage Studios	o	1	Fargo ND
+Salon Montana Old Town	o	1	La Quinta CA
+Salon Monte	o	1	Alexandria VA
+Salon Montecito	o	1	Santa Barbara CA
+Salon Monteleone	o	1	Eastchester NY
+Salon Montgomery	o	1	Montgomery TX
+Salon Monty	o	1	Montclair NJ
+Salon Mood	o	1	Pearland TX
+Salon Moodz	o	1	Lithonia GA
+Salon Moon Hair Studio	o	1	Baytown TX
+Salon Moony	o	1	Seattle WA
+Salon Moore OK	o	1	Moore OK
+Salon Moraee	o	1	Atlanta GA
+Salon Mora'Lis	o	1	Forked River NJ
+Salon Morocco	o	1	Champaign IL
+Salon Morzetta	o	1	Midland Park NJ
+Salon Moselle	o	1	Temecula CA
+Salon Moshiek & Wellness	o	1	Portsmouth RI
+Salon Moulin Rouge	o	1	Shelby Township MI
+Salon Moxie PDX	o	1	Portland OR
+Salon M Park Ridge	o	1	Park Ridge IL
+Salon M Spa	o	1	Spencer IA
+Salon M Squared	o	1	Hoover AL
+Salon M Suites	o	1	Cedar Hills UT
+Salon M Tribeca	o	1	New York NY
+Salon Mu	o	1	Rancho Cucamonga CA
+Salon Muah	o	1	Hays KS
+Salon Mudita	o	1	Yorkville IL
+Salon Mulan	o	1	Point Pleasant NJ
+Salon Mulberry	o	1	Naples FL
+Salon Murazo	o	1	Camarillo CA
+Salon Murcel	o	1	San Ramon CA
+Salon MUSA / Hair & Nail	o	1	New York NY
+Salon Muse fort smith	o	1	Barling AR
+Salon Muse - Griffin	o	1	Griffin GA
+Salon Muse - Hurstbourne	o	1	Louisville KY
+Salon Muse - Norton Commons	o	1	Louisville KY
+Salon Muse-Plainview formally Salon Louie	o	1	Louisville KY
+Salon Mustique	o	1	Denver CO
+Salon Muze	o	1	Horsham PA
+Salon MVP	o	1	Fort Morgan CO
+Salon MV Philadelphia	o	1	Philadelphia PA
+Salon MW	o	1	Ann Arbor MI
+Salon MXIX	o	1	Port Byron IL
+Salon MyaMya	o	1	Chandler AZ
+Salon Myka	o	1	Mentor OH
+Salon Mykonos	o	1	Dallas TX
+Salon Myo	o	1	Aspen CO
+Salon Mysa Hair Studio	o	1	Westminster CO
+Salon Mysstique	o	1	Robinson Twp PA
+Salon Myst	o	1	Massapequa Park NY
+Salon Mystique/Aveda Salon Spa	o	1	Blaine MN
+Salon Mystique Hair Studio	o	1	Reading PA
+Salon Mystique LLC	o	1	Brookfield WI
+Salon Mystique & Spa	o	1	Fort Worth TX

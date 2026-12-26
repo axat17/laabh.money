@@ -1,0 +1,838 @@
+Sal's Barber Shop	o	38	Santee CA;Ellicott City MD;Waterbury CT
+Sal's Pizzeria	d	32	Stanhope NJ;Gallipolis OH;Suffolk VA
+Salsarita's Fresh Cantina	d	25	Charlotte NC;Buffalo NY;Savannah GA
+Salsarita's	d	21	Charlotte NC;Johnson City TN;Louisville KY
+Salsas Mexican Restaurant	d	21	San Antonio TX;Jacksonville FL;Palm Coast FL
+Salsa Fresca Mexican Grill	d	20	Carmel NY;Brewster NY;Bedford Hills NY
+Salsa's Mexican Grill	d	17	Granger IN;Boston MA;Overland Park KS
+Sal's Italian Ristorante	d	16	Boca Raton FL;Pembroke Pines FL;Port St Lucie FL
+Salsas	d	11	Conway AR;Crystal City MO;Asheville NC
+Salsa Fiesta	d	10	Miami FL;Aventura FL;Doral FL
+Salsa Grill	d	10	Fruitland ID;Burbank CA;Joplin MO
+Sal's Deli	d	10	Monroe Twp NJ;Oakland CA;Chicago IL
+Salsa	d	9	Durham NH;Brooklyn NY;Shelburne Falls MA
+Sal's Italian Restaurant	d	9	Henderson TX;Boca Raton FL;Oakland Park FL
+Salsitas	d	9	Phoenix AZ;Tallmadge OH;Akron OH
+Sal's Place	d	8	Chicago IL;Highland NY;Provincetown MA
+Sal's	d	7	Birmingham MI;Brooklyn NY;Depew NY
+Salsa Brava	d	7	Highlands Ranch CO;Zion IL;Norwalk CT
+Salsa Verde	d	7	Las Vegas NV;Tucson AZ;Falls Church VA
+Salsa Mexican Restaurant	d	6	Dillon MT;Metairie LA;Zephyrhills FL
+Salsa Tex Mex	d	6	Prosper TX;Plano TX;Abilene TX
+Sal's Auto Repair	o	6	Brooklyn NY;Kingwood TX;Lancaster CA
+Salsa Latina	d	4	Albany NY;Metuchen NJ;Colorado Springs CO
+Salsa Picante	d	5	Fremont CA;Stockton CA;Jacksonville TX
+Salsa's Grill	d	5	Jonesboro AR;Chicago IL;Pearl MS
+Sal's Auto Service	o	5	Norwalk CT;Fullerton CA;Dallas OR
+Sal's NY Pizza	d	5	Chesapeake VA;Hampton VA;Broadlands VA
+Salsa Limon	d	4	Fort Worth TX;Austin TX;Dallas TX
+Sal's Auto	o	4	Griffith IN;Salem OR;Central Square NY
+Sal's Auto Body	o	4	Westerly RI;Saint James NY;Anchorage AK
+Sal's Auto Sales	o	4	Kingwood TX;Seaside CA;Warr Acres OK
+Sal's Beverage World	o	4	Rolling Meadows IL;Villa Park IL;Elmhurst IL
+Sal's Famous Pizzeria	d	4	Plainfield IN;Brownsburg IN;Babylon NY
+Sal's Garage	o	4	Longmont CO;Winter Haven FL;Wilmington DE
+Sal's Pizza & Pasta	d	4	Beacon NY;Fishkill NY;Old Saybrook CT
+Salsa Fresh	d	3	Raleigh NC;Salt Lake City UT;Arcadia CA
+Salsa Fresh Mexican Grill	d	3	Raleigh NC;Yuba City CA;Morrisville NC
+Salsa Mexican Food	d	3	Alpine CA;Ramona CA;Poway CA
+Salsa Restaurant	d	3	Alvin TX;Poughkeepsie NY;Tampa FL
+Salsa's Bar and Grill	d	3	Evans GA;Columbia TN;Augusta GA
+Salsa's Taqueria	d	3	Little Rock AR;Folsom CA;Bishop CA
+Salsa Street	d	3	Seymour IN;Palatine IL;Vernon Hills IL
+Sal's Bar & Grill	d	3	St Joseph MN;Montour Falls NY;Memphis TN
+Sal's Family Pizza	d	3	Franklin TN;Monroe CT;Nashville TN
+Sal's Italian Restaurant & Pizzeria	d	3	Toms River NJ;Tecumseh MI;Rutland VT
+Salsitas Mexican Food	d	3	Phoenix AZ;Port Arthur TX;Glendale AZ
+Sal's kabob & gyro grill	d	3	Roseville CA;Folsom CA;Sacramento CA
+Sal's Mexican Restaurant	d	3	Madera CA;Fresno CA;Selma CA
+Sal's New York Pizza	d	3	Kill Devil Hills NC;Virginia Beach VA;Hampton VA
+Sal's Pizza II	d	3	New Rochelle NY;Pottstown PA;Lakeland FL
+Sal's Pizza & Italian Restaurant	d	3	Durham NC;Dover PA;New Holland PA
+Sal's Pizza & Restaurant	d	3	Brentwood TN;Dallas TX;Nashville TN
+Sal's Restaurant	d	3	Cleveland OH;Los Angeles CA;Yonkers NY
+Salsa And Beer	d	2	Fayetteville NC;Spring Lake NC
+Salsa Azteca	d	2	Clayton NC;Hickory NC
+Salsa & Beer	d	2	Van Nuys CA;Los Angeles CA
+Salsabor	d	2	Holiday FL;Land O' Lakes FL
+Salsa Boricua food truck	d	2	Belleview FL;Ocala FL
+Salsa Cafe	d	2	Tampa FL;Wheeling WV
+Salsa Con Fuego	o	1	Corpus Christi TX
+Salsa Con Fuego	d	1	Bronx NY
+Salsa Express	d	2	Waterloo IA;New Rochelle NY
+SalsaFina Miami	o	2	Miami Beach FL;Miami FL
+Salsa Grille	d	2	Fort Wayne IN;Ypsilanti MI
+Salsa Havana	d	1	Atlanta GA
+Salsa Havana	o	1	Atlanta GA
+Salsa Heat Dance Studio	o	2	Kissimmee FL;Orlando FL
+Salsa Joe's Tex-Mex Smokehouse	d	2	Arlington TX;Belmont OH
+Salsa Latina Dance Studio	o	2	East Meadow NY;Hempstead NY
+Salsa Latina Restaurant	d	2	Old Bridge NJ;Matawan NJ
+Salsa Leedos Mexican Grill	d	2	West Jordan UT;Riverton UT
+Salsa Sam's Eatery	d	2	North Huntingdon Twp PA;Irwin PA
+Salsa's Cafe	d	2	Converse TX;Alamo TX
+Salsas Don Sebastian	d	2	Midlothian VA;Moseley VA
+Salsa's Mexican Cafe	d	2	Leonardtown MD;Lusby MD
+Salsa's Mexican Cuisine & Cantina	d	2	Bee Cave TX;Austin TX
+Salsa's Southwest Grill	d	2	Southington CT;Plantsville CT
+Salsa Taqueria	d	2	El Cerrito CA;Richmond CA
+Sal's Auto Care	o	2	Palatine IL;Mastic Beach NY
+Sal's Auto Services	o	2	Wilmington DE;Poughkeepsie NY
+Salsa Verde Restaurant	d	2	Tucson AZ;Carpentersville IL
+Sal's Bakery	d	2	Staten Island NY;Providence RI
+Salsbery Garden Center	o	2	Kokomo IN;McCordsville IN
+Sal's Cabinets	o	2	Albuquerque NM;Las Vegas NV
+Sals Collision	o	2	Rochester NY;Warren MI
+Sal’s Cucina Food Truck	d	2	Jacksonville FL;St. Augustine FL
+Sal's Diner	d	2	Rockford IL;Hardin MT
+Salseria	d	1	Friendswood TX
+Salseria	g	1	Salt Lake City UT
+Salseria Grill & Cantina	d	2	Elmhurst IL;Chicago IL
+Sal's Famous NY Pizza	d	2	Virginia Beach VA;Chesapeake VA
+Sal's Fast Lube	o	2	Whittier CA;Bell Gardens CA
+Sal's Food Mart	o	2	Stanford KY;Lancaster KY
+Sal's foods	g	2	Freedom WI;Black Creek WI
+Sal's Furniture	o	2	Las Vegas NV;North Providence RI
+Sal's Gourmet Pizza	d	2	Manalapan Twp NJ;Englishtown NJ
+Sals Inc	g	1	Vero Beach FL
+Sals Inc	o	1	Washington DC
+Sal's Italian Deli	d	2	Bristol PA;Lake City FL
+Salsitas Mexican Restaurant	d	2	Lumberton NC;Buckeye AZ
+Salsitas Tacos Al Carbon	d	2	Phoenix AZ;Scottsdale AZ
+Sal's Liquor	o	2	Fraser MI;Kaufman TX
+Sal's Little Italy	d	2	Dallastown PA;New York NY
+Sal's Market & Deli	o	1	Wilmington CA
+Sal's Market & Deli	d	1	Orlando FL
+Sal's Original Pizza	d	2	Independence MO;Overland Park KS
+Sal’s Phillys	d	2	Orland Park IL;Homer Glen IL
+Sal's Philly Steaks	d	2	Hickory Hills IL;Lima OH
+Sal's Pizza Place	d	2	Huntley IL;Montrose CO
+Sals Pizza Randa	d	2	Philadelphia PA;Quakertown PA
+Sal's Pizza & Ristorante	d	2	Chapel Hill NC;Durham NC
+Sal's Pizza & Subs	d	2	Nashville NC;Hanover PA
+Sals Pizzeria and Restaurant	d	2	Centereach NY;Stanardsville VA
+Sal's Place Family Restaurant	d	2	Weatherly PA;Monroe MI
+Sal's Restaurant and Pizzeria	d	2	Coral Springs FL;Boca Raton FL
+Sals Seafood	d	2	Philadelphia PA;Marrero LA
+Sal's Tobacco	o	2	Hanford CA;Fresno CA
+Sals 34 Park Llc	d	1	Lawrence MA
+Salsa 17	d	1	Arlington Heights IL
+Salsa4Two	o	1	Pembroke Pines FL
+Salsa 88th St Studio	o	1	Miami FL
+Salsa 966	d	1	San Pedro CA
+Salsa a la Salsa	d	1	Minneapolis MN
+Salsa A La Salsa | Mexican	d	1	Minneapolis MN
+Salsa And Argentine Tango Dance Lessons	o	1	Newport Beach CA
+Salsa and Bachata Dancing at Stoney's	d	1	Sacramento CA
+Salsa and Bachata Nights at SSH	d	1	Commerce CA
+Salsa And Beer Llc	d	1	Commerce Twp MI
+Salsa and Chips Inc	d	1	Chicago IL
+Salsa and Kimchi	d	1	Austin TX
+Salsa Art Dance Studio	o	1	West Miami FL
+Salsa & Art Studio Miami	o	1	Miami FL
+Salsa ATL	o	1	Sandy Springs GA
+Salsa Atlanta	o	1	Atlanta GA
+Salsa At Redondo Beach	o	1	Redondo Beach CA
+Salsa Austin	o	1	Austin TX
+Salsa Azteca Mexican Grill	d	1	Knightdale NC
+Salsa & Bachata Classes	o	1	Colorado Springs CO
+Salsa & Bachata Jacksonville	o	1	Jacksonville FL
+Salsa bachata place	d	1	Philadelphia PA
+Salsa & Bachata with Kamila	o	1	Largo FL
+The Salsa Bar	d	1	Studio City CA
+Salsa Bar & Grill	d	1	El Paso TX
+The Salsa Beat	o	1	San Diego CA
+Salsa & Beer #3	d	1	North Hollywood CA
+Salsa & Beer #4	d	1	North Hollywood CA
+Salsa Bembe	d	1	Yonkers NY
+Salsa Blanca Mexican Grill	d	1	Glendale AZ
+Salsa Bliss	d	1	Blissfield MI
+Salsabor Latin Flavor	d	1	Riverside NJ
+Salsabor Puerto Rican Cuisine	d	1	Port Richey FL
+Salsa Borracha	d	1	Chicago IL
+Salsabor Restaurant	d	1	Los Angeles CA
+SalsaBor Rolling Kitchen	d	1	Fort Myers FL
+The Salsa Boss	d	1	Meridian ID
+Salsaboston Entertainment	d	1	Cambridge MA
+Salsa Brava Fresh Mexican Gril	d	1	Colorado Springs CO
+Salsa Brava Fresh Mexican Grill	d	1	Colorado Springs CO
+Salsa Brava LLC	d	1	Yellow Springs OH
+Salsa Brava Mexican Grill	d	1	Naples FL
+Salsa Brava Urban Kitchen & Cantina	d	1	Laurel MD
+Salsabrositas Mke	o	1	Milwaukee WI
+Salsa Burrito	d	1	Cumru Twp PA
+Salsa Burrito Downtown Reading	d	1	Reading PA
+Salsa Burritos & Tacos	d	1	Plano TX
+Salsa By Nature	o	1	Rialto CA
+Salsa by Ricardo	o	1	San Francisco CA
+Salsa By The Sea	d	1	Santa Cruz CA
+Salsa Cabana Mexican Grill	d	1	Mesa AZ
+Salsa Cafe Restaurant	d	1	Garfield NJ
+Salsa Caliente	o	1	Columbia SC
+Salsa Caliente Dance Studio	o	1	Tampa FL
+Salsa Caliente Mexican Grill	d	1	Anaheim CA
+Salsa' Cantina & Grill	d	1	Charlotte NC
+The Salsa Center Dance Studio	o	1	Lexington KY
+Salsa Central Dance Studio	o	1	Miami Beach FL
+SALSA Central Miami Beach	o	1	Miami Beach FL
+Salsachapina Dance Company	o	1	Elgin IL
+Salsa Chicago	o	1	Chicago IL
+Salsa Chick	g	1	Maricopa AZ
+Salsa Chocolate	o	1	Provo UT
+Salsa City Studio	o	1	Troy OH
+Salsa Classes NYC	o	1	New York NY
+Salsa Classes Online	o	1	New York NY
+Salsa Cocina Mexicana	d	1	Memphis TN
+Salsa Connection Dance Company	o	1	Richmond VA
+Salsa Con Sabor	d	1	Chamblee GA
+Salsa Con Todo	o	1	Seattle WA
+Salsa Con Todo, Seattle Dance Studio	o	1	Seattle WA
+Salsa Cubana	d	1	Bowling Green KY
+salsa dance 300	o	1	Norcross GA
+Salsa Dance Marin	o	1	San Rafael CA
+Salsa Des Moines	o	1	Des Moines IA
+Sal's Advanced Auto	o	1	Wolfeboro NH
+SalsaEddy	o	1	Houston TX
+Salsa El General	d	1	Eloy AZ
+Salsa En El Barrio	e	1	New York NY
+Salsa Essence Dance Academy	o	1	West Palm Beach FL
+Salsa Feroz	e	1	Pasadena CA
+Salsa Festival on The Fillmore	e	1	San Francisco CA
+Salsa Fever On 2 Dance Academy	o	1	Jersey City NJ
+Salsa Foot Massage	o	1	Destin FL
+Salsa Franklin Taco	d	1	Franklin TN
+Salsa Fresca	d	1	Sewell NJ
+Salsa Fuego	d	1	Fort Worth TX
+Salsa Fuego BR	o	1	Baton Rouge LA
+Salsa Fusion Dance School	o	1	Hialeah FL
+Salsa Garcia	d	1	Eugene OR
+Salsa Grande	o	1	Houston TX
+Salsa Gril	d	1	Thornwood NY
+Salsa Grill Cantina	d	1	Mission KS
+Salsa Grille at Coventry	d	1	Fort Wayne IN
+Salsa Grille Auburn	d	1	Auburn IN
+Salsa Grille Northeast	d	1	Fort Wayne IN
+Salsa Grill Mexican Food	d	1	Costa Mesa CA
+Salsa Grill & Pico Lounge	d	1	Saint Marys GA
+Salsa Guy Cafe	d	1	Cedar Rapids IA
+Salsa Heat	o	1	Maitland FL
+Salsa Heat Lake County	o	1	Mt Dora FL
+Salsa Heat Lake Mary	o	1	Lake Mary FL
+Salsa Heat Melbourne/Palm Bay	o	1	Palm Bay FL
+Salsa House	d	1	Covina CA
+Salsa, Inc	d	1	Niles IL
+Salsa In Katy	o	1	Katy TX
+Salsa In Queens	o	1	Long Island City NY
+Salsa in the Suburbs	o	1	Media PA
+Salsaires	o	1	Cincinnati OH
+Sal's Airport and Limousine Service	t	1	Santa Clara CA
+Salsa Karibe	o	1	Miami FL
+Salsa King Restaurant	d	1	East Stroudsburg PA
+Salsa Kings	o	1	Doral FL
+Salsa Kings Barbershop	o	1	Kissimmee FL
+Salsa Kings Dance Studios	o	1	Miami FL
+Salsaknox Dance Company	o	1	Knoxville TN
+The Salsa Lady	d	1	San Tan Valley AZ
+Salsa Las Glorias	g	1	Arlington VA
+Salsa Latin Bistro	d	1	Newark NJ
+Salsa Lessons At Stevens Steak House	d	1	Commerce CA
+Salsalicious Dance Studio	o	1	Lynwood CA
+Salsa Limon Museo	d	1	Fort Worth TX
+Salsalito Cantina Mexican Restaurant	d	1	San Antonio TX
+Salsalito's Cantina	d	1	San Antonio TX
+Salsalito Taco Shop	d	1	Sausalito CA
+Sal's Alley Side Cafe	d	1	Monterey CA
+Salsa Loca Mexican Grill	d	1	Las Vegas NV
+Salsa Lynda Restaurant	d	1	Boulevard CA
+Salsa Madre	d	1	Spanish Fork UT
+Salsa Mambo	d	1	Newark NJ
+Salsamania-Austin	o	1	Austin TX
+Salsamania Saturdays	o	1	New York NY
+Salsamante Dance Academy	o	1	Columbus OH
+Salsa Maritza - Dance Lessons	o	1	Oklahoma City OK
+Salsa Market	g	1	Vista CA
+Salsa Market Inc	g	1	Beaverton OR
+Salsa Matei Dance School	o	1	Cambridge MA
+Salsa Maya	g	1	Cypress TX
+Salsambo Dance Lessons	o	1	Atlanta GA
+Salsa McAllen Dance Company	o	1	McAllen TX
+Salsa Mendez	g	1	Spokane Valley WA
+Salsa Merced Dance Studio	o	1	Merced CA
+Salsa Metsuyan	d	1	Teaneck NJ
+Salsa Mexicana	d	1	Rockville Centre NY
+Salsa Mexican Bar And Grill	d	1	Flowery Branch GA
+Salsa Mexican Cuisine	d	1	Bronx NY
+Salsa Mexican Grill	d	1	Concord CA
+Salsa Mia	d	1	Los Angeles CA
+Salsa & Mojo Street Kitchen	d	1	Miami FL
+Salsa Mora's Restaurant	d	1	San Antonio TX
+Sal & Sam's	d	1	Metairie LA
+Salsa Mundial	o	1	Gainesville FL
+Sal's Angus Grill	d	1	Stillwater MN
+Salsa Ninja Dance Academy	o	1	Sunrise FL
+Salsannati Dance Company - Salsa Lessons Cincinnati	o	1	Cincinnati OH
+SalsaNow	o	1	Owings Mills MD
+Salsa n Soul Studio	d	1	Los Angeles CA
+Salsa N Teriyaki	d	1	Hesperia CA
+Sal Santoro Nanuet Barber Shop	o	1	Nanuet NY
+Salsa Oaxaqueña | Mexican Cuisine	d	1	Anchorage AK
+Salsa On2 School	o	1	San Antonio TX
+Salsa on the Rock	d	1	Colorado Springs CO
+Salsa On The Square	o	1	Cincinnati OH
+salsaonyxstudio	o	1	Miami FL
+Salsa Perucha	d	1	Perth Amboy NJ
+Salsa Picante Mexican Restaurant	d	1	Port Chester NY
+Salsa Picante Restaurant	d	1	White Plains NY
+Sal's Apizza	d	1	Meriden CT
+Salsa Pizza Napoletana	d	1	New York NY
+The Salsa Place	g	1	Provo UT
+Salsa Plantation Inc Dba	d	1	Plantation FL
+Salsa Por Favor	d	1	Wayland MI
+Sal's Appliances	o	1	Los Angeles CA
+Salsa Puedes	d	1	Marfa TX
+Salsa Queen	d	1	Kissimmee FL
+Salsa Rego park	d	1	Rego Park NY
+Salsarengue	d	1	Tampa FL
+Salsarengue Restaurant and Bar	d	1	Holyoke MA
+Salsa Restaurant & Bar	d	1	Tavares FL
+Salsa Restaurant & Cantina	d	1	Olympic Valley CA
+Salsa Rhino	g	1	Idyllwild CA
+Salsaria's	d	1	Tecumseh MI
+Salsa Rico	d	1	Bethlehem PA
+Salsarita's Cantina	d	1	Minneapolis MN
+Salsarita's Franchising	d	1	Charlotte NC
+Salsaritas Franchising, Llc	d	1	Charlotte NC
+Salsaritas Volente Plaza	d	1	Austin TX
+Salsa Roja	d	1	Dallas TX
+Salsaroja Bar and Grill	d	1	Wooster OH
+Salsa Rosada	d	1	St Louis MO
+Salsa Rosa Nail Studio	o	1	New Braunfels TX
+Salsa Rosa Restaurant	d	1	Brooklyn NY
+Salsa Rueda Santa Cruz	o	1	Santa Cruz CA
+Salsa's 3 Mexican Grill	d	1	Middletown CT
+Salsas 4 All Seasons	g	1	Pittsburg CA
+Salsas 4 Taqueria	d	1	Newington CT
+Salsa's 5 Pizza & Mexican Grill	d	1	Terryville CT
+Salsas 6 Mexican Grill	d	1	Newington CT
+Salsa's 7 Southwest Grill	d	1	Waterbury CT
+Salsa Sabor	d	1	Miami FL
+Salsa Sabrosa	o	1	New York NY
+Salsas Acapulco Gro	g	1	Compton CA
+Salsa Saint	g	1	Albuquerque NM
+Salsas Al Gusto	d	1	Costa Mesa CA
+Salsa Salsa	d	1	Point Pleasant Beach NJ
+Salsa Salsa A Burrito Bar	d	1	Port Jefferson NY
+Salsa Salsa Dance Studio	o	1	Brooklyn NY
+Salsa Salsa in Bayport	d	1	Bayport NY
+Salsa Salsa of Smithtown	d	1	Smithtown NY
+Salsa's and Beer Mexican Restaurant	d	1	Tarboro NC
+Salsas Authentic Mexican Restaurant	d	1	New Haven CT
+Salsa Savannah	o	1	Savannah GA
+Salsa Savvy	o	1	Destin FL
+Salsa & Sazon Latin Restaurant	d	1	Avon Park FL
+Salsa's Bar And Grill Inc	d	1	Flowood MS
+Salsa's Bar & Grill	d	1	Aiken SC
+Salsa's Burrito Grill	d	1	Portsmouth RI
+Salsas By Sue	g	1	Austin TX
+Salsa's Cantina	d	1	Clovis CA
+Salsas Chingona	d	1	Los Angeles CA
+Salsas Cocina	d	1	Middleburg FL
+Salsas Cocina Cocoa Beach	d	1	Cocoa Beach FL
+Salsas Cocina Daytona Beach	d	1	Daytona Beach FL
+Salsas Cocina Durbin	d	1	St Johns FL
+Salsas Cocina Marietta Square	d	1	Jacksonville FL
+Salsas Cocina Melbourne	d	1	Melbourne FL
+Salsas Cocina Mexicana	d	1	Jacksonville FL
+Salsas Cocina Mexicana & Cantina	d	1	Jacksonville FL
+Salsas Cocina Oviedo	d	1	Oviedo FL
+Salsas Cocina Palatka	d	1	Palatka FL
+Salsas Cocina Palencia | Saint Augustine	d	1	St. Augustine FL
+Salsas Cocina Port Orange	d	1	Port Orange FL
+Salsas Cocina River City	d	1	Jacksonville FL
+Salsas Cocina Titusville	d	1	Titusville FL
+Salsa's Corner Food Inc	d	1	Boston MA
+Salsas Covina Mexicana & Cantina	d	1	Titusville FL
+Salsa Secrets	o	1	Portsmouth NH
+Salsa Sensation Latin Dance Studio	o	1	Levittown NY
+Salsa's Family Market	g	1	Chicago IL
+Salsa's Gourmet Mexican	d	1	Newark DE
+Salsas Grill Of Harrison	d	1	Harrison AR
+Salsa Shack Maine	d	1	Bucksport ME
+Salsa's Hair Couture LLC	o	1	Wausau WI
+Salsa Shambles	d	1	North Chesterfield VA
+Salsa's - Hingham	d	1	Hingham MA
+Salsa Sierra	o	1	Nevada City CA
+Salsas Inc	d	1	Clovis CA
+Salsas La Huacha	d	1	Golden CO
+Salsas Locas	d	1	Portland OR
+Salsas Mex Collins Rd	d	1	Jacksonville FL
+Salsas Mex Corp	d	1	Melbourne FL
+Salsa’s Mex Grill	d	1	Woodbridge VA
+Salsas Mexican Cuisine & Cntn	d	1	Bee Cave TX
+Salsa's Mexican Grille	d	1	Charlotte NC
+Salsa's Mexican Grill Express	d	1	Muncie IN
+Salsa's Mexican Grill St Marys	d	1	St Marys PA
+Salsas Mexican restauran 2	d	1	Elmira NY
+Salsa's Mexican Restaurant and Cantina	d	1	Hot Springs AR
+Salsa's Mexican Restaurant and Grill	d	1	Dublin GA
+Salsa & Smoke	d	1	San Diego CA
+Salsas, Moles Y Mas	d	1	Azusa CA
+Salsas of 220	d	1	Middleburg FL
+Salsas Of Jalisco Corporatlon	d	1	Palm Coast FL
+Salsas of Lake City	d	1	Lake City FL
+Salsas Of Port Orange Corporation	d	1	Port Orange FL
+SalsaSol	o	1	Brick Township NJ
+Salsa Soleil Butik	o	1	Warren PA
+Salsa Soul Café	d	1	Bronx NY
+Salsa Spa	o	1	Palmetto Bay FL
+Salsas Por El Lago	d	1	New Orleans LA
+The Salsa Spot	d	1	St Paul MN
+Salsa's Real Mexican	d	1	Gallup NM
+Salsas Restaurant	d	1	Cathedral City CA
+The Salsas Restaurant & Catering	d	1	Greeneville TN
+Salsas Seaside Cafe	d	1	Galveston TX
+Salsas Taco Bar	d	1	Santa Cruz CA
+Salsas, Tacos and More	d	1	Seminole TX
+Salsa's Tacos, Bar & Grill	d	1	Richland MS
+Salsas Take-out & Catering	d	1	Fountain CO
+Salsa's Taqueria - Mammoth Lakes	d	1	Mammoth Lakes CA
+Salsa Steps Dance Studio	o	1	Bridgeport CT
+Salsa’s Tex Mex Grill	d	1	Columbia TN
+Salsa St Mexican Grill	d	1	Emporia KS
+Salsa Street Grill	d	1	Madison VA
+Salsa Street Mexican Restaurant And Cantina	d	1	Sleepy Hollow IL
+Salsa Street Randhurst Mall	d	1	Mt Prospect IL
+Salsa's Xpress	d	1	Westminster CO
+salsas y mas	d	1	Sulphur Springs TX
+Salsas Yucatecas	g	1	San Francisco CA
+Salsa Taco House	d	1	San Bernardino CA
+Salsa Tacos	d	1	West Sacramento CA
+Salsa Taqueria Halal	d	1	Casselberry FL
+Salsa Taqueria & Tequila Bar	d	1	Orlando FL
+Salsa Taqueria & Wings	d	1	Brookhaven GA
+Salsa Tequila and Grill	d	1	Fresno CA
+Salsateros	o	1	Miami FL
+Salsa Tex-Mex Grill	d	1	Pasadena MD
+Salsa Tex Mex Restaurant	d	1	Mercedes TX
+Salsational	g	1	The Woodlands TX
+Salsatlanta, Inc	o	1	Atlanta GA
+Salsa Trading Co	o	1	Sonoma CA
+Salsa Unisex Beauty	o	1	Brooklyn NY
+Salsa Upstate	d	1	Wellford SC
+Sal's Auto Body Express	o	1	Babylon NY
+Sal's Auto Body Works	o	1	White Plains NY
+Sal's Auto Care & Detail	o	1	St Louis MO
+Sal's Auto Center	o	1	Spencerport NY
+Sal's Auto Diagnostics and Sales	o	1	Poughkeepsie NY
+Sal's Auto Electric Llc	o	1	Metairie LA
+Sal's Auto Glass	o	1	Columbus OH
+Sal's Autohaus	o	1	San Francisco CA
+Sals Auto Llc	o	1	Woodburn OR
+Sal's Automotive	o	1	Van Nuys CA
+Sals Automotive Repair	o	1	Redding CA
+Sal's Auto Parts	o	1	Detroit MI
+Sal's Auto Repair and 24 Hour Towing	o	1	Croswell MI
+Sal's Auto Repair & Detailing	o	1	Croswell MI
+Sal"s Auto Repair,Inc	o	1	Glassboro NJ
+Sal's Auto Sales Mount Joy Inc	o	1	Mount Joy PA
+Sal’S Auto Servise Enterprise	o	1	Concord CA
+Sal's Auto Shop	o	1	Las Vegas NV
+Sal's Auto Sport	o	1	Houston TX
+Sal's Auto Supply	o	1	Hazel Park MI
+Sal's Auto Tech - Patron Car Service	o	1	Corona NY
+Sal's Auto Tint	o	1	Clovis NM
+Sal's Auto & Truck Repair	o	1	Acton MA
+Sal's Autoworks	o	1	Butler NJ
+Sal Savasta Provisions	g	1	Bronx NY
+Salsa Verde Cafe	d	1	San Antonio TX
+Salsa Verde Grill	d	1	Bar Harbor ME
+Salsa Verde Mexican Cuisine	d	1	Concord CA
+Salsa Verde Mexican Restaurant	d	1	Indianapolis IN
+Salsa Verde Mexican Restaurant of Oswego	d	1	Oswego IL
+Salsa Verdes	d	1	Palos Verdes Estates CA
+Salsa Verde Yorkville	d	1	Yorkville IL
+Salsaville Dance Studios	o	1	Boulder CO
+Salsaville Dance Studios At Feel The Beat Dance	o	1	Wheat Ridge CO
+Salsa Wave dance school	o	1	Deep River CT
+Salsa Wings	d	1	Orlando FL
+Salsa With Jo	o	1	Denton TX
+Salsa With Juan	o	1	Oakland CA
+Salsa With Rebecca	o	1	Berkeley CA
+Salsa with Senora and Jig at La Rumba	o	1	Denver CO
+Salsa With Silvia Bethesda	o	1	Bethesda MD
+The Salsa With Silvia Dance Studio	o	1	Washington DC
+Salsa Xtreme Dance Studio	o	1	Tampa FL
+Salsa y Bachata Pasadena	o	1	South Houston TX
+Salsa Y Brasa Restaurant	d	1	New Rochelle NY
+Salsa y Control	o	1	Boston MA
+Salsa Y Limon Mexican Grill	d	1	Florence SC
+Salsaymotion Dance Academy	o	1	Bellevue WA
+Salsa Y Sabor	d	1	Rahway NJ
+Salsa y Salsa	d	1	New York NY
+Salsa y Sazon	d	1	Bronx NY
+Salsazon	d	1	Fort Worth TX
+Salsa Zone	d	1	Santa Rosa CA
+Sal's Ballyhoo's Seafood Restaurant	d	1	Key Largo FL
+Sal's Barber and Style Shop	o	1	Conroe TX
+Sal's Barber Salon	o	1	Clifton NJ
+Sal's Barbershop Exclusive	o	1	Ramsey NJ
+Sal's Barber Shop & Hairstyling	o	1	East Greenbush NY
+Sal's Barbershop King of Prussia	o	1	Upper Merion Twp PA
+Sal's Barber Shop & Styling	o	1	Dunellen NJ
+Sal's Barbershop Swarthmore	o	1	Swarthmore PA
+Sal's Barbers Shop	o	1	Lemon Grove CA
+Sal’s Beach Pizzeria	d	1	Daytona Beach FL
+Sal's Beer & Wine	o	1	Oak Creek WI
+Sal's Birdland Cicero	d	1	Cicero NY
+Sal's Birdland Restaurant	d	1	Syracuse NY
+Sal's Birdland Restaurants	d	1	Rochester NY
+Sal's Bistro	d	1	Carbondale IL
+Sal's Bistro and Grill	d	1	Petaluma CA
+Sal's Bistro & Bar	d	1	Carteret NJ
+Sal's Bravo Pizza	d	1	Limerick Twp PA
+Sal's Bronx Pizza	d	1	Corpus Christi TX
+Sal's Brooklyn Pizza	d	1	Murphy NC
+Sal's Budget	o	1	San Diego CA
+Sal's Budget Barbers	o	1	El Cajon CA
+Sal's Burgers	d	1	San Mateo CA
+Salsbury Avenue Inn	h	1	Cody WY
+Salsbury Farms Hardware	o	1	Bar Harbor ME
+Salsbury's Chrysler Dodge Jeep Ram	o	1	Baton Rouge LA
+Salsbury Sweets	d	1	Marion KS
+Sal's By Victor	d	1	Williamsburg VA
+Sal's Caffe Italia	d	1	Charlottesville VA
+Sal's Campground	h	1	Warba MN
+Sal's Canoga Brake	o	1	San Fernando Valley CA
+Sal's Car Care	o	1	Houston TX
+Sal's Car Garage Complete Auto Repair, Llc	o	1	Hutto TX
+Sal's Certified Auto Repair	o	1	Apopka FL
+Salscheiders Antique Bar and Liquor	d	1	Oconto Falls WI
+Sal's City Deli	d	1	Pittsburgh PA
+Sal's Classic Cutz Barbershop	o	1	Perris CA
+Sal's Coal Fired Pizza	d	1	Somers Point NJ
+Sal's Collision Repair	o	1	Cicero IL
+Sal's Commissary	d	1	Salem NH
+Sal's Complete Auto	o	1	Staten Island NY
+Sals Computer Sales and Services	o	1	Pueblo CO
+Sal's Corner	d	1	Denver CO
+Sal's Cove	d	1	Hankinson ND
+Sal's Crab Market	d	1	Philadelphia PA
+Sal's Cucina	d	1	Saint Augustine FL
+Sal's Custom Saddles	o	1	Baldwin Park CA
+Sal's Cycle Shop	o	1	Salem OR
+Sal'S Dairy Bar	d	1	Amherst ME
+Sal's Daylight Donuts	d	1	Bartlesville OK
+Sal's Deli & Catering	d	1	Cliffside Park NJ
+Sal's Delicatessen Wine and Liquor	d	1	North Bergen NJ
+Sal's Deli & Grill	d	1	Piscataway NJ
+Sal's Deli & Pizza	d	1	Bohemia NY
+Sal's Detailing	o	1	San Diego CA
+Sal's Dog Grooming	o	1	Arnold NE
+Sal's Doghouse	d	1	Clark NJ
+Sal's Drive Inn	d	1	Letcher SD
+Sal's Early Cycle Parts	o	1	Enfield NY
+The SÅl Section	d	1	Flint MI
+Sal's Emergency Pizza Services	d	1	Bossier City LA
+Salser & Dillard Life Event Center	e	1	Visalia CA
+Salseroblanko	o	1	Madison AL
+Salsero Loco	d	1	Apple Valley CA
+Salsero Roc Dance Academy	o	1	Rochester NY
+Salseros Dance Studios	o	1	Eugene OR
+Sal's Euro Motors	o	1	Lancaster CA
+Sal's European Hair Styles	o	1	Boca Raton FL
+Sal's Exports	o	1	Leland IL
+Sal's Express Italian Restaurant and Pizza	d	1	Palm Beach Gardens FL
+Sal's Express Pizza	d	1	Littleton MA
+Sal's E-Z Stop	o	1	Bakersfield CA
+Sal's Family Deli & Grill	d	1	Middlesex NJ
+Sal's Family Image	o	1	Clinton NJ
+Sal's Family Kitchen	d	1	Martinez CA
+Sal's Famous Brooklyn Pizzeria	d	1	Pennsauken Twp NJ
+Sal's Famous Cheesesteak	d	1	Worth IL
+Sal's Famous Cheesesteaks	d	1	Justice IL
+Sal's Famous Pizza II	d	1	New Port Richey FL
+Sal's Fashions	o	1	Massapequa NY
+Sal’s Fat Slice	d	1	Tucson AZ
+Sals Foodmart Valero	o	1	Tulare CA
+Sal's Foods of Allouez	g	1	Green Bay WI
+Sal's Foods of Wausaukee	g	1	Wausaukee WI
+Sal's Foreign Car Service	o	1	Castro Valley CA
+Sals Foreign Car Service 2	o	1	Castro Valley CA
+Sal's Forklift	o	1	South Gate CA
+Sal's Fresh Cut Flowers	o	1	Linesville PA
+Sals Fresh Seafood	d	1	Meredith NH
+Sal's Friendly Tavern, Llc	d	1	Portage WI
+Sal's Full Service Salon	o	1	Ramsey NJ
+Sal's Garage 909	o	1	Fontana CA
+Sal's Garage, Llc	o	1	Winter Haven FL
+Sal's Gas	f	1	Holbrook MA
+Sal's Gas and Repairs	o	1	Holbrook MA
+Sal's Gelateria	d	1	Mamaroneck NY
+Sal's Gelato	d	1	Akron OH
+Sal's Gilbert Pizza	d	1	Gilbert AZ
+Sal's Glass	o	1	El Paso TX
+Sal's Good Eats	d	1	Teterboro NJ
+Sal's Goodies and Pops	g	1	Fort Worth TX
+Sal's Gourmet Deli	g	1	Bronx NY
+Sal's Gourmet Pizzeria & Restaurant	d	1	Hillsborough NJ
+Sals Grocery Inc	g	1	Kankakee IL
+Sal's Gumbo Shack	d	1	Long Beach CA
+Sal's Gym	o	1	Flint MI
+Salshah gold and diamond jewelry	o	1	Rocky Mount NC
+Sal's Haircutting Salon	o	1	Lake Hiawatha NJ
+Sal's Hair Design	o	1	Dallas TX
+Sal's Hair Image	o	1	Wilmington DE
+Sal's Hair Salon	o	1	Peoria AZ
+Sal's Hair Station	o	1	White Plains NY
+Sal's Hair Studio	o	1	Woodbridge Twp NJ
+Sal's Hairstyle	o	1	Brooklyn NY
+Sal's Hair Stylist	o	1	Gloucester MA
+Sal's Hair Stylist Unisex Salon	o	1	New York NY
+Salsha Jewels	o	1	Rocky Mount NC
+Sals Halal Food Inc	d	1	Ronkonkoma NY
+Sal's Hand Car Wash	o	1	Chicago IL
+Sal's House of Calzones	d	1	Randolph MA
+Sal's House of Tint	o	1	San Marcos TX
+Sal's Howdaj	d	1	Boise ID
+Sal's I Love NY Pizza	d	1	Wilson NC
+Sal's Inflatable Services	o	1	Alameda CA
+Salsipuedes Auto Wreckers	o	1	Watsonville CA
+Salsipuedes Restaurant	d	1	Oakland CA
+Salsita	d	1	Chicago IL
+Salsita Drinks & Tacos	d	1	San Antonio TX
+Sal's Italian Bakery	d	1	Brooklyn NY
+Sal's Italian Bistro	d	1	Edinburg VA
+Sal’s Italian Deli And Pizzeria	d	1	Clifton NJ
+Sal’s Italian Eatery And Speakeasy	d	1	Ashland KY
+Sal's Italian Goumet	d	1	Miami FL
+Sal's Italian Ice	d	1	Sanford FL
+Sal's Italian Kitchen	d	1	Cabin John MD
+Sal's Italian Pizza	d	1	Kilmarnock VA
+Sal's Italian Pizza and Restaurant	d	1	Richmond VA
+Sal's Italian Pizzeria Bar & Grill	d	1	Pinehurst NC
+Sal's Italian Restaurant and Pizza	d	1	Burlington NC
+Sal's Italian Restaurant and Pizzeria	d	1	Burlington NC
+Sal's Italian Restaurant-Grill	d	1	Bremo Bluff VA
+Sal's italian restaurant & n.y,.style pizza	d	1	Denton MD
+Sals Italian Restaurant & Pizza in Jupiter	g	1	Jupiter FL
+Sal's Italian Resteraunt And Pizzaeria	d	1	Durham NC
+Sal's Italian Ristorante and Pizzeria	d	1	Exton PA
+Sals Italian South	d	1	Wallingford VT
+Sal's Italian To Go	d	1	Gainesville FL
+Salsitas Carryout Kitchen	d	1	Brownsville TX
+Salsitas Express	d	1	Lovington NM
+Salsitas Grill	d	1	La Plata MD
+Salsitas Locas	d	1	Springville UT
+Salsitas | Mexican	d	1	Hot Springs AR
+Salsitas Mexican Cuisine	d	1	Tavares FL
+Salsitas Tacos Grill	d	1	Kennewick WA
+Salsitas Tequila, Tacos, & Tortas	d	1	Virginia Beach VA
+Salsitras	d	1	Glen Allen VA
+Sal’s Jr Collision	o	1	El Monte CA
+Sal's Jr. Italian Restaurant & Pizza	d	1	Radford VA
+Sal's Kabob and Gyro Grill	d	1	Elk Grove CA
+Sals Kar Care Center	o	1	Union Beach NJ
+Sal's Kitchen	d	1	Portland OR
+Sal's Klondike Diner	d	1	Soldotna AK
+Sal's Latta	o	1	Latta SC
+Sal's Limousines, Inc	t	1	Commack NY
+Sal's Liquor Inc	o	1	Sun Valley CA
+Sal's Liquors	o	1	North Hollywood CA
+Sal's Liquor Store	o	1	Kaufman TX
+Sal’s Lucky 7	o	1	Fayetteville NC
+Sal's Lunch	d	1	Boston MA
+Sal S Machinery	o	1	Bellmore NY
+Sal's Main Street Salon and Spa	o	1	Mt Clemens MI
+Sal's & Mal's Pizzaria	d	1	Foxboro MA
+Salsman Coffee Roasters	d	1	Portland OR
+Salsman Farm Supply	o	1	Greencastle IN
+Sal's Marine Repair	o	1	Slidell LA
+Sal's Market	g	1	Bridgeton NJ
+Sal's Market and Pizzeria	d	1	Scarsdale NY
+Sal's Meat Market	g	1	Massapequa Park NY
+Sals Meats Deli and Catering	d	1	Englishtown NJ
+Sal’s Miami	d	1	Miami Beach FL
+Sal's Mobile Body Shop	o	1	Los Angeles CA
+Sal's Mobile Pizza	d	1	Cambridge MA
+Sal's Motorcars Inc	o	1	Tarpon Springs FL
+Sal's Motor Corral	o	1	Durango CO
+Sal's Motors	o	1	Alexandria LA
+Sal's Motors Auto Sales and Service Center	o	1	Pineville LA
+Sal's Mufflers and Brakes	o	1	Fort Walton Beach FL
+Sal's Music	o	1	Newark NY
+Sal's Myrtlewood Lounge	d	1	Eureka CA
+Sal's Nashville Hot Chicken	d	1	Plano TX
+Sal’s Nashville Hot Chicken Richardson	d	1	Richardson TX
+Sal’s Neighborhood Pizzeria	d	1	St Simons Island GA
+Sal's New Classic Pizzeria	d	1	Oneonta NY
+Sal’s New York Deli	d	1	Salem OR
+Sal's New York Grill	d	1	Anchorage AK
+Sals New York Grill and Catering	d	1	Anchorage AK
+Sal's New York Grill & Catering	d	1	Anchorage AK
+Sal's Nursery and Landscaping	o	1	North Wales PA
+Sal's NY Italian Kitchen	d	1	Georgetown TX
+Sal's NY Pie Pizzeria	d	1	Virginia Beach VA
+Sal's NY Pizza & Italian Ristorante	d	1	Virginia Beach VA
+Sal's Ny Pizza & Subs	d	1	Chesapeake VA
+Sal's NY Slice Pizzeria	d	1	Virginia Beach VA
+Sal's NY Slice Pizzeria The Original Headquarters	d	1	Virginia Beach VA
+Sal's of Smithtown	d	1	Smithtown NY
+Sals Oil And Food Exp Inc	f	1	Dearborn Heights MI
+Sal's OIP & Restaurant	d	1	McAlisterville PA
+Sal's On 12th-Woof	d	1	Philadelphia PA
+Sal's on 63	d	1	Barronett WI
+Sal's One Stop Auto Repair & Motorcycle Service	o	1	Johnston RI
+Sal's on Fifth	d	1	Minneapolis MN
+Sal's on Main	d	1	Hartford WI
+Sal's on Oakland	o	1	Milwaukee WI
+Sal & Son's Auto Body & Paint	o	1	Merced CA
+Sal & Son's Pizza & Pasta	d	1	Rialto CA
+Sal & Sons Pizziera	d	1	Ontario CA
+Sal's On The Lagoon	d	1	Boston MA
+Sal's Original Italian Pizza	d	1	Altoona PA
+Sal's Original Pizza and Restaurant	d	1	Haddonfield NJ
+Sals Package Store	o	1	Middletown CT
+Sal's Pals	o	1	Westfield NJ
+Sal's Pastry Shop	d	1	Stamford CT
+Sals Patchogue Barber Shop	o	1	Patchogue NY
+Sal's Pineville Texaco	f	1	Pineville LA
+Sal's Pizza 2.0	d	1	Holtsville NY
+Sal's Pizza and Bagelry	d	1	La Verne CA
+Sal's Pizza and Italian Kitchen	d	1	College Point NY
+Sal's Pizza And Pasta	d	1	Somers NY
+Sal's Pizza and pasta II	d	1	North Salem NY
+Sal's Pizza and Restaurant	d	1	Mantua NJ
+Sal's Pizza And Subs 1 Llc	d	1	Lake City FL
+Sal's pizza auburndale fl	d	1	Auburndale FL
+Sal's Pizza & Authentic Mexican Food	d	1	Chicago IL
+Sal's Pizza Bar	d	1	Orlando FL
+Sal's Pizza | Billerica, MA	d	1	North Billerica MA
+Sal's Pizza & Bistro	d	1	Jupiter FL
+Sal's Pizza Box	d	1	Phoenixville PA
+Sal's Pizza Cafe	d	1	Gulf Breeze FL
+Sal's Pizza (cedarcrest)	d	1	Acworth GA
+Sals Pizza City	d	1	Forest Hills NY
+Sal's Pizza Company	d	1	Algonquin IL
+Sal's Pizza Corner	d	1	Ramsey NJ
+Sals Pizza Dearborn Heights	d	1	Dearborn Heights MI
+Sal's Pizza East Side	d	1	Milwaukee WI
+Sal’s Pizza Factory	d	1	Charlotte NC
+Sal's Pizza & Family Restaurant	d	1	Slatington PA
+Sal's Pizza | Gloucester, MA	d	1	Gloucester MA
+Sal's Pizza & Grill	d	1	Camden DE
+Sal's Pizza Lake Alfred	d	1	Lake Alfred FL
+Sal's Pizza Mamaroneck	d	1	Mamaroneck NY
+Sal's Pizza - Military Hwy	d	1	Norfolk VA
+Sal's Pizza | New Hampton, NH	d	1	New Hampton NH
+Sal's Pizza Ossining	d	1	Ossining NY
+Sals Pizza Palace	d	1	Hazel Park MI
+Sal's Pizza Pasta House	d	1	Sarasota FL
+Sal's Pizza Plaza, Inc	d	1	Bridgeton NJ
+Sal's Pizza Pub	d	1	Lombard IL
+Sal's Pizza Randa Italian Restaurant	d	1	Quakertown PA
+Sal's Pizza Restaurant, Inc	d	1	Dallas TX
+Sal's Pizza Restaurant (Plano)	d	1	Plano TX
+Sal's Pizza Roma	d	1	Kutztown PA
+Sal's Pizza & Steaks	d	1	Warrington PA
+Sal's Pizza Style	d	1	Birdsboro PA
+Sal's Pizza Sussex	d	1	Sussex WI
+Sal's Pizza | Tewksbury, MA	d	1	Tewksbury MA
+SAL'S PIZZA Willow Street	d	1	Willow Street PA
+Sal's Pizzaworks	d	1	Marlton NJ
+Sals Pizza Works II	d	1	Atco NJ
+Sal's Pizzeria and Pasta House	d	1	Sarasota FL
+Sal's Pizzeria & Catering	d	1	Sayville NY
+Sal's Pizzeria & Grill	d	1	Navarre FL
+Sal's Pizzeria of Bainbridge	d	1	Bainbridge NY
+Sal's Pizzeria of Ronkonkoma	d	1	Ronkonkoma NY
+Sals Pizzeria & Pub Inc	d	1	Elkhart IN
+Sal's Pizzeria & Restaurant	d	1	Yonkers NY
+Sal's Pizzeria Tipton	d	1	Tipton IA
+Sal’s Place (at old Il Piccolino)	d	1	West Hollywood CA
+Sal's Place Barber Styling	o	1	Toms River NJ
+Sal's Platters	d	1	Warren MI
+Sal’s Power Wash	o	1	El Paso TX
+Sal's Precision	o	1	Hawthorne NY
+sal's premium auto collision	o	1	Los Angeles CA
+Sal's Prime Meats	g	1	Oceanside NY
+Sals Prime Meats and Salumeria	g	1	New York NY
+Sal's Produce Market	g	1	Los Angeles CA
+Sals Professional Auto Repair	o	1	Wenatchee WA
+Sal's Pro Sport and Fitness	o	1	Ossining NY
+Sal's Pub and Grill	d	1	Menomonee Falls WI
+Sal’s Pub & Grill	d	1	Los Angeles CA
+Sal's Pump Service	o	1	Prosser WA
+Sal's Pupuseria	d	1	Idaho Falls ID
+Sal's Quality Market	g	1	Schenectady NY
+Sal's Radford	d	1	Radford VA
+Sals Restaurant And Pizzeria Inc	d	1	Willow Street PA
+Sal's Restaurant & Pizzeria of East Boca Raton	d	1	Boca Raton FL
+Sal's Ristorante	d	1	Chapel Hill NC
+Sal's Ristorante and Bar	d	1	Beaver Falls PA
+Sal's Ristorante & Bar	d	1	Smithtown NY
+Sal's Ristorante Italiano	d	1	Williamsburg VA
+Sal's Ristorante & Pizzeria	d	1	Boston MA
+Sal's Road Service	o	1	Hawthorne CA
+Sal's Roadside Eatery	d	1	Charlotte NC
+Sals Roma Deli	d	1	North Brunswick NJ
+Sal's Roma Deli and Pizza	d	1	Monroe Twp NJ
+Sals Roma Llc	d	1	Monroe Twp NJ
+Sal's Saloon	d	1	Monroe LA
+Sal's Scotch Bottom Deli	g	1	Pittsburgh PA
+Sal's Seafood Co	d	1	Tylertown MS
+Sal’s Sea Foods	g	1	Syracuse NY
+Sal's Service Center	o	1	Holmdel NJ
+Sal's Servicenter	o	1	Cross River NY
+Sal's Service Station	f	1	St James NY
+Sal's Shoe Repair	o	1	Annandale VA
+Sal's Shoe Repairs	o	1	Bay Shore NY
+Sal's Shoppe	o	1	St Edward NE
+Sal's Shoppe St.Paul	o	1	St Paul NE
+Sals Sicilian Pizza & Restaurant	d	1	Hayes VA
+Sal's Smokehouse & Pizzeria	d	1	Bay City MI
+Sal's Smoke Shack	o	1	New Caney TX
+Sal's Smoke Shop	o	1	Fresno CA
+Sals Smoke & Vape	o	1	El Paso TX
+Sal's Snoballs	d	1	Metairie LA
+Sal's Sno-Ball Stand	d	1	Metairie LA
+Sal's Spirit Shoppe	o	1	South Plainfield NJ
+Sal's Sports Bar	d	1	New Orleans LA
+Sal's Sports Cards and Memorabilia	o	1	Runnemede NJ
+Sal's Steak & Ribs Central America Steakhouse	d	1	Pikeville KY
+Sal’S Street Tacos	d	1	Taylor TX
+Sals Superette	o	1	New York NY
+Sal's Super Meat Market	g	1	Gretna LA
+Sal’s Supra Garage	o	1	Bellflower CA
+Sal's Tacos	d	1	West Sacramento CA
+Sals tacos a la mexicana	d	1	Santa Ana CA
+Sal's Tacos and Catering	d	1	Mariposa CA
+Sal's Tailoring	o	1	Boca Raton FL
+Sal's Talk of Town Barber Shop	o	1	Martinsville NJ
+Sal's Tavern	d	1	Hoosick Falls NY
+Sal's Tennyson Hardware & Variety	o	1	Hayward CA
+Sal's Tile	o	1	Corpus Christi TX
+sals tire	o	1	New York NY
+Sal's Tire and Auto	o	1	Bellville TX
+Sals Tire and Auto Repair	o	1	Memphis TN
+Sal's Tire Shop	o	1	Kansas City MO
+Sal's Tobacco and Vape	o	1	Spartanburg SC
+Sal's Tobacco & More	o	1	Dinuba CA
+Sals tobacco & Vape	o	1	El Paso TX
+Sal's Towing	o	1	Oakland Park FL
+Sal's Transmissions	o	1	New York NY
+Sal's Transmissions Vallejo	o	1	Vallejo CA
+Sal's Trattoria	d	1	Chicago IL
+Sal's Truck Repair	o	1	Mauston WI
+Sal's T-Shirt Co	o	1	Gulf Breeze FL
+Sal's Tuscan Grill	d	1	Goodyear AZ
+Sal's Tv & Vcr Service	o	1	Las Cruces NM
+Sal Suffolk barbershop inc	o	1	Islip NY
+Sal's Visible Changes	o	1	Wayne NJ
+Sal's Wartburg Inn	d	1	Waterloo IL
+Salswee	d	1	New York NY
+Sal's Westheimer Auto Service	o	1	Houston TX
+Sals Wheels & Tires	o	1	Crowley TX
+Sal's Wine and Spirits	o	1	Yonkers NY
+Sal's Wines & Liquors	o	1	College Point NY
+Salsa With Silvia	e	1	
+Sal's Cafe	d	1	

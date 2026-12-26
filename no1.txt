@@ -1,0 +1,222 @@
+No 1 Chinese Restaurant	d	87	Brooklyn NY;Philadelphia PA;Milwaukee WI
+No. 1 Kitchen	d	29	Huntington WV;Wichita KS;Yonkers NY
+No. 1 China	d	25	Philadelphia PA;Marion NC;Greenville SC
+No. 1 Chinese Food	d	16	Nashville TN;Huntington Beach CA;Virginia Beach VA
+No. 1 Chinese Kitchen	d	13	The Bronx NY;Pikesville MD;Suffern NY
+No 1 China Buffet	d	12	Gainesville GA;Ontario OR;Pocomoke City MD
+No. 1 Chinese	d	11	Nashville TN;Eufaula AL;Gallatin TN
+No 1 Restaurant	d	10	Brooklyn NY;Williamsburg VA;Mattapan MA
+No. 1	d	8	Brooklyn NY;New York NY;Seville OH
+No 1 Nails	o	7	Happy Valley OR;Yuma AZ;Columbus GA
+No. 1 Wok	d	7	Bronx NY;Titusville FL;Pembroke Pines FL
+No. 1 Buffet	d	5	Algona IA;Columbus TX;Ravenna OH
+No. 1 Noodle House	d	4	City of Industry CA;Rowland Heights CA;Los Angeles CA
+No.1 Foot Spa	o	3	Sachse TX;Chatsworth CA;National City CA
+No. 1 Great Wall	d	3	Spring TX;Brooklyn NY;Hempstead NY
+No 1 Sushi	d	3	Midland Park NJ;Nanuet NY;Pearl River NY
+NO. 1 Asian Buffet	d	2	Elyria OH;Panama City FL
+No 1 Auto Body	o	2	New York NY;East Orange NJ
+No1 Beauty Supply	o	2	New Orleans LA;Washington DC
+No. 1 Boba Tea	d	2	Las Vegas NV;Cedar Park TX
+No. 1 China Garden	d	2	Bronx NY;Troy PA
+No. 1 China Restaurant	d	2	Florissant MO;Edgefield SC
+No.1 Gyro Shoppe	d	2	Columbus OH;Hilliard OH
+No.1 Health Spa	o	2	Simi Valley CA;Fort Worth TX
+No 1 House	d	2	Kingston NY;Philadelphia PA
+No.1 Massage	o	2	Sylmar CA;Mustang OK
+No.1 Nail Salon	o	2	Philadelphia PA;Irvington NJ
+No. 1 Nails and Spa	o	2	Syracuse NY;Lindenhurst NY
+NO 1 Nails & Spa	o	2	Syracuse NY;Long Beach CA
+No.1 New China	d	2	Colonial Heights VA;West St Paul MN
+No.1 Plus Chicken	d	2	Richardson TX;Carrollton TX
+No 1 Teriyaki	d	2	Los Angeles CA;Arlington WA
+No.100	o	1	Rockford IL
+No 10 Eatery	d	1	Leeds ME
+No.10 Kabob	d	1	Katy TX
+No 10 Palmer Place	d	1	Painesville OH
+No 10 Thomas	d	1	Washington DC
+No. 10 Water Restaurant	d	1	Brunswick ME
+No. 112 East Laurel	h	1	Damascus VA
+No.112 Marketplace	o	1	Mooresville NC
+No. 119	d	1	Salt Lake City UT
+No.11 Trolley Tours LLC	v	1	Las Vegas NM
+No 12	d	1	Ridgewood NJ
+No. 12 Grimmauld Place, Orlando, FL	e	1	Orlando FL
+No.13 Barber Studio	o	1	Northridge CA
+No.13 Grimmauld Place	o	1	Portland OR
+No. 14	o	1	Pittsburgh PA
+No. 16	o	1	Waco TX
+No. 165	o	1	Maplewood NJ
+No. 18 Boutique	o	1	Summit NJ
+No. 18 [Eat • Drink • Game]	d	1	Minot ND
+No.18 Karaoke bar	e	1	Chicago IL
+No. 18 Salon & Cafe	d	1	Costa Mesa CA
+No 1911	o	1	Baker City OR
+No. 19 Restaurant	d	1	Palm Bay FL
+No 1 Alignments & Repair	o	1	West Columbia SC
+No.1 Alignments & RepairLLC	o	1	West Columbia SC
+No.1 Asia Buffet	d	1	Rialto CA
+No 1 Asian Bistro	d	1	Trenton NJ
+No. 1 Asian Cusine	d	1	Eagle Mountain UT
+No 1 Auto Body Shop	o	1	Columbia SC
+No. 1 Auto Finance Inc	o	1	Houston TX
+No. 1 Automotive Body Repair	o	1	Bellingham WA
+No 1 Auto Sales	o	1	Hollywood FL
+No.1 Barbecue	d	1	Plano TX
+No 1 BBQ	d	1	Plano TX
+No. 1 BFTS Museum	e	1	Terrell TX
+No 1 Boba Tea Aliante	d	1	Las Vegas NV
+No. 1 Boba Tea - Boca Park	d	1	Las Vegas NV
+No. 1 Boba Tea Eastern	d	1	Las Vegas NV
+No. 1 Boba Tea Flamingo	d	1	Las Vegas NV
+No. 1 Boba Tea Galleria	d	1	Henderson NV
+No. 1 Boba Tea Hutto	d	1	Hutto TX
+No. 1 Boba Tea Lake Mead	d	1	Las Vegas NV
+No. 1 Boba Tea Losee	d	1	North Las Vegas NV
+No. 1 Boba Tea Skye Canyon	d	1	Las Vegas NV
+No. 1 Boba Tea Social	d	1	Henderson NV
+No. 1 Boba Tea UNLV	d	1	Las Vegas NV
+No.1 Boba Tea W Craig	d	1	Las Vegas NV
+No.1Boutique	o	1	Minneapolis MN
+No.1 brows & lashes	o	1	Nashville TN
+No.1 Celebrity Barbershop	o	1	Orlando FL
+No. 1 Charcoal BBQ	d	1	Monterey Park CA
+No 1 Chef Chinese Food	d	1	Los Angeles CA
+No.1 China Buffet&Restaurant	d	1	Anniston AL
+No. 1 China Express	d	1	North Highlands CA
+No. 1 China House	d	1	Pittsburgh PA
+No.1 China II	d	1	Gaston SC
+No. 1 China III	d	1	Folcroft PA
+No. 1 China Jemison Al	d	1	Jemison AL
+No 1 China Jiang Restaurant Inc	d	1	Wilmington DE
+No 1 China Qin Restaurant Inc	d	1	West Chester PA
+No. 1 China (South Elgin)	d	1	South Elgin IL
+No. 1 China Wok	d	1	Casselberry FL
+No. 1 Chinese and BBQ Restaurant	d	1	Waianae HI
+No. 1 Chinese Barbecue	d	1	Pahoa HI
+No 1 Chinese BBQ	d	1	Eleele HI
+No.1 Chinese & Bbq Iv Inc	d	1	Lahaina HI
+No.1 Chinese BBQ Kalaheo	d	1	Kalaheo HI
+No 1 Chinese BBQ Restaurant	d	1	Lihue HI
+No 1 Chinese Buffet	d	1	Atoka OK
+No.1 Chinese Carry Out	d	1	Baltimore MD
+No 1 Chinese Chadbourn	d	1	Chadbourn NC
+No. 1 Chinese Express China Llc	d	1	Roselle NJ
+No. 1 Chinese Food III	d	1	Detroit MI
+No.1 Chinese Food Restaurant	d	1	Brooklyn NY
+No. 1 Chinese Restaraunt	d	1	Newport News VA
+No. 1 Chinese Restaurant Broadway Inc	d	1	Woodside NY
+No.1 Chinese Restaurant Chino Rico ll	d	1	Kissimmee FL
+No. 1 Chinese Restaurant Hempstead, Inc	d	1	Hempstead NY
+No 1 Chinese Restaurant Inc	d	1	Winona MS
+No 1 Chinese Restaurant Of Nc Inc	d	1	Grandy NC
+No 1 Chinese Restaurant Of State St Inc	d	1	Schenectady NY
+No1 chinese restaurant oneida ny	d	1	Oneida NY
+No 1 Chinese Restaurant（peekskill)	d	1	Peekskill NY
+No 1 Chinese Restaurant Tn Inc	d	1	Murfreesboro TN
+no. 1 chinese restuarant	d	1	Yorktown NY
+No. 1 Chinese & Spanish Restaurant	d	1	Jersey City NJ
+No. 1 Chinese Take Out	d	1	Altamonte Springs FL
+No 1 Cigarette & Gift Store	o	1	Manteca CA
+No.1 Cigar Store & T Lounge	d	1	Clearwater FL
+No.1 Collision Group	o	1	Costa Mesa CA
+No 1 Cut	o	1	Sacramento CA
+No 1 Cut And Perm	o	1	San Rafael CA
+No1cycles	o	1	Elk Grove Village IL
+No 1 Dave's Automotive and Towing	o	1	Jacksonville TX
+No.1 East Chinese Restaurant	d	1	Flushing NY
+No. 1 Eat In Take Out Chinese Restaurant	d	1	Westlake OH
+No. 1 Escapes	e	1	Irvine CA
+No. 1 Express	d	1	Arcadia CA
+No. 1 Exteriors	o	1	Danville IN
+No. 1 Fashion & Design	o	1	Des Moines IA
+No 1 Fast Food	d	1	Carlstadt NJ
+No 1 Feet	o	1	Garland TX
+No.1 Flower Drum House	d	1	Astoria NY
+No. 1 Flowers	o	1	Windermere FL
+No.1 Foam and Stone Inc	o	1	Fort Myers FL
+No 1 Food Store & Convenience	g	1	Arlington TX
+No.1 Fresh Beauty Spa Inc	o	1	Brooklyn NY
+No.1 Fresh Steamed Crabs	d	1	Millsboro DE
+No1 Garden Inc	d	1	Hagerstown MD
+No 1 Great Taste Rest Inc	d	1	Palmyra NJ
+No1 Habachi Foods	d	1	Philadelphia PA
+No 1 Hair Braiding	o	1	Waldorf MD
+No 1 Haircut & Nails	o	1	Sacramento CA
+No 1 Hair Salon	o	1	Jacksonville FL
+No 1 Halal Kitchen	d	1	New York NY
+No. 1 Hawaiian	d	1	Las Vegas NV
+NO.1 H Chinese Restaurant	d	1	Woodhaven NY
+No.1 Hibachi	d	1	Sanford NC
+No. 1 Hibachi & Grill Buffet	d	1	Monroe LA
+No. 1 Hoboken	d	1	Hoboken NJ
+No 1 Home Roofing New Port Richey	o	1	Port Richey FL
+No 1 Hong Kong Bakery	d	1	Norcross GA
+No.1 Hot Pot	d	1	Corvallis OR
+No 1 Hunan Chinese Restaurant	d	1	Elmhurst NY
+No 1 Imported Car Service	o	1	Greenville MS
+No. 1 Japanese Auto Repair	o	1	Seattle WA
+No.1 Kazoku	d	1	San Gabriel CA
+No 1 Kitchen 88 Corp	d	1	Pearl River NY
+No. 1 Kitchen Buffet	d	1	Sauk City WI
+No. 1 Kitchen Chinese Restaurant	d	1	Bronx NY
+No.1 Kitchen Qz Llc	d	1	North Charleston SC
+No 1 Liquor Mart	o	1	Redondo Beach CA
+No1lucksung Chinese Rest	d	1	Bronx NY
+NO.1 Massage Therapy	o	1	Orlando FL
+No.1 Mini Hot Pot Inc	d	1	Atlanta GA
+No. 1 Nail	o	1	Pomona CA
+No 1 Nail and Spa	o	1	Kingstree SC
+No 1 nail & bar	o	1	Hermitage TN
+No.1 Nail & Spa	o	1	Saratoga Springs NY
+No.1 Nails Salon	o	1	Laguna Niguel CA
+No.1 Natural Massage and Bodywork and Skincare Spa	o	1	New York NY
+No.1 New York Pizza	d	1	Ocala FL
+No 1 Pho	d	1	Lakewood WA
+No.1 Pho Authentic Vietnamese Cuisine	d	1	Cary NC
+No.1 Plus Chicken - Dallas	d	1	Dallas TX
+No. 1 Plus Chinese Restaurant	d	1	Newark NJ
+No1 Poke Bowl	d	1	Fort Mill SC
+No 1 Price Busters	o	1	Los Angeles CA
+No.1 Red Apple	d	1	Kenner LA
+No 1 Relax Massage	o	1	West Covina CA
+NO.1 Restaurant at lillington	d	1	Lillington NC
+No.1 Rice restaurant	d	1	Rowland Heights CA
+No. 1 Rochester Chinese Restaurant	d	1	Rochester NY
+No 1 Rodeo Western Wear	o	1	Smithfield NC
+No 1 Salon	o	1	Chicago IL
+No1salon Chicago	o	1	Chicago IL
+No. 1 Service	o	1	Sacramento CA
+No. 1 SF BBQ	d	1	San Francisco CA
+No 1 Shine Foot Spa	o	1	Malverne NY
+No1 Shop 009	o	1	Oakland CA
+No 1 Smoke Shop	o	1	Dallas TX
+No1 Smoke shop & Vape	o	1	Little Rock AR
+No.1 Spa	o	1	Sacramento CA
+No. 1 Spirits & Liquor	o	1	Detroit MI
+No 1 Sports Fan	o	1	Visalia CA
+No. 1 Star Nail Studio	o	1	Hicksville NY
+No 1 Super Snack	d	1	Flushing NY
+No 1 Sushi 88 Corp	d	1	Nanuet NY
+No1sushide	d	1	Wilmington DE
+No. 1 Sushi & Roll	d	1	Lomita CA
+No. 1 Sushi Sushi	d	1	Pittsburgh PA
+No.1 Szechuan	d	1	Shrewsbury PA
+No. 1 Taco	d	1	Virginia Beach VA
+No 1 Taste	d	1	Baltimore MD
+No. 1 Taste House	d	1	Dracut MA
+No. 1 Taste II	d	1	Randallstown MD
+No 1 Taste III	d	1	Baltimore MD
+No. 1 Taste Restaurant	d	1	Richmond Hill NY
+No. 1 Teriyaki & Wok	d	1	Burien WA
+No.1 Tex-Mex Express	d	1	New York NY
+No. 1 Used Auto Sales	o	1	Parkersburg WV
+No.1 Used Cars Llc	o	1	Dyersburg TN
+No 1 Water Ice	d	1	Philadelphia PA
+No 1 Wo Hop	d	1	New York NY
+No. 1 Wok China Buffet	d	1	Greenwood IN
+No 1 Wok Inc	d	1	Vero Beach FL
+No. 1 Yummy	d	1	Virginia Beach VA
+No.1 Zen Spa	o	1	Ballston Spa NY
+No. 10 Thomas Restaurant	d	1	
+No. 1 Chinese & BBQ V	d	1	

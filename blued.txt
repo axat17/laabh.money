@@ -1,0 +1,518 @@
+The Blue Door	d	10	Bar Harbor ME;Midland TX;Fort Collins CO
+The Blue Door	o	5	Santa Barbara CA;Fort Worth TX;Bradenton FL
+Blue Diamond	o	9	Ketchikan AK;Juneau AK;Jefferson City MO
+BlueDog	o	3	Medford OR;Andover MA;Lawrence MA
+BlueDog	d	3	New York NY;Snow Hill MD;Boca Raton FL
+Blue Dog RV	o	6	Bend OR;Las Vegas NV;Coeur d'Alene ID
+Blue Dolphin	d	5	Katonah NY;Kalamazoo MI;Yukon OK
+Blue Door Salon	o	6	Bee Cave TX;Sandy OR;Los Ranchos de Albuquerque NM
+Blue Dragon	d	5	Orlando FL;Boston MA;Farmers Branch TX
+Blue Daisy	o	3	New Holstein WI;Hannibal MO;Centennial CO
+Blue Daisy	d	2	Santa Monica CA;Los Angeles CA
+Blue Dog Cafe	d	5	Lake Charles LA;Philadelphia PA;New York NY
+Blue Door Boutique	o	5	Frisco TX;Beaufort SC;Columbus GA
+Blue Diamond Jeweler	o	4	Manhattan Beach CA;Los Angeles CA;Long Beach CA
+Blue Dolphin Car Wash	o	4	Woodinville WA;Bradenton FL;Englewood FL
+Blue Door Antiques	o	4	Fairbanks AK;Columbus TX;Livermore CA
+Blue Dream	o	4	New Orleans LA;Carrollton GA;Newnan GA
+Blue Dahlia	o	2	Dallas TX;Corpus Christi TX
+Blue Dahlia	d	1	Sanford FL
+Blue Dahlia Bistro	d	3	San Marcos TX;Austin TX;West Lake Hills TX
+Blue Diamond Cafe	d	3	Oppelo AR;Morrilton AR;Pleasanton CA
+Blue Diamond Growers	o	2	Chico CA;Sacramento CA
+Blue Diamond Growers	g	1	Turlock CA
+Blue Diamond Hospitality Llc	h	3	West Monroe LA;Gilroy CA;Mobile AL
+Blue Diamond Jewelers	o	3	Amarillo TX;Hamilton MO;Estero FL
+Blue Door Cafe	d	3	Portola CA;Sherman TX;Greencastle IN
+Blue Door Pub	d	3	Minneapolis MN;Kewaunee WI;St Paul MN
+Blue Dragon Vapor	o	3	Glendale AZ;Mesa AZ;Tempe AZ
+Blue Dream Smoke Shop	o	3	Daytona Beach FL;Chicago IL;Klamath Falls OR
+The Blue Duck	d	3	Washington MO;Canton GA;Maplewood MO
+Blue Duck Bakery Cafe	d	3	Southold NY;Southampton NY;Greenport NY
+The Blue Danube	d	2	Columbus OH;Flushing NY
+Blue Danube Coffee House	d	2	San Francisco CA;Alameda CA
+Blue Danube Spa	o	2	Palo Alto CA;Brandon FL
+Blue Deck	t	2	Cuyahoga Falls OH;Lawrenceville GA
+Blue Devil Distribution	d	1	Burgettstown PA
+Blue Devil Distribution	o	1	Burgettstown PA
+Blue Devil Stadium	e	2	Martensdale IA;Celeste TX
+Blue Diamond Auto	o	2	South Gate CA;Kokomo IN
+Blue Diamond Auto Sales	o	2	Ceres CA;Fremont CA
+Blue Diamond Beauty Salon	o	2	New York NY;Twin Valley MN
+Blue Diamond Boutique	o	2	Aurora CO;Round Rock TX
+Blue Diamond Cargo	o	2	Chapin SC;North Charleston SC
+Blue Diamond Car Wash	o	2	Louisville KY;Dearborn Hts MI
+Blue Diamond Inn	h	1	Houston TX
+Blue Diamond Inn	d	1	Blairsville PA
+Blue Diner	d	2	Bronx NY;Melrose MA
+Blue Dog Beverage	d	1	Sacramento CA
+Blue Dog Beverage	o	1	Sacramento CA
+Blue Dog Bistro	d	2	Ocean Springs MS;Gulfport MS
+Blue Dog Kitchen	d	2	Seattle WA;New York NY
+Blue Dog Liquor	o	2	Hamilton TX;Chesterfield Twp MI
+Blue Dog Pet Grooming	o	2	Virginia Beach VA;Bonner Springs KS
+Blue Dog Pizza	d	2	South Lake Tahoe CA;Austin TX
+Blue Dog Ride	o	2	San Clemente CA;Oceanside CA
+The Blue Dog Saloon	d	2	Port Tobacco MD;Attica NY
+Blue Dog Tavern	d	2	Grand Rapids MI;Long Beach CA
+Blue Dolphin Cafe	d	2	Sarasota FL;Longboat Key FL
+Blue Dolphin Inn	h	2	Cambria CA;Eastham MA
+Blue Dolphins Fish & Chicken	d	2	Little Rock AR;North Little Rock AR
+Blue Door Bakery	d	2	Bear Creek AL;Candler NC
+Blue Door Deals	o	2	Salt Lake City UT;West Valley City UT
+Blue Door Farm Stand	g	1	Chicago IL
+Blue Door Farm Stand	d	1	Chicago IL
+Blue Door Inn	h	2	Estes Park CO;Mendocino CA
+Blue Door Salon and Spa	o	2	Omaha NE;Loomis CA
+Blue Door Spa	o	2	Ellenton FL;Jacksonville AR
+Blue Door Winery	d	2	Ramona CA;Julian CA
+Blue Dove Coffee	d	2	New York NY;Canal Street NY
+Blue Dove Dance Boutique	o	2	Middletown NY;Chester NY
+Blue Dragon Video Games	o	2	Holly Hill FL;Ormond Beach FL
+Blue Dream Massage Spa	o	2	Orlando FL;Flagstaff AZ
+Blue Dreams Smoke Shop	o	2	Brevard NC;Kissimmee FL
+The Blue Daffodil Salon and Spa	o	1	Columbus OH
+Blue Dahlia Bodyworks	o	1	Fairbanks AK
+Blue Dahlia Café & Wine Bar	d	1	Los Angeles CA
+Blue Dahlia Cantina & Privado Lounge	d	1	Miami Beach FL
+Blue Dahlia Esthetics	o	1	West Bend WI
+Blue Dahlia Salon features Sanita Rizvic	o	1	Fort Myers FL
+Blue Dahlia Salon & Med Spa	o	1	Loganville GA
+Blue Dahlia Spa	o	1	Neenah WI
+Blue Daisies Boutique	o	1	Walhalla SC
+Blue Daisy Antiques	o	1	Dothan AL
+Blue Daisy Boutique	o	1	Fargo ND
+Blue Daisy Cafe	d	1	Santa Monica CA
+The Blue Daisy Day Spa Salon Boutique	o	1	Buckeye AZ
+Blue Daisy Floral & Design	o	1	Long Grove IL
+The Blue Daisy Floral Designs	o	1	Pittsburgh PA
+The Blue Daisy Floral Designs Llc	o	1	Pittsburgh PA
+Blue Daisy Flowers & Gifts	o	1	Elmore City OK
+The Blue Daisy - Home Sweet Home	o	1	White House TN
+Blue Daisy, LLC	o	1	Brick NJ
+Blue Daisy Pet Supply	o	1	Sacramento CA
+Blue Daisy Salon	o	1	Denver CO
+Blue Damsel Lodge	h	1	Clinton MT
+Blue Dance Floor	d	1	Columbia SC
+Blue Dandelion	o	1	Lawrence KS
+Blue Dandelion By Tiffany	o	1	Strasburg PA
+Blue Dandelions	h	1	Haddonfield NJ
+Blue Dandelion Yoga	o	1	Winsted CT
+Blue Dangles Boutique	o	1	Johns Creek GA
+Blue Danube Restaurant	d	1	Trenton NJ
+The Blue Davenport, Llc - Massage, Salon, And Spa	o	1	Rhinelander WI
+Blue Dawg Creamery	d	1	Galveston TX
+Blue Dawg Furnishings	o	1	Angel Fire NM
+Blue Dawn Diner	d	1	Islandia NY
+Blue Dawn Massage	o	1	Mt Airy NC
+Blue day spa inc	o	1	Bokeelia FL
+Blue Daytona One, Llc	h	1	Ocean City MD
+The Blued Barrel	o	1	Hughesville PA
+Blue decal	o	1	Lomita CA
+Blue Deep Sea Coffee	d	1	Clermont FL
+Blue Deer	d	1	West Jefferson NC
+Blue Deer Cookies	d	1	Blowing Rock NC
+Blue Deer Donuts	d	1	Palo Alto CA
+blue deer on king	d	1	Boone NC
+Blue Deer on Main	d	1	Blowing Rock NC
+Blue Deli	d	1	Wilkes Barre PA
+Blue Deli Grocery	d	1	New York NY
+Blue Delta Jeans Co	o	1	Oxford MS
+Blue Demon's Hideaway	d	1	Indianapolis IN
+Blue Denim	d	1	Greensboro NC
+Blue Denim Salon	o	1	Pottstown PA
+Blue Desert Computers	o	1	Peralta NM
+Blue Desert Gift Shop	o	1	Las Cruces NM
+Blue design hair salon	o	1	Philadelphia PA
+Blue Desk Carwash	o	1	Sandy Springs GA
+Blue Destination Weddings	v	1	Shelby Twp MI
+Blue Detailing	o	1	Miami FL
+Blue Devil Barbershop	o	1	Villa Grove IL
+Blue Devil Bar & Grill	d	1	Wynot NE
+Blue Devil Boatworks, LLC	o	1	Wanchese NC
+Blue Devil Bowl	e	1	Evansville WI
+Blue Devil Car Wash	o	1	Sedan KS
+Blue Devil Dairy Bar & Grill	d	1	Ellenville NY
+Blue Devil Den	d	1	Sulligent AL
+Blue Devil Den Subs and More	d	1	Saint Marys WV
+Blue Devil Drug	p	1	Castlewood VA
+Blue Devil Field	e	1	Edcouch TX
+Blue Devil Hot Rods	o	1	Sharpsville PA
+Blue Devil Nutrition	d	1	Morris AL
+Bluedevil Products	o	1	Mt Pleasant SC
+The Blue Devils Body Shop LLC	o	1	Durham NC
+Blue Devils Challenge Arcade	e	1	Evansville WI
+The Blue Devils Den	o	1	Celeste TX
+Blue Devils Stadium	e	1	Wickliffe OH
+Blue Devil Tower	e	1	Durham NC
+Blue Devil Vinyl LLC	o	1	Bremen GA
+Bluedge Fitness Kyle	o	1	Kyle TX
+Blue Diamond Almonds Nut and Gift Shop	o	1	Modesto CA
+Blue Diamond A&M Detailing	o	1	Long Beach CA
+Blue Diamond Animal Hospital	o	1	Las Vegas NV
+Blue Diamond Apartments	h	1	Louisville KY
+Blue Diamond Athletic Displays, Inc	o	1	Downers Grove IL
+Blue Diamond Auto Glass	o	1	Houston TX
+Blue Diamond Auto Group	o	1	Spanish Fork UT
+Blue Diamond Auto Sales LLC	o	1	Montgomery AL
+Blue Diamond Auto Salon	o	1	Union Gap WA
+Blue Diamond Auto Spa	o	1	Farmington NM
+Blue Diamond Auto Wash	o	1	Hamilton Twp PA
+Blue Diamond Bar & Grill	d	1	Portland OR
+Blue Diamond Beauty Bar	o	1	Tucson AZ
+Blue Diamond Bistro	d	1	West Haven CT
+Blue Diamond Body And Skin	o	1	Bryant AR
+Blue Diamond Body and Skin Spa	o	1	Benton AR
+Blue Diamond Bodysculpting	o	1	Willoughby OH
+Blue Diamond Bodywork	o	1	Port Orford OR
+Blue Diamond Buffet	d	1	Flemington NJ
+Blue Diamond Catering	d	1	La Vergne TN
+Blue Diamond Chevrolet GMC	o	1	Price UT
+Blue Diamond Classics	o	1	Lincoln NE
+Blue Diamond Cleaning Solutions LLC	o	1	Plano TX
+Blue Diamond Co	o	1	Los Angeles CA
+Blue Diamond Coffee Shop	d	1	Bronx NY
+Blue Diamond Crossing	o	1	Las Vegas NV
+Blue Diamond Defense	o	1	Banks AL
+Blue Diamond Detail	o	1	Cle Elum WA
+Blue Diamond Detailing	o	1	Tavernier FL
+Blue Diamond Detail Studio	o	1	Riverside CA
+Blue Diamond Equestrian Center	e	1	Middletown DE
+Blue Diamond Exclusive Llc	o	1	Greenwich CT
+Blue Diamond Floral	o	1	Greensboro NC
+Blue Diamond Foot Spa & Body Massage	o	1	Cocoa Beach FL
+Blue Diamond Gemstone Panning	e	1	Cary NC
+Blue Diamond General Store	o	1	Blue Diamond NV
+Blue Diamond Gentlemen's Club	d	1	Shively KY
+Blue Diamond Glass Repairs	o	1	Indianapolis IN
+Blue Diamond Hair and Spa	o	1	New York NY
+Blue Diamond Highway	e	1	Spokane WA
+Blue Diamond Hotels Llc	h	1	Sheridan WY
+Blue Diamond Indian Restaurant	d	1	Rochester MN
+Blue Diamond Lair	d	1	La Vergne TN
+Blue Diamond Lazer Wash	o	1	Cozad NE
+Blue Diamond Limousine Worldwide	t	1	Dearborn MI
+Blue Diamond Liquor	o	1	Dexter KS
+Blue Diamond Lounge	d	1	Detroit MI
+Blue Diamond Machinery Sales, Inc	o	1	Waynesboro PA
+Blue Diamond Management Llc	h	1	Wells ME
+Blue Diamond Market	o	1	Warren MI
+Blue Diamond Materials- Corporate Office	o	1	Brea CA
+Blue Diamond Materials Inc	o	1	Webster FL
+Blue Diamond Med Spa	o	1	San Antonio TX
+Blue Diamond Mobile Detail	o	1	Mandeville LA
+Blue Diamond Motel	h	1	Wildwood NJ
+Blue Diamond Motors	o	1	Hayward CA
+Blue Diamond Nail	o	1	Garden Grove CA
+Blue Diamond Nail and Spa	o	1	Overland Park KS
+Blue Diamond Nail & Hair	o	1	Pasadena CA
+Blue Diamond Nails	o	1	Ontario CA
+Blue Diamond Nail Salon	o	1	Troy NY
+Blue Diamond Nail Spa	o	1	Hollister CA
+Blue Diamond Nails Spa	o	1	Las Vegas NV
+Blue Diamond Nut & Gift Shop	o	1	Sacramento CA
+Blue Diamond Pets	o	1	Los Angeles CA
+Blue Diamond Petspaw	o	1	Port St Lucie FL
+Blue Diamond Pool and Spa, Inc	o	1	Old Hickory TN
+Blue Diamond Pool Grill	d	1	Salem OR
+Blue Diamond Pool Service	o	1	Encinitas CA
+Blue Diamond Ranch Center & Shoppes	o	1	Las Vegas NV
+Blue Diamond Restaurant	d	1	Chicago IL
+Blue Diamond Saloon	d	1	Las Vegas NV
+Blue Diamond Smoke and Vape Shop	o	1	Killeen TX
+Blue Diamond Smoke Shop	o	1	La Mesa CA
+Blue Diamond Smoke Shop #3	o	1	Whitney TX
+Blue diamond smoke shop and more	o	1	Modesto CA
+Blue Diamond Spa	o	1	Rancho Cucamonga CA
+Blue Diamond Spa Studio	o	1	Colorado Springs CO
+Blue Diamond Sports Bar	d	1	Cape Girardeau MO
+Blue Diamond Stylez	o	1	Providence RI
+Blue Diamond Supply	o	1	Edgewater FL
+Blue Diamond Tank and Truck Wash	o	1	Le Mars IA
+Blue Diamond Technologies, Inc	o	1	Pomona CA
+Blue Diamond Thai Spa & Massage	o	1	Las Vegas NV
+Blue Diamond Tower	h	1	Miami Beach FL
+Blue Diamond Towing	o	1	Port Richey FL
+Blue Diamond Towing Inc	o	1	Commerce City CO
+Blue Diamond Travel Center LLC	f	1	Las Vegas - West NV
+Blue Diamond Truck Accessories	o	1	Panama City FL
+Blue Diamond Vapors	o	1	Las Vegas NV
+Blue Diamond Ventures Inc (bldv)	h	1	Houston TX
+Blue Diamond Venue llc	e	1	Cleveland OH
+Blue Diamond View Llc	o	1	Atlanta GA
+Blue Dillo	d	1	Iron Mountain MI
+Blue Dine + Lounge	d	1	St Louis MO
+Blue Dingo Dogs	o	1	Sterling MA
+Bluedini	d	1	Norwalk CT
+Blue Dish Cafe	d	1	Brooklyn NY
+Blue Dish Cafe & Catering	d	1	San Leandro CA
+Blue District	o	1	Los Angeles CA
+Blue Ditto Cards and Collectibles	o	1	Reisterstown MD
+Blue Divine Aesthetics	o	1	Atlanta GA
+Blue Dixie Bar & Grill	d	1	Houston TX
+Blue Dock Trading	o	1	Brooklyn NY
+Blue Dog Aquatics And Reptiles	o	1	Ralston NE
+Blue Dog Art	d	1	Buena Vista VA
+Blue Dog Bakery & Cafe	d	1	Louisville KY
+Blue Dog Bakery, LLC	o	1	Seattle WA
+Blue Dog Bar and Grill	d	1	Cape Coral FL
+Blue Dog Barber Shop	o	1	Brookport IL
+Blue Dog Baseball Llc	d	1	Avon OH
+Blue Dog Bay Rv Park	h	1	Waubay SD
+Blue Dog BBQ	d	1	Nokesville VA
+Blue Dog BBQ Co	d	1	Edgewater MD
+Blue Dog BBQ Company	d	1	Baltimore MD
+Blue Dog Beer Tavern	d	1	Sherman Oaks CA
+Blue Dog Boarding & Daycare	o	1	Kensington MD
+Blue Dog Books	o	1	Springboro OH
+Blue Dog Cafe Llc The	d	1	Santa Monica CA
+Blue Dog Coffee Inc	d	1	Cambria CA
+The Blue Dog Cookhouse & Bar	d	1	New York NY
+Blue Dog Craft Barbecue	d	1	Lakeland FL
+Bluedog Cycles	o	1	Viroqua WI
+Blue Dog Dance	o	1	Renton WA
+Blue Dog Daycare	o	1	Brunswick ME
+Blue Dog Disc Golf & Frisbee Shop Online Shopping!	o	1	Derby NY
+Bluedog Drive-Thru	o	1	Pharr TX
+Blue Dog Farms	o	1	Mount Angel OR
+Blue Dog Fleece	o	1	Windsor Locks CT
+Blue Dog Freight Station Beer Garden	d	1	Lansdale PA
+The Blue Doghouse	o	1	Baytown TX
+Blue Dog Inn	d	1	Lincoln IL
+Blue Dog K9 Care	o	1	Cincinnati OH
+Blue Dog Leather	o	1	Orange MA
+Blue Dog Liquor Store	o	1	Hamilton TX
+Blue Dog Lodge	o	1	Cleveland TN
+Blue dog lodge pet resort	o	1	Cleveland TN
+Blue Dog Moon Fiber Arts	o	1	Saint Jo TX
+Blue Dog Off-Road	o	1	Golden CO
+Blue Dog Party Place	o	1	Chesterfield Twp MI
+Blue Dog Pet Grooming & Boarding - Tiffany Lane	o	1	Virginia Beach VA
+Blue Dog Pet Salon	o	1	Mooresville NC
+Blue Dog Pet Shop	o	1	Lemoyne PA
+Bluedogpos	o	1	Hollywood FL
+Blue Dog Pub	d	1	Lansdale PA
+Blue Dog Restaurant	d	1	Saluda VA
+Blue Dog Rv - Kennewick	o	1	Kennewick WA
+Blue Dog RV Park	h	1	Amarillo TX
+Blue Dog Rv Troutdale	o	1	Troutdale OR
+Blue Dogs Grooming	o	1	Escondido CA
+Blue Dogs Pub	d	1	Las Vegas NV
+Blue Dog Station	d	1	Albany GA
+Blue Dog Trading Post	o	1	Shelbyville IN
+Blue Dog Training & Behavior	o	1	Madison WI
+Blue Dog Treasures	o	1	Belton SC
+The Blue Dog Wine and Martini Bar	d	1	Waco TX
+Blue Dog Wine Co	d	1	Mound City KS
+Blue Dog Wines & Spirits	o	1	Pelham NY
+Blue Dog World	o	1	Issaquah WA
+Blue Dog Yoga & Wellness	o	1	Camden SC
+Blue Dolfin Sweets	d	1	Marmora NJ
+The Blue Dollar	d	1	Houston TX
+Blue Dolphin Antiques	o	1	Northport ME
+Blue Dolphin Antiques & Collectibles	o	1	Florence OR
+Blue Dolphin Car Wash Technologies	o	1	Green Bay WI
+Blue Dolphin Car Wash Technology	o	1	De Pere WI
+Blue Dolphin Casino Club	v	1	Delray Beach FL
+Blue Dolphin Charter, Port Allen	v	1	Kalaheo HI
+Blue Dolphin Charters	v	1	Eleele HI
+Blue Dolphin Cruises	v	1	Pensacola FL
+Blue Dolphin Family Hair Care	o	1	St Augustine FL
+The Blue Dolphin Fish Market	g	1	Jamaica NY
+Blue Dolphin Gold	o	1	Clarksburg WV
+Blue Dolphin Hotel	h	1	Erie PA
+Blue Dolphin House	o	1	Ephraim WI
+Blue Dolphin Inn & Cottages	h	1	Grand Isle LA
+Blue Dolphin Lounge	d	1	League City TX
+Blue Dolphin Pools	o	1	Cullman AL
+Blue Dolphin Restaurant & Billiards	d	1	Dana Point CA
+Blue Dolphin Sanibel	h	1	Sanibel FL
+Blue Dolphin's Blue Stone	d	1	Thomasville NC
+Blue Dolphin Seafood Bar & Grill	d	1	Crofton MD
+Blue Dolphin Tours	v	1	Panama City FL
+Blue Dolphin Wash	o	1	Kennewick WA
+Blue Dome Bottle Shop	o	1	Tulsa OK
+Blue Dome Diner	d	1	Tulsa OK
+Blue Dome Hotel Center Llc	h	1	Tulsa OK
+Blue Dome Market	t	1	Tulsa OK
+Blue Dome Market Llc	d	1	Tulsa OK
+Blue Donkey Bar	d	1	New York NY
+Blue Donkey Coffee Co	d	1	Atlanta GA
+Blue Donkey Coffee Co. - Roasting Facility	d	1	Fayetteville GA
+Blue Donkey Coffee Piedmont Pop-Up	d	1	Atlanta GA
+Blue Donkey Greek Eats	d	1	Chandler AZ
+Blue Door Antiques & Elements	o	1	Grand Rapids MI
+Blue Door Arts and Rawhide Studio	o	1	Cheyenne WY
+Blue Door Bagel	d	1	Lake Shasta CA
+Blue Door Bakery Jackson, CA	d	1	Jackson CA
+Blue Door Bake Shoppe	d	1	Arlington TX
+The Blue Door Bar	d	1	Fullerton CA
+Blue Door Barber	o	1	Clarkston WA
+Blue Door Beads	o	1	Oakland CA
+Blue Door Beauty	o	1	Marble Falls TX
+Blue Door Beauty Co	o	1	Benton AR
+Blue Door Books	o	1	Cedarhurst NY
+The Blue Door Bottleshop & Beer Hall	d	1	Hendersonville NC
+Blue Door Bread & Pizza Company	d	1	Kihei HI
+The Blue Door Café & Bakery	d	1	Cuyahoga Falls OH
+Blue Door & Co	o	1	Monroeville AL
+Blue Door Coffee Co	d	1	Campbellsport WI
+Blue Door Coffee Company	d	1	The Woodlands TX
+Blue Door Coffee & Food Arcade	d	1	Savannah GA
+Blue Door Coffee & Waffles	d	1	Savannah GA
+The Blue Door Collective: Beauty & Bodywork	o	1	Ypsilanti MI
+Blue Door Cottage	h	1	Bozeman MT
+Blue Door Deli & Market	d	1	Waxhaw NC
+Blue Door Exchange	o	1	Memphis TN
+Blue Door Fine Arts	o	1	Miami FL
+Blue Door Fish	d	1	Miami Beach FL
+Bluedoor Flea Market	o	1	Mountain View AR
+Blue Door Framing	o	1	Nashville TN
+Blue Door Gallery	o	1	Riverhead NY
+The Blue Door Gift Store and Boutique	o	1	Liberty Hill TX
+Blue Door Inc	d	1	Stuart FL
+The Blue Door in Elsinore | Elsinore, Utah	o	1	Elsinore UT
+Blue Door Inn Alma	h	1	Alma WI
+The Blue Door Kitchen and Inn	d	1	Flint Hill VA
+Blue Door Kitchen & Garden	d	1	Chicago IL
+Blue Door Market	o	1	Denham Springs LA
+Blue Door Market & Cafe	d	1	Sheffield MA
+Blue Door Massage and Spa	o	1	Hanford CA
+Blue Door Massage & Spa	o	1	Lemoore CA
+Blue Door Merc & Perc	d	1	Narvon PA
+Blue Door Motorcycles	o	1	Asheville NC
+Blue Door NoCo	o	1	Corinth MS
+Blue Door on Baltimore	h	1	Baltimore MD
+The Blue Door Pharmacy	p	1	Germantown MD
+Blue Door Picture Framing	o	1	Sarasota FL
+Blue Door Pizza	d	1	Homosassa Springs FL
+Blue Door Primitive Peddler	o	1	Limerick ME
+Blue Door Primitive Pedler	o	1	East Waterboro ME
+Blue Door Pub Longfellow	d	1	Minneapolis MN
+Blue Door Pub St. Paul	d	1	Saint Paul MN
+The Blue Door Restaurant & Bar	d	1	San Jose CA
+Blue Door Rustics Boutique	o	1	Sandy OR
+Blue Door Salon and Boutique	o	1	Benton AR
+Blue Door Salon Spa	o	1	Foley MN
+Blue Door Sanctuary	h	1	Clifton AZ
+Blue Door Seafood Taverna	d	1	Brooklyn NY
+Blue Door Skin Care	o	1	North Conway NH
+Blue Door Skincare & Massage	o	1	Bethel PA
+Blue door skin studio	o	1	Renton WA
+Blue Door Smokehouse	d	1	Lexington KY
+Blue Door Spa & Salon	o	1	Banner Elk NC
+The Blue Door Speakeasy	e	1	Bakersfield CA
+Bluedoor Studio Inc	o	1	Grand Rapids MI
+Blue Door Studio, LLC	o	1	Stephenville TX
+Blue Door Studios	e	1	Port Murray NJ
+Blue Door Theater	e	1	Eugene OR
+The Blue Door Theatre	e	1	Spokane WA
+Blue Door Thrift	o	1	Patterson NY
+Blue Door Thriftique	o	1	Berwick PA
+Blue Door Thrift Shop Mount Vernon NY	o	1	Mt Vernon NY
+Blue Door Thrift Store	o	1	Florence AL
+Blue Door Urban Winery	d	1	San Diego CA
+Blue Door Veterinary Services	o	1	Portland OR
+Bluedoorvintiques	o	1	Longview TX
+Blue Door Wellness Studio	o	1	Edmonds WA
+Blue Door Winery Tasting Room	d	1	Julian CA
+Blue Door Yoga & Wellness	o	1	Penngrove CA
+Bluedorn Science Imaginarium	e	1	Waterloo IA
+Blue Dory Inn	h	1	New Shoreham RI
+Blue Dot Autos	o	1	Oklahoma City OK
+Blue Dot Beauty	o	1	San Luis Obispo CA
+Blue Dot Cab - Madisonville, Ky	t	1	Madisonville KY
+Blue Dot Cafe & Coffee Bar	d	1	Alameda CA
+Blue Dot Coffee	d	1	Pittsboro NC
+Blue Dot Donuts	d	1	New Orleans LA
+Blue Dot Donuts Uptown	d	1	New Orleans LA
+Blue Dot Espresso	d	1	Maple Valley WA
+Blue Dot International Llc	d	1	Palmview TX
+Blue Dot Kids LLC	o	1	Klamath Falls OR
+Blue Dot Marine	o	1	New Orleans LA
+BlueDot Medical	o	1	Charlotte NC
+Blue Dot Medical, Inc. | Cpap Supplies	o	1	Flowood MS
+Blue Dot Pensacola	d	1	Pensacola FL
+Blue Dot Picture Framing	o	1	San Rafael CA
+Blue Dot Refill	o	1	San Diego CA
+Blue Dot Salon	o	1	Lawrence KS
+Blue Dot Towing And Recovery	o	1	Madisonville KY
+Blue Dot Toyz	o	1	Chino CA
+Blue Dove Aveda Salon and Day Spa	o	1	Racine WI
+Blue Dove cosmetic	o	1	Arlington TX
+Blue Dove Pharmacy	p	1	Ypsilanti MI
+Blue Dove Tanning	o	1	Kenosha WI
+Blue Dragon Apothecary	o	1	Greenfield MA
+Blue Dragon Bodywork	o	1	Kamuela HI
+Blue Dragon Calzones	d	1	Middletown CT
+Blue Dragon Chainmaille Formally "Custom Jewelz"	o	1	Pensacola FL
+Blue dragon event center	e	1	Dallas TX
+Blue Dragon Fine Wine and Spirits	o	1	Columbia SC
+Blue Dragon Fireworks - Montana	o	1	Stevensville MT
+Blue Dragonfly Designs	o	1	Cypress TX
+The Blue Dragonfly Gift Shop	o	1	Windsor CT
+Blue Dragonfly Inn	h	1	Cimarron NM
+Blue Dragon Internal Arts	o	1	Cleveland TN
+Blue Dragon Kung Fu, Thanh Long Môn #2	o	1	Houston TX
+Blue Dragon Lash	o	1	Austin TX
+Blue Dragon Restaurant	d	1	Caledonia MI
+Blue Dragon Seafood	d	1	South El Monte CA
+Blue Dragon Skate Shop	o	1	Menasha WI
+Blue Dragon Smoke Shop	o	1	Wilkes Barre PA
+Blue Dragon Spa	o	1	Longmont CO
+Blue Dragon Sports	e	1	Hutchinson KS
+Blue Dragon Sweepstakes	d	1	Raleigh NC
+Blue Dragon Tai Chi	o	1	Houston TX
+Blue Dragon Tavern & Cosmic Musiquarium	d	1	Waimea HI
+Blue Dragon Tea House	d	1	San Diego CA
+Blue Dragon Tribal Belly Dance Classes	h	1	Clarkdale AZ
+Blue Dragon Yacht Club	d	1	Wedowee AL
+Blue Dream Adventures Llc	d	1	Norfolk NE
+Blue Dream Cannabis & Vintage	o	1	Portland OR
+Blue Dream Curry House	d	1	Asheville NC
+Blue Dream Glassworks	o	1	Dallas TX
+Blue Dream Hookah Lounge	d	1	Denver CO
+Blue Dream Lashes	o	1	Windcrest TX
+Blue Dream Llc	d	1	Asheville NC
+Blue Dream Lounge	d	1	Fishkill NY
+Blue Dream Salon	o	1	Nashville TN
+Blue Dream Skincare Studio	o	1	Tallahassee FL
+Blue Dream Spa	o	1	North Brunswick NJ
+Blue Dream Tequila Bar	d	1	Milwaukee WI
+Blue Dream Vape and Smoke	o	1	Milwaukee WI
+Blue Dream Vape & Smoke Thca Flower Dispensary	o	1	Milwaukee WI
+Blue Dream Vape & Tobacco	o	1	Mundelein IL
+Blue Dream Vapor Express	o	1	Wilmington DE
+Blue Dream Weed Online	g	1	Los Angeles CA
+Blue Dreamz Inc	o	1	Jupiter FL
+Blue dreamz smoke, vape and quick shop	o	1	Pasadena TX
+Blue Drop Fitness	o	1	Davie FL
+Blue Drug Pharmacy	p	1	Ukiah CA
+Blue Drum Waterfront	d	1	North Myrtle Beach SC
+Blue Dry Goods	o	1	Concord MA
+Blue Duck Bakery	d	1	Riverhead NY
+The Blue Duck Barbecue Tavern	d	1	Peoria IL
+The Blue Duck Bar & Kitchen	d	1	New London CT
+Blue Duck Brewing Company	d	1	Kingston NY
+Blue Duck Cafe	d	1	Lake Charles LA
+Blue Duck Country Market Inc	g	1	Manchester CT
+Blue Duck Deli	d	1	Ludlow VT
+Blue Duck Grill	d	1	La Pine OR
+Blue Duck Hair Salon	o	1	Evansville IN
+Blue Duck Italian Kitchen	d	1	Cisco TX
+The Blue Duck Kitchen and Bar	d	1	Livingston TX
+Blue Duck On Broad	d	1	Philadelphia PA
+Blue Duck Saloon	d	1	Prineville OR
+Blue Duck Semi Truck Tire	o	1	Bolingbrook IL
+Blue Duck Shearling	o	1	New York NY
+Blue Duck Tavern	d	1	Washington DC
+Blue Duck Tire	o	1	Lemont IL
+Blue Duck Truck And Trailer Sales	o	1	Edmond OK
+Blue Duck Winery	d	1	Cisco TX
+Blue Dunes Grill	d	1	Miramar Beach FL
+Blue Durango Iced Tea	d	1	Smyrna GA
+Blue Dust	d	1	Homestead PA
+The Blue DVD	o	1	New York NY
+Bluedyer Distilling Co	d	1	Waldorf MD
+Blue Diamond & Decatur	d	1	
+Blue Dragon Hot Yoga	o	1	

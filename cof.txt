@@ -1,0 +1,2098 @@
+The Coffee Shop	d	119	Manchester NH;Brooklyn NY;San Francisco CA
+Coffee House	d	110	St Louis MO;Pensacola FL;Odessa TX
+The Coffee Beanery	d	65	Miami FL;South Haven MI;Tallahassee FL
+The Coffee Bar	d	58	San Francisco CA;Washington DC;Los Angeles CA
+The Coffee Bean and Tea Leaf	d	56	Denver CO;Mesa AZ;Cypress CA
+Coffee Corner	d	42	Wyomissing PA;Santee CA;Cambridge MN
+Coffee Cup	d	39	St Paul MN;Terre Haute IN;Austin TX
+Coffee Connection	d	25	Los Angeles CA;Oak View CA;Bethlehem PA
+The Coffee Pot	d	25	New York NY;Butler GA;Barberton OH
+Coffee Break	d	23	New York NY;Brooklyn NY;Terre Haute IN
+Coffee Cup Cafe	d	21	Kuna ID;Sharon WI;Sully IA
+Coffee	d	19	New York NY;Ferndale WA;Marrero LA
+The Coffee Barn	d	20	Burlington WA;Tooele UT;Cripple Creek CO
+Coffee Depot	d	18	Cottonwood Shores TX;Syracuse IN;Chehalis WA
+Coffee Break Cafe	d	17	Quincy MA;Brooklyn NY;La Quinta CA
+Coffee Express	d	16	Soldotna AK;Glendale CA;Kenai AK
+Coffee Mill	d	17	Oakland CA;Largo FL;Antioch CA
+Coffee Cafe	d	15	Venice FL;Pocola OK;Bardstown KY
+The Coffee Bean	d	14	Erlanger KY;Johnstown PA;Branford CT
+Coffee Cabin	d	14	Parker CO;Puyallup WA;San Francisco CA
+Coffee Haus	d	14	Detroit MI;Red Bud IL;Schaumburg IL
+The Coffee Spot	d	14	Sandy UT;Helena MT;Belfair WA
+The Coffee Stop	d	14	Buena Park CA;Kendrick ID;Big Timber MT
+The Coffee Station	d	13	Heber UT;Los Angeles CA;St Paul VA
+Coffee Zone	d	12	Louisville KY;Houma LA;McAllen TX
+Coffee and Cream	d	12	Swedesboro NJ;Cartersville GA;Lakeside-Marblehead OH
+The Coffee Grinder	d	12	Newport RI;Warwick RI;Ketchum ID
+Coffee House Cafe	d	12	Reedsport OR;Elgin NE;Los Angeles CA
+Coffee Shack	d	12	Yakima WA;Campbell CA;Danbury WI
+Coffee Central	d	11	Hernando MS;Southaven MS;Kansas City MO
+Coffee Corral	d	11	Monroe WA;Red Bank NJ;Floral City FL
+Coffee Grounds	d	11	Eau Claire WI;Grand Haven MI;St Petersburg FL
+The Coffee Shoppe	d	11	Niceville FL;Chicora PA;Tooele UT
+Coffee Co	d	10	Richlands NC;Valdez AK;New Holland PA
+Coffee Cottage	d	10	Post Falls ID;Calabash NC;Woodland Park CO
+Coffee Cup Fuel Stop	f	5	Vermillion SD;Vivian SD;Plankinton SD
+Coffee Cup Fuel Stop	o	3	Moorcroft WY;Hartford SD;Brandon SD
+Coffee Factory	d	10	Las Vegas NV;Salem NH;Westminster CA
+Coffee Oasis	d	10	Friendswood TX;Davenport IA;Bremerton WA
+The Coffee Table	d	10	Bronte TX;Frederick MD;Minneapolis MN
+The Coffee Box	d	9	El Paso TX;Fort Lauderdale FL;Port Angeles WA
+Coffee Culture	d	9	Lenoir City TN;Fort Lauderdale FL;San Diego CA
+Coffee Emporium	d	9	Cincinnati OH;El Paso TX;Coralville IA
+Coffee & More	d	9	Charlotte NC;Cedartown GA;Elkhart IN
+Coffee Tree	d	9	Tarzana CA;Sherrill NY;Fort Lee NJ
+Coffee Club	d	8	Marcus Hook PA;Princeton NJ;Berkeley CA
+The Coffee Company	d	7	Gatlinburg TN;Far Hills NJ;Dallas TX
+Coffee & Cream	d	8	North Smithfield RI;West Deptford Township NJ;Livonia MI
+The Coffee Garden	d	8	Houston TX;Salt Lake City UT;Seatac WA
+The Coffee Hut	d	8	Sweet Home OR;Phenix City AL;Bozeman MT
+Coffee Lab	d	8	Crested Butte CO;Astoria NY;Camas WA
+Coffee Rush	d	8	Beaverton OR;Oregon City OR;Gilbert AZ
+Coffee Talk	d	8	Norristown PA;Olathe KS;Clare MI
+The Coffee Coop	d	7	Shermans Dale PA;Elma WA;Sherwood AR
+Coffee Cove	d	7	Scottsdale AZ;Menlo Park CA;Hilo HI
+Coffee Gallery	d	7	Jonesboro AR;Haleiwa HI;Waterville OH
+The Coffee Loft	d	7	Georgetown OH;Marathon FL;Marlborough MA
+Coffee Studio	d	7	Chicago IL;Grand Jct CO;Valparaiso FL
+Coffee Works	d	7	Dillon MT;Voorhees Township NJ;Lanai City HI
+Coffee Cart	d	6	New York NY;Los Angeles CA;Breckenridge CO
+Coffee Coffee	d	6	West Hollywood CA;Bel Air MD;Greenville SC
+Coffee Creations	d	6	Eagle Mountain UT;Saratoga Springs UT;Branson MO
+Coffee Etc	d	6	Great Falls MT;Mullins SC;Lodi CA
+Coffee Girl	d	6	Hilo HI;Atlantic IA;Astoria OR
+Coffee Haven	d	6	Jacksonville NC;Panhandle TX;Raleigh NC
+Coffee Hound	d	6	Havre MT;Bettendorf IA;Harrisonburg VA
+Coffee Hub	d	5	Chillicothe OH;Lisbon ND;Centerville OH
+The Coffee Nook	d	6	Buffalo TX;Kennewick WA;Gordon NE
+Coffee On Main	d	6	Ripley NY;Red Bluff CA;Minden NV
+The Coffee Place	d	6	New York NY;Hampton NH;Bethesda MD
+Coffee Plus	d	6	Hoboken NJ;Huntington Beach CA;Aliquippa PA
+The Coffee Vault	d	6	Galena OH;Alexandria OH;Enumclaw WA
+Coffee Caboose	d	4	Yelm WA;West Ossipee NH;Kingsford MI
+Coffee Crossing	d	5	New Albany IN;Jeffersonville IN;Sellersburg IN
+Coffee Exchange	d	5	Colorado Springs CO;Kingston WA;Providence RI
+The Coffee Guy	d	5	Houston TX;Calistoga CA;Newport RI
+Coffee House Diner	d	5	Wilkesboro NC;Lenoir NC;Taylorsville NC
+Coffee Joint	d	4	Cornish ME;Parma ID;Navarre FL
+Coffee Land	d	5	Brooklyn NY;Philadelphia PA;Anchorage AK
+The Coffee Lounge	d	5	Crosbyton TX;Kennewick WA;Monticello MN
+Coffee People	d	5	Portland OR;Beaverton OR;Hillsboro OR
+Coffee Pot Restaurant	d	5	Morro Bay CA;New Orleans LA;Sedona AZ
+Coffee Roaster	d	5	Sherman Oaks CA;San Francisco CA;Black Hawk CO
+Coffee Rx	d	5	Brooklyn NY;Santa Rosa CA;New York NY
+Coffee Trader	d	5	Montrose CO;Grand Junction CO;Mannington WV
+Coffee Barrel	d	4	Holt MI;Beeville TX;Greeneville TN
+Coffee Bean Cafe	d	4	Latrobe PA;Baton Rouge LA;Traverse City MI
+The Coffee Brake	d	4	Cosmopolis WA;Mount Shasta CA;Indianapolis IN
+Coffee Buzz	d	4	Hamilton AL;McAllen TX;Pharr TX
+Coffee Cabana	d	4	Orange City FL;Newburgh NY;Arlington WA
+Coffee Can	d	4	Mead WA;Taylorville IL;White Sulphur Springs MT
+Coffee & Crumbs	d	4	Cranston RI;New York NY;Freeport IL
+The Coffee Den	d	4	Brooklyn NY;Manchester IA;Tazewell TN
+Coffee Guys	d	4	New York NY;Morgan Hill CA;Union City CA
+Coffeehouse Five	d	4	Franklin IN;Portland OR;Greenwood IN
+Coffee Junction	d	4	Tarzana CA;Philadelphia PA;Bellingham WA
+Coffee Lovers	d	4	Panama City FL;Boston MA;San Jose CA
+Coffee News	d	4	Bakersfield CA;Butler WI;Dayton OH
+Coffee-ol-ogy	d	4	Hoover AL;Florence AL;Greensboro NC
+Coffee Pot Cafe	d	4	Louisville KY;Travelers Rest SC;Medina NY
+The Coffee Roastery	d	4	San Anselmo CA;San Francisco CA;Fairfax CA
+The Coffee Stand	d	4	Boulder CO;Chapin SC;Olympia WA
+The Coffee Tree Roasters	d	4	Pittsburgh PA;West Mifflin PA;Morgantown WV
+Coffee Underground	d	4	Columbus OH;Greenville SC;Knoxville TN
+The Coffee Village	d	4	Beaver PA;New Brighton PA;Sewickley PA
+Coffaro's Pizza	d	3	Slippery Rock PA;South River NJ;Grove City PA
+The Coffee Bear	d	3	Edgewood WA;Silverton CO;Auburn WA
+Coffee By Design	d	3	Portland ME;Midlothian VA;South Portland ME
+Coffee Cat	d	3	McMinnville TN;Auburn AL;Mason City IA
+Coffee Cave	d	3	Canon City CO;Staunton VA;Newark NJ
+The Coffee Clinic	d	3	Laughlin NV;Bristol TN;Sedro Woolley WA
+The Coffee Closet	d	3	New London CT;New Sharon IA;Valley AL
+Coffee Code	d	3	Buena Park CA;Fullerton CA;Norwalk CA
+Coffee Commissary	d	3	Los Angeles CA;Burbank CA;Glendale CA
+Coffee & Cone	d	3	Essex MD;Forrest City AR;Kirkland WA
+Coffee Connections	d	3	Hilliard OH;Montezuma KS;El Jebel CO
+Coffee Container	d	3	Coweta OK;Clyde NC;Canton NC
+Coffee Cravings	d	3	Walla Walla WA;Gleneden Beach OR;Yorktown IN
+Coffee + Creams	d	3	Toledo IL;Quitman MS;Alpharetta GA
+Coffee Crush	d	3	Pasco WA;San Antonio TX;Dixon IL
+Coffee Dose	d	3	Los Angeles CA;Encinitas CA;Costa Mesa CA
+Coffee Fellows	d	3	Katy TX;Houston TX;Bellaire TX
+Coffee Fusion	d	3	Ocean Springs MS;Biloxi MS;Murfreesboro TN
+Coffee House Waffle Shop	d	3	Elkin NC;Lenoir NC;Morganton NC
+Coffee Kiosk	d	3	Santa Clarita CA;Fillmore CA;Hot Springs SD
+Coffee Kitchen	d	3	Lakewood WA;Bound Brook NJ;Winter Park FL
+Coffee Love	d	3	Hot Springs National Park AR;San Francisco CA;Gun Barrel City TX
+Coffee Mania	d	3	Cortland NY;Cortlandville NY;Homer NY
+Coffee Mug	d	3	Elko NV;Auburn MA;Dade City FL
+Coffee Nature	d	3	Costa Mesa CA;Washington DC;Huntington Beach CA
+Coffee N Cream	d	2	Quincy MA;Micanopy FL
+Coffee N Cream	o	1	Cincinnati OH
+Coffee Near Me	d	3	San Antonio TX;New York NY;New Braunfels TX
+Coffee on the Corner	d	3	Staunton VA;Clarkesville GA;Vancouver WA
+Coffee on the Rocks	d	3	Estes Park CO;Chimney Rock NC;Hollister MO
+Coffee or Tea	d	3	Waipahu HI;Honolulu HI;Aiea HI
+Coffee Pub	d	3	Lexington KY;Laguna Beach CA;Las Vegas NV
+The Coffee Revolution	d	3	Davenport IA;Camas WA;Vancouver WA
+Coffee Shak	d	3	Seymour TX;Vancouver WA;Camas WA
+Coffeesmith	d	3	San Francisco CA;Waukee IA;Forest Lake MN
+Coffee Social	d	3	White Plains NY;San Bernardino CA;Spokane WA
+Coffee Society	d	3	Cupertino CA;Campbell CA;Phoenix AZ
+Coffee's On	d	3	Paradise CA;Troutdale OR;Portland OR
+The Coffee Store	d	3	Haiku-Pauwela HI;Hollywood FL;Sunny Isles Beach FL
+Coffee Surf Co	d	3	Oceanport NJ;Belmar NJ;Red Bank NJ
+Coffee Talk Cafe	d	3	Edwardsville IL;Towson MD;Shreveport LA
+Coffee Tea and Me	d	3	Spokane Valley WA;Peoria AZ;Oberlin KS
+The Coffee Truck	d	2	Moscow ID;Houston TX
+The Coffee Truck	g	1	Columbus OH
+Coffee World	d	3	Palm Harbor FL;Torrance CA;Durham NC
+Coffee Zen	d	3	Bryan TX;New York NY;North New Hyde Park NY
+Cofellow Coffee Parlor	d	2	Wichita KS;Goddard KS
+Coffea	d	2	Lexington KY;Los Angeles CA
+Coffee & #1	d	2	Harvey LA;Carrollton TX
+Coffee 101	d	2	San Angelo TX;Bath ME
+Coffee4All Bistro Cafe	d	2	Stoughton WI;Middleton WI
+Coffee a la Mode	d	2	Moorpark CA;Pasadena CA
+CoffeeAM	d	2	Denver CO;Canton GA
+Coffee Amore	d	2	Norfolk VA;Pala CA
+Coffee and Co	d	2	Hallandale FL;Encinitas CA
+Coffee and Friends	d	2	Paxton IL;Englewood FL
+Coffee And Plants	d	2	Pasadena CA;Studio City CA
+Coffee Apothecary	d	2	Bettendorf IA;Taos NM
+Coffee Art, Llc	d	2	Coldwater OH;Tucson AZ
+Coffee Ave	d	2	New York NY;Fort Walton Beach FL
+Coffee & Bagels	d	2	Richfield MN;Eagan MN
+Coffee Bakery	d	2	Miami FL;San Diego CA
+Coffee Bar Cafe	d	2	Cattaraugus NY;Marshfield MA
+Coffee & Bark	d	2	Berkley MI;Hazel Park MI
+Coffee Beanery Cafe	d	2	Romulus MI;Detroit MI
+The Coffee Bin	d	2	North Platte NE;Hazelton ID
+The Coffeeboss	o	1	Lancaster SC
+The Coffeeboss	d	1	Northport WA
+Coffee Bound	d	2	San Antonio TX;Fort Sam Houston TX
+Coffee Breeze	d	2	Yorktown IN;Nokomis FL
+The Coffee Brewer	d	2	Cleveland OH;Lyndhurst OH
+Coffee Brothers	d	2	Las Vegas NV;Colton CA
+Coffee bug	d	2	Yakima WA;Ypsilanti MI
+Coffee Cakes	d	2	Warren AR;Brookville PA
+Coffee Cantina	d	2	Frazier Park CA;Rancho Cordova CA
+Coffee Cartel	d	2	Austin TX;Redondo Beach CA
+Coffee cats	d	2	Bell Gardens CA;Taos NM
+Coffee Catz	d	2	Elgin TX;Sebastopol CA
+Coffee Chai	d	2	San Jose CA;West Jordan UT
+Coffee Chamber	d	2	Dayton OH;Knightdale NC
+The Coffee Chat	d	2	Northampton MA;Chicago IL
+The Coffee Class	d	2	Las Vegas NV;Henderson NV
+Coffee Clock	d	2	New York NY;Pottstown PA
+Coffee Cloud	d	2	Jamaica NY;New York NY
+The Coffee Clubhouse	d	2	Moses Lake WA;Grand Rapids MI
+Coffee & Cocktails	d	2	New Shoreham RI;New York NY
+The Coffee Collective	d	2	Sparta TN;San Francisco CA
+Coffee & Cornbread Co	d	2	Montclair NJ;Teaneck NJ
+The Coffee Counter	d	2	Atlanta GA;Charleston SC
+Coffee County	d	2	Douglas GA;Manchester TN
+Coffee County Jail	d	2	New Brockton AL;Estill Springs TN
+Coffee Cow	d	2	Lewiston ID;Laurel Springs NC
+Coffee Craving	d	2	Lee NH;Durham NH
+Coffee Creek Espresso	d	2	Shelton WA;Livingston MT
+The Coffee Crew	d	2	Comstock Park MI;Seattle WA
+Coffee + Crisp	d	2	Austin TX;Machias ME
+Coffee Cube	d	2	Burbank CA;Canoga Park CA
+Coffee Cultures	d	2	San Francisco CA;Alameda CA
+Coffee Cup Family Restaurant	d	2	Bedford OH;Princeton IL
+The Coffee Cup, Llc	d	2	Poteau OK;Downingtown PA
+Coffee Cup Restaurant	d	2	Downingtown PA;Pensacola FL
+Coffeed	d	2	Long Island City NY;Port Washington NY
+Coffee Deli	d	2	Savannah GA;West Nyack NY
+Coffee District	d	2	Delray Beach FL;Bemidji MN
+Coffee Doctor	d	2	Mount Vernon WA;Rohnert Park CA
+Coffee & Donuts	d	1	Morgan City LA
+Coffee & Donuts	o	1	Boston MA
+The Coffee Drop	d	2	San Diego CA;Miami FL
+CoffeeDrunk	d	2	Long Beach CA;Phoenix AZ
+Coffee & Eggs	d	2	Bowling Green KY;Atlanta GA
+Coffee Etcetera	d	2	Orlando FL;Denver CO
+coffee expresso	d	2	Nevada MO;Washington PA
+Coffee Friends	d	2	Gillette WY;Davenport IA
+Coffee Fusion Bubble Tea Cafe	d	2	Ocean Springs MS;Biloxi MS
+The Coffee Garage	d	2	Fletcher NC;Columbus WI
+Coffee Garden Restaurant	d	2	Sacramento CA;Elko NV
+Coffee Grind	d	2	Port St Lucie FL;Massapequa NY
+Coffeehead	d	2	Lansdale PA;Topeka KS
+Coffee Heaven	d	2	Bellmawr NJ;Cave Junction OR
+Coffeeholic	d	2	West Covina CA;Seattle WA
+Coffeeholic House	d	2	Seattle WA;Bellevue WA
+Coffee Hop	d	2	Pembroke GA;Oxford MA
+Coffee House on Main	d	2	Woodsfield OH;Austin MN
+Coffee House Plus	d	2	Torrington CT;New Milford CT
+Coffee House Too	d	2	Philadelphia PA;Edison NJ
+Coffee Hq	d	2	New Orleans LA;McCormick SC
+CoffeeIcon Superstore	d	1	Tomball TX
+CoffeeIcon Superstore	g	1	Katy TX
+Coffee Importers	d	2	San Antonio TX;Dana Point CA
+coffee in motion	d	2	Woodburn OR;Salem OR
+Coffee Joy	d	2	Baton Rouge LA;North Topsail Beach NC
+Coffee Juice Smoothie BAR	d	2	West Hollywood CA;Long Beach CA
+Coffee Junkiez	d	2	Kokomo IN;Indianapolis IN
+Coffee Klatsch	d	2	Weyauwega WI;Newport Beach CA
+Coffeelands	d	2	Clinton MA;Rutland MA
+Coffee Lodge	d	2	Rolesville NC;Cumming GA
+The Coffee Machine	d	2	Chula Vista CA;San Diego CA
+The Coffee Man	d	2	Cookville TX;Aberdeen WA
+Coffee Market	d	1	La Quinta CA
+Coffee Market	h	1	Berkeley CA
+Coffee Mill Cafe	d	2	Millstadt IL;Zumbrota MN
+Coffee Monster	d	2	Flushing NY;Mobile AL
+Coffee N' Comics	d	2	Sparks NV;Reno NV
+Coffee Net	d	2	San Jose CA;Port Hueneme CA
+Coffee N' More	d	2	Ingleside TX;Smithfield RI
+Coffee Notes	d	2	Hilo HI;Houston TX
+Coffeentalk	d	2	San Diego CA;Santee CA
+Coffee Nut Cafe	d	2	Alpharetta GA;Long Beach NY
+Coffee Nutzz	d	2	Colton CA;Rialto CA
+Coffee Obsession	d	2	Woods Hole MA;Falmouth MA
+Coffee On The Fly	d	2	Driggs ID;Creede CO
+Coffee Pharm	d	2	Lake Placid FL;Erin TN
+Coffee Plantation	d	2	Scottsdale AZ;Fountain Valley CA
+The Coffee Post	d	2	Chesterland OH;Williston ND
+The Coffee Press	d	2	Batavia NY;Henderson NV
+Coffee Pronto	d	2	Kirkland WA;Seattle WA
+Coffee Ranch	d	2	Borger TX;Chico CA
+Coffee Reserve	d	2	Phoenix AZ;Scottsdale AZ
+The Coffee Ride	d	2	Los Angeles CA;Boulder CO
+Coffee Roasters of Charleston	d	2	Mt. Pleasant SC;Mt Pleasant SC
+The Coffee Room	d	2	Alexandria VA;Newtown PA
+Coffee Run	d	2	Tremonton UT;Summerville SC
+The Coffee Scene	d	2	Fayetteville NC;Pembroke Pines FL
+Coffee Sensations	d	2	Fort Lauderdale FL;Lake Forest Park WA
+Coffee Shop Cafe	d	2	Elyria OH;McGregor TX
+Coffee Slingers	d	2	Yerington NV;Sandy OR
+Coffee Slingers Roasters	d	2	Oklahoma City OK;Yukon OK
+Coffee Smiths	d	2	Marion IA;Rolla MO
+Coffee Speaks N Tea Talks	d	2	Wesley Chapel FL;Tampa FL
+Coffee Spot Cafe	d	2	New York NY;South Bend IN
+Coffeestamp	d	2	St Louis MO;St. Louis MO
+Coffee Tavern	d	2	Billings MT;North Wilkesboro NC
+Coffee Tea and Spice	d	2	Columbia MO;Talihina OK
+Coffee, Tea & Thee	d	2	Memphis TN;Beavercreek OH
+Coffee Therapy	d	2	South Daytona FL;Mill Creek WA
+Coffee Time Cafe	d	2	Worcester MA;Eagan MN
+Coffee To Go	d	2	Miami FL;Brockton MA
+Coffee to Grow	d	2	Front Royal VA;Mt Jackson VA
+Coffee Town	d	2	Johnson City TN;Anaheim CA
+Coffee Tree Express	d	2	Chilcoot CA;Portola CA
+Coffee Trough	d	2	Corning IA;Holland TX
+Coffee Up	d	2	Burbank CA;Landover MD
+Coffee Vibes	d	2	Pembroke Pines FL;Jacksonville NC
+Coffee Villa	d	2	Vancouver WA;Salem IN
+Coffee-Ville	d	2	Lindsay OK;Watsonville CA
+Coffeeville Company	d	2	Jackson WI;Brookfield WI
+The Coffee Vineyard	d	2	Canton GA;Ocean Springs MS
+The Coffee Warehouse Inc	o	1	Post Falls ID
+The Coffee Warehouse Inc	d	1	Post Falls ID
+Coffee With A Twist	d	2	Boise ID;Nitro WV
+Coffee with Character	d	2	Ferris TX;Palmer TX
+Coffee With Friends	d	2	Winnemucca NV;Rose Hill KS
+Coffee Wizardz	d	2	Allouez WI;Appleton WI
+Coffee X Change	d	2	Tucson AZ;Asheboro NC
+Coffey Ice Cream	d	2	Manchester MA;Marblehead MA
+Coffeys General Store	o	1	Collettsville NC
+Coffeys General Store	d	1	Collettsville NC
+Cof	d	1	Bellingham WA
+Cofaci Foods Inc	g	1	Bronx NY
+Cofa Coffee	d	1	Dillon CO
+CO-Fades	o	1	Eagle CO
+Cofair Products	o	1	Morton Grove IL
+Cofam	o	1	Rock Hill SC
+Cofan Precision, Inc. Dba A &amp M Machinin G	d	1	Campbell CA
+Cofara	d	1	Miami FL
+Cofax Coffee	d	1	Los Angeles CA
+Cofax -culver City	d	1	Culver City CA
+COFCO, a Henricksen Company	o	1	Philadelphia PA
+Cofco Office Furnishings	o	1	Washington DC
+Cofee Cup Cafe And C Store	d	1	Belton TX
+Cofelo's Corner	g	1	Roselle IL
+Cofer Auto	o	1	Smithfield VA
+Cofer Bodywork & Massage	o	1	Dallas TX
+Cofer Brothers Inc	o	1	Tucker GA
+Cofer Chiropractic	o	1	Park City UT
+Cofer Crossing - GameStop	o	1	Tucker GA
+Cofer Investments Inc	d	1	Lubbock TX
+Cofer Ranch	o	1	Loganville GA
+Cofer Repair	o	1	New Salem ND
+Cofers Cars	o	1	Anniston AL
+Cofer’s Classics	o	1	Memphis TN
+Cofers Collision Inc	o	1	Moorhead MN
+Cofer's Garage	d	1	Rockwood TN
+Cofers Home & Garden Showplace	o	1	Athens GA
+Cofer's Small Engine Service Inc	o	1	Hopewell VA
+Cofesta	d	1	New York NY
+Coff33	d	1	Castle Rock CO
+Coff33 Cafe	d	1	White Springs FL
+Coffalo Coffee	d	1	West Des Moines IA
+Coffaro's Custom Butchering	g	1	Sugar Grove PA
+Coffaros Pizza Inc	d	1	Grove City PA
+Coffea Consulting	g	1	Honolulu HI
+Coffea Llc	d	1	Sedona AZ
+Coffe Amor	d	1	Lima OH
+Coffé Amor At Unoh	d	1	Lima OH
+Coffe Amor At Wapak Ymca	d	1	Wapakoneta OH
+Coffé Amor Roastery & Cafe	d	1	Wapakoneta OH
+Coffe And A Beer By The Lake Llc	d	1	Atwater OH
+Coffe and restaurant Gennesis	d	1	Port Arthur TX
+Coffea Roasterie	d	1	Sioux Falls SD
+Coffea Roasterie and Espresso Bar	d	1	Sioux Falls SD
+Coffea Roasterie Training and Roasting Lab	d	1	Tea SD
+Coffease	d	1	Virginia Beach VA
+The Coffea Shop	d	1	Rocky Ford CO
+Coffecake Express	d	1	Oakland CA
+Coffe Corner 24	d	1	New York NY
+Coffee & 3	d	1	Gretna LA
+Coffee:30 Cafe	d	1	Lake Charles LA
+Coffee 33	d	1	Firebaugh CA
+Coffee 33 Inc	d	1	New York NY
+Coffee 360	d	1	Knoxville TN
+Coffee4kids Coffee Roasters	d	1	Bend OR
+Coffee 505	d	1	Albuquerque NM
+Coffee 51	d	1	Glendale AZ
+Coffee 7	d	1	Atlantic IA
+Coffee 731, LLC	d	1	Greenfield TN
+Coffee 911	d	1	Davenport WA
+Coffeeaddict	d	1	Park Rapids MN
+The Coffee Addiction Cafe	d	1	Warrenton OR
+The Coffee Addiction Taps Llc	d	1	Astoria OR
+Coffee Addicts	d	1	Beaverton OR
+Coffee A Deli	d	1	Austin TX
+The Coffee Adventure Co	d	1	San Jose CA
+Coffee Adventure Coffee Shop	d	1	Canby CA
+Coffee Affair	d	1	Morehead City NC
+Coffee Afficionado	d	1	Morganville NJ
+Coffee A Go Go	d	1	Friendship WI
+Coffee & A Good Book	o	1	Van Buren AR
+Coffee Ala Cart	d	1	Pittsburgh PA
+Coffee Ali	d	1	Pleasanton CA
+Coffee Alley	d	1	La Vista NE
+Coffee Alley 108	d	1	Churubusco IN
+Coffee Alley at Village Pizza	d	1	Naubinway MI
+Coffee All You Want	d	1	Cabazon CA
+Coffee Ambassador	d	1	San Diego CA
+Coffee Amici	d	1	Findlay OH
+Coffee A'more & Gargano's Catering	d	1	Cleveland OH
+Coffee Analysts	d	1	Hinesburg VT
+Coffee And	d	1	Truckee CA
+Coffee and a Comic	o	1	Huntington Beach CA
+The Coffee And Ale Exchange, Llc	d	1	Boynton Beach FL
+Coffee and Cake Cafe	d	1	Houston TX
+Coffee and Cars	d	1	Oklahoma City OK
+Coffee And Cars Carlsbad	d	1	Carlsbad CA
+Coffee and Cars Lawton	d	1	Lawton OK
+Coffee And Caviar	d	1	New York NY
+Coffee and Chisme	d	1	South Gate CA
+Coffee And Chocolate	g	1	Knoxville TN
+Coffee and Chocolate - Downtown	d	1	Knoxville TN
+Coffee and Company	d	1	Hampton IA
+Coffee And Confections, Llc	d	1	Kansas City MO
+Coffee and Cream Cafe	d	1	Matthews NC
+Coffee and Cream III	d	1	Woolwich Twp NJ
+Coffee and Cream of South Milford	d	1	South Milford IN
+Coffee And Crepes By Vicki	d	1	Los Angeles CA
+Coffee and Crumb	d	1	North Brookfield MA
+Coffee and Crumb Cafe	d	1	Marion OH
+Coffee and Curls Hair Studio	o	1	Spring TX
+The Coffee and Deli Spot	d	1	San Diego CA
+Coffee and Deli Time	d	1	Union City NJ
+Coffee and Donuts Peña	d	1	Los Angeles CA
+Coffee and dough	d	1	Baton Rouge LA
+Coffee and Flowers	d	1	San Diego CA
+Coffee and gift store	d	1	Clyde TX
+Coffee and Ice Cream Gallery	d	1	Bell CA
+Coffee And Jesus	d	1	Bismarck AR
+Coffee and Kettlebells	o	1	Grants NM
+Coffee and Kindness	d	1	Nashua NH
+Coffee And Leaf	d	1	Chester NY
+Coffee and Monsters	d	1	Bedford IN
+Coffee and More	d	1	Sacramento CA
+Coffee An' Donut Shop	d	1	Westport CT
+Coffee and Pi	d	1	Westborough MA
+Coffee and Pies	d	1	San Marcos TX
+Coffee And Play House	d	1	Decatur AL
+Coffee and Snack Shop	d	1	Emeryville CA
+Coffee And Social Club	d	1	Queens NY
+Coffee And Spirits Llc	d	1	Raleigh NC
+Coffee and Stone	d	1	North Tonawanda NY
+Coffee and Tea Exchange	d	1	Chicago IL
+Coffee And Tea For You	d	1	Lewiston ID
+Coffee and Tea Limited	d	1	Minneapolis MN
+Coffee and Tea Thyme	d	1	South Bend IN
+Coffee and Tea Zone	d	1	Colorado Springs CO
+Coffee and the Cats	d	1	Rapid City SD
+Coffee and Toast Co	d	1	Green River WY
+Coffee and Ts	d	1	Longview TX
+Coffee And Waves	d	1	Breckenridge CO
+Coffee Anyone	d	1	San Ramon CA
+Coffee Apollonia	d	1	Philadelphia PA
+Coffee Around The Corner	d	1	Bullard TX
+Coffee & Art	d	1	San Diego CA
+Coffee Artista European Cafe	d	1	Mission TX
+Coffee Arts At Swindell Store	d	1	Bath NC
+Coffee & ASL	d	1	St Paul MN
+Coffee & A Specialty Bakery	d	1	Seattle WA
+Coffee Associates	d	1	Bordentown NJ
+Coffee Associates Inc	g	1	Edgewater NJ
+Coffee at Brick Shop	d	1	Pittsburgh PA
+Coffee At Crawford	d	1	Connellsville PA
+Coffee at Dawn Cafe	d	1	Langley WA
+Coffee At Gsp Llc	g	1	Paramus NJ
+coffee at noon / bay head	d	1	Bay Head NJ
+Coffee At Sabal Palms	d	1	Tampa FL
+Coffee at SPACE_	d	1	Los Angeles CA
+Coffee at the Corner	d	1	Schuylkill Haven PA
+Coffee At The Crossing	d	1	McCordsville IN
+Coffee at the Hub	d	1	Wylie TX
+Coffee At The Kyle	d	1	Rogersville TN
+Coffee At The Point	d	1	Denver CO
+Coffee At The trib	d	1	Oakland CA
+Coffee Attic	d	1	Redondo Beach CA
+Coffee Attic and Book Cellar	d	1	Iowa Falls IA
+Coffee Attic Corner (within Hansen Family Hospital)	d	1	Iowa Falls IA
+Coffee Attic Llc	d	1	Los Angeles CA
+Coffee At Tiffanys	d	1	Selah WA
+Coffee Au Lait	d	1	Mars PA
+Coffee Auto Repair Llc	o	1	New Brockton AL
+Coffee Auto Retail Sales	o	1	New Brockton AL
+Coffee Auto Sales	o	1	Scottsville KY
+CoffeeB4	d	1	LaGrange GA
+Coffee Baby	d	1	Gainesville FL
+Coffee Bach's	d	1	Phoenix OR
+Coffeebae	d	1	Tukwila WA
+Coffee & Bagel Co	d	1	Atlanta GA
+Coffee & Bagel Corner	d	1	Colorado Springs CO
+Coffee & Bagels University of Wisconsin-Madison	d	1	Madison WI
+The Coffee Bah	d	1	Mashpee MA
+Coffee Baking, Llc	d	1	Samson AL
+Coffee Balam	d	1	Baltimore MD
+Coffee Bandits	d	1	Merced CA
+Coffee Bank	d	1	Carmel CA
+Coffee Bar 1010	d	1	Stafford VA
+The Coffee Bar and BookStore at Bent Tree	d	1	Carrollton TX
+Coffee Bar and Fare	d	1	Tucson AZ
+The Coffee Bar at Charley & Co	d	1	Greeley CO
+Coffee Bar at Jackson Rancheria	d	1	Jackson CA
+Coffee Bar Atlanta	d	1	Atlanta GA
+The Coffee Bar at Old Barn Market	d	1	Binghamton NY
+Coffee Bar at Sonesta Charlotte	d	1	Charlotte NC
+The Coffee Bar at The Durham	d	1	Durham NC
+Coffeebar Bakery	d	1	Truckee CA
+CoffeeBar Bel Air	d	1	Bel Air MD
+coffee bar Blue Door	d	1	Stuart FL
+The Coffee Bar By Bailey's	d	1	Sanibel FL
+Coffee Bar by Hotel RL	d	1	Salt Lake City UT
+Coffee Bar By Val's Bakery	d	1	Kettering OH
+Coffeebar Downtown Truckee	d	1	Truckee CA
+The Coffee Bar East	d	1	Spartanburg SC
+Coffee Bar-Kearny	d	1	San Francisco CA
+The Coffee Bar Llc	d	1	Birmingham AL
+Coffeebar McCarran	d	1	Reno NV
+Coffeebar Menlo Park	d	1	Menlo Park CA
+Coffee Bar Montgomery	d	1	San Francisco CA
+Coffee Barn Café	d	1	West Dover VT
+Coffee Barn Co	d	1	Newberg OR
+The Coffee Barn - Cortez	d	1	Cortez CO
+Coffee Barn Merrick	d	1	Merrick NY
+The Coffee Barn - Minot, ND	d	1	Minot ND
+Coffee Baron	d	1	Altamont NY
+Coffee Bar On Fourth, Llc	d	1	Long Beach CA
+Coffee Bar On The Common	d	1	Bellingham MA
+The Coffee Bar & Patio	d	1	Andover KS
+Coffee Bar Pop Stop	d	1	Chicago IL
+The Coffee Bar - Quirk Richmond	d	1	Richmond VA
+The Coffee Barr	d	1	Katy TX
+Coffeebar Redwood City	d	1	Redwood City CA
+Coffeebar Roastery	d	1	Reno NV
+Coffee Bar Una	d	1	Urbandale IA
+Coffee Bar - University of Maryland	d	1	College Park MD
+Coffee Bar Utah	d	1	Midvale UT
+Coffee Bay	d	1	Bronx NY
+Coffee Bay Espresso Bar	d	1	Lenexa KS
+Coffee Bazaar Cafe	d	1	Guerneville CA
+The Coffee Bean Bakery	d	1	Ashland AL
+Coffee Bean Bistro	d	1	Hannibal NY
+Coffee Bean (Carlsbad)	d	1	Carlsbad CA
+Coffee Bean Connection	d	1	Baraboo WI
+Coffee Bean Corral	d	1	Jackson MS
+Coffee Bean Counter	d	1	Huntington IN
+Coffee Bean Delight	d	1	Campobello SC
+Coffee Beanery - Arlington	d	1	Arlington VA
+Coffee Beanery Atlanta Airport	d	1	College Park GA
+Coffee Beanery (Beaver Valley Mall)	d	1	Monaca PA
+Coffee Beanery Bloomington	d	1	Bloomington IN
+Coffee Beanery Brighton	d	1	Brighton MI
+Coffee Beanery Deli & More	d	1	Romulus MI
+Coffee Beanery Downtown Flint	d	1	Flint MI
+Coffee Beanery Flint- Bristol Road	d	1	Flint MI
+Coffee Beanery Freeland	d	1	Freeland MI
+Coffee Beanery Gillette Wyoming	d	1	Gillette WY
+Coffee Beanery Inc	d	1	Hattiesburg MS
+Coffee Beanery Indian River Marina	d	1	Jacksboro TN
+Coffee Beanery in Media PA	d	1	Media PA
+Coffee Beanery inside Mott Culinary Art Institute	d	1	Flint MI
+Coffee Beanery Jacksboro	d	1	Jacksboro TN
+Coffee Beanery Killeen Mall	d	1	Killeen TX
+Coffee Beanery La Palmera Mall	d	1	Corpus Christi TX
+The Coffee Beanery Ltd	d	1	Flushing MI
+Coffee Beanery McNamara Terminal A	d	1	Detroit MI
+Coffee Beanery Mercy West Hospital	d	1	Paducah KY
+Coffee Beanery Miller Rd Flint	d	1	Flint MI
+Coffee Beanery Monaca	d	1	Monaca PA
+Coffee Beanery - Mott College Flint	d	1	Flint MI
+Coffee Beanery Ocean City	d	1	Ocean City MD
+Coffee Beanery Ocean City-Boardwalk	d	1	Ocean City MD
+Coffee Beanery Owings Mill	d	1	Owings Mills MD
+The Coffee Beanery - Plymouth	d	1	Plymouth MI
+Coffee Beanery Richland Mall	d	1	Waco TX
+Coffee Beanery Roasting Facility & Corporate Headquarters	d	1	Flushing MI
+Coffee Beanery- Sawgrass Mills	d	1	Sunrise FL
+Coffee Beanery Shelby Township	d	1	Shelby Township MI
+Coffee Beanery Sloan Museum	d	1	Flint MI
+Coffee Bean Express	d	1	Cranston RI
+The Coffee Bean Factory	d	1	Imperial CA
+The Coffee Bean LLC	d	1	Morrilton AR
+Coffee Bean N Bakery	d	1	Pine CO
+Coffee Beans	d	1	Amarillo TX
+Coffee Beans & Bagels	d	1	Warwick RI
+Coffee Beans & Brew	d	1	Liberty Twp OH
+Coffee Bean - Scottsdale	d	1	Scottsdale AZ
+coffee beans & cuisine	d	1	Peoria IL
+Coffee Beans & Greens	d	1	Delray Beach FL
+Coffee Beans Hawaii	d	1	Honolulu HI
+Coffee Beans N Things	d	1	Sterlington LA
+The Coffee Bean & Tea Leaf Kailua	d	1	Kailua HI
+The Coffee Bean & Tea Leaf Keaau	d	1	Keaau HI
+The Coffee Bean & Tea Leaf Krispy Kreme	d	1	Los Angeles CA
+The Coffee Bean & Tea Leaf Pearl City	d	1	Pearl City HI
+The Coffee Bean & Tea Leaf Pupukea	d	1	Haleiwa HI
+The Coffee Bean & Tea Leaf - South Towne Center	d	1	Austin TX
+The Coffee Bean & Tea Leaf (S. Rainbow & W. Flamingo)	d	1	Las Vegas NV
+The Coffee Bean & Tea Leaf - USC	d	1	Los Angeles CA
+Coffee BEAN XYV	d	1	La Plata MD
+Coffee Bear Creek	d	1	Washington PA
+Coffee + BEEEEEEER + Cigars	d	1	Brooklyn NY
+Coffee Been	d	1	Largo FL
+Coffee Beer	d	1	Portland OR
+The Coffee Being Coffee Bar	d	1	Four Oaks NC
+The Coffee Belt	d	1	Muscatine IA
+Coffeeberries	d	1	Londonderry NH
+CoffeeBerry NY	d	1	New York NY
+The Coffee Berry SF	d	1	San Francisco CA
+Coffee Beyond The Borders Llc	d	1	Palmetto FL
+Coffee Bianco	d	1	Roswell GA
+The Coffee Bin - Idaho	d	1	Hazelton ID
+Coffee Bistro	d	1	Clovis NM
+Coffee Bistro At Motivations	d	1	Clovis NM
+Coffee Bistro At Motivations Llc	d	1	Clovis NM
+Coffee Bistro Express	d	1	Clovis NM
+Coffee + Bites	d	1	Atlanta GA
+Coffee Blenders	d	1	Vista CA
+Coffee Blend II	d	1	Austin TX
+Coffee Bliss	d	1	New Orleans LA
+Coffee Blog	d	1	Silver City NM
+Coffee Bloom	d	1	Lancaster CA
+Coffee & Blowouts	o	1	St Petersburg FL
+The Coffee Blues	d	1	Tulsa OK
+Coffee Bluff Barbecue Co	d	1	Savannah GA
+Coffee Bluff Neighborhood	d	1	Savannah GA
+Coffee Boba	d	1	Rialto CA
+Coffee Bodega	d	1	San Francisco CA
+Coffee & Bodega Co	d	1	Los Angeles CA
+Coffee Bodega Farm-to-Table	d	1	San Francisco CA
+Coffee & Books In Town Center	o	1	Colville WA
+The Coffee Booth	d	1	Los Alamos NM
+Coffee Booths	d	1	Selden NY
+The Coffee Bouteaque	d	1	Beach Haven NJ
+The Coffee Boutique	d	1	Dalton GA
+The Coffee Box Llc	d	1	Plainfield NJ
+The Coffee Boxx	d	1	Louisville KY
+Coffee Boys & Co	d	1	San Antonio TX
+Coffee Brake at Meeder	d	1	Cranberry Twp PA
+Coffee Brake Evans City	d	1	Evans City PA
+The Coffee Branch	d	1	Portland OR
+Coffee Branch Cafe	d	1	Mt. Dora FL
+Coffee Break and More	d	1	Mt Pleasant TX
+Coffee Break Breakfast	d	1	Lafayette IN
+Coffee Break Cafe Hampton Beach NH	d	1	Hampton NH
+Coffee Break Car Wash	o	1	Clute TX
+The Coffee Break Co	d	1	Bronx NY
+Coffee Break Daily News	d	1	Reedsport OR
+Coffee Break Drive Thru & Cafe	d	1	Arcata CA
+Coffee Break Enjoy	d	1	Bay Harbor Islands FL
+Coffee Break for the Soul	d	1	North Haven CT
+Coffee Break Internet Cafe	d	1	Arcata CA
+Coffee Break 'N Cheesecake	d	1	Clarksville TN
+Coffee Break Pottery Art	o	1	Grove City OH
+Coffee Break Pottery Art Ceramics	o	1	Grove City OH
+Coffee Break Roasting Co	d	1	Cincinnati OH
+Coffee Break Services	d	1	Baltimore MD
+Coffee Break Shop	d	1	Fort Morgan CO
+The Coffee Brewer Doctors	d	1	Santa Clara CA
+Coffee Brewers	d	1	Danbury CT
+Coffee Brewery	d	1	West Chester PA
+Coffee Brewsters	d	1	Welches OR
+The Coffee Brewtique	d	1	Black Hawk SD
+Coffee Bruin	d	1	Trapper Creek AK
+The Coffee Bucket	d	1	Waterford Township MI
+Coffee Buddy	d	1	Horn Lake MS
+The Coffee Builders	d	1	Phoenix AZ
+Coffee Buna	d	1	Culver City CA
+The Coffee Bureau	d	1	Sterling Heights MI
+Coffee By Alley Inc	d	1	Little Rock AR
+Coffee by Classic - Classic Catering Express	d	1	Baltimore MD
+Coffee By David	d	1	Manchester GA
+Coffee By Design in LLBean	d	1	Freeport ME
+Coffee by Em	d	1	Boonville IN
+Coffee by Gillespie Roasters	d	1	Random Lake WI
+The Coffee By Hand	d	1	Duluth GA
+Coffee By KADA	d	1	South Daytona FL
+Coffee by Kofi	d	1	Los Angeles CA
+Coffee By Luka	d	1	Rolla MO
+Coffee By Steph	d	1	Grayling MI
+Coffee & Bytes	d	1	Forest Lake MN
+Coffee By The Books	d	1	Pasadena CA
+Coffee By The Pound	d	1	Toccoa Falls GA
+Coffee by the Roast	d	1	North Chicago IL
+Coffee by the Sea	d	1	Cardiff by the Sea CA
+Coffee by Topo	d	1	Salida CO
+Coffee Cabana of Texas	d	1	Justin TX
+Coffee Cabana, TX	d	1	Justin TX
+Coffee Cabanna	d	1	Portland OR
+Coffee Cabaret	d	1	Mexia TX
+Coffee Cabin And Meeting Place	d	1	Grabill IN
+The Coffee Cabin Co	d	1	Pensacola FL
+Coffee Cabin Drive Thru	d	1	Garrett IN
+Coffee Cabin Espresso	d	1	Marshfield WI
+Coffee Cabinet	d	1	Waverly TN
+Coffee Cabin Express	d	1	Cottage Grove MN
+Coffee Cabin Wenatchee	d	1	Wenatchee WA
+Coffee Caboose Roasters	d	1	Tylertown MS
+Coffeecade LLC	d	1	Baltimore MD
+Coffee Café Bakery, Llc	d	1	Atlanta GA
+The Coffee Cafe Inc	d	1	Freeman SD
+Coffee Cake & Candles	d	1	White House TN
+Coffee Cakes Galore	d	1	Los Angeles CA
+Coffee Call	d	1	Baton Rouge LA
+CoffeeCamp	d	1	Plattsburgh NY
+Coffee Camper Co	d	1	Monroe GA
+Coffee Camper Co. Emory Oxford	d	1	Oxford GA
+Coffee Camp LLC	d	1	Norwood CO
+Coffee Camp Springville, CA	d	1	Porterville CA
+Coffee Campus	d	1	North Venice FL
+The Coffee Can- Mobile Coffee Shop	d	1	Crawford NE
+Coffee Cannan	d	1	Aurora CO
+Coffee Cann Cafe	d	1	Hampton NH
+The Coffee Canteen, Llc	d	1	Eaton CO
+Coffee Cantina at the Heard Museum	d	1	Phoenix AZ
+Coffee Cantina Bakery	d	1	Apache Junction AZ
+Coffee cantina - Kimball	d	1	Kimball SD
+Coffee Canyon	d	1	Chico CA
+Coffee Caravan	d	1	Lebanon OH
+Coffee Caravan Kingdom Center	d	1	Franklin OH
+Coffee Cargo LLC	o	1	Douglas GA
+Coffee Carrousel	d	1	Sarasota FL
+Coffee & Cars - Littleton	o	1	Littleton CO
+Coffee Cart (1CMP)	d	1	New York NY
+Coffee Cart 24th and 6th	d	1	New York NY
+Coffee Cart 6224	d	1	New York NY
+Coffee Cart - 97th & Columbus	d	1	New York NY
+Coffee Cart - 98th & Madison	d	1	New York NY
+The Coffee Cart at EGRMC	d	1	Statesboro GA
+The Coffee Cart Cafe and Espresso Catering	d	1	San Diego CA
+Coffee Cart La Jolla	d	1	San Diego CA
+Coffee Cart Main Lobby	d	1	Miami Beach FL
+Coffee Cart Nashville	d	1	Nashville TN
+Coffee Carts Studio	d	1	Brevard NC
+Coffee Castle	d	1	Yakima WA
+Coffee Cat Coffeehouse	d	1	Newberg OR
+Coffee Cat Comics	o	1	Lakewood CO
+Coffee Cat Creations	o	1	Natchitoches LA
+Coffee Cat Santa Barbara	d	1	Santa Barbara CA
+Coffee Cats Cafe	d	1	West Des Moines IA
+Coffee Cavern	d	1	San Ramon CA
+Coffeeccino	d	1	Brooklyn NY
+COFFEEcctx	d	1	Corpus Christi TX
+Coffee Celestial	d	1	Westminster CO
+Coffee Central Express	d	1	Greenville KY
+Coffee Central - Malta, MT	d	1	Malta MT
+Coffee Central Squared	d	1	Hernando MS
+The Coffee Chalet	d	1	Quarryville PA
+Coffee Chaos	d	1	Midland MI
+Coffee Chapel	d	1	Chocowinity NC
+Coffee Check	d	1	Brooklyn NY
+The Coffee Chemist	d	1	Jacksonville FL
+Coffee Chicago	d	1	Chicago IL
+Coffee & Chisme	d	1	Brooklyn NY
+The Coffee Chop	d	1	Dubuque IA
+Coffee & Chrome	o	1	Hapeville GA
+Coffee Chrysler Dodge Jeep Ram	o	1	Douglas GA
+Coffee & Cigar	d	1	Philadelphia PA
+Coffeecionado	d	1	San Antonio TX
+Coffeecito	d	1	Rancho Cucamonga CA
+Coffeecito House	d	1	Riverside CA
+Coffee City	d	1	Yakima WA
+Coffee City USA	d	1	Tyler TX
+The Coffee Claim	d	1	Washington CA
+Coffee Clatch	d	1	Longmont CO
+Coffeeclectic Southeast Asia Specialty Coffee Roasters	d	1	American Canyon CA
+The Coffee Clef	d	1	Anniston AL
+Coffee Closet with Barista Jake	d	1	Norristown PA
+Coffee & Clouds Infusion Bar	d	1	Sherman TX
+Coffee Club Bistro	d	1	Corning CA
+Coffee Club Cafe	d	1	Woodbridge VA
+The Coffee Club Diner	d	1	New York NY
+Coffee Clubs International Inc	o	1	Houston TX
+Coffee Club Southern Kitchen	d	1	Buena Vista GA
+Coffee Clurb & Sweets	d	1	San Juan TX
+The Coffee & Cocktail Bar	d	1	Osage Beach MO
+Coffee & Cocktails at 76067	d	1	Mineral Wells TX
+Coffee & Coco	d	1	Sonoma CA
+Coffee & Cocoa	d	1	Salt Lake City UT
+The Coffee & Cocoa Lady	o	1	Tulsa OK
+Coffee Co Copper Cup	d	1	Westlake OH
+Coffee Co. EMS- Tullahoma South Station	d	1	Tullahoma TN
+Coffee Coffee Coffee	d	1	Cleveland OH
+Coffee Coffee On Line At Norco	d	1	Norco CA
+Coffee Coin	d	1	Columbus OH
+Coffeecol	d	1	Teaneck NJ
+Coffee Co - Lancaster	d	1	Lancaster PA
+Coffeecol Bean Roastery	d	1	Englewood NJ
+Coffee Co - Lititz	d	1	Lititz PA
+Coffee Collaborative	d	1	Isla Vista CA
+Coffee Collect Create	d	1	Bryant AR
+Coffee Collection	d	1	Decatur GA
+Coffee Colony	d	1	Medina OH
+Coffee Colorado Springs | Coffee Clique Delivery	d	1	Colorado Springs CO
+Coffee Coma	d	1	Deer Park WA
+Coffee & Comfort	d	1	Anchorage AK
+Coffee Commisary	d	1	Santa Monica CA
+Coffee Commision	d	1	Edmond OK
+Coffee Commissary Sunset Llc	d	1	Los Angeles CA
+Coffee Commissary Truck	d	1	Los Angeles CA
+Coffee Common Grounds	d	1	Ruther Glen VA
+The Coffee Commons	d	1	Strafford MO
+Coffee Community Collective	d	1	Soddy Daisy TN
+Coffee Community Connection	d	1	Los Angeles CA
+Coffee Co Mountanos Bros	d	1	South San Francisco CA
+Coffee Company La	d	1	West Hollywood CA
+Coffee Company - Landisville	d	1	Landisville PA
+Coffee Compound	d	1	Ogden UT
+Coffee & Computers	d	1	Cape Girardeau MO
+Coffee Con Cannella	d	1	Branford CT
+The Coffee Concept Inc	d	1	Charlotte NC
+Coffee & Concierge Ltd	d	1	New Orleans LA
+Coffee + Cone at the Mallway	d	1	Columbus OH
+Coffee Cone Cafe	d	1	Charlotte NC
+The Coffee Co. New Street Randalstown	d	1	Randallstown MD
+Coffee Confessionals	d	1	Los Angeles CA
+Coffee Connect	d	1	Kernersville NC
+Coffee Connection and Cafe	d	1	Altavista VA
+Coffee Connection at the Cannonball Café	d	1	Rochester NY
+Coffee Connection at the Greenhouse Cafe	d	1	Rochester NY
+Coffee Connection Cafe	d	1	Walla Walla WA
+Coffee Connection Francis Street	d	1	Boston MA
+Coffee Connection Inc	d	1	Cumberland RI
+Coffee Connection Marketplace	d	1	Rochester NY
+Coffee Connection North Attleboro	d	1	North Attleborough MA
+Coffee Connection North Providence	d	1	North Providence RI
+Coffee Connections At Center Street Market	d	1	Hilliard OH
+Coffee Connection Smithfield	d	1	Smithfield RI
+Coffee Connections of Gateway	d	1	Columbus OH
+Coffee Connections of Plain City	d	1	Plain City OH
+Coffee Connection Woonsocket	d	1	Woonsocket RI
+Coffee Connexion	d	1	Tahoe City CA
+Coffeeconnextion Co	d	1	Lebanon TN
+Coffee Connoisseur	d	1	Phoenix AZ
+Coffee Con Pan	d	1	Tulsa OK
+Coffee Conscious	d	1	Berkeley CA
+Coffee Conspiracy	d	1	Capitola CA
+Coffee Construction	d	1	Kosciusko MS
+Coffee & Conversation	d	1	Laurel MS
+Coffee Coop Cafe	d	1	Los Lunas NM
+The Coffee Coop II	d	1	Colby WI
+The Coffee Coop - Little Rock	d	1	Little Rock AR
+The Coffee Coop, LLC	d	1	Bethel Acres OK
+Coffee & Copy Shoppe	d	1	Leetsdale PA
+Coffee Corks and Cuisine	d	1	Fallbrook CA
+Coffee Corner Antiques	d	1	Clarkesville GA
+The Coffee Corner At Little Stitches	d	1	Taylorsville NC
+Coffee Corner Bistro	d	1	Kewaskum WI
+Coffee Corner Family	d	1	Hutchinson KS
+Coffee Corner Hilton	d	1	Universal City CA
+Coffee Corner LLC	d	1	Apache Junction AZ
+The Coffee Corner & More	d	1	Iron Mountain MI
+Coffee Corners Antiques and Coffee House	d	1	Burton OH
+The Coffee Corp	o	1	Miami FL
+The Coffee Corral LLC	d	1	Charlo MT
+Coffee Cosina	d	1	Bronx NY
+Coffee Cottage and Cafe	d	1	Evansville IN
+Coffee Cottage Cafe	d	1	Rugby ND
+The Coffee Cottage, Mobile	d	1	Cascade CO
+Coffee & Cotton	d	1	Lowell MA
+Coffee Country	d	1	Banks OR
+Coffee County Board of Education Eloa	d	1	Douglas GA
+Coffee County Cotton Gin	d	1	Douglas GA
+Coffee County Ems Administration Office	d	1	Manchester TN
+Coffee County Farmers Co-op	o	1	Elba AL
+Coffee County Farmers Market	g	1	Manchester TN
+Coffee County, GA Historical Society	e	1	Douglas GA
+Coffee County Historial Soc	e	1	Manchester TN
+Coffee County Livestock Market	o	1	Manchester TN
+Coffee County Therapeutic Massage and Wellness Center	o	1	Manchester TN
+Coffee County, TN	d	1	Manchester TN
+Coffee Couple	d	1	Rubicon WI
+Coffee Court Bistro	d	1	Riverside CA
+Coffee Cove Co	d	1	Lake Lotawana MO
+Coffee Cove Dallas	d	1	Irving TX
+The Coffee Cowboy	d	1	Telluride CO
+The Coffee Cowboy General Store	d	1	Telluride CO
+Coffee Cow Cafe	d	1	Temple GA
+The Coffee Cow, Inc	d	1	Tallassee AL
+Coffee & Craft Beer Garden	d	1	Sarasota FL
+Coffee Craft Co	d	1	Salem OR
+Coffee Crafters LLC	g	1	Post Falls ID
+Coffee Crate	d	1	Delevan NY
+Coffee Cravers Roasterie	d	1	Bismarck ND
+Coffee Cravings Inc	d	1	Yakima WA
+Coffee Crazee	d	1	Corydon IA
+Coffee Crazy	d	1	Buffalo NY
+Coffee Crazy Mix and Match	d	1	Tonawanda NY
+Coffee & Cream / Blueberry Moose Cafe	d	1	Palmer AK
+COFFEE & CREAM by Oddfellows	d	1	New York NY
+Coffee & Cream Cabana	d	1	Myrtle Beach SC
+Coffee Cream & Dreams	d	1	Philadelphia PA
+Coffee & Cream Of South Milford	d	1	South Milford IN
+Coffee Creations-East	d	1	Norwalk CT
+Coffee Creek	d	1	Overland Park KS
+Coffee Creek (Brokenstraw Creek)	d	1	Columbus PA
+Coffee Creek, California	d	1	Trinity Center CA
+Coffee Creek Campground	h	1	Trinity Center CA
+Coffee Creek Corner	f	1	Edmond OK
+Coffee Creek Country Store	g	1	Trinity Center CA
+Coffee Creek Elementary School	d	1	Trinity Center CA
+Coffee Creek ES	d	1	Austinburg OH
+Coffee Creek Farmers Market	g	1	Chesterton IN
+Coffee Creek Farms	d	1	Marvell AR
+Coffee Creek Golf Course	d	1	Edmond OK
+Coffee Creek Music Complex	e	1	Marlow OK
+Coffee Creek Owasso Oklahoma	d	1	Owasso OK
+Coffee Creek Pavilion Parking	t	1	Chesterton IN
+Coffee Creek Ranch	d	1	Trinity Center CA
+Coffee Creek Resort Landing & Rv Park	h	1	Perryville AR
+Coffee Creek Rv Park	h	1	Santo TX
+Coffee Creek RV Resort	h	1	Santo TX
+Coffee Creek Soaps	o	1	Luther OK
+Coffee Creek Trail	d	1	Olathe KS
+Coffee Creek Wine Shop	o	1	Edmond OK
+Coffee & Crema	d	1	Greenville SC
+Coffee & Creme	d	1	Sylmar CA
+Coffee Crescent	d	1	Gulfport MS
+The Coffee Critic Inc	d	1	Ukiah CA
+Coffee & Crochet	d	1	Buffalo NY
+Coffee Crossing Drive-Thru	d	1	Waterville KS
+Coffee & Crumbs Bakery	d	1	Freeport IL
+Coffee & Crumbs Co	d	1	Monroe LA
+Coffee, Crumbs, & Comforts	d	1	Marianna FL
+Coffee Crush Café	d	1	Glendale CA
+The Coffee Cubby	d	1	Lincoln RI
+The Coffee Cubby/Corner at Deep South	d	1	Raleigh NC
+Coffee Cube Smithfield	d	1	Smithfield VA
+Coffee Culture Annex	d	1	Corvallis OR
+Coffee + Culture Bakery	d	1	San Antonio TX
+Coffee Culture Cafe	d	1	Clearwater Beach FL
+Coffee Culture Café & Eatery	d	1	Erie PA
+Coffee Culture/Cookie Hustle	d	1	St. Louis MO
+Coffee Culture Downtown	d	1	Corvallis OR
+Coffee Culture - Greg Brown	d	1	Ridgedale MO
+Coffee Culture Kings	d	1	Corvallis OR
+Coffee Culture Roastery	d	1	Berkeley Heights NJ
+Coffee Culture Timberhill	d	1	Corvallis OR
+The Coffee Cup. A drive up espresso place	d	1	Mayville WI
+Coffee Cup Antiques	o	1	Pikeville TN
+Coffee Cupboard	d	1	San Antonio TX
+Coffee Cup Breakfast and Lunch	d	1	Naples FL
+Coffee Cup Cafe aka O'Callaghan's	d	1	Warren OH
+Coffee Cup Cafe And Sweetery	d	1	Spartanburg SC
+Coffee & Cupcakes	d	1	Waco TX
+Coffee Cup Diner	d	1	Hillsdale MI
+Coffee Cup Espresso	d	1	Wapato WA
+The Coffee Cup FSM	d	1	Fort Smith AR
+Coffee cup fuel station	f	1	Plankinton SD
+Coffee Cup Hillsdale, Llc	d	1	Hillsdale MI
+Coffeecupnews	d	1	Nashua NH
+Coffee Cup Overflowing	d	1	Fairfield Twp OH
+Coffee Cup Plus	d	1	Bad Axe MI
+Coffee Cup Quilting	o	1	Greenville AL
+Coffee Cup Ranch	d	1	Carlton TX
+Coffee Cups	g	1	Toms River NJ
+Coffee Cups and Cones	d	1	Boca Raton FL
+Coffee Cup Travel Plaza Hot Springs - TA Express	f	1	Hot Springs SD
+Coffee Cup Travel Plaza Summit-TA Express	f	1	Summit SD
+Coffee Cup Travel Plaza Vermillion SD	o	1	Burbank SD
+Coffee Cup Yoga	d	1	Kailua HI
+The Coffee Curb	d	1	Vallejo CA
+Coffee Cures Everything	d	1	Canandaigua NY
+Coffee Curious Workshops	d	1	Asheville NC
+Coffee Cuts Llc	o	1	Kernersville NC
+Coffee Cycle	d	1	San Diego CA
+Coffee Cycle Roasting	d	1	San Diego CA
+Coffee Dance Studio	o	1	Bellevue WA
+Coffee Dan's	d	1	Oklahoma City OK
+Coffee Darling	d	1	Moore OK
+Coffee D'ate	d	1	Buena Park CA
+Coffee Days Co	d	1	Titusville PA
+Coffee Daze	d	1	Wichita KS
+The Coffee Deck	d	1	Willow Springs MO
+Coffee Deli and Pizzeria	d	1	Philadelphia PA
+Coffee Delight Diner	d	1	New York NY
+Coffee Delight Service	d	1	Newtonville MA
+Coffeedeliv.coffee	d	1	Spanaway WA
+Coffee Del Mundo	d	1	Los Angeles CA
+Coffee Del Mundo Inc	d	1	Los Angeles CA
+Coffee Del Rey	d	1	Plano TX
+Coffee de Mama's	d	1	Provo UT
+Coffeedence	d	1	Issaquah WA
+The Coffee Den Indy	d	1	Indianapolis IN
+Coffee Depot Cafe	d	1	Wyanet IL
+The Coffee Depot & Gather Community Rental Room	d	1	Mount Pleasant IA
+Coffee & Desserts	d	1	Anaheim CA
+Coffee Diamond	d	1	Salem OR
+Coffee Diem	d	1	Oroville CA
+Coffee Direct	g	1	Queens NY
+Coffee Direct 2U	d	1	Boston MA
+Coffeediva.fashion	o	1	Irving TX
+Coffee Division	d	1	Portland OR
+Coffeed - Lic Landing	d	1	Long Island City NY
+Coffee Doc	d	1	Florence SC
+The Coffee Dock	d	1	Gold Beach OR
+Coffee Dock & Post	d	1	Ventura CA
+Coffee Dog	d	1	Scappoose OR
+Coffee Dog Roastery and Coffee Shop	d	1	Bastrop TX
+Coffee Dog Roastery & Drive-Thru Café	d	1	Bastrop TX
+Coffee & Donut Cart	d	1	New York NY
+Coffee Donut Trailer	d	1	New Holland PA
+Coffee Doodle Doo	d	1	Dallas GA
+Coffee Doodle Doo Cafe	d	1	Dallas GA
+Coffee Dose at Rodeo 39	d	1	Costa Mesa CA
+Coffee Dose Clubhouse	d	1	Laguna Hills CA
+Coffee Dose Rodeo	d	1	Stanton CA
+Coffee Down Under	d	1	Detroit MI
+Coffee Dreams	d	1	San Diego CA
+Coffee, Drinks, & Tea	d	1	Manchester MA
+Coffee Drip Wareham	d	1	Wareham MA
+Coffee Drive	d	1	Plainview NY
+Coffee Driven	d	1	Lynnwood WA
+Coffee Drive Up	d	1	Los Altos CA
+The Coffee Drop Cafe	d	1	Seattle WA
+Coffee Drop Shop	d	1	Geneva IL
+Coffeed & Sweet Churros	d	1	New York NY
+Coffee Dudes Co	d	1	Atwater CA
+Coffee Dugout	d	1	Portland OR
+Coffee D'Vine	d	1	Huntington IN
+Coffeee Beanery Patrick Henry Mall	d	1	Newport News VA
+Coffee Elsewhere	d	1	Independence MO
+Coffee Emporium & Cafe	d	1	Hiawatha IA
+Coffee Emporium North Liberty	d	1	North Liberty IA
+Coffee Emporium - Tiffin	d	1	Tiffin IA
+Coffee Encounters	d	1	Fall River Mills CA
+Coffee Energy Services	d	1	Odessa TX
+Coffee Enlightenment	d	1	Round Rock TX
+Coffee Ern's	d	1	Parker AZ
+Coffee Escape	d	1	Lakewood WA
+Coffee - Espresso - Pastries (Joffrey's Coffee)	d	1	Lake Buena Vista FL
+Coffee et. al	d	1	Coral Gables FL
+The Coffee Ethic	d	1	Springfield MO
+Coffee Everyday	d	1	Maypearl TX
+Coffee EVI	d	1	Tampa FL
+Coffee Excellence	g	1	Kent WA
+The Coffee Exchange Bartlesville	d	1	Bartlesville OK
+The Coffee Exchange of Pleasant Ridge	d	1	Cincinnati OH
+Coffee Experience	d	1	Miami FL
+Coffee Experts	d	1	Willis TX
+Coffee Express and More	d	1	Weymouth MA
+Coffee Express Donuts	d	1	Baldwin Park CA
+Coffee Expressions	d	1	Springfield OH
+Coffee Expressions, LLC	d	1	Springfield OH
+Coffee Express & More	d	1	Quincy MA
+Coffee Expresso & Deli	d	1	Las Vegas NV
+Coffee Express Roasting Company	d	1	Plymouth MI
+Coffee Factory & Cafe	d	1	Winter Springs FL
+Coffee Factory Roasters	d	1	Red Lodge MT
+Coffee FAST LANE Shop	d	1	Roswell NM
+Coffee Fellows - Coffee, Bagels, Breakfast	d	1	Katy TX
+Coffee Fellows - Kaffee, Bagels, Frühstück	d	1	Bellaire TX
+Coffee Fever	d	1	Fine NY
+CoffeeFi Roastery	d	1	Bethesda MD
+Coffee First	d	1	Lynnwood WA
+Coffee First Cafe & Bake Shoppe	d	1	Sterling Heights MI
+Coffee Fix	d	1	Studio City CA
+Coffee Fix Ct	d	1	Wethersfield CT
+CoffeeFix - Espresso Machine Repair	g	1	Charlotte NC
+Coffee Fixx	d	1	Amarillo TX
+Coffee Flock	d	1	Miami FL
+Coffee + Flowers	d	1	Montauk NY
+Coffee Folk	d	1	Fort Worth TX
+The Coffee Fool - Lonsdale	d	1	Lonsdale MN
+Coffee For Breakfast	d	1	North Hollywood CA
+Coffee for Good	d	1	Greenwich CT
+Coffee For People	d	1	Denver CO
+Coffee For Sasquatch	d	1	Los Angeles CA
+Coffee For The Cause	d	1	Denver CO
+Coffee for the Soul	d	1	Orlando FL
+Coffee For The Soul, Downtown	d	1	Orlando FL
+Coffee For The Soul, Kirkman	d	1	Orlando FL
+Coffee For The Soul, Lake Nona	d	1	Orlando FL
+Coffee For The Soul, Winter Garden	d	1	Winter Garden FL
+The Coffee Foundry	d	1	New York NY
+The Coffee Fox	d	1	Savannah GA
+The Coffee Fox Roasting Co	d	1	Savannah GA
+Coffee From Home	d	1	Haines City FL
+Coffee Fueled Cards	o	1	Monroe WA
+Coffee Gallerie	d	1	Madison WI
+Coffee Gallery and Dessert Bar	d	1	Jonesboro AR
+The Coffee Gallery Backstage	e	1	Altadena CA
+The Coffee Garden Cafe	d	1	Cincinnati OH
+Coffee Garden Inc	d	1	Saint Louis MO
+The Coffee Gin Co	d	1	West Point GA
+Coffee Girls	d	1	Nooksack WA
+Coffee Girl's Cafe	d	1	Kansas City MO
+Coffeegizer	d	1	Glendale CA
+Coffee Go Lucky	d	1	Katy TX
+Coffee Gone Bikini	d	1	Milwaukie OR
+The Coffee Grail	d	1	Loveland CO
+Coffee Gram	d	1	Los Angeles CA
+Coffeegraph	d	1	Denver CO
+Coffee Greeks	d	1	Bastrop TX
+Coffee & Green	d	1	Astoria NY
+The Coffee Greenhouse	d	1	Sarasota FL
+The Coffee Grill	d	1	Columbia PA
+The Coffee Grind and More	d	1	Wishek ND
+Coffee Grinder Antiques	o	1	Battle Lake MN
+Coffee Grinder Cafe	d	1	Bridgewater NJ
+Coffee Grinder Donuts Inc	d	1	Westwood MA
+Coffee Grinds	d	1	Hawaiian Ocean View HI
+The Coffee Grounds Cafe	d	1	East Syracuse NY
+Coffee Grounds Café and Dessert Bar	d	1	Treasure Island FL
+The Coffee Grounds Iowa	d	1	Albia IA
+Coffee Grounds-Lobby	d	1	Muskegon MI
+The Coffee Grounds Shoppe	d	1	Midland MI
+Coffee Groundz	d	1	Houston TX
+Coffee Grounz & Bake Shoppe	d	1	Fort Walton Beach FL
+The Coffee Grove Corp	d	1	Davenport FL
+The Coffee Grove Villa Park	d	1	Villa Park CA
+Coffee Guy Cafe	d	1	Pensacola FL
+Coffee Guy Cafe Underground	d	1	Pensacola FL
+Coffee Gym	d	1	Florence AL
+Coffee Hag	d	1	Mankato MN
+Coffee & Hair Co	o	1	Miami FL
+Coffee & Hair Co. - Doral Blow Dry Bar	o	1	Doral FL
+Coffee & Hair Co. Kendall Blow Dry Bar	o	1	Miami FL
+Coffee & Halal Food Truck	d	1	New York NY
+The Coffee Hall and Creamery	d	1	Marysville OH
+Coffee Hand Auto Wash	o	1	Muskegon Heights MI
+Coffee Hanh Hoa	d	1	San Gabriel CA
+The Coffee Haus at Guggman	d	1	Indianapolis IN
+The Coffee Haus Downtown	d	1	Arlington TX
+Coffee Haus Gifts	d	1	Amana IA
+The Coffee Haus On Main	d	1	Ballinger TX
+Coffee Haven West	d	1	West Haven CT
+Coffeeheads	d	1	Gulf Shores AL
+Coffee Heist Vietnamese Coffee & Matcha Tea at Mainplace	d	1	Santa Ana CA
+Coffee Hemp & Tea	d	1	State College PA
+Coffee High	d	1	Denver CO
+Coffee High School	d	1	Douglas GA
+Coffee, Hip-Hop, and Mental Health	d	1	Chicago IL
+Coffee, Hip-Hop & Mental Health Cafe	d	1	Chicago IL
+Coffee Hip Hop & Mental Health Pop Up	d	1	Chicago IL
+Coffee Holding Co Inc	g	1	La Junta CO
+Coffee Holding Company, Inc	g	1	Bloomfield NY
+The Coffee Hole	d	1	Graford TX
+Coffeeholics Cafe & Bakery	d	1	Blacksburg VA
+Coffee holiday	d	1	North Tonawanda NY
+The Coffee Host	d	1	Willow Street PA
+Coffee Hot Or Ice Deli Grocery Market	g	1	Plainview NY
+Coffee & Hot Tease (food Truck)	d	1	Houston TX
+Coffee Hound at the Stadium	d	1	Bar Harbor ME
+Coffee Hound Book Shop	o	1	Louisburg NC
+Coffee Hound: Ch3	d	1	Bloomington IL
+Coffee Hound Coffee Bar	d	1	Bar Harbor ME
+Coffee Hound Coffee Co. Roastery	d	1	Brewer ME
+Coffee Hound Downtown	d	1	Hot Springs MT
+Coffee Hound Junction	d	1	Bentonville AR
+Coffee Hound Roasters and Cafes	d	1	Bloomington IL
+Coffee Hound Uptown Normal	d	1	Normal IL
+Coffee House 1420	d	1	Vero Beach FL
+The Coffee House 1875	d	1	Mount Pleasant UT
+Coffee House 26	d	1	Welches OR
+Coffee House 29	d	1	Windsor CO
+The Coffee House 3	d	1	Lincoln NE
+The Coffeehouse at All Saints	d	1	East Lansing MI
+The Coffee House at Chestnut & Pine	d	1	Burlington WI
+Coffeehouse at Convivium	d	1	Dubuque IA
+Coffee House at Glen Isle	d	1	Bailey CO
+The Coffeehouse at Lawlers	d	1	Baker MT
+The Coffee House at Pinehurst	d	1	Pinehurst NC
+The Coffee House at Richland Community College	d	1	Decatur IL
+The Coffee House at Second and Bridge	d	1	Franklin TN
+The Coffee House at the Grand	d	1	Wildwood Crest NJ
+The Coffee House At University Circle	d	1	Cleveland OH
+The Coffeehouse at Village Hall	d	1	Greensburg PA
+The Coffee House at West End	d	1	Houston TX
+The Coffee House by CHOMP	d	1	Solvang CA
+Coffee House Cafe and Bakery	d	1	Jefferson City MO
+Coffee House Cafe and Goods	d	1	Davenport IA
+The Coffee House Church	d	1	Springfield MA
+Coffee House Club	d	1	New York NY
+The CoffeeHouse Co	d	1	O Fallon IL
+The Coffee House Cool Springs	d	1	Franklin TN
+Coffee House Cottage	h	1	Seward AK
+Coffee House Creamery	d	1	Ann Arbor MI
+The Coffeehouse & Deli	d	1	Normal IL
+Coffee House Express	d	1	North Wilkesboro NC
+Coffee House Haven	d	1	Goodlettsville TN
+Coffeehouse Hotspot & Laundry	d	1	Morgantown WV
+The Coffee House II	d	1	Gallup NM
+Coffee House in the Grove	d	1	Forest Grove OR
+The Coffeehouse in Uptown	d	1	Normal IL
+The Coffee House Lewisburg	d	1	Lewisburg TN
+The Coffee House LLC	d	1	Atmore AL
+The Coffee House LLC Drive THRU	d	1	Atmore AL
+Coffee House Louisville Llc	d	1	Louisville KY
+Coffee House & Lounge	d	1	Seattle WA
+The Coffee House - Midtown	d	1	Bethel AK
+Coffee House Ministries	d	1	Fairbury NE
+The Coffee House & More	d	1	Gentry AR
+Coffee House New Orleans	d	1	New Orleans LA
+The Coffeehouse-Nunez	d	1	Chalmette LA
+Coffeehouse Off the Square	d	1	Hingham MA
+The Coffee House of Hot Springs	d	1	Hot Springs AR
+Coffee House of Occoquan	d	1	Occoquan VA
+The Coffee House of Plymouth	d	1	Plymouth OH
+Coffee House On 5th	d	1	Columbus MS
+Coffee House on 5th CAFB	d	1	Columbus MS
+Coffee House on Cherry Street	d	1	Tulsa OK
+Coffee House on Main Street	d	1	Elizabeth CO
+Coffeehouse on the Common, Foxborough Universalist Church	e	1	Foxborough MA
+Coffee House Realty Cafe	d	1	St Augustine FL
+Coffee House Restaurant Group, Llc	d	1	Statesville NC
+The Coffee House South	d	1	Clarksville TN
+CoffeeHouse Suds Studio	d	1	Coden AL
+Coffee House Thousand Oaks	d	1	Thousand Oaks CA
+The Coffee House & Toasted Buns	d	1	Eatonville WA
+The Coffee House Trailer	d	1	Indio CA
+Coffee House Without Limits	d	1	Allentown PA
+Coffee House Your Home	d	1	New Haven CT
+The Coffee Houze	d	1	Oakfield ME
+Coffee Hub and Cafe (Now Juno's)	d	1	San Diego CA
+Coffee Hub Beavercreek	d	1	Beavercreek OH
+The Coffee Hub LLC	d	1	Rapid City SD
+Coffee Hub Xenia	d	1	Xenia OH
+Coffeehuns	d	1	Portland OR
+Coffee Hunter	d	1	Las Vegas NV
+The Coffee Hutch Llc	d	1	Middleton WI
+The Coffee Hut Russell Springs	d	1	Russell Springs KY
+Coffee, Ice Cream & Sweet Treats Shop	d	1	Stronghurst IL
+Coffeeicon Factory Store	d	1	Green Bay WI
+Coffee, I'm In Love	d	1	Lenexa KS
+Coffee I Miss	d	1	Corpus Christi TX
+Coffee In	d	1	Alexandria VA
+Coffee In Between, Llc	d	1	Franklin PA
+Coffee Inclination Coffee Trailer at Sunset Plaza	d	1	Enid OK
+Coffee Inclusive	d	1	Pittston PA
+Coffeeine Coffee Company	d	1	St Petersburg FL
+Coffee Ink	g	1	Fairview OR
+Coffee In Motion South Salem	d	1	Salem OR
+The Coffee Inn	d	1	New York NY
+Coffee Innovations International Llc	d	1	St Augustine FL
+Coffee In The Attic	d	1	Covington TN
+Coffee In The Park	o	1	Erie PA
+Coffee in the Valley	d	1	Valley City OH
+Coffee In Your Community	d	1	Raleigh NC
+Coffeeionado	d	1	Fort Lauderdale FL
+Coffee-ish	d	1	Stanwood WA
+Coffee Island Express	d	1	Mount Vernon OH
+Coffeeism Co	d	1	Palm Springs CA
+Coffeeis.me	d	1	Fairfax CA
+Coffee Is People Llc	g	1	Kansas City MO
+Coffee Izzy	d	1	Lynnwood WA
+Coffee Jam	d	1	Lansing MI
+Coffee James Llc	d	1	Seattle WA
+Coffee Jar	d	1	West Bend WI
+Coffee Jarabacoa	d	1	Hackettstown NJ
+Coffee Jeff	d	1	Bedford TX
+Coffee Jerks	d	1	Oklahoma City OK
+Coffee Jerks Deer Creek	d	1	Edmond OK
+Coffee Joe Co	d	1	Prairie Farm WI
+The Coffee Joint MMJ Dispensary	o	1	Missoula MT
+Coffee Jon	d	1	Midland TX
+Coffee Jones Internet Cafe	d	1	Pine Bluff AR
+Coffee.jpg	d	1	Sierra Madre CA
+Coffee + Juice	d	1	Arlington VA
+Coffee Junction At The Market	d	1	Philadelphia PA
+Coffee Junkiez/Dad's Deli	d	1	Kokomo IN
+Coffee Katz Café	d	1	Tumwater WA
+The Coffee Keller	d	1	New Ulm MN
+Coffee Kettle Café	d	1	Omaha NE
+Coffee Key West	d	1	Key West FL
+Coffee Kiicha	d	1	San Jacinto CA
+Coffee Kiosk at Modesto Junior College East	d	1	Modesto CA
+Coffee Klatch	d	1	Manteca CA
+Coffee Klatch Florals	o	1	Litchfield IL
+Coffee Klatch Terminal Pkwy	d	1	Atlanta GA
+Coffee Klutch	d	1	Galesburg MI
+Coffee Kupp Cafe	d	1	Spring Grove IL
+Coffee Lab 38	d	1	Whitestone NY
+Coffee Lab and Roasters	d	1	Chicago IL
+Coffee Lab (Barista Bar)	d	1	Menlo Park CA
+Coffee Lab Evanston	d	1	Evanston IL
+The Coffee Lab On Ardmore	d	1	Pittsburgh PA
+Coffee Laboratory	d	1	White Stone VA
+Coffee Lab PDX	d	1	Portland OR
+Coffee Labs Roasters	d	1	Bronxville NY
+Coffee Labs Roasters Inc	d	1	Tarrytown NY
+The Coffee Lady	d	1	Ukiah CA
+The CoffeeLady31	d	1	Inman SC
+Coffee Lake	d	1	Grand Junction MI
+Coffee La Monde	d	1	Roswell GA
+Coffee Landing	d	1	Jacksonville TX
+Coffee Landing Cafe	d	1	International Falls MN
+Coffee Landing Metro	d	1	International Falls MN
+Coffee Landing RV Park	h	1	Frankston TX
+Coffee Lane	d	1	Bakersfield CA
+Coffee & Latin Food	d	1	Orlando FL
+Coffee Latitude	d	1	Wesley Chapel FL
+Coffee Latitudes Cafe & Roastery	d	1	Tampa FL
+Coffeelato NYC	d	1	Astoria NY
+Coffee Leaf Cafe	d	1	Corvallis OR
+The Coffee Legend	d	1	Manson WA
+Coffee Liberation Front	d	1	Adams MA
+Coffee Liberte	d	1	Chicago IL
+Coffee Library	d	1	Asheville NC
+Coffeelife	d	1	Gardena CA
+Coffee Life Boise	d	1	Boise ID
+Coffeeline	d	1	Honolulu HI
+Coffee Link	d	1	Anchorage AK
+Coffee Links	d	1	Ogden UT
+Coffee Links Cuisine	d	1	South Ogden UT
+The Coffee Lobby	d	1	Lynbrook NY
+Coffee Lodge and Bakery	d	1	Plymouth IN
+The Coffee Lodge Statesville NC	d	1	Statesville NC
+Coffee Lofts	d	1	Kansas City MO
+Coffeelombia	d	1	Brookhaven NY
+Coffee Lounge in Pierce Library	d	1	La Grande OR
+Coffee Lover	d	1	Glendale CA
+Coffee Lovers Bar and cafe	d	1	Portland OR
+Coffee Lovers Cafe	d	1	Penns Grove NJ
+Coffee Lovers - Tully Road	d	1	San Jose CA
+Coffee Luca	d	1	Greenwich CT
+coffeeM	d	1	New York NY
+Coffee Madness	d	1	Las Vegas NV
+Coffee Mafia	d	1	Auburn AL
+Coffee Magic	d	1	San Francisco CA
+The Coffee Maker	d	1	New City NY
+Coffee Makes You Black	d	1	Milwaukee WI
+Coffee Malem - 620 Deer Rd	d	1	Cherry Hill NJ
+Coffee Man and Continental Gourmet Coffee	d	1	Denver CO
+Coffee Man Blandtown	d	1	Atlanta GA
+Coffeeman Cafe	d	1	Cloverdale CA
+Coffee Man Hapeville	d	1	Hapeville GA
+Coffeemania Bryant	d	1	New York NY
+Coffeeman's Cafe and Bakery	d	1	Clemson SC
+Coffee Market Llc	d	1	New York NY
+Coffee Marlin	d	1	Sioux Falls SD
+Coffeemarvel.Com	d	1	Saint Peters MO
+Coffee Massage	d	1	Bakersfield CA
+Coffee Master	d	1	Henderson NV
+Coffee Masters	d	1	New York NY
+Coffee Matter	d	1	Bar Harbor ME
+Coffee Max	d	1	Portland OR
+Coffee MCO	d	1	Los Angeles CA
+Coffee Md	d	1	Encinitas CA
+CoffeeMe	d	1	Tampa FL
+Coffee Mecca	d	1	E Wenatchee WA
+Coffee Mechanix	d	1	Tumwater WA
+Coffee Me Crazy	d	1	San Antonio TX
+Coffee Medic	d	1	Sioux Falls SD
+Coffee Meets Bagel	d	1	San Francisco CA
+The Coffee Members	o	1	Central Valley NY
+Coffee Memes Silver Lake	d	1	Los Angeles CA
+Coffee Memorial Animal Clinic	o	1	La Center KY
+Coffee Merchant	d	1	Bayfield CO
+The Coffee Mess	d	1	Columbus OH
+The Coffee Method	d	1	San Diego CA
+Coffee ME Up	d	1	Portland ME
+Coffee Miami	d	1	Hollywood FL
+Coffee Mi Amor	d	1	Chatsworth CA
+Coffee Milano	d	1	Taunton MA
+Coffee Milano Cafe	d	1	Middleborough MA
+The Coffee Mill And Mercantile	d	1	Quitaque TX
+Coffee Mill By The Water	d	1	Fontana-On-Geneva Lake WI
+Coffee Mill Creek	d	1	Ravenna TX
+CoffeeMill Dance Studio	o	1	Key West FL
+CoffeeMill Dance Studio Annex	o	1	Key West FL
+The Coffee Mille	d	1	Ronan MT
+The Coffee Mill Emporium	d	1	Lowell MA
+Coffee Miller's & Roasting	d	1	Cape Coral FL
+Coffee Mill Espresso	g	1	Everett WA
+Coffee Mill Espresso & More	d	1	Billings MT
+Coffee Mill Golf Course	o	1	Wabasha MN
+Coffee Mill Inn & Suites	h	1	Wabasha MN
+Coffee Mill Roasters	d	1	Millburn NJ
+Coffee Mill Ski Area	h	1	Wabasha MN
+Coffeemind	d	1	Seattle WA
+Coffee Mission	d	1	San Francisco CA
+Coffee Mob Bar & Roastery	d	1	New York NY
+The CoffeeMonkey	d	1	Lanesborough MA
+Coffee Monster Coffee Co	d	1	Sayre PA
+Coffee Mood	d	1	Jacksonville FL
+CoffeEmos	d	1	Dallas TX
+Coffee Mounds	d	1	Long Beach MS
+Coffee Mountain Cafe	d	1	Centennial CO
+The Coffee Movement	d	1	San Francisco CA
+The Coffee Movement III	d	1	San Francisco CA
+Coffee MRKT	o	1	Manhasset NY
+The Coffee Mugg	d	1	Corpus Christi TX
+Coffee Muse	d	1	Santa Ana CA
+Coffee 'n	d	1	Somers NY
+The Coffee Nails Bar	o	1	Miami FL
+Coffee Nation Microroastery	d	1	Bloomington IL
+Coffeen Ave	d	1	Sheridan WY
+Coffee N' Bagel Connection	d	1	Narragansett RI
+Coffee 'n Beans	d	1	Hales Corners WI
+Coffeen Car Care Center	o	1	Sheridan WY
+Coffee “N” Cars	o	1	Jacksonville FL
+Coffee N Cars Valencia	d	1	Valencia CA
+Coffee 'n Clothes	d	1	New York NY
+Coffee N' Crafts	d	1	Shawnee OK
+Coffee N Cream - Coffeehouse N Specialty Bakery	d	1	Frisco TX
+Coffee N Crumbs	d	1	Wytheville VA
+Coffee Nerd	d	1	Conway SC
+coffeenesse	d	1	Queens NY
+Coffee News By Leeann	o	1	Tucson AZ
+Coffee News Cafe	d	1	Saint Paul MN
+Coffee News Dfw	d	1	Garland TX
+Coffee News Ne Wisconsin	d	1	Green Bay WI
+Coffee News of Tarrant County	o	1	Fort Worth TX
+Coffee News Texas	d	1	Cleveland TX
+Coffee N' Grain	d	1	Aberdeen MD
+Coffee Nine	d	1	Ben Lomond CA
+Coffeen Lake Fish & Wildlife	o	1	Montgomery County IL
+Coffee 'N' More LLC	d	1	Scott City MO
+Coffee N Nails	o	1	Austin TX
+Coffee N' News of Florence	d	1	Florence AL
+Coffee Noah	d	1	New York NY
+Coffee Node	d	1	Richmond CA
+Coffee Noir	d	1	Salt Lake City UT
+Coffee N Rock	d	1	Las Vegas NV
+Coffeentalk Broadway	d	1	San Diego CA
+Coffee 'N' Things	d	1	Los Osos CA
+The Coffee Nuk	d	1	Chariton IA
+Coffee Nutz	d	1	McKinney TX
+The Coffee Oasis - Bremerton Café & Roastery	d	1	Bremerton WA
+The Coffee Oasis Drive-Thru	d	1	Bremerton WA
+The Coffee Oasis - Port Orchard Café	d	1	Port Orchard WA
+Coffee Obsessed & Blessed	d	1	Sherman TX
+Coffee O'clock	d	1	Santa Monica CA
+Coffee Odyssey and Eatery	d	1	Albuquerque NM
+Coffee Off Main	d	1	Brookville IN
+Coffee Off The Square	d	1	Athens AL
+Coffee of Saints	d	1	New York NY
+Coffee Of The Caribbean	d	1	Tampa FL
+CoffeeOkie	d	1	Oklahoma City OK
+Coffee Olivia	d	1	Baltimore MD
+COFFEE•ol•o•gy Street Café	d	1	New Hartford CT
+Coffee On 15	d	1	Century City CA
+Coffee on 3rd	d	1	Duncansville PA
+Coffee on Broad	d	1	Dunn NC
+Coffee On Broadway	d	1	Robbinsdale MN
+Coffee On Chestnut	d	1	Coweta OK
+Coffee on Crawford	d	1	Connellsville PA
+Coffee One	d	1	Phoenix AZ
+Coffee on High	d	1	Canal Winchester OH
+Coffee On Milwaukee	d	1	Chicago IL
+Coffee On Raiford	d	1	Selma NC
+Coffee On Stone	d	1	Greenville SC
+Coffee on the Brain	d	1	Dover NH
+Coffee on the Cove	d	1	Coupeville WA
+Coffee On The Creek	d	1	Fort Lawn SC
+Coffee on the Moooove	d	1	Warner Robins GA
+Coffee On The Patio	d	1	San Jose CA
+Coffee on the Red	d	1	Bossier City LA
+Coffee On The Red, L.l.c	d	1	Benton LA
+Coffee on the River	d	1	Lansing IA
+Coffee On The Square	d	1	McKenzie TN
+Coffee Origin	d	1	Mt Holly NC
+Coffee Origin Denver	d	1	Denver CO
+Coffee Origins	g	1	Batesville AR
+Coffee or Tea? Kailua	d	1	Kailua HI
+The Coffee Outpost Warsaw	d	1	Warsaw NY
+Coffee OutThere	d	1	San Francisco CA
+Coffee Over Cardio	d	1	Prosper TX
+The Coffee Pail	d	1	Bulverde TX
+Coffee Paint Repeat	o	1	Meridian ID
+Coffeepairer	d	1	San Jose CA
+The Coffee Palate	d	1	Boca Raton FL
+Coffee Paradise Inc	d	1	Jamaica NY
+Coffee Park Downtown	d	1	Winston-Salem NC
+Coffee Park Drive Thru	d	1	Winston-Salem NC
+Coffee Park & Kids Cafe	d	1	Leonia NJ
+The Coffee Parlor	d	1	Alma AR
+Coffee Partners Hawaii	d	1	Honolulu HI
+Coffee Party	d	1	El Paso TX
+Coffee Pasha	d	1	Hollywood FL
+Coffee Passion	d	1	Ashburn VA
+Coffee Passion Drive-Thru	d	1	Portland OR
+Coffee & Pastries	d	1	Hallandale Beach FL
+Coffee, Pastries and me	d	1	Solvang CA
+The Coffee & Pastry Shop at Mountain Top Lodge	d	1	Pocono Pines PA
+Coffee Pause	d	1	Manchester NH
+Coffee Pause Co	d	1	Agawam MA
+Coffee Paw Cáfe	d	1	Stillwater MN
+Coffee Paws	d	1	Klamath Falls OR
+The Coffee Pedaler	d	1	New Haven CT
+Coffee Peddlar	d	1	Harrison OH
+The Coffee Peddlers	d	1	Prescott AZ
+Coffee People 1	d	1	Beaverton OR
+Coffee.People.Community	d	1	Pasadena CA
+Coffee People, Powell	d	1	Portland OR
+The Coffee Perch, Inc	d	1	Walpole MA
+Coffee Perfection	o	1	Lodi NJ
+Coffee Perk	d	1	Walla Walla WA
+Coffee Perks	d	1	Jacksonville FL
+Coffee Pialeh Hookah Bar and Lounge	d	1	Springfield VA
+Coffee Place At Mount Sinai Medical Building 4308	d	1	Miami Beach FL
+The Coffee Place Florence	d	1	Florence AL
+The coffee place II	d	1	Hampton NH
+Coffee Place-Neighborhood Café	d	1	Aurora CO
+Coffee Planet Ballston Spa	d	1	Ballston Spa NY
+coffeeplanetco	o	1	Davie FL
+Coffee Plant	d	1	Portland OR
+Coffee Plantation The - Restaurants	d	1	Phoenix AZ
+Coffee Plant Roaster	d	1	Eugene OR
+Coffee Plant/Second Ward	d	1	Houston TX
+Coffee Plaza Barber Shop	o	1	Modesto CA
+Coffee Plaza, Modesto, California	d	1	Modesto CA
+Coffee Plaza Pharmacy	p	1	Modesto CA
+Coffee Please	d	1	Cincinnati OH
+Coffee Plus 66	d	1	Pawtucket RI
+Coffee Plus Cake	d	1	Astoria NY
+Coffee Plus DMV	d	1	Cranston RI
+Coffee Plus Rm	d	1	Torrance CA
+Coffee Pod	d	1	Provo UT
+The Coffee Point	d	1	Anacortes WA
+Coffee Pointe	d	1	Savannah GA
+Coffee Populace	d	1	Toledo OH
+Coffee Pop-Up Boutique	o	1	Arlington TX
+Coffee Port	h	1	Portland OR
+Coffee Port Specialty Roasters	d	1	Fontana CA
+The Coffee Pot Amory	d	1	Amory MS
+The Coffee Pot Arcade	e	1	Bremerton WA
+The Coffee Pot Bakery Cafe	d	1	Bozeman MT
+Coffee Pot Bayou	d	1	St Petersburg FL
+Coffee Pot Cafe & Grill	d	1	Lucedale MS
+Coffee Pot Cathy's	d	1	Alexandria Bay NY
+Coffee Pot Cellars	d	1	Cutchogue NY
+Coffee Pot Curve New Furniture	o	1	Austin IN
+Coffee Pot Grocery	d	1	Athens AL
+Coffeepot High Country Outfitters	o	1	Montrose CO
+Coffee Pot Kennels & Ranch	d	1	Brashear TX
+Coffee Pot / Nathan's Famous Hot Dogs	d	1	Quincy MA
+Coffee Pot Park	d	1	Kingsburg CA
+Coffee Pot Sandwich Shop	d	1	Bangor ME
+The Coffee Pot Seattle	d	1	Seattle WA
+The Coffee Pot Store & Grill	o	1	Martinsville VA
+Coffee Pott Co	d	1	Manhattan KS
+The Coffee Potter	d	1	Long Valley NJ
+Coffee Pot Turkey Trot 5K	d	1	St Petersburg FL
+The Coffee Priest	d	1	Charlotte NC
+Coffee Prince	d	1	Los Angeles CA
+Coffee Princess	d	1	Flushing NY
+Coffee Pro	d	1	New York NY
+Coffee Process Tech	d	1	Houston TX
+Coffee Products Associates	d	1	Bloomingdale IL
+Coffee Products & More	d	1	Disputanta VA
+Coffee Project	d	1	New York NY
+The Coffee Project Llc	d	1	Washington DC
+Coffee Project New York	d	1	New York NY
+Coffee Project New York | Fort Greene	d	1	Brooklyn NY
+Coffee Project New York | Hell's Kitchen	d	1	New York NY
+Coffee Project New York | Tribeca	d	1	New York NY
+Coffee Pros	d	1	Anderson IN
+Coffee Prose Midtown	d	1	Jackson MS
+Coffee Pub NW	d	1	Tumwater WA
+Coffee-Q	d	1	Houston TX
+Coffee Quality Laboratory	d	1	Richmond VT
+Coffee Queen	d	1	Anchorage AK
+Coffee Queens	d	1	Lexington KY
+Coffee Quest	d	1	Troutdale OR
+Coffee Quintessence	d	1	Folsom CA
+Coffeer	d	1	Corona NY
+Coffee Rani	d	1	Covington LA
+Coffee Rani - Mandeville	d	1	Mandeville LA
+Coffee Records	d	1	Malvern AR
+Coffee Regatta	d	1	Hollywood FL
+Coffee Religion	d	1	Las Vegas NV
+Coffee Renaissance	d	1	Portland OR
+Coffee Republic & Bakery	d	1	Cornelius NC
+Coffee Republic Denver	d	1	Denver NC
+Coffee Republic Georgetown	d	1	Washington DC
+Coffee Republic Matthews	d	1	Matthews NC
+Coffee Republic Mooresville	d	1	Mooresville NC
+Coffee Republic—No Sleep Club	d	1	Bend OR
+Coffee Rescue	d	1	Portage MI
+Coffee Reserves USA	d	1	Springfield VT
+Coffee Ride Cafe	d	1	Nyack NY
+Coffee Ridge	h	1	Johnson City TN
+Coffee Rig	d	1	Hawkins TX
+Coffee Road Animal Hospital & Pet Resort	o	1	Bakersfield CA
+Coffee Road Veterinary Clinic	o	1	Modesto CA
+Coffee Roast	d	1	Lincoln MA
+The Coffee Roaster Caf	d	1	Overland Park KS
+The Coffee Roaster Cafe	d	1	Overland Park KS
+Coffee Roasters	d	1	Kasilof AK
+The Coffee Roaster's House	d	1	Ewell MD
+Coffee Roasters of the Kennebunks	d	1	Kennebunk ME
+The Coffee Roasting Company at Bittersweet	d	1	Louisville CO
+Coffee Rocket	d	1	Los Angeles CA
+Coffee Roma	d	1	Oakland CA
+Coffee Romance	d	1	Portland OR
+Coffee Roo	d	1	Greenbrae CA
+The Coffee Roost	d	1	Laurens SC
+Coffee Round Up	d	1	Eden TX
+Coffee Royal	d	1	Chicago IL
+Coffee Royale	d	1	Princeton KY
+Coffee's	o	1	Sacramento CA
+Coffee Salon	d	1	Miami FL
+The Coffee Saloon	d	1	Chowchilla CA
+Coffee Sanctuary	d	1	Boulder CO
+Coffee's Antiques	o	1	Sunbury OH
+Coffee Sarap	d	1	Denver CO
+Coffee's Automotive Center	o	1	Old Forge PA
+Coffee & Sawdust	o	1	Wells River VT
+Coffee's Beauty & Style	d	1	Tampa FL
+Coffee's Boilin' Pot	d	1	Madisonville LA
+Coffees Carmen	d	1	Pahokee FL
+The Coffee Scene Prince Charles	d	1	Fayetteville NC
+Coffee Schak	d	1	Lampasas TX
+Coffee Science	d	1	New Orleans LA
+Coffee's Cookieballs	d	1	Madisonville LA
+The Coffee Scoop, LLC	d	1	Pipersville PA
+Coffees Country Market and Catering	g	1	Old Lyme CT
+The Coffee's Crib	d	1	Woodland Hills CA
+Coffee-serv	d	1	Philadelphia PA
+Coffee Service	d	1	Hazleton PA
+Coffee's Gym	o	1	Marietta GA
+Coffee Shack Brew and Q	d	1	Peyton CO
+Coffee Shack Coffee Roasters & Cafe	d	1	Heath OH
+Coffee Shack Coffee Roasters_North Shore	d	1	Buckeye Lake OH
+The Coffee Shack DBA	d	1	Parachute CO
+Coffee Shack PSJ	d	1	Port St Joe FL
+Coffee Shark	d	1	Austin TX
+The Coffee Shelf	d	1	Chapin SC
+The Coffee Shelter	d	1	Vinita OK
+The Coffee Ship	d	1	Shiprock NM
+Coffee Shop 831	d	1	Honolulu HI
+The Coffee Shop Ackerman	d	1	Ackerman MS
+Coffee Shop and Bakery	d	1	Decatur IL
+Coffee Shop And Grill	d	1	Tivoli TX
+Coffee Shop and Mexican Grocery	d	1	Jamaica NY
+The Coffee Shop and More	d	1	Luverne AL
+The Coffee Shop And Sweet Surprises	d	1	Faribault MN
+Coffee Shop As	d	1	Lawrenceville GA
+The Coffee Shop at Big Tasty's BBQ LLC	d	1	Franklinville NY
+Coffee Shop At Central Islip LIRR	d	1	Central Islip NY
+The Coffee Shop at GSC	d	1	Oakwood GA
+The Coffee Shop at Lake Cypress Springs	d	1	Scroggins TX
+The Coffee Shop at Ridgewood	d	1	Youngstown OH
+The Coffee Shop at Seaside	d	1	Seaside OR
+The Coffee Shop at the Hotel Sturgis	d	1	Sturgis SD
+Coffee Shop - Ave U	d	1	Brooklyn NY
+The Coffee Shop Bakery	d	1	Galt CA
+Coffee Shop Bowling Green	d	1	Bowling Green KY
+Coffee Shop Cafe Llc	d	1	Imboden AR
+The Coffee Shop Carey	d	1	Carey OH
+Coffee Shop Central City	d	1	Central City KY
+The Coffee Shop, Co	d	1	Charlottesville VA
+Coffee Shop COFY	d	1	Kennesaw GA
+Coffee Shop Corner	d	1	Carlsbad CA
+Coffee Shop - Denver	d	1	Denver CO
+The Coffee Shop Eupora	d	1	Eupora MS
+The Coffee Shop Exchange by Coffee Malem	d	1	Cherry Hill NJ
+Coffee Shop Express	d	1	Brooklyn NY
+The Coffee Shop formerly El Chanate Coffee Co. Co	d	1	Las Cruces NM
+Coffee Shop Gallery	d	1	Vermillion SD
+Coffee Shop-Glasgow	d	1	Glasgow KY
+Coffee Shop GOFFEES	d	1	Houston TX
+The Coffee Shop, LLC	d	1	Broadus MT
+The Coffee Shop Lounge	d	1	New York NY
+Coffee Shop Madisonville	d	1	Madisonville KY
+coffee shop Mullins	d	1	Mullins SC
+The Coffee Shop NE	d	1	Minneapolis MN
+Coffee Shop Of Horrors	d	1	Montverde FL
+Coffee Shop of River Falls	d	1	River Falls WI
+The Coffee Shop on Madison	d	1	Cincinnati OH
+The Coffee Shop on Monroe	g	1	Livingston AL
+The Coffee Shop on Wooster	d	1	Cincinnati OH
+Coffee Shoppe - Addison Student Center	d	1	Hobe Sound FL
+Coffee Shoppe at 30A	d	1	Santa Rosa Beach FL
+Coffee Shoppe Building 171	d	1	Sacramento CA
+The Coffee Shoppe Burnsie's	d	1	Naugatuck CT
+The Coffee Shopping Network	d	1	Greenville SC
+The Coffee Shop Roasters	d	1	Opelika AL
+The Coffee Shop - Seneca MO	d	1	Seneca MO
+Coffee Shop Taqueria Llc	d	1	New York NY
+The Coffee Shop Williamstown	d	1	Williamstown MA
+Coffee Shot	d	1	New York NY
+Coffee Shrub Coffee Warehouse	o	1	Oakland CA
+Coffee Signal	d	1	Los Angeles CA
+Coffee Sknobs	d	1	Knob Noster MO
+Coffee Slasticarna Drina	d	1	Chicago IL
+Coffee & Smoothies Indulgence	d	1	Baltimore MD
+Coffee Snack and Tobacco Shack	o	1	Webster MA
+Coffee & Sneakers	d	1	Newburgh NY
+The Coffee Snob	d	1	Bonita Springs FL
+Coffee Snobb LLC	d	1	Pueblo West CO
+The Coffee Snob Roaster	d	1	Leesburg FL
+Coffee Snobs	d	1	Powder Springs GA
+Coffee Society Cafe	d	1	La Vista NE
+Coffees Of The World	d	1	San Diego CA
+Coffee Soletto	d	1	Beverly Hills CA
+Coffee Solutions, Llc	d	1	Omaha NE
+Coffee Source	d	1	Studio City CA
+Coffee South	d	1	Boston MA
+Coffee Spanked	d	1	Rockport TX
+Coffee Speaks Co	d	1	Highland Park IL
+Coffee Specialty Wholesale	d	1	Sibley LA
+Coffee + Spice	d	1	Greenville NC
+Coffee Spirit	d	1	Cliffside Park NJ
+The Coffee Spoon	d	1	Williamsburg MI
+The Coffee Spot and hungry drive thru	d	1	Lakeside OR
+The Coffee Spot and More	d	1	Detroit MI
+The Coffee Spot at Tigerville	d	1	Taylors SC
+Coffee Spot Co	d	1	Elk Grove CA
+Coffee Spot Gelato	d	1	Brooklyn NY
+Coffee Spot on Main	d	1	Williamsburg KY
+Coffee Squad	d	1	Kennewick WA
+Coffee Squared	d	1	Pleasanton KS
+Coffeessions, Coffeehouse And Winebar	d	1	Wheeling IL
+Coffee Stain	d	1	Brooklyn NY
+Coffee Stains	d	1	Battle Mountain NV
+Coffee.Stains.trailer	d	1	Battle Mountain NV
+Coffee Stand At The D	d	1	Las Vegas NV
+The Coffee Stand by The Lost Bean	d	1	Irvine CA
+The Coffee Stand Kirkland	d	1	Kirkland WA
+Coffee Station #1	d	1	Pilot Rock OR
+The Coffee Station II	d	1	Bethel Twp PA
+Coffee Station Lb	d	1	Lebanon NJ
+Coffee Station Roastery	d	1	Greensboro GA
+Coffee's Tax Service	o	1	Kenbridge VA
+The Coffee Steamer	d	1	Forrest IL
+The Coffee Steamer Trailer	d	1	Fairbury IL
+Coffee Stop Bakery	d	1	Ridge Spring SC
+Coffee Stop Drive-Thru & Mobil in Castaic	d	1	Castaic CA
+The Coffee Stoplian	d	1	Lower Burrell PA
+The Coffee Stop West Maui	d	1	Lahaina HI
+The Coffee Store In Napili	d	1	Lahaina HI
+The Coffee Store Napili	d	1	Lahaina HI
+Coffee Story	d	1	Flushing NY
+Coffee Story by Barakah Brews	d	1	Aurora CO
+Coffee Street Bakery	d	1	Greenville SC
+Coffee Street Bistro	d	1	Winston Salem NC
+Coffee Street Fitness & Dance	o	1	Lanesboro MN
+Coffee Street Inn	h	1	Lanesboro MN
+Coffee Studio 208	d	1	Boise ID
+Coffee Support	g	1	Phoenix AZ
+Coffee Surf	d	1	Toms River NJ
+Coffee Surf Sea Bright	d	1	Sea Bright NJ
+Coffeesweet Inc	g	1	Brooklyn NY
+Coffee & Sweets	d	1	Amarillo TX
+Coffee & Sweets Bar Aperitivo	d	1	Woodstock GA
+Coffee Sweets & Treasures	d	1	Blue Eye MO
+The Coffee Syndicate	d	1	Gatlinburg TN
+Coffee Systems of North America	d	1	Pompano Beach FL
+Coffee TAB	d	1	Seattle WA
+The Coffee Table and Lounge	d	1	Eagle Rock CA
+Coffee Table Cafe	d	1	Hyannis MA
+The Coffee Table Cafe, Inc	d	1	Forestdale MA
+The Coffee-Table Coffeehouse Columbus,Ohio	d	1	Columbus OH
+Coffeetails	d	1	Milwaukee WI
+The Coffee Tale	d	1	Huntington Beach CA
+The Coffee Talk Bakery	d	1	Waukesha WI
+Coffee T and Bagels	d	1	New York NY
+Coffee & Tanning	o	1	Wheeling WV
+Coffee & Tanning Hot Spot	o	1	Wheeling WV
+Coffee Tauk	d	1	Montauk NY
+Coffee + Tea	d	1	Bloomington MN
+Coffee Tea &amp Beyond Inc	d	1	San Diego CA
+Coffee, Tea, and Empathy	d	1	Las Vegas NM
+Coffee Tea and Soups	d	1	Moorestown NJ
+Coffee Tea And Thee	d	1	Sebring FL
+Coffee, Tea And Tulips	d	1	Mission Viejo CA
+Coffee & Tea & Bakery	d	1	Dayton OH
+Coffee & Tea Bar Holdings, Llc	d	1	Northbrook IL
+Coffee Tea & Books	d	1	Bedford TX
+Coffee Tea Chocolates	d	1	New York NY
+Coffee & Tea Collective	d	1	San Diego CA
+Coffee Tea & Company	d	1	Philadelphia PA
+Coffee-Tea Equipment Doctor	o	1	Tampa FL
+Coffee & Tea Exchange	d	1	Chicago IL
+Coffee & Tea Express	d	1	Glendale AZ
+Coffee & Tea House of Key West	d	1	Key West FL
+Coffee & Tea Junkie	d	1	Dallas TX
+Coffee & Tea Market	d	1	Winter Park CO
+Coffee, Tea or Me?	d	1	Las Vegas NV
+Coffee-Tea-Pastries	d	1	Fairport NY
+Coffee, Teas, and Thee	d	1	York PA
+Coffee Tease	d	1	Draper UT
+Coffee & Tea Traders	d	1	Alameda CA
+Coffee Tea & U	d	1	College Park GA
+Coffee & Tea Works	d	1	Flowood MS
+Coffee & Tea Zone	d	1	Colorado Springs CO
+Coffee Tech Espresso Machine Repair	o	1	Hickory NC
+Coffee Technologies Inc	o	1	Loveland CO
+Coffee That Helps	d	1	Monroeville PA
+Coffee That Matters by Phoenix Roasters	d	1	Duluth GA
+The Coffee That Pays	d	1	Lithonia GA
+Coffee Theorem	d	1	Parker CO
+Coffee Therapy Atlanta	d	1	Atlanta GA
+The Coffee Thief	d	1	Damascus VA
+Coffee & Things	d	1	Orangeburg SC
+Coffee Thrift & Gift	d	1	Pembina ND
+Coffeetiki Llc	d	1	Brooklyn NY
+Coffee Til Cocktails Boutique	o	1	Temecula CA
+Coffee ‘Til Wine Cafe & Market	d	1	Okauchee WI
+Coffee Time 2.0!	d	1	Tuscumbia AL
+Coffee Time Bake Shop	d	1	Salem MA
+Coffeetime Bottled Water And Coffe Service	d	1	Albuquerque NM
+Coffee Time (CT83)	d	1	Alamo TX
+Coffee Time Daily	d	1	San Diego CA
+Coffee Time Deli	d	1	San Diego CA
+Coffee Time Donuts	d	1	Compton CA
+Coffee Time Inc	d	1	Lutz FL
+Coffee Time Office Coffee Service	d	1	Nashport OH
+Coffee Time of Newnan	d	1	Grantville GA
+Coffee Times Coffee House	d	1	Lexington KY
+Coffee Times Donuts	d	1	Los Angeles CA
+Coffee Times Drive-Thru	d	1	Kalispell MT
+Coffee Times Drive-Thru Espresso	d	1	Tucson AZ
+Coffee Times Inc	d	1	Lexington KY
+Coffeeto	d	1	Springdale AR
+Coffee To A Tea By Cake Square	d	1	Greenville SC
+Coffee to Cocktails Boutique	o	1	Mont Belvieu TX
+Coffee To Go-Drive Thru	d	1	Great Falls MT
+Coffee Tomo	d	1	Los Angeles CA
+Coffee Tomo Irvine	d	1	Irvine CA
+Coffee Toms	d	1	New York NY
+Coffeeton	d	1	Somerton AZ
+Coffee Too	d	1	Issaquah WA
+Coffeetopia	d	1	Santa Cruz CA
+Coffee To The People	d	1	San Francisco CA
+Coffee Touch	d	1	Apopka FL
+Coffee Town USA	d	1	Lake Elsinore CA
+The Coffee Trade	d	1	Avon CT
+The Coffee Trailer	d	1	Severna Park MD
+Coffee Train	d	1	Dalton GA
+Coffee Trap	d	1	Vancouver WA
+The Coffee Trappe	d	1	Trappe MD
+Coffee Treats	d	1	Louisville KY
+Coffee Tree Books	o	1	Morehead KY
+The Coffee Tree Books & Brew	d	1	Huntsville AL
+Coffee Tree & Bop	d	1	Seattle WA
+Coffee Tree Cafe	d	1	Lapeer MI
+Coffee Tree Lounge	d	1	Flushing NY
+Coffee Tree Plaza	o	1	Vacaville CA
+Coffee Tree Poke	d	1	Seattle WA
+Coffee Tree Ridge	d	1	Maumee OH
+The Coffee Tree Roasters- Alcoa	d	1	Pittsburgh PA
+Coffee Tree Roasters - Latrobe	d	1	Latrobe PA
+Coffee Tree & Tea Leaves	d	1	Chicago IL
+Coffee Tree Where Good Things	d	1	Loveland CO
+CoffeeTrend	d	1	Houston TX
+Coffee Truck Guy	d	1	New York NY
+Coffee Trunk	d	1	Omaha NE
+Coffee Tur.co	d	1	Boston MA
+Coffee Turquoise	d	1	Spring TX
+Coffee Tyme	d	1	Oroville CA
+Coffee Tyme At The Mall	d	1	Cape May NJ
+Coffee U	d	1	Frisco TX
+Coffee Unique	d	1	Bronxville NY
+Coffee Uniting People - CUP	d	1	Tampa FL
+Coffee Unlimited	d	1	Chicago IL
+Coffee Uplifts People	d	1	Brooklyn NY
+Coffee Up Roastery | FULLERTON	d	1	Fullerton CA
+Coffee Van Go	d	1	Lake Mills WI
+The Coffee Vault and More	d	1	Folkston GA
+Coffee Vault CCS	d	1	Bonney Lake WA
+Coffee Veterinary Hospital	o	1	Manchester TN
+Coffeeville Building Supply	o	1	Coffeeville AL
+Coffee & Vinyl	d	1	New York NY
+Coffee Waffle	d	1	Clint TX
+Coffee & Waffle Bar	d	1	Los Angeles CA
+Coffee Wafflee	d	1	San Francisco CA
+The Coffee Wagon	d	1	Lake Jackson TX
+CoffeeWalk YogurTalk	d	1	Los Angeles CA
+Coffee Was Black	d	1	Atlanta GA
+Coffee & Water Lab	d	1	San Jose CA
+Coffee Wave	d	1	Poway CA
+Coffee Waves	d	1	Corpus Christi TX
+Coffee Waves Flour Bluff	d	1	Corpus Christi TX
+Coffee Waves Port Aransas	d	1	Port Aransas TX
+Coffee Waves Trailer	d	1	Corpus Christi TX
+The Coffee Way Cafe	d	1	Wurtsboro NY
+The Coffee Well	d	1	Giddings TX
+The Coffee Wench	d	1	Alma WI
+Coffee Werks - Milwaukee Division	o	1	Waukesha WI
+Coffee Wesleyan Church	d	1	Mershon GA
+Coffee Wharf	d	1	Levittown PA
+The Coffee Wheel	d	1	Santa Fe NM
+Coffee Whipped	d	1	Huntington Beach CA
+Coffee Whipped Cafe	d	1	Rockwood TN
+Coffee Window Waikiki	d	1	Honolulu HI
+Coffee with a Beat	d	1	Oakland CA
+Coffee With A Conscience	d	1	Milwaukee WI
+Coffee With A Thrift	o	1	Bourne MA
+Coffee with Cars - Dripping Springs	d	1	Dripping Springs TX
+Coffee With Crystal	o	1	Punta Gorda FL
+Coffee with Frida	d	1	Wimauma FL
+Coffee With Jesus	d	1	Lakeland FL
+Coffee With Love	d	1	Fort Myers Beach FL
+Coffee With Milk	d	1	Brooklyn NY
+coffee with t	d	1	Stevenson MD
+Coffee Wizards	d	1	Post TX
+Coffee Wonk	d	1	Kansas City MO
+Coffeewood Cottage	d	1	Lafayette LA
+Coffee World LLC	d	1	Centre AL
+The Coffee - Wynwood	d	1	Miami FL
+Coffee X	d	1	Albert Lea MN
+The Coffee Xchange on 42	d	1	Asheboro NC
+Coffee Xchange, Randolph Community College	d	1	Asheboro NC
+Coffee Xpresso	d	1	Litchfield IL
+Coffee Y’all	d	1	Gulfport MS
+Coffee Y'all Espresso - Gulfport	d	1	Gulfport MS
+Coffee Yan & Paws Co	d	1	Frisco TX
+Coffeezaun Espresso	d	1	Tacoma WA
+Coffee Zeit	d	1	Philadelphia PA
+Coffee Zon	d	1	Indianapolis IN
+Coffee Zona	d	1	Phoenix AZ
+Coffee Zone Bistro	d	1	McAllen TX
+Coffee zone dunedin 34698	d	1	Dunedin FL
+Coffee Zon inside IU Health Methodist Hospital	d	1	Indianapolis IN
+Coffe Fit 305	d	1	Miami FL
+The Coffeholic	d	1	Fort Irwin CA
+Coffein Coffee Co., Llc	d	1	Clovis CA
+Coffeine	d	1	New York NY
+Coffel's Family Market	g	1	Montpelier IN
+Coffelt Candy	d	1	Springfield OH
+Coffelt Country Craft Village	o	1	Branson MO
+Coffe Mill	d	1	Neshkoro WI
+Coffeol Roasting	d	1	Watsonville CA
+Coffe Pho 77	d	1	Ottumwa IA
+The Coffer	o	1	Sparks NV
+The Coffer Cards & Collectibles	o	1	Carson City NV
+Coffer Custom Remodeling	o	1	Blaine MN
+The Coffery	d	1	Shreveport LA
+Coff E’s Cafe and More Tonawanda	d	1	Tonawanda NY
+Coffetime	d	1	Ontario CA
+Coffe Town	d	1	Amity OR
+Coffe with a Conscience	d	1	Milwaukee WI
+Coffey Automotive	o	1	St Charles MO
+Coffey Automotive Group Inc	o	1	Atlanta GA
+Coffey Body Shop	o	1	Hokes Bluff AL
+Coffey Can Fix It	o	1	Mint Hill NC
+Coffey Center	e	1	Trinity AL
+Coffey & Co	o	1	Lincoln NE
+The Coffey Co Coffee Roaster	d	1	Riverside CA
+Coffey Co. Jail	d	1	Burlington KS
+Coffey Construction	o	1	Chicago IL
+Coffey County Historical Society and Museum	e	1	Burlington KS
+Coffey County Honda	o	1	New Strawn KS
+Coffey County OK Kids	h	1	Burlington KS
+Coffey County Veterinary Services	o	1	Waverly KS
+Coffey Cove	h	1	Jamaica Beach TX
+Coffey Creek Cafe	d	1	Charlotte NC
+Coffey Creek Ranch	h	1	Santa Rosa CA
+Coffey Customs LLC	o	1	Andrews NC
+Coffey Dance Center	o	1	East Bridgewater MA
+Coffey & Donuts	d	1	Moorpark CA
+Coffeyeh	d	1	Cedar Park TX
+Coffey Farms	o	1	Monticello KY
+Coffey Farms Sweet Corn & Veggies	g	1	Ashmore IL
+Coffey Farms - The Farm Stand	d	1	Brownsboro TX
+Coffey Furniture	o	1	Granite Falls NC
+Coffey Guy Lionell	d	1	Memphis TN
+Coffey Hall	h	1	Chicago IL
+The Coffey Haus	d	1	Luverne MN
+The Coffey House Bed & Breakfast	h	1	East Marion NY
+CoffeyJet Sales	o	1	Casper WY
+Coffey Machinery	o	1	Amsterdam NY
+Coffey Men	o	1	Provincetown MA
+Coffey Motors	o	1	Davisburg MI
+Coffey Mountain	d	1	Monticello KY
+Coffey Music	o	1	Westminster MD
+The Coffey Pot	d	1	Claremont NC
+Coffey Realty & Auction	o	1	Springville IN
+Coffey Rest Area	d	1	Coffey MO
+Coffey Rocket Marine Detailing	o	1	Melbourne FL
+Coffey Sales, LLC (Knives)	o	1	Granite Falls NC
+Coffey's Alignment Center	o	1	Centralia IL
+Coffey's Auctions	o	1	Richmond IN
+Coffeys Automotive Rockwell	o	1	Rockwell NC
+Coffey's Auto Repair & Salmon Qwik Lube	o	1	Salmon ID
+Coffey's Auto Repair & Service	o	1	Salisbury NC
+Coffey's Body Shop	o	1	Buena Vista VA
+Coffeys Clearance	o	1	Jamestown KY
+Coffey's Cliff	d	1	Chattanooga TN
+Coffey's Country Store	o	1	Miami FL
+Coffey's Custom Cobras	o	1	Noblesville IN
+Coffeys Deals N Steals Consignment	o	1	Edmonton KY
+Coffey Seed Company	d	1	Plainview TX
+Coffey's Garage	o	1	Fishersville VA
+Coffey's General Store and Deli	d	1	Treadway TN
+Coffey's Hair Salon	o	1	Castle Shannon PA
+Coffey’s Irish Pub	d	1	Murfreesboro TN
+Coffey's Produce	g	1	Hudson NC
+Coffey's Pumpkin Patch	d	1	Ashmore IL
+Coffey Stadium	e	1	Fairfax VA
+Coffey's Towing	o	1	Dayton OH
+Coffey's Used Cars	o	1	Greensburg KY
+Coffey's Vet Center	o	1	Columbia KY
+Coffey & Thompson Art Gallery, Frame And Design	o	1	Charlotte NC
+Coffey Tire & Brake Tire Pros	o	1	Dumas TX
+Coffey Towing	o	1	Burlington NC
+Coffeyville Ace Hardware	o	1	Coffeyville KS
+Coffeyville Aviation Heritage Museum	e	1	Coffeyville KS
+Coffeyville Coffee Co. at Hersh's	d	1	Coffeyville KS
+Coffeyville Fast Lube	o	1	Coffeyville KS
+Coffeyville Football Foster Athletic Complex	e	1	Coffeyville KS
+Coffeyville Gun Werkz	o	1	Coffeyville KS
+Coffeyville Hospitality Llc	h	1	Coffeyville KS
+Coffeyville Livestock Kitchen	d	1	Coffeyville KS
+Coffeyville Optic Shop	o	1	Coffeyville KS
+Coffeyville Parks and Places	o	1	Coffeyville KS
+Coffeyville Resources Nitrogen	d	1	Pauls Valley OK
+Coffeyville Taco Mayo	d	1	Fort Smith AR
+Coffeyville Tire and Auto	o	1	Coffeyville KS
+Coffi	d	1	Port Huron MI
+Coffia	d	1	Cincinnati OH
+The Coffia Shop	d	1	Blanco TX
+Coffield Oil Co Inc	f	1	Durand MI
+Coffield's Shaved Ice Bistro	d	1	Rockdale TX
+The Coffie Shop Beauty Salon	o	1	Belle Glade FL
+Coffin and Trout Fine Jewelers	o	1	Chandler AZ
+Coffinated Coffee	d	1	La Puente CA
+Coffin Automotive Repair Service	o	1	Eugene OR
+The Coffin Bar	d	1	Lancaster PA
+The Coffin Bean & Co	d	1	Apollo PA
+Coffin Case	d	1	North Hollywood CA
+Coffin Cellars Winery	d	1	Webster NH
+The Coffin Club	e	1	Portland OR
+Coffin Coffee Company	d	1	Rensselaer IN
+Coffin Creations Nail Studio	o	1	Marinette WI
+Coffin Creek	e	1	Eastvale CA
+Coffin Donald	d	1	Guthrie OK
+Coffin Field	e	1	Brewer ME
+Coffin Golf Club	o	1	Indianapolis IN
+Coffing's Detail Service Llc	o	1	Abbeville SC
+Coffin Gunsmithing	o	1	Victor MT
+The Coffin Hammond House	h	1	Richland GA
+Coffin House	e	1	Newbury MA
+Coffin House Coffee	d	1	Concord NC
+Coffin House Museum	e	1	Newbury MA
+The Coffin Junkie	o	1	Las Vegas NV
+The Coffin Muffler	o	1	Visalia CA
+Coffins Corner	o	1	Grand Island NE
+Coffin's General Store	f	1	Portage ME
+Coffins Grove County Park	h	1	Manchester IA
+Coffin Shoe Co	o	1	Knoxville TN
+Coffin Sports Complex	e	1	Lawrence KS
+Coffinwood	o	1	Pahrump NV
+Coffi Vape	o	1	North Charleston SC
+Coffiyeh	d	1	Clifton NJ
+Coffman	o	1	Mableton GA
+Coffman Auto Glass & Upholstery	o	1	Wyoming MI
+Coffman Automotive Inc	f	1	Tyler TX
+Coffman Carpet	o	1	Yorkville IL
+Coffman Carpets	o	1	Crystal Lake IL
+Coffman & Coffman	o	1	Nashville TN
+Coffman Computer Consultants	o	1	Mount Pleasant TX
+Coffman Corvette	o	1	Mansfield OH
+Coffman Cove Adventures	e	1	Coffman Cove AK
+Coffman Customs	o	1	Canyon TX
+Coffman Drug Store	p	1	Litchfield IL
+Coffman Farms	g	1	Croswell MI
+Coffman GMC	o	1	Montgomery IL
+Coffman Home Decor	o	1	Elkton KY
+Coffman International	o	1	Dothan AL
+Coffman Oil Co	o	1	Morristown TN
+Coffman Outdoors	o	1	Sullivan MO
+Coffman Pro Hardware and Camp Supply	o	1	Mackinaw City MI
+Coffman Properties Llc	d	1	Colonial Beach VA
+Coffman Reserve	h	1	Elkmont AL
+Coffman's	o	1	Louisville KY
+Coffman's Auto Repair	o	1	Ravenna OH
+Coffman's Body Shop	o	1	Cedar Falls IA
+Coffman's Diesel Service	o	1	Iron City TN
+Coffman's Exhaust Systems	o	1	Ukiah CA
+Coffmans Family Treasures	o	1	Salem MO
+Coffman's Flowers and Home	o	1	Sallisaw OK
+Coffman's Flower Studio	o	1	Franklin IN
+Coffman's Garage	o	1	Mt Juliet TN
+Coffman's Home Furnishings	o	1	Jackson TN
+Coffman's Mens Wear	o	1	Greenville NC
+Coffmans Service	o	1	Warminster PA
+Coffman's Service Station	o	1	Warminster PA
+Coffman's Snack Bar	d	1	Middle River MD
+Coffman's Truck Service	o	1	Danville IL
+Coffman Tack	o	1	Orlando FL
+Coffman Tires +	o	1	Seminole OK
+Coffman Trailer Sales and Feed	o	1	Amarillo TX
+Coffman Truck Sales, INC	o	1	Montgomery IL
+Coffman Union Theater - University of Minnesota	e	1	Minneapolis MN
+Coffman Woodland Services	o	1	Corydon IN
+Coffney M Hair Salon	o	1	Dallas TX
+Coffree Shop	d	1	Pierre SD
+Coffrin Diamond Jewelers	o	1	Sarasota FL
+Coffrin Hall	h	1	Middlebury VT
+Coffs	o	1	Dallas TX
+Coffy Cafe	d	1	Washington DC
+Coffy Creations Photography	o	1	Ashland OH
+Coffyn Pyes	d	1	Atlanta GA
+Cofi Cafe	d	1	Bronx NY
+C of I College Store	o	1	Caldwell ID
+Cofield Alternator & Starter	o	1	Rainbow City AL
+Cofield Corvettes	o	1	Summerville SC
+Cofield Hand Carwash	o	1	Portsmouth VA
+Cofield's Beauty Salon	o	1	Franklin VA
+Cofiell's Sport and Power Equipment	o	1	Glastonbury CT
+Cofilia	d	1	Los Angeles CA
+Cofini's	o	1	Spokane WA
+Cofino Flowers of Miami	o	1	Hialeah FL
+Cofismo	d	1	El Paso TX
+Cofitel	o	1	Charlotte NC
+Cofitness	o	1	Miami FL
+Cofixrx	o	1	Bloomfield Hills MI
+Coflin Refrigeration & Appliance	o	1	Appomattox VA
+COFO Civil Rights Education Center	e	1	Jackson MS
+Coformas	o	1	North Miami FL
+Cofre Consignment	o	1	Raleigh NC
+Cof Solutions	o	1	Patoka IN
+Coft Coffee & Tea	d	1	Chino CA
+Cof-tea Co Inc	d	1	Beverly NJ
+C&O Furniture & Mattress	o	1	Eynon PA
+Cofy Station	d	1	Portland OR
+Cofywa	d	1	Bellingham WA
+Coffee Agora	d	1	
+Coffee Cruiser	d	1	
+Coffee House 46	d	1	
+Coffeeist Studios	d	1	
+Coffee Pot Spring Campground	h	1	
+Coffee Shack Farms Store	g	1	
+Coffee shop with crazy view	d	1	

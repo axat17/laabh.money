@@ -1,0 +1,732 @@
+Premium Auto Sales	o	13	Phenix City AL;Concord CA;Turlock CA
+Premium Matcha Cafe Maiko	d	9	San Antonio TX;Frisco TX;Honolulu HI
+Premium Barbershop	o	8	New York NY;Dumas TX;Newark NJ
+Premium Automotive	o	7	Overland MO;Houston TX;Aurora CO
+Premium Motors	o	7	Gibsonia PA;Miami FL;Odessa TX
+Premium Auto Detailing	o	6	Colorado Springs CO;Boston MA;Attica IN
+Premium Auto Group	o	5	Humble TX;Glendale CA;Hollywood FL
+Premium Auto Care	o	4	Plano TX;Odessa TX;Reno NV
+Premium Auto Repair	o	4	Hermitage TN;Tampa FL;Gambrills MD
+Premium Autos	o	4	Norco CA;Dallas TX;Porterville CA
+Premium Auto Service	o	4	Denver CO;Belmont CA;Arlington TX
+Premium Cuts	o	4	Fairborn OH;Detroit MI;Downers Grove IL
+Premium Cuts Barber Shop	o	4	New York NY;Fort Wayne IN;Lower Southampton Twp PA
+Premium Parking	t	4	New Orleans LA;Pittsburgh PA;San Diego CA
+Premium Tires	o	4	Riverside CA;Kissimmee FL;Whittier CA
+Premium Wireless	o	4	Miami FL;Kansas City MO;Amarillo TX
+Premium Auto Body	o	3	Jackson MO;Los Angeles CA;Paterson NJ
+Premium Auto Glass	o	3	Miami FL;Englewood CO;Glendale AZ
+Premium Auto Parts	o	3	Boca Raton FL;Salt Lake City UT;Rosemead CA
+Premium Cabinets	o	3	Houston TX;Santa Ana CA;Topeka KS
+Premium Collision Center	o	3	Van Nuys CA;Terra Alta WV;Los Angeles CA
+Premium Cutz Barbershop	o	3	San Jose CA;Phoenix AZ;Ypsilanti MI
+Premium Hand Car Wash	o	3	Houston TX;Los Angeles CA;Johnsburg IL
+Premium Lounge	o	2	Jersey City NJ;Copiague NY
+Premium Lounge	d	1	Miami FL
+Premium Lube Express	o	3	California City CA;Miami FL;Plymouth MI
+Premium Nutrition	o	2	Socorro TX;Bellevue NE
+Premium Nutrition	d	1	Hollywood FL
+Premium Pizza	d	3	Somerville MA;San Jose CA;Chicago IL
+Premium Spas & Billiards	o	3	Fredericksburg VA;Fairfax VA;McLean VA
+Premium Stitches	o	3	Raleigh NC;Toledo OH;Columbus OH
+Premium Supermarket	g	3	New York NY;Jackson Heights NY;Brooklyn NY
+Premium Window Tint	o	3	Phoenix AZ;Los Angeles CA;Sacramento CA
+Premium Athletes	o	2	St Charles IL;Roselle IL
+Premium Auto	o	2	Hayward CA;Ogden UT
+The Premium Barber Lounge	o	2	Bourbonnais IL;Vista CA
+Premium Barbers	o	2	Anaheim CA;Salinas CA
+Premium Building Products	o	2	West Salem OH;Kennett Square PA
+Premium Car Detailing	o	2	Columbia SC;Akron OH
+Premium Car Wash	o	2	Dawsonville GA;Granbury TX
+Premium Coffee	d	2	Cutler Bay FL;Boonsboro MD
+Premium Collision	o	2	Bethel Park PA;Harlingen TX
+Premium Detailing	o	2	Garden City KS;Canton MA
+Premium Distributors	g	1	Washington DC
+Premium Distributors	d	1	Marietta GA
+Premium E-Cigs & Vapor Shop	o	2	Camillus NY;Clay NY
+Premium Finance	o	2	Stanton CA;Costa Mesa CA
+Premium Foods	g	2	Houston TX;Brooklyn NY
+Premium Golf Cart Co	o	2	Saint Augustine FL;St Augustine FL
+Premium Hardwoods Inc	o	2	Big Clifty KY;Auburn Hills MI
+Premium Hospitality Llc	h	2	Georgetown SC;Crossett AR
+Premium Kicks	o	2	Grand Rapids MI;Columbus OH
+Premium Liquors	o	2	Missouri City TX;Fishers IN
+Premium Market	g	1	Miami FL
+Premium Market	o	1	Springfield TN
+Premium Mattress Outlet	o	2	Winter Park FL;Mesa AZ
+Premium Nails and Spa	o	2	Longmont CO;Charleston SC
+Premium Nail Spa	o	2	Concord NC;Charlotte NC
+Premium Nails & Spa	o	2	Charlotte NC;Bolingbrook IL
+Premium Pet Health	o	2	Smithfield VA;Orange City IA
+Premium Pharmacy Inc	p	2	Flushing NY;Miami FL
+Premium Rapid Lube	o	2	Bryan TX;College Station TX
+Premium Roots New York	o	2	Brooklyn NY;Cornwall NY
+Premium Seafood	d	2	Annapolis MD;Philadelphia PA
+Premium Selectives	o	2	Norcross GA;Peachtree Corners GA
+Premium Steaks And Seafood	d	2	Jacksonville FL;Riverdale GA
+Premium Steap	d	1	Philadelphia PA
+Premium Steap	g	1	Powell OH
+Premium Suit Bespoke Tailors	o	2	Fullerton CA;Brea CA
+Premium Sweets & Restaurant	d	2	New York NY;Bronx NY
+Premium Tire Service	o	2	Stafford TX;Portland OR
+Premium Tire Shop	o	2	Phenix City AL;Orlando FL
+Premium Truck and Trailer Repair	o	2	Conley GA;Sunland Park NM
+Premium Vapor Company	o	2	Midland TX;Odessa TX
+Premium Wheel Straightening	o	2	Tacoma WA;Lakewood WA
+Premium Window Tinting	o	2	Virginia Beach VA;San Diego CA
+Premium Wood Designs	o	2	Palm Desert CA;Palm Springs CA
+Premium	o	1	Ewa Beach HI
+Premium 10	d	1	Columbia SC
+Premium1 Barber Llc	o	1	Roswell GA
+Premium 1 Barbershop	o	1	Kent WA
+Premium 1 Barbershop / Federal Way	o	1	Federal Way WA
+Premium 304 Detail & Ceramic Coatings	o	1	Boonsboro MD
+Premium 61 Auto Sales	o	1	Muhlenberg Twp PA
+Premium 70/70 Cigars	o	1	Westport MA
+Premium93	o	1	Atlanta GA
+Premium A-1 Salvage Yard	o	1	San Antonio TX
+Premium Accessories	o	1	Killeen TX
+Premium Alignment	o	1	Greenfield CA
+Premium Alternative Inc	d	1	Pasadena CA
+Premium and Exotic Wholesale	o	1	Bloomington IN
+Premium And Luxury Motor Cars	o	1	Carrollton TX
+Premium Apparel, Inc	o	1	Hallandale Beach FL
+Premium Apparel Shops	o	1	Nashville TN
+Premium Appliance & More	o	1	Victoria TX
+Premium Appliance Repair	o	1	Fort Worth TX
+Premium Appliance Repair, Inc	o	1	Chicago IL
+Premium Appliances	o	1	Philadelphia PA
+Premium Appliances Deerfield Beach	o	1	Deerfield Beach FL
+The Premium Aquarium	o	1	Salem OR
+Premium Aquatics	o	1	Edinburgh IN
+Premium Arc	o	1	San Francisco CA
+Premium Audio And Video Llc	o	1	Hampton GA
+Premium Audio Cables	o	1	Boyne City MI
+Premium Audio Llc	o	1	New Roads LA
+Premium Authentic Tamale Kitchen	d	1	Kalamazoo MI
+Premium Auto 1 LLC	o	1	Hartford CT
+Premium Auto Acceptance	o	1	Glenolden PA
+Premium Auto Body & Mechanic	o	1	Belmont CA
+Premium Auto Body & Repair	o	1	Hyannis MA
+Premium Auto Body Shop Llc	o	1	Monterey Park CA
+Premium Auto Brokers	o	1	Virginia Beach VA
+Premium Auto Care and Machine Shop	o	1	Pell City AL
+Premium Auto Center	o	1	Gaithersburg MD
+Premium auto center llc	o	1	Whitehall PA
+Premium Auto Choice	o	1	Miami FL
+Premium Auto Club	o	1	Sandy UT
+Premium Auto Collection	o	1	Chesapeake VA
+Premium auto collision	o	1	Bell Gardens CA
+Premium Auto Connection	o	1	Los Angeles CA
+Premium Auto Cosmetics	o	1	San Marcos TX
+Premium Auto Dealer Llc	o	1	Hollywood FL
+Premium Auto Den	o	1	Tampa FL
+Premium Auto Design	o	1	Oxford MI
+Premium Auto Detail	o	1	Placerville CA
+Premium Auto Elite	o	1	Houston TX
+Premium Auto Glass Inc	o	1	Arvada CO
+Premium Auto Glass of Colorado Springs	o	1	Colorado Springs CO
+Premium Auto Glass & Smog Check	o	1	Santa Rosa CA
+Premium Auto Glass Solution	o	1	San Francisco CA
+Premium Auto Group RD	o	1	Tampa FL
+Premium Auto Haven LLC	o	1	Phoenix AZ
+Premium Auto House	o	1	Derry NH
+Premium Auto II LLC	o	1	West Hartford CT
+Premium Auto LG	o	1	Chicago IL
+Premium Auto LLC	o	1	Greenwood IN
+Premium Automotive Center	o	1	Hialeah Gardens FL
+Premium Automotive Garage	o	1	Orange City FL
+Premium Automotive Repair	o	1	Valentine NE
+Premium Automotive Service Center	o	1	Fargo ND
+Premium Automotive Services	o	1	Edinburg TX
+Premium Automotive Services - Edinburg	o	1	Edinburg TX
+Premium Automotive Services - McAllen	o	1	McAllen TX
+Premium Auto OC	o	1	Irvine CA
+Premium Auto Outlet	o	1	Sewell NJ
+Premium Auto Parts Store	o	1	Richmond VA
+Premium Autoplex	o	1	Houston TX
+Premium Auto Refinish	o	1	Lorton VA
+Premium Auto Repair and Tire	o	1	St Petersburg FL
+Premium Auto Repair Center	o	1	Campbell CA
+Premium auto repair &collision	o	1	Houston TX
+Premium auto repair team	o	1	Indianapolis IN
+Premium Auto Sales and Service	o	1	North Tonawanda NY
+Premium Auto Sales Llc	o	1	Manchester NH
+Premium Auto Sales Of South Florida	o	1	Pompano Beach FL
+Premium Auto Sales & Service Llc	o	1	Asheboro NC
+Premium Auto Salon Hawaii	o	1	Ewa Beach HI
+Premiumautosga	o	1	Alpharetta GA
+Premium Auto Shop	o	1	Jacksonville FL
+Premium Auto Solutions	o	1	Montrose CO
+Premium Auto Sport	o	1	Houston TX
+Premium Auto Sport Inc	o	1	Brooklyn NY
+Premium Auto Storage	o	1	Bridgeport CT
+Premium Auto Styling	o	1	Riverside CA
+Premium Auto Tech	o	1	Tempe AZ
+Premium Auto Wholesale	o	1	Escondido CA
+Premium Auto Work	o	1	Baton Rouge LA
+Premium Bagel	d	1	Delray Beach FL
+Premium Balloon Accessories	v	1	Medina OH
+The Premium Barber	o	1	Tucson AZ
+Premium Barber House	o	1	Orange Park FL
+Premium Barbershop 40 st	o	1	New York NY
+Premium Barber Shop in the mall	o	1	Bourbonnais IL
+Premium Batteries	o	1	Bakersfield CA
+Premium Bead	o	1	Gig Harbor WA
+Premium Beauty	o	1	Brooklyn NY
+Premium Beauty Outlet	o	1	Orlando FL
+Premium Beauty Supply	o	1	Hyattsville MD
+Premium Beef	g	1	Lone Wolf OK
+Premium Beers of Oklahoma	o	1	Oklahoma City OK
+Premium Beverage and Wine Co	o	1	Opelika AL
+Premium Beverage Packers	d	1	Reading PA
+Premium Blend	o	1	Miami FL
+Premium Blends Barber Shop	o	1	Leominster MA
+Premium Blends Salon and Barber Shop	o	1	Springfield OH
+Premium Blendz Barber Lounge	o	1	Eau Claire WI
+Premium Blendz Barbershop	o	1	San Diego CA
+Premium Blinds Intl Co	o	1	Miami FL
+Premium Body Sculpting	o	1	Denver CO
+Premium Bodyworks	o	1	Redwood City CA
+Premium Botanicals	o	1	White Plains NY
+Premium Box Suite	e	1	Wallingford CT
+Premium Boys Clothing Store	o	1	Orange Park FL
+Premium Bronx	t	1	Bronx NY
+Premium Brows Threading Salon	o	1	Arlington TX
+Premium Building Materials	o	1	North Little Rock AR
+Premium Burger	d	1	Phoenix AZ
+Premium Butcher Shop 無肉不歡	g	1	San Mateo CA
+Premium Cabinets & More	o	1	Phoenix AZ
+Premium Cabinets of Austin	o	1	Buda TX
+Premium Cabinets of Chicago	o	1	Chicago IL
+Premium Cabinets of Fort Worth	o	1	Fort Worth TX
+Premium Cabinets Of Houston	o	1	Houston TX
+Premium Cafe	d	1	Pittsford NY
+Premium Cafe & Sweets	d	1	Warren MI
+Premium Cakes Diner	d	1	Raleigh NC
+Premium Calzones	d	1	Santa Clara CA
+Premium Car Care	o	1	Chicago IL
+Premium Car Detail	o	1	Des Moines IA
+Premium Car Outlet	o	1	Kissimmee FL
+Premium Carpet Tile Stone And Wood, Llc	o	1	Mesa AZ
+Premium Cars	o	1	Miami FL
+Premium Car Service LLC	t	1	Brookfield WI
+Premium Cars Orlando	o	1	Orlando FL
+Premium Cars Tampa - Car Dealership	o	1	Tampa FL
+Premium Cbd Oil Missouri I True Spectrum	o	1	O Fallon MO
+Premium Cellular	o	1	San Jose CA
+Premium Cheesesteak & Pizza	d	1	Temple Hills MD
+Premium Christmas Lights	o	1	Richmond TX
+Premium Cigars	o	1	Madera CA
+Premium Cigars Co. Cigarettes	o	1	Clovis CA
+Premium Cigars of Georgia	o	1	Marietta GA
+Premium Cigars & Vape	o	1	Quartz Hill CA
+Premium Clouds Vape & Tobacco	o	1	Cedar Rapids IA
+Premium Coach Group	o	1	Gilbert AZ
+Premium Cobbler	o	1	New York NY
+Premium Coffee Company	d	1	Buffalo NY
+Premium Coffee Company of Erie	d	1	Erie PA
+Premium Collection Fine Wine & Spirits	o	1	Pittsburgh PA
+Premium Collision Body Shop	o	1	Crowley TX
+Premium Collision & Mechanical	o	1	Harlingen TX
+Premium Collision Works	o	1	Salinas CA
+Premium Components Llc	o	1	Elk Grove Village IL
+Premium Compounding	p	1	Decatur AL
+Premium Computer Systems	o	1	Sheffield Village OH
+Premium Construction	o	1	Salem OR
+Premium Construction & Roof, LLC	o	1	Norcross GA
+Premium Construction Solutions	o	1	Oklahoma City OK
+Premium Container Supply	o	1	West Jordan UT
+Premium Convenience Store	o	1	New Bedford MA
+Premium Crickets	o	1	Winder GA
+Premium Crystal Car Rental	o	1	Dubai KS
+Premium Cultivators	o	1	Bend OR
+Premium Curves & Company	o	1	Houston TX
+Premium Custom Boxes	o	1	Brooklyn NY
+Premium Custom Boxes | Custom Packaging | USA	o	1	Carteret NJ
+Premium Custom Installation	o	1	Spencerport NY
+Premium Cuts Barbers	o	1	Kissimmee FL
+Premium Cuts Barbershop LLC	o	1	Kannapolis NC
+Premium Cuts Llc	o	1	Beavercreek OH
+Premium Decking Products	o	1	Hollywood FL
+Premium Decking Supply	o	1	Plainfield IL
+Premium Decking Supply, Inc	o	1	Spring Grove IL
+Premium Decor Furniture	o	1	San Diego CA
+Premium Deli	o	1	New Haven CT
+Premium Deli Provisions	d	1	Fort Myers FL
+Premium Denim	o	1	Philadelphia PA
+Premium Design	o	1	Maple Grove MN
+Premium Design Copier Service	o	1	Santa Ana CA
+Premium Design Partners	o	1	Loveland OH
+Premium Destinations	v	1	Ormond Beach FL
+Premium Detail	o	1	Arcata CA
+Premium Detailing & Ceramic Coatings	o	1	Port Huron MI
+Premium Digital Office Solutions	o	1	Pine Brook NJ
+Premium Digital Office Solutions Llc	o	1	Parsippany NJ
+Premium Dips and Design	o	1	Sioux Falls SD
+Premium Disc Golf	o	1	South Lake Tahoe CA
+Premium Discount	o	1	Oklahoma City OK
+Premium Donuts	d	1	Sacramento CA
+Premium Draught	o	1	Houston TX
+Premium Drinks	d	1	Conroe TX
+Premium Drip	o	1	Fruitport Twp MI
+Premium Dry Goods	o	1	Brooklyn NY
+Premium Dynamic Eyewear	o	1	Oldsmar FL
+Premium Electric	o	1	Wilkes-Barre PA
+Premium Electric and Gas bike shop	o	1	New York NY
+Premium Electric Gas Bikes Parts Sutter Ave	o	1	Brooklyn NY
+Premium Electronic Center	o	1	New York NY
+Premium Electronic Cigarettes	o	1	Melbourne FL
+Premium Elite Detailing	o	1	Alpharetta GA
+Premium Elite Foods Llc	d	1	Covington KY
+Premium Enterprise Group	o	1	Fort Lauderdale FL
+Premium Entrance	e	1	Tampa FL
+Premium Equipment Co	o	1	Canoga Park CA
+Premium Euro Imports	o	1	Orlando FL
+Premium European Auto Repair	o	1	San Jose CA
+Premium European Cars,inc	o	1	New Port Richey FL
+Premium Express Wash	o	1	Cumming GA
+Premium Fade League (Online Appointments Only)	o	1	Austin TX
+The Premium Fade Lounge	o	1	Renton WA
+Premium Family Pharmacy	p	1	Denton TX
+Premium Field Club At&T Park	e	1	San Francisco CA
+Premium Film Solutions PPF & Tint	o	1	Virginia Beach VA
+Premium Filmz	o	1	Asheboro NC
+Premium Finish	o	1	Lancaster PA
+Premium Fitness, LLC	o	1	Mt Carmel IL
+Premium Fleet Services	o	1	Tacoma WA
+Premium Fleurs	o	1	Houston TX
+Premium Flooring Outlet	o	1	Anaheim CA
+Premium Floors, L.l.c	o	1	Stoughton WI
+Premium Floors & Renovations	o	1	Tampa FL
+Premium Flores Collections	o	1	Burlington NC
+Premium Food & Beverage Co	g	1	Sioux Falls SD
+Premium Food & Liquor	o	1	Chicago IL
+Premium Food Mart	o	1	Mechanicsburg PA
+Premium Fuel 80	f	1	New Haven CT
+Premium Furniture	o	1	Miami FL
+Premium Furniture For Less	o	1	Lancaster CA
+Premium Furniture Outlet	o	1	Harrisburg PA
+Premium Garage Door & Gate Repair Valley Village	o	1	Valley Village CA
+Premium Gifts	o	1	Baker City OR
+Premium Glass	d	1	Brooklyn NY
+Premium Glass Products Inc	o	1	Lafayette LA
+Premium Glass Service	o	1	Portland OR
+Premium Glass & Tint	o	1	Rancho Cordova CA
+Premium Global Suppliers	o	1	Denver CO
+Premium Gold Packaging	g	1	Denhoff ND
+Premium Golf Shirts	o	1	Murfreesboro TN
+Premium Goods	o	1	Brooklyn NY
+premiumgoods.bk	o	1	New York NY
+Premium Granite LLC	o	1	Lorton VA
+Premium Gun Safes	o	1	Ardmore OK
+Premium Gutters	o	1	Brentwood NY
+Premium Hair Boutique	o	1	Norcross GA
+Premium Hair, Clothing and Nail Boutique	o	1	Hickory NC
+Premium Halal Meat & Fish	g	1	Bronx NY
+Premium Hardware	o	1	San Leandro CA
+Premium Hardware Showroom	o	1	Columbus OH
+Premium Health & Rejuvenation	o	1	West Palm Beach FL
+Premium Health Services	p	1	Columbia MD
+Premium Health Services Of Tampa, Llc	d	1	Seffner FL
+Premium Health & Wellness	g	1	Melbourne FL
+Premium High LLC	o	1	Toppenish WA
+Premium Home Appliances	o	1	Fayetteville NC
+Premium Hot Chicken	d	1	Los Angeles CA
+Premium Hotels, Llc	h	1	Natchitoches LA
+Premium House	o	1	New York NY
+Premium Ice Cream	d	1	Ogden UT
+Premium Ice Cream Co (creamies)	d	1	Murray UT
+Premium ice cream parlor	d	1	Atlantic City NJ
+Premium Imports	o	1	Coral Gables FL
+Premium Imports Online	o	1	North Aurora IL
+Premium Inn & Suites	h	1	Killeen TX
+Premium Investments	o	1	Mishawaka IN
+Premium & I Plan 4u Consulting Services	d	1	Kissimmee FL
+Premium ISH	o	1	New York NY
+Premium Island Vacations	v	1	New York NY
+Premium Jane	o	1	Scottsdale AZ
+Premium Jewelry	o	1	Braintree MA
+Premium Katsu and Noodle	d	1	Irvine CA
+premiumkids	o	1	Houston TX
+Premium Kitchen Supply	o	1	Brooklyn NY
+Premium Kutz Barbershop	o	1	Madera CA
+Premium Laces	o	1	New York NY
+Premium Landscape Supply	o	1	Burnet TX
+Premium Laser Studio	o	1	New York NY
+Premium Lawn & Landscapes	o	1	Sparks NV
+Premium League Tobacco & Vapes	o	1	O'Fallon IL
+Premium Levella Warehouse Greensboro By Rivervass NC	o	1	Greensboro NC
+Premium Levella Warehouse - Naples	o	1	Naples FL
+Premium Lifts And Performance	o	1	Odessa TX
+Premium Lighting	o	1	Las Vegas NV
+PremiumLines Automotive Warehouse	o	1	Lackawanna NY
+Premium Liquid Labs	p	1	Reno NV
+Premium Liquor	o	1	Sachse TX
+Premium Liquor Store	d	1	Tampa FL
+Premium Load Services	d	1	Richmond KY
+Premium Locations	o	1	Vinita OK
+Premium Logowear	o	1	Washington Twp OH
+Premium Log Yards	o	1	Cornish ME
+Premium Looks Barbershop	o	1	Hemet CA
+Premium Lube & Wash	o	1	Bronx NY
+Premium Luxury Motors - PLM	o	1	Grayson GA
+Premium Manufacturing	o	1	Timpson TX
+Premium Marine Inc	o	1	Cocoa FL
+Premium Mart	o	1	Rochester NY
+Premium Massage	o	1	Turnersville NJ
+Premium Matcha	d	1	Laredo TX
+Premium Materials And Resources	o	1	Sugar Land TX
+Premium Mattress Outlets	o	1	Orlando FL
+Premium Meat Company	g	1	Brigham City UT
+Premium Meat & Food Market	g	1	Rowland Heights CA
+Premium Mechanics, Inc	o	1	Pasadena CA
+Premium Medical Aesthetics	o	1	Manahawkin NJ
+Premium Memories	o	1	San Jose CA
+Premium Mobile Car Detailing LLC	o	1	Fargo ND
+Premium Mobile Detailing	o	1	Haltom City TX
+Premium Mobile Detailing Ltd	o	1	Washington DC
+Premium Molding Inc	o	1	Latrobe PA
+Premium Motor	o	1	Orlando FL
+Premium Motor Car and Truck Sales	o	1	Tunkhannock PA
+Premium Motor Sales	o	1	Louisville KY
+Premium Motor Sales Used Car	o	1	Taunton MA
+Premium Motors Lauderdale	o	1	Lauderdale Lakes FL
+Premium Motors LLC	o	1	Reynoldsburg OH
+Premium Motorworks	o	1	Oldsmar FL
+Premium Mulch Supply	o	1	Powers MI
+Premium Muscle Therapy	o	1	Newark OH
+Premium Nail Lounge	o	1	Las Vegas NV
+Premium Nail Salon	o	1	Glendora CA
+Premium Nail Studio	o	1	Dallas TX
+Premium Nail Supply	o	1	Orange Park FL
+Premium Natural Foods Inc	g	1	Portland OR
+Premium Nc Barber Lounge	o	1	Hickory NC
+Premium New York Style Pizza	d	1	Akron OH
+Premium Nursery	o	1	Jurupa Valley CA
+Premium Nut	g	1	Chula Vista CA
+Premium of Virginia - Richmond	o	1	Richmond VA
+Premium Oil-amoco	f	1	Cedar City UT
+Premium Oil Co	f	1	Salt Lake City UT
+Premium One Pizzeria	d	1	Philadelphia PA
+Premium Orchard	d	1	Pico Rivera CA
+Premium Orthotics	o	1	Saint Louis MO
+Premium Outboard Motors Engines	o	1	Munford AL
+Premium Outdoor Products	o	1	Clermont FL
+Premium Outdoors FL	o	1	Jacksonville Beach FL
+Premium Outlet	o	1	Houston TX
+Premium Outlet Food Court	d	1	Orlando FL
+Premium Outlet Mall Buffalo	o	1	Niagara Falls NY
+Premium Outlet Mall (North) LV	o	1	Las Vegas NV
+Premium Outlet Mall Of Cincinnati	o	1	Monroe OH
+Premium Outlet Orlando	o	1	Orlando FL
+Premium Outlet Round Rock, Texas	o	1	Round Rock TX
+Premium Outlets at Woodstock	o	1	Woodstock GA
+Premium Outlets Chesterfeild	o	1	Chesterfield MO
+Premium Outlets Food Court	d	1	Livermore CA
+Premium Outlets,Grove City Pensylvania	o	1	Mercer PA
+Premium Outlet Shopping Las Vegas !!!	o	1	Las Vegas NV
+Premium Outlets Mall	o	1	Las Vegas NV
+Premium Outlets Overflow Parking	t	1	Orlando FL
+Premium Outlet Vineland in Lake Buena Vista	o	1	Orlando FL
+Premium Overhead Garage Door	o	1	Lakewood WA
+Premium Package Outlet	o	1	Dawsonville GA
+Premium Packing	o	1	Bush LA
+Premium Painting	o	1	Springfield MO
+Premium Parking 8210	t	1	Rochester NY
+Premium Parking - Lot 146	t	1	New Orleans LA
+Premium Parking - Lot 169	t	1	New Orleans LA
+Premium parking - Lot 296	t	1	New Orleans LA
+Premium Parking - Lot 308	t	1	New Orleans LA
+Premium Parking - Lot 340	t	1	New Orleans LA
+Premium Parking Lot - P2814	t	1	Pensacola FL
+Premium Parking - P0148	t	1	New Orleans LA
+Premium Parking - P0164	t	1	New Orleans LA
+Premium Parking - P0194	t	1	New Orleans LA
+Premium Parking - P0218	t	1	New Orleans LA
+Premium Parking - P0250	t	1	New Orleans LA
+Premium Parking - P0303	t	1	New Orleans LA
+Premium Parking - P0336	t	1	New Orleans LA
+Premium Parking - P0358	t	1	New Orleans LA
+Premium Parking - P0401	t	1	New Orleans LA
+Premium Parking - P0555	t	1	New Orleans LA
+Premium Parking - P0906	t	1	New Orleans LA
+Premium Parking - P0908	t	1	New Orleans LA
+Premium Parking - P0909	t	1	New Orleans LA
+Premium Parking - P0912	t	1	New Orleans LA
+Premium Parking - P0917	t	1	New Orleans LA
+Premium Parking - P1080	t	1	San Diego CA
+Premium Parking- P1084	t	1	San Diego CA
+Premium Parking - P111	t	1	New Orleans LA
+Premium Parking - P1148	t	1	San Diego CA
+Premium Parking - P119	t	1	New Orleans LA
+Premium Parking - P1205	t	1	Dallas TX
+Premium Parking - P135	t	1	New Orleans LA
+Premium Parking - P1350	t	1	Memphis TN
+Premium Parking - P1378	t	1	Temecula CA
+Premium Parking - P1410	t	1	San Diego CA
+Premium Parking - P1451	t	1	San Diego CA
+Premium Parking - P1516	t	1	Excelsior MN
+Premium Parking - P1601	t	1	Pasadena CA
+Premium Parking - P1602	t	1	Van Nuys CA
+Premium Parking - P1606	t	1	Santa Monica CA
+Premium Parking - P1801	t	1	Philadelphia PA
+Premium Parking- P187	t	1	New Orleans LA
+Premium Parking - P2302	t	1	Baltimore MD
+Premium Parking - P2326	t	1	Baltimore MD
+Premium Parking - P2424	t	1	Washington DC
+Premium Parking - P2505	t	1	Coral Gables FL
+Premium Parking - P2507	t	1	Miami FL
+Premium Parking - P2601	t	1	Mobile AL
+Premium Parking - P2603	t	1	Mobile AL
+Premium Parking - P2701	t	1	Memphis TN
+Premium Parking - P2709	t	1	Memphis TN
+Premium Parking - P2813	t	1	Pensacola FL
+Premium Parking - P2851	t	1	Orange Beach AL
+Premium Parking - P2854	t	1	Orange Beach AL
+Premium Parking - P2882	t	1	Destin FL
+Premium Parking - P2901	t	1	Tampa FL
+Premium Parking - P2903	t	1	Tampa FL
+Premium Parking - P2904	t	1	Tampa FL
+Premium Parking - P2923	t	1	Fort Myers FL
+Premium Parking - P2928	t	1	Ocala FL
+Premium Parking - P2931	t	1	Crystal River FL
+Premium Parking - P2937	t	1	Redington Shores FL
+Premium Parking - P3002	t	1	Austin TX
+Premium Parking - P3005	t	1	Austin TX
+Premium Parking - P3011	t	1	Austin TX
+Premium Parking - P3023	t	1	Austin TX
+Premium Parking - P3031	t	1	Austin TX
+Premium Parking - P3035	t	1	Austin TX
+Premium Parking - P3037	t	1	San Marcos TX
+Premium Parking - P3043	t	1	Austin TX
+Premium Parking - P3046	t	1	Austin TX
+Premium Parking - P3053	t	1	Austin TX
+Premium Parking - P3055	t	1	New Braunfels TX
+Premium Parking - P3057	t	1	San Marcos TX
+Premium Parking - P3058	t	1	West Lake Hills TX
+Premium Parking - P3090	t	1	Austin TX
+Premium Parking - P3110	t	1	Shreveport LA
+Premium Parking - P3201	t	1	Baton Rouge LA
+Premium Parking - P3202	t	1	Baton Rouge LA
+Premium Parking - P3401	t	1	Columbia SC
+Premium Parking - P3402	t	1	North Charleston SC
+Premium Parking - P346	t	1	New Orleans LA
+Premium Parking - P3702	t	1	Nashville TN
+Premium Parking - P3706	t	1	Nashville TN
+Premium Parking - P3708	t	1	Nashville TN
+Premium Parking - P3808	t	1	Birmingham AL
+Premium Parking - P3811	t	1	Birmingham AL
+Premium Parking- P4001	t	1	Houston TX
+Premium Parking - P4004	t	1	Houston TX
+Premium Parking - P4012	t	1	Houston TX
+Premium Parking - P4301	t	1	Biddeford ME
+Premium Parking - P4306	t	1	Biddeford ME
+Premium Parking - P4622	t	1	Hulbert OK
+Premium Parking - P4703	t	1	Albuquerque NM
+Premium Parking - P4714	t	1	Albuquerque NM
+Premium Parking - P4744	t	1	Albuquerque NM
+Premium Parking - P4746	t	1	Albuquerque NM
+Premium Parking - P4801	t	1	Phoenix AZ
+Premium Parking - P4807	t	1	Glendale AZ
+Premium Parking - P4901	t	1	Annapolis MD
+Premium Parking - P5101 - Aquarium Of Niagara	t	1	Niagara Falls NY
+Premium Parking - P5202	t	1	Knoxville TN
+Premium Parking - P5317	t	1	Harvey IL
+Premium Parking - P5322	t	1	Chicago IL
+Premium Parking - P5401	t	1	Natick MA
+Premium Parking - P5501	t	1	Bellevue WA
+Premium Parking - P5505	t	1	Seattle WA
+Premium Parking - P5506	t	1	Seattle WA
+Premium Parking - P5508	t	1	Seattle WA
+Premium Parking - P5517	t	1	Seattle WA
+Premium Parking - P5520	t	1	Seattle WA
+Premium Parking - P5712	t	1	Haddonfield NJ
+Premium Parking - P5715	t	1	Haddonfield NJ
+Premium Parking - P5801	t	1	Bay St Louis MS
+Premium Parking - P5904	t	1	Flagler Beach FL
+Premium Parking - P5908	t	1	Jacksonville FL
+Premium Parking - P6201	t	1	Burlington VT
+Premium Parking - P6203	t	1	Burlington VT
+Premium Parking - P6901	t	1	Tulsa OK
+Premium Parking - P6902	t	1	Tulsa OK
+Premium Parking P8653	t	1	Cincinnati OH
+Premium Parking P903	t	1	New Orleans LA
+Premium Parking - P9299	t	1	Frisco TX
+Premium Parking Surface Lot	t	1	Ocala FL
+Premium Parking - University Place	t	1	New Orleans LA
+Premium Party Rentals	o	1	Ocean Springs MS
+Premium Party Shop	o	1	Orlando FL
+Premium Pasta, Pizza & Subs	d	1	West Reading PA
+Premium Pastured Meats	g	1	Beloit OH
+Premium Pedigree Grooming	o	1	Lindale TX
+Premium Pellets Llc	o	1	Lamar CO
+Premium Peppers	g	1	Deerfield WI
+Premium Pergola	o	1	Cedarhurst NY
+Premium Permanent Makeup by Olga Hays	o	1	Strongsville OH
+Premium Pest Control	o	1	Boca Raton FL
+Premium Pet Products	o	1	Little Rock AR
+Premium Petrol (Chelsea)	f	1	Chelsea MA
+Premium Petroleum Corp	o	1	Katy TX
+Premium Pets	o	1	Jefferson City MO
+Premium Pet Supply	o	1	Bloomington IL
+Premium Pharmacy llc	p	1	Dearborn MI
+Premium Phone Repair & Accessories	o	1	Riverdale GA
+Premium Pimpin	o	1	Huntersville NC
+Premium Pineneedles, Llc	o	1	Cumming GA
+Premium Pix Photography	o	1	Puyallup WA
+Premium Pizza, Inc	d	1	Spearfish SD
+Premium Pizza Inc Dba Cooks Window Pizza	d	1	Wellesley MA
+Premium Plates	d	1	Detroit MI
+Premium Plunge	o	1	Raleigh NC
+Premium Plus Dental Supplies Inc	o	1	Brooklyn NY
+Premium Plus Inc	o	1	Seattle WA
+Premium Plus Printing LLC	o	1	Chicago IL
+Premium Plywood Products Inc	o	1	Guilderland Center NY
+Premium Plywood + Specialties	o	1	Hyannis MA
+Premium Poker Services	o	1	Bloomfield NJ
+Premium Poly Patios	o	1	Millersburg OH
+Premium Pool Renovations	o	1	Clearwater FL
+Premium Pool & Spa Inc	o	1	Hudson FL
+Premium Pork	o	1	Earling IA
+Premium-ppe	o	1	Virginia Beach VA
+Premium Preowned Automall	o	1	Fort Pierce FL
+Premium Pre-Owned Autos	o	1	East Peoria IL
+Premium Press	o	1	Kennesaw GA
+Premium Printer Services	o	1	Suwanee GA
+Premium Product Corporation	o	1	Larchmont NY
+Premium Product Group, Llc	d	1	Elk Grove Village IL
+Premium Product Place	o	1	Philadelphia PA
+Premium Products	g	1	Birmingham AL
+Premium Products of America	o	1	Dallas TX
+Premium Professional Auto Detailing	o	1	Prince Frederick MD
+Premium Programmers Inc	o	1	Malvern PA
+Premium Protective Coatings	o	1	Derry Twp PA
+Premium Protein Products	o	1	Russellville AR
+Premium Puppies	o	1	Melbourne FL
+Premium Quality Construction, Inc	o	1	Morehead City NC
+Premium Quality Fairings	o	1	Redondo Beach CA
+Premium Quality Lighting	o	1	Simi Valley CA
+Premium Quality Natural Plant Extraction	o	1	New York NY
+Premium Quality PDR	o	1	Greeley CO
+Premium Quality Tea Corp	d	1	Flushing NY
+Premium Quality Trees	o	1	Anoka MN
+Premium Refreshment Services	d	1	North Little Rock AR
+Premium Renovations	o	1	Staten Island NY
+Premium Rentals	o	1	Hopkinsville KY
+Premium Reserve East	t	1	Denver CO
+Premium Resorts Of Cook Travel	v	1	Athens AL
+Premium Restyling	o	1	Layton UT
+Premium Results Fitness	o	1	Hackensack NJ
+Premium Retail Service	o	1	Plano TX
+Premium Rides	t	1	Colorado Springs CO
+Premium Rock	o	1	East Wenatchee WA
+Premium Roofing	d	1	Olive Branch MS
+Premium Roofing Systems	o	1	Costa Mesa CA
+Premium Roses	o	1	Bannockburn IL
+Premium Rugs	o	1	Athens GA
+Premium RV	o	1	La Habra CA
+Premium Rx National	p	1	Sterling VA
+Premium Rx Pharmacy	p	1	Jamaica NY
+Premium Sandwiches, Ltd	d	1	Elk Grove Village IL
+Premiums Direct	g	1	Eatontown NJ
+Premium Seafood Co	g	1	New York NY
+Premium Seafood Hot Pot	d	1	Chicago IL
+Premium Seating at St. Joseph's Health Amphitheater	e	1	Syracuse NY
+Premium Seating Birmingham	e	1	Pelham AL
+Premium Select Supplies	o	1	Westerville OH
+Premium Services	o	1	Nekoosa WI
+Premium Services Rl, Llc	o	1	Orlando FL
+Premium Services Worldwide	t	1	Atlanta GA
+Premium Shine	o	1	Lincoln NE
+Premium Shutters	o	1	Riverside CA
+Premium Siding Supply Business Office	o	1	Conway AR
+Premium Siding Supply - Jonesboro Branch	o	1	Jonesboro AR
+Premium Skin Beauty & Med Spa	o	1	Needham MA
+Premium Smoke	o	1	Watertown CT
+Premium Smoked Fish Delight, LLC	g	1	Takoma Park MD
+Premium Smoke Shop	o	1	Coshocton OH
+Premium Smokeshop - Bakersfield	o	1	Bakersfield CA
+Premium Smoke Vape Shop & Cigars	o	1	Largo FL
+Premium Soft	o	1	Randolph WI
+Premium Sound	o	1	Charlotte NC
+Premium Sound and Security	o	1	Antioch IL
+Premium Sound & Security	o	1	Antioch IL
+Premiumspace	o	1	New York NY
+Premium Spec Auto	o	1	Seattle WA
+Premium Specialty Hardwoods	o	1	Rumford ME
+Premium Sports	d	1	Harrison Township MI
+Premium Steering Parts	o	1	Holbrook NY
+Premium Stop	f	1	St Paul MN
+Premium Style	o	1	New York NY
+Premium Styles By Jimishia	o	1	Houston TX
+Premium Stylez Hair Studio	o	1	Milwaukee WI
+Premium Suites	o	1	Vallejo CA
+Premium Sweets and Restaurant	d	1	New York NY
+Premium Sweets - Dal & Chal	d	1	Jamaica NY
+Premium Tattoo Removal	o	1	Houston TX
+Premium Technologies	o	1	Long Beach WA
+Premium Teeth Whitening	h	1	Wesley Chapel FL
+Premium Thc By Nothing But Hemp (affiliate Location)	o	1	West St Paul MN
+Premium Tile & Stone	o	1	Sacramento CA
+Premium Tint And Wrap	o	1	San Jose CA
+Premium tint and wrap #2	o	1	Sunnyvale CA
+Premium Tint Co	o	1	St Cloud MN
+Premium Tints & Audio	o	1	Los Angeles CA
+Premium Tire and Lube	o	1	Pendleton OR
+Premium Tires and Auto Repair	o	1	Sacramento CA
+Premium Tires and Flat Fix	o	1	Brooklyn NY
+Premium Tires Auto Service Center	o	1	Reading PA
+Premium Tire Shop #1	o	1	Lakewood CO
+Premium Tires & Service	o	1	Riverside CA
+Premium Tobacco	o	1	Anaheim CA
+Premium Tobacco & Vape	o	1	Columbia SC
+Premium Tobacco & Vape, Inc	o	1	Farmington MN
+Premium Toner Warehouse	o	1	Louisville KY
+PremiumTouch Auto Detailing	o	1	Tracy CA
+Premium Towing	o	1	Logan WV
+Premium Towing, LLC	o	1	Cleburne TX
+Premium Towing & Roadside Assistance Llc	o	1	Aurora CO
+Premium Trailers	o	1	Nashville GA
+Premium Transportation Services	o	1	Belding MI
+Premium Travel	v	1	Brooklyn NY
+Premium Travel Concierge - Personal Travel Planners	v	1	Casselberry FL
+Premium Truck And Trailer Repair Inc	o	1	Stockton CA
+Premium Truck & Auto Body	o	1	Clarkston MI
+Premium Truck Center	o	1	Elk Grove Village IL
+Premium Truck Detailing	o	1	Arlington Heights IL
+Premium Truck Repair	o	1	Philadelphia PA
+Premium Truck Sales Inc	h	1	Grain Valley MO
+Premium Truck Tires Llc	o	1	Orlando FL
+Premium TV Tech & Electronics Repair	o	1	Portland OR
+Premium Two	d	1	Philadelphia PA
+Premium USB	o	1	Phoenix AZ
+Premium Used Car	o	1	Perris CA
+Premium Valet	t	1	Champlin MN
+Premium Valley Produce	d	1	Salinas CA
+Premium Vape Supply	o	1	Tempe AZ
+Premium Vapors	o	1	Chardon OH
+Premium Vapors And Hemp Company	o	1	Willoughby OH
+Premium Vet Care	o	1	Plantation FL
+Premium Vet Care Mobile Emergency Veterinary Animal Hospital	o	1	Weston FL
+Premium Vet Care - Mobile Veterinary Animal Hospital	o	1	Coral Srings FL
+Premium Vet Care - Mobile Veterinary Small Animal Hospital	o	1	Sunny Isles Beach FL
+Premium Vials	o	1	Tullytown PA
+Premium Video Games	o	1	New York NY
+Premium Vinyl Co	o	1	Compton CA
+Premium Waffles Cone ice cream	d	1	Phoenix AZ
+Premium Waist Trainers	o	1	South Gate CA
+Premium Wash and Wax Mobile Detailing	o	1	Sheffield Lake OH
+Premium Waters, Inc	o	1	Crivitz WI
+The Premium Weft	o	1	Wilmington NC
+Premium Window Tint and Autoworx	o	1	Pittsburg CA
+Premium Wine And Liquor	g	1	Mukilteo WA
+Premium Wine Group	d	1	Mattituck NY
+Premium Wine & Liquor	o	1	Boca Raton FL
+Premium Woodcraft	o	1	Aptos CA
+Premium Wood Service	o	1	Lincoln NE
+Premium Wood Stakes	o	1	Fontana CA
+Premium Works Inc	o	1	Lansdale PA
+Premium Wraps And Tint	o	1	Santa Maria CA
+Premium Distributors of Washington DC	d	1	
+Premium HI Coffees	d	1	

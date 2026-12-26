@@ -1,0 +1,1086 @@
+La Cocina	d	57	San Antonio TX;Casper WY;Waller TX
+La Costa	d	21	Chicago IL;Oklahoma City OK;San Jose CA
+La Cocinita	d	21	San Antonio TX;Richmond KY;Shady Cove OR
+La Cocina Mexican Restaurant	d	17	Mebane NC;Acworth GA;Roxboro NC
+La Costa Mexican Restaurant	d	15	Wilmington NC;Shoshone ID;Murfreesboro TN
+La Cocina De Mama	d	14	Roselle NJ;Oak Lawn IL;New York NY
+La Cocina Mexicana	d	14	Sweetwater TX;Battle Creek MI;San Antonio TX
+La Condesa	d	10	Coeur d'Alene ID;Austin TX;New York NY
+La Costenita	d	10	Indianapolis IN;Danbury CT;New London WI
+La Colombe Coffee Workshop	d	8	New York NY;Chicago IL;Washington DC
+La Costa Taqueria	d	8	Tracy CA;Everett WA;Salinas CA
+La Cocina de Maria	d	7	West Chicago IL;Parsippany NJ;Albuquerque NM
+La Cocina Restaurant	d	7	Portland OR;Lancaster PA;Los Angeles CA
+La Costa Del Sol	d	7	San Jose CA;Maywood CA;Wasco CA
+La Colombe	d	6	Philadelphia PA;Los Angeles CA;New York NY
+La Concha	d	4	Fresno CA;Fitchburg WI;Long Beach CA
+La Corona	d	4	Los Angeles CA;Kirkland WA;Osceola IA
+La Corona	g	2	Kentwood MI;Sumter SC
+La Cosecha	d	4	Altamonte Springs FL;Washington DC;Paso Robles CA
+La Cosecha	g	2	Biscoe NC;Pleasantville NJ
+La Costa Restaurant	d	6	Bell CA;Sandy UT;Las Vegas NV
+La Cocina de Ana	d	5	Plymouth MN;West New York NJ;Woodland CA
+La Cocina de la Abuela	d	5	Silver Spring MD;Coopersburg PA;Rio Rico AZ
+La Colmena	d	4	Alexandria VA;Houston TX;Santa Barbara CA
+La Colombiana	d	3	Mountain Village CO;Louisville KY;South Houston TX
+La Comida	d	5	Las Vegas NV;Williamstown NJ;Chico CA
+La Concha Bakery	d	5	Chula Vista CA;Santa Maria CA;Minneapolis MN
+La Conchita Bakery	d	5	Weslaco TX;Waukegan IL;Lynwood CA
+La Consentida	d	4	San Antonio TX;Salem OR;New Orleans LA
+La Cosinita	d	5	Hondo TX;Jasonville IN;Stockton CA
+La Costena	d	5	Mountain View CA;Vancouver WA;Oklahoma City OK
+La Collina	d	3	Washington DC;Lower Merion Twp PA;New York NY
+La Collina	h	1	Brandon FL
+La Copa Inn	h	3	Brownsville TX;McAllen TX;Harlingen TX
+La Copa Inn	d	1	Mercedes TX
+La Corneta Taqueria	d	4	San Francisco CA;Palo Alto CA;Burlingame CA
+La Costena Market	g	3	Richmond CA;Durham NC;Whitehall OH
+La Costena Market	d	1	Hackensack NJ
+La Cocina De Esperanza	d	3	San Bernardino CA;Ronan MT;Sargent TX
+La Cocina De Mi Tierra	d	3	District Heights MD;San Antonio TX;Oxon Hill MD
+La Cocina Grill	d	3	Bonham TX;Conroe TX;Banning CA
+La Cocina Latina	d	3	Durham NC;Anaheim CA;Hialeah Gardens FL
+La Cocina Mexican Grill	d	3	Chicago IL;Bellflower CA;Trufant MI
+La Cocinita Mexican Restaurant	d	3	Denver CO;Hickory NC;Fall River Mills CA
+La Colmena Bakery	d	3	Joliet IL;Katy TX;Houston TX
+La Colombe Coffee Bar	g	2	Boston MA;Wellesley MA
+La Colombe Coffee Bar	d	1	Dedham MA
+La Colonia	d	3	Chantilly VA;Bronx NY;Jacksonville FL
+La Comadre	d	3	Woodhaven NY;Chula Vista CA;Anthony NM
+La Conchita	d	3	Hoover AL;Bloomington CA;Holland MI
+La Conquista	d	3	Davie FL;Calif City CA;Rome GA
+La Copa	d	3	Nampa ID;Holyoke MA;Arlington VA
+La Copa De Oro	d	3	Santa Ana CA;South Gate CA;Patterson CA
+La Coqueta	o	2	Huntington Park CA;New York NY
+La Coqueta	d	1	Midvale UT
+La Corona Mexican Restaurant	d	3	Blountville TN;Orland CA;Rochester NH
+La Cosecha Restaurant	d	3	Somerville MA;Philadelphia PA;Plainfield NJ
+La Costa Azul	d	3	Indianapolis IN;Fairfield CA;Pacoima CA
+La Costa Grill	d	3	Carlsbad CA;Arroyo Grande CA;McAllen TX
+La Costa Mariscos	d	3	Bakersfield CA;Inglewood CA;Redlands CA
+La Costeñita Market	g	3	ONeill NE;Waltham MA;Oneill NE
+La Cochinita	d	2	Minneapolis MN;Chula Vista CA
+La Cocina Authentic Mexican Kitchen	d	2	Ukiah CA;Scottsdale AZ
+La Cocina Boricua	d	2	Tampa FL;Bronx NY
+La Cocina Catracha	d	2	Winston-Salem NC;North Little Rock AR
+La Cocina Criolla	d	2	Lakeland FL;Buffalo NY
+La Cocina De Chela	d	2	Elmendorf TX;Lufkin TX
+La Cocina De Chuy	d	2	Indianapolis IN;Redding CA
+La Cocina Del Puerco	d	2	Overland Park KS;Bellevue WA
+La Cocina Del Tio Mon	d	2	Rockwall TX;Rowlett TX
+La Cocina de Lucho, Colorado	d	2	Aurora CO;Denver CO
+La Cocina De Lucy	d	2	Goose Creek SC;Laredo TX
+La Cocina de Martha	d	2	El Paso TX;Freeport TX
+La Cocina de Martina	d	2	Doral FL;Fairfield IA
+La Cocina De Mary	d	2	Philadelphia PA;Hermiston OR
+La Cocina de Ricardo	d	2	Lake Forest CA;San Clemente CA
+La Cocina de Roberto	d	2	Spring TX;Conroe TX
+La Cocina De Rosita	d	2	Spring TX;San Diego CA
+La Cocina de TJ	d	2	Houston TX;Missouri City TX
+La Cocina De Yala	d	2	Bronx NY;New York NY
+La Cocina Economica	d	2	Phoenix AZ;Chico CA
+La Cocina Real	d	2	Lamoni IA;Ridgefield WA
+La Cocina Taqueria	d	2	St Pauls NC;Houston TX
+La Cocina Vallarta	d	1	Valley Glen CA
+La Cocina Vallarta	g	1	Santa Maria CA
+La Coiffure Salon	o	2	Carmel-By-The-Sea CA;Tyrone PA
+La Colina Mexican Cantina	d	2	Cranford NJ;Warren NJ
+LA Collision Center	o	2	Indianapolis IN;Covina CA
+La Colmena Mini Market	g	1	Arleta CA
+La Colmena Mini Market	o	1	Miami FL
+La Colonia International Supermarket	g	2	Hyattsville MD;Camp Springs MD
+La Colonial	d	2	San Francisco CA;San Jose CA
+La Colonial Market	g	2	San Pedro CA;Oxnard CA
+La Colonia Restaurant	d	2	Bakersfield CA;Minneapolis MN
+La Colorina	d	2	Vacaville CA;Woodland CA
+La Comarca	d	2	Savannah GA;Houston TX
+La Combi-gotes Mexican Kitchen	d	2	Keene TX;Dallas TX
+L.A. Comedy Club	e	2	Las Vegas NV;Laughlin NV
+La Comelona	d	2	Houston TX;West Palm Beach FL
+La Concha Restaurant	d	2	Jersey City NJ;Elmsford NY
+La Condesa Grocery Store	g	2	Marion OH;Springfield OH
+La Condesa Mexican Restaurant	d	2	Boca Raton FL;Weston FL
+La Condesa Restaurant	d	2	Los Angeles CA;Chicago IL
+L.A. Coney Island	d	2	Detroit MI;Shelby Township MI
+La Confidential Car Service	o	1	Los Angeles CA
+La Confidential Car Service	t	1	Los Angeles CA
+Lacon Flea Market	o	2	Falkville AL;Hartselle AL
+LA Connection	o	1	Dallas TX
+LA Connection	d	1	Peoria IL
+La Conner Seafood and Prime Rib House	d	2	La Conner WA;Mount Vernon WA
+La Conquistadora	d	2	Houma LA;Sheboygan WI
+La Consentida bar	d	2	El Paso TX;Nixon TX
+La Consentida Food Truck	d	2	Marion AR;San Luis AZ
+La Consentida Pupuseria Y taqueria	d	2	Lilburn GA;Norcross GA
+La Consentida Restaurante y Tortilleria	g	1	New Orleans LA
+La Consentida Restaurante y Tortilleria	d	1	New Orleans LA
+La Contessa	o	2	Tucson AZ;Baltimore MD
+La Cordobesa	d	1	Myrtle Beach SC
+La Cordobesa	g	1	Jemison AL
+La Coriana	d	2	Kissimmee FL;Doral FL
+La Corita	d	2	Brookings SD;Los Angeles CA
+La Corona Bakery	d	2	Whittier CA;Norwalk CA
+La Corona Mexican Food	d	2	Dearborn Heights MI;Gridley CA
+La Coronita	d	2	Knoxville TN;Stone Park IL
+La Cosecha Supermercado Tulsa	g	1	Tulsa OK
+La Cosecha Supermercado Tulsa	o	1	Tulsa OK
+La Costa Chica	d	1	Las Vegas NV
+La Costa Chica	g	1	Johnson City TN
+La Costa Del Sol Restaurant	d	2	San Francisco CA;Bakersfield CA
+Lacosta Inc	d	2	Counce TN;Emmett ID
+La Costa Latina	g	1	Gulfport MS
+La Costa Latina	d	1	Bakersfield CA
+La Costa Mexicana	d	2	Parkville MO;Liberty MO
+La Costanera	d	2	Half Moon Bay CA;Montara CA
+La Costa Resort - Champions Course	h	1	Carlsbad CA
+La Costa Resort - Champions Course	o	1	Carlsbad CA
+Lacoste Hair Designs	o	2	Covington LA;Mandeville LA
+La Costena 2	d	2	Newton Grove NC;Raleigh NC
+La Costena Meat Market	d	2	Houston TX;Chaska MN
+La Costena Restaurant	d	2	Lancaster PA;Newark NJ
+La Costeñita Grocery	g	2	Burien WA;New York NY
+La Costenita Mexican Food	d	2	Santa Ana CA;Milwaukee WI
+La Costeñita Mexican Restaurant	d	2	Dayton OH;Selma CA
+La Costenita Restaurant	d	2	O'neill NE;Spring Valley NY
+La Costita	d	2	Portland OR;Clackamas OR
+La Côte	d	2	Jersey City NJ;Miami Beach FL
+LaCount Auctions LLC	o	2	Pulaski WI;Green Bay WI
+LaCo	d	1	Inlet Beach FL
+La Coa by Good Coffee	d	1	El Paso TX
+La Coa Cantina y Cocina	d	1	El Paso TX
+La Coasta Nostra Pizza	d	1	National City CA
+La Cobacha	d	1	La Habra CA
+La Cobanerita	d	1	Bethesda MD
+La Cobra	d	1	Miami FL
+La Cobra Mexican Food	d	1	Salem OR
+La Cocachi	d	1	Denver CO
+La Coccinelle Bakery	d	1	Long Beach CA
+La Cochabambinita Restaurant	d	1	Annandale VA
+La Cochera Auto Service	o	1	Milwaukee WI
+La Cocherita	d	1	Gilroy CA
+La Cochinita Japanese Food Factory	d	1	San Diego CA
+La Cochinita Mexican	d	1	Columbia SC
+La Cochinita Pibil	d	1	Pleasantville NJ
+La cocina 12-12	d	1	Simi Valley CA
+La Cocina 2-Go	d	1	Albany GA
+La Cocina 446	d	1	Belleville NJ
+La Cocina Alicia	d	1	Chicago IL
+La Cocina Ana	d	1	Laredo TX
+La Cocina and Cantina	d	1	Seattle WA
+La Cocina at The Belmont	d	1	Port Townsend WA
+La Cocina at The Commons	d	1	Steamboat Springs CO
+La Cocina Auténtica De Ady	d	1	Granger TX
+La Cocina Authentic Mexican Restaurant	d	1	Fairhope AL
+La Cocina Bar	d	1	Mission TX
+La Cocina Bar and Grill	d	1	Temecula CA
+La Cocina Bar & Grill	d	1	Santa Clarita CA
+La Cocina Birrieria	d	1	Bloomington IN
+La Cocina By: Don Manuel	d	1	Los Angeles CA
+La Cocina by Table 7	d	1	Baytown TX
+La Cocina & Cantina	d	1	Virginia MN
+La Cocina Catering	d	1	Las Vegas NV
+La Cocina Catracha 1601	d	1	Fredericksburg VA
+La Cocina Chapina	d	1	West Palm Beach FL
+La Cocina Chiapaneca	d	1	Stockton CA
+La Cocina Clayton	d	1	Clayton NC
+La Cocina Cocteleria	d	1	Hialeah FL
+La Cocina Colimense	d	1	Riverside CA
+La cocina colombian cuisine	d	1	Davie FL
+La Cocina Cookbook Co	o	1	Phoenix AZ
+La Cocina Coqui	d	1	Erie PA
+La Cocina Cubana	d	1	Lansing MI
+La Cocina Cubana Restaurant LLC	d	1	Naples FL
+La Cocina D Ana	d	1	Middletown NY
+La Cocina de Abuela	d	1	Gainesville FL
+La cocina de Ada food truck	d	1	Haslet TX
+La Cocina de Agave	d	1	New York NY
+La Cocina de Alfredo	d	1	Pomona CA
+La Cocina De Alicia 🇸🇻	d	1	Fairview NJ
+La Cocina De Alicia Restaurant	d	1	Chicago IL
+La Cocina De Alma	d	1	San Jose CA
+La Cocina de Amelia	d	1	Fort Worth TX
+La cocina de Angy	d	1	Brisbane CA
+La Cocina De Anita	d	1	Escondido CA
+La Cocina de Arismendy	d	1	Lawrence MA
+La Cocina De Balam	d	1	Santa Fe NM
+La Cocina de Betty	d	1	Pittsburgh PA
+La cocina de Biby 047	d	1	Linthicum Heights MD
+La Cocina de Blandina	d	1	Los Angeles CA
+La Cocina de Candelaria	d	1	Pleasant Hill OR
+La Cocina De Carlos	d	1	Rochester NY
+La Cocina de Caro	d	1	Lillian TX
+La Cocina De Casillas	d	1	Miami AZ
+La Cocina De Catita	d	1	Big Spring TX
+La Cocina De Chabe	d	1	Franklin Park IL
+La Cocina De Chayit'o	d	1	San Luis AZ
+La cocina de Checho	d	1	Modesto CA
+La Cocina de Chepe	d	1	Portland OR
+La Cocina de Consuelo	d	1	Austin TX
+La Cocina De Copper State	d	1	Mesa AZ
+La Cocina de Cris	d	1	Brandon FL
+La Cocina De Cristina	d	1	South Hackensack NJ
+La Cocina de Doña Clara	d	1	Santa Fe NM
+La Cocina De Doña Cuca	d	1	Casa Grande AZ
+La Cocina De Dona Lola	d	1	Phoenix AZ
+La Cocina de Dona Maggie	d	1	Porterville CA
+La Cocina de Doña Nena	d	1	Oklahoma City OK
+La Cocina de Doña Petra Restaurant	d	1	Jacksonville FL
+La Cocina De Don Mauro	d	1	Chula Vista CA
+La Cocina De Elena’S	d	1	Newark NJ
+La Cocina De Ely	d	1	Oceanside CA
+La Cocina de Emma	d	1	Harvard IL
+La Cocina De Eva	d	1	Snowflake AZ
+La Cocina De Farina Grill	d	1	Newark NJ
+La Cocina de Frida	d	1	Chicago IL
+La Cocina De Garcia	d	1	Edinburg TX
+La Cocina de Goyita	d	1	Roanoke VA
+La cocina de Goyo LLC	d	1	Belleview FL
+La Cocina De Imelda	d	1	Jacksonville NC
+La Cocina de Irma	d	1	Chicago IL
+La Cocina De Isabel	d	1	Costa Mesa CA
+La Cocina De Isabel Inc	d	1	Brooklyn NY
+La Cocina de Isabel LLC	d	1	Caldwell ID
+La cocina de Jackie	d	1	Toppenish WA
+La Cocina De Jalisco Food Truck	d	1	Fife WA
+La Cocina de Janeth	d	1	North Bergen NJ
+La Cocina de Juanita	d	1	El Paso TX
+La Cocina De Juanitas	d	1	Fort Myers FL
+La Cocina De Julla	d	1	Pharr TX
+La Cocina de Karla	d	1	Kenner LA
+La Cocina de Karla #2 Jefferson Hwy	d	1	Harahan LA
+La Cocina De Kebrina	d	1	Troy NY
+La cocina del Abuelo - Grandpa’s Kitchen	d	1	Allentown PA
+La Cocina De La Familia	d	1	Baltimore MD
+La Cocina de LALY	d	1	Waterbury CT
+LaCocinaDeLaTia	d	1	Colorado Springs CO
+La Cocina del Cafe	d	1	Philadelphia PA
+La Cocina Del Coqui Restaurant	d	1	Midway Park NC
+La Cocina Del Don	d	1	Selinsgrove PA
+La Cocina del Ganadero	d	1	Santa Teresa NM
+La Cocina Del Gordo	d	1	Homestead FL
+La Cocina Deli and Bakery	d	1	Coral Gables FL
+La Cocina Deliciosa Restaurant	d	1	McAllen TX
+La Cocina De Lidia Comida Ecuatoriana	d	1	Pompano Beach FL
+La Cocina Deli Grocery	d	1	New York NY
+La cocina de Lily LLC	d	1	Yuma AZ
+La Cocina de Lizbett	d	1	Hazleton PA
+La Cocina De Lola	d	1	Providence RI
+La Cocina De Los Reyes	d	1	La Puente CA
+La Cocina del P	d	1	West Bend WI
+La Cocina Del Paisa	d	1	Central Point OR
+La Cocina Del Pueblo	d	1	Wasco CA
+La Cocina Del Pueblo Mexican	d	1	Glenns Ferry ID
+La Cocina Del REY	d	1	Grovetown GA
+La Cocina Del Sabor	d	1	Santa Fe NM
+La Cocina del Sereno	d	1	Los Angeles CA
+La Cocina del Sol	d	1	Charlottesville VA
+La Cocina del Tio	d	1	Danbury CT
+La Cocina de Lucina	d	1	Chicago IL
+La cocina de Lucy mexican food truck	d	1	Malvern AR
+La Cocina De Lulu	d	1	Baytown TX
+La Cocina de LuLu. From Compton	d	1	Compton CA
+La Cocina De Lulú - Taquería	d	1	Mission TX
+La cocina de Lupita	d	1	Mission TX
+La Cocina de Luz	d	1	Telluride CO
+La Cocina De Luzita	d	1	Saint George UT
+La Cocina de Luzma	d	1	El Paso TX
+La Cocina de Maggie	d	1	Lake Jackson TX
+La Cocina De Mama Greta	d	1	Raleigh NC
+La Cocina De Mama Hila	d	1	Murray UT
+La Cocina de Mama Julia	d	1	Houston TX
+La cocina de MAMA LAURA	d	1	Upper Darby PA
+La Cocina de Mama Margarita	d	1	Palm Desert CA
+La Cocina De Mama Nena's	d	1	Chicago IL
+La Cocina De Mama Too	d	1	Brooklyn NY
+La Cocina De Mami Chelo	d	1	El Paso TX
+La Cocina de Marcia	d	1	Freeport NY
+La Cocina De Marcos	d	1	Denver CO
+La Cocina De Marleena	d	1	Portsmouth VA
+La Cocina de Marlen	d	1	Bridgeton NJ
+La Cocina De Martina Restaurant	d	1	Somerset NJ
+La Cocina De Mi Abuelita	d	1	Compton CA
+La Cocina de Mi Ama	o	1	Maryville TN
+la cocina de mi general	d	1	Broadview IL
+La Cocina De Miguel	d	1	Lancaster PA
+La Cocina De Mi Madre	d	1	Abilene TX
+La Cocina de Minnie	d	1	El Paso TX
+La Cocina De Monica	d	1	Las Cruces NM
+La Cocina De Nely Preciado	d	1	Norwalk CA
+La Cocina de Neri	d	1	East Amwell Twp NJ
+La cocina de normi's	d	1	San Antonio TX
+La Cocina de Oro Taquería	d	1	Downieville CA
+La Cocina De Panchita Llp	d	1	Elk City OK
+La Cocina De Paquita	d	1	San Pedro CA
+La cocina de Pepe	d	1	Odessa TX
+La Cocina de Petey Pablo	d	1	New York NY
+La Cocina de Petra	d	1	Santa Maria CA
+La Cocina De Pilar	d	1	Denver CO
+La Cocina De Puebla	d	1	Garner NC
+La Cocina de Raquel	d	1	Houston TX
+La Cocina De Reyes	d	1	Temecula CA
+La cocina de roman	d	1	Hazleton PA
+La Cocina de Rosa	d	1	Middletown NY
+La Cocina De Sheyla	d	1	Lynchburg VA
+La Cocina De Silvia De La cruz	d	1	Tyler TX
+La Cocina de Sivar	d	1	Rancho Cucamonga CA
+La Cocina de Sol	d	1	Santa Ana CA
+La Cocina De TiTi Rest. By Chef G	d	1	Lackawanna NY
+La Cocina De Tony's	d	1	Crestline CA
+La Cocina de Vero	d	1	Katy TX
+La Cocina de Victoria	d	1	Tyler TX
+La Cocina de Yaneth	d	1	Silver Spring MD
+La Cocina De Yoa	d	1	Kissimmee FL
+La Cocina De Zule	d	1	Lakewood CO
+La Cocina Don Ramon	d	1	Chicago IL
+La Cocina Encantada	d	1	Taos NM
+La Cocina Estilo Michoacan	d	1	Thornton CO
+La Cocina Exclusiva	d	1	Las Vegas NV
+La Cocina Express	d	1	Los Angeles CA
+La Cocina Express Inc	d	1	Whittier CA
+La Cocina Fernandez	d	1	Spring TX
+La Cocina FG	d	1	Downingtown PA
+La Cocina Fiesta	d	1	Baltimore MD
+La Cocina Genoa City	d	1	Genoa City WI
+La Cocina Goya	d	1	Detroit MI
+La Cocina Grand Island	g	1	Grand Island NE
+La Cocina Grill & Chill	d	1	Trufant MI
+La Cocina Hondurena	d	1	Huntington Park CA
+La Cocina II	d	1	New York NY
+La Cocina International Restaurant	d	1	Saint Augustine FL
+La Cocina Jalisciense	d	1	Evergreen Park IL
+La Cocina Latin Cafe	d	1	Tampa FL
+La Cocina Latín Cuisine	d	1	Pennsauken NJ
+La Cocina Los Jarochitos	d	1	Orange CA
+La Cocina Macias	d	1	Kankakee IL
+La Cocina Market	g	1	Nashville TN
+La Cocina Mediterránea	d	1	Buena Park CA
+La Cocina | Mexican	d	1	Seward NE
+Lacocina Mexicana, Llc	d	1	Murray KY
+la cocina mexicana & more	d	1	Buckeye AZ
+La Cocina Mexicana Restaurant	d	1	Gilcrest CO
+La Cocina Mexicana y Salvadorena	d	1	Huntington Park CA
+La Cocina Mexican food	d	1	Santa Fe NM
+La Cocina Mexican Grill Llc	d	1	Chicago IL
+La Cocina Mexican Kitchen	d	1	Gaffney SC
+La Cocina Mexican Restaurant / Smithfield	d	1	Smithfield NC
+La Cocina Mexican Resturant	d	1	Mobile AL
+La Cocina Mexican Street Food	d	1	St George UT
+La Cocina Michoacana Mexican	d	1	Cedar Park TX
+La Cocina Michoalisco	d	1	Murfreesboro TN
+La Cocina Municipal Marketplace	d	1	San Francisco CA
+La Cocina New Mexican Restaurant	d	1	Espanola NM
+La Cocina Oaxaca	d	1	Boring OR
+La Cocina Oaxaquena	d	1	Seattle WA
+La Cocina on Broadway	d	1	Wisconsin Dells WI
+La Cocina Perfecta	d	1	Laredo TX
+La Cocina Peruana	d	1	Orem UT
+La Cocina Picante	d	1	Reading PA
+La Cocina Pizza Restaurante	d	1	Bronx NY
+La Cocina Pizzeria and Pool Bar	d	1	Orlando FL
+La Cocina Regia	d	1	Rosenberg TX
+La Cocina Restaurante Inc	d	1	Fox Lake IL
+La Cocina Rica	d	1	Oxnard CA
+La Cocina Rica Taquería | Mexican Restaurant	d	1	Oxnard CA
+La Cocina Sabor a Mexico	d	1	Fox Lake IL
+La Cocina Salvamex	d	1	Burien WA
+La Cocina Sanchez	d	1	Muskegon MI
+La Cocina's Cantina	d	1	Berkeley CA
+La Cocina Sports Bar & Grill	d	1	Leland MS
+La Cocina Taco House	d	1	Spring TX
+La Cocina Teloloapan	d	1	Houston TX
+La Cocina Toxica	d	1	Tillamook OR
+La Cocina Tropical	d	1	Lowell MA
+La Cocina Tropical Truck	d	1	Staten Island NY
+La Cocina VA	d	1	Arlington VA
+La Cocina VROCC	d	1	Boston MA
+La Cocina Wny	d	1	Allegany NY
+La Cocinera	d	1	Killeen TX
+Lacocineros	d	1	Fort Lee NJ
+La Cocinita at Mercado District	d	1	McAllen TX
+La Cocinita Cafe	d	1	McAllen TX
+La Cocinita Cubana	d	1	Brandon FL
+La Cocinita De Abuelita	d	1	Middleburgh NY
+La Cocinita de Arlet	d	1	San Antonio TX
+La Cocinita de Flor	d	1	San Diego CA
+La Cocinita de Gaby	d	1	Miami FL
+La Cocinita de Jackie	d	1	Oxford MS
+La Cocinita de la Tia	d	1	Harrisonburg VA
+la cocinita del rey	d	1	La Puente CA
+La Cocinita De Lucy	d	1	Louisville TN
+La Cocinita de Nenis	d	1	Phoenix AZ
+La Cocinita De Rosita	d	1	Fort Worth TX
+La Cocinita de Tere	d	1	Perryton TX
+La Cocinita Mia	d	1	Brooklyn NY
+La Cocinita MT	d	1	Hardin MT
+La cocinita restaurante	d	1	Austin TX
+La Cocinita Restaurant Familiar	d	1	Los Angeles CA
+La Cocinita Restaurant & Food Truck Evanston	d	1	Evanston IL
+La Cocinita Restaurant NOLA	d	1	New Orleans LA
+La Cocinita Supermarket	g	1	Hammond LA
+La Cocinita Taqueria	d	1	New Braunfels TX
+La cocinita tipica cafe y restaurant	d	1	Nashville TN
+La Cocinona Grill	d	1	Beaumont TX
+La Cocinta Taqueria	d	1	Dallas TX
+La Coco Ecuadorian Food	d	1	Chicago IL
+La Coco Nails	o	1	Lynbrook NY
+La Cocora	o	1	Newark NJ
+Lacoco's Pizza & Wings	d	1	Chicago IL
+La Cocota Restaurant	d	1	Brooklyn NY
+Lacoe Automotive Repair	o	1	Adair OK
+LaCoe's Custom Butchering	g	1	Scott Twp PA
+LaCoe Trucking LLC	o	1	Kilgore TX
+LA Coffee Shop	d	1	Denver CO
+La Coffeeteria	d	1	Lebanon PA
+La Cofradia	d	1	Coral Gables FL
+La Coiffe	o	1	Pepper Pike OH
+La Coiffures	o	1	Dimmitt TX
+La Colada Gourmet	d	1	Miami FL
+La Coladita De Suny	d	1	Houston TX
+La Colectiva Cafe	d	1	Chicago IL
+Lacole Salon	o	1	Seaford NY
+LaCole's & Ann's Florist	o	1	Bessemer AL
+La Colima Bar	d	1	Los Angeles CA
+La Colimense Bakery	d	1	Corona CA
+La Colina	h	1	Goshen NY
+La Colina at Trailhead Lodge	d	1	Estes Park CO
+La Colina Comidas Rapidas	d	1	Sweetwater FL
+La Colina Deoro	d	1	Stockton CA
+La Colina Landscaping	o	1	Diamond Springs CA
+La Colina Mexican Food	d	1	North Brunswick NJ
+La Colina Restaurante	d	1	Hollywood FL
+La coliseña LLC	d	1	Fort Wayne IN
+L.A. Coliseum	e	1	Los Angeles CA
+La Collage Inn	h	1	Odessa WA
+La Collection By Cotton'n Things	o	1	Royal Oak MI
+La Collective	p	1	Los Angeles CA
+La Collina Italian Restaurant	d	1	Millbrae CA
+La Collina Italian Specialty Pizza & Salumeria	d	1	Haledon NJ
+La Collina Ltd. Dba Michaelangelo's Italian Restaurant And W	d	1	Cleveland OH
+La Collina Restaurant	d	1	Rehoboth MA
+La Collina Ristorante Italiano	d	1	Rochester Hills MI
+La Colline	d	1	Castroville TX
+La Collision Centers	o	1	North Hollywood CA
+La Colmar	d	1	Naples FL
+La Colmena Club Del Chipote Chillón	d	1	San Diego CA
+La Colmena Coffee Shop	d	1	Hanover Park IL
+La Colmena Feed Store	o	1	Edinburg TX
+La Colmena Foods	d	1	Whittier CA
+La Colmena Fruity Mex Juice Bar	d	1	San Diego CA
+La Colmena Fruteria	d	1	San Antonio TX
+La Colmena II	g	1	White Plains NY
+La Colmena Latin Market	g	1	Tacoma WA
+La Colmena Market	g	1	Brawley CA
+La Colmena Meat Martket & Food Store	g	1	Edinburg TX
+La Colmena Mexican Grocery Store	g	1	Sedalia MO
+La Colmena Neveria y Dulceria	d	1	Ceres CA
+La Colmena Number Four Bakery	d	1	North Hollywood CA
+La Colmena USA	d	1	Nashville TN
+La Colmenita Deli & Grocery	g	1	Port Chester NY
+La Colmenita Grocery	g	1	Frederick MD
+La Colmenita Market & Salvadoran Restaurant	d	1	North Hollywood CA
+la colocha	d	1	Beverly Hills CA
+La Coloma Market	g	1	Guymon OK
+La Colombe Cafe at the Ritz Carlton	d	1	Chicago IL
+La Colombe Coffee	d	1	San Diego CA
+La Colombe Coffee Roaster	d	1	Beverly Hills CA
+La Colombe d'Or hotel	h	1	Houston TX
+La Colombe Frogtown Cafe and Roastery	d	1	Los Angeles CA
+La Colombe Independence Mall	d	1	Philadelphia PA
+La Colombe Torrefaction	d	1	New York NY
+La Colombe Torrefaction Inc	d	1	Philadelphia PA
+La Colombiana Bar & Grill	d	1	Central Falls RI
+La Colombiana Bar & Grill Llc	d	1	San Clemente CA
+La Colombiana Hamburger	d	1	Fitchburg MA
+La Colombiana Restaurant & Bar	d	1	Wheaton MD
+La Colombiana Restaurante	d	1	Beavercreek OH
+La Colombiana Salon And Barber Shop	o	1	Stanfield AZ
+La Colombianita	o	1	Miami FL
+La Colombianita Bakery	d	1	New York NY
+La Colombianita Bakery 2	d	1	Jackson Heights NY
+La colombianita food truck	d	1	Affton MO
+La Colombianita Grill	d	1	Bluffton SC
+La Colombianita Restaurant	d	1	Davenport FL
+La Colombina Burger	d	1	Norwalk CT
+La Colonial Bakery	d	1	Dallas TX
+La Colonial International Foods	d	1	Bartlesville OK
+La Colonia Llc	g	1	Camp Springs MD
+La Colonial Mexican Foods	g	1	Bartlesville OK
+La Colonial Restaurant	d	1	Jamaica NY
+La Colonial Supermercado y Taqueria	d	1	Huntsville AL
+La Colonial Tortilla Factory	d	1	El Paso TX
+La Colonia Market	g	1	Sanger CA
+La Colonia Mexicana	d	1	Montevallo AL
+La Colonia Mexican Bar & Grill	d	1	Romeoville IL
+La Colonia Mexican Restaurant	d	1	Livingston TX
+La Colonia Pharmacy Services	p	1	Miami FL
+La Colonia Restaurante	d	1	Chicago IL
+La Colonna	o	1	Wilmette IL
+La Colors Auto Paint And Supplies	o	1	Los Angeles CA
+LA Colosseum	e	1	Los Angeles CA
+La Columbe	d	1	New York NY
+La Comadre Food Mart	g	1	Reisterstown MD
+La Comadre Restaurant	d	1	Wichita KS
+Lacoma Golf Club	o	1	East Dubuque IL
+La Comarca Mexican Grill	d	1	Houston TX
+La Comarca Mexican Restaurant	d	1	San Antonio TX
+La Comarca Neveria	d	1	Denver CO
+Lacomb Automotive	o	1	Lebanon OR
+Lacombe Car Care	o	1	Lacombe LA
+LaCombe Chiropractic Center	o	1	Round Rock TX
+Lacombe Donuts and Breakfast	d	1	Lacombe LA
+Lacombe Family Pharmacy	p	1	Lacombe LA
+LaCombe Hair Salon	o	1	Rockport ME
+Lacombe's Diner L.l.c	d	1	Port Allen LA
+LaCombe's Fencing & Construction	o	1	Marksville LA
+Lacombe's Wrecker Service	o	1	Port Allen LA
+Lacombe Travel Center	f	1	Lacombe LA
+Lacombe True Value Hardware	o	1	Lacombe LA
+Lacombe Veterinary Hospital	o	1	Lacombe LA
+Lacomb Grocery	g	1	Lebanon OR
+Lacomb Hair Design	o	1	Cottonport LA
+La Combi Hot Dogs De Sonora	d	1	El Paso TX
+L.A. Combs Salon	o	1	Sudbury MA
+Lacomb Station	f	1	Lebanon OR
+La Comedy Film Festival	e	1	Los Angeles CA
+La Comercial	o	1	El Paso TX
+La Comercial Food Store	g	1	Brewster WA
+La Comercial Mexican Store	d	1	Clearwater FL
+La Comercial Supermarket	g	1	Robbins NC
+La Comercial Tienda & Mexican Cuisine	d	1	Chesapeake VA
+La Comercial Tier Shop	o	1	El Centro CA
+La Comercial Tire Shop Inc	o	1	El Centro CA
+LA Comics and Collectibles	o	1	Shelbyville IN
+La Comida Cafe 863	d	1	Auburndale FL
+La Comida Market & Panadería	d	1	Compton CA
+La Comida Mexican Kitchen and Cocktails	d	1	Dallas TX
+La Comida Ranchera	d	1	Gilbert AZ
+Lacomka Bakery and Russian Store	d	1	Casselberry FL
+Lacomka Bakery & Deli	d	1	Winter Park FL
+La Commercial	o	1	Stockton CA
+La Commercial J Simon	p	1	Miami FL
+La Compagnie des Vins Surnaturels	d	1	New York NY
+La Compagnie Wine Bar Flatiron	d	1	New York NY
+La Comparsa Bar & Restaurant	d	1	Lauderhill FL
+La Completa Latina	d	1	Miami FL
+LA Complete Car Care	o	1	Los Angeles CA
+La Compounding Pharmacy	p	1	Los Angeles CA
+La Compra Loca	o	1	Hialeah FL
+L A Computer Works	o	1	Los Angeles CA
+La Comunidad	h	1	Dallas TX
+Lacona C-Store	o	1	Lacona IA
+La Conasuper	d	1	Canby OR
+La Conasupo Mexican Grocery	d	1	Yonkers NY
+La Conasupo Taqueria & Snack Shop	d	1	Seattle WA
+Lacona Supply	o	1	Somerset NJ
+Lacon Bowling Lanes	e	1	Lacon IL
+La Conca D'oro	d	1	Catskill NY
+La Conca D'Oro Italian Bakery	d	1	Vineland NJ
+Lacon Cafe	d	1	Lacon IL
+La Concentida	o	1	Claxton GA
+La concepcion	o	1	Forest MS
+La Concepcion Carniceria y Taqueria	d	1	Kewanee IL
+La Concha Bakery & Cafe	d	1	Richfield MN
+La Concha Bakery Y Pasteleria	d	1	Rochester MN
+La Concha Coastal Mexican Grill	d	1	Redlands CA
+La concha de la lora	d	1	El Paso TX
+La Concha Feliz Bakery	d	1	Round Rock TX
+La Concha Mariscos & Antojitos Mexicanos	d	1	San Luis AZ
+La Concha Mexican Restaurant & Bar	d	1	Moravia IA
+La Concha Motel Inc	h	1	Las Vegas NV
+La Concheria	d	1	San Antonio TX
+La Concheria Cafe	d	1	McAllen TX
+La Conchita Authentic Mexican Food	d	1	Santaquin UT
+La Conchita Bakery - Nashville	d	1	Nashville TN
+La Conchita Bakery of Montevallo	d	1	Montevallo AL
+La conchita feliz	d	1	Paso Robles CA
+La Conchita Flower Shop	o	1	Ogden UT
+La Conchita Market Inc	g	1	Bloomington CA
+La Conchita Mexican Food	d	1	Colorado Springs CO
+La Conchita Mexican restaurant	d	1	New Braunfels TX
+La Conchita, Panaderia Mexicana	d	1	Biscoe NC
+La Conchita Panaderia y Pasteleria	d	1	Madison TN
+La Conchita Restaurant	d	1	North Richland Hills TX
+La Conchita Supermarket	g	1	Franklin Park IL
+La Conchita Supermarket/Taqueria	g	1	Ligonier IN
+La Conchita Taqueria	d	1	Escalon CA
+La Concordia	d	1	Chicago IL
+La Conde Cantina	d	1	San Diego CA
+La Conde Dtla	d	1	Los Angeles CA
+La Condesa 5	d	1	Chicago IL
+La Condesa Alisal	g	1	Salinas CA
+La Condesa Bakery	d	1	San Antonio TX
+La Condesa Birria Barbacoa	d	1	Colton CA
+La Condesa Birrieria	d	1	Panorama City CA
+La Condesa Crossroads	d	1	Wickes AR
+La Condesa De Oaxaca Restaurant	d	1	Long Beach CA
+La Condesa Eatery	d	1	Reno NV
+La Condesa Gorditas	d	1	Donna TX
+La Condesa, Inc. • Brunch Restaurant	d	1	Sandy UT
+La Condesa Market	g	1	Watsonville CA
+La Condesa Market 5 Salinas	g	1	Salinas CA
+La Condesa Mex Concina	d	1	Thomaston GA
+La Condesa Mexican Cocina	d	1	Thomaston GA
+La Condesa Night Club	d	1	Houston TX
+La Condesa Number 2 Grocery Store	g	1	New Carlisle OH
+La Condesa Restaurant 3	d	1	Chicago IL
+La Condesa San Luis Arizona	d	1	San Luis AZ
+La Condesa Taco Truck	d	1	Manor TX
+La Condesa Taqueria	d	1	Napa CA
+La Condeza	d	1	Anaheim CA
+La Condeza Market	o	1	San Jose CA
+La Coneccion	o	1	Memphis TN
+La Conecta Boots	o	1	Stockton CA
+La Conecta Western Wear	o	1	Stockton CA
+La Conexion Truck & Auto Accessories LLC	o	1	San Antonio TX
+L A Coney Island Restaurant	d	1	Sterling Heights MI
+L A Coney Restaurant	d	1	Detroit MI
+La Confection	d	1	Oklahoma City OK
+La Confederacion Lodge	h	1	Trinidad CO
+La Confetteria Del Cuore Inc	o	1	Flushing NY
+La Confianza	g	1	Chamblee GA
+La Confianza Deli Rest	d	1	Patchogue NY
+La Confianza Mart Llc	g	1	Peachtree Corners GA
+La Confianza Supermarket	g	1	Chantilly VA
+La Confianza Tienda Latina	g	1	Harrisonburg VA
+La Confianza Travel Agency	v	1	Atlanta GA
+LA Confidential	o	1	Los Angeles CA
+Lacon Fitness & Tan	o	1	Lacon IL
+La Conga Bar Restaurant	d	1	Newark NJ
+La Conga Mexican Grill	d	1	San Pedro CA
+La Conga Restaurant	d	1	Austin TX
+La Conga Restaurant Showbar	d	1	Dallas TX
+La Conga Supermarket	g	1	Jersey City NJ
+La Congeneida Mexican Supermarket	g	1	Huntsville AL
+La Congita Taqueria	d	1	Houston TX
+La Congolaise African International Food Market	g	1	Houston TX
+La Congre - Tacos & More	d	1	Houston TX
+La Conguita	d	1	Jersey City NJ
+Laconia Ale Works	d	1	Sparta NC
+Laconia Antique Center	o	1	Laconia NH
+Laconia Avenue Disc Candy	d	1	Bronx NY
+Laconia Avenue Pharmacy	p	1	Bronx NY
+Laconia Barber and Hair Stylist	o	1	New York NY
+Laconia Bike Week	o	1	Laconia NH
+Laconia Car Wash	o	1	Laconia NH
+Laconia Discount & Grill Inc	g	1	Bronx NY
+Laconia Elks Lodge 876	h	1	Gilford NH
+Laconia Farmers Market	g	1	Laconia NH
+LaconiaFest	e	1	Laconia NH
+Laconia General Store	g	1	Laconia IN
+Laconia Harley-Davidson	o	1	Meredith NH
+Laconia Historical & Museum Society	e	1	Laconia NH
+Laconia Hof	h	1	Red Oak VA
+Laconia House of Pizza	d	1	Laconia NH
+Laconia Ice Arena	o	1	Laconia NH
+Laconia Local Eatery	d	1	Laconia NH
+Laconia Market & Cafe	d	1	Snoqualmie Pass WA
+Laconia Meat Farm	g	1	Bronx NY
+Laconia Music Center	o	1	New Hyde Park NY
+Laconia Passenger Station	t	1	Laconia NH
+Laconia Pet Center	o	1	Laconia NH
+Laconia Pizza	d	1	Bronx NY
+Laconia Quicklane	o	1	Laconia NH
+The Laconia Roadhouse and The Smokin' Tire Saloon	e	1	Laconia NH
+Laconia Rod and Gun Club	d	1	Laconia NH
+Laconia Spa	o	1	Laconia NH
+Laconia Train Station	t	1	Laconia NH
+Laconia Village Bakery	d	1	Laconia NH
+Laconia Winair	o	1	Laconia NH
+Laconico spa	o	1	Aventura FL
+Laconic Studios	o	1	Greeley CO
+Laconiko	g	1	Manassas VA
+Lacon Motel	h	1	Falkville AL
+Lacon Motors	o	1	Lacon IL
+L.A. Connection Comedy Theater	e	1	Sherman Oaks CA
+La Connection Comedy Theatre | Improv Shows & Classes	e	1	Burbank CA
+L.A Connection Cuztoms Ridez	o	1	Las Vegas NV
+La Conn E Motel	h	1	Corning IA
+La Conner Barber Shop	o	1	La Conner WA
+La Conner Brewing Co	d	1	La Conner WA
+La Conner Brewing Company	d	1	Mount Vernon WA
+La Conner Channel Lodge	h	1	La Conner WA
+La Conner Channel Passage	e	1	La Conner WA
+La Conner Coffee Company	d	1	La Conner WA
+La Conner Fitness & MMA	o	1	La Conner WA
+La Conner Fruit & Produce Market	g	1	La Conner WA
+La Conner Gardens	g	1	Mt Vernon WA
+La Conner Hair Design	o	1	La Conner WA
+LaConner Ice Cream Tower	d	1	La Conner WA
+The La Conner Inn	h	1	La Conner WA
+La Conner Landing	f	1	La Conner WA
+La Conner Live	d	1	La Conner WA
+La Conner Maple Hall	e	1	La Conner WA
+The La Conner Pub	d	1	Mount Vernon WA
+La Conner Pub & Eatery	d	1	La Conner WA
+La Conner Road Texaco	f	1	Mount Vernon WA
+La Conner RV & Camping Resort	h	1	La Conner WA
+La Conner Sips	d	1	La Conner WA
+La Conner Studio 623	o	1	La Conner WA
+La Conner Thai Garden	d	1	La Conner WA
+La Conner, WA	o	1	La Conner WA
+La Conner Waterfront Café	d	1	La Conner WA
+La Conner Waterfront Day Spa	o	1	La Conner WA
+La Conner Yacht Sales	o	1	La Conner WA
+La Connessa	d	1	San Francisco CA
+La Conq, Llc Dba El Condor	d	1	Los Angeles CA
+La Conquista Bar	d	1	Fort Worth TX
+La Conquista Groceries	o	1	Lawrence MA
+La Conquista Lounge	d	1	Fall River MA
+La Conquista Mexican Grill	d	1	Rome GA
+La Conquista Mexican Kitchen	d	1	Redding CA
+La Consentida de la morrot	d	1	Atlanta GA
+La Consentida Market	g	1	Claxton GA
+La Consentida Mexican Restaurant	d	1	New Castle DE
+La Consentida Mexican & seafood restaurant	d	1	Edinburg TX
+La Consentida Mini Market	g	1	Chalmette LA
+La Consentida Mini Market & Deli	g	1	Jersey City NJ
+La Consentida Outlet	o	1	Lynwood CA
+La Consentida Restaurant	d	1	Phoenix AZ
+La Consentida restaurant & bar	d	1	Palm Springs FL
+La Consentida Supermarket	g	1	Holland MI
+LaCon's Pharmacy	p	1	Norristown PA
+Lacon Spot Free Car Wash	o	1	Lacon IL
+LA Construction	o	1	Brooklyn NY
+L & A Consulting And Food Services Inc	d	1	Saint Paul MN
+La Contea Italiano Ristorante	d	1	Baton Rouge LA
+Lacontempo	o	1	North Hollywood CA
+La Contenta	d	1	New York NY
+La Contenta Golf Club	o	1	Valley Springs CA
+La Contenta Greenpoint	d	1	New York NY
+La Contenta Oeste	d	1	New York NY
+La Conte's Clone Bar & Dispensary	o	1	Denver CO
+La Contessa Bakery	d	1	Somerville MA
+La Contessa Boutique	o	1	Sterling Heights MI
+La Convenience	o	1	Downey CA
+La Conversation Bakery	d	1	Los Angeles CA
+LA Conversation Cafe	d	1	West Hollywood CA
+La Cookie	d	1	Houston TX
+l.a.cool	o	1	Traverse City MI
+La Coolmena Llc	d	1	Kissimmee FL
+La'Cools Outlet	o	1	Atlanta GA
+La Coop Coffee	d	1	Washington DC
+La Coop Coffee Company	d	1	Arlington VA
+La Copa Cabana Bar & Grill	d	1	South Padre Island TX
+La Copa Cabana Fruit Market	g	1	Chicago IL
+La Copa Cafe	d	1	Seattle WA
+La Copà Cafe Restaurante Bar	d	1	Lynn MA
+La Copa De Oro Bar & Restaurant	d	1	Hempstead NY
+La Copa Dorada	d	1	Speonk NY
+La Copae Oro	d	1	Asheville NC
+La Copa Hotel	h	1	McAllen TX
+La Copa Inn Alamo (Texas)	h	1	Alamo TX
+La Copa Inn Beach Hotel	h	1	South Padre Island TX
+La Copa Inn Brownsville	h	1	Brownsville TX
+La Copa Joe	d	1	Mason TX
+La Copa Loca Gelato	d	1	San Francisco CA
+La Copa Sports and Social	d	1	Palm Desert CA
+La Copa Supermarket	g	1	Elizabeth NJ
+La Copia Tire Shop	o	1	El Paso TX
+La Copine	d	1	Yucca Valley CA
+Lacopo's Pizzeria	d	1	South Bend IN
+La Coppa Gelato Cafe	d	1	Madison WI
+LA Copy Machines and Printers	o	1	Los Angeles CA
+La Coquera De San Sivar	g	1	Hempstead NY
+La Coqueta Afterhours	d	1	Houston TX
+La Coqueta Boutique	o	1	Midvale UT
+La CoQueta Michoacana Premium 2	d	1	McHenry IL
+La CoQueta Michoacana Y Dulceria	d	1	Elgin IL
+La Coqueta Party Supply	o	1	Fort Worth TX
+La Coquet - Concept Store	o	1	Laredo TX
+La Coquetería Beauty	o	1	Elmhurst NY
+La Coquet Salon	o	1	Houston TX
+La Coquette	d	1	St Francis WI
+La Coquille	d	1	Munsey Park NY
+La Coquille Hair Design	o	1	Calabash NC
+La Coquina Condo	h	1	Madeira Beach FL
+La Cora	d	1	Keizer OR
+La Coral Cafe	d	1	Flushing NY
+Lacorde Padorar Live	e	1	Memphis TN
+La Cordillera Delights MX	d	1	Las Vegas NV
+La Cordillera Foods	d	1	Kissimmee FL
+La Cordobesa II	g	1	Clanton AL
+Lacore Styling & Company	o	1	Chicago IL
+La Corita Fruit Cups Y More	d	1	Bushnell FL
+La Corita Sports Cantina	d	1	Cypress TX
+La corita tacos de canasta	d	1	Fontana CA
+La Corita Taco Shop	d	1	Warminster PA
+La Cornelia	d	1	New York NY
+La Cornue US	o	1	San Antonio TX
+La Corona #1 | Authentic Mexican Food	d	1	Red Bluff CA
+La Corona Bar	d	1	San Jose CA
+La Corona Bar & Grill	d	1	Van Nuys CA
+La Corona Catering | Mexican	d	1	Gridley CA
+La Corona Deli	d	1	Yonkers NY
+La Corona Furniture	o	1	North Las Vegas NV
+La Corona Hydroponics	o	1	Los Molinos CA
+La Corona Market	o	1	Calistoga CA
+La Corona Market Tienda Y Carniceria	g	1	Calistoga CA
+La Corona Meat Market	g	1	Huntington Park CA
+La Corona Mexican Grill	d	1	Van Nuys CA
+La Corona Restaurant	d	1	Indianapolis IN
+La Corona Taqueria	d	1	San Jose CA
+La Coronela Mexican and Grill	d	1	West Monroe LA
+La Coronela Mexican Restaurant	d	1	San Antonio TX
+La Coronilla	d	1	Montgomery AL
+La Coronita #1	g	1	Dalton GA
+La Corriente	d	1	Oceanside CA
+La Corriente Coronado	d	1	Coronado CA
+La Corriente La Jolla	d	1	La Jolla CA
+La Corsa Pizzeria & Ristorante	d	1	New York NY
+La Corsha Hospitality Group	h	1	Austin TX
+La Corte Barber	o	1	New Milford CT
+La Corte Bistro	d	1	Cape Coral FL
+La Corte Cafe	d	1	Fort Lauderdale FL
+LaCorte Family Auto Repair	o	1	Port Washington NY
+La Corte Hotel - New Orleans	h	1	New Orleans LA
+LaCorte's Farm Stand	g	1	Brookhaven NY
+La Corte USA	g	1	New York NY
+La Corteza	d	1	North Plainfield NJ
+La Cortina Drapery Shop Inc	o	1	Tucson AZ
+La Cosa Beauty Salon	o	1	Pomona CA
+La Cosa Bella Events	o	1	Raleigh NC
+La Cosa Nostra	d	1	Danville KY
+La Cosa Pizza	d	1	San Diego CA
+Laco's Auto Sales, Llc	o	1	Dallas TX
+Lac O’ Seasons Resort	h	1	Iron River MI
+La Cosecha Argentinian Steakhouse	d	1	Medley FL
+La Cosecha by Mayahuel	d	1	Sacramento CA
+La Cosecha Coffee Roasters	d	1	Maplewood MO
+La Cosecha De Francesca's	d	1	Haines City FL
+La Cosecha Food Service	d	1	Marietta GA
+La Cosecha Food Service Inc	d	1	Marietta GA
+La Cosecha Latin Food	d	1	Davie FL
+La Cosecha Mexican Bar & Grill	d	1	Muskogee OK
+La Cosecha Mexican Bistro	d	1	Baldwin Park CA
+La Cosecha Mexican Table	d	1	New Braunfels TX
+La Cosecha Supermarket	g	1	Stephens City VA
+La Cosecha Supermarkets	g	1	McDonough GA
+La Cosecha Sw Food Store	g	1	Houston TX
+La Cosecha Tortilla Co	d	1	Madison WI
+La Cosecha Viii Llc	d	1	Flowery Branch GA
+La Cosecha Xvii Llc	d	1	Greenville SC
+La Cosette - French Artisan Pastry Shop	d	1	Baltimore MD
+La Coshi	d	1	Tulsa OK
+La Cosina	d	1	Middletown NY
+La Cosina De Mama	d	1	Fort Worth TX
+La cosina De Natalia	d	1	Brentwood NY
+La Cosina de Panfi	d	1	El Monte CA
+La Cosina Mexicana	d	1	Queensbury NY
+La Cosinita Latina	d	1	Palm Springs FL
+La Cosinita Mexican Cafe	d	1	New Haven CT
+La Cosinita Restaurant	d	1	Grand Rapids MI
+Laco site services	o	1	Bethany CT
+Laco SmashBurger & Tacos	d	1	Scottsdale AZ
+La Cosmopolita Shop	o	1	Doral FL
+La Costa Animal Hospital	o	1	Carlsbad CA
+La Costa Apartments	h	1	Naples FL
+La Costa Appliances	o	1	Chicago IL
+La Costa Auto Detail	o	1	San Marcos CA
+La Costa Auto Sales	o	1	Montclair CA
+Lacosta Bar & Grill	d	1	Sumter SC
+La Costa Beach Club Resort	h	1	Pompano Beach FL
+La Costa Bluffs	h	1	Carlsbad CA
+La Costa Bora	d	1	Belvidere IL
+La Costa, CA	o	1	Carlsbad CA
+La Costa Cafe	d	1	Sacramento CA
+La Costa Cafe Boriken	d	1	Clarksville TN
+La Costa Cafe & Lounge	d	1	Clarksville TN
+La Costa Canyon HS Football Stadium	e	1	Carlsbad CA
+La Costa Catracha	d	1	Hempstead NY
+La Costa Coffee Roasting	d	1	Carlsbad CA
+La Costa Colima	d	1	Jerome ID
+La Costa: Comida TÃ­pica CosteÃ±a Colombiana	d	1	Hialeah FL
+La Costa De Acapulco	d	1	Lathrop CA
+La Costa De Cojimar	d	1	Hialeah FL
+La Costa De Jalisco	d	1	Montclair CA
+La Costa Del Sol Café	d	1	Reynoldsburg OH
+La Costa Del Sol panadería y pupuseria	d	1	Federal Way WA
+La Costa Del Sol Restaurant Corp	d	1	Jamaica NY
+La Costa Drive Thru Grocery Store	o	1	Orlando FL
+Lacosta Facility Support Services	d	1	Wauconda IL
+La Costa Family Tex-Mex & Seafood	d	1	Clute TX
+La Costa Fusión Cuisine	d	1	San Diego CA
+La Costa Golf Courses - North and South	h	1	Carlsbad CA
+Lacosta Hair Salon	o	1	Atascadero CA
+La Costa Hills	d	1	Carlsbad CA
+La Costa Honduran & Latin Cuisine	d	1	Lauderhill FL
+La Costa Ice Cream Shop	d	1	Millington TN
+La Costa Kids	o	1	Encinitas CA
+La Costa Latin Cuisine	d	1	Fort Lauderdale FL
+La Costa Lavallette	d	1	Lavallette NJ
+La Costa Limo	t	1	Carlsbad CA
+La Costa Lobster & Tacos	d	1	Newport RI
+La Costa Massage	o	1	Carlsbad CA
+La Costa Mexican	d	1	Crossville TN
+La Costa Mexican cantina	d	1	Jacksonville FL
+La Costa Mexican Mini Market	g	1	Nashville NC
+La Costa Mexican Restaurant II	d	1	Childersburg AL
+Lacosta Mexican Restaurant Llc	d	1	Sylacauga AL
+La Costa Méxican Restaurant & Seafood	d	1	Glendale AZ
+La Costa Mexican Seafood	d	1	Antioch TN
+La Costa Mexican Sports Bar & Grill	d	1	St Paul MN
+La Costa Mobile Home And RV Park	h	1	Lovejoy GA
+La Costa Motors	o	1	Orlando FL
+La Costa Nails and Spa	o	1	Carlsbad CA
+La Costa Nayarita Food Truck	d	1	Springville UT
+La Costanera Appliances	o	1	Chicago IL
+La Costa on Thames	d	1	Newport RI
+La Costa Package Goods	d	1	Sea Isle City NJ
+La Costa Park	d	1	Orlando FL
+La Costa Petsitters	o	1	Carlsbad CA
+La Costa Resort And Spa	h	1	Carlsbad CA
+La Costa Resort Member Lounge	d	1	Carlsbad CA
+La Costa Restaurant & Bar	d	1	Metairie LA
+La Costa Restaurante Bar and Grill	d	1	Memphis TN
+La Costa Restaurante Hondureño	d	1	Norcross GA
+La Costa Rock Island Restaurant	d	1	North Lauderdale FL
+La Costa - Sabor a México	d	1	San Jose CA
+Lacosta Seafood 2	d	1	Forest Park GA
+La Costa Seafood & Bar	d	1	Cleveland TX
+La Costa Seafood Grill	d	1	Alvin TX
+La Costa Shade	o	1	Escondido CA
+La Costa Silk Screen	o	1	Vista CA
+La Costa Sport And Golf Pro Shop	o	1	Carlsbad CA
+La Costa Store	g	1	Naples FL
+La Costa Tacos	d	1	San Diego CA
+La Costa Tacos Y Mariscos	d	1	Fairburn GA
+La Costa Taqueria 2	d	1	Everett WA
+La Costa Towne Center	o	1	Carlsbad CA
+La Costa Town Square	o	1	Carlsbad CA
+LaCosta Trailers	o	1	Barry TX
+La Costa Tu Centro Botanero	d	1	San Bernardino CA
+La Costa Verde	d	1	Depew NY
+La Costa Verde Llc	d	1	Portland OR
+La Costa Wine	d	1	Carlsbad CA
+La Costa Wine Co	o	1	Carlsbad CA
+La Cost Construction	o	1	Lincoln NE
+La CosteÃ±ita Antojitos	d	1	Williamston SC
+The Lacoste Auto Collection	o	1	Miami FL
+Lacoste Bakery	d	1	San Antonio TX
+Lacoste Belmont Village Outlet	o	1	Elmont NY
+Lacoste Brickell Boutique	o	1	Miami FL
+Lacoste Broadway	o	1	New York NY
+Lacoste Cherry Creek Boutique	o	1	Denver CO
+Lacoste Cherry Hill Boutique	o	1	Cherry Hill NJ
+Lacoste Chicago Fashion	o	1	Chicago IL
+Lacoste Cincinnati Outlet	o	1	Monroe OH
+Lacoste Cincinnati Outlet 4	o	1	Monroe OH
+Lacoste Citadel Outlets	o	1	Commerce CA
+The La Coste City Hotel	h	1	Lacoste TX
+Lacoste Clarksburg Outlet	o	1	Clarksburg MD
+Lacoste Concord Mills Outlet	o	1	Concord NC
+Lacoste Disney Springs	o	1	Orlando FL
+La Coste General Store Cafe	d	1	Lacoste TX
+Lacoste Glendale Boutique	o	1	Glendale CA
+Lacoste King of Prussia Boutique	o	1	King of Prussia PA
+Lacoste La Plaza Boutique	o	1	McAllen TX
+Lacoste Las Vegas	o	1	Las Vegas NV
+Lacoste Las Vegas Fashion Show Mall	o	1	Las Vegas NV
+Lacoste Las Vegas South Outlet	o	1	Las Vegas NV
+LaCoste Le Salon	o	1	Chicago IL
+Lacoste Locust Grove	o	1	Locust Grove GA
+Lacoste (Macy's)	o	1	New York NY
+Lacoste Marvin Repair Service	o	1	Kiln MS
+Lacoste Meat Market	g	1	Lacoste TX
+La Costeña Bar	d	1	Los Angeles CA
+La Costeña Cafe	d	1	West Allis WI
+La Costena De Acapulco	d	1	Oroville CA
+La Costena Grill	d	1	Bloomington CA
+La Costena Grocery	d	1	Corona NY
+La Costena Grocery Store	d	1	Mountain View CA
+La Costena Ice Cream	d	1	Los Angeles CA
+La Costeña Market, Inc	o	1	Shakopee MN
+La Costeña Meat	g	1	Houston TX
+La Costeña Mtz	d	1	Norristown PA
+La Costena Super Market	g	1	Easley SC
+La Costenita Deli	g	1	New York NY
+La Costeñita (Food Truck)	d	1	Houston TX
+La Costeñita Ice Cream Truck	d	1	Winston-Salem NC
+La Costenita Mexican	d	1	Greensboro NC
+La Costenita Mexican Carniceria	d	1	Sanger CA
+La Costenita Mexican Food 2	d	1	Santa Ana CA
+La Costenita Mexican Food 3	d	1	Anaheim CA
+La Costenita Mexican & Seafood Restaurant	d	1	Corpus Christi TX
+La Costenita Órense bar and restaurante Inc	d	1	Danbury CT
+La Costeñita Pues	d	1	Lufkin TX
+La Costeñita Tacos King	d	1	Lexington NC
+La Costeñita Tienda Hispana	g	1	Malvern PA
+Lacoste Orlando Premium Outlets	o	1	Orlando FL
+Lacoste Outlet Store	o	1	Glendale AZ
+Lacoste Paramus	o	1	Paramus NJ
+Lacoste Pentagon City Boutique	o	1	Arlington VA
+La Costera	d	1	Tulsa OK
+La Costera Grilled Chicken	d	1	Aurora CO
+La Costera Restaurant	d	1	South Gate CA
+Lacoste Rio Grande Outlet	o	1	Mercedes TX
+Lacoste Roadside Services	o	1	Anaheim CA
+La Costerra Restaurant	d	1	Delano CA
+Lacoste San Marcos Outlet	o	1	San Marcos TX
+Lacoste Sawgrass Mills Outlet	o	1	Sunrise FL
+Lacoste Scottsdale	o	1	Scottsdale AZ
+Lacoste Westgate Phoenix Outlet	o	1	Glendale AZ
+Lacoste Woodfield	o	1	Schaumburg IL
+Lacoste Wrentham Outlet	o	1	Wrentham MA
+La Costiera	o	1	Palm Beach FL
+La Costilla Express Llc	d	1	Atlanta GA
+La Costilla Grill Atlanta	d	1	Atlanta GA
+La Costilla Grill Mcdonough	d	1	McDonough GA
+La Costillita Ahumada BBQ	d	1	Siloam Springs AR
+La Costita Express Inc	d	1	Portland OR
+La Costita Mexican Restaurant	d	1	Clackamas OR
+La Costita Restaurant IV	d	1	Troutdale OR
+Lacost Outlet	o	1	Las Vegas NV
+Lacota Auto Parts	o	1	Phoenix AZ
+LaCo Taco	d	1	Valencia CA
+LaCo Taco & Burger Bar	d	1	Scottsdale AZ
+La Cote Basque	d	1	New York NY
+La Cote Basque Winehouse	d	1	Gulfport FL
+La Côtè Bistro	d	1	Hawthorne CA
+La Cote Bleue	d	1	Pacific Grove CA
+La Cote Brasserie Restaurant	d	1	New Orleans LA
+Laco Tech	o	1	Lakeland GA
+La Côte Crêperie	d	1	Seattle WA
+La Cote D'Or Cafe	d	1	Arlington VA
+La Coterie Pilates & Fitness	o	1	Mill Valley CA
+La Cǒte Studios	o	1	Greenville NC
+La Cotijense	g	1	Port Arthur TX
+La Cotorra Cafe	d	1	Hialeah FL
+La Cotorra Furniture	o	1	Miami FL
+Lacott's Supply	o	1	De Witt AR
+L.A. Country Flowers	o	1	Riverhead NY
+La County Auto Dismantling	o	1	Duarte CA
+La County Health Services - Cafeteria	d	1	Los Angeles CA
+LA County Jail Ten Story Parking Structure	t	1	Los Angeles CA
+L A County Parks & Recreation	e	1	Newhall CA
+La Coupe	o	1	Seattle WA
+La Coupe Barber Shop	o	1	Manchester NH
+La Coupe De Venus	o	1	San Diego CA
+La Coupe Maison Salon	o	1	Folsom CA
+La Coupe Salon & Spa	o	1	Skokie IL
+La Coupe Sauvage	o	1	Santa Rosa CA
+La Coupe Unique	o	1	Waltham MA
+La Coupe Unique II	o	1	Medfield MA
+La Couplet	o	1	Brooklyn NY
+La Cour Denver's Art Bar	d	1	Denver CO
+La Cour Inc	o	1	New York NY
+Lacour International Salon	o	1	Humble TX
+La Cour Kitchen & Bar	d	1	Jackson MS
+Lacour & Lacour Automotive	o	1	Natchitoches LA
+LaCour Luxury Styles	o	1	Houston TX
+La Couronne On The Plaza Llc	d	1	Montclair NJ
+La Couronne Restaurant	d	1	Montclair NJ
+LaCour's Carpet World	o	1	Baton Rouge LA
+LaCour's Lions Den Barbershop	o	1	Vista CA
+LaCours Pharmacy	p	1	Simmesport LA
+La Courtoisie Taxi	d	1	Spring Valley NY
+La Coutoure Hair Studio	o	1	Palos Park IL
+La Couturie’re	o	1	Billings MT
+La Cova	d	1	Placentia CA
+La Cova I	d	1	Port Jefferson NY
+La Cove Restaurant	d	1	Roanoke VA
+La Cowboy	o	1	Dallas TX
+La Coya	d	1	Forest Hills NY
+La Coyotera	d	1	Santa Monica CA
+Lacoy’s	d	1	Wahiawa HI
+La Cocina de Abuelita	d	1	
+La Cook Ponderosa	d	1	

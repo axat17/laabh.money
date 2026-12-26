@@ -1,0 +1,340 @@
+Quik Mart	o	30	Tucson AZ;Bishopville SC;Oroville WA
+Quik Chek	o	10	Asheboro NC;Franklinville NC;Candor NC
+Quik Chek	f	5	Lexington NC;Haw River NC;Seagrove NC
+Quik Shop	o	11	Newland NC;Lorton VA;Chesapeake VA
+QuikStop Oilube	o	12	Florence KY;Decatur IN;Bluffton IN
+Quik Wok	d	11	San Antonio TX;Boise ID;El Paso TX
+Quik Mart Convenience Stores	o	10	Columbia TN;Florence AL;Lawrenceburg TN
+Quikrete	o	10	Albuquerque NM;North Las Vegas NV;Brentwood NH
+Quik Park	t	6	New York NY;Brooklyn NY;Bronx NY
+Quik Scripts	p	5	Munster IN;St John IN;Griffith IN
+Quik Shoppe	o	4	Hammondsport NY;Charlotte NC;Interlaken NY
+Quiksilver Outlet	o	5	Woodburn OR;Corona CA;Las Vegas NV
+Quik Way	o	2	Lincoln KS;Homestead FL
+Quik Way	p	1	Dallas TX
+Quik Way	f	1	Fresno CA
+Quik Food Mart	o	3	Avondale AZ;Castle Hills TX;Magnolia TX
+Quik ‘N Handi	o	3	Earlville IA;Epworth IA;Manchester IA
+Quik Pik	o	3	Mobile AL;Omaha NE;Fremont NE
+Quikrete Companies	o	3	Memphis TN;Tacoma WA;Opa-Locka FL
+Quik Sak Stores	o	2	Fort Worth TX;White Settlement TX
+Quik Sak Stores	g	1	Fort Worth TX
+Quik Save	f	2	Hattiesburg MS;San Antonio TX
+Quik Save	o	1	Quinlan TX
+Quikset Jewelry & Watch Repair	o	3	Fort Worth TX;Dallas TX;Arlington TX
+Quik Smog	o	3	San Mateo CA;Mountain View CA;Hayward CA
+Quik Stop Markets	o	3	Lawrenceburg TN;Felton CA;Red Bay AL
+Quik Wash	o	3	Reno NV;Espanola NM;Hawthorne CA
+Quik Auto Sales	o	2	Rio Grande City TX;Mesa AZ
+Quikava Coffee	d	2	Foxborough MA;Hingham MA
+Quik Burrito	d	2	Phoenix AZ;Fountain Hills AZ
+Quik Check Emissions	o	1	Albuquerque NM
+Quik Check Emissions	d	1	Albuquerque NM
+Quik Chick	d	2	Covington GA;Conyers GA
+Quik Corner	g	2	San Diego CA;Colton CA
+QuikDrop	o	2	Orlando FL;Simi Valley CA
+Quik-E Food Store	o	2	Madison Heights VA;Lynchburg VA
+Quik Fit	o	2	Greenbrier TN;Villa Rica GA
+The Quik Lube	o	2	Rawlins WY;Moundsville WV
+Quik Lube Center	o	2	Niceville FL;Queen City TX
+Quik Lube & Oil	o	2	Huntington Beach CA;Cypress CA
+Quik Mart And More	f	2	Columbiana OH;Weirton WV
+Quik-N-Easy Market	o	2	Carthage TN;Red Boiling Springs TN
+Quik' N Ez	f	1	Plaquemine LA
+Quik' N Ez	o	1	South Gate CA
+Quik Pawn Shop	o	2	Tuscaloosa AL;Mobile AL
+Quik Print	o	2	Tulsa OK;Austin TX
+Quik Sak	o	2	White Settlement TX;Fort Worth TX
+Quik Service	o	2	Pearsall TX;Bismarck ND
+QuikSet Jewelry Repair	o	2	Plano TX;Mansfield TX
+Quikshakes	g	1	Towson MD
+Quikshakes	d	1	Baltimore MD
+Quiksilver Boardrider's Club	o	2	Salt Lake City UT;Costa Mesa CA
+Quiksilver Factory Outlet	o	2	Chandler AZ;Quil Ceda Village WA
+Quik's Oil Change + Car Care	o	2	Watauga TX;Euless TX
+The Quik Spot	o	2	Omaha NE;Everly IA
+Quik Stop Convenience Store	o	2	Shoreview MN;Schenectady NY
+Quiktire	o	1	Hoxie AR
+Quiktire	f	1	Socorro TX
+Quik Wok Restaurant	d	2	Kuna ID;Meridian ID
+Quik Adjust Campfire Grill	o	1	Meadville PA
+Quik and Handi	o	1	Lamont IA
+Quik and Handy	o	1	Donalsonville GA
+Quik and Save	o	1	San Jose CA
+Quik Auto Care	o	1	Frankfort OH
+Quik Auto Clinic	o	1	Chelan WA
+Quik Auto Glass	o	1	West Hollywood CA
+Quik Auto Service	o	1	Rio Grande City TX
+Quik-A-Way	o	1	Lincoln AR
+Quik Bowl	d	1	Buena Park CA
+QuikBreak	f	1	Belton MO
+QuikBright Mobile Detailing	o	1	San Diego CA
+Quik Burger	d	1	Cleveland TN
+Quik Buy Market	g	1	Santa Clara CA
+Quik-Cafe	d	1	West Monroe LA
+Quik Car Detail Center	o	1	Pontiac IL
+Quik Carts	o	1	North Judson IN
+Quik Cash	o	1	Vancouver WA
+Quik Change Oil and Lube Center	o	1	Madisonville KY
+Quik-Change Oil & Lube Service Center	o	1	Okeechobee FL
+Quik Check Emissions Test Albuquerque	o	1	Albuquerque NM
+Quik Check Emissions Testing	o	1	Albuquerque NM
+Quik Chek #15	f	1	Seagrove NC
+Quik Chek #21	f	1	Franklinville NC
+Quik Chek #3	f	1	Biscoe NC
+Quik Chek #31	f	1	Asheboro NC
+Quik Chek #48	f	1	Troy NC
+Quik Chek Convenient Store	o	1	Ellerbe NC
+Quik-Chekhov	f	1	Independence VA
+Quik Chek Lovekin	o	1	Blythe CA
+Quik-chek Market	o	1	Quartzsite AZ
+Quik Chek Office	o	1	Troy NC
+Quik Chik	d	1	Alma GA
+Quik Cleanups	o	1	Wichita KS
+QuikClips Hair Salon	o	1	Lawrenceville GA
+Quik Corner Market	o	1	Phoenix AZ
+Quik Credit Auto Sales	o	1	Tulsa OK
+Quik Cuts	o	1	Mt Airy NC
+Quik Cutz	o	1	Orange MA
+Quik Cycles	o	1	Denver CO
+QuikDrop - Ebay Store Location - South Florida	o	1	Stuart FL
+QuikE	o	1	Lynchburg VA
+QuikEatz LLC	d	1	Dothan AL
+Quikee Tire And Diesel	o	1	Triangle VA
+Quik E Food	o	1	Amherst VA
+Quik E Food Store 8	f	1	Forest VA
+Quik-E Food Store and Deli	o	1	Rustburg VA
+Quik E Food Stores 1	f	1	Madison Heights VA
+Quik E Food Stores 10	f	1	Madison Heights VA
+Quik E Food Stores 11	f	1	Amherst VA
+Quik E Food Stores 12	f	1	Lynchburg VA
+Quik E Food Stores 15	f	1	Concord VA
+Quik E Food Stores 2	f	1	Lynchburg VA
+Quik E Food Stores 3	f	1	Forest VA
+Quik E Food Stores 5	f	1	Lynchburg VA
+Quik E Food Stores 6	f	1	Appomattox VA
+Quik E Food Stores 7	f	1	Lynchburg VA
+Quik E Food Stores 9	f	1	Rustburg VA
+Quik E Lube	o	1	Heber Springs AR
+Quik E Mart	o	1	Salamanca NY
+Quik Emporium	o	1	Irving TX
+Quiker	o	1	Pontiac MI
+Quikeze Mobile	f	1	Waterford CT
+Quik & E-Z Lube	o	1	Paris TX
+Quik E'z Towing and Repair	o	1	Polson MT
+Quik Fill	f	1	Bethlehem PA
+QuikfillRX	o	1	Jacksonville FL
+Quik Fit Central City	o	1	Central City KY
+Quik Fit Hartford	o	1	Hartford KY
+Quik Fit Of Oak Grove	o	1	Oak Grove KY
+Quik Fit of Russellville	o	1	Russellville KY
+QuikFit Pryor	o	1	Pryor OK
+Quikfits Wellness And Fitness, Llc	o	1	Mobile AL
+Quik Fix	o	1	Arlington TX
+Quik Fix Bbq	d	1	Lake City AR
+Quik Fix Garage	o	1	Honolulu HI
+QuikFix Jewelry Repair	o	1	Medford OR
+Quikfix Phone Repair	o	1	Wilmington NC
+Quik Fix Phone Repair - South Tucson	o	1	Tucson AZ
+QuikFixx Phone Repair	o	1	Tulsa OK
+Quikflip Apparel	o	1	Torrance CA
+Quik Food Deli	d	1	Hazlet NJ
+Quik Food Store	g	1	Houston TX
+Quik Fuel	o	1	South Hill VA
+Quikie Mart	o	1	Hillsborough NC
+Quiki Mart	o	1	Grants Pass OR
+Quiki Nails & Lashes	o	1	Boise ID
+Quik Inspections	o	1	Houston TX
+Quik-It Chicken	d	1	Pittsburgh PA
+Quik Jacks Sinclair	f	1	Visalia CA
+Quik King	f	1	Ocala FL
+Quik-Kut, Inc	o	1	Claxton GA
+Quikky's Bar & Grille	d	1	Parma OH
+Quik Lane Automotive	o	1	Fresno CA
+Quikleen Absorbent	o	1	Concord NC
+Quiklube Drive Thru Oil Change Center	o	1	Moundsville WV
+Quik Lube & Oil, Inc	o	1	Minot ND
+Quik lube & Oil Mobil 1	o	1	La Habra CA
+Quik Lube Plus	o	1	Murray KY
+Quikluxe Nail Salon	o	1	Pryor OK
+Quik Market	o	1	East Islip NY
+Quik Mart 1	f	1	Quitman GA
+Quik Mart#23	o	1	Florence AL
+Quik Mart #3	o	1	Mesquite TX
+Quik Mart #8	o	1	Florence AL
+Quik Mart Citgo	f	1	Bradenton FL
+Quik Mart Convenience Store	o	1	Leoma TN
+Quik Mart Convenience Stores #13	f	1	Waynesboro TN
+Quik Mart Convenience Stores #14	o	1	Columbia TN
+Quik Mart Convenience Stores #17	f	1	Ethridge TN
+Quik Mart Convenience Stores #20	f	1	Lawrenceburg TN
+Quik Mart Convenience Stores #22	f	1	Savannah TN
+Quik Mart Convenience Stores #37	o	1	Muscle Shoals AL
+Quik Mart Convenience Stores #8	f	1	Florence TN
+Quik Mart Convenience Stores #9	f	1	Shelbyville TN
+Quik Mart Deli	o	1	Tennille GA
+Quik Mart Food & Deli	o	1	Fort Worth TX
+Quik Mart Food Store	o	1	Bridgewater Twp NJ
+Quik Mart Gas Station	o	1	Tucson AZ
+Quik Mart Inc Sebring	f	1	Sebring OH
+Quik Mart Liquor	o	1	Reno NV
+Quik Mart Mobil	f	1	Burlington WI
+Quik Mart & More	f	1	Columbiana OH
+Quik Mart & More Inc	o	1	Wintersville OH
+Quik Mart & More - Truck Stop	f	1	WIntersville OH
+Quik Mart No 6	o	1	Tucson AZ
+Quik Mart Storage and Gift	o	1	Waurika OK
+Quik Mart Stores, Inc	o	1	Tucson AZ
+Quik Mart Travel Plaza	o	1	Tuscumbia AL
+Quik n' Crispy	o	1	Dallas TX
+Quik N Easy #8	o	1	Bonlee NC
+Quik N Eazy Tag & Title	o	1	Baltimore MD
+Quik N Ez Roadside Assistance	o	1	Clinton MD
+Quik N Fast Auto Services	o	1	Conyers GA
+Quik-N-Go	o	1	Pellston MI
+Quik ‘N Hand	o	1	Dyersville IA
+Quik 'N Handi - Cascade, IA	f	1	Cascade IA
+Quiknit Crafting, Inc	o	1	Gastonia NC
+Quik N Sav	o	1	Norfolk VA
+The Qui Korean BBQ	d	1	Gainesville VA
+The Qui Korean BBQ and Bar	d	1	Chantilly VA
+Quik Pack & Ship	o	1	Eastham MA
+Quik Pantry	f	1	Oshkosh WI
+Quik Park 390 Garage Llc	t	1	New York NY
+Quik Park 61st Street	t	1	New York NY
+Quik Park Broadway Garage	t	1	New York NY
+Quik Park Central Park Llc	t	1	New York NY
+Quik Park Corporation	t	1	New York NY
+Quik Park East 67th Street	t	1	New York NY
+Quik Park East 73rd St	t	1	New York NY
+Quik Park East 88th St	t	1	New York NY
+Quik Park Garage	t	1	St Louis MO
+Quik Park Garage Southern	t	1	New York NY
+Quikpark Inc	t	1	Washington DC
+Quik Park LIC	t	1	Queens NY
+Quik Park PCVST Garage	t	1	New York NY
+Quik Park Pcvst Garage Llc (1)	t	1	New York NY
+Quik Park Standard Llc	t	1	New York NY
+Quik Park Theater Lot LLC	t	1	New York NY
+Quik Park Truffles Llc	t	1	New York NY
+Quik Park Warren Garage Llc	t	1	New York NY
+Quik Park West 42nd St	t	1	New York NY
+Quik Park-West 46th St Garage	t	1	New York NY
+Quik Park West 50th Street	t	1	New York NY
+Quik Park West 55th St	t	1	New York NY
+Quik Pick Food Mart	o	1	Milwaukee WI
+Quik Pick Food Store	o	1	Tampa FL
+Quik Pick Market	o	1	West Jordan UT
+Quik Pics Portrait Studio	o	1	The Woodlands TX
+Quik Pik Convenience Store	o	1	Charlottesville VA
+Quik Pik Market	o	1	West Jordan UT
+Quik Pik Mexican Takeout	d	1	Salt Lake City UT
+Quik Pik Travel Plaza	f	1	West Point NE
+Quik Pipes Headshop	o	1	Denver CO
+Quik Play	e	1	Jefferson City MO
+Quik Quality Car Wash and Lube	o	1	Harrisburg PA
+Quik Repairs Whittier	o	1	Whittier CA
+Quikrete lakeland	o	1	Lakeland FL
+Quikrete Of Chilhowie	o	1	Marion VA
+Quikrete of West Texas	o	1	Amarillo TX
+Quikrete Wisconsin	o	1	Sussex WI
+Quik Ryde	o	1	Santa Rosa Beach FL
+Quik Ryde, Llc	o	1	Hoover AL
+Quik Save Discount Store	o	1	Harvey LA
+Quik Save Market	o	1	Vacaville CA
+Quik Scan	o	1	Houston TX
+Quik Service Convenience Store	o	1	Gainesville GA
+Quikset Jewelry and Watch Repair	o	1	Fort Worth TX
+Quik Shop Mini Mart	o	1	Bakersfield CA
+Quiksilver Company Store	o	1	Hanover MD
+Quiksilver Factory Store	o	1	Las Vegas NV
+Quiksilver - Heavenly	o	1	South Lake Tahoe CA
+Quiksilver Pipe House	d	1	Haleiwa HI
+Quiksilver/Roxy	o	1	New York NY
+Quikslik Fleet Service	o	1	Atlanta GA
+QuikSlik Fleet Services Inc	o	1	Lilburn GA
+Quik Smog, Brake and light	o	1	Oakland CA
+Quik Smog - STAR Station	o	1	Sunnyvale CA
+Quik Smog Union City STAR Station	o	1	Union City CA
+Quik Snak	d	1	Vero Beach FL
+Quik Snak Family Restaurant	d	1	Vero Beach FL
+Quik's Oil Change and Car Care	o	1	Watauga TX
+Quik's Oil Change - Haltom City	o	1	Haltom City TX
+Quikstart Liquor	d	1	Sacramento CA
+Quik Stitch Embroidery & Screen Printing	o	1	Wind Gap PA
+Quik Stop 1	o	1	South Hill VA
+Quik Stop 2	f	1	Lawrenceburg TN
+Quik Stop 6	o	1	Lawrenceville VA
+Quik Stop and Motel	f	1	Wausaukee WI
+Quik Stop Auto Llc	o	1	Tampa FL
+Quik Stop Auto Service	o	1	Germantown MD
+Quik Stop Auto Service Center	o	1	Seatac WA
+Quik Stop Bbq Market & Deli	d	1	Caryville TN
+Quik Stop BP Gas Station	o	1	Columbus GA
+Quik Stop Car Wash	o	1	Chase City VA
+Quik Stop Deli	d	1	Union City NJ
+Quik Stop Food	f	1	Decatur GA
+Quik Stop Food Store	o	1	Flint MI
+Quik Stop Grocery	g	1	Jackson MS
+Quik Stop Group	f	1	Carrollton MO
+Quik Stop High Ridge	f	1	High Ridge MO
+Quikstop Liquor	o	1	Burlington IA
+Quik Stop Lube & Tire	o	1	Piketon OH
+Quik Stop Market	o	1	West Bloomfield MI
+Quik Stop Mini Mart	o	1	Caruthers CA
+Quikstop Oil Change	o	1	Dayton OH
+Quik Stop Oil Change Shop	o	1	Moline IL
+Quik Stop On Central Ave	f	1	Cortlandt Manor NY
+Quik-Stop Pharmacy	p	1	Thorndale PA
+Quik Stop Shoppe	d	1	Port Washington WI
+Quik Stop Subs	d	1	Moreno Valley CA
+Quik Stop Tavares	f	1	Tavares FL
+Quik Stop Tire Shop	o	1	New Zion SC
+Quik Store	o	1	Houston TX
+Quik Stryke	o	1	New York NY
+Quik Sub	d	1	South Saint Paul MN
+Quik Taco	d	1	Lacygne KS
+Quik Tags LLC	o	1	Charlotte Hall MD
+Quiktan Tanning Center	o	1	Salem MO
+Quiktech	o	1	Hampstead NC
+Quik Techz	o	1	Beeville TX
+Quiktex 1 Hour Photo	o	1	Raleigh NC
+Quik Thrift	o	1	Carrollton GA
+Quik Time	o	1	Drakesville IA
+Quik Tire Service	o	1	Porter TX
+Quik Tow LLC	o	1	Pomona CA
+QUIKTOX | Botox Same Day Appointments - SMS / Text To Book	o	1	Costa Mesa CA
+Quiktread	o	1	Denver CO
+Quiktread Mobile Tire Shop	o	1	Wheat Ridge CO
+QuikTrip Arizona/Phoenix	o	1	Tempe AZ
+QuikTrip Arizona/Phoenix Division Office	o	1	Tempe AZ
+QuikTrip Atlanta Division Office	o	1	Lawrenceville GA
+QuikTrip Austin Division Office	f	1	Round Rock TX
+Quik Trip Buford Highway Doraville	f	1	Doraville GA
+QuikTrip Carolinas	f	1	Charlotte NC
+Quiktrip Car Wash	o	1	Bixby OK
+Quiktrip Corp	o	1	Kansas City MO
+QuikTrip Des Moines Division Office	f	1	Urbandale IA
+QuikTrip Distribution	o	1	Jefferson GA
+QuikTrip Distribution Belton	o	1	Belton MO
+QuikTrip Distribution Midlothian	o	1	Midlothian TX
+QuikTrip Distribution Tulsa	g	1	Tulsa OK
+Quiktrip Gas & Food	f	1	Richland WA
+QuikTrip Kansas City Division Office	f	1	Mission KS
+Quik Trip Kitchens	d	1	Tulsa OK
+QuikTrip Kitchens Ellenwood	o	1	Ellenwood GA
+Quiktrip Park	e	1	Grand Prairie TX
+QuikTrip Tulsa Division Office	o	1	Tulsa OK
+Quik Tune Lube & Repair	o	1	Tucker GA
+Quikverse	f	1	Sherman TX
+QuikWash Car Wash - Encino	o	1	Los Angeles CA
+Quikwash Car Wash - Hawthorne	o	1	Hawthorne CA
+Quik Wash Detailing	o	1	Lynchburg VA
+Quik-Way Food Mart	o	1	Dallas TX
+Quik Way Food Marts	o	1	Dallas TX
+Quik-way Lube & Tire	o	1	Malvern AR
+Quik Way Retail	f	1	Mishawaka IN
+Quik Wok Eisenhauer Rd	d	1	San Antonio TX
+Quik Wok Express	d	1	El Paso TX
+Quiky Car Wash	o	1	San Luis Obispo CA
+Quiky's Famous BBQ	d	1	Savannah GA

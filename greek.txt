@@ -1,0 +1,504 @@
+Greek's Pizzeria	d	29	Indianapolis IN;Carmel IN;Muncie IN
+Greek Corner	d	16	Columbus OH;Orlando FL;New York NY
+Greek Village	d	15	Windsor Mill MD;Orange Park FL;Commack NY
+Greek Grill	d	12	Miramar FL;New York NY;Winchester MA
+The Greek Kitchen	d	12	Chicago IL;New York NY;Deltona FL
+Greek Islands Restaurant	d	10	Bradenton FL;Anacortes WA;Holbrook NY
+The Greek	d	9	Glendale CA;Bethel CT;Beverly MA
+The Greeks	d	8	Wilmington NC;Shelton CT;Narberth PA
+The Greek Spot	d	8	Cedars PA;San Jose CA;Cape Coral FL
+Greek Express	d	8	Columbus OH;Bellevue WA;Fort Lauderdale FL
+Greek Gyros	d	8	Murfreesboro TN;El Cajon CA;Herkimer NY
+Greek House	d	8	Tucson AZ;Salt Lake City UT;Troy NY
+Greek Islands	d	8	Indianapolis IN;Plymouth MI;Stevensville MI
+Greek Taverna	d	8	Washington VA;Richmond VA;Tequesta FL
+Greek Town	d	6	Chicago IL;Pearl River NY;Hoboken NJ
+Greek Town	g	2	Baltimore MD;Costa Mesa CA
+Greek Cafe	d	7	Colorado Springs CO;San Diego CA;Middletown NY
+Greek Bistro	d	6	Henderson NV;Delray Beach FL;Cary NC
+Greek To Me	d	6	Quincy IL;Upper Arlington OH;Greenwood Village CO
+Greek Xpress	d	6	Brooklyn NY;New York NY;Plainview NY
+Greek Cuisine	d	5	Durham NC;Overland Park KS;Camarillo CA
+Greek From Greece	d	5	New York NY;Kennett Square PA;Paramus NJ
+The Greek Gyro	d	5	Las Vegas NV;Murfreesboro TN;Attleboro MA
+Greek Pita	d	5	Phoenix AZ;Bothell WA;Klamath Falls OR
+The Greek Place	d	5	Silver Spring MD;New Hyde Park NY;Youngstown OH
+Greek Village Restaurant	d	5	Warner Robins GA;Bel Air MD;Laurinburg NC
+Greek Bites	d	4	West Linn OR;Hopewell NJ;Princeton NJ
+Greek Cafe Grill	d	4	Nashville TN;Franklin TN;Brentwood TN
+Greekfest	d	4	St Louis MO;Weirton WV;Elmhurst IL
+Greek Garden	d	4	Findlay OH;Apex NC;Babylon NY
+Greek Island Restaurant	d	4	Largo FL;Rochester Hills MI;Tucker GA
+Greek Kabob	d	4	West Valley City UT;Sandy UT;Los Angeles CA
+Greek Palace	d	4	San Diego CA;Layton UT;Peoria AZ
+Greek Souvlaki	d	4	Salt Lake City UT;South Jordan UT;West Valley City UT
+Greek Street	d	4	Portland OR;Centerville OH;Birmingham AL
+Greek Style Gyro	d	4	Madison TN;Nashville TN;Oak Grove KY
+Greek Chicken	d	3	El Cajon CA;Las Vegas NV;Lakeside CA
+Greek City Cafe	d	3	Spring Hill FL;Tampa FL;Brooksville FL
+Greek Grille	d	3	Colorado Springs CO;North Port FL;Greenville SC
+Greek Jalapeno	d	3	Orlando FL;Waterford MI;Palm Beach Gardens FL
+Greek Meat Guy	d	3	Phillipsburg NJ;Bethlehem PA;Easton PA
+Greek Shack	d	3	New York NY;Huntingdon PA;Mountain Top PA
+Greek Theatre	e	2	Los Angeles CA;San Bernardino CA
+Greek Theatre	d	1	Burbank CA
+Greek To Go	d	3	Stony Brook NY;Maitland FL;Delaware OH
+Greek Tony's Pizza & Sub Shop	d	3	Spring TX;Norton Shores MI;Carmel IN
+Greek Town Grille	d	3	Clearwater FL;Greenville SC;Carle Place NY
+Greek Village Grille	d	3	Broadview Heights OH;Medina OH;Lakewood OH
+Greek Amphitheatre	e	2	Denver CO;San Diego CA
+The Greek Bar	d	2	Wolbach NE;Austin TX
+Greek Bros. Oyster Bar & Grill	d	2	El Campo TX;Victoria TX
+Greek Brothers	d	2	Franklin Square NY;Manhasset NY
+Greek Brothers Taverna	d	2	Dresher PA;Pottstown PA
+Greek City Grill	d	2	Hempstead NY;Holladay UT
+Greek Corner Cafe	d	2	Carlsbad CA;San Diego CA
+Greek Corner Grille	d	2	Columbus OH;Fort Lauderdale FL
+Greek Corner Gyros	d	2	Kirksville MO;Chicago IL
+Greek Corner Restaurant	d	2	Hamilton NJ;Cambridge MA
+Greek Cove	d	2	Hempstead NY;East Norwich NY
+Greek Delight	d	2	Bellmore NY;Massapequa NY
+Greek Delights	d	2	Las Vegas NV;Warren OH
+Greek Eats	d	2	New York NY;Los Angeles CA
+Greek Feast	d	2	Richmond VA;Northbrook IL
+Greek From Greece (GFG)	d	2	Wayne NJ;New York NY
+Greek Gourmet	d	2	Naples FL;Pittsburgh PA
+Greek Grill & Fry Co	d	2	Eden Prairie MN;New Hope MN
+Greek Gyros Express	d	2	Pompano Beach FL;Hamilton MT
+Greek Habits By Eva	d	2	Arlington MA;Peabody MA
+Greek Heaven	d	2	Hicksville NY;Trumbull CT
+Greek House of Pizza	d	2	Fredericksburg VA;Fair Haven VT
+Greek Island Cafe	d	2	San Diego CA;Naples FL
+Greek island grill	d	2	Silver Spring MD;Hackensack NJ
+Greek Islands Cuisine	d	2	Richland WA;Irvine CA
+The Greek Isle Cafe	d	2	Mount Carmel PA;North Bend OR
+Greek Isles	d	2	Liberty Township OH;Charlotte NC
+The Greek Joint Kitchen & Bar	d	2	Davie FL;Hollywood FL
+Greek Kouzina	d	2	Pittsboro NC;Apex NC
+Greek Market	o	1	Maitland FL
+Greek Market	g	1	Miami FL
+Greek Olive	d	2	New Haven CT;Roy UT
+Greek on the Street	d	2	Curtis Bay MD;Elkridge MD
+Greekos	d	1	Johnson City TN
+Greekos	o	1	Torrance CA
+Greeko's Grill & Cafe	d	2	Johnson City TN;Bristol VA
+Greek Palace Mediterranean	d	2	Glendale AZ;Phoenix AZ
+Greek Pantheon	d	2	Sterling Heights MI;Clinton Twp MI
+Greek Paradise	d	2	Eugene OR;Oceanside CA
+Greek Peak Mountain Resort	h	2	Cortland NY;Virgil NY
+Greek Pizza	d	2	Los Angeles CA;Lubbock TX
+Greek's Pizza	d	2	Kirklin IN;Salina KS
+The Greek Table	d	1	Bluffton SC
+The Greek Table	g	1	Alameda CA
+Greek Tavern	d	2	Lincroft NJ;Gainesville GA
+Greektown Gyros	d	2	Chicago IL;Rutherford NJ
+Greektown Taverna	d	2	Ormond Beach FL;Naples FL
+Greek Unique	d	1	Ashburn VA
+Greek Unique	o	1	Austin TX
+The Greek 13	d	1	Palm Springs CA
+Greek 2 Go	d	1	Bloomfield Hills MI
+Greek 2 Me Gifts and Paraphernalia-Alpha Kappa Alpha	o	1	Orrum NC
+Greek 4 Life	o	1	North Little Rock AR
+Greek Agora-Golden Dragon	d	1	Todd Mission TX
+Greekalicious	d	1	Manteca CA
+Greek Alley	o	1	Knoxville TN
+Greek American Eatery	d	1	Scranton PA
+Greek American Grill	d	1	Dickson City PA
+Greek American Grille	d	1	Las Vegas NV
+Greek American Restaurant	d	1	Encinitas CA
+Greek American Restaurant Cooperative	d	1	Des Plaines IL
+Greek American Retirement Club	d	1	New York NY
+Greek and Bows	o	1	Washington MI
+Greek and Unique	o	1	Austin TX
+Greek Apparel and Hobbies	o	1	Phoenix AZ
+Greek Apparel And More Llc	o	1	Conyers GA
+Greek Arches Enterprises Lp	d	1	St Charles IL
+Greek Aroma	d	1	Frederick MD
+Greek Aroma Mediterranean Grill	d	1	Bethesda MD
+Greek Art Corner	o	1	Astoria NY
+Greek/Art International Variety	o	1	Lowell MA
+Greek & Associates Veterinary Hospital	o	1	Yorba Linda CA
+The Greek Avocado	d	1	Long Branch NJ
+Greek Bakaliko Gourmet Food Market	g	1	Brooklyn NY
+GREEK BAKERY - Broome Street	d	1	New York NY
+Greek Basma	d	1	Holly Springs NC
+Greek Belly	d	1	Springfield MO
+Greek Bistro Flemington	d	1	Flemington NJ
+Greek Bites Grill	d	1	Southampton NY
+Greek Bites Grill and Cafe	d	1	Moriches NY
+Greek Bites Grille and Cafe	d	1	San Diego CA
+Greek Boutique I	o	1	College Station TX
+Greek Boys	d	1	Columbia SC
+Greek Boys Choice Foods	g	1	Tarpon Springs FL
+Greek Boys Gyros	d	1	Green Bay WI
+Greek Broiler	d	1	Midvale UT
+Greek Bros. Steakhouse & Oyster Bar Victoria	d	1	Victoria TX
+Greek Brothers Grill	d	1	Washingtonville NY
+Greek Burrito	d	1	Florence KY
+The Greek by bethlehem liberty high school	d	1	Bethlehem PA
+Greek Cafe & Bakery	d	1	Dallas TX
+Greek Cafe Express	d	1	Lakewood WA
+Greek Cafe Restaurant	d	1	Athens TN
+Greek Cafe Restaurant & Internationsl Food Market	d	1	Newport News VA
+Greek Caffeina Café	d	1	Sandwich MA
+Greek Caffeina Cafe Express	d	1	Sandwich MA
+Greek Captain	d	1	Astoria NY
+Greek Captain Seafood Restaurant	d	1	Glen Cove NY
+Greek Casino Lounge	d	1	St Louis MO
+Greek Center Reception Hall	e	1	Salt Lake City UT
+Greek CertiPHIed Apparel	o	1	Wilmington DE
+The Greek Chariot	d	1	Bend OR
+Greek Chef	d	1	Tempe AZ
+The Greek Chefs Inc	d	1	Commack NY
+Greek Circus Restaurant	d	1	Richmond VA
+Greek City Cafe - Clearwater	d	1	Clearwater FL
+Greek City Cafe - Largo	d	1	Largo FL
+Greek City Restaurant	d	1	Ramsey NJ
+Greek Club	d	1	Jamestown NY
+Greek Consulate Houston Texas	e	1	Houston TX
+Greek Corner Deli	d	1	Macon GA
+Greek Corner Grill Llc	d	1	Park Ridge NJ
+Greek Corner Gyro	d	1	Cleveland OH
+Greek Corner II	d	1	Cambridge MA
+Greek Corner Ouzeri	d	1	Broadview Heights OH
+Greek Corner Pizza	d	1	Macon GA
+The Greek Corner Screen Printing And Embroidery	o	1	Springfield MO
+Greek Cove - Long Beach	d	1	Long Beach NY
+Greek Cravings	d	1	St Cloud MN
+Greek Creations	o	1	Omaha NE
+Greek Cuisine and Grill	d	1	Mount Juliet TN
+Greek Cuisine - Stop'n Cafe	d	1	Santa Monica CA
+Greek Cusina	h	1	Portland OR
+Greek Decor & Many More	o	1	Laurel MD
+Greek Deli & Catering	d	1	Washington DC
+Greek Delite Bakery & Cafe	d	1	North Myrtle Beach SC
+Greek Diner Group, Llc	d	1	Naples FL
+Greek Divine and More	o	1	Gainesville FL
+Greek Donair & Gyro	d	1	Sacramento CA
+Greek Donut Bar	d	1	Scotch Plains NJ
+Greek Easter Candle	d	1	Whitestone NY
+Greek Eatery	d	1	Winter Springs FL
+Greek Eats Authentic Rotisserie	d	1	Shrewsbury NJ
+Greek Eats Brick Authentic Rotisserie	d	1	Brick Township NJ
+greekeatsjc	d	1	Jersey City NJ
+Greek Eatz	d	1	Tucson AZ
+GreekElicious	d	1	Naples FL
+Greek Emporium Plus	d	1	Delray Beach FL
+Greek Escape	o	1	Los Angeles CA
+Greek & European Bakery	d	1	Tarpon Springs FL
+Greek Expressions	o	1	Lafayette LA
+Greek Family Kitchen	d	1	New York NY
+The Greek Family Restaurant	d	1	Glen Oaks NY
+Greek Feast Mount Prospect	d	1	Mount Prospect IL
+Greek Fellas	d	1	Staten Island NY
+Greek Festival	d	1	Egg Harbor Township NJ
+Greek Festival 2013	d	1	Woburn MA
+Greek Festival (Huntington, WV)	d	1	Huntington WV
+Greekfest Restaurant	d	1	Phoenix AZ
+Greek Fiesta	d	1	Cary NC
+Greek Fiesta At Brier Creek, Raleigh	d	1	Raleigh NC
+Greek Fiesta at Crabtree Mall	o	1	Raleigh NC
+Greek Fiesta at NC State	o	1	Raleigh NC
+Greek Fiesta at Outlet Mall	d	1	Morrisville NC
+Greek Fiesta at Towne North Plaza	o	1	Raleigh NC
+Greek Fire Grill	d	1	Evanston IL
+The Greek Flame	d	1	Haworth NJ
+The Greek Flame Taverna	d	1	Winter Park FL
+Greek food	d	1	Bargersville IN
+Greek Food Emporium	g	1	New York NY
+Greek Food Emporium II	g	1	Plainview NY
+Greek Food Festival	d	1	Bakersfield CA
+Greek Food Festival Birmingham Alabama	d	1	Birmingham AL
+Greek Food Festival of Dallas	d	1	Dallas TX
+Greek Food Imports	d	1	Sacramento CA
+Greek Food, Ltd	d	1	Kansas City MO
+Greek Foods - Hellas Imports	o	1	Hollywood FL
+The Greek Fork	d	1	Lodi CA
+Greek From Greece Franchising	d	1	Hoboken NJ
+Greek Garden II	d	1	Ogden UT
+Greek Gardens Grill	d	1	New York NY
+Greek Girls Goodies	d	1	Addison TX
+Greek Girls Ice Cream	d	1	Perryville MD
+Greek Girls Kitchen	g	1	Andover MA
+Greek Glow Tans	o	1	Winston-Salem NC
+Greek God Blendz	o	1	Cornelius NC
+Greek Goddess Aesthetics, Llc	o	1	Winter Park FL
+Greek Goddess Nail Spa	o	1	Trenton MI
+Greek God Fit	o	1	San Diego CA
+Greek Gods	o	1	Clarksville TN
+Greek Gods Giggling	o	1	Severn MD
+The Greek Gods Gyro	d	1	Milwaukie OR
+Greek Gods Holiday Home on Surfside Beach	h	1	Surfside Beach TX
+Greekgodsupps	o	1	Streamwood IL
+Greek Gourmet Inc	d	1	Northvale NJ
+The Greek Griil	d	1	Ponca City OK
+The Greek Grill and Fry	d	1	Eden Prairie MN
+Greek Grill and Fry Co	d	1	Chanhassen MN
+Greek Grill Bros	d	1	Masaryktown FL
+Greek Grill Cafe	d	1	Richmond VA
+Greek Grill & Fry Co. (we Moved To Eden Prairie)	d	1	Chanhassen MN
+Greek Grill Taverna	d	1	Ridgewood NY
+Greek Grocer	g	1	Boynton Beach FL
+Greek Grotto	d	1	Honolulu HI
+The Greek Guy	d	1	Wallingford CT
+Greek Guys	d	1	Ocean Twp NJ
+Greek Guy's Grill	d	1	Winston-Salem NC
+Greek Guys Souvlaki	d	1	Fort Lauderdale FL
+Greek Gyro Express	d	1	Huntsville AL
+Greek Gyro Guy	d	1	Vancouver WA
+Greek Gyro Mediterranean Grill	d	1	Nashville TN
+Greek Gyro Restaurant	d	1	La Vergne TN
+Greek Gyros 2	d	1	Port Arthur TX
+THE GREEK Gyros and Pizza	d	1	Atlanta GA
+Greek Gyros Cafe	d	1	Thornton CO
+GREEK GYROS Herkimer	d	1	Herkimer NY
+Greek Gyros II	d	1	La Mesa CA
+Greek Gyros Schoharie	d	1	Schoharie NY
+Greek Gyro Stand Kauai	d	1	Kapaa HI
+Greek Gyros & Wings	d	1	Katy TX
+Greek Gyros Yorkville	d	1	Yorkville NY
+Greek House Cafe	d	1	Simi Valley CA
+The Greek House Charleston	d	1	North Charleston SC
+Greek House Gift & Video Rental	o	1	Rochester NY
+the greek house grill	d	1	Wickliffe OH
+The Greek House Kitchen	d	1	Palmetto Bay FL
+Greek House Of Pizza Rockland - Abington	d	1	Rockland MA
+Greek House Restaurant	d	1	Fort Worth TX
+Greek Housing Village	h	1	Bowling Green OH
+Greekian	o	1	Poughkeepsie NY
+Greek Imports	g	1	Daly City CA
+Greek International Food Market	g	1	West Roxbury MA
+Greek In The Box	d	1	Springfield MO
+The Greekish	d	1	Nyack NY
+Greekish Gyros & Souvlaki	d	1	Geneva IL
+The Greek-Ish Harrison	d	1	Harrison NY
+The Greek Island	d	1	Cambridge MA
+Greek Island Bar & Grill	d	1	Farmington Hills MI
+Greek Island Diner	d	1	Wading River NY
+Greek Island Grill & Bar	d	1	Suwanee GA
+Greek Island Import and Export	o	1	Tarpon Springs FL
+Greek Island Mediterrainean Restaurant	d	1	Nashville TN
+The Greek Island Resturant	d	1	Baltimore MD
+Greek Islands - Birmingham	d	1	Birmingham MI
+Greek Islands Cafe	d	1	Cudahy WI
+Greek Islands Coney	d	1	Lansing MI
+Greek Islands | Flagstaff, AZ	d	1	Flagstaff AZ
+Greek Islands Grill	d	1	San Tan Valley AZ
+Greek Islands, Inc	d	1	Metairie LA
+Greek Islands Restaurant and Cocktail Lounge	d	1	Vineland NJ
+Greek Islands Taverna	d	1	Fort Lauderdale FL
+Greek Islands Xpress	d	1	Stroudsburg PA
+Greek Isle Deli	d	1	Riverside OH
+Greek Isle in the Old Arcade	d	1	Cleveland OH
+Greek Isle's Eatery	d	1	Novi MI
+Greek Isles Grille	d	1	West Bloomfield MI
+Greek Isles Grille and Taverna	d	1	Plano TX
+Greek Isles Grille & Taverna	d	1	Dallas TX
+Greek Isles Restaurant & Grill	d	1	Spring TX
+Greek Isles Salon & Spa	o	1	Lewisburg PA
+Greek Italian Food Service Trussville Inc	d	1	Birmingham AL
+Greek Italian Leather	o	1	Irving TX
+The Greek Joynt	d	1	Wheeling IL
+Greek Key Restaurant & Bar	d	1	Endicott NY
+The Greek Korner	d	1	Hatboro PA
+Greek Kustoms	o	1	Atlanta GA
+Greek Lady	d	1	Philadelphia PA
+Greek Lane Bistro	d	1	Houston TX
+Greek & Lebanese Food	d	1	Baton Rouge LA
+Greek Letter Me	o	1	Johnstown PA
+Greeklicious	d	1	Atlanta GA
+The Greek Life Museum	e	1	Suwanee GA
+Greeklifeshop Chic	o	1	Covina CA
+Greek Life Threads	o	1	Signal Hill CA
+Greek Lovers food truck	d	1	Dallas TX
+Greek Luxurist By Antaeus Travel Group	v	1	Miami FL
+Greek Mama	d	1	Mission Viejo CA
+Greekman's	d	1	Los Angeles CA
+Greek Marina	d	1	Honolulu HI
+Greek Market & Deli	d	1	Salt Lake City UT
+Greek & Mediterranean Food Catering & Delivery	d	1	Sunny Isles Beach FL
+Greek Modern Kitchen 1, Llc	d	1	Boston MA
+Greek Modern Kitchen 2, Llc	d	1	Cambridge MA
+Greek Mountain Dairy, Llc	g	1	Goshen NY
+Greeknalia Embroidery and Screenprint	o	1	Daytona Beach FL
+Greek Nation	o	1	Morton Grove IL
+Greek-n-Go	d	1	Lindon UT
+Greek n Go Food Truck	d	1	Provo UT
+Greek n Greek	d	1	Branson MO
+Greek Nights	d	1	Sherman Oaks CA
+Greek Novelties, Llc	o	1	Meriden CT
+Greek Occasions	o	1	Tinley Park IL
+Greek Olympic Society	d	1	Columbus OH
+Greek On	d	1	Prescott AZ
+Greek on Cary	d	1	Richmond VA
+The Greek on Main	d	1	Metuchen NJ
+Greek On The Street In	d	1	Severn MD
+Greekoo restaurant	d	1	Lewisburg TN
+Greek Orthodox Archdiocese of America	o	1	Brookline MA
+Greek Orthodox Metropolis of Detroit Summer Camp (MDSC)	h	1	Rose City MI
+Greeko's Grill and Cafe	d	1	Abingdon VA
+Greeko's of Clayton	d	1	Clayton NC
+Greek Out Take Out	d	1	Prescott Valley AZ
+The Greek Oven	d	1	West Warwick RI
+The Greek Oven Maui	d	1	Haiku HI
+The Greek Pantry - Market & Provisions	g	1	Manchester NH
+Greek Paradise Restaurant, Eugene Oregon	d	1	Eugene OR
+Greek Pastries And Deli Llc	d	1	Fort Lauderdale FL
+The Greek Pastry Shop	d	1	Missoula MT
+The Greek Pastry Shop - #1 GYROS	d	1	Missoula MT
+Greek Patio	d	1	Phoenix AZ
+Greek Peak Campground	h	1	Cortland NY
+Greek Peak Hope Lake Lodge, Indoor Waterpark	e	1	Frankfort NY
+Greek Peak - Hope Lake Lodge Water Park	e	1	Cortland NY
+Greek Peak Ski Club	h	1	Cortland NY
+Greek Peak Ski Resort	h	1	Cortland NY
+Greek Peek	d	1	Vandergrift PA
+Greek & Persian Cuisine Cafe	d	1	Del Mar CA
+The Greek Pie Factory	d	1	Valley Stream NY
+The Greek Pita Place	d	1	Salisbury MD
+Greek Pizza House	d	1	Conyers GA
+Greek Pizza Kitchen	h	1	Tarpon Springs FL
+Greek Pizza & Pasta	d	1	Fort Worth TX
+The Greek Pizzeria and Gyros	d	1	Brookhaven GA
+The Greek Place - Food Court	d	1	Holyoke MA
+Greek Plate Gyro’s	d	1	Chattanooga TN
+Greek Plus	d	1	Wichita KS
+The Greek President	d	1	Queens NY
+Greek Prime	d	1	Chicago IL
+The Greek - Radioshack Dealer	o	1	Ely NV
+GreeKrave	d	1	Deer Park NY
+Greek Restaurant	d	1	St Petersburg FL
+Greek Restaurant Concepts Of Arizona, L.l.c	d	1	Phoenix AZ
+Greek Restaurant Naples	d	1	Naples FL
+The Greeks ADK	d	1	Lake Placid NY
+GreekSaganaki	d	1	Chicago IL
+The Greeks' Alpha Pizzeria	d	1	Blacksburg VA
+Greeks Bearing Gifts	o	1	Athens TN
+The Greek Scene, Llc	o	1	Westchester IL
+The Greeks (Dairy Bar)	d	1	Darlington SC
+Greek’s Fashions & Tuxedo Rental	o	1	Vicksburg MS
+Greeks Gone Wild	d	1	Denver CO
+The Greek's Grill	d	1	Chandler AZ
+Greek’s Gyro	d	1	Macon GA
+Greek Shack - Greek & Mediterranean	d	1	Redding CA
+Greek Shop	d	1	Albany GA
+The Greek Shop Nc	o	1	Fayetteville NC
+The Greek Shop Usa	o	1	Albany GA
+Greekshore	d	1	Muskegon MI
+Greek smoke shop	o	1	San Diego CA
+Greek Sneakz Paraphernalia	o	1	Apex NC
+Greek Sneek	d	1	Las Vegas NV
+Greeks Of New York	d	1	Astoria NY
+The Greeks Of Peaks	d	1	Peaks Island ME
+Greek Sombrero	d	1	Jamul CA
+Greek Sombrero Truck	d	1	Southern Pines NC
+Greeks On 16th	d	1	Indianapolis IN
+Greek's on Dupont	d	1	Fort Wayne IN
+Greek Sotir Grill	d	1	Hermitage TN
+Greeks Outdoor And Landscaping Llc	o	1	Houma LA
+Greek Souvlaki Kitchen	d	1	Los Angeles CA
+Greek Spice Grill	d	1	Fort Lauderdale FL
+Greeks Pizza And Gyro	d	1	Bethpage NY
+Greeks Pizzaria	d	1	Bloomington IN
+Greeks Pizzeria 96th and College	d	1	Indianapolis IN
+Greek's Pizzeria and Tapp Room	d	1	Greenwood IN
+Greek's Pizzeria and Tap Room	d	1	Martinsville IN
+Greeks Pizzeria and Tavern	d	1	Terre Haute IN
+Greek's Pizzeria Monrovia	d	1	Monrovia IN
+Greek's Pizzeria of Fortville	d	1	Fortville IN
+Greek's Pizzeria of Westfield	d	1	Westfield IN
+Greek's Pizzeria & Tap Room Beech Grove	d	1	Beech Grove IN
+The Greek's Point Beach	d	1	Point Pleasant Beach NJ
+Greek Spot at red bank	d	1	Red Bank NJ
+The Greek Spot Cafe and Grill	d	1	Milford CT
+Greek Spot Fish And Chicken	d	1	Springfield OH
+The Greek Spot of Manalapan	d	1	Manalapan Twp NJ
+The Greek Spot Restaurant Inc	d	1	Plainview NY
+The Greeks' Restaurant and Grill	d	1	Lovettsville VA
+Greek's Small Engine Shop	o	1	Clintwood VA
+Greeks & Sneaks	o	1	Buffalo NY
+Greeks Style Gyro	d	1	Springfield TN
+GREEK STAR Bar & Grill	d	1	Pickerington OH
+Greek Star Bar & Grill Cafe Mediterranea	d	1	Pickerington OH
+Greek-Statue Co	o	1	Antwerp OH
+The Greeks Taverna	d	1	Tarpon Springs FL
+The Greek's Tavern & Package Goods	d	1	Newton NJ
+The Greeks - The Field Museum	e	1	Chicago IL
+Greek stone Grill	d	1	El Dorado KS
+Greek Stop	d	1	Glenshaw PA
+The Greek Store	g	1	Kenilworth NJ
+Greek Streak	d	1	Price UT
+Greek Streak 2	d	1	Logan UT
+The Greek Street Co	d	1	Miami FL
+Greek Street Dothan Food Truck	d	1	Dothan AL
+Greek Street Eatery	d	1	Durham NC
+Greek Street Eats	d	1	Wildwood NJ
+Greek Street Grill	d	1	Riverside CA
+Greek Street Gyros	d	1	Culver City CA
+Greek Street Gyros & Bowls	d	1	San Diego CA
+Greek Street PA	d	1	Allentown PA
+The Greek Street Pizza, Wings, Subs and More	d	1	Lancaster OH
+Greek Style Chicken	d	1	Fallbrook CA
+Greek Style Grill	d	1	Norwalk CT
+Greek Style Gyro (Hendersonville)	d	1	Hendersonville TN
+Greek Sugar	d	1	Fort Lauderdale FL
+The Greek Sweet Spot	d	1	Union Grove WI
+Greek's West Clay	d	1	Carmel IN
+The Greek Taco	d	1	Onalaska TX
+Greek Tanning Inc	o	1	Miami FL
+Greek Tastes	d	1	Rocky Point NY
+Greek Tasty Corner	d	1	Lantana FL
+Greek Taverna-Glen Rock	d	1	Glen Rock NJ
+Greek Taverna Seafood	d	1	Tequesta FL
+Greek Theater	e	1	Baton Rouge LA
+Greek Theater - Venue Archives	e	1	Berkeley CA
+Greek Threads	o	1	Richmond KY
+Greek Time Chicago	d	1	Chicago IL
+Greek to Me Restaurant	d	1	Tonawanda NY
+Greek Tommy's Burger	d	1	Los Angeles CA
+Greek Tony Pizza Sherman	d	1	Muskegon MI
+Greek Tony's Pizza of Spring	d	1	Spring TX
+Greek Tony's Pizza & Sub	d	1	Spring Lake MI
+Greek Touch	d	1	Nashville TN
+Greektown Casino-hotel Parking	t	1	Detroit MI
+Greektown Express	d	1	Greenville SC
+Greek Town Grill	d	1	Baltimore MD
+Greektown Grocery	d	1	Detroit MI
+Greek Town Market	o	1	Fitchburg MA
+Greek Town Nail	o	1	Chicago IL
+Greektown Parking Garage	t	1	Detroit MI
+Greektown Pizza	d	1	Lebanon PA
+Greek Town Pizza & Grill	d	1	Owings Mills MD
+GreekTown Restaurant	d	1	Phoenix AZ
+Greektown Restraunt, Ltd	d	1	San Antonio TX
+Greektown's Souvlaki Place	d	1	Baltimore MD
+Greektown station	t	1	Detroit MI
+Greek To You	d	1	Mentor OH
+The Greek tribeca	d	1	New York NY
+Greek Tyrant A Gyro Joint	d	1	Salt Lake City UT
+Greek U	o	1	San Diego CA
+Greek Underdog	o	1	San Antonio TX
+Greek Unique - ONLINE ONLY	o	1	Tampa FL
+The Greek Ventura	d	1	Ventura CA
+Greek Village Bakery	d	1	Baltimore MD
+Greek Village Cafe & Coffee House	d	1	Largo FL
+Greek Village Carry Out	d	1	Owings Mills MD
+Greek Village Express	d	1	Byron GA
+Greek Village Grill	d	1	Alpine CA
+Greek Village Gyros	d	1	Milwaukee WI
+Greek Village Gyros & Grill	d	1	Brighton MA
+Greek Village Inn	d	1	Sacramento CA
+Greek Village Market	g	1	Winston-Salem NC
+Greek Village Restaurant & Deli, Inc	d	1	Seminole FL
+Greek Village Taverna	d	1	Fort Lauderdale FL
+The Greek Vine	o	1	Jonesboro AR
+The Greek Way	d	1	Naperville IL
+The Greek Way - Avondale	d	1	Chicago IL
+The Greek Way - Humboldt Park	d	1	Chicago IL
+The Greek Way - Naperville	d	1	Naperville IL
+The Greek Way - South Loop	d	1	Chicago IL
+The Greek Way - South Napervillle	d	1	Naperville IL
+Greek Wear	o	1	Memphis TN
+The Greek Weenie	d	1	Wellsville NY
+Greek Wellness	o	1	Scottsdale AZ
+Greek Wraps	d	1	Peoria AZ

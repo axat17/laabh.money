@@ -1,0 +1,599 @@
+Cafe Con Leche	d	22	New York NY;Miami FL;Wappingers Falls NY
+Cafecito	d	17	Chicago IL;Denver CO;Fort Worth TX
+Cafe Central	d	14	Clearfield UT;Bristol RI;Alameda CA
+Cafe Cafe	d	12	Plantation FL;Albuquerque NM;Tenafly NJ
+Cafe China	d	11	McLean VA;Denver CO;Parker CO
+Cafe Cubano	d	11	Charlottesville VA;Key West FL;Alva FL
+Cafe Capri	d	8	Brooklyn NY;Hillsdale NJ;Carmichael CA
+Cafe Coco	d	8	Acworth GA;Washburn WI;Miami FL
+Cafe Colombia	d	8	Middlesex NJ;Woodland Park NJ;New York NY
+Cafe Creme	d	8	North Miami FL;Austin TX;Baton Rouge LA
+Cafe Crepe	d	8	Broomfield CO;Los Angeles CA;Santa Monica CA
+Cafe Connection	d	7	Los Angeles CA;Baldwinsville NY;Jackson MI
+Cafe Crema	d	7	Norfolk VA;Charleston WV;Philadelphia PA
+Cafe Caribe	d	6	Suwanee GA;Tampa FL;Cicero IL
+Cafe California	d	5	Davis CA;Hollister CA;Visalia CA
+Cafe Canela	d	5	Philadelphia PA;Lynwood CA;Galveston TX
+Café Caturra	d	5	Charlottesville VA;Raleigh NC;Columbia SC
+Café Corazón	d	5	Kansas City MO;Milwaukee WI;Mequon WI
+Cafe Centro	d	3	New York NY;West Palm Beach FL;Lancaster PA
+Cafe Centro	h	1	New York NY
+Cafe Chocolat	d	4	Spring Valley NY;Cedarhurst NY;Fallsburg NY
+Cafecito Bar	d	4	Brawley CA;Hanford CA;Marietta GA
+Cafecito Organico	d	4	Los Angeles CA;Malibu CA;Eagle Rock CA
+Cafe Classico	d	4	Scranton PA;Great Neck NY;Chicago IL
+Cafe Conmigo	d	4	Pittsburgh PA;New Orleans LA;Scottsdale AZ
+Cafe Con Pan	d	4	Brooklyn NY;Staten Island NY;New York NY
+Café Cultura	d	4	Santa Ana CA;Azusa CA;Boardman OR
+Cafe Caeli	d	3	Houston TX;Irving TX;Dallas TX
+Cafe Calypso	d	3	Corpus Christi TX;San Clemente CA;Baltimore MD
+Cafe Campesino	d	3	Atlanta GA;Santa Cruz CA;Americus GA
+Cafe Cappuccino	d	3	Waco TX;West Hollywood CA;Lemont IL
+Cafe Cardenas	d	3	Fontana CA;Murrieta CA;Perris CA
+Cafe Carolina & Bakery	d	3	Chapel Hill NC;Charlotte NC;Raleigh NC
+Café Cita	d	3	Hallandale FL;Marina del Rey CA;Aventura FL
+Cafe Clementine	d	3	New York NY;San Francisco CA;St. Petersburg FL
+Café Colao	d	3	Los Angeles CA;Chicago IL;Philadelphia PA
+Cafe Colore	d	3	Freehold NJ;Monmouth Junction NJ;Denver CO
+Cafe Concepts	d	3	Naples FL;New York NY;Norcross GA
+Cafe Continental	d	3	Greenbelt MD;Madison WI;Manhasset NY
+Cafe Corner	d	3	Chicago IL;Leesburg FL;Fort McCoy WI
+Cafe Court	d	3	Columbia MO;Evansville IN;Grand Junction CO
+Cafe Creole	d	3	Jersey City NJ;New York NY;Uniondale NY
+Cafe Caliente	d	2	Winfield TX;Woodbridge VA
+Cafe Cancun	d	2	Cleveland GA;Murrayville GA
+Cafe Capriccio	d	2	Albany NY;Salt Lake City UT
+Cafe Caramba	d	2	Syosset NY;Fort Lauderdale FL
+Cafe Caravan	d	2	San Francisco CA;Los Angeles CA
+Café Carmela	d	2	Huntingdon Valley PA;Philadelphia PA
+The Cafe Carnegie	d	2	Pittsburgh PA;Connellsville PA
+Cafe Casa Blanca	d	2	Overland Park KS;Northampton MA
+Cafe Casbah	d	2	Seattle WA;Overland Park KS
+Cafe Cascade	d	2	Durango CO;Boynton Beach FL
+Cafe Castro	d	2	San Francisco CA;Santa Fe NM
+Cafe Catering	d	2	San Marcos CA;Houston TX
+Cafe Catron	d	2	Santa Fe NM;Santa-Fe NM
+Cafe Chapin	g	1	Peekskill NY
+Cafe Chapin	d	1	Port Chester NY
+Cafe Chardonnay	d	2	Palm Beach Gardens FL;Solvang CA
+Cafe Charlotte	d	2	Charleston SC;Miami Beach FL
+Cafe Chenar	d	2	Scottsdale AZ;Phoenix AZ
+Cafechino	d	2	Springfield VA;Houston TX
+Cafe Chloe	d	2	Las Vegas NV;San Diego CA
+Cafe Cielo	d	2	Doral FL;New York NY
+Cafecito Coffee House	d	2	Tolleson AZ;Irwin PA
+Cafecito De La Crepe	d	2	Bell CA;Los Angeles CA
+Cafecito Pecas	d	2	Glendale AZ;Phoenix AZ
+Cafecito Restaurant	d	2	Prospect Park NJ;Paterson NJ
+Cafecitos	d	2	Rome GA;Sunnyside WA
+CaFEcito Spot	d	2	Baytown TX;Ceres CA
+Cafe Claude	d	2	San Francisco CA;Deerfield Beach FL
+Cafe Cocotte	d	2	Los Angeles CA;Palm Desert CA
+Cafe CODA	e	1	Madison WI
+Cafe CODA	d	1	Chico CA
+Cafe Cola	d	2	Azusa CA;Covina CA
+Cafe Colette	d	2	Brooklyn NY;Pittsburgh PA
+Cafe Collage	d	2	Oregon House CA;Venice CA
+Cafe Colombia Bakery	d	2	Cumberland RI;Hackensack NJ
+Cafe Colonial	e	1	Sacramento CA
+Cafe Colonial	d	1	New York NY
+Cafe Columbia	d	2	Wenatchee WA;Columbia MD
+Cafe Con Amor	d	2	Woodside NY;Northfield NJ
+Café con Libros	o	2	Pomona CA;Brooklyn NY
+Cafe Connect	d	2	Sacramento CA;Canton MI
+Cafe Cornucopia	d	2	Clayton MO;St Louis MO
+Café Cortez	d	2	Phoenix AZ;Las Vegas NV
+Cafe Cotton Bean	d	2	Brooklyn NY;New York NY
+Cafe crepes square	d	2	Savannah GA;Suwanee GA
+Cafe Croissant	d	2	Rosenberg TX;Miami FL
+Cafécto	d	2	Watsonville CA;Santa Cruz CA
+Cafe Cuba	d	2	Katy TX;Pasadena TX
+Cafe Cultivate	d	2	Phoenix AZ;Redlands CA
+Cafe Cure	d	2	Seminole FL;Clearwater FL
+Cafe Curry	d	2	Bellingham WA;Secaucus NJ
+Cafe Cusco	d	2	Springfield MO;Hillsborough NC
+Cafe C5	d	1	Ellensburg WA
+Cafe Cabaret	d	1	San Diego CA
+Cafe Cabernet	d	1	Tallahassee FL
+Cafe Cache	d	1	Marina Del Rey CA
+Cafe Cachita	d	1	Hialeah FL
+Cafe Cadeli	d	1	Slidell LA
+Cafe Cafe Maui	d	1	Lahaina HI
+Cafe Cafe Mobile Coffee	d	1	Los Angeles CA
+Cafe Caffe Gourmet	d	1	Newark NJ
+Café Caffé - Oliver Street	d	1	Newark NJ
+Cafe Cagnone	d	1	San Francisco CA
+Cafe Caibarien	d	1	West New York NJ
+Cafe Cairano	d	1	St. Augustine FL
+Cafe Cairo	d	1	Seattle WA
+The Cafe & Cakery	d	1	Gillette WY
+Cafe Calabash Cigar Bar	o	1	South Portland ME
+Cafe Calabria	d	1	Lake Oswego OR
+Cafe Calabria II	d	1	Albany NY
+Cafe Calaca	d	1	New York NY
+Cafe Caladesi	d	1	Dunedin FL
+Cafe Calamari	d	1	Williams Bay WI
+Cafe Calato	d	1	Rancho Cucamonga CA
+Cafe Calatrava	d	1	Milwaukee WI
+Cafe Calaveras	d	1	Seattle WA
+Cafe Calbay	d	1	La Grange IL
+Cafe Cali	d	1	Los Angeles CA
+Café Calico	d	1	Anderson CA
+Café Calidá	d	1	Chicago IL
+Cafe Califas	d	1	San Diego CA
+Cafe California Poppy	d	1	San Diego CA
+Cafe Calla	d	1	Duluth GA
+Cafe Callao	d	1	Callao VA
+Cafe Calle	d	1	Los Angeles CA
+Cafe Calle 10	d	1	San Jose CA
+Cafe Calle Ocho	d	1	Miami FL
+Cafe Calvin	d	1	Columbus OH
+Cafe Camellia	d	1	Brooklyn NY
+Cafe Camille	d	1	Madison IN
+Cafe Camino	d	1	Gardena CA
+Cafe Campagne	d	1	Seattle WA
+Cafe Campana	d	1	East Palo Alto CA
+Cafe Campanile	d	1	El Dorado Hills CA
+Cafe Campbell	d	1	Campbell CA
+Café Campesino at GSW	d	1	Americus GA
+Cafe Campesino Community Coffeehouse	d	1	Americus GA
+Cafe Campli	d	1	Baltimore MD
+Cafe Canaan	d	1	Houston TX
+Cafe Canacci	d	1	Houston TX
+Cafe Canal	d	1	New Orleans LA
+Cafe Canary	d	1	Brooklyn NY
+Café Canasto	d	1	Brownsville TX
+Cafe Cancale	d	1	Chicago IL
+Cafe Cancun Bar & Grill	d	1	Murrayville GA
+Cafe Cancun Mexican Food	d	1	Inglewood CA
+Cafe Canela Restaurant	d	1	Galveston TX
+Cafe Canele	d	1	South San Francisco CA
+Café Canna	d	1	Asheville NC
+Cafe Canna Buzzz	d	1	Jacksonville FL
+Cafe Cannal	d	1	New York NY
+Cafe Canole	d	1	Utica NY
+Cafe Canole Bakery & Restaurant	d	1	New Hartford NY
+Café Cantante Restaurant	d	1	Miami FL
+Cafe Cantata	d	1	Del Mar CA
+Café Canuc	d	1	Seattle WA
+Cafe Caobana	d	1	Orlando FL
+Cafe Capello	d	1	Reno NV
+Cafe Cà Phê	d	1	Kansas City MO
+Cafe Capistrano	d	1	Half Moon Bay CA
+Cafe Capistrano Mexican Restaurant	d	1	Raleigh NC
+Cafe Capitata	d	1	Coachella CA
+Cafe Capo	d	1	Los Angeles CA
+Cafe Cappuccino East	d	1	Bay City MI
+Cafe Cappucino	d	1	Hewitt TX
+Cafe Caprese	d	1	Bonita Springs FL
+Cafe Capriccio Pizzaria	d	1	Marietta PA
+Cafe Capriccio Ristorante	d	1	Port Washington NY
+Cafe Caprice	h	1	Austin TX
+Cafe Captain 33	d	1	New York NY
+Cafe Capuano	d	1	West Windsor Twp NJ
+Cafe Capuano Inc	d	1	Westminster MD
+Cafe Capuchino	d	1	Burlingame CA
+Cafe Carambola	d	1	Coeur D'Alene ID
+Cafe Carbine	d	1	Bergen NY
+Cafe Cardini	d	1	New Hyde Park NY
+Cafe Carib	d	1	Indianapolis IN
+Café Cariño	d	1	San Antonio TX
+Cafe Carleo	d	1	North Conway NH
+Café Carleton at The Greenbrier	d	1	White Sulphur Springs WV
+Cafe Carlos	d	1	Scotts Valley CA
+Cafe Carlton	d	1	White Sulphur Springs WV
+Café Carlyle	e	1	New York NY
+Café Carmel	d	1	Carmel-By-The-Sea CA
+Cafe Carmel Bakery Llc	d	1	La Mesa CA
+Café Carmellini	d	1	New York NY
+Café Carmen	d	1	Portland OR
+Cafe Car N More	d	1	Jacksonville FL
+Cafe Carola	d	1	Sugar Land TX
+Cafe Carolina	d	1	Encino CA
+Cafe Carolina and Bakery	d	1	Raleigh NC
+Cafe Carols	e	1	Newark NJ
+Cafe Carousel	d	1	Verona PA
+Cafe Carpe	d	1	Fort Atkinson WI
+Cafe Carpe Diem	d	1	Eugene OR
+Cafe Carranza	d	1	Chicago IL
+Cafe Carrboro	d	1	Carrboro NC
+Café Carrusel	d	1	Santa Rosa CA
+Cafe Carry Out- Soul Food With A Twist	d	1	Decatur GA
+Cafe Cartago	d	1	Denver CO
+Cafe Carumba	d	1	Scottsdale AZ
+Cafe Caruso	d	1	Utica NY
+Cafe Casa and Galleria	d	1	East Jordan MI
+Cafe Cascades	d	1	Centennial CO
+Cafe Cascais	d	1	Newark NJ
+Cafe Casera	d	1	Las Vegas NV
+Cafe Caspian	d	1	Houston TX
+Cafe Casse Croute	d	1	Anaheim CA
+Cafe Castello	d	1	Bellport NY
+Cafe Castemila	d	1	Skokie IL
+Cafe Castronova	d	1	Lakeway TX
+Cafe Caterina	d	1	Farmingville NY
+Cafe Catering Co	d	1	Boca Raton FL
+Cafe Catmandoo	d	1	New York NY
+Cafe Caturra Grove Avenue, Llc	d	1	Richmond VA
+Cafe Caubo	d	1	Henderson NV
+Cafe Cay Si	d	1	Garden Grove CA
+Cafeccino	d	1	Charlotte NC
+Cafeccino Bakery	d	1	Bronx NY
+Cafeccino Foundry	d	1	Charlotte NC
+Cafe CD	d	1	New York NY
+Cafe Cebu	g	1	Naperville IL
+Cafe Cebu 1023	d	1	Hopewell Junction NY
+Cafe Cedar	d	1	Parkville MO
+Cafe Cedar Greek Mediterranean	d	1	Excelsior Springs MO
+Cafe Celador	d	1	Cambridge MA
+Café Célébre	d	1	Benton KY
+Cafe Celestial	d	1	El Paso TX
+Cafe Cellini	d	1	Palm Beach FL
+Cafe Cello	d	1	New York NY
+Cafe Cenizo	d	1	Marathon TX
+The Cafe Center Point, Inc	d	1	Birmingham AL
+Cafe Centosette	d	1	New York NY
+Cafe Central Asia	d	1	Chicago IL
+Cafe Central & Catering	d	1	Clearfield UT
+Cafe Central El Paso Tx	d	1	El Paso TX
+Cafe Central Milledgeville	d	1	Milledgeville GA
+Cafe Centroamericano	d	1	Hempstead NY
+Café Cerés	d	1	Minneapolis MN
+Cafe C'est La Vie	d	1	Depoe Bay OR
+Cafe C'est Si Bon	d	1	Shoshone CA
+Café Cesura	d	1	Bellevue WA
+Cafe Ceviche Restaurante	d	1	Philadelphia PA
+Cafe Chadra	d	1	Fort Worth TX
+Cafe Chadra Inc	d	1	Fort Worth TX
+Cafe Chai	d	1	Des Moines IA
+Cafe Chalet	d	1	Burbank CA
+Café Chamoy Mexican Snacks and Refreshments	d	1	Fate TX
+Cafe Champagne	d	1	Temecula CA
+Cafe Chanson	d	1	Depere WI
+Cafe Chanta	d	1	San Francisco CA
+Cafe Chantilly 2	d	1	Miami FL
+Cafe Chapeau	d	1	Los Angeles CA
+Cafe Chapin Bakery & Restaurant	d	1	Van Nuys CA
+Cafe Charbon	d	1	New York NY
+Cafe Charles	d	1	Dallas TX
+Cafe Charley	d	1	Camden SC
+Cafe Charlie	d	1	Clearwater FL
+The Cafe Charlottesville	d	1	Charlottesville VA
+Cafe Charlton	d	1	Dallas TX
+Cafe Charm	d	1	Rhoadesville VA
+Cafe Charmant	d	1	New York NY
+Cafe Chas	d	1	Benton KY
+Cafe Chau	d	1	Philadelphia PA
+Cafe Chavez	d	1	Stockbridge GA
+Café Cheeserie	d	1	Nashville TN
+Café Chelsea	d	1	New York NY
+Cafe Cheminneuf	d	1	New Roads LA
+Café Chéri	d	1	Boca Raton FL
+Cafe Cherub	d	1	Sacramento CA
+Cafe Chew	d	1	Sandwich MA
+Cafe Chez Marie	d	1	Los Angeles CA
+Café Chic	d	1	Naples FL
+Cafe Chicago	d	1	Chicago IL
+Cafe Chichi	d	1	Garden Grove CA
+Cafe Chien	d	1	Chicago IL
+Cafe Chieu	d	1	Oakland CA
+Cafe Chieu Tim	d	1	Houston TX
+Cafe Chihuahua	d	1	Denver CO
+Cafe CHI KAPE	d	1	Longmont CO
+Cafe Chili	d	1	Brooklyn NY
+Cafe Chill	d	1	Waldport OR
+Cafe Chillicoffee	d	1	Chillicothe OH
+Cafe Chimichurri	d	1	Pasadena CA
+Cafe Chimichurri - Buena Park/ La Mirada	d	1	La Mirada CA
+Cafe China 2001 South Roddis Avenue	d	1	Marshfield WI
+Cafe China and Club	d	1	Denton TX
+Cafe China & Pho	d	1	Carrollton TX
+Cafe China Super Buffet	d	1	Tustin CA
+Cafe Chin Chin	d	1	Tustin CA
+Cafe Chinois	d	1	Wilmington NC
+Cafe Chino Pacific Rim	d	1	Houston TX
+Cafe Chismosa	d	1	Philadelphia PA
+Cafe Chiwas	d	1	Phoenix AZ
+Cafe Chocolade	d	1	Oakdale PA
+Cafe Chocolat DC	d	1	Washington DC
+Cafe Chocolate	d	1	Annandale VA
+Cafe Chocolate Of Lititz	g	1	Lititz PA
+Cafe Choklad	d	1	Providence RI
+Cafe Chopstix	d	1	Houston TX
+Cafe Chorba	d	1	Morrisville PA
+Cafe Chot Nho	d	1	New Orleans LA
+Cafe Chris	d	1	Pleasanton TX
+Cafe Christa Llc	d	1	Leavenworth WA
+Cafe Christine	d	1	Carson CA
+Cafe Christo	d	1	Springfield MA
+Café Chrysalis	d	1	Berlin OH
+Cafe Chrystie	d	1	New York NY
+Cafe Chula Vista	d	1	Chula Vista CA
+Cafe Chung King	d	1	Miami FL
+Cafe Chuytien	d	1	Virginia Beach VA
+Cafe Ciao	d	1	Pittston PA
+Cafe Ciat Bahn Mi & Pho	d	1	Chicago IL
+Cafe Cibo	d	1	St Petersburg FL
+Cafe Cibon	d	1	Rochester NY
+Cafe Ciboulette	d	1	Denver CO
+Cafe Cielito	d	1	Los Angeles CA
+Cafe Cimino Country Inn	d	1	Sutton WV
+Cafe Cimino Country Inn now Bop & Nana's	d	1	Chloe WV
+Cafe Cimmento	d	1	Youngstown OH
+Cafe Cinema	d	1	Beverly Hills CA
+Cafe Cinnamour	d	1	Davie FL
+Cafe Cino	d	1	Washington DC
+Café Cinq	d	1	New York NY
+Cafe Cipriani	d	1	Irving TX
+Cafe Circa	d	1	Atlanta GA
+Cafe Cirino	d	1	South River NJ
+Café Ciro	d	1	Dallas TX
+Cafe Cirroc	d	1	Los Angeles CA
+Cafecita Coffee	d	1	Burbank CA
+Cafe Cita On The Beach	d	1	Hallandale Beach FL
+Cafeciteaux Coffee Roasters	d	1	Prairieville LA
+Cafeciteaux Roasting Co	g	1	Baton Rouge LA
+Cafecito 1806	d	1	San Ysidro CA
+Cafecito505	d	1	Las Vegas NM
+Cafecito Al Natural	d	1	Phoenix AZ
+Cafecito Antojo Con Raíz	d	1	Arlington VA
+Cafecito at EPOCA	d	1	San Diego CA
+Cafecito Bakery	d	1	La Grange IL
+Cafecito Bakery And Cafe	d	1	El Monte CA
+Cafecito Bogotá	d	1	Greenpoint NY
+Cafecito Bonito	d	1	Anchorage AK
+Café 'Cito Bryant Park	d	1	New York NY
+Cafecito By The Shore	d	1	Rockaway Park NY
+Cafecito Cafe	d	1	Mount Sinai NY
+Cafecito Calaveras	d	1	Cathedral City CA
+Cafecito Coffee Co	d	1	Vancouver WA
+Cafecito del arte	d	1	New York NY
+Cafecito Deli Grocery Corp	g	1	Brooklyn NY
+Cafécito De Oro	d	1	Winkelman AZ
+Cafecito Divino	d	1	Las Cruces NM
+Cafecito Express	d	1	Portland OR
+Cafecito First	d	1	Laredo TX
+Cafecito KTX	d	1	Kyle TX
+Cafecito Las Comadres	d	1	Chino Valley AZ
+Cafécito Latin Coffee Shop	d	1	Friendswood TX
+Cafecito Latino	d	1	San Francisco CA
+Cafecito Lindo	d	1	Lenexa KS
+Cafecito Lounge	d	1	Antioch CA
+Cafecito lounge (Lodi)	d	1	Lodi CA
+Cafecito Madrid	d	1	Hialeah FL
+Cafecito Mexican Bakery	d	1	Redmond WA
+Cafecito Mi Amor	d	1	Rialto CA
+Cafecito On Palm	d	1	San Diego CA
+Cafecito Organico Atwater Village	d	1	Los Angeles CA
+Cafecito Pura Vida	d	1	Los Angeles CA
+Cafecito Salv	d	1	Long Beach CA
+Cafecitos Bakery	d	1	Newark NJ
+Cafecitos Espresso Bar	d	1	McAllen TX
+Cafecito Shop	d	1	West Orange NJ
+Cafecito Social	d	1	New York NY
+Cafecito Tañer	d	1	Laredo TX
+Cafecito Time Cafe	d	1	Oakland Park FL
+Cafecito Xpress	d	1	Tampa FL
+Cafe Citron	d	1	Washington DC
+Cafe Citrus On Sunset	d	1	West Hollywood CA
+Cafe Citti	d	1	Santa Rosa CA
+Cafe Citti Inc	d	1	Kenwood CA
+Cafe City Chow	d	1	New York NY
+Cafe City Inc	d	1	Palisades Park NJ
+Cafe City View	d	1	Atlanta GA
+Cafe CJ	d	1	Katy TX
+Cafe CL	d	1	Boston MA
+Cafe Clair	d	1	Montclair NJ
+Cafe Clang	d	1	Richmond VA
+Cafe Clara	d	1	Los Angeles CA
+Cafe Classico Express	d	1	Largo FL
+Cafe Classics	d	1	Monroe MI
+Cafe Claudeen	d	1	Monroe WI
+Cafe Clave	d	1	Philadelphia PA
+Cafe Clem	d	1	Berkeley CA
+Cafe Clemens	d	1	San Ramon CA
+Café Clément	d	1	Marietta GA
+Cafe Cleo	d	1	Chicago IL
+Cafe Cleveland	d	1	Overland Park KS
+Café Click	d	1	Philadelphia PA
+Café CLIMB	d	1	Gulfport MS
+Café Clinton / Gift Gallery	d	1	Clinton OK
+Cafe Clover	d	1	New York NY
+Cafe Clover Philly	d	1	Cheltenham Twp PA
+Cafe Club	d	1	Hollywood FL
+Cafe Club Montville	d	1	Boonton NJ
+Cafe Cluny	d	1	New York NY
+Cafe CNN	d	1	New York NY
+Café & Co	d	1	New Johnsonville TN
+Cafe Coachella	d	1	Lafayette LA
+Cafe Cocco	d	1	Indianapolis IN
+Cafe Cochera	d	1	New York NY
+Café Cocoa	d	1	Temecula CA
+Cafe Coco De Mare	d	1	Santa Maria CA
+Café Coco - Elliston Place	d	1	Nashville TN
+Cafe Coconut Cove	d	1	Melbourne Beach FL
+Cafe Coeur	d	1	Creve Coeur MO
+Cafe Coffee Co	d	1	Ventura CA
+Cafe Coffee Deli And Convenience Store	d	1	Schenectady NY
+Cafe Coffee & Food KOKOLOKO COFFEE	d	1	Palisades Park NJ
+Cafe Coffee On Main	d	1	Mount Joy PA
+Cafe' Coffee Service	d	1	Memphis TN
+Cafe Coffee Veot Reot Galaxy	d	1	Columbia SC
+Cafe Coghlan	d	1	Wayne NJ
+Cafe Colao Latin Restaurant	d	1	Rocky Mount NC
+Cafe Colarusso	d	1	Jessup PA
+Cafe Cole	d	1	San Francisco CA
+Café Colibri	d	1	Scottsdale AZ
+Café Colibri Restaurant	d	1	Camden NJ
+Cafe Collective	d	1	Fort Lauderdale FL
+Cafe Collegium	d	1	Costa Mesa CA
+Cafe Collide Youth Room ILC	d	1	Sebewaing MI
+Cafe Colline	d	1	Arlington VA
+Cafe Collins	d	1	Miami Beach FL
+Cafe Collins 16 Llc	d	1	Miami Beach FL
+Cafe Colma	d	1	Colma CA
+Cafe' Colombiano	d	1	Baton Rouge LA
+Cafe Colon	d	1	Hialeah FL
+Cafe Colon & Catering	d	1	El Paso TX
+Cafe Colonial Restaurant	d	1	Bronx NY
+Cafe Colorado	d	1	Pagosa Springs CO
+Cafe Colucci	d	1	Oakland CA
+Cafe Columbian	d	1	Brooklyn NY
+Cafe com Leite	d	1	Phoenixville PA
+Cafe Comma	d	1	Atlanta GA
+Cafe Commagene	d	1	Marietta GA
+Cafe Comma - Sandy Springs	d	1	Sandy Springs GA
+Cafe Commerce	d	1	New York NY
+Cafe Commune	d	1	Brooklyn NY
+Cafe Como	d	1	Oakland CA
+The Cafe Company	d	1	Owensville MO
+Cafe Compliqe	d	1	Houston TX
+Café Con Amor Jibaro	d	1	Middletown NY
+Cafe con Arte	d	1	Pasco WA
+Cafe Concert	d	1	Ridgewood NY
+Cafe Con Chisme	d	1	Springdale AR
+Café Con Crema	d	1	Green Bay WI
+CAFE CON CREMA By Manny Fierro	d	1	New York NY
+Cafe Condesa	d	1	New York NY
+Cafe Confidential	d	1	Cornelius NC
+Cafe Con Gelato	d	1	Winter Park FL
+Café Congo	d	1	Winona MN
+Cafe Con Leche At Westland	d	1	Hialeah FL
+Cafe con Leche Bakery	d	1	Hialeah FL
+Café Con Leche Con Amor	d	1	Hollister CA
+Café Con Leche Craft Coffee Mobile Espresso Bar	d	1	Salinas CA
+Cafe con Leche del Este	d	1	Detroit MI
+Cafe Con Leche granada	d	1	Ormond Beach FL
+Cafe Con Leche Ybor City	d	1	Tampa FL
+Cafe Conmigo - Wexford	d	1	Wexford PA
+Cafe Connections	d	1	Pickens SC
+Cafe Con Pan, Llc	d	1	Ocean City MD
+Cafe Con Papi	d	1	Reno NV
+Cafe Con Piernas	d	1	Hialeah FL
+Cafe Con Piernas 2	d	1	Hialeah FL
+Cafe Con Ron - Dtla	d	1	Los Angeles CA
+Cafe Con Rumba	d	1	Jersey City NJ
+Cafe Con Tampa	d	1	Tampa FL
+Cafe Contemporary	d	1	Oklahoma City OK
+Cafe Conti	d	1	New Orleans LA
+Cafe Continuum	d	1	Cincinnati OH
+Cafe Con Todo	d	1	Seattle WA
+Cafe Contrary	d	1	Saxonburg PA
+Cafe Convo	d	1	Hamlet NC
+Cafe Cooper Hewitt	d	1	New York NY
+Cafe Copa, Inc	d	1	Albertson NY
+Cafe Copper State LLC	d	1	Wickenburg AZ
+Café Coquí	d	1	Orlando FL
+Cafe Coralie	d	1	Evanston IL
+Cafe Corbel	d	1	Chicago IL
+Cafe Cordelia	d	1	New York NY
+Cafe Cordiale	d	1	Sherman Oaks CA
+Cafe Cordoba	d	1	Oakland CA
+Cafe Cordova	d	1	Memphis TN
+Cafe Corea	d	1	Chicago IL
+Cafe Coriander	d	1	New Ipswich NH
+Cafe Corleone	d	1	Paramount CA
+Cafe Corleone Italian Restaurant	d	1	Paramount CA
+Cafe Cormina	d	1	Bellmore NY
+Cafe Cornelius	d	1	Harrisburg PA
+Cafe Corner Bistro	d	1	Glendale CA
+Cafe Corona 2000 Express	d	1	New York NY
+Cafè Corpus Unum	d	1	Houston TX
+Cafe Corretto	e	1	Jersey City NJ
+Cafe Corsa	d	1	Los Angeles CA
+Cafe Cortado	d	1	San Marcos TX
+Cafe Cortina	d	1	Farmington Hills MI
+Cafe Corto	d	1	Colorado Springs CO
+Cafe Corvo	d	1	Bremerton WA
+Café Cosmo	d	1	Los Angeles CA
+Cafe Cosmopolita	d	1	Houston TX
+Cafe Cosmos	d	1	Seattle WA
+Cafe Costa	d	1	Denver CO
+Cafe Costa Del Sol	d	1	Revere MA
+Cafe Costanzo	d	1	Pittsburgh PA
+Cafe Costa Rica	d	1	Madison WI
+Cafe Coteau	d	1	Brookings SD
+Cafe Cotidiano	d	1	San Antonio TX
+Café Couleur Banh Mi	d	1	Philadelphia PA
+Cafe Country	d	1	Myton UT
+Cafe Courier	d	1	Columbus OH
+Cafe Courier Food & Restaurant Delivery - Pocatello, ID	d	1	Pocatello ID
+Cafe Court Pizzeria	d	1	Moran WY
+Cafe Covanta	d	1	Fairfield NJ
+Cafe Cox	d	1	Atlanta GA
+Cafe Coyote	d	1	San Diego CA
+Cafe Coyote OK	d	1	Oklahoma City OK
+Cafe Cozumel	d	1	Tuscola TX
+Cafe Cozy Corner	d	1	Washington DC
+Cafe Craft	d	1	North Charleston SC
+Cafe Crane	d	1	Eagle ID
+Cafe Cravings	d	1	White Bear Lake MN
+Cafe Cravings 101	d	1	San Diego CA
+Cafe Cravings Gourmet Coffee Shop	d	1	Pittsburgh PA
+Cafe Crayola	d	1	Orlando FL
+Cafe Cream & MyLo’s	d	1	Maysville KY
+Cafe Cream Stone | Best Dessert Spot in Irving, TX	d	1	Irving TX
+Cafe Create A Cake	d	1	Plymouth MA
+Cafe Creations Ice Cream and More	d	1	East Alton IL
+Café Creekside	d	1	Gahanna OH
+Cafe Creme de la Creme	d	1	Naples FL
+Café Crème - Oltorf	d	1	Austin TX
+Café Crèmerie	d	1	Chicago IL
+Café Crèmerie Fulton Market	d	1	Chicago IL
+Café Cremosi	d	1	Bay City MI
+Cafe Creole Baldwin Hills	d	1	Los Angeles CA
+Cafe Creole BG	d	1	Brooklyn NY
+Cafe Creole Caribbean Spice Restaurant	d	1	Port Charlotte FL
+Cafe Creole Restaurant And Bakery Inc	d	1	Homewood IL
+Cafe' Creole Seafood House	d	1	Tampa FL
+Café Crêpe Mammoth	d	1	Mammoth Lakes CA
+Cafe Crepe Mania, Main St	d	1	Hendersonville NC
+Cafe Crepes	d	1	Mountain Home AR
+Café Crêpes de Paris	d	1	Bakersfield CA
+Cafe Crepes de SLO	d	1	San Luis Obispo CA
+Cafe Crescent Moon LLC	d	1	Brownsville TX
+Cafe Crevier	d	1	Denville NJ
+Cafe Crew	d	1	Scottsdale AZ
+Cafe Crewy	d	1	Bethlehem PA
+Cafe Cricket	d	1	Aurora IN
+Café Crisp	d	1	Chicago IL
+Cafe Crisp LA	d	1	Burbank CA
+Cafe Crispy	d	1	Birmingham AL
+Cafe Cristo	g	1	Tomball TX
+Cafe Crop	o	1	Merrillville IN
+Café Crossing	d	1	Boston MA
+Cafe Cruiser	d	1	Novato CA
+Café Crumb	d	1	Osterville MA
+Cafe Crumbles	d	1	Savanna IL
+Cafe Crunchy	d	1	Boston MA
+Cafe Crush	d	1	Oakland CA
+Cafe Crust	d	1	Southampton NY
+Cafe Cruz	d	1	Soquel CA
+Cafe Cryptoria	d	1	Las Vegas NV
+CAFE CUBA By Andris	d	1	Valrico FL
+Cafe Cuba & Cakes	d	1	Hawthorne CA
+Café Cuban	d	1	Moultrie GA
+Cafe Cubana	d	1	Tulsa OK
+Cafe Cuban Breeze	d	1	Las Vegas NV
+Cafe Cubano Cuban Restaurant	d	1	Key Largo FL
+Cafe Cubano Krome Ave	d	1	Homestead FL
+Cafe Cubano Oak Park	d	1	Oak Park IL
+Cafe Cubano Omaha	d	1	Omaha NE
+Cafe Cubano's Caribe	d	1	Portland OR
+Cafe Cucina, L.l.c	d	1	Branchburg NJ
+Café Cuervo Long Beach	d	1	Long Beach CA
+Cafe' Cuisines Llc	d	1	Baton Rouge LA
+Cafe Culinaire	d	1	Bellingham WA
+Cafe Cumberland	d	1	Carlisle PA
+Cafe Cung Dan	e	1	Houston TX
+Cafe Cuong	d	1	Philadelphia PA
+Cafe Cup	d	1	Huntington Beach CA
+Cafe Curbside	d	1	Capitol Heights MD
+Cafe Current	d	1	Los Angeles CA
+Cafe Cuto	d	1	Las Vegas NV
+Cafe Cycles	o	1	Little Compton RI
+Cafe Cantina	d	1	
+Cafe Carvy	d	1	
+Cafe Chopsticks	d	1	
+Café Cino Slow Bar	d	1	
+Café Con Bagel	d	1	

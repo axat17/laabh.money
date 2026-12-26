@@ -1,0 +1,185 @@
+Cafe Express	d	27	Houston TX;Dallas TX;New York NY
+Cafe Europa	d	23	Sacramento CA;Kansas City MO;West Roxbury MA
+Café Elite	d	17	Tacoma WA;Orting WA;Spanaway WA
+Cafe Expresso	d	12	West Monroe LA;Angel Fire NM;Olean NY
+Cafe Espresso	d	11	Riverside NJ;Tacoma WA;Chicago IL
+Cafe East	d	7	El Paso TX;New York NY;Lancaster PA
+Cafe Europe	d	6	San Diego CA;Houston TX;Collierville TN
+Cafe Eden	d	5	Ellensburg WA;Pflugerville TX;Austin TX
+Cafe Elegante	d	4	San Jose CA;Burbank CA;Itasca IL
+Cafe Elena	d	4	New Franklin MO;Whitehall MT;San Francisco CA
+Cafe Euro	d	4	Glen Burnie MD;Jesup GA;Statesville NC
+Cafe Eclectic	d	3	Memphis TN;Greenville NC;Montclair NJ
+Cafe Eleven	d	3	Portland OR;Sea Bright NJ;San Diego CA
+Café Equinox	d	3	Shawnee KS;Overland Park KS;Liberty MO
+Cafe Espanol	d	3	New York NY;Houston TX;Hewlett NY
+Cafe Evergreen	d	3	North Port FL;New York NY;Nokomis FL
+Cafe El Colombiano	d	2	Camden NJ;Philadelphia PA
+Cafe El Dorado	d	2	Chelsea MA;New Rochelle NY
+Cafe El Tapatio	d	2	Glenview IL;Chicago IL
+Cafe Enchante	d	2	San Francisco CA;Huntington Beach CA
+Café Encore	d	1	Millbrae CA
+Café Encore	g	1	San Leandro CA
+Cafe Envy	d	2	San Francisco CA;Santa Ana CA
+Cafe Espana	d	2	Las Cruces NM;Hialeah FL
+Cafe ESSX	d	2	New York NY;Brooklyn NY
+Cafe Europa of Mt Vernon	d	2	Mt Vernon NY;Mount Vernon NY
+Cafe Everest	d	2	Cleveland OH;Arlington TX
+Cafe Express Deli	d	2	New York NY;Davenport IA
+Cafe E42	d	1	Tuckahoe NY
+Cafe Earth	d	1	Silverton OR
+Cafe East Chinese Restaurant	d	1	Sugar Land TX
+Cafe East Humble	d	1	Humble TX
+Cafe East Meets West	d	1	Sacramento CA
+Cafe East Tremont	d	1	Bronx NY
+Cafe Eataly	d	1	Marietta GA
+Cafe Eat In	d	1	New York NY
+Cafe Eats	d	1	Stamford CT
+Cafe Eccell	d	1	College Station TX
+Cafe Ecig	o	1	Kenosha WI
+Café Éclad'or	d	1	Artesia CA
+Cafe Eclectic Trois Llc	d	1	Memphis TN
+Cafe Edesia	d	1	Gardner MA
+Cafe Edison	d	1	New York NY
+Cafe Edna	d	1	Brooklyn NY
+Cafe e Dolci	d	1	Warwick NY
+Café e Dolci - New Jersey	d	1	Franklin NJ
+Cafe e Dolci PM	d	1	Warwick NY
+Cafe Efendi	d	1	Alpharetta GA
+Cafe Efendi Mediterranean Restaurant	d	1	Alpharetta GA
+Cafe e fumare	d	1	Cranston RI
+Café Eighteen48 and Bakery Duarte	d	1	Duarte CA
+Cafe Eighteen48 And Bakery Pomona North	d	1	Pomona CA
+Cafe Eighteen48 & Bakery Llc	d	1	Pomona CA
+Cafe Eightyone	d	1	Aliso Viejo CA
+Cafe Eighty Two	d	1	New York NY
+Cafe Eilat	d	1	Brookline MA
+Cafe Elan at Chateau Elan	d	1	Braselton GA
+Cafe El Camino	d	1	Plaistow NH
+Cafe Ele	d	1	New York NY
+Cafe Elemental, Llc	d	1	Oklahoma City OK
+Café Eleven Restaurant & Catering	d	1	St. Augustine FL
+Cafe El Gallo	d	1	Bothell WA
+Cafe El Gato	d	1	Los Gatos CA
+Café Elite & Catering	d	1	Michigan City IN
+Cafe Elite Clover Park	d	1	Lakewood WA
+Cafe Elite Coffee Co	d	1	Lacey WA
+Cafe Elk City	d	1	Elk City OK
+Cafe Elk Grove	d	1	Elk Grove CA
+Cafe Ella	d	1	Deep River CT
+Cafe El Lago	d	1	Saratoga Springs UT
+Cafe Elletti	d	1	Roseville CA
+Cafe Elm	d	1	West Haven CT
+Cafe El Malecon	d	1	Miami FL
+Café El Mesón	d	1	Chicago IL
+Cafe El Molino Restaurant	d	1	Lynn MA
+Café El Morro	d	1	Hoboken NJ
+Cafe El Mundo Cubano	d	1	Las Vegas NV
+Cafe Eloise	d	1	Oakland CA
+Cafe El Palomar	d	1	Santa Cruz CA
+Cafe El Paso	d	1	Colorado Springs CO
+Cafe El Patio	d	1	Oakland CA
+Cafe El Portal	d	1	New York NY
+Cafe El Presidente	d	1	New York NY
+Cafe El Puente Restaurant	d	1	Brooklyn NY
+Cafe El Sol	d	1	Milwaukee WI
+Cafe Elysa	d	1	Carlsbad CA
+Cafe El Yunque	d	1	Ocala FL
+Cafe Đêm	d	1	Philadelphia PA
+Cafe Emet	d	1	Los Angeles CA
+Cafe Emilia	d	1	Bridgewater NJ
+Cafe Emilie	d	1	Louisville KY
+Cafe Emina	d	1	Phoenix AZ
+Cafe Emis	d	1	Kennett Square PA
+Cafe Emmanuel	d	1	Chicago IL
+Cafe Emporio By Busalacchi	d	1	Lexington KY
+Cafe Emunah	d	1	Fort Lauderdale FL
+Cafe Ena	d	1	Minneapolis MN
+Café Encanto	d	1	Boca Raton FL
+Cafe Encina	d	1	Oakland CA
+Cafe Encore: Coffee, Breakfast, and Lunch Delights	d	1	San Francisco CA
+Cafe Enduro	d	1	Brooklyn NY
+Cafe Energy	d	1	Jamaica NY
+Cafe Enigma	d	1	Toms River NJ
+Cafe Enjoy Camdenton	d	1	Camdenton MO
+Cafe Enrico	d	1	Alameda CA
+Cafe Enrique	d	1	Miami FL
+Cafe Enterprises 004	d	1	Gaffney SC
+Cafe Entourage	d	1	Los Angeles CA
+Café Entrada	d	1	Tubac AZ
+Cafe Entropy	d	1	Albuquerque NM
+Cafe Enza	d	1	The Dalles OR
+Cafe Eoc	d	1	Fresno CA
+Cafe Epi	d	1	Palo Alto CA
+Cafe Epicure	d	1	Sarasota FL
+Cafe Epicurean	d	1	Herndon VA
+Cafe Equator Thai Cuisine	d	1	Metairie LA
+Cafe Equilibrium	d	1	Goleta CA
+Cafe Erica	d	1	Hellertown PA
+Cafe Eritrea D'afrique	d	1	Oakland CA
+Cafe es Amor	d	1	Albuquerque NM
+Cafe Escadrille	d	1	Burlington MA
+Cafe Esda	d	1	Powell OH
+Café Esencia	d	1	Ridgewood NY
+Cafe Esin	d	1	San Ramon CA
+Cafe Esin Inc	d	1	Danville CA
+Cafe Esko	d	1	Solvang CA
+Cafe Esme	d	1	Jersey City NJ
+Café Esmeralda Cakes & Bakery	d	1	Los Angeles CA
+Cafe Espana Corp	d	1	Jackson Heights NY
+Cafe Espana Llc	d	1	Northfield IL
+Cafe Espana Restaurante	d	1	Hialeah FL
+Cafe Esperanza	d	1	Reading PA
+Cafe Espress	d	1	Flagstaff AZ
+Cafe Espresso of Dover	d	1	Dover NH
+Cafe Espresso Of Portsmouth	d	1	Portsmouth NH
+Cafe Espresso Seventeen Llc	d	1	Woodstock NY
+Cafe Espresso & Tavern	d	1	Kingwood TX
+Café Espresso to Go	d	1	Sacramento CA
+Cafe Esquina	d	1	Riverside CA
+Cafe Esquinita	d	1	Los Angeles CA
+The Cafe Establishment -33rd And Pioneers Llc	d	1	Lincoln NE
+Cafe Estela's	d	1	National City CA
+Cafe et Amour	d	1	Rigby ID
+Cafe Etc	d	1	Cordova TN
+Cafe Et Cetera	d	1	San Gabriel CA
+Cafe Ethiopia	d	1	San Francisco CA
+Café Ethne	d	1	Crown Point IN
+Cafe Etienne	d	1	Gretna LA
+Cafe Et Lait	d	1	Fort Lee NJ
+Cafe Euclid	d	1	Greenwood IN
+Cafe Eugene	d	1	Albany CA
+Café Eugenia	d	1	Johns Island SC
+Cafe Euphoria	d	1	Troy NY
+Cafe Euro, Inc	d	1	Jesup GA
+Cafe Europa Bistro	d	1	Willoughby OH
+Cafe Europa Enterprises Inc	d	1	New York NY
+Cafe Europa Market, Llc	d	1	Willoughby OH
+Cafe Europa Of 57th Street Inc	d	1	New York NY
+Cafe Europa Union Hill	d	1	Kansas City MO
+Cafe Euro South Hills	d	1	Pittsburgh PA
+Cafe Evangeline	d	1	Ville Platte LA
+Cafe Evansdale	d	1	Morgantown WV
+Cafe Eve	d	1	Sugar Land TX
+Cafe Even Bakery and Deli	d	1	Farmington MI
+Cafe Everyday	d	1	Bayside NY
+Cafe Evoke	d	1	Edmond OK
+Cafe Excellence	d	1	Anchorage AK
+Cafe Excellence Llc	d	1	Audubon PA
+Cafe Exchange	d	1	New York NY
+Cafe Executive Park	d	1	Bedford NH
+Cafe Exhale	d	1	Brooklyn NY
+Cafe Express Homestyle	d	1	Orlando FL
+Cafe Expressions	d	1	Fredericksburg VA
+Cafe Express Las Vegas	d	1	Las Vegas NV
+Cafe Express Meyerland	d	1	Houston TX
+Cafe Expresso East	d	1	Greensboro NC
+Cafe Expressoul	d	1	Tucson AZ
+Cafe Express | Soul Food	d	1	Baton Rouge LA
+Cafe Express The Woodlands	d	1	The Woodlands TX
+Cafe Express West Lafayette Llc	d	1	West Lafayette IN
+Cafe Exquis	d	1	Jasper FL
+Cafe Extraordinaire	h	1	Houston TX
+Cafe Ez	d	1	Ellicott City MD
+Cafe EZ 2	d	1	Elkridge MD
+Cafe Eagle	d	1	

@@ -1,0 +1,470 @@
+The Black Cat	d	10	Sharon Springs NY;Boulder CO;Utica NY
+Black Cat Cafe	d	6	Portland OR;Madeira Beach FL;Devon PA
+Black Canyon Coffee	d	5	Cambridge MA;Charlestown MA;Kansas City MO
+Black Cat Bar	d	5	Peabody MA;San Francisco CA;Seligman AZ
+Black Cat Coffee	d	5	Mt Clemens MI;Austin TX;Chatham NY
+Black Coffee	d	5	Atlanta GA;Seattle WA;Fort Worth TX
+Black Coffee and Waffle Bar	d	4	Fargo ND;Minneapolis MN;Roseville MN
+The Black Cow	d	4	Columbus GA;Newburyport MA;Edgerton OH
+The Black Crow	d	3	Murfreesboro TN;Beatrice NE;Denver CO
+The Black Crow	o	1	Havana FL
+Black Cat Antiques	o	3	Evansville IN;Millsboro DE;Groton NY
+Black Cat Bakery	d	3	Taylor PA;Indianapolis IN;Moorhead MN
+Black Cat Barbershop	o	3	Cleveland OH;Rogersville MO;Tucson AZ
+Black Cat Books	o	3	Shelter Island NY;Elgin IL;Corpus Christi TX
+Black Cat Coffee House	d	3	Ashland WI;Lafayette LA;Phoenix AZ
+Black Cat Comics	o	3	Salt Lake City UT;Jacksonville FL;Milpitas CA
+Black Cat Lounge	d	3	Nixa MO;Chicago IL;Boonville MO
+Black Cat Pizza	d	3	Palm Desert CA;Fort Worth TX;Hotchkiss CO
+Black Cat Tavern	d	3	Hyannis MA;York PA;Portland OR
+Black Cat Yoga	o	3	Libertyville IL;Jacksonville FL;Munhall PA
+Black Coffee Lounge	d	3	Pleasant Hill MO;Cincinnati OH;Rochester NY
+The Black Cow Cafe	d	3	Sedona AZ;Montrose CA;Fruitland ID
+Black Cactus	d	1	Avalon NJ
+Black Cactus	o	1	Twin Falls ID
+The Black Canary	d	2	Springdale PA;Pittsburgh PA
+Black Canvas Coffee	d	2	Los Angeles CA;Beverly Hills CA
+Black Canyon Campground	h	2	Santa Fe NM;Black Canyon City AZ
+Black Cap Coffee and Bakery	d	2	Waterbury VT;Stowe VT
+Black Cap Coffee & Bakery	d	2	Burlington VT;Morrisville VT
+Black Car Everywhere Limousine & Car Service	t	2	Chicago IL;Hinsdale IL
+Black Car Services	t	2	Rosemont IL;Des Plaines IL
+Black Cat Bakery & Cafe	d	2	Los Angeles CA;Baltimore MD
+Black Cat Bake Shop	d	2	Missoula MT;Frenchtown MT
+Black Cat Bistro	d	2	Cambria CA;East Lansing MI
+Black Cat Fireworks	o	2	Blacksburg SC;Cloverdale IN
+Black Cat Grille	d	2	Redding CT;Ridgefield CT
+Black Cat Hair Studio	o	2	Middletown NJ;Austin TX
+Black Cat Ice Cream	d	2	Des Moines IA;West Des Moines IA
+The Black Cat Shoppe	o	2	New Bern NC;Wilmington NC
+Black Cat Stitchery	o	2	Amery WI;Winthrop Harbor IL
+Black Cat Studio	o	2	San Rafael CA;Novato CA
+Black Cat Tours	v	2	Charleston SC;Salem MA
+Black Chauffeur Limo Service	t	2	Milpitas CA;Sunnyvale CA
+Black Circle Records	o	2	Lake Geneva WI;Summerville SC
+Black Clover	o	2	Draper UT;Huntington Beach CA
+The Black Comb	o	2	Willowick OH;Lancaster PA
+Black Cow Coffee House	d	2	Pleasantville NY;Pahrump NV
+Black Crab Fam	d	2	Cleveland OH;Columbus OH
+Black Creek Cafe	d	2	Middleburg FL;Black Creek WI
+Black Creek Farm	g	1	Mechanicsville VA
+Black Creek Farm	o	1	Pelion SC
+Black Creek General Store	o	1	Ellabell GA
+Black Creek General Store	f	1	Freeport FL
+Black Creek Lodge	h	1	Freeport FL
+Black Creek Lodge	d	1	Fairchild WI
+Black Crow Trading Co	o	1	Oswego KS
+Black Crow Trading Co	d	1	Raymond WA
+The Black Cup Coffee	d	2	Las Vegas NV;Anchorage AK
+Black Cab	o	1	Newark CA
+The Black Cabin	o	1	Osseo MN
+Black Cabin Coffee	d	1	South Lake Tahoe CA
+Black Cab & Panitas	t	1	East Windsor Twp NJ
+Black Cab Spa	o	1	San Rafael CA
+Black Cactus Armory	o	1	Groesbeck TX
+Black cactus beauty	o	1	Oconto Falls WI
+Black Cactus Body Bar & Boutique	o	1	Mt Juliet TN
+Black Cactus Dumpster Rental	o	1	El Cajon CA
+Black Cadillac Salon and Barber	o	1	Glendale AZ
+Black Cafe	d	1	Lafayette LA
+Black Cafe and Bookstore	d	1	Pensacola FL
+The Black Cajun	d	1	Lincoln NE
+The Black Cake Company	d	1	Brooklyn NY
+Black Candy Exotic By Lexi Gold	o	1	Houston TX
+Black Candy Exotic Dance Store	d	1	Houston TX
+Black Canvas	d	1	Dallas TX
+Black canyon	d	1	Edgewater FL
+Black Canyon Ale House	d	1	Stover MO
+Black Canyon Automotive	o	1	Phoenix AZ
+Black Canyon Bistro	d	1	Red Lodge MT
+Black Canyon Brewhouse	d	1	Nipomo CA
+Black Canyon Brewing	d	1	Emmett ID
+Black Canyon Brewing Supplies	o	1	Phoenix AZ
+Black Canyon Bulls	h	1	Crawford CO
+Black Canyon Cafe	d	1	Caldwell ID
+Black Canyon Conference Ctr	h	1	Phoenix AZ
+Black Canyon Corner	o	1	Montrose CO
+Black Canyon CrossFit	o	1	Mt Pleasant UT
+Black Canyon Customs	o	1	Denver CO
+Black Canyon Distillery	d	1	Longmont CO
+Black Canyon Fudge	o	1	Emmett ID
+Black Canyon Golf Course	o	1	Montrose CO
+Black Canyon Gourmet Popcorn	g	1	Kuna ID
+Black Canyon Grille (inside Wyndham)	d	1	Prescott AZ
+Black Canyon Gulch LLC	h	1	Heber AZ
+Black Canyon Gymnastics	o	1	Montrose CO
+Black Canyon Harley-Davidson	o	1	Montrose CO
+Black Canyon Inn	h	1	Estes Park CO
+Black Canyon Meats	g	1	Hotchkiss CO
+Black Canyon Motel	h	1	Montrose CO
+Black Canyon Motorsports	o	1	Emmett ID
+Black Canyon Motor Works	o	1	Phoenix AZ
+Black Canyon Performance	o	1	Wheat Ridge CO
+Black Canyon Performance European Auto Service	o	1	Arvada CO
+Black Canyon Plaza	o	1	Black Canyon City AZ
+Black Canyon Ranch RV Resort	h	1	Black Canyon City AZ
+Black Canyon Restaurant	d	1	Fort Wayne IN
+Black Canyon River Raft Tours	h	1	Boulder City NV
+Black Canyon RV Park & Campground	h	1	Cimarron CO
+Black Canyon School	p	1	Phoenix AZ
+Black Canyon Spa	o	1	Black Canyon City AZ
+Black Canyon Subs	d	1	Kuna ID
+Black Canyon Taphouse	d	1	Emmett ID
+Black Canyon Tires and Wheels Auto Center	o	1	Phoenix AZ
+Black Canyon Veterinary Clinic	o	1	Montrose CO
+Black Canyon Willow Beach	v	1	Las Vegas NV
+Black Canyon Willow Beach River Adventures	h	1	Las Vegas NV
+Black Cap Beverage Company	d	1	Farmingdale NY
+Black Cap Brewing Company	d	1	Red Lion PA
+Black Cape Comics	o	1	Waterville ME
+Black Cap Farm	o	1	Onekama MI
+Black Cap Ginger Brew	d	1	Raleigh NC
+Black Cap Grille	d	1	North Conway NH
+Black Car Chauffeur Service	t	1	Oyster Bay NY
+Black Car Connection	t	1	Tarzana CA
+Black Card Members	t	1	Valley Center CA
+Black Car JFK Airport Limo	t	1	Jamaica NY
+Black Car Llc	o	1	Parma OH
+The Black Carpet Studio	e	1	Howell MI
+Black Carriage Furniture	o	1	Grand Junction CO
+Black Cars Dallas	t	1	Grand Prairie TX
+Black Car Service	t	1	Rockville MD
+Black Car Service Dallas	t	1	Dallas TX
+Black Car Service Miami	t	1	Miami FL
+Black Cars Service	t	1	Shoreline WA
+Black Cars Transportation	t	1	San Francisco CA
+Black Car Transportation	t	1	Chicago IL
+Black & Caspian	d	1	Chicago IL
+Black Castle	o	1	Maumee OH
+Black Castle Auto & Glass	o	1	Toledo OH
+Black Castle Barbershop	o	1	Puyallup WA
+Black castle Barbershop Bonney lake	o	1	Bonney Lake WA
+Black Castle Gamez	o	1	Cedar Park TX
+Black Castle Glass & Vape	o	1	Toledo OH
+Black Cat Ale House	d	1	Cohoes NY
+Black Cat Antiques and Gifts	o	1	Earlville NY
+Black Cat Antiques LLC	o	1	Hood VA
+Black Cat Antiques & Such	o	1	St Charles MO
+Black Cat Auto and Diesel	o	1	Pacolet SC
+Black Cat Automotive	o	1	Jackson MI
+Black Cat Bakery and Cafe	d	1	Enterprise AL
+Black Cat Baking	d	1	Portland OR
+Black Cat Ballroom	o	1	Bend OR
+Black Cat Barber Company	o	1	Tooele UT
+Black Cat Bar & Grill	d	1	Absecon NJ
+Black Cat Bar Taco Stand	d	1	San Diego CA
+Black Cat BBQ	d	1	Los Angeles CA
+Black Cat Beanery	d	1	Lake Orion MI
+Black Cat Beauty Parlor	o	1	Sacramento CA
+Black Cat Beauty Shoppe	o	1	Lexington KY
+Black Cat Bed and Breakfast	h	1	Twin Lakes CO
+Black Cat Belly Dance Studio	o	1	Mt Juliet TN
+Black Cat Bistro Too	d	1	Paso Robles CA
+Black Cat Boba	d	1	Sheridan WY
+Black Cat Bodega	o	1	Grand Rapids MI
+Black Cat Bookery	o	1	Brookfield MO
+Black Cat Books and Coffee	o	1	Truth or Consequences NM
+Black Cat Book Shop 2	o	1	Medina OH
+Black Cat Books Inc	o	1	Algonquin IL
+Black Cat Books & Oddities	o	1	Medina OH
+Black Cat Bulk Goods	o	1	New Paltz NY
+Black Cat Burrito	d	1	Boone NC
+Black Cat Burritos	d	1	Boone NC
+Black Cat Cabaret	e	1	Vashon WA
+BlackCat CafeAnd DownstairsPub	d	1	El Dorado AR
+Black Cat Cafe and Gallery	d	1	Stoughton WI
+Black Cat Cauldron	o	1	Little Hocking OH
+Black Cat Cemetery	e	1	Newark OH
+Black Cat Cigar Lounge	d	1	Miami Beach FL
+Black Cat Cigars II	o	1	East Norriton Twp PA
+Black.cat.claws	o	1	Virginia Beach VA
+The Black Cat Clothing Company	o	1	Rifle CO
+Black Cat Coffee And Cigars	d	1	Laconia NH
+Black Cat Coffee Company	d	1	Charlotte NC
+Black Cat Collectibles	o	1	Torrington CT
+Black Cat Collectibles LLC	o	1	Torrington CT
+Black Cat Comic Book Shop, LLC	o	1	Bridgeport CT
+Black Cat Cookies	d	1	Cincinnati OH
+Black Cat Costumes & Novelties	o	1	Las Vegas NV
+The Black Cat Curio Co	o	1	Conyers GA
+Black Cat Curiosities	o	1	Joliet IL
+Black Cat Curiosity Shoppe	o	1	Salem MA
+Black Cat Cycles	o	1	Phoenix AZ
+Black Cat Design Studio	o	1	Davie FL
+Black Cat Detailing	o	1	Lufkin TX
+Black Cat Diner	d	1	Salem MA
+Black Cat Dog Designs	o	1	Williamstown NY
+Black Cat Embroidery	o	1	Cape Coral FL
+Black Cat Emporium	o	1	Morgantown WV
+Black Cat Escape Room	e	1	Virginia Beach VA
+Black Cat Event Catering LLC	d	1	Gilbertsville KY
+Black Cat Fables	o	1	Monrovia CA
+Black Cat Family Fun Fireworks and Halloween Supply	o	1	Douglas GA
+Black Cat Farm Shop	g	1	Boulder CO
+Black Cat Fasteners	o	1	Philadelphia PA
+Blackcat Field	e	1	Mexia TX
+Black Cat Fireworks Factory Outlet	o	1	Macclenny FL
+Black Cat Florals and Botanicals	o	1	Eagleville TN
+Black Cat Florist	o	1	Boca Raton FL
+Black Cat Frozen Custard	d	1	Portland OR
+The Black Cat Grooming	o	1	Carbondale CO
+Black Cat Guitar	o	1	Georgetown MA
+Black Cat Hair Studio & Spa	o	1	Exeter NH
+Black Cat Hats	o	1	Los Gatos CA
+Black Cat Jazz Supper Club	e	1	San Francisco CA
+Black Cat Kombucha	d	1	Jacksonville FL
+Black Cat Lanes	e	1	New Carlisle IN
+Black Cat LES	d	1	New York NY
+Black Cat Limo	t	1	Los Angeles CA
+The Black Cat Market	d	1	Pittsburgh PA
+Black Cat Mercantile	o	1	Walterboro SC
+Black Cat Minerals	o	1	Gurnee IL
+Black Cat Music Shop	o	1	Berkeley Springs WV
+Black Cat Mystical Market	o	1	Fieldsboro NJ
+Black Cat Nails	o	1	Elmont NY
+Blackcat Nutrition	d	1	Mexia TX
+Black Cat Oddities	o	1	Franklin IN
+Black Cat Pastries	d	1	Oklahoma City OK
+Black Cat Pellet Mill	o	1	Gooding ID
+Black Cat Pizza PD	d	1	Palm Desert CA
+Black Cat Pizzeria	d	1	Yulee FL
+Black Cat Plant Shop	o	1	Clarksville TN
+Black Cat Pottery	o	1	Detroit MI
+Black Cat Pub	d	1	Portland OR
+Black Cat Pumpkin Patch	o	1	Morgantown WV
+Black Cat Quilt Shop	o	1	Holden MA
+Black Cat Records and Comics	o	1	Dallas TX
+Black Cat Resin	o	1	Jacksonville FL
+Black Cat Restaurant	d	1	Barnstable MA
+Black Cat Restaurant Concepts Llc	d	1	Boise ID
+Black Cat Rocks and Minerals	o	1	Bordentown NJ
+The Black Cat Rookery Bookstore	o	1	Grafton WV
+Black Cat Salon	o	1	Cincinnati OH
+The Black Cat Salon + Spa	o	1	Honolulu HI
+Black Cat Sandwich Company	d	1	Asheville NC
+The Black Cat Spa & Lounge	o	1	Chattanooga TN
+The Black Cat Spiritual Store And Botanica	o	1	Waterbury CT
+Black Cat Sports Bar and Grill	d	1	Thief River Falls MN
+Blackcat Stadium - Josh Francis Field	e	1	Prestonsburg KY
+Black Cat Tavern On 12th	d	1	Philadelphia PA
+Black Cat Tire Exchange	o	1	Dunlap TN
+Black Cattle Burger	d	1	St Petersburg FL
+Black Cat Transmissions	o	1	Humble TX
+Black Cat Vegan Bakery	d	1	Foley AL
+Black Cat Vineyard	d	1	Napa CA
+Black Cat Vintage	o	1	Cambridge OH
+Black Cat Vintage & Antique Furniture	o	1	Greenfield IN
+Blackcat Vinyl	o	1	Kansas City MO
+Black Cat Vinyl Records	o	1	Myrtle Beach SC
+Black Cat Wax	o	1	Gainesville VA
+Black Cat Wines	o	1	New York NY
+Black Cat Yoga HP	o	1	Highland Park IL
+Black Cauldron Beauty	o	1	Allentown PA
+Black Caviar Restaurant	d	1	Sunny Isles Beach FL
+Blackceasers International BBQ	d	1	Atlanta GA
+Black Chair Salon	o	1	North Canton OH
+Blackchalk Home and Laundry	o	1	Fredericksburg TX
+Black Chameleon	o	1	Meriden KS
+Black Chapel Brewery	d	1	Johnson City TX
+Black Chapel Brewing Co	d	1	Johnson City TX
+Black Charcoal Smoke and Vape	o	1	Woodstock GA
+Black Chariot Limousine	t	1	Orlando FL
+Black Charlie’s Bar	d	1	Raytown MO
+The Black Chef Eatery	d	1	Tampa FL
+The Black Cherry	g	1	Salt Lake City UT
+BlackCherry Beauty Supply	o	1	Snellville GA
+Black Cherry Cafe	d	1	Los Angeles CA
+Black Cherry Cafe and Restaurant	d	1	Kane PA
+Black Cherry Hair Co	o	1	Fredericksburg VA
+Black Cherry Liquors	d	1	Grand Rapids MN
+Black Cherry Mediterranean Market	g	1	Millcreek UT
+Black Cherry Nail Parlor	o	1	Chicago IL
+Black Cherry Smokehouse	d	1	Olivia MN
+The Black Chicago Museum Inc	e	1	Chicago IL
+Black Chicken Coffee House & Gifts	d	1	Lexington NC
+Black Chicken Fine Wine and Craft Beer	d	1	Waxhaw NC
+Black Chicken Wine Cellar	o	1	Matthews NC
+Black China Bakery	d	1	Santa Cruz CA
+Black Chrysler Dodge Jeep Ram	o	1	Statesville NC
+Black Cinema House	e	1	Chicago IL
+Black Circle	d	1	Indianapolis IN
+Black Circle AV	o	1	Idaho Falls ID
+Black Circle Bistro	d	1	Beckley WV
+Black Claw Bait & Tavern	d	1	Clark SD
+Black claw lodge	h	1	Clark SD
+Black Cloister Brewing Company	d	1	Toledo OH
+Black Cloud	o	1	Colorado City AZ
+Black Cloud Brewing	d	1	Keene NH
+Black Cloud Brewing Co	d	1	Keene NH
+Black Cloud Saloon	d	1	Bunnell FL
+Black Cloud Tactical	o	1	Lake City FL
+Black Clover Barber Co	o	1	Merrimack NH
+Black Clover Fitness	o	1	Omaha NE
+Black Clover Lounge	d	1	Biloxi MS
+Black Clover Party Buses	t	1	Royse City TX
+Black Clover Pub	d	1	San Antonio TX
+Black Clover Smoke Shop	o	1	Wichita KS
+Black Coal Smoke Shop	o	1	Glendale CA
+The Black Cobra	e	1	Queensbury NY
+Black Cock Brewery	d	1	Roswell NM
+Black Coffee and Cuisine	d	1	Winston-Salem NC
+Black Coffee ATL	d	1	Atlanta GA
+Black Coffee Atlanta	d	1	Atlanta GA
+Black Coffee Boys	d	1	Atlanta GA
+Black Coffee Gallery	d	1	Chicago IL
+Black Coffee La	d	1	Gardena CA
+Black Coffee Nails	o	1	Indianapolis IN
+Black Coffee Northwest	d	1	Seattle WA
+Black Coffee Northwest Café	d	1	Shoreline WA
+Black Coffee Ranch	d	1	Westminster SC
+Blackcoffee Records	o	1	Marshall TX
+Black Coffee Roastery	d	1	Rancho Cordova CA
+Black Coffee Roasting Company	d	1	Missoula MT
+Black Coffee & Tasty Waffles	d	1	Clearwater FL
+Black Coffee Tryon	d	1	Tryon NC
+Black Coffin Studio	o	1	Minneapolis MN
+Black Coin Market	o	1	Cleveland OH
+Black & Cold Creamery	d	1	West Mifflin PA
+Black Collar Crossfit	o	1	Des Moines IA
+Black Comb Barbershop	o	1	Highland Lakes NJ
+Black Comic Books Express Bookstore	o	1	West Hempstead NY
+The Black Compound	d	1	St Louis Park MN
+Black Concrete Inc	o	1	Lexington NC
+Black Coral Cafe	d	1	Las Vegas NV
+Black Coral Rum	d	1	West Palm Beach FL
+Black Coral Yoga	o	1	Hanalei HI
+Black Cordon Vineyards	d	1	Napa CA
+Black Cordz Barber Shop	o	1	Baltimore MD
+Black Corner	o	1	New Haven CT
+BlackCote	o	1	Liverpool PA
+Black CouTours	v	1	Chicago IL
+Black Cove	o	1	Phoenix AZ
+Black Coven Salon	o	1	Crown Point IN
+The Black Cowboy Museum	e	1	Rosenberg TX
+Black Cow Burger Bar	d	1	Turners Falls MA
+Black Cow Burgers & Fries	d	1	Portland ME
+The Black Cow Cafe and Mercantile	d	1	Fruitland ID
+Black Cow Chophouse	d	1	Charlottesville VA
+The Black Cow Coffee Company	d	1	Croton-on-Hudson NY
+Black Cow Convenience	o	1	Hudson NH
+Black cow cookies and cream	d	1	Scranton PA
+Black Cow Deli	d	1	Centennial CO
+Black Cow Dunkins	d	1	Hudson NH
+Black Cow Espresso	d	1	Stevens Point WI
+Black Cow Fat Pig Pub & Steak	d	1	Norfolk NE
+Black Cow Ice Cream	d	1	Millis MA
+Black Cow Kitchen	d	1	Galveston TX
+Black Cow Kitchen & Bar Inc	d	1	Mount Prospect IL
+Blackcraft Coffee	d	1	Salem MA
+Blackcraft Coffee LA	d	1	Los Angeles CA
+Blackcraft Cult	o	1	Anaheim CA
+Blackcraft HQ	o	1	Anaheim CA
+Blackcraft Salem	o	1	Salem MA
+Black Crate Designs	o	1	San Francisco CA
+Black Creations	o	1	Pine Bluff AR
+Black Creek Animal Clinic LLC	o	1	Fulton NY
+Black Creek Animal Hospital	o	1	Ellabell GA
+Black Creek Armory	o	1	Middleburg FL
+Black Creek Arsenal LLC	o	1	Four Oaks NC
+Black Creek Bar and Grill	d	1	Devine TX
+Blackcreek Barbershop	o	1	Jacksonville FL
+Black Creek BBQ	d	1	Middleburg FL
+Black Creek Bistro	d	1	Hartsville SC
+Black Creek boy scout camp	h	1	Sylvania GA
+Black Creek Brewery	d	1	Roxboro NC
+Black Creek Cafe Of Freeport, Llc	d	1	Freeport FL
+Black Creek Campfire Ring	e	1	Sylvania GA
+Black Creek Center Hammocks	o	1	Miami FL
+Black Creek Cidery	d	1	Byron NY
+Black Creek Coffee	d	1	Devine TX
+Black Creek Convenience	o	1	Black Creek WI
+Black Creek Custom Firearms, Llc	o	1	Orange Park FL
+Black Creek Customs	o	1	Benson NC
+Black Creek Cycles	o	1	Hattiesburg MS
+Blackcreek Diesel & Automotive	o	1	Emporia KS
+Black Creek Distilleries	d	1	Middleburg FL
+Black Creek Dog Training Center	o	1	Crockery Twp MI
+Black Creek Electric Services Inc	o	1	Middleburg FL
+Black Creek Enterprises	o	1	Liberty PA
+Black Creek Falls Furniture	o	1	Wittenberg WI
+Black Creek Farm and Nursery	o	1	Highland NY
+Black Creek Farm B & B and Breakfast & Antiques	h	1	Red Creek NY
+Black Creek Farm Bed & Breakfast and Barn Venue	h	1	Red Creek NY
+Black Creek Farmers Market	g	1	Chattanooga TN
+Black Creek Farmhouse Inn	h	1	Salem NY
+Black Creek Farms	o	1	Savannah NY
+Black Creek Firearms, LLC	o	1	Willshire OH
+Black Creek Flowers & Sweets	o	1	Mechanicsville VA
+Black Creek Forest Campground	h	1	Sanford MI
+Black Creek Gift And Darden	o	1	Black Creek WI
+Black Creek Golf Club	o	1	Ellabell GA
+Black Creek Golf Course	o	1	Ellabell GA
+Black Creek Greenhouses	o	1	East Earl PA
+Black Creek Lodge, LLC	h	1	Fairchild WI
+Black Creek Market	d	1	Hattiesburg MS
+Black Creek Marketplace	g	1	Green Cove Springs FL
+Blackcreek Mercantile & Trading	o	1	Kingston NY
+Blackcreek Nursery & Garden	o	1	Ellabell GA
+Black Creek Nutrition	d	1	Middleburg FL
+Black Creek Outdoor Sports LLC	o	1	Brinkhaven OH
+Black Creek Pet Clinic at Poochies	o	1	Orange Park FL
+Black Creek Primitives & Antiques	o	1	Churchville NY
+Black Creek Quick Stop	o	1	Hattiesburg MS
+Black Creek RV Park	h	1	Kensett AR
+Black Creek Salon and Tanning	o	1	Black Creek NC
+Black Creek Saloon	d	1	Hattiesburg MS
+Black Creek Scout Reservation, Coastal Georgia Council, BSA	h	1	Sylvania GA
+Blackcreek Service Center	o	1	Clay City KY
+Black Creek Silver and Stones	o	1	Oklahoma City OK
+Black Creek Soap Company	o	1	Orange Park FL
+Black Creek Supply	o	1	Devine TX
+Black Creek Tactical	o	1	Gray GA
+Black Creek Tavern	d	1	Fultondale AL
+Black Creek Town Hall	d	1	Black Creek WI
+Black Creek Tractor & Equipment	o	1	Middleburg FL
+Black Creek Trappers Supply	o	1	Nescopeck PA
+Black Creek Veterinary Hospital	o	1	Middleburg FL
+Black Creek Wellness	o	1	Highland NY
+Black Crescent	d	1	New York NY
+Black Cross Tactical	o	1	Tooele UT
+Black Crow Antiques and Primitives	o	1	Springfield MO
+Black Crow Antiques and Primitives, Mary Samar	o	1	Montoursville PA
+Black Crow Apparel	o	1	Amherst NY
+Black Crow Bakery	d	1	Town of Litchfield ME
+Black Crow Bar	d	1	Abilene TX
+Black Crow Candle Company	o	1	Canton IL
+Black Crow Coffee Co Grand Central Dist	d	1	St Petersburg FL
+Black Crow Coffee CT	d	1	Enfield CT
+Black Crow Coffee Shop	d	1	St. Petersburg FL
+Black Crow Coffee Worcester	d	1	Worcester VT
+Black Crow Collective	o	1	Newmarket NH
+The Black Crow Company	o	1	Minden City MI
+Black Crow Creations	o	1	West Milton OH
+Black Crow Designs	o	1	Alton IL
+Black Crowe Vineyards	d	1	Fresno CA
+Black Crown Caviar	g	1	Charlotte NC
+Black Crown Coffee Co	d	1	Tucson AZ
+Black Crown Collision, Inc	o	1	San Fernando CA
+Black Crown Kutz	o	1	Brooklyn NY
+Black Crown Luxury Limousine Llc	t	1	Wapakoneta OH
+Black Crown Social	d	1	Rogers AR
+Blackcrowntaxi	t	1	South Orange NJ
+Black Crow Salvages	o	1	Le Claire IA
+Black Crystal Lash And Brow Studio	o	1	Charlotte NC
+Black Crystal Transportation	t	1	Huntington Beach CA
+Black Cube Headquarters	e	1	Englewood CO
+Black Culinarian Alliance Corp	g	1	New York NY
+Black Culture Candles	o	1	Akron OH
+Black Cuppy	d	1	Fort Lee NJ
+Black Cups	d	1	Lithonia GA
+Black Cur	d	1	Coleman TX
+Black Currant Bakehouse	d	1	Union Pier MI
+Black Cursive Performance Horses	o	1	Maxwell TX
+The Black Cypress	d	1	Pullman WA
+Black Cypress Diesel LLC	o	1	Shreveport LA
+Black Cypress Sound	o	1	Folkston GA
+The Black Cyress Llc	d	1	Pullman WA
+Black Canyon Az	d	1	
+Black Canyon Lake	h	1	
+Black Canyon Rim Campground	h	1	
+Black Crown Collective	d	1	

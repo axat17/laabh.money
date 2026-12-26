@@ -1,0 +1,718 @@
+Juan's Auto Repair	o	19	Los Angeles CA;Port Arthur TX;Freeport FL
+Juanita's Beauty Salon	o	11	Los Angeles CA;Houston TX;Santa Barbara CA
+Juanita's Restaurant	d	11	San Mateo CA;Dallas TX;Alameda CA
+Juan's Barber Shop	o	11	Lowell MA;Middletown RI;Pemberton NJ
+Juanita's	d	7	Union City NJ;Pomona CA;Portland OR
+Juanita's	o	3	Dallas TX;Los Angeles CA;San Ramon CA
+Juanito's Mexican Restaurant	d	9	Bremen GA;Reedley CA;Clovis NM
+Juanita's Kitchen	d	6	Detroit MI;Ragley LA;Nelsonville NY
+Juanita's Mexican Food	d	6	Canutillo TX;Portland OR;Milford NH
+Juanita's Mexican Restaurant	d	6	Houston TX;Santa Rosa CA;Altoona WI
+Juanita's Taqueria	d	6	Dallas TX;Alvin TX;Dickson TN
+Juanito's	d	6	Bardstown KY;Toledo OH;Texarkana TX
+Juan Valdez	d	6	Orlando FL;Miami Springs FL;Kissimmee FL
+Juarez Mexican Restaurant	d	6	Houston TX;Antioch CA;Fairview Heights IL
+Juanito's Restaurant	d	5	Bastrop LA;Weslaco TX;Houston TX
+Juanito's Taqueria	d	5	Rogers AR;Wink TX;Vancouver WA
+Juan's Mexican Grill	d	5	Palm Harbor FL;Dunedin FL;Carson City NV
+Juan's Super Pollo	d	5	El Monte CA;Yucaipa CA;Irwindale CA
+Juanes Mexican Restaurant	d	4	Bertram TX;Burnet TX;Cameron TX
+Juanita's Bakery	d	4	Charlotte NC;Provo UT;Albuquerque NM
+Juanita's Hair Salon	o	4	Modesto CA;San Antonio TX;Lawrenceville GA
+Juanita's Mexican Grill	d	4	Columbus OH;Tecumseh OK;Spring TX
+Juanita's Mexican Kitchen	d	4	Syracuse NY;Anderson SC;Houston TX
+Juanito's Tacos	d	4	Los Angeles CA;Austin TX;Highland CA
+Juan's Automotive	o	4	Dallas TX;Burbank CA;Grandview WA
+Juan's Place	o	2	Newton KS;Brooklyn NY
+Juan's Place	d	2	Kearny NJ;Berkeley CA
+Juan's Rotisserie Chicken	d	4	San Jacinto CA;Temecula CA;Whittier CA
+Juan's Tire Shop	o	4	Ducor CA;Ruston LA;Kountze TX
+Juancho’s	d	3	Chicago Heights IL;Bound Brook NJ;Corona CA
+Juan Colorado Mexican Restaurant	d	3	Beaverton OR;Wilsonville OR;Hillsboro OR
+Juan Colorado Restaurant	d	2	Dallas TX;Beaverton OR
+Juan Colorado Restaurant	g	1	Seattle WA
+Juanita's Tacos	d	3	Los Angeles CA;Austin TX;Summerfield FL
+Juan Juan Salon	o	3	Beverly Hills CA;Woodland Hills CA;Los Angeles CA
+Juan More Taco	d	3	Harlingen TX;Austin TX;Albuquerque NM
+Juan's Auto Body	o	3	Yucca Valley CA;Revere MA;Van Nuys CA
+Juan's Body Shop	o	3	Jacksonville TX;Los Angeles CA;Carrollton GA
+Juan's Mexican Cafe and Cantina	d	3	Hayes VA;Newport News VA;Hampton VA
+Juan's Rotisserie Pollo	d	3	Los Angeles CA;East Los Angeles CA;La Puente CA
+Juan Taco	d	3	Panama City Beach FL;Charlotte NC;Omaha NE
+Juarez Tire Shop	o	3	Weslaco TX;Lynwood CA;Houston TX
+Juana's Beauty Salon	o	2	Elizabeth NJ;Brooklyn NY
+Juana's Restaurant	d	2	Union City NJ;Vineland NJ
+Juan Auto Body	o	2	Oakdale CA;Passaic NJ
+Juanchi's Burger	d	2	Brooklyn NY;Doral FL
+Juanchi's Burgers	d	2	Doral FL;Miami FL
+Juan Great Fiesta	d	2	Whittier CA;Montebello CA
+Juan in a Million	d	2	Austin TX;West Palm Beach FL
+Juani's Beauty Salon	o	2	Dallas TX;Fort Worth TX
+Juanita Greenberg's Nacho Royale	d	2	Charleston SC;Mt Pleasant SC
+Juanita Market	g	2	Tracy CA;Rohnert Park CA
+Juanita Salon	o	2	New York NY;Kirkland WA
+Juanita's Beauty Salon & Spa	o	2	Tuskegee AL;San Diego CA
+Juanita's Cafe	d	2	Los Angeles CA;Jackson Heights NY
+Juanita's Cakes	d	2	Yucaipa CA;Delano CA
+Juanita's Flower Shop	o	2	San Benito TX;Richmond CA
+Juanita's II	o	1	New York NY
+Juanita's II	d	1	Rancho Cucamonga CA
+Juanita's III	d	2	Ontario CA;Rancho Cucamonga CA
+Juanita's International Beauty Salon	o	2	Franklin Twp NJ;Somerset NJ
+Juanita's Market	g	2	Hood River OR;Las Vegas NV
+Juanitas Taco Shop	d	2	Encinitas CA;Vista CA
+Juanita's Tamales	d	2	San Diego CA;Cedar Park TX
+Juanito's Barber Shop	o	2	New York NY;Fresno CA
+Juanitos Ice Cream Shop	d	2	Franklin NC;San Benito TX
+Juanitos Mexican Food	d	2	Fowler CA;Cypress CA
+Juanito’s Pizza	d	2	Beloit WI;New York NY
+Juanito's Street Tacos & More	d	2	New Haven KY;Radcliff KY
+Juanjos Auto Mechanic	o	2	Port Chester NY;Greenwich CT
+Juan Martinez	d	1	Inglewood CA
+Juan Martinez	g	1	Houston TX
+Juan Martinez Photography	o	2	Brooklyn NY;Miami Beach FL
+Juan's Auto Glass	o	2	Houston TX;Mesquite TX
+Juan's Auto Sales	o	2	Hitchcock TX;Santa Maria CA
+Juans Beauty Salon	o	2	New York NY;Camden NJ
+Juan's Diesel Repair	o	2	Laredo TX;Kimberly ID
+Juans Flaming Fajitas & Cantina	d	2	Henderson NV;Las Vegas NV
+Juan's Flying Burrito	d	2	Pensacola FL;New Orleans LA
+Juan's Hacienda	d	2	Port Charlotte FL;Plano TX
+Juan's Kitchen	d	2	San Jose CA;Wailuku HI
+Juan's Restaurant	d	2	Morganton NC;Bronx NY
+Juan's Tacos	d	2	Whittier CA;Devine TX
+Juan's Taqueria and Cantina	d	2	Williamsburg VA;Hampton VA
+Juan's Tires	o	2	Chapin SC;Columbia SC
+Juan Tequilas	d	2	Vancleave MS;Diamondhead MS
+Juan Y Yo Taco Grill	d	2	Addison IL;Wood Dale IL
+Juarez	d	1	Mamaroneck NY
+Juarez	o	1	La Crescenta CA
+Juarez Auto Sales	o	2	Dallas TX;Chicago IL
+Juarez Bakery	d	2	Wichita KS;Ontario CA
+Juarez Restaurant	d	2	Newburgh NY;Chantilly VA
+Juarez taqueria	d	2	Cumming GA;El Paso TX
+Jua	d	1	New York NY
+Jua-Habanero	d	1	El Paso TX
+Juamoto Sunfired Cuisine	d	1	Concord NC
+Juan 173 Inc	d	1	Murray UT
+Juan 27 Auto Body	o	1	Lynn MA
+Juana Beauty Salon	o	1	Jurupa Valley CA
+JuanAcut	o	1	Lake wales FL
+Juana Day	o	1	Johnstown PA
+Juana de Avila Bakery	d	1	Katy TX
+Juana Diaz auto repair	o	1	Cleveland OH
+Juana Dominican Salon	o	1	Conyers GA
+Juana Francisca Deli Inc	d	1	Jamaica NY
+Juan aguilar tire shop	o	1	Fresno TX
+Juana La Cabana Cafe	d	1	Coral Springs FL
+Juana la Cubana	d	1	Los Angeles CA
+Juana La Cubana Cafe	d	1	Fort Lauderdale FL
+Juana La Michoacana	d	1	Canoga Park CA
+Juana Loc'd Blessings	o	1	Atlanta GA
+Juana Mama Cannabis Boutique Llc	o	1	Muskogee OK
+Juana M Brickell	d	1	Miami FL
+Juana M. Ramirez	d	1	Chicago IL
+Juan And Gustavo Perez	d	1	Gatesville TX
+Juan and Juanitas	d	1	Wichita Falls TX
+Juan and Maria's	d	1	Rochester NY
+The Juan and Only Taco	d	1	Alice TX
+Juan Antonio Frausto	d	1	San Diego CA
+Juan Arreguin Painting	o	1	Powell TN
+Juana's	d	1	State College PA
+Juana scissorhands Hair Studio	o	1	Las Vegas NV
+Juanas Coffee	d	1	Mount Vernon WA
+Juana's Design Salon	o	1	Dayton OH
+Juana's Dominican Salon	o	1	Decatur GA
+Juana's Garden	o	1	Montpelier VT
+Juana’s kitchen Asadero y Cósina	d	1	Bakersfield CA
+Juana's Latin Sports Bar	d	1	Miramar FL
+Juana's Mexican Restaurant	d	1	Prague OK
+juana's spanish restaurant and catering	d	1	Newark NY
+Juana's Taqueria	d	1	Axtell TX
+Juana's Taqueria Mexican Food	d	1	Mount Vernon WA
+Juana Styles	o	1	Miami FL
+Juana Taco	d	1	Austin TX
+Juana Taco Mke	d	1	Milwaukee WI
+Juana Tamale	d	1	Philadelphia PA
+Juan Auto and Tire	f	1	Miami FL
+Juan Auto Care	o	1	Santa Clara CA
+Juan Auto Mechanic	o	1	Houston TX
+Juan Auto Repair	o	1	Atlanta GA
+Juan Auto Repairs	o	1	Sanctuary TX
+Juanautos Auto Repair	o	1	Sarasota FL
+Juan Auto Service	o	1	Covington KY
+Juana Vape Ecig Store & Lounge	o	1	Leesburg GA
+Juan Avila	o	1	Melrose Park IL
+Juana y Gloria	d	1	Union City NJ
+Juana Y Luz Taqueria	d	1	New Boston TX
+Juanbachi Fusion Teppanyaki	d	1	Oceanside CA
+Juan Barbershop	o	1	Allentown PA
+Juan Bar Restaurant	d	1	Corona NY
+Juan Bertos Mexican Food	d	1	San Diego CA
+Juan Blanco's Tacos and Tequila	d	1	Fraser MI
+Juan Blancos Tacos and Tequila (Rochester Hills)	d	1	Rochester Hills MI
+Juan Botas Drive Thru 2	o	1	Alamo TX
+Juan Botas Drive Thru & Grill	d	1	Weslaco TX
+Juan Botas Drive Thru No. 3	o	1	Mercedes TX
+Juan Burrito	d	1	Dalhart TX
+Juan Cabinetes	o	1	Compton CA
+JuanCafe	d	1	Miami FL
+Juan Cafeteria	d	1	Olympia Heights FL
+Juan C. Alvarez Llc	d	1	Mentor OH
+Juan Camacho Boxing	o	1	Winter Park FL
+Juan Cantu Sells Cars	o	1	McAllen TX
+Juancapulcos Bar & Grill	d	1	Whittier CA
+Juan Carlos Atelier De Beaute	o	1	Coral Gables FL
+Juan Carlos Diaz / Armando Pedroza	d	1	Los Angeles CA
+Juan Carlos / Fernando Cardenas / Isabel Davis	d	1	Los Angeles CA
+Juan Carlos Mobile Mechanic	o	1	Orange City FL
+Juan Carlos Quintana	e	1	San Francisco CA
+Juan Carlos Studio	o	1	Dallas TX
+Juan Carrasco Mercantile	d	1	Balmorhea TX
+Juanca's Bakery	d	1	Cape Coral FL
+Juanchi's Chimi's	d	1	Leominster MA
+Juanchi's Produce	g	1	Key Largo FL
+Juanchi The Barber	o	1	Pembroke Pines FL
+Juanchito Daiquiri	d	1	Houston TX
+Juanchitos	d	1	Naples FL
+Juanchito's Cafe	d	1	College Point NY
+Juancho Carrancho Grill	d	1	Miami FL
+Juancho's Automotive Garage	o	1	Grand Ridge IL
+Juancho's Birrieria	d	1	Haines City FL
+Juanchos - Burbank	d	1	Burbank IL
+Juanchos - Calumet City	d	1	Calumet City IL
+Juancho’s Ca. Style Bar & Grill	d	1	Spartanburg SC
+Juanchos Fonda	d	1	Asheville NC
+Juancho's Food Truck	d	1	Laredo TX
+Juancho’s Grill	d	1	Upland CA
+Juanchos Mexican Restaurant	d	1	Upland CA
+Juanchos Mexican Restaurante	d	1	Butler NJ
+Juancho's Munchies	d	1	Bloomington IN
+Juanchos Tacos	d	1	Homewood IL
+Juancho's Tacos and Beer	d	1	Los Angeles CA
+Juancho's Tacos Bar & Grill	d	1	Tinley Park IL
+Juancho Valdez Coffee	d	1	Jackson Heights NY
+Juancitos Restaurant	d	1	Brooklyn NY
+Juancito's Tacos (Stuart)	d	1	Stuart FL
+Juan Colorado	d	1	Tualatin OR
+Juan Colorado Fine Mexican Dining	d	1	Colton CA
+Juan Daniel Hair Design	o	1	Chicago IL
+Juan David Martinez	d	1	Gardena CA
+Juandavid the Barber	o	1	Greer SC
+Juan del Fuego	d	1	Norman OK
+Juanderful Burrito	d	1	League City TX
+Juanderfull Auto Sales and Service	o	1	Cleburne TX
+Juanderful Products	o	1	Brookhaven GA
+Juanderful Tacos	d	1	Phoenix AZ
+Juan Diaz Agency Ii, Inc	d	1	Las Vegas NV
+Juan Diego Football Field	e	1	Draper UT
+Juan Discount Tires	o	1	Perris CA
+Juan D Martinez Auto Body Shop	o	1	San Antonio TX
+Juan Dollar	o	1	Houston TX
+Juandolo Production Co	o	1	Louisville KY
+Juan Dulce Desserts Llc	d	1	Cliffside Park NJ
+Juan El Barbero	o	1	Helotes TX
+Juan El Buen Gusto	d	1	Auburn NY
+Juanelo Investments	o	1	Valley View TX
+Juane's Auto Repair	o	1	Cicero IL
+Juanes Auto Service	o	1	Gulfport MS
+Juanes Barber	o	1	Boston MA
+Juane's Brothers Used Tires	o	1	Knightdale NC
+Juan Escobar	o	1	Round Lake Beach IL
+Juanes Mexican Grill	d	1	Centreville AL
+Juaness HAIR Master	o	1	Tucson AZ
+Juan Estrada Md Professional Inc	d	1	Santa Ana CA
+Juan E Torres Nursery	o	1	Miami FL
+Juanette's First Impressions	o	1	Atlanta GA
+Juan & Family Auto Sales	o	1	Ferndale WA
+Juan Fernandez Sells Cars	o	1	Houston TX
+Juan Fish	g	1	Brooklyn NY
+Juan Flores Hurtado	o	1	Oxnard CA
+Juan F. Luque Inc. Dba Faces Of The Mission	d	1	San Francisco CA
+Juanfoodservice	d	1	Mission TX
+Juan For All	d	1	Elmhurst NY
+Juan Fresh Flowers	o	1	New York NY
+Juan Gama's Auto Repair	o	1	Fontana CA
+Juan Gamboa Dr	o	1	Aiken SC
+Juan Garcia The RV Doctor	o	1	Terrell TX
+Juangel Store	g	1	Miami Beach FL
+Juan Gonzalez Alvarado	d	1	Wilmington CA
+Juan G Perez Sales	o	1	Hanford CA
+Juan Hair Salon	o	1	El Cajon CA
+Juan Handyman	o	1	Spokane WA
+Juan Hernandez Gardening Service	o	1	Fremont CA
+Juanhijos	d	1	Seligman AZ
+Juan Hook Towing & Recovery, Inc	o	1	Kewanna IN
+Juan Hunnit Motorsports	o	1	Los Angeles CA
+Juaniata Crossing	o	1	Everett PA
+Juani at Dove & Crow Salon	o	1	Springfield MO
+Juanie's Shaved Ice	d	1	New Iberia LA
+Juanie's Shaved Ice & Sweet Treats	d	1	Slidell LA
+Juan I Gonzales Agricultural Bldg	e	1	Taos NM
+Juanillo's Bar & Grill	d	1	Ceres CA
+Juanillos Mexican Grill	d	1	Compton CA
+Juanique's Natural Hair Styling	o	1	Knightdale NC
+Juani's Kitchen	d	1	Albuquerque NM
+Juani’s Restaurante	d	1	Dallas TX
+Juanita and Chava's Taco Shop	d	1	Ely NV
+Juanita&apos S	g	1	Red Bank NJ
+Juanita Art of Hair Fashion	o	1	Anderson SC
+Juanita Bay Gardens Wino Lounge	d	1	Kirkland WA
+Juanita Bay Veterinary Hospital	o	1	Kirkland WA
+Juanita Bocaito	d	1	Hartford CT
+Juanita Cantina & Grill	d	1	Kirkland WA
+Juanita Chabolla	o	1	Beverly Hills CA
+Juanita Christensen	d	1	Newark CA
+Juanita Collision Center	o	1	Kirkland WA
+Juanita Comida Hondureña	d	1	Sevierville TN
+Juanita Deli & Cafe	d	1	Jersey City NJ
+Juanita Firs	f	1	Kirkland WA
+Juanita Francos Academia	o	1	San Diego CA
+Juanita Friday Market	g	1	Kirkland WA
+Juanita Goodwill	o	1	Kirkland WA
+Juanita Greenberg's	d	1	Charleston SC
+Juanita Hair Salon	o	1	Houston TX
+Juanita Hazel	o	1	Capitol Heights MD
+Juanita High Football Stadium	e	1	Kirkland WA
+Juanita Hills Animal Hospital	o	1	Kirkland WA
+Juanita I Willson	o	1	South Haven MI
+Juanita J. Craft Civil Rights House & Museum	e	1	Dallas TX
+Juanita Juanita	d	1	Sonoma CA
+Juanita K. Hammons Hall for the Performing Arts	e	1	Springfield MO
+Juanita Lanier Insurance Agency Inc	d	1	Tacoma WA
+Juanita & Maude	d	1	Albany CA
+Juanita Nails	o	1	Kirkland WA
+Juanita National Coffee Shop	d	1	Corona NY
+Juanita Nita Dawson	o	1	Everett WA
+Juanita Place Beauty Salon	o	1	Paterson NJ
+Juanita & Ramiro's Beauty & Barber Salon	o	1	El Cajon CA
+Juanita Restaurant	d	1	Salt Lake City UT
+Juanita Restaurant Pupuseria and Taqueria	d	1	Frankfort IN
+Juanita's Authentic Mexican Restaurant	d	1	Immokalee FL
+Juanita's Bakery & Grill	d	1	Charlotte NC
+Juanita's Beauty and Barber Salon	o	1	Mission Hills CA
+Juanitas Beauty Salon & Barber	o	1	Las Vegas NV
+Juanita's Beauty Salon & Barber Shop	o	1	Las Vegas NV
+Juanita's Beauty Shop	o	1	Humboldt KS
+Juanita's Best Mexican Food	d	1	Colorado Springs CO
+Juanita's Bridal Boutique	o	1	Greenwood MS
+Juanita's Bridal Shop	o	1	Brooklyn NY
+Juanita’s Burritos 719	d	1	Pueblo CO
+Juanitas Cafe Corp	d	1	Pompano Beach FL
+Juanita's Cafe y Neveria	d	1	Dayton OR
+Juanita's Candy Kitchen	d	1	Arkadelphia AR
+Juanita's Cantina	d	1	Dallas TX
+Juanita's Churros	d	1	Gilroy CA
+Juanitas Coffee House	d	1	Reed City MI
+Juanita's Comida Mexicana	d	1	Albuquerque NM
+Juanita's Comida Peruana	g	1	Brentwood NY
+Juanita's Country Kitchen	d	1	Nederland TX
+Juanita’s Cravings	d	1	Buhl ID
+Juanita's Deli	g	1	Stamford CT
+Juanita's Deli Market	g	1	Lakewood NJ
+Juanitas Design	o	1	Columbia SC
+Juanita's Dominican Hair Salon	o	1	Alpharetta GA
+Juanita's Eclipse VIP Lounge	d	1	St Louis MO
+Juanita's Estilo Unisex	o	1	Pennsauken NJ
+Juanita's Express	d	1	Lindale TX
+Juanita's Fajitas	d	1	Falcon Heights MN
+Juanita's Family Barber Shop & Massage	o	1	San Antonio TX
+Juanita's Family Restaurant	d	1	Zanesville OH
+Juanita's Fantasy World	o	1	Weehawken NJ
+Juanita's Fashions & Formal Wear	o	1	Muscle Shoals AL
+Juanita's Flowers	o	1	San Jose CA
+Juanita's Flowers-All Occasion	o	1	McAllen TX
+Juanita's Flower's and accesorios	o	1	Modesto CA
+Juanitas Flowers and Balloons	o	1	Macclenny FL
+Juanita's Flowers and Vegetables	o	1	Morrow OH
+Juanita's Foods	g	1	Wilmington CA
+Juanita's Groceries	d	1	Moroni UT
+Juanita's Hair Design	o	1	Fontana CA
+Juanita's Heladeria Paraiso Tropical	d	1	Colorado Springs CO
+Juanitas Home Made Mexican Food	d	1	Grover Beach CA
+Juanita's House Antiques	o	1	Sedalia MO
+Juanita's House Of Flowers	o	1	Newport NC
+Juanita's House of Words & Music	o	1	Forsyth GA
+Juanitas & Isa Iris Hair Salon #2	o	1	Houston TX
+Juanitas Juicy Shaved Ice & Cream	d	1	Ferguson MO
+Juanita’s La	d	1	Ragley LA
+Juanita's Latina Store	g	1	Cottage Grove OR
+Juanita's Mariscos	d	1	Yuma AZ
+Juanita's Marketa	g	1	The Dalles OR
+Juanita's Marketa Inc	g	1	Hood River OR
+Juanita's Mex. Food	d	1	Alice TX
+Juanita’s Mexican cafe	d	1	Phoenix AZ
+Juanita's Mexican Cafe & Bar	d	1	Little Rock AR
+Juanita's Mexican Cuisine	d	1	Riverton NJ
+Juanitas Mexican Fast Food	d	1	Pima AZ
+Juanitas mexican market	g	1	Festus MO
+Juanita's Mexican Store	g	1	Norristown PA
+Juanita‘s Nails	o	1	Pasco WA
+Juanita's Nursery	o	1	Brownsville TX
+Juanita's on the Reservoir	o	1	Flowood MS
+Juanita's Organic Tortilla Company Llc	d	1	Madison WI
+Juanita's Paleteria	d	1	Kermit TX
+Juanita's Panaderia	d	1	Dallas TX
+Juanitas Party Center Supply	o	1	Orlando FL
+Juanita's Party Creations	o	1	Oakland CA
+Juanita's Party Supply and Services	o	1	Norcross GA
+Juanita's Place	o	1	Seminole FL
+Juanita's Plushies	o	1	Paterson NJ
+Juanita's Polynesian Delights	d	1	Newark CA
+Juanitas restaurante	d	1	Alamo TX
+Juanita’s Restaurant - Mexican & American Comfort Food	d	1	Bullhead City AZ
+Juanita's Salon	o	1	Selma NC
+Juanita's Side Door	d	1	Chambersburg PA
+Juanita's Style and Barber Salon	o	1	Memphis TN
+Juanita’s Super Market	o	1	Sparta MI
+Juanita's Tacos and More	d	1	Austin TX
+Juanita's Tacos Estilo Mezcala	d	1	South San Francisco CA
+Juanita's Tacos & More	d	1	Twin Falls ID
+Juanita Steak House	d	1	Stoughton MA
+Juanita's Tex Mex Cantina	d	1	College Station TX
+Juanitas Tortilleria	d	1	Compton CA
+Juanitas Uniforms	o	1	Palmdale CA
+Juanita's Unisex	o	1	El Paso TX
+Juanita Tacos	d	1	New York NY
+Juanita Tate Marketplace	o	1	Los Angeles CA
+Juanita Village	o	1	Kirkland WA
+Juanita Y Mechy Hair Salon	o	1	New York NY
+Juanita Zambrano	d	1	Chicago IL
+Juanito	d	1	New York NY
+Juanito Deli Bakery Cafe	d	1	Valley Stream NY
+Juanito El Sobador	o	1	Los Angeles CA
+Juanito Fitness	o	1	North Little Rock AR
+Juanito Mexican Tacos	g	1	New York NY
+Juanito Mobile Car Wash And Detail	o	1	New Caney TX
+Juanito Pizza Express	d	1	Wallingford CT
+Juanito's Appliance	o	1	Houston TX
+Juanito's Appliances	o	1	Tucson AZ
+Juanito's Auto Body	o	1	Antioch CA
+Juanito’s Auto Shop	o	1	Anthony TX
+Juanito's Autos Sales	o	1	Phoenix AZ
+Juanito's Bakery	d	1	Red Bank NJ
+Juanito’s Bar & Grill Charleston	d	1	Charleston IL
+Juanitos Caribbean	d	1	Pauls Valley OK
+Juanito's Ceviche	d	1	Miami FL
+Juanitos "El Sobador" Wellness Center	o	1	Ontario CA
+Juanito's Express	d	1	Dinuba CA
+Juanitos Family Bowling Center	e	1	Alamosa CO
+Juanito's Flowers	o	1	Los Angeles CA
+Juanito's Grocery	g	1	Clearwater FL
+Juanito's II	d	1	Howell NJ
+Juanito's III	d	1	Bradley Beach NJ
+Juanitos Liquor Store	o	1	El Paso TX
+Juanito's Market	g	1	Red Bank NJ
+Juanitos Mexican Cafe	d	1	Converse TX
+Juanito's Mexican Cocina	d	1	Mattoon IL
+Juanito's Mexican Kitchen	d	1	Alamosa CO
+Juanito's Mexican Kitchen Llc	d	1	Alamosa CO
+Juanito's mexican restaurant and bar	d	1	Council Bluffs IA
+Juanito's Neveria y Paleteria	d	1	Franklin NC
+Juanito's Pallets	o	1	McAllen TX
+Juanitos Pizzería	d	1	Cliffside Park NJ
+Juanito's Place	d	1	Lancaster CA
+Juanito's Plakas & $40 Smog	o	1	Indio CA
+Juanitos Prime Meats	g	1	Kennewick WA
+Juanito's Restaurant Red Bank	d	1	Red Bank NJ
+Juanitos Street Tacos	d	1	Chico CA
+Juanito's Street Tacos and Ice Cream	d	1	Elizabethtown KY
+Juanitos Street Tacos- Etown	d	1	Elizabethtown KY
+Juanito's Tacos And Beer	d	1	Rancho Cucamonga CA
+Juanito's Taco Shop	d	1	San Diego CA
+Juanito's Tacos & Ice cream	d	1	Glasgow KY
+Juanito's Tacos y Churros	d	1	Watsonville CA
+Juanito’s Tacos y Mas	d	1	Kyle TX
+Juanito's Tamales	d	1	Los Angeles CA
+Juanito's Taqueria (truck)	d	1	Fort Worth TX
+Juanito's Trailer Repair	o	1	Laredo TX
+Juanito Tires	o	1	Los Angeles CA
+Juanito Tire Shop 3	o	1	Meridian MS
+Juanito western wear	o	1	Garland TX
+Juanitta Picasso Suites	o	1	Mesa AZ
+Juanitta's Beauty Salon	o	1	Kannapolis NC
+Juan Jaime's	d	1	Scottsdale AZ
+Juan Jaime's Tacos and Tequila	d	1	Chandler AZ
+Juan Jalapeno	d	1	Noble OK
+Juan Jasper	d	1	San Diego CA
+Juan JD barbershop	o	1	Hyattsville MD
+Juan John- Calallen Lithia	o	1	Corpus Christi TX
+Juan & Jose Mexican Restaurant	d	1	Las Vegas NV
+Juan Jose's Taqueria	d	1	Shawnee KS
+Juanjo's Mexican Street Tacos	d	1	Penitas TX
+Juan Jr Llc Dba Catrina's	d	1	Oberlin OH
+Juan J's	d	1	Paramount CA
+Juank Hair Stylist	o	1	Sterling VA
+Juan Lara Saddlery	o	1	Los Alamos CA
+Juan leal transmissions	o	1	Belton TX
+Juan & Lefty's Mexican Cantina	d	1	Spring TX
+Juan Lin	d	1	Allegan MI
+Juan & Linda's Mexican Grill	d	1	Anderson TX
+Juan Loco	d	1	Cornelius NC
+Juan Lopez Fashion Designer	o	1	Houston TX
+Juan Loves Lucy	d	1	Key West FL
+Juan Lozano andrade	d	1	San Jose CA
+Juan L Rosado	o	1	Cold Spring NY
+Juan Luis	d	1	Charleston SC
+Juan Luis Joyeria	o	1	New York NY
+Juan Luquillo Auto	o	1	Philadelphia PA
+Juan manuel garcia Studio Miami	e	1	Miami FL
+Juan Manuel Sanchez	d	1	Los Angeles CA
+Juan Mario Generations Hair	o	1	San Jose CA
+Juan Marrero	o	1	Orlando FL
+Juan Matias Sanchez Adobe	e	1	Montebello CA
+Juan Mendez Concrete	o	1	Nacogdoches TX
+Juan Mendoza Import-Export	e	1	Pharr TX
+Juan Mendoza Maldonado	d	1	San Diego CA
+Juan Merino	d	1	Los Angeles CA
+Juan Miguel's	d	1	Clinton Twp MI
+Juan M Lugo	d	1	Los Angeles CA
+Juan Mon's International	d	1	Houston TX
+Juan Montez Restaurant	d	1	Cleora OK
+Juan Moran LLC	o	1	Simi Valley CA
+Juan More Taco #3	d	1	Donna TX
+Juan More Taco FXBG	d	1	Fredericksburg VA
+Juan More Taco RVA	d	1	Richmond VA
+Juan More Tamale	d	1	St Louis MO
+Juan Murphys	d	1	Poughkeepsie NY
+Juan Murphy’s Cold Spring	d	1	Cold Spring NY
+Juanna Car Auto Sales	o	1	Fargo ND
+Juanna Gallo	d	1	Dallas TX
+Juan & Nita's Bagnet Silog	d	1	Santa Clarita CA
+Juannita’s Food Truck	d	1	Bloomington IN
+Juan N Lawn Service	o	1	Tacoma WA
+Juan Nonoal's Detailing	o	1	Emporia KS
+Juan Nunez Car sale Associate for W&P Premium Motor Group	o	1	New York NY
+Juannys Salon	o	1	Portland OR
+Juan Of A Kind	d	1	Salt Lake City UT
+Juan Ortega's Auto	o	1	Enoch UT
+Juanos	d	1	Laredo TX
+Juanos Downtown	d	1	Fargo ND
+Juano's Window Tinting	o	1	Moline IL
+Juan Pablos	d	1	Sulphur Springs TX
+Juan-pablo Salvado Pc	d	1	Las Vegas NV
+Juan Pablo's Bakery	d	1	Orem UT
+Juan Pablo's Fine Mexican Grill	d	1	Ogden UT
+Juan Pablo's Margarita Bar	d	1	Wildwood NJ
+Juan Pablo's Mexican Grill	d	1	Ogden UT
+JuanPa Parrilla	d	1	Ocala FL
+juan Parrilla	d	1	Houston TX
+Juan Parrilla Bar & Grill	d	1	Lynn MA
+Juan Paz Jr	d	1	East Amherst NY
+Juan Pedro's Cantina	d	1	Hazleton PA
+Juan Pelota Cafe	d	1	Austin TX
+Juan Peluca Beauty Salon	o	1	Hollis NY
+Juan Perez Sr	o	1	Carrizo Springs TX
+Juan Perez Tire Service	o	1	Mission TX
+Juan Pifarre Plaza	v	1	San Francisco CA
+Juanpis Taqueria	d	1	Lawrenceville GA
+Juan Pollo 78	d	1	Coachella CA
+Juan Pollo - La Mirada	d	1	Pomona CA
+Juan pollo's banquet hall	d	1	Pomona CA
+Juan Ramos Appliances	o	1	Lehigh Acres FL
+Juan Ramos Auto Repair	o	1	Joliet IL
+Juan Reyes	o	1	Seattle WA
+Juan Rey's Barber Shop	o	1	Albuquerque NM
+JuanRico	o	1	Atlanta GA
+Juan Romero Salon	o	1	Austin TX
+Juan Rosado	o	1	Redmond WA
+Juanrry Auto Body Shop	o	1	Union City NJ
+Juan Rubio	h	1	Laredo TX
+Juan's	d	1	Fresno CA
+Juan's 100% Hand Carwash	o	1	Deer Park TX
+juan salazar	d	1	Oceanside NY
+Juan & Salvador Amezquita	d	1	Chicago IL
+Juan's Antiques	o	1	Vidor TX
+Juan's Appliances	d	1	Mercedes TX
+Juan's APS Automotive Paint & Body Shop Supplies	o	1	Chicago IL
+Juan's Authentic Mexican Food	d	1	Phoenix AZ
+Juan's Auto Body and Detailing	o	1	Des Moines IA
+Juan's Auto Body Shop	o	1	Monterey Park CA
+Juan’s Auto Center	o	1	Conway AR
+Juan's Auto Collision	o	1	Indio CA
+Juan's Auto Detail Transformations	o	1	Kennewick WA
+Juan's Auto Diagnostic	o	1	Fort Wayne IN
+Juan's Automotive Inc	o	1	Pasadena CA
+Juans Automotive LLC	o	1	Indianapolis IN
+Juan's Auto Parts	o	1	Mecca CA
+Juan's Auto Salvage	o	1	Crescent City FL
+Juan'sautoservices Llc	o	1	Shelbyville KY
+Juan's Auto Shop	o	1	Mundelein IL
+Juan Sazón Restaurant and Bakery	d	1	Leominster MA
+Juan's Bar	d	1	Arabi LA
+Juan's Bar and Grill	d	1	Red Cloud NE
+Juan's Barber & Beauty Salon	o	1	Gardena CA
+Juan's Barber Shop & Nail Spa	o	1	Kalamazoo MI
+Juan’s Board Shop	o	1	Salem OR
+Juan's Burrito Express	d	1	Fort Worth TX
+Juan's Cactus Cafe	d	1	Alamogordo NM
+Juan's Cantina	d	1	Hilton NY
+Juan’s Car Sales at Warsaw Chrysler Dodge Jeep Ram	o	1	Warsaw IN
+Juan's Car Wash	o	1	Del Rio TX
+Juan's Central Bakery	d	1	Superior AZ
+Juan's Chassis & Alignment	o	1	Houston TX
+Juan's Chop Shop Auto Body & Car Detailing	o	1	Friday Harbor WA
+Juan's Chuck Wagon	d	1	Waukegan IL
+Juan's Corn Beef	d	1	Detroit MI
+Juan's El Caporal	d	1	Eagle Point OR
+Juan sells cars	o	1	Corpus Christi TX
+Juan's Flaming Fajitas and Cantina	d	1	North Las Vegas NV
+Juan's Flying Burrito - LGD	d	1	New Orleans LA
+Juan's Flying Burrito - Mid-city	d	1	New Orleans LA
+Juan's Flying Burrito - Oak Street	d	1	New Orleans LA
+Juans Fruit Stand	g	1	Raymondville TX
+Juan's Garage	o	1	Forest Hill TX
+Juan's Golf Car	o	1	Hemet CA
+Juans Grocery	d	1	Passaic NJ
+Juan's Gym. House of Pain	o	1	San Antonio TX
+Juan's Hair Design	o	1	Fort Worth TX
+Juans Hitches And Trailers	f	1	Baltimore MD
+Juan's House Of Fades	o	1	Gainesville FL
+Juan's House of Tacos	d	1	Thayne WY
+Juan Siao	d	1	Johnson City TN
+Juan's Kitchen LLC	d	1	Kahului HI
+Juan's La Hacienda	d	1	Brownsville TX
+Juan's Landscaping	d	1	Concord CA
+Juan's Lawn Care & Landscape	o	1	Texarkana TX
+Juan's Marketplace	d	1	Wellington FL
+Juan's MC Body Shop	o	1	Hartford IA
+Juan's Mexicali	d	1	Hinesville GA
+Juan's Mexican Bar and Grill	d	1	Wauzeka WI
+Juan's Mexican Food	d	1	Lumberton TX
+Juan's Mexican Grill & Bar	d	1	Chesterfield IN
+Juan's Mexican Grill & Cantina	d	1	Carson City NV
+Juan’s Mexican Tacos	d	1	Palestine TX
+Juan Smoke Shop	o	1	Atlanta GA
+Juan's Muffler Shop	o	1	Oxnard CA
+Juan Sobrino Performing Arts Dance Studio	o	1	Miami FL
+Juan's Paint & Body	o	1	Princeton TX
+Juan’s Paint & Body Shop	o	1	Baytown TX
+Juans PC Repairs	o	1	Fort Worth TX
+Juan's Poplarville	d	1	Poplarville MS
+Juans Radiators	o	1	Allentown PA
+Juan's Recycle & Flooring Supply	o	1	Longview TX
+Juan's Reflexology	o	1	Abington PA
+Juan's Rooftop & Cantina	d	1	Richmond VA
+Juans Rotisserie	d	1	Lake Elsinore CA
+Juan's Rv Service	o	1	Harlingen TX
+Juan's Shoe Repair	o	1	Bronx NY
+Juan's Super Liar Auto Shop	o	1	Phoenix AZ
+Juan's Supermarket	g	1	Yonkers NY
+JUANS Supplies	g	1	San Benito TX
+Juan’s Taco	d	1	Knoxville TN
+Juan's Tacos And Beer	d	1	Biloxi MS
+Juan's Tacos Vermont	d	1	St Albans VT
+Juan's Taqueria	d	1	Lyford TX
+Juan's taqueria llc	d	1	Lennon MI
+Juans Tire and Servi	o	1	El Paso TX
+Juans Tire Center Kennesaw	o	1	Kennesaw GA
+Juan's Tire Shop & Auto Service Llc	o	1	Kountze TX
+Juan’s Tools & Safety	o	1	Bell CA
+Juan Stop	d	1	Boerne TX
+Juan Stop Auto Service	o	1	Tyler TX
+Juan Stop Llc	d	1	Boerne TX
+Juan's Transmission	o	1	Harlingen TX
+Juan's Transmission Service	o	1	Pasadena TX
+Juan's Transmission Services LLC	o	1	Dallas TX
+Juan's Truck and Tire Repair	o	1	Bridgewater NJ
+Juan's Wieners	d	1	Dalton GA
+JuansWiggins	d	1	Wiggins MS
+Juan's Windshield Mobile Service	o	1	Dalhart TX
+Juan's Wrecker and Truck Road Service LLC	o	1	Riviera TX
+Juan's Wrecker Service	o	1	Sarita TX
+Juan Tabo	d	1	Albuquerque NM
+Juan Tabo Animal Clinic	o	1	Albuquerque NM
+Juan tacos	d	1	Manor TX
+Juan Tamalero	d	1	Golden CO
+Juan Tequila Bar & Restaurant	d	1	San Diego CA
+JUAN tequilas 3	d	1	Gulfport MS
+Juan Tequilas 4	d	1	Waveland MS
+Juan Tequila's Long Beach, MS	d	1	Long Beach MS
+Juan Tequila's Saucier, MS	d	1	Saucier MS
+Juan Tire Center	o	1	Smyrna GA
+Juan Tire Center III	o	1	Marietta GA
+Juan Tire Service	o	1	Gibsonton FL
+JuanTodo Fashion	o	1	Bradenton FL
+Juan Valdespino's Ace Sales	o	1	Richardson TX
+Juan Valdez Cafe- Downtown Orlando	d	1	Orlando FL
+Juan Valdez Coffee	d	1	Philadelphia PA
+Juan Valdez Hair Salon	o	1	San Antonio TX
+Juan Valdez - ICON Park	d	1	Orlando FL
+Juan Vazquez Handyman & Construction	o	1	Novato CA
+Juan Vega	o	1	Fort Worth TX
+Juan Velarde Finishes	o	1	Sun Valley CA
+Juany Auto Repair	o	1	Miami FL
+Juany Boutique	o	1	Lynwood CA
+Juan y los Tres Garcias Mexican Grill and Bar	d	1	Walterboro SC
+Juany Nails Supply	o	1	Phoenix AZ
+Juany Nail Supply	o	1	Phoenix AZ
+Juanyourcarguytrevizo	o	1	Yuma AZ
+Juan y Rocio Herbalife	d	1	Santa Ana CA
+Juanys Bakery	d	1	San Antonio TX
+Juany's BBQ & Catering	d	1	Sonora TX
+Juanys Beauty salon	o	1	Dallas TX
+Juany's Cafe & Grill	d	1	Fair Lawn NJ
+Juany's Cafe & Taqueria	d	1	Anson TX
+Juany's Cakes & More	d	1	Brownsville TX
+Juany's Kocina	d	1	Dallas TX
+Juany’s & Lucy's Taqueria and More	d	1	Bryan TX
+Juanys Taqueria	d	1	San Antonio TX
+Juaqito's Mexican Food	d	1	Littleton CO
+Juaquin Deli	d	1	New York NY
+Juar’axe	e	1	Carlsbad NM
+Juarez 99	o	1	National City CA
+Juarez And Sons Inc	g	1	Aurora IL
+Juarez And Sons Incorporated	g	1	Aurora IL
+Juarez Autobody & Paint	o	1	Caldwell ID
+Juarez Auto Glass	o	1	Albuquerque NM
+Juarez Auto Repair	o	1	Houston TX
+Juarez Auto Service	o	1	Tulsa OK
+Juarez Avenue Barber Shop and Hair Salon	o	1	Fort Lupton CO
+Juarez Avenue Salon	o	1	Fort Lupton CO
+Juarez Barber Lounge	o	1	Richardson TX
+Juarez barbershop & beauty salon	o	1	Plano TX
+Juarez Barbershop Buckingham	o	1	Richardson TX
+Juarez Barbershop & Salon	o	1	Richardson TX
+Juarez Border Food	d	1	Las Vegas NV
+Juarez Car Audio	o	1	Springdale AR
+Juarez Close Out	o	1	Baldwin Park CA
+Juarez Convenience Store	o	1	Lansing NC
+Juarez Dogs	d	1	El Paso TX
+Juarez/fahrney AUTO SALES	o	1	Selma CA
+The Juárez family	o	1	Mesa AZ
+Juarez Flooring Installation & Sales	o	1	College Station TX
+Juarez Furniture	o	1	Stockton CA
+Juarez Green Turf & Landscaping	o	1	Oxnard CA
+Juarez Grocery	g	1	Mamaroneck NY
+Juarez Hardwood Floor Specialist	o	1	Los Angeles CA
+Juarezland	d	1	Aurora CO
+Juarez Mexican Food Barbacoa Estilo Juarez	d	1	Denver CO
+Juarez Mexican Grill	d	1	Madisonville TX
+Juarez nails	o	1	Palmetto FL
+Juarez Nursery	o	1	Plainfield Twp MI
+Juarez Painting	o	1	Laredo TX
+Juarez Party Supply	o	1	Seattle WA
+Juarez Phillys	d	1	Ridgeland MS
+Juarez Restaurant & Bakery	d	1	Round Rock TX
+Juarez Restaurant Company	d	1	Denver CO
+Juarez's Auto Group	o	1	Moscow TX
+Juarez Style Hot Dogs Sno Palace	d	1	El Paso TX
+Juarez Taco	d	1	Oxnard CA
+Juarez Tacos	d	1	Ridgeland MS
+Juarez Tacos Inc	d	1	Oxnard CA
+Juarez Taco Truck	d	1	Bellevue OH
+Juarez Tire	o	1	Houston TX
+Juarez Tire Repair	o	1	Weslaco TX
+Juarez Tires And Brakes	o	1	San Francisco CA
+Juarez Tires & Auto Repair	o	1	South San Francisco CA
+Juarez Truck Repair LLC	o	1	El Paso TX
+Juarez Truck Tires	o	1	Paterson NJ
+Juarez Valley Meat Packing	g	1	Oroville WA
+Juarez Village Tire Shop	o	1	Chicago IL
+Juaritos Barber Shop	o	1	El Monte CA
+Juaritos Barber Shop 2	o	1	Los Angeles CA
+Juaritos Mexican Restaurant	d	1	Garland TX
+Jua Salon	o	1	Denver CO
+J.U. Autobody & Repair	o	1	Harrisburg PA
+Ju Auto Sales	o	1	Tallahassee FL
+Juan's Bar & Grill	d	1	

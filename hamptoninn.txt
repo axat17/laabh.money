@@ -1,0 +1,2363 @@
+Hampton Inn and Suites	h	31	Deptford Twp NJ;Lebanon TN;Scottsboro AL
+Hampton Inn Fitness Center	o	29	Austin TX;New York NY;Norcross GA
+Hampton Inn by Hilton	h	17	Manheim PA;Blythe CA;Boston MA
+Hampton Inn & Suites Fitness Center	o	7	Santa Monica CA;Fort Worth TX;Denver CO
+Hampton Inn Breakfast Area	d	5	Omaha NE;Shakopee MN;Youngstown OH
+Hampton Inn Columbia	h	4	Columbia SC;Columbia MD;Columbia MO
+Hampton Inn Lebanon	h	4	Lebanon KY;Lebanon MO;Lebanon IN
+Hampton Inn Marion	h	4	Marion NC;Marion IL;Marion IN
+Hampton Inn Springfield	h	4	Springfield OH;Springfield IL;Springfield TN
+Hampton Inn Athens	h	3	Athens OH;Athens TN;Athens GA
+Hampton Inn Auburn	h	3	Auburn AL;Auburn IN;Auburn MA
+Hampton Inn Clinton	h	3	Clinton NJ;Clinton OK;Clinton IA
+Hampton Inn Covington	h	3	Covington LA;Covington GA;Covington VA
+Hampton Inn Danville	h	3	Danville VA;Danville PA;Danville KY
+Hampton Inn Fitness Room	o	3	Orlando FL;Youngstown OH;Omaha NE
+Hampton Inn Greenville	h	3	Greenville NC;Greenville MS;Greenville AL
+Hampton Inn Gym	o	3	Orlando FL;Springfield MA;Natick MA
+Hampton Inn Middletown	h	3	Middletown DE;Middletown NY;Middletown OH
+Hampton Inn Princeton	h	3	South Brunswick Twp NJ;Princeton IN;Princeton WV
+Hampton Inn Washington	h	3	Washington NC;Washington PA;Washington DC
+Hampton Inn Anderson	h	2	Anderson IN;Anderson SC
+Hampton Inn and Suites Bay City	h	2	Bay City TX;Bay City MI
+Hampton Inn and Suites Burlington	h	2	Burlington NC;Burlington WA
+Hampton Inn and Suites Coeur d'Alene	h	2	Coeur d'Alene ID;Coeur D'Alene ID
+Hampton Inn Batesville	h	2	Batesville AR;Batesville MS
+Hampton Inn Bowling Green	h	2	Bowling Green OH;Bowling Green KY
+Hampton Inn Breakfast Room	d	2	Natick MA;Morrisville NC
+Hampton Inn Carrollton	h	2	Carrollton KY;Carrollton GA
+Hampton Inn Charleston	h	2	Charleston WV;Charleston SC
+Hampton Inn Cleveland	h	2	Cleveland MS;Cleveland TN
+Hampton Inn Cleveland Airport	h	2	North Olmsted OH;Brooklyn OH
+Hampton Inn Concord	h	2	Bow NH;Concord CA
+Hampton Inn Dover	h	2	Dover DE;Dover NH
+Hampton Inn Easton	h	2	Lower Nazareth Twp PA;Easton MD
+Hampton Inn Emporia	h	2	Emporia VA;Emporia KS
+Hampton Inn Fairmont	h	2	Fairmont MN;Fairmont WV
+Hampton Inn Farmington	h	2	Farmington NM;Farmington MO
+Hampton Inn Fayetteville	h	2	Fayetteville TN;Fayetteville AR
+Hampton Inn Gainesville	h	2	Gainesville GA;Gainesville FL
+Hampton Inn Garden City	h	2	Garden City KS;Garden City NY
+Hampton Inn Grand Rapids North	h	2	Walker MI;Grand Rapids MI
+Hampton Inn Greenwood	h	2	Greenwood MS;Greenwood SC
+Hampton Inn Hallandale Beach Aventura	h	2	Fort Lauderdale FL;Hallandale Beach FL
+Hampton Inn Hazleton	h	2	Hazleton PA;Sugarloaf Twp PA
+Hampton Inn Jackson	h	2	Jackson AL;Jackson MI
+Hampton Inn Jasper	h	2	Jasper IN;Jasper AL
+Hampton Inn Lafayette	h	2	Scott LA;Lafayette IN
+Hampton Inn Lagrange	h	2	Lagrange GA;La Grange TX
+Hampton Inn Lancaster	h	2	East Lampeter Twp PA;Lancaster OH
+Hampton Inn Lewisburg	h	2	Lewisburg WV;Lewisburg PA
+Hampton Inn Lexington	h	2	Lexington NC;Lexington VA
+Hampton Inn Los Angeles Santa Clarita	h	2	Stevenson Ranch CA;Santa Clarita CA
+Hampton Inn Madison	h	2	Madison OH;Madison GA
+Hampton Inn Mansfield/Ontario	h	2	Mansfield OH;Ontario OH
+Hampton Inn Miami Dadeland	h	2	Miami FL;Pinecrest FL
+Hampton Inn Midland	h	2	Midland MI;Midland TX
+Hampton Inn Milford	h	2	Milford CT;Milford DE
+Hampton Inn Monroe	h	2	Monroe MI;Monroe LA
+Hampton Inn Monticello	h	2	Monticello AR;Monticello NY
+Hampton Inn Paris	h	2	Paris TX;Paris IL
+Hampton Inn Pensacola Beach	h	2	Gulf Breeze FL;Pensacola Beach FL
+Hampton Inn Perry	h	2	Perry FL;Perry GA
+Hampton Inn Philadelphia/Great Valley/Malvern	h	2	Malvern PA;Frazer PA
+Hampton Inn Portland-Airport	h	2	South Portland ME;Portland OR
+Hampton Inn Richfield	h	2	Richfield OH;Richfield UT
+Hampton Inn Salisbury	h	2	Salisbury MD;Salisbury NC
+Hampton Inn Selma	h	2	Selma CA;Selma AL
+Hampton Inn Sidney	h	2	Sidney NE;Sidney OH
+Hampton Inn Somerset	h	2	Somerset KY;Somerset PA
+Hampton Inn Springfield South	h	2	Springfield MO;Enfield CT
+Hampton Inn Spring Hill	h	2	Spring Hill TN;Spring Hill FL
+Hampton Inn & Suites Atlanta-Downtown	h	2	Atlanta GA;Jonesboro GA
+Hampton Inn & Suites Burlington	h	2	Burlington IA;Burlington NC
+Hampton Inn & Suites Cincinnati	h	2	Mason OH;West Chester OH
+Hampton Inn & Suites Deland	h	2	DeLand FL;Deland FL
+Hampton Inn & Suites Mansfield	h	2	Mansfield TX;Mansfield PA
+Hampton Inn & Suites Pittsburgh-Meadow Lands	h	2	Washington PA;North Strabane Twp PA
+Hampton Inn & Suites Richmond	h	2	Richmond VA;Richmond IN
+Hampton Inn Troy	h	2	Troy OH;Troy AL
+Hampton Inn Watertown	h	2	Watertown NY;Watertown SD
+Hampton Inn Weston	h	2	Weston WV;Weston FL
+Hampton Inn York	h	2	York PA;York NE
+Hampton Inn Abilene	h	1	Abilene TX
+Hampton Inn Abingdon	h	1	Abingdon VA
+Hampton Inn Acworth	h	1	Acworth GA
+Hampton Inn Adel	h	1	Adel GA
+Hampton Inn Aiken	h	1	Aiken SC
+Hampton Inn Akron Fairlawn	h	1	Akron OH
+Hampton Inn Alamogordo	h	1	Alamogordo NM
+Hampton Inn Alamosa, Co	h	1	Alamosa CO
+Hampton Inn Albany	h	1	Albany NY
+Hampton Inn Albany Western Avenue University Area	h	1	Albany NY
+Hampton Inn Albertville	h	1	Albertville AL
+Hampton Inn Albuquerque-Airport	h	1	Albuquerque NM
+Hampton Inn Albuquerque University Midtown	h	1	Albuquerque NM
+Hampton Inn Alexander City	h	1	Alexander City AL
+Hampton Inn Alexandria Pentagon South	h	1	Alexandria VA
+Hampton Inn Alice	h	1	Alice TX
+Hampton Inn-Alpharetta Roswell	h	1	Alpharetta GA
+Hampton Inn Alpine	h	1	Alpine TX
+Hampton Inn Altoona	h	1	Altoona PA
+Hampton Inn Amarillo	h	1	Amarillo TX
+Hampton Inn Amelia Island	h	1	Fernandina Beach FL
+Hampton Inn Americus	h	1	Americus GA
+Hampton Inn Amesbury	h	1	Amesbury MA
+Hampton Inn Anchorage	h	1	Anchorage AK
+Hampton Inn Anderson Alliance Business Park	h	1	Anderson SC
+Hampton Inn and Suite Longview North	h	1	Longview TX
+Hampton Inn and Suites Abilene I-20	h	1	Abilene TX
+Hampton Inn and Suites Ada	h	1	Ada OK
+Hampton Inn and Suites Addison	h	1	Addison IL
+Hampton Inn and Suites Albuquerque Airport	h	1	Albuquerque NM
+Hampton Inn and Suites Albuquerque North I-25	h	1	Albuquerque NM
+Hampton Inn and Suites Alexandria	h	1	Alexandria MN
+Hampton Inn and Suites Allen Park	h	1	Allen Park MI
+Hampton Inn and Suites Altus	h	1	Altus OK
+Hampton Inn and Suites Amarillo East	h	1	Amarillo TX
+Hampton Inn and Suites Amarillo West	h	1	Amarillo TX
+Hampton Inn and Suites Anaheim Resort Convention Center	h	1	Anaheim CA
+Hampton Inn and Suites Ann Arbor West	h	1	Ann Arbor MI
+Hampton Inn and Suites Arroyo Grande/Pismo Beach Area	h	1	Arroyo Grande CA
+Hampton Inn and Suites Asheville Biltmore Village	h	1	Asheville NC
+Hampton Inn and Suites Astoria	h	1	Astoria OR
+Hampton Inn and Suites Atlanta Buckhead Place	h	1	Atlanta GA
+Hampton Inn and Suites Atlanta Galleria	h	1	Atlanta GA
+Hampton Inn and Suites Atlanta Marietta	h	1	Marietta GA
+Hampton Inn and Suites Austin Cedar Park Lakeline	h	1	Austin TX
+Hampton Inn and Suites Austin Lakeway	h	1	Lakeway TX
+Hampton Inn and Suites Baltimore North Timonium	h	1	Lutherville Timonium MD
+Hampton Inn and Suites Barstow	h	1	Barstow CA
+Hampton Inn and Suites Bastrop	h	1	Bastrop TX
+Hampton Inn and Suites Baton Rouge - I-10 East	h	1	Baton Rouge LA
+Hampton Inn and Suites Bend	h	1	Bend OR
+Hampton Inn and Suites Bessemer Birmingham	h	1	Bessemer AL
+Hampton Inn and Suites Birmingham Pelham	h	1	Pelham AL
+Hampton Inn and Suites Bismarck Northwest	h	1	Bismarck ND
+Hampton Inn and Suites Bluffton-Sun City	h	1	Okatie SC
+Hampton Inn and Suites Blythe	h	1	Blythe CA
+Hampton Inn and Suites Boise Downtown	h	1	Boise ID
+Hampton Inn and Suites Boise Meridian	h	1	Meridian ID
+Hampton Inn and Suites Boston Stoughton	h	1	Stoughton MA
+Hampton Inn and Suites Boston Waltham	h	1	Waltham MA
+Hampton Inn and Suites Bridgewater	h	1	Bridgewater NJ
+Hampton Inn and Suites Brownsville	h	1	Brownsville TX
+Hampton Inn and Suites Brunswick	h	1	Brunswick GA
+Hampton Inn and Suites Buffalo Downtown	h	1	Buffalo NY
+Hampton Inn and Suites by Hilton Bloomfield Hills Detroit	h	1	Bloomfield Hills MI
+Hampton Inn and Suites by Hilton Cheyenne	h	1	Cheyenne WY
+Hampton Inn and Suites by Hilton Cincinnati Midtown Rookwood	h	1	Cincinnati OH
+Hampton Inn and Suites by Hilton Intercourse	h	1	Intercourse PA
+Hampton Inn and Suites by Hilton Los Alamos White Rock	h	1	White Rock NM
+Hampton Inn And Suites By Hilton Miami Kendall	h	1	Miami FL
+Hampton Inn and Suites by Hilton Naples South	h	1	Naples FL
+Hampton Inn and Suites by Hilton New Iberia Avery Island	h	1	New Iberia LA
+Hampton Inn and Suites by Hilton North Haven	h	1	North Haven CT
+Hampton Inn and Suites by Hilton Port Clinton Catawba Island	h	1	Port Clinton OH
+Hampton Inn and Suites by Hilton Portland Tigard	h	1	Tigard OR
+Hampton Inn and Suites by Hilton Seattle Northgate	h	1	Seattle WA
+Hampton Inn and Suites Canal Winchester Columbus	h	1	Canal Winchester OH
+Hampton Inn and Suites Canyon	h	1	Canyon TX
+Hampton Inn and Suites Cashiers Sapphire Valley	h	1	Sapphire NC
+Hampton Inn and Suites Center	h	1	Center TX
+Hampton Inn and Suites Charleston Airport	h	1	North Charleston SC
+Hampton Inn and Suites Charles Town	h	1	Charles Town WV
+Hampton Inn and Suites Charlotte Pineville	h	1	Pineville NC
+Hampton Inn and Suites Charlottesville At The University	h	1	Charlottesville VA
+Hampton Inn and Suites Chesapeake Battlefield Blvd	h	1	Chesapeake VA
+Hampton Inn and Suites Chesapeake Square Mall	h	1	Chesapeake VA
+Hampton Inn and Suites Chicago Downtown	h	1	Chicago IL
+Hampton Inn and Suites Chicago Mount Prospect	h	1	Mt Prospect IL
+Hampton Inn and Suites Chicago Schaumburg	h	1	Schaumburg IL
+Hampton Inn and Suites Chincoteague Waterfront	h	1	Chincoteague VA
+Hampton Inn and Suites Claremore	h	1	Claremore OK
+Hampton Inn and Suites Clarksville	h	1	Clarksville TN
+Hampton Inn and Suites Clayton St Louis Galleria Area	h	1	Clayton MO
+Hampton Inn and Suites Cleveland Mentor	h	1	Mentor OH
+Hampton Inn and Suites Clinton I 26	h	1	Clinton SC
+Hampton Inn and Suites Coconut Creek	h	1	Coconut Creek FL
+Hampton Inn and Suites Cody	h	1	Cody WY
+Hampton Inn and Suites Columbia South Fort Meade Area	h	1	Columbia MD
+Hampton Inn and Suites Columbus	h	1	Columbus MS
+Hampton Inn and Suites Columbus Hilliard	h	1	Hilliard OH
+Hampton Inn and Suites Columbus Scioto Downs	h	1	Lockbourne OH
+Hampton Inn and Suites Corpus Christi I-37 Navigation Blvd	h	1	Corpus Christi TX
+Hampton Inn and Suites Craig	h	1	Craig CO
+Hampton Inn and Suites Culpeper	h	1	Culpeper VA
+Hampton Inn and Suites Dallas and Frisco North-FieldhouseUSA	h	1	Frisco TX
+Hampton Inn and Suites Dallas-DeSoto	h	1	Desoto TX
+Hampton Inn and Suites Dallas-DFW Airport N/Grapevine	h	1	Grapevine TX
+Hampton Inn and Suites Dallas East	h	1	Dallas TX
+Hampton Inn and Suites Dallas Mesquite	h	1	Mesquite TX
+Hampton Inn and Suites Danville	h	1	Danville IL
+Hampton Inn and Suites Davenport	h	1	Davenport IA
+Hampton Inn and Suites Dayton Airport	h	1	Englewood OH
+Hampton Inn and Suites Dayton-Vandalia	h	1	Dayton OH
+Hampton Inn and Suites Decatur	h	1	Decatur TX
+Hampton Inn and Suites Denison	h	1	Denison TX
+Hampton Inn and Suites Denver/RidgeGate	h	1	Lone Tree CO
+Hampton Inn and Suites Denver Speer Boulevard	h	1	Denver CO
+Hampton Inn and Suites Destin	h	1	Destin FL
+Hampton Inn and Suites Detroit Airport Romulus	h	1	Romulus MI
+Hampton Inn and Suites Duluth North	h	1	Duluth MN
+Hampton Inn and Suites Durham North I-85	h	1	Durham NC
+Hampton Inn and Suites East Lansing Okemos	h	1	Okemos MI
+Hampton Inn and Suites El Cajon San Diego	h	1	El Cajon CA
+Hampton Inn and Suites Erie Bayfront	h	1	Erie PA
+Hampton Inn and Suites Farmers Branch Dallas	h	1	Farmers Branch TX
+Hampton Inn and Suites Fayetteville	h	1	Fayetteville NC
+Hampton Inn and Suites Fitness Center	o	1	Charlottesville VA
+Hampton Inn and Suites Flint Grand Blanc	h	1	Flint MI
+Hampton Inn and Suites Florence Center	h	1	Florence SC
+Hampton Inn and Suites Florence Downtown	h	1	Florence AL
+Hampton Inn and Suites Florence North I-95	h	1	Florence SC
+Hampton Inn and Suites Forest City	h	1	Forest City NC
+Hampton Inn and Suites Fort Belvoir Alexandria South	h	1	Alexandria VA
+Hampton Inn and Suites Fort Mill	h	1	Fort Mill SC
+Hampton Inn and Suites Fort Pierce	h	1	Fort Pierce FL
+Hampton Inn and Suites Fort Worth Fossil Creek	h	1	Fort Worth TX
+Hampton Inn and Suites Foxborough Mansfield	h	1	Foxborough MA
+Hampton Inn and Suites Franklin Berry Farms	h	1	Franklin TN
+Hampton Inn and Suites Franklin Indianapolis	h	1	Franklin IN
+Hampton Inn and Suites Fredericksburg at Celebrate Virginia	h	1	Fredericksburg VA
+Hampton Inn and Suites Fremont	h	1	Fremont OH
+Hampton Inn and Suites Ft Lauderdale West-Sawgrass Tamarac	h	1	Tamarac FL
+Hampton Inn and Suites Fultondale Birmingham I 65	h	1	Fultondale AL
+Hampton Inn and Suites Gainesville	h	1	Gainesville TX
+Hampton Inn and Suites Grand Forks	h	1	Grand Forks ND
+Hampton Inn and Suites Grand Rapids Downtown	h	1	Grand Rapids MI
+Hampton Inn and Suites Grandville Grand Rapids South	h	1	Grandville MI
+Hampton Inn and Suites Grants Pass	h	1	Grants Pass OR
+Hampton Inn and Suites Greenfield	h	1	Greenfield MA
+Hampton Inn and Suites Greensboro Coliseum Area	h	1	Greensboro NC
+Hampton Inn and Suites Greensboro Downtown	h	1	Greensboro NC
+Hampton Inn and Suites Greenville	h	1	Greenville TX
+Hampton Inn and Suites Greenville Airport	h	1	Greenville SC
+Hampton Inn and Suites Greenville/Spartanburg I-85	h	1	Duncan SC
+Hampton Inn and Suites Grove City	h	1	Mercer PA
+Hampton Inn and Suites Guthrie	h	1	Guthrie OK
+Hampton Inn and Suites Guymon	h	1	Guymon OK
+Hampton Inn And Suites Gym	o	1	Overland Park KS
+Hampton Inn and Suites Hartford Manchester	h	1	Manchester CT
+Hampton Inn and Suites Hemet	h	1	Hemet CA
+Hampton Inn and Suites Hermosa Beach	h	1	Hermosa Beach CA
+Hampton Inn and Suites Hershey	h	1	Hershey PA
+Hampton Inn and Suites Hershey Near The Park	h	1	Hummelstown PA
+Hampton Inn and Suites Hope	h	1	Hope AR
+Hampton Inn and Suites Houghton	h	1	Houghton MI
+Hampton Inn and Suites Houston Bush Intercontinental Airport	h	1	Houston TX
+Hampton Inn and Suites Houston Clear Lake-Nasa Area	h	1	Webster TX
+Hampton Inn and Suites Houston Cypress Station	h	1	Houston TX
+Hampton Inn and Suites Houston East Beltway 8	h	1	Houston TX
+Hampton Inn and Suites Houston Heights I-10	h	1	Houston TX
+Hampton Inn and Suites Houston Katy	h	1	Katy TX
+Hampton Inn and Suites Houston League City	h	1	League City TX
+Hampton Inn and Suites Houston Medical Center NRG Park	h	1	Houston TX
+Hampton Inn and Suites Houston North IAH	h	1	Houston TX
+Hampton Inn and Suites Houston Pasadena	h	1	Pasadena TX
+Hampton Inn and Suites Houston - Rosenberg	h	1	Rosenberg TX
+Hampton Inn and Suites Howell	h	1	Howell MI
+Hampton Inn and Suites Huntington Downtown	h	1	Huntington NY
+Hampton Inn and Suites Huntsville	h	1	Huntsville TX
+Hampton Inn and Suites Huntsville Downtown	h	1	Huntsville AL
+Hampton Inn and Suites Huntsville Hampton Cove	h	1	Owens Cross Roads AL
+Hampton Inn and Suites Huntsville Research Park Area	h	1	Huntsville AL
+Hampton Inn and Suites Hutto Austin	h	1	Hutto TX
+Hampton Inn and Suites Imperial Beach San Diego	h	1	Imperial Beach CA
+Hampton Inn and Suites Indianapolis West Speedway	h	1	Indianapolis IN
+Hampton Inn and Suites Indio	h	1	Indio CA
+Hampton Inn and Suites Jackson	h	1	Jackson TN
+Hampton Inn and Suites Jackson Downtown Coliseum	h	1	Jackson MS
+Hampton Inn and Suites Jackson Ridgeland	h	1	Ridgeland MS
+Hampton Inn and Suites Jacksonville	h	1	Jacksonville NC
+Hampton Inn and Suites Jacksonville-Airport	h	1	Jacksonville FL
+Hampton Inn and Suites Jacksonville Deerwood Park	h	1	Jacksonville FL
+Hampton Inn and Suites Jacksonville South Bartram Park	h	1	Jacksonville FL
+Hampton Inn and Suites Jamestown	h	1	Jamestown ND
+Hampton Inn and Suites Johns Creek	h	1	Johns Creek GA
+Hampton Inn and Suites Keene	h	1	Keene NH
+Hampton Inn and Suites Kingman	h	1	Kingman AZ
+Hampton Inn and Suites Knoxville Downtown	h	1	Knoxville TN
+Hampton Inn and Suites Kutztown	h	1	Kutztown PA
+Hampton Inn and Suites La Crosse Downtown	h	1	La Crosse WI
+Hampton Inn and Suites Lafayette Medical Center	h	1	Lafayette CO
+Hampton Inn and Suites Lake City	h	1	Lake City FL
+Hampton Inn and Suites Lake George	h	1	Lake George NY
+Hampton Inn and Suites Lamar	h	1	Mill Hall PA
+Hampton Inn and Suites Lancaster	h	1	Lancaster CA
+Hampton Inn and Suites Lanett West Point	h	1	Lanett AL
+Hampton Inn and Suites Lansing West	h	1	Lansing MI
+Hampton Inn and Suites La Porte	h	1	La Porte TX
+Hampton Inn and Suites Las Vegas Convention Center	h	1	Las Vegas NV
+Hampton Inn and Suites Las Vegas Henderson	h	1	Henderson NV
+Hampton Inn and Suites Lavonia	h	1	Lavonia GA
+Hampton Inn and Suites LAX El Segundo	h	1	El Segundo CA
+Hampton Inn and Suites Leavenworth	h	1	Leavenworth WA
+Hampton Inn and Suites Longview North	h	1	Longview TX
+Hampton Inn and Suites Lonoke	h	1	Lonoke AR
+Hampton Inn And Suites Los Angeles Burbank Airport	h	1	Burbank CA
+Hampton Inn and Suites Los Angeles - Glendale	h	1	Glendale CA
+Hampton Inn and Suites Lubbock Southwest	h	1	Lubbock TX
+Hampton Inn and Suites Madison Downtown	h	1	Madison WI
+Hampton Inn and Suites Madison West	h	1	Madison WI
+Hampton Inn and Suites Manchester	h	1	Manchester Center VT
+Hampton Inn and Suites Mansfield	h	1	Mansfield PA
+Hampton Inn and Suites Mansfield South	h	1	Mansfield OH
+Hampton Inn and Suites Manteca	h	1	Manteca CA
+Hampton Inn and Suites Marina	h	1	Marina CA
+Hampton Inn and Suites Marksville	h	1	Mansura LA
+Hampton Inn and Suites McCarran Airport	h	1	Las Vegas NV
+Hampton Inn and Suites McComb	h	1	McComb MS
+Hampton Inn and Suites Memphis East	h	1	Memphis TN
+Hampton Inn and Suites Miami Brickell Downtown	h	1	Miami FL
+Hampton Inn and Suites Millington	h	1	Millington TN
+Hampton Inn and Suites Milwaukee Downtown	h	1	Milwaukee WI
+Hampton Inn and Suites Minooka	h	1	Minooka IL
+Hampton Inn and Suites Minot Airport	h	1	Minot ND
+Hampton Inn and Suites Mobile Downtown Historic District	h	1	Mobile AL
+Hampton Inn and Suites Modesto-Salida	h	1	Salida CA
+Hampton Inn and Suites Montgomery Downtown	h	1	Montgomery AL
+Hampton Inn and Suites Moreno Valley	h	1	Moreno Valley CA
+Hampton Inn and Suites Mountain View	h	1	Mountain View CA
+Hampton Inn and Suites Mt. Juliet	h	1	Mt Juliet TN
+Hampton Inn and Suites Murray	h	1	Murray KY
+Hampton Inn and Suites Myrtle Beach Oceanfront	h	1	Myrtle Beach SC
+Hampton Inn and Suites Nacogdoches	h	1	Nacogdoches TX
+Hampton Inn and Suites Nashville Airport	h	1	Nashville TN
+Hampton Inn and Suites Nashville at Opryland	h	1	Nashville TN
+Hampton Inn and Suites Nashville Franklin Cool Springs	h	1	Franklin TN
+Hampton Inn and Suites Nashville Green Hills	h	1	Nashville TN
+Hampton Inn and Suites Nashville Vanderbilt Elliston Place	h	1	Nashville TN
+Hampton Inn and Suites Natchez	h	1	Natchez MS
+Hampton Inn and Suites New Albany Columbus	h	1	New Albany OH
+Hampton Inn and Suites New Braunfels	h	1	New Braunfels TX
+Hampton Inn and Suites Newburgh Stewart Airport	h	1	Newburgh NY
+Hampton Inn and Suites New Castle	h	1	New Castle PA
+Hampton Inn and Suites Newport Middletown	h	1	Middletown RI
+Hampton Inn and Suites Newport News	h	1	Newport News VA
+Hampton Inn and Suites Niles Warren	h	1	Warren OH
+Hampton Inn and Suites North Attleboro	h	1	North Attleboro MA
+Hampton Inn and Suites North Conway	h	1	Conway NH
+Hampton Inn and Suites North Houston Spring	h	1	Spring TX
+Hampton Inn and Suites North Port	h	1	North Port FL
+Hampton Inn and Suites Oahu Kapolei	h	1	Kapolei HI
+Hampton Inn and Suites Ocean City West	h	1	Ocean City MD
+Hampton Inn and Suites Oklahoma City South	h	1	Oklahoma City OK
+Hampton Inn and Suites Orem	h	1	Orem UT
+Hampton Inn and Suites Orlando Airport	h	1	Orlando FL
+Hampton Inn and Suites Orlando at SeaWorld	h	1	Orlando FL
+Hampton Inn and Suites Orlando North Altamonte Springs	h	1	Altamonte Springs FL
+Hampton Inn and Suites Overland Park South	h	1	Overland Park KS
+Hampton Inn and Suites Oxford-Anniston	h	1	Oxford AL
+Hampton Inn and Suites Paducah	h	1	Paducah KY
+Hampton Inn and Suites Palm Coast	h	1	Palm Coast FL
+Hampton Inn and Suites Palm Desert	h	1	Palm Desert CA
+Hampton Inn and Suites Panama City Beach Pier Park Area	h	1	Panama City Beach FL
+Hampton Inn and Suites Parsippany North	h	1	Parsippany NJ
+Hampton Inn and Suites Pasco Tri-Cities	h	1	Pasco WA
+Hampton Inn and Suites Peoria at Grand Prairie	h	1	Peoria IL
+Hampton Inn and Suites Peoria at Grand Prairie, IL	h	1	Peoria IL
+Hampton Inn and Suites Peru	h	1	Peru IL
+Hampton Inn and Suites Phenix City Columbus Area	h	1	Phenix City AL
+Hampton Inn and Suites Philadelphia/Bensalem	h	1	Bensalem PA
+Hampton Inn and Suites Phoenix Gilbert	h	1	Gilbert AZ
+Hampton Inn and Suites Phoenix Glendale Westgate	h	1	Glendale AZ
+Hampton Inn and Suites Phoenix/Scottsdale on Shea Boulevard	h	1	Scottsdale AZ
+Hampton Inn and Suites Pinedale	h	1	Pinedale WY
+Hampton Inn and Suites Pittsburgh Waterfront West Homestead	h	1	West Homestead PA
+Hampton Inn and Suites Port Aransas	h	1	Port Aransas TX
+Hampton Inn and Suites Port Arthur	h	1	Port Arthur TX
+Hampton Inn and Suites Portland/Hillsboro-Evergreen Park	h	1	Hillsboro OR
+Hampton Inn and Suites Portland Pearl District	h	1	Portland OR
+Hampton Inn and Suites Port Richey	h	1	Port Richey FL
+Hampton Inn and Suites Port St. Lucie West	h	1	Port St Lucie FL
+Hampton Inn and Suites Prattville	h	1	Prattville AL
+Hampton Inn and Suites Providence Downtown	h	1	Providence RI
+Hampton Inn and Suites Providence Smithfield	h	1	Smithfield RI
+Hampton Inn and Suites Reno West	h	1	Reno NV
+Hampton Inn and Suites Richmond Short Pump	h	1	Henrico VA
+Hampton Inn and Suites Robbinsville	h	1	Robbinsville NJ
+Hampton Inn and Suites Rochester North	h	1	Rochester MN
+Hampton Inn and Suites Rochester Victor	h	1	Victor NY
+Hampton Inn and Suites Rogers	h	1	Rogers MN
+Hampton Inn and Suites Rohnert Park Sonoma County	h	1	Rohnert Park CA
+Hampton Inn and Suites Rome	h	1	Rome GA
+Hampton Inn and Suites Ruidoso Downs	h	1	Ruidoso Downs NM
+Hampton Inn and Suites Sacramento-Cal Expo	h	1	Sacramento CA
+Hampton Inn and Suites Saginaw	h	1	Saginaw MI
+Hampton Inn and Suites Salisbury	h	1	Fruitland MD
+Hampton Inn and Suites Salt Lake City Farmington	h	1	Farmington UT
+Hampton Inn and Suites Salt Lake City University Foothill	h	1	Salt Lake City UT
+Hampton Inn and Suites San Antonio Brooks City Base	h	1	San Antonio TX
+Hampton Inn and Suites San Antonio Northwest/Medical Center	h	1	San Antonio TX
+Hampton Inn and Suites San Marcos	h	1	San Marcos TX
+Hampton Inn and Suites Santa Monica	h	1	Santa Monica CA
+Hampton Inn and Suites Santa Rosa Sonoma Wine Country	h	1	Santa Rosa CA
+Hampton Inn and Suites Sarasota Lakewood Ranch	h	1	Bradenton FL
+Hampton Inn and Suites Schererville	h	1	Schererville IN
+Hampton Inn and Suites Schertz	h	1	Schertz TX
+Hampton Inn and Suites Scottsburg	h	1	Scottsburg IN
+Hampton Inn and Suites Scottsdale at Talking Stick	h	1	Scottsdale AZ
+Hampton Inn and Suites Scottsdale Riverwalk	h	1	Scottsdale AZ
+Hampton Inn and Suites Seal Beach	h	1	Seal Beach CA
+Hampton Inn and Suites Seattle Airport, 28th Avenue	h	1	Seatac WA
+Hampton Inn and Suites Seattle North Lynnwood	h	1	Lynnwood WA
+Hampton Inn and Suites Seattle Redmond	h	1	Redmond WA
+Hampton Inn and Suites Seattle Renton	h	1	Renton WA
+Hampton Inn and Suites Selma San Antonio Randolph AFB Texas	h	1	Selma TX
+Hampton Inn and Suites Seneca Clemson Area	h	1	Seneca SC
+Hampton Inn and Suites Sharon	h	1	Shenango Twp PA
+Hampton Inn and Suites Show Low-Pinetop	h	1	Show Low AZ
+Hampton Inn and Suites Shreveport	h	1	Bossier City LA
+Hampton Inn and Suites Shreveport South	h	1	Shreveport LA
+Hampton Inn and Suites Southport	h	1	Southport NC
+Hampton Inn and Suites Southwest	h	1	Sioux Falls SD
+Hampton Inn and Suites Spanish Fork Provo	h	1	Spanish Fork UT
+Hampton Inn and Suites Spartanburg I-26 Westgate Mall	h	1	Spartanburg SC
+Hampton Inn and Suites Springboro Dayton Area South	h	1	Springboro OH
+Hampton Inn and Suites State College	h	1	State College PA
+Hampton Inn and Suites Stephenville	h	1	Stephenville TX
+Hampton Inn and Suites Stillwater West	h	1	Stillwater OK
+Hampton Inn and Suites St. Louis Edwardsville	h	1	Glen Carbon IL
+Hampton Inn and Suites St. Louis South I-55	h	1	St Louis MO
+Hampton Inn and Suites St. Petersburg Downtown	h	1	St Petersburg FL
+Hampton Inn and Suites Stuart North	h	1	Stuart FL
+Hampton Inn and Suites Suisun City Waterfront	h	1	Suisun City CA
+Hampton Inn and Suites Swansboro Near Camp Lejeune	h	1	Swansboro NC
+Hampton Inn and Suites Syracuse Carrier Circle	h	1	East Syracuse NY
+Hampton Inn and Suites Syracuse Dewitt	h	1	Syracuse NY
+Hampton Inn and Suites Tallahassee I-10 Thomasville Road	h	1	Tallahassee FL
+Hampton Inn and Suites Tampa North	h	1	Tampa FL
+Hampton Inn and Suites Tempe Phoenix Airport	h	1	Tempe AZ
+Hampton Inn and Suites Texarkana	h	1	Texarkana TX
+Hampton Inn and Suites Thibodaux	h	1	Thibodaux LA
+Hampton Inn and Suites Tifton	h	1	Tifton GA
+Hampton Inn and Suites Toledo Perrysburg	h	1	Rossford OH
+Hampton Inn and Suites Trophy Club	h	1	Trophy Club TX
+Hampton Inn and Suites Tulare	h	1	Tulare CA
+Hampton Inn and Suites Valley Forge Oaks	h	1	Phoenixville PA
+Hampton Inn and Suites Valparaiso	h	1	Valparaiso IN
+Hampton Inn and Suites Vicksburg	h	1	Vicksburg MS
+Hampton Inn and Suites Vineland	h	1	Vineland NJ
+Hampton Inn and Suites Walterboro	h	1	Walterboro SC
+Hampton Inn and Suites Warrington Horsham	h	1	Warrington PA
+Hampton Inn and Suites Washington DC Navy Yard	h	1	Washington DC
+Hampton Inn and Suites Watertown	h	1	Watertown SD
+Hampton Inn and Suites Watertown Boston	h	1	Watertown MA
+Hampton Inn and Suites Wellington	h	1	Wellington FL
+Hampton Inn and Suites Wells	h	1	Wells NV
+Hampton Inn and Suites West Des Moines SW Mall Area	h	1	West Des Moines IA
+Hampton Inn and Suites Westford Chelmsford	h	1	Westford MA
+Hampton Inn and Suites West Melbourne	h	1	Melbourne FL
+Hampton Inn and Suites Wheeling-The Highlands	h	1	Triadelphia WV
+Hampton Inn and Suites Wichita Northeast	h	1	Wichita KS
+Hampton Inn and Suites Wiggins	h	1	Wiggins MS
+Hampton Inn and Suites Williamsburg Central	h	1	Williamsburg VA
+Hampton Inn And Suites Williamstown Ark Encounter	h	1	Williamstown KY
+Hampton Inn and Suites Williston	h	1	Williston ND
+Hampton Inn and Suites Wilmington	h	1	Wilmington OH
+Hampton Inn and Suites Wilmington Wrightsville Beach	h	1	Wilmington NC
+Hampton Inn and Suites Wilson I-95	h	1	Wilson NC
+Hampton Inn and Suites Windsor Sonoma Wine Country	h	1	Windsor CA
+Hampton Inn and Suites Winnie	h	1	Winnie TX
+Hampton Inn and Suites Winston-Salem Downtown	h	1	Winston-Salem NC
+Hampton Inn and Suites-Winston-Salem/University Area NC	h	1	Winston-Salem NC
+Hampton Inn and Suites Wixom	h	1	Wixom MI
+Hampton Inn and Suites Yonkers	h	1	Yonkers NY
+Hampton Inn and Suites York South	h	1	York PA
+Hampton Inn and Suites Ypsilanti	h	1	Ypsilanti MI
+Hampton Inn Ann Arbor North	h	1	Ann Arbor MI
+Hampton Inn Ann Arbor South	h	1	Ann Arbor MI
+Hampton Inn Appleton-Fox River Mall Area	h	1	Appleton WI
+Hampton Inn Arkadelphia	h	1	Arkadelphia AR
+Hampton Inn Asheboro	h	1	Asheboro NC
+Hampton Inn Asheville Tunnel Road	h	1	Asheville NC
+Hampton Inn Ashland	h	1	Ashland KY
+Hampton Inn Ashland City	h	1	Ashland City TN
+Hampton Inn Ashtabula	h	1	Austinburg OH
+Hampton Inn Atlanta-Airport	h	1	College Park GA
+Hampton Inn Atlanta-Buckhead	h	1	Atlanta GA
+Hampton Inn Atlanta Canton	h	1	Canton GA
+Hampton Inn Atlanta Douglasville Arbor Place Mall	h	1	Douglasville GA
+Hampton Inn Atlanta-Fairburn	h	1	Fairburn GA
+Hampton Inn Atlanta Georgia Tech Downtown	h	1	Atlanta GA
+Hampton Inn Atlanta Kennesaw	h	1	Kennesaw GA
+Hampton Inn Atlanta Mall Of Georgia	h	1	Buford GA
+Hampton Inn-Atlanta Marietta	h	1	Marietta GA
+Hampton Inn Atlanta McDonough	h	1	McDonough GA
+Hampton Inn Atlanta Newnan	h	1	Newnan GA
+Hampton Inn Atlanta Northlake	h	1	Atlanta GA
+Hampton Inn Atlanta NW Cumberland	h	1	Atlanta GA
+Hampton Inn Atlanta Peachtree City	h	1	Peachtree City GA
+Hampton Inn Atlanta-Perimeter Center	h	1	Atlanta GA
+Hampton Inn Atlanta Southlake	h	1	Morrow GA
+Hampton Inn Atlanta-Stockbridge	h	1	Stockbridge GA
+Hampton Inn Atlanta Stone Mountain	h	1	Stone Mountain GA
+Hampton Inn Atlanta Woodstock	h	1	Woodstock GA
+Hampton Inn Atlantic City/Absecon	h	1	Galloway Twp NJ
+Hampton Inn Atmore	h	1	Atmore AL
+Hampton Inn Augusta	h	1	Augusta ME
+Hampton Inn Augusta Fort Gordon Area	h	1	Augusta GA
+Hampton Inn Austin Airport Area South	h	1	Austin TX
+Hampton Inn Austin East Side 5th Street	h	1	Austin TX
+Hampton Inn Austin North	h	1	Austin TX
+Hampton Inn Austin-NW/Arboretum	h	1	Austin TX
+Hampton Inn Austin NW near The Domain	h	1	Austin TX
+Hampton Inn Austin/Oak Hill	h	1	Austin TX
+Hampton Inn Bainbridge	h	1	Bainbridge GA
+Hampton Inn Baltimore Bayview Campus	h	1	Baltimore MD
+Hampton Inn Baltimore-Downtown-Convention Center	h	1	Baltimore MD
+Hampton Inn Baltimore/Glen Burnie	h	1	Glen Burnie MD
+Hampton Inn Baltimore Owings Mills	h	1	Owings Mills MD
+Hampton Inn Baltimore/White Marsh	h	1	Nottingham MD
+Hampton Inn Bangor	h	1	Bangor ME
+Hampton Inn Barboursville	h	1	Barboursville WV
+Hampton Inn Bardstown	h	1	Bardstown KY
+Hampton Inn Bar Harbor	h	1	Bar Harbor ME
+Hampton Inn Bartlesville	h	1	Bartlesville OK
+Hampton Inn Bartow	h	1	Bartow FL
+Hampton Inn Batavia	h	1	Batavia NY
+Hampton Inn Bath	h	1	Bath ME
+Hampton Inn Baton Rouge - Denham Springs	h	1	Denham Springs LA
+Hampton Inn Baton Rouge I-10 and College Dr	h	1	Baton Rouge LA
+Hampton Inn Battle Creek	h	1	Battle Creek MI
+Hampton Inn Beaufort	h	1	Beaufort SC
+Hampton Inn Beaumont	h	1	Beaumont TX
+Hampton Inn Beckley	h	1	Beckley WV
+Hampton Inn Bedford	h	1	Bedford PA
+Hampton Inn Beeville	h	1	Beeville TX
+Hampton Inn Bellevue	h	1	Bellevue NE
+Hampton Inn Bellevue Nashville I-40 West	h	1	Nashville TN
+Hampton Inn Bellingham Airport	h	1	Bellingham WA
+Hampton Inn Beloit	h	1	Beloit WI
+Hampton Inn Belton Kansas City Area	h	1	Belton MO
+Hampton Inn Bennington	h	1	Bennington VT
+Hampton Inn Benson	h	1	Benson NC
+Hampton Inn Bentonville/Rogers	h	1	Rogers AR
+Hampton Inn Bermuda Run Winston-Salem	h	1	Bermuda Run NC
+Hampton Inn Big Rapids	h	1	Big Rapids MI
+Hampton Inn Billings	h	1	Billings MT
+Hampton Inn Biloxi	h	1	Biloxi MS
+Hampton Inn Biloxi Ocean Springs	h	1	Biloxi MS
+Hampton Inn Binghamton/Johnson City	h	1	Union NY
+Hampton Inn Birch Run/frankenmuth	h	1	Birch Run MI
+Hampton Inn Birmingham-Colonnade 280	h	1	Birmingham AL
+Hampton Inn Birmingham I-65/Lakeshore Drive	h	1	Birmingham AL
+Hampton Inn Birmingham/Leeds	h	1	Leeds AL
+Hampton Inn Birmingham Mountain Brook	h	1	Mountain Brook AL
+Hampton Inn Birmingham Trussville	h	1	Birmingham AL
+Hampton Inn Bismarck	h	1	Bismarck ND
+Hampton Inn Black Mountain	h	1	Black Mountain NC
+Hampton Inn Bloomington	h	1	Bloomington IN
+Hampton Inn Bloomington West	h	1	Bloomington IL
+Hampton Inn Bloomsburg	h	1	Bloomsburg PA
+Hampton Inn Blue Ridge	h	1	Blue Ridge GA
+Hampton Inn Blytheville	h	1	Blytheville AR
+Hampton Inn Boca Raton	h	1	Boca Raton FL
+Hampton Inn Boca Raton-Deerfield Beach	h	1	Deerfield Beach FL
+Hampton Inn Boise - Airport	h	1	Boise ID
+Hampton Inn Bonita Springs/Naples-North	h	1	Bonita Springs FL
+Hampton Inn Bordentown	h	1	Bordentown NJ
+Hampton Inn Boston Bedford Burlington	h	1	Billerica MA
+Hampton Inn Boston Braintree	h	1	Braintree MA
+Hampton Inn Boston Cambridge	h	1	Cambridge MA
+Hampton Inn Boston-Logan Airport	h	1	Revere MA
+Hampton Inn Boston Logan Airport Chelsea	h	1	Chelsea MA
+Hampton Inn Boston Marlborough	h	1	Marlborough MA
+Hampton Inn Boston/Natick	h	1	Natick MA
+Hampton Inn Boston/Norwood	h	1	Norwood MA
+Hampton Inn Boston/Peabody	h	1	Peabody MA
+Hampton Inn Boston - Westborough	h	1	Westborough MA
+Hampton Inn Boston/Woburn	h	1	Woburn MA
+Hampton Inn Boulder Louisville	h	1	Louisville CO
+Hampton Inn Bourbonnais Kankakee	h	1	Bradley IL
+Hampton Inn Bowie	h	1	Bowie MD
+Hampton Inn Bozeman	h	1	Bozeman MT
+Hampton Inn Branson - Branson Hills	h	1	Branson MO
+Hampton Inn Branson on the Strip	h	1	Branson MO
+Hampton Inn Brattleboro	h	1	Brattleboro VT
+Hampton Inn Breakfast	d	1	Chicago IL
+Hampton Inn Breakfast Buffet	d	1	Schiller Park IL
+Hampton Inn Bremen I-20	h	1	Bremen GA
+Hampton Inn Brentwood	h	1	Brentwood CA
+Hampton Inn Brevard	h	1	Pisgah Forest NC
+Hampton Inn Bridgeport/Clarksburg	h	1	Bridgeport WV
+Hampton Inn Brigham City	h	1	Brigham City UT
+Hampton Inn Brighton	h	1	Brighton MI
+Hampton Inn Bristol	h	1	Bristol TN
+Hampton Inn Brockport	h	1	Brockport NY
+Hampton Inn Brookhaven	h	1	Brookhaven MS
+Hampton Inn Brooklyn Park Minneapolis	h	1	Brooklyn Park MN
+Hampton Inn Brooksville	h	1	Brooksville FL
+Hampton Inn Brownwood	h	1	Brownwood TX
+Hampton Inn Bryant	h	1	Bryant AR
+Hampton Inn Buckhannon	h	1	Buckhannon WV
+Hampton Inn - Buena Park	h	1	Buena Park CA
+Hampton Inn Buffalo-Airport/Galleria Mall	h	1	Cheektowaga NY
+Hampton Inn Buffalo - Amherst	h	1	Buffalo NY
+Hampton Inn Buffalo Hamburg	h	1	Hamburg NY
+Hampton Inn Buffalo-South/I-90	h	1	West Seneca NY
+Hampton Inn Buffalo-Williamsville	h	1	Williamsville NY
+Hampton Inn Bulverde Texas Hill Country	h	1	Spring Branch TX
+Hampton Inn Burlington	h	1	Burlington WI
+Hampton Inn Butler	h	1	Butler PA
+Hampton Inn Butte	h	1	Butte MT
+Hampton Inn by Hilton Abingdon	h	1	Abingdon VA
+Hampton Inn by Hilton Addison Dallas	h	1	Addison TX
+Hampton Inn by Hilton Aiken	h	1	Aiken SC
+Hampton Inn by Hilton Albemarle	h	1	Albemarle NC
+Hampton Inn by Hilton Atlanta NW Cumberland	h	1	Atlanta GA
+Hampton Inn by Hilton Aurora Medical Center Denver	h	1	Aurora CO
+Hampton Inn by Hilton Avon	h	1	Avon IN
+Hampton Inn by Hilton Big Bear Lake	h	1	Big Bear Lake CA
+Hampton Inn by Hilton Bishop	h	1	Bishop CA
+Hampton Inn by Hilton Burley	h	1	Burley ID
+Hampton Inn by Hilton Cabot	h	1	Cabot AR
+Hampton Inn by Hilton Calexico	h	1	Calexico CA
+Hampton Inn by Hilton Chelsea	h	1	Chelsea MI
+Hampton Inn by Hilton Clanton	h	1	Clanton AL
+Hampton Inn by Hilton Clarksville	h	1	Clarksville AR
+Hampton Inn by Hilton Clinton	h	1	Clinton MO
+Hampton Inn by Hilton Columbia Downtown	h	1	Columbia PA
+Hampton Inn by Hilton Cooperstown	h	1	Cooperstown NY
+Hampton Inn by Hilton Crown Point	h	1	Crown Point IN
+Hampton Inn by Hilton Daleville	h	1	Daleville VA
+Hampton Inn By Hilton Dayton South	h	1	Dayton OH
+Hampton Inn by Hilton Deforest	h	1	Deforest WI
+Hampton Inn by Hilton Detroit Southfield	h	1	Southfield MI
+Hampton Inn by Hilton Dexter	h	1	Dexter MO
+Hampton Inn by Hilton East Peoria	h	1	East Peoria IL
+Hampton Inn by Hilton Evergreen	h	1	Evergreen AL
+Hampton Inn By Hilton Fitness Center	o	1	Petaluma CA
+Hampton Inn by Hilton Fort Morgan	h	1	Fort Morgan CO
+Hampton Inn By Hilton Glendale Milwaukee	h	1	Glendale WI
+Hampton Inn by Hilton Grand Island Medical Center	h	1	Grand Island NE
+Hampton Inn by Hilton Green Bay Stadium	h	1	Green Bay WI
+Hampton Inn by Hilton Gulfport Beach Boulevard	h	1	Gulfport MS
+Hampton Inn by Hilton Hailey Sun Valley	h	1	Hailey ID
+Hampton Inn by Hilton Harker Heights Killeen	h	1	Harker Heights TX
+Hampton Inn by Hilton Hattiesburg	h	1	Hattiesburg MS
+Hampton Inn by Hilton Kailua-Kona Bay	h	1	Kailua-Kona HI
+Hampton Inn by Hilton Kansas City Southeast	h	1	Kansas City MO
+Hampton Inn by Hilton Lawrenceburg	h	1	Lawrenceburg TN
+Hampton Inn by Hilton - Leesburg	h	1	Leesburg VA
+Hampton Inn by Hilton Lexington	h	1	Wildersville TN
+Hampton Inn by Hilton Lincoln Downtown	h	1	Lincoln NE
+Hampton Inn by Hilton Lincoln White Mountains	h	1	Lincoln NH
+Hampton Inn by Hilton Litchfield	h	1	Litchfield IL
+Hampton Inn by Hilton Long Island City New York	h	1	Long Island City NY
+Hampton Inn by Hilton Manchester	h	1	Manchester NH
+Hampton Inn by Hilton Manhattan Aggieville	h	1	Manhattan KS
+Hampton Inn by Hilton Manitowoc	h	1	Manitowoc WI
+Hampton Inn by Hilton Marianna I-10	h	1	Marianna FL
+Hampton Inn by Hilton Mayfield	h	1	Mayfield KY
+Hampton Inn By Hilton Miami Beach	h	1	Miami Beach FL
+Hampton Inn by Hilton Midland South	h	1	Midland TX
+Hampton Inn by Hilton Midland West	h	1	Midland TX
+Hampton Inn by Hilton Morro Bay	h	1	Morro Bay CA
+Hampton Inn by Hilton Moss Point Pascagoula	h	1	Moss Point MS
+Hampton Inn by Hilton Mt. Vernon	h	1	Mt. Vernon OH
+Hampton Inn by Hilton Nashville Airport Century Place	h	1	Nashville TN
+Hampton Inn by Hilton New York Times Square	h	1	New York NY
+Hampton Inn by Hilton North Hollywood	h	1	North Hollywood CA
+Hampton Inn by Hilton Ocoee Orlando	h	1	Ocoee FL
+Hampton Inn by Hilton Odessa	h	1	Odessa TX
+Hampton Inn by Hilton Omaha UN Medical Center Area	h	1	Omaha NE
+Hampton Inn by Hilton Ontario Airport	h	1	Ontario CA
+Hampton Inn by Hilton Paris	h	1	Paris TN
+Hampton Inn by Hilton Philadelphia International Airport	h	1	Philadelphia PA
+Hampton Inn by Hilton Pinellas Park St. Petersburg	h	1	Pinellas Park FL
+Hampton Inn by Hilton Redmond Bend Airport	h	1	Redmond OR
+Hampton Inn by Hilton Richmond Chester	h	1	Chester VA
+Hampton Inn by Hilton Richwood Cincinnati South	h	1	Walton KY
+Hampton Inn by Hilton Riverside March Air Reserve Base	h	1	Riverside CA
+Hampton Inn by Hilton Saline	h	1	Saline MI
+Hampton Inn by Hilton Salt Lake City - Downtown	h	1	Salt Lake City UT
+Hampton Inn by Hilton San Simeon Cambria	h	1	San Simeon CA
+Hampton Inn by Hilton St Ignace Lakefront Mackinac	h	1	St. Ignace MI
+Hampton Inn by Hilton Sunset Hills St. Louis	h	1	St. Louis MO
+Hampton Inn by Hilton Syracuse Downtown	h	1	Syracuse NY
+Hampton Inn by Hilton Tampa Fairgrounds Casino	h	1	Tampa FL
+Hampton Inn by Hilton Towson	h	1	Towson MD
+Hampton Inn by Hilton Union City	h	1	Union City TN
+Hampton Inn by Hilton- University	h	1	Harrisonburg VA
+Hampton Inn by Hilton Wabash	h	1	Wabash IN
+Hampton Inn by Hilton Warrenton I-70	h	1	Warrenton MO
+Hampton Inn by Hilton Wharton	h	1	Wharton TX
+Hampton Inn by Hilton Wichita Falls North	h	1	Wichita Falls TX
+Hampton Inn by Hilton Wilson	h	1	Wilson NC
+Hampton Inn By Hilton Youngstown-west I-80	h	1	Youngstown OH
+Hampton Inn by Hilton Zion Crossroads Gordonsville	h	1	Gordonsville VA
+Hampton Inn Cafe	d	1	Cartersville GA
+Hampton Inn Calera	h	1	Calera AL
+Hampton Inn Calhoun	h	1	Calhoun GA
+Hampton Inn Cambridge	h	1	Cambridge OH
+Hampton Inn Camden	h	1	Camden SC
+Hampton Inn Camp Hill Mechanicsburg	h	1	Hampden Twp PA
+Hampton Inn Canon City	h	1	Canon City CO
+Hampton Inn Canton	h	1	Canton MS
+Hampton Inn Cape Cod Canal	h	1	Buzzards Bay MA
+Hampton Inn Cape Girardeau I-55 East	h	1	Cape Girardeau MO
+Hampton Inn Carbondale	h	1	Carbondale IL
+Hampton Inn Carefree	h	1	Carefree AZ
+Hampton Inn Carlisle	h	1	Carlisle PA
+Hampton Inn Carlsbad North San Diego County	h	1	Carlsbad CA
+Hampton Inn Carlstadt At The Meadowlands	h	1	Carlstadt NJ
+Hampton Inn Carrizo Springs	h	1	Carrizo Springs TX
+Hampton Inn Cartersville	h	1	Cartersville GA
+Hampton Inn Caryville-I-75/Cove Lake-State Park	h	1	Caryville TN
+Hampton Inn Castle Rock	h	1	Castle Rock CO
+Hampton Inn Cave City	h	1	Cave City KY
+Hampton Inn Cedar City	h	1	Cedar City UT
+Hampton Inn Cedar Falls Downtown	h	1	Cedar Falls IA
+Hampton Inn Cedar Rapids	h	1	Cedar Rapids IA
+Hampton Inn Chambersburg	h	1	Chambersburg PA
+Hampton Inn Champaign Southwest	h	1	Champaign IL
+Hampton Inn Champaign Urbana	h	1	Urbana IL
+Hampton Inn Channel Islands Harbor	h	1	Oxnard CA
+Hampton Inn Charleston-downtown	h	1	Charleston WV
+Hampton Inn Charleston Historic District	h	1	Charleston SC
+Hampton Inn Charleston North	h	1	North Charleston SC
+Hampton Inn Charlotte Belmont	h	1	Belmont NC
+Hampton Inn Charlotte-North	h	1	Cornelius NC
+Hampton Inn Charlotte-north/lake Norman	h	1	Cornelius NC
+Hampton Inn Charlottesville	h	1	Charlottesville VA
+Hampton Inn Charlotte-University Place	h	1	Charlotte NC
+Hampton Inn Charlotte-Uptown	h	1	Charlotte NC
+Hampton Inn-Chattanooga	h	1	Chattanooga TN
+Hampton Inn Chattanooga Hixson	h	1	Hixson TN
+Hampton Inn Chattanooga-North/Ooltewah	h	1	Ooltewah TN
+Hampton Inn Chattanooga West/Lookout Mountain	h	1	Chattanooga TN
+Hampton Inn Chester	h	1	Chester VA
+Hampton Inn Cheyenne	h	1	Cheyenne WY
+Hampton Inn Chicago-Carol Stream	h	1	Carol Stream IL
+Hampton Inn Chicago Downtown Magnificent Mile	h	1	Chicago IL
+Hampton Inn Chicago Downtown/N Loop/Michigan Ave	h	1	Chicago IL
+Hampton Inn Chicago Downtown West Loop	h	1	Chicago IL
+Hampton Inn Chicago Elgin / I-90	h	1	Elgin IL
+Hampton Inn Chicago Gurnee	h	1	Gurnee IL
+Hampton Inn Chicago Midway Airport	h	1	Bedford Park IL
+Hampton Inn Chicago Naperville	h	1	Naperville IL
+Hampton Inn Chicago North-Loyola Station	h	1	Chicago IL
+Hampton Inn Chicago O'Hare International Airport	h	1	Schiller Park IL
+Hampton Inn Chicago Orland Park	h	1	Orland Park IL
+Hampton Inn Chicago Tinley Park	h	1	Tinley Park IL
+Hampton Inn Chicago/Westchester (Oak Brook)	h	1	Westchester IL
+Hampton Inn Chickasha	h	1	Chickasha OK
+Hampton Inn Chicopee Springfield	h	1	Chicopee MA
+Hampton Inn Christiansburg-Blacksburg	h	1	Christiansburg VA
+Hampton Inn Chula Vista Eastlake	h	1	Chula Vista CA
+Hampton Inn Cincinnati Airport-North	h	1	Hebron KY
+Hampton Inn Cincinnati Airport South	h	1	Florence KY
+Hampton Inn Cincinnati Eastgate	h	1	Cincinnati OH
+Hampton Inn Cincinnati-Northwest/Fairfield	h	1	Fairfield OH
+Hampton Inn Circleville	h	1	Circleville OH
+Hampton Inn Clarion	h	1	Clarion PA
+Hampton Inn Clarksdale	h	1	Clarksdale MS
+Hampton Inn Clarks Summit	h	1	South Abington Twp PA
+Hampton Inn, Clarksville, TN	h	1	Clarksville TN
+Hampton Inn Clearfield	h	1	Clearfield PA
+Hampton Inn-Clearwater Central	h	1	Clearwater FL
+Hampton Inn Clemson University Area	h	1	Clemson SC
+Hampton Inn Cleveland Downtown	h	1	Cleveland OH
+Hampton Inn Cleveland-Westlake	h	1	Westlake OH
+Hampton Inn Clewiston	h	1	Clewiston FL
+Hampton Inn Clifton Park	h	1	Clifton Park NY
+Hampton Inn Clovis	h	1	Clovis NM
+Hampton Inn Cocoa Beach	h	1	Cocoa Beach FL
+Hampton Inn Colby	h	1	Colby KS
+Hampton Inn Colchester	h	1	Colchester VT
+Hampton Inn Coldwater	h	1	Coldwater MI
+Hampton Inn College Park	h	1	College Park MD
+Hampton Inn College Station	h	1	College Station TX
+Hampton Inn Collinsville	h	1	Collinsville IL
+Hampton Inn Colorado Springs-Airport	h	1	Colorado Springs CO
+Hampton Inn Colorado Springs Central Air Force Academy	h	1	Colorado Springs CO
+Hampton Inn Colorado Springs I-25 Central	h	1	Colorado Springs CO
+Hampton Inn Colorado Springs Northeast	h	1	Colorado Springs CO
+Hampton Inn Columbia Downtown Historic District	h	1	Columbia SC
+Hampton Inn Columbia I-26 Airport	h	1	West Columbia SC
+Hampton Inn Columbia I-26/harbison Blvd	h	1	Columbia SC
+Hampton Inn Columbia Northeast - Fort Jackson	h	1	Columbia SC
+Hampton Inn Columbus	h	1	Columbus OH
+Hampton Inn Columbus Delaware I-71 North	h	1	Sunbury OH
+Hampton Inn Columbus Downtown	h	1	Columbus GA
+Hampton Inn Columbus East	h	1	Pickerington OH
+Hampton Inn Columbus-International Airport	h	1	Columbus OH
+Hampton Inn Columbus NE	h	1	Columbus NE
+Hampton Inn Columbus-north	h	1	Columbus GA
+Hampton Inn Columbus Scioto Downs	h	1	Columbus OH
+Hampton Inn Columbus South	h	1	Grove City OH
+Hampton Inn Columbus/South-Fort Benning	h	1	Columbus GA
+Hampton Inn Columbus South Fort Moore	h	1	Columbus GA
+Hampton Inn Columbus West	h	1	Columbus OH
+Hampton Inn Commerce	h	1	Commerce GA
+Hampton Inn Commerce Novi	h	1	Commerce Twp MI
+Hampton Inn Complimentary Breakfast	d	1	Whitestown IN
+Hampton Inn Concord/Kannapolis	h	1	Concord NC
+Hampton Inn Conyers	h	1	Conyers GA
+Hampton Inn Cookeville	h	1	Cookeville TN
+Hampton Inn Corbin	h	1	Corbin KY
+Hampton Inn Corinth	h	1	Corinth MS
+Hampton Inn Cornelia	h	1	Cornelia GA
+Hampton Inn Corning Painted Post	h	1	Painted Post NY
+Hampton Inn Corpus Christi	h	1	Corpus Christi TX
+Hampton Inn Corpus Christi-northwest I-37	h	1	Corpus Christi TX
+Hampton Inn Cortland	h	1	Cortland NY
+Hampton Inn Corydon	h	1	Corydon IN
+Hampton Inn Cotulla	h	1	Cotulla TX
+Hampton Inn Council Bluffs	h	1	Council Bluffs IA
+Hampton Inn Coventry Warwick Area	h	1	Coventry RI
+Hampton Inn Cranbury	h	1	Cranbury NJ
+Hampton Inn Crestview	h	1	Crestview FL
+Hampton Inn Crestview South	h	1	Crestview FL
+Hampton Inn Crossville	h	1	Crossville TN
+Hampton Inn Crystal River	h	1	Crystal River FL
+Hampton Inn Cullman	h	1	Cullman AL
+Hampton Inn Cumberland	h	1	Cumberland MD
+Hampton Inn Cumming	h	1	Cumming GA
+Hampton Inn Cypress	h	1	Cypress CA
+Hampton Inn Dade City-Zephyrhills	h	1	Dade City FL
+Hampton Inn Dadeland	h	1	Miami FL
+Hampton Inn Dahlgren	h	1	King George VA
+Hampton Inn-Dallas Addison	h	1	Addison TX
+Hampton Inn Dallas-Ft. Worth Airport South	h	1	Irving TX
+Hampton Inn Dallas-Irving-Las Colinas	h	1	Irving TX
+Hampton Inn-Dallas Six Flags	h	1	Grand Prairie TX
+Hampton Inn Dalton	h	1	Dalton GA
+Hampton Inn Danbury	h	1	Danbury CT
+Hampton Inn Dandridge	h	1	Dandridge TN
+Hampton Inn Danville, VA	h	1	Danville VA
+Hampton Inn Daytona Beach Beachfront	h	1	Daytona Beach FL
+Hampton Inn Daytona Beach-Speedway Airport	h	1	Daytona Beach FL
+Hampton Inn Daytona/Ormond Beach	h	1	Ormond Beach FL
+Hampton Inn Daytona Shores Oceanfront	h	1	Daytona Beach Shores FL
+Hampton Inn Dayton/Huber Heights	h	1	Huber Heights OH
+Hampton Inn Dayton South	h	1	Dayton OH
+Hampton Inn Deadwood at Tin Lizzie Gaming Resort	h	1	Deadwood SD
+Hampton Inn Debary Deltona	h	1	DeBary FL
+Hampton Inn Decatur	h	1	Decatur AL
+Hampton Inn Decatur/Forsyth	h	1	Forsyth IL
+Hampton Inn Decatur Southeast	h	1	Decatur IL
+Hampton Inn Defiance	h	1	Defiance OH
+Hampton Inn DeKalb	h	1	Dekalb IL
+Hampton Inn Delray Beach	h	1	Delray Beach FL
+Hampton Inn Deming, NM	h	1	Deming NM
+Hampton Inn Denver-International Airport	h	1	Denver CO
+Hampton Inn Denver Northeast Brighton	h	1	Brighton CO
+Hampton Inn Denver-North/Thornton	h	1	Thornton CO
+Hampton Inn Denver-northwest/westminster	h	1	Westminster CO
+Hampton Inn Denver West Federal Center	h	1	Lakewood CO
+Hampton Inn Derby Wichita Southeast	h	1	Derby KS
+Hampton Inn Des Moines Airport	h	1	Des Moines IA
+Hampton Inn Detroit/Auburn Hills-North	h	1	Auburn Hills MI
+Hampton Inn Detroit Auburn Hills South	h	1	Auburn Hills MI
+Hampton Inn Detroit Belleville Airport Area	h	1	Van Buren Twp MI
+Hampton Inn Detroit/Madison Heights/South Troy	h	1	Madison Heights MI
+Hampton Inn Detroit Roseville	h	1	Clinton Twp MI
+Hampton Inn Detroit Southgate	h	1	Southgate MI
+Hampton Inn Detroit/Utica-Shelby Township	h	1	Shelby Twp MI
+Hampton Inn Dickson	h	1	Dickson TN
+Hampton Inn Douglas	h	1	Douglas GA
+Hampton Inn Downingtown/exton	h	1	Exton PA
+Hampton Inn Doylestown	h	1	Warrington PA
+Hampton Inn Draper Salt Lake City	h	1	Draper UT
+Hampton Inn Dry Ridge	h	1	Dry Ridge KY
+Hampton Inn Dublin	h	1	Dublin VA
+Hampton Inn DuBois	h	1	Dubois PA
+Hampton Inn Dubuque	h	1	Dubuque IA
+Hampton Inn Dulles/Cascades	h	1	Sterling VA
+Hampton Inn Duluth Canal Park	h	1	Duluth MN
+Hampton Inn Dumfries Quantico	h	1	Dumfries VA
+Hampton Inn Duncan	h	1	Duncan OK
+Hampton Inn Dunedin	h	1	Dunedin FL
+Hampton Inn Dunn	h	1	Dunn NC
+Hampton Inn Durango	h	1	Durango CO
+Hampton Inn Dyersburg	h	1	Dyersburg TN
+Hampton Inn Eagle Pass	h	1	Eagle Pass TX
+Hampton Inn Easley	h	1	Easley SC
+Hampton Inn East Aurora	h	1	East Aurora NY
+Hampton Inn East Lansing	h	1	East Lansing MI
+Hampton Inn East Windsor	h	1	East Windsor Twp NJ
+Hampton Inn Eau Claire	h	1	Eau Claire WI
+Hampton Inn Eden	h	1	Eden NC
+Hampton Inn Eden Prairie Minneapolis	h	1	Eden Prairie MN
+Hampton Inn Edenton	h	1	Edenton NC
+Hampton Inn Edmond	h	1	Edmond OK
+Hampton Inn Effingham	h	1	Effingham IL
+Hampton Inn Egg Harbor Township	h	1	Egg Harbor Twp NJ
+Hampton Inn El Centro	h	1	El Centro CA
+Hampton Inn El Dorado	h	1	El Dorado AR
+Hampton Inn Elizabeth City	h	1	Elizabeth City NC
+Hampton Inn Elizabethtown	h	1	Elizabethtown KY
+Hampton Inn Elkhart	h	1	Elkhart IN
+Hampton Inn Elkhorn Lake Geneva Area	h	1	Elkhorn WI
+Hampton Inn Elkins	h	1	Elkins WV
+Hampton Inn Elko	h	1	Elko NV
+Hampton Inn Elkton	h	1	Elkton MD
+Hampton Inn Ellensburg	h	1	Ellensburg WA
+Hampton Inn Ellenton	h	1	Ellenton FL
+Hampton Inn Ellsworth Bar Harbor	h	1	Ellsworth ME
+Hampton Inn Elmira	h	1	Horseheads NY
+Hampton Inn El Reno	h	1	El Reno OK
+Hampton Inn Emerson LakePoint	h	1	Emerson GA
+Hampton Inn Encinitas Cardiff	h	1	Cardiff by the Sea CA
+Hampton Inn Enterprise	h	1	Enterprise AL
+Hampton Inn Erie South	h	1	Erie PA
+Hampton Inn Eufaula	h	1	Eufaula AL
+Hampton Inn Eugene	h	1	Eugene OR
+Hampton Inn Evanston	h	1	Evanston WY
+Hampton Inn Evansville	h	1	Evansville IN
+Hampton Inn Evansville Airport	h	1	Evansville IN
+Hampton Inn Exercise Room	o	1	Austin TX
+Hampton Inn Fairfax City	h	1	Fairfax VA
+Hampton Inn Fairhope	h	1	Fairhope AL
+Hampton Inn Farmville	h	1	Farmville VA
+Hampton Inn Fayetteville Fort Liberty	h	1	Fayetteville NC
+Hampton Inn Festus Breakfast Buffet	d	1	Festus MO
+Hampton Inn Findlay	h	1	Findlay OH
+Hampton Inn Fishkill	h	1	Fishkill NY
+Hampton Inn Fitness Center & Pool	o	1	Herndon VA
+Hampton Inn Fitness centre/pool	o	1	Scranton PA
+Hampton Inn Flagstaff	h	1	Flagstaff AZ
+Hampton Inn Flagstaff East	h	1	Flagstaff AZ
+Hampton Inn Flemington	h	1	Flemington NJ
+Hampton Inn Florence Midtown	h	1	Florence AL
+Hampton Inn Foley, AL	h	1	Foley AL
+Hampton Inn Fond du Lac	h	1	Fond du Lac WI
+Hampton Inn Forrest City	h	1	Forrest City AR
+Hampton Inn Forsyth	h	1	Forsyth GA
+Hampton Inn Fort Lauderdale Airport Hotel	h	1	Fort Lauderdale FL
+Hampton Inn Fort Lauderdale Commercial Boulevard	h	1	Tamarac FL
+Hampton Inn Fort Lauderdale Pompano Beach	h	1	Pompano Beach FL
+Hampton Inn Fort Myers Airport I-75	h	1	Fort Myers FL
+Hampton Inn Fort Myers Downtown	h	1	Fort Myers FL
+Hampton Inn Fort Payne	h	1	Fort Payne AL
+Hampton Inn Fort Smith	h	1	Fort Smith AR
+Hampton Inn Fort Stockton	h	1	Fort Stockton TX
+Hampton Inn Fort Wayne Southwest	h	1	Fort Wayne IN
+Hampton Inn Fort Worth Southwest Cityview	h	1	Fort Worth TX
+Hampton Inn Frankfort	h	1	Frankfort KY
+Hampton Inn Franklin	h	1	Franklin NC
+Hampton Inn Franklin/Milford	h	1	Franklin MA
+Hampton Inn Frederick	h	1	Frederick MD
+Hampton Inn Freeport	h	1	Freeport IL
+Hampton Inn Freeport Brunswick	h	1	Freeport ME
+Hampton Inn Fremont	h	1	Fremont CA
+Hampton Inn Fresno Airport	h	1	Fresno CA
+Hampton Inn Front Royal	h	1	Front Royal VA
+Hampton Inn Frostburg	h	1	Frostburg MD
+Hampton Inn Ft. Chiswell-max Meadows	h	1	Max Meadows VA
+Hampton Inn Ft. Collins	h	1	Fort Collins CO
+Hampton Inn Ft. Lauderdale Airport North Cruise Port	h	1	Fort Lauderdale FL
+Hampton Inn Ft. Lauderdale Downtown Las Olas Area	h	1	Fort Lauderdale FL
+Hampton Inn Ft. Lauderdale Plantation	h	1	Plantation FL
+Hampton Inn Ft. Lauderdale-West/Pembroke Pines	h	1	Pembroke Pines FL
+Hampton Inn Ft. Walton Beach	h	1	Fort Walton Beach FL
+Hampton Inn Ft Wayne	h	1	Fort Wayne IN
+Hampton Inn Gadsden	h	1	Gadsden AL
+Hampton Inn Gadsden Attalla I-59	h	1	Gadsden AL
+Hampton Inn Gaffney	h	1	Gaffney SC
+Hampton Inn Gainesville-Haymarket	h	1	Gainesville VA
+Hampton Inn Galax	h	1	Galax VA
+Hampton Inn Gallatin	h	1	Gallatin TN
+Hampton Inn Gallipolis	h	1	Gallipolis OH
+Hampton Inn Garden City Long Island	h	1	Hempstead NY
+Hampton Inn Gardner Conference Center	h	1	Gardner KS
+Hampton Inn Gatlinburg	h	1	Gatlinburg TN
+Hampton Inn Gatlinburg Historic Nature Trail	h	1	Gatlinburg TN
+Hampton Inn Gaylord	h	1	Gaylord MI
+Hampton Inn Geneseo	h	1	Geneseo NY
+Hampton Inn Geneva	h	1	Geneva NY
+Hampton Inn Georgetown Marina	h	1	Georgetown SC
+Hampton Inn Gettysburg	h	1	Gettysburg PA
+Hampton Inn Gillette	h	1	Gillette WY
+Hampton Inn Glenwood Springs	h	1	Glenwood Springs CO
+Hampton Inn Gloucester	h	1	Gloucester VA
+Hampton Inn Goldsboro	h	1	Goldsboro NC
+Hampton Inn Gonzales	h	1	Gonzales LA
+Hampton Inn Goshen	h	1	Goshen IN
+Hampton Inn Grand Island	h	1	Grand Island NE
+Hampton Inn Great Falls	h	1	Great Falls MT
+Hampton Inn Green Bay	h	1	Green Bay WI
+Hampton Inn Green Bay Downtown	h	1	Green Bay WI
+Hampton Inn Greeneville	h	1	Greeneville TN
+Hampton Inn Greenfield	h	1	Greenfield IN
+Hampton Inn Greensboro Airport	h	1	Greensboro NC
+Hampton Inn Greensboro East	h	1	McLeansville NC
+Hampton Inn Greensburg	h	1	Greensburg PA
+Hampton Inn Greenville I-385 Haywood Mall	h	1	Greenville SC
+Hampton Inn Greenville I-385 Woodruff Rd	h	1	Greenville SC
+Hampton Inn Greenville/Simpsonville	h	1	Simpsonville SC
+Hampton Inn Greenville/Travelers Rest	h	1	Travelers Rest SC
+Hampton Inn Greer Greenville	h	1	Greer SC
+Hampton Inn Gretna	h	1	Gretna VA
+Hampton Inn Groton	h	1	Groton CT
+Hampton Inn Gulf Shores	h	1	Gulf Shores AL
+Hampton Inn Guntersville	h	1	Guntersville AL
+Hampton Inn Hadley Amherst Area	h	1	Hadley MA
+Hampton Inn Hagerstown	h	1	Hagerstown MD
+Hampton Inn Hagerstown I-81	h	1	Hagerstown MD
+Hampton Inn Hammond	h	1	Hammond LA
+Hampton Inn Hampton-newport News	h	1	Hampton VA
+Hampton Inn Hanover	h	1	Hanover PA
+Hampton Inn Hardeeville	h	1	Hardeeville SC
+Hampton Inn Harker Heights	h	1	Harker Heights TX
+Hampton Inn Harriman Woodbury	h	1	Central Valley NY
+Hampton Inn Harrisburg-East (Hershey Area)	h	1	Harrisburg PA
+Hampton Inn Harrisburg/Grantville/Hershey	h	1	Grantville PA
+Hampton Inn Harrisburg West	h	1	Mechanicsburg PA
+Hampton Inn Harrison	h	1	Harrison AR
+Hampton Inn Harrisonburg - South	h	1	Harrisonburg VA
+Hampton Inn Harrisonburg - University	h	1	Harrisonburg VA
+Hampton Inn Hartford Airport	h	1	Windsor CT
+Hampton Inn Hartwell	h	1	Hartwell GA
+Hampton Inn Hastings	h	1	Hastings NE
+Hampton Inn Havelock	h	1	Havelock NC
+Hampton Inn Haverhill	h	1	Haverhill MA
+Hampton Inn Hays North of I-70	h	1	Hays KS
+Hampton Inn Heath	h	1	Heath OH
+Hampton Inn Helen	h	1	Helen GA
+Hampton Inn Helena	h	1	Helena MT
+Hampton Inn Henderson	h	1	Henderson NC
+Hampton Inn Hendersonville	h	1	Hendersonville NC
+Hampton Inn Hernando	h	1	Hernando MS
+Hampton Inn Hibbing	h	1	Hibbing MN
+Hampton Inn Hickory	h	1	Hickory NC
+Hampton Inn High Point	h	1	Archdale NC
+Hampton Inn Hillsville	h	1	Hillsville VA
+Hampton Inn Hilton Head	h	1	Hilton Head Island SC
+Hampton Inn Hiltontown	h	1	Troy NY
+Hampton Inn Hinesville	h	1	Hinesville GA
+Hampton Inn Holland	h	1	Holland MI
+Hampton Inn Hope Hull	h	1	Hope Hull AL
+Hampton Inn Hopewell Fort Gregg Adams	h	1	Hopewell VA
+Hampton Inn Hornell	h	1	Hornell NY
+Hampton Inn-Horse Cave	h	1	Horse Cave KY
+Hampton Inn Hot Springs	h	1	Hot Springs AR
+Hampton Inn Houma	h	1	Houma LA
+Hampton Inn Houston Downtown	h	1	Houston TX
+Hampton Inn Houston Hobby Airport	h	1	Houston TX
+Hampton Inn Houston Humble Airport Area	h	1	Humble TX
+Hampton Inn Houston I-10 East	h	1	Houston TX
+Hampton Inn Houston I-10W Energy Corridor	h	1	Houston TX
+Hampton Inn Houston NASA Johnson Space Center	h	1	Seabrook TX
+Hampton Inn Houston Near The Galleria	h	1	Houston TX
+Hampton Inn Houston-northwest	h	1	Jersey Village TX
+Hampton Inn Houston-Pearland	h	1	Pearland TX
+Hampton Inn Houston-Willowbrook Mall	h	1	Houston TX
+Hampton Inn Huntington University Area	h	1	Huntington WV
+Hampton Inn Huntley Chicago	h	1	Huntley IL
+Hampton Inn Huntsville	h	1	Huntsville AL
+Hampton Inn Huntsville-Arsenal/South Parkway	h	1	Huntsville AL
+Hampton Inn Hutchinson	h	1	Hutchinson KS
+Hampton Inn Idaho Falls Airport	h	1	Idaho Falls ID
+Hampton Inn Idaho Falls At The Mall	h	1	Idaho Falls ID
+Hampton Inn Indiana	h	1	Indiana PA
+Hampton Inn Indianapolis Downtown	h	1	Indianapolis IN
+Hampton Inn Indianapolis Downtown IUPUI	h	1	Indianapolis IN
+Hampton Inn Indianapolis-NE/Castleton	h	1	Indianapolis IN
+Hampton Inn Indianapolis Northwest - Park 100	h	1	Indianapolis IN
+Hampton Inn Indianapolis NW/Zionsville	h	1	Whitestown IN
+Hampton Inn Indianapolis South	h	1	Indianapolis IN
+Hampton Inn Indianola	h	1	Indianola MS
+Hampton Inn Indoor Pool	o	1	Wilder KY
+Hampton Inn Iowa City Coralville	h	1	Coralville IA
+Hampton Inn Iowa City University Area	h	1	Iowa City IA
+Hampton Inn Irvine East	h	1	Foothill Ranch CA
+Hampton Inn Ithaca	h	1	Ithaca NY
+Hampton Inn Jackson/flowood (airport Area) Ms	h	1	Flowood MS
+Hampton Inn Jackson Hole	h	1	Jackson WY
+Hampton Inn Jackson-North	h	1	Jackson MS
+Hampton Inn Jackson Pearl International Airport	h	1	Pearl MS
+Hampton Inn Jacksonville	h	1	Jacksonville IL
+Hampton Inn Jacksonville-Anniston Area	h	1	Jacksonville AL
+Hampton Inn Jacksonville Beach Oceanfront	h	1	Jacksonville Beach FL
+Hampton Inn Jacksonville Downtown I-95	h	1	Jacksonville FL
+Hampton Inn Jacksonville East Regency Square	h	1	Jacksonville FL
+Hampton Inn Jacksonville I-10 West	h	1	Jacksonville FL
+Hampton Inn Jacksonville-i-295 East/baymeadows	h	1	Jacksonville FL
+Hampton Inn Jacksonville-I-95 South	h	1	Jacksonville FL
+Hampton Inn Jacksonville Ponte Vedra Beach Mayo Clinic Area	h	1	Jacksonville Beach FL
+Hampton Inn Jacksonville South I-95 at JTB	h	1	Jacksonville FL
+Hampton Inn Janesville	h	1	Janesville WI
+Hampton Inn Jefferson City	h	1	Jefferson City MO
+Hampton Inn Jericho - Westbury	h	1	Jericho NY
+Hampton Inn Johnson City	h	1	Johnson City TN
+Hampton Inn Johnstown	h	1	Johnstown PA
+Hampton Inn Joliet	h	1	Joliet IL
+Hampton Inn Joliet I-80	h	1	Joliet IL
+Hampton Inn Jonesboro	h	1	Jonesboro AR
+Hampton Inn Jonesville/Elkin	h	1	Jonesville NC
+Hampton Inn Joplin	h	1	Joplin MO
+Hampton Inn Junction City	h	1	Junction City KS
+Hampton Inn Jupiter/Juno Beach	h	1	Juno Beach FL
+Hampton Inn Kalamazoo	h	1	Kalamazoo MI
+Hampton Inn Kalispell	h	1	Kalispell MT
+Hampton Inn Kanab	h	1	Kanab UT
+Hampton Inn Kansas City Airport	h	1	Kansas City MO
+Hampton Inn Kansas City Blue Springs	h	1	Blue Springs MO
+Hampton Inn Kansas City/downtown Financial District	h	1	Kansas City MO
+Hampton Inn Kansas City Lees Summit	h	1	Lee's Summit MO
+Hampton Inn Kansas City Northeast	h	1	Kansas City MO
+Hampton Inn Kansas City/Overland Park	h	1	Overland Park KS
+Hampton Inn Kansas City Shawnee Mission	h	1	Shawnee KS
+Hampton Inn Kansas City The Legends	h	1	Kansas City KS
+Hampton Inn Kayenta	h	1	Kayenta AZ
+Hampton Inn Kearney	h	1	Kearney NE
+Hampton Inn Kenedy	h	1	Kenedy TX
+Hampton Inn Kenedy Fitness Center	o	1	Kenedy TX
+Hampton Inn Kennebunk Kennebunkport	h	1	Kennebunk ME
+Hampton Inn Kennewick at Southridge	h	1	Kennewick WA
+Hampton Inn Kent	h	1	Kent OH
+Hampton Inn Keokuk	h	1	Keokuk IA
+Hampton Inn Kernersville	h	1	Kernersville NC
+Hampton Inn Kerrville	h	1	Kerrville TX
+Hampton Inn Key Largo, Fl	h	1	Key Largo FL
+Hampton Inn Key West	h	1	Key West FL
+Hampton Inn Kilgore	h	1	Kilgore TX
+Hampton Inn Killeen	h	1	Killeen TX
+Hampton Inn Kimball	h	1	South Pittsburg TN
+Hampton Inn Kingsland	h	1	Kingsland GA
+Hampton Inn Kingsport	h	1	Kingsport TN
+Hampton Inn Kingston	h	1	Kingston NY
+Hampton Inn Kingsville	h	1	Kingsville TX
+Hampton Inn Kinston	h	1	Kinston NC
+Hampton Inn Kirksville	h	1	Kirksville MO
+Hampton Inn Kissimmee North	h	1	Kissimmee FL
+Hampton Inn Knoxville Airport	h	1	Alcoa TN
+Hampton Inn Knoxville Clinton I-75	h	1	Clinton TN
+Hampton Inn Knoxville-East	h	1	Knoxville TN
+Hampton Inn Knoxville West At Cedar Bluff	h	1	Knoxville TN
+Hampton Inn Kuttawa Eddyville	h	1	Kuttawa KY
+Hampton Inn Kyle	h	1	Kyle TX
+Hampton Inn La Junta	h	1	La Junta CO
+Hampton Inn Lake Charles	h	1	Lake Charles LA
+Hampton Inn Lake Hartwell	h	1	Hartwell GA
+Hampton Inn Lakeland	h	1	Lakeland FL
+Hampton Inn Lakeville Minneapolis	h	1	Lakeville MN
+Hampton Inn Laplace	h	1	Laplace LA
+Hampton Inn LaPorte	h	1	La Porte IN
+Hampton Inn Laramie	h	1	Laramie WY
+Hampton Inn Laredo	h	1	Laredo TX
+Hampton Inn Las Vegas/North Speedway	h	1	North Las Vegas NV
+Hampton Inn Las Vegas Strip South	h	1	Las Vegas NV
+Hampton Inn Las Vegas Summerlin	h	1	Las Vegas NV
+Hampton Inn Latrobe	h	1	Latrobe PA
+Hampton Inn Laurinburg	h	1	Laurinburg NC
+Hampton Inn Lawrence	h	1	Lawrence KS
+Hampton Inn Lawrenceville	h	1	Lawrenceville GA
+Hampton Inn Lawrenceville Duluth	h	1	Lawrenceville GA
+Hampton Inn Lead	h	1	Lead SD
+Hampton Inn Leavenworth	h	1	Leavenworth KS
+Hampton Inn Lehighton Jim Thorpe	h	1	Lehighton PA
+Hampton Inn Lehi Thanksgiving Point	h	1	Lehi UT
+Hampton Inn Lenoir City	h	1	Lenoir City TN
+Hampton Inn Lewisburg Llc	h	1	Clarks Summit PA
+Hampton Inn Lewiston	h	1	Lewiston ID
+Hampton Inn Lewiston Auburn	h	1	Lewiston ME
+Hampton Inn Lexington/Georgetown	h	1	Georgetown KY
+Hampton Inn Lexington Hamburg	h	1	Lexington KY
+Hampton Inn Lexington Medical Center	h	1	Lexington KY
+Hampton Inn Lexington Park	h	1	Lexington Park MD
+Hampton Inn Lexington South Keeneland Airport	h	1	Lexington KY
+Hampton Inn Lima	h	1	Lima OH
+Hampton Inn Limerick	h	1	Limerick Twp PA
+Hampton Inn Limerick-Philadelphia Area	h	1	Limerick PA
+Hampton Inn Lincoln	h	1	Lincoln IL
+Hampton Inn Lincoln Airport	h	1	Lincoln NE
+Hampton Inn Lincoln South Heritage Park	h	1	Lincoln NE
+Hampton Inn Lincolnton	h	1	Lincolnton NC
+Hampton Inn Lindale/Tyler	h	1	Lindale TX
+Hampton Inn Linden	h	1	Linden NJ
+Hampton Inn Littleton	h	1	Littleton NH
+Hampton Inn Livermore	h	1	Livermore CA
+Hampton Inn-Livingston	h	1	Livingston TX
+Hampton Inn Livonia Detroit	h	1	Livonia MI
+Hampton Inn Lockport	h	1	Lockport NY
+Hampton Inn Locust Grove	h	1	Locust Grove GA
+Hampton Inn London North	h	1	London KY
+Hampton Inn Long Beach Airport	h	1	Long Beach CA
+Hampton Inn Long Island	h	1	Islandia NY
+Hampton Inn Long Island/Brookhaven	h	1	Farmingville NY
+Hampton Inn Long Island Commack	h	1	Commack NY
+Hampton Inn Longmont	h	1	Longmont CO
+Hampton Inn Longview	h	1	Longview TX
+Hampton Inn Lordsburg	h	1	Lordsburg NM
+Hampton Inn Los Angeles Airport	h	1	Inglewood CA
+Hampton Inn Los Angeles/carson/torrance	h	1	Carson CA
+Hampton Inn Los Angeles Int'l Airport/Hawthorne	h	1	Hawthorne CA
+Hampton Inn & Louisiana Convention Centre	h	1	Alexandria LA
+Hampton Inn Louisville Airport	h	1	Louisville KY
+Hampton Inn Louisville Downtown	h	1	Louisville KY
+Hampton Inn Louisville East/Hurstbourne	h	1	Louisville KY
+Hampton Inn Louisville I-65 at Brooks Road	h	1	Brooks KY
+Hampton Inn Louisville North Clarksville	h	1	Clarksville IN
+Hampton Inn Louisville Northeast	h	1	Louisville KY
+Hampton Inn Loveland	h	1	Loveland CO
+Hampton Inn Lubbock	h	1	Lubbock TX
+Hampton Inn Lumberton	h	1	Lumberton NC
+Hampton Inn Mackinaw City	h	1	Mackinaw City MI
+Hampton Inn Macomb	h	1	Macomb IL
+Hampton Inn Madison East Towne Mall Area	h	1	Madison WI
+Hampton Inn Madison Huntsville Airport	h	1	Madison AL
+Hampton Inn Magnolia	h	1	Magnolia AR
+Hampton Inn Maingate West	h	1	Kissimmee FL
+Hampton Inn Majestic Chicago Theatre District	h	1	Chicago IL
+Hampton Inn Manassas	h	1	Manassas VA
+Hampton Inn-Manhattan	h	1	Manhattan KS
+Hampton Inn Manhattan-35th Street and Empire State Building	h	1	New York NY
+Hampton Inn Manhattan Chelsea	h	1	New York NY
+Hampton Inn Manhattan/Downtown-Financial District	h	1	New York NY
+Hampton Inn Manhattan Grand Central	h	1	New York NY
+Hampton Inn Manhattan Madison Square Garden Area	h	1	New York NY
+Hampton Inn Manhattan-seaport-financial District	h	1	New York NY
+Hampton Inn Manhattan/Times Square Central	h	1	New York NY
+Hampton Inn Manhattan/Times Square South	h	1	New York NY
+Hampton Inn Manning	h	1	Manning SC
+Hampton Inn Marathon	h	1	Marathon FL
+Hampton Inn Marietta	h	1	Marietta OH
+Hampton Inn Marquette/Waterfront	h	1	Marquette MI
+Hampton Inn Marshall	h	1	Marshall TX
+Hampton Inn Martin	h	1	Martin TN
+Hampton Inn Martinsburg	h	1	Martinsburg WV
+Hampton Inn Martinsburg South-inwood	h	1	Inwood WV
+Hampton Inn Martinsville	h	1	Martinsville VA
+Hampton Inn Marysville	h	1	Marysville OH
+Hampton Inn Massillon	h	1	Massillon OH
+Hampton Inn Matamoras/milford	h	1	Matamoras PA
+Hampton Inn Mattoon	h	1	Mattoon IL
+Hampton Inn Maumelle	h	1	Maumelle AR
+Hampton Inn Maysville	h	1	Maysville KY
+Hampton Inn McHenry	h	1	McHenry IL
+Hampton Inn McMinnville	h	1	McMinnville TN
+Hampton Inn McPherson	h	1	McPherson KS
+Hampton Inn Meadville	h	1	Meadville PA
+Hampton Inn Mebane	h	1	Mebane NC
+Hampton Inn Medford	h	1	Medford OR
+Hampton Inn Medina	h	1	Medina OH
+Hampton Inn Melbourne	h	1	Melbourne FL
+Hampton Inn Melbourne-Viera	h	1	Melbourne FL
+Hampton Inn Memphis/Collierville	h	1	Collierville TN
+Hampton Inn Memphis - I-240 at Thousand Oaks	h	1	Memphis TN
+Hampton Inn Memphis Poplar	h	1	Memphis TN
+Hampton Inn Memphis Southaven	h	1	Southaven MS
+Hampton Inn Memphis Southwind	h	1	Memphis TN
+Hampton Inn Memphis-walnut Grove/baptist Hospital East	h	1	Memphis TN
+Hampton Inn Meridian	h	1	Meridian MS
+Hampton Inn Merrillville	h	1	Merrillville IN
+Hampton Inn Mesa Verde/Cortez	h	1	Cortez CO
+Hampton Inn Metairie	h	1	Metairie LA
+Hampton Inn Miami	h	1	Miami OK
+Hampton Inn Miami Airport East	h	1	Miami FL
+Hampton Inn Miami Airport West	h	1	Doral FL
+Hampton Inn Miami Beach - Mid Beach	h	1	Miami Beach FL
+Hampton Inn Miami Coconut Grove Coral Gables	h	1	Miami FL
+Hampton Inn Milan	h	1	Milan TN
+Hampton Inn Milledgeville	h	1	Milledgeville GA
+Hampton Inn Milpitas	h	1	Milpitas CA
+Hampton Inn Milwaukee	h	1	Brookfield WI
+Hampton Inn Milwaukee Airport	h	1	Milwaukee WI
+Hampton Inn Milwaukee Northwest	h	1	Milwaukee WI
+Hampton Inn Minneapolis	h	1	Shakopee MN
+Hampton Inn Minneapolis Bloomington West	h	1	Bloomington MN
+Hampton Inn Minneapolis Burnsville	h	1	Burnsville MN
+Hampton Inn Minneapolis/Eagan	h	1	Eagan MN
+Hampton Inn Minneapolis Northwest Maple Grove	h	1	Maple Grove MN
+Hampton Inn Minneapolis NW Maple Grove	h	1	Maple Grove MN
+Hampton Inn Missoula	h	1	Missoula MT
+Hampton Inn Mitchell	h	1	Mitchell SD
+Hampton Inn Moab	h	1	Moab UT
+Hampton Inn Mobile East Bay Daphne	h	1	Daphne AL
+Hampton Inn Mobile I-10	h	1	Mobile AL
+Hampton Inn Monahans	h	1	Monahans TX
+Hampton Inn Monterey	h	1	Monterey CA
+Hampton Inn Montrose	h	1	Montrose CO
+Hampton Inn Morehead	h	1	Morehead KY
+Hampton Inn Morehead City	h	1	Morehead City NC
+Hampton Inn Morgan Hill	h	1	Morgan Hill CA
+Hampton Inn Morganton	h	1	Morganton NC
+Hampton Inn Morgantown	h	1	Morgantown WV
+Hampton Inn Morristown	h	1	Morristown TN
+Hampton Inn Moultrie	h	1	Moultrie GA
+Hampton Inn Mountain Home	h	1	Mountain Home AR
+Hampton Inn Mount Airy	h	1	Mt Airy NC
+Hampton Inn Mount Dora	h	1	Mt Dora FL
+Hampton Inn Mt. Pleasant	h	1	Mt Pleasant MI
+Hampton Inn Murphy	h	1	Murphy NC
+Hampton Inn Murrells Inlet	h	1	Murrells Inlet SC
+Hampton Inn Muscatine	h	1	Muscatine IA
+Hampton Inn Muskegon	h	1	Norton Shores MI
+Hampton Inn Muskogee	h	1	Muskogee OK
+Hampton Inn Mustang	h	1	Mustang OK
+Hampton Inn Myrtle Beach Broadway at the Beach	h	1	Myrtle Beach SC
+Hampton Inn Myrtle Beach Northwood	h	1	Myrtle Beach SC
+Hampton Inn Myrtle Beach West	h	1	Myrtle Beach SC
+Hampton Inn Nanuet	h	1	Clarkstown NY
+Hampton Inn Naples	h	1	Naples FL
+Hampton Inn Naples-Central	h	1	Naples FL
+Hampton Inn Naples-I-75	h	1	Naples FL
+Hampton Inn Nashua	h	1	Nashua NH
+Hampton Inn Nashville/brentwood-i-65s	h	1	Brentwood TN
+Hampton Inn Nashville-i-24 Hickory Hollow	h	1	Antioch TN
+Hampton Inn Nashville Vanderbilt	h	1	Nashville TN
+Hampton Inn Natchitoches	h	1	Natchitoches LA
+Hampton Inn Needles Colorado River	h	1	Needles CA
+Hampton Inn Neptune/Wall	h	1	Neptune City NJ
+Hampton Inn New Albany	h	1	New Albany MS
+Hampton Inn New Albany Louisville West	h	1	New Albany IN
+Hampton Inn Newark Airport	h	1	Newark NJ
+Hampton Inn New Bedford Fairhaven	h	1	Fairhaven MA
+Hampton Inn New Bern	h	1	New Bern NC
+Hampton Inn Newberry Opera House	h	1	Newberry SC
+Hampton Inn-Newburgh West Point	h	1	Newburgh NY
+Hampton Inn Newcomerstown	h	1	Newcomerstown OH
+Hampton Inn New Orleans French Quarter Market Area	h	1	New Orleans LA
+Hampton Inn New Orleans Six Flags	h	1	New Orleans LA
+Hampton Inn New Orleans St. Charles Avenue Garden District	h	1	New Orleans LA
+Hampton Inn New Philadelphia	h	1	New Philadelphia OH
+Hampton Inn Newport	h	1	Newport TN
+Hampton Inn Newport News Yorktown	h	1	Newport News VA
+Hampton Inn New Smyrna Beach	h	1	New Smyrna Beach FL
+Hampton Inn New York	h	1	East Elmhurst NY
+Hampton Inn Niagara Falls	h	1	Niagara Falls NY
+Hampton Inn Niceville Eglin Air Force Base	h	1	Niceville FL
+Hampton Inn Nicholasville Brannon Crossing	h	1	Nicholasville KY
+Hampton Inn Niles	h	1	Niles MI
+Hampton Inn Norco-Corona-Eastvale	h	1	Norco CA
+Hampton Inn Norcross	h	1	Norcross GA
+Hampton Inn Norfolk	h	1	Norfolk NE
+Hampton Inn Norfolk Chesapeake	h	1	Chesapeake VA
+Hampton Inn Norfolk-Naval Base	h	1	Norfolk VA
+Hampton Inn Norfolk Virginia Beach	h	1	Virginia Beach VA
+Hampton Inn Norman	h	1	Norman OK
+Hampton Inn North Brunswick New Brunswick	h	1	North Brunswick NJ
+Hampton Inn North Little Rock McCain Mall	h	1	North Little Rock AR
+Hampton Inn North Myrtle Beach-harbourgate	h	1	North Myrtle Beach SC
+Hampton Inn North Platte	h	1	North Platte NE
+Hampton Inn North Sioux City	h	1	North Sioux City SD
+Hampton Inn Northwest Oklahoma City	h	1	Oklahoma City OK
+Hampton Inn Norton	h	1	Norton VA
+Hampton Inn Norwich	h	1	Norwich CT
+Hampton Inn NY-JFK	h	1	New York NY
+Hampton Inn Oak Grove Fort Campbell	h	1	Oak Grove KY
+Hampton Inn Oakhurst-Yosemite	h	1	Oakhurst CA
+Hampton Inn Oakland Downtown City Center	h	1	Oakland CA
+Hampton Inn Oakland-Hayward	h	1	Hayward CA
+Hampton Inn Oak Ridge Knoxville	h	1	Oak Ridge TN
+Hampton Inn Oceanfront South Virginia Beach	h	1	Virginia Beach VA
+Hampton Inn Odessa Trinity	h	1	Odessa FL
+Hampton Inn O'Fallon	h	1	O'Fallon IL
+Hampton Inn of Franklin, Kentucky	h	1	Franklin KY
+Hampton Inn Ogallala	h	1	Ogallala NE
+Hampton Inn Okeechobee	h	1	Okeechobee FL
+Hampton Inn Oklahoma City-I-40 E. (Tinker Air Force Base)	h	1	Midwest City OK
+Hampton Inn Oklahoma City Northeast	h	1	Oklahoma City OK
+Hampton Inn Olathe	h	1	Olathe KS
+Hampton Inn Old Bridge	h	1	Old Bridge NJ
+Hampton Inn, Olean	h	1	Olean NY
+Hampton Inn Olive Branch	h	1	Olive Branch MS
+Hampton Inn Omaha Airport	h	1	Carter Lake IA
+Hampton Inn Omaha Midtown Aksarben Area	h	1	Omaha NE
+Hampton Inn Omaha/West Dodge Road (Old Mill)	h	1	Omaha NE
+Hampton Inn Omaha West-Lakeside	h	1	Omaha NE
+Hampton Inn Oneonta	h	1	Oneonta NY
+Hampton Inn Opelousas	h	1	Opelousas LA
+Hampton Inn Orange	h	1	Orange TX
+Hampton Inn Orange City	h	1	Orange City IA
+Hampton Inn Orlando-International Airport	h	1	Orlando FL
+Hampton Inn Orlando International Drive/Convention Center	h	1	Orlando FL
+Hampton Inn Orlando Lake Buena Vista	h	1	Orlando FL
+Hampton Inn Orlando Maingate South	h	1	Davenport FL
+Hampton Inn Orlando Near Universal Blvd International Dr	h	1	Orlando FL
+Hampton Inn Orlando Southeast Nona	h	1	Orlando FL
+Hampton Inn Ottawa	h	1	Ottawa IL
+Hampton Inn Ottumwa	h	1	Ottumwa IA
+Hampton Inn Owego	h	1	Owego NY
+Hampton Inn Owensboro South	h	1	Owensboro KY
+Hampton Inn Oxford	h	1	Oxford ME
+Hampton Inn Oxford Conference Center	h	1	Oxford MS
+Hampton Inn Oxford/Miami University Area	h	1	Oxford OH
+Hampton Inn Oxford West	h	1	Oxford MS
+Hampton Inn Ozark	h	1	Ozark AL
+Hampton Inn Ozona	h	1	Ozona TX
+Hampton Inn - Paddock Bar	d	1	Louisville KY
+Hampton Inn Palatka	h	1	Palatka FL
+Hampton Inn Palm Beach Gardens	h	1	Palm Beach Gardens FL
+Hampton Inn Pampa	h	1	Pampa TX
+Hampton Inn Paragould	h	1	Paragould AR
+Hampton Inn Paramus	h	1	Paramus NJ
+Hampton Inn Parker	h	1	Parker AZ
+Hampton Inn Parkersburg	h	1	Mineral Wells WV
+Hampton Inn Parking	t	1	Tucson AZ
+Hampton Inn Parsippany	h	1	Parsippany NJ
+Hampton Inn Patriots Point	h	1	Mt Pleasant SC
+Hampton Inn Patterson	h	1	Patterson CA
+Hampton Inn Pawleys Island	h	1	Pawleys Island SC
+Hampton Inn Pawtucket	h	1	Pawtucket RI
+Hampton Inn Peachtree Corners	h	1	Peachtree Corners GA
+Hampton Inn Pecos	h	1	Pecos TX
+Hampton Inn Pell City	h	1	Pell City AL
+Hampton Inn Pendleton	h	1	Pendleton OR
+Hampton Inn Pennsville	h	1	Pennsville NJ
+Hampton Inn Penn Yan	h	1	Penn Yan NY
+Hampton Inn Pensacola Airport	h	1	Pensacola FL
+Hampton Inn Peoria-east At The River Boat Crossing	h	1	East Peoria IL
+Hampton Inn Petaluma	h	1	Petaluma CA
+Hampton Inn Petersburg Southpark Mall	h	1	Colonial Heights VA
+Hampton Inn Philadelphia Center City-Convention Center	h	1	Philadelphia PA
+Hampton Inn Philadelphia/King of Prussia (Valley Forge)	h	1	King of Prussia PA
+Hampton Inn Philadelphia/Plymouth Meeting	h	1	Plymouth Meeting PA
+Hampton Inn Philadelphia/Voorhees	h	1	Voorhees NJ
+Hampton Inn Philadelphia/Willow Grove	h	1	Upper Moreland Twp PA
+Hampton Inn Phoenix-Airport North	h	1	Phoenix AZ
+Hampton Inn Phoenix Anthem	h	1	Phoenix AZ
+Hampton Inn Phoenix Biltmore	h	1	Phoenix AZ
+Hampton Inn Phoenix Chandler	h	1	Chandler AZ
+Hampton Inn Phoenix-midtown-downtown Area	h	1	Phoenix AZ
+Hampton Inn - Phoenix/Scottsdale Fitness Center	o	1	Scottsdale AZ
+Hampton Inn Pickwick Dam at Shiloh Falls	h	1	Counce TN
+Hampton Inn Pigeon Forge	h	1	Pigeon Forge TN
+Hampton Inn Pikeville	h	1	Pikeville KY
+Hampton Inn Pine Grove	h	1	Pine Grove PA
+Hampton Inn Pittsburgh-Airport	h	1	Moon Township PA
+Hampton Inn Pittsburgh Area Beaver Valley Center Township	h	1	Monaca PA
+Hampton Inn Pittsburgh-Bridgeville	h	1	Bridgeville PA
+Hampton Inn Pittsburgh Greentree	h	1	Pittsburgh PA
+Hampton Inn Pittsburgh-Mcknight Rd	h	1	Pittsburgh PA
+Hampton Inn Pittsburgh/West Mifflin	h	1	Pittsburgh PA
+Hampton Inn Pittsburgh Wexford Sewickley	h	1	Franklin Park PA
+Hampton Inn Plant City	h	1	Plant City FL
+Hampton Inn Pleasanton	h	1	Pleasanton TX
+Hampton Inn Pleasant View	h	1	Pleasant View TN
+Hampton Inn Plover-Stevens Point	h	1	Plover WI
+Hampton Inn Pontiac	h	1	Pontiac IL
+Hampton Inn Poplar Bluff	h	1	Poplar Bluff MO
+Hampton Inn Portage	h	1	Portage IN
+Hampton Inn Port Charlotte	h	1	Punta Gorda FL
+Hampton Inn Port Huron	h	1	Port Huron MI
+Hampton Inn Portland Downtown - Waterfront	h	1	Portland ME
+Hampton Inn Portland East	h	1	Portland OR
+Hampton Inn Portsmouth Central	h	1	Portsmouth NH
+Hampton Inn Potomac Mills	h	1	Woodbridge VA
+Hampton Inn Potsdam	h	1	Potsdam NY
+Hampton Inn Prescott	h	1	Prescott AZ
+Hampton Inn Presque Isle	h	1	Presque Isle ME
+Hampton Inn Provo	h	1	Provo UT
+Hampton Inn Pulaski	h	1	Pulaski TN
+Hampton Inn Pullman	h	1	Pullman WA
+Hampton Inn Quakertown	h	1	Milford Twp PA
+Hampton Inn Queen Creek	h	1	Queen Creek AZ
+Hampton Inn Quincy	h	1	Quincy FL
+Hampton Inn Raleigh	h	1	Wake Forest NC
+Hampton Inn Raleigh Capital Boulevard North	h	1	Raleigh NC
+Hampton Inn Raleigh-Cary	h	1	Cary NC
+Hampton Inn Raleigh Cary RTP	h	1	Cary NC
+Hampton Inn Raleigh/Clayton	h	1	Garner NC
+Hampton Inn Raleigh Clayton I-40 Garner	h	1	Garner NC
+Hampton Inn Raleigh Durham Airport	h	1	Morrisville NC
+Hampton Inn Raleigh Garner	h	1	Garner NC
+Hampton Inn Rapid City	h	1	Rapid City SD
+Hampton Inn Rawlins	h	1	Rawlins WY
+Hampton Inn Raynham-Taunton	h	1	Raynham MA
+Hampton Inn Rehoboth Beach	h	1	Rehoboth Beach DE
+Hampton Inn Richland	h	1	Richland MS
+Hampton Inn Richland Tri-Cities	h	1	Richland WA
+Hampton Inn Richmond	h	1	Richmond KY
+Hampton Inn Richmond Airport	h	1	Sandston VA
+Hampton Inn Richmond Hill Ga	h	1	Richmond Hill SC
+Hampton Inn Richmond Mechanicsville	h	1	Mechanicsville VA
+Hampton Inn Richmond Midlothian Turnpike	h	1	Richmond VA
+Hampton Inn Richmond - South	h	1	Richmond VA
+Hampton Inn Richmond West Innsbrook	h	1	Glen Allen VA
+Hampton Inn Ridgefield Park	h	1	Ridgefield Park NJ
+Hampton Inn Ringgold Ft Oglethorpe	h	1	Ringgold GA
+Hampton Inn Riverside Downtown	h	1	Riverside CA
+Hampton Inn Riverside March Air Reserve Base	h	1	March Air Reserve Base CA
+Hampton Inn Roanoke	h	1	Roanoke VA
+Hampton Inn Roanoke Rapids	h	1	Roanoke Rapids NC
+Hampton Inn Rochester-Greece	h	1	Rochester NY
+Hampton Inn Rochester Irondequoit	h	1	Rochester NY
+Hampton Inn Rochester Penfield	h	1	Penfield NY
+Hampton Inn Rochester South	h	1	Rochester MN
+Hampton Inn Rochester Webster	h	1	Webster NY
+Hampton Inn Rockford	h	1	Rockford IL
+Hampton Inn Rock Hill	h	1	Rock Hill SC
+Hampton Inn Rock Springs	h	1	Rock Springs WY
+Hampton Inn Rocky Mount	h	1	Rocky Mount NC
+Hampton Inn Rolla	h	1	Rolla MO
+Hampton Inn Rome	h	1	Rome NY
+Hampton Inn Round Rock	h	1	Round Rock TX
+Hampton Inn Roxboro	h	1	Roxboro NC
+Hampton Inn Russellville	h	1	Russellville AR
+Hampton Inn Ruston	h	1	Ruston LA
+Hampton Inn Rutland	h	1	Rutland VT
+Hampton Inn Saco/Biddeford	h	1	Saco ME
+Hampton Inn Sacramento Rancho Cordova	h	1	Rancho Cordova CA
+Hampton Inn Salem	h	1	Salem VA
+Hampton Inn Salem Boston	h	1	Salem MA
+Hampton Inn Salt Lake City	h	1	Sandy UT
+Hampton Inn Salt Lake City Central	h	1	Salt Lake City UT
+Hampton Inn Salt Lake City Cottonwood	h	1	Holladay UT
+Hampton Inn Salt Lake City North	h	1	Woods Cross UT
+Hampton Inn San Angelo	h	1	San Angelo TX
+Hampton Inn San Antonio Downtown	h	1	San Antonio TX
+Hampton Inn San Antonio Lackland AFB SeaWorld	h	1	San Antonio TX
+Hampton Inn San Antonio Stone Oak	h	1	San Antonio TX
+Hampton Inn San Diego/del Mar	h	1	San Diego CA
+Hampton Inn San Diego Downtown	h	1	San Diego CA
+Hampton Inn San Diego Kearny Mesa	h	1	San Diego CA
+Hampton Inn San Diego/mission Valley	h	1	San Diego CA
+Hampton Inn Sanford	h	1	Sanford NC
+Hampton Inn San Francisco Airport	h	1	South San Francisco CA
+Hampton Inn San Francisco Daly City	h	1	Daly City CA
+Hampton Inn San Francisco Downtown Convention Center	h	1	San Francisco CA
+Hampton Inn San Jose Cherry Ave	h	1	San Jose CA
+Hampton Inn San Marcos	h	1	San Marcos CA
+Hampton Inn Santa Ana Fitness Center	o	1	Irvine CA
+Hampton Inn Santa Barbara/Goleta	h	1	Goleta CA
+Hampton Inn Santa Clarita-Valencia	h	1	Santa Clarita CA
+Hampton Inn Santa Cruz	h	1	Santa Cruz CA
+Hampton Inn Santa Cruz West	h	1	Santa Cruz CA
+Hampton Inn Santa Fe	h	1	Santa Fe NM
+Hampton Inn Santa Fe South	h	1	Santa Fe NM
+Hampton Inn Santa Rosa	h	1	Santa Rosa NM
+Hampton Inn Santee	h	1	Santee SC
+Hampton Inn Sarasota I 75 Bee Ridge	h	1	Sarasota FL
+Hampton Inn Sault Ste Marie	h	1	Sault Ste Marie MI
+Hampton Inn Savannah Historic District	h	1	Savannah GA
+Hampton Inn Savannah - I-95 North	h	1	Port Wentworth GA
+Hampton Inn Savannah I 95 Richmond Hill	h	1	Richmond Hill GA
+Hampton Inn Sayre	h	1	Sayre PA
+Hampton Inn Schenectady Downtown	h	1	Schenectady NY
+Hampton Inn Scranton At Montage Mountain	h	1	Scranton PA
+Hampton Inn Seaford	h	1	Seaford DE
+Hampton Inn Searcy	h	1	Searcy AR
+Hampton Inn Seattle Airport	h	1	Seatac WA
+Hampton Inn Secaucus (Meadowlands Area)	h	1	Secaucus NJ
+Hampton Inn Sedalia	h	1	Sedalia MO
+Hampton Inn Sedona	h	1	Sedona AZ
+Hampton Inn Seekonk	h	1	Seekonk MA
+Hampton Inn Seguin	h	1	Seguin TX
+Hampton Inn Selinsgrove	h	1	Shamokin Dam PA
+Hampton Inn Selinsgrove/Shamokin Dam	h	1	Shamokin Dam PA
+Hampton Inn Seneca Falls	h	1	Seneca Falls NY
+Hampton Inn Sevierville	h	1	Sevierville TN
+Hampton Inn Seymour	h	1	Seymour IN
+Hampton Inn Shawnee	h	1	Shawnee OK
+Hampton Inn Shelbyville	h	1	Shelbyville IN
+Hampton Inn Shelton	h	1	Shelton CT
+Hampton Inn Sheridan	h	1	Sheridan WY
+Hampton Inn Sherwood Portland	h	1	Sherwood OR
+Hampton Inn Shreveport Airport	h	1	Shreveport LA
+Hampton Inn Shreveport/Bossier City I-20	h	1	Bossier City LA
+Hampton Inn Shrewsbury	h	1	New Freedom PA
+Hampton Inn Sierra Vista	h	1	Sierra Vista AZ
+Hampton Inn Sikeston	h	1	Sikeston MO
+Hampton Inn Siloam Springs	h	1	Siloam Springs AR
+Hampton Inn Simpsonville	h	1	Simpsonville KY
+Hampton Inn Sioux Falls	h	1	Sioux Falls SD
+Hampton Inn SLC/Murray	h	1	Salt Lake City UT
+Hampton Inn Slidell	h	1	Slidell LA
+Hampton Inn Smithfield Selma	h	1	Smithfield NC
+Hampton Inn Sneads Ferry North Topsail Beach	h	1	Sneads Ferry NC
+Hampton Inn Snyder	h	1	Snyder TX
+Hampton Inn Southcenter	h	1	Tukwila WA
+Hampton Inn Southfield West Bloomfield	h	1	West Bloomfield MI
+Hampton Inn South Haven	h	1	South Haven MI
+Hampton Inn South Hill	h	1	South Hill VA
+Hampton Inn South Kingstown	h	1	South Kingstown RI
+Hampton Inn South Plainfield Piscataway	h	1	South Plainfield NJ
+Hampton Inn Southport	h	1	Southport NC
+Hampton Inn Spartanburg North	h	1	Spartanburg SC
+Hampton Inn Spartanburg-North I-85	h	1	Spartanburg SC
+Hampton Inn Spearfish	h	1	Spearfish SD
+Hampton Inn Spicer Green Lake	h	1	Spicer MN
+Hampton Inn Spokane	h	1	Spokane WA
+Hampton Inn Springfield, IL	h	1	Springfield IL
+Hampton Inn Spring Lake	h	1	Spring Lake NC
+Hampton Inn Stafford/quantico & Conference Center	h	1	Stafford VA
+Hampton Inn St. Albans	h	1	St Albans VT
+Hampton Inn Starkville Mississippi State University	h	1	Starkville MS
+Hampton Inn State College	h	1	State College PA
+Hampton Inn Statesboro	h	1	Statesboro GA
+Hampton Inn Statesville	h	1	Statesville NC
+Hampton Inn St. Augustine Beach	h	1	St Augustine FL
+Hampton Inn St. Augustine Historic District	h	1	St Augustine FL
+Hampton Inn St. Augustine I-95	h	1	St Augustine FL
+Hampton Inn Staunton	h	1	Staunton VA
+Hampton Inn St. Charles	h	1	St Charles MO
+Hampton Inn St. Clairsville OH	h	1	St Clairsville OH
+Hampton Inn Steubenville	h	1	Steubenville OH
+Hampton Inn-Stevensville	h	1	Stevensville MI
+Hampton Inn St. George	h	1	St George UT
+Hampton Inn St Ignace Lakefront Mackinac	h	1	St Ignace MI
+Hampton Inn St. Joseph	h	1	St Joseph MO
+Hampton Inn St. Louis/chesterfield	h	1	Chesterfield MO
+Hampton Inn St. Louis - Columbia	h	1	Columbia IL
+Hampton Inn St. Louis Downtown	h	1	St Louis MO
+Hampton Inn St. Louis Southwest	h	1	Valley Park MO
+Hampton Inn St. Louis Wentzville	h	1	Wentzville MO
+Hampton Inn St. Louis Westport	h	1	Maryland Heights MO
+Hampton Inn Stockton	h	1	Stockton CA
+Hampton Inn Stony Creek	h	1	Stony Creek VA
+Hampton Inn Stow	h	1	Stow OH
+Hampton Inn St. Robert/Ft. Leonard Wood	h	1	St Robert MO
+Hampton Inn Stroudsburg/Poconos	h	1	Stroudsburg PA
+Hampton Inn Sturbridge	h	1	Sturbridge MA
+Hampton Inn Sturgis-Lagrange Area	h	1	Sturgis MI
+Hampton Inn Suffolk	h	1	Suffolk VA
+Hampton Inn & Suites Aberdeen	h	1	Aberdeen SD
+Hampton Inn & Suites Adairsville Calhoun Area	h	1	Adairsville GA
+Hampton Inn & Suites Adrian	h	1	Adrian MI
+Hampton Inn & Suites Alachua	h	1	Alachua FL
+Hampton Inn & Suites Albany	h	1	East Greenbush NY
+Hampton Inn & Suites Albany Airport	h	1	Latham NY
+Hampton Inn & Suites Albany At Albany Mall	h	1	Albany GA
+Hampton Inn & Suites Alexandria Old Town Area South	h	1	Alexandria VA
+Hampton Inn & Suites Alexandria South	h	1	Alexandria LA
+Hampton Inn & Suites Alliance	h	1	Alliance OH
+Hampton Inn & Suites Alpharetta	h	1	Alpharetta GA
+Hampton Inn & Suites Alpharetta Roswell	h	1	Alpharetta GA
+Hampton Inn & Suites Amelia Island-Historic Harbor Front	h	1	Fernandina Beach FL
+Hampton Inn & Suites Anaheim Garden Grove	h	1	Garden Grove CA
+Hampton Inn & Suites Ankeny	h	1	Ankeny IA
+Hampton Inn & Suites Annapolis	h	1	Annapolis MD
+Hampton Inn & Suites Arcata	h	1	Arcata CA
+Hampton Inn & Suites Ardmore	h	1	Ardmore OK
+Hampton Inn & Suites Arlington Crystal City	h	1	Arlington VA
+Hampton Inn & Suites Artesia	h	1	Artesia NM
+Hampton Inn & Suites Arundel Mills	h	1	Hanover MD
+Hampton Inn & Suites Arundel Mills/Baltimore	h	1	Hanover MD
+Hampton Inn & Suites Asheville Airport	h	1	Fletcher NC
+Hampton Inn & Suites Asheville Biltmore Area	h	1	Asheville NC
+Hampton Inn & Suites Ashland	h	1	Ashland OH
+Hampton Inn & Suites Athens-i-65 (huntsville Area)	h	1	Athens AL
+Hampton Inn & Suites Atlanta Airport North	h	1	East Point GA
+Hampton Inn & Suites Atlanta Decatur	h	1	Decatur GA
+Hampton Inn & Suites Atlanta Duluth	h	1	Duluth GA
+Hampton Inn & Suites Atlanta Midtown	h	1	Atlanta GA
+Hampton Inn & Suites Atlanta Perimeter Dunwoody	h	1	Atlanta GA
+Hampton Inn & Suites at Wisconsin Dells	h	1	Lake Delton WI
+Hampton Inn & Suites Augusta Washington Road	h	1	Augusta GA
+Hampton Inn & Suites Augusta West	h	1	Augusta GA
+Hampton Inn & Suites Aurora	h	1	Aurora IL
+Hampton Inn & Suites Austin	h	1	Austin TX
+Hampton Inn & Suites Austin-Airport	h	1	Austin TX
+Hampton Inn & Suites Austin South	h	1	Buda TX
+Hampton Inn & Suites Bakersfield	h	1	Bakersfield CA
+Hampton Inn & Suites Baltimore/Aberdeen	h	1	Aberdeen MD
+Hampton Inn & Suites Baltimore Inner Harbor	h	1	Baltimore MD
+Hampton Inn & Suites Baltimore Woodlawn	h	1	Windsor Mill MD
+Hampton Inn & Suites Banning-Beaumont	h	1	Banning CA
+Hampton Inn & Suites Baton Rouge Downtown	h	1	Baton Rouge LA
+Hampton Inn & Suites Baton Rouge/Port Allen	h	1	Port Allen LA
+Hampton Inn & Suites Bellevue Downtown	h	1	Bellevue WA
+Hampton Inn & Suites Bemidji	h	1	Bemidji MN
+Hampton Inn & Suites Bethlehem	h	1	Bethlehem PA
+Hampton Inn & Suites Billings West I-90	h	1	Billings MT
+Hampton Inn & Suites Binghamton/vestal	h	1	Vestal NY
+Hampton Inn & Suites Birmingham 280 East Eagle Point	h	1	Birmingham AL
+Hampton Inn & Suites Birmingham East Irondale	h	1	Irondale AL
+Hampton Inn & Suites Blairsville	h	1	Blairsville PA
+Hampton Inn & Suites Bloomington-Normal	h	1	Normal IL
+Hampton Inn & Suites Bluffton-Sun City	h	1	Bluffton GA
+Hampton Inn & Suites Blythe	h	1	Blythe CA
+Hampton Inn & Suites Boerne	h	1	Boerne TX
+Hampton Inn & Suites Boise/Nampa	h	1	Nampa ID
+Hampton Inn & Suites Boise Spectrum	h	1	Boise ID
+Hampton Inn & Suites Bolingbrook	h	1	Bolingbrook IL
+Hampton Inn & Suites Boone	h	1	Boone NC
+Hampton Inn & Suites- Borger	h	1	Borger TX
+Hampton Inn & Suites Boynton Beach	h	1	Boynton Beach FL
+Hampton Inn & Suites Bradenton Downtown Historic District	h	1	Bradenton FL
+Hampton Inn & Suites Braselton	h	1	Braselton GA
+Hampton Inn & Suites breakfast	d	1	Sterling VA
+Hampton Inn & Suites Brenham	h	1	Brenham TX
+Hampton Inn & Suites Bridgeview Chicago	h	1	Bridgeview IL
+Hampton Inn & Suites Bridgewater	h	1	Bridgewater NJ
+Hampton Inn & Suites Brookings	h	1	Brookings SD
+Hampton Inn & Suites Buena Park	h	1	Buena Park CA
+Hampton Inn & Suites-Buffalo	h	1	Buffalo TX
+Hampton Inn & Suites Buffalo Airport	h	1	Cheektowaga NY
+Hampton Inn & Suites by Hilton	h	1	Charlotte NC
+Hampton Inn & Suites by Hilton Alpena	h	1	Alpena MI
+Hampton Inn & Suites by Hilton Amarillo West	h	1	Amarillo TX
+Hampton Inn & Suites by Hilton Austin Downtown	h	1	Austin TX
+Hampton Inn & Suites by Hilton Bakersfield Central	h	1	Bakersfield CA
+Hampton Inn & Suites by Hilton Bardstown	h	1	Bardstown KY
+Hampton Inn & Suites by Hilton Belgrade Bozeman Airport	h	1	Belgrade MT
+Hampton Inn & Suites by Hilton Buckeye Phoenix	h	1	Buckeye AZ
+Hampton Inn & Suites by Hilton Cadillac	h	1	Cadillac MI
+Hampton Inn & Suites by Hilton Cathedral City Palm Springs	h	1	Cathedral City CA
+Hampton Inn & Suites by Hilton Cedar City	h	1	Cedar City UT
+Hampton Inn & Suites by Hilton Chicago Medical District UIC	h	1	Chicago IL
+Hampton Inn & Suites by Hilton Colleyville DFW Airport West	h	1	Colleyville TX
+Hampton Inn & Suites by Hilton Corona	h	1	Corona CA
+Hampton Inn & Suites by Hilton Cottonwood	h	1	Cottonwood AZ
+Hampton Inn & Suites by Hilton Decatur	h	1	Decatur AL
+Hampton Inn & Suites by Hilton Downtown Bozeman	h	1	Bozeman MT
+Hampton Inn & Suites by Hilton Durango Downtown Area	h	1	Durango CO
+Hampton Inn & Suites by Hilton Indianapolis South Greenwood	h	1	Indianapolis IN
+Hampton Inn & Suites by Hilton Irving DFW Airport North	h	1	Irving TX
+Hampton Inn & Suites by Hilton Irving Hwy 183	h	1	Irving TX
+Hampton Inn & Suites by Hilton Kenosha Pleasant Prairie	h	1	Kenosha WI
+Hampton Inn & Suites by Hilton La Grande	h	1	La Grande OR
+Hampton Inn & Suites by Hilton Little Rock Airport	h	1	Little Rock AR
+Hampton Inn & Suites by Hilton Louisville East Oxmoor	h	1	Louisville KY
+Hampton Inn & Suites by Hilton Ludington Michigan	h	1	Ludington MI
+Hampton Inn & Suites by Hilton Marshfield	h	1	Marshfield WI
+Hampton Inn & Suites by Hilton Maui North Shore	h	1	Kahului HI
+Hampton Inn & Suites by Hilton Mesquite	h	1	Mesquite NV
+Hampton Inn & Suites by Hilton New Iberia Avery Island	h	1	New Iberia LA
+Hampton Inn & Suites by Hilton Porter Ranch Los Angeles	h	1	Porter Ranch CA
+Hampton Inn & Suites by Hilton Port Lavaca	h	1	Port Lavaca TX
+Hampton Inn & Suites by Hilton Rochester Downtown	h	1	Rochester NY
+Hampton Inn & Suites by Hilton San Diego SeaWorld	h	1	San Diego CA
+Hampton Inn & Suites by Hilton Shenandoah The Woodlands	h	1	Shenandoah TX
+Hampton Inn & Suites by Hilton Sherman	h	1	Sherman TX
+Hampton Inn & Suites by Hilton Somerset	h	1	Somerset NJ
+Hampton Inn & Suites by Hilton Weatherford	h	1	Weatherford TX
+Hampton Inn & Suites by Hilton West Sacramento	h	1	West Sacramento CA
+Hampton Inn & Suites by Hilton Wheat Ridge Denver West	h	1	Wheat Ridge CO
+Hampton Inn & Suites by Hilton York	h	1	York SC
+Hampton Inn & Suites California University Pittsburgh	h	1	Coal Center PA
+Hampton Inn & Suites Camp Springs	h	1	Suitland MD
+Hampton Inn & Suites Cape Canaveral Cruise Port	h	1	Cape Canaveral FL
+Hampton Inn & Suites Cape Cod West Yarmouth	h	1	West Yarmouth MA
+Hampton Inn & Suites Carlsbad	h	1	Carlsbad NM
+Hampton Inn & Suites Carolina Beach	h	1	Carolina Beach NC
+Hampton Inn & Suites Casper	h	1	Casper WY
+Hampton Inn & Suites Cazenovia	h	1	Cazenovia NY
+Hampton Inn & Suites Cedar Rapids	h	1	Cedar Rapids IA
+Hampton Inn & Suites Chadds Ford	h	1	Glen Mills PA
+Hampton Inn & Suites Chapel Hill-Carrboro/Downtown	h	1	Carrboro NC
+Hampton Inn & Suites Chapel Hill Durham	h	1	Chapel Hill NC
+Hampton Inn & Suites Charleston West Ashley	h	1	Charleston SC
+Hampton Inn & Suites Charlotte	h	1	Charlotte NC
+Hampton Inn & Suites Charlotte Airport	h	1	Charlotte NC
+Hampton Inn & Suites Charlotte Airport Lake Pointe	h	1	Charlotte NC
+Hampton Inn & Suites Charlotte-Arrowood Rd	h	1	Charlotte NC
+Hampton Inn & Suites Charlotte Ballantyne	h	1	Charlotte NC
+Hampton Inn & Suites Charlotte North	h	1	Charlotte NC
+Hampton Inn & Suites Charlotte Steele Creek	h	1	Charlotte NC
+Hampton Inn & Suites Chattanooga/Downtown	h	1	Chattanooga TN
+Hampton Inn & Suites Chattanooga - Hamilton Place	h	1	Chattanooga TN
+Hampton Inn & Suites Chicago Burr Ridge	h	1	Burr Ridge IL
+Hampton Inn & Suites Chicago Deer Park	h	1	Deer Park IL
+Hampton Inn & Suites Chicago/Hoffman Estates	h	1	Hoffman Estates IL
+Hampton Inn & Suites Chicago Libertyville	h	1	Libertyville IL
+Hampton Inn & Suites Chicago Lincolnshire	h	1	Lincolnshire IL
+Hampton Inn & Suites Chicago North Shore Skokie	h	1	Skokie IL
+Hampton Inn & Suites Chicago Southland-Matteson	h	1	Matteson IL
+Hampton Inn & Suites Chicago St. Charles	h	1	St Charles IL
+Hampton Inn & Suites Chicago Waukegan	h	1	Waukegan IL
+Hampton Inn & Suites Childress	h	1	Childress TX
+Hampton Inn & Suites Chillicothe	h	1	Chillicothe OH
+Hampton Inn & Suites Cincinnati Downtown	h	1	Cincinnati OH
+Hampton Inn & Suites Cincinnati / Kenwood	h	1	Cincinnati OH
+Hampton Inn & Suites Cincinnati Liberty Township	h	1	West Chester OH
+Hampton Inn & Suites Cincinnati-union Centre	h	1	West Chester OH
+Hampton Inn & Suites Cincinnati Uptown University Area	h	1	Cincinnati OH
+Hampton Inn Suites Cincinnati West	h	1	Cincinnati OH
+Hampton Inn & Suites Clearwater Beach	h	1	Clearwater Beach FL
+Hampton Inn & Suites Clearwater St. Petersburg Ulmerton Road	h	1	Clearwater FL
+Hampton Inn & Suites Cleburne	h	1	Cleburne TX
+Hampton Inn & Suites Clermont	h	1	Clermont FL
+Hampton Inn & Suites Cleveland-Airport/Middleburg Heights	h	1	Middleburg Heights OH
+Hampton Inn & Suites Cleveland/Independence	h	1	Independence OH
+Hampton Inn & Suites Cleveland-Southeast/Streetsboro	h	1	Streetsboro OH
+Hampton Inn & Suites Clovis Airport North	h	1	Clovis CA
+Hampton Inn & Suites Coconut Creek	h	1	Coconut Creek FL
+Hampton Inn & Suites Colleyville Dfw Airport West	h	1	Colleyville TX
+Hampton Inn & Suites Colorado Springs	h	1	Colorado Springs CO
+Hampton Inn & Suites Colton/San Bernardino	h	1	Colton CA
+Hampton Inn & Suites Columbia	h	1	Columbia MO
+Hampton Inn & Suites Columbia Killian Road	h	1	Columbia SC
+Hampton Inn & Suites Columbia Southeast Ft. Jackson	h	1	Columbia SC
+Hampton Inn & Suites Columbus-Downtown	h	1	Columbus OH
+Hampton Inn & Suites Columbus Polaris	h	1	Columbus OH
+Hampton Inn & Suites Columbus University Area	h	1	Columbus OH
+Hampton Inn & Suites Concord Charlotte	h	1	Concord NC
+Hampton Inn & Suites Conroe I-45 North	h	1	Conroe TX
+Hampton Inn & Suites Conway	h	1	Conway AR
+Hampton Inn & Suites Cordele	h	1	Cordele GA
+Hampton Inn & Suites Corpus Christi	h	1	Corpus Christi TX
+Hampton Inn & Suites Corsicana	h	1	Corsicana TX
+Hampton Inn & Suites Cranberry Pittsburgh	h	1	Cranberry Twp PA
+Hampton Inn & Suites Crawfordsville	h	1	Crawfordsville IN
+Hampton Inn & Suites Culpeper	h	1	Culpeper VA
+Hampton Inn & Suites Dalhart	h	1	Dalhart TX
+Hampton Inn & Suites Dallas-Arlington-South	h	1	Arlington TX
+Hampton Inn & Suites Dallas Downtown	h	1	Dallas TX
+Hampton Inn & Suites Dallas/ft. Worth Airport South	h	1	Fort Worth TX
+Hampton Inn & Suites Dallas I-30 Cockrell Hill	h	1	Dallas TX
+Hampton Inn & Suites Dallas Lewisville Vista Ridge Mall	h	1	Lewisville TX
+Hampton Inn & Suites Dallas Market Center	h	1	Dallas TX
+Hampton Inn & Suites Dallas-Mesquite	h	1	Mesquite TX
+Hampton Inn & Suites Dallas/Plano Central	h	1	Plano TX
+Hampton Inn & Suites Dallas/Plano-East	h	1	Plano TX
+Hampton Inn & Suites Dallas/Richardson	h	1	Richardson TX
+Hampton Inn & Suites Denton	h	1	Denton TX
+Hampton Inn & Suites Denver Cherry Creek	h	1	Glendale CO
+Hampton Inn & Suites Denver Downtown Convention Center	h	1	Denver CO
+Hampton Inn & Suites Denver/Highlands Ranch	h	1	Littleton CO
+Hampton Inn & Suites Denver Tech Center	h	1	Denver CO
+Hampton Inn & Suites Destin	h	1	Destin FL
+Hampton Inn & Suites Destin-Sandestin Area	h	1	Destin FL
+Hampton Inn & Suites Detroit/chesterfield Township	h	1	Chesterfield MI
+Hampton Inn & Suites Detroit/Sterling Heights	h	1	Sterling Heights MI
+Hampton Inn & Suites Detroit/Troy	h	1	Troy MI
+Hampton Inn & Suites DFW West Hurst	h	1	Hurst TX
+Hampton Inn & Suites D'Iberville	h	1	D'Iberville MS
+Hampton Inn & Suites Dobson	h	1	Dobson NC
+Hampton Inn & Suites Dodge City	h	1	Dodge City KS
+Hampton Inn & Suites Dothan	h	1	Dothan AL
+Hampton Inn & Suites Douglas	h	1	Douglas WY
+Hampton Inn & Suites Downers Grove Chicago	h	1	Downers Grove IL
+Hampton Inn & Suites Downtown St. Paul	h	1	St Paul MN
+Hampton Inn & Suites Dumas	h	1	Dumas TX
+Hampton Inn & Suites Duncanville Dallas	h	1	Duncanville TX
+Hampton Inn & Suites DuPont	h	1	Dupont WA
+Hampton Inn & Suites Durant	h	1	Durant OK
+Hampton Inn & Suites Durham University Medical Center	h	1	Durham NC
+Hampton Inn & Suites Edgewood	h	1	Edgewood MD
+Hampton Inn & Suites Effingham	h	1	Effingham IL
+Hampton Inn & Suites Elk City	h	1	Elk City OK
+Hampton Inn & Suites El Paso Airport	h	1	El Paso TX
+Hampton Inn & Suites El Paso East	h	1	El Paso TX
+Hampton Inn & Suites El Paso West	h	1	El Paso TX
+Hampton Inn & Suites Elyria	h	1	Elyria OH
+Hampton Inn & Suites Enid	h	1	Enid OK
+Hampton Inn & Suites Ephrata	h	1	Ephrata PA
+Hampton Inn & Suites Exeter	h	1	Exeter NH
+Hampton Inn & Suites Exmore	h	1	Exmore VA
+Hampton Inn & Suites Fairbanks	h	1	Fairbanks AK
+Hampton Inn & Suites Fairfield	h	1	Fairfield NJ
+Hampton Inn & Suites Falls Church	h	1	Falls Church VA
+Hampton Inn & Suites Fargo Medical Center	h	1	Fargo ND
+Hampton Inn & Suites Festus	h	1	Festus MO
+Hampton Inn & Suites - Fitness Room	o	1	Bremerton WA
+Hampton Inn & Suites Flagstaff	h	1	Flagstaff AZ
+Hampton Inn & Suites Folsom	h	1	Folsom CA
+Hampton Inn & Suites Fort Myers Colonial Blvd	h	1	Fort Myers FL
+Hampton Inn & Suites Fort Myers Estero FGCU	h	1	Estero FL
+Hampton Inn & Suites Fort Wayne Downtown	h	1	Fort Wayne IN
+Hampton Inn & Suites Fort Worth Downtown	h	1	Fort Worth TX
+Hampton Inn & Suites Fort Worth-Fossil Creek	h	1	Fort Worth TX
+Hampton Inn & Suites Foxborough -Mansfield	h	1	Foxborough MA
+Hampton Inn & Suites Frederick-Fort Detrick	h	1	Frederick MD
+Hampton Inn & Suites Fredericksburg South	h	1	Fredericksburg VA
+Hampton Inn & Suites Fresno-Northwest	h	1	Fresno CA
+Hampton Inn & Suites Ft. Wayne-North	h	1	Fort Wayne IN
+Hampton Inn & Suites Gainesville-Downtown	h	1	Gainesville FL
+Hampton Inn & Suites Galveston	h	1	Galveston TX
+Hampton Inn & Suites Georgetown/Austin North	h	1	Georgetown TX
+Hampton Inn & Suites Gilroy	h	1	Gilroy CA
+Hampton Inn & Suites Glenarden Washington DC	h	1	Glenarden MD
+Hampton Inn & Suites Grand Rapids-airport 28th St	h	1	Grand Rapids MI
+Hampton Inn & Suites Greeley	h	1	Greeley CO
+Hampton Inn & Suites Green River	h	1	Green River WY
+Hampton Inn & Suites Greensboro/Coliseum Area	h	1	Greensboro NC
+Hampton Inn & Suites Greensburg	h	1	Greensburg IN
+Hampton Inn & Suites- Greensburg, IN	h	1	Greensburg IN
+Hampton Inn & Suites Greenville-Downtown-RiverPlace	h	1	Greenville SC
+Hampton Inn & Suites Grenada	h	1	Grenada MS
+Hampton Inn & Suites Gulfport I-10	h	1	Gulfport MS
+Hampton Inn & Suites Guthrie	h	1	Guthrie OK
+Hampton Inn & Suites Gym	o	1	Hummelstown PA
+Hampton Inn & Suites Hammond	h	1	Hammond IN
+Hampton Inn & Suites Harlingen	h	1	Harlingen TX
+Hampton Inn & Suites Harrisburg North	h	1	Harrisburg PA
+Hampton Inn & Suites Hartford/East Hartford	h	1	East Hartford CT
+Hampton Inn & Suites Hartford/Farmington	h	1	Farmington CT
+Hampton Inn & Suites Hartsville	h	1	Hartsville SC
+Hampton Inn & Suites Harvey/New Orleans West Bank	h	1	Harvey LA
+Hampton Inn & Suites Herndon Reston	h	1	Herndon VA
+Hampton Inn & Suites Highland	h	1	Highland CA
+Hampton Inn & Suites Hobbs	h	1	Hobbs NM
+Hampton Inn & Suites Homestead Miami South	h	1	Homestead FL
+Hampton Inn & Suites Hood River	h	1	Hood River OR
+Hampton Inn & Suites Hopkinsville	h	1	Hopkinsville KY
+Hampton Inn & Suites Hotel Valet (SP+ Parking)	t	1	Minneapolis MN
+Hampton Inn & Suites Houston/Atascocita	h	1	Humble TX
+Hampton Inn & Suites Houston-cypress Station	h	1	Houston TX
+Hampton Inn & Suites Houston I-10 West Park Row	h	1	Houston TX
+Hampton Inn & Suites Houston Medical Center Nrg Park	h	1	Houston TX
+Hampton Inn & Suites Houston Sugar Land	h	1	Sugar Land TX
+Hampton Inn & Suites Hudson	h	1	Hudson WI
+Hampton Inn & Suites Huntersville	h	1	Huntersville NC
+Hampton Inn & Suites I-35/Mulvane	h	1	Mulvane KS
+Hampton Inn & Suites Indianapolis Brownsburg	h	1	Brownsburg IN
+Hampton Inn & Suites Indianapolis Fishers	h	1	Fishers IN
+Hampton Inn & Suites Indianapolis Keystone	h	1	Indianapolis IN
+Hampton Inn & Suites Irvine-Orange County Airport	h	1	Irvine CA
+Hampton Inn & Suites Jacksonville	h	1	Jacksonville FL
+Hampton Inn & Suites Jacksonville/Orange Park	h	1	Orange Park FL
+Hampton Inn & Suites Jamestown	h	1	Jamestown NY
+Hampton Inn & Suites Jekyll Island	h	1	Jekyll Island GA
+Hampton Inn & Suites Jennings	h	1	Jennings LA
+Hampton Inn & Suites Kalamazoo - Oshtemo	h	1	Kalamazoo MI
+Hampton Inn & Suites Kansas City Country Club Plaza	h	1	Kansas City MO
+Hampton Inn & Suites Kansas City Downtown Crossroads	h	1	Kansas City MO
+Hampton Inn & Suites Kansas City Merriam	h	1	Merriam KS
+Hampton Inn & Suites Keller Town Center	h	1	Keller TX
+Hampton Inn & Suites Kittery	h	1	Kittery ME
+Hampton Inn & Suites Knightdale Raleigh	h	1	Knightdale NC
+Hampton Inn & Suites-Knoxville/North I-75	h	1	Knoxville TN
+Hampton Inn & Suites Knoxville Papermill Drive	h	1	Knoxville TN
+Hampton Inn & Suites Knoxville-Turkey Creek/Farragut	h	1	Knoxville TN
+Hampton Inn & Suites Kokomo	h	1	Kokomo IN
+Hampton Inn & Suites Lady Lake/the Villages	h	1	Lady Lake FL
+Hampton Inn & Suites Lafayette	h	1	Lafayette LA
+Hampton Inn & Suites Lakeland-South Polk Parkway	h	1	Lakeland FL
+Hampton Inn & Suites Lake Mary	h	1	Lake Mary FL
+Hampton Inn & Suites Lake Placid	h	1	Lake Placid NY
+Hampton Inn & Suites Lake Wales	h	1	Lake Wales FL
+Hampton Inn & Suites Lansing West	h	1	Lansing MI
+Hampton Inn & Suites Largo	h	1	Largo FL
+Hampton Inn & Suites Las Cruces I-10	h	1	Las Cruces NM
+Hampton Inn & Suites Las Cruces I-25	h	1	Las Cruces NM
+Hampton Inn & Suites Las Vegas-Red Rock/Summerlin	h	1	Las Vegas NV
+Hampton Inn & Suites Las Vegas South	h	1	Henderson NV
+Hampton Inn & Suites Lathrop	h	1	Lathrop CA
+Hampton Inn & Suites Laurel	h	1	Laurel MS
+Hampton Inn & Suites Lawton	h	1	Lawton OK
+Hampton Inn & Suites Leesburg	h	1	Leesburg VA
+Hampton Inn & Suites Legacy Park-frisco	h	1	Frisco TX
+Hampton Inn & Suites Lenoir	h	1	Lenoir NC
+Hampton Inn & Suites Lexington Columbia	h	1	Lexington SC
+Hampton Inn & Suites Liberal	h	1	Liberal KS
+Hampton Inn & Suites Lincoln Northeast	h	1	Lincoln NE
+Hampton Inn & Suites Lincoln Northeast/I-80	h	1	Lincoln NE
+Hampton Inn & Suites Lino Lakes	h	1	Lino Lakes MN
+Hampton Inn & Suites Little Rock-Downtown	h	1	Little Rock AR
+Hampton Inn & Suites Lodi	h	1	Lodi CA
+Hampton Inn & Suites Los Angeles Hollywood	h	1	Los Angeles CA
+Hampton Inn & Suites Lubbock University	h	1	Lubbock TX
+Hampton Inn & Suites Lynchburg	h	1	Lynchburg VA
+Hampton Inn & Suites MacClenny	h	1	Macclenny FL
+Hampton Inn & Suites Macon I-475	h	1	Macon GA
+Hampton Inn & Suites Macon I-75 North	h	1	Macon GA
+Hampton Inn & Suites Madera	h	1	Madera CA
+Hampton Inn & Suites Madisonville	h	1	Madisonville KY
+Hampton Inn & Suites Mahwah	h	1	Mahwah NJ
+Hampton Inn & Suites Manchester	h	1	Manchester TN
+Hampton Inn & Suites Manchester-Bedford	h	1	Bedford NH
+Hampton Inn & Suites Manistee Waterfront	h	1	Manistee MI
+Hampton Inn & Suites Mary Esther	h	1	Mary Esther FL
+Hampton Inn & Suites McAllen	h	1	McAllen TX
+Hampton Inn & Suites Mckinney	h	1	McKinney TX
+Hampton Inn & Suites Memphis	h	1	Germantown TN
+Hampton Inn & Suites Memphis-Beale Street	h	1	Memphis TN
+Hampton Inn & Suites Menomonie	h	1	Menomonie WI
+Hampton Inn & Suites Merced	h	1	Merced CA
+Hampton Inn & Suites Miami Airport South Blue Lagoon	h	1	Miami FL
+Hampton Inn & Suites Miami-Doral/Dolphin Mall	h	1	Doral FL
+Hampton Inn & Suites Miami Wynwood Design District	h	1	Miami FL
+Hampton Inn & Suites Michigan City	h	1	Michigan City IN
+Hampton Inn & Suites Middleburg	h	1	Middleburg FL
+Hampton Inn & Suites Middlebury	h	1	Middlebury IN
+Hampton Inn & Suites Milwaukee/Franklin	o	1	Franklin WI
+Hampton Inn & Suites Milwaukee West	h	1	West Allis WI
+Hampton Inn & Suites Minneapolis	h	1	Minneapolis MN
+Hampton Inn & Suites Mishawaka South Bend	h	1	Mishawaka IN
+Hampton Inn & Suites Mission	h	1	Mission TX
+Hampton Inn & Suites Mission Viejo	h	1	Mission Viejo CA
+Hampton Inn & Suites Missouri City, Tx	h	1	Missouri City TX
+Hampton Inn & Suites Mobile Providence Park/Airport	h	1	Mobile AL
+Hampton Inn & Suites Modesto-Salida	h	1	Salida CA
+Hampton Inn & Suites Monroe	h	1	Monroe LA
+Hampton Inn & Suites Montgomery EastChase	h	1	Montgomery AL
+Hampton Inn & Suites Moore	h	1	Moore OK
+Hampton Inn & Suites Morgan City	h	1	Morgan City LA
+Hampton Inn & Suites Mount Joy	h	1	Manheim PA
+Hampton Inn & Suites Mount Joy/Lancaster West	h	1	Manheim PA
+Hampton Inn & Suites Mount Laurel/Moorestown	h	1	Mt Laurel NJ
+Hampton Inn & Suites Mount Pleasant	h	1	Mt Pleasant TX
+Hampton Inn & Suites Muncie	h	1	Muncie IN
+Hampton Inn & Suites Murfreesboro	h	1	Murfreesboro TN
+Hampton Inn & Suites Murrieta Temecula	h	1	Murrieta CA
+Hampton Inn & Suites Mystic	h	1	Mystic CT
+Hampton Inn & Suites Napa	h	1	Napa CA
+Hampton Inn & Suites Nashville-Downtown	h	1	Nashville TN
+Hampton Inn & Suites Nashville Downtown Capitol View	h	1	Nashville TN
+Hampton Inn & Suites Nashville Goodlettsville	h	1	Goodlettsville TN
+Hampton Inn & Suites Nashville Hendersonville	h	1	Hendersonville TN
+Hampton Inn & Suites Nashville North Skyline	h	1	Nashville TN
+Hampton Inn & Suites Nashville-Smyrna	h	1	Smyrna TN
+Hampton Inn & Suites New Albany Columbus	h	1	New Albany OH
+Hampton Inn & Suites Newark Airport Elizabeth	h	1	Elizabeth NJ
+Hampton Inn & Suites Newark-Harrison-Riverwalk	h	1	Harrison NJ
+Hampton Inn & Suites New Hartford	h	1	New Hartford NY
+Hampton Inn & Suites New Haven - South - West Haven	h	1	West Haven CT
+Hampton Inn & Suites New Orleans-Convention Center	h	1	New Orleans LA
+Hampton Inn & Suites Newport/Cincinnati	h	1	Newport KY
+Hampton Inn & Suites Newtown	h	1	Morrisville PA
+Hampton Inn & Suites N. Ft. Worth-Alliance Airport	h	1	Fort Worth TX
+Hampton Inn & Suites Niles/Warren	h	1	Niles OH
+Hampton Inn & Suites Norfolk Airport	h	1	Norfolk VA
+Hampton Inn & Suites Norman Conference Center Area	h	1	Norman OK
+Hampton Inn & Suites North Charleston	h	1	North Charleston SC
+Hampton Inn & Suites North Houston Spring	h	1	Spring TX
+Hampton Inn & Suites North Huntingdon Irwin	h	1	North Huntingdon Twp PA
+Hampton Inn & Suites-North Toledo	h	1	Toledo OH
+Hampton Inn & Suites Ocala	h	1	Ocala FL
+Hampton Inn & Suites Ocala Belleview	h	1	Ocala FL
+Hampton Inn & Suites Ocean City/Bayfront-Convention Center	h	1	Ocean City MD
+Hampton Inn & Suites Ogden	h	1	Ogden UT
+Hampton Inn & Suites Oklahoma City-Bricktown	h	1	Oklahoma City OK
+Hampton Inn & Suites Oklahoma City/Quail Springs	h	1	Oklahoma City OK
+Hampton Inn & Suites Oklahoma City-South	h	1	Oklahoma City OK
+Hampton Inn & Suites Olean	h	1	Olean NY
+Hampton Inn & Suites Olympia	h	1	Olympia WA
+Hampton Inn & Suites Omaha-Downtown	h	1	Omaha NE
+Hampton Inn & Suites Omaha Southwest La Vista	h	1	La Vista NE
+Hampton Inn & Suites Ontario	h	1	Ontario CA
+Hampton Inn & Suites Ontario Rancho Cucamonga	h	1	Rancho Cucamonga CA
+Hampton Inn & Suites Opelika I-85 Auburn Area	h	1	Opelika AL
+Hampton Inn & Suites Orange Beach	h	1	Orange Beach AL
+Hampton Inn & Suites Orangeburg	h	1	Orangeburg SC
+Hampton Inn & Suites Orlando Apopka	h	1	Apopka FL
+Hampton Inn & Suites Orlando Downtown South Medical Center	h	1	Orlando FL
+Hampton Inn & Suites Orlando East UCF Area	h	1	Orlando FL
+Hampton Inn & Suites Orlando-International Dr. North	h	1	Orlando FL
+Hampton Inn & Suites Orlando-John Young Pkwy/S. Park	h	1	Orlando FL
+Hampton Inn & Suites - Orlando-North/Altamonte Springs, FL	h	1	Altamonte Springs FL
+Hampton Inn & Suites Orlando South Lake Buena Vista	h	1	Kissimmee FL
+Hampton Inn & Suites Outer Banks/ Corolla	h	1	Corolla NC
+Hampton Inn & Suites Page	h	1	Page AZ
+Hampton Inn & Suites Palestine	h	1	Palestine TX
+Hampton Inn & Suites Palmdale	h	1	Palmdale CA
+Hampton Inn & Suites Palm Desert	h	1	Palm Desert CA
+Hampton Inn & Suites Panama City Beach-Beachfront	h	1	Panama City Beach FL
+Hampton Inn & Suites Parker	h	1	Parker CO
+Hampton Inn & Suites Parkersburg	h	1	Parkersburg WV
+Hampton Inn & Suites Paso Robles	h	1	Paso Robles CA
+Hampton Inn & Suites Pauls Valley	h	1	Pauls Valley OK
+Hampton Inn & Suites Pekin Peoria Area	h	1	Pekin IL
+Hampton Inn & Suites Pensacola/Gulf Breeze	h	1	Gulf Breeze FL
+Hampton Inn & Suites Pensacola I-10 North	h	1	Pensacola FL
+Hampton Inn & Suites Petoskey	h	1	Petoskey MI
+Hampton Inn & Suites Pharr	h	1	Pharr TX
+Hampton Inn & Suites Phenix City- Columbus Area	h	1	Phenix City AL
+Hampton Inn & Suites Philadelphia/Media	h	1	Media PA
+Hampton Inn & Suites Philadelphia Montgomeryville	h	1	North Wales PA
+Hampton Inn & Suites Philadelphia/Newtown	h	1	Yardley PA
+Hampton Inn & Suites Phoenix	h	1	Phoenix AZ
+Hampton Inn & Suites Phoenix Airport South	h	1	Phoenix AZ
+Hampton Inn & Suites Phoenix Chandler Fashion Center	h	1	Chandler AZ
+Hampton Inn & Suites Phoenix Downtown	h	1	Phoenix AZ
+Hampton Inn & Suites Phoenix East Mesa	h	1	Gilbert AZ
+Hampton Inn & Suites Phoenix-Goodyear	h	1	Goodyear AZ
+Hampton Inn & Suites Phoenix North	h	1	Phoenix AZ
+Hampton Inn & Suites Phoenix/scottsdale On Shea Boulevard	h	1	Scottsdale AZ
+Hampton Inn & Suites Phoenix Surprise	h	1	Surprise AZ
+Hampton Inn & Suites Phoenix Tempe	h	1	Tempe AZ
+Hampton Inn & Suites Pigeon Forge On The Parkway	h	1	Pigeon Forge TN
+Hampton Inn & Suites Pine Bluff	h	1	Pine Bluff AR
+Hampton Inn & Suites Pinedale	h	1	Pinedale WY
+Hampton Inn & Suites Pittsburg	h	1	Pittsburg CA
+Hampton Inn & Suites Pittsburgh Airport South	h	1	Pittsburgh PA
+Hampton Inn & Suites Pittsburgh Downtown	h	1	Pittsburgh PA
+Hampton Inn & Suites Pittsburg Kansas Crossing	h	1	Pittsburg KS
+Hampton Inn & Suites Plymouth	h	1	Plymouth MA
+Hampton Inn & Suites Pocatello	h	1	Pocatello ID
+Hampton Inn & Suites Ponca City	h	1	Ponca City OK
+Hampton Inn & Suites Portland Corpus Christi	h	1	Portland TX
+Hampton Inn & Suites Portland/Hillsboro-Evergreen Park	h	1	Hillsboro OR
+Hampton Inn & Suites Portland Vancouver	h	1	Vancouver WA
+Hampton Inn & Suites Portland West	h	1	Portland ME
+Hampton Inn & Suites Port Lavaca	h	1	Port Lavaca TX
+Hampton Inn & Suites Port Richey	h	1	Port Richey FL
+Hampton Inn & Suites Portsmouth Downtown	h	1	Portsmouth NH
+Hampton Inn & Suites Port St. Lucie, West	h	1	Port St Lucie FL
+Hampton Inn & Suites PrecorUSA Fitness Center	o	1	Chicago IL
+Hampton Inn & Suites Prescott Valley	h	1	Prescott Valley AZ
+Hampton Inn & Suites Providence/Warwick Airport	h	1	Warwick RI
+Hampton Inn & Suites Pryor	h	1	Pryor OK
+Hampton Inn & Suites Pueblo North	h	1	Pueblo CO
+Hampton Inn & Suites Pueblo Southgate	h	1	Pueblo CO
+Hampton Inn & Suites Puyallup	h	1	Puyallup WA
+Hampton Inn & Suites Radcliff Fort Knox	h	1	Radcliff KY
+Hampton Inn & Suites Raleigh/Crabtree Valley	h	1	Raleigh NC
+Hampton Inn & Suites Raleigh Downtown	h	1	Raleigh NC
+Hampton Inn & Suites Raleigh-Durham Airport-Brier Creek	h	1	Raleigh NC
+Hampton Inn & Suites Raleigh Midtown	h	1	Raleigh NC
+Hampton Inn & Suites Rapid City Rushmore	h	1	Rapid City SD
+Hampton Inn & Suites Redding	h	1	Redding CA
+Hampton Inn & Suites Rexburg	h	1	Rexburg ID
+Hampton Inn & Suites Ridgecrest	h	1	Ridgecrest CA
+Hampton Inn & Suites Riverside/corona East	h	1	Riverside CA
+Hampton Inn & Suites Riverton	h	1	Riverton WY
+Hampton Inn & Suites Roanoke	h	1	Roanoke VA
+Hampton Inn & Suites Roanoke Airport	h	1	Roanoke VA
+Hampton Inn & Suites Rochester/Henrietta	h	1	Rochester NY
+Hampton Inn & Suites Rockingham	h	1	Rockingham NC
+Hampton Inn & Suites Rockland	h	1	Thomaston ME
+Hampton Inn & Suites Rockport-Fulton	h	1	Rockport TX
+Hampton Inn & Suites Rockville Centre	h	1	Rockville Centre NY
+Hampton Inn & Suites Rocky Hill Hartford South	h	1	Rocky Hill CT
+Hampton Inn & Suites Roseburg	h	1	Roseburg OR
+Hampton Inn & Suites Rosemont Chicago O'Hare	h	1	Rosemont IL
+Hampton Inn & Suites-Roseville	h	1	Roseville CA
+Hampton Inn & Suites Roswell	h	1	Roswell NM
+Hampton Inn & Suites Ruskin	h	1	Ruskin FL
+Hampton Inn & Suites Sacramento Airport Natomas	h	1	Sacramento CA
+Hampton Inn & Suites Sacramento at CSUS	h	1	Sacramento CA
+Hampton Inn & Suites Sacramento-Elk Grove Laguna I-5	h	1	Elk Grove CA
+Hampton Inn & Suites Salem	h	1	Salem OR
+Hampton Inn & Suites Salida	h	1	Salida CO
+Hampton Inn & Suites San Antonio Airport	h	1	San Antonio TX
+Hampton Inn & Suites San Antonio-Downtown/Market Square	h	1	San Antonio TX
+Hampton Inn & Suites San Antonio/northeast I-35	h	1	San Antonio TX
+Hampton Inn & Suites San Antonio Riverwalk	h	1	San Antonio TX
+Hampton Inn & Suites San Bernardino	h	1	San Bernardino CA
+Hampton Inn & Suites San Clemente	h	1	San Clemente CA
+Hampton Inn & Suites San Diego Airport Liberty Station	h	1	San Diego CA
+Hampton Inn & Suites San Diego Poway	h	1	Poway CA
+Hampton Inn & Suites Sandusky Milan	h	1	Milan OH
+Hampton Inn & Suites San Francisco-Burlingame-Airport South	h	1	Burlingame CA
+Hampton Inn & Suites San Jose Airport	h	1	San Jose CA
+Hampton Inn & Suites - San Mateo	h	1	San Mateo CA
+Hampton Inn & Suites Santa Maria	h	1	Santa Maria CA
+Hampton Inn & Suites Saraland Mobile	h	1	Saraland AL
+Hampton Inn & Suites Sarasota Bradenton Airport	h	1	Sarasota FL
+Hampton Inn & Suites Sarasota/Lakewood Ranch	h	1	University Park FL
+Hampton Inn & Suites Savannah-Airport	h	1	Savannah GA
+Hampton Inn & Suites Savannah - I-95 South - Gateway	h	1	Savannah GA
+Hampton Inn & Suites Savannah/Midtown	h	1	Savannah GA
+Hampton Inn & Suites Scottsbluff Conference Center	h	1	Scottsbluff NE
+Hampton Inn & Suites Seattle	h	1	Federal Way WA
+Hampton Inn & Suites Seattle Kent	h	1	Kent WA
+Hampton Inn & Suites Seattle Woodinville	h	1	Woodinville WA
+Hampton Inn & Suites Selma-San Antonio-Randolph AFB Texas	h	1	Selma TX
+Hampton Inn & Suites Seneca-clemson Area	h	1	Seneca SC
+Hampton Inn & Suites Shelby	h	1	Shelby NC
+Hampton Inn & Suites Silverthorne	h	1	Silverthorne CO
+Hampton Inn & Suites Smithfield	h	1	Smithfield VA
+Hampton Inn & Suites Snellville Atlanta NE	h	1	Snellville GA
+Hampton Inn & Suites South Bend	h	1	South Bend IN
+Hampton Inn & Suites Southern Pines-Pinehurst	h	1	Aberdeen NC
+Hampton Inn & Suites Spokane Downtown-South	h	1	Spokane WA
+Hampton Inn & Suites Springboro/dayton Area South	h	1	Springboro OH
+Hampton Inn & Suites Springdale	h	1	Springdale AR
+Hampton Inn & Suites Springdale/Zion National Park	h	1	Springdale UT
+Hampton Inn & Suites Springfield	h	1	Springfield MO
+Hampton Inn & Suites Springfield Downtown	h	1	Springfield MA
+Hampton Inn & Suites Springfield Southwest	h	1	Springfield IL
+Hampton Inn & Suites Stamford	h	1	Stamford CT
+Hampton Inn & Suites Staten Island	h	1	Staten Island NY
+Hampton Inn & Suites St. Augustine-Vilano Beach	h	1	St Augustine FL
+Hampton Inn & Suites St. Charles Old Town Area	h	1	St Charles MO
+Hampton Inn & Suites Steamboat Springs	h	1	Steamboat Springs CO
+Hampton Inn & Suites St. George SunRiver	h	1	St. George UT
+Hampton Inn & Suites Stillwater	h	1	Stillwater OK
+Hampton Inn & Suites St. Louis	h	1	St Louis MO
+Hampton Inn & Suites St. Louis/chesterfield	h	1	Chesterfield MO
+Hampton Inn & Suites St. Paul Oakdale/Woodbury	h	1	Oakdale MN
+Hampton Inn & Suites St. Petersburg/downtown	h	1	St Petersburg FL
+Hampton Inn & Suites Stroud	h	1	Stroud OK
+Hampton Inn & Suites Stroudsburg Pocono Mountains	h	1	Stroudsburg PA
+Hampton Inn & Suites Stuart-north	h	1	Stuart FL
+Hampton Inn & Suites Sunnyvale Silicon Valley	h	1	Sunnyvale CA
+Hampton Inn & Suites Syracuse-North (Airport Area)	h	1	Syracuse NY
+Hampton Inn & Suites Tacoma	h	1	Tacoma WA
+Hampton Inn & Suites Tahoe Truckee	h	1	Truckee CA
+Hampton Inn & Suites Tallahassee Capitol University	h	1	Tallahassee FL
+Hampton Inn & Suites Tampa	h	1	Oldsmar FL
+Hampton Inn & Suites Tampa Airport Avion Park Westshore	h	1	Tampa FL
+Hampton Inn & Suites Tampa Busch Gardens Area	h	1	Tampa FL
+Hampton Inn & Suites Tampa East	h	1	Seffner FL
+Hampton Inn & Suites Tampa Riverview Brandon	h	1	Tampa FL
+Hampton Inn & Suites Tampa-Wesley Chapel	h	1	Wesley Chapel FL
+Hampton Inn & Suites Tampa/Ybor City/Downtown	h	1	Tampa FL
+Hampton Inn & Suites Teaneck Glenpointe	h	1	Teaneck NJ
+Hampton Inn & Suites Temecula	h	1	Temecula CA
+Hampton Inn & Suites The	h	1	Huntsville AL
+Hampton Inn & Suites Thousand Oaks	h	1	Thousand Oaks CA
+Hampton Inn & Suites Tilton	h	1	Tilton NH
+Hampton Inn & Suites Toledo/Westgate	h	1	Toledo OH
+Hampton Inn & Suites Tucson East Williams Center	h	1	Tucson AZ
+Hampton Inn & Suites Tucson Mall	h	1	Tucson AZ
+Hampton Inn & Suites Tucson Marana	h	1	Marana AZ
+Hampton Inn & Suites Tucson Tech Park	h	1	Tucson AZ
+Hampton Inn & Suites Tulsa	h	1	Catoosa OK
+Hampton Inn & Suites Tulsa Central	h	1	Tulsa OK
+Hampton Inn & Suites Tulsa Downtown	h	1	Tulsa OK
+Hampton Inn & Suites Tulsa North	h	1	Owasso OK
+Hampton Inn & Suites Tulsa South-Bixby	h	1	Tulsa OK
+Hampton Inn & Suites Tulsa Tulsa Hills	h	1	Tulsa OK
+Hampton Inn & Suites Tulsa-woodland Hills 71st-memorial	h	1	Tulsa OK
+Hampton Inn & Suites Tupelo/Barnes Crossing	h	1	Tupelo MS
+Hampton Inn & Suites Tyler South	h	1	Tyler TX
+Hampton Inn & Suites Vacaville-napa Valley	h	1	Vacaville CA
+Hampton Inn & Suites Valdosta	h	1	Valdosta GA
+Hampton Inn & Suites Valparaiso	h	1	Valparaiso IN
+Hampton Inn & Suites Venice Bayside South Sarasota	h	1	Venice FL
+Hampton Inn & Suites Vicksburg	h	1	Vicksburg MS
+Hampton Inn & Suites Waco-South	h	1	Woodway TX
+Hampton Inn & Suites Warren	h	1	Warren PA
+Hampton Inn & Suites Washington DC North Gaithersburg	h	1	Gaithersburg MD
+Hampton Inn & Suites Washington Dulles International Airport	h	1	Sterling VA
+Hampton Inn & Suites Waterloo Cedar Valley	h	1	Waterloo IA
+Hampton Inn & Suites Watsonville	h	1	Watsonville CA
+Hampton Inn & Suites Waxahachie	h	1	Waxahachie TX
+Hampton Inn & Suites Wellington	h	1	Wellington FL
+Hampton Inn & Suites Wells	h	1	Wells NV
+Hampton Inn & Suites Wells-Ogunquit	h	1	Wells ME
+Hampton Inn & Suites West Bend	h	1	West Bend WI
+Hampton Inn & Suites West Little Rock	h	1	Little Rock AR
+Hampton Inn & Suites Whitefish	h	1	Whitefish MT
+Hampton Inn & Suites Wichita/Airport	h	1	Wichita KS
+Hampton Inn & Suites Wiggins	h	1	Wiggins MS
+Hampton Inn & Suites Williamsburg Historic District	h	1	Williamsburg VA
+Hampton Inn & Suites Williamsport-Faxon Exit	h	1	Williamsport PA
+Hampton Inn & Suites Williams towns	h	1	Williamstown KY
+Hampton Inn & Suites Williston	h	1	Williston ND
+Hampton Inn & Suites Wilmington Christiana	h	1	Newark DE
+Hampton Inn & Suites Woodland	h	1	Woodland CA
+Hampton Inn & Suites Woodstock	h	1	Woodstock VA
+Hampton Inn & Suites Woodward	h	1	Woodward OK
+Hampton Inn & Suites Worcester	h	1	Worcester MA
+Hampton Inn & Suites Xenia Dayton	h	1	Xenia OH
+Hampton Inn & Suites Yonkers - Westchester	h	1	Yonkers NY
+Hampton Inn & Suites Youngstown-Canfield	h	1	Canfield OH
+Hampton Inn & Suites Yuba City	h	1	Yuba City CA
+Hampton Inn Sulphur	h	1	Sulphur LA
+Hampton Inn Sulphur Springs	h	1	Sulphur Springs TX
+Hampton Inn Summersville	h	1	Summersville WV
+Hampton Inn Summerville	h	1	Summerville SC
+Hampton Inn Sumter	h	1	Sumter SC
+Hampton Inn Superior Duluth	h	1	Superior WI
+Hampton Inn Swedesboro Nj	h	1	Swedesboro NJ
+Hampton Inn Swedesboro Philadelphia	h	1	Swedesboro NJ
+Hampton Inn Sweetwater	h	1	Sweetwater TX
+Hampton Inn Syracuse Clay	h	1	Liverpool NY
+Hampton Inn Tallahassee-Central	h	1	Tallahassee FL
+Hampton Inn Tamarac Fitness Center	o	1	Tamarac FL
+Hampton Inn Tampa International Airport Westshore	h	1	Tampa FL
+Hampton Inn Tampa Rocky Point Airport	h	1	Tampa FL
+Hampton Inn Tampa Veterans Expressway Airport North	h	1	Tampa FL
+Hampton Inn Taos	h	1	Taos NM
+Hampton Inn Tappahannock	h	1	Tappahannock VA
+Hampton Inn Tejon Ranch	h	1	Arvin CA
+Hampton Inn Temecula	h	1	Temecula CA
+Hampton Inn Temple	h	1	Temple TX
+Hampton Inn Terre Haute	h	1	Terre Haute IN
+Hampton Inn Texarkana Arkansas	h	1	Texarkana AR
+Hampton Inn-Texas City	h	1	Texas City TX
+Hampton Inn Thomasville	h	1	Thomasville GA
+Hampton Inn Thomson	h	1	Thomson GA
+Hampton Inn Tiffin	h	1	Tiffin OH
+Hampton Inn Time Square - Fitness Center	o	1	New York NY
+Hampton Inn Titusville/i-95 Kennedy Space Center	h	1	Titusville FL
+Hampton Inn Toledo Oregon	h	1	Oregon OH
+Hampton Inn Toledo-South/Maumee	h	1	Maumee OH
+Hampton Inn Tomah	h	1	Tomah WI
+Hampton Inn Topeka	h	1	Topeka KS
+Hampton Inn Tracy	h	1	Tracy CA
+Hampton Inn Traverse City	h	1	East Bay Twp MI
+Hampton Inn Tremonton	h	1	Tremonton UT
+Hampton Inn Tropicana	h	1	Las Vegas NV
+Hampton Inn Tucson Airport	h	1	Tucson AZ
+Hampton Inn Tucson Downtown	h	1	Tucson AZ
+Hampton Inn Tullahoma	h	1	Tullahoma TN
+Hampton Inn Tulsa/Broken Arrow	h	1	Broken Arrow OK
+Hampton Inn Tulsa-Sand Springs	h	1	Tulsa OK
+Hampton Inn Tunkhannock	h	1	Tunkhannock PA
+Hampton Inn Turlock	h	1	Turlock CA
+Hampton Inn Turnersville	h	1	Blackwood NJ
+Hampton Inn Tuscaloosa-East	h	1	Tuscaloosa AL
+Hampton Inn Tuscaloosa University	h	1	Tuscaloosa AL
+Hampton Inn Twin Falls	h	1	Twin Falls ID
+Hampton Inn Ukiah	h	1	Ukiah CA
+Hampton Inn Union City	h	1	Union City CA
+Hampton Inn Uniontown	h	1	Uniontown PA
+Hampton Inn Utica	h	1	Utica NY
+Hampton Inn Uvalde	h	1	Uvalde TX
+Hampton Inn Valdosta/Lake Park Area	h	1	Lake Park GA
+Hampton Inn Vallejo	h	1	Vallejo CA
+Hampton Inn Van Buren	h	1	Van Buren AR
+Hampton Inn Van Horn	h	1	Van Horn TX
+Hampton Inn Vernon	h	1	Vernon TX
+Hampton Inn Vero Beach	h	1	Vero Beach FL
+Hampton Inn Verona at Turning Stone	h	1	Verona NY
+Hampton Inn Victoria	h	1	Victoria TX
+Hampton Inn Vidalia	h	1	Vidalia GA
+Hampton Inn Vincennes	h	1	Vincennes IN
+Hampton Inn Virginia Beach Oceanfront	h	1	Virginia Beach VA
+Hampton Inn Virginia Beach Oceanfront North	h	1	Virginia Beach VA
+Hampton Inn Visalia	h	1	Visalia CA
+Hampton Inn Wabash	h	1	Wabash IN
+Hampton Inn Waco	h	1	Waco TX
+Hampton Inn Waldorf	h	1	Waldorf MD
+Hampton Inn Warner Robins	h	1	Warner Robins GA
+Hampton Inn Warrenton	h	1	Warrenton VA
+Hampton Inn Warroad	h	1	Warroad MN
+Hampton Inn Warsaw	h	1	Warsaw IN
+Hampton Inn Washington Court House	h	1	Jeffersonville OH
+Hampton Inn Washington DC NoMa Union Station	h	1	Washington DC
+Hampton Inn Washington Downtown Convention Center	h	1	Washington DC
+Hampton Inn Washington Dulles International Airport South	h	1	Chantilly VA
+Hampton Inn Waterbury	h	1	Waterbury CT
+Hampton Inn Waterbury Gym	o	1	Waterbury CT
+Hampton Inn Waterville	h	1	Waterville ME
+Hampton Inn Wausau	h	1	Wausau WI
+Hampton Inn Waycross	h	1	Waycross GA
+Hampton Inn Waynesboro	h	1	Waynesboro GA
+Hampton Inn Waynesburg	h	1	Waynesburg PA
+Hampton Inn-Weatherford	h	1	Weatherford TX
+Hampton Inn Weslaco	h	1	Weslaco TX
+Hampton Inn West Des Moines Lake Drive	h	1	West Des Moines IA
+Hampton Inn Westfield	h	1	Westfield MA
+Hampton Inn Westfield Indianapolis	h	1	Westfield IN
+Hampton Inn West Monroe	h	1	West Monroe LA
+Hampton Inn Weston Ft. Lauderdale	h	1	Weston FL
+Hampton Inn West Palm Beach Central Airport	h	1	West Palm Beach FL
+Hampton Inn West Palm Beach Florida Turnpike	h	1	West Palm Beach FL
+Hampton Inn West Palm Beach-Lake Worth-Turnpike	h	1	Wellington FL
+Hampton Inn West Plains	h	1	West Plains MO
+Hampton Inn West Springfield	h	1	West Springfield MA
+Hampton Inn West Valley	h	1	West Valley City UT
+Hampton Inn West Wichita Goddard	h	1	Goddard KS
+Hampton Inn Wetumpka	h	1	Wetumpka AL
+Hampton Inn Wheeling	h	1	Wheeling WV
+Hampton Inn White House	h	1	White House TN
+Hampton Inn-White Plains	h	1	Elmsford NY
+Hampton Inn White Plains/Tarrytown	h	1	Elmsford NY
+Hampton Inn White River Junction	h	1	White River Junction VT
+Hampton Inn Wichita-east	h	1	Wichita KS
+Hampton Inn Wichita Falls Sikes Senter Mall	h	1	Wichita Falls TX
+Hampton Inn Wichita Northwest	h	1	Wichita KS
+Hampton Inn Wichita West (Airport Area)	h	1	Wichita KS
+Hampton Inn Wilkesboro	h	1	Wilkesboro NC
+Hampton Inn Wilkesboro Breakfast Buffet	d	1	Wilkesboro NC
+Hampton Inn Williams	h	1	Williams AZ
+Hampton Inn Williamsburg	h	1	Williamsburg KY
+Hampton Inn Williamsburg-Center	h	1	Williamsburg VA
+Hampton Inn Williamsport Downtown	h	1	Williamsport PA
+Hampton Inn Williamston	h	1	Williamston NC
+Hampton Inn Wilmington Downtown	h	1	Wilmington NC
+Hampton Inn Wilmington Medical Park	h	1	Wilmington NC
+Hampton Inn Wilmington-University Area/Smith Creek Station	h	1	Wilmington NC
+Hampton Inn Wilson Downtown	h	1	Wilson GA
+Hampton Inn Winchester	h	1	Winchester KY
+Hampton Inn Winchester N/conference Center	h	1	Winchester VA
+Hampton Inn Winchester North	h	1	Winchester VA
+Hampton Inn Winchester University Mall Area	h	1	Winchester VA
+Hampton Inn Winfield	h	1	Winfield AL
+Hampton Inn Winfield/Teays Valley	h	1	Hurricane WV
+Hampton Inn Winston-Salem Hanes Mall	h	1	Winston-Salem NC
+Hampton Inn Winter Haven	h	1	Winter Haven FL
+Hampton Inn Woodbridge	h	1	Woodbridge NJ
+Hampton Inn Wooster	h	1	Wooster OH
+Hampton Inn Wytheville	h	1	Wytheville VA
+Hampton Inn Yazoo City	h	1	Yazoo City MS
+Hampton Inn Yemassee	h	1	Yemassee SC
+Hampton Inn Yorkville	h	1	Yorkville IL
+Hampton Inn Youngstown Boardman	h	1	Youngstown OH
+Hampton Inn Youngstown North	h	1	Youngstown OH
+Hampton Inn Youngstown-West I-80	h	1	Youngstown OH
+Hampton Inn Yuma	h	1	Yuma AZ
+Hampton Inn Zanesville	h	1	Zanesville OH

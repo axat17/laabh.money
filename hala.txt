@@ -1,0 +1,684 @@
+Halal Munchies	d	30	Brooklyn NY;Bayside NY;Columbus OH
+Halal Cart	d	10	New York NY;Bronx NY;San Francisco CA
+Halal Boyz	d	9	Woodbridge NJ;Hackensack NJ;Highlands TX
+Halal Express	d	9	Jersey City NJ;Lynbrook NY;Linden NJ
+Halal Brothers	d	7	Scranton PA;Silver Spring MD;Philadelphia PA
+Halal Food	d	6	New York NY;Paterson NJ;Arverne NY
+Halal Bros	d	7	Austin TX;Fresno CA;West Sacramento CA
+Halal Market	g	7	Orlando FL;West Chester OH;Albany NY
+Halal Pizza	d	7	Windsor Mill MD;Philadelphia PA;Clarkston GA
+The Halal Spot	d	7	Old Bridge NJ;Citrus Heights CA;Waterbury CT
+Halal Bites	d	6	Columbus OH;Madison Heights MI;Johnson City NY
+Halal Food Cart	d	6	New York NY;Brooklyn NY;Charlotte NC
+Halal Gyro Express	d	6	Philadelphia PA;Plainview NY;Campbell CA
+Halal Mart	g	4	Oklahoma City OK;Edison NJ;Kansas City MO
+Halal Mart	o	2	Kansas City MO;Jacksonville FL
+Halal N Out	d	6	Rochester NY;Brooklyn NY;New Hyde Park NY
+The Halal Shack	d	6	Albany NY;San Jose CA;Boston MA
+Halal Fried Chicken	d	5	Sunnyvale CA;San Francisco CA;Paterson NJ
+Halal Gyro King	d	5	Paterson NJ;Teaneck NJ;Haledon NJ
+Halal House	d	4	Northridge CA;Jersey City NJ;Eugene OR
+Halal Hut	d	5	Bellport NY;Sterling VA;Hauppauge NY
+Halal Kitchen	d	5	New York NY;Niagara Falls NY;Long Island City NY
+Halal Meat Market	g	5	Halfmoon NY;Stone Mountain GA;West Palm Beach FL
+Halal Stop	d	5	Cordova TN;Bronx NY;Brooklyn NY
+Halal Bros Grill	d	4	Rosedale NY;Bronx NY;Brooklyn NY
+Halal Foods	g	2	Mason OH;Lowell MA
+Halal Foods	d	2	Roanoke VA;Mason OH
+Halal Food Truck	d	4	New York NY;Manhattan NY;Philadelphia PA
+Halal Grill	d	4	Arlington TX;Washington DC;Wichita KS
+Halal Gyro	d	4	Allentown PA;Towson MD;Philadelphia PA
+Halal International	g	2	Charlotte NC;Columbia SC
+Halal Kitch	d	4	Ocean Township NJ;Philadelphia PA;New york NY
+Halal On Wheels	d	4	Charlotte NC;Uniondale NY;Selden NY
+Hala Cafe	d	3	San Antonio TX;Los Angeles CA;Euless TX
+Halalbee's	d	3	New York NY;Jamaica NY;Brooklyn NY
+Halal Boys	d	2	Reseda CA;North Brunswick NJ
+Halal Boys	o	1	Linden NJ
+Halal Buns	d	2	New Britain CT;Frisco TX
+Halal Buns	g	1	Clermont FL
+Halal Burgers	d	3	Dayton OH;Fairborn OH;Liberty Twp OH
+Halal City	d	3	Port Jefferson NY;Syosset NY;San Francisco CA
+Halal Crown Fried Chicken	d	3	New York NY;Newburgh NY;Upper Darby PA
+Halal Eats	d	3	New York NY;Fort Wayne IN;Erie PA
+Halal Eatz	d	3	Burlington MA;Revere MA;Bethpage NY
+Halal Food Express	d	3	Kissimmee FL;Orlando FL;Easton PA
+The Halal Fusion	d	3	Framingham MA;Stockton CA;Boston MA
+Halal Kennedy Fried Chicken	d	3	Houston TX;Wilkes Barre PA;Jamaica NY
+Halal Meat & Grocery	g	2	Hyattsville MD;Fort Myers FL
+Halal Meat & Grocery	d	1	South Richmond Hill NY
+Halal Meats	g	2	San Jose CA;Bellevue WA
+Halal Meats	o	1	Camden NJ
+Halal Point	d	2	Smithtown NY;Binghamton NY
+Halal Point	g	1	Leesburg VA
+Halal Truck	d	3	New York NY;Newark NJ;Brooklyn NY
+Halagains	d	2	Garden Plain KS;Wichita KS
+Halal 5	d	2	Meadows Place TX;Houston TX
+Halal Bites of Chicago	d	2	San Ramon CA;Alameda CA
+Halal Bowl	d	2	Springfield MA;Falls Church VA
+Halal Bros NY	d	2	Monticello NY;Fishkill NY
+The Halal Bros of NY	d	2	Freeport NY;Bellerose NY
+The Halal Cartel	d	2	Santa Clara CA;Sunnyvale CA
+The Halal Chicken And Rice Company	d	2	Hicksville NY;Westbury NY
+The Halal Corner	d	2	Austin TX;Cuyahoga Falls OH
+Halal Cousins	d	2	Baltimore MD;San Antonio TX
+Halal Crown Fried Chicken and Pizza	d	2	Buffalo NY;Cheektowaga NY
+The Halal Eatery	d	2	Farmington Hills MI;Melvindale MI
+Halal Feast Ó	d	2	Tonawanda NY;Buffalo NY
+Halal Food 2 Go	d	2	Winston-Salem NC;Greensboro NC
+Halal Fusionz	d	2	Dallas TX;Farmers Branch TX
+Halal Grand Mart	g	2	Falls Church VA;Woodbridge VA
+Halal G's	d	2	Hempstead NY;Uniondale NY
+Halal Gyro Master	d	2	Westwood NJ;Elizabeth NJ
+Halal Gyros	d	2	Nashville TN;Baltimore MD
+Halalicious	d	2	Alameda CA;Chicago IL
+Halal Indian Cuisine	d	2	San Rafael CA;Boston MA
+Halal International Market	g	1	Appleton WI
+Halal International Market	o	1	Gainesville VA
+The Halal Joint	d	2	Lyndhurst NJ;Tracy CA
+Halal Kabab House	d	2	Buffalo NY;Alexandria VA
+Halal Kitchen Ink	d	2	Gastonia NC;Charlotte NC
+Halal Meat	d	1	Hyattsville MD
+Halal Meat	g	1	Detroit MI
+Halal Meat & Fish Market	g	2	Gainesville FL;Bronx NY
+Halal New York Gyro	d	1	Columbus OH
+Halal New York Gyro	g	1	Columbus OH
+The Halal Paradise	d	2	Brooklyn NY;New York NY
+The Halal Project	d	2	San Marcos TX;Austin TX
+Halal R Us	d	2	Newark NJ;Elizabeth NJ
+Halal Shop	d	2	Sacramento CA;San Francisco CA
+Halal Street Food	d	2	Charlotte NC;Miami Beach FL
+Halal Street Xinjiang Cuisine	d	2	Newark CA;Mountain View CA
+Halal Tacos	d	2	Garden City MI;Houston TX
+Halal Wings Plus	d	2	Fremont CA;San Francisco CA
+Halal Xpress	d	2	Brooklyn NY;Jamaica NY
+The Halal Zone	d	2	Elizabeth NJ;Austin TX
+Hālani	d	2	Kamuela HI;Waimea HI
+Halara	o	2	New York NY;Los Angeles CA
+Hala's Paws	o	2	Ladera Ranch CA;Mission Viejo CA
+Halau Hula 'O Kilakilapilialohaikapu'uwai	o	2	West Melbourne FL;Williston FL
+Halaula	d	2	Grand Haven MI;Ferrysburg MI
+Halau Mohala Ilima	o	1	Kailua HI
+Halau Mohala Ilima	d	1	Kailua HI
+The Halaal Corner	d	1	Paterson NJ
+Halaal Market	g	1	Portland ME
+Halaal Pizza	d	1	Minneapolis MN
+Halaal Restaurant	d	1	Harrisburg PA
+Hala Baba's	d	1	Riverdale IL
+Halabaloo	o	1	New York NY
+Halab Cafe	d	1	Columbus OH
+Hala Beauty Inc	o	1	Orange CA
+Hala Beirut	d	1	Hamtramck MI
+Halabi Inc	o	1	Fairfield CA
+Halabrin's Home Grown Inc	g	1	Haines City FL
+Hala Cafe & Bakery	d	1	Jacksonville FL
+Hala Cafe Mid-East Cuisine	d	1	Jacksonville FL
+The Hala Campground and Lodge	h	1	Bryson City NC
+Hala Coffee And Hookah	d	1	El Paso TX
+Hala Coffee & Kitchen	d	1	New York NY
+Hala Fine Middle Eastern Cuisine	d	1	Jacksonville FL
+Hala Flower	o	1	Troy MI
+Hala Food Service Inc	d	1	Jacksonville FL
+Hala Gear	o	1	Steamboat Springs CO
+Hala Hala Cafe	d	1	San Francisco CA
+Hala Hala Food Store	o	1	Jacksonville FL
+Halah Food Cart	d	1	New York NY
+Halaina's Salon	o	1	Myrtle Beach SC
+Hala In Lakeview	d	1	Chicago IL
+Hala In Restaurant	d	1	Chicago IL
+Halai Restaurant	d	1	New York NY
+Hala Kahiki Delight	d	1	Gulf Shores AL
+Hala Kahiki Lounge	d	1	River Grove IL
+HalaKahiki Shave Ice	d	1	Preston ID
+Halal 2 Go	d	1	Voorhees Township NJ
+Halal 360 Meat Shop	g	1	Ocoee FL
+Halal 4 All	g	1	Sterling VA
+Halal 5 (Food Truck)	d	1	Houston TX
+Halal Abdul	d	1	Jamaica NY
+Halala brothers Inc	d	1	Virginia Beach VA
+Halal Addicts	d	1	Schenectady NY
+Halal African American Restaurant (Ghanaian Food)	d	1	East Pittsburgh PA
+Halal African Restaurant	d	1	Columbus OH
+Halalago	d	1	Hempstead NY
+Halal Albaraka	g	1	Euless TX
+Halal Al Mostafa Halal market	g	1	Rockford IL
+Halal Alsham Market أسواق الشام العربية	g	1	Des Plaines IL
+Halal American Best Wings	d	1	Uniondale NY
+Halal American Deli	d	1	Atlanta GA
+Halal American Fried Chicken	d	1	Scranton PA
+Halal American kitchen cafe	d	1	Baltimore MD
+Halal and hijab market	g	1	Madison WI
+Halal Austin Shawarma	d	1	Austin TX
+Halal Austin Shawarma (downtown )	d	1	Austin TX
+Halal Auto Care	o	1	Chamblee GA
+Halal Avocado & Gyro House	d	1	Paterson NJ
+Halal Baghdadi	d	1	Austin TX
+Halal Baghdad Market	g	1	Seattle WA
+Halal Bakers Gourmet and Grocery	o	1	Long Island City NY
+Halal Bangla Grocery	g	1	Woodbridge VA
+Halal Basket	o	1	San Marcos TX
+Halal Bazar	g	1	Fairfax VA
+Halalbazar Meat and Grocery	g	1	Durham NC
+Halal-Beikos Mediterranean Cuisine	d	1	Houston TX
+HalalBelly	d	1	Morton Grove IL
+Halal Best Foodie	d	1	San Francisco CA
+Halal Bilal Steak and Take	d	1	Philadelphia PA
+Halal Biriyani Kabob House	d	1	Northridge CA
+Halal Bite	d	1	Coram NY
+Halalbiteatx	d	1	Round Rock TX
+Halal Bites Albany	d	1	Colonie NY
+Halal Bites Food Truck	d	1	Asheboro NC
+Halal Bites Meat Market	g	1	East Orange NJ
+Halal Bites of Niagara	d	1	Niagara Falls NY
+Halal bites parkchester	d	1	Bronx NY
+Halal Bitez	d	1	New York NY
+Halal Bitez Gyro and Kabob	d	1	Carmichael CA
+Halal Bitez Gyro & Kabob	d	1	Carmichael CA
+Halal Blaq Memphis	d	1	Cordova TN
+The Halal Bodega	d	1	Los Angeles CA
+Halal Boss Smokehouse	d	1	Chico CA
+Halal Boyz Midtown	d	1	Memphis TN
+Halal Boyz Union	d	1	Union NJ
+The Halal Brisket	d	1	Orlando FL
+Halal Bros 2 Go	d	1	Ann Arbor MI
+Halal Bro's & Brasa	d	1	Roosevelt NY
+Halal Bros Cortlandt	d	1	Buchanan NY
+Halal Bros Fishkill	d	1	Fishkill NY
+Halal Bros Kabab Grill	d	1	Elmont NY
+Halal Bros On The Go	d	1	Crestview FL
+Halal Brother Inc	f	1	Woodland CA
+Halal Brothers Gyro And Grill	d	1	Haines City FL
+The Halal Brothers & Krispy Krunchy Chicken	d	1	New York NY
+Halal Brothers Pizzeria	d	1	Paterson NJ
+The Halal Burger	d	1	Chicago IL
+Halal Burger and Fries	d	1	Fridley MN
+Halal Burger Bite LLC	d	1	Houston TX
+Halal Burger Co	d	1	San Diego CA
+Halal Burger Guys Nj Llc	d	1	New Brunswick NJ
+Halal Burger House	d	1	Los Angeles CA
+The Halal Burger Lombard	d	1	Lombard IL
+Halal Burgers (Hilliard, Columbus)	d	1	Columbus OH
+Halal Burgers & More	d	1	Oakland CA
+Halal Burger Zone	d	1	Lawrence Twp NJ
+Halal Butcher Market	g	1	Union NJ
+Halal By Iman	d	1	Philadelphia PA
+Halal cafe	d	1	Tampa FL
+Halal Cafe 71	d	1	Los Angeles CA
+Halal cafe & Desserts	d	1	Houston TX
+Halal Cantina	d	1	Madison NJ
+Halal Cart 70th and Amsterdam	d	1	New York NY
+Halal Cart Bay Parkway - N Train Station	d	1	Brooklyn NY
+Halal Cart By Magdy	d	1	New York NY
+Halal Cart Ne Corner 12Th And Chestnut	d	1	Philadelphia PA
+Halal Cart on union tpke	d	1	New Hyde Park NY
+Halal Cart West 86th St & Broadway	d	1	New York NY
+Halal Central Diner	d	1	Elizabeth NJ
+Halal Cheeseburger & More	d	1	Oakland CA
+Halal Chengdu Chinese Kitchen	d	1	Hicksville NY
+Halal Chicken Gyro	d	1	Staten Island NY
+Halal Chicken Joint	d	1	Paterson NJ
+Halal Chicken Licken	d	1	Westland MI
+Halal Chicken-N-Chapli	d	1	New York NY
+HALAL CHICKEN-N-CHAPLI (Brooklyn)	d	1	New York NY
+Halal Chicken Pizza	d	1	Philadelphia PA
+Halal Chicken VS Lamb Food stand	d	1	New York NY
+Halal Chicks	d	1	New York NY
+Halal Chicks and Platters	d	1	New York NY
+Halal China Bistro	d	1	Dublin OH
+Halal China Box 1	d	1	Jacksonville FL
+Halal China Express	d	1	Upper Darby PA
+Halal Chinese	d	1	Houston TX
+Halal Chinese Express	d	1	Spring TX
+Halal Chinese Indo Pak Restaurant	d	1	Sterling Heights MI
+Halal Chinese King	d	1	Brooklyn NY
+Halal Chinese Kitchen	d	1	Jamaica NY
+Halal Chinese Restaurant	d	1	Sugar Land TX
+The Halal City Food	d	1	New York NY
+Halal City Market	o	1	Falls Church VA
+The Halal Club	d	1	San Marcos TX
+Halalco Halal Meat Groceries	g	1	Falls Church VA
+Halalco Meats	g	1	New Windsor MD
+Halal Cooco's Den	d	1	Williston Park NY
+Halal Corner Market & Restaurant	d	1	West Sacramento CA
+Halal Crave	d	1	Eastpointe MI
+Halal crave & rave	d	1	Durham NC
+Halal Crepe	d	1	Omaha NE
+Halal Crisps	d	1	Jamaica NY
+Halal Crispy Bites	d	1	Baltimore MD
+Halal Crispy Chicken And Burgers Inc	d	1	Manville NJ
+Halal crispy fried chicken	d	1	Stamford CT
+halal crown chicken	d	1	Reading PA
+Halal Crunch	d	1	Great Neck NY
+Halal Cuisine 清真美食	d	1	New York NY
+Halal Cuts Taco Restaurant and Meat Shop	d	1	Irving TX
+Halal Dastarkhan	d	1	San Francisco CA
+Halal Deli King-Foster Ave	g	1	Brooklyn NY
+Halal Deli Mart	d	1	Bronx NY
+The Halal Depot	g	1	Falls Church VA
+Halal desi bazar	g	1	Lynchburg VA
+Halal desi cafe	d	1	Anaheim CA
+Halal Desi Gyro Restaurant	d	1	Sterling Heights MI
+Halal Desi Habibi	d	1	Woodside NY
+Halal Desi Pizza and Gyros	d	1	Hamtramck MI
+Halal Diner	d	1	Jamaica NY
+Halal District	d	1	Sachse TX
+Halal Diversity	d	1	Frederick MD
+Halal Donor Spot	d	1	Cupertino CA
+Halal Dynasty Restaurant	d	1	New York NY
+Halal Dz House	d	1	Chicago IL
+Halal Eastside Eats & Market	d	1	Detroit MI
+Halal Eats Food Hall	d	1	SeaTac WA
+Halal Eats Meal Prep Delivery	d	1	Grand Prairie TX
+Halaleez Chicken & Gyro	d	1	Lombard IL
+halalempire	d	1	Pembroke Pines FL
+Halal Empire Fl	d	1	Hollywood FL
+Halalepeños	d	1	Riverton UT
+Halal Express Chicken And Gyro	d	1	Albany NY
+Halal Express Cuisine	d	1	Villa Park IL
+Halal Express Deli	d	1	Brooklyn NY
+Halal Express Kabab House	d	1	Bethpage NY
+Halal Express Mart	g	1	Morton Grove IL
+Halal Express Shawarma & Doner House	d	1	Los Angeles CA
+Halal Fabrics	o	1	Baltimore MD
+Halal Falafel & Gyros	d	1	Sacramento CA
+Halal Fast Food and Coffee	d	1	Bronx NY
+Halal Feast Ó - Buffalo	d	1	Buffalo NY
+Halal Five Star Pizza & Fried Chicken	d	1	East Orange NJ
+The Halal Fix	d	1	Cedar Park TX
+HalalFlame	d	1	Meriden CT
+Halal Flamez	d	1	New York NY
+Halal Flavor House	d	1	Ridgefield Park NJ
+Halal Folks	d	1	Hicksville NY
+Halal Food and Ice Cream	d	1	Sacramento CA
+Halal Food Cafe Fort Laudedale	d	1	Oakland Park FL
+Halal Food Cart 42nd At 10th	d	1	New York NY
+Halal Food Cart E 70th And York ave	d	1	New York NY
+Halal Food Cart Famous Gyro	d	1	Philadelphia PA
+Halal Food Cart Stand	d	1	L.I.C NY
+Halal Food Cart Union Square	d	1	New York NY
+Halal Food Council Usa	g	1	Princess Anne MD
+Halal Food Crown & Pizza	d	1	Philadelphia PA
+Halal Food Garden Supermarket	g	1	Jamaica NY
+Halal Food Grocerie Z	g	1	Brooklyn NY
+Halal food Inc	d	1	Cincinnati OH
+Halal Food Junction	d	1	Newark DE
+Halal Food King	d	1	Upper Darby PA
+Halal Food Market	g	1	Windsor CT
+Halal Food Mart	g	1	Newport News VA
+Halal Food & Meat Market	g	1	Berkeley CA
+Halal Foods And Groceries	g	1	Methuen MA
+Halal Food Studio	d	1	Chicago IL
+Halal Food Truck - Fine Dining To Go	d	1	Falls Church VA
+Halal Food Truck Hamada Maqluba	d	1	Tampa FL
+Halal Food USA	d	1	Houston TX
+Halal Food Wow	d	1	Jacksonville FL
+Halal Fresh Food & Coffee Restaurant	d	1	New York NY
+Halal Fresh Meats	g	1	Ballwin MO
+Halal Fresh N Fast	d	1	Niagara Falls NY
+Halal Fried Chicken and Deli	d	1	Elizabeth NJ
+Halal Fried Chicken And Gyro	d	1	Richmond VA
+halal fried chicken and restaurant	d	1	Waterbury CT
+Halal Fried Chicken And Seafood	d	1	Chicago IL
+Halal Fried Chicken & Burger	d	1	Roselle NJ
+Halal fried chicken HFC	d	1	Boston MA
+Halal Fried Chicken N Pizza	d	1	Bronx NY
+Halal Fried Chicken & Pizza	d	1	Kissimmee FL
+Halal Fried Fusion & Grill	d	1	Harrison NJ
+Halal Fusion Bites	d	1	Steelton PA
+Halal Fusion Chinese Restaurant	d	1	Philadelphia PA
+Halal fusion cuisine	d	1	Austin TX
+Halal Fusion Express	d	1	Philadelphia PA
+Halal Fusion Grill	d	1	Philadelphia PA
+Halal Fusion Restaurant	d	1	Phoenix AZ
+Halal Fussion II Chinese Restaurant	d	1	Philadelphia PA
+HALAL GIRLS & Açaí Bowls	d	1	Huntington NY
+Halal Good Subs Market	d	1	Daly City CA
+Halal Gourmet Market	g	1	Torrance CA
+Halal G Pizza Gyro & Chicken	d	1	Brentwood NY
+Halal Grill Bites	d	1	New York NY
+Halal Grill Bros Brooklyn	d	1	Brooklyn NY
+Halal Grill Eats	d	1	New Hyde Park NY
+Halal Grill Express	d	1	Folsom CA
+Halal Grill & Market	d	1	Skokie IL
+Halal Grill Shack	d	1	Brooklyn NY
+Halal Grill Shawarma	d	1	Riverside CA
+Halal Groceries	g	1	Burnsville MN
+Halal Grub	d	1	Albany NY
+Halal Guy	d	1	New York NY
+The Halal Guys Buford	d	1	Buford GA
+The Halal Guys Dupont Circle Inc	d	1	Washington DC
+Halal Guys Truck	d	1	New York NY
+Halal Gyro Bowl	d	1	Columbus OH
+Halal Gyro Cart	d	1	New York NY
+Halal Gyro & Chicken	d	1	Lansdowne PA
+Halal Gyro Express and Kebabs	d	1	San Jose CA
+Halal Gyro Express & Kebab	d	1	San Jose CA
+Halal Gyro & Fried Chicken	d	1	Roosevelt NY
+Halal Gyro House	d	1	Albany NY
+Halal Gyro Hub	d	1	Fairfield CT
+Halal Gyro Hut	d	1	Philadelphia PA
+Halal Gyro Kabob House	d	1	Newark DE
+Halal Gyro King Deli	d	1	Bronx NY
+Halal Gyroman	d	1	Charlotte NC
+HALAL GYRO PLACE Food Truck	d	1	High Point NC
+Halal Gyro Spot	d	1	Paterson NJ
+Halal Gyros, Shawarma, and Biryani	d	1	Atlanta GA
+Halal Habibi’s Deli Hickory	d	1	Hickory NC
+Halal Hand-Cut Homestead	g	1	Auburn NY
+Halal Havën	d	1	Jamaica NY
+Halal Haven Pizza & Grill	d	1	Niagara Falls NY
+Halal Health Organic	d	1	Goshen NY
+HALAL HEAT Downtown Miami	d	1	Miami FL
+Halal Heat Hub	g	1	Philadelphia PA
+Halal Heaven LLC	d	1	Philadelphia PA
+Halal Hibachi Bites	d	1	New York NY
+Halal home kitchen	d	1	Selden NY
+Halal hot bite grill & cuisine	d	1	Irving TX
+Halal Hot Fried Chicken	d	1	Bronx NY
+Halal Hot N Fresh	d	1	Getzville NY
+Halal House Grill	d	1	Syracuse NY
+Halal House of Bowls	d	1	Philadelphia PA
+Halal Hub	d	1	Austin TX
+Halal Hub Pizza Plus	d	1	East Meadow NY
+Halal Hunan Cafe Tyson	d	1	Vienna VA
+Halal Hunan Village Chantilly	d	1	Chantilly VA
+Halal Hunan Village Tysons	d	1	Vienna VA
+Halal Hunger	d	1	Austin TX
+The Halal Hut Centereach	d	1	Centereach NY
+Halal Hut Fried Chicken & Pizza	d	1	Bronx NY
+The Halal Hut Stony Brook	d	1	Stony Brook NY
+Halali	d	1	Cypress TX
+Halalify	d	1	Ridgewood NY
+Halal Import Food Market	g	1	Arlington TX
+Halal Indian and Pakistani buffet	d	1	Niagara Falls NY
+Halal Indian/Bengali Restaurant & Halal Market	d	1	North Bay Village FL
+Halal Indian Food & Falafel	d	1	Brooklyn NY
+Halal Indian Grill	d	1	Bronx NY
+The Halal Indian Kitchen	d	1	New York NY
+Halal Inn	d	1	Chicago IL
+Halal In-N-Out	d	1	New York NY
+Halal International and Greek Market	g	1	Daly City CA
+Halal International Foodmart	g	1	Orlando FL
+Halal International Llc	g	1	Des Moines IA
+Halal International Meat Market	d	1	Madison WI
+Halal Investments Llc	d	1	Greenfield WI
+Halal Jamm	d	1	New York NY
+Halal JFK Fried Chicken	d	1	New York NY
+Halal joy	d	1	Austin TX
+Halal Kabab and Curry	d	1	Upper Darby PA
+Halal Kabab Restaurant	d	1	Newport News VA
+Halal Kabab & Wings	d	1	Halethorpe MD
+Halal Kabob House	d	1	Inglewood CA
+Halal Kebab Grill	d	1	Oceanside NY
+Halal Kennedy Food Truck	d	1	Scranton PA
+Halal Kennedy Fried Chicken Scranton	d	1	Scranton PA
+Halal King	d	1	Brooklyn NY
+Halal King Indian Grill	d	1	Norcross GA
+Halal King Kitchen	d	1	Richmond CA
+Halal King Supermarket	g	1	West New York NJ
+The Halal Kingz	d	1	Woodbridge VA
+Halal Kitchen Cafe	d	1	Northridge CA
+Halal Kitchen Chinese Restaurant	d	1	New York NY
+Halal Kitchen II	d	1	Brooklyn NY
+Halalkitchenphilly	d	1	Philadelphia PA
+Halal Krispy & Puran Dhaka Restaurant ( পুরান ঢাকা )	d	1	New York NY
+Halal Krush	d	1	Harrisburg PA
+Halal Land	d	1	Decatur GA
+Halal Lemongrass Express	d	1	Lake Grove NY
+Halal Little China	d	1	Orlando FL
+Halal Live Chicken	g	1	Hamtramck MI
+Halal Maeket	g	1	West Valley City UT
+Halal Maestro	d	1	Henrico County VA
+Halal Mama	d	1	Newark NJ
+Halal Man Columbus Circle	d	1	New York NY
+Halal Mania	d	1	Brooklyn NY
+Halal Market And Restaurants	d	1	West Haven CT
+Halal Market International, Afghan Market, Persian Market	g	1	Gainesville VA
+Halal Market Llc	g	1	Salisbury MD
+Halal Market & Meats	g	1	Rochester NY
+Halal Mart Inc	d	1	Jacksonville FL
+Halal Mart Skokie	d	1	Skokie IL
+Halal Meat Boston	g	1	Quincy MA
+HALAL MEAt Corner	g	1	Kendall Park NJ
+Halal Meat Corp	g	1	Falls Church VA
+Halal Meat &doner	g	1	Forest Hills NY
+Halal Meat & Groceries	g	1	Latham NY
+Halal Meat Haven	g	1	Malvern PA
+Halal Meat House	g	1	Ellicott City MD
+Halal Meat in a Box	d	1	Washington DC
+Halal Meat & International Foods	d	1	Bridgeport CT
+Halal Meat & Kabobs	d	1	Omaha NE
+Halal Meat Market and International Groceries	g	1	Overland Park KS
+Halal Meat & Mediterranean grocery	g	1	Portland OR
+Halal meat nearest Pak Indo Grocery	g	1	Yonkers NY
+Halal Meat n Grocery	g	1	Fort Myers FL
+Halal Meat & Products	g	1	Brooklyn NY
+Halal Meats and Grocery	g	1	Lansing MI
+Hal&Al Meats and Provisions	g	1	Carle Place NY
+Halal meat selden	d	1	Selden NY
+Halal Meats Grocery & Food	g	1	New York NY
+Halal Meat Slaughterhouse	g	1	Norwood NC
+Halal Mediterranean Bakery, Grocery & Restaurant	d	1	Southaven MS
+Halal-Mediterranean Food Import and Bakery #3	d	1	Hilliard OH
+Halal MexiGrill	d	1	Chicago IL
+Halal Mini Market	g	1	Minneapolis MN
+Halal Mix - 255-19 Hillside	d	1	Glen Oaks NY
+Halal Mobile Kitchen	d	1	Charlotte NC
+Halal Modena pizza	d	1	San Francisco CA
+Halal Mother Truckers	d	1	Dallas TX
+Halal Muncheez	d	1	Sacramento CA
+Halal Munchies - Berlin, CT	d	1	Berlin CT
+Halal Munchies - E 11th Ave	d	1	Columbus OH
+Halal Munchies - North Haven, CT	d	1	North Haven CT
+Halal Musa Chinese Food	d	1	Bronx NY
+Halal Naan	d	1	Austin TX
+Halal Naan & Curry	d	1	Chandler AZ
+Halal nash	d	1	Nashville TN
+Halal Natural Braiding	o	1	Upper Marlboro MD
+Halal New Africa Cuisine	d	1	Stockton CA
+Halal New York Fried Chicken	d	1	Hackensack NJ
+Halal New York Platters	d	1	Paterson NJ
+Halal new York street food	d	1	Columbus OH
+Halal Nouri Meat Market	g	1	Brooklyn NY
+Halal Nuke	d	1	Staten Island NY
+Halal Nutritional Supplements	o	1	Warner Robins GA
+Halaloglu	d	1	Fountain Valley CA
+Halal One	d	1	New York NY
+Halal On Fire	d	1	Austin TX
+halaloo	d	1	Bronx NY
+Halal Palace At Troy Kitchen	d	1	Troy NY
+Halal Pantry	d	1	Highland Park IL
+Halal Papi- NYC Street Food	d	1	Allen TX
+Halal Paradise Food Truck	d	1	Brooklyn NY
+Halal Paradise Llc	d	1	Parsippany NJ
+Halal Peri Peri Chicken & Grill	d	1	Chicago IL
+Halal Pita Grill	d	1	Chicago IL
+Halal PitStop	d	1	Warren MI
+Halal Pitt	d	1	Pittsburgh PA
+Halal Pizza 1	d	1	Albany NY
+Halal Pizza and Bakery	d	1	New York NY
+Halal Pizza and Food	d	1	Crest Hill IL
+Halal Pizza Bizza	d	1	Des Plaines IL
+Halal Pizza Cafe	d	1	Columbus OH
+Halal Pizza & Fried Chicken	d	1	Brooklyn NY
+Halal Pizza & Grill	d	1	Naperville IL
+Halal Pizza King	d	1	Oakland CA
+Halal Pizza Lovers	d	1	Sacramento CA
+Halal Pizza Palace	d	1	Sacramento CA
+Halal Pizza Point	d	1	Skokie IL
+Halal Pizza Station	d	1	Canton MI
+Halal Pizza & Wings	d	1	Chicago IL
+Halal Pizzeria	d	1	New York NY
+Halal Pizzeria - Olive&Garlic	d	1	Franklin Square NY
+Halal Planet Pizza & Subs	d	1	Gaithersburg MD
+Halal Platter King	d	1	Parsippany-Troy Hills Twp NJ
+Halal Platter - Pizza and Subs	d	1	Baltimore MD
+Halal Platters Nj	d	1	Secaucus NJ
+Halal Platters & Zings	d	1	Jersey City NJ
+The Halal pot	d	1	Killeen TX
+HalalPros	d	1	DeKalb IL
+Halal QuickBites	d	1	New York NY
+Halal red chilli	d	1	Selden NY
+Halal Regional Fresh Poultry Market	g	1	Syracuse NY
+Halal Restaurant	d	1	New York NY
+Halal Rice Box	d	1	West Hempstead NY
+Halal Rizq	d	1	Colonie NY
+Halal Rooster	d	1	Rochester NY
+Halal Rotisserie Fried Chicken	d	1	Staten Island NY
+Halal Royal Crown Chicken & Pizza	d	1	New York NY
+Halal R US Food Cart	d	1	Newark NJ
+Halal r us restaurant	d	1	Hillside NJ
+Halal Sandwich	d	1	Austin TX
+Halal Sandwich Shop	d	1	New York NY
+Halal Shack Grill	d	1	Portsmouth VA
+Halal Shawarma	d	1	Houston TX
+Halal Sher Gyro	d	1	State College PA
+Halal Skinny Guys Mido	d	1	Bronx NY
+Halal Smash BRGR	d	1	Seattle WA
+Halal Smash BRGR - U District	d	1	Seattle WA
+Halal Smashbuger	d	1	Chicago IL
+Halal Smash Burger and Phillies	d	1	Chicago IL
+Halal Smashburgers Grill	d	1	Washington DC
+Halal SnackBox Halal Snacks and More	d	1	Richardson TX
+Halal Spice & Curry	d	1	East Meadow NY
+Halal Spicy kitchen	d	1	Sunrise FL
+Halal Spot Grill	d	1	Annandale VA
+Halal Spot Hot Chicken	d	1	Abington PA
+Halal Stand	d	1	Northwood NY
+Halal Station	d	1	Jersey City NJ
+The Halal Steakhouse	d	1	Hanover Park IL
+Halal Steaks	d	1	Philadelphia PA
+Halal Stop Shop	g	1	Austin TX
+Halal Street	d	1	Detroit MI
+Halal Street Eats	d	1	Corpus Christi TX
+Halal Street Eatz	d	1	Middletown NY
+Halal Street Food by Kamal	d	1	New York NY
+HalalStreet Hot Pot	d	1	Newark CA
+Halal Style Restaurant	d	1	Philadelphia PA
+Halal Supermarket	g	1	Latham NY
+Halal Supermarket International	g	1	Homewood AL
+Halal Super Mart	g	1	Springfield VA
+Halal Taco	d	1	Chicago IL
+Halal Taco Company	d	1	Houston TX
+Halal Taco Company - Katy	d	1	Katy TX
+Halal Taco & Gyro	d	1	Brooklyn NY
+Halal Tacos Suwanee	d	1	Suwanee GA
+Halal Tandoori Tikka	d	1	Cheektowaga NY
+Halal Taqueria	d	1	Spring TX
+Halal Taste	d	1	Philadelphia PA
+Halal Tasty Foods	d	1	Suffern NY
+Halal Tasty Treat	d	1	Arlington VA
+Halal taza	d	1	Austin TX
+Halal Teriyaki	d	1	Wilmington DE
+Halal Textiles	o	1	Philadelphia PA
+Halal Thai	d	1	Montclair NJ
+Halal Thai Cuisine	d	1	Rialto CA
+Halal Thrift	o	1	Philadelphia PA
+Halal Tikka	d	1	Richmond Hill NY
+Halal Tikka Kabab	d	1	Arlington VA
+Halal Tikka Kabob	d	1	Woodbridge VA
+Halal Time	d	1	Austin TX
+Halal time #2	d	1	Austin TX
+Halal to Go	d	1	Ardmore PA
+halal truck at harlem hospital	d	1	New York NY
+Halal Truck - Madison and 28th	d	1	New York NY
+Halal Truck Outside Grand Central	d	1	New York NY
+The Halal Urban Bistro	d	1	Queens Village NY
+Halal Urban Thai	d	1	Madison Heights MI
+Halal verified	d	1	Philadelphia PA
+Halal Vessel	d	1	San Diego CA
+Halal Way Grill	d	1	Rochester NY
+Halalway International Supermarket and Restaurant	g	1	Fairfax VA
+Halal Way Market	g	1	Everett WA
+Halal Wayz	d	1	Deer Park NY
+Halal West Indian and American Cuisine	d	1	Brooklyn NY
+Halal West Pizza	d	1	Carmichael CA
+Halal Wings and Pasta	d	1	Hayward CA
+Halal Wings and Pizza	d	1	Philadelphia PA
+Halal Wings, Burgers, and Fried Chicken	d	1	Austin TX
+Halal WingStop	d	1	Cudahy WI
+Halal Wok Express	d	1	Paterson NJ
+Halal Wrist	d	1	Washington DC
+HALAL Xpress Asian Fusion	d	1	New York NY
+Halal Xpress Asian Fusion Restaurant	d	1	Staten Island NY
+HalalXtreme Grill	d	1	Far Rockaway NY
+Halaly Tacos	d	1	Fresno CA
+Halal Yummy Platters	d	1	Boonton NJ
+Halal Zaika	d	1	Atlanta GA
+Halal Z Deli & Grill	d	1	Brooklyn NY
+Halalz Fast Food & Ice Cream	d	1	Sacramento CA
+Halal Zone - Sub Shop	d	1	Richardson TX
+Hala Market	g	1	Yonkers NY
+Hala Market Inc	o	1	Miami FL
+Halama Synthetics LLC	o	1	Menomonie WI
+Halamay Color Lab Inc	o	1	Akron OH
+Halamicek Auto Supply & Collectibles	o	1	Gonzales TX
+Hala Mobile Center	o	1	Albany NY
+Hal and Als BBQ	d	1	Arlington VA
+Halanda Studio	o	1	San Jose CA
+Hal and Harrys Hawaiian Ice	d	1	Adel IA
+Hal and Mals	d	1	Jackson MS
+The Halapin Hughes Commune	d	1	Apollo PA
+Hala Produce and Market	g	1	Riverside CA
+Halara Beauty Collective	o	1	Redding CA
+Halara Pop-Up	o	1	Palo Alto CA
+Hala Restaurant	d	1	Neptune Beach FL
+Hala Salon	o	1	Birmingham AL
+Halasa Service & Trucking	o	1	Akron OH
+Halasa's Service Center	o	1	Philadelphia PA
+Halas Farm Market	g	1	Danbury CT
+Hala's Flowers and Friends	o	1	Downey CA
+Hala's Gift Boutique	o	1	Tarpon Springs FL
+Hala's Grill	d	1	West Lafayette IN
+Halas Hall	e	1	Lake Forest IL
+Hala Shawarma & Falafel	d	1	Federal Way WA
+Hala’s Market On Shad Road	g	1	Jacksonville FL
+Hala's Mideast Eatery and Market	d	1	Jacksonville FL
+Hala Smoke Shop	o	1	Granville NY
+Ha-La Sushi	d	1	Alamo CA
+Hala Sweets	d	1	Andover MN
+Hala Texas Towing	o	1	Dallas TX
+Hala Tree Coffee	d	1	Captain Cook HI
+Hala Tree Waikiki	d	1	Honolulu HI
+Hala Tropical Flowers	o	1	Hana HI
+Hālau Ho'okahi I Ka Hula	o	1	Chandler AZ
+Halau Hula Aulani Polynesian Dance School	o	1	Roseburg OR
+Halau Hula I Ka La	o	1	Clovis CA
+Halau Hula Ka Lei Mokihana I Ka Ua Noe	o	1	Seattle WA
+Halau Hula Ka No‘eau	o	1	Honolulu HI
+Halau Hula Lani Ola	o	1	Laguna Hills CA
+Hālau Hula Moaniʻaʻala Anuhea	o	1	Monterey Park CA
+Halau Hula 'O Anelalani	o	1	Lubbock TX
+Halau Hula O Kahealani	o	1	Torrance CA
+Halau Hula O'Kahikilaulani	o	1	Hilo HI
+Halau Hula Olana	o	1	Pearl City HI
+Hālau Hula o Makalani Nā Pilialoha	o	1	Vista CA
+Halau Hula o Na Pua o Hawaii Nei	o	1	Eugene OR
+Halau Hula 'O Nawahine	o	1	Kaneohe HI
+Halau Hula O Ualani	o	1	Tucson AZ
+Halau Hula O Uluwheilaukoa	o	1	North Hollywood CA
+Halau Hula Pono	o	1	Newcastle CA
+Halau I Ka Pono - Hula School	o	1	Oak Park IL
+Halau Kalama	e	1	Aurora CO
+Hālau Ka Lehua Pua Kamaehu	o	1	Hilo HI
+Halau Kamaluokaleihulu	e	1	Wailuku HI
+Halau Ke’ala Kahinano o Puna	o	1	Kahului HI
+Halau Keolakapuokalani	o	1	Honolulu HI
+Halau Makana Lani	o	1	Pleasanton CA
+Halau Makana Polynesian Cultural Arts Center	o	1	Alameda CA
+Hālau Nā Mamo O Ka Liko Maile O Kohala	o	1	Keaau HI
+Halau Na Mamo O Puuanahulu	o	1	Honolulu HI
+Halau Na Meakanu O Laka O Hawaii	o	1	Los Alamitos CA
+Halau Na Pua Lehua I Ka Ua Noe	o	1	Chino CA
+Halau Na Wai Ola	o	1	San Jose CA
+Halau O Ka Hanu Lehua	o	1	Wailuku HI
+Halau o Keikialii	e	1	South San Francisco CA
+Halau 'olapakuikala'i 'o	o	1	Kaneohe HI
+Halau O Na pua Kukui	o	1	Honolulu HI
+Halawa Beauty	o	1	Orlando FL
+Halawa Heights Market	g	1	Aiea HI
+Halawaka Campgrounds & Grocery	g	1	Valley AL
+Halawa Mosul حلاوة الموصل	d	1	Sterling Heights MI
+Halaweyat Hala	d	1	Cliffside Park NJ
+Halau Ka Lihilihilehua O Hopoe Kuikanani	o	1	
+Halawa Valley Auto Repair	o	1	

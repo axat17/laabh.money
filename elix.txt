@@ -1,0 +1,132 @@
+Elixir	d	6	Hartford VT;Kansas City MO;Rochester NY
+Elixir Juice Bar	d	5	New York NY;Stamford CT;Beverly Hills CA
+Elixir Salon	o	5	Spokane WA;Berkeley CA;Hernando MS
+Elixir Hair Studio	o	4	Chickamauga GA;East Walpole MA;Midlothian VA
+Elixir Lounge	d	3	Holladay UT;Meridian MS;Chicago IL
+Elixr Coffee Roasters	d	3	Philadelphia PA;State College PA;Nashville TN
+Elixart	d	2	Nevada City CA;Grass Valley CA
+Elixir Aesthetics	o	2	Denver CO;Tampa FL
+Elixir Aesthetics Studio	o	2	Orange CA;Anaheim CA
+Elixir Bar	d	2	Louisville KY;Washington DC
+Elixir Bar & Grill	d	2	Sacramento CA;Edison NJ
+Elixir Beauty Bar	o	2	Taylorville IL;Park Ridge IL
+Elixir Beauty Studio	o	2	Freehold NJ;Laredo TX
+Elixir Brew Co	d	2	Buford GA;Monroe GA
+Elixir Espresso & Wine Bar	d	2	Escondido CA;La Jolla CA
+Elixir Med Spa	o	2	Centennial CO;Lufkin TX
+Elixir Pharmacy	p	2	North Canton OH;Houston TX
+Elixir Roasterie	d	2	Mitchell SD;Centerville TN
+Elixir Studio	o	2	Endicott NY;Vestal NY
+Elixir Superfood & Juice	d	2	Mammoth Lakes CA;Reno NV
+Elixa	g	1	Albuquerque NM
+Elixart Herbal Lounge	d	1	San Francisco CA
+Elixa's Hair Studio	o	1	Franklin TN
+Elixer Clothing	o	1	Davison MI
+Elixer Coffee	d	1	Austin TX
+Elixer De Santé	d	1	Tracy CA
+Elixery	o	1	Minneapolis MN
+Elixheal Skincare	o	1	Miami FL
+Elixia	d	1	Norfolk VA
+Elixir 16	o	1	Troy NY
+Elixir Aesthetic	o	1	Hawthorne NJ
+Elixir A Local Lounge	d	1	Henderson NV
+Elixir Andersonville	d	1	Chicago IL
+Elixir - A Skin Care Studio	o	1	Tulsa OK
+Elixir Auto Group	o	1	Jacksonville FL
+Elixir Bar and Grill	d	1	East Moline IL
+The Elixir Bar At The Alchemist's Kitchen	g	1	New York NY
+Elixir Barberia Y Salon	o	1	Durham NC
+Elixir Bar & Cafe	d	1	Pahoa HI
+Elixir Baubles	o	1	Vancouver WA
+Elixir & Bean	d	1	Morganfield KY
+Elixir Beauty	o	1	Youngstown OH
+Elixir Beauty Lab	o	1	Maumee OH
+Elixir Boutique Chocolates	d	1	Albuquerque NM
+Elixir by Shohreh	o	1	Vienna VA
+Elixir Cafe & Floral Design	d	1	South Bend WA
+Elixir Cafe & Hookah Lounge	d	1	Bakersfield CA
+Elixir Cafe & Juicery	d	1	Mequon WI
+The Elixir Chic	d	1	Chicopee MA
+Elixir Cocktail Lounge Miami	d	1	Miami Beach FL
+Elixir Coffee Etc	d	1	Cary NC
+Elixir Coffee & Tea	d	1	New Braunfels TX
+Elixir Confections	d	1	Forestdale MA
+Elixir Dance and Fitness	o	1	Walkersville MD
+Elixir Dessert & Cocktails	d	1	Seattle WA
+ELIXIR Downtown	d	1	Lexington KY
+Elixir Espresso	d	1	Spokane WA
+Elixir Espresso Bar	d	1	San Diego CA
+Elixir Esthetic, Llc	o	1	Cleveland OH
+Elixir Esthetics	o	1	Brighton MI
+Elixir Extracts Delivery	o	1	Sanford ME
+Elixir Face & Body	o	1	Virginia Beach VA
+Elixir Farm Boarding & Thoroughbred Sales	e	1	Whiteford MD
+Elixir Floral Design Inc	o	1	Deltona FL
+The Elixir Group LLC	g	1	New York NY
+Elixir Hair Artistry and design	o	1	Mt. Lebanon PA
+Elixir Hair Salon	o	1	Los Angeles CA
+Elixir Hookah Lounge	d	1	Methuen MA
+The Elixir House	o	1	Mattawan MI
+Elixiria	d	1	San Mateo CA
+Elixir Industry	o	1	Las Vegas NV
+Elixir Juice Company	d	1	Rockford IL
+Elixir Kava Boutique	d	1	Hollywood FL
+Elixir Kava Boutique | South Beach	d	1	Miami Beach FL
+Elixir Kava N Smoke	d	1	Hollywood FL
+Elixir Kitchen and Bar	d	1	Orlando FL
+Elixir Kitchen Space	d	1	Fort Worth TX
+Elixir Kombucha	d	1	Louisville KY
+Elixir Lab	d	1	Turner OR
+Elixir Liquid Therapy	d	1	Lakeland FL
+Elixir Lounge Kava Bar	d	1	Spring TX
+Elixir Lounge & Restaurant	d	1	Richmond Hill NY
+Elixir Lounge Smoothie And Juice BAR	d	1	Gainesville FL
+Elixir Medical Corporation	p	1	Milpitas CA
+Elixir Medical Spa	o	1	Scottsdale AZ
+Elixir Medical Supplies	o	1	Sanford FL
+Elixir Mezcaleria	d	1	Gresham OR
+Elixir Mind Body Massage	o	1	Denver CO
+Elixir Multiplex	o	1	Ridgeland MS
+Elixir Nails and Esthetics	o	1	Columbus OH
+Elixir Nails and Spa	o	1	Phoenix AZ
+Elixir & Oak	d	1	Racine WI
+Elixir of Health	o	1	Victorville CA
+ELIXIRO ::: Lash, Brow and Nail Studio	o	1	New York NY
+Elixir Pilates & Wellness	o	1	Wheat Ridge CO
+Elixir Pool Bar & Grill	d	1	Palm Springs CA
+Elixir Restaurant & Lounge	d	1	Renton WA
+Elixir Salon and Spa	o	1	Santa Fe NM
+Elixir Salon - El Cerrito an Aveda hair salon	o	1	El Cerrito CA
+Elixir Salon Group	o	1	Spokane WA
+Elixirs by Janet Dolney Salon	o	1	Sacramento CA
+Elixir Skin Spa	o	1	Raleigh NC
+ElixirSpa	o	1	Westport CT
+Elixir Spirits	o	1	Spring Hill TN
+Elixir Squeeze & Brew	d	1	South Holland IL
+Elixir Superfood and Juice	d	1	Reno NV
+Elixir Tea House	d	1	Sarasota FL
+Elixir Tearoom & Gardens At Konkapot Cottage	d	1	Great Barrington MA
+Elixir Therapeutic Massage	o	1	Santa Maria CA
+Elixir Ultra Lounge	d	1	Pittsburgh PA
+Elixir Vapes	o	1	Cedar Hill TX
+Elixir VI	d	1	Clayton NC
+Elixir Vitae Coffee and Tea	d	1	Ann Arbor MI
+Elixir Vitae Spa	o	1	Itasca IL
+Elixir Wine and Spirits	o	1	Broken Arrow OK
+Elixir Wine Group & Ermisch Cellars	d	1	Bend OR
+Elixir Wizard Academy - Boba Tea Bar & Ice Cream	d	1	Costa Mesa CA
+Elixir Worldwide Chauffeur Service, Inc	t	1	Vienna VA
+ElixiRx Apothecary	p	1	Little Falls NJ
+Elixir x DV8 the salon	o	1	Colleyville TX
+Elixir Yoga	o	1	Athens GA
+Elix Marte Restoration Corp	d	1	Rockledge FL
+Elixology	o	1	Chesterfield Twp MI
+ELIXR Coffee	d	1	Norwood PA
+ELIXR Coffee 3675 Market	d	1	Philadelphia PA
+Elixr Coffee Roasters PHL	d	1	Philadelphia PA
+Elixr Wax, Lash and Beauty Bar	o	1	San Diego CA
+Elixr Wax Lash & Beauty Bar	o	1	San Diego CA
+Elix Rx	p	1	Kailua HI
+Elixson Lumber Co	o	1	Lake Butler FL
+El Ixtapa Restaurant	d	1	Medical Lake WA
+Elixxr	d	1	Beacon NY

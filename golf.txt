@@ -1,0 +1,992 @@
+Golftec	o	32	Glen Allen VA;Naperville IL;Indianapolis IN
+Golfsmith	o	27	Houston TX;Carle Place NY;Kennesaw GA
+Golf USA	o	18	Oklahoma City OK;Morgantown WV;Palm Coast FL
+Golf Headquarters	o	17	Onalaska WI;Midland TX;North Little Rock AR
+Golf Shop	o	15	Sarasota FL;Santee SC;Coral Gables FL
+The Golf Mart	o	13	Dublin CA;Encinitas CA;San Diego CA
+GolfCave	o	11	New Richmond WI;Staten Island NY;Livingston NJ
+Golf Etc	o	8	Lancaster PA;Folsom CA;Odessa TX
+Golf Galaxy Performance Center	o	8	Hampden Twp PA;St Paul MN;Vernon Hills IL
+Golf Garage	o	7	Lubbock TX;Shakopee MN;Phoenix OR
+Golf Lounge 18	o	6	Canton CT;Dedham MA;Peabody MA
+Golf Carts Unlimited	o	6	Melbourne FL;Slippery Rock PA;Viera FL
+The Golf Center	o	4	Columbia SC;Grand Forks ND;Staley NC
+The Golf Center	e	2	Ionia MI;Mt Pleasant MI
+Golf Driving Range	o	6	Chicago IL;Kahului HI;Springville UT
+Golf Exchange	o	6	Florence KY;Lexington KY;Torrance CA
+Golf 4 Less	o	5	Fort Myers FL;Estero FL;Birch Run MI
+Golf Cars Unlimited	o	5	Lake Charles LA;Oakdale CA;Montgomery NY
+The Golf Club	o	5	Austin TX;New Albany OH;Anderson AL
+Golfers' Warehouse	o	5	Auburn MA;Danvers MA;Hartford CT
+The Golf Bar	d	4	San Diego CA;La Quinta CA;Huntington Beach CA
+Golf Cars of Houston Superstore	o	4	Kingwood TX;Pasadena TX;Houston TX
+The Golf Cart Guy	o	4	Coventry CT;New Hill NC;Gap PA
+Golf Cart World	o	4	Burlington NC;Elkhart IN;Ponte Vedra FL
+Golf Course	o	4	Ballwin MO;Wayne NE;McGaheysville VA
+The Golf House	o	3	Dublin OH;Fort Wayne IN;Ladson SC
+The Golf House	d	1	Jupiter Island FL
+The Golf Lounge	d	3	North Providence RI;Amherst OH;Auburn CA
+The Golf Lounge	o	1	Santa Barbara CA
+Golf N' Stuff	e	4	Tucson AZ;Norwalk CA;Ventura CA
+Golf Ranch	o	4	Kansas City MO;Burlington KY;Georgetown TX
+Golf World	o	4	Conroe TX;Little Rock AR;Duncansville PA
+The Golf Academy	o	3	Raleigh NC;Rye Brook NY;Pikeville KY
+Golf Car Connection	o	3	Pompano Beach FL;Port Bolivar TX;Port Arthur TX
+Golf Car Depot	o	3	Land O Lakes FL;Pompano Beach FL;Fort Lauderdale FL
+Golf Cars	o	3	Chisago City MN;Doylestown PA;Tucson AZ
+Golf Cars of Dallas	o	3	Plano TX;Richardson TX;Prosper TX
+Golf Cars Plus	o	3	Fosston MN;Manchester IA;Plainwell MI
+Golf Cart Center	o	3	Vero Beach FL;Palm Bay FL;Rockledge FL
+Golf Country	o	3	Middleton MA;Saugus MA;Bowling Green IN
+Golfdom	o	3	McLean VA;Vienna VA;Rockville MD
+Golf Dome	o	2	Verona NY;Buffalo Grove IL
+Golf Dome	e	1	Chagrin Falls OH
+Golf Haus	o	3	Berne IN;Centennial CO;Lansing MI
+The Golf Lodge	o	3	Heber City UT;Valparaiso IN;Carson City NV
+The Golf Loft	o	3	Lowell MI;Tumwater WA;Hanover PA
+Golf Pro Shop	o	3	Boonville IN;Toledo OH;Boerne TX
+Golf Shack	o	3	Rockford IL;Hot Springs AR;Kenosha WI
+Golf & Ski Warehouse	o	3	Scarborough ME;West Lebanon NH;Hudson NH
+The Golf Station	o	3	Granite City IL;Euless TX;Grapevine TX
+The Golf Stop	o	3	Tucson AZ;Henderson NV;Overland Park KS
+Golf Tech	o	3	Plano TX;Sunnyvale CA;Ponte Vedra FL
+Golf Town	o	3	Los Angeles CA;Belmont CA;Bayside NY
+Golf 365	o	2	Eynon PA;Noblesville IN
+Golf Apparel Shop	o	2	Lutz FL;Myrtle Beach SC
+Golf Around The World	o	2	Lake Park FL;West Palm Beach FL
+Golf Barn	e	1	Winnabow NC
+Golf Barn	o	1	Watertown WI
+Golf By Design	o	2	Tucson AZ;King Of Prussia PA
+Golf Car Services	o	2	Maple Valley WA;Hickory MS
+Golf Cars Etc	o	2	San Antonio TX;Spokane Valley WA
+Golf Cars of Louisiana	o	2	Metairie LA;Baton Rouge LA
+Golf Car Specialties, LLC	o	2	Pottstown PA;Gloucester City NJ
+Golf Car Systems	o	2	Clearwater FL;Pinellas Park FL
+The Golf Cart Company	o	2	Clermont FL;Lyons GA
+Golf Cart Country	o	2	Enterprise AL;Islandton SC
+Golf Cart Garage	o	2	Elyria OH;Mesa AZ
+GolfcartMax	o	2	Miami FL;Key Largo FL
+GolfCartMax - Golf Carts for sale	o	2	Homestead FL;Fort Pierce FL
+Golf Cart Outlet	o	2	Southport NC;Sunset Beach NC
+Golf Cart Outlet Of Mount Airy	o	2	Mount Airy NC;Mt Airy NC
+Golf Cart Pros	o	2	Myrtle Beach SC;Manteca CA
+Golf Cart Pros Inc	o	2	Manteca CA;Auburn CA
+Golf Carts and More	o	2	Princeton NC;Murfreesboro TN
+Golf Carts and More Inc	o	2	Escondido CA;San Diego CA
+Golf Cart Service	o	2	Roebuck SC;South Bend IN
+Golf Carts & More	o	2	Goldsboro NC;Summerfield FL
+The Golf Club of Amelia Island	o	1	Fernandina Beach FL
+The Golf Club of Amelia Island	d	1	Fernandina Beach FL
+Golf Club of the Bluegrass	o	2	Nicholasville KY;Harrodsburg KY
+GolfClubTec	o	2	Nashua NH;Hudson NH
+Golf Deals and Steals	o	2	Los Alamitos CA;Huntington Beach CA
+Golf & Electric Vehicles	o	2	Fort Myers FL;Jacksonville FL
+Golf Emporium	o	2	Rockford MI;Stuart FL
+Golfers Edge	o	1	Elmhurst IL
+Golfers Edge	e	1	Lombard IL
+Golfers Outlet	o	2	Stuart FL;Oshkosh WI
+Golfers Paradise	o	1	Fullerton CA
+Golfers Paradise	e	1	Tampa FL
+The Golf Factory	o	2	Mt Prospect IL;Wichita Falls TX
+Golf Fore Less	o	2	Hyannis MA;Rome GA
+Golf Gallery	o	2	Columbus GA;Muscogee GA
+Golf Gas Station	f	2	Bronx NY;Portland TN
+Golf Grill	d	2	Warner Springs CA;Paradise Valley AZ
+Golfin' Dolphin	e	2	Cape Carteret NC;Bethany Beach DE
+Golf Island	o	2	Spokane WA;Coeur D'Alene ID
+Golf Kings	o	2	Brick NJ;Toms River NJ
+Golf Links of Florida	o	2	Stuart FL;Palm Beach Gardens FL
+Golf Max	o	2	Paterson NJ;Santa Barbara CA
+The Golf Nation	o	2	Englewood NJ;Palatine IL
+Golf Outlet	o	2	Fresno CA;Mequon WI
+Golf Pro	o	2	Wolfeboro NH;Port St Lucie FL
+Golf Republic	o	2	Fountain Valley CA;Matawan NJ
+The Golf Room	o	2	Dublin OH;Great Falls MT
+Golf Shoes America	o	2	Myrtle Beach SC;North Myrtle Beach SC
+GolfSpot	o	2	Miami FL;Livonia MI
+Golf Store	o	1	Big Spring TX
+Golf Store	d	1	Aurora CO
+Golf Unlimited	o	2	Kingsport TN;North Salt Lake UT
+Golf view	o	1	Scottsdale AZ
+Golf view	f	1	Miami FL
+Golf Zone	o	1	Chaska MN
+Golf Zone	d	1	Avon OH
+The Golf Zone Family Fun Center	e	1	Honey Brook PA
+The Golf Zone Family Fun Center	o	1	Honey Brook PA
+Golf+	o	1	Dothan AL
+Golf 1st Ethiopian Restaurant	d	1	Aurora CO
+Golf 1st Grocery	o	1	Aurora CO
+Golf 20Fore7	o	1	Cotati CA
+Golf 23 Driving Range	o	1	Pompton Plains NJ
+Golf 2 Par	d	1	Cleburne TX
+Golf 365 RI	o	1	Warwick RI
+Golf 48 Chandler	o	1	Chandler AZ
+Golf4All	o	1	Yucaipa CA
+Golf4Her	o	1	Denville NJ
+Golf 616	o	1	Comstock Park MI
+Golf630	o	1	Downers Grove IL
+The Golf Academy At Celebration Golf Club	h	1	Celebration FL
+Golf Academy At Old Greenwood	o	1	Truckee CA
+Golf Academy of Delaware	o	1	Middletown DE
+THE Golf Academy of North Florida	o	1	Green Cove Springs FL
+Golf Acres	o	1	Westfield MA
+Golf Acres Shopping Center	o	1	Colorado Springs CO
+Golf Addiction	d	1	Fargo ND
+Golf Adventure	e	1	Fairless Hills PA
+Golfair Blvd	f	1	Jacksonville FL
+Golf Alley	o	1	Palm Desert CA
+Golf America Clearance Outlet	o	1	Ocala FL
+Golf and Dee	f	1	Des Plaines IL
+Golf and Electric Vehicles Group	o	1	Orlando FL
+GOLF and MORE	o	1	Atascadero CA
+The Golf and Racquet Country Club at Eastpointe Bridal Show	e	1	Palm Beach Gardens FL
+Golf and Ski Warehouse	o	1	Greenland NH
+Golf and Social	o	1	Marlton NJ
+Golf Antiques And Collectibles	o	1	Boyce VA
+Golf Anytime	o	1	Salt Lake City UT
+Golf-A-Round America	o	1	Altoona PA
+Golf Association of Michigan	o	1	Farmington Hills MI
+Golfatics	o	1	Vero Beach FL
+The Golf at Othniel	o	1	Hackensack NJ
+Golf at Reunion Resort	o	1	Reunion FL
+Golf At River Valley Ranch | Carbondale Golf Course	o	1	Carbondale CO
+Golfatron	o	1	Brick Township NJ
+Golf Augusta	o	1	Southern Pines NC
+Golf Augusta Pro Shop	o	1	Oakmont PA
+Golf Auto Glass	o	1	Tarpon Springs FL
+Golf Avenue Auto Body	o	1	Racine WI
+Golf Ball Busters	o	1	Scottsdale AZ
+Golf Ball Country	o	1	Spencer IA
+Golf Ball Factory Outlet	o	1	Maryville TN
+Golf Ball Hogs Used Golf Balls	o	1	Aberdeen NC
+Golfballin	o	1	Oakley CA
+Golfball Monster	o	1	Ventura CA
+Golf Ball Outlet and Fireworks Mega Store	o	1	Hardeeville SC
+Golf Ball Paul's	o	1	Kansas City KS
+Golf Ball Refurbisher	o	1	Loudonville OH
+Golf Ball Screen	o	1	Fort Myers FL
+Golf Balls Direct	o	1	Stuart FL
+Golf Balls Everywhere	o	1	Lower Chichester Twp PA
+Golf Balls Galore	o	1	Naples FL
+Golfballs.net	o	1	Martensdale IA
+Golf Battery 1-22	h	1	Lawton OK
+GolfBays US	o	1	Clearwater FL
+Golfboard	o	1	Bend OR
+Golf & Body Huntington Village	o	1	Huntington NY
+The Golf Boot Camp	o	1	Bradenton FL
+The Golf Box	o	1	Fullerton CA
+Golfbreaks	v	1	Mt Pleasant SC
+Golf Brevard	o	1	Melbourne Beach FL
+Golf Bros Golf Club	o	1	Los Angeles CA
+GolfBuddy GPS	o	1	Santa Fe Springs CA
+Golf & Busse Towing	o	1	Carol Stream IL
+Golf By George	o	1	Denton TX
+Golf Cabin Bar and Grill	d	1	Salida CO
+Golf Caddie Girls Las Vegas	o	1	Las Vegas NV
+The Golf Car	o	1	Delray Beach FL
+Golf Car Center	o	1	El Reno OK
+Golf Car Central	o	1	Tipton IN
+Golf Car Central Services	o	1	Fresno CA
+Golf Car City	o	1	Buffalo NY
+Golf Car Company	o	1	Plain City OH
+Golf Car Company - Sales Showroom	o	1	Plain City OH
+Golf Car Depot Miami	o	1	Miami FL
+Golf Car Discounters Inc	o	1	Lauderhill FL
+Golf Care Center	o	1	Bethesda MD
+Golf Car ER	o	1	West Melbourne FL
+Golf Car Express	o	1	West Falls NY
+Golf Car Factory of Oklahoma	o	1	Oklahoma City OK
+Golf Car Gas Brownwood	f	1	The Villages FL
+Golf Car Junkies	o	1	Petal MS
+Golf Car Outlet	o	1	Ellenton FL
+Golf Car Pros	o	1	Mesa AZ
+Golf Car Ranch Holly Lake	o	1	Hawkins TX
+Golf Car Ranch Longview	o	1	Longview TX
+Golf Car Repair	o	1	Wilson Twp MI
+Golf Cars Az Golf Car Repairs & Service	o	1	Tempe AZ
+Golf Cars & Care	o	1	Kerrville TX
+Golf Car Services Co	o	1	Thornville OH
+Golf Car Services Inc	o	1	Orange Park FL
+Golf Cars For Fun	o	1	Aubrey TX
+Golf Car Shop	o	1	Prescott Valley AZ
+Golf Cars-la	o	1	Canyon Country CA
+Golf Cars Of Arizona	o	1	Tucson AZ
+Golf Cars of Arizona - Catalina	o	1	Tucson AZ
+Golf Cars Of Arizona - Green Valley	o	1	Green Valley AZ
+Golf Cars of Arkansas	o	1	North Little Rock AR
+Golf Cars of Beaumont	o	1	Beaumont TX
+Golf Cars of Canton	o	1	Canton GA
+Golf Cars Of Central Florida	o	1	Kissimmee FL
+Golf Cars of Coastal Carolina	o	1	Wilmington NC
+Golf Cars of Columbia	o	1	Columbia SC
+Golf Cars of Fort Smith	o	1	Fort Smith AR
+Golf Cars Of Hernando	o	1	Hernando MS
+Golf Cars of Hickory	o	1	Conover NC
+Golf Cars Of Iowa	o	1	Pleasant Hill IA
+Golf Cars of Louisiana LLC	o	1	Bossier City LA
+Golf Cars of Louisiana - Westlake	o	1	Westlake LA
+Golf Cars of Middle Georgia	o	1	Macon GA
+Golf Cars Of New Hampshire	o	1	Hooksett NH
+Golf Cars of NWA	o	1	Springdale AR
+Golf Cars of Riverside Inc	o	1	Riverside CA
+Golf Cars Of Searcy	o	1	Searcy AR
+Golf Cars of Tampa Bay	o	1	Land O Lakes FL
+Golf Cars Of The Desert	o	1	Palm Desert CA
+Golf Cars of the Desert - Rancho Mirage	o	1	Rancho Mirage CA
+Golf Cars of Tulsa	o	1	Tulsa OK
+Golf Cars Of West Texas, Llc	o	1	Abilene TX
+Golf Cars of Woodstock	o	1	Woodstock GA
+Golf Car Solutions	o	1	Town of Westport MA
+Golf Car Specialties	o	1	Pottstown PA
+Golf Car Supercenter	d	1	Ocala FL
+Golf Car Superstore	o	1	Sun City West AZ
+Golf Car Superstore Scottsdale	o	1	Phoenix AZ
+Golf Car Supply	o	1	New Castle PA
+Golf Car Supply, LLC	o	1	Naples FL
+Golf Cars Usa	o	1	Nichols NY
+Golf Cars West	o	1	Black Hawk SD
+Golf Cart 956	o	1	Harlingen TX
+Golf Cart Body Kits Llc	o	1	Tampa FL
+Golf Cart Brian Royalty	o	1	Murfreesboro TN
+Golf Cart Care	o	1	Alliance OH
+The Golf Cart Company - Four Corners	o	1	Clermont FL
+The Golf Cart Connection	o	1	Chowchilla CA
+Golf Cart Connection Service Center	o	1	Winter Garden FL
+Golf Cart Connection Winter Garden	o	1	Winter Garden FL
+Golf Cart Craze	o	1	Tarpon Springs FL
+Golf Cart Creations	o	1	Mason OH
+Golf Cart Crossing	o	1	Pharr TX
+Golf Cart Customz Llc	o	1	Clearwater FL
+Golf Cart Dave's	o	1	Indio CA
+Golf Cart Doctor Inc	o	1	Aurora CO
+Golf Cart Doctors	o	1	Sebring FL
+The Golf Cartel	o	1	Lake Mary FL
+Golf Cart Elite	o	1	Hot Springs AR
+Golf Cart Enterprises Inc	o	1	Winter Garden FL
+Golf Cart Factory	o	1	Brunswick GA
+The Golf Cart Farm	o	1	Mesa AZ
+Golf Cart Fixers	o	1	Plantation FL
+The Golf Cart Guy - Gap, Pa	o	1	Gap PA
+The Golf Cart Guy LLC	o	1	Marion OH
+Golf Cart Guys	o	1	Opdyke IL
+Golf Cart Guys of NWGA	o	1	Dalton GA
+The Golf Cart Guyz	o	1	Afton OK
+Golf Carting The Steets Of Tanglewood	o	1	Caseyville IL
+Golf Cart King	o	1	Liberty Hill TX
+Golfcart Madness	o	1	Lexington KY
+Golf Cart Man of Charleston	o	1	Charleston SC
+Golf Cart Mart Inc	o	1	Bradenton FL
+Golf Cart Masters	o	1	Peachtree City GA
+GolfcartMax Key Largo & Homestead	o	1	Key Largo FL
+GolfcartMax Naples	o	1	Naples FL
+Golf Cart Mech	o	1	Denton TX
+Golf Cart Miami	o	1	Miami FL
+Golf Cart Mike's Rentals	o	1	St Augustine FL
+Golf Cart Monkey	o	1	Bonita Springs FL
+Golf Cart Outffiters	o	1	Jackson MI
+Golf Cart Outfitter	o	1	Jackson MI
+Golf Cart Outlet Inc	o	1	Wilmington NC
+Golf Cart Outlet Of Mt	o	1	Mount Airy NC
+Golf Cart Outlet South Brunswick	o	1	Shallotte NC
+Golf Cart Palace	o	1	Mooringsport LA
+Golf Cart Parts	o	1	Gilbert AZ
+The Golf Cart place	o	1	Salado TX
+The Golf Cart Place LLC	o	1	Newburgh IN
+Golf Cart Recovery, LLC	o	1	Port St. Lucie FL
+Golf Cart Rentals	o	1	Sevierville TN
+Golf Cart Rentals North	o	1	Central Lake MI
+Golf Cart Repair Inc	o	1	Harlingen TX
+Golf Carts 4 Fun	o	1	Fort Worth TX
+Golf Carts & Accessories	o	1	Gasport NY
+Golf Cart Sales and Rentals	o	1	Houston TX
+Golf Cart Sales LLC	o	1	Ocean View NJ
+Golf Cart Sales & Services	o	1	Goldsboro MD
+Golf Carts Atlanta	o	1	Marietta GA
+Golf Carts By Design	o	1	Fresno CA
+Golf Carts By Design Inc	o	1	Fresno CA
+Golf Carts by Four Brothers Outdoor Power	o	1	Royse City TX
+Golf Carts California	o	1	Huntington Beach CA
+Golf Cart Services	o	1	Palm Harbor FL
+Golf Cart Services Inc	o	1	New Oxford PA
+Golf Carts Fore Less	o	1	Murfreesboro TN
+Golf Carts For Sale	o	1	Summerfield FL
+Golf Carts From Moyers	o	1	Fort Denaud FL
+Golf Cart Shad	o	1	Franklin TN
+Golf Carts Hawaii	o	1	Kahului HI
+Golf Carts Illinois	o	1	Bloomington IL
+Golf Carts Miami	o	1	Miami FL
+Golf Carts of ATX	o	1	Austin TX
+Golf Carts of Central Florida	o	1	Winter Park FL
+Golf Carts Of Chattanooga	o	1	Rossville GA
+Golf Carts of Cypress	o	1	Cypress TX
+Golf Carts Of Dalton	o	1	Dalton GA
+Golf Carts of DFW LLC	o	1	Haslet TX
+Golf Carts of Key West	o	1	Key West FL
+Golf Carts Of Minnesota Llc	o	1	Oakdale MN
+Golf Carts Of Mississippi	o	1	Greenwood MS
+Golf Carts of Orlando	o	1	Winter Garden FL
+Golf Carts of Salem	o	1	Salem OR
+Golf Carts Of Scottsdale	o	1	Scottsdale AZ
+Golf Carts of St. Augustine	o	1	St Augustine FL
+Golf Carts of Texas	o	1	Bacliff TX
+Golf Carts of Vero Beach	o	1	Vero Beach FL
+Golf Cart Solutions, Inc	o	1	Collinsville TX
+The Golf Cart Source	o	1	Carol Stream IL
+Golf carts & Parts -Batteries - Accessories	o	1	Stoneville NC
+Golf Cart Specialists	o	1	Columbus GA
+Golf Carts Plus	o	1	Roanoke TX
+Golf Carts Plus LLC	o	1	Largo FL
+Golf Carts Sales & Service	o	1	Lucedale MS
+Golf Cart Store	o	1	Daytona Beach FL
+Golf Carts Universe	o	1	Vancouver WA
+Golf Carts Unlimited Of Lake View	o	1	Lake View NY
+Golf Carts Unlimited Of Manson	o	1	Manson NC
+Golf Cart Super Store	o	1	San Antonio TX
+Golf Cart Superstore Tampa	o	1	Tampa FL
+Golf Carts USA	o	1	Tampa FL
+Golf Cart Tire Supply	o	1	Phoenix AZ
+Golf Cart Warehouse	o	1	Toledo OH
+Golf Cart Wholesale Outlet	o	1	Kingsland GA
+Golf Cart Works	o	1	Gainesville FL
+Golf Cart World Customs	o	1	Eastman GA
+Golf Cart World - Hammond	o	1	Hammond LA
+Golf Cart World Inc	o	1	St Augustine FL
+Golf Cart World LLC	o	1	Russells Point OH
+Golf Cart World Of Louisville	o	1	Louisville KY
+Golf Cart Zone	o	1	Austin TX
+Golf Cart Zone Inc. of Austin	o	1	Lakeway TX
+The Golf & Casual Shop	o	1	Fort Myers FL
+GolfCave Clark	o	1	Clark NJ
+GolfCave Eatontown	o	1	Eatontown NJ
+The Golf Cavern	o	1	Park Rapids MN
+The Golf Center at Palm Desert	o	1	Palm Desert CA
+Golf Center At SportsOhio	o	1	Dublin OH
+Golf Center Des Plaines	o	1	Des Plaines IL
+Golf Center of Arlington	o	1	Arlington TX
+The Golf Center of Hamilton County	o	1	Noblesville IN
+Golf Center of Texarkana	o	1	Texarkana AR
+Golf Central	o	1	The Villages FL
+Golf Central Golf Shop	o	1	Ocala FL
+Golf Challenge	o	1	Charlotte NC
+Golf Channel Academy with Colby Huffman	o	1	Westfield IN
+GolfChops Portland	o	1	Portland OR
+Golf Circuit	o	1	Escondido CA
+Golf City Kitchen Remodeling Experts	o	1	Naples FL
+Golf City Par Three	o	1	Corvallis OR
+The Golf Club at Alpine Lake Resort	o	1	Terra Alta WV
+Golf Club at Avery Ranch	o	1	Austin TX
+Golf Club At Bear Dance	o	1	Larkspur CO
+The Golf Club at Bluewater Bay	o	1	Niceville FL
+The Golf Club at Bradshaw Farm	o	1	Woodstock GA
+The Golf Club at Bridgewater	o	1	Lakeland FL
+The Golf Club at Camelot	o	1	Lomira WI
+The Golf Club at Champions Circle	o	1	Fort Worth TX
+The Golf Club at Chaparral Pines	o	1	Payson AZ
+The Golf Club at Cinco Ranch	o	1	Katy TX
+The Golf Club at Creekmoor	o	1	Raymore MO
+The Golf Club at Crown Colony	o	1	Fort Myers FL
+Golf Club at Cuscowilla	o	1	Eatonton GA
+The Golf Club at Deer Chase	o	1	Linn Creek MO
+The Golf Club at Devils Tower	o	1	Hulett WY
+The Golf Club at Eagle Pointe	o	1	Bloomington IN
+The Golf Club at Fossil Creek	o	1	Fort Worth TX
+The Golf Club at Fox Acres	o	1	Red Feather Lakes CO
+Golf Club at Genoa Lakes	d	1	Genoa NV
+The Golf Club At Gray's Crossing	o	1	Truckee CA
+The Golf Club at Hawks Prairie	o	1	Lacey WA
+The Golf Club at Hilton Head Lakes	o	1	Hardeeville SC
+Golf Club at Indian Lake	o	1	Central City PA
+The Golf Club at Indigo Run	o	1	Hilton Head Island SC
+The Golf Club At La Quinta	o	1	La Quinta CA
+The Golf Club at Longwood	o	1	Cypress TX
+The Golf Club at Mansion Ridge	o	1	Monroe NY
+The Golf Club at Mattaponi Springs	o	1	Ruther Glen VA
+The Golf Club at Middle Bay	o	1	Oceanside NY
+The Golf Club at Mill Creek	o	1	Franklin NC
+The Golf Club At Moffett Field	o	1	Mountain View CA
+The Golf Club At Newcastle	o	1	Newcastle WA
+The Golf Club at North Hampton	o	1	Fernandina Beach FL
+The Golf Club at Owego	o	1	Owego NY
+The Golf Club at Oxford Greens	o	1	Oxford CT
+The Golf Club at Rancho California	o	1	Murrieta CA
+The Golf Club At Redmond Ridge	o	1	Redmond WA
+Golf Club at Red Rock	o	1	Rapid City SD
+The Golf Club at Rocky Branch	o	1	Lincolnton GA
+Golf Club At Rocky Mount	o	1	Rocky Mount NC
+The Golf Club at South Hampton	o	1	St. Augustine FL
+The Golf Club at South River	o	1	Edgewater MD
+The Golf Club at Star Ranch	o	1	Hutto TX
+The Golf Club at StoneBridge	o	1	Bossier City LA
+The Golf Club at Stonelick Hills	o	1	Batavia OH
+The Golf Club at Summerbrooke	o	1	Tallahassee FL
+The Golf Club at Terra Lago	o	1	Indio CA
+The Golf Club at The Equinox	o	1	Manchester Center VT
+The Golf Club at Timber Trails	o	1	Pineville LA
+The Golf Club at Twin Creeks	o	1	Allen TX
+The Golf Club at Wescott Plantation	o	1	Summerville SC
+The Golf Club at Yankee Trace	o	1	Centerville OH
+Golf Club Bedford Hills	o	1	Lambertville MI
+Golf Club Brokers	o	1	Canton GA
+Golf Club Brokers (gcb)	o	1	Marble Hill GA
+Golf Club Dining Room - The Broadmoor	d	1	Colorado Springs CO
+GolfClubHeaven	o	1	Wichita KS
+Golf Club Hospital LLC	o	1	Bloomington MN
+Golf club inc	o	1	Concord NC
+The Golf Club of Bristol	o	1	Bristol TN
+The Golf Club of Bucyrus	o	1	Bucyrus OH
+The Golf Club of California	o	1	Fallbrook CA
+The Golf Club of Dallas	o	1	Dallas TX
+The Golf Club Of Dublin	o	1	Dublin OH
+The Golf Club of Edmond	o	1	Edmond OK
+Golf Club of Estrella	o	1	Goodyear AZ
+The Golf Club of Georgia	o	1	Alpharetta GA
+Golf Club of Indiana	o	1	Whitestown IN
+The Golf Club of Jupiter	o	1	Jupiter FL
+Golf Club of Miami	d	1	Hialeah FL
+The Golf Club Of New England	o	1	Stratham NH
+Golf Club of Newport	o	1	Newport NY
+The Golf Club of Oklahoma	o	1	Broken Arrow OK
+The Golf Club Of Oregon	o	1	Albany OR
+The Golf Club Of Purchase	o	1	Purchase NY
+Golf Club of Quincy	o	1	Quincy FL
+Golf Club Of Ravenna	o	1	Littleton CO
+Golf Club of South Georgia	o	1	Tifton GA
+The Golf Club of Tennessee	o	1	Kingston Springs TN
+Golf Club of Texas	o	1	San Antonio TX
+Golf Club of the Everglades	o	1	Naples FL
+The Golf Club of Warsaw	o	1	Warsaw IN
+Golf Club of Wentzville	o	1	Wentzville MO
+Golf Club of West Virginia	o	1	Waverly WV
+Golf Club of Windham	d	1	North Windham CT
+Golf Club Outlet	o	1	Beverly Hills FL
+Golf Club Pro Shop	o	1	Freeport PA
+The Golf Club Redmond Ridge	o	1	Redmond WA
+Golf Club Rental Express	o	1	Little River SC
+Golf Clubshoreacres	o	1	Lake Bluff IL
+The Golf Club Tierra Oaks	o	1	Redding CA
+The Golf Club Valley View	d	1	Farmington AR
+Golf Club Villas of Big Canoe	h	1	Jasper GA
+The Golf Coach	o	1	San Marcos CA
+Golf Coast Carts	o	1	Palmetto FL
+Golf Coast Carts & More	o	1	Gulfport MS
+Golf Coast Golf Cars Inc	o	1	Sarasota FL
+Golfco International Inc	o	1	Redmond WA
+Golf Collection Displays	o	1	Vancouver WA
+Golf Colony Resort	h	1	Surfside Beach SC
+Golf Colony Resort Deertrack	o	1	Myrtle Beach SC
+Golf Colony Resort Surfside Beach	h	1	Myrtle Beach SC
+Golf Colorado 365	o	1	Centennial CO
+Golf Comic	d	1	Saint Charles IL
+The Golf Complex	o	1	Paducah KY
+Golf Concepts	o	1	Waipahu HI
+The Golf Connection	o	1	Lafayette LA
+Golf Construction	o	1	Chicago IL
+The Golf Cooperative	o	1	Duluth MN
+Golf Coralville	o	1	Coralville IA
+Golf & Corporate Solutions	o	1	Edmonds WA
+Golf Country Club	o	1	Renton WA
+Golf Country Inc	o	1	Kimball Twp MI
+Golf Course and 9 and Dine Restaurant	d	1	Round Mountain NV
+Golf Course at Birch Creek	o	1	Pendleton OR
+The Golf Course At Branch River	o	1	Cato WI
+The Golf Course at Glen Mills	o	1	Glen Mills PA
+The Golf Course at Seascape Resort	o	1	Miramar Beach FL
+Golf Course at Sedona Golf Resort	o	1	Sedona AZ
+The Golf Course at The Grove Park Inn Resort	h	1	Asheville NC
+The Golf Course At The Resort	o	1	Fort Worth TX
+The Golf Course at Williamsburg	o	1	Williamsburg KY
+The Golf Course Chill Spot	o	1	Las Vegas NV
+Golf Course Grill At Wente Vineyards	d	1	Livermore CA
+Golf Course Grill & Bar	d	1	Rockwood TN
+Golf Course Maintenance	o	1	Kenner LA
+Golf Course Maintenance Building	o	1	Pana IL
+Golf Course Pro Shop	o	1	Euclid OH
+Golf Course & Rec Complex at Meadowbrook CC	o	1	Garner NC
+golf courses in orlando fl	o	1	Kissimmee FL
+Golf Course Snack Bar	d	1	Pigeon Forge TN
+Golf Courses Nearby	o	1	Pewaukee WI
+The Golf Courses of Kenton County	o	1	Independence KY
+Golfcow	o	1	Vista CA
+Golf Cradles Unlimited, Llc	o	1	Rochester NY
+Golf Crawford Auto Service	o	1	Evanston IL
+Golf Creek Ranch Condominiums	h	1	Jackson WY
+Golf Cruzer Inc	o	1	Petaluma CA
+Golf Cures Coach	o	1	Austin TX
+Golf Decor & More	o	1	Saint Paul MN
+The Golf Den	o	1	Red Bank NJ
+The Golf Depot	o	1	Gahanna OH
+Golf Design Online	o	1	Cypress CA
+Golf Design Works	o	1	Ontario CA
+Golf Development Complex	o	1	Moorpark CA
+Golf Dimensions	o	1	Myrtle Beach SC
+Golf Direct Now	o	1	West Chicago IL
+Golf Discount of St. Louis	o	1	O'Fallon MO
+Golf Discount Of St Louis- South County	o	1	Saint Louis MO
+The Golf Doctor	o	1	Kansas City MO
+The Golf Doctor - DC	o	1	Washington DC
+GolfDojo	o	1	Buffalo NY
+Golf-Domain	o	1	Alpharetta GA
+Golf Donuts Inc - Gab1847	d	1	Glenview IL
+Golf Driving Range of Texas	o	1	Kennedale TX
+Golf Driving Range - University of Washington	o	1	Seattle WA
+Golf Dynamics	o	1	Sapulpa OK
+Golfeados 900	d	1	Doral FL
+Golf & Electric Vehicles Jacksonville	o	1	Jacksonville FL
+Golf & Electric Vehicles Parts/service	o	1	Fort Myers FL
+Golf Elite	o	1	Glendale CA
+Golf Enterprise	o	1	Chicago Ridge IL
+Golf Envy	o	1	Covina CA
+Golf Envy Alpharetta	o	1	Alpharetta GA
+Golfenvyclub	o	1	Covina CA
+Golf Envy Doylestown	o	1	Doylestown PA
+Golf Envy Dublin	o	1	Dublin CA
+Golf Envy Farragut	o	1	Farragut TN
+Golf Envy Frisco	o	1	Frisco TX
+Golf Envy South Tempe	o	1	Tempe AZ
+Golf Equipment & Club Repair	o	1	Covington GA
+Golfers - At The Cardinal Golf Course	o	1	Fort Gregg-Adams VA
+Golfers Bar	d	1	Tulsa OK
+The Golfer's Buddy	o	1	Roseville CA
+GolfersBZ	o	1	San Mateo CA
+Golfer's Crossing Miniature Golf	e	1	Rockport ME
+Golfer's Crossing Mini Golf	e	1	Rockport ME
+Golfer's Edge Driving Range	o	1	Bucyrus OH
+Golfers Edge Pro Shop	o	1	South Heart ND
+Golfers Getaway	o	1	Kalispell MT
+The Golfer's Inn	h	1	Upper Darby Township PA
+Golfer's Paradise Driving Range	o	1	New Albany IN
+Golfer Star	o	1	Seattle WA
+Golf Etc. Bismarck	o	1	Bismarck ND
+Golf Etc Bossier City	o	1	Bossier City LA
+Golf Etc - Cary	o	1	Cary NC
+Golf Etc Fort Worth	o	1	Fort Worth TX
+Golf Etc. Lakeland	o	1	Lakeland FL
+Golf Etc. of Granbury	o	1	Granbury TX
+Golf Etc of Oklahoma City	o	1	Oklahoma City OK
+Golf Etc Ponte Vedra	o	1	Ponte Vedra FL
+Golf Etc Tech Studio	o	1	Monroe NC
+Golf Etc. West Houston	o	1	Katy TX
+Golf Etx	o	1	Albuquerque NM
+Golf Experiences	v	1	Jacksonville FL
+Golf Farm Inc	o	1	Newport NC
+Golf Father Golf	o	1	Littleton CO
+Golf & Fitness Academy	o	1	Chicago IL
+Golf Fitness Gym	o	1	Costa Mesa CA
+Golf Fitness Solutions	o	1	Carmichael CA
+Golf & Fitness Utah	o	1	Salt Lake City UT
+Golf Fitting Studios	o	1	Clifton VA
+Golf Fit USA	o	1	Kearney NE
+Golf Fix	o	1	Greenwood SC
+Golf Fixer	o	1	Vero Beach FL
+Golf Fixx	o	1	Carlsbad CA
+Golf Flowers And Gifts	o	1	Morton Grove IL
+Golf Food Mart	f	1	Buffalo NY
+Golf for Cheap	o	1	Austin TX
+Golf Fore Chicks, LLC	o	1	Atlanta GA
+Golf For Her Inc	o	1	Greensburg PA
+Golf Gaiters and Accessories	o	1	Thornton NH
+Golf Galaxy Inc	o	1	Coraopolis PA
+Golf Galaxy Performance Center PSL	o	1	Port St Lucie FL
+Golf Game Bridge	o	1	New Port Richey FL
+The Golf & Game Lounge	o	1	Kalamazoo MI
+Golf Games Keeper	o	1	Phoenix AZ
+Golf Garage Minerva	o	1	Minerva OH
+Golf Garage NH	o	1	Lebanon NH
+The Golf Garage - Rochester, NY	o	1	Rochester NY
+Golf Garden Of Destin	o	1	Miramar Beach FL
+Golf Gas & Mini Mart Inc	f	1	Des Plaines IL
+Golf Gear	o	1	Stuart FL
+Golf Gear Advisor	d	1	Naples FL
+Golf Genie	o	1	Atlanta GA
+Golf Gifts and Gallery	o	1	Bloomfield WI
+Golf Gifts & Gallery	o	1	Genoa City WI
+Golf Glen Korean Restaurant	d	1	Niles IL
+Golf Glen Mart	o	1	Niles IL
+Golf Golf Golf	o	1	Raleigh NC
+Golf Grand Junction	o	1	Grand Junction CO
+The Golf Grid	o	1	Post Falls ID
+Golf Griffin	o	1	Cedar Falls IA
+The Golf Group	o	1	Longwood FL
+Golf Grove	o	1	Lutz FL
+GolfGuiders, INC	o	1	Bellevue WA
+Golf & Guitars	o	1	Sacramento CA
+Golf Gummies	o	1	El Segundo CA
+The Golf Guys	o	1	Bonita Springs FL
+Golf Habitat	o	1	Yakima WA
+Golf Hammock Golf Club	o	1	Sebring FL
+Golf HB USA	o	1	Huntington Beach CA
+Golf HD	o	1	Mechanicsville VA
+Golf Headquarters Family Golfplex	o	1	O'Fallon MO
+Golf Headquarters Missoula	o	1	Missoula MT
+Golf Headquarters of Amarillo	o	1	Amarillo TX
+Golf Headquarters of Williamsville	o	1	Buffalo NY
+Golf Headquarters - Rochester	o	1	Rochester MN
+Golf Heaven	o	1	Miami Gardens FL
+Golf Hill Grille	d	1	Excelsior Springs MO
+The Golf Hole	d	1	Excelsior Springs MO
+Golf House Grill at Cuscowilla	d	1	Eatonton GA
+The Golf House Of Naperville	o	1	Aurora IL
+Golf House Tennessee	o	1	Franklin TN
+Golf Hunter	o	1	Tampa FL
+The Golf Hut	o	1	Derby KS
+GOLFi Indoor Golf Center	o	1	Yorba Linda CA
+Golfin' Garage	o	1	Jasper GA
+The Golfin' Gato	d	1	Melbourne FL
+The Golfing Barber	o	1	Corona CA
+Golfing Better	o	1	Princess Anne MD
+Golfing Range	o	1	Corona CA
+Golfin's BackWoods Rotisserie	g	1	Shrewsbury VT
+The Golf Institute at Lake Presidential & Turf Valley	o	1	Upper Marlboro MD
+Golf Instruction by Rob	o	1	Indianapolis IN
+Golf Instructor	o	1	Mishawaka IN
+Golf International	o	1	Fountain Hills AZ
+Golf International, Inc	v	1	New York NY
+Golfio	o	1	Walnut CA
+Golfio Superstore	o	1	Walnut CA
+Golfito Seafood	d	1	Raymondville TX
+Golfjoy of Las Vegas	o	1	Las Vegas NV
+The Golf Kar Konnection	o	1	Winona TX
+Golf Kars Unlimited	o	1	Oklahoma City OK
+Golf Knickers	o	1	Myrtle Beach SC
+Golf Korea	o	1	Los Angeles CA
+Golf Lab	o	1	Spokane WA
+Golf Lab 24	o	1	Reno NV
+Golf Lab-Cedar Falls	d	1	Cedar Falls IA
+Golf Lab CT	o	1	Fairfield CT
+Golf Lacrosse	o	1	Morris CT
+Golfland	e	1	Milpitas CA
+Golfland Arcade	e	1	Castro Valley CA
+Golfland at Victory Park	e	1	North Ridgeville OH
+Golfland Castle	d	1	Mesa AZ
+Golfland San Jose	e	1	San Jose CA
+Golfland Sunsplash	e	1	Mesa AZ
+Golfland USA	e	1	Sunnyvale CA
+Golfland Warehouse	o	1	San Luis Obispo CA
+Golf Learning Center	o	1	Buffalo Grove IL
+Golf Learning Center & Academy	o	1	Peoria IL
+Golf Learning Center & Paddy's Pro Shop	o	1	Cumberland ME
+Golf Learning Center & Practice	o	1	Cumberland Center ME
+Golf Lessons By Andre	o	1	Detroit MI
+The Golf Lifestyle	o	1	Melrose Park IL
+GolfLink	o	1	Seattle WA
+Golflink Carwash	o	1	Oakland CA
+Golf Links	d	1	Tucson AZ
+Golf Links Animal Clinic	o	1	Tucson AZ
+Golflinks Nails	o	1	Tucson AZ
+Golf Links to the Past	o	1	Pebble Beach CA
+Golf Liquidation	o	1	Yuma AZ
+Golf Liquor	o	1	Arlington Heights IL
+Golf Liquors	o	1	Schaumburg IL
+GolfLoft Keene	o	1	Keene NH
+Golf Loveland	o	1	Loveland CO
+Golfluent	o	1	Little River SC
+Golf Machine Custom Club And Repair The	o	1	Reno NV
+Golf Maintenance Solutions	o	1	Lombard IL
+Golf Manhattan	o	1	New York NY
+Golf Maps Usa	o	1	Salt Lake City UT
+Golfmaster II	h	1	Hilton Head Island SC
+Golf MD	o	1	Lenexa KS
+The Golf Mechanic	o	1	Lauderhill FL
+Golf Medic	o	1	Leavenworth KS
+The Golfmeister, Inc	o	1	Albuquerque NM
+Golf Mesquite Nevada	o	1	Mesquite NV
+Golf Miami 305	o	1	Miami Gardens FL
+Golf Mill	d	1	Niles IL
+Golf-Mill Animal Medical Center	o	1	Niles IL
+Golf Mill Auto Center	o	1	Des Plaines IL
+Golf Mill Chevrolet	o	1	Niles IL
+Golf Mill Motor Sales	o	1	Niles IL
+Golf Mill Shoe Repair	o	1	Niles IL
+Golf Mill Shopping Center	o	1	Niles IL
+Golf-Mil Veterinary Hospital	o	1	Niles IL
+The Golfmobile	o	1	Chester Springs PA
+Golfmohr Golf Club	o	1	East Moline IL
+Golf-Mor LLC	o	1	St James MN
+Golf Mountain Mini Golf	e	1	Lowell AR
+Golf N’ Brews	d	1	Lake Havasu City AZ
+Golf Nerd	o	1	White Bear Lake MN
+Golf Net Renovation	o	1	Tampa FL
+Golf Net Solutions	o	1	Sandy UT
+Golf-n-fun Cars	o	1	Fort Collins CO
+Golf N Gator	e	1	Cape Canaveral FL
+Golf' N' Go Travel Solutions	h	1	San Mateo CA
+Golf North Hills	o	1	Jonesboro AR
+Golf Now Newcastle	o	1	Newcastle OK
+The Golf Nut Performance Center and Pro Shop	o	1	Fort Smith AR
+Golf NV	o	1	Reno NV
+Golf Oasis CT	o	1	Monroe CT
+Golf Oasis LV	o	1	Las Vegas NV
+Golfo De Fonseca	d	1	Los Angeles CA
+Golfo De Fonseca Nursery	o	1	Miami FL
+Golfo De Fonseca Restaurant	d	1	Los Angeles CA
+Golfo De Fonseca Restaurant and Pupusas	d	1	Van Nuys CA
+Golfo De Mexico	d	1	San Antonio TX
+Golfo Di Napoli	d	1	San Antonio TX
+Golfo Di Napoli Dairy Caffè	d	1	Warren IN
+Golf of Castle Valley	o	1	Mabelvale AR
+The Golf Of Maine	o	1	Southwest Harbor ME
+Golf of Maine Discovery Mini Golf	e	1	Southwest Harbor ME
+Golf of Maine Miniature Golf & Marine Adventures	e	1	Southwest Harbor ME
+Golf On 6	o	1	Mahopac NY
+Golf on Broadway	o	1	Slayton MN
+Golfon International	o	1	Okatie SC
+Golf on Main	o	1	Belmond IA
+Golf On Tap	d	1	Portland OR
+Golf on the Edge	o	1	Bigfork MN
+Golf On The Go	e	1	Katy TX
+Golf On the Village Green	e	1	Natick MA
+Golf on Turkey Mountain	o	1	Horseshoe Bend AR
+The Golf Oracle	o	1	Honolulu HI
+Golf-O-Rama	o	1	Brighton MI
+Golf Overnight	o	1	Houston TX
+Golf Overstock	o	1	Las Vegas NV
+Golfpac Inc	h	1	Altamonte Springs FL
+Golf Packages	o	1	Portland OR
+Golf Packages Of The Carolinas	v	1	North Myrtle Beach SC
+Golf Paint	o	1	Augusta KS
+Golf Park	o	1	Annandale VA
+Golf Park Coffee Co	d	1	Lynchburg VA
+Golf Passion	o	1	Orlando FL
+Golf Performance Group	o	1	Houston TX
+Golf Performance Institute - GPI	o	1	Mt Laurel NJ
+Golf Performance Miami	o	1	Miami FL
+The Golf PIT at McDivots	o	1	Holland OH
+Golfplan - Dale & Ramsey Golf Course Architects	o	1	Santa Rosa CA
+Golf Plaza S/C	o	1	Mount Prospect IL
+GolfPlex	o	1	Jacksonville FL
+Golf Plus	o	1	Evansville IN
+Golf Plus PCB	o	1	Panama City Beach FL
+Golf Pointe Auto Group	o	1	Bradenton FL
+Golfport Of Maryland Heights	o	1	Saint Louis MO
+The Golf Practice	o	1	Highland Park IL
+Golf Practice Center	o	1	Whitehall PA
+The Golf Preserve of Atascocita	e	1	Humble TX
+Golf Pride	o	1	Pinehurst NC
+Golf Products	o	1	Lake View IA
+Golf Projects Internatl	o	1	Agoura Hills CA
+Golf Pros	o	1	Dallas TX
+Golf Pro Shop At Pointe West	o	1	Vero Beach FL
+Golf Pro Shop Trailer	o	1	Millington TN
+Golf Pro Warehouse	o	1	Anderson SC
+The Golf Pub	d	1	Warner Robins GA
+Golf Pub Social	d	1	Fernandina Beach FL
+GolfRama	o	1	Boca Raton FL
+Golf Ranch Brookfield	o	1	Brookfield CT
+Golf Ranch Grand Prairie	o	1	Grand Prairie TX
+Golf Ranch Richardson	o	1	Richardson TX
+The Golf Range	o	1	Venice FL
+Golf Range and Pro Shop	o	1	Fayetteville NC
+Golf Rd	o	1	Skokie IL
+Golf Resort Inverness Vacation Rentals	h	1	Inverness FL
+Golf Rider	o	1	Peachtree City GA
+Golf-Rides	o	1	Plaistow NH
+Golf Right	d	1	Vinton IA
+Golf River	d	1	Des Plaines IL
+Golf Road BP	o	1	Eau Claire WI
+Golfroots	o	1	Farmers Branch TX
+Golf Rose Animal Hospital	o	1	Schaumburg IL
+GolfRx	o	1	Mt Juliet TN
+Golf Rx, LLC - Indoor Golf	o	1	Gardner MA
+Golfsaddlebrooke	d	1	Tucson AZ
+Golf Safari	e	1	Bonita Springs FL
+The Golf Sanctuary	d	1	Olathe KS
+Golf School At Bear Creek	o	1	Houston TX
+Golf School of Indiana	o	1	Carmel IN
+Golf Science Center At Ballers Social Sports	o	1	Philadelphia PA
+The Golf Scoreboard Company	o	1	Jupiter FL
+Golf Sellers Direct	o	1	Naperville IL
+Golf Services	o	1	Oshtemo Twp MI
+GolfShac	o	1	Lawndale CA
+Golf Shafts America	o	1	Carlsbad CA
+Golf Shoes Plus	o	1	Fort Myers FL
+Golf Shop At Abenaqui	o	1	Rye NH
+Golf Shop At Burningtree	o	1	Greenwich CT
+The Golf Shop At Corsicana Country Club	o	1	Corsicana TX
+The Golf Shop at LCC	o	1	Laconia NH
+Golf Shop at Shady Canyon Golf Club	o	1	Irvine CA
+The Golf Shop at The Bethel Resort & Suites	o	1	Bethel ME
+The Golf Shop at Torrey Pines	o	1	La Jolla CA
+Golf Shop of Hudson Inc	o	1	Hudson OH
+Golf Shop of Mauh	o	1	Rockford IL
+Golf Shores Fun Center	o	1	Corydon IN
+Golf Shores Mini Golf	o	1	Decatur AL
+Golf Shots 24/7- Hot Springs	o	1	Hot Springs AR
+Golf Shots By Arthur Cicconi	o	1	Hobe Sound FL
+Golf Shots Range and Learning	o	1	Wareham MA
+Golfside	d	1	Shawano WI
+Golfside Apartments	h	1	Gresham OR
+Golfside Auto Sales	o	1	Ann Arbor MI
+Golf Side Grille	d	1	Dyersville IA
+Golfside Market	o	1	Ann Arbor MI
+Golf Signs	o	1	Santa Cruz CA
+Golf Sim Finder	e	1	New York NY
+GolfSim Ventures & Analytics LLC	o	1	Austin TX
+Golf Sizzle	o	1	Williams Bay WI
+GolfSmart	o	1	Houston TX
+Golfsmarts	o	1	Sunnyvale CA
+Golfsmith - Atlanta Duluth	o	1	Duluth GA
+Golfsmith - Baltimore	o	1	Lutherville MD
+Golfsmith - Bay Area San Carlos	o	1	San Carlos CA
+Golfsmith - Boca Raton	o	1	Boca Raton FL
+Golfsmith - Bridgewater	o	1	Bridgewater NJ
+Golfsmith - Charlotte	o	1	Charlotte NC
+Golfsmith - Chattanooga	o	1	Chattanooga TN
+Golfsmith - Chicago Downers Grove	o	1	Downers Grove IL
+Golfsmith - Chicago Lincoln Park	o	1	Chicago IL
+Golfsmith - Cleveland	o	1	Beachwood OH
+Golfsmith - Columbia	o	1	Columbia SC
+Golfsmith - Dayton	o	1	Beavercreek OH
+Golfsmith - DFW Frisco	o	1	Frisco TX
+Golfsmith - DFW Plano	o	1	Plano TX
+Golfsmith Golf Center	o	1	Ontario CA
+Golfsmith - Greenville	o	1	Greenville SC
+Golfsmith - LA El Segundo	o	1	El Segundo CA
+Golfsmith - Livingston	o	1	Livingston NJ
+Golfsmith - Minn./St.Paul - Minnetonka	o	1	Minnetonka MN
+Golfsmith - Myrtle Beach	o	1	Myrtle Beach SC
+Golfsmith - NJ - E. Brunswick	o	1	East Brunswick NJ
+Golfsmith - Northborough	o	1	Northborough MA
+Golfsmith - Novi	o	1	Novi MI
+Golfsmith - NY East Northport	o	1	East Northport NY
+Golfsmith - NY Manhattan	o	1	New York NY
+Golfsmith - NY Scarsdale	o	1	Scarsdale NY
+Golfsmith - Pembroke Pines	o	1	Pembroke Pines FL
+Golfsmith - Philadelphia - Willow Grove	o	1	Willow Grove PA
+Golfsmith - Potomac Town Center	o	1	Woodbridge VA
+Golfsmith - Seekonk	o	1	Seekonk MA
+Golfsmith - Sterling	o	1	Sterling VA
+Golfsmith - Tualatin	o	1	Tualatin OR
+Golfsmith - Tucson	o	1	Tucson AZ
+Golfsmith - Tysons Corner	o	1	Vienna VA
+Golfsmith - Upland	o	1	Upland CA
+Golfsmith Xtreme - Palm Desert	o	1	Palm Desert CA
+Golf Smoke Llc	o	1	Scottsdale AZ
+Golf & Social	d	1	Philadelphia PA
+Golf Solutions LLC	o	1	Zionsville IN
+Golf South	h	1	Fredericksburg VA
+Golf South Management	h	1	Plainsboro NJ
+Golfspec Customs	o	1	Blaine MN
+Golf Specialtees	o	1	Pittsburgh PA
+Golf Specific Fitness	o	1	Somers Point NJ
+Golf Sport Food Court	d	1	Katy TX
+Golf Spot 29	o	1	Warrenton VA
+The Golf Spot Bay Area	o	1	Pleasant Hill CA
+Golf Square San Jose	e	1	San Jose CA
+Golfstix Studio	o	1	San Diego CA
+Golf Stix Value Guide	o	1	Eden Prairie MN
+The Golf Store Outlet	o	1	Bluffton SC
+Golf Stream Lights	e	1	Cornwall NY
+Golfstrømmen	d	1	Houston TX
+GOLFStrong GYM	o	1	Hillsdale NJ
+Golf Studio 360	o	1	Winter Garden FL
+Golf Studio | Bar and Grill	o	1	San Francisco CA
+Golf Stuff	o	1	Dundee FL
+Golfstx Club Fitting Center	o	1	Harrison AR
+Golf Sub 70	o	1	Sycamore IL
+The Golf Suite	o	1	Farmers Branch TX
+Golfsuites Tulsa	o	1	Jenks OK
+Golf Super Shop Of San Mateo	d	1	San Mateo CA
+Golf Supply America	o	1	Decatur AL
+Golf Supply Co	o	1	Monroe NC
+The Golf Swing	o	1	Smithfield UT
+Golf Swing Aid LLC	o	1	Shelby Township MI
+Golf Systems Northwest	o	1	Everson WA
+Golf & Tap	d	1	Denver CO
+The Golf Target	o	1	Duluth GA
+Golf Tavern	o	1	Cohasset MA
+Golf Teaching Center Inc	o	1	Northborough MA
+GOLFTEC Avon	o	1	Avon MA
+Golftec Baybrook	o	1	Webster TX
+GOLFTEC Carmel	o	1	Carmel IN
+GOLFTEC Clayton	o	1	Clayton MO
+GOLFTEC Des Peres	o	1	Saint Louis MO
+GOLFTEC East Brunswick	o	1	East Brunswick NJ
+Golf Tech Custom Clubs And Repair Center	o	1	Novi MI
+GOLFTEC Indio	o	1	Indio CA
+GOLFTEC Las Colinas	o	1	Irving TX
+GOLFTEC Memphis	o	1	Memphis TN
+GOLFTEC Oklahoma City	o	1	Oklahoma City OK
+GOLFTEC San Jose	o	1	San Jose CA
+GOLFTEC Schaumburg	o	1	Schaumburg IL
+GOLFTEC South Boulevard	o	1	Charlotte NC
+GOLFTEC Southwest Austin	o	1	Austin TX
+GOLFTEC St. Louis	o	1	Chesterfield MO
+GOLFTEC The Woodlands	o	1	Oak Ridge North TX
+GOLFTEC Tulsa	o	1	Tulsa OK
+GOLFTEC Wauwatosa	o	1	Wauwatosa WI
+GOLFTEC Woodland Park	o	1	Woodland Park NJ
+The Golf Tee	o	1	Yuma AZ
+GolfTee Performance	o	1	Southlake TX
+Golf Tee Retriever	o	1	Searcy AR
+Golf & Tennis Pro Shop, Inc	o	1	Roswell GA
+Golf Terrace Motel	h	1	Crookston MN
+Golf Theory	o	1	Rolling Hills Estates CA
+Golf Therapy Club	o	1	Sarasota FL
+Golf the Round	o	1	South Salt Lake UT
+Golf The World	o	1	Panama City FL
+Golftini	o	1	Chicago IL
+Golf Tournaments Inc	o	1	Commerce City CO
+Golf Town USA	o	1	Bellingham MA
+Golf Trader	o	1	Tamarac FL
+Golf Travel Bags	o	1	Roswell GA
+Golf Treasures	o	1	Hilo HI
+Golf Trip Finder	v	1	Knoxville TN
+Golf Trip Junkie	v	1	Cheyenne WY
+Golftroop	v	1	Mesa AZ
+Golftrucks Llc	o	1	Harvard IL
+Golf Turf Applications	o	1	Naples FL
+Golfumbrella	o	1	Jonesboro AR
+Golf Universe	o	1	Kennewick WA
+Golf USA Fayetteville	o	1	Fayetteville AR
+Golf USA Kearney	o	1	Kearney NE
+Golf USA Manhattan	o	1	Manhattan KS
+Golf USA of Sun City Center	d	1	Ruskin FL
+Golf USA Rogers	o	1	Rogers AR
+Golf V2	o	1	New York NY
+The Golf Vault	o	1	Davie FL
+Golf Ventures West	o	1	Hayward CA
+Golf ViewEstates Mission Tx	h	1	Mission TX
+Golf View Estates Propert	o	1	Mission TX
+Golfview Golf and Racquet Club	o	1	Fort Myers FL
+Golfview Manor II	h	1	Naples FL
+Golf View Motel	h	1	Fort Myers FL
+Golf Villa	o	1	Peachtree City GA
+The Golf Village	o	1	Pineville NC
+Golf Villas	h	1	Destin FL
+Golf Villas 2	h	1	Port St Lucie FL
+Golf Villas at Kapalua - Maui Condo and Home	h	1	Lahaina HI
+Golf Vista Golf Course	o	1	Monee IL
+Golf - Vu, Inc. Epc And Michael Doolan, Inc. Oc	h	1	Spring Lake NJ
+Golf VX Arlington Heights	o	1	Arlington Heights IL
+Golf VX Duluth	o	1	Duluth GA
+Golf VX North Dartmouth	o	1	Dartmouth MA
+Golf Walk and Ride	o	1	Lady Lake FL
+Golfwalk Business Inc	f	1	Morton Grove IL
+Golf Wang	o	1	Los Angeles CA
+Golf Wang NY	o	1	New York NY
+Golf Warehouse	o	1	Houston TX
+Golf Warehouse Atlanta	o	1	Smyrna GA
+Golf Wichita Courses	o	1	Wichita KS
+Golf with a Twist	o	1	Boonville NY
+Golf with Freedom Lesson Center	o	1	Cathedral City CA
+Golf With Gil	o	1	Gilbert AZ
+Golf With Gil Mesa	o	1	Mesa AZ
+Golfwood Square	o	1	Schaumburg IL
+The GolfWorks	o	1	Newark OH
+The Golf Workshop	e	1	Denver CO
+Golf World 29 West	o	1	Saratoga Springs NY
+Golf World Enterprises, LLC	o	1	North Chesterfield VA
+GolfworX Erie	o	1	Fairview PA
+GolfwoRx Fitness	o	1	Wauwatosa WI
+Golf WRLD	o	1	Billings MT
+GolfX	o	1	Franklin MA
+GolfXperience GOLF-X	o	1	Lincoln NE
+GolfYoga	o	1	Bradenton FL
+Golf Your Way	o	1	Eagle ID
+Golfzilla	o	1	Coralville IA
+Golf Zone Outlet	o	1	Pineville NC
+GOLFZON Range by Leadbetter	o	1	Little Ferry NJ
+Golfzon Social	o	1	Scarsdale NY
+GOLFZON Social - Brooklyn NY	d	1	New York NY
+Golfzon Social Oak Brook	o	1	Oak Brook IL
+Golf Zoo	o	1	Owings Mills MD

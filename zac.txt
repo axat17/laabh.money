@@ -1,0 +1,562 @@
+Zach's Barber Shop	o	11	Grandville MI;Ocean City MD;Hampden ME
+Zachary's	d	6	Columbus MS;Colchester VT;West Long Branch NJ
+Zac's Hamburgers	d	7	Philadelphia PA;Glen Mills PA;Aston PA
+Zachary's Pizza	d	6	South Burlington VT;San Ramon CA;Milton VT
+Zachary's Chicago Pizza	d	5	Oakland CA;Pleasanton CA;Pleasant Hill CA
+Zach's Auto Detailing	o	5	Fort Mill SC;Du Quoin IL;Greensburg PA
+Zacatecas Restaurant	d	4	Columbus OH;Oklahoma City OK;Chicago IL
+Zacatacos	d	3	Chicago IL;Berwyn IL;Bay City MI
+Zacatecas Auto Repair	o	3	Salt Lake City UT;East Chicago IN;San Antonio TX
+Zacatecas Market	g	2	Anaheim CA;Canutillo TX
+Zacatecas Market	d	1	Tooele UT
+Zacatlan	d	2	Santa Fe NM;Austin TX
+Zacatlan	o	1	Los Angeles CA
+Zachary's Restaurant	d	3	Cape Canaveral FL;Saint Pauls NC;Santa Cruz CA
+Zach's Bar & Grill	d	3	Peru NE;Baraboo WI;Huntsville TX
+Zach's Shack	d	2	Portland OR;Morristown VT
+Zach's Shack	o	1	Vinalhaven ME
+Zacks Barber Shop	o	3	Norwalk CT;Westmont IL;Bridgeport CT
+Zack's Famous Frozen Yogurt	d	3	Winston-Salem NC;Anchorage AK;Houma LA
+Zacadoos	d	2	Valdosta GA;Tallahassee FL
+Zacadoo's Grille	d	2	Valdosta GA;Thomasville GA
+Zacatecas Mexican Restaurant	d	2	Franklin Park IL;Galt CA
+Zaccagnini's Pastry Shoppe	d	2	Cumberland RI;Pawtucket RI
+Zachary Fence	d	2	Baton Rouge LA;Zachary LA
+Zachary's Pastry Shoppe	d	2	Rensselaer NY;Albany NY
+Zachary's Pizza House	d	2	Waterbury CT;Waterbury VT
+Zach's Automotive Repair	o	2	Milton FL;New Tazewell TN
+Zach's Car Wash	o	2	Wichita KS;Elmwood Park IL
+Zach’s Chicken	d	2	Costa Mesa CA;Laguna Hills CA
+Zach's Country Store	f	1	Mount Solon VA
+Zach's Country Store	o	1	Brunswick ME
+Zach's Diner	d	2	Vincennes IN;Sarasota FL
+Zach's Pizza	d	2	Harleysville PA;Milton MA
+Zach's Smoke Shack	d	2	Coeur D'Alene ID;Post Falls ID
+Zac Inc	d	2	Garden Grove CA;Minneapolis MN
+Zack And Auto Sales Llc	o	2	New York NY;Staten Island NY
+Zack's	d	1	Hoboken NJ
+Zack's	o	1	Scranton PA
+Zack's Bar	d	2	Byesville OH;San Diego CA
+Zack's BBQ	d	2	South Deerfield MA;Hotchkiss CO
+Zack's Cafe	d	2	Philadelphia PA;Miami OK
+Zack's Deli	d	1	Manalapan NJ
+Zack's Deli	o	1	Kihei HI
+Zack's Express	o	2	Glasgow KY;Nashville TN
+Zacks Fine Jewelry	o	2	Houston TX;Naperville IL
+Zack's Frozen Yogurt	d	2	Houma LA;Stratford CT
+The Zack Shack	d	1	Thomaston ME
+The Zack Shack	o	1	Bismarck ND
+Zack's Market	o	1	Fresno CA
+Zack's Market	g	1	Lucas KY
+Zack's Mini Mart	o	2	Rochester NY;Memphis TN
+Zack's Pizza	d	2	North Augusta SC;Randolph MA
+Zack's Place	d	2	Hensonville NY;Waldoboro ME
+Zack's Repair	o	2	Morgan UT;Oakes ND
+Zack's Too	d	1	Huntington Beach CA
+Zack's Too	o	1	Hoschton GA
+Zack The Barber	o	2	Mesa AZ;Tampa FL
+Zac & Mac’s Chocolate Haus	d	2	Frankenmuth MI;Sault Ste. Marie MI
+Zacs Auto Sales	o	2	Mansfield OH;Madison Heights VA
+Zaca	d	1	Denver CO
+Zaca Bar-Resto	d	1	Killeen TX
+Zaca Cafe	d	1	New York NY
+Zaca Coffee	d	1	Buellton CA
+Zaca Coffee Trailer	d	1	Santa Barbara CA
+Zaca Creek Golf Course	o	1	Buellton CA
+Zacadoo's Grill	d	1	Valdosta GA
+Zacados in Carrollton texas	d	1	Carrollton TX
+Zacahuil en Houston	d	1	Houston TX
+Zaca Mesa Winery	d	1	Los Olivos CA
+Zacango's	d	1	Lockesburg AR
+Zac & Ani's	d	1	Newburyport MA
+Zacapa Body Shop	o	1	Raleigh NC
+Zacapala Mowers	o	1	Pasadena TX
+Zacapa Mexican Restaurant & Bar	d	1	Lake Mary FL
+Zacapa Mini Market	g	1	Los Angeles CA
+Zacarelli's Pizza	d	1	Bridgeview IL
+Zacarias Auto Sales	o	1	Leominster MA
+Zacarias Roofing of Ohio	o	1	Dayton OH
+Zacarias Watch & Jewelry	o	1	Orange City FL
+Za Cart Pizza	d	1	Eugene OR
+Zaca Salad	d	1	New York NY
+Zacatacos V Inc	d	1	Bridgeview IL
+Zacateas	d	1	Indianapolis IN
+Zacatecana Birreria y Taqueria	d	1	Dallas TX
+Zacatecano	d	1	North Hollywood CA
+Zacatecas	d	1	River Grove IL
+Zacatecas Auto Sales	o	1	Phoenix AZ
+Zacatecas Bar	d	1	Los Angeles CA
+Zacatecas Cafe	d	1	Riverside CA
+Zacatecas Express Mexican Restaurant	d	1	Chicago IL
+Zacatecas Grill	d	1	Worthington OH
+Zacatecas Meat Market	g	1	Mission TX
+Zacatecas Meat Market #1	g	1	Mission TX
+Zacatecas Mexican Grill & Tequila Lounge	d	1	Neenah WI
+Zacatecas Motors	o	1	Des Moines IA
+Zacatecas Raspados	d	1	Los Angeles CA
+Zacatecas Restaurant 2	d	1	El Reno OK
+Zacatecas Restaurante Y Taqueria, Inc	d	1	Immokalee FL
+Zacatecas Tacos + Tequila + Bourbon	d	1	Albuquerque NM
+Zacatecas Taqueria	d	1	Dalton GA
+Zacatecas Western Wear	o	1	Des Moines IA
+Zacateco	d	1	West Valley City UT
+Zacatecs II	g	1	Indianapolis IN
+Zacate NJ	o	1	Delran Twp NJ
+Zacate Recreational Cannabis Dispensary	o	1	Delran NJ
+Zacatitos Inc	d	1	Carlsbad CA
+Zacatlan Motors	o	1	Ontario CA
+Zac Attack Grooming	o	1	Phoenix AZ
+Zac Auto Dealers	o	1	Martinez CA
+Zac Brown’s Social Club	d	1	Atlanta GA
+Zac Brown's Southern Ground	d	1	Peachtree City GA
+Zacby's	d	1	Birmingham AL
+Zaccagnini Morgantown Florist	o	1	Morgantown WV
+Zaccagninis	d	1	Providence RI
+Zaccagnini's Pastries	d	1	Cranston RI
+Zaccagni's	d	1	Seattle WA
+Zaccaria's Cafe' & Fine Foods	d	1	Fairfield CA
+Zaccariello's Tailor and Formal Wear	o	1	Wallingford CT
+Zacchariah Zypp & Co	o	1	Crested Butte CO
+Zaccho Dance Theatre	o	1	San Francisco CA
+Zaccone Motors Inc	o	1	Ambler PA
+Zaccone's Restaurant	d	1	Philadelphia PA
+Zac Creel Auto Sales	o	1	Murray KY
+zac deli	d	1	Queens NY
+Zac Edgar at Jim Schmidt Chevrolet Buick	o	1	Hicksville OH
+Zac Gavlak Golf	o	1	Kansas City MO
+Zac Hair Studio	o	1	Arlington TX
+Zachan	o	1	Lahaina HI
+Zach and Dani's Firehouse Pizza	d	1	Huntsville TN
+Zach and Eli's Dahlia Stand	o	1	Bainbridge Island WA
+Zach Anderson Detailing	o	1	Davenport IA
+Zach and Lou's Barbeque	d	1	Torrington CT
+Zach and Rachel Dance	o	1	Houston TX
+Zachar Bay Lodge	h	1	Kodiak AK
+Zacharellis Gardens	d	1	Elmhurst Twp PA
+Zachariah Family Wellness Pavilion	o	1	Fort Lauderdale FL
+Zachariah's	d	1	Norwood MA
+Zacharias' Brothers Realty	e	1	Richmond VA
+Zacharias Creek Side Cafe	d	1	Lansdale PA
+Zacharias Ganey Health Institute	o	1	Richmond VA
+Zacharias Guitar Shoppe	o	1	Salesville OH
+Zacharias Hall	h	1	Bowling Green KY
+Zacharias Milling	o	1	Valley City OH
+Zachari Dunes on Mandalay Beach, Curio Collection by Hilton	h	1	Oxnard CA
+The Zachary	h	1	Palm Springs CA
+Zachary Ace Hardware	o	1	Beloit KS
+Zachary-Autoplex	o	1	Zachary LA
+Zachary Benoit McGee CDJR of barre	o	1	Barre VT
+Zachary Brady Designs	o	1	Louisville KY
+Zachary Chase Hair & Spa	o	1	Libertyville IL
+Zachary Confections Inc	d	1	Frankfort IN
+Zachary Customs	o	1	Celeste TX
+Zachary Farmer's Market	g	1	Zachary LA
+Zachary Fleet - Fc Leschi Llc	d	1	Seattle WA
+Zachary Fresh Market	o	1	Zachary LA
+Zachary Gertrude	o	1	Albuquerque NM
+Zachary Graney Massage Therapy	o	1	Greensboro NC
+The Zachary Gym	o	1	Zachary LA
+Zachary High School Visual and Performing Arts Center	e	1	Zachary LA
+Zachary Historic Village	e	1	Zachary LA
+Zachary Jay Hair	o	1	Kyle TX
+ZacharyJ Hair Studio	o	1	Austin TX
+Zachary Lawton Studios	o	1	Augusta GA
+ZacharyLeePortrait	o	1	Los Angeles CA
+Zachary Limited	o	1	Minneapolis MN
+Zachary Lodging Partners Llc	h	1	Zachary LA
+Zachary LTC - license to carry	o	1	Spurger TX
+Zachary Lumber & Hardware	o	1	Zachary LA
+Zachary - Main Street	o	1	Zachary LA
+Zachary McKinney Technology	o	1	Keysville VA
+Zachary Mini Market	o	1	Jersey City NJ
+Zachary Nails	o	1	Zachary LA
+Zachary Parkside Apartments	h	1	Zachary LA
+Zachary Pet Supply	o	1	Zachary LA
+Zachary Prell	o	1	New York NY
+Zachary Produce	g	1	Zachary LA
+Zachary Rouse's	g	1	Zachary LA
+Zachary's American Grill	d	1	Southport NC
+Zachary's Breakfast & Lunch	d	1	Stoughton MA
+Zachary's by the Lake	d	1	New Orleans LA
+Zachary's Cafe	d	1	Stuart FL
+Zachary's Cajun Cafe	d	1	Kingwood TX
+Zachary's Chop House	d	1	Windham NH
+Zachary Scott Theater Center	e	1	Austin TX
+Zachary's Delicatessen	d	1	Columbus OH
+Zachary's Deli & Restaurant	d	1	Macedonia OH
+Zachary's Farm & Learning Center	g	1	Greenville NC
+Zachary's Fine Jewelry	o	1	Huntington NY
+Zachary's For Cocktails	d	1	Chicago IL
+Zachary's Grill	d	1	Palos Heights IL
+Zachary Shuster Harmsworth	o	1	New York NY
+Zachary's Jewelers	o	1	Annapolis MD
+Zachary's Nightclub	d	1	East Meadow NY
+Zachary Snobiz	d	1	Zachary LA
+Zachary Sno Biz Shaved Ice	d	1	Zachary LA
+Zachary's Original	d	1	Plattsburgh NY
+Zachary's Package Store	o	1	New Haven CT
+Zachary's Pizza Twin City	d	1	Barre VT
+Zachary's Smile	o	1	New York NY
+Zachary's Steakhouse	d	1	Bristol TN
+Zachary Sterling Properties Llc	h	1	Zachary LA
+Zachary's Tint Shop	o	1	Byng OK
+Zachary’s Tobacco & Convenience	o	1	Elizabeth City NC
+Zachary's Transmission & Auto Repair	o	1	Joelton TN
+Zachary Taylor Waterfront RV Resort	h	1	Okeechobee FL
+Zachary-Tolbert House	e	1	Cashiers NC
+Zachary Toy Store	o	1	Zachary LA
+Zachary Trading Co	o	1	Baltimore MD
+Zachary Waters Auction Ga Au #3978	o	1	Jasper GA
+Zachary Wrestling Club	o	1	Zachary LA
+Zachary Wylie-Car Sales Consultant	o	1	Brookings SD
+Zachary Zvex Effects	o	1	Minneapolis MN
+Zac Has Your Back	o	1	White Hall AR
+Zach at Asheboro Automall	o	1	Asheboro NC
+Zach At Cornhusker Auto Center	o	1	Norfolk NE
+Zach At Haven Hair Studios	o	1	Dunwoody GA
+ZACH at Iron City Steel Cuts	o	1	Jackson OH
+Zach AutoSimple Huntsville	o	1	Madison AL
+Zach Barankin -Auto Sales	o	1	Crestview FL
+Zach Bensyl - Your 217 Car Salesman	o	1	Champaign IL
+Zachbillllc	d	1	Morehead City NC
+Zach Burnash at LaFontaine Birch Run	o	1	Fenton MI
+Zach Cardis: Zeigler Sales	o	1	Lowell MI
+Zach.CDJRK	o	1	Putnam CT
+Zach Cs Chop Shop	o	1	Houston TX
+Zach Curlin Garage	t	1	Memphis TN
+Zachel Cort DVM	o	1	Fairbanks AK
+Zach Elliott’s Car Sales	o	1	Avondale AZ
+Zacher Construction	o	1	Phoenix AZ
+Zacher Group	o	1	Northbrook IL
+Zacherl Car Wash	o	1	Oil City PA
+Zacherl's Farm Market & Greenhouse	g	1	Shippenville PA
+Zacherls Fryburg Car Wash	o	1	Fryburg PA
+Zacherls Riverside Drive Car Wash	o	1	Oil City PA
+Zacherl's Tavern & Restaurant	d	1	Saxonburg PA
+Zacher's Automotive Recyclers	o	1	Harbor City CA
+Zachery Pizza & Restaurant	d	1	Carthage NC
+Zachgo's Fireworks, LLC	o	1	Guthrie OK
+Zach Greenlee's Fireside Restaurant and Lounge	d	1	Hagerstown MD
+Zach Greenlees Trackside	d	1	Wilson MD
+Zach Grundy at Serra TC	o	1	Traverse City MI
+Zachi	d	1	Chicago IL
+Zachi Coffee Cafe	d	1	Baltimore MD
+Zachiea Properties Inc	d	1	Detroit Lakes MN
+Zachi Express	d	1	Chicago IL
+Zach & Isabelle	o	1	Blackshear GA
+Zach Johnston	o	1	Salem NH
+Zach Kaplan Cycles	o	1	Alameda CA
+Zach Lease Sales	o	1	Cumberland MD
+Zach Llc	d	1	Delray Beach FL
+Zach Madrigal Kalispell Toyota	o	1	Kalispell MT
+Zach Nelson-Steve Landers Auto Group	o	1	Little Rock AR
+ZACH North	e	1	Austin TX
+Zach Of Diamonds Jewelry Co	o	1	Grand Junction CO
+Zach Oil Co	f	1	Wayne NE
+Zacho Powersports	o	1	Chippewa Falls WI
+Zacho Sports Center	o	1	Chippewa Falls WI
+Zachow Bar	d	1	Janesville WI
+Zachrans Seasoning And Spices	g	1	Gulfport MS
+Zach Raph Hair	o	1	Burnsville MN
+Zach Raph Hair & Co	o	1	Burnsville MN
+Zachromatic Guitar Sales & Services	o	1	Westford MA
+Zachry Hospitality Inc	h	1	San Antonio TX
+Zachry Hospitality Llc	h	1	San Antonio TX
+Zachry's Gift Shop	o	1	Deridder LA
+Zachry's Riverhouse (No Reservations)	d	1	Jekyll Island GA
+Zachry's Seafood Restaurant	d	1	Jekyll Island GA
+Zach's	o	1	Kentwood LA
+Zach's Auto Clinic	o	1	Frederick MD
+Zach's Automotive	o	1	Apple Valley MN
+Zach's Automotive Sales	o	1	Ennis TX
+Zach's Auto Repair	o	1	Burlington IA
+Zach's Auto Repair and Performance	o	1	Land O Lakes FL
+Zachs Auto Sales	o	1	Robertsdale AL
+Zach's Auto Spa Bellaire	o	1	Bellaire TX
+Zach's Auto Wholesale	o	1	Clovis CA
+Zach’s Bar and Grill	d	1	Milwaukee WI
+Zach's BBQ	d	1	Willis TX
+Zach's Bikes	o	1	Klamath Falls OR
+Zach's Bistro	d	1	Newport OR
+Zach's body shop	o	1	Marion OH
+Zach's Cabin	d	1	Avon CO
+Zach's Cafe	d	1	Columbus KS
+Zach’s Chicken & Grill	d	1	Vernon CT
+Zach's Club	o	1	Lubbock TX
+Zach's Club 54	o	1	Amarillo TX
+Zach's Club Downtown	o	1	Lubbock TX
+Zach's Club II	o	1	Lubbock TX
+Zach's Custom Detailing and Notary Public	o	1	Duncansville PA
+Zach's Daiqs	d	1	Charleston SC
+Zach's Deli	d	1	Milford CT
+Zach's Deli Breakfast & Lunch	d	1	Kansas City MO
+Zach's Dog Groomery & Bathhouse	o	1	Midland MI
+Zach's Dynamic Detailing	o	1	Greenville SC
+Zach Seacrist, Automotive Sales Consultant	o	1	Dover DE
+Zach's Express Room Lounge	d	1	Fairbanks AK
+Zach's Garage	o	1	Kearny NJ
+Zach's Got Your Back - Auto Sales and Buying Center	o	1	Harrisonburg VA
+Zach's Graphics	o	1	Valley City ND
+Zach's Grill	d	1	Historic New Castle DE
+Zach Shaved Ice	d	1	Denton TX
+Zach's Home Pet Care	o	1	Kingsport TN
+Zach's Italian Cafe	d	1	Studio City CA
+Zach's Kitchen at the BW Social	d	1	Bethlehem PA
+Zach's Kitchen - Costa Mesa	d	1	Costa Mesa CA
+Zach's Kitchen - Laguna Hills	d	1	Laguna Hills CA
+Zach's Landing	d	1	Ira Township MI
+Zach's Liquor	o	1	Hyattsville MD
+Zach's Lucky Spur Saloon	d	1	Austin NV
+Zach's Market & Deli	d	1	Palmyra NJ
+Zachs Master Detailing	o	1	Milan IL
+Zach's NY	d	1	Secaucus NJ
+Zach's Outdoor Equipment	o	1	Green Cove Springs FL
+Zach's Paint Body & Automotive	o	1	San Antonio TX
+Zach's Performance Auto Sales	o	1	Indianapolis IN
+Zach's Personal Fitness	o	1	Palm Desert CA
+Zach's Pizzeria Restaurant	d	1	Mahopac NY
+Zachs Pub	d	1	Brookhaven NY
+Zach's Quality Dog Food	o	1	Breckenridge TX
+Zachs Ramble Inn Pizzeria	d	1	Pottstown PA
+Zach's Restaurant at the Links	d	1	Buckhannon WV
+Zach's Restaurant & Lounge	d	1	Fairbanks AK
+Zach's Rotisserie & Grill	d	1	Dubuque IA
+Zachs Seafood	g	1	Dayton OH
+Zach's Shaved Ice	d	1	Denton TX
+Zach’s Smoke Shop	o	1	Glendale AZ
+Zach's Snack	d	1	Berkeley CA
+Zach's Snow Cones	d	1	Denton TX
+Zach’s South Front Street	f	1	Sunbury PA
+Zach's Spice Co	g	1	Deer Park TX
+Zach's Sports Bar & Grill	d	1	Potosi MO
+Zach's Sports & Spirits	d	1	Altoona PA
+Zachs Steakhouse & Deli	d	1	Berea OH
+Zach Stagner Silverline	o	1	Walterboro SC
+Zach Steil at Pat McGrath Chevyland	o	1	Cedar Rapids IA
+Zach’s The Department Store	o	1	Immokalee FL
+Zach's Towing and Service	o	1	Bridgeport OH
+Zach's Towing & Recovery LLC	o	1	Fayetteville OH
+Zach’s trading cards and more at Bullseye Antiques	o	1	Parkersburg WV
+Zach's Transmission & 4x4	o	1	Longmont CO
+Zach's Transmission and 4x4	o	1	Longmont CO
+Zach's Treasures	o	1	Coshocton OH
+Zachs Tree Care	o	1	Virginia Beach VA
+Zach's Truck Accessories	o	1	Jasper GA
+Zach's V-Twin Performance	o	1	Lisbon IA
+Zach Swimmer w/ Group 1 GMC	o	1	Houston TX
+Zach's Winterland Emporium	o	1	Ravena NY
+Zachs Wrap House	o	1	Spanaway WA
+Zach's Wraps	d	1	Springfield IL
+Zach's Zoomer	e	1	Muskegon MI
+Zach the Trainer	o	1	Knoxville TN
+Zach Thomas Stadium Harvester Field	e	1	Pampa TX
+Zach Turner Wellness	o	1	North Little Rock AR
+Zach Wheeler-Savoy	o	1	Plymouth MI
+Zach White LLC	o	1	Brookhaven GA
+Zach Wraps and Tint	o	1	Benson NC
+Zachy Platters & Grill	d	1	Montclair NJ
+Zachy S Construct	o	1	Shermans Dale PA
+Zachys Dc	o	1	Washington DC
+Zachys Wine Auctions Inc	o	1	Port Chester NY
+Zachys Wine & Liquor	o	1	Port Chester NY
+Zachys Wine & Liquor Store Inc	o	1	Scarsdale NY
+Zach & Zoe Sweet Bee Farm	o	1	New York NY
+Zaci Yoga	o	1	St George UT
+Zac + JAX	o	1	Sardinia OH
+Zac Jewelers	o	1	North Las Vegas NV
+Zack Allen - Auto Consultant	o	1	Little Rock AR
+Zack And Company Pc-sba Small 7a Term	d	1	Natick MA
+Zack and Elle Diamonds	o	1	New York NY
+Zack and Tony's Auto Body	o	1	Upper Darby PA
+Zackaroo Comics & More	o	1	Tallapoosa GA
+Zackary Handley Southlake Auto Mall	o	1	Valparaiso IN
+Zackary's	d	1	Portland ME
+Zack At Schicker	o	1	Washington MO
+Zack at Star Cars of Abilene	o	1	Abilene TX
+Zack Automotive	o	1	Flat Rock NC
+Zack Auto Repair	o	1	Houston TX
+Zack Barbershop	o	1	Lutz FL
+Zack Ben Adi DVM	o	1	Eastchester NY
+Zack Big Trees and Nursery	o	1	Bakersfield CA
+Zack Box Theater	e	1	Boston MA
+Zack Bros Truck Stop	f	1	Horse Cave KY
+Zack Chevron and Deli	f	1	Dallas TX
+Zack Deli & Snacks	d	1	Bronx NY
+Zack Electronics	o	1	Duarte CA
+Zack Elmore Vehicle Specialist	o	1	Carthage MO
+Zackel's	d	1	Claridge PA
+Zack & Fred's Salonette	o	1	Atlanta GA
+Zack Garvin's	d	1	Newton MS
+Zackie Hart	o	1	Senoia GA
+Zackie's Original Hot Dog	d	1	Nashville TN
+Zackleys	d	1	Winter Park FL
+Zackleys Cafe	d	1	Winter Park FL
+Zack Little at Currie & Company Barbershop	o	1	Vancouver WA
+Zack Miller Sells	o	1	Ocala FL
+Zack Mohr	o	1	Bel Air MD
+Zack Nation	o	1	Lake Placid NY
+Zack Of All Trades	o	1	College Station TX
+Zack Pappas Rustproofing	o	1	Canton OH
+Zack Products	o	1	Zelienople PA
+Zack Rayfiord	o	1	Charlotte NC
+Zack's American Bistro	d	1	Austin TX
+Zack's Auto Body Repair	o	1	West Palm Beach FL
+Zack's Automotive Services	o	1	Coatesville PA
+Zack’s Autos	o	1	Austin TX
+Zack's Auto Sales	o	1	Homer City PA
+Zack's Auto Service	o	1	Shoreline WA
+Zacks Auto Services	o	1	Garden City MI
+Zack’s Auto Works	o	1	Morgan City LA
+Zack's Bar-b-que Llc	d	1	Hotchkiss CO
+Zack's Bar & Grill	d	1	Millbrae CA
+Zack's Bar & Grille	d	1	Stonington CT
+Zack's Bestway Deli	d	1	Mount Vernon NY
+Zack's Bistro	d	1	Arlington TX
+Zack's Bowl Shack	d	1	Roseburg OR
+Zack’s Brewing Company	d	1	Fresno CA
+Zack's Bricks	o	1	Phoenix AZ
+Zack's Burgers	d	1	Washington DC
+Zack's Burgers & Shakes	d	1	Berlin CT
+Zacks Candy	d	1	Cleveland OH
+Zack's Catering	d	1	Ukiah CA
+Zack's Ceramic Creations	o	1	Lake Oswego OR
+Zack's Char	d	1	Smithfield NC
+Zacks Corner Stop	o	1	Columbus OH
+Zack's Courthouse Cafe	d	1	Naples FL
+Zack's Crafty Pieces	o	1	Louisa KY
+Zacks Custom Car Care	o	1	Wichita KS
+Zacks Custom Rods, LLC	o	1	Westport MA
+Zack's Customs	o	1	Waseca MN
+Zack's Custom Shop LLC	o	1	Superior WI
+Zacks Dance Loft	o	1	New York NY
+Zack's Diner	d	1	Fort Branch IN
+Zack's Drive In	d	1	Hudson Falls NY
+Zack's Enterprises	d	1	Durham NC
+Zack's Family Restaurant	d	1	Dothan AL
+Zacks Farm Inc	d	1	Evans GA
+Zack's Finest Deli & Grocery	d	1	Staten Island NY
+Zack's Fire & Ice	d	1	Akron OH
+Zack’s Fireworks	o	1	Mansfield TX
+Zack's Food Mart	o	1	New Albany IN
+Zack's Food Rack	o	1	Gainesville GA
+Zack's Foods	g	1	Gallatin TN
+Zacks Fork Mountain Bike Trail	e	1	Lenoir NC
+Zack's Frozen Treats	d	1	Kernersville NC
+Zacks Furniture	o	1	Bronx NY
+Zack's Garage Auto Service	o	1	Fall River MA
+Zacks Garage Tucson LLC	o	1	Tucson AZ
+Zacks' Grill	d	1	Pine City NY
+Zack’s Grille	d	1	Oxford AL
+Zack's Hamburgers	d	1	Charlotte NC
+Zack's Hands Therapeutic Bodywork	o	1	Redlands CA
+Zack's Hardware & Rental Equipment	o	1	Bitely MI
+Zack s Holiday Gifts Toys	o	1	Brunswick ME
+Zack's Hot Dogs	d	1	Burlington NC
+Zack's Hot Dogs (garden Rd)	d	1	Burlington NC
+Zack's Hotdogs & Hot Sandwiches	d	1	Warren MI
+Zack's Ice Cream Truck	d	1	Everett MA
+Zacks Kitchen	d	1	Fort Worth TX
+Zacks Kitchen & Deli	d	1	Columbus OH
+Zack's Llc	d	1	Torrington CT
+Zack's Mac Shack	d	1	Galveston TX
+Zack's Mesquite Grill	d	1	Oxford AL
+Zack's Motors	o	1	Pensacola FL
+Zack's Music Shop	o	1	Dickson TN
+Zack's Nora Gift 2	o	1	Kissimmee FL
+Zack's of Plymouth	d	1	Plymouth MI
+Zack's Old Fashioned Donuts	d	1	Port Townsend WA
+Zacks Pizza and Wings	d	1	North Wilkesboro NC
+Zack's Pizza & Bbq	d	1	Sebring FL
+Zack's Pizza Shack	d	1	Huntington Beach CA
+Zacks Pizza & Wings	d	1	Jacksonville FL
+Zack's Place Pizza	d	1	Ozark AR
+Zack's Quick Stop	o	1	Savannah GA
+Zack's Restaurant	d	1	Ukiah CA
+Zack's Salad Bar	d	1	Philadelphia PA
+Zacks Sandwich Shack Inc	d	1	Columbia SC
+Zack's Shop	o	1	Mineral Wells TX
+Zack's Smoke Shop	o	1	Fort Worth TX
+Zacks Snacks BBQ	d	1	Hollywood FL
+Zack's Sports & Grille	d	1	Altoona PA
+Zack's Sports Worldwide	o	1	Coaldale PA
+Zacks Tabacco & Vape	o	1	Seneca SC
+Zack's Taco Shack	d	1	Tannersville PA
+Zack's Tint Shop	o	1	Center TX
+Zacks Tobacco	o	1	Whiteville NC
+Zack's Towing and Auto care	o	1	Jonesville NC
+Zack's T.V. Repair and Service	o	1	Watertown MA
+Zack'S V-Twin Cycles Inc	o	1	Hyde Park NY
+Zack's Wings & Seafood	d	1	Augusta GA
+Zack's Wireless and vapors	o	1	Whiteville NC
+Zack The Car Guy	o	1	Cookeville TN
+Zack True Barber Shop	o	1	Pekin IL
+Zack Weinstein Photography	o	1	Boulder CO
+Zack White Leather Co	o	1	Ramseur NC
+Zack Wilbur Auto Sales	o	1	Fishers IN
+Zacky's Custom Rods	o	1	Seattle WA
+Zacky's Hot Dogs & BBQ	d	1	Carmel IN
+Zack & Zoe Creations	o	1	San Antonio TX
+Zac & Mac's Chocolate House	d	1	Saint Ignace MI
+Zac Management Inc	d	1	Minneapolis MN
+Zac & Mimis Inc	d	1	Bohemia NY
+Zacoalco Super Market	g	1	Boise ID
+Zacore Stylz	o	1	Laurelton NY
+Za Corp	d	1	Cleveland OH
+Z & A Corporation	d	1	Linden NJ
+Zacosayu Tacos	d	1	Hazleton PA
+Zac Posen	o	1	New York NY
+Za' Craft Pizza	d	1	Gaylord MI
+Zac Restaurant Management Llc	d	1	Catskill NY
+Zacs4you	o	1	Swansea IL
+Zac's Attic	o	1	San Diego CA
+Zacs Auto Body	o	1	Carsonville MI
+Zac's Auto Care	o	1	Indianapolis IN
+Zac's Automotive	o	1	Uvalde TX
+Zac's Automotive, Llc	o	1	Omak WA
+Zac's Bar And Grill	d	1	San Carlos CA
+Zac's Barbershop	o	1	Blaine MN
+Zac's Bar & Grill Inc	d	1	Memphis TN
+Zac's Barn	o	1	Hampton NH
+Zac's Burger	d	1	West Windsor Twp NJ
+Zac's Burger Bus Chester County, PA	d	1	Downingtown PA
+Zac's Cafe	d	1	Dublin CA
+Zac's Cajun Kitchen	d	1	Oklahoma City OK
+Zacs Catering and Cafe	d	1	Mundelein IL
+Zac's Catfish and Chicken	d	1	Meridian MS
+Zac's Comics and Collectibles	o	1	Homosassa FL
+Zac sealey field	e	1	Satellite Beach FL
+Zac's Engine & Machine	o	1	Erie KS
+Zac's Feed Lot, Llc	d	1	Burkburnett TX
+Zac's Flea Market	o	1	Republic MO
+Zac's Grill n Chill	d	1	Jane Lew WV
+Zac's House	d	1	Albuquerque NM
+Zac's Market	g	1	Hallsville MO
+Zac Smith	o	1	San Juan Capistrano CA
+Zac's Optical	o	1	Haledon NJ
+Zac’s Pancake House	d	1	Cherry Hill NJ
+Zac's Phillysteaks and Shakes	d	1	Lancaster TX
+Zac's Pizza Restaurant	d	1	Green Cove Springs FL
+Zac's Place	o	1	Hot Springs AR
+Zac's Quick Fix Phone Hut	o	1	San Jose CA
+Zac's Quik Shop	f	1	Saint Jacob IL
+Zacs rabbitry/ewa blue worms	o	1	Kapolei HI
+Zac's Reef	o	1	Easley SC
+Zac's Rooftop	d	1	Chicago IL
+Zacs Sales and Service	o	1	Sherburn MN
+Zac's Snack Shack	d	1	Henryetta OK
+Zac's Sporting Goods	o	1	Dunbar PA
+ZAC's Sports Bar&Grill	d	1	Kissimmee FL
+Zacster's Hobbies And More	o	1	Grover Beach CA
+Zac's Tire and Rim	o	1	Sulphur OK
+Zac's Tire & Rim	o	1	Sulphur OK
+Zacs Wilderness Lounge	d	1	Barryville NY
+Zac's Zzas Pizza	d	1	Yakima WA
+Zaculeu Abarroteria	o	1	Morganton NC
+Zaculeu Market	g	1	Grand Island NE
+Zaculeu USA	g	1	Crossville AL
+Zacuto	o	1	Chicago IL
+Za Cutz	o	1	Decatur GA
+Zacxgap	o	1	Norfolk NE
+Zacy Blac Wing Shack	d	1	Killeen TX
+Zac Young's Sprinkletown Donuts & Ice Cream	d	1	Town of Ledyard CT
+Zaca Lake	h	1	

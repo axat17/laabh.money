@@ -1,0 +1,739 @@
+Manhattan Pizza	d	20	Las Vegas NV;Philadelphia PA;Raleigh NC
+Manhattan Deli	d	18	New York NY;Derwood MD;Reston VA
+Manhattan	o	7	Chesapeake VA;Augusta GA;New York NY
+Manhattan	d	6	Southington CT;Oklahoma City OK;Richmond VA
+Manhattan Cafe	d	8	Mountain Home ID;Arlington VA;Morrisville NC
+Manhattan Fish & Chicken	d	5	Detroit MI;Southfield MI;Roseville MI
+Manhattan Deli & Grill	d	4	New York NY;Tupelo MS;Allentown PA
+Manhattan Grill	d	4	Louisville KY;Denver CO;Omaha NE
+Manhattan Lounge	d	4	Chester SC;Whittier CA;Pompton Plains NJ
+Manhattan Athletic Club	o	3	Manhattan MT;Marrero LA;Harvey LA
+Manhattan Barber Shop	o	3	New York NY;Manhattan Beach CA;Allentown PA
+Manhattan Deli and Grill	d	3	Bloomsbury NJ;Raeford NC;Troy MI
+Manhattan Express	d	1	Orlando FL
+Manhattan Express	o	1	New York NY
+Manhattan Express	g	1	Saint Louis MO
+Manhattan Giant Pizza	d	3	San Marcos CA;San Diego CA;Encinitas CA
+Manhattan Jewelers	o	3	Arlington TX;Greensboro NC;Union City NJ
+Manhattan Laminates	o	3	New York NY;Long Island City NY;Deer Park NY
+Manhattan Market Place	o	1	Manhattan KS
+Manhattan Market Place	g	1	New York NY
+Manhattan Market Place	d	1	New York NY
+Manhattan Restaurant	d	3	Lindon UT;Virginia Beach VA;New York NY
+Manhattan Shoe Repair	o	3	Manhattan KS;New York NY;Manhattan Beach CA
+Manhattan Steakhouse	d	3	Oakhurst NJ;Centerville IA;Bonita Springs FL
+The Manhattan Auto Group	o	2	Denver CO;Lakewood CO
+Manhattan Bar	d	2	Chula Vista CA;Leadville CO
+Manhattan Beachwear	o	2	New York NY;Cypress CA
+Manhattan Beauty	o	2	New York NY;Pleasantville NJ
+Manhattan Beauty Supply	o	2	Norfolk VA;Toledo OH
+The Manhattan Bistro	d	2	Tampa FL;New York NY
+Manhattan Car Wash	o	2	Harvey LA;New York NY
+Manhattan Collision Center	o	2	Harvey LA;Manhattan IL
+Manhattan Deli & Grocery	d	2	New Britain CT;Harvey LA
+Manhattan Farmer's Market	g	2	Manhattan KS;Manhattan MT
+Manhattan Fish and Chicken	d	2	Detroit MI;Pontiac MI
+Manhattan Fruitier	o	2	Long Island City NY;New York NY
+Manhattan Hair Design	o	2	St Joseph MO;Newton MA
+Manhattan Home Design	o	2	New York NY;Jersey City NJ
+Manhattan In The Desert	d	2	Palm Desert CA;Palm Springs CA
+Manhattan Laser Spa	o	2	New York NY;Sunny Isles Beach FL
+Manhattan Lights Inc	o	2	Brooklyn NY;Union NJ
+Manhattan Liquors	o	2	Bradenton FL;Jersey City NJ
+Manhattan Mart	o	1	Hermosa Beach CA
+Manhattan Mart	g	1	Chicago IL
+Manhattan Nail Bar	o	2	Oak Ridge TN;Goldsboro NC
+Manhattan Pizza and Wings	d	2	Manhattan IL;Huber Heights OH
+Manhattan Pizza & Subs	d	2	Phoenix AZ;Greensboro NC
+Manhattan Pizzeria	d	2	Indianapolis IN;Manhattan Beach CA
+Manhattan Plaza	o	2	Rockford IL;Toledo OH
+The Manhattan Project	d	2	Louisville KY;Grand Junction CO
+Manhattans	d	2	Lockport NY;Griffin GA
+The Manhattan Salon	o	2	Oakland Park FL;Cookeville TN
+Manhattan Seafood	d	1	Harvey LA
+Manhattan Seafood	g	1	New York NY
+The Manhattan Sports Bar & Lounge	d	2	Jacksonville FL;Cordova TN
+Manhattan Station Espresso	d	2	Yakima WA;Selah WA
+Manhattanville Coffee	d	2	New York NY;Brooklyn NY
+Manhattan Wine Co	o	1	New York NY
+Manhattan Wine Co	d	1	Clifton NJ
+Manheim Auto Auction	o	2	Kenly NC;Tampa FL
+Manheim Cincinnati	o	2	West Chester Twp OH;West Chester OH
+Manheim Cleveland	o	2	Brook Park OH;Cleveland OH
+Manheim Diner	d	2	Manheim PA;North Manheim Twp PA
+Manheim Flint	o	2	Flint MI;Mt Morris MI
+Manheim Phoenix	o	2	Tolleson AZ;Phoenix AZ
+Man Hing	d	2	Fair Lawn NJ;Rutherford NJ
+Man Hing Chinese Restaurant	d	2	Bloomfield NJ;Fair Lawn NJ
+The Manhole	d	2	Charleston SC;Pittsburgh PA
+Manhood beard co	o	2	Sandy UT;Murray UT
+Man Hair - Hair Replacement Solutions	o	1	Fleming Island FL
+Manhammer Motorsports	o	1	Bradenton FL
+Manhan Cafe	d	1	Easthampton MA
+Manhandler Saloon	d	1	Chicago IL
+Manharitan Express Wine Liquors	o	1	New York NY
+Manhart General Store	g	1	Ivanhoe TX
+Manharts Gunsmithing / Machining please call first	o	1	Walton WV
+Manhary auto	o	1	Old Bridge NJ
+Manhasset Animal Hospital	o	1	Manhasset NY
+Manhasset Bagels	d	1	Manhasset NY
+Manhasset Center	o	1	Manhasset NY
+Manhasset Cinemas	e	1	Manhasset NY
+Manhasset Collision	o	1	Manhasset NY
+Manhasset Florist & Greenhouse	o	1	Manhasset NY
+Manhasset Grand Cafe	d	1	Manhasset NY
+Manhasset Hand Wash	o	1	Manhasset NY
+Manhasset Jewelers	o	1	Manhasset NY
+Manhasset Lash Bar	o	1	Manhasset NY
+Manhasset LIRR Station	t	1	Manhasset NY
+Manhasset Minimart	o	1	West Seneca NY
+Manhasset Nail	o	1	Manhasset NY
+Manhasset Optical Group	o	1	North Hempstead NY
+Manhasset Park District	t	1	Manhasset NY
+Manhasset Park Drug	p	1	Manhasset NY
+Manhasset Press	o	1	Mineola NY
+Manhasset Sandwich	d	1	Manhasset NY
+Manhatan BarberShop	o	1	Pembroke Pines FL
+Manhatco	o	1	New York NY
+Manhaten	d	1	New York NY
+manHAT'n	o	1	Cottonwood AZ
+Manha Trading Inc	d	1	Sebring FL
+Manhatta	d	1	New York NY
+Manhattan 2 Bakery	d	1	New York NY
+Manhattan 42 Street	d	1	New York NY
+Manhattan45	o	1	New York NY
+Manhattan 9	d	1	Lubbock TX
+Manhattan Accessories Co	o	1	New York NY
+Manhattan Ace Hardware	o	1	Manhattan MT
+Manhattan Adult Rehabilitation Center	o	1	New York NY
+Manhattan Aesthetics	o	1	New York NY
+Manhattan Alignment and Diagnostic Center	o	1	New York NY
+Manhattan American Terrazzo Strip Co	o	1	Staley NC
+Manhattan Amusement	o	1	New York NY
+Manhattan and Beyond Tours	v	1	New York NY
+Manhattan Animal Clinic	o	1	Harvey LA
+Manhattan Apothecary	p	1	New York NY
+Manhattan Appliance Center	o	1	Manhattan KS
+Manhattan Appliance Repair	o	1	New York NY
+Manhattan Appliance & Sleep Source	o	1	Manhattan KS
+Manhattan Appraisers, LLC	o	1	New York NY
+The Manhattan Apts	h	1	Oak Ridge TN
+Manhattan Aquarium Company & Water Garden Center	o	1	Manhattan KS
+Manhattan Aquariums	o	1	New York NY
+Manhattan Area Museum	e	1	Manhattan MT
+Manhattan Art & Antiques Center	o	1	New York NY
+Manhattan Art Gallery	o	1	New York NY
+The Manhattan At Times Square Hotel	h	1	New York NY
+Manhattan Auto	o	1	Manhattan KS
+Manhattan Auto Body & Repair	o	1	New York NY
+Manhattan Auto Care	o	1	New York NY
+Manhattan Auto Center	o	1	Manhattan Beach CA
+Manhattan Auto Repair Inc	o	1	New York NY
+Manhattan Auto Sales & Salvage	o	1	Toledo OH
+Manhattan Auto Service And Bodywork	o	1	New York NY
+Manhattan Auto Spa	o	1	Fort Collins CO
+Manhattan Ave	o	1	Garden Grove CA
+Manhattan Ave Finest Deli	d	1	Brooklyn NY
+Manhattan Ave Food Market	d	1	New York NY
+Manhattan Avenue Deli	d	1	Santa Fe NM
+Manhattan Ave Plumbing Contractors	o	1	Jersey City NJ
+Manhattan Bagel And Bakery	d	1	Port Hueneme CA
+Manhattan Bagel Bagel Bros Division	d	1	Buffalo NY
+Manhattan Bagel Co	d	1	Charlotte NC
+Manhattan Bagel Co East Cobb	d	1	Marietta GA
+Manhattan Bagel & Coffee Co	d	1	Boston MA
+Manhattan Bagel Company	d	1	Lancaster PA
+Manhattan Bagel , Nathan's Hotdog,Subs & Ice Cream	o	1	Lincroft NJ
+Manhattan Bagels - Orders	d	1	Naples FL
+Manhattan Bakery	d	1	Sunny Isles Beach FL
+Manhattan Ballet School	e	1	New York NY
+Manhattan Ballroom	d	1	New York NY
+Manhattan Ballroom Society	o	1	New York NY
+Manhattan Band	o	1	New York NY
+Manhattan Bar and Motel	h	1	Manhattan NV
+Manhattan Barbershop NYC | Midtown East	o	1	New York NY
+Manhattan Bar & Grill	d	1	Kansas City KS
+Manhattan Bar & Grill Lounge	d	1	Union City NJ
+Manhattan BCD	d	1	Haworth NJ
+Manhattan Beach Animal Clinic	o	1	New York NY
+Manhattan Beach Animal Hospital	o	1	Manhattan Beach CA
+Manhattan Beach Appliance Repair Pros	o	1	El Segundo CA
+Manhattan Beach Auto Parts	o	1	Manhattan Beach CA
+Manhattan Beach Branch	v	1	Manhattan Beach CA
+Manhattan Beach Concession Seating	d	1	Brooklyn NY
+Manhattan Beach Creamery	d	1	Manhattan Beach CA
+Manhattan-Beach-Farmers-Market	g	1	Manhattan Beach CA
+Manhattan Beach Food Stall	d	1	Brooklyn NY
+Manhattan Beach GE Repair	o	1	Manhattan Beach CA
+Manhattan Beach Grand Prix	o	1	Manhattan Beach CA
+Manhattan Beach Historical Society	e	1	Manhattan Beach CA
+Manhattan Beach Lodge	h	1	Manhattan Beach MN
+Manhattan Beach – Manhattan Marketplace	o	1	Manhattan Beach CA
+Manhattan Beach Market	g	1	Manhattan Beach CA
+Manhattan Beach Marriott	h	1	Manhattan Beach CA
+manhattan beach pharmacy	p	1	Brooklyn NY
+Manhattan Beach pizzeria	d	1	Brooklyn NY
+Manhattan Beach Post	d	1	Manhattan Beach CA
+Manhattan Beach Resort	h	1	Spirit Lake IA
+Manhattan Beach Smoke Shop	o	1	Redondo Beach CA
+Manhattan Beach Summer Camp	h	1	New York NY
+Manhattan Beach Toyota	o	1	Manhattan Beach CA
+Manhattan Beauty Lounge	o	1	Stephens City VA
+Manhattan Beauty Project - Canyon Hills	o	1	Lake Elsinore CA
+Manhattan Beauty Shop	o	1	Lakewood CO
+Manhattan Beauty Techs Salon	o	1	Manhattan IL
+Manhattan Beer & Beverage Distributors	g	1	Montebello NY
+Manhattan Beer Dist	o	1	Brooklyn NY
+Manhattan Beer Distributors	o	1	Montebello NY
+Manhattan Best Deli & Grill	d	1	New York NY
+Manhattan Bistro & Bagel	d	1	Glenville NY
+Manhattan Body Shop Inc	o	1	Lawndale CA
+Manhattan Bookstore - Leo Engineering Building	o	1	Bronx NY
+Manhattan Bowery Lodge	h	1	New York NY
+Manhattan Boxing Power Gym, New York	o	1	New York NY
+Manhattan Bread & Bagel	d	1	Manhattan Beach CA
+Manhattan Brewing Company	d	1	Manhattan KS
+Manhattan Brewing Company Lounge	d	1	Wichita KS
+Manhattan Brick Oven Pizza & Grill	d	1	New York NY
+The Manhattan Bride	o	1	Johnson City TN
+Manhattan Broadway Hotel	h	1	New York NY
+Manhattan Brows	o	1	New York NY
+Manhattan Burger	d	1	Plano TX
+Manhattan by Sail	v	1	New York NY
+Manhattan Cabinetry	o	1	New York NY
+Manhattan Cafe & Market	d	1	Miami FL
+Manhattan Café Orlando	d	1	Orlando FL
+Manhattan Carpet	o	1	New York NY
+Manhattan Carpet and Floor	o	1	New York NY
+Manhattan Carpet One Floor & Home	o	1	Manhattan KS
+Manhattan Cat Specialists	o	1	New York NY
+Manhattan Cbic	e	1	New York NY
+Manhattan Cell Repair	o	1	Manhattan KS
+Manhattan Center For Dermatology	o	1	New York NY
+Manhattan Center Market	d	1	New York NY
+manhattancenterville	o	1	Warner Robins GA
+Manhattan Centre Hotel	h	1	New York NY
+Manhattan Chicago Pizza	d	1	Pinecrest FL
+Manhattan Chicago Pizza Brickell	d	1	Miami FL
+Manhattan Chicago Pizza Kendall	d	1	Miami FL
+Manhattan Chicken & Fish	d	1	Detroit MI
+Manhattan Chili Co	d	1	Pleasantville NY
+Manhattan Chinatown	d	1	New York NY
+Manhattan Chinatown Pharmacy	p	1	New York NY
+Manhattan Cigar Lounge	d	1	Kinston NC
+Manhattan Citgo Gas Station	f	1	Manhattan IL
+Manhattan City Pizza	d	1	St. Petersburg FL
+Manhattan-City Swimming Pools	o	1	Manhattan KS
+Manhattan Clothing & Jewelry Store	o	1	Richmond VA
+Manhattan Club	d	1	Carol Stream IL
+Manhattan Club Owners Lounge	d	1	New York NY
+Manhattan Coffee Co	d	1	Manhattan Beach CA
+The Manhattan Coffee House	d	1	Snyder TX
+Manhattan Coffee House & Art Gallery	d	1	Little Falls NY
+Manhattan coffee house, & ice cream	d	1	El Paso TX
+Manhattan Coffee Shop	d	1	New York NY
+Manhattan College	o	1	New York NY
+The Manhattan Color Bar Salon & Spa Llc	o	1	Kirksville MO
+Manhattan Color Studio	o	1	New York NY
+Manhattan Comedy School	e	1	New York NY
+Manhattan Comfort, Inc	o	1	Dayton NJ
+Manhattan Comics	o	1	New York NY
+Manhattan Commission Co	o	1	Manhattan KS
+Manhattan Community Access Corporation Dba Manhattan Neighbo	d	1	New York NY
+Manhattan Court	h	1	New York NY
+Manhattan Crafts And Gifts, Llc	o	1	Manhattan IL
+Manhattan Cricket Club	d	1	New York NY
+Manhattan cruise parking	t	1	New York NY
+Manhattan Cut on 55	o	1	New York NY
+Manhattan Cutz Barber Shop	o	1	Whiting IN
+Manhattan Dance Academy	o	1	New York NY
+Manhattan Dance Club	o	1	Tacoma WA
+Manhattan Dance Project	o	1	Glendale AZ
+Manhattan Deli 2	d	1	Fayetteville NC
+Manhattan Deli and Bakery	d	1	Lancaster SC
+Manhattan Deli and Catering	d	1	Phoenix AZ
+Manhattan Deli and Grille	d	1	Charlotte NC
+Manhattan Deli And Grill Pentacentre	d	1	Troy MI
+Manhattan Deli and Grocery	g	1	Schenectady NY
+Manhattan Deli Bar & Grille	d	1	Willoughby OH
+Manhattan Denim	o	1	Manhattan Beach CA
+Manhattan Depot	d	1	Manhattan MT
+Manhattan Dermatology Specialists	o	1	New York NY
+Manhattan Design Salon	o	1	Bonney Lake WA
+Manhattan Diner	d	1	New York NY
+Manhattan Dog Club	o	1	New York NY
+Manhattan Downtown	h	1	New York NY
+Manhattan Dress	o	1	New York NY
+Manhattan-East 39th St., NY	o	1	Manhattan NY
+Manhattan East Auto Repair Svc	h	1	New York NY
+Manhattan East Hair Design Studio	o	1	Peterborough NH
+Manhattan Eats	d	1	Dallas TX
+Manhattan Edge	g	1	New York NY
+Manhattan Electrical Supply	o	1	New York NY
+Manhattan Electric and Lighting Supply	o	1	Hialeah FL
+Manhattan Elite Towing & Lockout	o	1	New York IL
+Manhattan Enterprises	o	1	Greenville SC
+Manhattan Entertainment Inc	d	1	Fort Lee NJ
+Manhattan Escort Models	d	1	New York NY
+Manhattan Espresso Cafe	d	1	New York NY
+Manhattan Exchange	d	1	Schenectady NY
+Manhattan Express Deli	d	1	Seattle WA
+Manhattan Express Grocery	o	1	Kenmore WA
+Manhattan Express Inc	g	1	Kenmore WA
+Manhattan Express Pizza	d	1	Amsterdam NY
+Manhattan Eyelash Extension Salon	o	1	Arlington Heights IL
+Manhattan Eyeworks	o	1	New York NY
+Manhattan Fabrics	o	1	New York NY
+Manhattan Fencing Center	o	1	New York NY
+Manhattan-FIDI	o	1	New York NY
+Manhattan Fields Boutique	o	1	Havana IL
+Manhattan Film Center	e	1	New York NY
+Manhattan Fine Wines	g	1	Manhattan Beach CA
+The Manhattan Firehouse Grill	d	1	Manhattan IL
+Manhattan Fish	d	1	Detroit MI
+Manhattan Fish and Chicken 8 Mile	d	1	Warren MI
+Manhattan Fish & Chicken Market	d	1	Highland Park MI
+Manhattan Fish & Chips	d	1	New York NY
+Manhattan Fish Market	d	1	New York NY
+Manhattan Floral And Design	o	1	New York NY
+Manhattan Flower Delivery	o	1	New York NY
+Manhattan Food Market	d	1	New York NY
+Manhattan Food Store	g	1	Harvey LA
+Manhattan Ford Lincoln	o	1	New York NY
+Manhattan Frame and Art	o	1	New York NY
+Manhattan Franks	d	1	Las Vegas NV
+Manhattan Fruit Inc	g	1	Brooklyn NY
+Manhattan Fruit Market	o	1	New York NY
+Manhattan Garden Arts	o	1	Croton-on-Hudson NY
+Manhattan Gateway	o	1	El Segundo CA
+Manhattan Getaways	h	1	New York NY
+Manhattan Gold Buyers	o	1	East Rutherford NJ
+Manhattan Gourmet Coffee	d	1	Fort Lauderdale FL
+Manhattan Gourmet Deli	g	1	Cary NC
+Manhattan Gourmet Deli Corp	d	1	New York NY
+Manhattan Gourmet Market Inc	d	1	New York NY
+Manhattan Greeterz Walking Tours	v	1	New York NY
+Manhattan Grill and Jellyfish Lounge	d	1	Cumberland MD
+Manhattan Grille	d	1	San Bernardino CA
+Manhattan Grocery & Produce	g	1	Brooklyn NY
+Manhattan Gyros	d	1	Ocala FL
+Manhattan Gyros and Subs	d	1	Gainesville FL
+Manhattan Hair	o	1	Normandy Park WA
+Manhattan hair and nail	o	1	Hackettstown NJ
+Manhattan Hair Co	o	1	Port Charlotte FL
+Manhattan Hair Company	o	1	Yorktown VA
+Manhattan Hair Designs Llc	o	1	Madison WI
+Manhattan Hair Gallery, Inc	o	1	Virginia Beach VA
+Manhattan Hair Salon	o	1	Hempstead NY
+Manhattan HAIR STUDIO	o	1	Fairview PA
+Manhattan Halal Gyro	d	1	Wyckoff NJ
+Manhattan Halal Restaurant	d	1	New York NY
+Manhattan Hardware	o	1	New York NY
+Manhattan Hardware & Housewares	o	1	New York NY
+Manhattan Health & Beauty	o	1	Manhattan Beach CA
+Manhattan Healthworks	o	1	Manhattan KS
+Manhattan Heating, Air and Appliance Repair	o	1	Bronx NY
+Manhattan Heights Mini Mart	o	1	Lubbock TX
+Manhattan Heights Tavern & Grill	d	1	El Paso TX
+Manhattan Helicopters	v	1	New York NY
+Manhattan-Hell's Kitchen, NY	o	1	New York NY
+Manhattan High Stylist	o	1	Pembroke Pines FL
+Manhattan Home Furnishings	o	1	Huntsville AL
+Manhattan Hookah Lounge	d	1	Orlando FL
+Manhattan Horse Carriages	v	1	New York NY
+Manhattan Hospitality, Inc	h	1	Manhattan KS
+Manhattan Hospitality Llc	h	1	Park City KS
+Manhattan Hotel Management Llc	h	1	New York NY
+Manhattan Hotels, Llc	h	1	Manhattan KS
+Manhattan Hub	d	1	San Francisco CA
+Manhattan Hub Discount	o	1	New York NY
+Manhattan Hut Bazar .inc	g	1	New York NY
+Manhattan Hyundai	o	1	Manhattan KS
+Manhattan Ice Rink	e	1	Manhattan KS
+Manhattan Incense Works	o	1	Brooklyn NY
+Manhattan Indian Flavor	d	1	New York NY
+Manhattan Inn of Hot Springs County	d	1	Thermopolis WY
+Manhattan Inn Operating Co Llc	h	1	Manhattan Beach CA
+Manhattan Inwood West Side Broadway	h	1	New York NY
+Manhattan Jack	d	1	New Orleans LA
+Manhattan Jaspers gym	o	1	Yonkers NY
+Manhattan jewelry	o	1	Boston MA
+Manhattan Joe's Pizzeria	d	1	Boca Raton FL
+Manhattan Joe's Pizzeria - Mission Bay	d	1	Boca Raton FL
+Manhattan Juice Bar and Cafe	d	1	Bloomfield NJ
+Manhattan juice bar and gift and snacks	d	1	New York NY
+Manhattan Juice Bar & Cafe	d	1	Montclair NJ
+Manhattan Kansas Kennel Club	o	1	Manhattan KS
+Manhattanknights	o	1	New York NY
+Manhattan KS	v	1	Manhattan KS
+Manhattan Laser Centers	o	1	New York NY
+Manhattan Latin Grill	d	1	New York NY
+Manhattan Laundry Dc Llc	d	1	Washington DC
+Manhattan Leather & Jeans Inc	o	1	Hackensack NJ
+Manhattan Lighting Repair	o	1	New York NY
+Manhattan Limousine	t	1	Berlin Twp NJ
+Manhattan Limousine Company	t	1	New York NY
+Manhattan Liquor Corp. Wine and Spirits	o	1	Brooklyn NY
+Manhattan Loan Company	h	1	Tucker GA
+Manhattan Loft	d	1	Minneapolis MN
+Manhattan Lounge VIP Sport Bar	d	1	El Paso TX
+Manhattan Luxury Cakes	d	1	New York NY
+Manhattan Magnolia	o	1	Fuquay-Varina NC
+Manhattan Mall	o	1	New York NY
+Manhattan Manor Apartments	h	1	Toledo OH
+Manhattan Massage	o	1	New York NY
+Manhattan Meats	g	1	Manhattan Beach CA
+Manhattan MediSpa and Sculpting	o	1	New York NY
+Manhattan Medspa	o	1	New York NY
+Manhattan Men's Clothing	o	1	Washington NC
+Manhattan Men's Grooming Lounge	o	1	Frederick MD
+Manhattan Mens Wear	o	1	Columbia SC
+Manhattan Meow LLC	o	1	New York NY
+Manhattan Mercantile, Llc	d	1	New York NY
+Manhattan Microneedling	o	1	New York NY
+Manhattan Midtown West	o	1	New York NY
+Manhattan Mines	o	1	New York NY
+Manhattan Mocha	d	1	Milwaukee WI
+The Manhattan Moon Restaurant & Bar	d	1	Constantia NY
+Manhattan Motion Dance Studio	o	1	New York NY
+Manhattan Motorcars Inc (270 11th Avenue Showroom)	o	1	New York NY
+Manhattan Motorcars Inc (711 11th Avenue Showroom)	o	1	New York NY
+Manhattan Motorcars Porsche	o	1	New York City NY
+Manhattan Motors	o	1	Manhattan KS
+Manhattan Motorsports Porsche Approved Collision Center	o	1	Roslyn NY
+Manhattan Movement & Arts Center	o	1	New York NY
+Manhattan Muffin	d	1	New York NY
+Manhattan Music Exchange	e	1	New York NY
+Manhattan Nails	o	1	Manhattan KS
+Manhattan Nail Salon	o	1	Tampa FL
+Manhattan Nails Lashes Brows	o	1	Florence SC
+Manhattan Nails Salon	o	1	New York NY
+Manhattan New York City	e	1	New York NY
+Manhattan. New York uper West Side	h	1	New York NY
+Manhattan NY Deli & Bagels	d	1	Peachtree Corners GA
+Manhattan NY Pizza	d	1	Fort Lauderdale FL
+The Manhattan of Camarillo	d	1	Camarillo CA
+Manhattan Of La Jolla	d	1	La Jolla CA
+Manhattan On Brookside	d	1	Tulsa OK
+Manhattan Onion	o	1	Clay NY
+Manhattan On Pearl	d	1	Nashua NH
+Manhattan Organization Of The Building Services Industry	o	1	New York NY
+Manhattan Outdoor Power	f	1	Manhattan KS
+Manhattan Palms Condominium Association	h	1	Tampa FL
+Manhattan Park Gym	o	1	New York NY
+Manhattan Parking Group	t	1	New York NY
+Manhattan Parking Madison	t	1	New York NY
+Manhattan Parking Systems	t	1	New York NY
+Manhattan Park Pool House	o	1	New York NY
+Manhattan Pawffice	o	1	New York NY
+Manhattan Perfume	o	1	New York NY
+Manhattan Perfumy	o	1	Brooklyn NY
+Manhattan Pharmacy	p	1	Jersey City NJ
+Manhattan Piano Academy	o	1	New York NY
+Manhattan Pie	d	1	Columbia SC
+The Manhattan Pie Co	d	1	Georgetown TX
+Manhattan Pizza and Restaurant	d	1	Houston TX
+Manhattan Pizza Bar	d	1	Glendale AZ
+Manhattan Pizza Centreville	d	1	Centreville VA
+Manhattan Pizza - Clarksburg	d	1	Clarksburg MD
+Manhattan Pizza Co	d	1	Great Barrington MA
+Manhattan Pizza/Deli	d	1	Allentown PA
+Manhattan Pizza Exchange	d	1	Norcross GA
+Manhattan Pizza - Frederick	d	1	Frederick MD
+Manhattan Pizza Gainesville	d	1	Gainesville VA
+Manhattan Pizza & Grill	d	1	Tampa FL
+Manhattan Pizza & Grille	d	1	Alpharetta GA
+Manhattan Pizza II	d	1	Las Vegas NV
+Manhattan Pizza III	d	1	Henderson NV
+Manhattan Pizza Inc	d	1	New York NY
+Manhattan Pizza Inwood	d	1	Inwood WV
+Manhattan Pizza Leesburg	d	1	Leesburg VA
+Manhattan Pizza & Pasta	d	1	Gaithersburg MD
+Manhattan Pizza Place	d	1	Hialeah FL
+Manhattan Pizza & Pub	d	1	Burlington VT
+Manhattan Pizza Purcellville	d	1	Purcellville VA
+Manhattan Pizza Restaurant	d	1	West Palm Beach FL
+Manhattan Pizzaria	d	1	Columbus OH
+Manhattan Pizza - Stafford	d	1	Stafford VA
+Manhattan Pizza-Urbana	d	1	Urbana MD
+Manhattan Place	o	1	Harvey LA
+Manhattan Place Cafe	d	1	Torrance CA
+Manhattan Place Entertainment	e	1	New York NY
+Manhattan Plaza Health Club	o	1	New York NY
+Manhattan Plaza Parking	t	1	New York NY
+Manhattan Portage Store	o	1	New York NY
+Manhattan precious time jewlery	o	1	Bayonne NJ
+Manhattan Pr, Inc	d	1	Manhattan KS
+Manhattan Products	o	1	Oldsmar FL
+Manhattan Project Armory	o	1	Kennewick WA
+Manhattan Project Beer Co	d	1	Dallas TX
+Manhattan Project National Historical Park	e	1	Oak Ridge TN
+Manhattan Project Nhp	e	1	Oak Ridge TN
+Manhattan proper	d	1	Cambria Heights NY
+Manhattan Proper Concepts Llc	d	1	Washington DC
+Manhattan Repertory Theatre	e	1	New York NY
+Manhattan Reptile World	o	1	Manhattan KS
+Manhattan Restaurant & Lounge	d	1	Anchorage AK
+Manhattan Restaurant Supply, LLC	o	1	Manhattan KS
+Manhattan Restorations	o	1	Easthampton MA
+Manhattan Retail Center	o	1	Manhattan KS
+Manhattan Room	d	1	Colorado Springs CO
+Manhattan Royal Carpet and Floors	o	1	New York NY
+Manhattan Rug Cleaners	o	1	New York NY
+Manhattan Running Company	o	1	Manhattan KS
+Manhattan RV	h	1	Manhattan MT
+Manhattan RV and trailer	o	1	Loveland CO
+Manhattan Salida	h	1	Salida CO
+Manhattan Salon & Spa	o	1	Hicksville NY
+The Manhattan Saloon	d	1	Manhattan MT
+Manhattan's American Bar and Grill	d	1	Carol Stream IL
+Manhattan Sandwich Co	d	1	Bozeman MT
+Manhattan Sandwich Co II	d	1	Swampscott MA
+Manhattan Sandwich Company	d	1	Marblehead MA
+Manhattan's Bar	d	1	Chicago IL
+Manhattans Bar & Lounge	d	1	Mt. Pleasant SC
+Manhattan's Best Coffee & Deli	d	1	Kissimmee FL
+Manhattan's Coffee House	d	1	Chester SC
+Manhattan's Food and Spirits	d	1	Mt Pleasant SC
+Manhattan's Giant Pizza	d	1	Oceanside CA
+Manhattan’s Grill	d	1	Kingsport TN
+Manhattan Shade & Associates	o	1	New York NY
+Manhattan Shades	o	1	New York NY
+Manhattan Shades - Brooklyn	o	1	Brooklyn NY
+Manhattan Shades - Long Island City	o	1	Long Island City NY
+Manhattan Shell	f	1	Harvey LA
+Manhattan Shell Deli	d	1	Harvey LA
+Manhattan Shoe Shop	o	1	El Paso TX
+Manhattan Skin and Laser Center	o	1	New York NY
+Manhattan Skin & Laser Medspa	o	1	New York NY
+Manhattan Sky	d	1	New York NY
+Manhattans Lounge & Restaurant	d	1	Anchorage AK
+Manhattan Smoke Shop	o	1	Redondo Beach CA
+Manhattan's NY Deli & Pub	d	1	Newport News VA
+The Manhattan Social	d	1	Cumberland MD
+Manhattan Sons Auto	o	1	Bronx NY
+Manhattan Soup Man	d	1	New York NY
+Manhattan South	o	1	Birmingham AL
+Manhattan Specialty Pharmacy	p	1	New York NY
+Manhattan's Pizza Parlor	d	1	Pueblo CO
+Manhattan Spray Kleen	o	1	Manhattan Beach CA
+Manhattan's Pub 'n Cheer	d	1	Toledo OH
+Manhattan's Restaurant	d	1	Toledo OH
+Manhattan's Socialhouse	d	1	Granite City IL
+Manhattan Stand	d	1	Lyndhurst OH
+Manhattan St. Boutique	o	1	Central City KY
+Manhattan Steak and Seafood	d	1	Orange CA
+Manhattan Steakhouse and Bar	d	1	Fresno CA
+Manhattan Steamboat Company, Llc	v	1	New York NY
+Manhattan Stone Care	o	1	New York NY
+Manhattan Stop	f	1	Toledo OH
+Manhattan Strategy Group	d	1	New York NY
+Manhattan Style Unlimited	o	1	Manhattan IL
+Manhattan Styling Salon	o	1	Springfield OH
+Manhattan Subway	d	1	New York NY
+Manhattan Suites	h	1	New York NY
+Manhattan Suites Inc	h	1	Manhattan Beach CA
+Manhattan's Unisex	o	1	Hialeah FL
+Manhattan Surfaces Inc	d	1	Hermosa Beach CA
+Manhattan Surgical Supply	o	1	New York NY
+Manhattan Sweets Boutique Bakery	d	1	Islip NY
+Manhattan Swing Orchestras	e	1	New York NY
+Manhattan Tai Chi	o	1	New York NY
+Manhattan Tanning Co	o	1	Orlando FL
+Manhattan Textiles	o	1	Wauwatosa WI
+Manhattan Theater Club	e	1	New York NY
+Manhattan Theatre Source	e	1	New York NY
+Manhattan Therapeutic Massage	o	1	New York NY
+Manhattan Tires	o	1	Newark NJ
+Manhattan Tobacco	o	1	New York NY
+Manhattan Tour & Travel	v	1	Matawan NJ
+Manhattan Tower	h	1	Fort Lauderdale FL
+Manhattan Tower Florist	o	1	New York NY
+Manhattan Town Center	o	1	Manhattan KS
+Manhattan Township Historical Museum	e	1	Manhattan IL
+The Manhattan Toy Company	o	1	Minneapolis MN
+Manhattan Tree Experts LTD	o	1	Manhattan NY
+Manhattan Trophy & Promotion	o	1	Lake Worth Beach FL
+Manhattan-UES E86th St., NY	o	1	New York NY
+Manhattan Unisex	o	1	New York NY
+Manhattan - UWS W 72	o	1	New York NY
+Manhattan-UWS W 92, NY	o	1	New York NY
+Manhattan Valley Restaurant	d	1	New York NY
+Manhattan Veterinary Group	o	1	New York NY
+Manhattan View at MiMA	h	1	New York NY
+Manhattan Village	o	1	Manhattan Beach CA
+Manhattan Village Farmers Market	g	1	Manhattan Beach CA
+Manhattan Village Florist & Gifts	o	1	Manhattan Beach CA
+Manhattan Village Shopping Center	o	1	Manhattan Beach CA
+Manhattanville Coffee II	d	1	New York NY
+Manhattanville College Bookstore	o	1	Purchase NY
+Manhattanville Market	d	1	New York NY
+Manhattan Vintage	o	1	New York NY
+Manhattan Vip™ Limo Nyc	t	1	New York NY
+Manhattan Virtuals	e	1	New York NY
+ManhattanWalks	v	1	New York NY
+Manhattan Wardrobe Supply	o	1	New York NY
+Manhattan Watch Company	o	1	New York NY
+Manhattan Watch Service	o	1	New York NY
+Manhattan West Deli Restaurant & Catering	d	1	North Olmsted OH
+Manhattan West Hotel	h	1	New York NY
+Manhattan West Pizza	g	1	New York NY
+Manhattan-West Village	o	1	New York NY
+Manhattan Wine Company	o	1	New York NY
+The Manhattan Wine Shop	o	1	New York NY
+Manhattan Wine Xchange	o	1	New York NY
+Manhattan Winsupply	o	1	Manhattan KS
+Manhattan Wonton Company	d	1	Beverly Hills CA
+Manhattan Woods Golf Club	o	1	West Nyack NY
+Manhattan Wraps	d	1	New York NY
+Manhattan Wrecker Service	o	1	Manhattan KS
+Manhattan Yellow Book	e	1	New York NY
+Manhatten Bakery	d	1	Morrisville NC
+Manhatten Beach Cross Lake MN	h	1	Crosslake MN
+Manhatten Chicago Baby Inc	d	1	Pinecrest FL
+Manhatten Estates	h	1	Corpus Christi TX
+Manhatten Express Deli	d	1	Hoboken NJ
+Manhatten N. Y	h	1	New York NY
+Manhatten Pizza and Chicken	d	1	Louisville KY
+Manhatten Sports Bar and Lounge	d	1	Columbus OH
+Manhatten Station Expresso	d	1	Yakima WA
+Manhatto	d	1	New York NY
+Manhatton Bagel	d	1	Atlanta GA
+Manhattons - Tempe's best home sports bar!	d	1	Tempe AZ
+The Man Haven	o	1	Sumter SC
+Manheim Albany	o	1	Halfmoon NY
+Manheim Animal Hospital	o	1	Manheim PA
+Manheim Arizona	o	1	Phoenix AZ
+Manheim Atlanta	o	1	Atlanta GA
+Manheim Automotive	o	1	Manheim NY
+Manheim Auto Sales and Service	o	1	Manheim PA
+Manheim Baltimore-Washington	o	1	Elkridge MD
+Manheim Birmingham	o	1	Birmingham AL
+Manheim California	o	1	Anaheim CA
+Manheim Car King	o	1	Lancaster PA
+Manheim Car King of Harrisburg	o	1	Harrisburg PA
+Manheim Car King Service	o	1	Harrisburg PA
+Manheim Casper	o	1	Casper WY
+Manheim Central Florida	o	1	Orlando FL
+Manheim Central football field	e	1	Manheim PA
+Manheim Central High School Greenhouse	o	1	Manheim PA
+Manheim Central Stadium	e	1	Manheim PA
+Manheim Charlotte	o	1	Concord NC
+Manheim Chicago	o	1	Matteson IL
+Manheim Dallas	o	1	Dallas TX
+Manheim Dallas - Fort Worth	o	1	Euless TX
+Manheim Darlington	o	1	Darlington SC
+Manheim Daytona Beach	o	1	Daytona Beach FL
+Manheim Dealer Services	e	1	Ocoee FL
+Manheim Denver	o	1	Aurora CO
+Manheim Detroit	o	1	Carleton MI
+Manheim DFW Cafeteria	d	1	Euless TX
+Manheim Diner Inc	d	1	Pine Grove PA
+Manheim Drive	o	1	Stockbridge GA
+Manheim El Paso	o	1	El Paso TX
+Manheim Employee Service Center	o	1	Winter Garden FL
+Manheim Farm Market	g	1	South Deerfield MA
+Manheim Fort Lauderdale	o	1	Fort Lauderdale FL
+Manheim Fort Myers	o	1	Fort Myers FL
+Manheim Fredericksburg	o	1	Fredericksburg VA
+Manheim Fresno	o	1	Fresno CA
+Manheim Georgia	o	1	Atlanta GA
+Manheim Greer	o	1	Greer SC
+Manheim Grill & Restaurant	d	1	Manheim PA
+Manheim Harrisonburg	o	1	Harrisonburg VA
+Manheim Hawaii	o	1	Honolulu HI
+Manheim Historical Society	e	1	Manheim PA
+Manheim Houston	o	1	Houston TX
+Manheim Hydraulic LLC	o	1	Penn Twp PA
+Manheim Imports	o	1	Manheim PA
+Manheim Indianapolis	o	1	Indianapolis IN
+Manheim Iowa	o	1	Stuart IA
+Manheim Jacksonville	o	1	Jacksonville FL
+Manheim Kansas City	o	1	Kansas City MO
+Manheim Keystone Pennsylvania	o	1	Grantville PA
+Manheim Lafayette	o	1	Scott LA
+Manheim Lakeland	o	1	Lakeland FL
+Manheim Liquors Dolgeville NY	o	1	Dolgeville NY
+Manheim Little Rock	o	1	Conway AR
+Manheim Littleton Colorado	o	1	Littleton CO
+Manheim Lodge No. 587 F&AM	h	1	Manheim PA
+Manheim Louisville	o	1	Clarksville IN
+Manheim Manor Bed And Breakfast	h	1	Manheim PA
+Manheim Maryland	o	1	Aberdeen MD
+Manheim Metro Atlanta	o	1	Atlanta GA
+Manheim Metro Detroit	o	1	Flat Rock MI
+Manheim Milwaukee	o	1	Caledonia WI
+Manheim Minneapolis	o	1	Maple Grove MN
+Manheim Mississippi	o	1	Hattiesburg MS
+Manheim/Mount Joy	d	1	Manheim PA
+Manheim Nashville	o	1	Mt Juliet TN
+Manheim Nevada	o	1	Las Vegas NV
+Manheim New England	o	1	North Dighton MA
+Manheim New Jersey	o	1	Bordentown NJ
+Manheim New Mexico	o	1	Albuquerque NM
+Manheim New Orleans	o	1	Slidell LA
+Manheim New York	o	1	Newburgh NY
+Manheim Norfolk	o	1	Norfolk VA
+Manheim North Carolina	o	1	Kenly NC
+Manheim Northstar Minnesota	o	1	Shakopee MN
+Manheim NY Metro Skyline	o	1	Fairfield NJ
+Manheim Oceanside	o	1	Oceanside CA
+Manheim Ohio	o	1	Grove City OH
+Manheim Omaha	o	1	Omaha NE
+Manheim Orlando	o	1	Ocoee FL
+Manheim Orlando Employee Service Center	o	1	Winter Garden FL
+Manheim Orlando Nights	o	1	Winter Garden FL
+Manheim Paintless Dent Repair	o	1	Penn Twp PA
+Manheim Palm Beach	o	1	West Palm Beach FL
+Manheim Pennsylvania Auto Auction	o	1	Manheim PA
+Manheim Pensacola	o	1	Pensacola FL
+Manheim Philadelphia	o	1	Hatfield PA
+Manheim Pittsburgh	o	1	Cranberry Twp PA
+Manheim Portland	o	1	Portland OR
+Manheim Quality Car Care	o	1	Manheim PA
+Manheim Reconditioning Facility	o	1	Manheim PA
+Manheim Riverside	o	1	Riverside CA
+Manheim Rochester	o	1	Rochester NY
+Manheim San Antonio	o	1	San Antonio TX
+Manheim San Francisco Bay	o	1	Hayward CA
+Manheim Seattle	o	1	Kent WA
+Manheim Seattle Auto Auction	o	1	Kent WA
+Manheim's El Paso Auto Auction	o	1	El Paso TX
+Manheim South Dakota	o	1	Dell Rapids SD
+Manheim Southern California	o	1	Fontana CA
+Manheim South Houston	o	1	Houston TX
+Manheim Springfield	o	1	Springfield MO
+Manheim Statesville	o	1	Statesville NC
+Manheim St Louis	o	1	Bridgeton MO
+Manheim St Pete	o	1	Clearwater FL
+Manheim Tallahassee	o	1	Tallahassee FL
+Manheim Tampa	o	1	Tampa FL
+Manheim Texas Hobby	o	1	Houston TX
+Manheim Texas Hobby Remote Lot	o	1	Houston TX
+Manheim Tire & Auto Center	o	1	Manheim PA
+Manheim Township Athletic Complex	e	1	Lancaster PA
+Manheim Township Sports	o	1	Philadelphia PA
+Manheim Township Stadium	e	1	Lancaster PA
+Manheim Transporters Parking	o	1	Houston TX
+Manheim Tucson	o	1	Tucson AZ
+Manheim Tulsa	o	1	Sapulpa OK
+Manheim Twin Kiss	d	1	Manheim PA
+Manheim Used Car Factory	o	1	Manheim PA
+Manheim Utah	o	1	Woods Cross UT
+Manheim Wichita	o	1	Wichita KS
+Manheim Wilmington	o	1	Wilmington NC
+Mạnh Hùng Autocar 5	o	1	Pueblo CO
+Manhill Food Service	d	1	Seneca Falls NY
+Man Hing Chinese	d	1	Essex MD
+Manhing Imports	o	1	New York NY
+Manhire Opticians	o	1	Hackettstown NJ
+Manhong	d	1	Lawrenceville GA
+Man Hong Ginseng	p	1	Boston MA
+Manhood	o	1	Columbus OH
+Manhood Training Center	o	1	Columbus Junction IA
+The Man House Museum	e	1	Mansfield TX
+Manh Promise	o	1	Mt Pleasant SC
+Manhttan	o	1	Bronx NY
+Man Hung & Wan Bing Inc	d	1	Chicago IL
+Manhyia Palace Barbershop	o	1	Lawrenceville GA
+Manhasset	d	1	

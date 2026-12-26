@@ -1,0 +1,426 @@
+Taco Maker	d	38	Ogden UT;Las Vegas NV;Kissimmee FL
+Taco Mac	d	21	Atlanta GA;Alpharetta GA;Suwanee GA
+Taco Mex	d	21	Albuquerque NM;Aurora CO;Denver CO
+Taco Man	d	20	Los Angeles CA;Jacksonville TX;Sunnyside WA
+Taco Mama	d	15	Madison AL;Hot Springs AR;Hoover AL
+Tacomania	d	13	San Jose CA;Albuquerque NM;Riverton UT
+Tacoma Screw Products	o	13	Seattle WA;Tacoma WA;Spokane Valley WA
+Taco Madre	d	11	Montgomery IL;Porterville CA;Geneva IL
+Tacomiendo	d	10	Miami FL;Los Angeles CA;Austin TX
+Taco Maya	d	9	Chicago IL;Bloomingdale IL;Downers Grove IL
+Taco Mix	d	8	New York NY;Greenville SC;Tacoma WA
+Taco Mexico	d	7	East Los Angeles CA;Buford GA;Mendota CA
+Taco Macho	d	6	Alpharetta GA;Canton GA;Cumming GA
+Taco Master	d	5	Fort Worth TX;Everman TX;Arcola TX
+Taco Max	d	5	Santa Rosa CA;Randleman NC;Chicago IL
+Taco Mesa	d	5	Mission Viejo CA;Orange CA;Costa Mesa CA
+Taco Madres	d	4	Corcoran CA;Knoxville TN;Texarkana TX
+Taco Market	d	4	Brooklyn NY;White Plains NY;Brookhaven GA
+Tacomasa	d	4	El Segundo CA;Brea CA;Long Beach CA
+Taco Mobile	d	4	Concord NC;Fellsmere FL;Cornelius NC
+Taco Movil	d	4	Aurora IL;San Antonio TX;South Bend IN
+Tacoma	o	2	Tacoma WA;Lakewood WA
+Tacoma	d	1	Lynchburg VA
+Taco Mafia	d	3	Knoxville TN;Fairport NY;San Miguel CA
+Taco Mar	d	3	West Chester PA;Malvern PA;Chadds Ford PA
+Taco Mayo | Mexican	d	3	Lawton OK;Anadarko OK;Clinton OK
+Taco Mexican Bar and Grille	d	3	Clarion PA;Punxsutawney PA;Bradford PA
+Taco Mich	d	3	Phoenix AZ;Enterprise AL;Glendale AZ
+Taco Mobil	d	3	Sebastian FL;San Antonio TX;Vero Beach FL
+Taco More	d	3	Austin TX;Hockley TX;Round Rock TX
+Taco Mundo	d	3	Los Angeles CA;Columbia SC;Fort Worth TX
+Tacoma Auto Glass	o	2	Federal Way WA;Lakewood WA
+Tacoma Boys	g	2	Puyallup WA;Tacoma WA
+Taco Machin	d	2	Glendale AZ;Bonita CA
+Tacoma Comedy Club	e	2	Tacoma WA;Rockwall TX
+Tacoma Custom Jewelers	o	2	Tacoma WA;University Place WA
+Tacoma Java Co	d	2	Tacoma WA;Bonney Lake WA
+Taco Maker Mexican Grill	d	2	Orlando FL;Miami FL
+Taco Mamacita	d	2	Chattanooga TN;Nashville TN
+Tacoma Urban Performing Arts Center	e	1	Tacoma WA
+Tacoma Urban Performing Arts Center	o	1	Tacoma WA
+Taco Mex Restaurant	d	2	Joliet IL;Boston MA
+Taco Milagro	d	2	Houston TX;Spring TX
+Taco Moro	d	2	Chicago IL;Lockport IL
+Tacomoto	d	2	Millbrae CA;Milwaukee WI
+Taco Mucho	d	2	Oak Park IL;Chicago IL
+Tacoma ABM Office	o	1	Tacoma WA
+Tacoma Airsoft Center	o	1	Tacoma WA
+Tacoma Allstar Fitness	o	1	Tacoma WA
+Tacoma Animal Hospital	o	1	Tacoma WA
+Tacoma Anti-Aging Med Spa	o	1	Tacoma WA
+Tacoma Antique Center	o	1	Tacoma WA
+Tacoma Antiques Gallery	o	1	Tacoma WA
+Tacoma Art Museum	e	1	Tacoma WA
+Tacoma Arts Live	e	1	Tacoma WA
+Tacoma Auto and Truck Recycling	o	1	San Diego CA
+Tacoma Auto Credit	o	1	Tacoma WA
+Tacoma Auto Exchange	o	1	Puyallup WA
+Tacoma Automotive	o	1	Tumwater WA
+Tacoma Auto Sales	o	1	South Gate CA
+Tacoma Auto Sales NW	o	1	Tacoma WA
+Tacoma Axe Throwing	d	1	Tacoma WA
+Tacoma Banya	o	1	Tacoma WA
+Tacoma Barbell Club	o	1	Tacoma WA
+Tacoma Bike	o	1	Tacoma WA
+Tacoma Boat Sales & Service, Inc	o	1	Tacoma WA
+Tacoma Book Center	o	1	Tacoma WA
+Tacoma Boot Camps	o	1	Tacoma WA
+Tacoma Brewing Co	d	1	Tacoma WA
+Tacoma Brewing Company	d	1	Tacoma WA
+Tacoma Buds and Blooms	o	1	Tacoma WA
+Tacoma Burger Company	d	1	Tacoma WA
+Tacoma Cabana	d	1	Tacoma WA
+Tacoma Car Credit	o	1	Tacoma WA
+Tacoma Cat Hospital	o	1	Fircrest WA
+Taco Mac Crabapple	d	1	Roswell GA
+Taco Mac Decatur	d	1	Decatur GA
+Taco Mac Duluth	d	1	Duluth GA
+Taco Mac East Roswell	d	1	Alpharetta GA
+Tacoma Center Motel	h	1	Tacoma WA
+Tacoma Center YMCA	o	1	Tacoma WA
+Tacoma Central	o	1	Tacoma WA
+Tacoma Central Shopping Center	o	1	Tacoma WA
+Taco Mac Gainesville	d	1	Gainesville GA
+Tacoma Cheesecake	d	1	Puyallup WA
+Taco Machine	d	1	Portland OR
+The Taco Machine Mobile Catering Co	d	1	Moreno Valley CA
+Taco Mac Hiram	d	1	Hiram GA
+Taco Macho Grill	d	1	Irving TX
+Taco Macho Madisonville	d	1	Madisonville TX
+Tacoma Chung Kook Jang	d	1	Lakewood WA
+Tacoma City Ballet	o	1	Tacoma WA
+Tacoma City Theaters	e	1	Tacoma WA
+Taco Mac Lawrenceville	d	1	Lawrenceville GA
+Taco Mac Lindbergh	d	1	Atlanta GA
+Taco Mac Macon	d	1	Macon GA
+Taco Mac Mall of Georgia	d	1	Buford GA
+Taco Mac Marietta	d	1	Marietta GA
+Taco Mac McDonough	d	1	McDonough GA
+Tacoma Comedy Network	e	1	Tacoma WA
+Tacoma Community College Tacoma Apparel Store - Tacoma, WA	o	1	Tacoma WA
+Tacoma Cone	d	1	Tacoma WA
+Taco Mac Pelham	d	1	Pelham AL
+Taco Mac Prado	d	1	Sandy Springs GA
+Tacoma CrossFit	o	1	Tacoma WA
+Taco Mac Sports Grill	d	1	Atlanta GA
+Tacoma Curly Salon	o	1	Tacoma WA
+Taco Mac Virginia Highlands	d	1	Atlanta GA
+Taco Mac- Woodstock	d	1	Woodstock GA
+Tacoma Dance Studios Llc	o	1	Tacoma WA
+Tacoma Discount World	o	1	Lakewood WA
+Tacoma Dodge Chrysler Jeep Ram	o	1	Tacoma WA
+Tacoma Dodge Ram Work Trucks	o	1	Tacoma WA
+Tacoma Dog and Cat Grooming	o	1	Tacoma WA
+Tacoma Dome	e	1	Tacoma WA
+Tacoma dome food court	g	1	Tacoma WA
+Tacoma Dome Hotel	h	1	Tacoma WA
+Tacoma Dome Station	t	1	Tacoma WA
+Tacomadrazo	d	1	Houston TX
+Taco Madre 5	d	1	Lockhart TX
+Tacoma Dreadlocks Masters	o	1	Tacoma WA
+TacoMadre - Brooklyn, NY	d	1	Brooklyn NY
+TacoMadre - Cicero, IL	d	1	Cicero IL
+Taco Madre - Mendota	d	1	Mendota IL
+Tacomadre Mexican Kitchen	d	1	Brooklyn NY
+Taco Madre - Naperville, IL	d	1	Naperville IL
+Taco Madres one	d	1	Willis TX
+Taco Madre State Inc	d	1	Lincolnwood IL
+TA-CO-MADRE tacos & more	d	1	Mercedes TX
+Tacomadre Taco Truck	d	1	San Antonio TX
+Taco Madre Taqueria	d	1	Detroit MI
+Tacoma Electric Supply	o	1	Tacoma WA
+Tacoma Equine Hospital	o	1	Tacoma WA
+Tacoma Farmers' Market	g	1	Tacoma WA
+Tacoma Farmers Market - 6th Avenue Market	g	1	Tacoma WA
+Tacoma & Fife Trailer Repair	o	1	Tacoma WA
+Tacoma Film Festival	e	1	Tacoma WA
+Tacoma Fitness	o	1	Tacoma WA
+Tacoma Food Co-op	g	1	Tacoma WA
+Tacoma Frame Makers	o	1	Tacoma WA
+Tacoma Fresh	d	1	Tacoma WA
+Tacoma Fuel Dock	f	1	Tacoma WA
+Tacoma Furniture & Consignment	o	1	Tacoma WA
+Tacoma Games	o	1	Tacoma WA
+Tacoma Gas Fireplace	o	1	Tacoma WA
+Tacoma Ghost Tours	v	1	Tacoma WA
+Taco Magic	d	1	McCalla AL
+Taco Magico	d	1	Providence RI
+Taco Magico LLC	d	1	Burlington NC
+Tacoma Gold And Silver	o	1	Tacoma WA
+Tacoma Gold Buyers	o	1	Tacoma WA
+Tacoma Goodwill	o	1	Tacoma WA
+Tacoma goodwill eSales Office	o	1	Tacoma WA
+Tacoma Goodwill North	o	1	Tacoma WA
+Tacoma Goodwill - South	o	1	Tacoma WA
+Tacoma Habitat for Humanity Store	o	1	Tacoma WA
+Taco Mahal	d	1	New York NY
+Tacoma Hardwood Floor	o	1	University Place WA
+Tacoma Historical Society	e	1	Tacoma WA
+Tacoma Hotel Motel Llc	h	1	Tacoma WA
+Tacoma iPhone Repair	o	1	Tacoma WA
+Taco Mais	d	1	Laredo TX
+Taco Maker Jake's	d	1	Buhl ID
+Taco Maker Kissimmee	d	1	Kissimmee FL
+Taco Maker Orlando	d	1	Orlando FL
+Taco Maki Jupiter	d	1	Jupiter FL
+Tacoma Knife Sharpening & Mercantile	o	1	Tacoma WA
+Tacoma lakes take out	d	1	Town of Litchfield ME
+Tacoma Lamp Repair	o	1	Tacoma WA
+Tacoma Laser Clinic	o	1	Tacoma WA
+Tacoma Lash Co	o	1	Tacoma WA
+Tacoma Lash N Wax Facial Spa	o	1	Fircrest WA
+Tacoma License & Title	o	1	University Place WA
+Tacoma Lifestyle	o	1	Orem UT
+Tacoma Limo Service	t	1	Tacoma WA
+Tacoma Liquor	o	1	Tacoma WA
+Tacoma Liquor Wine & Tobacco	o	1	Tacoma WA
+Taco Mama - Athens	d	1	Athens GA
+Taco Mamacita Nashville	d	1	Nashville TN
+Taco Mamacita Nashville Llc	d	1	Nashville TN
+Taco Mama - Florence	d	1	Florence AL
+Taco Mama - Gulf Breeze	d	1	Gulf Breeze FL
+Taco Mama - Hillsboro Village	d	1	Nashville TN
+Taco Mama - Jones Valley	d	1	Huntsville AL
+Taco Mama - Lawndale	d	1	Greensboro NC
+Tacoma Mall	o	1	Tacoma WA
+Tacoma Mall Boulevard Coin, Stamp and Jewelry	o	1	Tacoma WA
+Tacoma Mall Massage Kiosk	o	1	Tacoma WA
+Tacoma Mall Shopping Ctr	o	1	Tacoma WA
+Taco Mama - Midtown Mobile	d	1	Mobile AL
+Taco Mama - Montgomery	d	1	Montgomery AL
+Taco Mama - Newnan	d	1	Newnan GA
+Taco Mama - Providence	d	1	Huntsville AL
+Tacoma Marine Repair	o	1	Tacoma WA
+Taco Mama's	d	1	Seattle WA
+Tacoma Massage Health	o	1	Tacoma WA
+Tacoma Massage Pro	o	1	Tacoma WA
+Taco Mama - The Waites	d	1	Birmingham AL
+Taco Mama - Twickenham	d	1	Huntsville AL
+Taco Mama - Union	d	1	Union KY
+Taco Mama - West Mobile	d	1	Mobile AL
+Taco Mama - Winston-salem	d	1	Winston Salem NC
+Tacoma Medical Center Pharmacy	p	1	Tacoma WA
+Tacoma MINI Authorized Service	o	1	Fife WA
+Tacoma MINI Pre-owned Center	o	1	Fife WA
+Tacoma Mold Remediation Pros	o	1	Tacoma WA
+Tacoma Motors	o	1	Holly Hill FL
+Tacoma Motorsports	o	1	Tacoma WA
+Tacoma Movement Center	o	1	Tacoma WA
+Tacoma Museum District	e	1	Tacoma WA
+Tacoma Museum of Glass	e	1	Tacoma WA
+Tacoma Museum Quality Framing	o	1	Tacoma WA
+Tacoma Musical Playhouse	e	1	Tacoma WA
+Taco Man 512	d	1	Austin TX
+The Taco Man Bar & Grill	d	1	La Puente CA
+Tacomander	d	1	Edinburg TX
+The Taco Man Don Rafa	d	1	Salt Lake City UT
+Tacoma Needle Exchange	p	1	Tacoma WA
+Tacoma Needle Exchange - S 14th & G St	p	1	Tacoma WA
+The Taco Man Fontana	d	1	Fontana CA
+Tacoman grill	d	1	Henderson NV
+Taco Maniaa	d	1	Clermont FL
+Tacomania Artisanal	d	1	San Jose CA
+Tacomania Cantina	d	1	Shreveport LA
+Tacomaniacs	d	1	Melbourne FL
+TacoMania (Taco Truck)	d	1	San Jose CA
+Tacoma Night Market	o	1	Tacoma WA
+The Taco Man (in Glendora Public Market)	d	1	Glendora CA
+Tacoma Nissan	o	1	Tacoma WA
+The Taco Man Mexican Grill	d	1	Azusa CA
+Tacomano Mexican Street Food	d	1	Durham NH
+Taco Man Origonal	d	1	Jacksonville TX
+The Taco Man Taqueria	d	1	Upland CA
+Tacoma Opera	e	1	Tacoma WA
+Tacoma Pacific	o	1	Tacoma WA
+Tacoma Parking Garage	t	1	Tacoma WA
+Tacoma Park Place	h	1	Columbia SD
+Tacoma Pedal And Pints, Llc	v	1	Tacoma WA
+Tacoma Pie	d	1	Tacoma WA
+Tacoma Pipe & Tobacco	o	1	Tacoma WA
+Tacoma Place Shopping Center	o	1	Tacoma WA
+Tacoma Port Inn Fife I-5	h	1	Fife WA WA
+Tacoma Pre-Owned Super Center	o	1	Tacoma WA
+Tacoma Propeller	o	1	Tacoma WA
+Tacoma R/C Raceway	o	1	Tacoma WA
+Taco Ma Restaurant	d	1	Angier NC
+Tacomarg	d	1	Cullman AL
+Taco Margarita	d	1	Austin TX
+Taco Margarita Bee Cave	d	1	Bee Cave TX
+Taco María	d	1	Costa Mesa CA
+Tacoma Rocket Records	o	1	Tacoma WA
+Tacoma Rubber Stamp	o	1	Tacoma WA
+Tacoma Rv	o	1	Tacoma WA
+Tacoma RV Center	o	1	Fife WA
+Tacoma Rv Service Center	o	1	Milton WA
+Tacoma RV Service Department	o	1	Tacoma WA
+Taco Mary's	d	1	Mesa AZ
+Taco & Mas	d	1	Greer SC
+Tacoma - S 72Nd St	o	1	Tacoma WA
+Tacomasala	d	1	Bethesda MD
+Tacoma's Best Pet Grooming	o	1	Tacoma WA
+Tacoma's Big Dawg Barbershop	o	1	Tacoma WA
+Tacoma Scout Shop	o	1	Tacoma WA
+Tacoma's Finest Clippers	o	1	Tacoma WA
+Tacoma Shawarma	d	1	Tacoma WA
+Tacoma Silver Cloud Inn Llc	h	1	Bellevue WA
+Tacoma Ski and Snowboard Swap	o	1	Tacoma WA
+Tacoma Skin Care	o	1	University Place WA
+Tacoma's No1 Fried Rice	d	1	Tacoma WA
+Tacoma Soccer Center	o	1	Tacoma WA
+Tacoma - Sounder Commuter train station	t	1	Tacoma WA
+Tacoma South Hospitality Llc	h	1	Tacoma WA
+Tacoma Speedometer	o	1	Lakewood WA
+Tacoma Sportscards	o	1	Tacoma WA
+Tacoma Sprinkler	o	1	Tacoma WA
+Tacoma Stars Indoor Soccer	o	1	Tukwila WA
+Tacoma Starz Barbershop	o	1	Tacoma WA
+Tacoma Station	t	1	Tacoma WA
+Tacoma Station Parking Garage	t	1	Tacoma WA
+Taco Master Food Truck	d	1	Elkton MD
+Tacoma Strength	o	1	Tacoma WA
+Tacoma Subaru	o	1	Tacoma WA
+Tacoma Sunday Market	o	1	Tacoma WA
+Tacoma Szechuan	d	1	Lakewood WA
+Tacoma Taco Enchilada Grill	d	1	Carol Stream IL
+Tacoma Teak	o	1	Tacoma WA
+Tacoma Tea Room	d	1	Tacoma WA
+Tacoma Telephone Pioneer Museum	e	1	Tacoma WA
+Tacoma Tent and Awning	o	1	Tacoma WA
+Tacoma Thrift Store	o	1	Tacoma WA
+Tacoma Tire and Wheel	o	1	Lakewood WA
+Tacoma Tofu	g	1	Tacoma WA
+Tacoma Towing LLC	o	1	Lakewood WA
+Tacoma Trains & Hobbies	o	1	Tacoma WA
+Tacoma Treasures	o	1	Tacoma WA
+Tacoma Trophy	o	1	Lakewood WA
+Tacoma Truck Repair Center	o	1	Milton WA
+Tacoma Truck Wash	o	1	Tacoma WA
+Tacoma Twin Rinks	e	1	Tacoma WA
+Tacoma Union Station	t	1	Tacoma WA
+Tacoma Used Mega Center	o	1	Tacoma WA
+Tacoma Venues & Events	e	1	Tacoma WA
+Tacoma V-twin	o	1	Tacoma WA
+Tacoma, WA	o	1	Tacoma WA
+Tacoma WA Lumber Yard	o	1	Lakewood WA
+Tacoma Washington Mall	g	1	Tacoma WA
+Tacoma Wheels & Tires	o	1	Tacoma WA
+Tacoma Wiener Company	d	1	Puyallup WA
+Tacoma Wine Merchants	d	1	Tacoma WA
+Tacoma Winsupply Co - Landscaping, Irrigation & Hardscapes	o	1	Tacoma WA
+Taco Max Cantina	d	1	Chicago IL
+TacoMax Food Truck	d	1	Bronx NY
+Taco Max Mexican Grill	d	1	Chicago IL
+Taco Maya & Jhoom Bar	d	1	Chicago IL
+Taco Maya Mexican Grill West Chester	d	1	West Chester PA
+Taco Maya - River North	d	1	Chicago IL
+Tacoma Yoga by Tuladhara	o	1	Tacoma WA
+Taco Mayo | Tex-Mex	d	1	Woodward OK
+Tacoma Youth Theatre	e	1	Tacoma WA
+TACO-ma Yucatan Chicken	d	1	Washington DC
+Tacombi - Gansevoort Market	d	1	New York NY
+Tacombi - Long Island City	d	1	Queens NY
+Tacombi Tacos	d	1	New York NY
+Taco Meats Potato	d	1	Indianapolis IN
+Taco Me Crazy	d	1	Kemah TX
+Taco Mel	d	1	Lake Charles LA
+Taco Mell Catering	d	1	Los Angeles CA
+Taco Mell's Catering and Restaurant	d	1	Los Angeles CA
+Taco Melly	d	1	Park Ridge IL
+Taco Melon	d	1	North Plainfield NJ
+Taco-Melon Mexican Restaurant	d	1	Oswego IL
+TacoMelon Y Mas	d	1	Labelle FL
+Tacomen	d	1	Houston TX
+Taco Mendoza	d	1	Ventura CA
+Tacomer	d	1	South Lake Tahoe CA
+Tacomerse	d	1	Alamo TX
+Taco Mesita	d	1	Tustin CA
+Taco Mesquite	d	1	Tucson AZ
+Tacometro	d	1	Starr SC
+Tacomex 1	d	1	Denver CO
+Tacomex 2	d	1	Aurora CO
+Taco mexa	d	1	Beaverton OR
+Taco mex and gyros	d	1	Houston TX
+Tacomex Commerce City	d	1	Denver CO
+Taco Mex Fire	d	1	Beaumont TX
+TacoMex food truck	d	1	Saint Paul MN
+Taco Mex Garcia	d	1	Albuquerque NM
+Taco Mex & Gyros	d	1	Houston TX
+Tacomex Hope	d	1	Hope AR
+Taco Mexicali	d	1	Williamsburg VA
+Taco Mexicalis	d	1	Williamsburg VA
+Taco Mexicano	d	1	North Little Rock AR
+Taco Mexico Restaurant	d	1	Bigfork MT
+Taco Mexico Worceser	d	1	Worcester MA
+Taco Mex Inc	d	1	Chicago IL
+Tacomex Las Colinas	d	1	Irving TX
+Taco Mex Mexican Street Food	d	1	Columbus OH
+Taco Mextizo	d	1	Cocoa FL
+Taco Mex Yonkers	d	1	Yonkers NY
+Taco Mezquite	d	1	Houston TX
+Taco Miami Taqueria	d	1	Miami FL
+Taco Mich and Bar	d	1	Phoenix AZ
+Taco Mich and Bar Number 3	d	1	Phoenix AZ
+Taco Mich & Bar	d	1	Glendale AZ
+Taco Mich & Bar 4	d	1	Phoenix AZ
+Taco Mich & Pizza	d	1	Phoenix AZ
+Tacomida	d	1	Shelton CT
+Tacomiendo Food Truck	d	1	Thornton CO
+Tacomiendo IV	d	1	Flushing NY
+Taco Miendo Mexican Restaurant	d	1	Largo FL
+Taco miendo Pastas & Deli	d	1	Duncanville TX
+TacoMiendo St Pete Restaurant	d	1	St Petersburg FL
+Tacomiendo Tacos De Cabeza	d	1	Tucson AZ
+TacoMi Food Truck	d	1	Houston TX
+Tacomigo	d	1	Hurst TX
+Taco Mi Gusto	d	1	Waynesboro VA
+Taco Mike 2	d	1	Amherst OH
+Taco Mike Food Truck	d	1	Elyria OH
+Taco Mikes	d	1	Milwaukee WI
+Taco Mini Bikes	o	1	Santa Ana CA
+Taco Mio	d	1	Quartzsite AZ
+Taco Mix BROOKLYN	d	1	New York NY
+Taco mixes	d	1	Vallejo CA
+Taco mix jax	d	1	Jacksonville FL
+Taco Mix Taco Truck	d	1	Greenville SC
+TA Commerce City #0148	f	1	Commerce City CO
+T & A Common Scents	o	1	Alcoa TN
+Taco Modern Mexican	d	1	Clarion PA
+TacoMo Dog Training	o	1	Marquette MI
+Taco Mogo	d	1	Eugene OR
+Tacomole	d	1	Los Angeles CA
+Tacomoli	d	1	Miami FL
+Taco Molino	d	1	Fort Mill SC
+Tacomonchis El Bebe	d	1	Mission TX
+Taco Mondays at ONCE Somerville	d	1	Somerville MA
+Taco Mondo	d	1	Philadelphia PA
+Taco Monster	d	1	Yuma AZ
+Taco Monster and Monster Hot Dogs	d	1	Yuma AZ
+Taco Montana	d	1	Chicago IL
+Taco Monterrey	d	1	New Braunfels TX
+Taco Montes	d	1	Bozeman MT
+Tacomora	d	1	Tallahassee FL
+Taco Morelia	d	1	Inglewood CA
+Taco Morelos Food Truck	d	1	Brooklyn NY
+Taco Moreno	d	1	Rochester MN
+Tacomoros y Refresqueria	d	1	Houston TX
+Taco Morro Loco	d	1	Birmingham AL
+Taco Mosso	d	1	Taylor TX
+Tacomotora	d	1	Chicago IL
+Tacomotora Station	d	1	Chicago IL
+Taco Motorizado	d	1	Urbana IL
+Taco Movil Al Carbon	d	1	Tolleson AZ
+Taco Movil Lima	d	1	Lima OH
+Taco Movil Los Chilangos	d	1	Lima OH
+Taco Movil Mexican Food Truck	d	1	Holiday FL
+Tacompadre	d	1	Santa Ana CA
+Tacompadre Restaurant - Mexican Food	d	1	Corona NY
+Tacompadres	d	1	Plainfield NJ
+T&a Complete Auto Repair Llc	o	1	Newark NJ
+Taco Mundo Kitchen y Cantina	d	1	North Myrtle Beach SC
+Tacomv	d	1	Edgartown MA
+Taco My Hacienda	d	1	Hesperia CA
+Tacoma – 19th & Mildred	d	1	
+Tacoma – 38th Street	d	1	
+Tacoma – 6th Avenue	d	1	
+Tacoma Creek	h	1	

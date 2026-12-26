@@ -1,0 +1,427 @@
+City Outlet	o	4	Dearborn MI;Reading PA;Lathrup Village MI
+City Oasis	d	1	Norton MA
+City Oasis	o	1	Orlando FL
+City Of Hair	o	2	Philadelphia PA;Schertz TX
+City Of Industry	t	1	City of Industry CA
+City Of Industry	o	1	Salt Lake City UT
+City of Northfield Arena & Pool	e	1	Northfield MN
+City of Northfield Arena & Pool	o	1	Northfield MN
+City of Saints Coffee Roasters	d	2	Hoboken NJ;New York NY
+City Oasis Therapeutic Massage	o	1	Tucson AZ
+City O' City	d	1	Denver CO
+City of Alachua Recreation & Culture	o	1	Alachua FL
+City of Alexandria Public Facilities	g	1	Alexandria LA
+City of Alhambra Certified Farmer's Market	g	1	Alhambra CA
+City Of Alliance	d	1	Alliance NE
+City of Alma RV Park	h	1	Alma NE
+City of Altus Gym	o	1	Altus OK
+City of Anaheim - Car Park 2	t	1	Anaheim CA
+City of Anaheim - Car Park 5	t	1	Anaheim CA
+City of Anahuac Animal Shelter	o	1	Anahuac TX
+City Of Angels Ballet	o	1	Los Angeles CA
+City Of Angels Barbershop	o	1	Los Angeles CA
+City of Angels Organic Tanning	o	1	Columbus OH
+City of Angels PPE	o	1	Los Angeles CA
+City Of Angels Restaurant And Banquet Hall	d	1	North Hollywood CA
+City of Angels Salon & Spa	o	1	Tampa FL
+City of Angels Veterinary Specialty Center	o	1	Culver City CA
+City of Anniston Therapeutic Center	o	1	Anniston AL
+City of Appleton Midtown (Red) Ramp	t	1	Appleton WI
+City of Ardmore - The Clubhouse	e	1	Ardmore OK
+City of Arroyo Grande Cty Hall Information	o	1	Arroyo Grande CA
+City of Aspen Parking	t	1	Aspen CO
+City Of Atlantis	h	1	Atlantis FL
+City of Au Gres Riverfront Campground	h	1	Au Gres MI
+City of Austell Museum	e	1	Austell GA
+City of Austin Fleet Svcs	o	1	Austin TX
+City Of Austin Service Center 5	o	1	Austin TX
+City Of Baseball Museum	e	1	St Paul MN
+City Of Baytown	o	1	Baytown TX
+City Of Beaumont	e	1	Beaumont TX
+City of Bell	d	1	Bell CA
+City of Belle Fourche	o	1	Belle Fourche SD
+City of Bellevue	d	1	Bellevue WA
+City of Bellingham Museum-Whatcom Museum	e	1	Bellingham WA
+City of Berkeley Recreation Hub	o	1	Berkeley CA
+City of Bethlehem EMS - Dewberry Station	t	1	Bethlehem PA
+City of Biloxi Biloxi Sports Complex	e	1	Biloxi MS
+City of Birmingham Parking Authority	t	1	Birmingham AL
+City of Blackfoot RV Park	h	1	Blackfoot ID
+City of Boerne Cemetery	o	1	Boerne TX
+City of Borger- Johnson Park Youth Center	o	1	Borger TX
+City of Boston Towing Impound Lot	o	1	Boston MA
+City Of Boulder Parking Garage	t	1	Boulder CO
+City of Boulder Public Safety Building	e	1	Boulder CO
+City of Bowling Green Ky	e	1	Bowling Green KY
+City Of Branson	h	1	Branson MO
+City of Brenham - Flying Horses Carousel	e	1	Brenham TX
+City of Brenham - Recycling Center	o	1	Brenham TX
+City of Bridgeport	h	1	Bridgeport CT
+City Of Bridgeport Drugs	p	1	Bridgeport AL
+City of Brownsville Traffic Department	t	1	Brownsville TX
+City of Buffalo Department of Coffee and Donuts	d	1	Buffalo NY
+City of Buffalo Electronic Waste Recycling Center	o	1	Buffalo NY
+City of Burbank Park & Recreation Department	e	1	Burbank CA
+City Of Caldwell Warehouse	o	1	Caldwell TX
+City of Cambridge Parking Lot 6	t	1	Cambridge MA
+City of Camden Historic District	e	1	Camden SC
+City Of Campbell / 1St St Garage 2	t	1	Campbell CA
+City of Campbell Farmer's Market	g	1	Campbell MO
+City Of Carrollton Little Free Pantry	g	1	Carrollton GA
+City of Cars	o	1	Troy MI
+City of Cerritos Concerts Under the Stars	e	1	Cerritos CA
+City Of Chaos	e	1	Eastaboga AL
+City Of Charleston	o	1	Charleston WV
+City Of Charleston Municipal Golf Course	o	1	Charleston SC
+City of Chattahoochee RV Resort	h	1	Chattahoochee FL
+City of Chicago Auto Pound	o	1	Chicago IL
+City Of Chicago Fleet Managment	o	1	Chicago IL
+City Of Chicago Glaze and Remodeling	o	1	Chicago IL
+City of Chicago Parking Meter Operations	o	1	Chicago IL
+City of Chula Vista	h	1	Chula Vista CA
+City of Churches Tree Services	e	1	Fort Wayne IN
+City of Cincinnati Golf Driving Ranges	o	1	Cincinnati OH
+City of Clemson Farmers' Market	g	1	Clemson SC
+City of Coconut Creek Fitness Center	o	1	Coconut Creek FL
+City Of Colorado Springs-parking System Enterprise	t	1	Colorado Springs CO
+City Of Columbus Appliance	o	1	Columbus OH
+City of Comer Travel Museum	e	1	Comer GA
+City of Conrad	o	1	Conrad MT
+City Of Cool Valley	d	1	Saint Louis MO
+City Of Corn	d	1	Merrillville IN
+City of Corona CNG Station	f	1	Corona CA
+City of Coronado Aquatics Center	e	1	Coronado CA
+City of Corpus Christi Water Department	o	1	Corpus Christi TX
+City of Cortland Farmers Market	g	1	Brooklyn NY
+City Of Crystal Lake	h	1	Crystal Lake IL
+City of Crystal Springs Sports Complex	o	1	Crystal Springs MS
+City of Cudahy	h	1	Bell CA
+City of Cullman - Festhalle Market Platz	g	1	Cullman AL
+City of Dallas Recreation Centers	o	1	Dallas TX
+City of Darlington - Wellness Center	o	1	Darlington WI
+City of Delano Parks and Recreation	e	1	Delano MN
+City of Delray Municipal Golf Course	o	1	Delray Beach FL
+City Of Denton	o	1	Denton TX
+City of Denton - Bike/Walk Denton	o	1	Denton TX
+City of Denver Golf	o	1	Evergreen CO
+City of Destin - Marler Lot	t	1	Destin FL
+City of Destiny Asphalt Solutions	o	1	Tacoma WA
+City of Destiny Fitness and Athletics	o	1	Tacoma WA
+City of Destiny Float & Massage	o	1	Tacoma WA
+City of Dillon Municipal Golf Course	o	1	Hamer SC
+City Of Dublin, Ohio Usa	h	1	Dublin OH
+City of Dumas Swimming Pool	o	1	Dumas TX
+The City of Ecorse	o	1	Ecorse MI
+City of El Cerrito Recreation Department	e	1	El Cerrito CA
+City of Ellensburg Memorial Pool and Fitness Center	o	1	Ellensburg WA
+City of El Reno Animal Control	o	1	El Reno OK
+City of Elsa Parks & Recreation	o	1	Elsa TX
+City Of Ember	o	1	Hercules CA
+City of Emporia Animal Shelter	o	1	Emporia VA
+City of Enterprise Sport Complex	e	1	Enterprise AL
+City of Evarts Tourism Commission	v	1	Evarts KY
+City of Fashion	o	1	New York NY
+City Office Suppliers Inc	o	1	Paragould AR
+City Office Supply	o	1	Houston TX
+City of Firsts Auto	o	1	Kokomo IN
+City of Firsts Fitness	o	1	Kokomo IN
+City of Flagler Beach	o	1	Flagler Beach FL
+City of Flags chorus	e	1	Plain Twp OH
+City Of Florida Camp Site - RV Park	h	1	Homestead FL
+City Of Flowers	o	1	Mountain View CA
+City of Foley-Rr Museum Depot	e	1	Foley AL
+City of Fort Pierce Florida Highwaymen Museum	e	1	Fort Pierce FL
+City of Fort Walton Beach Heritage Park and Cultural Center	e	1	Fort Walton Beach FL
+City of Fostoria, Ohio	e	1	Fostoria OH
+City Of Fountains Crossfit	o	1	Kansas City KS
+City Of Frederick	o	1	Frederick MD
+City of Frederick Parking Department	t	1	Frederick MD
+City of fredericksburg	d	1	Fredericksburg VA
+City of Freeport	h	1	Freeport IL
+City of Fremont Community Centers Hall and Room Rental	o	1	Fremont CA
+City of Ft Thomas	o	1	Fort Thomas KY
+City of Garland Speical Events	o	1	Garland TX
+City of Garretson SD	h	1	Garretson SD
+City of Gastonia Parks and Recreation	o	1	Gastonia NC
+City of Gates	d	1	Gates OR
+City of Gladstone, ND	o	1	Gladstone ND
+City of Glasgow Electric Plant	o	1	Glasgow KY
+City Of Glendale	o	1	Glendale CA
+City Of Glendale - Brand Blvd Of Cars	o	1	Glendale CA
+City of Glendale-Civic Center Garage	t	1	Glendale CA
+City of Glendale-Exchange Garage	t	1	Glendale CA
+City of Glendale-Marketplace Garage	t	1	Glendale CA
+City of Glendale-Orange Garage	t	1	Glendale CA
+City Of Gods	o	1	Baltimore MD
+City of Gonzales, Texas	e	1	Gonzales TX
+City Of Goodyear Community Center	o	1	Goodyear AZ
+City of Granbury Gordon House	e	1	Granbury TX
+City of Grand Prairie	o	1	Grand Prairie TX
+City of Grand Rapids Ottawa-Fulton Parking Ramp	t	1	Grand Rapids MI
+City of Granger, Texas	o	1	Granger TX
+City of Greensboro Barber Park	o	1	Greensboro NC
+City of Greenville - One City Place Garage Charging Station	f	1	Greenville SC
+City of Greenville Parking Services	t	1	Greenville SC
+City Of Greenville Sunday In The Park	e	1	Greenville NC
+City of Gridley-Recreation Department	o	1	Gridley CA
+City Of Hamtramck Housing Commission	o	1	Hamtramck MI
+City of Happy Valley, Oregon	e	1	Happy Valley OR
+City of Harrisonburg	o	1	Rockingham County VA
+City of Haverhill	t	1	Haverhill MA
+City of Hawthorne Recreation & Community Services	o	1	Hawthorne CA
+City of Hico's Bosque River RV Park	h	1	Hico TX
+City Of Hinesville, Ga	d	1	Hinesville GA
+City of Hoffman	o	1	Hoffman MN
+City Of Hohenwald	o	1	Hohenwald TN
+City Of Holyoke	e	1	Holyoke MA
+City Of Hope Bistro	d	1	Duarte CA
+City of Hope Metro	e	1	Alexandria VA
+City of Houghton	e	1	Houghton MI
+City of Houghton RV Park	h	1	Houghton MI
+City Of Houston Water Works Museum	e	1	Houston TX
+City Of Hugoton	o	1	Hugoton KS
+City Of Hurricane Sky Mountain Golf Course	o	1	Hurricane UT
+City of Indianapolis-Indy Parks & Recreation Golf Courses	o	1	Indianapolis IN
+City of Jackson Fire Museum	e	1	Jackson MS
+City Of Jacksonville	o	1	Jacksonville FL
+City of Jacksonville Library Garage	t	1	Jacksonville FL
+City of Joy	g	1	Lansdale PA
+City of Kalama Parks & Recreation and Community Building	e	1	Kalama WA
+City Of Kennesaw Museum Annex	e	1	Kennesaw GA
+City Of Kennett	d	1	Kennett MO
+City of Ketchikan Museum Department	e	1	Ketchikan AK
+City Of Key West Old Town Garage (park N Ride)	t	1	Key West FL
+The City of King	d	1	King City CA
+The City of Koshkonong Historical Museum	e	1	Koshkonong MO
+City of Lafayette Co	e	1	Lafayette CO
+City of Lake Mary Municipal Services Complex	o	1	Lake Mary FL
+City of Lake Tahoe Campground	h	1	South Lake Tahoe CA
+City Of Lake Worth Community Gym	o	1	Lake Worth FL
+City of Lake Worth Golf Course	o	1	Lake Worth Beach FL
+City of Lancaster - Park and Ride	t	1	Lancaster CA
+City of Lancaster Parks Recreation & Arts	e	1	Lancaster CA
+City of Las Vegas Museum and Rough Rider Memorial Collection	e	1	Las Vegas NM
+City Of Las Vegas Parking Services	t	1	Las Vegas NV
+City Of Latayette Aquatics	o	1	Lafayette LA
+City of Lauderhill Golf Course	o	1	Lauderhill FL
+City Of Lawrence Central Maintenance Garage	o	1	Lawrence KS
+City Of Lebanon Farmers Market	g	1	Lebanon TN
+City of Liberty Football Stadium	e	1	Liberty SC
+City of Lights	o	1	Los Angeles CA
+City Of Lights Car Care Llc	o	1	Henderson NV
+City of Lights Christmas Tree Farm	o	1	Natchitoches LA
+City of Lincoln Parking	t	1	Lincoln NE
+City of Logan Shawnee Island	e	1	Logan WV
+City of Longwood Farmers Market	g	1	Longwood FL
+City of Los Angeles Seafood District	d	1	Los Angeles CA
+City of Los Angeles West Los Angeles Area	e	1	Los Angeles CA
+City of Loveland Farmers Market	g	1	Loveland CO
+City of Lowell Ayotte Garage	t	1	Lowell MA
+City of Ludington Loomis St Boat Ramp	o	1	Ludington MI
+City of Lyford Animal Shelter	o	1	Lyford TX
+City of Lynnwood Municipal Golf Course	o	1	Lynnwood WA
+City of Manassas Farmer's Market	g	1	Manassas VA
+City of Manassas Park Farmers Market	g	1	Manassas Park VA
+City of Manchester Parking Division	t	1	Manchester NH
+City of Manistique Campground	h	1	Manistique MI
+City Of Manitowoc	e	1	Manitowoc WI
+City Of Marietta Custer Park Sports And Fitness Center	o	1	Marietta GA
+City of Marion Historical Museum	e	1	Marion KS
+City Of Marion, Nc	d	1	Marion NC
+City of Marysville Farmers Market	g	1	Marysville MI
+City of Mason Recreation	o	1	Mason OH
+City of McLoud Farmers Market	g	1	McLoud OK
+City of Melvindale Melvindale Ice Arena	e	1	Melvindale MI
+City of Menifee Community Services Department	e	1	Menifee CA
+City Of Menno Camping Facilities	h	1	Menno SD
+City of Mentor Public Works Gas Pumps	f	1	Mentor OH
+City of Mesa Parks and Recreation	e	1	Mesa AZ
+City of Mesa Youth Sports	o	1	Mesa AZ
+City of Mesquite Recreation Buildings	o	1	Mesquite TX
+City of Miami Beach North Shore Park & Youth Center	o	1	Miami Beach FL
+City of Miami Convention Center	e	1	Hialeah FL
+City Of Miami Police Department North District Substation	o	1	Miami FL
+City of Milwaukee Tow Lot	t	1	Milwaukee WI
+City of Mission Viejo Recreation Centers	o	1	Mission Viejo CA
+City of Mobile Parks & Rec. Cottage Hill Gymnastics Center	o	1	Mobile AL
+City of Monroeville Veterans Memorial Ballpark	e	1	Monroeville AL
+City of Monterey Park	o	1	Rosemead CA
+City Of Moreland	e	1	Moreland GA
+City of Mount Hope, WV	o	1	Mt Hope WV
+City of Mustang Town Center	e	1	Mustang OK
+City of Nails	o	1	Maywood CA
+City of Naples Parking Garage	t	1	Naples FL
+City of Nevada Golf Course	o	1	Nevada MO
+City of Nevada Parks and Recreation	o	1	Nevada MO
+City of New Albany Riverfront Amphitheater	e	1	New Albany IN
+City Of New Braunfels	h	1	New Braunfels TX
+City of Newburgh Activity Center	o	1	Newburgh NY
+The City of New Orleans Kitchen	d	1	Houston TX
+City of New Orleans Parking Division	t	1	New Orleans LA
+City of New Orleans Police Department	o	1	New Orleans LA
+City of New Town	o	1	New Town ND
+City Of North Charleston Arts Center	e	1	North Charleston SC
+City of North Las Vegas Municipal Par 3 and Disc Golf Club	o	1	North Las Vegas NV
+City of Northwoods	h	1	St Louis MO
+City of Norwalk	h	1	Norwalk CA
+City of Oakland Parks & Recreation Aquatics	o	1	Oakland CA
+City of Oaks Hunter/Jumper Schooling Series	e	1	Zebulon NC
+City of Odessa Fitness Center	o	1	Odessa TX
+City of Oklahoma City Special Facilities	o	1	Oklahoma City OK
+City of Olivia Liquor Store	o	1	Olivia MN
+City Of Orlando Amelia Street Garage	t	1	Orlando FL
+City of Orlando Harry P Leu Gardens	e	1	Orlando FL
+City Of Orlando Parking	t	1	Orlando FL
+City of Owatonna Brooktree Golf Course	o	1	Owatonna MN
+City of Oxford	g	1	Oxford MS
+City of Palms Park	e	1	Fort Myers FL
+City of Palms Parking Facility	t	1	Fort Myers FL
+City Of Parkland	o	1	Parkland FL
+City Of Pasadena Civil Defense Center	f	1	Pasadena CA
+City of Pasadena - Playhouse Theatre Lot	e	1	Pasadena CA
+City of Pasadena Schoolhouse Garage	t	1	Pasadena CA
+City of Pasadena - Special Events	e	1	Pasadena CA
+City of Paws Pet Care	o	1	Philadelphia PA
+City of Peachtree City	h	1	Peachtree City GA
+City Of Peoria Public Parking	t	1	Peoria IL
+City of Phoenix Parking Garage	t	1	Phoenix AZ
+City Of Pico Rivera Department Of Recreation	e	1	Pico Rivera CA
+City of Pikeville RV Park	h	1	Pikeville KY
+City of Plano Swimmers	o	1	Plano TX
+City of Plantation Historical Museum	e	1	Plantation FL
+City of Pomona - Lot 1	t	1	Pomona CA
+City of Pontotoc - Park & Rec	o	1	Pontotoc MS
+City of Port Huron Farmers Market	g	1	Port Huron MI
+City Of Portland	o	1	Beaverton OR
+City of Portsmouth Cohoon-Meade Fishing Station	o	1	Suffolk VA
+City of Poulsbo - Big Anderson	t	1	Poulsbo WA
+City Of Pryor Creek, Rockin "G" Animal Shelter	o	1	Pryor OK
+City of Raeford	h	1	Raeford NC
+City of Raleigh Museum	e	1	Raleigh NC
+City Of Ranier Skating Ring	o	1	International Falls MN
+City Of Rayne Rv Park	h	1	Rayne LA
+City Of Redmond Park & Recreation	o	1	Redmond WA
+City of RGC - Kelsey Bass Museum	e	1	Rio Grande City TX
+City of Ripon NGV / CNG Refueling station	f	1	Ripon CA
+City Of Rittman	g	1	Rittman OH
+City of Roanake Parking	t	1	Roanoke VA
+City of Roanoke, Texas Farmer's Market	g	1	Roanoke TX
+City Of Rochester	t	1	Rochester MN
+City of Rochester Public Market	g	1	Rochester NY
+City of Rockmart	o	1	Rockmart GA
+City of Rocks RV	h	1	Almo ID
+City of Rockville Hometown Holidays	e	1	Rockville MD
+City of Rosemead	h	1	Rosemead CA
+City of Rug	o	1	Washington DC
+City of Rugs	o	1	Myrtle Beach SC
+City Of Rushville Indiana Farmers Market	g	1	Rushville IN
+City of Saint Marys Parking Garage	t	1	St Marys PA
+City of Saint Petersburg Recreation Centers	o	1	St Petersburg FL
+City of Salt Collision & Performance	o	1	Murray UT
+City Of San Antonio Convention Center Garage	t	1	San Antonio TX
+City of San Antonio Public Parking	t	1	San Antonio TX
+City of San Bernardino CNG Station	f	1	San Bernardino CA
+City Of San Buenaventura	t	1	Ventura CA
+City of San Fernando Recreation & Community Services	o	1	San Fernando CA
+City of San Jose Community Centers	o	1	San Jose CA
+City of San Luis Obispo Parking Services	t	1	San Luis Obispo CA
+City of san marcos animal shelter	o	1	San Marcos TX
+City of Santa ANA Recreation Services	o	1	Santa Ana CA
+City of Santa Clarita Youth Sports	o	1	Santa Clarita CA
+City Of Sarasota Parks & Recreation Outdoor Fitness Gym	o	1	Sarasota FL
+City of Sartell Parks and Recreation	o	1	Sartell MN
+City Of Savannah Parking Services	t	1	Savannah GA
+City of Schuyler	o	1	Schuyler NE
+City Of Siloam Springs	g	1	Siloam Springs AR
+City of Sin	o	1	Las Vegas NV
+City of Sioux Falls CityLink	e	1	Sioux Falls SD
+City of Smoke & Cigar Smoke Shop & Vape	o	1	Islip Terrace NY
+City of Smokes	o	1	Los Angeles CA
+City of Soda Springs, ID	e	1	Soda Springs ID
+City of Somerset Fuel Center	f	1	Somerset KY
+City of South Gate	f	1	South Gate CA
+City of Southwest City	h	1	South West City MO
+City of Spice	d	1	Phoenix AZ
+City of Starbuck	d	1	Starbuck MN
+City of Stars Collision Center	o	1	Los Angeles CA
+City of Steel Auto Detail	o	1	Pittsburgh PA
+City of Stephens Community Center	e	1	Stephens AR
+City Of St George Golf Courses	o	1	St George UT
+The City Of St Louis	o	1	St Louis MO
+City Of Stl Repair Shop	o	1	St Louis MO
+City of Stockbridge Events	e	1	Stockbridge GA
+City Of St Paul Mn	e	1	St Paul MN
+City of Sundown	o	1	Sundown TX
+City of Sunrise Amphitheater	e	1	Sunrise FL
+City of Sweetwater Parks and Recreation Department	e	1	Miami FL
+City of Tampa Himes Avenue Sports Complex 4501 S Himes Av	o	1	Tampa FL
+City of Tavares - Ingraham Community Center	o	1	Tavares FL
+City of Tea	d	1	Tea SD
+City of Temple Events	e	1	Temple TX
+City of the Crosses	o	1	Las Cruces NM
+City of the Dead & Asylum Haunted House	e	1	Henderson CO
+The City of Thrift	o	1	Mableton GA
+City of Trees	o	1	Carmichael CA
+City of Trees Animal Hospital	o	1	Sacramento CA
+City of Treez Tree Service	o	1	Boise ID
+City of Trussville Red Gym	o	1	Trussville AL
+City of Truth or Consequences Service Center	o	1	Truth or Consequences NM
+City of Union Farmers' Market	g	1	Union MO
+City of Utica	t	1	Utica NY
+City of Utica Val Bialas Ski Center	h	1	Utica NY
+City of Utqiagvik Roller Rink	e	1	Utqiagvik AK
+City of Vape	o	1	Los Angeles CA
+City of Ventura Employee Wellness Center	o	1	Ventura CA
+City Of Vero Beach	o	1	Vero Beach FL
+City Of Vero Beach Fitness Trail	o	1	Vero Beach FL
+City of Victorville	f	1	Victorville CA
+City of Vidalia Amphitheatre	e	1	Vidalia GA
+City of Virginia Beach	d	1	Virginia Beach VA
+City of Vista Recreation and Community Services	o	1	Vista CA
+City of Wahpeton City Hall	o	1	Wahpeton ND
+City Of Warrior	o	1	Warrior AL
+City of Warwick Georgia	h	1	Warwick GA
+City of Waterbury	t	1	Waterbury CT
+City Of Watsonville Gym	o	1	Watsonville CA
+City Of Waverly Munici	o	1	Waverly MN
+City of Waverly Pool - Tennessee	o	1	Waverly TN
+City of Waynesboro	e	1	Waynesboro MS
+City of West Hollywood Public Parking – Sunset Lot	t	1	West Hollywood CA
+City of Wetumpka Farmers Market	g	1	Wetumpka AL
+City of White Bear Lake Farmers Market	g	1	White Bear Lake MN
+City of White & McKnight Community Center	e	1	White SD
+City of Whitesburg / Letcher County Farmers' Market	g	1	Whitesburg KY
+City of Wichita Falls Athletics	o	1	Wichita Falls TX
+City Of Wilkes-Barre Farmers Market	g	1	Wilkes-Barre PA
+City Of Winnemucca	h	1	Winnemucca NV
+City of Wisc Dells	h	1	Wisconsin Dells WI
+City of Yonkers	o	1	Yonkers NY
+CITYOGA School of Yoga and Health	o	1	Indianapolis IN
+City Oil Change	o	1	Detroit MI
+City OK Tire Store INC	o	1	Fort Lauderdale FL
+City Olive	g	1	Chicago IL
+Cityology	o	1	Long Beach CA
+City On A Hill Barber Shop	o	1	San Antonio TX
+City on a Hill Cafe	d	1	Zeeland MI
+City on a Hill Coffee and Espresso	d	1	Leadville CO
+The City on Broadway	o	1	Salem NH
+City One	d	1	New York NY
+Cityone Limo Services	t	1	San Francisco CA
+City One Stop	d	1	Callisburg TX
+City On My Chest	o	1	Newport News VA
+City Opera House	e	1	Traverse City MI
+City Opera Thrift Shop	o	1	New York NY
+City Optical	o	1	Tifton GA
+City Optical Outlet Incorporated	o	1	Hialeah FL
+City Orchard	d	1	Houston TX
+City Outcasts Garage	o	1	Cleveland OH
+City Outlet Furniture & Appliance	o	1	Memphis TN
+City Outlet Jurupa Valley	o	1	Riverside CA
+City Outlet Rialto	o	1	Rialto CA
+City Outlet Riverside	o	1	Riverside CA
+City Oven	d	1	Pittsburgh PA
+City Owlets	d	1	Long Island City NY
+City Oyster Delray Beach FL	d	1	Boynton Beach FL
+City Oyster & Sushi Bar	d	1	Delray Beach FL
+City of Industry (Puente Hills Mall)	e	1	
+City On A Hill Coffee & Roastery	d	1	

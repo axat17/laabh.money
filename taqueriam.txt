@@ -1,0 +1,435 @@
+Taqueria Mexico	d	43	Wallingford CT;Houston TX;San Antonio TX
+Taqueria Michoacan	d	22	Houston TX;Hillsborough NC;Wenatchee WA
+Taqueria Mi Ranchito	d	20	Owensboro KY;Springfield TN;Logan UT
+Taqueria Mexicana	d	17	Dunkirk NY;Woodland WA;Naples FL
+Taqueria Mi Pueblito	d	17	Walla Walla WA;Hampton Bays NY;The Dalles OR
+Taqueria Mi Pueblo	d	13	Eugene OR;Durham NC;Commerce GA
+Taqueria Morelia	d	12	Houston TX;Monroe NC;Chicago IL
+Taqueria Mi Rancho	d	11	Auburndale FL;Joliet IL;Dothan AL
+Taqueria Monterrey	d	11	Lewisville TX;Denton TX;Oakland Park FL
+Taqueria Morelos	d	11	Houston TX;Escondido CA;Garden Grove CA
+Taqueria Mexico Lindo	d	10	Killeen TX;Corpus Christi TX;Wimauma FL
+Taqueria Mi Tierra	d	9	Fort Wayne IN;Detroit MI;Eugene OR
+Taqueria Morales	d	10	Sanger CA;Indianapolis IN;McKinney TX
+Taqueria Maria	d	9	Norcross GA;San Antonio TX;Modesto CA
+Taqueria Martinez	d	9	Sandy UT;Stockbridge GA;West Valley City UT
+Taqueria Monarca	d	9	Austin TX;Brooklyn NY;Onalaska WI
+Taqueria Mi Mexico	d	7	Laredo TX;Tampa FL;Mineral Wells TX
+Taqueria Mi Casita	d	7	Chandler AZ;Brownfield TX;Ozona TX
+Taqueria Mi Jalisco	d	7	Houston TX;San Antonio TX;Commerce GA
+Taqueria Maria Bonita	d	6	Everett WA;Cleveland TX;Riverdale MD
+Taqueria Michoacana	d	6	Cedartown GA;Houma LA;Springdale AR
+Taqueria Miranda	d	6	Houston TX;Quincy FL;Denton TX
+Taqueria Marquez	d	5	Pueblo CO;Mission TX;El Paso TX
+Taqueria Mary	d	5	Henderson TX;Houston TX;Kearney NE
+Taqueria Mazatlan	d	5	San Antonio TX;Indio CA;Brookfield WI
+Taqueria Mendoza	d	5	Bradenton FL;North Fort Myers FL;Portland OR
+Taqueria Munoz	d	5	Asheville NC;Bronx NY;Ontario OR
+Taqueria Maria's	d	4	Oroville CA;Watertown WI;Jamesburg NJ
+Taqueria Matamoros	d	4	Mission TX;Pontotoc MS;Longview TX
+Taqueria Maya	d	4	Palatine IL;Alton IL;Tyler TX
+Taqueria Mendez	d	4	Fresno TX;Tillamook OR;New Orleans LA
+Taqueria Mexicano Grill	d	4	Palestine TX;Red Oak TX;Mexia TX
+Taqueria Mi Familia	d	4	Sacramento CA;Victoria TX;San Rafael CA
+Taqueria Molcas	d	4	Donna TX;Mercedes TX;Mission TX
+Taqueria Mariana	d	3	Phoenix AZ;Waltham MA;Peoria AZ
+Taqueria Mar Y Tierra	d	3	New Egypt NJ;Hayward CA;Redwood City CA
+Taqueria Maya's	d	3	West Sacramento CA;Memphis TN;Sacramento CA
+Taqueria Mejia	d	3	Austin TX;Pasadena TX;Kyle TX
+Taqueria mexicana El Amigo	d	3	Easley SC;Taylors SC;Greenville SC
+Taquería Mi Bendición	d	3	Ceres CA;Orlando FL;Clarksville IN
+Taqueria Mi Durango	d	3	Oak Lawn IL;South San Francisco CA;San Bruno CA
+Taqueria mil Amores	d	3	Indianapolis IN;Bakersfield CA;Fort Myers FL
+Taqueria Mi Palmar	d	3	Shreveport LA;Clayton NC;Channelview TX
+Taqueria Mi Tierra Caliente	d	3	Ladson SC;Cleveland TX;Houston TX
+Taqueria Moctezuma	d	3	Irving TX;Carrollton TX;San Jose CA
+Taqueria Monte Alban	d	3	Orlando FL;Snohomish WA;Coachella CA
+Taqueria Maravatio	d	2	Chicago IL;Wyoming MI
+Taqueria Margarita	d	2	Tampa FL;Austell GA
+Taqueria Mari	d	2	Austin TX;Springfield OH
+Taqueria Mariposa	d	2	Hillsborough NC;Alexandria LA
+Taqueria marquense	d	2	Memphis TN;Chattanooga TN
+Taqueria Mas Salsa	d	2	DeLand FL;Deland FL
+Taqueria Max	d	2	Lexington NE;La Porte TX
+Taqueria Melchor	d	2	Austin TX;Lewisville TX
+TaQueria Melendez	d	2	Reno TX;Azle TX
+Taqueria Mercado	d	2	Erlanger KY;Fairfield OH
+Taqueria Metro Basilica	d	2	La Puente CA;West Covina CA
+Taqueria Mexican Grill	d	2	Walnut Creek CA;Lynchburg VA
+Taqueria Mexicano Grille	d	2	Cameron TX;Stafford TX
+Taqueria Mexicas	d	2	West Hempstead NY;Elmont NY
+Taqueria Mexico 2000	d	2	Addison IL;Brooklyn NY
+Taqueria Mexico, D.F	d	2	Tomball TX;Montgomery IL
+Taqueria Mexico Express	d	2	Tulsa OK;Memphis TN
+Taqueria Mexico Restaurant	d	2	Killeen TX;Rio Vista CA
+Taqueria Mi Cocina	d	2	Stanwood WA;Enfield NC
+Taqueria Mi Guadalajara	d	2	Bishop CA;San Antonio TX
+Taqueria Mila	d	2	Santa Rosa CA;San Francisco CA
+Taqueria Milagro	d	2	San Jose CA;Tifton GA
+Taqueria Mi Lindo Guanajuato	d	2	Phoenix AZ;San Antonio TX
+Taqueria Mi Lindo Jalisco	d	2	Hood River OR;Houston TX
+Taqueria Mi Lindo Mexico	d	2	Chicago IL;Willis TX
+Taqueria Mi Lindo Michoacan	d	2	Williston ND;Elgin TX
+Taqueria mi lupita	d	2	La Porte TX;Magnolia NC
+Taqueria Mincho's	d	2	Houston TX;Cypress TX
+Taqueria Monroy	d	2	Portland OR;West Chicago IL
+Taqueria Montano's Mexican Food	d	2	Port St Lucie FL;Port St. Lucie FL
+Taqueria Montes	d	2	Lake Wales FL;Oklahoma City OK
+Taqueria Moroleon	d	2	Avondale PA;Springfield IL
+Taqueria Movil	d	2	Yonkers NY;Bronx NY
+Taqueria Movil Los 4 Primos	d	2	Katy TX;Houston TX
+Taqueria Ms.Flores	d	2	East Brewton AL;Brewton AL
+Taqueria M-X	d	2	Austin TX;New Windsor NY
+Taqueria Machetes	d	1	Fredericksburg TX
+Taqueria Macho Taco	d	1	Sevierville TN
+Taqueria Macias	d	1	Richmond CA
+Taqueria Mactzil	d	1	Hendersonville NC
+Taqueria Madelin	d	1	Brooklyn NY
+Taqueria Madero LLC	d	1	Longmont CO
+Taqueria Madrigal	d	1	Lakewood NJ
+Taqueria Magana	d	1	Port Arthur TX
+Taqueria Magnolia TX	d	1	Magnolia TX
+Taquería Maguey	d	1	Tracy CA
+Taqueria Maldonado	d	1	Santa Maria CA
+Taqueria Maldonado1	d	1	Santa Maria CA
+Taqueria Maldonado #2	d	1	Santa Maria CA
+Taqueria Maldonado's	d	1	Green Bay WI
+Taqueria Malverde	d	1	West Yellowstone MT
+Taqueria Mamalinda	d	1	New Caney TX
+Taqueria Mambo	d	1	Astoria NY
+Taquería Mami's	d	1	Atlanta GA
+Taqueria Mammy Chayo	d	1	Blue Island IL
+Taqueria Mana	d	1	San Francisco CA
+Taqueria Manantial Food Truck	d	1	Oklahoma City OK
+Taqueria Manjares	d	1	South Bend IN
+Taqueria Mano A Mano	d	1	Chicago IL
+Taqueria Manolete Incorporated	d	1	Winchester VA
+Taqueria Manriquez	d	1	Walker MI
+Taqueria Manriquez #1	d	1	Coopersville MI
+Taqueria Manteca	d	1	Rohnert Park CA
+Taqueria Manteca Mexican Grill	d	1	Manteca CA
+Taqueria Many	d	1	Brownsville TX
+Taqueria Manzanillo	d	1	Sunnyside WA
+Taqueria Marantha	d	1	Madera CA
+Taqueria Marco’s Mexican Food	d	1	Fergus Falls MN
+Taqueria Mareghea	d	1	Jacksonville FL
+Taqueria Marely	d	1	Lufkin TX
+Taqueria Mares	d	1	Knoxville TN
+Taqueria Margaritas	d	1	Mountain View CA
+Taqueria Margot	d	1	San Francisco CA
+Taqueria Maria and Ricardo	d	1	Brooklyn NY
+Taqueria Maria Bonita Bar & Grill, Llc	d	1	Williamsburg VA
+Taqueria Maria E	d	1	High Point NC
+Taqueria Maria Isabel	d	1	Parksley VA
+Taqueria Marianita	d	1	Homestead FL
+Taqueria Maria's Restaurant and Catering	d	1	Union City NJ
+Taqueria Marielitas	d	1	Oklahoma City OK
+Taqueria Marifer	d	1	Gibsonton FL
+Taqueria Mari - Food Stand	d	1	Lake Wales FL
+Taqueria Marin	d	1	Jersey City NJ
+Taqueria Marin To Go	d	1	Ross CA
+Taqueria Mariscos	d	1	Concord CA
+Taqueria Mariscos Daysis	d	1	Mount Vernon TX
+Taqueria Mariscos El Marinero	d	1	Universal City TX
+Taqueria Marisele	d	1	Sanford FL
+Taqueria Marisol Taco Stand	d	1	Houston TX
+Taqueria & Marisqueria Jalisco	d	1	Tulsa OK
+Taqueria Marissa	d	1	Des Moines IA
+Taqueria Market	d	1	Vancouver WA
+Taqueria Marquez Mexican Grill	d	1	Lawrence NY
+Taqueria Martinez #1	d	1	Greeneville TN
+Taqueria Martinez Food Truck	d	1	McDonough GA
+Taquería Martínez Restaurant	d	1	Laredo TX
+Taqueria Martinez Taco Truck	d	1	Jacksonville FL
+Taqueria Martini	d	1	Taylorsville UT
+Taqueria Mary #1	d	1	Houston TX
+Taqueria MARY Authentic Mexican Tacos	d	1	Apopka FL
+Taqueria Mary's	d	1	Fort Smith AR
+Taqueria Master	d	1	Delta CO
+Taqueria Matamoros La Original	d	1	Alamo TX
+Taqueria Matamoros Querido	d	1	Harlingen TX
+Taqueria Matehuala	d	1	Houston TX
+Taqueria Mateo	d	1	Dickinson TX
+Taqueria Mati	d	1	Morgan City LA
+Taqueria Matias LLC	d	1	Cleveland TN
+Taqueria Matilde	d	1	New Baden IL
+Taqueria Matteo	d	1	Lakeland FL
+Taqueria Maty	d	1	Parrish FL
+Taqueria Maty 2	d	1	Riverview FL
+Taqueria Maya Bar and Grill	d	1	Woodstock GA
+Taqueria Maya Quiché	d	1	Houston TX
+Taqueria Mazamitla	d	1	Chicago IL
+Taqueria Mazatlan #4 Moses Lake	d	1	Moses Lake WA
+Taqueria Mazatlan Number 4	d	1	Moses Lake WA
+Taqueria mega full	d	1	La Porte TX
+Taqueria Mejía 559	d	1	Clovis CA
+Taqueria Mela	d	1	Bryan TX
+Taqueria Melany	d	1	Stilwell OK
+Taqueria Melecios	d	1	Shannon NC
+Taqueria Melissa	d	1	Pharr TX
+Taqueria Melissa's	d	1	Galena Park TX
+Taquería Mely	d	1	Brownsville TX
+Taqueria Memo	d	1	Houston TX
+Taquería Méndez #2	d	1	Santa Fe TX
+Taqueria Mendoza Atl	d	1	Griffin GA
+Taqueria mendoza food truck	d	1	Nashville TN
+Taqueria Meoqui	d	1	Baytown TX
+Taqueria Mera’s	d	1	Tucson AZ
+Taqueria Mercado Cincinnati	d	1	Cincinnati OH
+Taqueria Mercedez	d	1	Lewisville TX
+Taqueria Merida	d	1	Dallas TX
+Taqueria Merlo	d	1	Avon Park FL
+Taqueria Metro	d	1	Clarksville IN
+Taqueria Mexa	d	1	Portland OR
+Taqueria Mexcal	d	1	Menlo Park CA
+Taqueria Mex - Dom	d	1	Spicewood TX
+Taqueria mexi	d	1	Othello WA
+Taqueria Mexica	d	1	North Richland Hills TX
+Taqueria Mexicali	d	1	Madera CA
+Taqueria mexicana1	d	1	East Haven CT
+Taqueria Mexicana Americana	d	1	Richmond TX
+Taqueria mexicana anderson sc	d	1	Anderson SC
+Taqueria Mexicana de Homestead SFP	d	1	Homestead FL
+Taqueria Mexicana Dos Amigos	d	1	Huntsville AL
+Taqueria Mexicana "El Charro"	d	1	Robertsdale AL
+Taqueria Mexicana El Paisa	d	1	West Palm Beach FL
+Taqueria Mexicana El Paso	d	1	Hendersonville NC
+Taqueria mexicana el Rinconsito	d	1	Wagram NC
+Taqueria Mexicana El Tarazco	d	1	Hallandale Beach FL
+Taqueria Mexicana Flores	d	1	Hempstead TX
+Taqueria Mexicana La Catrina	d	1	Columbus OH
+Taqueria Mexicana La Esperanza	d	1	Spartanburg SC
+Taqueria Mexicana Las Palmeras	d	1	Morristown TN
+Taqueria Mexicana Lj Mi Tierra	d	1	Cheyenne WY
+Taquería Mexicana Mely	d	1	Tampa FL
+Taqueria Mexicana No Q No	d	1	Portland OR
+Taqueria Mexicana Rosy	d	1	Garland TX
+Taqueria Mexicana Taco Loco	d	1	Daytona Beach FL
+Taqueria Mexicana Universal	d	1	Staten Island NY
+Taqueria Mexicana Y Cafeteria "las Lupita's"	d	1	Hollywood FL
+Taqueria Mexican Fast Food	d	1	North Hollywood CA
+Taqueria Mexican Grill De Marin	d	1	Kentfield CA
+Taqueria Mexicanito	d	1	Pocono Twp PA
+Taqueria Mexicano	d	1	Waco TX
+Taqueria Mexicano #4	d	1	Mexia TX
+Taqueria Mexicano Bar & Grill	d	1	Waco TX
+Taqueria Mexicano Express	d	1	Belton TX
+Taqueria Mexicano Grill #13	d	1	Belton TX
+Taqueria Mexicano Grill & Bar	d	1	Sugar Land TX
+Taqueria Mexicano Grille Estilo Jalisco	d	1	Cleburne TX
+Taqueria Mexicano Grill Rogers	d	1	Rogers TX
+Taqueria Mexican Restaurant	d	1	Staten Island NY
+Taqueria Mexico #1	d	1	Denver CO
+Taqueria Mexico 2000 Lombard	d	1	Lombard IL
+Taqueria Mexico 2000 Number 2	d	1	Bensenville IL
+Taqueria Mexico D.F #3	d	1	Houston TX
+Taqueria Mexico Framingham Inc	d	1	Framingham MA
+Taqueria Mexico Inc	d	1	Kansas City MO
+Taqueria Mexico Lindo Muy Querido	d	1	Houston TX
+Taquería México Mí Tierra	d	1	Springfield MO
+Taqueria Mexico Number 2	d	1	Rocky Ford CO
+Taqueria Mexico of Charlotte	d	1	Charlotte NC
+Taqueria Mexico Restaurant #1	d	1	Killeen TX
+Taqueria Mexico Tennessee	d	1	Nashville TN
+Taqueria Mexico Tipico # 1	d	1	Nashville TN
+Taqueria Mexico Tipico #3	d	1	Madison TN
+Taqueria Mexitlan	d	1	Phoenix AZ
+Taqueria Mex Mall	d	1	Aurora CO
+Taqueria Mex Nica	d	1	La Porte TX
+Taqueria Mez-a	d	1	New York NY
+Taqueria Mia	d	1	Mission TX
+Taqueria Mi Amigo	d	1	Watsonville CA
+Taqueria Mi Amor	d	1	Clarksville TN
+Taqueria mi Barrio	d	1	Cypress TX
+Taqueria Mi Barrio Es Tepito	d	1	Chicago IL
+Taquería Mi Bonita/Food Truck	d	1	Jackson MS
+Taqueria Mi Burrito	d	1	Alameda CA
+Taqueria Mi Casa	d	1	Toledo OH
+Taquería Mi Casita | Comida Mexicana	d	1	Los Angeles CA
+Taquería Mi Casita Mexicana LLC	d	1	Galena Park TX
+Taqueria Mi Castillo	d	1	Houston TX
+Taqueria Mi Centenario	d	1	Robstown TX
+Taqueria Michaels	d	1	Faribault MN
+Taqueria Mi Chapala Jalisco	d	1	San Antonio TX
+Taqueria Micheladas	d	1	Dallas TX
+Taqueria Micheladas Don Efren	d	1	West Haven CT
+Taqueria Mi Chiquita L.L.C Food Truck	d	1	Blaine MN
+Taqueria Michoacana #2 Woodlake	d	1	Woodlake CA
+Taquería Michoacán | Siloam	d	1	Siloam Springs AR
+Taqueria Michoacon	d	1	Round Lake Beach IL
+Taqueria Michuacan #2	d	1	Kinston NC
+Taqueria Mi Coatzingo	d	1	Los Angeles CA
+Taquería Mi Costa	d	1	Indianapolis IN
+Taqueria Mi Esperanza	d	1	La Porte TX
+Taqueria Mi Estrella	d	1	Sacramento CA
+Taqueria MI Familia Restaurant	d	1	Victoria TX
+Taqueria Mi Frida	d	1	New Orleans LA
+Taqueria Mi General	d	1	Socorro TX
+Taqueria Mi Gente	d	1	Fort Walton Beach FL
+Taqueria Mi Guanajuato	d	1	Minneapolis MN
+Taqueria Miguel	d	1	West Palm Beach FL
+Taqueria Migueleno	d	1	Newnan GA
+Taqueria Miguelitos	d	1	Denton TX
+Taqueria Mi Hacienda	d	1	Pasadena TX
+Taqueria Mi Huetamo	d	1	Houston TX
+Taqueria Mi Illusion	d	1	Houston TX
+Taqueria Mi Ilusion	d	1	Bryan TX
+Taqueria Mi Jacalito	d	1	Socorro NM
+Taqueria Milagritos	d	1	Tulsa OK
+Taqueria Mi Lagunita	d	1	Santa Fe NM
+Taqueria Milear	d	1	New York NY
+Taqueria Mi Leo	d	1	Houston TX
+Taqueria Mi Lindo Apatzingan	d	1	Rio Linda CA
+Taqueria Mi Lindo Durango	d	1	Victorville CA
+Taqueria Mi Lindo Huetamo	d	1	Houston TX
+Taqueria Mi Lindo Huetamo #1	d	1	Houston TX
+Taqueria milindo huetamo#2	d	1	Houston TX
+Taqueria Mi Lindo Huetamo (Food Truck)	d	1	Houston TX
+Taquería Mí Lindo Huichapan	d	1	Myrtle Beach SC
+Taquería mi lindo oaxaca	d	1	Indianapolis IN
+Taqueria mi lindo rancho	d	1	Fresno TX
+Taqueria Millo	d	1	Inglewood CA
+Taqueria mil tacos	d	1	Bellmead TX
+Taqueria Mi Matamoros	d	1	Edinburg TX
+Taqueria Mi Matamoros Querido	d	1	Alamo TX
+Taqueria Mi Mexicana	d	1	Riverside CA
+Taquería Mí Mexico Lindo	d	1	Baton Rouge LA
+Taqueria Mi Mexico Lindo Taquitos Estilo D.F	d	1	Houston TX
+Taqueria Mi Mezcal	d	1	Fairfield CA
+Taqueria Mimi	d	1	Mayfield KY
+Taqueria Mimi El Nopal	d	1	San Jose CA
+Taqueria Mi Mole	d	1	Portland OR
+Taqueria mi montañita	d	1	Waynesville NC
+Taqueria Mi Morenita	d	1	Pasadena TX
+Taqueria Mi Morenita #2	d	1	Pasadena TX
+Taqueria Mina	d	1	Austin TX
+Taqueria Mi Negrita	d	1	Dade City FL
+Taqueria Mi Nuevo San Juan	d	1	Burbank IL
+Taqueria Mi Oficina	d	1	Houston TX
+Taqueria Mi Palenque	d	1	Northlake IL
+Taqueria Mi Pequeño Michoacán	d	1	Houston TX
+Taqueria Mi Pequeno Oaxaca	d	1	Bridgeport CT
+Taquería Mi Pueblito Bar & Grill #3	d	1	Houston TX
+Taqueria Mi Pueblo #2	d	1	Gresham OR
+Taqueria Mi Pueblo LLC	d	1	Severn MD
+Taqueria mi Quiche	d	1	Jeffersontown KY
+Taqueria Miraloma	d	1	San Francisco CA
+Taqueria Miramar	d	1	Cypress TX
+Taqueria Mi Ranchito #2	d	1	Oklahoma City OK
+Taqueria Mi Ranchito #3	d	1	Oklahoma City OK
+Taqueria Mi Ranchito Alegre	d	1	Rialto CA
+Taqueria Mi Ranchito Jaimes	d	1	Liberty Hill TX
+Taqueria Mi Ranchito Mexican Restaurant	d	1	Tahoka TX
+Taqueria Mi Ranchito Pico Rivera	d	1	Pico Rivera CA
+Taqueria Mi Ranchito Querido	d	1	Orlando FL
+Taqueria Mi Ranchito Restaurant	d	1	Burley ID
+Taqueria Miranda. Antojitos Mexicanos	d	1	Brooklyn NY
+Taqueria Miranda FoodTruck	d	1	Tallahassee FL
+Taqueria Mirandas	d	1	Houston TX
+Taqueria Mi Raza	d	1	Houston TX
+Taqueria Mi Raza Market	d	1	Sacramento CA
+Taqueria Mi Rey	d	1	Weslaco TX
+Taqueria Mi Rincon	d	1	Apex NC
+Taqueria Mi Rincon Latino	d	1	Chesapeake VA
+Taqueria mi roca	d	1	Breckenridge CO
+Taqueria Mi Rodeo	d	1	East St Louis IL
+Taqueria Mirtha's	d	1	West Columbia TX
+Taqueria mis 3 gallitos	d	1	Baytown TX
+Taqueria MIS 5 ESTRELLAS	d	1	Anacortes WA
+Taqueria Mi Sabino	d	1	Center TX
+Taqueria Mis Amigos	d	1	Queen Creek AZ
+Taqueria Mi San Luis	d	1	Lufkin TX
+Taqueria Misantla	d	1	Chicago IL
+Taqueria Mis Arandas	d	1	Chicago Heights IL
+Taqueria Mi Sazon	d	1	San Francisco CA
+Taqueria mis chilangos	d	1	Manor TX
+Taqueria Mis Compadres	d	1	Modesto CA
+Taqueria Mis Delicias	d	1	Magnolia TX
+Taqueria Mi Sitio	d	1	Opa-locka FL
+Taqueria "Mis Marias"	d	1	Waco TX
+Taqueria Mis Palmas	d	1	Florence KY
+Taqueria Mis Raices	d	1	Middleton ID
+Taqueria Mis Tacos	d	1	Houston TX
+Taqueria Mis Tesoros	d	1	Tacoma WA
+Taqueria Mis Viejitos	d	1	Lufkin TX
+Taqueria Mi Tacana Food Truks	d	1	Seven Springs NC
+Taqueria Mi Texanita	d	1	Riverton UT
+Taqueria Mi Tia	d	1	Round Rock TX
+Taqueria Mi Tierra Caliente #2	d	1	Nashville TN
+Taqueria Mi Tierra II	d	1	Watsonville CA
+Taqueria Mi Tierra Jalisco	d	1	Lufkin TX
+Taqueria Mi Tierra Oaxaqueña	d	1	Huntsville AL
+Taquería mi tierra oaxaqueño	d	1	Lexington KY
+Taqueria Mi Tlalpujahua	d	1	Dayton OH
+Taqueria Mito's	d	1	Longview TX
+Taqueria Mi Viejo	d	1	Keller TX
+Taqueria Mixteca	d	1	Dayton OH
+Taqueria Mixtepec	d	1	Greenville SC
+Taqueria Miyagi	d	1	Waukesha WI
+Taqueria Mi Zacazonapan	d	1	Austin TX
+Taqueria ML	d	1	Houston TX
+Taqueria Mobil el Toro bravo	d	1	Baytown TX
+Taqueria Moctezuma’s	d	1	Bartow FL
+Taqueria Modesto	d	1	Modesto CA
+Taqueria Molcajete	d	1	Queens NY
+Taqueria Molcajetes	d	1	Santa Rosa CA
+Taqueria Molina	d	1	Marietta GA
+Taqueria Molino Sunu	d	1	El Paso TX
+Taqueria Monarca Express	d	1	Seattle WA
+Taqueria Monarcas	d	1	Monroe NC
+Taqueria Monchys	d	1	Houston TX
+Taquería Mondragón	d	1	Chicago IL
+Taqueria Monja Blanca	d	1	Sioux City IA
+Taqueria Monkey	d	1	Pensacola FL
+Taqueria Monse	d	1	Los Angeles CA
+Taqueria Monserrat	d	1	Asheville NC
+Taqueria montalvo	d	1	Spring Hill FL
+Taqueria Montana	d	1	Missoula MT
+Taqueria Montanez	d	1	Channelview TX
+Taqueria Montecristo Mexican Grill	d	1	Lynn MA
+Taquería MONTE De SION	d	1	Pasadena TX
+Taqueria Monteleon	d	1	Conyers GA
+Taquería Montenegro	g	1	Austin TX
+Taqueria Montenegro#4	d	1	Baytown TX
+Taqueria Montenegro (Food Truck)	d	1	Houston TX
+Taqueria Monterrey & bakery	d	1	Kirby TX
+Taqueria Monterrey Chiquito	d	1	Houston TX
+Taqueria Montoya catering & event’s	d	1	Fort Worth TX
+Taqueria Mora	d	1	Chino Hills CA
+Taqueria Moran	d	1	Chicago IL
+Taqueria & More	d	1	Irving TX
+Taqueria Morelia and Billar	d	1	Columbus OH
+Taquería Morelia | Mexican	d	1	Columbus OH
+Taqueria Morella	d	1	Monroe NC
+Taquería Morelos 1	d	1	Eugene OR
+Taquería Morelos 2	d	1	Veneta OR
+Taqueria Morena	d	1	Pinole CA
+Taqueria Moreno	d	1	San Jose CA
+Taqueria more's	d	1	Yuma CO
+Taqueria Morez	d	1	Pinehurst TX
+Taqueria Morita	d	1	Saint Louis MO
+Taqueria Moroleon Mexican	d	1	Kennett Square PA
+Taqueria Morro’s, Athens GA	d	1	Athens GA
+Taqueria Mosqueda	d	1	Northport MI
+Taqueria Mr.blue	d	1	El Paso TX
+Taqueria Mr. Chicken	d	1	Grand Rapids MI
+Taqueria Mr.delisios	d	1	Pittsburg CA
+Taqueria Mr. Dollar	d	1	Oklahoma City OK
+Taqueria Mr. Gallo	d	1	Boise ID
+Taqueria Mr. Gamvi	d	1	Lathrop CA
+Taqueria Mr. López	d	1	Pierce NE
+Taqueria Mr. Mosh( Taco Truck)	d	1	Alexandria VA
+Taqueria Mr. Pancho	d	1	Bronx NY
+Taqueria Mr. Takos #1	d	1	Richmond VA
+Taqueria Mr. Tony's	d	1	Batson TX
+Taqueria MuÃ±oz #2	d	1	Fort Worth TX
+Taqueria Muchachos	d	1	Nutley NJ
+Taqueria Mundial Watsonville	d	1	Watsonville CA
+Taqueria Mundos	d	1	Athens GA
+Taqueria Muñiz	d	1	Aurora IL
+Taqueria Muniz 2	d	1	Aurora IL
+Taqueria Muro	d	1	San Antonio TX
+Taqueria Murphys	d	1	Murphys CA
+Taqueria Muy Salsa	d	1	Appleton WI
+Taqueria My Jalisco	d	1	Sacramento CA
+Taqueria My Ranchito	d	1	Ocala FL

@@ -1,0 +1,162 @@
+Cafe 101	d	12	San Francisco CA;Houston TX;El Centro CA
+Cafe 100	d	9	Nashville TN;Los Angeles CA;Baltimore MD
+Cafe 110	d	6	Omaha NE;Davis CA;Irving TX
+Cafe 13	d	4	Danville IL;Houston TX;Golden CO
+Cafe 19	d	4	New York NY;Liberty Lake WA;Seneca Falls NY
+Cafe 1919	d	4	Los Angeles CA;Roseland NJ;Arlington VA
+Cafe 108	d	3	Glen Ellen CA;Auburn NY;Casa Blanca NM
+Cafe 11	d	3	New York NY;Collinsville AL;McAllen TX
+Cafe 12	h	1	Lubbock TX
+Cafe 12	e	1	Baltimore MD
+Cafe 12	d	1	Chelmsford MA
+Cafe 120	d	3	Indianapolis IN;White Plains NY;Lawrenceville GA
+Cafe 123	d	3	Nashville TN;San Marcos TX;Springfield OR
+Cafe 125	d	3	Hot Springs AR;Jericho NY;Decatur GA
+Cafe 129	d	3	Sheffield IL;Brighton MA;Annawan IL
+Cafe 10	d	2	Prescott AZ;Chicago IL
+Cafe 1000	d	2	Alpharetta GA;Bridgeport CT
+Cafe 1010	d	2	Boston MA;Phoenix AZ
+Cafe 102	d	2	San Diego CA;Pittsburgh PA
+Cafe 103	d	2	Colville WA;Chicago IL
+Cafe 1031	d	2	Anaheim CA;Azle TX
+Cafe 1055	d	2	Kansas City MO;Fresno CA
+Cafe 1134	d	2	Madison WI;Coronado CA
+Cafe 118	d	2	Simi Valley CA;Winter Park FL
+Cafe 121	d	2	Houston TX;Kingsport TN
+Cafe 12:2	d	2	Porterville CA;Clayton NJ
+Cafe 124	d	2	Jerusalem AR;Tampa FL
+Cafe 137	d	2	Garden Grove CA;Vacaville CA
+Cafe 14	d	2	North Benton OH;New York NY
+Cafe 143	d	2	Memphis TN;Royal Palm Beach FL
+Cafe 15	d	2	Atlanta GA;Oakland CA
+Cafe 1500	d	2	Harrisburg PA;Matthews NC
+Cafe 151	d	2	Wichita KS;Olathe KS
+Cafe 154	d	2	Santa Barbara CA;Victorville CA
+Cafe 157	d	2	Matthews NC;New Albany IN
+Cafe 160	d	2	San Diego CA;Decatur GA
+Cafe 1600	d	2	San Diego CA;Westbury NY
+Cafe 17	d	2	New Paltz NY;Independence OH
+Cafe 185	d	2	Lake George NY;Milford CT
+Cafe 1850	d	2	San Jose CA;New York NY
+Cafe 1909	d	2	Long Beach CA;Miami FL
+Cafe 191	d	2	Gallatin Gateway MT;Big Timber MT
+Cafe 195	d	2	Waterbury CT;Sandy Springs GA
+Cafe 1	d	1	Fort Bragg CA
+Cafe 1000 Llc	d	1	Miami FL
+Cafe 101 & Carvery	d	1	Cape May Court House NJ
+Cafe 10-2-1	d	1	Portland OR
+Café 10:31 Coffee	d	1	Townsend DE
+Cafe 104	d	1	Duluth GA
+Cafe 104 bar restaurat	d	1	Corona NY
+Cafe 105	d	1	Edison NJ
+Cafe 106	d	1	Ludington MI
+Cafe 108 At Kelly's	d	1	Twain Harte CA
+Café #10 at The Center	d	1	Burlington MA
+Cafe 1100	d	1	Atlanta GA
+Cafe 110 West	d	1	Odell IL
+Cafe 113	d	1	Decatur AL
+Cafe 1133 Llc	d	1	White Plains NY
+Cafe 1137	d	1	Baltimore MD
+Cafe 1137 Express	d	1	Baltimore MD
+Cafe 1146	d	1	San Diego CA
+Cafe 116	d	1	Ashland OR
+Cafe 117	d	1	Bedford Hills NY
+Cafe 119	d	1	Manlius NY
+Cafe 11 & Bakery	d	1	Springfield MO
+Cafe 11 Midtown	d	1	New York NY
+Cafe 1209 Fine Dining	d	1	Braintree MA
+Cafe 1217	d	1	Hot Springs AR
+Cafe 1221	d	1	Goldsboro NC
+Cafe 1226	d	1	Atlanta GA
+Cafe 125 & Cook's Country Market	d	1	Huber Heights OH
+Cafe 125, The Coffee House & Waffles	d	1	Huber Heights OH
+Cafe 126	d	1	Ventura CA
+Cafe 127	d	1	Collierville TN
+Cafe 1277	d	1	Walnut Creek CA
+cafe 128	d	1	Kirkland WA
+Cafe 1297	d	1	Coos Bay OR
+Cafe 12 Llc	d	1	Virginia Beach VA
+Café 131	d	1	Dripping Springs TX
+Cafe 1310	d	1	Gulfport MS
+Cafe 1314	d	1	Norwalk CA
+Cafe 1320	d	1	North Canton OH
+Cafe 135	d	1	Woodbury NY
+Cafe 136	d	1	Rising Fawn GA
+Café 1400	d	1	Chico CA
+Cafe 140B	d	1	Salt Lake City UT
+Cafe 140 South	d	1	Pasadena CA
+Cafe 1485	d	1	Newnan GA
+Cafe 150	g	1	Hauppauge NY
+Cafe 1505	d	1	Mequon WI
+Cafe 1515	d	1	Bloomfield NJ
+Cafe 152	d	1	Gilroy CA
+Cafe 152 Bread Company	d	1	Gilroy CA
+Cafe 152 Burger Co	d	1	Gilroy CA
+Cafe 153	d	1	Huntsville AL
+Cafe 155	d	1	Palm Beach FL
+Cafe 1585	d	1	New York NY
+Cafe 158 Rw Inc	d	1	Ridgewood NJ
+Cafe 159	d	1	Torrington CT
+Café 15 Catering and Meal Plans	d	1	Oakland CA
+Cafe 15fifteen	d	1	Anderson IN
+Cafe 1601	d	1	St. Joseph MO
+Cafe 1602	d	1	Richmond VA
+Cafe 1610	d	1	Dayton OH
+Cafe 1626	d	1	Austin TX
+Cafe 163	d	1	Edwards CO
+Cafe 165	d	1	Pylesville MD
+Cafe 1650	d	1	Fullerton CA
+Cafe 1660	d	1	Osprey FL
+Cafe 1676	d	1	McLean VA
+Cafe 168	d	1	Garden Grove CA
+Cafe 168 Pho and Ramen	d	1	Rifle CO
+Cafe 1699	d	1	East Boston FL
+Cafe 170	d	1	Houston TX
+Cafe 171	d	1	Mansfield LA
+Cafe 1720	d	1	Birmingham AL
+Cafe 1738	d	1	Atlanta GA
+Cafe 1751	d	1	Philadelphia PA
+Cafe 179	d	1	Totowa NJ
+Cafe 1795	g	1	Schenectady NY
+Cafe 18	d	1	Pittsburgh PA
+Cafe 180	d	1	Englewood CO
+Cafe 1800	d	1	Myrtle Beach SC
+Cafe 1801 Main	d	1	Houston TX
+Cafe 180 To Go	d	1	Vivian LA
+Cafe 1822	d	1	Athens AL
+Café 1832	d	1	Ronks PA
+Cafe 1837	d	1	Cincinnati OH
+Cafe 183rd	d	1	Bronx NY
+Cafe 1840	d	1	New Milford CT
+Cafe 1845	d	1	Cleveland OH
+Café 1886 by TAZA	d	1	Arcadia CA
+Cafe 1888	d	1	Westerly RI
+Café 1889	d	1	Elizabeth IL
+Cafe 1891	d	1	Norphlet AR
+Cafe’ 1892	d	1	Findlay IL
+Cafe 1895	d	1	Phoenix AZ
+Cafe 18 on Main	d	1	Centerburg OH
+Cafe 190	d	1	Canton GA
+Cafe 19000	d	1	Irvine CA
+Cafe 1901	d	1	Vero Beach FL
+Cafe 1903	d	1	Collingswood NJ
+Cafe 1905	d	1	Wellsboro PA
+Cafe 1907	d	1	Manistee MI
+Cafe 1908	d	1	Baltimore MD
+Café 1910	d	1	Issaquah WA
+Cafe 1912	d	1	Memphis TN
+Cafe 1923	d	1	Hamtramck MI
+Cafe 1924	d	1	Boston MA
+Cafe 1925	d	1	Fullerton CA
+Cafe 1933	d	1	Atlanta GA
+Cafe 1958 at The Fairgrounds	d	1	Fort Walton Beach FL
+Cafe 1979	d	1	Seabrook TX
+Cafe 1997 Inc	d	1	Lake Worth FL
+Cafe 19th Hole	d	1	Concord CA
+Cafe 19 West Milton	d	1	West Milton OH
+Café 1 By Chef Juan	d	1	Pflugerville TX
+Café 1NYP	d	1	New York NY
+Cafe 1 of a Kind	d	1	Little Neck NY
+The Cafe/1st Center	d	1	Southfield MI
+Cafe 1230	d	1	
+Cafe 1612	d	1	

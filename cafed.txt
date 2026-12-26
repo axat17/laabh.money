@@ -1,0 +1,514 @@
+Cafe Del Sol	d	23	Martinsburg WV;Lakewood CO;Santa Cruz CA
+Cafe Dolce	d	15	Sacramento CA;Mandeville LA;Meriden CT
+Cafe De Paris	d	13	Key West FL;Boston MA;Buena Park CA
+Cafe Diem	d	12	Ankeny IA;San Francisco CA;Rolling Hills Estates CA
+Cafe Donuts	d	11	Coon Rapids MN;Renton WA;Reseda CA
+Cafe de France	d	10	Memphis TN;Delray Beach FL;Denver CO
+Cafe Du Jour	d	9	Ann Arbor MI;Atlanta GA;Baton Rouge LA
+Cafe Del Rio	d	8	Lufkin TX;Pittsburg KS;Virginia City NV
+Cafe Delight	d	7	Clarksville TN;Philadelphia PA;Atlanta GA
+Cafe Del Mar	d	7	Fort Lauderdale FL;Del Mar CA;Wrightsville Beach NC
+Café De Olla	d	7	Costa Mesa CA;Harrisburg PA;Duarte CA
+Café Des Artistes	d	5	Fallbrook CA;Dallas TX;Jupiter FL
+Cafe Dulce	d	5	Los Angeles CA;Central Falls RI;Vernon CA
+Cafe Du Soleil	d	5	Alexandria VA;San Francisco CA;New York NY
+Cafe De Bangkok	d	4	Blacksburg VA;Madeira Beach FL;Hallowell ME
+Cafe De Crepe	d	3	Portand OR;Little Rock AR;Portland OR
+Cafe De Crepe	o	1	Portland OR
+Cafe Deli	d	3	Los Angeles CA;Saint Paul MN;Hanson MA
+Cafe Delicias	d	4	Rocklin CA;Auburn CA;Roseville CA
+Cafe Delicious	d	4	New York NY;Vienna VA;Dallas TX
+Cafe Deli-icious	d	4	Lagrangeville NY;Princeton NJ;Cranbury NJ
+Cafe del Soul	d	4	Mill Valley CA;New Smyrna Beach FL;Stateline NV
+Cafe Divine	d	4	San Diego CA;Austin TX;Merrillville IN
+Cafe De Fleur	d	3	Auburn AL;Summerville SC;Riverside CA
+Café Déjà Vu	d	3	Cedar Rapids IA;Modesto CA;Laconia NH
+Cafe Del Mondo	d	3	Columbus OH;Chicago IL;Utica NY
+Cafe de Luna	d	3	Avon CO;Odessa TX;Hattiesburg MS
+Cafe Deluxe	d	3	Eveleth MN;Gaithersburg MD;Washington DC
+Cafe de Manila	d	3	Dallas TX;Las Vegas NV;Reno NV
+Cafe De Novo	d	3	Middletown NY;New York NY;Durham NC
+Cafe Des Croissants	d	3	Santa Rosa CA;Rohnert Park CA;Sebastopol CA
+Cafe De Thai	d	3	Poway CA;Reno NV;Kennett Square PA
+Cafe De Vapor	o	3	Clarkston WA;Boise ID;Anchorage AK
+Cafe Di Roma	d	3	Atlantic City NJ;Richland Hills TX;Imperial Beach CA
+Cafe Divino	d	3	Rome NY;Sausalito CA;Tacoma WA
+Cafe Dolce Vita	d	3	Jericho NY;Gilroy CA;Babylon NY
+Café Duo	d	3	Newtown CT;Bethel CT;Greenville NC
+Café D	d	2	Jamaica Plain MA;Clendenin WV
+Cafe Dahlia	d	2	Queens NY;Joint Base Lewis McChord WA
+Café Daisy	d	2	Anaheim CA;Honolulu HI
+Cafe D'Angelo	d	2	Havertown PA;Boca Raton FL
+Café D'Avignon	d	2	New York NY;Kissimmee FL
+Cafe Davina	d	2	Seattle WA;Suffolk VA
+Cafe Decadence	h	1	Sudbury MA
+Cafe Decadence	d	1	Sudbury MA
+Cafe de Casa	d	2	San Francisco CA;South San Francisco CA
+Cafe De Colombia Bakery	d	2	Orlando FL;New York NY
+Café De La Esquina	d	2	Dallas TX;Brooklyn NY
+Cafe Delatti	d	2	Pleasanton CA;Los Gatos CA
+Cafe Delphi	d	2	Greenwell Springs LA;Baton Rouge LA
+Cafe de Marco	d	2	North Redington Beach FL;Marco Island FL
+Cafe De Miro	d	2	Grand Rapids MI;Oak Forest IL
+Cafe De Oro	d	2	Hanover PA;Riverwoods IL
+Cafe Des Amis	d	2	Paia HI;Parkville MO
+Café des Beaux-Arts	d	2	Palm Beach FL;Palm Desert CA
+Cafe De Soleil	d	2	Southlake TX;Nokomis FL
+Cafe De Vapor - Vape Shop	o	2	Lewiston ID;Moscow ID
+Cafe DeVille	d	1	Nipomo CA
+Cafe DeVille	g	1	New York NY
+Cafe Diem Llc	d	2	Rivesville WV;Ankeny IA
+Café Dino	d	2	Boston MA;Valley Village CA
+Cafe Divan	d	2	Washington DC;Sarasota FL
+Cafe Don Juan	d	2	San Antonio TX;Winter Park FL
+Cafe Dry Dock & Inn	h	1	Southwest Harbor ME
+Cafe Dry Dock & Inn	d	1	Southwest Harbor ME
+Cafe Du Bliss	d	2	Austin TX;Round Rock TX
+Cafe Du French Toast	d	2	Los Angeles CA;Long Beach CA
+Cafe Du Monde Coffee Stand	d	2	New Orleans LA;Kenner LA
+Cafe Du Parc	h	1	Lake Park FL
+Cafe Du Parc	d	1	Washington DC
+Cafe Dupont	d	2	New York NY;Birmingham AL
+Cafe Dabang	d	1	Los Angeles CA
+Cafe Dabud	d	1	New Orleans LA
+Cafe Dacha	d	1	Highland Park IL
+Cafe Dada	d	1	Brooklyn NY
+Cafe Da Fonk	d	1	San Francisco CA
+Cafe Dahab	d	1	Los Angeles CA
+Cafe Da Huong	d	1	Oakland CA
+Cafe Daily Fare	d	1	Flagstaff AZ
+Café Daireds	d	1	Fairview TX
+Cafe Daireds - Arlington	d	1	Arlington TX
+Cafe Dakota	d	1	Cordell OK
+Cafe Dala	d	1	Baton Rouge LA
+Cafe Da Lat	d	1	Albuquerque NM
+Cafe Daldal	d	1	Fresno CA
+Cafe Dalida	d	1	Houston TX
+Cafe Dal Mare	d	1	Carmel-by-the-Sea CA
+Cafe d'Alsace	d	1	New York NY
+Café Da Manhã	d	1	South River NJ
+Cafe D Amico	d	1	Long Branch NJ
+Café D’Amore	d	1	Daytona Beach FL
+Cafe Dance	o	1	Austin TX
+Cafe Dancer	d	1	New York NY
+Cafe Dandy	d	1	New York NY
+Cafe Dang	d	1	Westminster CA
+Cafe Daniello's Pizza on 2nd	d	1	New York NY
+Cafe' Dan's	d	1	Santa Monica CA
+Cafe Dantorels	d	1	Sacramento CA
+Café D'Anvers	d	1	New York NY
+Cafe Darak LV	d	1	Las Vegas NV
+Cafe Darclee	d	1	Seattle WA
+Cafe Dareye	d	1	Oakland CA
+Café Da Rota	d	1	Delran Twp NJ
+Cafe Darq	d	1	Boston MA
+Cafe d'Art	d	1	Miami FL
+Cafe Darte Wenatchee	d	1	Wenatchee WA
+Cafe D & A's	d	1	Amite LA
+Cafe' Dat Taste of New Orleans	d	1	Greenville MS
+Cafe Dau Lang	d	1	Westminster CA
+Café Dauphine	d	1	New Orleans LA
+Cafe Da Vang	d	1	Westminster CA
+Cafe DaVinci	e	1	DeLand FL
+Café Dawn	d	1	Salida CO
+Cafe Dawny	d	1	Carlsbad CA
+Cafe Dax	d	1	Birmingham MI
+Cafe Daze	d	1	Haledon NJ
+Café d'Azur	d	1	Darien CT
+Cafe D' Azure	d	1	Decatur AL
+Cafe Dazzling	d	1	Tracy CA
+Cafe D Bloom	d	1	Oviedo FL
+Cafe d'bolla	d	1	Salt Lake City UT
+Cafe D' Bulgaro	d	1	Clearwater FL
+The Cafe Dbyd	d	1	Nashville TN
+Cafe D' Cappuccino	d	1	Kenner LA
+Cafe D Day	d	1	Wyandotte OK
+Cafe Deacon	d	1	Tampa FL
+Cafe' de Amor	d	1	Hesperia CA
+Cafe De Anza	d	1	San Diego CA
+Cafe De Apante	d	1	Bothell WA
+Café Dear Leon	d	1	Baltimore MD
+Cafe De Arts	d	1	Arlington VA
+Cafe De Arts Roastery	d	1	Waukesha WI
+Cafe De Bangkok Gilbert	d	1	Gilbert AZ
+Cafe' de Bangkok - Potomac Village	d	1	Gaithersburg MD
+Cafe De Barre	d	1	Greenacres FL
+Cafe De Beirut	d	1	Lincoln Park MI
+Cafe de Bella	d	1	Austin TX
+Café De Belle Vie	d	1	The Dalles OR
+Cafe De Belton (Catering)	d	1	Fayetteville NC
+Cafe de Blaire	d	1	St Louis MO
+Café De Bono	d	1	Alpharetta GA
+Café De Bono Pizzeria	d	1	Alpharetta GA
+Cafe De Bordeaux	d	1	Oakland CA
+Cafe de Boston	d	1	Boston MA
+Cafe de Broadway	d	1	New York NY
+Cafe de Camacho	d	1	Los Angeles CA
+Cafe Decarlo	d	1	Bridgton ME
+Cafe de Cebu	d	1	Las Vegas NV
+Cafe De Churros	d	1	Tolleson AZ
+Cafe Deco	d	1	Arcadia CA
+Cafe De Coco	d	1	Nampa ID
+Cafe De Colombia	d	1	New York NY
+Cafe De Colombia II	d	1	Queens NY
+Café de Colombia Restaurant and Bakery	d	1	Reading PA
+Cafe De Columbia	d	1	New York NY
+Café de coop	d	1	Covington LA
+Cafe De Cortina Inc	d	1	New York NY
+Cafe De Crepe and Infusion Resto Bar Lounge	d	1	Little Rock AR
+Cafe De Crop	d	1	New York NY
+Cafe DeCurro	d	1	Keokuk IA
+Café de Elsa	d	1	Elmendorf TX
+Cafe Defa	d	1	Salt Lake City UT
+Cafe de Fae	d	1	Benton KY
+Cafe De Flore	d	1	Fort Lee NJ
+Cafedeflores	d	1	Las Vegas NV
+Cafe De France Du Golfe Boulevard Corporation	d	1	Madeira Beach FL
+Café de Frida	d	1	Florence AL
+Cafe Degas	d	1	New Orleans LA
+Cafe De Haro	d	1	Chicago IL
+Cafe De Havana	d	1	Cocoa FL
+Cafe Deia	d	1	Medford MA
+Cafe Dei Pani	d	1	Tacoma WA
+Cafe Deja Brew	d	1	Laguna Hills CA
+Cafe De Jeanola	d	1	Westmont IL
+Cafe Dejena	d	1	Oakland CA
+Cafe Dejeuner	d	1	Medford OR
+Cafe De Joey	d	1	Carson CA
+Cafe De Jour	d	1	Des Plaines IL
+Cafe De Keiser	d	1	Middletown NJ
+Cafe De Khan	d	1	Carrollton TX
+Cafe de Khan - Murphy	d	1	Murphy TX
+Cafe De Klos	h	1	Cedar Rapids IA
+Cafe Deko	d	1	Chicago IL
+Cafe Dela	d	1	Pierceton IN
+Cafe De La Abuela	d	1	San Fernando CA
+Cafe de la casa de Josue	d	1	Miami FL
+Cafe De La Fleur	d	1	Perham MN
+Cafe De Lagniappe	d	1	Hayward CA
+Cafe de lala	d	1	Los Angeles CA
+Café De La Littérature	d	1	Brooklyn NY
+Cafe del Alma	d	1	North Miami Beach FL
+Cafe Delamar	d	1	Palm Beach FL
+Café Del Amo	d	1	Torrance CA
+Cafe De La Montaña	d	1	Santa Fe NM
+Café Del Amore	d	1	New York NY
+Cafe de Landreneau's	d	1	Oberlin LA
+Cafe Delanie	d	1	Tampa FL
+Cafe Delano	d	1	San Diego CA
+Cafe De La Olla	d	1	Santa Rosa CA
+Cafe De La Paz	d	1	Berkeley CA
+Café de la Presse	d	1	San Francisco CA
+Cafe de LaSha	d	1	Florissant MO
+Cafe De L'asie	d	1	Oklahoma City OK
+Cafe De L'asie Llc	d	1	Oklahoma City OK
+Cafe De La Southe	d	1	Jasper MO
+Cafe De La Torre	d	1	New York NY
+Cafe De Lave	d	1	Philadelphia PA
+Café Del Barrio	d	1	Santa Ana CA
+Cafe del Beso	d	1	Houston TX
+Cafe Del Bosque	d	1	San Antonio TX
+Cafe Del Buono	d	1	New Hartford NY
+Cafe Del ciel	d	1	Auburn WA
+Cafe del Cielo	d	1	McDonough GA
+Cafe Del Coz	d	1	Lodi WI
+Cafe De Leche	d	1	Los Angeles CA
+Café De L’enfer	d	1	New York NY
+Cafe Delfina	d	1	Hackensack NJ
+Cafe Del Hidalgo	d	1	St Augustine FL
+Cafe Delhi, Llc	d	1	Carnegie PA
+Cafe Deli At 3737 Buffalo Speedway Llc	d	1	Houston TX
+Cafe Delicatessen Restaurant	d	1	New York NY
+Café Deliciousness	d	1	Pasadena MD
+Cafe & Deli El Rancho	g	1	Rialto CA
+Café Delight Feat. JJs Coffee	d	1	Townsend DE
+Cafe Delights	d	1	Hoopeston IL
+Cafe Delights Aventura Llc	d	1	Weston FL
+Cafe Delights Coffeehouse & Eatery	d	1	Lawrenceburg IN
+Cafe Delights Doral, Llc	d	1	Doral FL
+Cafe Delights Fountain Square Llc	d	1	Miami FL
+Cafe Delights Key Biscayne Llc	d	1	Weston FL
+Cafe Delights South Miami Llc	d	1	South Miami FL
+Cafe Delights Weston Llc	d	1	Weston FL
+Cafe Delightz	d	1	Wilmington DE
+Cafe Deli Grab N Go	d	1	Miami Beach FL
+Cafe de Lilly	d	1	Arcadia CA
+Cafe Deli Palmero Restaurant	d	1	San Jose CA
+Cafe Delirio	d	1	Escondido CA
+Cafe Delirium	d	1	Gresham OR
+Café Delish	d	1	Lake Park FL
+Cafe De Lisio	d	1	Oak Harbor WA
+Cafe Delite	d	1	Winthrop MA
+Café Della	d	1	Hailey ID
+Cafe Della Via	d	1	Cayucos CA
+Cafe Della Vita Wellness Center	o	1	West Hills CA
+Cafe Dello Sport	d	1	Boston MA
+Cafe del Mare	d	1	Medford MA
+Cafe Delmarette	d	1	Santa Cruz CA
+Cafe Del Mar - Miami Beach	d	1	Miami Beach FL
+Café Del Monte	d	1	Monterey CA
+Cafe Del Mundo	d	1	Anchorage AK
+Cafe Del Nate	d	1	Arrow Rock MO
+Cafe De L'Opera	d	1	San Diego CA
+Cafe De Lori	d	1	Rancho Cordova CA
+Café de los Muertos	d	1	Raleigh NC
+Cafe Delphine	d	1	Baldwin LA
+Cafe Del Polo	d	1	Miami Beach FL
+Cafe Del Rio Beaumont Texas	d	1	Beaumont TX
+Cafe Del Sol and Tortilleria Del Sol	d	1	El Paso TX
+Cafe Del Sol Greencastle	d	1	Greencastle PA
+Café del Sol - Hagerstown East	d	1	Hagerstown MD
+Cafe Del Sol Restaurant	d	1	Menlo Park CA
+Cafe del Sol Roasting	d	1	Iowa City IA
+Café del Sol y Más	d	1	Albuquerque NM
+Cafe Del Sur	d	1	Chattanooga TN
+Café Del Teatro	d	1	Miami FL
+Cafe Del Toro	d	1	Portland OR
+Cafe de Lube	d	1	Kenosha WI
+Cafe Deluca	d	1	Ocala FL
+Cafe De Luis	d	1	Waco TX
+Cafe De Lulu's Chinese Restaurant	d	1	Malden MA
+Cafe Del Vino	d	1	Wailuku HI
+Cafe de Lyon	d	1	Leonia NJ
+Cafe Dem	e	1	Oakland CA
+Cafe De Mama	d	1	Los Angeles CA
+Cafe De Manuel	d	1	Casa Grande AZ
+Cafe De Mar	d	1	Orlando FL
+Café de Martín	d	1	Tallahassee FL
+Cafe Demenil	h	1	Saint Louis MO
+Cafe de Mesilla	d	1	Las Cruces NM
+Cafe Demeter	d	1	Friday Harbor WA
+Cafe Demetrio	d	1	Coral Gables FL
+Cafe DeMi	d	1	Teaneck NJ
+Cafe de Minas	d	1	Clinton MA
+Cafe Demitasse	d	1	Houston TX
+Cafe Demitasse - Little Tokoyo	d	1	Los Angeles CA
+Cafe De Moda	d	1	Walled Lake MI
+Cafe De Moment Enterprise Llc	d	1	Norfolk VA
+Café de Montclair	d	1	Montclair NJ
+Cafe De Morales	d	1	Flemingsburg KY
+Cafe de Morales LLC	d	1	Flemingsburg KY
+Cafe De Mundo	d	1	Santa Monica CA
+Cafe Denim	d	1	Brooklyn NY
+Cafe Den Mau	d	1	Honolulu HI
+Cafe De Nook	d	1	Columbus OH
+Cafe de Nora	d	1	New York NY
+Cafe De Normandie	d	1	Fredericksburg VA
+Cafe De Olivos	d	1	Gonzales LA
+Cafe de Olla Italian Restaurant	d	1	Robbinsville NC
+Café De Olla Restaurant	d	1	Royal Oak MI
+Café de Palo	d	1	Alexandria VA
+Cafe de Paris Bakery	d	1	Indian Rocks Beach FL
+Café De Paris - Best Shisha in Business Bay	d	1	Arab AL
+Cafe De Paris Restaurant	d	1	Edmonds WA
+Cafe De Pearl	d	1	Panama City Beach FL
+Cafe de Pho Thai	d	1	Estes Park CO
+cafe de port	d	1	Bay Saint Louis MS
+Cafe De Prestigio LLC	d	1	Hephzibah GA
+Cafe Derbi	d	1	Las Vegas NV
+Cafe De Royal	d	1	Ridgewood NJ
+Cafe D.er x Nayothecorgi	d	1	Alhambra CA
+Café Des Affiches	d	1	New York NY
+Cafe Desales	d	1	Cincinnati OH
+Cafe Des Architectes	d	1	Chicago IL
+Cafe Des Artistes Inc	d	1	Key West FL
+Cafe Des Artists	d	1	Santa Fe NM
+Cafe Des Arts	d	1	Miami Beach FL
+Cafe Des Arts Miami	d	1	Miami Beach FL
+Cafe Descartes	d	1	Chicago IL
+Café des Chutes	d	1	Bend OR
+Café des Croissant	d	1	Santa Rosa CA
+Cafe Des Croissants Grateful Bagel	d	1	Santa Rosa CA
+Cafe Des Croissants Grateful Bangel	g	1	Santa Rosa CA
+Cafe des Fleurs	d	1	Miami Beach FL
+Cafe de Shell	d	1	Roxana IL
+Cafe De Siam	d	1	Tampa FL
+Cafe de Sol Food Court	d	1	Brookfield IL
+Cafe Desoto	d	1	Alexandria LA
+Cafe De Soul	d	1	Belleville IL
+Cafe Desta	d	1	Tucson AZ
+Cafe Destijl	d	1	San Francisco CA
+Cafe Destin	d	1	Destin FL
+Cafe de Stir It Up	d	1	Fairbanks AK
+Cafe De Taipei	d	1	Edmond OK
+Cafe Detente	d	1	Youngsville LA
+Cafe de Thai and Sushi	d	1	Oceanside CA
+Cafe De Thai & Sushi	d	1	Oceanside CA
+Cafe De Thuong	d	1	Westminster CA
+Café de Thyme	d	1	Columbia SC
+Café D'Étoile	d	1	West Hollywood CA
+Cafe De Tolteca	d	1	El Paso TX
+Cafe de Tryst	d	1	Tempe AZ
+Café Deux	d	1	Harrison NY
+Cafe De Vapor - LC Valley	o	1	Lewiston ID
+Cafe De Victoria	g	1	Chicago IL
+Cafe De Vie	d	1	Providence RI
+Café de Vienna	d	1	Vienna VA
+cafe deVine	d	1	Cincinnati OH
+Cafe De Vivre	d	1	Houston TX
+Cafe Devolli	d	1	Garfield NJ
+Cafe Dew	d	1	Webster TX
+Cafe De Wan	d	1	Casselberry FL
+Cafe Dewitt	d	1	Ithaca NY
+Cafe Dhibs	d	1	Springfield MO
+CaféDIA	d	1	Detroit MI
+Cafe Diablo	d	1	Torrey UT
+Cafe Diane	d	1	Hampton SC
+Cafe Diario	d	1	Houston TX
+Cafe Diblasi	d	1	Gretna LA
+Café Di Bruno	d	1	Strafford PA
+Cafe Di Coppia	d	1	Omaha NE
+Cafe di Danuccio	d	1	Phoenixville PA
+Cafe Diedrich	d	1	Everett WA
+Café Diem at UPMC South	d	1	Bethel Park PA
+Cafe Diem NYC	d	1	New York NY
+Cafe Dien Anh	d	1	Garden Grove CA
+Café Diesel	d	1	Dover NH
+Café Diga	d	1	Timonium MD
+Cafe Dilara	d	1	Cambridge MA
+Cafe Di Lorenzo	d	1	Bradenton FL
+Cafe Dimaggio Inc	d	1	Harwood Hts IL
+Cafe Dimanche	d	1	Pine Bush NY
+Cafe Di Mare	d	1	Newport RI
+Cafe Dimona	d	1	Fredericksburg TX
+Cafe Dim Sum	d	1	Burlington VT
+Cafe di Napoli	d	1	Minneapolis MN
+Cafe Dinh Thieng	d	1	Garden Grove CA
+Cafe Dino-Mite	d	1	Chattanooga TN
+Cafe Dio	d	1	Los Gatos CA
+Cafe Dionne	d	1	Sharpsburg GA
+Café DIOR by Dominique Crenn	d	1	Dallas TX
+Cafe Di Organo	d	1	St Louis MO
+Cafe Dirie	d	1	Lauderhill FL
+Cafe Di Scala	d	1	Des Moines IA
+Cafe Disco	d	1	Oklahoma City OK
+Cafe Disicilia Inc	d	1	Staten Island NY
+Cafe Disque	d	1	Stateline NV
+Cafe D'Italia	d	1	Chambersburg PA
+Cafe Diva	d	1	Steamboat Springs CO
+Cafe Diva Inc	d	1	Hollywood FL
+Cafe Di Vang 2	d	1	Garden Grove CA
+Cafe Di Vang III	d	1	Garden Grove CA
+Cafe Diva’s	d	1	Meade KS
+Cafe Di Vetro	d	1	Lancaster PA
+Cafe Divis	d	1	San Francisco CA
+Cafe di Vita	d	1	Hampton VA
+Cafe D’Jolie	d	1	Springfield MA
+Cafe D Lites	d	1	Baltimore MD
+Cafe D'Lizcious	d	1	Savannah GA
+Café d'Marie	d	1	Davenport IA
+Cafe D'Mongos Speakeasy	d	1	Detroit MI
+Cafe Dna	d	1	Stanford CA
+Cafe Dō	d	1	Parsons TN
+Cafe Do Brasil	d	1	Oklahoma City OK
+Cafe DO Brazil	d	1	San Francisco CA
+Cafe do Canto	d	1	San Jose CA
+Café Dodici | Italian	d	1	Washington IA
+Cafe Dodie	d	1	Davidsville PA
+Cafe Doelger	d	1	Daly City CA
+Cafe Dolce Albany	d	1	Albany NY
+Cafe Dolce Amore	d	1	Port St Lucie FL
+Cafe Dolce Fare Niente	d	1	O Fallon IL
+Cafe Dolce Sicilia	d	1	San Jose CA
+Cafe Dolci	d	1	San Francisco CA
+Cafe Doma	d	1	Coeur d'Alene ID
+Cafe Doma Sushi	d	1	Santa Monica CA
+Cafe Domenico's Pizza & Restaurant	d	1	Lawrence Twp NJ
+Cafe Domestique	d	1	Madison WI
+Cafe Domestique - Northstreet	d	1	Madison WI
+Cafe Dominican Peachtree	d	1	Norcross GA
+Cafe Dominican Restaur	d	1	Berkeley Lake GA
+Cafe Dominic - Santa Fe, NM	d	1	Santa Fe NM
+Cafe Dominique	d	1	Midland TX
+Café Dona Mirian	o	1	Dallas TX
+Café Don Jorge	o	1	Ogden UT
+Cafe Don Jose	d	1	Temple Terrace FL
+Cafe Don Jose Inc	d	1	Temple Terrace FL
+Café Don Luis	d	1	Jacksonville FL
+Cafe Don Luis, California	d	1	Ontario CA
+Cafe Don Pedro	d	1	Houston TX
+Cafe Don Pepe	d	1	Mesa AZ
+Cafe Don Quixote	d	1	Los Angeles CA
+Cafe Donuts And Smoothies	d	1	West Covina CA
+Café do Paraíso	o	1	Las Vegas NV
+Cafe do Paraiso LLC	d	1	Las Vegas NV
+Cafe doppio	d	1	New York NY
+Café D'or	d	1	Salem NH
+Cafe Doran	d	1	Hewlett NY
+Cafe Dore	d	1	Brooklyn NY
+Cafe Dori	d	1	Flushing NY
+Cafe Doris	d	1	Baltimore MD
+Café Dorothè	d	1	Steelton PA
+Cafe Doughnuts	d	1	Toledo OH
+Cafe Doughver	d	1	Dover TN
+Cafe Do Vava	d	1	Columbus IN
+Cafe Down Under	d	1	Topeka KS
+Cafe Dua Patisserie	d	1	Myrtle Beach SC
+Cafe Dubai	d	1	San Antonio TX
+Cafe Du Berry	d	1	Portland OR
+Cafe Du Bey	d	1	Miami Beach FL
+Cafe Du Bois	d	1	Humble TX
+Cafe Du Bois, Llc	d	1	Cedar Park TX
+Cafe' Du Bone Dog Bakery and Boutique	o	1	Slidell LA
+Cafe Du Burg	d	1	Warrensburg MO
+Cafe Ducharme	d	1	Brooklyn NY
+Café Du Ciel	d	1	Eagle Pass TX
+cafe du cirque	d	1	Peru IN
+Cafe Duck Butt	d	1	Honolulu HI
+Cafe Du Coco	d	1	Littleton CO
+Cafe Du Cupcake	d	1	Mobile AL
+Cafe Dué	d	1	Cedar Falls IA
+Café Duet	d	1	Stroudsburg PA
+Cafe Duetto	d	1	Emeryville CA
+Cafe Dufrain - Downtown Tampa- Harbour Island	d	1	Tampa FL
+Cafe du Henri’	d	1	Gulf Breeze FL
+Cafe' DUIT	d	1	Caldwell NJ
+Cafe Du Japon	d	1	Daytona Beach FL
+Cafe Dujour/Peachtree Center	d	1	Atlanta GA
+Cafe Duke	d	1	New York NY
+Cafe Duke 51	d	1	New York NY
+Cafe Dulce Capricho	d	1	Herndon VA
+Cafe Dulce (Dulce Cinco)	d	1	Los Angeles CA
+Cafe Dulce Pop-Up	d	1	Los Angeles CA
+Cafe Du Liban	d	1	Tarzana CA
+Cafe Dulzura	d	1	Burien WA
+Cafe Dumanoir	d	1	Hartford CT
+Cafe Du Marche	d	1	New Orleans LA
+Café du Marquis	d	1	Royal Oak MI
+Cafe Du Meemo	d	1	Indianapolis IN
+Cafe Dumon	d	1	Indianapolis IN
+Cafe DuMond	d	1	Stanton ND
+Cafe Du Monde City Park	d	1	New Orleans LA
+Cafe Du Monde Covington	d	1	Covington LA
+Cafe Du Monde Mandeville	d	1	Mandeville LA
+Cafe Du Monde, New Orleans LA	d	1	Laplace LA
+Café Du Monde New Orleans, Louisiana	d	1	Miami FL
+Cafe Du Monde Oakwood Mall	d	1	Gretna LA
+Cafe Du Monde Riverwalk	d	1	New Orleans LA
+Cafe Dunai	g	1	Anderson SC
+Cafe Du Nord	e	1	San Francisco CA
+Café Du Pain Bakery	d	1	Lawrence Township NJ
+Cafe Du Palais	d	1	New York NY
+Café Dupar	d	1	Woodinville WA
+Cafe Dupee	d	1	Clermont FL
+Cafe Dupont Llc	d	1	Washington DC
+Cafe' du Port	d	1	Myrtle Beach SC
+Cafe Dupre	d	1	McComb MS
+Cafe du Qvondeyz on the Garret	d	1	Manhattan KS
+Cafe Durango	d	1	Daly City CA
+Cafe Durant	d	1	Berkeley CA
+Cafe Durham	d	1	Omaha NE
+Cafe Duro	d	1	Dallas TX
+Cafe Dushanbe	d	1	Brooklyn NY
+Cafe Duskaia	d	1	Philadelphia PA
+Cafe Du Soir	d	1	Vero Beach FL
+Cafe Du Sol	d	1	Seattle WA
+Cafe Du Soleil at Equinox	d	1	New York NY
+Café DUSON	d	1	Durham NC
+Cafe Dutchess	d	1	Thorp WI
+Cafe Du Thuyen	d	1	Garden Grove CA
+Cafe Du Village	d	1	Los Angeles CA
+Cafe Du Wake	d	1	Greenbelt MD
+Cafe Du Welsh Llc	d	1	Welsh LA
+Cafe D'Ville	d	1	Brighton MA
+Cafe Dynasty	d	1	Asheboro NC

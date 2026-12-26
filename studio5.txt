@@ -1,0 +1,209 @@
+Studio 51	o	12	Woodruff WI;Phoenix AZ;Plainfield IN
+Studio 54	o	11	New Port Richey FL;Richmond ME;Canton OH
+Studio 52	o	9	Tabernacle Twp NJ;Boston MA;Seattle WA
+Studio 55	o	6	Columbus IN;Central Point OR;Laurens SC
+Studio 5 Salon	o	7	Ellenton FL;Canton GA;Delray Beach FL
+Studio 5	o	6	Longville MN;Brent AL;Lancaster CA
+Studio 5678	o	5	Asbury IA;Kissimmee FL;Yukon OK
+Studio 59	o	4	Fairfax MO;Watson MN;Chicago IL
+Studio 57	o	5	Clio MI;Liverpool NY;Carson City MI
+Studio 58	o	5	Springdale OH;Hilo HI;Los Angeles CA
+Studio 501	o	4	Little Rock AR;Cambridge MD;Bradenton FL
+Studio 504	o	4	Crowley TX;Emporia KS;West Palm Beach FL
+Studio 502	o	3	Pierce City MO;Bridgeport AL;San Diego CA
+Studio 516	o	3	Franklin KY;Elizabethton TN;Princeton IN
+Studio 53	o	3	Columbus OH;Oakland CA;Lakeland FL
+Studio 55 Hair Salon	o	3	Lemoore CA;San Antonio TX;Longwood FL
+Studio 5 Hair Salon	o	3	Tallahassee FL;Washington NC;Glen Rock NJ
+Studio 50	o	2	McEwen TN;Auburn CA
+Studio 500	o	2	Merrill WI;Little Falls NJ
+Studio 505	o	2	Sylva NC;Klamath Falls OR
+Studio 508	o	2	Portland OR;Friend NE
+Studio 50 Salon	o	2	Middletown NY;Miami FL
+Studio 510	o	2	Fishers IN;Tampa FL
+Studio 514	o	2	Oceanside CA;Springville AL
+Studio 518	o	2	Arcadia CA;Fayetteville TN
+Studio 519	o	2	Pacific Grove CA;Marquette MI
+Studio 51 Salon	o	2	Oviedo FL;Clio AL
+Studio 520	o	2	Cocoa FL;Kokomo IN
+Studio 524	o	2	St Charles MO;Vacaville CA
+Studio532	o	2	Chester PA;Reno NV
+Studio 534	o	2	Boston MA;Kiowa KS
+Studio 549	o	2	South Windsor CT;Asheville NC
+Studio 555	o	2	Los Angeles CA;Bakersfield CA
+Studio 55 Dance	o	2	Woodstock GA;Rockford MN
+Studio 55 Hair & Nail Design	o	2	Oriental NC;Forsyth GA
+Studio 55 Salon Suites	o	2	Roseville CA;Sacramento CA
+Studio 56	o	2	Carmel CA;Temple Terrace FL
+Studio 56 Hair Salon	o	2	Mesa AZ;Vandergrift PA
+Studio573	o	2	Jefferson City MO;Salem MO
+Studio 59 Salon	o	2	Portsmouth NH;Livingston TX
+Studio 5 Performing Arts Center	e	2	Woodstown NJ;Evanston IL
+Studio 5 Salon and Spa	o	2	Becker MN;North Liberty IA
+Studio 500 Inc	o	1	Paterson NJ
+Studio 500 Salon	o	1	Indianapolis IN
+Studio 5012 Salon	o	1	Dallas TX
+Studio 501 Hair Salon	o	1	Landrum SC
+Studio 501 Salon	o	1	Clinton AR
+Studio 5021	o	1	Evansville IN
+Studio 502 Hair Salon	o	1	Louisville KY
+Studio 5038	o	1	Matthews NC
+Studio 504 Barber & Beauty Sln	o	1	New Orleans LA
+Studio 504 Barbershop	o	1	San Jose CA
+Studio504 Salon	o	1	New Orleans LA
+Studio 505 Dance And Movement Arts	o	1	San Francisco CA
+Studio 505 Maryland	o	1	Capitol Heights MD
+Studio 505 Tanning & Salon	o	1	Clinton IL
+Studio 507 A Dance Company	o	1	Aynor SC
+Studio 507 Hair Salon	o	1	Martins Ferry OH
+Studio 507 Salon Suites	o	1	Rochester MN
+Studio 509	o	1	Frederick MD
+Studio 509 Fitness	o	1	Maplewood NJ
+Studio 509 Salon	o	1	Winthrop WA
+Studio50 Fitness	o	1	Mamaroneck NY
+Studio 50 Gym, Dance & Cheer Center	o	1	Sandoval IL
+Studio 50 Paw	o	1	East Rutherford NJ
+Studio 50 Photography	o	1	Rochester NY
+Studio 512	o	1	Bath PA
+Studio 512 Barbershop	o	1	Austin TX
+Studio 512 Salon	o	1	Wimberley TX
+Studio 513	o	1	Mustang OK
+Studio 513 Loc's	o	1	Lagrange GA
+Studio 51/50 Body Piercing	o	1	Kearney NE
+Studio 517	o	1	Charlottesville VA
+Studio 517 Dance Company	o	1	Dewitt Twp MI
+Studio 517 Salon	o	1	Platte City MO
+Studio 51 Arts and Holistic Wellness	o	1	Lula GA
+Studio 51 Barbershop	o	1	North Port FL
+Studio 51 Barbershop Toledo Blade	o	1	North Port FL
+Studio 51 Beauty Bar	o	1	Kansas City MO
+Studio 51 Event Venue	e	1	Winter Park FL
+Studio 51 Extended Stay Hotel	h	1	Phoenix AZ
+Studio 51 Hair Design	o	1	Garrattsville NY
+Studio 51 Salon Inc	o	1	Dundalk MD
+Studio 51St	o	1	Nashville TN
+Studio 520 Salon	o	1	Brandenburg KY
+Studio 520 Yoga	o	1	Tucson AZ
+Studio 521	o	1	Carroll IA
+Studio 521 Salon & Spa	o	1	Fort Mill SC
+Studio 522	o	1	Hattiesburg MS
+Studio 5220	o	1	Fort Worth TX
+Studio 522 Salon	o	1	Wichita KS
+Studio 523	o	1	New Orleans LA
+Studio 525	o	1	Slaughter LA
+Studio 525 Hair Design	o	1	Spokane Valley WA
+Studio 526	o	1	Sacramento CA
+Studio 526 Pascoag	o	1	Pascoag RI
+Studio 5280	o	1	Denver CO
+Studio 529	o	1	Clinton IA
+Studio 529 Salon	o	1	Essex MD
+Studio 529 Salon and Spa	o	1	Clinton IA
+Studio 52 Beauty Bar	o	1	Hudson CO
+Studio 52 DANCE	o	1	Flandreau SD
+Studio52 Dance Company Lonsdale	o	1	Lonsdale MN
+Studio 52 Inc	o	1	Minneapolis MN
+Studio 52 Professional Salon	o	1	Andover MA
+Studio 531 Fitness	o	1	Meadville PA
+Studio 5321 Hair Salon	o	1	Stone Mountain GA
+Studio '533	o	1	New Egypt NJ
+Studio 538	o	1	Fiskdale MA
+Studio 539 Flowers	o	1	Providence RI
+Studio 53 Fabric and Gifts	o	1	International Falls MN
+Studio 53 Hair Design	o	1	Colville WA
+Studio53 hair lounge	o	1	Aliso Viejo CA
+Studio 53 Salon and Day Spa	o	1	Pembroke MA
+Studio 53 Salon & Day Spa Llc	h	1	Pembroke MA
+Studio 53six	o	1	Portage MI
+Studio 53 West Salon / Tanning	d	1	Jasper GA
+Studio 540	o	1	Nevada City CA
+Studio 5400	o	1	Copake NY
+Studio 540 Hair Boutique	o	1	Stafford VA
+Studio 542	o	1	Aynor SC
+Studio5427/Sarah Kent Hairstylist	o	1	Sheridan MI
+Studio 543	o	1	Columbus OH
+Studio 548	o	1	Forney TX
+Studio 54 at Legacy Salons	o	1	Plano TX
+Studio 54 By Frances	o	1	Brownsville TX
+Studio 54 Coffee Shop & Salon	d	1	Shiocton WI
+Studio 54 Cycling & Aerobics	o	1	Vallejo CA
+Studio 54 Event Space	e	1	Ashland VA
+Studio 54G	o	1	Guthrie OK
+Studio 54 Grooming Room	o	1	Glenn Dale MD
+Studio 54 Hair Design	o	1	Marysville WA
+Studio 54 Hair Designs	o	1	Eldon MO
+Studio 54 Hair Salon	o	1	Los Angeles CA
+Studio 54 Hair Salon Day Spa	o	1	Columbus GA
+Studio 54 Hair Works	o	1	Bath NY
+Studio54 Nightlife	d	1	Darlington SC
+Studio 54 North	o	1	Rochester NY
+Studio 54oo	e	1	Kansas City MO
+Studio 54 Salon and Boutique	o	1	Taylorsville UT
+Studio 54 Texas Barbers	o	1	Garland TX
+Studio 550	o	1	Valley Park MO
+Studio 555 By Pilar	o	1	Salem OR
+Studio 55 and/or Planet Records	d	1	Los Angeles CA
+Studio 55 Beauty Co	o	1	South Burlington VT
+Studio 55 beauty pro	o	1	Aurora IL
+Studio 55C	o	1	New York NY
+Studio 55 Columbus	o	1	Columbus OH
+Studio 55 Fitness	o	1	Hopewell Twp PA
+Studio55 Herkimer	o	1	Herkimer NY
+Studio 55 Salon	o	1	Pasadena CA
+Studio 55 Salon Suites - Folsom	o	1	Folsom CA
+Studio 55 School of Dance	o	1	Hillsdale MI
+Studio55 Spa and Boutique	o	1	Pinecrest FL
+Studio 560	o	1	Spencer IN
+Studio 561 Hair Designs	o	1	Cherry Hill NJ
+Studio 5621 North	o	1	Lexington MI
+Studio 563	o	1	Elysburg PA
+Studio569	o	1	Buda TX
+Studio 56 Collective	o	1	Tacoma WA
+Studio 56 Dance Center	o	1	Murray UT
+Studio 56 Design & Co	o	1	Burlington WA
+Studio56_Vintage	o	1	Phoenix AZ
+Studio 570 Hair Salon	o	1	Towanda PA
+Studio 570 Salon	o	1	Wilkes-Barre PA
+Studio 571 Hair Artisans	o	1	West Windsor Twp NJ
+Studio 573 Salon and Spa	o	1	Leadington MO
+Studio 5770	o	1	Williamsville NY
+Studio 57 Salon	o	1	Eupora MS
+Studio 57 Skin & Body Care	o	1	New York NY
+Studio 57 Your Hair Connection	o	1	Chelan WA
+Studio 580	o	1	Medicine Park OK
+Studio 582	o	1	Mountain Top PA
+Studio 585 The House of Glam	o	1	Brandon FL
+Studio 58 By Christopher Michael	o	1	Zionsville IN
+Studio 58 Salon	o	1	Oakridge OR
+Studio 58 Salon & Spa	o	1	Mt Clemens MI
+Studio 58 Sculpt and Tan	o	1	Peletier NC
+Studio 58 Sports Bar	d	1	Chattanooga TN
+Studio 590	o	1	Eugene OR
+Studio5902	o	1	Crystal Lake IL
+Studio 592	o	1	New York NY
+Studio 59 Aveda Salon & Spa	o	1	Chattanooga TN
+Studio 59 Design	o	1	Newport RI
+Studio 59 Fitness	o	1	Waterford MI
+Studio 59 Hair	o	1	Myrtle Beach SC
+Studio 59 Hair Design LLC	o	1	Fort Wayne IN
+Studio 59 Hair Salon	o	1	Paoli IN
+Studio59llc	o	1	Atlanta GA
+Studio 59 Pilates Fitness	o	1	Westbrook ME
+Studio 59 Salon & Gifts	o	1	Lincoln AR
+Studio 5 Beauty	o	1	Bluffton SC
+Studio 5 Beauty Bar	o	1	Essex IA
+Studio 5 Beauty Salon	o	1	Madera CA
+Studio 5 Fifteen Hair Salon	o	1	Atlanta GA
+Studio 5 Fitness	o	1	Rowley MA
+Studio 5 Fitness Training	o	1	Sacramento CA
+Studio 5 Glam Co	o	1	Arlington WA
+Studio 5 Hair and Tanning Salon	o	1	Westmoreland KS
+Studio 5 Hair Design	o	1	Salem VA
+Studio 5 Hair Salon And Boutique	o	1	Saint Robert MO
+Studio 5 Hair Salon and Spa	o	1	Worcester MA
+Studio 5 in 1	o	1	Brooklyn NY
+Studio 5 Performing Arts	o	1	Slidell LA
+Studio 5 Salon & Boutique	o	1	St Robert MO
+Studio 5 Styling Salon	o	1	York PA
+Studio 5Ten	o	1	Maud TX
+Studio 5th & Mane	o	1	Richmond IN
+Studio 5 Yoga	o	1	Cloverdale CA

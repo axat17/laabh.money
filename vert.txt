@@ -1,0 +1,293 @@
+Vertex	o	3	Denver CO;Beaufort SC;New York NY
+Vertex	d	2	Edwardsburg MI;Houston TX
+VertsKebap	d	5	Austin TX;Southlake TX;Dallas TX
+Vertigo	d	3	New York NY;Feather Sound FL;San Francisco CA
+Vertigo	o	1	Los Angeles CA
+Verts Mediterranean Grill	d	4	Boston MA;Houston TX;Dallas TX
+Verts Neighborhood Dispensary	o	4	Golden CO;Dexter MO;Joplin MO
+Vertex Glass Repair	o	3	Clackamas OR;Troutdale OR;Portland OR
+Vertical Runner	o	3	Wooster OH;Hudson OH;Brecksville OH
+Vertere Salon and Spa	o	2	Leesburg GA;Albany GA
+Vertex Coffee Roasters	d	2	Ann Arbor MI;Ypsilanti MI
+Vertex Collision Center	o	2	Los Angeles CA;Spangle WA
+Vertex Nails Salon	o	2	Austin TX;Blaine MN
+Vertex Packaging Supplies	o	2	Santa Fe Springs CA;Los Angeles CA
+Vertica Fitness	o	2	Las Vegas NV;Tucson AZ
+Vertical Cafe	d	2	Perry NY;Warsaw NY
+Vertical Diner	d	2	Salt Lake City UT;Portland OR
+Vertical Drop	o	2	East Burke VT;Loveland OH
+Vertical Fusion	o	2	Boulder CO;Fort Collins CO
+Vertigo Cafe	d	2	Cincinnati OH;Alpharetta GA
+Vertigo Music	o	2	Grand Rapids MI;West Reading PA
+Vertoris Pizza House	d	2	Bradenton FL;Sarasota FL
+Vertu	o	2	West Palm Beach FL;Las Vegas NV
+Vertu Salon	o	2	West Palm Beach FL;Louisville KY
+Verta Fitness	o	1	McGaheysville VA
+Vertage Clothing	o	1	Baton Rouge LA
+Verta Hotel McAllen	h	1	McAllen TX
+Verta Technologies	o	1	Huntsville AL
+Vert Beauty	o	1	Denver CO
+Vert Cafe & Plant Gallery	d	1	Belleville WI
+Vert Coworking	o	1	Estes Park CO
+Vert Deli	d	1	Alliance OH
+Verte Boutique	o	1	Tampa FL
+Verté Deli	d	1	Portland OR
+Vertell's Open Pit	d	1	Philadelphia PA
+Vertere Coffee Roasters	d	1	Porter TX
+Verterich Ballet Studio	o	1	New York NY
+Verterra Winery	d	1	Leland MI
+Verté Salon	o	1	San Diego CA
+Verte Skincare	o	1	Charleston SC
+Verte wholesale	o	1	Los Angeles CA
+Vertex Appliance 2	o	1	San Jose CA
+Vertex Automobile Dealership	o	1	Miami FL
+Vertex Auto Sales	o	1	Orlando FL
+Vertex Auto Services Llc	o	1	Hawthorne FL
+Vertex Autos Llc	o	1	Huntsville AL
+Vertex Barbershop	o	1	Woodbury MN
+Vertex Carpet Cleaning	o	1	Sherman Oaks CA
+Vertex China	h	1	Pomona CA
+Vertex Controls	o	1	Billings MT
+Vertex Diesel	o	1	Battle Ground WA
+Vertex Distribution	o	1	Attleboro MA
+Vertex Electrical Wholesale	o	1	Long Beach CA
+Vertex Electrical Wholesales, Inc	o	1	Montclair CA
+Vertex Exotics LLC	o	1	Niles MI
+Vertex Fleet	t	1	Denver CO
+Vertex Flooring and Design	o	1	Greeley CO
+VertexHaul Collierville Towing	o	1	Collierville TN
+Vertex Home Services	o	1	Alexandria VA
+Vertex Industries	o	1	San Angelo TX
+Vertex Innovative Solutions	o	1	Clifton Park NY
+Vertex Insulation Inc	o	1	Fairbanks AK
+Vertex International	o	1	Vernon CA
+Vertex International, Inc	o	1	Oak Brook IL
+Vertex Marine Inc	o	1	Bellingham WA
+Vertex Motorsports	o	1	Appleton WI
+Vertex Office Solutions	o	1	North Highlands CA
+Vertex Ops Corp	o	1	Phoenix AZ
+Vertex Packaging	o	1	Plainfield IL
+Vertex Pharmacy	p	1	Richmond TX
+Vertex Products	o	1	St Cloud MN
+Vertex PT Specialists	o	1	Irmo SC
+Vertex RC USA	o	1	San Diego CA
+Vertex Renewables	d	1	New Orleans LA
+Vertex Roofing	o	1	Corpus Christi TX
+Vertex rx	p	1	San Fernando CA
+Vertex's Hardwood Floors	o	1	Quincy MA
+Vertex Siblings	o	1	Pratt KS
+Vertex Sports Massage	o	1	Asheville NC
+Vertex Stone	o	1	Houston TX
+Vertex Unmanned Solutions	o	1	Plymouth MN
+Vertex Vans	o	1	Boulder CO
+Vert Fitness and Wellness Center	o	1	Dallas TX
+Vert Frais	d	1	Long Island City NY
+Verthia Llc	d	1	Sarasota FL
+Vertica Dispensary - OKC	o	1	Oklahoma City OK
+Vertica Fitness Chandler	o	1	Chandler AZ
+Vertica Fitness Hayward	o	1	Hayward CA
+Vertica Fitness Lake Zurich	o	1	Lake Zurich IL
+Vertica Fitness Livermore	o	1	Livermore CA
+Vertica Fitness Northwest Indiana	o	1	Crown Point IN
+Vertica Fitness Oro Valley	o	1	Oro Valley AZ
+Vertica Fitness San Antonio	o	1	Helotes TX
+Vertica Fitness San Diego	o	1	San Diego CA
+Vertica Fitness Tucson	o	1	Tucson AZ
+Vertica Fitness Westminster	o	1	Westminster CO
+Vertical Addiction LLC	o	1	Stamford CT
+Vertical Allure: Pole Dance and Fitness Studio	o	1	Memphis TN
+Vertical Allure Pole Studio	o	1	Memphis TN
+Vertical Automotive	o	1	Wilton Manors FL
+Vertical Automotive Fort Lauderdale	o	1	Fort Lauderdale FL
+Vertical Barre	o	1	Reno NV
+Vertical Bistro & Tap	d	1	Winter Park CO
+Vertical Blinds	o	1	Brooklyn NY
+Vertical Bliss Fitness	o	1	Columbus OH
+Vertical Bodies	o	1	Baltimore MD
+Vertical Bridge Holdings	o	1	Boca Raton FL
+Vertical Cable	o	1	Pembroke Park FL
+Vertical Care	o	1	New Century KS
+Vertical Chapel	e	1	Kyle TX
+Vertical Coffee Company	d	1	Cookeville TN
+Vertical Coffee Roasters	d	1	Reno NV
+Vertical Color By Pasqualino	o	1	Roanoke VA
+The Vertical Connection Carpet One	o	1	Olney MD
+The Vertical Connection Carpet One Floor and Home	o	1	Columbia MD
+Vertical Connection Carpet One Floor & Home	o	1	Columbia MD
+Vertical Dance	o	1	Dayton NV
+Vertical Dance Co	o	1	Callaway MD
+Vertical Dance Fitness USA	o	1	Scottsdale AZ
+Vertical Dance Fitness USA LLC	o	1	Doral FL
+Vertical Deli	d	1	South Salt Lake UT
+Vertical Descent Tubing Park	h	1	Mansfield OH
+Vertical Detail	o	1	Jamestown Twp MI
+Vertical Detroit	d	1	Detroit MI
+Vertical Dispensary	o	1	Cary IL
+Vertical Doors Inc	o	1	Lake Elsinore CA
+Vertical Drop at Mad River	o	1	Zanesfield OH
+Vertical Drop Ski Shop	o	1	Clarkston MI
+Vertical Earth	o	1	Coeur D'Alene ID
+Vertical Electric	o	1	La Grange KY
+Vertical Elegance	o	1	East Rochester NY
+Vertical Endeavors–Minneapolis	o	1	Minneapolis MN
+Vertical Endeavors - Warrenville	o	1	Warrenville IL
+Vertical Escape Vacations	v	1	Pottstown PA
+Vertical Expression Studio	o	1	San Antonio TX
+Vertical Express Motorized Window Shadings	o	1	Miami Beach FL
+The Vertical Factory	o	1	Santa Clarita CA
+Vertical Fitness	o	1	Incline Village NV
+Vertical Fitness Dallas	o	1	Dallas TX
+Vertical Fitness NJ	o	1	Bellmawr NJ
+Vertical Fitness Studio LLC	o	1	Roseville CA
+Vertical Flight	v	1	Clearwater FL
+Vertical Flight Technologies	o	1	Evansville IN
+Vertical Freedom	o	1	South Plainfield NJ
+Vertical Fusion Longmont	o	1	Longmont CO
+Vertical General Contracting	o	1	Bradenton FL
+Vertical Girl Fitness	o	1	Warrenton VA
+Vertical Grooves	o	1	Chicago IL
+Vertical Grows	g	1	Minneapolis MN
+Vertical Hair and Supplies	o	1	Derby NY
+Vertical Hearing	o	1	Saint Peters MO
+Vertical House Records	o	1	Huntsville AL
+Vertical HVAC	o	1	Honolulu HI
+Vertical Hydrogarden	o	1	Anaheim CA
+Vertical Illusion	o	1	Phoenix AZ
+Vertical Image Personal Training	o	1	Conyers GA
+Verticality Aerial Fitness	o	1	Paducah KY
+Verticality Pole Fitness	o	1	Houston TX
+Vertical Jet Sales	o	1	Boerne TX
+Vertical Joe's	o	1	Atlanta GA
+Vertical Joe's Dance and Fitness Studio	o	1	Atlanta GA
+Vertical Knits	o	1	San Rafael CA
+Vertical Land	o	1	Panama City FL
+Vertical Lighting + Controls	o	1	East Dundee IL
+Vertical Limit Fitness	o	1	Jenks OK
+Vertical limits Kustom Hot Rod Shop	o	1	Jamestown NY
+Vertical Lounge	d	1	Park City UT
+Vertical Motion's Kidzone Of Op	e	1	Orange Park FL
+Vertical Movement	o	1	Vernon Hills IL
+Vertical Office Solutions	o	1	Fort Worth TX
+Vertical Offroad	o	1	Ridgeland MS
+Vertical Pharmaceuticals	p	1	Sayreville NJ
+Vertical Pilates	o	1	Mission Viejo CA
+Vertical Pizza	d	1	South Salt Lake UT
+Vertical Pole Studio	o	1	Navarre FL
+Vertical Pole Studio Pensacola	o	1	Pensacola FL
+Vertical Power Solutions	o	1	Holly MI
+Vertical Professionals Inc	o	1	Hialeah FL
+Vertical Resources Group	o	1	Auburn MA
+Vertical Resources Group Inc-sba Small 7a Term	d	1	Auburn MA
+Vertical Restaurant	d	1	Mount Hood OR
+Vertical Room	d	1	Portland OR
+Vertical Runner Black Mountain	o	1	Black Mountain NC
+Verticals and More Inc	o	1	Miami Beach FL
+Verticals Etc	o	1	Hudson NH
+Vertical Soul Yoga	o	1	Flagstaff AZ
+Vertical Sound	o	1	Cleveland OH
+Vertical Spice	o	1	Maple Grove MN
+Vertical Spirits	o	1	Largo FL
+Verticals Plus	o	1	Stuart FL
+Vertical Sports Performance	o	1	Santa Monica CA
+Verticals Unlimited	d	1	Melbourne FL
+Vertical Textiles	o	1	Miami FL
+Vertical Trix	o	1	Seattle WA
+Vertical Vapor	o	1	Post Falls ID
+Vertical Ventures Aviation	v	1	Whitefield NH
+Vertical Venus Pole Fitness	o	1	Bloomfield NJ
+Verticalvet, Llc	o	1	Cornelius NC
+Vertical Vibez Dispensary Lawton	o	1	Lawton OK
+Vertical Vic's Blinds & Drapery	o	1	Mt Clemens MI
+Vertical View Climbing Gym	o	1	Meridian ID
+Vertical Village	o	1	Port Saint Lucie FL
+Vertical Visions	o	1	Palm Desert CA
+Vertical Vixens Pole Fitness LLC	o	1	Clarksburg WV
+Vertical Wine and Beer Company	o	1	McMinnville OR
+Vertical Wine Bistro	d	1	Pasadena CA
+Vertical Wine Collective	d	1	Edmonds WA
+Vertical World	o	1	Seattle WA
+Vertical World Everett	o	1	Everett WA
+Vertical Xscape	o	1	Ellenwood GA
+Vertic-art Pole Studio	o	1	Horizon City TX
+Vertice	d	1	Santa Rosa CA
+Vertice Industries, Llc	d	1	Greenwood IN
+Verticity	o	1	Nashville TN
+VertiFit Aerial Arts and Yoga	o	1	Ormond Beach FL
+VertiGlow	o	1	La Grange TX
+Vertigo12 Hair Lounge & Collaborative	o	1	Dallas TX
+Vertigo 5	o	1	Chandler AZ
+Verti-GO Athletics	o	1	Urbandale IA
+Vertigo Boutique	o	1	Kennewick WA
+Vertigo Brewing	d	1	Hillsboro OR
+Vertigo Catering & Entertainment	d	1	Moberly MO
+Vertigo Clothing	o	1	Baton Rouge LA
+Vertigo Club	d	1	Seattle WA
+Vertigo Coffee Roasters	d	1	San Juan Bautista CA
+Vertigo Drones	o	1	Webster NY
+Vertigo E-Cig and Vapor Lounge	o	1	Springfield MA
+Vertigo Fun Park	e	1	Johns Creek GA
+Vertigo Fusion Kitchen	d	1	Columbus GA
+Vertigo hair studio	o	1	Hanover PA
+Vertigo High Access Services	o	1	Seattle WA
+Vertigo Home	o	1	Laguna Beach CA
+Vertigo Hookah Lounge & Cafe	d	1	Tempe AZ
+Vertigo Interiors USA	o	1	San Leandro CA
+Vertigo Lounge	d	1	Albuquerque NM
+Vertigo Lounge and Nightspot	d	1	Boston MA
+Vertigo Motorsports	o	1	Plattsburgh NY
+Vertigo Nail Lounge	o	1	Los Angeles CA
+Vertigo Pinball	d	1	Blue Ridge GA
+Vertigo Salon	o	1	Phoenix AZ
+Vertigo Sky Lounge	d	1	Chicago IL
+Vertigo St. Augustine	d	1	St Augustine FL
+Vertigo Studio	o	1	West Allis WI
+Vertigo Style	o	1	Portland OR
+Vertigo Systems	o	1	Frackville PA
+Vertigo Theatrics	e	1	Flint MI
+Vertigo Tricking	o	1	East Brunswick NJ
+Vertigo USA	o	1	Beverly Hills CA
+Vertigo Vaporium	o	1	New Brunswick NJ
+Vertigo Vinyl	o	1	Macon GA
+Vertigo Wines	d	1	Tucson AZ
+Vertillo Pizza & Grill	d	1	Sheffield AL
+Vertilux	o	1	Carrollton TX
+Verti Marte	d	1	New Orleans LA
+Vertimax Ventures, Inc	d	1	San Francisco CA
+Vert Inc	o	1	Terrebonne OR
+Vertini Wheels	o	1	Whittier CA
+Vertin's V-Mart	o	1	Breckenridge MN
+VertiPark	t	1	New York NY
+Vertisis Custom Pharmacy	p	1	Scottsdale AZ
+Vertis Mn Sales	o	1	Saint Paul MN
+Vertis Watkins Homes	o	1	Coweta OK
+The Vertitude	o	1	Los Angeles CA
+The Vertitude L.a. - Pole : Aerial : Fitness	o	1	Canoga Park CA
+The Vertitude Santa Rosa	o	1	Santa Rosa CA
+The Vertitude Santa Rosa Pole Dance Studio	o	1	Santa Rosa CA
+Vertiv Ip Holding Llc	o	1	Jackson MS
+Vert Kitchen	d	1	Denver CO
+Verto Education, Inc	d	1	Portland OR
+Verto Finish	o	1	Boston MA
+Verto Salon	o	1	Chicago IL
+Vertosoft Llc	o	1	Leesburg VA
+Verto's Restaurant	d	1	Huron SD
+Ver-Tran, Inc	o	1	Norway ME
+Verts	o	1	Kansas City MO
+Verts Dispensary	o	1	Grand Lake CO
+Vert Skate Shop	o	1	Crestview FL
+Vert Stadium At High Point University	o	1	High Point NC
+Vertt Products	o	1	Hallandale Beach FL
+Vertu Boutique	o	1	Zachary LA
+Vertu Cars	o	1	Fort Worth TX
+Vertucci Automotive Inc	o	1	Wallingford CT
+Vertu Chemical Llc	d	1	Houston TX
+Vertueux Lash Studio	o	1	Atlanta GA
+Vertu Hair Dressing	o	1	Ketchum ID
+Vertu Living	o	1	Los Angeles CA
+Vertu Studio inc	o	1	Hollywood CA
+Vert & Vogue	o	1	Durham NC
+Vertx	o	1	Blue Ash OH
+Verty	o	1	Los Angeles CA
+Vertyx Beauty	o	1	Clark NJ
+Vertex Pharmaceuticals	p	1	
+Vertical Truck Style	o	1	

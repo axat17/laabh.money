@@ -1,0 +1,316 @@
+The Stadium	d	11	Oxford NY;Columbus OH;Sunnyvale CA
+Stadium Club	d	13	Chandler AZ;Orlando FL;Surfside Beach SC
+Stadium Bar & Grill	d	12	Guttenberg IA;Levittown PA;Fairless Hills PA
+Stadium Grill	d	10	Jupiter FL;Philadelphia PA;Mentor OH
+Stadium Liquors	o	6	Burbank IL;Albuquerque NM;Newark DE
+Stadium Sports Bar	d	6	Canton NY;Joliet IL;Richmond VA
+Stadium Sports Bar & Grill	d	6	Erie PA;Dyer IN;Quincy MA
+Stadium Sports Grill	d	6	Spearfish SD;Tucson AZ;Madison SD
+Stadium Liquor	o	5	Anaheim CA;Arlington TX;St Louis MO
+Stadium Lounge	d	5	Monroe GA;Rockford IL;Huntington WV
+Stadium Market	o	2	Ann Arbor MI;Seattle WA
+Stadium Market	f	1	Jackson MS
+Stadium Market	g	1	San Jose CA
+Stadium Parking	t	4	Arlington TX;University Park PA;Sacramento CA
+Stadium Pizza	d	4	Temecula CA;San Jacinto CA;Wildomar CA
+Stadium Sports	o	4	Greenville NC;Spokane WA;O'Neill NE
+Stadia Sports Grill	d	3	Katy TX;Sugar Land TX;The Woodlands TX
+Stadium Bar And Grill	d	3	Marietta GA;Minneapolis MN;Tennille GA
+Stadium Cafe	d	3	Tampa FL;Saratoga Springs NY;Tacoma WA
+Stadium Car Wash	o	3	Lemoore CA;Wichita Falls TX;Phenix City AL
+Stadium Cuts	o	3	Huntington WV;Mandeville LA;Independence MO
+Stadium Deli	d	3	Ann Arbor MI;Tacoma WA;Corona NY
+Stadium Inn	d	2	Michigan City IN;Denver CO
+Stadium Inn	h	1	Nashville TN
+Stadium Pharmacy	p	3	Sandusky OH;Ann Arbor MI;Independence MO
+Stadium Plaza	o	3	Wappingers Falls NY;Lawrence MA;Jersey City NJ
+Stadium Spirits	o	3	Lawrence MA;Mankato MN;Huntington WV
+Stadium Tavern	d	3	Indianapolis IN;Newark NJ;Hagerstown MD
+Stadium View	o	1	Omaha NE
+Stadium View	h	1	Bozeman MT
+Stadium View	d	1	Carlisle IA
+Stadler Nurseries	o	3	Gaithersburg MD;Frederick MD;Bristow VA
+Stadheim Jewelers	o	2	Albert Lea MN;Mason City IA
+Stadium Auto	o	2	Arlington TX;Norcross GA
+Stadium Auto Body	o	2	Salem OH;Jonesboro AR
+Stadium Auto Parts - Moved To Henderson, Co	o	2	Denver CO;Westminster CO
+Stadium Bar	d	2	Reno NV;Columbus OH
+Stadium Barbershop	o	2	Inglewood CA;Bear DE
+Stadium BBQ	d	2	Cleveland TN;Delano TN
+Stadium Bowl	e	2	Sioux City IA;Tacoma WA
+Stadium Center	d	1	Everett WA
+Stadium Center	o	1	Manteca CA
+Stadium Crossing	h	1	Logan UT
+Stadium Crossing	d	1	Tampa FL
+Stadium Drive Parking Garage	t	2	Lincoln NE;Tallahassee FL
+Stadium Fitness	o	2	Seattle WA;Pasadena CA
+Stadium Flowers	o	2	Everett WA;Lynnwood WA
+Stadium Goods	o	2	Chicago IL;New York NY
+Stadium Grille	d	2	Shakopee MN;Philadelphia PA
+Stadium Hotel	h	2	Miami Gardens FL;Bronx NY
+Stadium Lot	t	2	Blacksburg VA;Amherst NY
+Stadium Signatures	o	2	Katy TX;The Woodlands TX
+Stadium Sports Club & Pizza	d	2	Des Plaines IL;Rolling Meadows IL
+The Stadium Theatre	e	2	Jerseyville IL;Woonsocket RI
+Stadium West Self Park Garage	t	2	St Louis MO;St. Louis MO
+Stadler's Grocery	o	1	Reidsville NC
+Stadler's Grocery	g	1	Reidsville NC
+Stadt Garten	d	2	Detroit MI;Fullerton CA
+Stada Salon	o	1	Portland OR
+Stadeli Boring & Tunneling	o	1	Silverton OR
+Stadeli Water Systems Inc	o	1	Silverton OR
+Stadelman Fruit LLC Pear Facility	g	1	Hood River OR
+Stadelman Valley Farms & Duyck Family Farms Produce	g	1	Hillsboro OR
+Stadel Volvo	o	1	East Petersburg PA
+Staden Auto	o	1	Bensalem Twp PA
+Stade Russell Properties I	o	1	East Bernard TX
+Stade's Farm & Market	g	1	McHenry IL
+Stadia Bar at Caesars Palace Las Vegas	d	1	Las Vegas NV
+Stadia Brökkenfürr	e	1	Trout Lake WA
+Stadia Medical Spa	o	1	San Antonio TX
+Stadia Sports Grill Town Center	d	1	Pearland TX
+Stadig Campground	h	1	Wells ME
+Stadig Enterprises Inc	d	1	Greenland NH
+Stadig Mobile Park & Campgrnd	h	1	Wells ME
+Stadium 1083	d	1	Holbrook NY
+Stadium 138	d	1	Binghamton NY
+Stadium 16	e	1	Evansville IN
+Stadium 1 BBQ	d	1	Indianapolis IN
+Stadium 31	e	1	Glen Gardner NJ
+Stadium 34	d	1	Red Oak IA
+Stadium 3 Bar & Grille	d	1	Cleveland OH
+Stadium 56 Grill & Deli	d	1	Holland TX
+Stadium805	e	1	Nipomo CA
+Stadium 8 Movie Theater	e	1	St George UT
+Stadium All Star Barber Shop	o	1	Smyrna GA
+Stadium Apartments	h	1	Fort Collins CO
+Stadium Area, Nashville, Tennessee	e	1	Nashville TN
+Stadium–Armory station	t	1	Washington DC
+Stadium & Ash	d	1	Columbia MO
+The Stadium at Burgerland	d	1	Sulphur Springs TX
+Stadium Atlanta	o	1	Atlanta GA
+Stadium at Nampa Christian Hs	o	1	Nampa ID
+The Stadium at PBIEC	e	1	Wellington FL
+Stadium Auto Body Collision Centers	o	1	Paragould AR
+Stadium Auto Body Inc	o	1	Allston MA
+Stadium Auto Body Midtown	o	1	Jonesboro AR
+Stadium Auto California	o	1	Costa Mesa CA
+Stadium Auto LLC	o	1	Independence MO
+Stadium Auto Mall Sales	o	1	Rutherford NJ
+Stadium Automotive	o	1	Eugene OR
+Stadium Auto Plaza	o	1	Loves Park IL
+Stadium Auto Repair	o	1	Tallahassee FL
+Stadium Auto Sales	o	1	Everett MA
+Stadium Auto Service	o	1	Ann Arbor MI
+Stadium Auto Solutions	o	1	Everett MA
+Stadium Bait Shop	o	1	Jonesboro AR
+Stadium Bar and Lounge	d	1	Inglewood CA
+The Stadium Bar and Restaurant	d	1	Garrison NY
+Stadium Barber Room	o	1	Orlando FL
+The Stadium Bar & Grill Nanty Glo	d	1	Nanty Glo PA
+The Stadium Batting Cages Of Wilmington	e	1	Wilmington NC
+Stadium Beauty Supply	o	1	Jersey City NJ
+Stadium Bike East	o	1	Bellevue WI
+Stadium Bike West	o	1	Green Bay WI
+Stadium Blvd	o	1	Jefferson City MO
+Stadium Blvd Ymca	o	1	Jefferson City MO
+Stadium Bookstore	o	1	Huntington WV
+Stadium Brew Co	d	1	Aliso Viejo CA
+The Stadium Burger and Brew	d	1	Plainville CT
+Stadium By The Sea	e	1	Pacific Palisades CA
+Stadium Cages	e	1	Joliet IL
+Stadium Camellia Restaurant	d	1	Honolulu HI
+Stadium Cards and Comics	o	1	Ypsilanti MI
+Stadium Centers	e	1	Plano TX
+Stadium Centre	h	1	Tallahassee FL
+Stadium Chair Co	o	1	Midland TX
+Stadium Chevrolet Buick GMC Cadillac	o	1	Salem OH
+Stadium Chevron	f	1	Baton Rouge LA
+Stadium Chic	o	1	Woodland Hills CA
+Stadium Citgo	f	1	Milwaukee WI
+Stadium Citgo Auto Care Center	o	1	Ann Arbor MI
+Stadium City Bar & Grill	d	1	Houston TX
+Stadium Classic	d	1	Jacksonville FL
+Stadium Club 327	d	1	Ann Arbor MI
+Stadium Club at the Max	d	1	McCook IL
+Stadium Club at Toyota Park	d	1	Bridgeview IL
+The Stadium Club at UPMC Park	e	1	Erie PA
+Stadium Club East	d	1	St Louis MO
+Stadium Club Estates	e	1	Sacramento CA
+The Stadium Club Sports Tavern	d	1	Highspire PA
+The Stadium Collection	o	1	Detroit MI
+Stadium Corners	o	1	Miami Gardens FL
+The Stadium Course	o	1	Scottsdale AZ
+Stadium Crossings	o	1	Anaheim CA
+Stadium Customs & Collisions	o	1	Tampa FL
+Stadium Cuts Barbershop	o	1	Inglewood CA
+Stadium Deli & Wine Shop	d	1	Ann Arbor MI
+Stadium Diner	d	1	Miami FL
+Stadium Diner & Bleachers Bar	d	1	Algoma WI
+Stadium Dirt Designs Inc	o	1	Elysburg PA
+Stadium Dogs of PCB	d	1	Panama City FL
+Stadium Drive Thru	o	1	Edinburg TX
+Stadium East iParkit Garage	t	1	St Louis MO
+Stadium Express	g	1	Baton Rouge LA
+Stadium Express Wash	o	1	Mastic NY
+Stadium Fh	d	1	Fairless Hills PA
+Stadium Field	e	1	Parkersburg WV
+Stadium Fitness Center	o	1	Berkeley CA
+Stadium Fitness Yoga	o	1	Pasadena CA
+Stadium Flowers and gifts	o	1	Portland OR
+Stadium Flowers & Gifts	o	1	Portland OR
+The Stadium Food Court and Parking	t	1	Waco TX
+Stadium Food Mart	f	1	Bessemer AL
+The Stadium Frankenmuth	o	1	Frankenmuth MI
+Stadium Gardens Recreational Marijuana Dispensary	o	1	Commerce City CO
+Stadium Gas	f	1	Flushing NY
+Stadium Giant Malts and Bar-B-Que	d	1	Honolulu HI
+Stadium Golf	d	1	Tacoma WA
+Stadium Golf Center & Batting Cages	o	1	San Diego CA
+Stadium Golf Club	o	1	Schenectady NY
+Stadium Gourmet Deli	d	1	Bronx NY
+The Stadium Grill & Bar	d	1	West Des Moines IA
+Stadium Hair Studio	o	1	Grand Rapids MI
+Stadium Hall	h	1	Lake Buena Vista FL
+Stadium Hardware Inc	o	1	Ann Arbor MI
+Stadium Hill Cafe	d	1	Tamaqua PA
+The Stadium Hood Blvd	d	1	Fairless Hills PA
+Stadium Hookah & Grill	d	1	Brooklyn NY
+Stadium Hot Dog	d	1	Orlando FL
+Stadium HTX	d	1	Houston TX
+Stadium Idealease	o	1	Olyphant PA
+Stadium II	d	1	Bottineau ND
+The Stadium Inn - Chattanooga	h	1	Chattanooga TN
+Stadium Innovation Center	t	1	Seattle WA
+Stadium Inn & Spas	h	1	Los Angeles CA
+Stadium International	o	1	Binghamton NY
+Stadium International Sales	o	1	Watertown NY
+Stadium International Trucks	o	1	Liverpool NY
+stadium joes sports cafe	d	1	Louisville KY
+Stadium Lane Restaurant	d	1	San Angelo TX
+Stadium Lanes Bowling Center	e	1	San Angelo TX
+Stadium Lanes in San Angelo	e	1	San Angelo TX
+Stadium Lincoln-Mercury	o	1	Youngstown OH
+Stadiumlinks Golf at SunTrust Park	o	1	Atlanta GA
+Stadium Liquor Mart	o	1	Tewksbury MA
+Stadium Liquor - Richy's	g	1	Oshtemo Twp MI
+Stadium Liquor Store	o	1	Covington KY
+Stadium Liquor Store - Seattle	o	1	Seattle WA
+The Stadium Llc	d	1	Aurora IL
+Stadium Lodging, Llc	h	1	Chesterfield MO
+Stadium Lofts	h	1	Anaheim CA
+Stadium Lot - North Zone	t	1	Rexburg ID
+Stadium Lounge Sidelines	d	1	Youngsville PA
+Stadium Lunch	d	1	Portsmouth OH
+Stadium Mall	o	1	Honolulu HI
+Stadium Marathon #828	f	1	Ft. Lauderdale FL
+Stadium Market and Liquor	o	1	San Diego CA
+Stadium Marketplace	o	1	Honolulu HI
+Stadium Mart 1	g	1	Foxborough MA
+Stadium Motel	h	1	Lubbock TX
+Stadium Motors Inc	o	1	Kalamazoo MI
+The Stadium Nc	o	1	Raleigh NC
+Stadium Neighborhood Bar & Grill	d	1	Fort Dodge IA
+Stadium Nissan of Seattle	o	1	Seattle WA
+Stadium Nissan Service Department	o	1	Orange CA
+Stadium Nutrition	o	1	Atascadero CA
+Stadium Of Champions	e	1	Hopkinsville KY
+Stadium Of Dance	o	1	Indian Orchard MA
+Stadium Of Thai Restaurant	d	1	Everett WA
+Stadium Opticians	o	1	Ann Arbor MI
+Stadium Packard	f	1	Ann Arbor MI
+Stadium Parking Garage	t	1	Berkeley CA
+Stadium Parking Indy	o	1	Indianapolis IN
+Stadium Parking Structure	t	1	Tempe AZ
+Stadium Party Store	o	1	Auburn Hills MI
+Stadium Pasta & Steak House	d	1	Waynesville MO
+Stadium Pepz Pizza & Eatery	d	1	Anaheim CA
+Stadium Performance Strength & Conditioning Center	o	1	Dedham MA
+Stadium Pharmacy & Liquors	o	1	Newark NJ
+Stadium Pho	d	1	Honolulu HI
+Stadium Pizza & Grill	d	1	Philadelphia PA
+Stadium Pizza Main St	d	1	Lake Elsinore CA
+Stadium Place	e	1	Columbia SC
+Stadium Plaza Shopping Center	o	1	Tewksbury MA
+Stadium Pub	d	1	Walnut Creek CA
+The Stadium Pub And Lounge	d	1	Cranston RI
+Stadium Pub & Grille	d	1	Johnstown PA
+Stadium Resale & More	o	1	Gonzales TX
+Stadium Rv Park	h	1	Independence MO
+Stadium Saloon And Laundry	d	1	Las Vegas NV
+Stadiums Art Us	o	1	Arlington TX
+Stadium Savers Ltd	e	1	Grand Rapids MI
+The stadium seat store	o	1	Schaumburg IL
+The Stadium Shoppe	o	1	Fayetteville AR
+Stadium Shoppes	o	1	Kalamazoo MI
+Stadium Shopping Center	o	1	Beaumont TX
+Stadium Silver Cloud Inn Llc	h	1	Bellevue WA
+The Stadium Smokehouse Bar and Grill	d	1	Springfield IL
+Stadium Smoke Shop	o	1	Inglewood CA
+Stadium Social	d	1	Nashua NH
+Stadium Social Sports And Nightlife	d	1	Cincinnati OH
+Stadium Southeast Parking	t	1	Raleigh NC
+Stadiums Pizza - Burgers - Subs	d	1	Wheeling WV
+Stadium Sports Apparel	o	1	Pensacola FL
+Stadium Sports Bar and Casino	d	1	Great Falls MT
+STADIUM Sports Bar and Grill	d	1	Florence IN
+The Stadium Sports Bar And Grille	d	1	Mobile AL
+Stadium Sports Bar And Restaurant	d	1	Philadelphia PA
+Stadium Sports Bar And The Lodge	d	1	Bismarck ND
+Stadium Sports Bar at Belterra Park	d	1	Cincinnati OH
+Stadium Sports Bar & Eatery	d	1	Madison WI
+Stadium Sports Bar & Lounge	d	1	Phoenix AZ
+Stadium Sports Bar & Smokehouse	d	1	Washington DC
+Stadium Sports Collectibles & Antiques	o	1	Blair OK
+Stadium Sports Tavern	d	1	Charlotte NC
+Stadiums Sports Bar	d	1	Portland OR
+Stadium Status	o	1	City of Industry CA
+Stadium Store	f	1	Ann Arbor MI
+Stadium Stylz	o	1	Orlando FL
+Stadium Stylz Cutz	o	1	Orlando FL
+Stadium Suites	h	1	Clemson SC
+Stadium Superette	o	1	Portland OR
+Stadium Super Market	g	1	Albuquerque NM
+Stadium Support Facility	o	1	Rome NY
+Stadium Swap Meet	o	1	San Diego CA
+Stadium System Inc	o	1	Canaan CT
+Stadium System Retail Store	o	1	Canaan CT
+Stadium Takeout	d	1	Madison WI
+Stadium Thai	d	1	Tacoma WA
+Stadium Thriftway	g	1	Tacoma WA
+Stadium Tobacco & Vape	o	1	Clemmons NC
+Stadium Tower of Jacksonville State University	h	1	Jacksonville AL
+Stadium Towing and Recovery	o	1	Ann-Arbor MI
+Stadium Towing, Llc	o	1	Superior WI
+Stadium Trophy, Inc	o	1	Ypsilanti MI
+Stadium University Book Store - Purdue	o	1	West Lafayette IN
+Stadium Variety & Deli	d	1	Allston MA
+Stadium Vespa	o	1	Wrentham MA
+Stadium Veterinary Services	o	1	Ann Arbor MI
+Stadium View Bar, Restaurant, & Event Halls	d	1	Green Bay WI
+Stadium View Inn	h	1	Hamburg NY
+Stadium View Sports Cards	o	1	Omaha NE
+Stadium Village Lofts	h	1	Columbia SC
+Stadium Village Mall	o	1	Minneapolis MN
+Stadium Vue Townhomes	h	1	Peoria AZ
+Stadium Way Condos	o	1	Auburn AL
+Stadium Wine & Beer Mini Market	o	1	Los Angeles CA
+Stadium Wines & Liquor	o	1	Bronx NY
+Stadium Wine & Spirits	o	1	East Lansing MI
+Stadium XV Craft Kitchen & Sim Bar	d	1	Farmington CT
+Stadler Arms	o	1	Yakima WA
+Stadler Country	g	1	Nitro WV
+Stadler Glen & Brenda	o	1	Beallsville OH
+Stadler Greenhouses	o	1	Nitro WV
+Stadler Implement Inc	o	1	Minden NE
+stadler-Kahn	o	1	Philadelphia PA
+Stadler Retail Liquor	o	1	Topeka KS
+Stadler's Barbershop	o	1	Terre Haute IN
+Stadler's Barbershop - North	o	1	Terre Haute IN
+Stadler's Jewelry	o	1	Rocky River OH
+Stadri Emblems Inc	o	1	Woodstock NY
+Stadt Der Rosen Volkswagen Klub (Pasadena, CA)	o	1	Pasadena CA
+Stadum Sports Pub	d	1	Springfield OR
+Stadz Pizzeria	d	1	Blacklick OH
+Stadz Pizzeria Gahanna	d	1	Columbus OH
+Stadium 66	d	1	

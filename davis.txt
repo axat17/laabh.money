@@ -1,0 +1,1162 @@
+Davis Automotive	o	19	Henagar AL;Dallas TX;Jacksonville FL
+Davis Auto Sales	o	17	Manor TX;Phillipsburg MO;Mammoth Spring AR
+DAVIS	o	8	New Orleans LA;Owasso OK;Bland VA
+Davis Auto Repair	o	10	Graham TX;Leicester MA;La Junta CO
+Davis Barber Shop	o	9	Danville IL;Marlinton WV;West Union OH
+Davis Body Shop	o	7	Paso Robles CA;Louisa VA;Jackson MS
+Davis Visionworks	o	7	Brookhaven NY;Hauppauge NY;Riverhead NY
+Davis Auto	o	6	Merrill MI;Winterville NC;Rapid City SD
+Davis Electric	o	6	Cordova TN;Sullivan MO;Yucaipa CA
+Davis Furniture	o	6	Poughkeepsie NY;Canton NC;Waynesville NC
+Davis Market	o	3	Richmond VA;Decherd TN;Syracuse NY
+Davis Market	g	2	Murfreesboro TN;Union SC
+Davis Produce	g	6	Thomasville GA;Union SC;Lynchburg VA
+Davis Garage	o	5	Waverly OH;Georgetown TN;Shiloh NJ
+Davis Grocery	g	4	Gary TX;Miami FL;Modesto CA
+Davison Audiology	o	5	St. Clairsville OH;Barnesville OH;Martins Ferry OH
+Davis Pharmacy	p	5	Vermillion SD;Davis CA;Philadelphia PA
+Davis Tire	o	5	Hawley MN;Sisters OR;Chillicothe OH
+Davis Animal Hospital	o	4	Pensacola FL;Springdale AR;Statesville NC
+Davis Auto Body	o	4	Akron OH;Eastsound WA;Crestline CA
+Davis Auto Center	o	4	Davis CA;Wellington KS;Makanda IL
+Davis Auto Parts	o	4	Tazewell TN;Watsonville CA;Beckley WV
+Davis Enterprises	o	4	Ames IA;Taunton MA;Chatsworth GA
+Davis Express	f	2	Stony Creek VA;Prince George VA
+Davis Express	d	1	Raeford NC
+Davis Express	o	1	Prince George VA
+Davis Hall	h	4	Maryville TN;Logan UT;Cobleskill NY
+Davis Jewelers	o	4	Monticello MS;Donalsonville GA;Lancaster TX
+Davis Jewelry	o	4	Blairsville GA;Winfield KS;Richmond IN
+Davis Towing & Recovery	o	4	Winston-Salem NC;Marion SC;Rushville IN
+Davis Transmissions	o	4	Houston OH;Richmond IN;Paso Robles CA
+Davis Tree Service	o	4	Bogart GA;Carthage NY;Jasper AL
+Davis Veterinary Service	o	4	Winamac IN;Bagley MN;Rensselaer IN
+Davis Appliance	o	3	Dallas TX;Seymour TX;Aiken SC
+Davis Audiology	o	3	Greenville SC;Simpsonville SC;Spartanburg SC
+Davis Auto Care	o	3	Grass Valley CA;Gilroy CA;Northville MI
+Davis Auto Service	o	3	Dillon SC;Lynchburg VA;Franklin TN
+Davis Decorative Hardware	o	3	Lake Charles LA;New Orleans LA;Baton Rouge LA
+Davisdetailingllc	o	3	Fishers IN;Jonesboro AR;Rockford MI
+Davis Drug Company	p	3	Benson NC;Kenly NC;Columbiana AL
+Davis Drugs	p	3	Pass Christian MS;Paducah KY;Attica IN
+Davis Field	e	2	Pitman NJ;Pocatello ID
+Davis Field	o	1	Sudbury MA
+Davis Floral	o	3	Belen NM;Clayton IN;Roosevelt UT
+Davis Ford	o	3	Canton IL;Wayne NE;Hobart OK
+The Davis House	d	1	Hinesville GA
+The Davis House	o	1	Cohocton NY
+The Davis House	h	1	Glen Ellyn IL
+Davis Motel	h	3	Devils Lake ND;North Lima OH;Utica NY
+Davis Motors	o	3	Judsonia AR;Poplar Bluff MO;Kansas City MO
+Davis Nails	o	3	Waldorf MD;Stockton CA;Davis CA
+Davis Seafood	d	3	Church Point LA;Gary IN;Hackberry LA
+Davis Towing	o	3	Fort Worth TX;Summerville SC;Lake City FL
+Davis Wholesale Florist	o	3	Cordele GA;Huntsville AL;Birmingham AL
+Davis Ace Hardware	o	2	Springerville AZ;Davis CA
+Davis Auto Detailing	o	2	Princeton NC;Davis CA
+Davis Auto Glass	o	2	Culpeper VA;Charlottesville VA
+Davis Automotive and Towing	o	2	Hays KS;Salina KS
+Davis Automotive Services	o	2	Charlotte NC;Shelby NC
+Davis Auto Salvage	o	2	Sardis MS;Brownsville TN
+Davis Auto Services	o	2	Memphis TN;Rosenberg TX
+Davis Bakery & Delicatessen	d	2	Cleveland OH;Woodmere OH
+Davis Bar and Grill	d	2	Raymond NH;North Lima OH
+Davis Body Works	o	2	Pottsville PA;Eldon MO
+Davis Brothers	o	2	Cornelia GA;Lincolnton NC
+Davis Brothers Pharmacy	p	2	Chester WV;New Cumberland WV
+Davis Brothers Pizza	d	2	East Peoria IL;Mountain Home TX
+Davis Business Machines	o	2	Chaska MN;Bozeman MT
+Davis Cafe	d	2	Montgomery AL;Davidson NC
+Davis Candy Company	d	2	Galena MO;Branson MO
+The Davis Center	o	1	Washington DC
+The Davis Center	e	1	Washington DC
+Davis Clock Services	o	2	Galloway OH;Hilliard OH
+The Davis Collection	o	2	Davis CA;Richmond VA
+Davis Cookie Co	d	2	Louisville KY;Newton NJ
+Davis Corner Market	g	2	Monroe LA;Waycross GA
+Davis Delights	d	2	Hudson NY;Martin TN
+Davis Design	o	2	Grove OK;Roanoke VA
+Davis Designs	o	2	New York NY;Angola IN
+Davis Detailing	o	2	Lisbon ME;High Point NC
+Davis Diesel	o	2	Saugerties NY;Leland NC
+The Davis Diner	d	2	Bend OR;Canonsburg PA
+Davis Distribution Systems	o	2	Indianapolis IN;Newell WV
+Davis Drug	p	2	Caldwell OH;Carrollton VA
+Davis Electronics	o	2	Louisville KY;Lafayette TN
+Davis Family YMCA	o	2	Knoxville TN;Memphis TN
+Davis Feed Mill	d	1	Furlong PA
+Davis Feed Mill	o	1	Wrightstown Twp PA
+Davis Fence Company	o	2	Chesterfield MI;Raeford NC
+Davis Floral Co	o	2	Brownwood TX;Dewy Rose GA
+Davis' General Merchandise	f	1	Franklin TN
+Davis' General Merchandise	o	1	Charlotte NC
+Davis Glass Repair	o	2	Sacramento CA;San Francisco CA
+Davis Hairdressing	o	2	Boston MA;Newton MA
+Davis Hardwood & Carpet	o	2	Woodland CA;Davis CA
+Davis Home Center	o	2	Borger TX;New Church VA
+The Davis Homestead	d	1	Baytown TX
+The Davis Homestead	g	1	Elkhorn WI
+Davis Import Auto Service	o	2	Davis CA;Valdosta GA
+Davis Love Grill	d	2	St Simons Island GA;Saint Simons Island GA
+Davis Management Inc	d	2	North Lima OH;Johnson City TN
+Davis Meat Market	g	1	Stockton CA
+Davis Meat Market	d	1	Houston TX
+Davis Meats	g	2	Quakertown PA;Sidney OH
+Davis Mitsubishi	o	2	Davis CA;Hamilton Township NJ
+Davis Mobile Detailing	o	2	Greensboro NC;Chocowinity NC
+Davis Motor Co	o	2	Knoxville TN;Lubbock TX
+Davis Motor Sales	o	2	Kenton OH;Danville VA
+Davis Motors Inc	o	2	Litchfield MN;Syracuse KS
+Davis Motorsports	o	2	Davis CA;Thousand Oaks CA
+Davis Nursery & Country Market	d	2	Jeffersonville IN;Madison IN
+Davisoasis	o	1	Kingman KS
+Davisoasis	d	1	San Antonio TX
+Davis Office Furniture	o	2	Spokane Valley WA;Spokane WA
+Davison Gun Shop	o	2	Braddyville IA;Janesville IA
+Davis Optical	o	2	Rome NY;Easton PA
+Davis Ranch	g	1	Sloughhouse CA
+Davis Ranch	o	1	Sonora TX
+Davis Repair	o	2	Greenwood Village CO;Soda Springs ID
+Davis Roofing	o	2	Pace FL;Killen AL
+Davis Service Center	o	2	Montrose CO;Louisville KY
+Davis Smoke Shop	o	2	Davis OK;Russellville AR
+Davis Supply Co	o	2	Little Rock AR;Archer City TX
+Davis Tire & Auto	o	2	Paris AR;Grant AL
+Davis Tire Center	o	2	Hollywood FL;Jacksonville FL
+Davis Tire Shop	o	2	Kannapolis NC;Dallas TX
+Davis Towing LLC	o	2	Ashtabula OH;Duncan SC
+Davis Trading Post	o	2	Davis OK;Norwood PA
+Davis Trailer	d	1	Moselle MS
+Davis Trailer	o	1	Moselle MS
+Davis Trailers	o	2	Platte City MO;Savannah MO
+Davis Travel Agency	v	2	Reading MA;Monongahela PA
+Davis Travel Center	o	2	Stony Creek VA;Warfield VA
+Davis Truck Repair	o	2	Lumberton NC;Springfield MA
+Davis True Value Hardware	o	2	Orwell OH;Doniphan MO
+Davis Used Cars	o	2	El Dorado AR;Booneville MS
+Davis Veterinary Clinic	o	2	Solon IA;Mt Vernon MO
+Davis Wrecker Service	o	2	Red Banks MS;Asheville NC
+Davis353	d	1	Somerville MA
+Davis 4-String Cuisine	d	1	Monterey Park CA
+Davis 66	o	1	Chester SC
+Davis ABC	o	1	Greenwood SC
+Davis Academy of Musical Theater	e	1	Logan UT
+Davis Ace Rock Yard	o	1	Davis CA
+Davis Acres Auto	o	1	Kiel WI
+Davis Acura	o	1	Langhorne PA
+Davis Aesthetics And Primary Care PLLC	o	1	Sublette KS
+Davis Affordable Repair	o	1	Auburn AL
+Davi's African Hair Braiding	o	1	Joliet IL
+Davis Agricultural Enterprise	d	1	Galena MO
+Davis Air	o	1	Winfield AL
+Davis Airbrushed Lures	o	1	Lake Mills WI
+The DAVIS Alliance	o	1	Mesa AZ
+Davis Allstar Gym	o	1	Jacksonville FL
+Davis Amish Furniture	o	1	Hagerhill KY
+Davis Amoco	f	1	Novi MI
+Davis Amtrak Station	t	1	Davis CA
+Davis Amusement Cascadia Inc	e	1	Portland OR
+Davis and Clark Auto Repair	o	1	Bend OR
+Davis and Co Hair Studio	o	1	St Louis MO
+Davis and Davis	o	1	Burlington CO
+Davis and Eslick Grocery	g	1	Pulaski TN
+Davis and Miller Fireworks South Stand	o	1	Gunter TX
+Davis And Son	o	1	Ft Lauderdale FL
+Davis and Son Food and Liquor	o	1	Milwaukee WI
+Davis and son's automotive	o	1	Garland TX
+Davis and Sons Pit BBQ	d	1	Kenai AK
+Davis and Son Tobacconists	o	1	Wilmington NC
+Davis Animal Clinic	o	1	Louisville KY
+Davis Apparel Shop	o	1	Dallas TX
+Davis Appliance and Furniture	o	1	Augusta GA
+Davis Appliance On The Beach	o	1	Panama City Beach FL
+Davis Appliance Repair Near Me	o	1	Davis CA
+Davis Appliance Service	o	1	Enid OK
+Davis Appliances Llc	o	1	Charlottesville VA
+Davis Art Trk Reprs	o	1	San Francisco CA
+Davis Assets Inc	d	1	Marianna FL
+Davis Athletic Equipment	o	1	Bedford Park IL
+Davis Athletics	o	1	Southfield MI
+Davis Auctions Inc	o	1	Prospect CT
+Davis Audio & Video	o	1	Chicago IL
+Davis Audio-Visual	o	1	Salt Lake City UT
+Davis Auditorium	e	1	Denver CO
+Davis Auto & Accessories	o	1	Mansfield LA
+Davis Auto & ATV Repair	o	1	McLeansboro IL
+Davis Auto Auto Sales Auto Repair Auto Body & Painting	o	1	St Joseph MO
+Davis Auto Body and Mechanical	o	1	Tampa FL
+Davis Auto Body and Paint	o	1	Coaling AL
+Davis Auto Body and Restoration	o	1	Sublette KS
+Davis' Auto Body And Rust Repair Llc	o	1	Rutland VT
+Davis Auto Body & Paint	o	1	Clinton NC
+Davis' Auto Body & Paint Inc	o	1	Clinton NC
+Davis Auto Car	o	1	Henrico VA
+Davis Auto Care Center	o	1	Braselton GA
+Davis Auto Care Llc	o	1	Nashville TN
+Davis Auto Clinic	o	1	Goff KS
+Davis Auto Collection	o	1	Palco KS
+Davis Auto Collision	o	1	Jefferson IA
+Davis Auto Collision & Repair, LLC	o	1	Sumrall MS
+Davis Auto Electric	o	1	West Park FL
+Davis Auto & Equipment	o	1	Columbiana AL
+Davis Auto Glass & Windshield Repair Specialist	o	1	Davis CA
+Davis Auto & Hail Repair	o	1	Fort Worth TX
+Davis Auto Inspections	o	1	Harrisburg NC
+Davis Auto Mart	o	1	Charlotte MI
+Davis automotive and lawnmower repair LLC	o	1	Oil City PA
+Davis Automotive and Performance	o	1	Murray KY
+Davis Automotive And Transport	o	1	Albany GA
+Davis Automotive Center	o	1	Knoxville TN
+Davis Automotive Center LLC	o	1	Ava MO
+Davis Automotive & Fleet Services	o	1	Jonesboro AR
+Davis Automotive Group Inc	o	1	Solon OH
+Davis Automotive Inc	o	1	Mason MI
+Davis Automotive Repair	o	1	Cambridge OH
+Davis Automotive Repair and Tire Service	o	1	Beaufort NC
+Davis Automotive Repairs	o	1	Ocala FL
+Davis' Automotive Restoration	o	1	Danville VA
+Davis Automotive Service	o	1	Lake Park FL
+Davis Automotive Services L.L.C	o	1	Hamlin WV
+Davis Automotive Tire and Quick Lube	o	1	Davis OK
+Davis Automotive & Towing	o	1	Asheville NC
+Davis Auto Parts Inc	o	1	Mullens WV
+Davis Auto Performance	o	1	Mansfield OH
+Davis Auto Rebuild	o	1	Colville WA
+DavisAutoRebuilders	o	1	Austin TX
+Davis Auto Reconditioning	o	1	Newtown Square PA
+Davis Auto Repair and Tow	o	1	Kansas City MO
+Davis Auto Repair LLC	o	1	Mt Vernon OH
+Davis Auto Repair & Maintenance	o	1	Millen GA
+Davis Auto Sales Inc	o	1	Kilmarnock VA
+Davis Auto Sales & Service	o	1	Marshfield WI
+Davis Auto Salon	o	1	Moody AL
+Davis Autosports	o	1	Charles City VA
+Davis Auto & Tire	o	1	Marshville NC
+Davis Autotrader LLC	o	1	Clovis CA
+Davis Auto & Transmission	o	1	Carrollton MO
+Davis Auto & Truck Repair	o	1	San Jose CA
+Davis Auto & Truck Repair Inc	o	1	Fort Wayne IN
+Davis Auto Works	o	1	Davis CA
+Davis Auto World	o	1	Shreveport LA
+Davis Autoworld Llc	o	1	Avon Park FL
+Davis Auto Wrecking and Sales, LLC	o	1	Independence MO
+Davis Aviation	o	1	Brandon MS
+Davis Bakery	d	1	Cleveland OH
+Davis Ballpark Windsor NC	e	1	Windsor NC
+Davis Bamboo Nursery	o	1	Davis CA
+Davis Bar	d	1	Davis SD
+Davis Barber & Beauty Salon	o	1	Coldwater MS
+Davis Barbering	o	1	Virginia Beach VA
+Davis Barber Service	o	1	Washington DC
+Davis Bar-B-Que	d	1	Jasper GA
+Davis Bayou Campground	h	1	Ocean Springs MS
+Davis BBQ	d	1	Sterling MA
+Davis' BBQ & Cafe	d	1	Bay City TX
+Davis Beachwear	o	1	Atlantic Beach NC
+Davis Beauty and Wellness Center	o	1	Safety Harbor FL
+Davis Bed & Breakfast	h	1	Davis NC
+Davis Beverage Group	o	1	Bethlehem PA
+Davis Bike Collective	o	1	Davis CA
+Davis Bike Exchange	o	1	Davis CA
+Davis Bikes And Skateboards	o	1	Davis CA
+Davis Bj's Produce	o	1	Myrtle Beach SC
+Davis Body and Fender	o	1	Pittsview AL
+Davis Body Shop Inc	o	1	Halifax NC
+Davis Boulevard Animal Clinic	o	1	North Richland Hills TX
+Davis-Bourne Inn	h	1	Independence VA
+Davis Bowen Therapy	o	1	Davis CA
+Davis Bowling Supply	e	1	Henderson NV
+Davis Boys HotRod Garage	o	1	Knoxville TN
+Davis Boys Tire & Farm Supply	o	1	Nowata OK
+Davis Boyz Bbq And Catering	d	1	Suffolk VA
+Davis Bread & Desserts	d	1	Davis CA
+Davis Bridge EZ Mart	o	1	Mecosta Twp MI
+Davis Bros Antique Mall	o	1	Lowry City MO
+Davis Bros. Auto Center	o	1	Eaton Rapids MI
+Davis Bros Collision Clinic	o	1	Detroit MI
+Davis Bros Pizza	d	1	Peoria Heights IL
+Davis Bros Tire	o	1	Culver City CA
+Davis Bros. Towing & Auto Repair	o	1	Detroit MI
+Davis Brothers Auction	o	1	Missoula MT
+Davis Brothers Collision Center	o	1	Mena AR
+Davis Brothers Designs	o	1	Owensville IN
+Davis Brothers Furniture	o	1	Guilford ME
+Davis Brothers' Greenhouse	o	1	Muncie IN
+Davis Brothers Inc	g	1	Oswego NY
+Davis Brothers Market & Deli	d	1	Walland TN
+Davis Brothers Mulch and Grading	o	1	Pickens SC
+Davis Brothers Nursery	o	1	Rose Hill VA
+Davis Brothers Nursery Inc	o	1	Rose Hill VA
+Davis Brothers Seamless Guttering LLC	o	1	Haysville KS
+Davis Brothers' Tire Shop	o	1	Akron CO
+Davis Budweiser Distributor	g	1	Durant OK
+Davis Buick GMC	o	1	Harrison AR
+Davis Buick GMC, Inc	o	1	Canton IL
+Davis Building Supply & Ace Hdwe	o	1	Parker AZ
+Davisbuilt	o	1	Huddleston VA
+Davisburg Bread Company	d	1	Davisburg MI
+Davisburg Candle Factory	o	1	Davisburg MI
+Davisburg Nutrition	d	1	Davisburg MI
+Davisburg Pet & Feed Supply	o	1	Davisburg MI
+Davisburg Rest Area 908	t	1	Davisburg MI
+Davis Business Machines, Inc	o	1	Schnecksville PA
+Davis Business Systems	o	1	Greenwood SC
+Davis Business Systems Inc	o	1	Laurens SC
+Davis Bw Llc	h	1	Park City KS
+Davis, CA	o	1	Davis CA
+Davis Cabinet Shop	o	1	Northport AL
+Davis, CA (Davis)	d	1	Davis CA
+Davis, CA - F Street	d	1	Davis CA
+Davis Camp	h	1	Bullhead City AZ
+Davis Camp Arizona/Laughlin, Nevada	h	1	Bullhead City AZ
+Davis Camper Sales and Rentals	o	1	North Star OH
+Davis Carburetor & Electric Inc	o	1	East Rutherford NJ
+Davis Car Care	o	1	Russellville AR
+Davis Car Care and Tire Center	o	1	Virginia Beach VA
+Davis Car Care & Tire Center	o	1	Virginia Beach VA
+Davis Cards And Games	o	1	Davis CA
+Davis' Carnegie Village	o	1	Ashland OR
+Davis Carpet	o	1	Yukon OK
+Davis Carpet Service	o	1	Farmersburg IN
+Davis Car Wash	o	1	Davis WV
+Davis CBD & Vape	o	1	North Richland Hills TX
+Davis Cell Phone Repair	o	1	Davis CA
+Davis Cellular	o	1	Clarksville AR
+Davis Center for Athletics and Fitness	o	1	Villanova PA
+Davis Certified Used	o	1	Burlington NJ
+Davis Charles Heavy Equipment	o	1	Portal GA
+Davis Chassis Works	o	1	Tamworth NH
+Davis Chevrolet	o	1	Houston TX
+Davis Chevrolet Buick Gmc	o	1	Lexington NC
+Davis Chevrolet Of Delano Inc	o	1	Delano MN
+Davis' Chicken Ranch	d	1	Apple Springs TX
+Davis Chiropractic Omaha	o	1	Omaha NE
+Davis Chiropractic Pc	d	1	Rancho Cucamonga CA
+Davis Chocolate	d	1	Mishawaka IN
+Davis Chris Heat And Air	o	1	Greenbrier AR
+Davis Chrysler Dodge Jeep Ram Service & Parts	o	1	Yulee FL
+Davis CITGO	f	1	Janesville WI
+davis city cafe	d	1	Davis City IA
+Davis City Pharmacy	p	1	Weatherford TX
+Davis Classic Detailing & Auto Mall	o	1	Payson UT
+Davis Clothing	o	1	West Paducah KY
+Davis Clothing and Outdoor	o	1	Bossier City LA
+Davis Clothing Company	o	1	Delta CO
+Davis Clothing & Footwear	o	1	Madawaska ME
+Davis Co	o	1	Big Lake TX
+Davis & Co Auto Parts	o	1	Bronx NY
+Davisco Food Ingredient Div	d	1	Le Sueur MN
+Davisco Foods International	g	1	Lake Norden SD
+The Davis Co. Foot Spa	o	1	Redmond OR
+Davis Collision and Towing	o	1	Anderson SC
+Davis Collision Center	o	1	East Lansing MI
+Davis & Co. Mercantile	o	1	Portland TN
+Davis Comfort Food Cuisine	d	1	Ennis TX
+Davis Commons	o	1	Davis CA
+Davis Commons Lot	t	1	Davis CA
+Davis Communications	o	1	Kamiah ID
+Davis Community Gym	o	1	Golden Valley MN
+Davis Companion Animal Hospital	o	1	Woodbury CT
+Davis & Company Barbershop	o	1	Centerville IA
+Davis & Company Hair Designers	o	1	Dallas GA
+Davis & Company Salon	o	1	Brookhaven MS
+Davis Complete Auto	o	1	West Memphis AR
+Davis Computer	o	1	Citrus Heights CA
+Davis Computer Services	o	1	Baker City OR
+Davis Concrete	o	1	Tampa FL
+Davis Construction	o	1	Lexington IN
+Davis Contemporary Dance Company	o	1	Glendale CO
+Davis Contract Draperies	o	1	Harahan LA
+Davis Contractors	o	1	Cuero TX
+Davis Cookie Collection	d	1	Cincinnati OH
+Davis Core & PA	o	1	Cave Spring GA
+Davis Corner Motors	o	1	Virginia Beach VA
+Davis Corners Auction Service	o	1	Lime Springs IA
+Davis' Country Kitchen And Coffee Shop	d	1	North East PA
+Davis Country Market	g	1	Marianna FL
+Davis Countryside Meadows	o	1	Pavilion NY
+Davis Country Store	o	1	Buffalo TX
+The Davis Country Store and Cafe	d	1	Old Fort NC
+Davis County Ballroom	o	1	Layton UT
+Davis County Emissions/Safety Inspection Station	o	1	Kaysville UT
+Davis County Historical Society	e	1	Bloomfield IA
+Davis County Lanes	e	1	Bloomfield IA
+Davis County Legacy Center	e	1	Farmington UT
+Davis Countyline Liquor Store	o	1	Wiergate TX
+Davis County Paw Spa	o	1	Bloomfield IA
+Davis County Rifle Range	o	1	Kaysville UT
+Davis County Tire	o	1	Bloomfield IA
+Davis Court Mobil Home Park	o	1	Brunswick ME
+Davis Craft and Vintage - Square Tomatoes	o	1	Davis CA
+Davis Craft & Vintage Fair	o	1	Davis CA
+Davis Creamery	d	1	Davis CA
+Davis Creek Meat	g	1	Kalamazoo MI
+Davis Creek Mercantile	g	1	Davis Creek CA
+Davis Creek Saloon	d	1	North Loup NE
+Davis Creek State Park	h	1	Washoe Valley NV
+Davis Creek Vineyard Silverton, OR	d	1	Silverton OR
+Davis Custom Auto Body Repair	o	1	Union City TN
+Davis Custom Cycle	o	1	Graham NC
+Davis Custom Finishing	o	1	Pasadena CA
+Davis Custom Framing	o	1	North Royalton OH
+Davis Custom Holsters	o	1	Laurel MS
+Davis Custom Meat Cutting	g	1	Ogden UT
+Davis Custom Motorcycle	o	1	Haw River NC
+Davis Customs	o	1	Dresden OH
+Davis Custom Services	o	1	Geneva Twp MI
+Davis Customs Restoration and Fabrication	o	1	Sanford FL
+Davis Customs Restoration & Fabrication	o	1	Sanford FL
+Davis Custom Trailers	o	1	Plant City FL
+Davis Custom Upholstery & Design	o	1	Marlboro NY
+Davis Cut Rate Drugs	p	1	Detroit MI
+Davis Cyclery	o	1	Davis CA
+Davis Dairy Bar	d	1	Mt Pulaski IL
+Davis Dairy Products	g	1	Providence RI
+Davis Dance	o	1	Pilot Point TX
+Davis Dance Academy	o	1	Kaysville UT
+Davis Dance Company	o	1	Durham NC
+Davis Dance Room	o	1	Auburndale FL
+Davis & Daughters Inc	o	1	Walnut Creek CA
+Davis & Daughters Quick Lube	o	1	Greensburg IN
+Davis & Daughters Wash & Lube	o	1	Greensburg IN
+Davis David L DVM	o	1	Shreveport LA
+Davis & Davis Business Equipment, Inc	o	1	Houston TX
+Davis & Davis Gourmet Foods	g	1	Allison Park PA
+Davis & Davis Gourmet Foods, Llc	g	1	Allison Park PA
+Davis & Davis Liquor	o	1	Burlington CO
+Davis Daylily Gardens	o	1	Lowgap NC
+Davis Dean Cellars	d	1	Rocklin CA
+Davis Decorating Center	o	1	Lawrenceville GA
+Davis Deer Processing	g	1	Chester SC
+Davis Deli	d	1	Carlisle AR
+Davis Delli	d	1	Pennsboro WV
+Davis Dental Forms	o	1	Tyler TX
+Davis Dental Supply	o	1	San Fernando CA
+Davis Dependable Appliance Repair	o	1	Amarillo TX
+The Davis Depot	o	1	Davis WV
+Davis Dermatology	o	1	New Smyrna Beach FL
+Davis Designer Jewelry	o	1	Woodridge IL
+Davis Design Group	o	1	Shreveport LA
+Davis Design & Silver Tears Campers	o	1	Roanoke VA
+Davis Designs Studio	o	1	Plainwell MI
+Davis Detailing Services	o	1	Raymore MO
+Davis Development No One	o	1	West Monroe LA
+Davis Diamond	e	1	College Station TX
+Davis Diamonds Gymnastics	o	1	Davis CA
+Davis Diesel Automotive	o	1	Spokane Valley WA
+Davis Diesel & Automotive Repair	o	1	Chambersburg PA
+Davis Diesel Performance	o	1	Carrollton GA
+Davis Diesel Service	o	1	Lander WY
+Davis Diesel Service Llc	o	1	Channelview TX
+Davis Dining Facility	d	1	North Charleston SC
+Davis Dirt Farms	g	1	Howell MI
+Davis Discount Pet Store	o	1	Russellville AR
+Davis Discounts	o	1	Tyrone GA
+Davis Discovery Center	e	1	Columbus OH
+Davis Distributing	o	1	Barboursville WV
+Davis Donut	d	1	Southlake TX
+Davis Donut House	d	1	Forest City NC
+Davis Donuts	d	1	Coeur D'Alene ID
+Davis Door Service	o	1	Fort Worth TX
+Davis/Draper House	o	1	Marion IA
+Davis Drapery Hardware	o	1	Burlingame CA
+Davis Drinkery	d	1	Cincinnati OH
+Davis Drive-In	d	1	Parkersburg WV
+Davis Drugs Lone Oak	p	1	Paducah KY
+Davis Drums	o	1	Topeka KS
+Davis Dry Goods	o	1	Lexington TN
+Davis Dynamite	o	1	Malakoff TX
+Davis Economy Service	f	1	Osseo MI
+Davis Ed F	o	1	Stonewall OK
+Davis Ed Service	o	1	Lowell MA
+Davis Electrical Service	o	1	Myakka City FL
+Davis Electrical Supply Co	o	1	Buffalo NY
+Davis Electrical Sv	o	1	Elkins WV
+Davis Electric Inc	o	1	Land O Lakes FL
+Davis Elite Flooring	o	1	Norcross GA
+Davis & Elkins College Bookstore	o	1	Elkins WV
+Davis Engineering	o	1	Johns Creek GA
+Davis Engineering Inc	h	1	Savannah GA
+Davis Engine Repair & Services Center	o	1	Essex MD
+Davis Engine Service & Parts	o	1	Beaumont TX
+Davis Enterprise Quality Photo	e	1	Upper Marlboro MD
+Davis Entertainment	e	1	Argyle TX
+Davis Equine	o	1	The Plains VA
+Davis Equipment Center	o	1	Oswego NY
+Davis Estates	d	1	Calistoga CA
+Davis Ethical Pharmacy	p	1	Rockville Centre NY
+Davis Event Center, ICC	e	1	Fulton MS
+Davis Excavating	o	1	Muskogee OK
+Davis Excavating and Farm Drainage	o	1	Forrest IL
+Davis Express Car Wash	o	1	North Richland Hills TX
+Davis Express, Inc	o	1	Starke FL
+Davis Facial Plastic Surgery	o	1	Tampa FL
+Davis Family Auto Center	o	1	Dillon SC
+Davis Family Auto Repair	o	1	Saltville VA
+Davis Family Auto Repair & Towing	o	1	Abingdon VA
+Davis Family Auto Sales	o	1	West Point NE
+Davis Family Brewery & Gardens	d	1	Santa Ana CA
+Davis Family Creations	o	1	Milton FL
+Davis Family Farm	g	1	Owosso MI
+Davis Family Farmers Market - Oxford	g	1	Oxford MI
+Davis Family Farms	g	1	Penrose NC
+Davis Family Greenhouse	o	1	Caneyville KY
+Davis Family Hearing	o	1	Weeki Wachee FL
+Davis Family Hearing - Lady Lake	g	1	Lady Lake FL
+Davis Family Light Shows	d	1	Fresno CA
+Davis Family Pharmacy	p	1	Batesville MS
+Davis Family Restaurant	d	1	Markle IN
+Davis Family Restaurant, Llc	d	1	Villa Rica GA
+Davis Family Shines	o	1	Modesto CA
+Davis Family Shop	o	1	San Antonio TX
+Davis Family Store	o	1	Bay Saint Louis MS
+Davis Family Used Auto Sales	o	1	Amagon AR
+Davis Family Veterinary Hospital	o	1	Hendersonville TN
+Davis Family Vineyards	d	1	Santa Rosa CA
+Davis' Famous	d	1	Brooklyn NY
+Davis Farm	g	1	Washington WV
+Davis Farm and Garden Center	o	1	Hazlehurst GA
+Davis Farm & Auto	o	1	Denver IA
+Davis Farm Campground of Coshocton	h	1	Coshocton OH
+Davis Farmers Market	g	1	Davis CA
+Davis Farm firewood-Produce	g	1	Pelham GA
+Davis Farm Fresh Produce	g	1	Pelham GA
+Davis Farms	o	1	Savannah NY
+Davis Farms Country Market	g	1	El Dorado AR
+Davis Farms & Produce	g	1	Wilson NC
+Davis Fasteners, Inc	o	1	Saint Charles IL
+Davis Feed and Nutrition	o	1	Rushville IN
+Davis Feed and Tack Inc	o	1	Blackshear GA
+Davis Feed Co., Inc	o	1	Ashdown AR
+Davis Feed & Farm Supply	o	1	Yazoo City MS
+Davis Feed & Hardware	o	1	Bedias TX
+Davis Feed of Bucks County	o	1	Perkasie PA
+Davis Feliz Salon	o	1	Greenwich CT
+Davis-Fetch of Penna	o	1	Pittsburgh PA
+Davis Field Convenience Store	o	1	Muskogee OK
+Davis Field & Hairston Track	e	1	Fayette MO
+Davis Field House	o	1	Greenville SC
+Davis Fine Jewelers	o	1	Montgomery AL
+Davis Firearms Specialists	o	1	Fayette IA
+Davis Fireworks	o	1	Jeffersonville KY
+Davis Fish Farm	d	1	Leesburg AL
+Davisfit	o	1	San Diego CA
+Davis Fitness	o	1	Burlington NC
+Davis Fitness Equipment	o	1	Charlotte NC
+Davis Fitness Method	o	1	Seattle WA
+Davis Fitness Training	o	1	Lincoln NE
+Davis-Fleck United Pharmacy	p	1	Truth or Consequences NM
+Davis Fleet Parts	o	1	Durant OK
+Davis Fleet Services, LLC	o	1	Westbrook ME
+Davis Fleet Solutions Llc	o	1	Spartanburg SC
+Davis Floor Covering	o	1	Fort Smith AR
+Davis Floor Coverings	o	1	Dayton TN
+Davis Flooring & Designs LLC	o	1	Oberlin KS
+Davis Floor Sanding & Refinishing	o	1	Urbana IL
+Davis Floral Designs	o	1	Watauga TX
+Davis Florist	o	1	Rumford ME
+Davis Florist & Gifts	o	1	Davis OK
+Davis Florist Inc	o	1	Syracuse NY
+Davis Florist / The Plant Place	o	1	Harrisburg PA
+Davis Flowers	o	1	Acworth GA
+Davis Fluorescent Lighting	o	1	Los Angeles CA
+Davis Food And Drug	g	1	La Verkin UT
+Davis Food Co-op	g	1	Davis CA
+Davis Food & Drug	g	1	Vernal UT
+Davis Foodmart	o	1	Dallas TX
+Davis Foodtown, Inc	g	1	Trotwood OH
+Davis Food Truck & Catering	d	1	Rushville IN
+Davis Football Field	e	1	Davis OK
+Davis Football Player Development Center	o	1	College Station TX
+Davis Foot Comfort Center	o	1	San Francisco CA
+Davis Ford Animal Hospital	o	1	Woodbridge VA
+Davis Ford Crossing	o	1	Manassas VA
+Davis Ford, Inc	o	1	Canton IL
+Davis Ford Sales	o	1	Fulton MS
+Davis Foreign Auto Parts	o	1	Huntsville AL
+Davis Forrest Jr Peach Farm	g	1	Quincy FL
+Davis-frost, Inc	o	1	Lynchburg VA
+Davis Fuel Co	f	1	Springfield MA
+Davis Fuel & Electric	o	1	Nashville TN
+Davis Furniture & Appliance	o	1	Ponca City OK
+Davis Furniture Company	o	1	Rocky Mount NC
+Davis Furniture & Hardware	o	1	Lamesa TX
+Davis Furniture Industries	o	1	Chicago IL
+Davis Furniture Store	o	1	Bennettsville SC
+Davis Gainesville Automotive Collision Center	o	1	Gainesville FL
+Davis Gainesville Automotive Group	o	1	Gainesville FL
+Davis Gainesville Chevrolet	o	1	Gainesville FL
+Davis Gainesville GMC	o	1	Gainesville FL
+Davis Gainesville Mazda	o	1	Gainesville FL
+Davis Garage Door Repair	o	1	Layton UT
+Davis-Gary Field	h	1	College Station TX
+Davis-Gary Hall	h	1	College Station TX
+Davis Gas Powered by Sea Breeze Propane	f	1	Gainesville FL
+The Davis General	d	1	Franklin TN
+Davis' General Auto & Truck Repair	o	1	Collegeville PA
+Davis General Store Of Clifton	o	1	Fairfax Station VA
+Davis Gifts & Jewelry	o	1	Douglas GA
+Davis Glass	o	1	Rocky Mount NC
+Davis Glass & Body Works	o	1	Mineral Wells TX
+Davis Glass & Radiator	o	1	Tremonton UT
+Davis Glass Shop	o	1	Demopolis AL
+Davis Glen Used Cars and Body Shop	o	1	Jacksboro TN
+Davis GMC Truck	o	1	Farmville VA
+Davis Golf Cart & Small Engine Repair	o	1	Macclenny FL
+Davis Golf Course	o	1	Davis CA
+Davi’s Good ‘Ol Fashioned Soul Food	d	1	Davenport IA
+Davis Gourmet Foods Inc	d	1	Corona CA
+The Davis Graduate	d	1	Davis CA
+Davis Greenhouse	o	1	Kittanning PA
+Davis Greenhouses	o	1	Princeton KY
+Davis-Green Paint & Body Shop	o	1	Tyler TX
+Davis Grill	d	1	Longview TX
+Davis Grill And Pub	d	1	Snow Camp NC
+Davis Grille	d	1	Columbus OH
+Davis Groceries	g	1	Milwaukee WI
+Davis Grocery and BBQ	d	1	Taylor TX
+Davis Grocery & Mercantile, Llc	g	1	Hope ID
+Davis Group	o	1	Philadelphia PA
+The Davis Group of Ohio	o	1	Columbus OH
+Davis Group of Ohio Inc	o	1	Columbus OH
+Davis Groups	o	1	Philadelphia PA
+Davis Gun&Pawn	o	1	Baker LA
+Davis Guns & Gear Llc	o	1	Purcellville VA
+Davis' Gun Shop	o	1	Sugar Valley GA
+Davis Gunworx	o	1	Sacramento CA
+Davis Gym	o	1	Lewisburg PA
+Davis Hair Design	o	1	Kansas City MO
+Davis Hair Salon	o	1	Conroe TX
+Davis Hamlin Hardware	o	1	Lewistown MO
+Davis Handyman Services	o	1	Beaumont TX
+Davis Hardware	o	1	West Winfield NY
+Davis Hardware & Building Supply	o	1	Leakesville MS
+Davis Hardware & Picture Framing	o	1	Houston TX
+Davis Hardware & Supply	o	1	Aledo TX
+Davis & Harwell Enterprises	o	1	Buffalo NY
+Davis Hats	o	1	Santa Fe NM
+Davis Hauling & Junk Removal	o	1	Frederica DE
+Davis-Hawn Lumber & Architectural Millworks	o	1	Dallas TX
+Davis Heating, Air Conditioning & Refrigeration	o	1	Poplar Bluff MO
+Davis Heating & Cooling	o	1	Columbia TN
+Davis Heating & Cooling Services	o	1	Knoxville TN
+Davis-Heller Lisa DVM	o	1	St Marys WV
+Davis Hemp Farms	o	1	Bend OR
+Davis High Auditorium	e	1	Kaysville UT
+Davis High Country Cafe	d	1	Coleville CA
+Davis Hillside	d	1	Belcourt ND
+Davis Hillside Tavern	d	1	Belcourt ND
+Davis Home Furnishings	o	1	Scottsdale AZ
+Davis Home Furnishings and Flooring	o	1	Reedsburg WI
+Davis Home Furniture	o	1	Asheville NC
+Davis Home Improvement	o	1	Chesapeake VA
+Davis Homeplace	h	1	Shreveport LA
+Davis Home Trends	o	1	Davis CA
+Davis Honda	o	1	Burlington NJ
+Davis Hotel	h	1	Mt Airy NC
+Davis House Inn	h	1	Sebastian FL
+Davis House of Automotives	o	1	Marietta GA
+The Davis House Restaurant	d	1	Ellijay GA
+Davis Hyundai	o	1	Ewing Twp NJ
+Davis Ice Cream Llc Dba The Good Scoop Or Davis Ice Cream	d	1	Dixon CA
+Davis IGA	g	1	Kent CT
+Davis IGA Pharmacy	p	1	Vernal UT
+Davis Industrial Packaging & Supply	o	1	Denver CO
+Davi sings Sinatra	d	1	Las Vegas NV
+Davis Inn Corp	h	1	Miami FL
+Davis Inn Motel	h	1	Davis OK
+Davis Instrument Co., Inc	o	1	Marshall WI
+Davis International	o	1	Perinton NY
+Davis Investments Inc	d	1	Florence AL
+Davis Irish Pub	d	1	Hamburg NY
+Davis Island Animal Clinic	o	1	Tampa FL
+Davis Island Apartments	h	1	Tampa FL
+Davis Islands Pharmacy	p	1	Tampa FL
+Davis Islands Pharmacy and Compounding Lab	p	1	Tampa FL
+Davis Islands Threading & Hair Salon	o	1	Tampa FL
+Davis J C Grocery	g	1	Gary TX
+Davis Jean And Fashion	o	1	Indianapolis IN
+Davis Jewelry & Gifts	o	1	Edna TX
+Davis Jim Garage	o	1	Mc Ewen TN
+Davis Joe Auto Repair & Wrecker Service	o	1	Harbor Springs MI
+Davis Jubilee Pharmacy	p	1	West Valley City UT
+Davis Kenny Sales	o	1	New Vienna OH
+Davis Kerry Dvm	o	1	Las Vegas NV
+The Davis Kitchen	d	1	Nashville TN
+Davis Kool Stop	d	1	Baton Rouge LA
+Davis-k Products	o	1	Brooklyn NY
+Davis Lake Animal Hospital	o	1	Charlotte NC
+Davis Lake Campground	h	1	New Houlka MS
+Davis Lakes and Campgrounds	h	1	Suffolk VA
+Davis Lakeside Campground	h	1	Churubusco IN
+Davis Landscape	o	1	Kailua-Kona HI
+Davis Landworx	o	1	Clanton AL
+Davis Lanes	e	1	Layton UT
+Davis Laser Center Inc	o	1	Davis CA
+Davis Laser Products	o	1	Columbus OH
+Davis Law Aircraft Title & Escrow	o	1	Rochester MN
+Davis Lawn Equipment	o	1	Marshall MO
+Davis Lawn Maintenance	o	1	Lake Helen FL
+Davis Lead Aprons	o	1	Houston TX
+Davis' - Lexington's Hometown Clothing Store since 1935	o	1	Lexington TN
+Davis Lift Truck Services	o	1	Fayetteville NC
+Davis Limo	t	1	Minneapolis MN
+Davis Limousine and Sedan Service	t	1	Severn MD
+Davis Limousine Services	t	1	Arlington TX
+Davis Liquor and Wine LLC	o	1	Gulfport MS
+Davis Liquor Outlet	o	1	Wichita KS
+Davis Liquor Outlet at 47th and K-15	o	1	Wichita KS
+Davis Lock & Safe - Gresham	o	1	Gresham OR
+Davis Lounge	d	1	Phenix City AL
+Davis Lumber Co	o	1	Scales Mound IL
+Davis Lumber & Hardware	o	1	Texarkana AR
+Davis Lumber & Hardware Co. Dba	g	1	Davis CA
+Davis Lumber & Hardware - Malvern	o	1	Malvern AR
+Davis Lumber & Supply	o	1	Glenwood AR
+Davis Machine Shop	o	1	Meridian CA
+Davis Mack Parts & Service	o	1	Old Fort NC
+The Davis' Magical Christmas Land	e	1	Denham Springs LA
+Davis & Main	d	1	Richmond VA
+Davis Management	d	1	Baltimore MD
+Davis Mann and Company	o	1	Opelika AL
+Davis Manor Center	o	1	Davis CA
+Davis Marine and Auto Detailing LLC	o	1	Lynn Haven FL
+Davis' Marketplace	g	1	Waterville MN
+Davis Massage And Body Therapy	o	1	Davis CA
+Davis Massage and Bodywork	o	1	Chattanooga TN
+Davis Massage Center	o	1	Davis CA
+Davis Massage & Wellness	o	1	Burlington VT
+Davis Mattress & Bedding Store	o	1	Davis CA
+Davis McGraw	o	1	Louisville GA
+Davis-McGraw Fine Home Furniture	o	1	Louisville GA
+Davis Meat Co	g	1	Corinth MS
+Davis Mechanical	o	1	Braintree MA
+Davis Media	e	1	Duluth GA
+Davis Medical Electronics Inc	o	1	Vista CA
+Davis' Men's Store	o	1	Bossier City LA
+Davis Mercantile	o	1	Shipshewana IN
+Davis Metal Roofing & Supply	o	1	Harpersville AL
+Davis Middle School Stadium	e	1	Dublin OH
+Davis/Mikuce Brewhouse	d	1	Bonita Springs FL
+Davis Millenium Llc	d	1	Millcreek UT
+Davis & Miller Fireworks	o	1	Gunter TX
+Davis Minute Mart	o	1	Irvington AL
+Davis Mobile Diagnostics & Auto Repair Inc	o	1	Callahan FL
+Davis Mobile Estates	h	1	Davis CA
+Davis-Monthan AFB BX Foodcourt	d	1	Tucson AZ
+Davis-Monthan AFB HAWC	o	1	Tucson AZ
+Davis Monthan Agave Gulch FamCamp	h	1	Tucson AZ
+Davis Monthan Air Force Base Lodging	h	1	Tucson AZ
+Davis Monthan Barbershop	o	1	Tucson AZ
+Davis-Monthan Base Theater	e	1	Tucson AZ
+Davis-Monthan Commissary	g	1	Tucson AZ
+Davis Monthan Exchange	o	1	Tucson AZ
+Davis-Monthan Express	f	1	Tucson AZ
+Davis-Monthan Fitness Centers	o	1	Tucson AZ
+Davis Monthan Officers Club	d	1	Tucson AZ
+Davis-Monthan Outdoor Recreation	e	1	Tucson AZ
+Davis Monthan Shopette	f	1	Tucson AZ
+Davis-Monthan Thrift Shop	o	1	Tucson AZ
+Davis-Moore Auto Group	o	1	Wichita KS
+Davis-moore Chevrolet	o	1	Wichita KS
+Davis-Moore Collision Center	o	1	Wichita KS
+Davis-Moore Mazda	o	1	Wichita KS
+Davis-Moore Service	o	1	Wichita KS
+Davis-morris Investments, Llc	d	1	Marietta GA
+Davis Motor Car Co	o	1	Richmond VA
+Davis Motor Company	o	1	Durant OK
+Davis Motor Sales and Services	o	1	Hillsboro OH
+Davis Motors llc	o	1	Tupelo MS
+Davismotorsports Direct Inc	o	1	Santa Clara CA
+Davis Motorsports Of Delano	o	1	Delano MN
+Davis MotorSports of Reno	o	1	Reno NV
+Davis Moto Works	o	1	Soquel CA
+Davis Mountain Rock Shop	o	1	Fort Davis TX
+Davis Mountain RV Park	h	1	Fort Davis TX
+Davis Mountains Campground	h	1	Fort Davis TX
+Davis Mountains Inn B & B	h	1	Fort Davis TX
+Davis Mountains Inn Bed and Breakfast	h	1	Fort Davis TX
+Davis Mountains Nut Company	g	1	Fort Davis TX
+Davis Mountains Resort	h	1	Fort Davis TX
+Davis MTN Meats	g	1	Cave Spring GA
+Davis Muffler	o	1	Boonville MO
+Davis Muffler & Hitch Ctr	o	1	Davis CA
+Davis Museum	e	1	Wellesley MA
+Davis Music	e	1	Panama City FL
+Davis Musical Theatre Company (dmtc)	e	1	Davis CA
+Davis Music & Western Wear	o	1	Monticello KY
+Davis Myrtle	o	1	Westmoreland TN
+Davi's Nail	o	1	Manning SC
+Davis Nails & Spa	o	1	La Plata MD
+Davis Nathaniel Cabinet Company	o	1	Cookeville TN
+Davis Natives- by appointment only	o	1	Ashland VA
+Davis Naturally Pure Raw Honey	g	1	Rochester NY
+Davis Natural Produce	g	1	North Conway NH
+Davis Nissan of Jacksonville	o	1	Jacksonville FL
+Davis Noodle City	d	1	Davis CA
+Davis Nurseries	o	1	St Marys WV
+Davis Nursery	o	1	Summerdale AL
+Davis Nursery LLC	o	1	Edmeston NY
+Davis NW Smokehouse	d	1	Eugene OR
+Davis & Nygaard Enterprises	o	1	Pacific Grove CA
+Davis Off Road	o	1	North Chesterfield VA
+Davis Oil Co	f	1	Immokalee FL
+Davis Oil Company	o	1	Immokalee FL
+Davis Oil Company Dothan	o	1	Dothan AL
+Davis Oil, Inc	o	1	Grand Rapids MN
+Davison Ace Hardware	o	1	Davison MI
+Davison Appliances	o	1	Detroit MI
+Davison Area Historical Museum	e	1	Davison MI
+Davison Athletics Complex	e	1	Ruston LA
+Davison Automotive	o	1	Davison MI
+Davison Auto Parts	o	1	Detroit MI
+Davison Auto Repair	o	1	Westphalia Twp MI
+Davison Auto Repair & Tire	o	1	Davison MI
+Davison Auto Tech	o	1	Davison MI
+Davison AYSO Soccer Fields	e	1	Davison MI
+Davison Bb Family Restuarant Inc	d	1	Davison MI
+Davison Brew Works	d	1	Davison MI
+Davison Builders	o	1	Columbia MO
+Davison Card Cave	o	1	Davison MI
+Davison & Co Boutique	o	1	Wilburton OK
+Davison Coney Island	d	1	Oak Park MI
+Davison Construction	o	1	Midland TX
+Davison Cyclone Carwash	o	1	Davison MI
+Davison Dining Hall	d	1	Manchester NH
+Davison Drugs and Stationery	p	1	Colusa CA
+Davison Drug Store Inc	p	1	Davison MI
+Davison Eagles	d	1	Davison MI
+Davison Electrolysis Clinic	o	1	Davison MI
+Davison Enterprises	d	1	Kingsburg CA
+Davison Family Floors	o	1	Davison MI
+Davison Family Restaurant Inc	d	1	Davison MI
+Davison Farmers Market	g	1	Davison MI
+Davison Feed Supply	o	1	Mitchell SD
+Davison Fish & Seafood Market	d	1	Detroit MI
+Davison Hall	h	1	Troy NY
+Davison Hardwood Quality Specialist	o	1	Spencer IN
+Davison Holistic Therapies	o	1	Davison MI
+Davison Home At Heritage Square Park	e	1	Texas City TX
+Davison Home Bakery	d	1	Davison MI
+Davison Home Builders & Improvements	o	1	Greenfield TN
+The Davison Hotel	d	1	Davison MI
+Davison Landscaping and Construction	o	1	Chunchula AL
+Davison Liquor	o	1	Davison MI
+Davis On Main	o	1	Evansville IN
+Davison Meats	g	1	Tucson AZ
+Davis On Morton Bed & Breakfast	h	1	Denison TX
+Davison Motorsports	o	1	Holly MI
+Davison Motorsports and Automotive	o	1	Marion AR
+Davison Pharmacy	p	1	Davison MI
+Davison Road Glass Company	o	1	Flint MI
+Davison Road Inn	d	1	Lockport NY
+Davison Road Market	o	1	Flint MI
+Davison Robo Wash Inc	o	1	Davison MI
+Davison Ron Builders	o	1	Poplar Grove IL
+Davison's Butcher Supply	h	1	Commerce CA
+Davison's Greenhouse	o	1	Edmond OK
+Davison Snacks Outlet	g	1	Duncansville PA
+Davison's Nursery	o	1	Oklahoma City OK
+Davison's Roll Up	d	1	Gautier MS
+Davison's Steaks	d	1	Sanford NC
+Davison's TV & Electronics	o	1	Buffalo MO
+Davison Tint Co	o	1	Davison MI
+Davison Tires	o	1	Detroit MI
+Davison Vet Integrated Care	o	1	Davison MI
+Davison Winery Supplies	o	1	McMinnville OR
+Davis Optical & Family Eye Health Center	o	1	Kenmore WA
+Davis Orchard	o	1	Thompson MO
+Davis Organization	h	1	Dublin OH
+Davis Orton Gallery	e	1	Hudson NY
+Davisound	o	1	Accord NY
+Davis Outdoor Power Equipment	o	1	Dothan AL
+Davis Outdoor Powersports LLC	o	1	Dublin GA
+Davis Outdoor Solutions	o	1	Bloomington IN
+Davis Outlet	o	1	Aliceville AL
+Davis' Pad	d	1	Tallmadge OH
+Davis Paint and Collision Auto Center	o	1	Midwest City OK
+Davis Paint & Body Shop Inc	o	1	Columbia SC
+Davis Paint & Collision Auto Center	o	1	Oklahoma City OK
+Davis Pantry	g	1	Evanston IL
+Davis Park and Ride	t	1	Davis CA
+Davis Park Cafe	d	1	Fruit Heights UT
+Davis Park Golf Course	o	1	Kaysville UT
+Davis Park Harbor Store	g	1	Patchogue NY
+Davis Parlor	o	1	Jackson TN
+Davis Pastry	d	1	Anna IL
+Davis Paul K PAC	d	1	Winston-Salem NC
+Davis Paul Pipe & Supply	o	1	Abilene TX
+Davis PDR	o	1	House Springs MO
+Davis Performance	o	1	Council Bluffs IA
+Davis Performing Arts Center	e	1	Washington DC
+Davis Pet Grooming	o	1	Placerville CA
+Davis Pet Hospital	o	1	Collinsville IL
+Davis Pet Hotel & Spa	o	1	Pensacola FL
+Davis Pet Products	o	1	Perris CA
+DavisPhone	o	1	Hempstead NY
+Davisphones westbury	o	1	Westbury NY
+Davis Piano Service	o	1	Renton WA
+Davis' Place	d	1	Huntington WV
+The Davis Plantation	h	1	Jacksonville FL
+Davis Plant Farm	o	1	New Summerfield TX
+Davis Plastering	o	1	Idaho Falls ID
+Davis Plaza Market	g	1	San Leandro CA
+Davis Plumbing	o	1	Jonesborough TN
+Davis Plumbing And Heating	o	1	Perris CA
+Davis Porch & Patio	o	1	Weatherford TX
+Davis Porch Swings	o	1	Green Twp PA
+davis powersports	o	1	Cherokee IA
+Davis Powersports Inc	o	1	Wilkes-Barre PA
+Davis Power Wash	o	1	Greensboro NC
+Davis Precision Gunsmithing	o	1	Manns Choice PA
+Davis Pre-Owned Auto Outlet	o	1	Gainesville FL
+Davis Processing	g	1	St Johns MI
+Davis Properties	o	1	Lonoke AR
+Davis' Pub	d	1	Annapolis MD
+Davis Public Safety	o	1	Burlington NC
+Davis Publishing Company	o	1	Appomattox VA
+Davis Pump & Electric Motors Inc	o	1	Sunnyside WA
+Davis Quick Stop	f	1	North Richland Hills TX
+Davis Racing	o	1	Senoia GA
+Davis Radiator	o	1	Uhrichsville OH
+Davis Ranch L.L.C	g	1	Sloughhouse CA
+Davis Ranch Steak House	d	1	Hardinsburg IN
+Davis Rc Hobbies	o	1	Altoona PA
+Davis-Reid Alumni Gym	e	1	Georgetown KY
+Davis Relacing	o	1	Warrenton GA
+Davis Residential Contractor	o	1	Olive Branch MS
+Davis Restaurant	d	1	Sweetwater TN
+The Davis Restaurant Group, Inc	d	1	Gastonia NC
+Davis Restaurant Group Lp	d	1	Shavertown PA
+Davi's Restaurant & Ice Cream	d	1	Roselle IL
+Davis Road Flowers and Veggies, Groton NY	g	1	Groton NY
+Davis Roadside Park	h	1	Breaux Bridge LA
+Davis Robert & Son	o	1	Milford IL
+Davis Rock and Sand	o	1	Cordele GA
+Davis-rod Llc.dba Taco Casa	d	1	Fort Worth TX
+Davis Roy E	d	1	Poquoson VA
+Davis RV Park	h	1	Stamford TX
+Davis Safety Supply	o	1	Kansas City MO
+Davis Saiz Salon	o	1	Oakland CA
+Davis Sales Co	o	1	Baton Rouge LA
+Davis Sales Group	o	1	Cleveland OH
+Davis Sales & Service Inc	o	1	Madelia MN
+Davis Salon Collective	o	1	Tulsa OK
+Davis Salsbury Floorcovering	o	1	Dodge City KS
+Davis Salvage	o	1	Cleveland OH
+Davis Salvage & Auto Parts	o	1	Corbin KY
+Davis Salvage Co	o	1	Corbin KY
+Davis Sanderson	f	1	Sanderson FL
+Davis Sand & Gravel	o	1	Sequim WA
+Davis Sandra Kazery Asid	o	1	Jackson MS
+Davis & Sawin Florist	o	1	West Roxbury MA
+Davis's Big Belly Deli	d	1	Davis WV
+Davis's Castle of Beauty	o	1	Mullins SC
+Davis School of Dance & Gymnastics Inc	o	1	Augusta KS
+Davis's Convenience Store	o	1	Scranton SC
+Daviss County Fish and Game Club	h	1	Lewisport KY
+Daviss Donuts & Deli	d	1	Nederland TX
+Davis Seafood Inc	g	1	Sneads Ferry NC
+Davis Seafood Market	d	1	Longs SC
+Davis Seat Covers	o	1	Jacksonville FL
+DaVisse Micro Art	o	1	Melbourne FL
+DaVisse Micro Art PMU / Rhonda Winters	o	1	Melbourne FL
+Davis Service and Towing Center	o	1	Clintwood VA
+Davis Service Station	f	1	Campbell MO
+Davis's Farm Market	d	1	Pavilion NY
+Davis Shoemaker Enterprises	d	1	Clinton MO
+Davis Shoe Repair	o	1	Thomasville GA
+Davis Shoe Shop	o	1	Davis CA
+Davis Shoe Stores Inc	o	1	Chicago IL
+Davis Shooting Sports	o	1	Goshen NY
+Davis Shore Provisions	o	1	Davis NC
+Davis Shores Car Wash	o	1	St Augustine FL
+Davis Signs & Designs	o	1	Cordova IL
+Davis Silver Co	o	1	Hanson MA
+Davis Sit-N-Sleep	o	1	Purcell OK
+Davis Sit N Sleep Tn	o	1	Gallatin TN
+Davis Small Animal Hospital	o	1	Davis CA
+Davis Small Engine Repair	o	1	Burkburnett TX
+Davis's Mobile Detailing	o	1	Folsom CA
+Davis Smog	o	1	Davis CA
+Davis Smog & Test Only	o	1	Azusa CA
+Davis Snack Barn	d	1	Hazlehurst GA
+Davi’s Snacks 2	d	1	El Paso TX
+Davis Snack Shack LLC	d	1	Shelby MS
+Davis Sod Inc	o	1	Malad City ID
+Davis Solutions	o	1	Spartanburg SC
+Davisson Furniture Center	o	1	Seward NE
+Davis & Son Rolling Ridge Angus	g	1	Reidsville NC
+Davis & Sons Body Shop	o	1	Bowling Green KY
+Davis & Son's Fender Fixer Body Shop	o	1	Baton Rouge LA
+Davis & Sons Grocery	g	1	Holly Springs MS
+Davis & Sons Guitar Shop	o	1	Camden SC
+Davis & Sons Hatting Co	o	1	Stanley NM
+Davis & Sons Men's Shoes and Apparel	o	1	West Plains MO
+Davis & Sons Pit BBQ	d	1	Kenai AK
+Davis Spa	o	1	Somerville MA
+Davis Specialty Products	o	1	Taylorsville NC
+Davis Speed Center	o	1	Crystal Lake IL
+Davis Speed Shop	o	1	Sallisaw OK
+Davis Sport Shop	o	1	Sloatsburg NY
+Davis Sports & Outdoors	o	1	Picayune MS
+Davis Sq Electrology & Laser Specialists	o	1	Somerville MA
+Davis Squared	o	1	Somerville MA
+Davis Square Farmers Market	g	1	Somerville MA
+Davis Square Hand Crafted Donuts & Bagels	d	1	Somerville MA
+Davis Square Inn	h	1	Somerville MA
+Davis Square Nails & Spa	o	1	Somerville MA
+Davis Square Pizza	d	1	Somerville MA
+Davis Square Smoke Shop	d	1	Somerville MA
+Davis Square Theater	e	1	Somerville MA
+Davis & Starkman Fine Jewelers	o	1	Phoenix AZ
+Davis Station Country Store	f	1	Manning SC
+Davis station (CTA)	t	1	Evanston IL
+Davis Stationery	o	1	Hoboken NJ
+Davis Station - Truck and Car Wash	o	1	Dunseith ND
+Davis Steak And Ale	d	1	Menasha WI
+Davis Stone, Inc	o	1	Escondido CA
+Davis Stone Works & Landscaping	o	1	Poultney VT
+Davis Stream Tree Farm	o	1	Washington ME
+Davis Street Antiques	o	1	Monroe GA
+Davis Street at Hermann Park	d	1	Houston TX
+Davis Street Automotive	o	1	Oakville CT
+Davis Street Auto Wash	o	1	Monona IA
+Davis Street Collective	d	1	Hamilton MO
+Davis Street Espresso	d	1	Dallas TX
+Davis Street Fishmarket	g	1	Schaumburg IL
+Davis Street Market Deli	d	1	St Louis MO
+Davis Street Mercantile	o	1	Dallas TX
+Davis Street Package Store	o	1	Oakville CT
+Davis Street Pier Seafood	d	1	Culpeper VA
+Davis Street Salon	o	1	Hamilton MO
+Davis Street Tavern	d	1	Portland OR
+Davis Strength and Conditioning	o	1	Davis CA
+Davis St Salon	o	1	Portland OR
+Davis St Shoe & Luggage Repair	o	1	Evanston IL
+Davis Studio	o	1	Knoxville TN
+Davis's Unique Salon	o	1	Anderson IN
+Davis Supply	o	1	Lee's Summit MO
+Davis Surgical Associates	o	1	Layton UT
+Davis Surgical Supply	o	1	Ridgewood NJ
+Davis Sushi Buffet Japanese Restaurant	d	1	Davis CA
+Davis Sushi & Fusion	d	1	Davis CA
+Davis Swim and Fitness	o	1	Davis CA
+Davi's Tacos	d	1	Austin TX
+Davis & Taft	o	1	Montecito CA
+Davis Taqueria	d	1	Mesquite TX
+Davis Taxidermy Williamsburg Ohio	o	1	Williamsburg OH
+The Davis Team	o	1	Imperial MO
+Davistech Inc	o	1	Aurora IL
+Davis Technologies Llc	o	1	Weaverville NC
+Davis Tent & Awning	o	1	Denver CO
+Davis Terrie	o	1	Vergennes VT
+Davister's Bar and Restaurant	d	1	Luxemburg WI
+Davis Theater	e	1	Chicago IL
+Davis Theaters	e	1	Dothan AL
+Davis Theatre	e	1	Higginsville MO
+Davis Theatre at Cabarrus Arts Council	e	1	Concord NC
+Davis Theatre for the Performing Arts	e	1	Montgomery AL
+Davis The Barber	o	1	Tampa FL
+Davis Therapeutic Massage	o	1	Denver CO
+Davis Thrift Store	o	1	Nokomis FL
+Davis Thrift Warehouse	o	1	Venice FL
+Davis Tile & Marble, Inc	o	1	Kailua Kona HI
+Davis Timber Llc	o	1	Knoxville TN
+Davis Tire And Auto	o	1	Dothan AL
+Davis Tire and Auto Center	o	1	Lakeport CA
+Davis Tire and Automotive	o	1	Liberty Hill TX
+Davis Tire and More	o	1	Red Banks MS
+Davis Tire & Automotive	o	1	Austin TX
+Davis Tire & Auto Of Alexander City	o	1	Alexander City AL
+Davis Tire & Auto of Opelika	o	1	Opelika AL
+Davis Tire & Auto of Phenix City	o	1	Phenix City AL
+Davis Tire & Auto of Taft	o	1	Taft TN
+Davis Tire & Auto of Talladega	o	1	Talladega AL
+Davis Tire Company	o	1	Rincon GA
+Davis Tire & Exhaust	o	1	North Branch MI
+Davis Tire & Fleet Services	o	1	Jacksonville FL
+Davis Tire Inc	o	1	Hawley MN
+Davis Tire Pros	o	1	Davis CA
+Davis Tires	o	1	Scranton PA
+Davis Tire Sales	o	1	Roberta GA
+Davis Tires & Mufflers	o	1	Oak Hill WV
+Davis T L C Detailing	o	1	Tempe AZ
+Daviston Country Store	f	1	Daviston AL
+Davis Tours	v	1	Hendersonville NC
+Davis Towing & Tire	o	1	Spiceland IN
+Davis Town & Country Salon	o	1	Whitakers NC
+Davis towne Crossing	o	1	North Richland Hills TX
+Davistown Museum	e	1	Liberty ME
+Davis Toyota	o	1	Davis CA
+Davis Toyota of Orangeburg	o	1	Orangeburg SC
+Davis Tractor and Equipment	o	1	Warren AR
+Davis Tractor Parts	o	1	Andalusia AL
+Davis Trade and Commodities	g	1	Los Angeles CA
+Davis Trailer and Truck Equipment	o	1	Little Rock AR
+Davis Trailer Sales	o	1	Arnold MO
+Davis Trailers Inc	o	1	Waynesville NC
+Davis Trailer World LLC	o	1	Caledonia NY
+Davis Transmission	o	1	South St Paul MN
+Davis Transmission and Auto Service Center	o	1	Jessup PA
+Davis: Transmission Auto Repair	o	1	Norwood Young America MN
+Davis Travel	v	1	Woodland CA
+Davis Travelaires	v	1	Davis CA
+Davis Tree and Lawn Care	o	1	Point Pleasant WV
+Davis Tree Care	o	1	Factoryville PA
+Davis Tree Experts	o	1	Vidor TX
+Davis Tree Farm & Nursery	o	1	Valley City OH
+Davis Trim Shop	o	1	Hickory NC
+Davis Trophies and Sportswear	o	1	Westtown Twp PA
+Davis Truck & Auto Repair	o	1	Chateaugay NY
+Davis Trucking	o	1	Lancaster OH
+Davis Trucking Inc	o	1	Sugar Grove OH
+Davis Trucking Service	o	1	Philadelphia PA
+Davis Truck Painting	o	1	West Sacramento CA
+Davis Trucks Services	o	1	Greensboro NC
+Davis Truck Stop Stoney Creek	f	1	Stony Creek VA
+Davis Truck & Tractor Co., Inc	o	1	Meridian MS
+Davis True Value	o	1	Canton NC
+Davis True Value Hardware & Lbr	o	1	Lockney TX
+Davis True Value Hardware & Lumber	o	1	Lockney TX
+Davis True Value Hardware & V&S Store	o	1	Cedar Crest NM
+Davistudio	o	1	Austerlitz NY
+Davis TV Repair	o	1	Mesa AZ
+Davis Unique Hair Designs	o	1	Goldsboro NC
+Davis Used Cars & Parts Inc	o	1	Eagle Pass TX
+Davis Valley Distillery	d	1	Rural Retreat VA
+Davis Valley Farm	g	1	Bliss NY
+Davis Valley Winery	d	1	Rural Retreat VA
+Davis Varsity Theatre	e	1	Davis CA
+Davis Veterinarian Services	o	1	Dardanelle AR
+Davis Veterinary Hospital	o	1	Hattiesburg MS
+Davisville Barber Shop	o	1	Warminster PA
+Davisville Flea Market	o	1	Warner NH
+Davisville Historical Society	e	1	Davisville MO
+Davisville Korner Kwck St	f	1	Walnut Hill FL
+Davisville Travel	v	1	Davis CA
+Davis Vinyl Signs & Decals	o	1	Newport PA
+Davis Wade Stadium	e	1	Mississippi State MS
+Davis Ward Sod	o	1	Bogart GA
+Davis Watersports	o	1	Richmond VA
+The Davis Way	o	1	Newport News VA
+Davis Wayne's	d	1	Ooltewah TN
+Davis Wellbeing Spa LLC	o	1	Richmond VA
+Davis Well Company	o	1	Seale AL
+Davis Wellness Group	g	1	Sun City Center FL
+Davis Wheelworks	o	1	Davis CA
+The Davis Whitehall Co	o	1	Colorado Springs CO
+Davis White Salon	o	1	Gulf Shores AL
+Davis Wholesale	o	1	Oxford NC
+Davis Wholesale Electric	o	1	North Hollywood CA
+Davis Wholesale Florist Inc	o	1	Macon GA
+Davis Wholesale Tire Co	o	1	Kinston NC
+Davis Window Tinting	o	1	Walnut Hill IL
+Davis Windshield Repair	o	1	El Dorado AR
+Davis Wine Bar	d	1	Davis CA
+Davis Wood Floors	o	1	Springfield IL
+Davisburg Antique Festival	o	1	
+Davis Flats In Stonyford	h	1	
+Davis Island Cabins	h	1	
+Davis Stadium	e	1	
+Davis Tire Florida Keys	o	1	

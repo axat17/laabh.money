@@ -1,0 +1,553 @@
+El Jimador	d	27	Denison IA;Jefferson City MO;Sussex WI
+El Jacalito	d	23	Bandera TX;Austin TX;Sterling IL
+El Jalapeno	d	22	Houston TX;Los Angeles CA;Milwaukee WI
+El Jalisco	d	16	McAlester OK;Bainbridge GA;Simpsonville SC
+El Jefe	d	13	Los Angeles CA;Freeport ME;Norcross GA
+El Jardin	d	13	Chicago IL;Harlingen TX;Twain Harte CA
+El Jaripeo	d	13	West Valley City UT;Charlottesville VA;Warrenton VA
+El Jimador Mexican Restaurant	d	13	Farmington NY;St Robert MO;Knightdale NC
+El Jinete Mexican Restaurant	d	13	Cincinnati OH;Anacortes WA;Clarkesville GA
+El Jalisciense	d	10	Wheat Ridge CO;Kapolei HI;Waipahu HI
+El Jimador Mexican Grill	d	10	Madisonville TN;Cypress TX;Smithville TN
+El Jinete	d	9	Cincinnati OH;Jefferson GA;Saint George UT
+El Jardin Mexican Restaurant	d	8	Fallbrook CA;Washington DC;Kingston Springs TN
+El Jaliciense	d	7	Stockton CA;Shelley ID;Talent OR
+El Jalisco Mexican Restaurant	d	7	San Antonio TX;Stillwater OK;Johnstown PA
+El Jarrito	d	7	West Monroe LA;Columbia MO;Farmerville LA
+El Jardin Restaurant	d	6	Cape Coral FL;Passaic NJ;Santa Cruz CA
+El Jarochito	d	6	Bonne Terre MO;Forest Hill LA;Amarillo TX
+El Jarocho	d	6	Charlotte NC;Jamestown NY;Redwood City CA
+El Jarrito Mexican Grill	d	6	Arcadia LA;Magnolia TX;Ruston LA
+El Jibarito	d	6	Chicago IL;Syracuse NY;Kissimmee FL
+El Jacal	d	4	Belleville IL;Tellico Plains TN;Terrell TX
+El Jacalito Restaurant	d	5	Lamont CA;San Antonio TX;El Paso TX
+El Jefe Mexican Grill	d	5	Poughkeepsie NY;Long Beach CA;Lexington KY
+El Jefe Taqueria	d	5	Marietta GA;Lynchburg VA;Kansas City KS
+El Jacal Mexican Grill	d	4	Fort Morgan CO;Sterling CO;Brush CO
+El Jalapeno Mexican Restaurant	d	4	Harrisonburg VA;Imperial NE;Indianapolis IN
+El Jalapeño Taqueria	d	4	Lawndale CA;Alma GA;New York NY
+El Jaripeo Tacos	d	4	West Valley City UT;Rio Grande City TX;Salt Lake City UT
+El Jefe Tire Shop	o	4	Hesperia CA;Tulsa OK;Colorado Springs CO
+El Jibarito Restaurant	d	4	South St Paul MN;Rochester NY;Fall River MA
+El Jakalito	d	2	Denver CO;El Monte CA
+El Jakalito	o	1	Aurora CO
+El Jalapeno Mexican Grill	d	3	Ladson SC;Yorktown NY;Summerville SC
+El Jalapeno Restaurant	d	3	Socorro TX;Baytown TX;Lamesa TX
+El Jalapenos	d	3	Barberton OH;Bandon OR;Cleveland OH
+El Jarocho Mexican Grill	d	3	Warner OK;Brevard NC;Tifton GA
+El Jefe's Taqueria	d	3	Cambridge MA;Bethlehem PA;Boston MA
+El Jerezano	d	2	Belvidere IL;Chicago IL
+El Jerezano	o	1	Franklin Park IL
+El Jimador Restaurant	d	3	Carlsbad NM;Humble TX;Albuquerque NM
+El Jacalito Grill	d	2	Big Bear Lake CA;Lubbock TX
+El Jacalito Mexican Food	d	2	Riverbank CA;Manteca CA
+El Jacalito Mexican Restaurant	d	2	Everett WA;Carlisle KY
+El Jacal Mexican Restaurant	d	2	Centerville TX;Phoenix AZ
+El Jaguar	d	2	Houston TX;Eugene OR
+El Jakalito Market	g	2	Aurora CO;Denver CO
+El Jalapeño Feliz	d	2	Oakland Park FL;Pompano Beach FL
+El Jalapeno Grill	d	2	Collinsville OK;Dinuba CA
+El Jalapeno Market	d	1	Richfield MN
+El Jalapeno Market	g	1	Pierson FL
+El Jalepeno	d	2	San Saba TX;Brazoria TX
+El Jaliciense | Mexican	d	2	Aberdeen ID;St Anthony ID
+El Jaliciense Mexican Restaurant	d	2	Nashville TN;Kemmerer WY
+El Jaliscience	d	2	Nacogdoches TX;Bell Gardens CA
+El Jalisciense Mexican Restaurant	d	2	Warner Robins GA;Deer Park TX
+El Jalisco Bar and Grill	d	2	Pawhuska OK;Big Spring TX
+El Jalisco Mexican Grill	d	2	Beverly MA;Eufaula AL
+El Jalisco Restaurant	d	2	Wichita KS;La Puente CA
+El Jalisiense	d	2	Alice TX;Perry GA
+El Jardin Cafe	d	2	Chicago IL;Dallas TX
+El Jardin Del Tiempo	o	2	Atlantic City NJ;Linwood NJ
+El Jaripeo - Taco Truck	d	2	West Jordan UT;Salt Lake City UT
+El Jaripero Western Wear	o	2	Houston TX;Tomball TX
+El Jarocho Mexican Restaurant	d	2	Astoria OR;Warner OK
+El Jarro	d	2	Casper WY;Dubois WY
+El Jazmin	d	1	Othello WA
+El Jazmin	g	1	Connell WA
+El Jefazo Mexican Grill	d	2	Burley ID;Oakley ID
+El Jefe Barbershop	o	2	Mission TX;Mesa AZ
+El Jefe Birria & Tacos	d	2	Vancouver WA;Gresham OR
+El Jefe Cafe	d	2	San Clemente CA;Tampa FL
+El Jefe Food Truck	d	2	Wilkes-Barre PA;Brooklyn NY
+El jefe latín food	d	2	Baltimore MD;Windsor Mill MD
+El Jefe Luchador	d	2	Boca Raton FL;Deerfield Beach FL
+El Jefe Mexican Restaurant	d	2	San Marcos TX;Rowlett TX
+El Jefe Restaurant	d	2	Pahrump NV;Brownsville TX
+El Jefes Cafe	d	2	Tampa FL;Carrollton TX
+El Jefe Tacos	d	2	Mesa AZ;Tempe AZ
+El Jefe Tacos And Burritos	d	2	Arvada CO;Pueblo CO
+El Jefe Tires	o	2	North Las Vegas NV;Wendover UT
+El jefe western wear	o	2	Lombard IL;Green Bay WI
+El Jimador Mexican Cuisine	d	2	Hammond LA;Crown Point IN
+El Jimador Mexican Grill and Bar	d	2	Huffman TX;Las Vegas NV
+El Jimador Mexican Restaurante	d	2	Lexington SC;Columbia SC
+El Jinete Mexican Grill	d	2	Hurricane UT;Powhatan VA
+El Jabali Bar	d	1	Chicago IL
+El Jabolin	d	1	Indianapolis IN
+El Jacalico	d	1	Quitman MS
+El Jacalito # 3	d	1	Arlington TX
+El Jacalito Beach Villa	h	1	Carpinteria CA
+El Jacalito Convenience Store	o	1	Cactus TX
+El Jacalito Elotes Mexicanos	d	1	San Antonio TX
+El Jacalito Feed Store	o	1	Houston TX
+El Jacalito Mexican Food Restaurant	d	1	Big Bear Lake CA
+El Jacalito Oaxaqueño	d	1	Los Angeles CA
+El Jacalito's	d	1	Bakersfield CA
+El Jacal Restaurant	d	1	Baldwin Park CA
+El Jacal Sterling	d	1	Sterling CO
+Eljae's Unisex Salon	o	1	Bronx NY
+El Jaguar Cafe & Grill	d	1	Bakersfield CA
+El Jaguar Mexican Restaurant	d	1	Auburn AL
+El Jaguar Restaurant & Bar	d	1	Brooklyn NY
+El jaguar restaurant, mariscos & bar	d	1	Baytown TX
+El Jaguar Tires & Wheels	o	1	San Antonio TX
+El Jaibo	d	1	Winchester KY
+El Jaibo Seafood & Grill	d	1	Pflugerville TX
+El Jaibo Taco Truck	d	1	Lexington KY
+El Jaivo	g	1	Senath MO
+El Jalao	d	1	Santa Ana CA
+El JalapeÃ±o Mexican Restaurant	d	1	Greenville MI
+El Jalapeno Bar and Grill	d	1	Anderson SC
+El jalapeño bronx	d	1	Bronx NY
+El Jalapeno Cafe	d	1	Amarillo TX
+El Jalapeno Charro	d	1	New Windsor NY
+El Jalapeño Cocina Mexicana	d	1	Tucson AZ
+El jalapeño deli	g	1	Bronx NY
+El Jalapeño Eastdale	d	1	Poughkeepsie NY
+El Jalapeño Feliz 2	d	1	Silver Spring MD
+El JALAPEÑO FELIZ / Pupuseria Y Taqueria El Buen Gusto	d	1	Silver Spring MD
+El Jalapeno Grocery Store	g	1	Ambler PA
+El Jalapeno II	d	1	Youngstown OH
+El Jalapeno Loco	d	1	Houston TX
+El Jalapeno Mart	o	1	Mesquite TX
+El Jalapeno Meat Market	g	1	Pasadena TX
+El Jalapeno Meat Produce	g	1	Lafayette LA
+El Jalapeno Mexican Bar and Grill	d	1	Mobile AL
+El Jalapeno Mexican Cafe	d	1	Humble TX
+El Jalapeño Mexican Market	d	1	Melvindale MI
+El Jalapeño Mexican Restaurant & Taqueria	d	1	Allen Park MI
+El Jalapeno Mexican Store and Grill	d	1	Clarion IA
+El Jalapeño Restaurant Bar	d	1	Corpus Christi TX
+El Jalapeno Restaurant Corp	d	1	Hemet CA
+El Jalapeno Rojo	d	1	San Jose CA
+El Jalapeno's Market	g	1	Wilmington CA
+El jalapeno's Mexican food	d	1	Santa Ana CA
+El Jalapenos Mexican Grill	d	1	Grand Island NE
+El Jalapeno Tacos	d	1	Kingfisher OK
+El jalapeño Tacos & Beer	d	1	Yakima WA
+El Jalapeño Taco Shop	d	1	San Diego CA
+El Jaleo De La Ocho	d	1	Miami FL
+El Jalicience Mexican Restaurant	d	1	Lawton OK
+El Jaliciense Meat Market & Taquería	g	1	Stockton CA
+El jaliciense Mexicano restautant	d	1	Joliet IL
+El Jaliciense of Wyoming	d	1	Kemmerer WY
+El Jaliciense Restaurant	d	1	Lowell AR
+El Jaliciense Western Wear	o	1	Dodge City KS
+El Jaliscience III	d	1	Watsonville CA
+El Jaliscience Mexican Grill	d	1	Arbuckle CA
+El Jaliscience Restaurant	d	1	Woodland CA
+El Jalisciense 2	d	1	Wahiawa HI
+El Jalisciense Auto Sales	o	1	Milwaukee WI
+El Jalisciense Bar & Grill	d	1	Corpus Christi TX
+El Jalisciense Taco Shop	d	1	Whitehouse TX
+El Jalisciense Tacos & More	d	1	Corpus Christi TX
+El Jalisciense taco truck	d	1	Fresno CA
+El Jalisco 2	d	1	Portland OR
+El Jalisco Apalachee Parkway Mexican Restaurant	d	1	Tallahassee FL
+El Jalisco Authentic Mexican Food	d	1	Chambersburg PA
+El Jalisco Bakery Inc	d	1	Reno NV
+El Jalisco Bar & grill 5	d	1	Seguin TX
+El Jalisco Blountstown Mexican Restaurant	d	1	Blountstown FL
+El Jalisco Cafe	d	1	La Puente CA
+El Jalisco Capital Circle	d	1	Tallahassee FL
+El Jalisco Crawfordville Mexican Restaurant	d	1	Crawfordville FL
+El Jalisco Destin Mexican Restaurant	d	1	Destin FL
+El Jalisco Eastpoint Mexican Restaurant	d	1	Eastpoint FL
+El Jalisco Englewood Mexican Restaurant	d	1	Englewood FL
+El jalisco food truck	d	1	New Braunfels TX
+El Jalisco Grill	d	1	Corpus Christi TX
+El Jalisco Grill and Bar	d	1	Mora MN
+El Jalisco Grill and Cantina	d	1	San Antonio TX
+El Jalisco Havana	d	1	Havana FL
+El Jalisco Herrin	d	1	Herrin IL
+El Jalisco Johnston City	d	1	Johnston City IL
+El Jalisco Kerry Forest Mexican Restaurant	d	1	Tallahassee FL
+El Jalisco Lindo Grill	d	1	San Antonio TX
+El Jalisco Lynn Haven Mexican Restaurant	d	1	Lynn Haven FL
+El Jalisco McDonough Mexican Restaurant	d	1	McDonough GA
+El Jalisco | Mexican	d	1	Murphysboro IL
+El Jalisco Mexican Food Store	d	1	Reading PA
+El Jalisco Mexican Grill 2 in Abbeville	d	1	Abbeville AL
+El Jalisco Mexican Grill Somerville	d	1	Somerville MA
+El Jalisco Mexican Restaurant # 3 (Spring Branch)	d	1	Spring Branch TX
+El Jalisco Mexico Restaurant	d	1	Apalachicola FL
+El Jalisco Milton Mexican Restaurant	d	1	Milton FL
+El Jalisco Monroe Mexican Restaurant	d	1	Tallahassee FL
+El Jalisco Montgomery	d	1	Montgomery AL
+El Jalisco Monticello	d	1	Monticello FL
+El Jalisco Navarre Mexican Restaurant	d	1	Navarre FL
+El Jalisco Panama City Mexican Restaurant	d	1	Panama City FL
+El Jalisco Restaurant And Bar	d	1	Haverstraw NY
+El Jaliscos	d	1	Bastrop TX
+El Jalisco Seminole Mexican Restaurant	d	1	Seminole FL
+El Jalisco Southwood Mexican Restaurant	d	1	Tallahassee FL
+El Jalisco Taqueria	d	1	Tallahassee FL
+El Jalisco Thomasville Mexican Restaurant	d	1	Thomasville GA
+El Jalisco Valleydale	d	1	Indian Springs Village AL
+El Jalisco Wewahitchka	d	1	Wewahitchka FL
+El Jalisience Taco Truck	d	1	Aurora OR
+El Jalisquillo	d	1	North Las Vegas NV
+El Jalisquillo Autos	o	1	Concord NC
+El Jalon Towing	o	1	Berwyn IL
+El Jalpenos Mexican Restaurant	d	1	Warner Robins GA
+El Jalscience	d	1	Delta UT
+El Jalsciens Taco Truck	d	1	Marysville CA
+Eljan Enterprises LLC	o	1	Folsom CA
+El Japo's Mexican Grill	d	1	Orange CA
+El Jarabe Tapito	d	1	Van Buren AR
+El Jaral Mexican Restaurant	d	1	San Antonio TX
+El Jardín Azuayo	d	1	New York NY
+El Jardin Bakery	d	1	Hialeah Gardens FL
+El Jardin by RH	h	1	Miami FL
+El Jardin By Terapia	d	1	Miami FL
+El Jardin Courtyard	o	1	Ventura CA
+El Jardin Del Abuelo Mexican Restaurant	d	1	McAllen TX
+El Jardin De las Aves	d	1	Jackson MS
+El Jardin De Las Rosas	d	1	Houston TX
+El Jardín De La Tia	d	1	San Jose CA
+El Jardin Del Eden	o	1	Indianapolis IN
+El Jardin De Los Cerezos	o	1	Green Valley AZ
+El Jardin De Los Sabores	d	1	Miami FL
+El Jardín De Los Sueños Cafe	d	1	Richmond CA
+El Jardin de olivia	g	1	El Paso TX
+El Jardin de Talavera Pottery	o	1	Commerce CA
+El Jardin Flower & Garden Room	o	1	Lancaster PA
+El Jardin Inn	h	1	Miami FL
+El Jardin in San Juan Bautista	d	1	San Juan Bautista CA
+El Jardin Latino Market	d	1	Richmond VA
+El Jardin Mexican Cafe	d	1	Galveston TX
+El Jardin Mexican Cuisine	d	1	San Diego CA
+El jardin mexican food	d	1	New Braunfels TX
+El Jardín Mexican Restaurant #3	d	1	Lewisburg TN
+El Jardin Mexican & Vegan Cuisine	d	1	San Diego CA
+El Jardin Middle Eastern Cuisine	d	1	North Bergen NJ
+El Jardin Norte	d	1	Glenview IL
+El Jardin Pavillion	d	1	Brownsville TX
+El Jardin Pharmacy	p	1	Hialeah FL
+El Jardin Phoenix	d	1	Phoenix AZ
+El jardin reception	e	1	Magnolia TX
+El Jardin Restaurant and Bakery	d	1	Boston MA
+El Jardin Studio	o	1	Redmond WA
+El Jardin Superette	o	1	Brownsville TX
+El Jardin Supermarket	g	1	Hialeah Gardens FL
+El Jardin Taqueria	d	1	Walnut Creek CA
+El Jardin Tequila Bar	d	1	San Jose CA
+El Jardin The Vegan Paradise	d	1	San Diego CA
+El Jardin Tropical	o	1	National City CA
+EL Jaripeo 1	d	1	Indianapolis IN
+El Jaripeo 2	d	1	West Valley City UT
+El Jaripeo 2 Mexican Restaurant	d	1	Lebanon IN
+eljaripeo3	d	1	West Valley City UT
+El Jaripeo 8 Street Food	d	1	Bountiful UT
+El Jaripeo Allegan Mexican Restaurant	d	1	Allegan MI
+El Jaripeo Bar and Restaurant 2	d	1	Dover OH
+El Jaripeo bar restaurant 3, Sugarcreek	d	1	Sugarcreek OH
+El Jaripeo Grill	d	1	Salt Lake City UT
+El Jaripeo Menasha	d	1	Menasha WI
+El Jaripeo Mexican Restaurant	d	1	Brooklyn NY
+El Jaripeo Mexican Restaurant-little Chute	d	1	Little Chute WI
+El Jaripeo of Culpeper	d	1	Culpeper VA
+El Jaripeo Restaurant & Sports Bar	d	1	Aurora CO
+El Jarochito Mexican Restaurant	d	1	Park Hills MO
+El Jarochito Pool Rental	o	1	Houston TX
+El Jarochito Truck	d	1	San Carlos CA
+El Jarocho Al Pastor	d	1	Charlotte NC
+El Jarocho Bakery of SWFL	d	1	Fort Myers FL
+El Jarocho Bar & Grill	d	1	Fairbury IL
+El Jarocho Express	d	1	Nashville TN
+El Jarocho Express Pollos y Costillas Asadas Al Carbon	d	1	Orangeburg SC
+El Jarocho II Mexican Restaurant and Bar	d	1	New Hartford NY
+El jarocho mariscos	d	1	Hidalgo TX
+El Jarocho Mexican Food	d	1	Springfield MO
+EL Jarocho Mexican Grill 2	d	1	Tifton GA
+El Jarocho Mexican Restaurant and Bar	d	1	Rome NY
+El Jarocho Mexican Restaurant Inc	d	1	Statesville NC
+El Jarocho Mexican Store and Taqueria	d	1	Manchester MO
+El JAROCHO MINI MART & GRILL	o	1	Haw River NC
+El Jarocho Restaurant	d	1	Dover NJ
+El Jarocho Restaurant & Mariscos	d	1	Dalton GA
+El Jarocho Seafood	d	1	Ventura CA
+El Jarocho Tacos	d	1	Washington DC
+El Jarocho Taco Stand	d	1	Pasadena CA
+El Jarocho Tienda and Taqueria	d	1	Maryland Heights MO
+El Jarocho Veracruzano	d	1	San Antonio TX
+El Jarrito Cocina Y Cantina	d	1	New Braunfels TX
+El Jarrito - Fresh Mex	d	1	Ruston LA
+El Jarrito Mexican Crafts	o	1	Mebane NC
+El Jarrito Mexican Restaurant	d	1	Clackamas OR
+El Jarrito Snack	d	1	Olathe KS
+El Jarro Azul	d	1	Eugene OR
+El Jarro Bar	d	1	Lawrence MA
+El Jarro De Arturo	d	1	San Antonio TX
+El Jarro Mexican Cafe	d	1	Lafayette CA
+El Jarro | Mexican Restaurant	d	1	Ojai CA
+El Jarro Mexican Restaurant Wauseon Ohio	d	1	Wauseon OH
+El Jasho Motors	o	1	Grand Prairie TX
+El Jasmin Mexican Distributor	d	1	Othello WA
+El Jato Lonchera mariscos	d	1	East Los Angeles CA
+El Javis Concord	d	1	Concord CA
+Eljawa Campground and Cabins LLC	h	1	Cherokee NC
+Eljawa Camp Grounds	h	1	Cherokee NC
+El Jayamitla	d	1	Los Angeles CA
+El Jay Corp	d	1	Venice CA
+Eljay Lawn Products	o	1	St Louis MO
+Eljay Oil Co Inc	f	1	Spokane Valley WA
+ElJay Pretzels	d	1	Pawleys Island SC
+ElJay's Down The Hill Bar	d	1	Edina MO
+Eljay's Rib Shack	d	1	Los Angeles CA
+El jazmin boutique	o	1	Morristown TN
+El Jazmin Mexican and Salvadorian Restaurant	d	1	Rogers AR
+El Jebel - A Npu Venue	e	1	Denver CO
+El Jebel Autowash	o	1	Carbondale CO
+El Jebel Event Center	e	1	Denver CO
+El Jebel Liquors	o	1	Carbondale CO
+El Jebel Tienda Mexicana	g	1	El Jebel CO
+El Jeberry Farm	g	1	Carbondale CO
+El Jebeverage	o	1	Carbondale CO
+El Jebowl	e	1	Carbondale CO
+El-JEEB Grocery and Meat	g	1	Chicago IL
+El Jefazzo Produce	g	1	Houston TX
+El jefe 47 Barbershop	o	1	South St Paul MN
+El Jefe Appliances	o	1	Mesa AZ
+El Jefe Authentic Mexican Cuisine	d	1	Ames IA
+El Jefe Auto Detail	o	1	Phoenix AZ
+El Jefe Auto Mechanic	o	1	Rogers AR
+El jefe Autos	o	1	Manhattan KS
+El Jefe Baja Grill	d	1	Mojave CA
+El Jefe Baja Style	d	1	San Antonio TX
+El Jefe Bar And Grill	d	1	Lilburn GA
+El Jefe Bar & Mariscos	d	1	Omaha NE
+El Jefe breakfast burritos	d	1	Tempe AZ
+El Jefe Burritos	d	1	Greeley CO
+El Jefe Cantina	d	1	Norristown PA
+El Jefe Cantina Mexican Restaurant & Bar	d	1	Fisher IL
+El Jefe Cigar Co	o	1	College Park GA
+El Jefe Cigars	d	1	Dallas TX
+El Jefecito	d	1	New York NY
+El Jefecito Restaurant And Food Trucks	d	1	Durham NC
+El Jefe Cocina & Bar	d	1	Minneapolis MN
+El Jefe Cocina & Bar Llc	d	1	Minneapolis MN
+El Jefe cocina mexicana	d	1	Irving TX
+El Jefe Cocina Mexicana, Wellington, Kansas	d	1	Wellington KS
+El Jefe Coffee	d	1	Tieton WA
+El Jefe De Jefes Grill	d	1	Houston TX
+El Jefe Desert Cantina	d	1	Palm Springs CA
+El jefe dice menos en las vegas	o	1	Las Vegas NV
+El Jefe Drive-Thru	d	1	Roma TX
+El Jefe Fish Tacos	d	1	Los Angeles CA
+El Jefe Fresh-Mex Cantina	d	1	Lead SD
+El Jefe Gordo	d	1	Rehoboth Beach DE
+El Jefe Grill	d	1	Land O' Lakes FL
+El Jefe Grocery Market	g	1	Brownsville TX
+El Jefe Hemp Company	g	1	Abilene TX
+El Jefe Hotdogs	d	1	San Antonio TX
+El Jefe House of Cigars	d	1	Prichard AL
+El Jefe Inc	d	1	Lilburn GA
+El Jefe Kitchen & Cantina	d	1	Walnut Cove NC
+El Jefe - Leña y Mar	d	1	Aurora IL
+El Jefe Luxury Detailing	o	1	Altamonte Springs FL
+El Jefe Mattress And Furniture	o	1	Taylorsville UT
+El Jefe | Mexican	d	1	Angel Fire NM
+El Jefe Mexican Bar and Grill	d	1	West Seneca NY
+El Jefe Mexican Bar & Grill	d	1	Shawano WI
+El Jefe Mexican Cuisine	d	1	Auburn AL
+El Jefe Mexican Food	d	1	Galveston TX
+El Jefe Mexican Grill (Hillsboro)	d	1	Hillsboro OR
+El Jefe Mexican Restaurant/tequila Bar Inc	d	1	Stevensville MD
+El Jefe Modern Mex	d	1	Rolesville NC
+El Jefe Off Road	o	1	Las Vegas NV
+El Jefe parrillada	d	1	San Antonio TX
+El Jefe Restaurant & Mexican Grill	d	1	Newark DE
+El Jefe Restaurant (Webster)	d	1	Webster TX
+El Jefes	d	1	San Marcos TX
+El Jefe - Salem	d	1	Salem VA
+El Jefe's Authentic Taqueria	d	1	Indian Point MO
+El Jefe's Bar & Grill	d	1	Chandler AZ
+El Jefe's Cantina	d	1	Reno NV
+El Jefe's Cantina Tahoe	d	1	Lake Tahoe NV
+El Jefe’s Cubanos and Moore	d	1	Covington KY
+El Jefe's - Eastern	d	1	Las Vegas NV
+El Jefe's Grill Mexican BBQ	d	1	Coeur D'Alene ID
+El Jefesito Truck Parts	o	1	Dallas TX
+El Jefe's Little Kitchen	d	1	Lake Arrowhead CA
+El Jefe's Mexican Bar	d	1	Fond du Lac WI
+El Jefe’s Mexican Grill	d	1	Gainesville FL
+El Jefe's Mexican Restaurant	d	1	Henderson NV
+El Jefe Sonoran Hot Dogs	d	1	Tucson AZ
+El Jefe's Patio Bar & Grill	d	1	Lincoln NE
+El Jefe's Place	d	1	Wake Village TX
+El Jefe Sports Cantina	d	1	New York NY
+El Jefe’s restaurant	d	1	Pahrump NV
+El Jefe's Smothered Brats and Tots	d	1	Westminster CO
+El Jefe's Sportsbar & Restaurant	d	1	Haltom City TX
+El Jefe's Tacos	d	1	Warwick RI
+El Jefe’s Tacos Y Tequila	d	1	Stevens Point WI
+El Jefe's Taco Truck	d	1	New Hope MN
+El Jefe's Taqueria and Taco Truck	d	1	Chanhassen MN
+El Jefe's Taqueria - Boston Common	d	1	Boston MA
+El Jefe's Taqueria - Boston University	d	1	Boston MA
+El Jefe's Taqueria - Harvard Square	d	1	Cambridge MA
+El Jefe's Taqueria - New Brunswick	d	1	New Brunswick NJ
+El Jefe's Taqueria - Pittsburgh	d	1	Pittsburgh PA
+El Jefe's Taqueria - State College	d	1	State College PA
+El Jefe's Taqueria - Symphony	d	1	Boston MA
+El Jefe's Taqueria y Pupuseria	d	1	Silver Spring MD
+El Jefe Store	o	1	Hobbs NM
+El Jefe Superior	d	1	Superior WI
+El Jefe Taco Bar	d	1	Lowell MA
+El Jefe Taco Joint | Mexican	d	1	Anchorage AK
+El Jefe Taco & Mariscos Truck	d	1	Santa Ana CA
+EL Jefe Tacos and Burritos - Wheat Ridge	d	1	Wheat Ridge CO
+El Jefe Tacos and Sushi	d	1	Tempe AZ
+El Jefe Tacos & Aromaeverfresh Drinks Vibe	d	1	Miami Shores FL
+El Jefe Tacos & Cantina	d	1	Chantilly VA
+El Jefe Tacos "Estilo Frontera"	d	1	Penitas TX
+El Jefe Taco Shop	d	1	San Diego CA
+El Jefe Tacos & More	d	1	Westland MI
+El Jefe Tacos & Sushi	d	1	Phoenix AZ
+El Jefe Taqueria Garaje	d	1	Salem VA
+El Jefe Tequilas	d	1	Kissimmee FL
+El Jefe Texican Cantina	d	1	Charleston SC
+El Jefe Tex-Mex	d	1	Russellville AL
+El Jefe Towing and Recovery	o	1	Wendover UT
+El Jefe Used Auto Parts	o	1	San Diego CA
+El Jefe Vapes	o	1	Milford NH
+El Jefe Westend New and Used Tires	o	1	Davenport IA
+EL Jefe Wings and Taqueria	d	1	Warminster PA
+El Jefe X Bar	d	1	Orlando FL
+El Jeffe	d	1	Brooklyn NY
+El Jeffe Mexican Taste	d	1	Richardson TX
+El Jeffe Park	d	1	Brooklyn NY
+El Jeffe's Bar & Grill	d	1	Alden NY
+El Jefitos Restaurante	d	1	Andrews TX
+El Jennesis Restaurant	d	1	Passaic NJ
+El Jerezano Restaurant	d	1	San Jose CA
+El Jerezano Western Wear INC	o	1	Chicago Heights IL
+Eljer Plumbingware	o	1	Dallas TX
+El Jerry Tacos and Gorditas Company	d	1	Brownsville TX
+El Jesse Auto Repair	o	1	Las Vegas NV
+Eljet	h	1	Los Angeles CA
+El Jibachero	d	1	San Antonio TX
+El Jibareño	d	1	Davenport FL
+El Jibareño Latin Grill	d	1	Orlando FL
+El Jibarito Bakery & Cafeteria	d	1	Lebanon PA
+Eljibaritofoodtrailer	d	1	Erie PA
+El Jibarito-Lancaster	d	1	Lancaster PA
+El Jibarito Latin Cuisine	d	1	Orlando FL
+El Jibarito place	d	1	Chicago IL
+El Jibarito Puerto Rican Restaurant	d	1	Fall River MA
+El Jibarito Rest	d	1	Reading PA
+El Jibarito Restaurant Y Lechonera	d	1	Lehigh Acres FL
+El Jibarito Sandwich	d	1	Miami FL
+El Jibarito Takeout	d	1	Meriden CT
+El Jibaro Hair Cut, LLC	o	1	New Haven CT
+El Jibaro Restaurant	d	1	Chicago IL
+El Jicaro Salvadoran Restaurant	d	1	Rogers AR
+El Jicaro Taqueria Y Pupuseria	d	1	Richmond VA
+El Jilo Mexican Restaurant	d	1	Tyler TX
+El Jimador 2	d	1	Hobart IN
+El Jimador #3	d	1	Cedar Lake IN
+El jimador # 4	d	1	Merrillville IN
+El Jimador #5	d	1	Porter IN
+El Jimador #6	d	1	Griffith IN
+El Jimador # 8 Oficial	d	1	Cypress TX
+El Jimador Authentic Mexican Restaurant	d	1	Rocky Mount NC
+El Jimador Azteca	d	1	Fredericksburg VA
+El Jimador Bar	d	1	Dallas TX
+El Jimador Bar And Grill	d	1	Midland TX
+El Jimador Bar and Grill #4	d	1	Merrillville IN
+El jimador Bar&Grill	d	1	Oconomowoc WI
+El Jimador Bar & Grill #13	d	1	Spring TX
+El Jimador Don Pilo	d	1	Marble Falls TX
+El Jimador Elegante	d	1	Anderson SC
+El Jimador Family Mexican Restauran	d	1	Tacoma WA
+El Jimador Grill and Bar	d	1	Anderson SC
+El Jimador Grill | Mexican	d	1	Hot Springs Village AR
+El Jimador Hobbs	d	1	Hobbs NM
+El Jimador II	d	1	Anderson SC
+El Jimador Irmo	d	1	Irmo SC
+El Jimador Mexican Grill #11	d	1	Kingwood TX
+El Jimador Mexican Grill #6	d	1	Magnolia TX
+El Jimador Mexican Grill & Cantina	d	1	Sulphur OK
+El Jimador Mexican Restaurant & Bar	d	1	Milwaukee WI
+El Jimador Number 9	d	1	Spring TX
+El Jimador Real Mexican	d	1	Bardstown KY
+El Jimador Restaurante | Mexican	d	1	Cayce SC
+El Jimador Supremo	d	1	Shreveport LA
+El Jimador Taqueria and Grill	d	1	Cookeville TN
+El Jimador Viejo	d	1	Anderson SC
+El Jimador Viejo II	d	1	Central SC
+El Jimmy's Autosale	o	1	Racine WI
+El Jinete Boots 1	o	1	Detroit MI
+El Jinete Boots 2	o	1	Detroit MI
+El Jinete Cleveland	d	1	Cleveland TN
+El Jinete Deli Grocery	d	1	Brooklyn NY
+El Jinete Drive Thru	o	1	Edinburg TX
+El Jinete - Hixson	d	1	Hixson TN
+El Jinete Mexican Grill #2	d	1	Price UT
+El Jinete Mexican Grill #3	d	1	Elsinore UT
+El Jinete Mexican Grill & Bar	d	1	Mt Pleasant MI
+El Jinete Mexican Rest #7 Inc	d	1	Dawsonville GA
+El Jinete - Ooltewah Mexican Restaurant	d	1	Ooltewah TN
+El Jinete - Powell	d	1	Powell TN
+El Jinete Tires	o	1	San Jose CA
+El Jinette	d	1	Sugar Hill GA
+El Jireh Pupuseria Y Restaurant	d	1	West Covina CA
+El Jjm Custom	o	1	Highlands TX
+El Jobean	f	1	Port Charlotte FL
+El Jobean Hotel	h	1	Port Charlotte FL
+El Jobito Restaurant 2	d	1	New York NY
+El Jobito Restaurant 233	d	1	Bronx NY
+El Jobo	d	1	Bronx NY
+El Jobo Seafood Restaurant	d	1	New York NY
+El Jocoreno	d	1	Los Angeles CA
+El Jocoreño Deli Restaurant	d	1	West New York NJ
+El Joey's Restaurant	d	1	Kermit TX
+El Johnny d'luxe	d	1	Tampa FL
+E.L. Johnson Transport	o	1	Elizabethtown NC
+E L Johnston Inc	o	1	Newnan GA
+El Jolgorio De Maryland	o	1	Boston MA
+El Jo Motor Inn	h	1	Springerville AZ
+El Jo Motor Lodge	h	1	Springerville AZ
+ElJon Enterprises, LLC	o	1	Rochester NY
+El Jordan 316	o	1	Irving TX
+El Jordan Cafe	d	1	Dallas TX
+El Jovenaso 2 Llc	d	1	Tomahawk WI
+El Jovenaso 3	d	1	Phillips WI
+El Jovenaso Mexican Restaurant	d	1	Medford WI
+El Joven's Barbershop	o	1	Hawthorne CA
+El Joyeria Del Barrio	o	1	New York NY
+Elj Pizza, Llc	d	1	Franklin Lakes NJ
+EL JR Express Kitchen	d	1	Manteca CA
+El Jr Tacos	d	1	Palm Springs CA
+El Jr Tire Service	o	1	Waco TX
+El Juan Colorado	d	1	Wilsonville OR
+El Juan Colorado Mexican Restaurant	d	1	Tualatin OR
+El Juan Mariscos and Grill	d	1	Lake Waccamaw NC
+El Juarense	d	1	Lakeland FL
+El Juarez Mexican Restaurant	d	1	McKinney TX
+El Juguito juice bar	d	1	Houston TX
+El Juice Bar SA210	d	1	San Antonio TX
+El Juideroo	o	1	Worcester MA
+El Julibert Mexican Restaurant	d	1	Corpus Christi TX
+El Julio Autoparts	o	1	Houston TX
+El Jumping Bean Brawley	d	1	Brawley CA
+El Jumping Bean Taqueria #2	d	1	Brawley CA
+El Jumping Bean Taqueria Clx	d	1	Calexico CA
+El Junction burrito & more	d	1	Junction TX
+El Junior Auto Care & Sales	o	1	Hidalgo TX
+El Junior Taqueria	d	1	Houston TX
+El Junior Tires & Wheels	o	1	Phoenix AZ
+El Jutiapaneco Guatemalan Grill	d	1	Burlington NC

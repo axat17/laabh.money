@@ -1,0 +1,733 @@
+Burrito Express	d	48	Tempe AZ;Roswell NM;Albuquerque NM
+Burrito Loco	d	24	Arroyo Grande CA;Fayetteville AR;Fresno CA
+Burrito King	d	22	Bellingham WA;Madera CA;Joliet IL
+The Burrow	d	10	New York NY;Punxsutawney PA;Los Angeles CA
+The Burrow	o	8	Wichita KS;Raleigh NC;Broken Bow OK
+Burrito Factory	d	17	San Jose CA;Charlotte NC;Anchorage AK
+Burrito Shak	d	16	Hampstead NC;Wilmington NC;Clinton NC
+Burrito Brothers	d	10	Yorba Linda CA;La Habra CA;Ramseur NC
+Burrito Bandito	d	8	Redding CA;Dallas TX;San Francisco CA
+Burrito House	d	8	Chicago IL;El Paso TX;Toms River NJ
+The Burrito Shop	d	8	Bronx NY;Wichita Falls TX;Oakland CA
+Burritoville	d	8	New York NY;Cape Girardeau MO;Abilene TX
+Burrito Bar	d	7	New York NY;Marina del Ray CA;Portland OR
+Burrito Bros	d	7	Jupiter FL;Watford City ND;Palm Beach Gardens FL
+Burritos California	d	7	Seattle WA;Fort Myers FL;Auburn WA
+The Burrito Shack	d	7	Newtown CT;Murray KY;Seneca SC
+Burros & Fries	d	7	San Diego CA;Escondido CA;National City CA
+Burrito Bowl	d	6	Minneapolis MN;Huntsville AL;East Providence RI
+Burrito Grill	d	6	River Grove IL;Sandy Springs GA;Blanchard OK
+Burrito Mariachi	d	6	New York NY;Bellerose NY;Farmingdale NY
+Burrito Parrilla Mexicana	d	6	Naperville IL;Lisle IL;Batavia IL
+Burrito Spot	d	6	Santa Fe NM;Brooklyn NY;Staten Island NY
+Burrito Station	d	5	Quanah TX;Schererville IN;San Diego CA
+Burrachos Fresh Mexican Grill	d	4	Wausau WI;Brookfield WI;Sun Prairie WI
+Burrito Bistro	d	4	Mashpee MA;Hyannis MA;South Dennis MA
+Burrito Bowl Mexican Grill	d	4	Freehold NJ;Jamesburg NJ;South Brunswick Twp NJ
+Burrito Box	d	4	Culver City CA;Big Spring TX;West Hollywood CA
+Burrito Express Mexican Grill	d	4	Henderson KY;Southgate MI;Hardeeville SC
+Burrito Grande	d	4	Peyton CO;Roy UT;Clearfield UT
+Burrito Heaven	d	4	Elgin IL;Anchorage AK;Jensen Beach FL
+The Burrito Lady	d	4	Aurora CO;Eden TX;Albuquerque NM
+Burritos	d	4	Los Angeles CA;Mashpee MA;Yardley PA
+Burritos Alinstante	d	4	Los Lunas NM;Albuquerque NM;Belen NM
+Burritos Express	d	4	Desoto TX;Boston MA;Paso Robles CA
+Burritos Jalisco	d	4	Carlsbad NM;Auburn CA;Lincoln CA
+Burrito Spice	d	4	Ipswich MA;Salem MA;Haverhill MA
+Burritos To Go	d	4	Modesto CA;Kansas City KS;Broomfield CO
+Burritos Y Mas	d	4	Flora Vista NM;Albuquerque NM;Aztec NM
+The Burrito Truck	d	4	Oakland CA;Aurora CO;Springfield NJ
+Burro Loco	d	4	Anderson IN;Stratton VT;Saint Francis MN
+Burrow House	o	4	Chicago IL;Los Angeles CA;Boston MA
+Burrachos	d	3	Eau Claire WI;Menomonie WI;Onalaska WI
+Burrito Azteca	d	3	Schenectady NY;Portland OR;Anchorage AK
+Burrito Baby	d	3	Gordonsville VA;Biloxi MS;Salt Lake City UT
+BurritoBar Fresh Mexican Grill	d	3	Romulus MI;Dover DE;Farmington Hills MI
+Burrito Boss	d	3	Allegan MI;Waverly NY;Moreno Valley CA
+The Burrito Bowl Express	d	3	Bloomington IN;North Providence RI;Cranston RI
+Burrito Boy	d	3	Eugene OR;Salem OR;Springfield OR
+Burrito Co	d	3	San Francisco CA;Oklahoma City OK;Denver CO
+Burrito del Sol	d	3	Destin FL;Fort Walton Beach FL;Hawthorne CA
+Burrito Jalisco	d	3	Orland Park IL;Alsip IL;Tinley Park IL
+Burrito Joint	d	3	Union City NJ;New York NY;Indianapolis IN
+Burrito Loco Mexican Grill	d	3	Hampton NH;Paducah KY;Tipton MO
+Burrito Place	d	3	McCamey TX;Downers Grove IL;Hamlin TX
+Burritos La Palma	d	3	Los Angeles CA;Santa Ana CA;El Monte CA
+Burritos Santana	d	3	San Diego CA;Temecula CA;Riverside CA
+Burrito Stop	d	3	Amarillo TX;Whiting IN;Big Spring TX
+Burrito Xpress	d	3	Oswego IL;Eau Claire WI;Cleveland TN
+Burromax	o	3	Chesterfield MO;St Charles MO;Saint Louis MO
+Burrata	d	2	Philadelphia PA;Eastchester NY
+Burrata House	d	2	Los Angeles CA;Austin TX
+Burr & Berry Coffee	d	2	Charlotte NC;Indian Land SC
+Burrell Automotive	o	2	King George VA;Acme PA
+Burrell's Automotive	o	2	Walhalla SC;Clearlake CA
+The Burren	d	2	Bronx NY;Somerville MA
+Burris Electric	o	2	Baytown TX;Austin IN
+Burris Garage	o	2	Denison TX;Kannapolis NC
+Burritaco	d	2	Kent WA;Tampa FL
+Burritacos	d	2	Destin FL;Kansas City KS
+Burrito Amigos	d	2	Eugene OR;Springfield OR
+Burrito Amigos Taquerias	d	2	Eugene OR;Springfield OR
+Burrito Bandido	d	2	Foley AL;Wilmington DE
+Burrito Barn	d	2	Amarillo TX;Waddell AZ
+Burrito Bliss	d	2	New Haven CT;Marshall TX
+Burrito Blvd	d	2	Astoria NY;Middle Village NY
+Burrito Bomba	d	2	Glendale CA;Los Angeles CA
+Burrito Boy Taqueria	d	2	Springfield OR;Eugene OR
+Burrito Bravo	d	2	Chicago IL;Rockford IL
+Burrito Buggy	d	2	Chicago IL;Athens OH
+Burrito Burrito	d	2	New Paltz NY;Troy NY
+Burrito Caliente	d	2	Inglewood CA;Bayard NM
+The Burrito City	d	2	El Cajon CA;McHenry IL
+Burrito Delight	d	2	Dacono CO;Fort Lupton CO
+Burrito District	d	2	Spring TX;Tomball TX
+Burrito Elito	d	2	Philadelphia PA;Boston MA
+Burrito Feliz	d	2	Belen NM;Chicago IL
+Burrito Fresco	d	2	Brockport NY;Naples FL
+Burritoh!	d	2	Charlottesville VA;Zion Crossroads VA
+Burritoholics	d	2	Cave Creek AZ;Mesa AZ
+Burrito Hub	d	2	Spartanburg SC;Los Angeles CA
+Burrito Hut	d	2	Shamrock TX;Southbridge MA
+Burrito Jimmy	d	2	Dallas TX;Irving TX
+Burrito Joe's	d	2	Cincinnati OH;Albany NY
+Burrito Loco Cantina & Grill	d	2	Dickson City PA;Dallas PA
+BurritoLoco HotSos	d	2	Phoenix AZ;Maricopa AZ
+Burrito Los Azaderos	d	2	Aurora IL;St Charles IL
+Burrito Me	d	2	Laconia NH;Plymouth NH
+Burrito Ranchero	d	2	Darnestown MD;Gaithersburg MD
+Burrito Republic	d	2	Ashland OR;Ridgewood NY
+Burritorganic	d	2	Great Neck NY;Brooklyn NY
+Burritos California | Mexican	d	2	Brainerd MN;Crosby MN
+Burritos Chihuahua	d	2	Midland TX;Oklahoma City OK
+Burritos Crisostomo	d	2	El Paso TX;Horizon City TX
+Burritos Delicias Y Mas	d	2	Buckeye AZ;Avondale AZ
+Burritos El Chavo	d	2	Tarzana CA;Valley Village CA
+Burritos El Gordo	d	2	Inglewood CA;Pasadena CA
+Burritos Grill	d	2	New Hope PA;Chalmette LA
+Burritos Grill Cafe	d	2	North Miami FL;Miami FL
+Burritos Lalo	d	2	Buellton CA;Santa Maria CA
+Burritos Mexican Grill	d	2	Sarasota FL;Valdosta GA
+Burritos Mico	d	2	Elgin OK;Leon OK
+Burritos Mi Tierra	d	2	Romeoville IL;Shorewood IL
+Burritos Pizzeria	d	2	Dorchester MA;Jamaica Plain MA
+Burritos Tacos Y Mas	d	2	Morgan Hill CA;Laredo TX
+Burritos Tin Tan	d	2	El Paso TX;Horizon City TX
+The Burrito Window	d	2	Kings Beach CA;Park City UT
+Burrito Wings	d	2	North Mankato MN;Mankato MN
+Burro Alley	v	1	Rock Hill SC
+Burro Alley	o	1	Abilene TX
+Burros and Fries	d	2	Surprise AZ;Glendale AZ
+Burrowing Owl Books	o	2	Amarillo TX;Canyon TX
+Burr Trail Outpost	o	1	Tropic UT
+Burr Trail Outpost	d	1	Boulder Town UT
+Burr Truck	o	2	Vestal NY;Oneonta NY
+Burra Bar	d	1	Bakersfield CA
+Burra Burra mines	e	1	Ducktown TN
+Burra Burra on the River	d	1	McCaysville GA
+Burrachos Llc	d	1	La Crosse WI
+Burrage Music Co	o	1	Raleigh NC
+Burrage Pond	d	1	Hanson MA
+Burrage Pond Wildlife Management Area	e	1	Halifax MA
+Burrata Basil Pizza	d	1	New York NY
+Burrata Bistro	d	1	Poulsbo WA
+Burrata Havertown	d	1	Havertown PA
+Burrata Italian Kitchen	d	1	Canton OH
+Burrata Llc	d	1	Califon NJ
+Burrata Rooftop Bistro	d	1	Grand Island NY
+Burrata Woodfired	d	1	Mt Vernon OH
+Burr Bear Boutique	o	1	Bowling Green KY
+Burrberry Frozen Yogurt	d	1	Bakersfield CA
+Burr Computer Environments Inc	o	1	Houston TX
+Burread Bakery	d	1	Boise ID
+Burreli's Deli	d	1	Clovis CA
+Burrell and Flynn's Farm	h	1	Aiken SC
+Burrell Brothers Livestock Auction	o	1	Cleveland TN
+Burrell Copier	o	1	Gainesville FL
+Burrell D A Hickory Smoked Barbeque	d	1	Dallas TX
+Burrell Enterprises Inc. (BEI)	o	1	Libby MT
+Burrell Field	e	1	San Leandro CA
+Burrell Handling	o	1	Danville NH
+The Burrell House Inn	h	1	Keene NH
+Burrell Inn	d	1	Lower Burrell PA
+Burrell Lock and Dam	o	1	Leesburg FL
+Burrell McDonald's - Horse Cave	d	1	Horse Cave KY
+Burrell Pharmacy	p	1	Columbia MO
+Burrell's Auto Service	o	1	Cornelia GA
+Burrell's BBQ Pit	d	1	Santa Ana CA
+Burrell School Vineyards and Winery	d	1	Los Gatos CA
+Burrell’s E-Z Tire	o	1	Pocahontas AR
+Burrell's Florist	o	1	Millersburg PA
+Burrell's Flower Shop	o	1	Millersburg PA
+Burrell's Fuels Inc/Diamond B Energies	o	1	Tryon NC
+Burrell's Golf Carts	o	1	Campobello SC
+Burrell's Service	o	1	Hesperia MI
+Burrell's Smoke Mobile BBQ & Catering	d	1	Rosharon TX
+Burrel Market	o	1	Riverdale CA
+Burrel Matlock's Automart	o	1	Oklahoma City OK
+Burren Properties Llc	d	1	Peterborough NH
+The Burren Public House	d	1	New York NY
+Burreson's Food Center	g	1	Belleville WI
+Burress Appliances	o	1	Oliver Springs TN
+Burress Barber Shop	o	1	Grants NM
+Burress Farm Bill	o	1	Muskogee OK
+Burr Farm Garden Center	o	1	Brookfield CT
+Burr Field	e	1	Austin TX
+Burr Furniture	o	1	Gary IN
+The Burr House	h	1	Wauseon OH
+Burricos & More	d	1	Houston TX
+Burrie estate	h	1	Dousman WI
+Burrigato	d	1	Minneapolis MN
+Burri Jewelers	o	1	Cheyenne WY
+Burri King	d	1	South Bend IN
+Burrill Street Liquor	o	1	Swampscott MA
+Burrillville Farmers Market	g	1	Burrillville RI
+Burrillville Motor Sales Inc	o	1	Pascoag RI
+Burrini's Olde World Market	g	1	Randolph NJ
+Burrion Auto	o	1	Glendale AZ
+Burris and Price TV	o	1	Irving TX
+Burris Auto Sales	o	1	Benton TN
+Burris Barber Shop	o	1	Kemp TX
+Burris Carpet Cleaning	o	1	Fitzgerald GA
+Burris Carpet Plus	o	1	Grand Forks ND
+Burris Coffee Roasters	d	1	Clyde OH
+Burris Comics And Collectibles	o	1	Fort Wayne IN
+Burris Comics & Collectibles	o	1	Fort Wayne IN
+Burris Deer Processing	g	1	Moscow TN
+Burris Enterprises Llc-ako	d	1	Red Bud IL
+Burris Farm & Home	o	1	Corrigan TX
+Burris Farm Market at The Wharf	g	1	Orange Beach AL
+Burris Liquor Store	o	1	Charleston SC
+Burris Logistics	o	1	Elkton MD
+Burris Office Products	o	1	Russellville AR
+Burris Plumbing	o	1	Swartz Creek MI
+Burris Propeller Services	o	1	Cape Coral FL
+Burris Pub and Billiard Palace	d	1	Anchorage AK
+Burris Racing	o	1	Huntington Beach CA
+Burris Retail Logistics	g	1	Harrington DE
+Burris Services	o	1	Duncan OK
+Burrissimo™ Fast Fresh Italian	d	1	Brea CA
+Burris Tire Inc	o	1	Albemarle NC
+Burris Towing and Recovery	o	1	Laurelville OH
+Burris Tree Service	o	1	Irving TX
+Burris Window Shades	o	1	Oakland CA
+The Burritaco Burger Grill	d	1	Mebane NC
+Burrito 101	d	1	Palm Coast FL
+Burrito Alegre	d	1	Alsip IL
+Burrito Amigos Taqueria	d	1	Springfield OR
+Burrito And Burger Inc	d	1	Forest Lake MN
+The Burrito And Philly Steak Factory	d	1	Hickory Hills IL
+Burrito Arceliano	d	1	Chicago IL
+Burrito Art	d	1	Atlanta GA
+Burrito Baby NM LLC	d	1	Albuquerque NM
+Burrito Bandito - Red Bluff	d	1	Red Bluff CA
+Burrito Banditos	d	1	Rochester NH
+Burrito Bandits	d	1	Dallas TX
+Burrito Banquet	d	1	Cimarron NM
+Burrito Barajas	d	1	Chico CA
+Burrito Barajas #3	d	1	Chico CA
+The Burrito Bar at Breeze Hill	d	1	Lansing WV
+Burrito Bar & Kitchen	d	1	Brooklyn NY
+Burrito Bay	d	1	Getzville NY
+Burrito Beach	d	1	Chicago IL
+Burrito Bear	d	1	New York NY
+Burrito Bellas	d	1	Dallas TX
+Burrito Betty's Mexican Grill	d	1	York ME
+Burrito Bills	d	1	Seneca IL
+Burrito Blues Cafe	d	1	New Hartford NY
+Burrito Blues Mexican Grill	d	1	Memphis TN
+Burrito Blvd Mexican Grill	d	1	Garden City Park NY
+Burrito Blvd Mineola	d	1	Mineola NY
+Burrito Blvd Oakdale	d	1	Oakdale NY
+Burrito Boarder	d	1	Tallahassee FL
+Burrito Bombs	d	1	Worcester MA
+Burrito Boulevard	d	1	Coram NY
+Burrito Bowl Grill	d	1	Brooklyn NY
+The Burrito Bowl Refuel	d	1	Lincoln RI
+The Burrito Bowl To-Go	d	1	Taunton MA
+The Burrito Box by Betty	d	1	Colorado Springs CO
+Burrito Boy's	d	1	Los Angeles CA
+Burrito Bronco	d	1	Streamwood IL
+Burrito Brother	d	1	Glendale Heights IL
+Burrito Brothers Alexandria	d	1	Alexandria VA
+Burrito Brothers of Gainesville	d	1	Gainesville FL
+Burrito Budz	d	1	Fairfield CT
+Burrito Bueno	d	1	Milwaukee WI
+Burrito Builders Inc	d	1	Nyack NY
+Burrito Cali Duncan	d	1	Duncan OK
+Burrito CALI Express	d	1	Duncan OK
+Burrito California	d	1	Menomonie WI
+Burrito Chulo	d	1	South Bend IN
+Burrito Clasico	d	1	Boston MA
+Burrito Cocina	d	1	Colorado Springs CO
+The Burrito Company	d	1	Santa Fe NM
+Burrito Concepts	d	1	Springfield MO
+Burrito Crazy	d	1	San Jose CA
+Burrito Crisostomo	d	1	El Paso TX
+Burrito Cubano	d	1	Minneapolis MN
+Burrito Dave's	d	1	Needham MA
+Burrito Day	d	1	Searcy AR
+Burrito Del Sol Destin	d	1	Destin FL
+Burrito De Oro	d	1	Odessa TX
+Burrito Depot	d	1	Pecos TX
+Burrito Drive	d	1	Madison WI
+Burrito Envy and Tequila Bar	d	1	Omaha NE
+Burrito Envy & Tequila Bar	d	1	Omaha NE
+The Burrito Exchange	d	1	Pico Rivera CA
+Burrito Express #2	d	1	Miami FL
+Burrito Express Catering	d	1	Seattle WA
+Burrito Express Gilbert	d	1	Gilbert AZ
+Burrito Express II	d	1	Big Spring TX
+Burrito Express Mexican Food	d	1	Oxnard CA
+Burrito Express-O	d	1	Denver CO
+Burrito Express South	d	1	Roswell NM
+Burrito Express - Vernon Hills	d	1	Vernon Hills IL
+The Burrito Factory by El Cacho	d	1	Chula Vista CA
+Burrito Factory & Cantina	d	1	Gainesville FL
+Burrito Familiar	d	1	Santa Fe NM
+Burrito Famous	d	1	Gainesville FL
+Burrito Famous - Gainesville	d	1	Gainesville FL
+Burrito Famous Midtown	d	1	Gainesville FL
+Burrito Farm	d	1	Ely NV
+Burrito Feliz Philly	d	1	Philadelphia PA
+Burrito Fiesta	d	1	Plano IL
+Burrito Fusion	d	1	Buena Vista CO
+Burrito Gallery Brooklyn Station	d	1	Jacksonville FL
+Burrito Gallery Express	d	1	Jacksonville Beach FL
+Burrito Gallery Jax Beach	d	1	Jacksonville Beach FL
+Burrito Giant	d	1	Denver CO
+Burrito Girl	d	1	Eugene OR
+Burrito Girl Official	d	1	Eugene OR
+Burri-To-Go	d	1	Rotan TX
+Burrito Gorilla	d	1	Johns Creek GA
+Burrito Grande Restaurant	d	1	Chicago IL
+Burrito Guacamole	d	1	Joliet IL
+The Burrito Guy	d	1	Portola CA
+Burrito Habit Food Truck	d	1	Omaha NE
+Burritohead	d	1	Kapaa HI
+Burrito Hooch	d	1	Bend OR
+Burrito house and TAQUERIA	d	1	Gentry AR
+Burrito House Quantico	d	1	Quantico VA
+Burrito Inn	d	1	Oakland CA
+Burrito Inn Restaurant	d	1	Fort Stockton TX
+Burrito Iv Inc	d	1	Bentonville AR
+Burrito Jalisco #1	d	1	Fort Payne AL
+Burrito Jalisco #2	d	1	Rainsville AL
+Burrito Jalisco #3	d	1	Scottsboro AL
+Burrito Jalisco Number 1	d	1	Fort Payne AL
+Burrito Jimmy's	d	1	Dallas TX
+Burrito Joe's-Main St	d	1	Cincinnati OH
+Burrito Jones	d	1	Lakewood CO
+Burrito Jonz	d	1	Utica NY
+The Burrito Joynt	d	1	Alexandria VA
+Burrito King #3	d	1	Lakewood CO
+Burrito King Express	d	1	New Haven CT
+Burrito King Food Truck	d	1	Urbana IL
+Burrito King / Happiest Scoop	d	1	Johnston IA
+Burrito King - Hyperion	d	1	Los Angeles CA
+Burrito Kings	d	1	Lakewood CO
+Burrito King Sunset	d	1	Los Angeles CA
+Burrito Kitchen	d	1	Longmont CO
+Burrito Kitchen's	d	1	Longmont CO
+Burrito Kitchens Enterprises	d	1	Longmont CO
+The Burrito Lab	d	1	Champaign IL
+Burrito Lady Lane	d	1	Phoenix AZ
+Burrito Leo's Mexican Food	d	1	San Diego CA
+Burrito Loco and Taqueria	d	1	Fremont CA
+Burrito Loco (Ashtabula, OH)	d	1	Ashtabula OH
+Burrito Loco Bar & Grill	d	1	Minneapolis MN
+Burrito Loco City Cafe	d	1	Neligh NE
+Burrito Loco Epping	d	1	Epping NH
+Burrito Loco Express	d	1	Newark CA
+Burrito Loco of Ohio - Great Lakes Mall	d	1	Mentor OH
+Burrito Loco Pizza and Grill	d	1	Wilkes-Barre PA
+Burrito Loco Restaurant	d	1	Lompoc CA
+Burrito Loco & Wings	d	1	San Francisco CA
+Burrito Loko	d	1	Hartford CT
+Burrito Loko and Mofongo Express	d	1	New Britain CT
+Burrito MaÃ±anero food truck	d	1	Midland TX
+Burrito Mafia	d	1	Meridian ID
+Burrito Man	d	1	Fond du Lac WI
+Burrito man truck	d	1	Bethalto IL
+Burrito Maria's	d	1	Oak Forest IL
+Burrito Max	d	1	Boston MA
+Burrito Meet Churro	d	1	San Jose CA
+Burrito Mex	d	1	Summit IL
+Burrito Mexpress	d	1	Humboldt IA
+Burrito Mix	d	1	Palmyra NJ
+Burrito Monster	d	1	Valley Stream NY
+Burrito Mundo	d	1	Grosse Pointe Woods MI
+Burrito Nacho Mexican Grill	d	1	Allentown PA
+Burriton AVL	d	1	Asheville NC
+Burrito Palace	d	1	Vacaville CA
+Burrito Palace and Grill	d	1	Ronkonkoma NY
+Burrito Palace and Grill - Gyro Point	d	1	Selden NY
+Burrito Palace & Grill	d	1	Miller Place NY
+Burrito Paradise	d	1	Darien IL
+Burrito Parrilla Mexicana - Algonquin	d	1	Algonquin IL
+Burrito Parrilla Mexicana - Glendale Heights	d	1	Glendale Heights IL
+Burrito Parrilla Mexicana - R. Meadows	d	1	Rolling Meadows IL
+Burrito Parrilla Mexicana - Schaumburg	d	1	Schaumburg IL
+Burrito Perdido	d	1	Chesapeake VA
+The Burrito Poblano	d	1	Tuckahoe NY
+Burrito Pros 9 Llc	d	1	Naples FL
+burritorancheroDMV	d	1	Gaithersburg MD
+Burrito Ranchero - Food Truck 2	d	1	Damascus MD
+Burrito ranchero Mexican food	d	1	Oakland CA
+Burrito ranchero poolesville	d	1	Poolesville MD
+Burrito Rapido	d	1	Commerce City CO
+Burrito Restaurant	d	1	Yonkers NY
+Burrito Rojo	d	1	Turners Falls MA
+Burrito Royale	d	1	Monmouth Junction NJ
+burritos ahumada	d	1	Dodge City KS
+Burritos Aida	d	1	Chicago IL
+Burrito San	d	1	Miami FL
+Burritos and more	d	1	Kermit TX
+Burritos and Sauces	d	1	San Jose CA
+Burritos and snacks Tin Tan	d	1	El Paso TX
+Burritos and Tacos to Go!	d	1	Boston MA
+Burritos Barajas	d	1	Chico CA
+Burritos & Beer	d	1	Fishers IN
+Burrito's Betty	d	1	Pueblo CO
+Burritos Blvd	d	1	Los Angeles CA
+Burritos & Bowls Express	d	1	London KY
+Burritos Bros	d	1	Arlington VA
+Burritos Bros Falls Church	d	1	Falls Church VA
+Burritos Cachanilla	d	1	Chino CA
+Burritos California Marysville	d	1	Marysville WA
+Burritos Cha Cha Cha	d	1	Somerset KY
+Burritos chihuas	d	1	Midland TX
+Burritos Chiquita	d	1	Kansas City KS
+Burrito's & Company	d	1	Denver CO
+The Burritos Corner	d	1	Dadeville AL
+Burritos Crisostomo RESLER	d	1	El Paso TX
+Burritos de guisos los morros	d	1	Las Vegas NV
+Burritos Del Rey	d	1	Lexington KY
+Burritos Del Rey & Breakfast Bufffet	d	1	El Paso TX
+Burritos Diana	d	1	Artesia NM
+Burritos Don Chuy	d	1	Billings MT
+Burritos Dos Sabores	d	1	Colorado Springs CO
+Burritos Eben-Ezer	d	1	Wichita KS
+Burritos El Arriero	d	1	Denver CO
+Burritos El Buffalo	d	1	Snyder TX
+Burritos El Incapaz	d	1	Kent WA
+Burritos el morro	d	1	Greeley CO
+Burritos El Padrino	d	1	El Paso TX
+Burritos El Patron	d	1	Minneapolis MN
+Burritos El Potosino	d	1	Folsom CA
+Burritos El Rey	d	1	Forney TX
+Burritos El Rodeo	d	1	Los Lunas NM
+Burritos El Sueno	d	1	Glennville GA
+Burritos El Tin-Tan	d	1	Oklahoma City OK
+Burritos El Tocayo	d	1	Chula Vista CA
+Burritos El Zonzo	d	1	El Paso TX
+Burritos En Fuego	d	1	Baltimore MD
+Burritos Factory	d	1	Melbourne FL
+Burritos Fiesta Fresh Mexican	d	1	Flagstaff AZ
+Burritos Fresh Mexican Grill	d	1	Clarksville TN
+Burrito's Garcia	d	1	Redding CA
+Burritos Grill - New Orleans	d	1	New Orleans LA
+Burritos Grill - Slidell	d	1	Slidell LA
+Burritos Guacamole 3	d	1	Sycamore IL
+Burritos Guisos de el Canelo	d	1	Las Vegas NV
+The Burrito Shop and The Broken Spoke Cafe	d	1	Nocona TX
+The Burrito Shop in Montague	d	1	Montague TX
+The Burrito Shop - Lakeshore	d	1	Oakland CA
+The Burrito Shoppe	d	1	Staten Island NY
+Burritos House	d	1	La Crosse WI
+Burritos Jal	d	1	Jal NM
+Burritos Juarez	d	1	El Paso TX
+Burritos Juarez, Inc	d	1	El Paso TX
+Burritos Juarez The Original	d	1	Chicago IL
+Burritos Lagos KC	d	1	Kansas City MO
+Burritos La Grilla	d	1	Arlington TX
+Burritos La Mina	d	1	Nashville TN
+Burritos La Mojarrita	d	1	Midland TX
+Burritos La Palma - Costa Mesa	d	1	Costa Mesa CA
+Burritos Las Netias	d	1	Big Lake TX
+Burritos Locos	d	1	Visalia CA
+Burritos Lore's	d	1	El Paso TX
+Burritos Los Roy	d	1	Ottumwa IA
+Burritos Luna	d	1	Fallbrook CA
+Burritos Luna Mexican Food	d	1	Imperial Beach CA
+Burritos Max	d	1	Tucson AZ
+Burritos Mendoza	d	1	Anthony TX
+Burritos Mexican	d	1	Trenton NJ
+Burritos Montados	d	1	Oklahoma City OK
+Burritos & More	d	1	Roswell NM
+Burritos N Bowls	d	1	Sterling CO
+Burritos N Ribs	d	1	Troutman NC
+Burrito Social	d	1	Deerfield Beach FL
+Burritos On Wheels	d	1	Alameda CA
+Burritos Pantano	d	1	Savannah GA
+Burrito's Pizza and Grill	d	1	Everett MA
+Burritos Pizza & Grill 2	d	1	Lynn MA
+Burritos Pizzeria -Tommy's Pizzeria	d	1	Hyde Park MA
+Burrito's Plus	d	1	Hereford TX
+Burritos Puebla	d	1	Jacksonville FL
+Burritos Rey	d	1	Midkiff TX
+Burritos Robles	d	1	El Paso TX
+Burritos R Us	d	1	Las Cruces NM
+Burritos Sahuayo	d	1	Los Angeles CA
+Burritos San Lorenzo	d	1	Abilene TX
+Burritos stockton market NJ	d	1	Stockton NJ
+Burrito’s sweets	d	1	Wilmington DE
+Burritos Taco Rico	d	1	Ardmore OK
+Burritos & Tacos Don Clemente	d	1	Brooklyn NY
+Burritos & Tacos Guadalajara	d	1	Evans CO
+Burritos & Tacos Mexica	d	1	Westwood NJ
+Burritos & Tacos On Union	d	1	Mora MN
+Burrito Stand	d	1	Port Richey FL
+Burritos Tarahumara	d	1	Arlington TX
+Burritos To Go 2	d	1	Kansas City KS
+Burritos To Go Express	d	1	Kansas City KS
+Burritos Tony	d	1	Noel MO
+Burrito Sunrise	d	1	Bend OR
+Burritos Victoria	d	1	Las Cruces NM
+Burrito's Y Mas Dos	d	1	Farmington NM
+Burritos Y Mas NY	d	1	New York NY
+Burritos y montados el Rey	d	1	Odessa TX
+Burritos Y Salsas	d	1	Artesia NM
+Burritos Y Tacos San Juan	d	1	Port Townsend WA
+Burritos Y Tortas	d	1	Lexington NE
+Burritos Y Tortas El Coco	d	1	El Paso TX
+Burritos Zacatecas	d	1	Roscoe TX
+Burrito Taco King	d	1	Kenosha WI
+Burrito Tejas	d	1	Abilene TX
+Burrito Temple	d	1	Lakewood WA
+Burrito Tex Mex	d	1	Miami FL
+Burrito Time	d	1	Scottsbluff NE
+Burrito Torpedo	d	1	Newton IA
+Burrito Tower	d	1	Lubbock TX
+Burrito Town	d	1	Kennewick WA
+Burrito Track	d	1	Whittier CA
+Burrito Tropical Mexican Grill	d	1	Orlando FL
+Burrito Union Tequila Bar	d	1	Duluth MN
+Burrito Urbano	d	1	Rochester NY
+Burrito USA	d	1	St Helens OR
+Burrito Vaquero Mexican Restaurant	d	1	Roseburg OR
+Burrito Vaquero Taqueria	d	1	Chehalis WA
+Burrito Vibes	d	1	New Richmond WI
+BurritoVille Mex Food	d	1	Larkspur CA
+Burritoville Mexican Restaurant	d	1	Jersey City NJ
+Burritoville Systems	d	1	New York NY
+Burrito Wagon	d	1	San Luis Obispo CA
+Burrito Way	d	1	Salem OR
+Burrito Wings Mexican Grill	d	1	Fort Oglethorpe GA
+Burrito Works Taco Shop	d	1	St Augustine FL
+Burrito Wrap City	d	1	Folsom CA
+Burrito Wraps	d	1	Brockton MA
+Burrito X Press-O	o	1	Hermosa SD
+Burrito Y Mas	d	1	Kirtland NM
+Burrito Yo Bistro	d	1	Ewing NJ
+Burrito Zone	d	1	D'Iberville MS
+Burrito Zone | Mexican	d	1	Gautier MS
+Burritt Built Training Facility	o	1	Port Saint Lucie FL
+Burritt Meat Products & Catering	d	1	Pecatonica IL
+Burritt Motors	o	1	Oswego NY
+Burritt Motors Chevrolet	o	1	Oswego NY
+Burritt Museum	e	1	Huntsville AL
+Burritt on the Mountain	e	1	Huntsville AL
+Burrittos Ahii Chihuahua	d	1	Midland TX
+Burritt's Appliance Center	o	1	Bradford PA
+Burritts Cafe	d	1	Weedsport NY
+Burritt's Fresh Markets	g	1	Traverse City MI
+Burritt St Package Store	d	1	New Britain CT
+Burr Metro Construction	o	1	Houston TX
+Burr Mobile Lifts	o	1	Battle Creek MI
+Burr Motor Company	o	1	Neosho MO
+The Burro	d	1	Lockhart TX
+Burr Oak Antique Mall	o	1	Glouster OH
+Burr Oak Auto	o	1	Blue Island IL
+Burr Oak Bowl	e	1	Blue Island IL
+Burr Oak Campground	h	1	Glouster OH
+Burr Oak Cove Campground	h	1	Glouster OH
+Burr Oak Farm	g	1	Mayview MO
+Burr Oak Farms Estate	o	1	Plano IL
+Burr Oak Farms Refillery	o	1	Arland WI
+Burr Oak Golf Club	o	1	Parma MI
+BurrOak Groves Green Lake Wisconsin	d	1	Markesan WI
+Burr Oak Inn	h	1	Spring Green WI
+Burr Oak Lodge and Conference Center	h	1	Glouster OH
+Burr Oak Lodge & Conference Center	h	1	Glouster OH
+Burr Oak Motel	h	1	Algona IA
+Burr Oaks Greenhouse	o	1	Kenosha WI
+Burr Oak State Park	h	1	Glouster OH
+Burr Oak station	t	1	Blue Island IL
+Burr Oak Whistle Stop	o	1	Culver IN
+Burr Oak Winery	d	1	New Lisbon WI
+Burro Bar Brookline	d	1	Brookline MA
+Burro Bar South End	d	1	Boston MA
+Burro borracho	d	1	Chatom AL
+Burro Borracho Taquería	d	1	New York NY
+Burro Burritos	d	1	New York NY
+Burro Cafe & Wine Bar	d	1	Ridgway CO
+Burro Canyon bed and breakfast	h	1	Boncarbo CO
+Burro Cheese Kitchen	d	1	Austin TX
+Burr Off Corporation	o	1	Union Grove WI
+Burro Flats High Desert Lodge	h	1	Kanab UT
+Burro Gool	d	1	Panorama City CA
+Burro. Gourmet Tacos & Burritos	d	1	Lockhart TX
+Burro Inn	d	1	Newport WA
+Burro-itos	d	1	Farmersville TX
+Burro Jim Motel (Sign)	h	1	Aguila AZ
+The Burro King	d	1	Denver CO
+Burrolandia Mexican Grill	d	1	Lancaster CA
+BurroLand Plus	d	1	El Paso TX
+Burro Loco & Taqueria	d	1	Gillette WY
+Burrology	d	1	San Diego CA
+Burro Malo Farm	g	1	Lampasas TX
+Burromax Llc	o	1	Saint Charles MO
+Burro Mountain Homestead	h	1	Silver City NM
+Burrone Family Vineyards and Winery	d	1	Long Rapids Twp MI
+Burrone’s Barber Shop	o	1	Traverse City MI
+Burrones Boppity Doo	e	1	Traverse City MI
+The Burro Room Cocktails	d	1	Costa Mesa CA
+The Burro Saloon	d	1	Kirkland AZ
+Burros and Fries Marketplace	d	1	San Diego CA
+Burros & Bowls	d	1	Mesa AZ
+Burro's Burritos	d	1	Raleigh NC
+Burros & fries Gilbert	d	1	Gilbert AZ
+Burros & Fries Plaza Inc	d	1	National City CA
+Burros & Fries Poway	d	1	San Diego CA
+Burros & Fries Telegraph	d	1	Chula Vista CA
+Burros Lemke	o	1	Eden Valley MN
+Burros-N-Churros	d	1	Westwood CA
+Burros Sonora Grill	d	1	Tucson AZ
+Burro's Tacos & Stuff	d	1	Anchorage AK
+Burros Tex Mex Bar and Grill	d	1	Round Rock TX
+Burro Street Bakery	d	1	Cloudcroft NM
+Burro Street Boardinghouse	h	1	Cloudcroft NM
+Burro Street Exchange	o	1	Cloudcroft NM
+Burro Street Trading Post	o	1	Cloudcroft NM
+Burros y Tacos Del Rio Blvd	d	1	Eagle Pass TX
+Burro Time	d	1	El Paso TX
+Burro Time to Go	d	1	Socorro TX
+Burrough and Sons Automotive	o	1	El Sobrante CA
+Burrough-Dover House	e	1	Pennsauken NJ
+Burroughs Bites	d	1	Cookeville TN
+Burroughs Car Wash	o	1	Milwaukee WI
+Burroughs-Chapin Art Museum	e	1	Myrtle Beach SC
+Burroughs Diesel	o	1	Laurel MS
+Burroughs Hardwoods	o	1	Monroe Twp NJ
+Burroughs Home and Gardens	e	1	Fort Myers FL
+Burroughs Manufacturing Company	o	1	Tupelo MS
+Burroughs Marine	o	1	Clyde OH
+Burroughs Motors	o	1	Savannah GA
+Burroughs Petrol Pantry	f	1	Milan MI
+Burroughs Roadhouse	d	1	Brighton MI
+Burroughs Service Co	o	1	Bennett CO
+Burroughs Systems	o	1	Raleigh NC
+Burroughs Tire Service	o	1	Whiteville NC
+Burroughs Wellington	o	1	Atlanta GA
+Burroughs Wharf	h	1	Boston MA
+Burroughs Wrecker Service	o	1	Mantachie MS
+Burroughs Young Glass Co	o	1	West Memphis AR
+Burro Venice	o	1	Los Angeles CA
+Burrow and Thread	o	1	Folsom CA
+Burrow and Vine	o	1	Staunton VA
+The Burrow At Augusta	d	1	Greenville SC
+The Burrow Bar & Grill	d	1	Boca Raton FL
+The Burrow Bookstore	o	1	Leeds AL
+The Burrow by Natural Fiber Attire	o	1	Osceola WI
+The Burrow Cafe	d	1	Albuquerque NM
+The Burrow Cafe and Play	d	1	Orlando FL
+Burrow Construction	o	1	Blythe CA
+Burrowdale Inn	h	1	Bella Vista CA
+The Burrowers Theatre Company	e	1	Chicago IL
+Burrowes Brothers Bikes	o	1	Brooklyn NY
+Burrowes Mansion Museum	e	1	Matawan NJ
+Burrowes Post 48	d	1	Loup City NE
+The Burrow Food & Bar	d	1	Marco Island FL
+Burrow Global Construction, LLC	o	1	Pasadena TX
+Burrowing Owl	d	1	Colorado Springs CO
+Burrowing Owl Books Amarillo	o	1	Amarillo TX
+The Burrow Inn	d	1	Pleasantville PA
+The Burrow LLC	d	1	Baxley GA
+The Burrow Massage Therapy	o	1	Beverly MA
+Burrows ABC Auto Salvage & Repair	o	1	Fort Worth TX
+The Burrow Salon	o	1	Washington DC
+Burrow's and Mr. Frank's Optical	o	1	Little Rock AR
+Burrows Auto Inc	o	1	Millington MI
+Burrows Auto Sales & Service	o	1	Azle TX
+Burrows Aviation Llc	o	1	Deer Park WA
+The Burrows Bed & Breakfast	h	1	Oxford MS
+Burrows Cabinetry Plus	o	1	Kalispell MT
+Burrows Computer Systems	o	1	Summerville SC
+Burrows Draperies	o	1	Lynnwood WA
+Burrow's Drug Store	o	1	Beebe AR
+The Burrow Secondhand	o	1	Talkeetna AK
+Burrows House	e	1	Newport OR
+Burrows Management, Inc	d	1	Edgewood MD
+Burrows Packaging, A Novolex Brand	o	1	Reno NV
+Burrow's Post Frame Supply	o	1	Fort Gibson OK
+Burrows Pro Audio Video	o	1	Weatherford OK
+Burrows Shower and Floors	o	1	North Port FL
+Burrows Sports	o	1	Brattleboro VT
+Burrows Tractor	o	1	Union Gap WA
+Burrows Tractor Inc	o	1	Wenatchee WA
+Burrows Training Center & Kennel	o	1	Spartanburg SC
+Burrows Wrecker Service	o	1	Pendleton KY
+The Burrow TC	d	1	Traverse City MI
+Burrowwood Associates Inc	o	1	Valley Center KS
+Burr Paw	o	1	Papillion NE
+Burr Performing Arts Park	e	1	Dalton GA
+Bur-r-r Bank Ice Cream	d	1	Anaheim CA
+Burrrberries	d	1	Palm Bay FL
+Burr Residential Properties, Inc	h	1	Chevy Chase MD
+Burr Ridge Bikram Yoga	o	1	Burr Ridge IL
+Burr Ridge Farmers Market	g	1	Burr Ridge IL
+Burr Ridge Holdings Llc	h	1	Boca Raton FL
+Burr Ridge Home Sales	h	1	South Beloit IL
+Burr Ridge Hot Yoga	o	1	Burr Ridge IL
+Burr Ridge Motor Sales	o	1	Willowbrook IL
+Burr Ridge Professional Car Care	o	1	Burr Ridge IL
+Burr Ridge Repair	o	1	Hillsboro WI
+Burr Ridge Shopping Center	o	1	Burr Ridge IL
+Burr Ridge Sport and Racquet	o	1	Burr Ridge IL
+Burr Ridge Truck Repair Inc	o	1	Burr Ridge IL
+Burr Ridge Veterinary Clinic	o	1	Darien IL
+Burr Ridge Village Center	o	1	Burr Ridge IL
+Burr Roasters	d	1	Leavenworth KS
+Burr Roasters and Cafe	d	1	Leavenworth KS
+Burr's auto	o	1	Mounds View MN
+Burr's Berry Farm	g	1	Miami FL
+Burr's Blooms and Blossoms	o	1	Luray MO
+Burr's Body Shop	o	1	Oneonta NY
+Burr's Country Store Bar-B-Q	d	1	Vidor TX
+Burr's Fountain	d	1	Sacramento CA
+Burrstone Animal Hospital	o	1	Utica NY
+Burrstone Donuts, Llc	d	1	New Hartford NY
+Burrstone Ice Cream Parlor	d	1	New Hartford NY
+Burrstone Inn, an Ascend Collection Hotel	h	1	New Hartford NY
+Burr's Trading Post aka Chesnee Flea Market	o	1	Chesnee SC
+Burr Street Market	g	1	St Paul MN
+Burr Strength and Performance Training Center	o	1	Purcellville VA
+Burr's Unfinished Furniture	o	1	Bryan TX
+Burr Trading Company	o	1	Wharton TX
+Burr Trail Grill	d	1	Boulder UT
+Burrus Auto	o	1	Portage MI
+Burrus Automotive	o	1	Sanford NC
+Burrus Drugs	p	1	Roodhouse IL
+Burrus House Inn	h	1	Manteo NC
+Burrus Jewelers	o	1	Mt Vernon MO
+Burrus Red and White	g	1	Hatteras NC
+Burrus Richard E DC	o	1	Flint MI
+Burruss Automotive	o	1	Providence UT
+Burrus Seed	o	1	Jacksonville IL
+Burrville Antiques	o	1	Clinton TN
+Burrville Cider Mill Inc	d	1	Watertown NY
+Burr Ville Sweet Treats	d	1	Clinton TN
+Burr Vineyards	d	1	Brandon MN
+Burrwood Ltd	o	1	Sturgis MI
+Burrwood RV Park	h	1	Quartzsite AZ
+Burrwood Veterinary	o	1	Royal Oak MI
+Burr Yacht Sales	o	1	Edgewater MD
+Burr Yacht Sales - BYS South	o	1	Stuart FL
+Burry Bookstore	o	1	Hartsville SC
+Burry Chocolates	d	1	Hampstead NC
+Burry's Pharmacy	p	1	Leesburg FL
+Burry Stadium	e	1	New Wilmington PA
+Burrell Park & Campground	h	1	
+Burritos Fast	d	1	
+Burro Creek Campground	h	1	

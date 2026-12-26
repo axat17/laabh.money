@@ -1,0 +1,2867 @@
+House of Beauty	o	82	Riverside CA;San Bernardino CA;Los Angeles CA
+House of Pizza	d	45	San Antonio TX;Bayville NJ;Lancaster PA
+House of Flowers	o	44	Lincoln NE;Carmel-by-the-Sea CA;Moorefield WV
+House of Style	o	36	Columbia City IN;Barboursville WV;Poteau OK
+House of Hoops by Foot Locker	o	26	Annapolis MD;Houston TX;Grandville MI
+House of Bagels	d	22	San Jose CA;Santa Clara CA;Palo Alto CA
+House of China	d	22	McAllen TX;Kissimmee FL;Buffalo NY
+House of Fades	o	22	Jacksonville FL;Arlington TX;Seymour CT
+House Of Nails	o	22	Winnebago IL;Las Vegas NV;Alturas CA
+House of Brews	d	17	New York NY;Dickson TN;Jensen Beach FL
+House of Hunan	d	19	Medina OH;Cambridge OH;Waupun WI
+House of Spirits	o	14	Denver CO;Trenton TN;Kendallville IN
+House of Hearing	o	16	Escondido CA;Lancaster OH;Provo UT
+House of Styles	o	17	Goldsboro NC;Marengo IA;Chicago IL
+House of Wings	d	17	Fresno CA;Slidell LA;Pittsburg KS
+House of Cars	o	16	Meriden CT;Des Moines IA;Pontiac MI
+House of Glam	o	16	North Olmsted OH;Colts Neck NJ;Lufkin TX
+House of Kabob	d	15	Nashville TN;New Orleans LA;Palmdale CA
+House of Pho	d	15	Orlando FL;Fort Worth TX;San Jose CA
+House of Bread	d	14	Roanoke VA;San Luis Obispo CA;Ellsworth ME
+House Of Fades Barbershop	o	14	Las Vegas NV;Houston TX;Clinton Twp MI
+House of India	d	12	Franklin TN;Huntington NY;Ashland OR
+House of Smoke	o	11	Vancouver WA;East Point GA;McDonough GA
+House of Vapes	o	13	Perry Twp OH;Byram MS;Strongsville OH
+House of Barbers	o	11	Greenwood SC;Los Angeles CA;St Paul MN
+House of Fadez	o	11	Brooklyn NY;Clovis NM;Huntsville TX
+House of Health	g	5	Ada OK;Winston-Salem NC;Cana VA
+House of Health	o	3	Winston-Salem NC;Shawnee OK;Amarillo TX
+House of Wax	o	10	Canton OH;Reidsville NC;Tehachapi CA
+House Of Chan	d	10	Greenville SC;Sterling Heights MI;Kingman AZ
+House of Donuts	d	10	Ormond Beach FL;Vermilion OH;Sandusky OH
+House of Paws	o	10	Fort Worth TX;Cape Girardeau MO;White House TN
+House of Chen	d	9	Anniston AL;Allentown PA;Philadelphia PA
+House of Color	o	9	Paradise CA;San Bruno CA;Countryside IL
+House of Lee	d	9	Pittsburgh PA;Parkville MD;Mountain View CA
+House of Music	o	9	Paola KS;Bethlehem PA;Orland Park IL
+House Of Vacuums	o	9	Edgewater FL;Edmond OK;Minneapolis MN
+House of Fortune	d	8	Neptune Twp NJ;Plainville MA;Mc Lean VA
+House of Glass	o	8	Chandler OK;Mackinaw City MI;Newark NJ
+House of Handsome	o	8	Woodbury MN;Presque Isle ME;Pittsburgh PA
+House of Meats	g	7	Toledo OH;Tampa FL;Great Falls MT
+House of Pipes	o	8	Portland OR;Gresham OR;Astoria OR
+House of Soul	d	6	Shreveport LA;Newark NJ;Lexington KY
+House of Soul	o	2	Oakland CA;Milford MA
+House of Thai	d	8	Kinnelon NJ;Marion MA;Long Island City NY
+House Of Vape	o	7	Grand Rapids MI;Oregon City OR;Warren OH
+House of Cards	o	6	North Lebanon Twp PA;San Antonio TX;El Paso TX
+House of Fadez Barbershop	o	7	Sacramento CA;Edinburg TX;Bay City TX
+House of Fashion	o	7	West Helena AR;Guilford CT;Thibodaux LA
+House of Hookah	d	7	Pittsburgh PA;Rochester MI;Chicago IL
+House of Nutrition	o	4	Yonkers NY;Humble TX;Tomball TX
+House of Nutrition	g	3	Donora PA;Luzerne PA;Poughkeepsie NY
+House Of Style Salon	o	7	Brookhaven NY;Winnemucca NV;Lincolnton NC
+House of Tires	o	7	Santa Clarita CA;Reading PA;Odessa TX
+House of Wong	d	7	St Louis MO;San Leandro CA;Bridgewater NJ
+House Of Cigar	o	4	Addison IL;Powell OH;Sharonville OH
+House Of Cigar	d	2	Marion OH;Columbus OH
+House of Floors	o	6	Dixon CA;Killeen TX;Longwood FL
+House of Furniture	o	6	Amarillo TX;Fremont NC;Lubbock TX
+House of Hair Salon	o	6	Gulf Breeze FL;Lynchburg VA;Daphne AL
+House of Hummus	d	6	San Francisco CA;Buffalo NY;Kissimmee FL
+House Of Liquor	o	5	Sitka AK;Miami FL;Salida CA
+House of Spices	g	5	Fort Myers FL;Elk Grove Village IL;Orlando FL
+House of Teriyaki	d	6	Lakewood WA;San Jose CA;Amherst MA
+House of Yoga	o	6	York PA;Royal Oak MI;Huntingdon Valley PA
+House of Biryanis and Kebabs	d	5	Newark DE;Iselin NJ;Malvern PA
+House of Brides	o	5	Orland Park IL;Woonsocket RI;Glen Ellyn IL
+House of Cupcakes	d	5	Wayne NJ;Clifton NJ;East Brunswick NJ
+House of Diamonds	o	5	Scottsdale AZ;Olney MD;Springhill LA
+House of Dogs	o	3	Springfield OR;Latham NY;Clinton SC
+House of Dogs	d	2	Belleville IL;Eagle River WI
+House Of Glamour	o	4	Georgiana AL;Rutherford NJ;Killeen TX
+House of Jerky	d	2	Doylestown PA;Kissimmee FL
+House of Jerky	g	2	Gulf Shores AL;Lake Placid NY
+House of Nails Spa	o	5	Los Angeles CA;Lauderhill FL;South Charleston WV
+House of Pies	d	5	Houston TX;Cypress TX;Katy TX
+House Of Polish	o	5	Moundsville WV;Lenox MA;Beverly Hills CA
+House of Rock	e	3	St Louis MO;White Marsh MD;Corpus Christi TX
+House of Rock	d	2	Eau Claire WI;El Paso TX
+House of Siam	d	5	Boston MA;San Jose CA;Chicago IL
+House of Sushi	d	5	Rochester NY;San Francisco CA;Casper WY
+House of Tacos	d	5	Lancaster PA;Mount Joy PA;Tempe AZ
+House of Threads	o	5	Greensboro NC;Pharr TX;Jacksonville FL
+House Of Tobacco	o	5	Glendale CA;Vineland NJ;Grand Blanc MI
+House of Trophies	o	5	Sinton TX;Shreveport LA;Claremore OK
+House of Vintage	o	5	Delray Beach FL;Vancouver WA;New York NY
+House Of Windsor	o	3	Monrovia CA;Newport RI;Bristol RI
+House Of Windsor	d	2	Windsor CO;Lakewood CO
+House of Aesthetics	o	4	Ruston LA;Pikeville KY;Cary NC
+The House Of Beaut'e	o	4	Cincinnati OH;Port Saint Lucie FL;Savannah GA
+House of Beauty LLC	o	4	Fort Wayne IN;Cedar Rapids IA;Franklin WI
+House of Bottles	o	4	Marengo IL;Beatrice NE;Loves Park IL
+House of Bounce	o	3	Osceola IN;Conroe TX;Joplin MO
+House of Bounce	e	1	Saltillo MS
+House of Brows	o	4	Chicago IL;Richland WA;Atlanta GA
+House of Chang	d	4	Sacramento CA;Cambridge MA;Elk Grove CA
+House of Clocks	o	4	San Diego CA;Lodi CA;Morgantown IN
+House of Coffee	d	4	Toledo OH;South Pasadena CA;Ponte Vedra Beach FL
+House of Curry	d	4	Fremont CA;Rosemount MN;Los Angeles CA
+House Of Cutz	o	4	Pennsauken Twp NJ;Scottsdale AZ;Columbia PA
+House of Dance	o	4	Ventura CA;Sudbury MA;Berwyn IL
+House of Dog	d	2	Jacksonville FL;Boca Raton FL
+House of Dog	o	2	Clinton SC;San Anselmo CA
+House of Falafel	d	4	San Jose CA;South Plainfield NJ;Farmington Hills MI
+House Of Fitness	o	4	Atlanta GA;Corona del Mar CA;Baldwin Park CA
+House of Flats	o	4	Oklahoma City OK;Salina NY;Newark NJ
+House Of Flava	d	3	Bronx NY;Houston TX;Saint Albans NY
+House Of Flava	o	1	Temecula CA
+House of Flavors	d	4	Laurel MD;Winchester IN;Manistee MI
+House of Flowers & Gifts	o	4	Versailles OH;Royersford PA;Wichita Falls TX
+House of Frames	o	4	Harlingen TX;Lake Worth Beach FL;Marietta GA
+House of Hookahs	o	3	Riverton UT;West Valley City UT;Salt Lake City UT
+House of Hookahs	d	1	Warren MI
+House of Ice Cream	d	4	Stockton CA;Ocean City MD;Lodi CA
+House of Jazz	d	3	Charlotte NC;Oxon Hill MD;Moss Point MS
+House of Jazz	e	1	Akron OH
+House of Joy	o	2	Jerome AZ;Waxahachie TX
+House of Joy	d	2	New York NY;Glendale CA
+House of Kebab	d	4	Somerville MA;Burlingame CA;Fresno CA
+House of Mufflers & Brakes	o	4	Omaha NE;Denver CO;Council Bluffs IA
+HOUSE of Pain	o	4	Atoka OK;Longview TX;Rockwall TX
+House of Pasta	d	4	Culver City CA;Fort Myers FL;Lancaster PA
+House of Poke	d	4	Old Bridge NJ;Ocean Township NJ;Gypsum CO
+House Of Shawarma	d	4	Knoxville TN;Morgantown WV;Wyandotte MI
+House of Smokes	o	4	Sugar Land TX;Glendale CA;Katy TX
+House of Styles Barbershop	o	4	San Antonio TX;Warner Robins GA;Bay City MI
+House of Stylez	o	4	Vineland NJ;El Cajon CA;Snellville GA
+House of Subs	d	4	Anaheim CA;Great Neck NY;Homestead FL
+House of Szechwan	d	4	Bellefontaine OH;Oklahoma City OK;Des Plaines IL
+House of Tans	o	4	New Port Richey FL;Brooksville FL;Spring Hill FL
+House of Thai Cuisine	d	4	Philadelphia PA;Ashland OR;Fayetteville NC
+House of Thrift	o	4	Huntington NY;East Northport NY;Red Lion PA
+House of Time	o	4	Catonsville MD;Miami FL;Edmond OK
+House of Treasures	o	4	Columbia MO;Solvang CA;Belmond IA
+House Of Wellness	o	3	Astoria NY;Cranston RI;Ithaca NY
+House Of 10000 Picture Frames	o	3	Chattanooga TN;Dayton OH;Acton MA
+House of Bargains	o	3	Long Beach CA;Jefferson City MO;Mt Pleasant TX
+House of BBQ	d	3	Wildersville TN;Hardy AR;Detroit MI
+House Of Beauty Medspa	o	3	Richmond KY;Swansea MA;McAllen TX
+House Of Birría	d	3	Colorado Springs CO;Dunkirk NY;Middletown NY
+The House of Blondes	o	3	Naples FL;Canton TX;Summerville SC
+House of Blooms	o	3	Peru IN;Raritan NJ;Sugar Land TX
+House of Braids	o	3	Terre Haute IN;Schaumburg IL;Compton CA
+House Of Breakfast	d	3	Sneads Ferry NC;Los Angeles CA;Indio CA
+House of Carpet	o	3	Somerset KY;Richmond VA;Tupelo MS
+House of Carz	o	3	Rochester IN;Kendallville IN;Round Lake Heights IL
+House of Charm	d	1	Buffalo NY
+House of Charm	e	1	San Diego CA
+House of Charm	o	1	Southington CT
+House of Cheung	d	3	Danville KY;Augusta GA;Boca Raton FL
+House Of Chicken	d	3	Hawthorne CA;St Louis MO;Clinton Township MI
+House Of Chimney Cakes	d	3	Albuquerque NM;Anaheim CA;Richmond TX
+House of Cigars	o	3	Columbus OH;Gilbert AZ;El Cajon CA
+House Of Couture	o	3	McAllen TX;Englishtown NJ;Wentzville MO
+House of Crepes	d	3	Rutherford NJ;McAllen TX;Easton PA
+House of Curries	d	3	Berkeley CA;Oakland CA;Albany CA
+House Of Cuts	o	3	Renton WA;Thomasville NC;Hollywood FL
+House Of Design	o	3	Oklahoma City OK;Countryside IL;Red Bluff CA
+House of Drip	o	3	Detroit MI;Madison Heights MI;Hesperia CA
+House of Dubai	o	3	Chicago IL;Orland Park IL;Rosemont IL
+House of Ember	o	2	Kalamazoo MI;Mt Juliet TN
+House of Ember	d	1	Kearny NJ
+House of Fire Pizza	d	3	Fairbanks AK;Wasilla AK;North Pole AK
+The House of Fun	o	2	Barrington NJ;Salem OH
+The House of Fun	e	1	Brooklyn NY
+House of Gains	o	3	Roland OK;Austin TX;Burgaw NC
+House of Gainz	o	3	Georgetown TX;San Diego CA;Austin TX
+House Of Games	e	2	Cotulla TX;Bloomington IL
+House Of Games	o	1	Cadillac MI
+The House Of Gems	o	3	Marietta GA;McKinney TX;Anaheim CA
+House of Guitars	o	3	Rochester NY;Effingham IL;Salt Lake City UT
+House of Gyros	d	3	Nashville TN;Sterling Heights MI;Decatur IL
+House of Healing	o	3	Bulverde TX;Lakeside-Marblehead OH;Louisville KY
+House of Henry	o	3	Gilbert AZ;Lexington KY;Latta SC
+House of Hops	d	3	Raleigh NC;Kingman AZ;La Crosse WI
+House of Horsepower	o	3	Waukesha WI;Eugene OR;Escondido CA
+House of Houndz	o	3	Winchester KY;Lexington KY;Richmond KY
+House Of Hybrids	o	3	Westminster CA;Burien WA;Spencerport NY
+House of India PA	d	3	Chester Springs PA;Collegeville PA;Upper Providence Twp PA
+House of Intuition	o	3	Los Angeles CA;Costa Mesa CA;Long Beach CA
+House of iron	o	3	Lodi CA;Plainview MN;Benson AZ
+House of J	o	2	Omaha NE;Bennettsville SC
+House of J	d	1	Hermosa Beach CA
+House Of Juice	d	3	West Islip NY;Rockwall TX;Brooklyn NY
+House of Lashes	o	3	Seattle WA;Chicago IL;Fresno CA
+House Of Legends	d	3	Hammond IN;Encino CA;Nashville TN
+House of Liquors	o	3	Westminster MD;West Warwick RI;San Antonio TX
+House Of Locs	o	3	Bound Brook NJ;Duluth GA;Tampa FL
+House of Logan	o	3	Boothbay Harbor ME;Bath ME;Camden ME
+House of Lu	d	3	Dallas GA;Bellmore NY;Marietta GA
+House Of Mandi	d	3	Los Angeles CA;Anaheim CA;Baltimore MD
+House Of Mane	o	3	Alexandria VA;Miami FL;Clearwater FL
+House Of Noodles	d	3	Newton MA;Milpitas CA;Newton NC
+House of Omelets	d	3	Toledo OH;Cape Coral FL;Naples FL
+The House Of Pancakes	d	3	Clinton Twp MI;Clinton Township MI;San Francisco CA
+House of Paws Grooming	o	3	Worthington IN;Roanoke VA;Apple Valley CA
+House Of Petals	o	3	Martinez CA;New York NY;Mansfield TX
+House Of Pets	o	3	Farmington NM;McDonough GA;Pompano Beach FL
+House of Pizza Restaurant	d	3	Fountain Inn SC;Lincolnton NC;Ticonderoga NY
+House of Plants	o	3	National City CA;Mardela Springs MD;Winston-Salem NC
+House Of Plenty	d	2	Union NJ;Highland IL
+House Of Plenty	o	1	Prescott AZ
+House of POp	d	2	Preston ID;Logan UT
+House of POp	o	1	Spokane WA
+House Of Royalty	o	3	Mooresville NC;Canton OH;West Columbia SC
+The House of Scalamandré	o	3	Washington DC;Houston TX;New York NY
+House of Seafood	d	2	New York NY;Koloa HI
+House of Seafood	g	1	Bogalusa LA
+House of Styles Hair Salon	o	3	Memphis TN;Raleigh NC;St Louis MO
+House of Styles Salon	o	3	Cherry Hill NJ;Charlotte NC;Cordele GA
+House of Sun	o	2	Woodland Hills CA;Delta CO
+House Of Sweetness	d	3	Billerica MA;Derry PA;Gainesville VA
+House of Sweets	d	3	Delray Beach FL;Madeira Beach FL;Los Angeles CA
+House of Tang	d	3	Montpelier VT;Burlington KY;Beaufort SC
+House of Tint	o	3	Riverside CA;Roselle IL;Winslow AZ
+The House of Trucks	o	2	Miami FL;Willowbrook IL
+The House of Trucks	t	1	Orlando FL
+House of Wine	d	2	Boise ID;Grand Rapids MI
+House of Wine	o	1	New Rochelle NY
+House of Wu	d	2	Burnsville MN;West Warwick RI
+House of Wu	o	1	Fort Myers FL
+House of Z	o	2	St Augustine FL;Carmel IN
+House of Z	e	1	San Antonio TX
+House On The Rock	h	2	Dodgeville WI;Bryan OH
+House On The Rock	e	1	Spring Green WI
+House of Aloha	d	1	Las Vegas NV
+House of Aloha	o	1	Haleiwa HI
+House of Appliances	o	2	Delray Beach FL;Juno Beach FL
+House of Aromas	o	1	Pearl MS
+House of Aromas	g	1	North Chesterfield VA
+House of Athlete	o	2	Weston FL;Tampa FL
+House of Awards	o	2	Vicksburg MS;Watertown SD
+The House of B	d	1	West Des Moines IA
+The House of B	o	1	Royal Oak MI
+The House Of Bacon	d	2	Kimberly ID;Auburn ME
+House Of Bar B Que	d	2	Denver CO;Fairmont WV
+House of beauty bar	o	2	Fort Lauderdale FL;Tampa FL
+The House of Beauty Hair Salon	o	2	Altoona PA;Brandywine WV
+House Of Beauty On Main	o	2	Plainfield IN;Harrison AR
+The House Of Beauty Salon And Spa	o	2	Chicago IL;Grand Blanc MI
+House Of Beer	d	2	Vancouver WA;Orlando FL
+House of Belle	o	2	Houston TX;Plano TX
+House Of Bianco Beauty Concepts & Day Spa	o	2	Merrillville IN;Nerrillville IN
+House Of Biryani	d	2	Chicago IL;Beaverton OR
+House of Biryani and Kebabs	d	2	South Brunswick Twp NJ;Denville NJ
+House of Blends Barbershop	o	2	Atmore AL;Cerritos CA
+House of Blinds	o	2	Boca Raton FL;South Salt Lake UT
+House of Blinds and Shutters	o	2	Seminole FL;Largo FL
+House Of Blonde	o	2	Arlington Heights IL;Los Gatos CA
+House Of Blush	o	1	Saint Clair MI
+House Of Blush	e	1	Newark DE
+House of Booze	o	2	Dickinson ND;Kenedy TX
+House of Botanicals	o	2	Santa Rosa CA;Sonoma CA
+House of Bridal	o	2	Northampton Twp PA;Oklahoma City OK
+The House of Brisket Paris	d	2	Paris IL;Charleston IL
+The House Of Bronze	o	2	Lake Elsinore CA;Upper Moreland Twp PA
+House Of Brunch	d	2	Coeur d'Alene ID;Spokane WA
+House of Candles	o	2	Henryville PA;New York NY
+House of Capelli	o	2	Winston-Salem NC;Katy TX
+House Of Carpets	o	2	Beloit WI;Cortez CO
+House of Cedar - Lebanese Restaurant	d	2	Irvine CA;Lake Forest CA
+House of Chá	d	1	Lawrence KS
+House of Chá	o	1	Yuma AZ
+House Of Champions	o	1	Bakersfield CA
+House Of Champions	d	1	Gardena CA
+House of Charm Antiques	o	2	Vero Beach FL;Huntington Station NY
+House of Cheese	g	1	Marble Falls TX
+House of Cheese	d	1	Philadelphia PA
+House Of Cheng	d	2	Bronx NY;Tucson AZ
+House of Chettinad	d	2	Seattle WA;Leander TX
+House Of Chimney Cakes Café	d	2	Ann Arbor MI;Dearborn MI
+House of Chong	d	2	Middletown NJ;Pensacola FL
+House of Choy	d	2	Saint Louis MO;Nashville TN
+The House of Clay	o	2	Oklahoma City OK;Satellite Beach FL
+House of Colour	o	2	Louisville KY;Norfolk NE
+House Of Coney Island	d	2	Killeen TX;Harker Heights TX
+House of Consignment	o	2	Unadilla NY;Cape Coral FL
+House of Contour	o	2	Thousand Oaks CA;Scottsdale AZ
+House Of Corned Beef	d	2	Milwaukee WI;Daytona Beach FL
+House of Couture Designs	o	2	Pittsburgh PA;Sewickley PA
+House of Cox	o	1	Sheffield AL
+House of Cox	d	1	Torrington CT
+The House of Creations	o	2	Clintonville WI;Conyers GA
+House of Crystal	o	2	Port Washington NY;Greenville SC
+The House of Culture	e	1	Austin TX
+The House of Culture	o	1	Boston MA
+House of Curves Bridal	o	2	Belleville IL;Saint Louis MO
+The House of Cutie All Things Beauty	o	2	Warner Robins GA;Centerville GA
+House of Dance Twin Cities	o	2	Edina MN;Hopkins MN
+House of Decor	o	2	Rochester IN;Huntsville AL
+House Of Denmark	o	2	Leawood KS;St Louis MO
+House of Dolls	o	2	Mooresville IN;Batesburg-Leesville SC
+House of Dollz	o	2	Plainview NY;Jacksonville FL
+House of Doors	o	2	Cheshire CT;Salem VA
+House Of Do's	o	2	Saugus CA;Springfield IL
+House of Dragon	d	2	Salem OR;Knoxville TN
+House of Dreams	e	1	Mt Berry GA
+House of Dreams	o	1	Watertown SD
+House of Dubs	o	2	Laurel MD;Willis TX
+House of Dumplings	d	2	Union City CA;Chico CA
+House Of Egg Roll	d	2	Chandler AZ;Mesa AZ
+House of Eggs	d	2	Ontario CA;Lake Elsinore CA
+House Of Electronics	o	2	Morton Grove IL;Brooklyn NY
+House of Elegance Beauty Salon	o	2	Fort Myers FL;Hanover IN
+House Of Elegance Salon	o	2	Sherman TX;Stockton CA
+House of Empanadas	d	2	Dickinson ND;Lancaster CA
+The House Of Envy	o	2	Northglenn CO;Hazleton PA
+House Of Fabrics	o	2	Houston TX;Front Royal VA
+House Of Fade	o	2	Mandan ND;Rockaway NJ
+House of Fade Barbershop	o	2	Artesia CA;West Palm Beach FL
+House of Fades LLC	o	2	Hickory NC;McCandless Twp PA
+House of Fashion II	o	2	Leitchfield KY;Sacramento CA
+House of FiFi Du Bois	e	1	San Angelo TX
+House of FiFi Du Bois	d	1	San Angelo TX
+House Of Findings	o	2	Chicago IL;Miami FL
+House of Fins	o	2	Greenwich CT;Miami FL
+House of Fire	o	1	Conyers GA
+House of Fire	d	1	Chicago IL
+House Of Fireworks	o	2	Fort Mill SC;Dyer IN
+The House Of Fish	d	2	Aberdeen NC;Rockingham NC
+House of Flowers and More	o	2	Plano TX;El Paso TX
+House of Foam	o	2	Parkville MD;Baltimore MD
+House of Football	o	2	Albuquerque NM;Rio Rancho NM
+House of Frost	g	1	Miami FL
+House of Frost	d	1	Coconut Grove FL
+House Of Fun Smokeshop	o	2	Wasco CA;Delano CA
+House Of Fur	o	2	Coats NC;Wichita Falls TX
+House Of Fur Dog Grooming	o	2	Mt Nebo WV;Costa Mesa CA
+House of FusYin	d	2	Warren MI;Shelby Twp MI
+House of Gains Fitness Outlet	o	2	York PA;Lancaster PA
+House of Gains Gym	o	2	Oxnard CA;Port Hueneme CA
+House of Gainz Gym	o	2	Houston TX;Kingman AZ
+House of Gifts	o	2	Scottsdale AZ;Draper UT
+House of Goats	d	2	New Britain CT;Waterbury CT
+House of Golf	o	2	Palmdale CA;Phoenix AZ
+House of Good Fortune	d	1	Sherwood OR
+House of Good Fortune	o	1	Bay Lake FL
+House of Granite & Marble	o	2	Lakewood NJ;Schiller Park IL
+House of Greek	o	1	Montgomery AL
+House of Greek	d	1	Stillwater OK
+House of Grooming	o	2	Milwaukee WI;Killeen TX
+House Of Gumbo	d	2	Detroit MI;Houston TX
+House of Gyro	d	2	Rockville MD;Port Arthur TX
+House of Hair Design	o	2	Cobleskill NY;Riverdale NE
+House of Hair Salon & Spa	o	2	Brooklyn NY;West Monroe LA
+House Of Halloween	e	1	Clinton Township MI
+House Of Halloween	o	1	La Jolla CA
+House of Harley-Davidson	o	2	Milwaukee WI;Anchorage AK
+House of Hearing Audiology Clinic	o	2	Boise ID;Nampa ID
+House Of Hemp	o	2	Lawrenceville GA;El Paso TX
+House of High Maintenance	o	2	San Francisco CA;North Fort Myers FL
+House of Him	o	2	Forest City IA;Fort Lauderdale FL
+House of Hitters	e	2	Katy TX;Corpus Christi TX
+House of Hockey	o	2	Verona WI;Sharpsburg PA
+House Of Honey Beauty Bar	o	2	San Antonio TX;Chapin SC
+House of Hong	d	2	Seattle WA;Watkins Glen NY
+House of Hope	o	1	Hobe Sound FL
+House of Hope	e	1	Chicago IL
+House of Hope Thrift Store	o	2	Marianna FL;Cambridge Springs PA
+House of Hudson Day Spa	o	2	Palm Desert CA;Nashville TN
+House of Hue	o	1	Louisville KY
+House of Hue	d	1	Minneapolis MN
+House of Hues	o	1	Shenandoah TX
+House of Hues	e	1	Fort Myers FL
+House of Hunan | Chinese Restaurant	d	2	Cadillac MI;Bloomington IN
+House Of Hunan Restaurant	d	2	San Francisco CA;Lincoln NE
+House of Ing	d	2	Lansing MI;Farmington Hills MI
+House of Ivy	o	2	Boston MA;Las Vegas NV
+House of Ja'de	o	2	Lake Charles LA;Seattle WA
+House Of James	o	2	Ironton OH;Marion NC
+House of Japan	d	2	Dublin OH;Columbus OH
+House of Jewels	o	2	Little Falls NJ;San Diego CA
+House of Joy Chinese Restaurant	d	2	Glendale CA;San Antonio TX
+House of JuJu	d	2	Clovis CA;Orofino ID
+House of Kabobs	d	2	Mount Rainier MD;Sunnyvale CA
+House Of Kars	o	2	Manassas VA;Colorado Springs CO
+House of Kerri	o	2	Austin TX;Tacoma WA
+House of Kings	o	2	New Castle DE;Macon GA
+House of Kobe	d	2	Hagerstown MD;Schererville IN
+House of Kutz	o	2	Romulus MI;Pittsburgh PA
+House of La Rue	o	2	Provincetown MA;Brooklyn NY
+House of Leon	o	1	Los Angeles CA
+House of Leon	d	1	Livonia MI
+House Of Li	d	1	Roseville MI
+House Of Li	o	1	Grand Rapids MI
+House of Lights	o	2	Mayfield Heights OH;Scarborough ME
+House Of Lin	d	2	Dawsonville GA;Conyers GA
+House of Liquor 2	o	2	San Antonio TX;Miami FL
+House of lolo	o	2	Portland OR;Palm Desert CA
+House Of Lords	d	1	Las Vegas NV
+House Of Lords	o	1	Key West FL
+House Of Louie	d	2	Houston TX;Covina CA
+The House Of Lounge	o	2	Bakersfield CA;New Orleans LA
+The House Of Lr&c	o	2	Scottsdale AZ;Lone Tree CO
+HouseofM	o	2	El Paso TX;Amelia OH
+The House Of Machines	d	2	Los Angeles CA;New York NY
+House Of Mana Up	o	2	Honolulu HI;Lahaina HI
+House Of Mandarin	d	2	Reston VA;Vienna VA
+House of Miracles	d	1	Berlin PA
+House of Miracles	o	1	Cupertino CA
+House Of Moseley	o	2	Paso Robles CA;Bakersfield CA
+House of Movement	o	2	Grand Island NE;Miami FL
+House Of Mufflers & Brakes Total Car Care	o	2	Omaha NE;Bellevue NE
+House of Musical Traditions	o	2	Annapolis MD;Takoma Park MD
+House of Music & Entertainment	e	2	Beverly Hills CA;Lake Geneva WI
+House of MVT	o	2	Lancaster CA;Los Angeles CA
+The House of Olives	g	1	Buffalo NY
+The House of Olives	d	1	Bingham Farms MI
+House Of Opal	o	2	West Plains MO;Winston-Salem NC
+House of Pain Gym	o	2	Chesterfield MO;Truth or Consequences NM
+House Of Paints	o	2	Ocean NJ;Sea Girt NJ
+House of Paws Grooming Salon	o	2	Centerville OH;Evansville IN
+House of Paws Pet Salon	o	2	Greenville SC;Orange MA
+House of Payne Gym	o	2	Stillwater OK;Floral Park NY
+House of Pendragon Brewing Co	d	2	Clovis CA;Sanger CA
+House of Philly	d	2	Falls Church VA;Manassas VA
+House Of Philly's	d	2	Albuquerque NM;Jackson TN
+House of pins	e	2	Windsor MO;Fort Wayne IN
+House of Posh	o	2	Laureldale PA;Southfield MI
+House of Power	o	2	Westminster CA;Norman OK
+House Of 'Que	d	2	Weehawken NJ;Hoboken NJ
+House of Rays LLC	o	2	Fort Wayne IN;Leo IN
+House of Records	o	2	Eugene OR;Santa Monica CA
+House of Roses	o	2	Albuquerque NM;Longview WA
+The House Of Ross	d	1	Paducah KY
+The House Of Ross	o	1	Chicago IL
+House Of Royalty Day Spa	o	2	West Columbia SC;Cayce SC
+The House of Rugs	o	2	Houston TX;Bridgeview IL
+House Of Saigon	d	2	Lafayette IN;Colorado Springs CO
+House Of Salads	d	2	Oakland CA;Chicago IL
+House of Salons	o	2	Libertyville IL;Geneva IL
+The House of Seven Gables	h	2	Wonder Lake IL;Nantucket MA
+House Of Shadows	e	2	Gresham OR;Sparta WI
+House Of Shoes	o	2	Klamath Falls OR;Saint Petersburg FL
+House of Silk Flowers	o	2	Havelock NC;Beaufort NC
+House of Silvanas	d	2	Daly City CA;Torrance CA
+House Of Skin	o	2	Lawton OK;Greenville SC
+The House Of Skyn	o	2	Bloomfield CT;Sherman Oaks CA
+House of smokers	o	2	Lucedale MS;Mentor OH
+The House Of Smokez	o	2	Houston TX;Richland Hills TX
+House Of Soccer	o	2	Albuquerque NM;Crestwood KY
+House of Soul Food	d	2	Santa Clara CA;Daytona Beach FL
+House of Sound	o	2	St Joseph MO;Madison AL
+House of Spices India	d	1	Latham NY
+House of Spices India	g	1	Cerritos CA
+House of Spiritual Vibes	o	2	Chicago IL;Sheboygan WI
+House of Sport	o	2	Katy TX;Friendswood TX
+House of Sports	o	1	Mason City IA
+House of Sports	e	1	Sparta Township NJ
+The House of Staunton	o	2	Huntsville AL;Madison AL
+House Of Steel	o	2	Commerce OK;Lorain OH
+House of Stitches	o	2	Abingdon VA;La Porte IN
+House Of Style Boutique	o	2	Augusta GA;Mount Vernon WA
+House of Style Hair Salon	o	2	Conestoga PA;Whitestone NY
+House of Suites	o	2	Grosse Pointe MI;Terre Haute IN
+The House Of Suits	o	2	Coral Gables FL;Chicago IL
+House of Tam	d	1	Cincinnati OH
+House of Tam	o	1	Diamondhead MS
+The House of Tandoor	d	2	Arlington VA;Newton MA
+House of Taste	d	2	Fayetteville AR;El Paso TX
+The House of Tea	d	2	Philadelphia PA;Hiram GA
+House Of Thai Restaurant	d	2	Cookeville TN;Beavercreek OH
+House of the Book	e	1	Brandeis CA
+House of the Book	o	1	Redmond OR
+House of the Home	o	2	Oakland CA;Soquel CA
+House Of The Rising Sun	h	1	New Orleans LA
+House Of The Rising Sun	o	1	Macomb IL
+House of Toys	o	2	Hempfield Twp PA;Venice CA
+House Of Travel	v	2	Dubuque IA;Aventura FL
+The House of Trim	o	2	Lodi NJ;Paramount CA
+House of Tropicals	o	2	Memphis TN;Glen Burnie MD
+House Of Tuscany	o	1	Fort Worth TX
+House Of Tuscany	h	1	Fort Worth TX
+House of Umami Ramen	d	2	Canton MI;Northville MI
+House Of Venus	o	2	Talmage CA;Santa Clarita CA
+The House of Vinyl	o	2	Pittsburgh PA;New Orleans LA
+House of Wax LLC	o	2	Rolla ND;Louisville KY
+House of Whitley	e	1	Hollywood FL
+House of Whitley	o	1	Dania FL
+House of Wine & Liquor	o	2	Woodbridge NJ;New York NY
+House Of Zen	o	2	Deerfield Twp OH;Surprise AZ
+The House On Main	d	1	Copperas Cove TX
+The House On Main	g	1	Royal Oak MI
+The House on Park	h	1	Berlin WI
+The House on Park	d	1	Idaho Falls ID
+House Of	o	1	Nashville TN
+House of 1000 Beers	d	1	New Kensington PA
+House Of 1000 Beers Warrendale	d	1	Warrendale PA
+House of 1000 Cubans	d	1	Wallington NJ
+House of 1000 Pins	o	1	Las Vegas NV
+House of 1833 Bed and Breakfast	h	1	Mystic CT
+House of 1904	h	1	Napoleon ND
+House of 29	o	1	Chappaqua NY
+House Of 29 Lifestyle Boutique	o	1	Chappaqua NY
+House of 3rLz	o	1	Mesa AZ
+House of 40 Flavz	d	1	Lake Worth Beach FL
+House of 423	o	1	Geneva IL
+House of 7 vintage & resale shop	o	1	Harlingen TX
+House Of 86	o	1	Brooklyn NY
+Houseof88fastpitch	e	1	Kirby TX
+House Of A	o	1	Nyack NY
+House Of Aanuko Barbershop	o	1	Culver City CA
+House of Abundance Spa	o	1	Aurora CO
+House of Acidwash Urban Wear, Accessories/Barber on duty	d	1	Orlando FL
+The House Of Acrylics	o	1	Watertown CT
+House of Adeki	d	1	San Jose CA
+House Of Adrian Llc	o	1	Charlotte NC
+House of A+E	o	1	Perry Twp MI
+House Of Aesthetics And Wellness	o	1	Littleton CO
+House of Aesthetics Collective Suites	o	1	Gloucester MA
+House of Aesthetics Med Spa	o	1	Huntington Beach CA
+House of Aesthetix	o	1	San Diego CA
+House Of Africa	o	1	Charlotte NC
+House of Agatha Handmade	o	1	San Francisco CA
+House of Aglaia Salon	o	1	Germantown TN
+House of a Goddess LLC	o	1	Indianapolis IN
+House of Ahtemu	o	1	Troy MI
+House of Air	e	1	San Francisco CA
+House Of Air Trampoline & Ninja Park	e	1	Crowley TX
+House of Aitous	o	1	West Hollywood CA
+House of Ajna	o	1	Schaumburg IL
+House of Akasi	o	1	Charlotte NC
+The House Of Akbar Barbershop L.l.c	o	1	Duluth GA
+House of A La Mode	o	1	The Dalles OR
+House of Alchemy	d	1	Las Vegas NV
+House of Alchemy Salon	o	1	Amarillo TX
+House of Ale Repute	d	1	Cincinnati OH
+House of Alexis Salon and Boutique	o	1	Bethesda MD
+House Of Aleyes	o	1	Glendora CA
+House of Aliehs	o	1	Charleston SC
+House of Aliens	o	1	Roswell NM
+House Of ALIO	o	1	San Antonio TX
+House of Aloe Skincare Studio	o	1	Salt Lake City UT
+House of Alpine	o	1	Englewood CO
+House of Alund	o	1	South Glens Falls NY
+House of Ambrose Wine and Spirits	o	1	Los Angeles CA
+House of Ambrosia	o	1	Bloomington IN
+House Of A'monet	o	1	Wellesley MA
+House of Amrut	d	1	Jersey City NJ
+House Of Amsel Photography	o	1	Warrenton VA
+House of Ananda Yoga	o	1	Glenwood IA
+House of Ancestors Antiques	o	1	Santa Fe NM
+House of Andala Lamp Shoppe	o	1	South Bend IN
+House of Andy Inc	d	1	Elmhurst NY
+House of Angels Medical Uniforms	o	1	New York NY
+House Of Angels Renaissance Projects	e	1	Cohoes NY
+House of Anguish at the Culbertson Mansion	e	1	New Albany IN
+House Of Ann	o	1	Vallejo CA
+House of Another Tyme Bed & Breakfast	h	1	Arroyo Grande CA
+House of Antique Hardware	o	1	Portland OR
+House of Antojitos	d	1	Bronx NY
+House of Antojitos Restaurant	d	1	Orlando FL
+House Of Applejay Distillery	d	1	East Ellijay GA
+House of Arianne -Coralville Hair Salon	o	1	North Liberty IA
+House of Arias	o	1	Mebane NC
+House of Arnold Florist	o	1	Halethorpe MD
+House of Arrows Archery	o	1	Sparks NV
+House of Art and Style	o	1	Los Angeles CA
+House of Art Barbershop	o	1	East Alton IL
+House of Artistry	o	1	Norfolk VA
+House Of Artistry Beauty Salon	o	1	Syracuse NY
+House of Artistry - Beauty Spa	o	1	Modesto CA
+House Of Artists	o	1	Burbank IL
+House of Art Raleigh	d	1	Raleigh NC
+House of Arts Yoga	o	1	Media PA
+House Of Asana	o	1	Coos Bay OR
+House Of Ase	o	1	Mary Esther FL
+The House of Ashe	o	1	New Port Richey FL
+The House of ash + Honey	o	1	Fayetteville AR
+House Of Ashley	o	1	Midvale UT
+The House Of Asmara Dior International, Llc	o	1	Katy TX
+House Of Athlete, Weston	o	1	Weston FL
+House of AthletiX	o	1	Signal Hill CA
+House Of A Thousand Sleepers	t	1	San Diego CA
+House of Atlas	o	1	Muscatine IA
+House of AUM	o	1	Yellow Springs OH
+House Of Auto	o	1	San Bernardino CA
+House of Auto Inc	o	1	Bellflower CA
+House of Automatic Transmissions	o	1	Sacramento CA
+House of Auto Parts	o	1	River Rouge MI
+House of Auto Parts, Inc	o	1	River Rouge MI
+House Of Avid	o	1	Decatur GA
+House of Azelea	o	1	Corvallis OR
+The House Of Bachelorette	o	1	Redmond WA
+House of Baddies Salon & Boutique	o	1	Greenville SC
+House of Bad Neighbors & Good Music	e	1	Chicago IL
+House of Bag	o	1	Los Angeles CA
+House of Bagel	d	1	Monte Sereno CA
+House Of Bagels 2	d	1	North Andover MA
+House of Bagels & Bialys	d	1	Miami FL
+House of Bagels Central Coast	o	1	Paso Robles CA
+House of Bagels Colma	d	1	Colma CA
+House of Bagels Wholesale	g	1	San Carlos CA
+House of Bagpipes	o	1	San Francisco CA
+House Of Baguettes	o	1	New York NY
+House of balloons	o	1	Hammond LA
+House Of Bamboo	d	1	Camarillo CA
+House of Bangkok Thai Cuisine	d	1	Fairfield OH
+The House of Banh Mi	d	1	Portland OR
+House of Banks	o	1	Sumiton AL
+House of Banquet	d	1	San Francisco CA
+House of Bao	d	1	Los Angeles CA
+The House of Barba	o	1	Delray Beach FL
+House Of Barbecue	d	1	Clawson MI
+House of Barbeque Ribs	d	1	Corona CA
+House of Barbering	o	1	Bellflower CA
+House of Barbers and Stylists	o	1	Chandler AZ
+House of Barbers Barbershop	o	1	San Antonio TX
+House Of Barbers Inc	o	1	Harrisburg PA
+House of Bare Beauty	o	1	Bandera TX
+House of Barnard	o	1	Patterson GA
+House of Barrie	o	1	Hollywood CA
+House Of Basil	d	1	San Ramon CA
+The House Of Bathory	e	1	Manitowoc WI
+House Of Batteries	o	1	Fountain Valley CA
+House of BBQ & Bacon LLC	d	1	Bristol CT
+House of BBQ & Blues	d	1	Columbus OH
+House of Beans	d	1	Washington IL
+House of Beards	o	1	Bryan TX
+House of Beauté Atout	o	1	Minneapolis MN
+House Of Beauticians	o	1	Johnston RI
+House of Beautiful Flowers	o	1	Chesapeake VA
+House of Beautiful Locs Natural Hair Salon	o	1	Bedford Heights OH
+House of Beautti addicted	o	1	Pennsauken NJ
+House of Beauty 2.0	o	1	Twinsburg OH
+House of Beauty Anchorage	o	1	Anchorage AK
+House of Beauty Austin	o	1	Pflugerville TX
+The House of Beauty Barbering and Fashion	o	1	Cincinnati OH
+House of Beauty Boca	o	1	Boca Raton FL
+House of Beauty & Boutique	o	1	Memphis TN
+House Of Beauty Braiding salon	o	1	Beltsville MD
+House of Beauty by Dani	o	1	Fargo ND
+House of Beauty by Esme	o	1	Tucson AZ
+House of Beauty by François	o	1	East Windsor NJ
+House of Beauty by Genevieve	o	1	Royersford PA
+House Of Beauty Byj	o	1	Lithonia GA
+House Of Beauty By Karla	o	1	San Jose CA
+House of Beauty by KT Aesthetics	o	1	Little Rock AR
+House of Beauty by Posh Lashes	o	1	Wylie TX
+House of Beauty by Sandra Lozano	o	1	El Paso TX
+House Of Beauty By Vm	o	1	Summit IL
+House of Beauty by Yaretd	o	1	Camarillo CA
+House of Beauty, Calhoun	o	1	Calhoun LA
+House of Beauty & Co	o	1	Dundee MI
+House of Beauty Collective	o	1	Anderson SC
+House Of Beauty Day Spa	o	1	Dallas TX
+House of Beauty Eyebrow Threading	o	1	Riverside CA
+House Of Beauty Foley	o	1	Foley AL
+House of Beauty FW	o	1	Fort Worth TX
+House of Beauty Hair Boutique	o	1	Fort Pierce FL
+House Of Beauty Hair Mall	o	1	Detroit MI
+House Of Beauty Hair & Nails	o	1	Riegelwood NC
+House of Beauty Hair Salon and Spa	o	1	Oakley CA
+House of Beauty Hair Salon for Men & Women	o	1	Glendale CA
+House of Beauty~ LASH DIVA	o	1	Arlington TX
+House of Beauty MedSpa EP	o	1	El Paso TX
+House of Beauty Miami Beach	o	1	Miami Beach FL
+House of Beauty Miss Cutie	o	1	Indianapolis IN
+House of Beauty N Designs	o	1	Hammond IN
+The House Of Beauty NYC	o	1	New York NY
+The House of Beauty on Washington	o	1	Tiffin OH
+House of Beauty Paramount	o	1	Bellflower CA
+House of Beauty Salon	o	1	Aurora CO
+House of Beauty Salon and Boutique	o	1	Watertown NY
+The House of Beauty Salon & Barber	o	1	McAllen TX
+House of Beauty Salon & Clothes	o	1	Fitzgerald GA
+House of Beauty Salon & Spa	o	1	Evansville IN
+House of Beauty Salon & Suites	o	1	Fresno CA
+House Of Beauty SJ	o	1	San Jose CA
+House Of Beauty Spa	o	1	Cumming GA
+House of Beauty STL	o	1	Chesterfield MO
+HOUSE of Beauty Supply	o	1	Sumter SC
+House of Beauty the Next Level	o	1	Somerdale NJ
+House Of Beauty The Suite	o	1	Bakersfield CA
+Houseofbeautywa	o	1	Seattle WA
+House Of Beauty & Wellness	o	1	Chicago IL
+House Of Beauy N The Villas Beauty Salon	o	1	Metairie LA
+House of Bedding	o	1	Indianapolis IN
+House of Bedlam	d	1	Oklahoma City OK
+House of Bedrooms	o	1	Bloomfield Hills MI
+House of Beef	d	1	Oakdale CA
+House of Beers	d	1	Greenville SC
+House of Beers Wholesale LLC	d	1	Omaha NE
+House of Beijing	d	1	Vancouver WA
+House of Bella	o	1	Beltsville MD
+House of BellaChic Luxe	o	1	Woodbridge VA
+House Of Bella LIVE	o	1	Abbeville LA
+House Of Bella Rose Llc	o	1	Virginia Beach VA
+House of Bella Salon	o	1	Mesa AZ
+House Of Belle, Llc	o	1	Sylvania OH
+House of Bellezza Salon	o	1	Naperville IL
+House of Benitez Salon	o	1	Houston TX
+House of Bennys	d	1	Poland OH
+House of Bentley Inc	o	1	DeBary FL
+House of Berkeley	o	1	Colonial Beach VA
+House of Bernal	o	1	Middletown NY
+House of Bess	o	1	Lone Jack MO
+House of Best Kept Secrets Boxing Club	o	1	Lexington KY
+House Of Bethel	h	1	Los Angeles CA
+House of Better	d	1	Calistoga CA
+House of Betty Jane	o	1	Lake Zurich IL
+House of Beverage	o	1	Dearborn MI
+House of Bicycles	o	1	Osceola IN
+The House of Bijan	o	1	Las Vegas NV
+House of Billiards	d	1	Sherman Oaks CA
+House of Bing	d	1	Chicago IL
+House Of Bionicos Guadalajara	d	1	La Puente CA
+House of Birds	o	1	Loves Park IL
+House of birds & drop biscuits	d	1	Miami FL
+House of Birmingham	d	1	Birmingham MI
+House of Biryanis and Kebabs - Hillsborough, NJ	d	1	Hillsborough NJ
+House of Biryanis and Kebabs, Johns Creek	d	1	John's creek GA
+House Of Biryanis And Kebabs Norristown Pa	d	1	West Norriton PA
+House of Biryanis & Kebabs	d	1	Columbus OH
+House of Biryani & Spices	d	1	Wichita KS
+House of Bites	d	1	San Diego CA
+House of Bitters	g	1	Fort Collins CO
+House of Blackbeard	e	1	Lafayette CA
+House of Black Cat Magic	o	1	Asheville NC
+House of Black & White Costume	o	1	Reno NV
+House of Blades	o	1	Fort Worth TX
+House of Blades Barber Beauty Shop /Supply's	o	1	Omaha NE
+House of Blades Barbershop Piscataway	o	1	Piscataway NJ
+House Of Blair Florist	o	1	Columbus GA
+House Of Bleau	o	1	Brownwood TX
+House of Blend	o	1	Jacksonville FL
+House Of Blends Barber Club	o	1	Pinole CA
+House of Blends Barber Lounge	o	1	Modesto CA
+House Of Blends Barber Studio	o	1	Los Angeles CA
+House of Blendz	o	1	Willimantic CT
+House Of Blendz Barbershop	o	1	Tempe AZ
+House Of Blendz Co	o	1	Fountain Valley CA
+House Of Blinds, Inc	o	1	Laguna Hills CA
+House of Bling Bling	o	1	Sacramento CA
+House Of Bling Nail Boutique	o	1	Philadelphia PA
+House of Blings	o	1	Hanover PA
+House of Bliss Spa	o	1	Goose Creek SC
+House of Bliss Wellness Spa	o	1	Rock Island IL
+House of Bliss Yoga	o	1	Mason OH
+House of BLK	o	1	Los Angeles CA
+House of Blonde AVEDA	o	1	Great Falls VA
+House of Blonde Salon & Spa	o	1	Bowling Green KY
+The House of Blondes Downtown	o	1	Brandon MS
+The House of Blondes Downtown/Crossgates	o	1	Brandon MS
+House of Blondes Hair Salon	o	1	Sarasota FL
+House of Blood	o	1	Monrovia CA
+House of Bloom Florals - Oswego, NY Florist	o	1	Hannibal NY
+House of Bloom Floristry	o	1	McAllen TX
+House of Bloom Medical Aesthetics	o	1	Fredericksburg VA
+House Of Blooms Atlanta	o	1	Atlanta GA
+House Of Blouse	o	1	El Paso TX
+House of Blues Boston	e	1	Boston MA
+House Of Blues Box 120	d	1	Chicago IL
+House Of Blues Cambridge Room	e	1	Dallas TX
+House of Blues Chicago	e	1	Chicago IL
+House of Blues Cleveland	e	1	Cleveland OH
+House of Blues Company Store	o	1	Lake Buena Vista FL
+House Of Blues Concerts	e	1	Greenwood Village CO
+House of Blues Gear Shop	o	1	North Myrtle Beach SC
+House Of Blues Hospitality Tent	e	1	The Woodlands TX
+House of Blues Las Vegas	e	1	Las Vegas NV
+House of Blues Myrtle Beach	e	1	North Myrtle Beach SC
+House of Blues New Orleans	e	1	New Orleans LA
+House of Blues Orlando	e	1	Lake Buena Vista FL
+House Of Blues Orlando Restaurant Corp	d	1	Beverly Hills CA
+House of Blues Restaurant & Bar	d	1	Orlando FL
+House of Blues San Diego	e	1	San Diego CA
+House Of Blues Valet	t	1	Houston TX
+House of Bluez	o	1	Evansville IN
+House of Blúme	o	1	Chandler AZ
+House of Blunt's Smoke Shop	o	1	Phoenix AZ
+House Of Bmrs & Mini	o	1	Canyon Country CA
+House of Boats	o	1	Fontana CA
+House Of Boba	d	1	Los Angeles CA
+House of Body Beauty Bar	o	1	Winter Haven FL
+The House Of Bodysculpting	o	1	Phoenix AZ
+House of Body & Skin Goals	o	1	Los Angeles CA
+House of Body & Wellness	o	1	Detroit MI
+House of Bogini	d	1	Lake Geneva WI
+House of Bond	o	1	Laguna Beach CA
+House of Bonjour	d	1	North Hollywood CA
+House of Bonsai	o	1	Lakewood CA
+House of Boo	o	1	Salem MA
+House of Books	o	1	Kent CT
+House of Books and Games	o	1	Windsor CT
+House of Boom	o	1	Indianapolis IN
+House of Boost	o	1	Kansas City MO
+House Of Booze Colton	o	1	Colton CA
+House of Booze II	o	1	Chino Hills CA
+House Of Boro	o	1	Las Vegas NV
+The House of Borrego Springs	o	1	Borrego Springs CA
+House Of Bosses Beauty	o	1	Tampa FL
+House of Bottles Package Liquors	d	1	Macomb IL
+House Of Bouji Co	o	1	Alsip IL
+House Of Bounce Indoor Fun Center	e	1	Granger IN
+The House Of Bouquets	o	1	Brooklyn NY
+The House of Bouquets (East side)	o	1	New York NY
+The House Of Bouquets- SI	o	1	Staten Island NY
+House of Bourbon	d	1	Panama City FL
+House of Bourbon East	o	1	Owensboro KY
+House of Bowls	d	1	Houston TX
+House Of Box Braids	o	1	Lawrenceville GA
+House of Boykin	o	1	Braselton GA
+House of Braids and Nails	o	1	Harker Heights TX
+House of Braids and Wigs	o	1	Spring Lake NC
+House Of Braids Elshaddai	o	1	Houston TX
+The House of Braids LLC	o	1	Kissimmee FL
+House of Brakes	o	1	San Rafael CA
+House Of Brakes Inc	o	1	San Francisco CA
+House Of Brands Ltd	o	1	New York NY
+House of Brassi's	d	1	McMinnville OR
+House of Bread Anchorage	d	1	Anchorage AK
+House Of Bread Bakery and Cafe	d	1	Reno NV
+House of Bread II	d	1	Stafford TX
+House of Bread New Beginnings	d	1	Savannah GA
+House of Bread - Nolensville	d	1	Nolensville TN
+House Of Bread On 227	d	1	San Luis Obispo CA
+House of Breaks	o	1	New Salem PA
+House Of Brentano	o	1	Denver CO
+The House of Breton	o	1	Indianapolis IN
+House of Brew	d	1	York PA
+House of Brews American Grill	d	1	Turnersville NJ
+House of Brews Bar & Grille	d	1	Follansbee WV
+The House of Brews Beer Distributor	o	1	Pittsburgh PA
+House of Brews Huntington Beach	d	1	Huntington Beach CA
+House of Brews West Ashley	d	1	Charleston SC
+House of Brewz // Zushi Zushi	d	1	Fort Myers Beach FL
+House of Bridal (By appointment only)	o	1	Le Roy NY
+House of Brides and Tuxedo	o	1	Lomita CA
+House of Brides Couture	o	1	Lombard IL
+House of Brides CT	o	1	Orange CT
+House Of Brienza, Inc	o	1	Los Angeles CA
+House of Brilliance	o	1	Dallas TX
+THE HOUSE OF BRIX - Private Barber Studio	o	1	Coral Springs FL
+House of Broadcasting, Inc	e	1	Scottsdale AZ
+House of Brodie	d	1	Arlington TX
+The House of Broken Spirits	o	1	Lombard IL
+House Of Broken Toys	o	1	Largo FL
+House Of Brooklyn	o	1	Brooklyn NY
+House of Broussard	o	1	Broussard LA
+House of Brown Beauty Salon	o	1	Houston TX
+House of Brows and Aesthetics	o	1	Harlingen TX
+House Of Brows And Ink	o	1	Houston TX
+Houseofbrowslv	o	1	Las Vegas NV
+House of B's and D's	d	1	Sparta NJ
+House of Bud	o	1	Tulsa OK
+house of buds	d	1	Hyannis MA
+House of Bundles	o	1	Tampa FL
+House Of Bundles Beauty Bar	o	1	Dedham MA
+House of Buns by Nice Guys Nola	d	1	New Orleans LA
+House of Burek	d	1	Shelby Twp MI
+House of Burgers & Blues	d	1	Broken Bow OK
+House of Burgers & Wings	d	1	Corpus Christi TX
+House of Burgundy	d	1	New York NY
+House of Burlesque	e	1	Eureka Springs AR
+House Of Burn	o	1	Anaheim CA
+House of Burrito Chicken & Pizza	d	1	Waldwick NJ
+House of Business Machines	o	1	North Hollywood CA
+House of Butterflies	o	1	Garland TX
+House of Byrne	o	1	North Wales PA
+House of Cabelo	o	1	Pleasanton CA
+HouseOf CakeFairys	d	1	Houston TX
+House of Cakes	d	1	Chicago IL
+House Of Cakes Pasteleria & Reposteria	d	1	Sioux City IA
+House of Calamity	o	1	New Orleans LA
+House Of Calista	o	1	Bronx NY
+House of Calzones	d	1	San Antonio TX
+House of Cameron	o	1	South Lyon MI
+House Of C &amp B, Inc Dba Hunan Palace Restaurant	d	1	Harker Heights TX
+House Of Camping	o	1	Bridgeview IL
+House of Canaca	o	1	Los Angeles CA
+house of candace	o	1	Jerome AZ
+House of Canine	o	1	Hutchinson KS
+The House of Cannabis	e	1	New York NY
+House of Cannabis - Tacoma	o	1	Tacoma WA
+House Of Carbs	d	1	Tampa FL
+House Of Cardoon	o	1	Carmel CA
+House of Cards and Collectibles	o	1	San Antonio TX
+House Of Cards Bar And	d	1	Post Falls ID
+House of Cards & Collectables	o	1	Portland ME
+House of Cards LTD	o	1	Silver Spring MD
+House of Cards - San Antonio	o	1	San Antonio TX
+House of Cards Sports & TCG	o	1	Castle Rock CO
+House of Cards Winston	o	1	Winston-Salem NC
+House Of Carmel Religious Gifts & Books	o	1	Wheat Ridge CO
+House of Caron	o	1	Roseville MN
+House Of Carpets And Floors	o	1	Naples FL
+House of Carpets Complete Flooring Center	o	1	Cedar Rapids IA
+House of Carpets Flooring and Design	o	1	Modesto CA
+House Of Carpets Inc	o	1	South Boston VA
+House Of Carpets & Lighting	o	1	Shreveport LA
+The House of Cars 305	o	1	Miami FL
+House of Cars 4 U	o	1	Akron OH
+House Of Cars Arizona	o	1	Scottsdale AZ
+House of Cars Auto Body	o	1	Hammond IN
+House Of Cars Auto Group	o	1	Murray UT
+House Of Cars AutoSales	o	1	Seattle WA
+House Of Cars Carolina	o	1	Lexington NC
+House Of Cars Empire	o	1	Costa Mesa CA
+House of Cars Hot Wheels Riverside	o	1	Riverside CA
+House of Cars Las Vegas	o	1	Las Vegas NV
+House Of Cars Llc	o	1	Waterbury CT
+House of Cars Louisville	o	1	Louisville KY
+House of Cars New Mexico	o	1	Albuquerque NM
+HOUSE of CARS OC	o	1	Anaheim CA
+House of Cars PSL	o	1	Port St Lucie FL
+House Of Cars Sales and Repairs	o	1	Nashville TN
+House of Cars Virginia	o	1	Fredericksburg VA
+House of Cars Wholesale	o	1	Delran NJ
+House Of Carter	o	1	Siloam Springs AR
+House of Carts LLC	o	1	Ponder TX
+House Of Carts Saint Jo	o	1	St Jo TX
+House Of Carz Llc	o	1	Milwaukee WI
+House Of CarZ SA	o	1	San Antonio TX
+House of Catfish N' Ribs	d	1	Daly City CA
+House of Caurel	o	1	Englewood OH
+House Of Caviar And Fine Foods	g	1	Fort Lauderdale FL
+House of Cavone	o	1	Houston TX
+House of CAYA	o	1	Cape Girardeau MO
+House of CB	o	1	West Hollywood CA
+House Of Cbd	o	1	Canyon Lake TX
+House Of Cece's Inc	o	1	Atlanta GA
+House of Cedar	d	1	Lehighton PA
+House of Cellista	e	1	Longmont CO
+House of Cesare	o	1	Philadelphia PA
+House Of C-Fu Restaurant	d	1	Tempe AZ
+House of C Gregory	o	1	Orient OH
+House of Champagne	d	1	Leavenworth WA
+House Of Champions Gym	o	1	Kalamazoo MI
+House of Champions - The HOC	o	1	Longwood FL
+House of Champs	o	1	Felton DE
+The House of Chandeliers	o	1	Stafford TX
+House of Chang 2	d	1	Sacramento CA
+House of Chang II	d	1	Fort Washington MD
+House Of Chang Take Out	d	1	North Miami Beach FL
+The House Of Channelle	o	1	Jacksonville FL
+House of Chan Restaurant	d	1	North Augusta SC
+House of Chao	d	1	New Haven CT
+The House of Chargois	o	1	Houston TX
+House of Charles Beauty Salon	o	1	Conrad MT
+House Of Char LLC	o	1	Morton MS
+House of Charm Beauty Salon	o	1	North Wilkesboro NC
+House Of Charms	o	1	Redlands CA
+House of Charms by Hipps	o	1	Greensboro NC
+House Of Cheer	o	1	Sacramento CA
+House of Cheers	o	1	Boise City OK
+House of Cheesesteaks	d	1	Clinton MD
+House Of Chef Steph	d	1	Cocoa FL
+House of Chemicals	o	1	San Angelo TX
+House Of Chen | Chinese	d	1	Ames IA
+House of Chen Restaurant	d	1	Eugene OR
+House Of Chen Ssi	d	1	Saint Simons Island GA
+House of Cherry	o	1	Somerset NJ
+The House Of Chic	o	1	Charlotte NC
+House of Chicken Casa del Pollo	d	1	Holyoke MA
+House of Chickens	d	1	Hyattsville MD
+House of Chicken & Waffles	d	1	Providence RI
+House of Chidia	o	1	Plainfield IL
+The House of Chiefs	e	1	Baltimore MD
+House Of Chimney Cake	d	1	Dearborn MI
+House of Chi Mobile Spa	o	1	Miami FL
+House of Chin	d	1	Delta CO
+House of China Restaurant II	d	1	Albany GA
+House of China Veteran's Memorial Hwy	d	1	Mableton GA
+House Of Chiu	d	1	Belleville IL
+House Of Chocolate	d	1	Washington DC
+House of Chocolates and Candies	d	1	Santa Clarita CA
+House Of Chou	d	1	Woodbridge VA
+House Of Chow	d	1	Columbia MO
+The House of Christmas Cheer	h	1	Naperville IL
+House Of Chrome	o	1	Richmond VA
+House of Chrome Customs	o	1	Hillsborough NC
+The House of Chrome Pole Fitness	o	1	Tampa FL
+House Of Chu	d	1	San Jose CA
+House of Churros	d	1	Caledonia WI
+House of Cielo	o	1	Binghamton NY
+House of Cigar and Liquor	o	1	Redondo Beach CA
+House of Cigarettes	o	1	San Francisco CA
+House of Cigars and Gifts	o	1	Burbank CA
+House of Cigars Factory	o	1	Farmers Branch TX
+House of Cigar --Short North	o	1	Columbus OH
+House of Cigars, LLC	d	1	McDonough GA
+House of Cigar & Tobacco	o	1	Torrance CA
+House of Cinders Lash + Beauty	o	1	Huntington Beach CA
+House of Cindy	o	1	Los Angeles CA
+House of Cirque	e	1	Phoenix AZ
+House of Citrine Blue	o	1	Albuquerque NM
+House of Claddagh	o	1	Spring Hill FL
+House of Clarendon	d	1	Lancaster PA
+House of Clarity	o	1	Philadelphia PA
+House of Classical Pilates	o	1	Napa CA
+House Of Classic Cuts	o	1	Pearland TX
+House of Cleo	d	1	Columbus OH
+House of Clippers and Shears Beauty & Barber	o	1	Columbia SC
+House of Clippers Barber Shop	o	1	Houston TX
+House Of Clouds	o	1	Spring Hill FL
+House of Clouds Smoke Shop	o	1	Charlotte NC
+House of Clouds Smoke Shop - Uptown	o	1	Charlotte NC
+House Of Clouds Vape Shop	o	1	Sumter SC
+The House of Cloudz	o	1	Chapel Hill NC
+The House of Clues Santa Barbara Escape room games	e	1	Santa Barbara CA
+House of Coates	d	1	Coates MN
+House Of Cocotte	d	1	Los Angeles CA
+House Of Cod	d	1	Summerville SC
+House of Coda	o	1	Los Angeles CA
+House of Coffee Beans	d	1	Houston TX
+House of Coffees Lodi, California	d	1	Lodi CA
+The House of Coffi	d	1	Dover DE
+House Of Cognac	o	1	Dearborn MI
+The House of CO-KÝ	o	1	Miami FL
+House of Cole Salon	o	1	Belle Chasse LA
+House of Collaboration	o	1	Gunter TX
+House of Collectibles	o	1	Fernandina Beach FL
+House Of Color Auto Body	o	1	Missoula MT
+House of Color Bob Taylor	o	1	Louisville KY
+House of Color Hair Salon	o	1	Tigard OR
+House of Color Hair Studio and Art Gallery	o	1	Colorado Springs CO
+House Of Color Inc	o	1	Dickinson ND
+House of Color NE Seattle	o	1	Seattle WA
+House of Color Salon	o	1	San Jose CA
+House of Color Salon & Spa	o	1	Bluffton SC
+House of Colors and Cuts	o	1	Bessemer City NC
+House Of Colors Nails & Spa	o	1	Mount Vernon OH
+House of Colour East Frederick	o	1	Frederick MD
+House of Colour- Park Circle	o	1	North Charleston SC
+House Of Colour Pittsburgh	o	1	Pittsburgh PA
+House Of Colours	o	1	San Jose CA
+House of Colour Salon	o	1	Boston MA
+House of Comedy & Jazz	e	1	Lanham MD
+House Of Comedy Llp	d	1	Phoenix AZ
+House of Comics and Games	o	1	Jacksonville FL
+House Of Commons	o	1	Portland OR
+House of Como	d	1	Evansville IN
+House of Concern New Beginnings Boutique	o	1	Seneca Falls NY
+House of Cones Cafe	d	1	North Providence RI
+House of Cones - Pine Cones Inspired by Nature	o	1	Locke NY
+House Of Confusion Valley Mart	g	1	Coos Bay OR
+House of Consciousness	o	1	Norfolk VA
+House of Conundrum	e	1	Omaha NE
+House of Cookies	d	1	Pasadena CA
+House of CoPa	d	1	Denver CO
+House of Core	o	1	Los Angeles CA
+House Of Corn Mexican Cuisine	d	1	Salt Lake City UT
+The House of Costumes	o	1	Miami FL
+The House Of Costumes / La Casa De Los Trucos	o	1	Miami FL
+House of Cottonwood	o	1	Fort Scott KS
+House of Couture Boutique	o	1	Burleson TX
+The House of Couture Bridal Boutique	o	1	Walnut Creek CA
+The House of Couture Custom Tailoring	o	1	Danville CA
+The House of Couture Houston	o	1	Houston TX
+House Of Covers	o	1	Albuquerque NM
+House Of Cozy	o	1	Durham NC
+House Of Crab	d	1	Miami Gardens FL
+House Of Craven	o	1	Miami FL
+House of Craven | Auction Warehouse	o	1	West Palm Beach FL
+House Of Cravings	d	1	Beverly Hills CA
+House of Creations II	o	1	Snellville GA
+The House Of Creativity Art Studios	o	1	East Dundee IL
+House of Creole Cleveland	d	1	Cleveland OH
+House of Creole Columbus	d	1	Columbus OH
+House of Crossfit	o	1	Carlsbad CA
+House of Crowns Hair Studio	o	1	Jefferson Twp PA
+House of Crowns Salon	o	1	Clarksville TN
+The House Of Crumm	d	1	Tarrytown NY
+House of Cruz	d	1	Elizabeth NJ
+The House Of Cryo	o	1	New York NY
+The House of Cuban Coffee	d	1	Miami FL
+House of Cuban Flavor	d	1	Chula Vista CA
+House of 'Cue	d	1	Richmond KY
+House of Curl	o	1	Toledo OH
+House of Curls	o	1	Tracy CA
+House of Curls Beauty Salon	o	1	Glasgow KY
+House of Curls Salon	o	1	Edmond OK
+House of Curry & Grill	d	1	Santa Rosa CA
+House of Custom	o	1	Danville IL
+House of Customs Auto Body	o	1	Lancaster CA
+House of Cut	o	1	Harrisonburg VA
+House Of Cutie Boutique, LLC	o	1	Baton Rouge LA
+House Of Cutie Spa & Beauty Lounge	o	1	Houston TX
+House Of Cutlery	o	1	Lynnwood WA
+House of Cuts and Colour	o	1	Katy TX
+The House Of Cuts Barber Shop	o	1	Pembroke Pines FL
+House Of Cuts Barber Studio	o	1	Charlottesville VA
+House of Cuts & Curls	o	1	Amarillo TX
+HOUSE of CUTS SALON	o	1	Commerce OK
+House of Cuts & Styles	o	1	Chicago IL
+House of Cutz Barber Studios	o	1	South Houston TX
+House Of Cutz, Llc	o	1	College Park MD
+House Of Cycles	o	1	West Monroe LA
+House of Cycles Kawasaki	o	1	West Monroe LA
+House of Cytherea	o	1	Port St Lucie FL
+House of Da Frybread	d	1	Somerton AZ
+House of Daggers	o	1	Seattle WA
+House of Daiquiris	d	1	Killeen TX
+House of Daisies	o	1	Colleyville TX
+House of Dance and Feathers	e	1	New Orleans LA
+House of Dance- Gaby Lucas	o	1	Olathe KS
+House of Dance Plano	o	1	Plano TX
+House of Dance SC	o	1	North Charleston SC
+House of Dance-West Bountiful	o	1	West Bountiful UT
+House Of Dani.b	o	1	Tampa FL
+House of Daniel On Main	o	1	Los Altos CA
+House Of DANIETTÉ	o	1	Savannah GA
+The House Of Dank	o	1	Reedsport OR
+House of Dank AF	o	1	Oklahoma City OK
+House of Dank Cannabis Dispensary Bel-Air	o	1	Detroit MI
+House of Dank Recreational Cannabis - 8 Mile	o	1	Detroit MI
+House of Dank Recreational Cannabis - Ann Arbor	o	1	Ann Arbor MI
+House of Dank Recreational Cannabis - Center Line	o	1	Center Line MI
+House of Dank Recreational Cannabis - Garden City	o	1	Garden City MI
+House of Dank Recreational Cannabis - Grand Rapids	o	1	Grand Rapids MI
+House of Dank Recreational Cannabis - Gratiot	o	1	Detroit MI
+House of Dank Recreational Cannabis - Kalamazoo	o	1	Kalamazoo MI
+House of Dank Recreational Cannabis - Lansing	o	1	Lansing MI
+House of Dank Recreational Cannabis - Lapeer	o	1	Lapeer MI
+House of Dank Recreational Cannabis - Monroe	o	1	Monroe MI
+House of Dank Recreational Cannabis - New Buffalo	o	1	New Buffalo MI
+House of Dank Recreational Cannabis - Saginaw	o	1	Saginaw MI
+House of Dank Recreational Cannabis - Woodward	o	1	Berkley MI
+House of Dank Recreational Cannabis - Ypsilanti	o	1	Ypsilanti MI
+House of Dank Traverse City	o	1	Traverse City MI
+House of Dapper	o	1	Walla Walla WA
+House Of D’ Aroma	o	1	Wichita Falls TX
+House Of Dasha Boutique	o	1	Desoto TX
+House of David Barber Shop	o	1	Sebring FL
+House of David Hair Salon	o	1	South Charleston WV
+House of David Men's Hairstyling	o	1	Portland OR
+House of David Museum	e	1	Benton Harbor MI
+House of Davisson Used	o	1	Seward NE
+House Of Dazzle Boutique	o	1	Orange Park FL
+House Of Deals And Beauty Inc	o	1	Joliet IL
+House Of Deals LLC	o	1	Jacksonville FL
+House Of Dear	o	1	Dallas TX
+House of Dear Hair Salon	o	1	Dallas TX
+House of Death	e	1	Miami FL
+House of Deaux	d	1	Baton Rouge LA
+House of DeCicco Salon	o	1	Ridgewood NJ
+The House of (DE-FI)ance	o	1	Dayton OH
+House Of Degemmis	o	1	West Hartford CT
+The House of DeJanaé	o	1	Stratford CT
+House Of Delarosa Llc	g	1	Lauderdale Lakes FL
+House of Denim	o	1	Orem UT
+House of Deréon Media Center	e	1	Houston TX
+House Of Design Barbershop And Salon	o	1	Tulsa OK
+House Of Desi The Dhaba	d	1	Liberty Hill TX
+House of Detail	o	1	Modesto CA
+The House of Detailers	o	1	Las Vegas NV
+House Of Devam	o	1	Boca Raton FL
+House Of Devaughn Bridal	o	1	Jackson MI
+The HOUSE of De VILS	o	1	Quitman GA
+House of Diamonds - Custom Jewelry Store	o	1	Overland Park KS
+House of Diamonds Hawaii	o	1	Honolulu HI
+House Of Diata, Llc	o	1	Columbia SC
+The House Of Diesel	o	1	Grand Junction CO
+House of Dimes	d	1	Los Angeles CA
+House Of Dimes LLC	o	1	Rockwood MI
+House of Dim Sum	d	1	San Francisco CA
+House of Dipali	o	1	Mineola NY
+House Of Dirt	o	1	Las Vegas NV
+House of Discount Tires	o	1	Jasper AL
+House Of Divas Boutique	o	1	Miami FL
+house of documets	v	1	Durham NC
+House Of Dog Grooming Salon	o	1	Erie PA
+House Of Doggs	d	1	Traverse City MI
+House Of Dog Retreat & Spa	o	1	Woodlyn PA
+House of Dogs NJ	o	1	Bordentown NJ
+House of Dog Training	o	1	Colorado Springs CO
+House of Dog Training Boarding and Behavior Center	o	1	Colorado Springs CO
+House of Dog Training Studio	o	1	Colorado Springs CO
+House Of Dolls Beaute' Bar	o	1	Miramar FL
+House Of Dolls Beauty Salon	o	1	New Britain CT
+The House of Dolls by Henry	o	1	New York NY
+House Of Dolls Salon	o	1	Anaheim CA
+House of Domes	d	1	New York NY
+House of Donuts and Kolaches	d	1	Katy TX
+House of Dosas	d	1	Hicksville NY
+The House Of Dotł'izhi	o	1	Iowa City IA
+House Of Dough	d	1	Los Angeles CA
+House Of Douglas Scottish	d	1	Cosby TN
+House of Dow	o	1	Toledo OH
+House of Doyle	d	1	Ashfield MA
+House of Dragon Chinese Restaurant	d	1	Pearl City HI
+House of Dragons Pub	d	1	Dade City FL
+House Of Drapery	o	1	West Jordan UT
+The House of Dreams 313	h	1	Detroit MI
+House of Dreams/ Boutique de Quinceañeras	o	1	Memphis TN
+House of Dreams Home Improvements	o	1	Cromwell CT
+House of Dreams Studio 2	o	1	Bessemer AL
+House of Drip Apparel	o	1	Santa Maria CA
+House Of Drip Inc	o	1	Opa Locka FL
+House of Drip & Wellness	o	1	Dearborn MI
+House of Duchess	o	1	Columbus OH
+House of Duende	o	1	New York NY
+House Of Duke	o	1	Evans GA
+House of Dumpling	d	1	Chico CA
+House of Dutch Pot	d	1	Las Vegas NV
+House of Dynasty	d	1	Alexandria VA
+House of Ear'lisious boutique	o	1	Louisville KY
+House of Ebbitt	o	1	Annapolis MD
+House Of Eberstein Jewelry Store	o	1	Austin TX
+House of Edaw	d	1	Los Angeles CA
+House of Eden	o	1	Cookeville TN
+The House of Eden Entertainment Productions	e	1	Los Angeles CA
+House Of Eden Rock	d	1	Lansing MI
+House Of Effleurage	o	1	Winston-Salem NC
+House of Eggie	o	1	Baton Rouge LA
+House of Eggroll & Pho	d	1	Taylorsville NC
+House Of Eggrolls & Grill	d	1	Venus TX
+House Of Eggs Cafe	d	1	Colton CA
+House of EJ's Chicken & Ribs	d	1	Mission Viejo CA
+House of Elan	o	1	Covina CA
+House of Electrolysis	o	1	Los Angeles CA
+House of Elegance	o	1	Greenwood SC
+House Of Elegance and Beauty	o	1	Chicago IL
+House of Elegance & Beauty	o	1	Carson CA
+House Of Elegance Beauty Bar	o	1	Texarkana TX
+House Of Elegance Beauty Bar Llc	o	1	Parkville MD
+House of Elegant	d	1	Oakland CA
+The House of Elegant Florals	o	1	Gary IN
+House of Elements	o	1	New York NY
+House Of Elite	o	1	Maple Grove MN
+House of Elk	d	1	Missoula MT
+The House Of El’la Rouge	o	1	Southfield MI
+House of ELLE	o	1	Medford NJ
+House Of Elysium	d	1	Atlanta GA
+House Of Ember & Co	o	1	Asheboro NC
+House of Embers	d	1	Lake Delton WI
+House of Embodiment	o	1	Dallas TX
+House of Emperor	d	1	Naperville IL
+House of Enchantment Day Spa	o	1	Visalia CA
+House Of Envy Clothing	o	1	Grandview MO
+House of Eros - Love's Castle	o	1	Mt Vernon NY
+House of Escapes	e	1	American Fork UT
+House Of E'simone Spa And Boutique	o	1	Savannah GA
+House of Essence	o	1	Amityville NY
+House of Essex Cosmetics	o	1	Junction City KS
+House of Esther	o	1	Murphy NC
+House of Esthetics	o	1	New York NY
+House of Esthetics LLC By Kalie Starr Esthetics	o	1	Casa Grande AZ
+House of Esthetique	o	1	Blue Springs MO
+House of Eternal Darkness	e	1	Litchfield NH
+House Of European Hair	o	1	Gardena CA
+House of Eve	d	1	Seattle WA
+House of Events	d	1	Savanna IL
+House Of Everly	o	1	Moses Lake WA
+House of Everything	o	1	Orlando FL
+House Of Evolution Cannabis Dispensary - Muskegon Heights	o	1	Muskegon Heights MI
+House Of Evolution Dispensary	o	1	Ann Arbor MI
+House of Excellence	o	1	Bogota NJ
+House of Excuses	o	1	Riviera Beach FL
+House of Exotics	o	1	Canon City CO
+House Of Experts	o	1	Paterson NJ
+House Of Extensions	o	1	Las Vegas NV
+House of Eyebrows	o	1	Clawson MI
+House Of Eyes	o	1	Greensboro NC
+House of Ezraa	o	1	Myrtle Beach SC
+House Of Fabian Floral	o	1	Valparaiso IN
+The House Of Fabric	o	1	Los Angeles CA
+House Of Fabrics / Chez-Fabrique	o	1	Columbia SC
+House Of Fabrics & Designs	o	1	Durham NC
+House of Fabriques	o	1	Columbia SC
+House of Fabulosity	o	1	Panama City FL
+House Of Face Llc	o	1	Madison WI
+House Of Faces Llc	o	1	Fort Thomas KY
+House of Facez BARBER SHOP	o	1	Houma LA
+House Of Fade Barbershop Syracuse	o	1	Syracuse NY
+The House of Fade P.R	o	1	Orlando FL
+House Of Fades 1	o	1	Keansburg NJ
+House of Fades 3	o	1	Bradley Beach NJ
+House Of Fades Barbershop #2	o	1	Summit IL
+House of Fades Barbershop featuring Carlos	o	1	Daphne AL
+House of Fades Barbershop Milwaukee	o	1	Milwaukee WI
+House Of Fades Cypress	o	1	Houston TX
+House of Fades Fort Mill, SC	o	1	Fort Mill SC
+House of Fades Hawaii	o	1	Hilo HI
+House Of Fades Houston	o	1	Houston TX
+House Of Fades H Spring	o	1	Houston TX
+House of Fades JC	o	1	Johnson City TN
+House of Fades & Styles Beauty & Barber Lounge	o	1	Stockbridge GA
+House Of Fades Woodlands	o	1	Spring TX
+House Of Fadez Barber Studio	o	1	Fort Worth TX
+House of Fadez Odessa,Tx	o	1	Odessa TX
+House Of Faith	o	1	Madison Heights VA
+House of Fajitas	d	1	Apple Valley CA
+House of Fantasy	o	1	Niagara Falls NY
+House of Fashion Beauty Salon	o	1	Winthrop MN
+House Of Fashion Beauty Supplies & More	o	1	Aliceville AL
+House Of Fashion Bridal Salon	o	1	Sacramento CA
+The House Of Fashion on First Street	o	1	Mt Pleasant TX
+The House of Fashions	o	1	Bridgeport WV
+House of Fashion - Staten Island	o	1	Staten Island NY
+House Of Fashun	o	1	Decatur GA
+House of Fate	o	1	Denver CO
+House of Fausz Nails and More	o	1	Brooklyn MI
+House Of Fear AZ	e	1	Surprise AZ
+The House Of Feena Recording Studio	o	1	New York NY
+House Of Fermentology	d	1	Charlotte VT
+House of Ferruzza Barber Shop	o	1	Bethel Park PA
+House of Fig	o	1	Dalhart TX
+House of Figs Aesthetics	o	1	Kalamazoo MI
+House of Filipino Foods LLC	d	1	Davis WV
+The House of Findings Chatham	o	1	Chatham MA
+House of Fine	o	1	Palmetto FL
+House of Fine Arts	d	1	Chicago IL
+House of Fine Chocolates	d	1	Chicago IL
+House of Fine Linens	o	1	Houston TX
+House of Finery	o	1	Loganville GA
+The House Of Finesse	o	1	La Marque TX
+House Of Fire - East	d	1	Fairbanks AK
+House Of Fireplaces	o	1	Elgin IL
+House of Fire Sports Cards and Memorabilia	o	1	Lindsay OK
+THE HOUSE OF FIRE taste the good my friend	d	1	Fort Myers FL
+House of Fisher	o	1	West Hollywood CA
+House Of Fitness Mesa	o	1	Mesa AZ
+House of Five	o	1	Lodi CA
+House of Flags Museum	e	1	Columbus NC
+House Of Flair	o	1	Arcata CA
+House of Flats Inc	o	1	Naples FL
+House of Flava Restaurant	d	1	Miami Gardens FL
+House Of Flavas	d	1	Madison WI
+House of Flavor	d	1	Bayonne NJ
+House Of Flavor Bar and Grill	d	1	Little Falls NY
+House of Flavor - La Casa de Sabor	d	1	Stevenson WA
+House Of Flavor Market	g	1	Portland OR
+House Of Flavor, Mexican Grill	d	1	San Antonio TX
+House Of Flavor Restaurant	d	1	North Miami FL
+House of Flavors Ice Cream	d	1	Pentwater MI
+House of Flavors Restaurant	d	1	Ludington MI
+House of Flavorz	d	1	Stratford CT
+House of Flawless	o	1	Simpsonville SC
+The House of Flawless Boutique & Salon Suite	o	1	Colorado Springs CO
+House of Fleming	o	1	Atlanta GA
+House Of Flooring	o	1	Appleton WI
+House of Flooring & Supplies	o	1	Fulton NY
+House of Floors and More	o	1	Dixon CA
+House of Floors Inc	o	1	Jacksonville FL
+House of Flora Flower Market	o	1	Hartford CT
+House Of Floralie	o	1	Richmond VA
+House Of Flourish Nails	o	1	Lakewood CO
+House of Flowers and Events	o	1	Kennewick WA
+House Of Flowers Boutique	o	1	Medina OH
+House of Flowers by Blossoms	o	1	Trumann AR
+House Of Flowers Florida TLO	o	1	Chipley FL
+House of Flowers Florists	o	1	East Hartford CT
+House Of Flowers, Inc	o	1	Mountain City TN
+House Of Flowers New Mexico	o	1	Farmington NM
+House of Flowers of East Longmeadow	o	1	East Longmeadow MA
+House Of Flowers Of Houma, Inc	o	1	Houma LA
+House of Flowers - The Delicate Daisy	o	1	San Francisco CA
+House of Flowers York	o	1	York PA
+house of flow yoga	o	1	New York NY
+House Of Floyd	o	1	Wasilla AK
+House of Fluff	o	1	New York NY
+House of Fly - Coeur d'Alene Fly Shop	o	1	Coeur D'Alene ID
+House of Fly - Great Falls Fly Shop	o	1	Great Falls MT
+House of Fly - West Spokane Fly Shop	o	1	Spokane WA
+The House Of Fondues and Kebabs	d	1	Long Beach CA
+House of Fong	d	1	Milwaukee WI
+House of Food Porn	d	1	Miami FL
+House Of Foong Lin	d	1	Bethesda MD
+House Of Foose And Booze	d	1	Kent OH
+House of Ford	o	1	Greenville SC
+House of Forest INC	d	1	Forest Hills NY
+House of Forgings	o	1	Houston TX
+House of Forgings NC Distribution	o	1	Conover NC
+House of Forte	o	1	Redondo Beach CA
+House of Fortune Inc	d	1	Saginaw MI
+House of Fortune Sycuan	d	1	El Cajon CA
+House of Fortune Vegan Cuisine	d	1	Chino CA
+House Of Fortune Vegan Cuisine - Rowland Heights	d	1	Rowland Heights CA
+House Of Fouch Barber Shop	o	1	Lithia Springs GA
+House of Four Scythes	e	1	Cumming GA
+House Of Fragrance	o	1	Michigan City IN
+House Of Fragrances	o	1	Greensboro NC
+House Of Frames Inc	o	1	Houston TX
+House of France	d	1	San Diego CA
+House of Frank	o	1	Mukwonago WI
+House of Frankenstein Wax Museum	e	1	Lake George NY
+House Of Fresh	o	1	Atlanta GA
+House Of Fries	d	1	Houston TX
+House of Fries Seaside Heights Boardwalk	d	1	Seaside Heights NJ
+House of Fringe	o	1	Eatontown NJ
+House of Frites	d	1	Las Vegas NV
+House of Fry & Grill	d	1	Las Vegas NV
+House of Fudge	d	1	Plymouth MI
+House Of Fuel Smoke Shop	o	1	Kissimmee FL
+House of Fufu	d	1	Lincoln Park MI
+House of Funk	e	1	Dallas TX
+The House of Funky Chunky Jewels	o	1	Castroville TX
+House Of Fur & Leather	o	1	Sacramento CA
+House Of Furnitire	o	1	Amarillo TX
+House of Furniture and Mattress	o	1	Gilroy CA
+House Of Furs Grooming Lounge	o	1	Temple TX
+House of Fusion	d	1	Daly City CA
+House of Gains Fitness Outlet - Mechanicsburg	o	1	Hampden Twp PA
+House of Gainz Gym and Fitness	o	1	Mathis TX
+House of Galbi	d	1	Encino CA
+House of Gallo	o	1	Johns Island SC
+The House Of Galore	o	1	Florence SC
+House of Games LLC	o	1	Texarkana TX
+House of Gamez - EC	e	1	East Chicago IN
+The House Of Gardening & Hydroponics	o	1	Madison Heights MI
+House of Gaud	o	1	Milwaukee WI
+House of Gelish Nail	o	1	Louisville KY
+House of Gemneyemz	o	1	Naperville IL
+House Of Gems Beautí & Nail Salon	o	1	Olive Branch MS
+House Of Gems & Pearls Inc	o	1	New York NY
+House Of Gemz Dance Studio Llc	o	1	Clermont FL
+House of Gendron	o	1	Grayville IL
+House of Genesis 2.9	o	1	Fresno CA
+House of Genji	d	1	San Jose CA
+House of Gentry - A Salon	o	1	Maricopa AZ
+House Of Gents Barbershop	o	1	New York NY
+House Of George Antiques	o	1	Waupaca WI
+House of Gerhard	d	1	Kenosha WI
+House of Ghia	o	1	Salem OR
+House Of Ginseng	g	1	Monterey Park CA
+The House of Glaam	o	1	Centennial CO
+House of Gladitude	o	1	Grandview MO
+The House Of Glam And Juice Bar	o	1	Chicago IL
+House Of Glam Beauty Hair, Nails, Spa	o	1	Columbus OH
+House of Glam Beauty Lounge	o	1	Toledo OH
+The House Of Glam Beauty Salon	o	1	North Charleston SC
+House of Glam Beauty Spa	o	1	Huntsville AL
+House of Glam Beauty Supply	o	1	Norfolk VA
+House Of Glam Boutique	o	1	Portsmouth VA
+House of Glam By KamaroNicole	o	1	Rock Hill SC
+House Of Glam By Krista Nicole	o	1	Royal Palm Beach FL
+House of Glam Chic Salon and Boutique	o	1	Tuscaloosa AL
+House Of Glam Couture	o	1	Conyers GA
+House Of Glam Glow	o	1	Van Nuys CA
+House Of Glam Kids	o	1	Las Vegas NV
+House of Glam Nail Salon	o	1	Plantsville CT
+House Of Glamor	o	1	Woodbridge VA
+House of Glamour by SHAKIRA	o	1	Atlanta GA
+The House of Glamour Nail and Spa	o	1	Homewood IL
+House of Glamour Salon	o	1	New York NY
+House Of Glass Albany	o	1	Albany NY
+House of Glass Beauty and Permanent Makeup	o	1	Omaha NE
+House of Glass, Inc	o	1	Orlando FL
+House of Glass Smoke Shop	o	1	Mt Washington KY
+House of Glass Vape and Smoke	o	1	Carson City NV
+House of Glatt	d	1	Brooklyn NY
+The House of Glitter Salon and Spa	o	1	Cape Coral FL
+HOUSE of GLORY SALON	o	1	Freeport IL
+House of Glow	o	1	Litchfield IL
+The House of Glunz	d	1	Chicago IL
+House of Goddess Yoga	o	1	La Marque TX
+House Of Gods Covenant	h	1	Lakeland FL
+House Of Gold	o	1	Netcong NJ
+House of Gold & Diamonds	o	1	Port Orange FL
+House of Gold, Jewelry Designers Ltd	o	1	Green Bay WI
+House Of Gold Salon	o	1	Randolph NJ
+House of Good	o	1	Washington DC
+House of Goodies	o	1	Seattle WA
+House of Good Smells	o	1	Augusta GA
+The House of Goth, LLC	o	1	Galveston TX
+House of Gouda	g	1	Eau Claire WI
+House Of Gourmet	d	1	Tonawanda NY
+House of Gowns of Ventura County	o	1	Fillmore CA
+House Of Grace	o	1	Southaven MS
+House Of Grace And Restoration-sba Small 7a Term	d	1	Fitchburg MA
+House of Grace Appliance and Tool Store	o	1	Adel GA
+House of Grace & Gift Shop	o	1	Mineola NY
+House Of Grace Inc	o	1	Sparks GA
+House of Grace Restaurant	d	1	Paducah KY
+House of Grace Salon	o	1	Lusby MD
+House of Grado	o	1	Dallas TX
+House of Granite	o	1	Jackson MS
+House Of Grantham	d	1	Greeley CO
+The House of Green	o	1	Anchorage AK
+House Of Greens	d	1	Rancho Cucamonga CA
+House of Green South Anchorage Dispensary	o	1	Anchorage AK
+House of Greph	e	1	San Carlos CA
+House of Grill	d	1	Granada Hills CA
+The House Of Grilled Cheese	d	1	Chicago IL
+House of Grind	d	1	Foothill Ranch CA
+House of Groom	o	1	Massena NY
+House Of Groove HOG Bar & Grill	d	1	Largo FL
+House of Grub	d	1	Rohnert Park CA
+House of Guinness	d	1	Waukesha WI
+House of Guitar	o	1	Feasterville-Trevose PA
+House Of Guvera	e	1	Los Angeles CA
+House Of Gyms	o	1	Orange CA
+House of Gyro & Shawarma	d	1	Ridgewood NY
+House Of Hackney	o	1	New York NY
+House of Haggard - Wendell	h	1	Wendell NC
+House of Hair Addiction Salon	o	1	Chula Vista CA
+House of Hair and Apollo Hair Systems	o	1	Owensboro KY
+House of Hair and Beauty Bar - Ada	o	1	Ada OK
+House of Hair and Co	o	1	St Augustine FL
+House of Hair Barbershop	o	1	Tonawanda NY
+House Of Hair Beauty Lounge	o	1	Mahomet IL
+House of Hair Beauty Parlour	o	1	Middletown DE
+House of hair by macy smith	o	1	Lafayette LA
+House Of Hair Custom Salon	o	1	Oakwood GA
+House of Hair Delight	o	1	Aurora IL
+House Of Hair Design Inc	o	1	Geneva NE
+House of Hair Design Too	o	1	Lebanon PA
+House of Hair East	o	1	St Paul MN
+House of Hairers	o	1	Calhoun LA
+House of Hair FW	o	1	Fort Worth TX
+The House of Hair FXBG	o	1	Fredericksburg VA
+The House of Hair gb	o	1	Birmingham AL
+House of Hair, LLC	o	1	North Easton MA
+House Of Hair Los Angeles	o	1	Los Angeles CA
+House of Hair Razors	o	1	Jackson CA
+House of Hair Salon and Color Bar	o	1	Woodbury NY
+House of Hair Salon Sarah Heywood	o	1	Plattsburgh NY
+House of Hair, Salon Suites & Boutique	o	1	Clayton GA
+House Of Hair SCV	o	1	Santa Clarita CA
+House Of Hair Spa & Tanning Studio	o	1	Thief River Falls MN
+House Of Hair Styling	o	1	Atwater CA
+House of Hamada	d	1	Orland Park IL
+The House of Hamsa	o	1	Aurora CO
+House Of Hana	o	1	Barnegat NJ
+House Of Hanbury	o	1	Newington CT
+House of Hands	o	1	Chicago IL
+House of Handsome Barber & Style	o	1	Panama City Beach FL
+The House of Hansel & Gretel	e	1	Carmel-by-the-Sea CA
+The House Of Hansen	o	1	Chicago IL
+House Of Hanyak	o	1	West TX
+House of Happies - Hair by Abby Johnson	o	1	Florence SC
+House of Happy	o	1	Center City MN
+House of Happy Walls Museum	e	1	Glen Ellen CA
+House of Hardtops Inc	o	1	Detroit MI
+House of Hardware	o	1	Sweetwater FL
+House of Hardwood	o	1	Los Angeles CA
+House Of Hargrove-mckinney	o	1	McKinney TX
+House of Harley-Davidson - Airport	o	1	Milwaukee WI
+House Of Harlow Salon & Spa	o	1	Westminster CO
+House of Harmony Residential Care Homes	h	1	Spring TX
+The House of Harper	o	1	Bowling Green KY
+House Of Hart Boutique	o	1	Ellensburg WA
+House of Harts Beauty Spa	o	1	Thomson GA
+House of Hatchbacks, llc	o	1	Tucson AZ
+The House of Hathor	o	1	Columbia SC
+House of Hats	o	1	Ozark AL
+House of Haule	o	1	Richmond VA
+The House Of Haunts	e	1	Scottsdale AZ
+House of Haute	o	1	Addison TX
+House Of Havana	d	1	Odessa TX
+House of Hayden	d	1	Long Beach CA
+House of Hazen	o	1	Alpharetta GA
+House Of Haze Smoke Shop	o	1	Cockeysville MD
+The House of Healing Therapeutic Massage	o	1	Waco TX
+House of Healing Wellness Spa	o	1	Holbrook NY
+House of Healios	o	1	Sioux Falls SD
+House of Health and Wellness Massage	o	1	Apple Valley CA
+The House Of Health, Healing, & Happiness, Inc	d	1	New York NY
+House of Health Wellness Boutique	o	1	Houma LA
+House Of Healthy Hair	o	1	Griffith IN
+House Of Healthy Living Airbnb	o	1	Albuquerque NM
+House of Hearing - Draper	o	1	Draper UT
+House of Hearing, Inc	o	1	Worthington OH
+House of Hearing - Riverton	o	1	Riverton UT
+House of Hearing - Salt Lake City	o	1	Salt Lake City UT
+House of Hearing Vernal, Utah	g	1	Vernal UT
+House of Hearing West Jordan	o	1	West Jordan UT
+House Of Hearts	d	1	San Mateo CA
+House Of Heat Barbers	o	1	Victorville CA
+House of Heat Chi	o	1	Chicago IL
+House of Heavilin	o	1	Kansas City MO
+House of Hebe	o	1	Bellevue WA
+House of Hedera’s creme inc	o	1	Chicago IL
+House Of Heileman's	d	1	West Bend WI
+The House of Hein	h	1	Suamico WI
+House Of Heina	o	1	Laredo TX
+House Of Help	o	1	Hempstead TX
+The House of Hemp / CBD Dispensary	o	1	Corpus Christi TX
+House Of Hemp Freedom	g	1	Montgomery AL
+House of Hendrix Beauty Bar	o	1	Pagedale MO
+The House Of Henri	o	1	Philadelphia PA
+House Of Henry Irish Pub And Restaurant	d	1	Panama City FL
+House of Herbs DC	o	1	Washington DC
+House of Herbs Health Food Store	g	1	Elkhart IN
+The House of Heritage	o	1	Las Vegas NV
+House Of Heroes	o	1	North Myrtle Beach SC
+House of Heroes Comics	o	1	Oshkosh WI
+House of Heroes Comics and Collectibles	o	1	North Myrtle Beach SC
+House of Heroes Comics and Games	o	1	Naples FL
+House Of Heros	d	1	Hicksville NY
+House of HHC	o	1	East Point GA
+House of Hibachi	d	1	Dallas TX
+House Of Hickory Bbq	d	1	Nashville TN
+House of Hidden Treasure	o	1	St Charles MN
+House Of High End	o	1	Trenton NJ
+House of High Fidelity	o	1	Naples FL
+House of Hiit Naples	o	1	Naples FL
+House of Hind	o	1	New York NY
+House of Hindenach Audio Systems	o	1	Findlay OH
+House Of Hines, Inc	o	1	Macon GA
+House of Hints Escape Rooms	e	1	Shawnee OK
+House of Hip Hop Dance Studio	o	1	Corpus Christi TX
+House of Hips	o	1	Buffalo NY
+House of Hirsch Too Antiques	o	1	Micanopy FL
+House of History	o	1	San Antonio TX
+House of Hits Batting Cages	e	1	Altoona PA
+House of Hobbies	o	1	Tarpon Springs FL
+House of Hobbies Muskegon	o	1	Muskegon MI
+House of Hoggs	o	1	Atlanta GA
+House of Holiday	o	1	New York NY
+House Of Holiday Ornaments Llc	o	1	Ravenna OH
+House Of Holistics	p	1	Dearborn MI
+House Of Holland	o	1	Athens AL
+House of Holland Antiques & Interiors	o	1	Athens AL
+House of Holloway Salon	o	1	Lincoln NE
+House of Hollywood Barbershop llc	o	1	Southfield MI
+House of Holmes	o	1	Mesa AZ
+House Of Homebrew	g	1	Green Bay WI
+House Of Homemade	g	1	Richmond VA
+House Of Home Made Sausage	g	1	Germantown WI
+House of Honda	o	1	Tupelo MS
+House of Honda Motorsports	o	1	Ruston LA
+House Of Honey	d	1	Peoria AZ
+House Of Honor Frames And Gifts Llc	o	1	Lawton OK
+House Of Hookahs Smoke Shop And Vape Shop Midvale	o	1	Midvale UT
+House Of Hookahs Smoke Shop And Vape Shop Riverton	o	1	Riverton UT
+House Of Hookahs Smoke Shop And Vape Shop West Jordan	o	1	West Jordan UT
+House Of Hookahs Smoke Shop And Vape Shop Wvc Redwood	o	1	Salt Lake City UT
+House Of Hoops BBQ	d	1	Houston TX
+House Of Hoopz	o	1	El Paso TX
+HOUSE of HOOPZ BBQ and Crawfish	d	1	Houston TX
+House Of Hoopz Crawfish	d	1	Houston TX
+House Of Hope Clothing & Misc. Items Boutique	o	1	Rocky Mount NC
+House of Hope Mission Mart	o	1	Florence SC
+House of Hope of Grace in Haiti	o	1	Brooklyn NY
+House Of Hope Of The Pee Dee Mission Mart	o	1	Florence SC
+House of Hope Resale	o	1	Lake Zurich IL
+House of Hope Thrift	o	1	Ashville AL
+House of Hope Thrifty Boutique	o	1	Hobbs NM
+The House of Hopper	e	1	Fenton MO
+House Of Horology	o	1	New York NY
+House Of Horror	e	1	Doral FL
+House of Horror Amusement Park Miami International Mall	e	1	Doral FL
+House of Horrors	e	1	Stockton CA
+House of Horrors - Abilene	e	1	Abilene TX
+House Of Horrors -Morgan County, KY	e	1	West Liberty KY
+House of Horrors New Jersey	e	1	East Brunswick NJ
+House of Hotrods	o	1	Mansfield TX
+House of Hotties	o	1	Los Angeles CA
+House of Hough by Premiere Events	o	1	Oak Ridge North TX
+House of Hound Grooming LLC	o	1	Sandy OR
+House of Hounds Charleston	o	1	Charleston WV
+House of Hounds Grooming	o	1	Colorado Springs CO
+House of Hounds, LLC	o	1	Longmont CO
+House Of Howe	o	1	Newton AL
+House of Howonquet Restaurant	d	1	Smith River CA
+House Of Howsare Paintworks	o	1	Owings MD
+House of Hsu	d	1	Grand Ledge MI
+House of Hua	o	1	San Diego CA
+House of Huang	d	1	Springfield MA
+House of Hua Salon	o	1	San Diego CA
+The House Of Hubcaps	o	1	New Orleans LA
+House Of Huda	o	1	Houston TX
+House of Hudson Nail Salon	o	1	Lufkin TX
+House of Hue Nails & Spa	o	1	Vacaville CA
+House of Hue Salon	o	1	Charleston SC
+House of Hues Salon & Spa	o	1	Elk Grove CA
+House of Hui's	d	1	Brooklyn Center MN
+House of Hulett	o	1	Chanute KS
+House of Humbled	o	1	Stamford CT
+House of Hummus Mediterranean Cafe	d	1	Cumming GA
+House of Humor	o	1	Redwood City CA
+House of Humus	d	1	Murfreesboro TN
+House Of Hunan By Suen	d	1	Fairlawn OH
+House of Hunan Chicago	d	1	Chicago IL
+House Of Huneidi	o	1	Frisco TX
+The House Of Hussle	d	1	Detroit MI
+House Of Hustle	o	1	Prior Lake MN
+House of Hustle Beauty Studio	o	1	Pittsburgh PA
+House Of Hybrid	o	1	San Antonio TX
+House of Hype	o	1	Little Rock AR
+House Of Ice Cream & More	d	1	New Baltimore MI
+House Of iLashes	o	1	Renton WA
+House of Ilashes Xpress	o	1	Seattle WA
+House of illectrik Glam Studio	o	1	Atlanta GA
+The House of Illusion	d	1	San Rafael CA
+House of Imago	o	1	San Diego CA
+House Of Imhotep	g	1	Alexandria VA
+The House Of Imperium	o	1	Olympia WA
+House of Imports	o	1	Las Vegas NV
+House of Imports Inc	o	1	Miami FL
+House of Imports Service Center	o	1	Buena Park CA
+House of Inanna Belly Dance	o	1	San Jose CA
+House of Inasal	d	1	Woodside NY
+House of Independents	e	1	Asbury Park NJ
+House Of India Inc	d	1	Saint Louis MO
+House of India PA (Royersford)	d	1	Royersford PA
+House of Individuality	o	1	Ambridge PA
+House Of Intention By Aloha Elixir	o	1	Honolulu HI
+House of Interiors	o	1	Springfield VA
+House Of Interiors Inc	o	1	La Marque TX
+House Of Interiors Llc	o	1	Lake Charles LA
+House of Intuition Miami	o	1	Miami FL
+House of Intuition Santa Monica	o	1	Santa Monica CA
+House of Intuition West Hollywood	o	1	Los Angeles CA
+House of Iran	e	1	San Diego CA
+House of Iraqi Bakery & Restaurant	d	1	Falls Church VA
+House of Iris	o	1	Jennings LA
+House of Iris Custom Creations	o	1	Boonville IN
+House of Iron Downtown	o	1	Cedar Rapids IA
+House of Iron Gym Inc	o	1	Wooster OH
+House Of Isa Boutique	o	1	Houston TX
+House Of Italy	o	1	San Gabriel CA
+House Of Ivey Stove & Spa	o	1	Lebanon MO
+House Of Ivo	o	1	Greenbrier AR
+House of Ivy Florist & Flower Delivery	o	1	Elwood IN
+House of Ivy | Plant Studio & Creative Workshop Space 🌿	o	1	Rexburg ID
+House Of Jack	d	1	Greensboro GA
+House Of Jacobs	d	1	Willmar MN
+House Of Jai Yoga	o	1	New York NY
+House of Jamba	d	1	Baton Rouge LA
+House of Jameson	d	1	Hammonton NJ
+House Of Ja'nae Esthetics	o	1	Houston TX
+House of Jane	o	1	Madison IN
+House Of Jayne Bridal Boutique	o	1	Indianapolis IN
+House of Jazz Hair Studio	o	1	Baton Rouge LA
+House Of Jeans	o	1	San Francisco CA
+House Of Jefas	o	1	San Francisco CA
+House Of Jerk	d	1	Minneapolis MN
+House Of Jevidy	o	1	Pembroke Pines FL
+House of Jewelry Design	o	1	Los Angeles CA
+The House of Jewelz Smoke Shop/Hookah Lounge	d	1	Jonesboro GA
+House Of J. Lorraine, Llc	o	1	Salisbury NC
+House of Jolie Hair Salon	o	1	Brookhaven GA
+House of Jollof	d	1	Florissant MO
+House of Jonlei Atelier	o	1	Oxon Hill MD
+House of Jon Li Bridal	o	1	Waldorf MD
+House of Joy Chinese Restuarant	d	1	Los Angeles CA
+House of Joy Heung Rae Gak	d	1	Buena Park CA
+House of Joy Restaurant	d	1	Victorville CA
+House of Joy Salon & Studio	o	1	International Falls MN
+House of Js	o	1	Semmes AL
+House of Js Coffee	d	1	Arvada CO
+House Of Judah	d	1	Harvey LA
+House Of Jude	o	1	Portland OR
+House of Juelz	o	1	Whitehall OH
+House Of JuJu By the Bay	d	1	Morro Bay CA
+House of JuJu Visalia	d	1	Visalia CA
+House of Jump	o	1	St George UT
+House Of Jun Beauty Salon	o	1	Daly City CA
+House of Jupiter	o	1	Lacey WA
+House of JUSTJULES	h	1	Weston FL
+House Of Jyl	o	1	Daytona Beach FL
+House Of K9	o	1	Porter OK
+House Of Kabab	d	1	El Paso TX
+House of Kabab / Beryani Esfahani	d	1	Los Angeles CA
+House of Kabob and Gyro	d	1	Colleyville TX
+House of Kabob & Gyros	d	1	Mobile AL
+House Of Kahn	o	1	Palm Beach FL
+House of Kahn Estate Jewelers	o	1	Chicago IL
+House Of Kai	d	1	Eden Prairie MN
+House of Kandi	o	1	Augusta GA
+House of Kardz	o	1	San Antonio TX
+The House Of Kariel	o	1	Plymouth MN
+The House of Karl's Barbers	o	1	Douglasville GA
+House Of Kars Auto Group	o	1	El Paso TX
+House Of Kartz	o	1	Medley FL
+House of Katia	o	1	Norwalk CT
+House of Kawasaki	o	1	Oklahoma City OK
+House Of KBeauty	o	1	Elizabeth NJ
+House of K Boutique	o	1	New Albany IN
+House of Ke'Chic	o	1	Knoxville TN
+House of Keco's Salon	o	1	Hammond LA
+House Of Kee	d	1	Puyallup WA
+The House Of Kegling Haunted Bowling Alley	e	1	Hamler OH
+House of Kellogg	o	1	Brooklyn NY
+House of Kellys	d	1	Nokesville VA
+House Of Kels	o	1	Boston MA
+The House Of Kensington, LLC	o	1	Kansas City MO
+House Of Keratin	o	1	Silver Spring MD
+House Of Ketubah Bridal	o	1	Mount Rainier MD
+House of Key Designs	o	1	Puyallup WA
+House of Khadija	o	1	Miami FL
+House of Khan	d	1	Los Angeles CA
+House Of Kicks	o	1	Puyallup WA
+House of Kim	d	1	Nampa ID
+House Of Kindred Spiri	d	1	Tumwater WA
+House of Kings Barbershop	o	1	New York NY
+House Of Kirin	d	1	Minneapolis MN
+House of Kismet	o	1	Asheville NC
+The House Of Kitchens	o	1	Clifton Park NY
+The House of Kitty Dunbar	o	1	Newport RI
+House Of Klein Dog Training	o	1	Spencer MA
+House Of Knobs	o	1	Bayville NY
+House of Knowledge	o	1	Gwynn Oak MD
+House Of Knox	d	1	Norwich CT
+The House of Koch	d	1	Woodridge IL
+House of Kodenkan Jujitsu	o	1	Little Rock AR
+House of Kong	d	1	Langhorne PA
+House Of Koolada’s	d	1	Chicopee MA
+House of Kosher	g	1	Philadelphia PA
+House of Koukla	o	1	Glen Ellyn IL
+House of Koz	d	1	Minneapolis MN
+The House of Krood	o	1	Chico CA
+House of Krustaceans	d	1	Upper Darby PA
+House of Kustom	o	1	Ironton OH
+House of Kustoms	o	1	College Park MD
+House of Kutz Barber Shop	o	1	Opelika AL
+House of Kwan Yin	o	1	San Mateo CA
+The House of Lace Wigs and More Salon	o	1	Lawrenceville GA
+House Of Lacquer	o	1	Atlanta GA
+House of Lacquers	o	1	Los Angeles CA
+House of Ladders	o	1	Perrysburg OH
+House of Ladders, West Florida Inc	o	1	Fort Myers FL
+House of La Hair Studio LLC	o	1	Tampa FL
+House of Lalibela	d	1	Minneapolis MN
+House Of La Luxe	o	1	Euclid OH
+House of Lamps	o	1	Tyler TX
+House of Lamps & Shades	o	1	Jacksonville FL
+House of Lamthong	d	1	Forest Grove OR
+House of Lamthong Thai Restaurant	d	1	Hillsboro OR
+House of Lancry	o	1	Cedarhurst NY
+House of Lange	o	1	Irvine CA
+The House Of Larose	d	1	Akron OH
+House of Larréon	e	1	New York NY
+House Of Lasagna	d	1	New York NY
+House of Laser	o	1	Pasadena CA
+House of Laser&Spa	o	1	Brooklyn NY
+House of Lash	o	1	Warrenton VA
+House of Lash & Brow	o	1	Merced CA
+House Of Lash & Brows	o	1	Waller TX
+House Of Lashes Face And Brow Boutique	o	1	Manalapan Twp NJ
+House of lashes LV	o	1	Las Vegas NV
+House of Lash KY	o	1	Georgetown KY
+House of L'Ashley	o	1	Pittsburgh PA
+House of Lavande	o	1	Palm Beach FL
+House of Lavash	d	1	Belmont MA
+House of lavish	o	1	Phoenix AZ
+House of LaVonne's Beautiful Nails	o	1	Lakeland FL
+House of Lawrence	d	1	Harvard IL
+House Of Layers, Cake Co	d	1	Griffin GA
+House of Layo	o	1	Issaquah WA
+House Of Lc	o	1	Hallettsville TX
+House of Leaf & Bean	d	1	Jacksonville FL
+House Of Leaf & Bean, Inc	d	1	Jacksonville FL
+House Of Leafs By Groovy, Cigar Shop LLC	o	1	Fort Pierce FL
+House Of Leaves	o	1	Ashland OR
+House of Lechon	d	1	Virginia Beach VA
+The House of Lecter and Catacombs	e	1	Evansville IN
+House of Led Zeppelin	e	1	Coffeyville KS
+House Of Lee 72nd Street	d	1	Omaha NE
+House Of Lee - Chinese Restaurant	d	1	Omaha NE
+House of Lee Restaurant	d	1	Dumas AR
+House Of Legaci Llc	o	1	Buffalo NY
+House Of Legendz	o	1	Grand Prairie TX
+House of Leilans	o	1	Newark NJ
+House Of Le'laMone'	o	1	Richmond VA
+The House of Lemonade	d	1	Phoenix AZ
+The House of LeMond	o	1	Charlotte NC
+House Of Leng	d	1	Charlotte NC
+House Of Leng At Boardwalk	d	1	Charlotte NC
+House of Lenore	o	1	Wytheville VA
+House of Leung (Clemson, SC)	d	1	Clemson SC
+House of Libby Event Center	e	1	Libby MT
+House of Light Christian Supply	o	1	Salem OR
+House of Light n Sound	e	1	Portland OR
+The House of Lights and Home Accents	o	1	Melbourne FL
+House of Lights Inc	o	1	Sanford NC
+House Of Lights Of Rocky Mt	o	1	Rocky Mount NC
+House of Light Yoga & Wellness	o	1	Spring Hill FL
+House Of Lilac	o	1	Miami FL
+House of Lilies	o	1	Walnutport PA
+House of Lillth Hair Designers	o	1	Pinole CA
+House Of Lincoln	o	1	Houston TX
+House Of Linen Inc	o	1	Brooklyn NY
+House of Linens & More	o	1	Atlanta GA
+House Of Lion	d	1	Fairfax VA
+House Of Liquidation	o	1	Sarasota FL
+The House Of Liquor 3	o	1	Miami FL
+House of Liquor and Wine Shop	o	1	Detroit MI
+House Of Liu	d	1	Cambridge MN
+House of Liv Boutique	o	1	Dallas TX
+House of Lloyd Christmas	o	1	Horton MI
+House of Lo	d	1	Buffalo MN
+House of Locs & Beauty Bar TX	o	1	Mansfield TX
+The House Of Lora Llc	o	1	Lenoir NC
+House Of Lords Firearms	o	1	Kentland IN
+House of Lore Med Spa	o	1	Athens GA
+House of Lotus LLC	o	1	Rancho Cucamonga CA
+House Of Love	e	1	Greenwich CT
+House Of Lowriders	o	1	San Bernardino CA
+House Of Lube	o	1	Gladstone MO
+House of Lucken	d	1	Troy IL
+House of Lucky	o	1	Lavallette NJ
+The House Of Lucky Cigar	o	1	Pembroke Park FL
+House of Lui	d	1	Concord CA
+House of Lu III	d	1	Marietta GA
+House of Lula Ruth Salon	o	1	Colleyville TX
+House of Lumber	o	1	Montclair CA
+House Of Lumber & Hardware	o	1	Los Angeles CA
+House of Lumber Long Beach	o	1	Long Beach CA
+House of Lumber Plywood & Hardware	o	1	Baldwin Park CA
+House of Lumpia	d	1	San Jose CA
+House of Luna and sol	o	1	Elmira NY
+House of Lux	o	1	Wasilla AK
+House Of Luxe	o	1	Charleston WV
+House of Luxe Bridal Atelier	o	1	Miami FL
+House of Luxe Salon & Spa	o	1	Commerce GA
+House of Luxuries	o	1	Costa Mesa CA
+House Of Luxuries Inc	o	1	Orange CA
+House of Luxurieux	o	1	Farmington Hills MI
+HOUSE of LUXURY at Haile	o	1	Gainesville FL
+The House Of Luxury Llc	o	1	Mechanicsville VA
+House of Luxury Salon	o	1	Sarasota FL
+House of Lydia Bed and Breakfast	h	1	Lynchburg VA
+House of Lydia, Lynchburg, VA	h	1	Lynchburg VA
+House Of Lyric Beauty Salon	o	1	Stonecrest GA
+House of Ma	g	1	San Antonio TX
+House of Ma'at	o	1	Columbus GA
+House Of Macau	d	1	Los Angeles CA
+House of Madame JoJo	d	1	Long Beach CA
+House of Mad Nail and Spa	o	1	Clearwater FL
+House of Maganda	o	1	Charleston SC
+House of Magic Auto Detail	o	1	Greenfield IN
+House Of Magnolia	o	1	Douglas GA
+House Of Mahogany Fine Furnishings	o	1	Brooklyn NY
+House Of Mai	o	1	New York NY
+Houseofmaidavale	o	1	Newark DE
+House of Make Believe	o	1	Clearwater FL
+House of Make-N-Faces	o	1	Silver Creek GA
+The House of Makeup	o	1	Islip NY
+House of Malaysia (Sweet Pea)	d	1	Fort Lee NJ
+House of Malcolm Grooming Lounge	o	1	Middletown CT
+House of Mama D's BBQ & Seafood	d	1	St Petersburg FL
+House of Mana Kava Social Lounge	d	1	Orlando FL
+House of Mana Up - Prince Waikiki	d	1	Honolulu HI
+House of Manchester Caribbean Grill	d	1	North Las Vegas NV
+House of Mandi Mediterranean Restaurant	d	1	Houston TX
+House of Mandoo	d	1	Lakewood WA
+House of ManeAlchemist	o	1	Fullerton CA
+House of Mane Hair Studio	o	1	Island Park NY
+House of Mango	d	1	Houston TX
+House of Manidae	o	1	Hudson NY
+House of Manna	d	1	Stafford TX
+House Of Many Porches Market	o	1	Raleigh NC
+House of Many Styles Barber Shop	o	1	Chesterfield VA
+House of Many Styles Barbers Shop	o	1	Jamaica NY
+House Of Maqiyaj	o	1	Jacksonville FL
+House of Ma Restaurant	d	1	Emporia KS
+The House of Marigold	d	1	Louisville KY
+The House of Marissa's Cake	d	1	Downey CA
+The House Of Marley	o	1	Commerce Twp MI
+House of Marmalade	d	1	Chesapeake VA
+House Of Marrakesh	d	1	Denver CO
+House of Massage	o	1	Martinez GA
+House Of Massage & Esthetics	o	1	East Greenville PA
+House Of Masters Unisex Salon	o	1	Conyers GA
+House of Matouk	o	1	New York NY
+House Of Mattress	o	1	Tampa FL
+House of Mattress Furniture	o	1	Reading PA
+House Of ‘MaVriks	o	1	Rochester NY
+House Of Maxx	o	1	Beacon NY
+House of Mayhem Dance Studio	o	1	San Mateo CA
+House Of Mb	o	1	Bellflower CA
+House of Meat	g	1	Hamilton Twp NJ
+House Of Meatball	d	1	San Jose CA
+House of Meatballs	d	1	Los Angeles CA
+House of Meat Supermarket	g	1	Fort Pierce FL
+House of Meats Wild Game Processing	g	1	Black Eagle MT
+The House of Mechanics	o	1	New Oxford PA
+House of Medicine	p	1	Beverly Hills CA
+House Of Mei	d	1	Sun Prairie WI
+House Of Melanin	o	1	Oak Park IL
+House of Melvin	d	1	New York NY
+The House Of Mental	d	1	Little Rock AR
+House of Meraki	o	1	Troy MI
+House Of Merc	o	1	New York NY
+House of Merci	o	1	Dallas TX
+House of Mercy Coffeehouse	d	1	Albany NY
+House Of Mercy Community Thrift Store	o	1	Manassas VA
+House of Metals Inc	o	1	Skokie IL
+House of Metalworks	o	1	Emmaus PA
+House of Metrics , Ltd	o	1	Unadilla NY
+House of Mews	o	1	Memphis TN
+House Of Mexica	d	1	Reno NV
+House Of Mexico Imports	o	1	San Antonio TX
+House of Mia Bella	o	1	Independence OR
+The House Of Miami	o	1	Miami Beach FL
+House of Mieux	o	1	Fairfield NJ
+House of Milae	d	1	Bethesda MD
+House of Miles East St. Louis	e	1	East St Louis IL
+House of Mille De Fleur	o	1	Orange Park FL
+House of Milner Jewelers	o	1	Philadelphia PA
+House of Minerva LLC	o	1	Macungie PA
+House Of Ming	d	1	Marietta GA
+House Of Mirrors	o	1	Denver CO
+House Of MJ	o	1	Marion AR
+House Of Mo Boutique	o	1	Grapevine TX
+House of Mocha	o	1	Portsmouth VA
+House of Modern Dance	o	1	Minneapolis MN
+House of Modern Living	o	1	Millsboro DE
+House of Mods	o	1	Bethany OK
+House of MOKE	o	1	San Diego CA
+House Of Mokha	d	1	Manteca CA
+House of Momos	d	1	Keller TX
+House of Mona Lisa	d	1	Wilkes-Barre PA
+House of Mongrels Pet Grooming	o	1	Marshfield MO
+House Of Monica Fashion	o	1	Astoria NY
+House Of Monsters	o	1	San Antonio TX
+House Of Moons	o	1	Orangevale CA
+House Of Mope	o	1	Taylor MI
+House of Morgan Pewter	o	1	Kinston NC
+House Of Morrison	o	1	Newport Beach CA
+House of Morrisons Shoe Repair	o	1	Detroit MI
+The House of Mosaic	d	1	Plainwell MI
+House Of Motifs	o	1	McKinney TX
+House Of Motorrad	o	1	Boulder CO
+House of Mouse	e	1	Phoenix AZ
+House of Mouse Racing	o	1	Twinsburg OH
+House Of Mowers	o	1	Umatilla OR
+House Of Mpenzi	o	1	Houston TX
+House of Mr Lou	o	1	Hornell NY
+House of Mtenzi	e	1	Memphis TN
+House of Mufflers and Brakes	o	1	Fremont NE
+House of Mules Cocktails & Kitchen	d	1	Folsom CA
+House of Muscle USA	o	1	Santa Clara CA
+House of Music and Entertainment	d	1	Arlington Heights IL
+House of Music and Satellite	o	1	Colville WA
+House Of Music Productions	o	1	Atlanta GA
+House of Music Tallahassee	e	1	Tallahassee FL
+House of Musk	o	1	Burlington NJ
+House of Mutombo	d	1	New Orleans LA
+House of Myers	o	1	Tupelo MS
+House of Mystery	o	1	New Iberia LA
+House Of Mystics Inc	o	1	Brooklyn NY
+House of Naan	d	1	New Haven CT
+House of Naan Indian Kitchen	d	1	Fair Lawn NJ
+House of Nails and Boutique	o	1	Miami FL
+House of Nails -by AshleyD	o	1	Tampa FL
+House of Nails by Gaby	o	1	Harlingen TX
+House of Nails By Natty	o	1	New York NY
+House of Nails -Delaware	o	1	Wilmington DE
+House Of Nails & Eyelashes	o	1	Rowland Heights CA
+House of Nails & Lash	o	1	Las Vegas NV
+House of nails Naples	o	1	Naples FL
+House Of Nail Spa I	o	1	Brooklyn NY
+House Of Nails Salon	o	1	Southport NC
+House Of Nails Salon And Spa	o	1	Philadelphia PA
+House Of Nails & Spa WV	o	1	South Charleston WV
+House Of Nailz	o	1	Scottsdale AZ
+House of Naku	d	1	Seattle WA
+House Of Nancy	d	1	New York NY
+House of Nanking	d	1	San Francisco CA
+House of Naomi	o	1	Stockbridge GA
+House of Naomi: Art, Interior, & U	o	1	Atlanta GA
+House of Natural	o	1	Bronx NY
+House of Naum Assisted Living	o	1	Roberta GA
+House of Neco Salon and Boutique	o	1	Fort Wayne IN
+House of Neffie	o	1	Pasadena CA
+House of Nehesi	o	1	Escondido CA
+House of Nenriki	e	1	Northvale NJ
+House of Ness	o	1	New York NY
+House Of Ness: Ness Medical	o	1	Staten Island NY
+House Of Neve	o	1	La Jolla CA
+The House of New Beginnings	o	1	Saugerties NY
+House of NewStalgia	o	1	Freeport FL
+House of Nightmares Horror Bootique	o	1	San Antonio TX
+House Of Nirvana	o	1	San Mateo CA
+House Of Nived	o	1	Winston-Salem NC
+House Of Nived Health & Beauty Wellness	o	1	Winston Salem NC
+House Of Nizam	d	1	San Antonio TX
+House Of NOHO	o	1	North Hollywood CA
+House Of Nomad	o	1	Charleston SC
+House of Noodle	d	1	Albany OR
+House Of Noodles II	d	1	Herndon VA
+House of Noodles & Sushi	d	1	Merrimack NH
+House of Noods + Buns	d	1	Fargo ND
+The House Of Nosh & Brew	d	1	Covington GA
+House of Note	o	1	St Louis Park MN
+House Of Nour	o	1	Brentwood MO
+House Of Novogratz - Abbot Kinney	o	1	Venice CA
+House Of Nur	o	1	Northridge CA
+House of nutrients	o	1	Bremerton WA
+The House of Nutrition and Wellness	g	1	Kenosha WI
+House of Nutrition Boynton beach	o	1	Boynton Beach FL
+House of Oak & Sofas	o	1	Harrisonburg VA
+House of Oddities and Curious Goods	e	1	Elizabethtown PA
+House of Oil and Vines	g	1	Riverside CA
+House Of Oldies	o	1	New York NY
+House of Oliver	d	1	Roseville CA
+House of Oliver Fountains	d	1	Roseville CA
+House Of Omelets FM	d	1	Fort Myers FL
+House of Omelets Restaurant	d	1	Cape Coral FL
+House of Omelettes	d	1	Brooklyn NY
+House Of Onyx	o	1	Greenville KY
+House of Optical	o	1	Clawson MI
+House Of Orange Sports Bar And Grill	d	1	Covington KY
+House of Orange vacation rental	h	1	Davenport FL
+House Of Orchid Korean & Japanese restaurant	d	1	San Diego CA
+House of Orient	d	1	Campbell CA
+House Of Oriental Rugs	d	1	New York NY
+House of Ounce	o	1	Marietta OK
+House Of Ounces	o	1	Miami Gardens FL
+House of Our Own Books	o	1	Philadelphia PA
+House Of Outdoors	o	1	Krum TX
+House Of Oz	h	1	Salisbury MO
+House of Pacific Relations International Cottages, Inc	e	1	San Diego CA
+House Of Packaging	o	1	Industry CA
+House of Pain 24 Hour Tattooing	o	1	Charlotte NC
+House of Pain Boxing Gym	o	1	Denver CO
+House Of Pain Fitness Center	o	1	Jefferson City TN
+House of Paint	o	1	Port Richey FL
+House Of Paint & Designs	o	1	Spring TX
+House Of Paints Inc	o	1	Crestview FL
+The House Of Pallets	o	1	Tucson AZ
+House of Pampering	o	1	Conyers GA
+House Of Paneling	o	1	Johnson City TN
+House of Pang	d	1	Boynton Beach FL
+House of Parts	o	1	Dallas TX
+House Of Passions	o	1	Waterbury CT
+House of Pasta NYC	d	1	New York NY
+House of Pastry	d	1	North Hollywood CA
+House Of Paul	d	1	Bozeman MT
+House of Pavo	o	1	Pavo GA
+House of Paw	o	1	Orange CA
+House of Paws & Claws Pet Styling	o	1	Downers Grove IL
+House of Paws Doggie Day Spa	o	1	Frisco TX
+House of Pawsh	o	1	Mill Spring NC
+House of Paws LLC	o	1	Pikeville KY
+House of Paws Veterinary Clinic	o	1	Visalia CA
+House Of Pawz	o	1	Golden CO
+House of Payne Coffee Company	d	1	Bells TX
+House of Payne Cycle Works	o	1	Spindale NC
+House of Payne Performance	o	1	Waynesboro VA
+House of Payne Strength and Conditioning	o	1	Oklahoma City OK
+The House of Peace	o	1	New Milford NJ
+House of Peacock	o	1	Aurora IN
+House Of Pearl	d	1	Brunswick OH
+House Of Pearls Beauty Bar, Llc	o	1	Columbus OH
+House Of Peekaboo	o	1	Pasadena CA
+House Of Peking	d	1	Highwood IL
+House of Peking Choice	d	1	Laurel MD
+House of Peony	o	1	Rahway NJ
+House of Pepino	o	1	Mission Viejo CA
+House of Perfection Beauty Salon	o	1	Johnson City TN
+House of Perna Boutique & Atelier	o	1	Delray Beach FL
+House of Personalization	o	1	Thibodaux LA
+House Of Petals Floristry	o	1	East Point GA
+House of Petals Flower Co	o	1	Safety Harbor FL
+House of Petillo	d	1	Ellicott NY
+House of Pets Grooming	o	1	Chattanooga TN
+House of Pets Inc	o	1	Garden City MI
+House of Phacops Rock Shop Fossils & Minerals	o	1	Peebles OH
+House of Phadez Inc	o	1	Florida City FL
+House of Phatty	d	1	Toledo OH
+House Of Phideau	o	1	St Louis MO
+House of Phillies	d	1	Simi Valley CA
+House of Phin	d	1	Oakland CA
+House of Photography	o	1	Grand Rapids MI
+The House Of Photography By Connie & Co	o	1	Richmond VA
+House of Pies, LLC	d	1	Alanson MI
+House Of Pies Restaurant	d	1	Houston TX
+House of Pilates Appleton	o	1	Appleton WI
+House of Pilates - Canal Winchester	o	1	Canal Winchester OH
+House Of Ping Inc	d	1	Houston TX
+House of Pinz	e	1	Douglas WY
+House Of Pipes And Cigars	o	1	Saint Petersburg FL
+House of Pita	d	1	Mc Lean VA
+The House of Pita (Murphys)	d	1	Murphys CA
+The House of Pita (Stockton)	d	1	Stockton CA
+House Of Pixen	o	1	Lake Oswego OR
+The House of Pizza and Calzone	d	1	Brooklyn NY
+House of Pizza & BBQ	d	1	Hillsdale MI
+The House of Pizza & Chinese Cuisine	d	1	San Antonio TX
+House of Pizza Downtown	d	1	El Paso TX
+House Of Pizza, Inc	d	1	Brooklyn OH
+House of Pizza Marysville	d	1	Marysville CA
+House of Pizza of Cowpens	d	1	Cowpens SC
+The House of Pizza Original	d	1	Barnwell SC
+House of Pizza & Pasta	d	1	Gaffney SC
+House of Pizza Route 133	d	1	Ipswich MA
+House of Pizza | Sims St	d	1	Orangeburg SC
+House of Pizza Willow Street	d	1	Lancaster PA
+House Of Plants Florist	o	1	Akron OH
+House of Plants Greenhouse	o	1	Dallas TX
+House Of Plastics	o	1	Hagerstown MD
+House of Plastik Vintage Toys and Collectibles	o	1	Cincinnati OH
+House Of Platinum Cannabis - Daytona Beach Dispensary	o	1	Daytona Beach FL
+House Of Platinum Cannabis - St. Petersburg Dispensary	o	1	St Petersburg FL
+house of platters	d	1	Haledon NJ
+House Of Playokee	e	1	Union NJ
+House of Play.tx	e	1	Laredo TX
+House Of Plumbing LLC	o	1	Honolulu HI
+House Of Plywood & Paneling	o	1	San Bernardino CA
+The House of Poe	o	1	Valdese NC
+House Of Poets	e	1	Richardson TX
+House of Poland San Diego	d	1	San Diego CA
+House of Pole	o	1	Upland CA
+House Of Polestars Inc	o	1	Hollywood FL
+House of Polish LLC	o	1	Branford CT
+House of Polish Nails & Spa	o	1	Malta NY
+House of Pong	d	1	Claremont CA
+House of Poolesville	d	1	Poolesville MD
+House of Pop Bear Lake	d	1	Garden City UT
+House Of Poppy	o	1	Boise ID
+House of Pop's Barbershop	o	1	Schenectady NY
+House of Pork Brew Works	d	1	Marietta GA
+The House Of Porno & Pancakes	d	1	Dubuque IA
+House of Posh Boutique	o	1	Corona CA
+House Of Posh By Rachele	o	1	Draper UT
+House of Posie	o	1	Mercer Island WA
+House of Potsticker	d	1	Modesto CA
+House of Power Fitness	o	1	Minersville PA
+House of Power LLC	o	1	Hanover PA
+House Of Power Strength Club	o	1	Baton Rouge LA
+House of Prag	o	1	West Hollywood CA
+House of Prayer Church and Campground	h	1	Tenaha TX
+House of Prayer Styles by Loretta	o	1	Hawkinsville GA
+House of Premier	o	1	Saint Louis Park MN
+House of Preservation	o	1	Dallas TX
+House Of Press Llc	o	1	Jacksonville FL
+House of Pretty	o	1	Crystal River FL
+House Of Pride	o	1	Phoenix AZ
+House Of Prim	o	1	Evansville IN
+House Of Prime Rib	d	1	San Francisco CA
+House of Prime-Rodizio Grill	d	1	Port Charlotte FL
+House Of Prisscgyal Aesthetics	o	1	Midlothian VA
+House of Produce	g	1	Oakland CA
+House Of Puff	o	1	New York NY
+The House of Pumps	o	1	Kirkland WA
+House Of Pumps Llc	o	1	Brooklyn NY
+House of Punjab	d	1	Grand Forks ND
+House of Pure Beauty	o	1	Owosso MI
+House Of Pure Elegance	o	1	Fairfax VA
+House of Pure Vin	d	1	Detroit MI
+House of Purple Beauty	o	1	Houston TX
+House of Purple Boutique,Beauty,an Tanning Spa	o	1	Houston TX
+House Of Pye Health Food Store	o	1	Detroit MI
+The House of Q	d	1	Sioux City IA
+House of Q 2	d	1	Sioux City IA
+HOUSE of QIANA	o	1	Castro Valley CA
+House Of ‘Que at the American Dream	d	1	East Rutherford NJ
+House of Queendom	o	1	East Chicago IN
+House Of Queens Braiding Studio	o	1	Milwaukee WI
+House Of Queens MOA	o	1	Bloomington MN
+House of Quilts	o	1	Shepherdsville KY
+House of Quinceañeras	o	1	San Antonio TX
+House Of Quinces	o	1	Madera CA
+House of RA	o	1	Reno NV
+House of Raaj	o	1	Norcross GA
+House Of Racks Boutique	o	1	Portsmouth VA
+Houseofracl	o	1	Chicago IL
+House Of Raeford. Chicken Plant. Arcadia La	d	1	Arcadia LA
+House of Raeford Outlet	d	1	Raeford NC
+The House of Rags	o	1	Woodridge IL
+House Of Raha	d	1	Fremont CA
+House of Rain	d	1	Bryan TX
+House Of Raine	o	1	Merrillville IN
+House Of Ramen	d	1	Beaverton OR
+The House of Ramen PDX	d	1	Portland OR
+House of Random	d	1	Turlock CA
+House Of Rapunzel	o	1	Atlanta GA
+The House of Rave	o	1	Wilton Manors FL
+House of Ravenwood Tarot Readings	o	1	Yellow Springs OH
+House of Ravishing Beautique	o	1	Dallas TX
+House of Raw Elegance	o	1	Florissant MO
+House of Razors	o	1	Buffalo NY
+House of Reagan	o	1	New York NY
+House Of Reardon	d	1	Binghamton NY
+House of Rebellion	o	1	Raleigh NC
+House of Red Ginseng	g	1	Los Angeles CA
+House of Reeves	o	1	Elbridge NY
+House of Refuge	e	1	Stuart FL
+House of Refuge Unisex Salon	o	1	Union NJ
+House Of Rejuvenate Massage	o	1	San Francisco CA
+House Of Relaxation	o	1	Chula Vista CA
+House Of Releaf	p	1	Del City OK
+House of Relics	o	1	Leominster MA
+House of reLove	o	1	Talkeetna AK
+House of RemiRose	o	1	Phoenix AZ
+House of Remo	d	1	Evansville IN
+House of Remodeling Inc, House Of Flooring & Cabinets	o	1	Tustin CA
+House of Rentals	o	1	Thornton CO
+House of Representatives	d	1	Sitka AK
+The House Of Reptiles	o	1	Jacksonville FL
+House of Resilience CT	o	1	East Hartford CT
+House of Respect	o	1	San Antonio TX
+House Of Restoration Mental And Medical Oasis	o	1	Dayton OH
+House of Reuben	d	1	Sterling Heights MI
+House of Reuben 8 Mile	d	1	Warren MI
+House of RhythOM	o	1	San Antonio TX
+House of Riaz	o	1	Pasadena CA
+House of Ribbons	o	1	Lago Vista TX
+House of Ribeyes	d	1	Oxford NC
+House of Ribs Restaurant and Catering Service	d	1	Johnson City TN
+The House of Richard	o	1	Covina CA
+The House of Ride Nature	d	1	Fort Myers FL
+House of Riley | Beauty Spa	o	1	Austin TX
+House Of Rio Shoppe & Design Co	o	1	Ventura CA
+House Of Robert	g	1	Newton MA
+House of Rock Early Bird Grill & Bar	d	1	El Paso TX
+House of Rocks	o	1	Kansas City KS
+House of Rodan	o	1	Winston-Salem NC
+House Of Roffler	o	1	Statesville NC
+House Of ROM	d	1	Savage MD
+House Of Rommel	o	1	Freeport ME
+The House of Rose	o	1	McAllen TX
+House of Rosenberg	o	1	Mesa AZ
+House-Of-Rose-N-Garden Bed and Breakfast Motel	h	1	Ottawa OH
+House of Rose Styling Co	o	1	McKees Rocks PA
+House of Rosewood	o	1	Chicago IL
+House of Rosewood Furniture	o	1	El Monte CA
+The House of Ross Coffee Bar and Cigar Lounge	d	1	Paducah KY
+House Of Roux	d	1	Conroe TX
+House of Roxie Boutique	o	1	Corona CA
+House Of Royal	o	1	Fresno CA
+House of Royals D’Afrique Boutique	o	1	Brooklyn Center MN
+House of Royal T Beauty Bar	o	1	San Antonio TX
+House of RoyalT Beauty Bar and Boutique	o	1	San Antonio TX
+House of Royalty Dance Factory	o	1	Arlington TX
+House of Royalty Lounge	o	1	Philadelphia PA
+House of Ruff	o	1	Seattle WA
+House of Run and Tri	o	1	Cincinnati OH
+House of Russia	o	1	Juneau AK
+House Of Ruth Hair Braiding	o	1	Culpeper VA
+House of Saaj	o	1	Carlisle MA
+House Of Sacred Harmony Los Angeles	o	1	Los Angeles CA
+House Of Sadity Beauty Bar	o	1	Vallejo CA
+House of Sage	o	1	Charleston SC
+House of Sage Massage	o	1	Moscow ID
+House of Sage salon & suites	o	1	Saginaw MI
+House of Saints Salon	o	1	Redlands CA
+House of Sake	d	1	Walnut Creek CA
+House Of Sambus	d	1	Minneapolis MN
+House Of Sandwich LLC	d	1	Buffalo NY
+House of Saraf	o	1	Westfield NY
+House of Sassafras	o	1	West Palm Beach FL
+House Of Saturn Cafe	d	1	College Point NY
+House Of Sauce	d	1	Fenwick Island DE
+House of Sau-vee	d	1	Port Orange FL
+House Of Savoy	d	1	St Louis MO
+House of Scandinavia	o	1	Rapid City SD
+House Of Schnitzel	d	1	Brooklyn NY
+House of Schwan	o	1	Wichita KS
+The House Of Scoops	d	1	Glendora CA
+House Of Screams	e	1	Layton UT
+House of Screams & Wicked Dreams	e	1	Phoenix AZ
+House Of Scrimshaw & Gifts	o	1	Newport RI
+House of Sea and Sun	h	1	St Augustine FL
+House of Seafood 2 Go	d	1	Atlanta GA
+House of Seafood Buffet	d	1	Bush LA
+House Of Seafood Express	d	1	New York NY
+House Of Seasoning	d	1	Pittsfield MA
+House Of Seat Covers	o	1	Odessa TX
+House of Secrets	o	1	Burbank CA
+House of Seiko	o	1	San Francisco CA
+House of Self	o	1	Flower Mound TX
+House Of Self Empowerment	o	1	Victorville CA
+House of Seoul Restaurant	d	1	Airway Heights WA
+House of Serenity Health and Wellness	o	1	Winston-Salem NC
+House Of Serenity Health And Wellness (inside Leafy Source)	o	1	Winston Salem NC
+House of Serenity Holistic Services	o	1	Sandy Springs GA
+House of Sets	o	1	Modesto CA
+House of Seven	o	1	Spanaway WA
+The House of Seven Brothers	d	1	Sequim WA
+House of Seven Scalp & Hair Spa	o	1	Williamsburg VA
+House of Seven Tables	d	1	Sacramento CA
+House of Sevyn Styles	o	1	Birmingham AL
+House Of Sewing Machines & Vacuums	o	1	Vancouver WA
+House of Shabby Chic & Antiques	o	1	Casco ME
+House of Shabu Shabu II	d	1	Anaheim CA
+House of Shade	o	1	Elizabethtown KY
+House of Shades	o	1	Rainbow City AL
+House of Shades Lamps and Lighting	o	1	Largo FL
+House Of Shades Window Tint	o	1	Waldorf MD
+House of Shades Window Tinting	o	1	Clovis CA
+House of Shah Woodland	d	1	Woodland CA
+House Of Shakes,Burgers & Subs	d	1	Faison NC
+House of Shalom	d	1	Toledo OH
+House of Shamrocks	d	1	Hazel Park MI
+House of Shang Hai	d	1	Brooklyn NY
+House Of Shanghai Inc - Tachibana	d	1	Mc Lean VA
+House Of Shave	o	1	Phoenix AZ
+House Of Shaves	o	1	Jackson NJ
+House of Shaves Barbershop	o	1	Wallkill NY
+House of Shaves Barbershop Riverside	o	1	Jacksonville FL
+House Of Shaves Barbershop Southside	o	1	Jacksonville FL
+House Of Shawarma Inc	d	1	Las Vegas NV
+House of Shaw Café & Bakery	d	1	Stockton CA
+House of SheaBella	o	1	Mableton GA
+House Of Shears suites	o	1	Cincinnati OH
+House of Sheen	o	1	Clermont FL
+House of She Hair	o	1	Southfield MI
+The House of Shelby	o	1	Corrales NM
+House Of Shelby Marie	o	1	St Peters MO
+House Of Shen	o	1	Los Angeles CA
+House of Shenanigans	d	1	Pineville KY
+House Of Sherrida Ft Lauderdale	o	1	Fort Lauderdale FL
+The House of Shields	d	1	San Francisco CA
+House of Shifra	h	1	Anderson IN
+House of Shimmer Atlanta	o	1	Atlanta GA
+House of Shine	e	1	Grapevine TX
+House Of Shine Autoworks	o	1	Barboursville WV
+House of Shine Detailing	o	1	Rockford IL
+House Of Shining Stsrs	o	1	St Louis MO
+House Of Shish Kabob	d	1	Chatsworth CA
+House of Shish Kebabs	d	1	Pittsburgh PA
+House of Shock	e	1	New Orleans LA
+House Of Showfields Dc	o	1	Washington DC
+House of Sifnod Trichology	o	1	Oklahoma City OK
+House of Sillage	o	1	Newport Beach CA
+House of Silva Jewelers	o	1	Wooster OH
+The House of Silver & Gold	o	1	Seattle WA
+House Of Sin	o	1	San Antonio TX
+House of Sinners	d	1	Wheeling WV
+House of Sisig	d	1	Daly City CA
+house of siti leon	o	1	Bristol VA
+The House Of S&j	o	1	Corbin KY
+Houseofsk8.net	o	1	Colorado Springs CO
+House of Skewers	d	1	Sunland CA
+House of SKIIN Spa + Studio	o	1	Memphis TN
+House of Skillz Barber Shop Faze 2	o	1	New York NY
+House Of Skillz Beauty Salon	o	1	New York NY
+House of Skin and Cosmetics	o	1	Ann Arbor MI
+House of Skin MD	o	1	Studio City CA
+House Of Skye-Yoga	o	1	New Orleans LA
+House of Slay Beauty Bar and Training Academy	o	1	Universal City TX
+House of slay hair studio	o	1	Vallejo CA
+House of Slots	e	1	Berwyn IL
+House of Sluggers	e	1	Canton TX
+House of Slumber	o	1	Temple PA
+The House of SM	d	1	Kalispell MT
+House of Small Wonder	d	1	Brooklyn NY
+House of Smith Wines	d	1	Walla Walla WA
+House of Smith Wines Jet City	d	1	Seattle WA
+House Of Smith Wines - Walla Walla Tasting Room	d	1	Walla Walla WA
+House Of Smoke 3	o	1	Bakersfield CA
+House Of Smoke BBQ	d	1	Okmulgee OK
+House of Smoke BBQ LV	d	1	Las Vegas NV
+House Of Smoke Bbq Memphis	o	1	Memphis TN
+House of Smoke Inc	d	1	Fort Lupton CO
+House Of Smoke NJ	o	1	Wanaque NJ
+House of Smoke No 1	o	1	Bakersfield CA
+House Of Smokes and Gifts	o	1	Las Vegas NV
+House of Smoke - Smoke Shop	o	1	Charleston SC
+House of Smoke - Smoke & Vape Shop	o	1	Addison TX
+House of Smoke Vape Shop	o	1	Elk Grove Village IL
+House of smooth electrolysis	o	1	Fresno CA
+House of Smoque Cigar Lounge	d	1	Atlanta GA
+House Of Smothie	d	1	National City CA
+House Of Snacks	d	1	Corpus Christi TX
+House of Soccer - Radcliff, Kentucky	o	1	Radcliff KY
+House of Sole	o	1	Chicago IL
+House of Sole Running Shoes	o	1	Lake Charles LA
+House of SOL Inc	h	1	Baltimore MD
+The House of Sonder Salon & Gallery	o	1	Scranton PA
+House of Soren	h	1	Spring TX
+House Of Sota	o	1	Daytona Beach FL
+House of soul lounge	d	1	Milwaukee WI
+HOUSE OF SOUL RESTAURANT and BAR	d	1	Lanham MD
+House Of SoulRollz	d	1	Indianapolis IN
+House of Soulz	e	1	Memphis TN
+House of Sound BMT	o	1	Beaumont TX
+House of Sound Car Audio	o	1	Houston TX
+House of Sound NYC	o	1	New York NY
+House Of Spades Barbershop LLC	o	1	Waukegan IL
+House of Spades Grooming Lounge	o	1	Waukegan IL
+House of Spain	d	1	Merrick NY
+House Of Spas	o	1	Barrington RI
+House of Spays	o	1	Sayre PA
+House Of Spears	o	1	Lexington KY
+House Of Speed	o	1	Edinburg TX
+House of speed, orange county	o	1	Newport Beach CA
+House Of Speed Performance	o	1	Clinton MD
+House Of Spells	o	1	New York NY
+House of Spells - Times Square	o	1	New York NY
+House Of Spice	d	1	Pikesville MD
+House of Spice & Fresh Meat Shop	g	1	Taylorsville UT
+House of Spice Halal Meats and Produce	g	1	Selden NY
+House of Spin	o	1	Duncanville TX
+House of Spin 303	o	1	Boulder CO
+House of Spirits Liquor	o	1	Port Hueneme CA
+House of Spirits West	o	1	North Vernon IN
+House Of Spirits Wine And Liquor	o	1	Denver CO
+House of Splendor Salon	o	1	San Antonio TX
+House of Sploot Pet Shop	o	1	Longwood FL
+House Of Sports & More	o	1	Conway SC
+House of Spuds	d	1	Liberty IN
+House of Spudz	d	1	Canton OH
+House Of Stangs	o	1	Pinellas Park FL
+House of SteeL Fitness	o	1	Connellsville PA
+House of steep	d	1	Arlington VA
+House of Stefas	d	1	Millbrook NY
+House Of Stemms	o	1	San Diego CA
+House of Stereo	o	1	Jacksonville FL
+House of Stillwater Pet Grooming	o	1	Farmington ME
+House of Stone Inc	o	1	Ventura CA
+House of Stones	o	1	New Philadelphia OH
+House of Strains	o	1	Flushing NY
+House of Strands	o	1	Buckley WA
+House of Strays	d	1	Knoxville TN
+House of Strength	o	1	San Diego CA
+House of Strength Private Training Facility	o	1	Windsor CO
+House of Strings	o	1	Bellport NY
+House of Stripes and Whistles	o	1	Mc Comb OH
+House of Strongman	o	1	Polk City IA
+House Of Strut	o	1	Savannah GA
+House of Stuart	o	1	Grand Blanc MI
+House of Stuff Auction Center	o	1	Franklin GA
+House of Style by Kim	o	1	Peckville PA
+House of Style Eureka Springs	o	1	Eureka Springs AR
+House Of Style, Hair & Nail Studio	o	1	Billings MT
+House of Style II	o	1	Tampa FL
+House of Style & Jewels	o	1	Yoakum TX
+House of Style LV	o	1	Henderson NV
+House of Style of Avon Park	o	1	Avon Park FL
+House of Style Salon & Boutique	o	1	Hickory NC
+House Of Style Salon & Day Spa	o	1	Madisonville KY
+House of style salon suites	o	1	Gallatin TN
+House of Styles Barber and Beauty	o	1	Denison TX
+House of Styles Barber & Beauty Salon	o	1	Smithfield NC
+House of Styles Hair and Nail Salon	o	1	Jefferson City TN
+House of Styles stacy Thai stylist	o	1	Bentonville AR
+House of Style VIP Barber Shop	o	1	Lawrenceville GA
+House of Stylez LLC	o	1	Houston TX
+House of Stylez Salon	o	1	El Cajon CA
+House of Subs Rudy's	d	1	Pittsburgh PA
+House of Succulents	o	1	Lake Elsinore CA
+House of Sudz	o	1	San Dimas CA
+House of Sun II	d	1	Cincinnati OH
+House Of Sunshine	g	1	Tyler TX
+House of Sushi & Noodles	d	1	Chicago IL
+House of Swank	o	1	Raleigh NC
+House of Swank (Online only)	o	1	Raleigh NC
+House of Sweetz	d	1	Dallas TX
+House Of Synergy Salon & Spa	o	1	Redondo Beach CA
+House Of Szechuan	d	1	Upper Darby PA
+The House of Tabbuli	d	1	Charleston SC
+House of Taco	d	1	Inglewood CA
+House of Tacos Grill	d	1	Oxnard CA
+House of Tacos & Sandwiches	d	1	Glendora CA
+House Of Tada’	o	1	Lake Placid FL
+House of Tadu Ethiopian Kitchen	d	1	San Francisco CA
+House of Tailors Harrison	o	1	Harrison NY
+House of Taipei	d	1	Huntersville NC
+House Of Talents	o	1	Minneapolis MN
+House of Tales Bakery & Cafe	d	1	Schaumburg IL
+House Of Talula	o	1	Bakersfield CA
+House of Tamales	d	1	Tucson AZ
+House of Tang | Chinese	d	1	Beaufort SC
+House of Tanoa Kava Bar	d	1	Pompano Beach FL
+House of Tans Tanning Salon	o	1	Port Richey FL
+House Of Tanzanite	o	1	Great Neck NY
+House Of Tape	e	1	Las Vegas NV
+House Of Tarot	g	1	Staten Island NY
+House of Tarps	o	1	El Cajon CA
+House of Taste Pizzeria and More We Deliver	d	1	El Paso TX
+House of Tatiana Wellness Center	o	1	Dayton OH
+House of Taylor	o	1	Lubbock TX
+House of Tea & Apothecary	d	1	Gulfport MS
+House Of Tea Cafe Inc	d	1	Davie FL
+The House Of Teak	o	1	Dania Beach FL
+House of Tea & More	d	1	Springtown TX
+House Of Tees & More	o	1	New Orleans LA
+House of Television St Marys	o	1	St Marys PA
+House of Tenders	d	1	Merrillville IN
+House of Teriyaki Grill	d	1	San Angelo TX
+House of Teriyaki Wilsonville	d	1	Wilsonville OR
+House of Terryaki	d	1	Compton CA
+The House Of T Grace Wellness Studio Boutique	o	1	Salisbury NC
+House of Thai 2	d	1	San Francisco CA
+House of Thai BBQ	d	1	Chatsworth CA
+House Of Thai - Cottman Ave	d	1	Philadelphia PA
+House of Thai Flr 1	d	1	East Wareham MA
+House Of Thai Llc	d	1	Niceville FL
+House of Thai & Ramen	d	1	Greenwood IN
+House of Thai Restaurant in Cookeville, TN USA	d	1	Cookeville TN
+House Of Thai Rice & Noodle	d	1	North Highlands CA
+House of Thai Taste	d	1	Los Angeles CA
+House of Thai Therapeutic Massage	o	1	Magnolia TX
+House Of Thaller Inc Salads	d	1	Knoxville TN
+House of T'he Arts Int School & Ministry	e	1	Bronx NY
+The House of the Band	o	1	Barstow CA
+House of the Bride	o	1	Augusta GA
+The House Of The Cuban Sandwich	d	1	Brandon FL
+HOUSE OF THE DISCPL’N Fresno	o	1	Fresno CA
+House Of The Dragon	d	1	Denison IA
+House of the Faun	o	1	Port Townsend WA
+House of the Ferret	o	1	South Deerfield MA
+House of the Flying Disc	o	1	San Antonio TX
+House of the Happy Cats and Dogs Rescue	o	1	Archer FL
+House of the Haunted Fields	e	1	Raymond MS
+House of the Holy	e	1	Lansing MI
+House Of The Lasagne	d	1	Los Angeles CA
+House of the Little Pig	d	1	Boise ID
+House of the Living Dave	e	1	Greeneville TN
+House of the Lorde	o	1	Chicago IL
+House of the Queens	o	1	Springfield MA
+House of Therapy	o	1	Canal Winchester OH
+House Of The Rat	d	1	Chesapeake VA
+House Of The Raven	o	1	Gloucester MA
+House of the Red Pearl	d	1	New York NY
+House Of The Rising Bun	d	1	Fairbanks AK
+House of the Rising Buns	d	1	Pismo Beach CA
+House of The Rising Pun	d	1	Philadelphia PA
+House of the Rising Sun Bed and Breakfast	h	1	New Orleans LA
+House of the Rising Tanuki - San	d	1	Austin TX
+The House Of The Rising Water	o	1	Mauckport IN
+House of the Seasons	h	1	Jefferson TX
+The House of the Seven Gables	e	1	Salem MA
+House of Three	g	1	Berkeley CA
+House of Three Gorges	d	1	Austin TX
+House Of Thrift, Llc	o	1	Pittsburgh PA
+House of Thrifts	o	1	Rock Hill SC
+House of Thrills	e	1	Meadville PA
+House Of Thrones Events	e	1	Chicago IL
+House Of Thunder	o	1	Nashville IN
+The House of Thunder Fireworks	o	1	Summit MS
+House of Thunder Harley-Davidson	o	1	Morgan Hill CA
+House of Thunder Speed Shop	o	1	Akron OH
+House of Thunder USA	o	1	Miami FL
+House Of Tibet Kitchen	d	1	Somerville MA
+House Of Tibet Restaurant	d	1	Salt Lake City UT
+House of Tiffins	d	1	San Jose CA
+House Of Tiffins LLC	d	1	Sunnyvale CA
+House of Tiffins - Santana Row	d	1	San Jose CA
+House of Tile	o	1	Trenton NJ
+House of Tiles	o	1	Bunnell FL
+House of Time Jewelers	o	1	Granada Hills CA
+The House of Timeless Treasures	o	1	Huntington NY
+House of Tink	o	1	Alexandria VA
+House Of Tinks	o	1	Sanford FL
+The house of tints LLC	o	1	Paterson NJ
+House Of Tires And Wheels	o	1	Tampa FL
+House of Tobacco and Beverage	o	1	Rockwood TN
+House of Tobin	o	1	Costa Mesa CA
+House of Toddlers	o	1	Deltona FL
+House of Tokyo	d	1	Greenwood IN
+House of Tong	d	1	Glastonbury CT
+House of Torment	e	1	Austin TX
+House of Toro Chophouse & Patio	d	1	Westlake TX
+House of Toro DFW	d	1	Westlake TX
+The House Of Torque	d	1	Belding MI
+House Of Toyz	o	1	Henderson NC
+House of Toyz II	o	1	Fayetteville NC
+House Of Toyz Paint And Auto Sales	o	1	Winter Haven FL
+House of Tozada	o	1	Southaven MS
+House of Trade n Treasures	o	1	Lakewood WA
+House Of Traditions	o	1	Nacogdoches TX
+House of Trains	o	1	Omaha NE
+House of Tranquility Salon	o	1	Johns Creek GA
+House Of Transformation	o	1	Miami FL
+House of Transformations Salon	o	1	Florence SC
+House of Trend	o	1	Chicago IL
+House of Trends	o	1	Staten Island NY
+House of Trends Co	o	1	San Antonio TX
+House Of Trendsetters Boutique Llc	o	1	College Park GA
+House of Trendz Boutique LLC	o	1	Roswell GA
+House of Trepidation	e	1	Indianapolis IN
+HOUSE OF TRES LECHES/ By Chef Dupeiri	d	1	New York NY
+House of Tresses Salon	o	1	Gulfport MS
+House of Trestles	h	1	San Clemente CA
+House of Triad	o	1	Pensacola FL
+House Of Tricks	d	1	Tempe AZ
+House of Trophies and Awards	o	1	Los Angeles CA
+House of Troy	o	1	Dallas TX
+The House of Trucks - Dallas	o	1	Irving TX
+House Of Tudor	o	1	Scottsdale AZ
+House of Twin Bays Flowers	o	1	White Pigeon MI
+House Of Twist Etc	o	1	Atlanta GA
+House Of U Beauty Bar	o	1	Toledo OH
+House of Unlimited	o	1	Houston TX
+House Of Upkins	d	1	Washington IL
+House of Upton	o	1	Beavercreek OH
+House Of Urbanite	o	1	Port St Lucie FL
+The House Of Used	o	1	Mesa AZ
+The House of Usher	h	1	Lexington KY
+The House Of V	h	1	San Francisco CA
+House Of Vacuum Cleaners	o	1	Odessa TX
+House of Vacuums Liberty	o	1	Liberty MO
+House of Vacuums NW	o	1	North Wilkesboro NC
+House of Valor	o	1	Indianapolis IN
+House of Values	o	1	San Mateo CA
+House Of Vanity Boutique	o	1	Livingston NJ
+House Of Vans - Chicago	e	1	Chicago IL
+The House of Vape and Smoke	o	1	Corona CA
+House Of Vapes 2 Smoke Shop SLC UT	o	1	Salt Lake City UT
+House Of Vapes 3 Smoke Shop & Kratom WVC	o	1	West Valley City UT
+House Of Vapes 4 Smoke Shop Magna UT	o	1	Magna UT
+House Of Vapes and Smoke Shop	o	1	Kissimmee FL
+House of vapes Pikesville MD	o	1	Pikesville MD
+House of Vapes & Smoke shop	o	1	Carson City NV
+House of vapes wylie	o	1	Washington PA
+The House of Vapor	o	1	Kenmore NY
+House of Vapors	o	1	Worcester MA
+House of Vaporz	o	1	Goddard KS
+House of Vaporz Hays	o	1	Hays KS
+House of Vartan	o	1	Seattle WA
+House of V-Dubz	o	1	San Jose CA
+House Of Veda	o	1	Spokane WA
+House of Vegano	d	1	St Petersburg FL
+The House Of Vegas	o	1	North Las Vegas NV
+House Of Vege	d	1	Lomita CA
+House of Vegetarian	d	1	New York NY
+House Of Veggies	d	1	Nashville TN
+House Of Velvet Rose	o	1	Tyler TX
+House of Venus Beauty Studio	o	1	Philadelphia PA
+House Of Vibes	d	1	Houston TX
+House Of Vibes Coffee	d	1	Avon CO
+House of Vibes Coffee and Curio	d	1	Silverthorne CO
+House of Vibes Kitchen	d	1	Aurora CO
+House of Vibes Nutrition	d	1	Inglewood CA
+House of Vibes - On Wheels	d	1	Edwards CO
+House Of Vibes Productions	o	1	Highland Park NJ
+House of Vibes Smoke Shop	o	1	Warren MI
+House of Vibes Wellness Studio	o	1	Inglewood CA
+House of Vida	o	1	Riverdale Park MD
+House of Vietnam	d	1	Richmond VA
+House Of Views Recordings	o	1	Milwaukee WI
+House of Vines	d	1	Dickson TN
+House Of Vino & Deli Liquor Store	o	1	Detroit MI
+House of Vintage Boutique	o	1	Glasgow KY
+The House of Vin-Tique	o	1	Cookeville TN
+House of Virgo Brows & Aesthetics	o	1	Sioux City IA
+The House Of Vista	o	1	Vista CA
+House of Vista Skateboard Shop	o	1	Vista CA
+House of Vivie Medspa	o	1	Orlando FL
+House Of Vogue	o	1	Anaheim CA
+House of Vogue Barber Shop	o	1	Kansas City MO
+House of Von Belle Aesthetics	o	1	Orlando FL
+House Of Voodoo	o	1	New Orleans LA
+The House of VP	o	1	Fort Lauderdale FL
+House of VW	o	1	Joplin MO
+House of Wag	o	1	Fort Worth TX
+House of Wags	o	1	Livonia MI
+House of Wah Sun	d	1	Chicago IL
+House Of Waking Life - HOWL	d	1	Gainesville FL
+House of Walker Venice	d	1	Venice CA
+House Of Wallace	o	1	Atlanta GA
+House of Wang	d	1	Irving TX
+House of Warmth	o	1	New Milford CT
+House of Watchbands	o	1	Southfield MI
+House of Wax Bar	d	1	Brooklyn NY
+House of Wax Day Spa	o	1	Glenview IL
+House Of Wax Detailing and Carwash	o	1	Detroit MI
+House Of Wax Ict	o	1	Wichita KS
+The House Of Waxing	o	1	Torrance CA
+House of Wax Tampa	o	1	Tampa FL
+House Of Wax Waxing And Nail Spa	o	1	Lima OH
+House Of Waxx	o	1	Plant City FL
+House Of We	o	1	Phoenixville PA
+House of Weave	o	1	Greensboro NC
+House Of Weaves	o	1	Allentown PA
+House of Webs	o	1	San Antonio TX
+House of Webster	o	1	Rogers AR
+House Of Weightlifting	o	1	Indian Land SC
+The House of Wellness Med Spa	o	1	Atlanta GA
+House of Wheels	o	1	Brownwood TX
+House Of Wheels Inc	o	1	Owosso MI
+House of Whiskey	d	1	Laredo TX
+House of Whispering Firs	o	1	Newberg OR
+House Of Whit	o	1	Corinth MS
+House of White	o	1	Newburgh IN
+House of Wickersham	e	1	Juneau AK
+House of Wigs	o	1	Los Altos CA
+House Of Wigs(appointment Required)	o	1	Chicago IL
+House of Wigs in NYC	o	1	New York NY
+House of Wilder	d	1	Zebulon NC
+House Of Wilhelm	o	1	Strongsville OH
+House Of Wiliminah	o	1	Lighthouse Point FL
+The House of William and Merry	d	1	Hockessin DE
+House of Willow Furniture	o	1	Murray KY
+House of Window Coverings	o	1	Las Vegas NV
+House of Windsor Hair and Nail	o	1	Fort Wayne IN
+House of Wine and Liquor	o	1	Simi Valley CA
+House of Wine and Spirits	o	1	Huntingdon TN
+House of Wine & Liquor Boonton	o	1	Boonton NJ
+House of Wine & Liquor Westfield	o	1	Westfield NJ
+House of Wines	d	1	Marietta OH
+House of Wines and Liquors	o	1	Hastings MN
+House Of Wines and More	o	1	Stratford CT
+House of Wines & Liquor	o	1	Red Wing MN
+House of Wine & Spirits	o	1	San Marcos CA
+House of Wing	d	1	Apple Valley MN
+House Of Wing NYC	d	1	Farmington Hills MI
+House of Wings & Boba Drinks	d	1	Bakersfield CA
+House Of Wings & Deli	d	1	Tupelo MS
+House of Wings LA	d	1	Los Angeles CA
+House of Wings Sportsbar	d	1	La Verne CA
+House Of Winks	o	1	Newburgh IN
+House Of WOE!	e	1	Buffalo NY
+House Of Wonder	e	1	Brooklyn NY
+The House of Woo	o	1	Los Angeles CA
+House Of Woodwinds (now Merged With A&g Music)	o	1	Oakland CA
+House of Woof	o	1	Santa Ana CA
+House of Wraps	o	1	Redding CA
+House of Wraps LLC	o	1	Battle Creek MI
+House Of Wrapz	o	1	Brighton CO
+House of wrapz south florida	o	1	Pompano Beach FL
+House of Wreckers	o	1	San Carlos CA
+House Of Wylie Llc	d	1	El Dorado AR
+The House of Wynne	o	1	Tyler TX
+House Of Xian Dumpling	d	1	San Francisco CA
+The House of X Training & Fitness	o	1	Elkridge MD
+House of Yakitori	d	1	Colorado Springs CO
+House Of Yakitori 2	d	1	Colorado Springs CO
+House of Yang	d	1	Scottsdale AZ
+House of Yards	o	1	Chandler AZ
+House of Yau Kitchen	d	1	Levittown NY
+House Of Yawa Hair Braiding & Beauty Supply	o	1	Indianapolis IN
+House of Yes	e	1	Brooklyn NY
+House of Yesteryear Antique Mall	o	1	Mount Victory OH
+House of Yeung	d	1	Raritan Twp NJ
+House Of Yin	o	1	Huron OH
+House Of Yo	o	1	Round Top TX
+House Of Yoder	e	1	Grantsville MD
+House Of Yoga Academy	o	1	Fredericksburg VA
+House of Yoga and Zen	o	1	Haiku HI
+House of yoga gurus	o	1	Miami FL
+The House of Yogi	o	1	San Diego CA
+House Of Yogurt	d	1	Costa Mesa CA
+House of Yolk	d	1	Bloomington IL
+House Of York	o	1	York PA
+House of Yoshe	o	1	New York NY
+House of Yoshida	d	1	Bethel CT
+House Of Yoshin	d	1	Huntington NY
+House of Youth	o	1	Mt Vernon OH
+House of Yuan Chinese Restaurant	d	1	Albany GA
+House of Yutori	o	1	Hudsonville MI
+House Of Za	d	1	Chicago IL
+Houseofzaaraboutique	o	1	Johns Creek GA
+House Of Zadia Salon	o	1	Bowie MD
+House Of Zaza Orlando	o	1	Orlando FL
+House of Zaza smoke shop	o	1	Hialeah FL
+House Of Zen Dali	o	1	Delray Beach FL
+House of zen hair lounge	o	1	Monroe Twp NJ
+House of Zen LLC	o	1	Oklahoma City OK
+House of Zen Medspa	o	1	Cypress TX
+House of Zheng	d	1	Blue Ash OH
+House of Ziati	o	1	Nicholasville KY
+Houseology Cuts & Shaves Barber Shop	o	1	Mustang OK
+The House on Barber Mill	h	1	Clayton NC
+The House on Bayou Road	h	1	New Orleans LA
+House on Chase Creek	h	1	Shelter Island Heights NY
+House On Ellicott's Hill	e	1	Natchez MS
+House on Hansen	o	1	Ludington MI
+The House on Harmar Hill	h	1	Marietta OH
+House on High	h	1	Bar Harbor ME
+Houseonhoneycreek	o	1	Prosper TX
+House on Hudson	d	1	Denver CO
+House On Huntington Lane	h	1	Kelleys Island OH
+The House on Lang	o	1	Orlando FL
+The House On Lovers	o	1	Dallas TX
+House on Main Street	h	1	Williamstown MA
+The House on Old Mill Road	h	1	Creede CO
+The House on Pecan St	h	1	Fredericksburg TX
+The House on South	d	1	Nashville TN
+The House on Taylor Square	h	1	Savannah GA
+House on the Hill	d	1	Poway CA
+The House on the Hill Bed and Breakfast	h	1	Ellsworth MI
+House on the Hill Bed&Breakfast	h	1	Jacksonville AL
+House on the Hill Bed & Breakfast and Catering	h	1	Elwood NE
+House on the Hill Farm	g	1	Snohomish WA
+House On The Hill Treasures	o	1	Ithaca MI
+The House on the River	d	1	Fort Lauderdale FL
+House on the Rock B & B	h	1	Valdez AK
+House On The Rock Golf Course	o	1	Spring Green WI
+The House on the Rock Resort	h	1	Spring Green WI
+House on the Rocks: Infinite	d	1	Madison WI
+House on Top of the Hill Bed & Breakfast	h	1	Boalsburg PA
+House On Willow	o	1	Reinholds PA
+House O' Soul	d	1	Lake Charles LA
+The House Outdoor Gear	o	1	St Paul MN
+The House Outdoor Store	o	1	Saint Paul MN
+House of Thai Cuisine With New Management Team	d	1	

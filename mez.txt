@@ -1,0 +1,426 @@
+Mezzaluna	d	17	Hauppauge NY;Philadelphia PA;Fargo ND
+Mezcal	d	9	New Haven CT;Renton WA;Denver CO
+Mezza Mediterranean Grill	d	8	Chicago IL;Los Angeles CA;Miami FL
+Mezze	d	8	Forest Hills NY;New York NY;Whitestone NY
+The Mezz	d	6	Portland ME;Charleston SC;Edina MN
+Mezzanine	d	5	Egg Harbor WI;Richmond VA;Canandaigua NY
+Mezzo	d	5	Dublin OH;Malvern IA;Naples FL
+Mezzo	o	2	Cedarhurst NY;Brooklyn NY
+Mezcal Mexican Restaurant	d	6	Grafton OH;Detroit MI;Lafayette LA
+Mezquite Mexican Grill	d	6	Kearns UT;Midvale UT;Murray UT
+Mezza Luna Pizzeria	d	6	Eugene OR;Palm Coast FL;Apex NC
+Mezza Mediterranean Grille	d	6	Rochester Hills MI;Detroit MI;Southfield MI
+Mezza	d	5	Chicago IL;Decatur GA;Mystic CT
+Mezcla	d	4	Las Cruces NM;New York NY;Columbus OH
+Mezza Luna Restaurant	d	4	Half Moon Bay CA;New Port Richey FL;Vail CO
+Meza	d	3	Seattle WA;Orlando FL;Winthrop WA
+Mezcali Mexican Restaurant	d	3	Locust NC;Greensboro NC;Huntersville NC
+Mezquite	d	3	Miami FL;Astoria NY;San Antonio TX
+Mezza Cafe	d	3	Richardson TX;Lemoyne PA;Waterville ME
+Mezza Luna Pizza	d	3	New York NY;Bronx NY;Milford NJ
+Mezzanotte	d	3	Seattle WA;Boca Raton FL;Fair Lawn NJ
+Meza Auto Care Center	o	2	Chicago IL;Schaumburg IL
+Meza Auto Sales	o	2	Colton CA;Santa Ana CA
+Meza Body Shop Supplies	o	2	Los Angeles CA;Los Alamitos CA
+Mezanmi Play Cafe	d	2	Mattawan MI;Vicksburg MI
+Meza tire shop	o	2	Pomona CA;Nashville TN
+Mezcal Cantina	d	2	Conroe TX;Washington DC
+The Mezcaleria	d	2	Los Angeles CA;Washington DC
+Mezcalina Mexican Restaurant	d	2	Hicksville NY;Chicago IL
+Mezcalito	d	2	Chicago IL;San Francisco CA
+Mezcal Lounge	d	2	Santa Fe NM;Fresno CA
+Mezcal Mexican Grill	d	2	Miramar Beach FL;Hampton VA
+Mezcal's	d	2	New York NY;Brooklyn NY
+Mezcal's Mexican Restaurant	d	2	Brooklyn NY;Buckley WA
+Mezcal's Restaurant	d	2	Reading PA;Brooklyn NY
+Meze	d	2	Brooklyn NY;Los Angeles CA
+Meze Estiatorio	d	2	Charlestown MA;Worcester MA
+Mezlan	o	2	Atlanta GA;Arlington VA
+Mezquite Nursery	o	2	Visalia CA;Strathmore CA
+Mezza Luna Pasta and Seafood	d	2	Smyrna GA;Marietta GA
+Mezza Luna Wellness Center	o	2	Hamilton NY;Earlville NY
+Mezza Mediterranean Cuisine	d	2	Westlake OH;Valparaiso IN
+Mezzanotte Ristorante	d	2	Charlotte NC;Cypress TX
+Mezza Restaurant	d	2	Nashua NH;Richmond VA
+Mezzaterranean	d	2	West Covina CA;Rancho Cucamonga CA
+Mezze Cafe	d	2	Austin TX;Jamaica NY
+Mezze Mediterranean	d	2	New Orleans LA;Englewood NJ
+Mezze Mediterranean Grill	d	2	Chicago IL;Brookhaven NY
+Mezzo Calzones	d	2	Anaheim CA;Costa Mesa CA
+Mezzogiorno	d	2	Philadelphia PA;York PA
+Mezzo Market	d	1	Charlotte NC
+Mezzo Market	g	1	St Petersburg FL
+Mezzo Thai	d	2	Richland WA;Kennewick WA
+Mez	d	1	Charlotte NC
+Meza Auto	o	1	Iowa City IA
+Meza Auto Car Center	o	1	Chicago IL
+Meza Automotive Paint	o	1	Escondido CA
+Meza Auto Repair & Body Inc	o	1	Schaumburg IL
+Meza Auto Sales Of El Paso	o	1	El Paso TX
+Meza Beauty	o	1	Mundelein IL
+Meza Café	d	1	South Bend IN
+Meza California	d	1	Sacramento CA
+Meza car care	o	1	Denham Springs LA
+Meza City Place Inc	d	1	West Palm Beach FL
+Meza Floors	o	1	Fairfield CA
+Meza Fox Mexican	d	1	Jeffersonville IN
+Meza Garza Investments Llc	d	1	McAllen TX
+Mezag Gift Shop	o	1	Las Cruces NM
+Mezaj Coffee	d	1	Rochester Hills MI
+Meza Kustomz Llc	o	1	Safford AZ
+Mezaland	d	1	Tucson AZ
+Mezaluna	d	1	Fort Lauderdale FL
+Meza Mechanic	o	1	Fresno CA
+Mezamiz Coffee House	d	1	Abilene TX
+Mezamiz Deux Coffee House	d	1	Abilene TX
+Mezanmi Coffee Shop	d	1	Vicksburg MI
+Meza n Moka	d	1	Livermore CA
+Meza Painting Co Inc	o	1	Oakley CA
+Meza Paints	o	1	Chula Vista CA
+Meza Pasta & Deli	d	1	Brooklyn NY
+Meza Salon 2	o	1	Roswell NM
+Meza's Appliances	o	1	Hesperia CA
+Meza's Auto Body & Paint	o	1	Las Vegas NV
+Meza's Auto & Diesel Repair	o	1	Dinuba CA
+Meza’s Auto Repair	o	1	Sarasota FL
+The Meza's Cabin Lake Arrowhead	h	1	Lake Arrowhead CA
+Meza's Kitchen	d	1	Monahans TX
+Meza's Landscaping Supplies	o	1	Perris CA
+Meza Sports	o	1	Santa Ana CA
+Meza's Small Engine Repair	o	1	El Centro CA
+Meza's Transmission Center	o	1	Union Gap WA
+Meza's Transmission Services	o	1	Oakland CA
+Meza Taqueria	d	1	Hayward CA
+Meza Trophies & Plaques	o	1	El Paso TX
+Meza Wine Shop	d	1	Westerville OH
+Mezbaan	d	1	Piscataway NJ
+Mezbaan Bar & Indian Restaurant	g	1	Santa Clara CA
+Mezbaan BBQ Grill	d	1	Bensalem PA
+Mezbaan Cuisine	d	1	Pittsburgh PA
+Mezbaan Indian Cuisine	d	1	Pasadena CA
+Mezbaan Mahal	d	1	Portland OR
+Mezbaan Restaurant	d	1	Sacramento CA
+Mezban	g	1	Dallas TX
+Mezban Biryani Palace	d	1	Artesia CA
+Mezban House	d	1	Elmhurst NY
+Mezban Restaurant & Caterers	d	1	Houston TX
+Mezcal 2	d	1	Clinton IA
+MezCal2 Mexican Restaurant	d	1	Clinton IA
+Mezcal 87 Cantina Bar	d	1	Charlotte NC
+Mezcala Nursery	o	1	Long Beach CA
+Mezcal Bar	d	1	Orlando FL
+Mezcal Bar & Grill	d	1	Rushville IN
+Mezcal Bar & Grill #1	d	1	Broomfield CO
+Mezcal Cantina & Grill	d	1	Midlothian TX
+Mezcal Cantina Mexican Kitchen	d	1	Shenandoah TX
+Mezcal Cantina Ponte Vedra	d	1	Ponte Vedra Beach FL
+Mezcal Cocina Mexicana	d	1	Columbia TN
+Mezcal Cocina Mexicana 2	d	1	Spring Hill TN
+Mezcal Comida & Cantina	d	1	San Antonio TX
+Mezcal Corporation	d	1	Ponte Vedra Beach FL
+Mezcal De Jalisco	d	1	Beeville TX
+MezcalerÃ­a TobalÃ¡	d	1	Austin TX
+Mezcaleria Alma	d	1	Denver CO
+Mezcaleria La Milagrosa	d	1	Brooklyn NY
+Mezcaleria Las Chupacabras	d	1	Richmond Heights MO
+Mezcaleria Las Flores	d	1	Chicago IL
+Mezcaleria Mano Santa	d	1	El Paso TX
+Mezcaleria Oaxaca	d	1	Seattle WA
+Mezcalero	d	1	Long Beach CA
+Mezcalero Cocina Mexicana	d	1	Washington DC
+Mezcalero DC	d	1	Washington DC
+Mezcalero DTLA	d	1	Los Angeles CA
+Mezcalero Mexican Restaurant	d	1	Southfield MI
+Mezcalero Restaurant	d	1	Greenfield WI
+Mezcales Grill	d	1	Seattle WA
+Mezcales Market	g	1	Everett WA
+Mezcales Mexican Bar & Grill	d	1	Fort Worth TX
+Mezcales Mexican Fine Kitchen	d	1	Crosby TX
+Mezcales Sports Bar	d	1	Santa Ana CA
+Mezcal Express Dearborn	d	1	Dearborn MI
+Mezcal family Mexican grill	d	1	Dallas OR
+Mezcal For Life	o	1	Elgin IL
+Mezcal Grill	d	1	Sacramento CA
+Mezcal Grill Mexican Restaurant	d	1	Kirkland WA
+Mezcal Houston	d	1	Houston TX
+Mezcali	d	1	New York NY
+Mezcalina	d	1	Chicago IL
+Mezcal Inc	d	1	Lawrenceville GA
+Mezcalista	d	1	Miami Beach FL
+Mezcali's Tamales	d	1	Mission Hills CA
+Mezcalita	d	1	Colorado Springs CO
+MezCali Taqueria	d	1	Dewey Beach DE
+Mezcalito Apex	d	1	Apex NC
+Mezcalito Beaufort	d	1	Beaufort NC
+Mezcalito Cary	d	1	Cary NC
+Mezcalito Clayton Inc	d	1	Clayton NC
+Mezcalito Durham Grill & Tequila Bar	d	1	Durham NC
+Mezcalito Goldsboro	d	1	Goldsboro NC
+Mezcalito Grill & Tequila Bar Clayton	d	1	Clayton NC
+Mezcalito Henderson Grill & Tequila Bar	d	1	Henderson NC
+Mezcalito Oaxacan Cuisine	d	1	Rocklin CA
+Mezcalito Raleigh	d	1	Raleigh NC
+Mezcalito Rolesville Inc	d	1	Rolesville NC
+Mezcalitos	d	1	Cedar Falls IA
+Mezcalito's Cantina	d	1	Decatur GA
+Mezcalito's Cocina & Tequila Bar	d	1	Atlanta GA
+Mezcalitos Mexican Restaurant	d	1	Poulsbo WA
+Mezcalitos Mexican Restaurant & Lounge - Bremerton	d	1	Bremerton WA
+Mezcalito's Oaxacan Cuisine	d	1	Folsom CA
+Mezcal Kitchen	d	1	Bayonne NJ
+Mezcal Kitchen JC	d	1	Jersey City NJ
+Mezcal Los Rios	d	1	Columbus OH
+Mezcal Mexican Bar and Grill	d	1	De Witt IA
+Mezcal Mexican Bar & Kitchen	d	1	Ferndale MI
+Mezcal Mexican Cantina	d	1	Pittsburgh PA
+Mezcal Mexican Cuisine	d	1	Newport News VA
+Mezcal Mexican Grill & Catering	d	1	Kirkland WA
+Mezcal Mexican Restaurant and Bar	d	1	Lutherville Timonium MD
+Mezcal Mexican Restaurant & Bar	d	1	Owings Mills MD
+Mezcal Mexican Restaurant Covington, WA	d	1	Covington WA
+Mezcal of Bartram Oaks Walk	d	1	St Johns FL
+Mezcal Ormond Beach	d	1	Ormond Beach FL
+Mezcal Restaurant	d	1	San Jose CA
+Mezcal Restaurant and Bar	d	1	Ashland OR
+Mezcal Restaurante And Taqueria	d	1	Minneapolis MN
+Mezcal Restaurant, Llc	d	1	San Jose CA
+Mezcal Sabores De Mexico	d	1	McMinnville OR
+Mezcal & Salt	d	1	Austin TX
+Mezcal Spirit of Oaxaca	d	1	Fernandina Beach FL
+Mezcal Sports Bar	d	1	Dallas OR
+Mezcal Sports Bar & Grill	d	1	Arlington TX
+Mezcal Taco	d	1	Frisco TX
+Mezcal Tequila Cantina	d	1	Leominster MA
+Mezcal Tequila Cantina - Worcester	d	1	Worcester MA
+Mezcal Tequila Kitchen	d	1	Worcester MA
+Mezcal Tequila Mexican Restaurant	d	1	Elyria OH
+Mezcal Tequileria	d	1	Albuquerque NM
+Mezcal Ultra Lounge	d	1	Riverside CA
+Mezcaluna	d	1	Clackamas OR
+Mezcaluna Mexican Cuisine & Lounge - Eugene	d	1	Eugene OR
+Mezcaluna NYC	d	1	New York NY
+Mezcla Beauty	o	1	Rio Rancho NM
+Mezcla Cocina Y Cantina	d	1	Chattanooga TN
+Mezcla Color Studio	o	1	Pharr TX
+Mezcla De Sabores Restaurant	d	1	Bronx NY
+Mezcla Greenville	d	1	Greenville SC
+Mezcla Ice Cream	d	1	Lancaster PA
+Mezcla latina restaurante	d	1	Killeen TX
+Mezcla Miami	d	1	Miami FL
+Mezclando Milwaukee	o	1	Milwaukee WI
+Mezclitos	o	1	Garland TX
+Mez Comics & Games	o	1	Bradenton FL
+Mez Contemporary Mexican	d	1	Durham NC
+Mez Doner	d	1	Totowa NJ
+Meze Aegean Bistro	d	1	Miami Beach FL
+Meze Authentic Greek Cuisine	d	1	Shoreham NY
+Meze Cafe Turkish Restaurant and Hookah Lounge	d	1	Philadelphia PA
+Mezedes	d	1	Loveland OH
+Mezed Vapor	o	1	Henrico VA
+MeZe Eatery Grass Valley	d	1	Grass Valley CA
+Meze Greek Fusion	d	1	San Diego CA
+Meze Greek Tapas Bar & Grill	d	1	Worcester MA
+Meze Grill	d	1	New York NY
+Mezeh Mediterranean Grill (uncc)	d	1	Charlotte NC
+Meze House Mediterranean Grill	d	1	Fresno CA
+MezeHub	d	1	Rockville MD
+Mezeh Waugh Chapel	d	1	Gambrills MD
+Meze Kebab	d	1	Palo Alto CA
+Meze Mazi	d	1	New York NY
+Meze Mediterranean Grill	d	1	Sun Prairie WI
+Meze Mediterranean Taste Restaurant	d	1	Kirkland WA
+Meze Mediterraneo	d	1	Schaumburg IL
+Meze Miami | Mediterranean Restaurant	d	1	Miami FL
+Meze Moon Mediterranean Cuisine	d	1	Chico CA
+Mezepoli	d	1	Denver CO
+Mezera Auto Sales	o	1	Eastman WI
+Meze Restaurant	d	1	Washington DC
+Mezes Greek Grill	d	1	Ann Arbor MI
+Mezes Greek Taverna	d	1	Pembroke Pines FL
+Meze Table	o	1	Chicago IL
+Mezetto	d	1	New York NY
+Mezian Motors	o	1	Los Angeles CA
+Mez-I-Can	o	1	San Jose CA
+Mezick Frank J	d	1	Doylestown PA
+Mezini	d	1	Brooklyn NY
+Mezitas Cafe	d	1	Miami FL
+Mezkla Hair	o	1	Los Angeles CA
+Mezkla Taqueria	d	1	Holland MI
+Mezlan at 900	o	1	Chicago IL
+Mezlan/Bacco Bucci	o	1	Houston TX
+Mezli	d	1	San Francisco CA
+MezMarria	o	1	Hampton VA
+Mezmer-Eyez Optometry	o	1	Palmdale CA
+Mezmerize BNB	o	1	Columbus OH
+MezMeryzed Beauty	o	1	Babylon NY
+Mezmorize	o	1	Wooster OH
+Mezmr’eyez	o	1	Tacoma WA
+Mezo 2 Smoke Shop	o	1	Paramount CA
+Mezo Café	d	1	Coram NY
+Mezoco Mexican Taqueria	d	1	Montclair NJ
+MEZŌ Mediterranean	d	1	Dedham MA
+Mezon	o	1	Los Angeles CA
+Mezona on Main	h	1	Mesa AZ
+Mezon Food Truck	d	1	Birmingham AL
+mezon handbags	o	1	Los Angeles CA
+Mèzon Noire	o	1	Florissant MO
+Mezonstreettacos	d	1	O'Fallon MO
+Mezon Tapas Bar & Restaurant	d	1	Danbury CT
+Mezontle	d	1	Torrance CA
+Mezoozah Boutique & Corner Sweets	o	1	Taylor TX
+Mezo Smokes	o	1	Long Beach CA
+Mezo Smoke Shop	o	1	Tucson AZ
+Mezotrace Corp	o	1	Winnemucca NV
+Mezquila Bar and Tapas	d	1	New York NY
+Mezquita Grocery	g	1	Philadelphia PA
+mezquita grocery #1	d	1	Philadelphia PA
+Mezquital Birria Y Barbacoa	d	1	Fontana CA
+Mezquital Restaurant	d	1	Clarksville VA
+Mezquite Carpets	o	1	Dallas TX
+Mezquitediningr	d	1	Mesquite TX
+Mezquite grill	d	1	Norcross GA
+Mezquite Grill & Country Store	d	1	Rio Grande City TX
+Mezquite Lumber & Flooring	o	1	Tucson AZ
+Mezquite Meat Market	g	1	Pomona CA
+Mezquite Mexican Kitchen and Bar	d	1	Avon OH
+Mezquite Pollo Express	d	1	Chicago IL
+Mezquite Tacos & Fuego	d	1	Tustin CA
+Mezquite To Go	d	1	Flushing NY
+Mezquite Valley street tacos and more	d	1	Raleigh NC
+Meztli Restaurant	d	1	Lincoln NE
+Mezza 9	d	1	Arlington VA
+Mezza9 Cafe & Desserts	d	1	Rochester MN
+Mezza Bar & Grill	d	1	West Haven CT
+Mezza Bar & Grill, Llc	d	1	Orange CT
+Mezza BloomfieldHills	d	1	Bloomfield Twp MI
+Mezzabyte Llc	o	1	Tucson AZ
+mezzacapo's grille	d	1	Akron OH
+Mezzacappa Concrete Contractors	o	1	Staten Island NY
+Mezza Furniture	o	1	Channelview TX
+Mezza Garden	d	1	Los Angeles CA
+Mezza Grill	d	1	Chicago IL
+Mezza Grill 663	d	1	Pittsburgh PA
+Mezza Grille	d	1	Houston TX
+Mezza Grill Mediterranean	d	1	Broadlands VA
+Mezzah	d	1	El Cajon CA
+Mezza House	d	1	Champaign IL
+Mezza Latin House	d	1	Cutler Bay FL
+Mezza Lebanese Bistro And Hookah Bar	d	1	Columbia SC
+Mezza Lira	d	1	Montclair NJ
+Mezza Livingston	d	1	Livingston NJ
+mezza lounge	d	1	Dearborn MI
+Mezza Lounge and Grill	d	1	Las Vegas NV
+Mezza Luna at the Villages	d	1	The Villages FL
+Mezza Luna Bistro	d	1	Allendale NJ
+Mezza Luna Cafe	d	1	Midland PA
+Mezza Luna Cafe On Western Llc	d	1	Pittsburgh PA
+Mezza Luna Ceramica	o	1	Half Moon Bay CA
+Mezzaluna Day Spa	o	1	Westwood NJ
+Mezzaluna Deli	d	1	Taunton MA
+Mezza Luna Huntsville	d	1	Huntsville AL
+Mezzaluna II	d	1	Statesville NC
+Mezzaluna KSQ	d	1	Kennett Square PA
+Mezzaluna Lounge	d	1	Port Townsend WA
+Mezzaluna Pasteria & Mozzarella Bar	d	1	Bentonville AR
+Mezzaluna Pasteria & Mozzarella Bar Pacific Grove	d	1	Pacific Grove CA
+Mezza Luna Pizza Off The Square	d	1	Pulaski TN
+Mezzaluna Pizza Restaurant	d	1	East Northport NY
+Mezzaluna Pizzaria	d	1	Middletown NY
+Mezza Luna Pizzeria and Restaurant	d	1	Brewster NY
+Mezzaluna Pizzeria at Halifax Plantation	d	1	Ormond Beach FL
+Mezzaluna Pizzeria at the European Village	d	1	Palm Coast FL
+Mezzaluna Pizzeria & Restaurant	d	1	Scarsdale NY
+Mezza Luna Ristorante	d	1	Neptune Beach FL
+Mezzaluna's Italian Grill	d	1	Minerva OH
+Mezzaluna's Restaurant	d	1	Lake George NY
+Mezzaluna Vail	d	1	Vail CO
+Mezzaluna Willits	d	1	Basalt CO
+Mezza Middle Eastern Cuisine	d	1	Portland OR
+Mezza Nazarath	d	1	New Milford CT
+The Mezzanine Antiques And Collectibles	o	1	Florence CO
+The Mezzanine at the Chamber	o	1	Condon OR
+Mezzanine at The NoMad LA	d	1	Los Angeles CA
+Mezzanine At The Towers	d	1	Irvine CA
+Mezzanine Bar	d	1	Honolulu HI
+Mezzanine Boutique	o	1	Davenport IA
+The Mezzanine Cafe	d	1	Warwick RI
+Mezzanine Club	d	1	Milwaukee WI
+Mezzanine Gallery & Cafe	d	1	Lynchburg VA
+Mezzanine Lounge	d	1	Houston TX
+The Mezzanine Piano Bar	d	1	Callicoon NY
+Mezzanine Restaurant and Library Bar	d	1	New York NY
+Mezzanine Salon	o	1	Minneapolis MN
+Mezzanine Shops	o	1	Las Vegas NV
+The Mezzanine Spa	o	1	New York NY
+Mezzanine Sushi	g	1	Los Angeles CA
+Mezzano Condominium Association	h	1	West Palm Beach FL
+Mezzanote	d	1	Hewlett NY
+Mezzanote of West Palm Beach	d	1	West Palm Beach FL
+Mezzanotte Cafe	d	1	Pittsburgh PA
+Mezza On the Green	d	1	Lawrence NY
+Mezza Restaurant & Lounge	d	1	Buffalo NY
+Mezza's Pizza & Grill	d	1	Fremont CA
+Mezza Thyme	d	1	Santa Barbara CA
+Mezza Westwood	d	1	Westwood NJ
+Mezz Bistro Lounge	d	1	Burnsville MN
+The Mezz Deli & Lounge	d	1	Alpine CA
+MEZZÉ#1 (Conroe)	d	1	Conroe TX
+MEZZÉ#1-Fulshear	d	1	Fulshear TX
+Mezze and Mooore	d	1	San Francisco CA
+Mezze Bar	d	1	New York NY
+Mezze Bar & Grill	d	1	Jacksonville FL
+Mezze Bistro and Bar	d	1	Williamstown MA
+Mezze Bistro + Bar	d	1	Williamstown MA
+Mezze by del Fresco	d	1	Kennett Square PA
+Mezzecantina Llc	d	1	Atlantic Highlands NJ
+Mezze Express	d	1	Upper Arlington OH
+Mezze Foods Llc	d	1	Columbus OH
+MezzeGo	d	1	Collierville TN
+Mezze Guesthouse	h	1	Williamstown MA
+MEZZE Kosher Restaurant & Pizzeria	d	1	Forest Hills NY
+Mezze (LGA Terminal B)	d	1	Queens NY
+Mezze Los Angeles	d	1	Los Angeles CA
+MezzeMe	d	1	Austin TX
+Mezze Mediterranean Cuisine	d	1	Columbus OH
+Mezze on the River	d	1	New York NY
+Mezze-Potamia	d	1	Decatur GA
+Mezzé Restaurant and Bar	d	1	Oakland CA
+The Mezze Table	d	1	Jacksonville FL
+Mezzeterranean	d	1	Provincetown MA
+Mezzetti Construction	o	1	Hingham MA
+Mezze Turkish and Mediterranean	d	1	Venice CA
+The Mezz-Gym	o	1	Detroit MI
+Mezzie's Variety	d	1	Pittsfield MA
+Mezzi May’s Salon	o	1	Rushville IN
+Mezzina Barber Shop	o	1	Everett MA
+Mezzio Auto Care	o	1	Naugatuck CT
+Mezzluna	d	1	Harrisburg PA
+Mezzmer-Rydez Kustoms	o	1	Winston-Salem NC
+Mezzo Bakeshop	d	1	Oklahoma City OK
+Mezzo Bistro and Bar	d	1	Honolulu HI
+Mezzo Bistro and Wine	d	1	Las Vegas NV
+Mezzo Coffee	d	1	Louisa VA
+Mezzo Coffee House & Bakery	d	1	Otsego MI
+Mezzo European Cuisine	d	1	Mt. Pleasant SC
+MEZZO Garden Restaurant	d	1	Los Angeles CA
+Mezzogiorno Restaurant	d	1	New York NY
+Mezzo Grille	d	1	Middletown CT
+Mezzo Italian Cafe and Provisions	d	1	Midway KY
+Mezzo Italiano	d	1	Cambria CA
+Mezzo Mare	d	1	Hull MA
+Mezzo Marketplace and Eatery	d	1	Albany NY
+Mezzo Mezzo	d	1	Minneapolis MN
+Mezzo Mezzo Restaurant	d	1	Long Island City NY
+Mezzomondo Trattoria	d	1	Studio City CA
+Mezzo Pastry Shop	d	1	Brooklyn NY
+Mezzo Restaurant & Lounge	d	1	Tampa FL
+Mezzo Ristorante	d	1	Stockton CA
+Mezzos	d	1	Cumberland MD
+Mezzos Record Store	o	1	Phoenix AZ
+Mezzo Thai Tapas	d	1	Richland WA
+Mezzrow	e	1	New York NY
+Mezz Spa	o	1	Alpharetta GA
+Mezza Luna Italian Restaurant	d	1	
+Mezza Luna Restaurant and Lounge	d	1	
+Mezze Box	d	1	
+Mezzenine Cafe	d	1	
