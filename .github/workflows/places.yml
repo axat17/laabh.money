@@ -1,0 +1,26 @@
+name: Refresh places
+# Rebuilds the list of US places from Overture Maps and replaces the places-data branch. The next Deploy picks it up.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 5 1,4,7,10 *'
+permissions:
+  contents: write
+jobs:
+  places:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install pyarrow duckdb
+      - run: python scripts/places/pull.py .staging/places
+      - run: python scripts/places/build.py .staging/places .staging/places-out   # stops here if the list looks broken
+      - name: Replace the places-data branch
+        run: |
+          set -euo pipefail
+          cd .staging/places-out
+          git init -q -b places-data
+          git config user.name "perkpilot-places"
+          git config user.email "places@users.noreply.github.com"
+          git add -A && git commit -qm "Places from Overture Maps $(cat ../places/release.txt)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" places-data

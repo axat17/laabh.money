@@ -42,6 +42,11 @@ jobs:
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
           VITE_CF_ANALYTICS_TOKEN: ${{ vars.VITE_CF_ANALYTICS_TOKEN }}
+      - name: Add the list of US places (kept on its own branch; see scripts/places)
+        run: |
+          git fetch -q --depth 1 origin places-data && rm -rf dist/data/places && mkdir -p dist/data/places && git archive FETCH_HEAD | tar x -C dist/data/places \
+            || { echo "::warning::No places list found. Publishing with the small sample."; mkdir -p dist/data/places; cp public/data/places/* dist/data/places/; }
+          du -sh dist | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Open every page of the exact files we are about to publish
         run: node e2e/signin-check.cjs --dist dist
         if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && vars.VITE_SUPABASE_URL != ''

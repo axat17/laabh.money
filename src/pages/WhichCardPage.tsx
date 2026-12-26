@@ -13,7 +13,8 @@ import { prettyDate } from '../lib/dates';
 import { usd } from '../lib/format';
 import { CATEGORY_TILES, money100, per100, plainCaveats, plainReason, portalLine, rankForStore, shortName, tileFor, whyText } from '../lib/plain';
 import type { CategoryId, Merchant } from '../lib/schema';
-import { kindOf, placeName, resolvePlace } from '../lib/place';
+import { kindOf, placeLink, placeName, resolveKnown, resolvePlace } from '../lib/place';
+import { exactPlace } from '../lib/places';
 import { norm, searchMerchants } from '../lib/search';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useToday } from '../lib/useToday';
@@ -103,8 +104,15 @@ export default function WhichCardPage() {
   // "Find my best card" on Home sends what was typed as ?q=…: it opens the answer when we can tell what the place is, otherwise it fills the store box and asks.
   const [params] = useSearchParams();
   const q = params.get('q')?.trim() ?? '';
-  const goTo = useMemo(() => (q && !category && !storeParam ? resolvePlace(q, searchMerchants(merchants, q)) : undefined), [q, category, storeParam, merchants]);
-  useEffect(() => { if (goTo) nav(goTo, { replace: true }); }, [goTo, nav]);
+  // Order: a store we know, then the big list of local places, then what the name itself says.
+  useEffect(() => {
+    if (!q || category || storeParam) return;
+    let live = true;
+    const matches = searchMerchants(merchants, q), known = resolveKnown(q, matches);
+    const go = (to?: string) => { if (live && to) nav(to, { replace: true }); };
+    if (known) go(known); else void exactPlace(q).then(p => go(p ? placeLink(p.name, p.kind) : resolvePlace(q, matches)));
+    return () => { live = false; };
+  }, [q, category, storeParam, merchants, nav]);
   // A place we don't have by name (?at=Ani Ramen): the answer is the one for its kind.
   const at = placeName(params.get('at') ?? ''), kind = at ? kindOf(category) : undefined;
   const amount = parseMoney(amountText);

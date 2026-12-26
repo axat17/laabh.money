@@ -58,12 +58,11 @@ function HomeSearch() {
   const [text, setText] = useState('');
   const q = useDeferredValue(text);
   const found = useMemo(() => (q.trim() ? searchMerchants(merchants, q).slice(0, 8) : []), [merchants, q]);
-  const count = `${(Math.floor(merchants.length / 100) * 100).toLocaleString('en-US')}+`;
   const go = () => nav(text.trim() ? `/which-card?q=${encodeURIComponent(text.trim())}` : '/which-card');
   return (
     <section aria-label="Find the best card for a store">
       <Stack component="form" role="search" spacing={1.5} onSubmit={e => { e.preventDefault(); go(); }}>
-        <SearchPick<Merchant> id="home-search" label="Where are you shopping today?" helperText={`Type any store or restaurant. We know ${count}.`} value={text} onChange={setText}
+        <SearchPick<Merchant> id="home-search" label="Where are you shopping today?" helperText="Type any store or restaurant in the US." value={text} onChange={setText}
           found={found} keyOf={m => m.name} onPick={m => nav(`/which-card/store/${encodeURIComponent(m.name)}`)} row={m => <StoreRow m={m} />} listLabel="Matching stores" below={<AnyPlace typed={q} found={found} />} />
         <Button type="submit" variant="contained" size="large" fullWidth data-primary="">Find my best card</Button>
       </Stack>

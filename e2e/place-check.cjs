@@ -10,9 +10,15 @@ const BASE = baseUrl(), { ok, finish } = reporter();
     const answer = page.locator('#ans-h'), box = page.getByRole('textbox', { name: 'Where are you shopping today?' });
     const home = async q => { await page.goto(`${BASE}#/`); await box.fill(q); };
     await home('ani ramen');
-    await page.getByLabel('Matching stores').getByText('Ani Ramen House').click(); await answer.waitFor();
+    const local = page.getByTestId('places'); await local.waitFor();
+    ok(/Restaurant.*Montclair, NJ/.test(await local.innerText()), `${width}: Ani Ramen House is listed with its towns`);
+    if (process.env.SHOT) await page.screenshot({ path: `${process.env.SHOT}/p${width}c.png` });
+    await local.getByText('Ani Ramen House').click(); await answer.waitFor();
+    ok(await page.getByText('For Ani Ramen House', { exact: true }).isVisible(), `${width}: the answer is for Ani Ramen House`);
     ok(/Amex Gold/.test(await answer.innerText()), `${width}: Ani Ramen → a card (${await answer.innerText()})`);
 
+    await home('costco'); await page.getByLabel('Matching stores').waitFor(); await page.waitForTimeout(600);
+    ok(!(await page.getByTestId('places').count()) && !(await page.getByTestId('any-place').count()), `${width}: a store we know shows no extra guesses`);
     await home("nonna's hidden table");
     const any = page.getByTestId('any-place'); await any.waitFor();
     ok(await any.locator('ion-item').count() === 6, `${width}: unknown name asks what it is`);

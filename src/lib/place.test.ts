@@ -7,7 +7,7 @@ import { searchMerchants } from './search';
 const go = (q: string) => decodeURIComponent(resolvePlace(q, searchMerchants(merchants as Merchant[], q)) ?? 'ask');
 
 describe('any place works', () => {
-  it('finds Ani Ramen by name', () => { expect(go('ani ramen')).toBe('/which-card/store/Ani Ramen House'); });
+  it('knows a ramen place is a restaurant', () => { expect(go('ani ramen')).toBe('/which-card/dining?at=Ani Ramen'); });
   it('a restaurant we do not have still gets the restaurant answer', () => {
     expect(go('nonnas corner trattoria')).toBe('/which-card/dining?at=Nonnas Corner Trattoria');
     expect(go('Zzyx Thai Kitchen')).toBe('/which-card/dining?at=Zzyx Thai Kitchen');

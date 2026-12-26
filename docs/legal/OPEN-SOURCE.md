@@ -48,6 +48,12 @@ This list covers the direct dependencies declared in `package.json` as of Decemb
 
 ## 3. Data sources
 
+### Overture Maps (places in the store search)
+Business names, kinds and towns come from the **Overture Maps Foundation** places data, overturemaps.org. We changed it: we kept US places people pay at, grouped them by name, and dropped addresses, phones, websites and positions. It contains:
+- Data from Meta, Microsoft, PinMeTo, Krick, RenderSEO, DAC, BrightQuery, Birdeye, Uberall and OpenTravel Alliance, available under [CDLA Permissive 2.0](https://cdla.dev/permissive-2-0/).
+- Data from Foursquare. Copyright 2024 Foursquare Labs, Inc. All rights reserved. Available under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). Transformed to the Overture schema, then changed by us as described above. [NOTICE](https://opensource.foursquare.com/places-notice-txt/).
+- Data from AllThePlaces, available under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en).
+
 ### OpenStreetMap
 Nearby-place results in "Stores near me" use data from **OpenStreetMap**, retrieved through the Overpass API.
 

@@ -64,6 +64,10 @@ If you choose to create an account, we use **Supabase** (a database and authenti
 
 **Account deletion.** You can delete your account at any time from within the Service. Deletion removes your account and your wallet data from our database immediately. Our providers may retain backup copies for a limited period under their own backup and retention policies (for Supabase, see its documentation and privacy policy), after which they are overwritten or deleted. Deleting your account does not erase the copy of your wallet stored on your device; you can clear that by clearing browser or app data.
 
+## 4A. Searching for a store or restaurant
+
+The search runs on your device. To cover small local places, your device downloads a list file from our own website that covers names starting with the letters you typed (for example, every name starting with "ani"). Our web host can see which file was requested, like any page on a website, but not the full name you typed. The search text is not sent to any other company. The list itself is open data from the Overture Maps Foundation, stored on our site.
+
 ## 5. "Stores near me" (optional location feature)
 
 This feature runs **only when you tap it** and, where required, after your browser or phone asks for your permission.
